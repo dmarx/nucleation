@@ -447,3 +447,19 @@ members desynchronize and resynchronize under the slower modes. The
 gap-isolated block is the unit, with a numerical threshold for one network
 family; the paper does not compare the gap with an Occam factor. The
 criterion is unchanged.
+
+## Note of 2026-12-09: split into necessity and sufficiency
+
+<!-- inactive-ok-block: CLAIM-tmplvfgm CLAIM-tmpktvg0 CASE-tmpxzjhu — new; the split claims and the pre-registration that tests them -->
+The owner, 2026-12-09: "maybe the weakening we need is between whether gap
+isolated blocks are a necessary or sufficient condition ... a passive
+external witness can only make judgements about satisfaction of necessity
+and not sufficiency." Two claims were filed from it:
+- CLAIM-tmpktvg0 denies that a block is sufficient, resting on CLAIM-414
+  and CLAIM-1175.
+- CLAIM-tmplvfgm holds that relative separation on realized interaction,
+  not the absolute gap this claim names, is necessary.
+
+CASE-tmpxzjhu pre-registers the test of both, and of this claim's
+necessity half read absolutely. Whether this claim is superseded by the
+two is the owner's call. Its text and status are unchanged.

@@ -26,6 +26,8 @@ advances:
 - QUESTION-218
 - QUESTION-219
 - CLAIM-157
+- CLAIM-tmplvfgm
+- CLAIM-tmpktvg0
 operationalized_in:
 - CASE-tmpxzjhu
 summary: >-
@@ -77,11 +79,20 @@ verdict. The lead's status and stage are the owner's.
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-tmpxzjhu ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
+<!-- inactive-ok-block: CASE-tmpxzjhu ADR-tmpzir9r CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the pre-registration, the decision it applies, and the split claims it tests -->
 The run of this date (pull request dmarx/nucleation#1082, not yet merged) found
 that τ is undefined for [CASE-334](../cases.d/CASE-334.md)'s noise-free models, and could only offer two
 thresholds after the ratios were in. Its pre-registration for the next run,
 under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md). It adds weak noise, so that [CLAIM-154](../claims.d/CLAIM-154.md)'s
 threshold is measured rather than chosen, and it fixes the prior band, the
-decision rule and the controls before the run. The owner reviews it before
-the run. Status and stage unchanged.
+decision rule and the controls before the run.
+
+On the owner's split of CLAIM-157 into a necessity claim and a sufficiency
+claim, the pre-registration has three arms:
+- absolute necessity, read with CLAIM-154's threshold;
+- relative necessity, CLAIM-tmplvfgm, with a negative control for
+  emptiness;
+- sufficiency, CLAIM-tmpktvg0, with a diffusive block that should clear the
+  threshold without compensating.
+
+The owner reviews it before the run. Status and stage unchanged.
