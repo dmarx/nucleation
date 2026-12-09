@@ -106,9 +106,9 @@ the owner's call.
 ## Note of 2026-12-09: premise superseded
 
 <!-- inactive-ok-block: CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the claims that superseded this one's premise -->
-CLAIM-157, which this claim rests on, was superseded on 2026-12-09 by
-CLAIM-tmplvfgm (relative separation on realized interaction is necessary for
-a combined form) and CLAIM-tmpktvg0 (a gap-isolated block is not
+[CLAIM-157](CLAIM-157.md), which this claim rests on, was superseded on 2026-12-09 by
+[CLAIM-tmplvfgm](CLAIM-tmplvfgm.md) (relative separation on realized interaction is necessary for
+a combined form) and [CLAIM-tmpktvg0](CLAIM-tmpktvg0.md) (a gap-isolated block is not
 sufficient). Which of them, if either, this claim can rest on instead is the
 owner's call. Until then it keeps its premise, acknowledged until
 2027-03-09.
