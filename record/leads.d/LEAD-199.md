@@ -12,7 +12,7 @@ history:
 - version: 3
   date: '2026-12-09'
   note: >-
-    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
+    Done at the owner's word of 2026-12-09: its criterion was met by a count over the record's git history, not by a simulation; closing it promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium

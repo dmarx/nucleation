@@ -9,7 +9,7 @@ history:
 - version: 2
   date: '2026-12-09'
   note: >-
-    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
+    Done at the owner's word of 2026-12-09: its criterion was met by a derivation (a demonstrated bound), checked numerically in a study run before ADR-tmpzir9r required a pre-registration; closing it promotes nothing.
 stage: idea
 delegation: agent
 urgency: medium
