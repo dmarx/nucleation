@@ -84,3 +84,33 @@ whether such a state can stop being sufficient, is [QUESTION-288](QUESTION-288.m
 Answered by [CLAIM-300](../claims.d/CLAIM-300.md). This question keeps what is still open: how to
 judge sufficiency when the decision family changes with what the inquiry
 finds. The title already said only that, so it is unchanged.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A2 §2 and A4 §8
+
+A2 reads Hopkins, Kane, Lovett and Moshkovitz (COLT 2021), whose lossless
+sample compression is a worked case of this question's fixed-family end.
+The retained set W must keep "the entire region of the instance space that
+can be reliably classified from" the whole history S, for every label query
+over the instance space, under a deductive rule: "instead of preserving a
+probability model or approximately preserving an optimization objective,
+the compression preserves deductive knowledge about labels" (A2 §2). It is
+sufficiency for an exhaustive family, and it is finite (constant memory)
+only because the paper assumes a realizable target and "Correct oracle
+answers" (A2 §9), so the family never changes.
+
+A4 §8 sets beside it Bhattacharjee and Mahajan's *Learning What to Remember*
+(ALT 2022), which keeps "useful facts" from an "Arbitrary stream of
+information" under "Regret minimization" and "Anticipated future
+usefulness". That is this question's other end: no declared family, value
+judged against a future the learner does not know. A4: "Combining these
+approaches could lead to a mathematical model of agent memory in which the
+learner must balance deductive redundancy against the future value of
+retained information." A proposes the combination and does not build it.
+
+What it leaves open is this question's own difficulty: neither end handles
+a family that changes with what the inquiry finds. QUESTION-tmp4emv9 asks
+the narrower part, what an inference-preserving memory must keep besides
+for its conclusions to stay revisable. The readings are A's (ChatGPT, at A2
+and A4 of the exchange "Paper Neighborhood Overview"); the placing of them
+at the two ends of this question is the assistant's (Claude, in this
+session). No change to this entry is proposed.
