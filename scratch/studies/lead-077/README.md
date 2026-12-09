@@ -58,10 +58,11 @@ The whole grid (8 arms × 3 τ × 12 seeds) took about 20 minutes on a loaded ma
 ## Second run (2026-12-09): LEAD-077's remainder and LEAD-350
 
 `model2.py`, `study2.py`, `analyze2.py`, `test_model2.py`; results in
-`results/runs2.jsonl` and `results/summary2.md`. Same world, chain, audit
-delay (next episode) and audit count (8 probes per region and episode) as
-the first run; gate temperature τ ∈ {0.1, 0.3} (training arms 0.3 only);
-12 paired seeds. Every method is scored on held-out truth (MSE of the final
+`results/runs2.jsonl.gz` (gzipped to stay under 1 MB) and
+`results/summary2.md`; `clone_check.py` writes `results/clone_check.json`.
+Same world, chain, audit delay (next episode) and audit count (8 probes per
+region and episode) as the first run; gate temperature τ ∈ {0.1, 0.3}; 12
+paired seeds (8 in the `_each` arms). Every method is scored on held-out truth (MSE of the final
 denoised image, all coordinates) and on the worst region's MSE; neither is
 any arm's own audit metric. Every procedure given to governance is also
 given to a contextual router and to a router that sees only the region id.
@@ -73,8 +74,18 @@ given to a contextual router and to a router that sees only the region id.
 | mnar | 077 | unknown propensities: each audited score is reported with a probability that falls with the score (selectivity 0, 1, 2, 4 by specialist; floor 0.02); `_ipw` variants are told the propensities (a reference, not a matched arm) |
 | zero | 077 | zero propensities: each specialist is audited only in its home region |
 | full_reset | 077 | CASE-158's counterfactual: grants reset to uniform, competence estimates kept, at the reversal (`gov_reset_rev`) or at episode 63 (`gov_reset_mid`) |
-| train_{shift,novel}_r{ρ}_c{cap} | 077 | entrenchment: specialists keep training on the regions granted them at rate ρ ∈ {0.05, 0.2, 0.5} with operator rank cap ∈ {4, 8}; after the reversal regions hold the next type (`shift`, as the first run) or a type no one was trained on (`novel`); grant reset at 63, with whether each region's top member returns |
+| train_{shift,novel}_r{ρ}_c{cap} | 077 | entrenchment: specialists keep training on the regions granted them at rate ρ ∈ {0.05, 0.2, 0.5} with operator rank cap ∈ {4, 8}; after the reversal regions hold the next type (`shift`, as the first run) or a type no one was trained on (`novel`); grant reset at 63, with whether each region's top member returns; routers also with slower forgetting (0.9, `_slow`) |
 | eval_{full,incomplete,endogenous,contested} | 350 | 6 of the 8 audit slots scored by a degraded evaluator, 2 independently (truth, all coordinates); a fifth "Goodhart" member on the roster, exact on the audited coordinates and zero elsewhere |
+| eval_…_scarce | 350 | the same with independent audits scarce: one slot per region every fourth episode, all others degraded |
+| eval_…_scarce_each | 350 | the degraded scarce regimes with each procedure alone, given to governance, the contextual router and the region-only router (8 seeds) |
+
+Order of the runs: the main grid first (training arms at τ 0.3 only); the
+`_scarce` arms were added after the main LEAD-350 arms showed that two
+independent slots let gold-only allocators match every procedure; the
+training arms were then rerun at both τ with the `_slow` routers (replacing
+their first rows), after governance beat the region-only router there at
+τ 0.3; the `_each` arms last, after governance with revision alone beat the
+router the protocol chose in the incomplete scarce regime.
 
 LEAD-350's evaluators: *incomplete* scores half the coordinates;
 *endogenous* scores against 0.3 × truth + 0.7 × the system's own combined
