@@ -14,6 +14,9 @@
 
 ## Done
 
+- Wienhues et al. 2023 (LIT-3981): read in full from the Europe PMC REST
+  API (PMC11895738); notes in reading-notes.md.
+
 ## Next
 
 - Fetch lawful copies of the five works.
