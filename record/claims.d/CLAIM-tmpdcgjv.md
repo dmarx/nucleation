@@ -28,6 +28,8 @@ bears_on:
 - QUESTION-105
 uses:
 - TERM-085
+complements:
+- CLAIM-tmp6fddv
 summary: >-
   A10 §2 of the exchange "Paper Neighborhood Overview" (ChatGPT,
   2026-12-09), from the retroactive data-structure literature's split

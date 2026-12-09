@@ -33,6 +33,8 @@ bears_on:
 - QUESTION-105
 uses:
 - TERM-085
+grounds:
+- LIT-tmp2kair
 summary: >-
   A10 §1 of the exchange "Paper Neighborhood Overview" (ChatGPT,
   2026-12-09), on Ghazi, Kamath, Kumar, Manurangsi, Sekhari and Zhang,
