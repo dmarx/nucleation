@@ -98,3 +98,17 @@ does not reach that mark, and a block could still be sufficient for it.
 **The construction tests the conclusion, not the argument.** A block that
 fails to compensate shows the claim true in one model class. It does not
 show point 4 in general.
+
+## Note of 2026-12-09: the diffusive block, run
+
+<!-- inactive-ok-block: CASE-tmp762d6 — new; the executed study, filed by the lead's run of 2026-12-09 -->
+[CASE-tmp762d6](../cases.d/CASE-tmp762d6.md) ran arm 3 of [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md), and the arm is inconclusive:
+its positive control, the two-block control, clears τ in 1, 0 and 0
+seeds of 12.
+
+The diffusive block does what the claim predicts on compensation:
+κ = −15.8 in every run, the free members drifting toward the held one.
+But on its estimated interaction it clears τ in only 4, 2 and 2 seeds,
+though its noise-free ratio is 40. Under the arm's rule that reads "not
+supported by this arm", and with the control failed even that decides
+nothing.

@@ -1,0 +1,61 @@
+items: 288 errors: []
+
+## Per instance and level (medians over seeds; counts of 12)
+block          L0 D=0.0128 n=12 verdicts={'clears': 1, 'depends': 10, 'fails': 1} separated=11 kappa>=0.5=12 | med rho=0.45 sd=0.0958 tau_lo=0 tau_hi=1.88 s2=0.0309 q99=0.2144733605409854 kappa=0.9997831818621414 boot/delta=0.155 size=50.0 locked=0.0
+block          L1 D=0.0032 n=12 verdicts={'clears': 0, 'depends': 8, 'fails': 4} separated=11 kappa>=0.5=12 | med rho=0.336 sd=0.0669 tau_lo=0 tau_hi=2.07 s2=0.0326 q99=0.21527487506899218 kappa=0.9999349867610489 boot/delta=0.361 size=50.0 locked=0.0
+block          L2 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 4, 'fails': 8} separated=4 kappa>=0.5=12 | med rho=0.119 sd=0.0475 tau_lo=0.744 tau_hi=2.27 s2=0.0391 q99=0.18697887209480854 kappa=0.9999145591774472 boot/delta=0.626 size=50.0 locked=50.0
+cluster        L0 D=0.0128 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=4 kappa>=0.5=10 | med rho=0.0142 sd=0.0183 tau_lo=1.74 tau_hi=2.76 s2=0.0658 q99=0.02245487527584453 kappa=1.0413415586918977 boot/delta=0.273 size=153.5 locked=153.5
+cluster        L1 D=0.0032 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=2 kappa>=0.5=12 | med rho=0.00451 sd=0.00825 tau_lo=2.32 tau_hi=3.16 s2=0.153 q99=0.021042044723145553 kappa=1.0155884998120726 boot/delta=0.206 size=159.5 locked=159.5
+cluster        L2 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=0 kappa>=0.5=12 | med rho=0.00586 sd=0.00716 tau_lo=2.61 tau_hi=3.38 s2=0.458 q99=0.05222740541633478 kappa=0.9840315933489923 boot/delta=0.146 size=160.0 locked=160.0
+diffusive      L0 D=0.0128 n=12 verdicts={'clears': 4, 'depends': 8, 'fails': 0} separated=None kappa>=0.5=0 | med rho=1.2 sd=0.207 tau_lo=0 tau_hi=1.36 s2=0.0264 q99=None kappa=-15.832208440439139 boot/delta=0.122 size=20.0 locked=None true_rho=40
+diffusive      L1 D=0.0032 n=12 verdicts={'clears': 2, 'depends': 10, 'fails': 0} separated=None kappa>=0.5=0 | med rho=1.18 sd=0.196 tau_lo=0 tau_hi=1.39 s2=0.0269 q99=None kappa=-15.832208440439137 boot/delta=0.144 size=20.0 locked=None true_rho=40
+diffusive      L2 D=0.0008 n=12 verdicts={'clears': 2, 'depends': 10, 'fails': 0} separated=None kappa>=0.5=0 | med rho=1.13 sd=0.208 tau_lo=0 tau_hi=1.36 s2=0.027 q99=None kappa=-15.832208440439139 boot/delta=0.122 size=20.0 locked=None true_rho=40
+kink025@12.0   L0 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.0859 sd=0.00783 tau_lo=2.94 tau_hi=3.64 s2=3.44 q99=0.02734888260166863 kappa=0.9982860079558705 boot/delta=0.973 maxcont=0.11
+kink025@12.0   L1 D=0.0002 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.0838 sd=0.0078 tau_lo=2.94 tau_hi=3.64 s2=3.45 q99=0.02549446453959901 kappa=0.9996084335178459 boot/delta=1.09 maxcont=0.113
+kink025@12.0   L2 D=5e-05 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.0902 sd=0.00816 tau_lo=2.92 tau_hi=3.63 s2=3.45 q99=0.025439977244661693 kappa=0.9997554222524172 boot/delta=0.959 maxcont=0.11
+kink025@6.0    L0 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=10 kappa>=0.5=12 | med rho=0.0934 sd=0.00794 tau_lo=2.93 tau_hi=3.63 s2=3.44 q99=0.06603812187631206 kappa=0.9982860079558705 boot/delta=0.813 maxcont=0.118
+kink025@6.0    L1 D=0.0002 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=11 kappa>=0.5=12 | med rho=0.0947 sd=0.00794 tau_lo=2.93 tau_hi=3.63 s2=3.45 q99=0.06723297884830062 kappa=0.9996084335178459 boot/delta=0.818 maxcont=0.116
+kink025@6.0    L2 D=5e-05 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.0971 sd=0.00805 tau_lo=2.93 tau_hi=3.63 s2=3.45 q99=0.0710364640432497 kappa=0.9997554222524172 boot/delta=0.876 maxcont=0.115
+kink05@12.0    L0 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.261 sd=0.0287 tau_lo=2.01 tau_hi=2.94 s2=0.468 q99=0.09191230515889384 kappa=0.9987107025207322 boot/delta=0.738 maxcont=0.367
+kink05@12.0    L1 D=0.0002 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.308 sd=0.0317 tau_lo=1.96 tau_hi=2.91 s2=0.466 q99=0.10047528751210195 kappa=0.9988920792408971 boot/delta=0.67 maxcont=0.383
+kink05@12.0    L2 D=5e-05 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.311 sd=0.0323 tau_lo=1.95 tau_hi=2.9 s2=0.467 q99=0.09210868352391013 kappa=0.999914368066213 boot/delta=0.684 maxcont=0.362
+kink05@6.0     L0 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=8 kappa>=0.5=12 | med rho=0.284 sd=0.0293 tau_lo=2 tau_hi=2.93 s2=0.468 q99=0.22139668496185008 kappa=0.9987107025207322 boot/delta=0.66 maxcont=0.392
+kink05@6.0     L1 D=0.0002 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=10 kappa>=0.5=12 | med rho=0.34 sd=0.032 tau_lo=1.96 tau_hi=2.9 s2=0.466 q99=0.2317996550156191 kappa=0.9988920792408971 boot/delta=0.674 maxcont=0.413
+kink05@6.0     L2 D=5e-05 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=12 kappa>=0.5=12 | med rho=0.325 sd=0.0312 tau_lo=1.97 tau_hi=2.91 s2=0.467 q99=0.22123208933217098 kappa=0.999914368066213 boot/delta=0.71 maxcont=0.397
+kink1@12.0     L0 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 11, 'fails': 1} separated=11 kappa>=0.5=12 | med rho=0.774 sd=0.104 tau_lo=0 tau_hi=2.05 s2=0.0715 q99=0.27640330671877233 kappa=1.0294165173173722 boot/delta=0.476 maxcont=1.07
+kink1@12.0     L1 D=0.0002 n=12 verdicts={'clears': 0, 'depends': 12, 'fails': 0} separated=12 kappa>=0.5=12 | med rho=0.873 sd=0.119 tau_lo=0 tau_hi=1.98 s2=0.0702 q99=0.2874960683663295 kappa=1.0482996895272083 boot/delta=0.453 maxcont=1.05
+kink1@12.0     L2 D=5e-05 n=12 verdicts={'clears': 0, 'depends': 12, 'fails': 0} separated=12 kappa>=0.5=12 | med rho=0.841 sd=0.114 tau_lo=0 tau_hi=2 s2=0.0696 q99=0.2549213139523808 kappa=1.0806141623084222 boot/delta=0.457 maxcont=1.08
+kink1@6.0      L0 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 11, 'fails': 1} separated=11 kappa>=0.5=12 | med rho=0.813 sd=0.108 tau_lo=0 tau_hi=2.03 s2=0.0715 q99=0.5928982053753842 kappa=1.0294165173173722 boot/delta=0.46 maxcont=1.09
+kink1@6.0      L1 D=0.0002 n=12 verdicts={'clears': 0, 'depends': 12, 'fails': 0} separated=12 kappa>=0.5=12 | med rho=0.881 sd=0.116 tau_lo=0 tau_hi=1.99 s2=0.0702 q99=0.6419288497598852 kappa=1.0482996895272083 boot/delta=0.453 maxcont=1.09
+kink1@6.0      L2 D=5e-05 n=12 verdicts={'clears': 0, 'depends': 12, 'fails': 0} separated=12 kappa>=0.5=12 | med rho=0.89 sd=0.118 tau_lo=0 tau_hi=1.98 s2=0.0696 q99=0.598976516834159 kappa=1.0806141623084222 boot/delta=0.369 maxcont=1.13
+negctl         L0 D=0.0128 n=12 verdicts={'clears': 0, 'depends': 1, 'fails': 11} separated=0 kappa>=0.5=3 | med rho=0 sd=0 tau_lo=inf tau_hi=inf s2=0.0395 q99=0.028043874348248673 kappa=-0.2898760287736184 boot/delta=0.05 size=156.0 locked=2.0
+negctl         L1 D=0.0032 n=12 verdicts={'clears': 0, 'depends': 1, 'fails': 11} separated=0 kappa>=0.5=7 | med rho=0 sd=0 tau_lo=inf tau_hi=inf s2=0.0399 q99=0.028148799730288165 kappa=0.8651252748914251 boot/delta=0.0611 size=156.0 locked=3.0
+negctl         L2 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 0, 'fails': 12} separated=0 kappa>=0.5=5 | med rho=0 sd=0 tau_lo=inf tau_hi=inf s2=0.0397 q99=0.03183526453292177 kappa=0.015295446015297982 boot/delta=0.134 size=156.0 locked=3.5
+oneway         L0 D=0.0128 n=12 verdicts={'clears': 0, 'depends': 12, 'fails': 0} separated=None kappa>=0.5=None | med rho=0.721 sd=0.114 tau_lo=0 tau_hi=1.86 s2=0.0422 q99=None kappa=None boot/delta=0.324 size=20.0 locked=0.0
+oneway         L1 D=0.0032 n=12 verdicts={'clears': 0, 'depends': 12, 'fails': 0} separated=None kappa>=0.5=None | med rho=0.696 sd=0.108 tau_lo=0 tau_hi=1.91 s2=0.0446 q99=None kappa=None boot/delta=0.344 size=20.0 locked=20.0
+oneway         L2 D=0.0008 n=12 verdicts={'clears': 0, 'depends': 5, 'fails': 7} separated=None kappa>=0.5=None | med rho=0.429 sd=0.0653 tau_lo=0.544 tau_hi=2.21 s2=0.0581 q99=None kappa=None boot/delta=0.721 size=20.0 locked=20.0
+
+## Arm 1
+controls: block clears [1, 0, 0] block compensates [12, 12, 12] oneway clears [0, 0, 0] -> False
+cluster kappa>=0.5 & fails: [10, 12, 12] -> True | kappa>=0.5 & clears: [0, 0, 0] -> False
+kink025@6.0 kappa>=0.5 & fails: [12, 12, 12] -> True | kappa>=0.5 & clears: [0, 0, 0] -> False
+kink025@12.0 kappa>=0.5 & fails: [12, 12, 12] -> True | kappa>=0.5 & clears: [0, 0, 0] -> False
+
+## Arm 2
+positive control block separated: [11, 11, 4] -> False
+negative control kappa<0.5: [9, 5, 7] -> False | not separated: [12, 12, 12] -> True
+cluster kappa>=0.5 & not separated: [7, 10, 12] -> False | separated: [4, 2, 0] -> False
+kink025@6.0 kappa>=0.5 & not separated: [2, 1, 0] -> False | separated: [10, 11, 12] -> True
+kink025@12.0 kappa>=0.5 & not separated: [0, 0, 0] -> False | separated: [12, 12, 12] -> True
+
+## Arm 3
+positive control block clears & compensates: False
+diffusive counterexample (clears & kappa<0.5): [4, 2, 2] -> False
+
+## Exploratory: verdicts with the bootstrap variance
+cluster [0, 0, 0] clears
+block [0, 0, 0] clears
+oneway [0, 0, 0] clears
+diffusive [0, 0, 0] clears
+kink025@6.0 [0, 0, 0] clears
+kink025@12.0 [0, 0, 0] clears

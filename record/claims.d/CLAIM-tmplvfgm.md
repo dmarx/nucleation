@@ -109,3 +109,22 @@ biconditional with two weaker claims:
 - the block, absolute, as not sufficient.
 
 Whether [CLAIM-157](CLAIM-157.md) is superseded is the owner's call.
+
+## Note of 2026-12-09: the pre-registered test, inconclusive
+
+<!-- inactive-ok-block: CASE-tmp762d6 — new; the executed study, filed by the lead's run of 2026-12-09 -->
+[CASE-tmp762d6](../cases.d/CASE-tmp762d6.md) ran arm 2 of [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md), and the arm is inconclusive.
+- **The positive control failed.** The two-block control is separated
+  from random groups in 11, 11 and 4 seeds of 12; 10 are needed at every
+  level.
+- **The negative control failed its κ condition.** The near-median group
+  below locking has κ < 0.5 in only 9, 5 and 7 seeds. It passed on
+  separation, separated in no seed.
+
+The forms, reported only:
+- The kink at h = 0.25 is separated from the vacuum in at least 10 of 12
+  seeds at both lengths and every level.
+- The cluster is not separated in most seeds.
+
+The cluster's realized interaction is noise-dominated at this window, and
+so is the control's. Neither result decides the claim.
