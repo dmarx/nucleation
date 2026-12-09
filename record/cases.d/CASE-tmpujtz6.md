@@ -26,11 +26,11 @@ bears_on:
 summary: >-
   A7 §2 of the exchange "Paper Neighborhood Overview" (ChatGPT,
   2026-12-09), after A had read the record: "a geometric instance of the
-  distinction CLAIM-1427 already establishes through logical forgetting".
-  CLAIM-1427's own example is a pair of propositional records merged by
+  distinction [CLAIM-1427](../claims.d/CLAIM-1427.md) already establishes through logical forgetting".
+  [CLAIM-1427](../claims.d/CLAIM-1427.md)'s own example is a pair of propositional records merged by
   forgetting P and separated by retracting P; this one is the same failure
   in a learning setting, and it is the n = 3 seed of the counting result
-  CLAIM-tmp6fddv. The wording is A's (ChatGPT, at A7 of the exchange
+  [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md). The wording is A's (ChatGPT, at A7 of the exchange
   "Paper Neighborhood Overview").
 ---
 
@@ -55,14 +55,14 @@ observation at a named point".
 
 ## What it can show
 
-In CLAIM-1427's terms, the records {2, 5, 8} and {8} agree on every query
+In [CLAIM-1427](../claims.d/CLAIM-1427.md)'s terms, the records {2, 5, 8} and {8} agree on every query
 now and are told apart by one retraction followed by the query at 5, so a
 condensation that merges them is not correction-safe for a family that
 includes that retraction. Under insertions alone the two never come apart:
 inserting y gives maxima max(8, y) in both. So the same condensation is
 safe for one declared correction family and unsafe for another, which is
-the point of CLAIM-1427's "for a declared family".
+the point of [CLAIM-1427](../claims.d/CLAIM-1427.md)'s "for a declared family".
 
 It is a stipulated construction: it shows that the failure occurs in a
 learning setting, not how often it matters in practice. How much memory
-each correction budget costs is CLAIM-tmp6fddv.
+each correction budget costs is [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md).

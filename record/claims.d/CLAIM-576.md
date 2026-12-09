@@ -186,7 +186,7 @@ way, a budget that makes an existing transformation affordable or not.
 
 What it adds and leaves open. A gives no criterion between "inefficiently
 accessible" and "inaccessible under the declared resource regime". One is
-in the record: CLAIM-571's bottleneck budget, the least peak resource of
+in the record: [CLAIM-571](CLAIM-571.md)'s bottleneck budget, the least peak resource of
 an admissible path, against which a possibility is accessible at a budget
 or not, with the inefficient ones those whose bottleneck sits near the
 budget. A's grades are a scale on this claim's repertoire, not a change

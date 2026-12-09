@@ -21,9 +21,9 @@ summary: >-
   The second of five leads in A7 §9 of the exchange "Paper Neighborhood
   Overview" (ChatGPT, 2026-12-09): "Recovery resource regions | Define and
   estimate multidimensional costs of recovering distinctions |
-  QUESTION-110". A7 §5 gives the region; the note of 2026-12-09 on
-  QUESTION-110 ties it to CLAIM-585's up-sets, which need not be convex.
-  No lead advanced QUESTION-110 before this one. The wording is A's
+  [QUESTION-110](../questions.d/QUESTION-110.md)". A7 §5 gives the region; the note of 2026-12-09 on
+  [QUESTION-110](../questions.d/QUESTION-110.md) ties it to [CLAIM-585](../claims.d/CLAIM-585.md)'s up-sets, which need not be convex.
+  No lead advanced [QUESTION-110](../questions.d/QUESTION-110.md) before this one. The wording is A's
   (ChatGPT, at A7 of the exchange "Paper Neighborhood Overview").
 ---
 
@@ -39,17 +39,17 @@ model, target variable and demonstrations of its claimed special cases."
 
 ## What the work would be
 
-QUESTION-110's answer condition is a definition with an encoding, a class
-of procedures and a success criterion fixed, "shown to recover CLAIM-199's
-rule-class case and CLAIM-304's computational case as special cases".
+[QUESTION-110](../questions.d/QUESTION-110.md)'s answer condition is a definition with an encoding, a class
+of procedures and a success criterion fixed, "shown to recover [CLAIM-199](../claims.d/CLAIM-199.md)'s
+rule-class case and [CLAIM-304](../claims.d/CLAIM-304.md)'s computational case as special cases".
 
 1. Fix the three parameters and the cost coordinates (A7 names memory,
    time, queries and energy), and state the region as the union of the
-   up-sets of the procedures' cost vectors, as CLAIM-585 does for paths.
-2. Show CLAIM-199's case: with a fixed rule class and no cost beyond
+   up-sets of the procedures' cost vectors, as [CLAIM-585](../claims.d/CLAIM-585.md) does for paths.
+2. Show [CLAIM-199](../claims.d/CLAIM-199.md)'s case: with a fixed rule class and no cost beyond
    membership, the region is all budgets or none, and usable information
    is what the class extracts.
-3. Show CLAIM-304's case: the region for an unbounded receiver contains a
+3. Show [CLAIM-304](../claims.d/CLAIM-304.md)'s case: the region for an unbounded receiver contains a
    budget that the region for efficient receivers excludes at every
    polynomial bound.
 4. Decide whether the query family is a fourth parameter or a part of the

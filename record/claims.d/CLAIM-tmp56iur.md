@@ -38,8 +38,8 @@ summary: >-
   following the forward citations of Hopkins, Kane, Lovett and Moshkovitz
   (COLT 2021) at the owner's U2. A disclaims it: "This is my proposed
   synthesis of the literature, not an established general theorem." The
-  record holds the general form inside CLAIM-1197 (several resources with no
-  declared exchange leave a Pareto frontier), and CLAIM-1157 and CLAIM-560
+  record holds the general form inside [CLAIM-1197](CLAIM-1197.md) (several resources with no
+  declared exchange leave a Pareto frontier), and [CLAIM-1157](CLAIM-1157.md) and [CLAIM-560](CLAIM-560.md)
   say why the frontier need not collapse. The wording is A's (ChatGPT, at A4
   of the exchange "Paper Neighborhood Overview").
 ---
@@ -75,17 +75,17 @@ passes B, is another.
 
 ## How it sits in the record
 
-- CLAIM-1197 requires, for a scalar optimal learning policy, "one valuation
+- [CLAIM-1197](CLAIM-1197.md) requires, for a scalar optimal learning policy, "one valuation
   over outcomes ... with resource costs on its scale", and its body says
   that "where they are several resources with no declared exchange, a
   Pareto frontier is the most there is". This claim is that case for
   learning theory, with the resources named.
-- CLAIM-1157 holds that boundedness does not make two activities compete:
+- [CLAIM-1157](CLAIM-1157.md) holds that boundedness does not make two activities compete:
   "a common budget, a common bottleneck or a sequential dependence supplies
   the coupling". The frontier is non-trivial only where such a coupling
   joins the resources; A asserts the trade-offs and does not show the
   coupling for any pair.
-- CLAIM-560 shows two budget-indexed filtrations of one architecture that
+- [CLAIM-560](CLAIM-560.md) shows two budget-indexed filtrations of one architecture that
   "both grow with the budget and neither determines the other". It is the
   record's instance of the independence a frontier needs: a scalar budget
   would collapse what it keeps apart.

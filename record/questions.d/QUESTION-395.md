@@ -106,7 +106,7 @@ if retractions become admissible, those apparently redundant observations
 acquire value." So "The apparent redundancy is not an inefficiency. It
 supports a counterfactual capability", and the example "provides an
 analytical route toward calculating how much reserve is warranted under a
-specified model of disturbance." CLAIM-tmp6fddv, filed from the same
+specified model of disturbance." [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md), filed from the same
 exchange, gives the count: under at most r named retractions, the r+1
 largest observations and no fewer. A10 §1 adds, on A's report of Dütting
 and colleagues (ICML 2022, unread here), a streaming summary of size
@@ -121,7 +121,7 @@ reserve the capability needs is computable, and whatever exceeds it is
 redundancy relative to that family. It moves the identification problem
 onto the disturbance family, which still has to be justified by the kinds
 of evidence this question lists, and it says nothing of cost; A grants
-the normative part for QUESTION-526: "It cannot, by itself, settle whose
+the normative part for [QUESTION-526](QUESTION-526.md): "It cannot, by itself, settle whose
 demands count or who has standing to justify the trade-off." The question
 stays Open; no change proposed. The note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) text.

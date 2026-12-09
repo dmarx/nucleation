@@ -23,7 +23,7 @@ summary: >-
   2026-12-09) named "dynamic streaming algorithms, including
   deletion-capable sketches, dynamic coresets, communication-complexity
   lower bounds and deletion-robust learning" as "The most valuable
-  additional branch to investigate", following "naturally from CLAIM-1427
+  additional branch to investigate", following "naturally from [CLAIM-1427](../claims.d/CLAIM-1427.md)
   and the distinction between acquisition-safe and correction-safe
   condensation"; A10 §§1, 2 and 5 then listed works in it. None is
   registered. The wording is A's (ChatGPT, at A7 and A10 of the exchange
@@ -43,13 +43,13 @@ this record. A10 found the works, by A's account (unchecked here):
   points suffice to represent the entire version space" while
   "Centralized learning–unlearning can nevertheless require memory linear
   in the original dataset size": the closest prior art for
-  CLAIM-tmp6fddv.
+  [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md).
 - Ghazi, Kamath, Kumar, Manurangsi, Sekhari, Zhang, "Ticketed
   Learning–Unlearning Schemes" (COLT 2023).
 - "Data Streams with Bounded Deletions" (2018, arXiv 1803.08777) and
   "Streaming Maximal Matching with Bounded Deletions" (ICALP 2025):
   memory as a function of a deletion budget, the axis of
-  CLAIM-tmp6fddv.
+  [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md).
 - Mirzasoleiman, Karbasi, Krause, "Deletion-Robust Submodular
   Maximization" (ICML 2017), and "Coresets Remembered and Items
   Forgotten" (arXiv 2203.01241).
@@ -59,7 +59,7 @@ this record. A10 found the works, by A's account (unchecked here):
 
 Register and read the first four, in that order. For each: what is
 retained, under which deletions or revisions, with which queries, and what
-memory bound, upper and lower. Then say of CLAIM-tmp6fddv whether its
-count is known (its status_note waits on this), and of QUESTION-105 which
+memory bound, upper and lower. Then say of [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md) whether its
+count is known (its status_note waits on this), and of [QUESTION-105](../questions.d/QUESTION-105.md) which
 retention bounds the literature already gives for declared revision
 families. Readings are filed as THEORY with their notes.

@@ -64,7 +64,7 @@ its successors, unread here). A minimal instance:
   r = 1 of them.
 - **The kept state.** The two largest observations. It is correction-safe
   for the present query: after one retraction the largest survivor is
-  among them. This is CLAIM-1427's least state for this family.
+  among them. This is [CLAIM-1427](CLAIM-1427.md)'s least state for this family.
 - **Two histories.** H1 = (5, 8) and H2 = (8, 5). Both keep {5, 8}.
 - **Present query after retracting 8.** Both answer 5: correct, and the
   same, as the kept state requires.

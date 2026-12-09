@@ -37,7 +37,7 @@ summary: >-
   A10 §1 of the exchange "Paper Neighborhood Overview" (ChatGPT,
   2026-12-09), on Ghazi, Kamath, Kumar, Manurangsi, Sekhari and Zhang,
   "Ticketed Learning–Unlearning Schemes" (COLT 2023), as A reports it.
-  The least retained state of CLAIM-1427 and QUESTION-105 is the
+  The least retained state of [CLAIM-1427](CLAIM-1427.md) and [QUESTION-105](../questions.d/QUESTION-105.md) is the
   corrected system's alone; this claim asks who else may hold part of it.
   The wording is A's (ChatGPT, at A10 of the exchange "Paper Neighborhood
   Overview").
@@ -57,12 +57,12 @@ corrected.** A system may achieve economical correctability by
 distributing provenance or revision-enabling information across its
 participants and environment."
 
-Against the record. CLAIM-1427 gives the least correction-safe state of a
+Against the record. [CLAIM-1427](CLAIM-1427.md) gives the least correction-safe state of a
 record held by one keeper: the quotient by the equivalence that every
-correction preserves. QUESTION-105 asks for that least state for a family
+correction preserves. [QUESTION-105](../questions.d/QUESTION-105.md) asks for that least state for a family
 of revisions. Both take the keeper as the only holder. This claim says
 the bound is on what the system and its correspondents hold together,
-and that the system's share can be smaller. TERM-085's correctability
+and that the system's share can be smaller. [TERM-085](../terms.d/TERM-085.md)'s correctability
 already indexes correction to an institutional arrangement G; this claim
 puts part of the memory correction needs inside G rather than inside the
 corrected party.
