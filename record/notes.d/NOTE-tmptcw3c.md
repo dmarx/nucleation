@@ -29,6 +29,8 @@ summary: >-
   strong defenders of species allow an exception.
 ---
 
+<!-- inactive-ok-file: CLAIM-1991 THEORY-tmph2pur — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # NOTE-tmptcw3c: Wienhues, Baard, Donoso and Oksanen: a map of why extinction might be bad, on which most grounds put the value lost somewhere other than the species
 
 ## Contribution

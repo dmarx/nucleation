@@ -47,6 +47,8 @@ summary: >-
   value, and its value can be outweighed.
 ---
 
+<!-- inactive-ok-file: CLAIM-1991 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # THEORY-tmpt5rac: A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms
 
 ## Source

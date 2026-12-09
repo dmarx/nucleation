@@ -32,6 +32,8 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-tmp6xlma THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # ARG-tmpm8hl0: Rolston's and Wienhues's readings, with the survey's map, as sources, ground extinction as a distinct but defeasible wrong
 
 ## The inference

@@ -49,6 +49,8 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: ARG-tmpm8hl0 CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmph2pur THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # CLAIM-tmp6xlma: Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss
 
 ## The claim

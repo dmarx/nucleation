@@ -31,6 +31,8 @@ summary: >-
   "something of moral value" and harms "something of moral status".
 ---
 
+<!-- inactive-ok-file: CLAIM-1984 CLAIM-tmp6xlma THEORY-tmp6484v — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # NOTE-tmp8eh01: Wienhues — four grounds for the mosquito, of which one turns on the species and one on its members, and an innocent threat that may be a hostage of the pathogen
 
 ## Contribution

@@ -32,6 +32,8 @@ summary: >-
   is the owner's call.
 ---
 
+<!-- inactive-ok-file: ARG-tmpm8hl0 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6yl09 THEORY-tmph2pur — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # ARG-tmpiypc1: Pugh's objection to holistic moral status and the survey's map, as sources, ground the denial that extinction differs from killing every member except in its consequences
 
 ## The inference

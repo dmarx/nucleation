@@ -31,6 +31,8 @@ summary: >-
   case-by-case weighing.
 ---
 
+<!-- inactive-ok-file: CLAIM-1984 THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # NOTE-tmp78ef6: Brown, Dunn, Quinnell, Clarke, Cunningham and Goodman — excluding harmful parasites from conservation is inconsistent with the values conservation invokes, an argument of consistency that leaves their own value open
 
 ## Contribution

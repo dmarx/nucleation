@@ -48,6 +48,8 @@ summary: >-
   call.
 ---
 
+<!-- inactive-ok-file: ARG-tmpiypc1 CLAIM-tmp6xlma THEORY-tmp6yl09 THEORY-tmph2pur — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # CLAIM-tmpu0paj: Extinction differs from killing every member of a species only in its consequences
 
 ## The claim

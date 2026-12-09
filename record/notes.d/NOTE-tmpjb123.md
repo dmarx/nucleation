@@ -29,6 +29,8 @@ summary: >-
   "an extrinsic reason", calling for more data, not refusal.
 ---
 
+<!-- inactive-ok-file: THEORY-tmp6yl09 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # NOTE-tmpjb123: Pugh — neither the sanctity of life nor a species' holistic value makes eradicating a disease-vector mosquito intrinsically wrong; uncertainty gives only an extrinsic reason
 
 ## Contribution

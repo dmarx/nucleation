@@ -31,6 +31,8 @@ summary: >-
   the burden of proof lies on whoever would extinguish a species.
 ---
 
+<!-- inactive-ok-file: CLAIM-1991 CLAIM-tmp6xlma THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+
 # NOTE-tmpkz0u2: Rolston — a species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms
 
 ## Contribution
