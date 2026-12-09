@@ -81,4 +81,4 @@ Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose
 
 ## Note of 2026-12-09: reopened
 
-Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. TERM-150 and CLAIM-944 give the order with its results, but whether they settle ARG-019, which is this lead's criterion, is the owner's call. The lead waits on that ruling. The closing note above stands as the record of the work done.
+Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. [TERM-150](../terms.d/TERM-150.md) and [CLAIM-944](../claims.d/CLAIM-944.md) give the order with its results, but whether they settle [ARG-019](../arguments.d/ARG-019.md), which is this lead's criterion, is the owner's call. The lead waits on that ruling. The closing note above stands as the record of the work done.

@@ -137,4 +137,4 @@ Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose
 
 ## Note of 2026-12-09: reopened
 
-Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The reading is done, but this lead's criterion is whether Ott and Antonsen's reduction meets CLAIM-478's defeater (a), and that is the choice between CLAIM-1058 (it does not) and CLAIM-1088 (it does), argued in ARG-220. The lead waits on that ruling. The closing note above stands as the record of the work done.
+Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The reading is done, but this lead's criterion is whether Ott and Antonsen's reduction meets [CLAIM-478](../claims.d/CLAIM-478.md)'s defeater (a), and that is the choice between [CLAIM-1058](../claims.d/CLAIM-1058.md) (it does not) and [CLAIM-1088](../claims.d/CLAIM-1088.md) (it does), argued in [ARG-220](../arguments.d/ARG-220.md). The lead waits on that ruling. The closing note above stands as the record of the work done.

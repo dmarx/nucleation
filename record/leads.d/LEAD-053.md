@@ -84,4 +84,4 @@ Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose
 
 ## Note of 2026-12-09: reopened
 
-Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The rule, CLAIM-916, meets ARG-007's weakest step only if it is adopted, up to the choice of the agent's boundary: CLAIM-917 (narrow) or CLAIM-915 (wide). Neither is ruled. The lead waits on that ruling. The closing note above stands as the record of the work done.
+Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The rule, [CLAIM-916](../claims.d/CLAIM-916.md), meets [ARG-007](../arguments.d/ARG-007.md)'s weakest step only if it is adopted, up to the choice of the agent's boundary: [CLAIM-917](../claims.d/CLAIM-917.md) (narrow) or [CLAIM-915](../claims.d/CLAIM-915.md) (wide). Neither is ruled. The lead waits on that ruling. The closing note above stands as the record of the work done.
