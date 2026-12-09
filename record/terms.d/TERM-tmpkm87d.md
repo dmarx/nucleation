@@ -122,17 +122,17 @@ from justice.
 
 ## Its place in the endorsement cycle
 
-An endorsement cycle (TERM-260) is the loop in which conferral shapes whose
-later evaluations count. CLAIM-1943 holds that recursive conferral can
+An endorsement cycle ([TERM-260](TERM-260.md)) is the loop in which conferral shapes whose
+later evaluations count. [CLAIM-1943](../claims.d/CLAIM-1943.md) holds that recursive conferral can
 produce two regimes. In one, authority "helps reproduce the conditions of
 its own warranted evaluation". In the other, it "acquires control over
 them". What tells them apart is "whether accumulated authority stays
 answerable to the evaluations it derives from, so that it can become
 durable without becoming sovereign over the conditions of its own renewal".
 Recursive misalignment is the second regime, as it runs in authority
-delegated for a purpose. Its lag is CLAIM-1943's criterion, and its
-endpoint is CLAIM-1943's "sovereign over the conditions of its own
-renewal". Hence `refines` TERM-260.
+delegated for a purpose. Its lag is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion, and its
+endpoint is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "sovereign over the conditions of its own
+renewal". Hence `refines` [TERM-260](TERM-260.md).
 
 The exchange draws the relation in three places:
 
@@ -151,11 +151,11 @@ The exchange draws the relation in three places:
   durability of an institution establishes capture. The important
   distinction is what happens to the governing capabilities of its
   constituents." Social Security, which built the participation that
-  sustains it (CASE-tmp8nltq), is set against incarceration, which
-  diminishes the participation of those subject to it (CLAIM-tmprjdj1).
+  sustains it ([CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md)), is set against incarceration, which
+  diminishes the participation of those subject to it ([CLAIM-tmprjdj1](../claims.d/CLAIM-tmprjdj1.md)).
 - **A6 §3** names the two "reciprocal development" and "appropriative
   development", after the record's reciprocal and appropriative
-  individuation (CLAIM-1943's body, from A55 §2 of the exchange
+  individuation ([CLAIM-1943](../claims.d/CLAIM-1943.md)'s body, from A55 §2 of the exchange
   "Contemporary Advertising Ecosystem"). It rules out two more wrong
   criteria: "The distinction is not whether an institution accumulates
   power" and "Nor is dependency intrinsically pathological. ... The
@@ -163,10 +163,10 @@ The exchange draws the relation in three places:
   answerability." That last sentence is this term's lag.
 
 So accumulation, durability, positive feedback, dependency and warrant
-conversion (TERM-tmpno1ex) all occur in both regimes. What separates them
+conversion ([TERM-tmpno1ex](TERM-tmpno1ex.md)) all occur in both regimes. What separates them
 is whether answerability grows with the authority. A5 §4.4 gives a healthy
 cycle that builds answerability: Fox's "Voice needs teeth to have bite –
-but teeth may not bite without voice" (LIT-tmp1d9s7), in which
+but teeth may not bite without voice" ([LIT-tmp1d9s7](../literature.d/LIT-tmp1d9s7.md)), in which
 constituents' organizing makes challenges consequential and the
 institution's responses make participation worthwhile.
 
@@ -184,7 +184,7 @@ institution's responses make participation worthwhile.
   them. That is a different sense, and this term does not borrow those
   words.
 - **The healthy regime of an endorsement cycle.** No term holds it;
-  CLAIM-1943 states it, and the section above gives its criterion.
+  [CLAIM-1943](../claims.d/CLAIM-1943.md) states it, and the section above gives its criterion.
 
 ## The workshop
 

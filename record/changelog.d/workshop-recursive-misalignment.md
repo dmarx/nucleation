@@ -11,9 +11,9 @@
   effective answerability to those whose purposes warrant it fails to keep
   pace. Its direction is effective sovereignty over its own renewal.
   Protective regimes ([CLAIM-445](record/claims.d/CLAIM-445.md)) are one case of it. It refines "endorsement
-  cycle" (TERM-260): it is that cycle's unhealthy regime in delegated
+  cycle" ([TERM-260](record/terms.d/TERM-260.md)): it is that cycle's unhealthy regime in delegated
   authority. What separates the two regimes is whether answerability grows
-  with the authority (CLAIM-1943), not accumulation, feedback or
+  with the authority ([CLAIM-1943](record/claims.d/CLAIM-1943.md)), not accumulation, feedback or
   dependency, as the exchange draws it.
 
 ### Added
