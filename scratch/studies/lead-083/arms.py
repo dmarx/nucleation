@@ -322,6 +322,17 @@ def run_pilot():
                     _append(PILOT_OUT, key, pilot_kink(h, D, s))
         print("pilot D", D, flush=True)
     levels = set_levels()
+    # a level below the grid (D_max/16) is piloted too, so that every level
+    # used is shown to meet the criteria
+    for name in ("osc", "kink"):
+        for D in (levels[name] or {}).get("levels", []):
+            for s in PILOT_SEEDS:
+                if name == "osc" and f"osc|{D:.6g}|{s}" not in have:
+                    _append(PILOT_OUT, f"osc|{D:.6g}|{s}", pilot_osc(D, s))
+                for h in ((1.0, 0.5, 0.25) if name == "kink" else ()):
+                    if f"kink|{h}|{D:.6g}|{s}" not in have:
+                        _append(PILOT_OUT, f"kink|{h}|{D:.6g}|{s}", pilot_kink(h, D, s))
+    levels = set_levels()
     print(levels)
 
 
@@ -347,9 +358,15 @@ def set_levels():
             continue
         Dmax = max(passing)
         lev = [Dmax, Dmax / 4, Dmax / 16]
+
+        def ok_or_none(D):
+            try:
+                return ok(D)
+            except KeyError:
+                return None
+
         out[name] = dict(D_max=Dmax, levels=lev,
-                         all_levels_pass=all(any(abs(l - g) < 1e-15 for g in passing) for l in lev),
-                         passing=passing)
+                         levels_pass=[ok_or_none(D) for D in lev], passing=passing)
     with open(LEVELS, "w") as fh:
         json.dump(out, fh, indent=1)
     return out

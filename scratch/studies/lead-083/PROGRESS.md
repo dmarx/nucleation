@@ -122,9 +122,16 @@ outcome statistic was seen.
   cluster item about 20 s (the 2000-group null dominates), kink items
   under 5 s; the main run is about 30 CPU-minutes.
 
+- **Pilot done** (arms_pilot.jsonl, arms_levels.json; it read only the
+  locked count and the wander). Oscillator levels D = 0.0128, 0.0032,
+  0.0008 (locked count of the quantile population at 0.0128: 144–147 of
+  156; at 0.0256 one seed had 135, below 141). Kink levels D = 0.0008,
+  0.0002, 0.00005 (at 0.0016 one h = 1 seed wandered 2.83). D_max/16 lay
+  below the grid for the kink and was piloted separately; every level
+  used meets both criteria in all four pilot seeds.
+
 ### Next
 
-- Pilot; fix levels in this file before the main run.
 - Main run, per item to arms_results.jsonl.
 - File the CASE, dated notes, changelog.
 
