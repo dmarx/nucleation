@@ -159,10 +159,10 @@ level, so it leaves the block side where [NOTE-984](../notes.d/NOTE-984.md) left
 
 ## Note of 2026-12-09: the block verdict turns on τ, and closure was measured
 
-CASE-tmpcoxc6 set CASE-334's two closed modes against the candidate values
+[CASE-tmpcoxc6](../cases.d/CASE-tmpcoxc6.md) set [CASE-334](../cases.d/CASE-334.md)'s two closed modes against the candidate values
 of τ. Under an absolute unit-information threshold the block test misses
-both (CLAIM-tmpe4geg). Against member sets of the same size it picks out
-both on realized interaction (CLAIM-tmpeiyb7). The choice between them
+both ([CLAIM-tmpe4geg](../claims.d/CLAIM-tmpe4geg.md)). Against member sets of the same size it picks out
+both on realized interaction ([CLAIM-tmpeiyb7](../claims.d/CLAIM-tmpeiyb7.md)). The choice between them
 is the owner's. Measured by linear-Gaussian transfer entropy, neither
 mode is dynamically closed at these settings. The cluster's order
 parameter takes 0.13 nats from the drifting oscillators, and the kink's

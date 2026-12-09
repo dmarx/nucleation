@@ -51,7 +51,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-tmpcoxc6 CLAIM-tmpe4geg — new; the study and the other alternative filed with this claim -->
-<!-- inactive-ok-file: CASE-334 CLAIM-904 CLAIM-157 — Proposed; the first run, its claim, and the criterion tested -->
+<!-- inactive-ok-file: CLAIM-157 — Proposed; the first run, its claim, and the criterion tested -->
 
 # CLAIM-tmpeiyb7: Against same-size member sets the block test picks out both closed modes
 

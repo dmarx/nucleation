@@ -39,7 +39,7 @@ summary: >-
   does not pick out either mode. The study and its wording are the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-334 CLAIM-904 CLAIM-157 CASE-311 — Proposed; the study rerun here, its claim, the criterion it tests, and the Life case that left tau open -->
+<!-- inactive-ok-file: CASE-334 CLAIM-157 CASE-311 — Proposed; the study rerun here, its claim, the criterion it tests, and the Life case that left tau open -->
 <!-- inactive-ok-file: CLAIM-tmpe4geg CLAIM-tmpeiyb7 — new; the two alternative verdicts filed with this case -->
 
 # CASE-tmpcoxc6: The block test's verdict on a kink and a Kuramoto cluster under candidate thresholds

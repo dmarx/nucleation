@@ -452,12 +452,12 @@ criterion is unchanged.
 ## Note of 2026-12-09: τ for a noise-free model
 
 Point 2's τ needs a posterior variance, and the simulated modes of
-CASE-334 have none, so the record does not fix τ there
-(CASE-tmpcoxc6; TERM-046 names the missing step). Under a unit-information
+[CASE-334](../cases.d/CASE-334.md) have none, so the record does not fix τ there
+([CASE-tmpcoxc6](../cases.d/CASE-tmpcoxc6.md); [TERM-046](../terms.d/TERM-046.md) names the missing step). Under a unit-information
 prior (τ² = ln n, n ≥ 2) the test misses the Kuramoto cluster and the
 fine-lattice kink, which compensate, and the cluster entrains
-(CLAIM-tmpe4geg). Under a threshold relative to member sets of the same
-size it picks out both on realized interaction (CLAIM-tmpeiyb7). Which
+([CLAIM-tmpe4geg](CLAIM-tmpe4geg.md)). Under a threshold relative to member sets of the same
+size it picks out both on realized interaction ([CLAIM-tmpeiyb7](CLAIM-tmpeiyb7.md)). Which
 reading this claim's "clear the threshold" takes decides whether these
 cases bear on its `defeated_if`. That choice is the owner's. No change of
 status or title.

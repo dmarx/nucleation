@@ -226,9 +226,9 @@ the block by a factor of 70 or more.
 
 ## Note of 2026-12-09: the comparison sets enlarged
 
-CASE-tmpcoxc6 redrew the random comparison sets 2000 times instead of 20.
+[CASE-tmpcoxc6](CASE-tmpcoxc6.md) redrew the random comparison sets 2000 times instead of 20.
 Realized signed: random sets 0.18 to 0.33 for B, and up to 0.68 for C.
 Realized absolute: 1.18 to 1.33 for B. The form's figures are unchanged.
 The h² fall in result 3 is shared by vacuum segments, and against them
-the kink's advantage holds at every spacing. CLAIM-tmpe4geg and
-CLAIM-tmpeiyb7 give the verdict under each candidate τ.
+the kink's advantage holds at every spacing. [CLAIM-tmpe4geg](../claims.d/CLAIM-tmpe4geg.md) and
+[CLAIM-tmpeiyb7](../claims.d/CLAIM-tmpeiyb7.md) give the verdict under each candidate τ.

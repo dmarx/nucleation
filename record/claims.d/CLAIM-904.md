@@ -113,7 +113,7 @@ is [CLAIM-164](CLAIM-164.md)'s object, and no grouping of sites carries it.
 
 ## Note of 2026-12-09: τ, and what the h² fall is relative to
 
-CASE-tmpcoxc6 reran the threshold this claim left open. Point 3's fall of
+[CASE-tmpcoxc6](../cases.d/CASE-tmpcoxc6.md) reran the threshold this claim left open. Point 3's fall of
 the kink's ratio as h² is common to every segment, the vacuum's included,
 since ε = 1/h² for all of them. Against vacuum segments of the same
 length the kink's advantage does not shrink: 2.4 to 2.8 at 6 units, and
@@ -121,6 +121,6 @@ length the kink's advantage does not shrink: 2.4 to 2.8 at 6 units, and
 absolute threshold, not for one read against other segments. With 2000
 random sets the cluster's comparison range on the realized signed
 Jacobian is 0.18 to 0.33, not 0.19 to 0.28. Whether the test misses the
-two modes is now filed as two alternatives, A (CLAIM-tmpe4geg) and B
-(CLAIM-tmpeiyb7), for the owner to choose between. The claim's text is
+two modes is now filed as two alternatives, A ([CLAIM-tmpe4geg](CLAIM-tmpe4geg.md)) and B
+([CLAIM-tmpeiyb7](CLAIM-tmpeiyb7.md)), for the owner to choose between. The claim's text is
 unchanged.

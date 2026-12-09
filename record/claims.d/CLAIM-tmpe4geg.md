@@ -51,7 +51,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-tmpcoxc6 CLAIM-tmpeiyb7 — new; the study and the other alternative filed with this claim -->
-<!-- inactive-ok-file: CASE-334 CLAIM-904 CLAIM-157 — Proposed; the first run, its claim, and the criterion tested -->
+<!-- inactive-ok-file: CLAIM-904 CLAIM-157 — Proposed; the first run, its claim, and the criterion tested -->
 
 # CLAIM-tmpe4geg: Under an absolute Occam threshold the block test misses the Kuramoto cluster and the fine-lattice kink
 
