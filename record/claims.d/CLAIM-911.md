@@ -119,3 +119,25 @@ courier's reason, not to have their working rules held at another's
 pleasure, is had by anyone so placed, whether or not they are owed a
 share, so it does not presuppose the allocation. This is the step (c)
 denies.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A19 §II.5 and closing
+
+A19 (ChatGPT, 2026-12-08) reports Francione's abolitionism (*Animals as
+Persons*, 2008; not held). An owner can be "affectionate, generous and
+attentive" while keeping the authority to decide where an animal lives,
+whether it reproduces and when its life ends. Its central insight:
+"Benevolent ownership does not necessarily cease to be domination." A21
+§I.3 reports Pepper and Healey (2025) in the same terms: "The injustice of
+a relationship may reside in the distribution of power rather than in how
+benevolently that power is exercised." A19 closes by asking whether "the
+power to determine the conditions, character and continuation of another's
+existence constitute[s] a form of domination that benevolence alone cannot
+overcome".
+
+These are this reading's position, with fixed and known benign use, moved
+to owners and animals. The objection is to another's sole say however it
+is used. Whether reasonable rejection can carry a reason of status for a
+party that cannot reason about principles is a further step that neither A
+nor this reading takes. CLAIM-913's note of today gives the rival
+instrumental view. No change proposed. The note is the assistant's (Claude,
+in this session).

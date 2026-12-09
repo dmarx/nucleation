@@ -85,3 +85,22 @@ The status review of this date ([ADR-057](../decisions.d/ADR-057.md), [ADR-058](
 <!-- inactive-ok-file: CLAIM-1471 CLAIM-1467 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A9 (ChatGPT, 2026-11-28) cites this claim correctly twice. §1 gives it an affective reading, "**Constitutive dependence does not entail affective alignment**", filed within the owner's level-conditional affect ([CLAIM-1471](CLAIM-1471.md)) and A's [CLAIM-1467](CLAIM-1467.md). §10 restates the note of 2026-10-18's cost-shifting cell as a two-by-two table ("Burden displacement or exploitation" where the composite is regulated and its constituents are not) and calls it "**asymmetric affective governance**"; A says "This is already partly articulated in CLAIM-060's discussion of cost shifting. What the affective account adds is a possible mechanism: selective modification of the channels and governing relations through which constituent concerns acquire composite-level significance and authority." That mechanism is the attenuation and exclusion of [CLAIM-361](CLAIM-361.md)'s note of the same date. Not filed separately. No change.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A19 §I.2 and A15 §IX
+
+A19 (ChatGPT, 2026-12-08) reports Budiansky's *The Covenant of the Wild*
+(1992; not held), on domestication as an evolutionary bargain, and draws
+this claim's forward direction for a lineage: "A domesticated lineage can
+become extraordinarily numerous while its individual members experience
+poor conditions." Its central insight: "The evolutionary success of a
+species does not establish the moral legitimacy of the conditions under
+which its members exist." A15 §IX does the same for cancer. A cell lineage
+proliferates while the organism fails, and "What constitutes success at one
+level can constitute catastrophic failure at another."
+
+The whole in A19 is a lineage, an evolutionary population and not an
+organization in TERM-074's first sense, so the instance widens this claim's
+range of wholes rather than adding to its support. CLAIM-075's disclaimer
+(viability does not settle what ought to persist) covers A's "moral
+legitimacy" half. No change proposed. The note is the assistant's (Claude,
+in this session).
