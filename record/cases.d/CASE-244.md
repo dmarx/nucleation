@@ -39,6 +39,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: ARG-094 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: THEORY-1716 — Proposed; the reading of van Roosmalen and de Bekker this note compares with -->
 
 # CASE-244: Toxoplasma gondii and ant-manipulating fungi
 
@@ -121,3 +122,22 @@ interaction in sterile mice. What would separate them is dependence on the
 parasite's stage, which Hafer-Hahmann finds in trophically transmitted
 helminths but which no reading here shows for this case's taxa. The case
 stays open on that point.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A23 §I
+
+A23 §I (ChatGPT, on the owner's U12, "philosophical examinations of
+cordyceps") names the primary report behind A19's "physically uninvaded":
+"A particularly significant discovery was made by Maridel Fredericksen and
+colleagues in 2017: fungal cells had extensively invaded the ant's body and
+formed interconnected networks around muscle tissue, but had not physically
+invaded its brain at the observed stage of behavioral manipulation." A
+adds that this "does not mean that the brain's functioning remains
+unaffected, nor does it establish that the ant remains consciously aware of
+its predicament." **Supports** the case's report, in A's voice, from a work
+the record has not registered or read. A reading of Fredericksen et al.
+(2017) would check it at first hand, and could meet in part THEORY-1716's
+promote_when, which asks for an independent study confirming nervous tissue
+intact during manipulation. Proposed change, waiting on the owner: add
+Fredericksen et al. (2017) to `reported_in` once it is registered. The
+conscious-host thought experiment filed from the same turn, CASE-tmpcn10w,
+bears on the same question as this case.

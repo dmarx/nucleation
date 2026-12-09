@@ -26,6 +26,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-959 — Proposed; the entries that hold the two grounds only as grounds of answerability or conditions of domination, the held alternatives on membership and vulnerability, and the matched pair a test would follow -->
+<!-- inactive-ok-file: THEORY-2406 THEORY-2372 — Proposed; the vulnerability and dependency grounds this note compares with -->
 
 # QUESTION-532: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground?
 
@@ -75,3 +76,26 @@ entries.
 [LEAD-259](../leads.d/LEAD-259.md)'s readings (fair play, associative obligation) bear on it:
 fair play grounds obligation in a scheme's benefits, not in a role or in
 control.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A21 §8
+
+A21 §8 (ChatGPT, on the owner's U11, "philosophical examinations of pet
+keeping") reports Burgess-Jackson (1998, unregistered, unread): "voluntarily
+taking responsibility for an animal generates special moral obligations
+toward that individual", beyond "the general duty not to harm animals", and
+draws: "Voluntarily assuming control over another's circumstances creates
+positive duties toward that being." That is a candidate "yes" for this
+question's second ground, control over essential conditions, joined to a
+third the question does not name, voluntary assumption.
+
+**Leaves open.** Adopting a companion animal cannot be the matched pair the
+question asks for in the manner of CASE-256: the keeper's control is what
+makes the animal vulnerable to the keeper, so control, assumption and
+vulnerability rise together, and the same duties follow on Goodin's
+vulnerability ground (THEORY-2406) and on Collins's dependency principle
+(THEORY-2372), and on CLAIM-671's strengthened responsibility where an
+agent increases another's vulnerability. A test would need control or
+assumption without added vulnerability (a keeper whose control leaves the
+animal's alternatives as they were), which A does not supply. No change
+proposed. The wording of this assessment is the assistant's (Claude, in
+this session).
