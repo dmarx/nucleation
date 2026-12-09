@@ -17,13 +17,13 @@ bears_on:
 - QUESTION-218
 - QUESTION-035
 summary: >-
-  The pre-registration of LEAD-083's next run, under ADR-tmpzir9r. It reruns
-  CASE-334's kink, Kuramoto cluster and block control with weak noise, so
-  that CLAIM-154's threshold τ² = ln(s²/σ²) is defined: the interaction
+  The pre-registration of [LEAD-083](../leads.d/LEAD-083.md)'s next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md). It reruns
+  [CASE-334](CASE-334.md)'s kink, Kuramoto cluster and block control with weak noise, so
+  that [CLAIM-154](../claims.d/CLAIM-154.md)'s threshold τ² = ln(s²/σ²) is defined: the interaction
   matrix is estimated from the noisy trajectories, which gives the posterior
-  CASE-334 lacked. The prior variance s² is fixed in advance, and a verdict
-  counts only if it holds across a hundredfold band around it. CLAIM-157
-  predicts that a form which compensates clears τ; the rival, CLAIM-904's,
+  [CASE-334](CASE-334.md) lacked. The prior variance s² is fixed in advance, and a verdict
+  counts only if it holds across a hundredfold band around it. [CLAIM-157](../claims.d/CLAIM-157.md)
+  predicts that a form which compensates clears τ; the rival, [CLAIM-904](../claims.d/CLAIM-904.md)'s,
   that the cluster and the kink compensate and do not. A two-block control
   and a one-way drive must pass, and an incoherent population must fail.
   The wording is the assistant's (Claude, in this session); adopting it is
@@ -35,8 +35,8 @@ summary: >-
 
 ## Why a second design
 
-CASE-334 measured κ and the block ratio ρ on noise-free models. CLAIM-157
-asks whether ρ clears τ, and CLAIM-154 defines τ through the variance of an
+[CASE-334](CASE-334.md) measured κ and the block ratio ρ on noise-free models. [CLAIM-157](../claims.d/CLAIM-157.md)
+asks whether ρ clears τ, and [CLAIM-154](../claims.d/CLAIM-154.md) defines τ through the variance of an
 estimate, τ² = ln(s²/σ²). A noise-free model has no estimate, so τ was
 undefined, and the run of 2026-12-09 (pull request dmarx/nucleation#1082)
 had to propose two thresholds after the ratios were known. Adding weak
@@ -46,32 +46,32 @@ and it is fixed here before the run.
 
 ## Claim tested
 
-CLAIM-157: a combined form is a gap-isolated block, read through its
+[CLAIM-157](../claims.d/CLAIM-157.md): a combined form is a gap-isolated block, read through its
 `defeated_if`: "forms that do compensate and entrain but never clear" the
 threshold.
 
 ## Competing account
 
-CLAIM-904, and QUESTION-218's collective mode: a form can be closed as a
+[CLAIM-904](../claims.d/CLAIM-904.md), and [QUESTION-218](../questions.d/QUESTION-218.md)'s collective mode: a form can be closed as a
 function of the whole state, compensating and entraining, while no grouping
 of its members is set off by its interactions.
 
 ## Prediction under each
 
-The statistics are, for each form, κ (CASE-334's compensation measure) and
+The statistics are, for each form, κ ([CASE-334](CASE-334.md)'s compensation measure) and
 the estimated block ratio ρ̂ = δ̂/ε̂ against τ.
 
-| Form | CLAIM-157 predicts | CLAIM-904 predicts |
+| Form | [CLAIM-157](../claims.d/CLAIM-157.md) predicts | [CLAIM-904](../claims.d/CLAIM-904.md) predicts |
 |---|---|---|
 | Kuramoto locked cluster | κ ≥ 0.5 and ρ̂ > τ | κ ≥ 0.5 and ρ̂ ≤ τ |
 | φ⁴ kink, h = 0.25 | κ ≥ 0.5 and ρ̂ > τ | κ ≥ 0.5 and ρ̂ ≤ τ |
 | Two-block control | κ ≥ 0.5 and ρ̂ > τ | the same |
 
-The cutoff κ ≥ 0.5 is CLAIM-904's own, "less than half" being its defeat.
+The cutoff κ ≥ 0.5 is [CLAIM-904](../claims.d/CLAIM-904.md)'s own, "less than half" being its defeat.
 
 ## Fixed in advance
 
-- **Models.** CASE-334's three, with its parameters: N = 200 Kuramoto
+- **Models.** [CASE-334](CASE-334.md)'s three, with its parameters: N = 200 Kuramoto
   oscillators at K = 1.9; the overdamped φ⁴ lattice on [−20, 20] at
   h = 1, 0.5 and 0.25; the two-block control at 4/N inside and 0.1/N
   across.
@@ -92,7 +92,7 @@ The cutoff κ ≥ 0.5 is CLAIM-904's own, "less than half" being its defeat.
   is s²/10 to 10·s².
 - **Replicates.** 12 seeds per model and noise level. A seed draws the
   noise and, for the oscillators, natural frequencies from a unit Gaussian
-  in place of CASE-334's quantiles.
+  in place of [CASE-334](CASE-334.md)'s quantiles.
 - **Budget.** Under one hour of CPU in all.
 
 ## Decision rule
@@ -103,10 +103,10 @@ For each form, a seed's verdict is:
 - **depends on the prior**: otherwise.
 
 Over the 12 seeds at all three noise levels:
-- **CLAIM-157's `defeated_if` is met** if, for the cluster or for the kink
+- **[CLAIM-157](../claims.d/CLAIM-157.md)'s `defeated_if` is met** if, for the cluster or for the kink
   at h = 0.25, κ ≥ 0.5 and the verdict is fails in at least 10 of 12 seeds
   at every noise level.
-- **CLAIM-157 is supported for that form** if κ ≥ 0.5 and the verdict is
+- **[CLAIM-157](../claims.d/CLAIM-157.md) is supported for that form** if κ ≥ 0.5 and the verdict is
   clears in at least 10 of 12 seeds at every noise level.
 - **Otherwise the form is inconclusive.** This includes the case where the
   verdict depends on the prior, or changes with the noise level.
@@ -124,10 +124,10 @@ reported as secondary, and it decides nothing.
 - **The two-block control** must clear τ in at least 10 of 12 seeds, and
   compensate.
 - **A one-way drive** must also clear τ. This is ten oscillators driving
-  ten others with no return coupling, which CLAIM-157 says passes rightly
-  (CLAIM-167).
+  ten others with no return coupling, which [CLAIM-157](../claims.d/CLAIM-157.md) says passes rightly
+  ([CLAIM-167](../claims.d/CLAIM-167.md)).
 
-If either fails, the run is inconclusive for CLAIM-157. The estimate or the
+If either fails, the run is inconclusive for [CLAIM-157](../claims.d/CLAIM-157.md). The estimate or the
 threshold cannot find a block that is there.
 
 ## Negative control
@@ -141,7 +141,7 @@ finding forms where there are none, and the run is inconclusive.
 
 Reported, and deciding nothing:
 - transfer entropy as a closure measure;
-- the flux arm of QUESTION-219;
+- the flux arm of [QUESTION-219](../questions.d/QUESTION-219.md);
 - the kink's shape mode as a timing for entrainment.
 
 The table above stands whatever these show.

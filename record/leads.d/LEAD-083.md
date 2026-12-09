@@ -79,9 +79,9 @@ verdict. The lead's status and stage are the owner's.
 
 <!-- inactive-ok-block: CASE-tmpxzjhu ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
 The run of this date (pull request dmarx/nucleation#1082, not yet merged) found
-that τ is undefined for CASE-334's noise-free models, and could only offer two
+that τ is undefined for [CASE-334](../cases.d/CASE-334.md)'s noise-free models, and could only offer two
 thresholds after the ratios were in. Its pre-registration for the next run,
-under ADR-tmpzir9r, is CASE-tmpxzjhu. It adds weak noise, so that CLAIM-154's
+under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md). It adds weak noise, so that [CLAIM-154](../claims.d/CLAIM-154.md)'s
 threshold is measured rather than chosen, and it fixes the prior band, the
 decision rule and the controls before the run. The owner reviews it before
 the run. Status and stage unchanged.

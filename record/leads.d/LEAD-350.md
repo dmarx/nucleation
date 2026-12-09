@@ -52,10 +52,10 @@ The wording is A's; adopting it is the owner's call.
 ## Note of 2026-12-09: the design pre-registered
 
 <!-- inactive-ok-block: CASE-tmpsjfcm ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
-Run on this date with LEAD-077 (pull request dmarx/nucleation#1085, not yet
+Run on this date with [LEAD-077](LEAD-077.md) (pull request dmarx/nucleation#1085, not yet
 merged). That design tested the allocation rule a second time, not
-CLAIM-1754's governing organization, which any allocator can carry. Its
-pre-registration for the next run, under ADR-tmpzir9r, is CASE-tmpsjfcm. It
+[CLAIM-1754](../claims.d/CLAIM-1754.md)'s governing organization, which any allocator can carry. Its
+pre-registration for the next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmpsjfcm](../cases.d/CASE-tmpsjfcm.md). It
 makes the procedures a factor of their own, crossed with the allocator and the
 evaluation regime, with a placebo of equal cost and a check that each degraded
 regime degrades. The owner reviews it before the run. Status and stage

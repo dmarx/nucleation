@@ -92,7 +92,7 @@ In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A15 §8
 The joint state-space arm run on this date (pull request
 dmarx/nucleation#1083, not yet merged) was fitted to worlds its own model
 generated, and no world held a perspective realized by its members. Its
-pre-registration for the next run, under ADR-tmpzir9r, is CASE-tmphll8a. It
+pre-registration for the next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmphll8a](../cases.d/CASE-tmphll8a.md). It
 adds a realized-perspective world, generates every world by mechanisms none of
 the fitted models shares, and fixes the interventions that tell a realized
 perspective from a shared driver. The owner reviews it before the run. Status

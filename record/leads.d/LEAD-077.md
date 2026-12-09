@@ -96,10 +96,10 @@ grant-reset counterfactual. The status and stage are the owner's.
 ## Note of 2026-12-09: the design pre-registered
 
 <!-- inactive-ok-block: CASE-tmpsjfcm ADR-tmpzir9r CLAIM-1754 — new or Proposed; the pre-registration and the decision it applies -->
-The run of this date with LEAD-350 (pull request dmarx/nucleation#1085, not
+The run of this date with [LEAD-350](LEAD-350.md) (pull request dmarx/nucleation#1085, not
 yet merged) gave the router every governing procedure, in a world where the
 region alone picks the best member. Its pre-registration for the next run,
-under ADR-tmpzir9r, is CASE-tmpsjfcm. It crosses the allocation mechanism with
-CLAIM-1754's procedures and a placebo, adds a world with hidden drifting
+under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmpsjfcm](../cases.d/CASE-tmpsjfcm.md). It crosses the allocation mechanism with
+[CLAIM-1754](../claims.d/CLAIM-1754.md)'s procedures and a placebo, adds a world with hidden drifting
 competence, and fixes a 5% minimum effect and the controls. The owner reviews
 it before the run. Status and stage unchanged.

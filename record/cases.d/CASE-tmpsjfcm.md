@@ -18,10 +18,10 @@ variant_of:
 bears_on:
 - QUESTION-271
 summary: >-
-  The pre-registration of the next run for LEAD-077 and LEAD-350, under
-  ADR-tmpzir9r. The run of 2026-12-09 conflated two senses of governance:
-  CASE-158's learned allocation by grants, which CLAIM-467 compares with a
-  router, and CLAIM-1754's governing organization over evaluation, which is
+  The pre-registration of the next run for [LEAD-077](../leads.d/LEAD-077.md) and [LEAD-350](../leads.d/LEAD-350.md), under
+  [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md). The run of 2026-12-09 conflated two senses of governance:
+  [CASE-158](CASE-158.md)'s learned allocation by grants, which [CLAIM-467](../claims.d/CLAIM-467.md) compares with a
+  router, and [CLAIM-1754](../claims.d/CLAIM-1754.md)'s governing organization over evaluation, which is
   a set of procedures any allocator can carry. And its world let the region
   alone pick the best member. This design crosses the allocation mechanism
   with the presence of the procedures, plus a placebo of equal cost, under
@@ -41,13 +41,13 @@ The run of 2026-12-09 (pull request dmarx/nucleation#1085) had two
 problems.
 
 **It gave the router every governing procedure.** That made "governance"
-mean only the allocation rule, which is CLAIM-467's sense, CASE-158's
-grants. CLAIM-1754 means something else: governing organization over
+mean only the allocation rule, which is [CLAIM-467](../claims.d/CLAIM-467.md)'s sense, [CASE-158](CASE-158.md)'s
+grants. [CLAIM-1754](../claims.d/CLAIM-1754.md) means something else: governing organization over
 evaluation. Its procedures are who evaluates, whether specialists can
 challenge, and whether criteria can be revised, and any allocator can carry
 them. A comparison of grants with procedures against a router with the same
 procedures tests the allocation rule a second time. It does not test
-CLAIM-1754. The two claims need two factors, crossed.
+[CLAIM-1754](../claims.d/CLAIM-1754.md). The two claims need two factors, crossed.
 
 **Its world was too easy.** Region r held type r, so a router seeing only
 the region id was near the ceiling. Nothing that used history could beat it
@@ -56,36 +56,36 @@ threshold chosen afterwards could not have decided anything.
 
 ## Claims tested
 
-- **CLAIM-467, and CLAIM-906 extending it:** learned allocation by grants
+- **[CLAIM-467](../claims.d/CLAIM-467.md), and [CLAIM-906](../claims.d/CLAIM-906.md) extending it:** learned allocation by grants
   does not beat a matched router under full-information independent
   evaluation.
-- **CLAIM-1754:** governing organization adds value over its absence only
+- **[CLAIM-1754](../claims.d/CLAIM-1754.md):** governing organization adds value over its absence only
   where evaluation is incomplete, endogenous or contested. It is defeated
   if it adds value under full evaluation, or fails to where evaluation is
   degraded.
 
 ## Competing accounts
 
-- **Against CLAIM-467:** grants carry a track record that a router trained
+- **Against [CLAIM-467](../claims.d/CLAIM-467.md):** grants carry a track record that a router trained
   on audit records, but keyed to observable context, cannot. Where
   competence depends on a state the context does not reveal, and that state
   drifts, the grants should win.
-- **Against CLAIM-1754:** the procedures help in every regime, as extra
+- **Against [CLAIM-1754](../claims.d/CLAIM-1754.md):** the procedures help in every regime, as extra
   information or extra regularization, so their value does not depend on
   how evaluation fails. Or they help nowhere.
 
 ## Design, fixed in advance
 
-Four factors, fully crossed, in CASE-338's simulator (four content types,
+Four factors, fully crossed, in [CASE-338](CASE-338.md)'s simulator (four content types,
 four regions, frozen low-rank specialists, a reversal at episode 42 of 84,
 audits usable one episode late):
 
-1. **Allocation:** CASE-158's grants; the contextual router; the
+1. **Allocation:** [CASE-158](CASE-158.md)'s grants; the contextual router; the
    region-only router. All are given the same audit records, delay and
    probe count.
 2. **Governing organization:**
    - none;
-   - CLAIM-1754's three procedures: the evaluator's trust earned against
+   - [CLAIM-1754](../claims.d/CLAIM-1754.md)'s three procedures: the evaluator's trust earned against
      the independent audits, challenge of contested verdicts, and revision
      of the criterion;
    - a placebo with the same procedures at the same cost and frequency, fed
@@ -96,7 +96,7 @@ audits usable one episode late):
    their own member up by a fixed bias, set in the pilot so that the
    manipulation check below passes.
 4. **World:**
-   - easy, as in CASE-338;
+   - easy, as in [CASE-338](CASE-338.md);
    - hard: each specialist's competence in a region depends on a hidden
      state the context does not show, which switches as a two-state Markov
      chain with a mean dwell of 10 episodes.
@@ -108,7 +108,7 @@ easy cells estimates the paired spread. If 12 seeds cannot detect a 5%
 difference 10 times in 12, the seed count is raised, up to 24, before the
 main run, and the pilot's outcome statistic is not read. Each arm's
 temperature and rates are tuned on the pre-reversal episodes only, as in
-CASE-338.
+[CASE-338](CASE-338.md).
 
 **Score.** Held-out error after the reversal, on independently specified
 truth, and the worst region's error. Never an arm's own evaluator.
@@ -121,19 +121,19 @@ An effect "counts" if it is a relative reduction of held-out error of at
 least 5%, in at least 10 of 12 paired seeds. A difference under 5% is
 "matched".
 
-| Comparison | CLAIM-467 or CLAIM-1754 predicts | The rival predicts |
+| Comparison | [CLAIM-467](../claims.d/CLAIM-467.md) or [CLAIM-1754](../claims.d/CLAIM-1754.md) predicts | The rival predicts |
 |---|---|---|
 | Grants against the best router, full evaluation, no procedures, easy world | matched or router better | grants better |
 | The same, hard world | matched or router better | grants better |
 | Procedures against none, full evaluation, each allocator | matched | procedures better |
 | Procedures against none, each degraded regime, each allocator | procedures better | matched, or the same gain as under full evaluation |
 
-- **CLAIM-467 is defeated** if grants count against the best router in
+- **[CLAIM-467](../claims.d/CLAIM-467.md) is defeated** if grants count against the best router in
   either world, under full evaluation without procedures.
-- **CLAIM-1754 is defeated** if the procedures count under full evaluation
+- **[CLAIM-1754](../claims.d/CLAIM-1754.md) is defeated** if the procedures count under full evaluation
   for any allocator, or fail to count in a degraded regime that passed its
   manipulation check, for two or more of the three allocators.
-- **CLAIM-1754 is supported** if they are matched under full evaluation and
+- **[CLAIM-1754](../claims.d/CLAIM-1754.md) is supported** if they are matched under full evaluation and
   count in every degraded regime that passed its check.
 - **Anything else is reported cell by cell,** and the claim's verdict is
   inconclusive.
@@ -143,19 +143,19 @@ least 5%, in at least 10 of 12 paired seeds. A difference under 5% is
 - **The manipulation check.** For each degraded regime, every allocator
   without procedures must have error at least 5% above its full-evaluation
   error. A regime that fails this is not degraded. It is excluded from
-  CLAIM-1754's verdict and reported. This is the check the contested regime
+  [CLAIM-1754](../claims.d/CLAIM-1754.md)'s verdict and reported. This is the check the contested regime
   would have failed on 2026-12-09.
 - **The oracle.** An arm in which the procedures are fed the true errors
   must count against no procedures in each degraded regime. If it does not,
   the regime leaves nothing for any procedure to recover, and the run is
-  inconclusive for CLAIM-1754 in that regime.
+  inconclusive for [CLAIM-1754](../claims.d/CLAIM-1754.md) in that regime.
 
 ## Negative control
 
 The placebo must be matched to no procedures in every cell. Where it is
 not, the procedures' effect in that cell is read against the placebo, not
 against none. If the placebo counts in more than a quarter of the cells,
-the run is inconclusive for CLAIM-1754: the effect is the procedures'
+the run is inconclusive for [CLAIM-1754](../claims.d/CLAIM-1754.md): the effect is the procedures'
 cost or noise, not their information.
 
 ## Exploratory
