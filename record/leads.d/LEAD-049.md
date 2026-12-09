@@ -103,5 +103,4 @@ call.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-322 — Proposed; the study and claims of the run this lead filed -->
-Marked Done at the owner's word of 2026-12-09. CASE-322 carried out the restricted theorem the lead asked for. QUESTION-132's later steps (asymmetric interactions, delayed adaptation, influence-dependent training, invasion graphs, a trainable returning specialist) remain as extensions; whether the lone generalist is a further outcome is still the owner's. Extensions, if wanted, are new leads.
+Marked Done at the owner's word of 2026-12-09. [CASE-322](../cases.d/CASE-322.md) carried out the restricted theorem the lead asked for. [QUESTION-132](../questions.d/QUESTION-132.md)'s later steps (asymmetric interactions, delayed adaptation, influence-dependent training, invasion graphs, a trainable returning specialist) remain as extensions; whether the lone generalist is a further outcome is still the owner's. Extensions, if wanted, are new leads.

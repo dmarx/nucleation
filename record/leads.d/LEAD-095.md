@@ -79,4 +79,4 @@ The lead stays Open.
 
 ## Note of 2026-12-09: done
 
-Marked Done at the owner's word of 2026-12-09. CASE-308 built and solved the chain exactly. A difference that persists after withdrawal occurs, and the nucleus's state and rate effects were switched on separately; CLAIM-865 states the identity behind both. Other kinds of support, withdrawals of finite length and a measured system remain as extensions. Extensions, if wanted, are new leads.
+Marked Done at the owner's word of 2026-12-09. [CASE-308](../cases.d/CASE-308.md) built and solved the chain exactly. A difference that persists after withdrawal occurs, and the nucleus's state and rate effects were switched on separately; [CLAIM-865](../claims.d/CLAIM-865.md) states the identity behind both. Other kinds of support, withdrawals of finite length and a measured system remain as extensions. Extensions, if wanted, are new leads.

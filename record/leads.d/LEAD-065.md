@@ -85,4 +85,4 @@ The lead's status and stage are left for the owner.
 
 ## Note of 2026-12-09: done
 
-Marked Done at the owner's word of 2026-12-09. CASE-313 met its criterion: with the core deleted, the periphery refilled it in every seed, so the system's differentiation recovers when rare. Other parameter points and a rare periphery unit remain as extensions; CLAIM-875's two readings of what this means for QUESTION-132 are still the owner's. Extensions, if wanted, are new leads.
+Marked Done at the owner's word of 2026-12-09. [CASE-313](../cases.d/CASE-313.md) met its criterion: with the core deleted, the periphery refilled it in every seed, so the system's differentiation recovers when rare. Other parameter points and a rare periphery unit remain as extensions; [CLAIM-875](../claims.d/CLAIM-875.md)'s two readings of what this means for [QUESTION-132](../questions.d/QUESTION-132.md) are still the owner's. Extensions, if wanted, are new leads.

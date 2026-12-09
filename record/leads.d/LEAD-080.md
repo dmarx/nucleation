@@ -63,4 +63,4 @@ and novel-harm arms are new, and are [LEAD-226](LEAD-226.md).
 
 ## Note of 2026-12-09: done
 
-Marked Done at the owner's word of 2026-12-09. CASE-315 met its "what would count": under spend-matching the heavy rescue squad is lost for good, and under full carry-over it is kept in every run. Its redesign and novel-harm arms are LEAD-226. Extensions, if wanted, are new leads.
+Marked Done at the owner's word of 2026-12-09. [CASE-315](../cases.d/CASE-315.md) met its "what would count": under spend-matching the heavy rescue squad is lost for good, and under full carry-over it is kept in every run. Its redesign and novel-harm arms are [LEAD-226](LEAD-226.md). Extensions, if wanted, are new leads.
