@@ -33,7 +33,7 @@ bears_on:
 - QUESTION-tmph7lpw
 - QUESTION-tmpd5714
 summary: >-
-  Birch (2024), LIT-3949, read in part in NOTE-tmp5zvz4 from the
+  Birch (2024), [LIT-3949](../literature.d/LIT-3949.md), read in part in [NOTE-tmp5zvz4](../notes.d/NOTE-tmp5zvz4.md) from the
   publisher's PDF in LSE Research Online. Interpretive: a normative
   framework applied to evidence. It answers the lead's question of Birch:
   the rule is precaution against human-caused gratuitous suffering, and on
@@ -48,7 +48,7 @@ summary: >-
 ## Source
 
 Jonathan Birch (2024), *The Edge of Sentience*, Oxford University Press,
-LIT-3949. Read in NOTE-tmp5zvz4.
+[LIT-3949](../literature.d/LIT-3949.md). Read in [NOTE-tmp5zvz4](../notes.d/NOTE-tmp5zvz4.md).
 
 ## The account
 
@@ -69,7 +69,7 @@ developed in larvae" (p. 272).
 
 ## Bearing
 
-QUESTION-tmph7lpw part 3: grounds CLAIM-tmpla60c. QUESTION-tmpd5714: no
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 3: grounds [CLAIM-tmpla60c](../claims.d/CLAIM-tmpla60c.md). [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md): no
 measure of the harm a harmful insect does to larval hosts beyond
 uncertainty; a human eradication of adult insects would face a
 proportionality debate.

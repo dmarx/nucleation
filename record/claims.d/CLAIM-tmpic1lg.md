@@ -38,11 +38,11 @@ grounds:
 - THEORY-tmp5t6fj
 - THEORY-tmpyedz7
 summary: >-
-  The second of two alternatives on part 2 of QUESTION-tmph7lpw, filed by
-  the lead's run of 2026-12-09, objecting to CLAIM-tmpo25j2. Leopold
-  (THEORY-tmppp3o8) gives two respects and no rule between them; Birch
-  (THEORY-tmp5t6fj) reckons at the sentient individual; Rolston
-  (THEORY-tmpyedz7) ranks the wild by a premise, the instrumentality of
+  The second of two alternatives on part 2 of [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), filed by
+  the lead's run of 2026-12-09, objecting to [CLAIM-tmpo25j2](CLAIM-tmpo25j2.md). Leopold
+  ([THEORY-tmppp3o8](../theory.d/THEORY-tmppp3o8.md)) gives two respects and no rule between them; Birch
+  ([THEORY-tmp5t6fj](../theory.d/THEORY-tmp5t6fj.md)) reckons at the sentient individual; Rolston
+  ([THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md)) ranks the wild by a premise, the instrumentality of
   pain, that the others do not share. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
@@ -53,7 +53,7 @@ summary: >-
 
 ## The claim
 
-The objection to CLAIM-tmpo25j2 is that the readings give an ordering
+The objection to [CLAIM-tmpo25j2](CLAIM-tmpo25j2.md) is that the readings give an ordering
 only in Rolston, and there by a premise. Leopold asks "respect for his
 fellow-members, and also respect for the community as such", and says
 nothing of which gives way when they conflict; his maxim of the biotic
@@ -69,8 +69,8 @@ record reports it.
 ## How the readings support it
 
 No ARG is filed for it: its support is the same three readings, read as
-CLAIM-tmpo25j2's ARG reads them, with the weight on the limits that ARG
-names. Wille (LIT-3887), whose abstract promises an argument against
+[CLAIM-tmpo25j2](CLAIM-tmpo25j2.md)'s ARG reads them, with the weight on the limits that ARG
+names. Wille ([LIT-3887](../literature.d/LIT-3887.md)), whose abstract promises an argument against
 privileging a level, could not be read.
 
 ## What it does not say
@@ -78,7 +78,7 @@ privileging a level, could not be read.
 That levels never conflict, or that a conflict cannot be settled in a
 case; only that no general rule settles them.
 
-## Bearing on QUESTION-tmpd5714
+## Bearing on [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md)
 
 If this holds, the question whether to end a harmful species cannot be
 settled by ranking the species' good above or below its victims'; the

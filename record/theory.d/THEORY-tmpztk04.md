@@ -31,8 +31,8 @@ source:
 bears_on:
 - QUESTION-tmph7lpw
 summary: >-
-  Schopenhauer, The World as Will and Representation vol. I, LIT-3962,
-  §27 read in full and §§63, 65-67 in part in NOTE-tmpnj3oy, in Haldane
+  Schopenhauer, The World as Will and Representation vol. I, [LIT-3962](../literature.d/LIT-3962.md),
+  §27 read in full and §§63, 65-67 in part in [NOTE-tmpnj3oy](../notes.d/NOTE-tmpnj3oy.md), in Haldane
   and Kemp's public-domain translation. Interpretive. It answers the
   lead's question of it: §27 states a fact about striving, the badness is
   relative to the striving thing, and compassion enters with the
@@ -46,8 +46,8 @@ summary: >-
 ## Source
 
 Arthur Schopenhauer, *Die Welt als Wille und Vorstellung* (1819), vol. I,
-LIT-3962, in R. B. Haldane and J. Kemp's translation, *The World as Will
-and Idea*. Read in NOTE-tmpnj3oy.
+[LIT-3962](../literature.d/LIT-3962.md), in R. B. Haldane and J. Kemp's translation, *The World as Will
+and Idea*. Read in [NOTE-tmpnj3oy](../notes.d/NOTE-tmpnj3oy.md).
 
 ## The account
 
@@ -70,6 +70,6 @@ are one" (§63).
 
 ## Bearing
 
-QUESTION-tmph7lpw part 1: the parasitoid's harm is bad without a chooser
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1: the parasitoid's harm is bad without a chooser
 but relative to the striving that it frustrates; read in both
-CLAIM-tmptmnkt and CLAIM-tmp4wvfv.
+[CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md) and [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md).

@@ -104,7 +104,7 @@ nearest the record has to a rule for conflicts between levels.
 
 ## Connections
 
-As a neighbour of LIT-3885 it restates the book's sequence of chapters 2
+As a neighbour of [LIT-3885](../literature.d/LIT-3885.md) it restates the book's sequence of chapters 2
 to 6 (animals, organisms, endangered species, ecosystems, natural value)
 and its three kinds of value. It does not restate the book's policy and
 business chapters (7, 8) or its fuller sections on "Individuals in
@@ -112,7 +112,7 @@ communities" and "Cooperation and struggle", whose detail is unknown.
 
 ## Bearing on the record
 
-- **QUESTION-tmph7lpw part 2.** The lead asked at which levels Rolston
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 2.** The lead asked at which levels Rolston
   places value and how he resolves a conflict between them. He places it
   at all four: organism (intrinsic), species (the lineage, more important
   than the token), ecosystem (systemic), with sentient animals' felt
@@ -121,23 +121,23 @@ communities" and "Cooperation and struggle", whose detail is unknown.
   is not relieved; individuals are rescued when the species needs it. In
   culture, humanistic ethics and the minimizing of pain stand "alongside".
   So there is a rule, but it is scoped to the wild. This qualifies A11's
-  "no universally privileged level" and grounds CLAIM-tmpo25j2; the
-  alternative CLAIM-tmpic1lg reads the same text as a set of
+  "no universally privileged level" and grounds [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md); the
+  alternative [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md) reads the same text as a set of
   domain-relative judgements with no rule across levels.
-- **QUESTION-tmph7lpw part 1.** "No moral agents in nature" and
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1.** "No moral agents in nature" and
   "amoral normative systems": the parasitoid is not wicked; its harm is
   bad from the host's perspective (intrinsic pain is "a bad thing") and
   instrumental from the system's. This is evidence for the axiological
-  sense without a chooser (CLAIM-tmptmnkt) and for its being outweighed in
+  sense without a chooser ([CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md)) and for its being outweighed in
   the wild.
-- **QUESTION-tmpd5714 part 1.** The account consistent with Rolston 1985
-  (THEORY-tmpt5rac): bad kinds are mostly bad from a human perspective,
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) part 1.** The account consistent with Rolston 1985
+  ([THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md)): bad kinds are mostly bad from a human perspective,
   and the burden is on whoever calls a kind bad, which bears on whether a
   harmful species may be ended.
-- **Wille (LIT-3887, unread)**: Rolston's enlargement of perspective, from
+- **Wille ([LIT-3887](../literature.d/LIT-3887.md), unread)**: Rolston's enlargement of perspective, from
   the victim to the ecosystem, is the change of level the lead expected
   to find behind Wille's reversal.
-- THEORY-tmpyedz7 is filed from it.
+- [THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md) is filed from it.
 
 ## Limitations
 

@@ -181,28 +181,28 @@ publisher's previews ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), [THEORY-tmpu
 
 ## Note of 2026-12-09: the natural-evil lead's readings, where they bear
 
-The run of LEAD-tmpuca35 answered QUESTION-tmph7lpw as far as its copies
+The run of [LEAD-tmpuca35](../leads.d/LEAD-tmpuca35.md) answered [QUESTION-tmph7lpw](QUESTION-tmph7lpw.md) as far as its copies
 allowed. What bears here, all on part 1:
 
-- **What is prevented.** On CLAIM-tmptmnkt, ending a harmful species
+- **What is prevented.** On [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md), ending a harmful species
   prevents evil in the axiological sense, the badness of pain, but no
-  wrong; on CLAIM-tmp4wvfv, it prevents harm, and "evil" adds nothing to
+  wrong; on [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md), it prevents harm, and "evil" adds nothing to
   the case. On neither is the harmful species a wrongdoer.
-- **Where the burden lies.** Rolston's 1991 chapter (NOTE-tmp90v1q,
-  THEORY-tmpyedz7) finds that a species that "parasitizes" another is a
+- **Where the burden lies.** Rolston's 1991 chapter ([NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md),
+  [THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md)) finds that a species that "parasitizes" another is a
   bad kind "from the narrow perspective of its victim", but that "we
   typically have difficulty in saying that any species is a bad kind
-  overall in the ecosystem" (p. 81). On CLAIM-tmpo25j2, which reads that
+  overall in the ecosystem" (p. 81). On [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md), which reads that
   ordering as the readings' for wild nature, whoever would end a kind as
   bad must show it bad at the system's level, not only at its victims'.
   A disease vector harming people falls across the line between nature
   and culture, where Rolston gives no ranking.
 - **Leopold.** Members of the biotic community, if its stability depends
-  on its integrity, "are entitled to continuance" (NOTE-tmpi4ntl,
-  THEORY-tmppp3o8), a standing for kinds, given regardless of their
+  on its integrity, "are entitled to continuance" ([NOTE-tmpi4ntl](../notes.d/NOTE-tmpi4ntl.md),
+  [THEORY-tmppp3o8](../theory.d/THEORY-tmppp3o8.md)), a standing for kinds, given regardless of their
   economic value; he wrote it of wildflowers and songbirds, and by
   parallel of predators, not of disease organisms.
-- **Birch.** CLAIM-tmpla60c: his framework gives no measure for a larval
+- **Birch.** [CLAIM-tmpla60c](../claims.d/CLAIM-tmpla60c.md): his framework gives no measure for a larval
   host's suffering that could be set against a species' value; the harm
-  part 1 weighs is uncertain in kind, not only in size (NOTE-tmp5zvz4,
-  THEORY-tmp5t6fj).
+  part 1 weighs is uncertain in kind, not only in size ([NOTE-tmp5zvz4](../notes.d/NOTE-tmp5zvz4.md),
+  [THEORY-tmp5t6fj](../theory.d/THEORY-tmp5t6fj.md)).

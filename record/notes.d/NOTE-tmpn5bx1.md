@@ -37,7 +37,7 @@ summary: >-
   which needs no agent; only its deontological sense needs one (pp. 20-21).
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp4wvfv CLAIM-tmptmnkt THEORY-tmpvxx9c THEORY-tmpztk04 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmp4wvfv CLAIM-tmptmnkt THEORY-tmpvxx9c — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # NOTE-tmpn5bx1: Nagasawa — systemic evil is the system of natural selection, an axiological evil that needs no chooser but is a problem only for those who expect the world not to be bad
 
@@ -121,7 +121,7 @@ and observation.
 
 ## Bearing on the record
 
-- **QUESTION-tmph7lpw part 1.** The lead asked how Nagasawa makes systemic
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1.** The lead asked how Nagasawa makes systemic
   evil an evil without a chooser, and for what attitude it is a problem.
   Answer: it is an evil in the axiological sense, the intrinsic badness of
   pain, which needs no agent; the deontological sense, in which an evil is
@@ -129,20 +129,20 @@ and observation.
   out. But the *problem* needs something in the chooser's place: an
   expectation that the world is "overall and fundamentally" not bad. For a
   pessimist the badness remains and the problem does not. This grounds
-  CLAIM-tmptmnkt (an evil without a chooser, axiologically) and is also
-  read in CLAIM-tmp4wvfv (what makes it a problem rather than a harm is an
-  expectation). THEORY-tmpvxx9c is filed from it.
-- **Darwin** (NOTE-tmpg4925): Nagasawa reads the letter as the first of
+  [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md) (an evil without a chooser, axiologically) and is also
+  read in [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md) (what makes it a problem rather than a harm is an
+  expectation). [THEORY-tmpvxx9c](../theory.d/THEORY-tmpvxx9c.md) is filed from it.
+- **Darwin** ([NOTE-tmpg4925](NOTE-tmpg4925.md)): Nagasawa reads the letter as the first of
   three routes to the mismatch, from optimism to observation; the record's
   reading of the letter agrees that Darwin started from a designer's
   goodness.
-- **Schopenhauer** (NOTE-tmpnj3oy): Nagasawa names him as the pessimist
+- **Schopenhauer** ([NOTE-tmpnj3oy](NOTE-tmpnj3oy.md)): Nagasawa names him as the pessimist
   the problem does not touch, and as using Voltaire's method of
   "confounding" the optimist with examples (p. 130).
 - **Rolston**: the Rolston 1994 quotation ("no sin in amoral nature" but
   "candidate evils") is a third voice for the axiological sense; Rolston
   1994 is not on the record and was not read.
-- **QUESTION-tmpd5714 part 1.** If the harm of a way of life is an
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) part 1.** If the harm of a way of life is an
   axiological evil, eliminating a harmful species prevents evil in that
   sense, not wrongdoing; nothing here weighs it against a species' value.
 

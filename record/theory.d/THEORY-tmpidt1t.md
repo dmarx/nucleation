@@ -31,10 +31,10 @@ source:
 bears_on:
 - QUESTION-tmph7lpw
 summary: >-
-  Darwin to Asa Gray, 22 May [1860], LIT-4091, read in full in
-  NOTE-tmpg4925 from the Darwin Correspondence Project's transcript.
+  Darwin to Asa Gray, 22 May [1860], [LIT-4091](../literature.d/LIT-4091.md), read in full in
+  [NOTE-tmpg4925](../notes.d/NOTE-tmpg4925.md) from the Darwin Correspondence Project's transcript.
   Interpretive: a reading of a private letter. Its bearing on
-  QUESTION-tmph7lpw part 1 is that the difficulty, as Darwin poses it,
+  [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1 is that the difficulty, as Darwin poses it,
   needs a chooser.
 ---
 
@@ -45,7 +45,7 @@ summary: >-
 ## Source
 
 Charles Darwin to Asa Gray, 22 May [1860], Darwin Correspondence
-Project DCP-LETT-2814, LIT-4091. Read in NOTE-tmpg4925.
+Project DCP-LETT-2814, [LIT-4091](../literature.d/LIT-4091.md). Read in [NOTE-tmpg4925](../notes.d/NOTE-tmpg4925.md).
 
 ## The account
 
@@ -71,6 +71,6 @@ chance."
 
 ## Bearing
 
-On QUESTION-tmph7lpw part 1, evidence that the parasitoid's harm became
-"a problem" for Darwin through a chooser's intention; CLAIM-tmp4wvfv
+On [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1, evidence that the parasitoid's harm became
+"a problem" for Darwin through a chooser's intention; [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md)
 rests partly on it.

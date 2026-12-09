@@ -28,7 +28,7 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  The support for CLAIM-tmp4wvfv from three readings, filed by the lead's
+  The support for [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md) from three readings, filed by the lead's
   run of 2026-12-09. Darwin's case needs a chooser; Schopenhauer's bad
   needs a will; Nagasawa's pessimist cuts the other way. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
@@ -41,14 +41,14 @@ summary: >-
 
 ## The inference
 
-Darwin (THEORY-tmpidt1t) cannot persuade himself "that a beneficent &
+Darwin ([THEORY-tmpidt1t](../theory.d/THEORY-tmpidt1t.md)) cannot persuade himself "that a beneficent &
 omnipotent God would have designedly created the Ichneumonidæ with the
 express intention" of their feeding within living caterpillars; what he
 infers is doubt about design, and "I had no intention to write
 atheistically". The difficulty is the chooser's. Schopenhauer
-(THEORY-tmpztk04): good is "essentially relative", and bad "denotes
+([THEORY-tmpztk04](../theory.d/THEORY-tmpztk04.md)): good is "essentially relative", and bad "denotes
 everything that does not correspond to any effort of the will" (§65).
-Nagasawa (THEORY-tmpvxx9c): systemic evil "does not arise for
+Nagasawa ([THEORY-tmpvxx9c](../theory.d/THEORY-tmpvxx9c.md)): systemic evil "does not arise for
 pessimists" (p. 156). Without a chooser and without an expectation, what
 remains is harm.
 
@@ -65,7 +65,7 @@ remains is harm.
 - **Is it said within the scope the claim needs?** Darwin's scope is a
   theist's; the counter extends his point to a world without design by
   its own step. Gould's essay, which A11 reports as making that step,
-  could not be read (LIT-3889).
+  could not be read ([LIT-3889](../literature.d/LIT-3889.md)).
 - **Does the claim lean on the reading for more than it holds?** On
   Nagasawa, yes, and the claim says so in its body. The inference holds
   on Darwin and Schopenhauer alone, more weakly.

@@ -37,8 +37,8 @@ bears_on:
 - QUESTION-tmph7lpw
 - QUESTION-tmpd5714
 summary: >-
-  Rolston (1991), LIT-tmpqoeh9, read in full in NOTE-tmp90v1q as a
-  neighbour of his 1988 book, LIT-3885. Interpretive. It answers the
+  Rolston (1991), [LIT-tmpqoeh9](../literature.d/LIT-tmpqoeh9.md), read in full in [NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md) as a
+  neighbour of his 1988 book, [LIT-3885](../literature.d/LIT-3885.md). Interpretive. It answers the
   lead's question of Rolston: value at several levels, and a rule for
   conflicts that holds in wild nature, not across the divide between
   nature and culture.
@@ -52,8 +52,8 @@ summary: >-
 
 Holmes Rolston III (1991), "Environmental Ethics: Values in and Duties to
 the Natural World", in Bormann and Kellert (eds.), *Ecology, Economics,
-Ethics*, Yale University Press, 73-96, LIT-tmpqoeh9; read in
-NOTE-tmp90v1q as a neighbour of LIT-3885.
+Ethics*, Yale University Press, 73-96, [LIT-tmpqoeh9](../literature.d/LIT-tmpqoeh9.md); read in
+[NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md) as a neighbour of [LIT-3885](../literature.d/LIT-3885.md).
 
 ## The account
 
@@ -78,6 +78,6 @@ of ecosystems alongside classical, humanistic ethics" (p. 92).
 
 ## Bearing
 
-QUESTION-tmph7lpw part 2: grounds CLAIM-tmpo25j2. Part 1: the parasitoid
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 2: grounds [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md). Part 1: the parasitoid
 is not wicked and its harm is bad only from the host's perspective.
-QUESTION-tmpd5714 part 1: the burden is on whoever calls a kind bad.
+[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) part 1: the burden is on whoever calls a kind bad.

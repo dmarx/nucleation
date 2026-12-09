@@ -86,20 +86,20 @@ detail generally. It does not call the ichneumon, or nature, evil.
 
 ## Bearing on the record
 
-- **QUESTION-tmph7lpw part 1.** The lead asked whether Darwin's
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1.** The lead asked whether Darwin's
   difficulty needs a chooser to be a difficulty at all. It does: the
   sentence is about what a "beneficent & omnipotent God would have
   designedly created" with "express intention". Remove the chooser and
   what remains is "too much misery", a harm, and the letter draws no
   further verdict on it. This is evidence that "evil" in the parasitoid
   case, as Darwin raises it, presupposes a chooser; it grounds
-  CLAIM-tmp4wvfv and is weighed against CLAIM-tmptmnkt. A11's reading,
+  [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md) and is weighed against [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md). A11's reading,
   as the record reports it, that the letter expresses uncertainty rather
   than a rejection of theism, is confirmed.
-- **Nagasawa reads the same letter** (NOTE-tmpn5bx1) as a modest
+- **Nagasawa reads the same letter** ([NOTE-tmpn5bx1](NOTE-tmpn5bx1.md)) as a modest
   optimist's "axiological expectation mismatch"; his reading keeps the
   harm bad without the chooser but needs an expectation in its place.
-- THEORY-tmpidt1t is filed from this reading.
+- [THEORY-tmpidt1t](../theory.d/THEORY-tmpidt1t.md) is filed from this reading.
 
 ## Limitations
 

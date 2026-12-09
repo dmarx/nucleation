@@ -31,10 +31,10 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  The support for CLAIM-tmpo25j2, filed by the lead's run of 2026-12-09:
+  The support for [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md), filed by the lead's run of 2026-12-09:
   a generalization from Rolston's Yellowstone cases, with Leopold's land
   ethic. The cases are representative of Rolston's view, not of the
-  readings; CLAIM-tmpic1lg presses that. The wording is the assistant's
+  readings; [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md) presses that. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
 
@@ -44,7 +44,7 @@ summary: >-
 
 ## The inference
 
-In Rolston's chapter (THEORY-tmpyedz7), "There are no rights in the
+In Rolston's chapter ([THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md)), "There are no rights in the
 wild, and nature is indifferent to the welfare of particular animals"; a
 bison falling through the ice was left to drown; the pinkeye bighorns
 were left to suffer because "pain in ecosystems is instrumental pain"
@@ -54,7 +54,7 @@ bighorns" and "a good kind instrumentally" for the eagles; the grizzlies
 on Frank Island were rescued, "not rescuing individual bears so much as
 saving the species". The common feature: in the wild, the individual's
 suffering is reckoned below its species and its system. Leopold
-(THEORY-tmppp3o8) gives the community-level standard: "A thing is right
+([THEORY-tmppp3o8](../theory.d/THEORY-tmppp3o8.md)) gives the community-level standard: "A thing is right
 when it tends to preserve the integrity, stability, and beauty of the
 biotic community." Generalized, the readings rank the levels in the
 wild.
@@ -62,7 +62,7 @@ wild.
 ## Critical questions
 
 - **Are the cases representative?** Of Rolston's view, yes; they are his
-  illustrations of it. Of the readings, no: Birch (THEORY-tmp5t6fj)
+  illustrations of it. Of the readings, no: Birch ([THEORY-tmp5t6fj](../theory.d/THEORY-tmp5t6fj.md))
   reckons sentient individuals, and Leopold gives a standard for human
   action, not a ranking of the wild. The generalization is over
   Rolston's cases, with Leopold as consonant, not as a further case.
@@ -75,7 +75,7 @@ wild.
 - **Is the feature constitutive, or merely common?** Constitutive for
   Rolston, by his premise that wild pain is instrumental to adaptive fit.
   A reader who denies the premise keeps the cases and loses the ranking;
-  that is CLAIM-tmpic1lg's objection. Rolston's 1988 book (LIT-3885) and
-  Wille (LIT-3887) were not read. THEORY-tmpt5rac, the record's earlier
+  that is [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md)'s objection. Rolston's 1988 book ([LIT-3885](../literature.d/LIT-3885.md)) and
+  Wille ([LIT-3887](../literature.d/LIT-3887.md)) were not read. [THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md), the record's earlier
   reading of Rolston on a species' value, supplies the species-level
   half: a lineage bears value its members do not exhaust.

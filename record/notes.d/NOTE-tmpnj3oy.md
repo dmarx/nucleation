@@ -96,7 +96,7 @@ and the one who inflicts.
 
 ## Bearing on the record
 
-- **QUESTION-tmph7lpw part 1.** The lead asked whether Schopenhauer judges
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1.** The lead asked whether Schopenhauer judges
   the parasitoid an evil or a fact about striving, and where compassion
   enters. In §27 it is a fact about striving, offered without blame. In
   §65 it is bad in the relative sense, bad for the caterpillar's will,
@@ -106,9 +106,9 @@ and the one who inflicts.
   being denying another's will. Compassion enters in Book IV, for one who
   sees the same will in both; it is a response to suffering, not a
   verdict on the wasp. This reading bears on both alternatives: it gives
-  an evil without a chooser (CLAIM-tmptmnkt), but a relative one, bad for
-  a will (CLAIM-tmp4wvfv). THEORY-tmpztk04 is filed from it.
-- **Nagasawa** (NOTE-tmpn5bx1) places Schopenhauer outside the problem of
+  an evil without a chooser ([CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md)), but a relative one, bad for
+  a will ([CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md)). [THEORY-tmpztk04](../theory.d/THEORY-tmpztk04.md) is filed from it.
+- **Nagasawa** ([NOTE-tmpn5bx1](NOTE-tmpn5bx1.md)) places Schopenhauer outside the problem of
   systemic evil because he expects nothing better; the §63 picture, in
   which the world's misery balances its guilt, agrees.
 - **A11** says compassion comes from recognizing the unity beneath

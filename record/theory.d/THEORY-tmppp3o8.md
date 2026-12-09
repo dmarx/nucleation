@@ -33,8 +33,8 @@ bears_on:
 - QUESTION-tmph7lpw
 - QUESTION-tmpd5714
 summary: >-
-  Leopold (1949), "The Land Ethic", LIT-4071, read in full in
-  NOTE-tmpi4ntl from a faculty page's copy, checked against a course
+  Leopold (1949), "The Land Ethic", [LIT-4071](../literature.d/LIT-4071.md), read in full in
+  [NOTE-tmpi4ntl](../notes.d/NOTE-tmpi4ntl.md) from a faculty page's copy, checked against a course
   copy. Interpretive. It answers the lead's question of Leopold: value and
   the criterion of right at the community, with members respected, and no
   rule for their conflict.
@@ -47,7 +47,7 @@ summary: >-
 ## Source
 
 Aldo Leopold, "The Land Ethic", in *A Sand County Almanac* (1949),
-LIT-4071. Read in NOTE-tmpi4ntl.
+[LIT-4071](../literature.d/LIT-4071.md). Read in [NOTE-tmpi4ntl](../notes.d/NOTE-tmpi4ntl.md).
 
 ## The account
 
@@ -66,6 +66,6 @@ when it tends otherwise."
 
 ## Bearing
 
-QUESTION-tmph7lpw part 2: the community as a level of reckoning, beside
-the members; supports CLAIM-tmpic1lg. QUESTION-tmpd5714: members are
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 2: the community as a level of reckoning, beside
+the members; supports [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md). [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md): members are
 "entitled to continuance" as the community's stability requires.

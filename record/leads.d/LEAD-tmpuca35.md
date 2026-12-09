@@ -129,32 +129,32 @@ can be an evil, or is only a harm.
 
 Read from lawful copies, and filed with a NOTE and a Proposed THEORY each:
 
-- Darwin's letter (LIT-4091), in full, from the Darwin Correspondence
-  Project's transcript (NOTE-tmpg4925, Read).
-- Nagasawa (LIT-4102), chapters 5 and 7 in full with §1.2 and §1.5, from
+- Darwin's letter ([LIT-4091](../literature.d/LIT-4091.md)), in full, from the Darwin Correspondence
+  Project's transcript ([NOTE-tmpg4925](../notes.d/NOTE-tmpg4925.md), Read).
+- Nagasawa ([LIT-4102](../literature.d/LIT-4102.md)), chapters 5 and 7 in full with §1.2 and §1.5, from
   the University of Birmingham repository's copy of the publisher's PDF
   (CC BY-NC-ND); the publisher's own PDF answered with a bot check, and
-  the run stopped there (NOTE-tmpn5bx1, Skimmed).
-- Schopenhauer (LIT-3962), §27 in full and parts of §§63, 65-67, in
-  Haldane and Kemp's translation from Project Gutenberg (NOTE-tmpnj3oy,
+  the run stopped there ([NOTE-tmpn5bx1](../notes.d/NOTE-tmpn5bx1.md), Skimmed).
+- Schopenhauer ([LIT-3962](../literature.d/LIT-3962.md)), §27 in full and parts of §§63, 65-67, in
+  Haldane and Kemp's translation from Project Gutenberg ([NOTE-tmpnj3oy](../notes.d/NOTE-tmpnj3oy.md),
   Skimmed).
-- Leopold (LIT-4071), "The Land Ethic" in full, from a faculty page and
-  a course page (NOTE-tmpi4ntl, Skimmed: the essay, not the book).
+- Leopold ([LIT-4071](../literature.d/LIT-4071.md)), "The Land Ethic" in full, from a faculty page and
+  a course page ([NOTE-tmpi4ntl](../notes.d/NOTE-tmpi4ntl.md), Skimmed: the essay, not the book).
 - Rolston: the 1988 book could not be had; its neighbour, his 1991
-  chapter (LIT-tmpqoeh9), was read in full from Colorado State's
-  repository (NOTE-tmp90v1q, Read).
-- Birch (LIT-3949), the Summary, §§6.3-6.4, chapter 13 and pp. 284-287,
+  chapter ([LIT-tmpqoeh9](../literature.d/LIT-tmpqoeh9.md)), was read in full from Colorado State's
+  repository ([NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md), Read).
+- Birch ([LIT-3949](../literature.d/LIT-3949.md)), the Summary, §§6.3-6.4, chapter 13 and pp. 284-287,
   from LSE's repository copy of the publisher's PDF (CC BY-NC-ND)
-  (NOTE-tmp5zvz4, Skimmed).
+  ([NOTE-tmp5zvz4](../notes.d/NOTE-tmp5zvz4.md), Skimmed).
 
-Not read, no lawful copy found: Gould (LIT-3889), Rolston 1988
-(LIT-3885: the repository holds covers and notices only) and Wille
-(LIT-3887: abstract only), each now Unavailable.
+Not read, no lawful copy found: Gould ([LIT-3889](../literature.d/LIT-3889.md)), Rolston 1988
+([LIT-3885](../literature.d/LIT-3885.md): the repository holds covers and notices only) and Wille
+([LIT-3887](../literature.d/LIT-3887.md): abstract only), each now Unavailable.
 
-Filed from the readings: on QUESTION-tmph7lpw part 1, CLAIM-tmptmnkt and
-CLAIM-tmp4wvfv as alternatives; on part 2, CLAIM-tmpo25j2 and
-CLAIM-tmpic1lg as alternatives; on part 3, CLAIM-tmpla60c; with an ARG
-for each but CLAIM-tmpic1lg; dated notes on both questions.
+Filed from the readings: on [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1, [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md) and
+[CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md) as alternatives; on part 2, [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md) and
+[CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md) as alternatives; on part 3, [CLAIM-tmpla60c](../claims.d/CLAIM-tmpla60c.md); with an ARG
+for each but [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md); dated notes on both questions.
 
 The plan's outcomes, as they fell: Nagasawa's systemic evil holds
 without a chooser in his axiological sense, and Darwin's difficulty needs

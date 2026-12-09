@@ -1,13 +1,13 @@
 ---
 status: Active
 status_note: >-
-    Read 2026-12-09 in full (NOTE-tmp90v1q) from Colorado State
+    Read 2026-12-09 in full ([NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md)) from Colorado State
     University's Rolston collection on Mountain Scholar. Registered as a
-    neighbour of Rolston's Environmental Ethics (1988), LIT-3885, for
+    neighbour of Rolston's Environmental Ethics (1988), [LIT-3885](LIT-3885.md), for
     which no lawful copy was found. Worth reading as Rolston's own short
     statement of value at four levels (animals, organisms, species,
     ecosystems) and of systemic value, with his treatment of pain and
-    parasitism in the wild. Filed from it: THEORY-tmpyedz7.
+    parasitism in the wild. Filed from it: [THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md).
 title: 'Environmental Ethics: Values in and Duties to the Natural World'
 version: 1
 history:
@@ -58,7 +58,7 @@ Holmes Rolston III (1991), in F. Herbert Bormann and Stephen R. Kellert (eds.), 
 
 ## Key takeaways
 
-*From the reading, NOTE-tmp90v1q.*
+*From the reading, [NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md).*
 
 - **Pain in the wild is instrumental.** "although intrinsic pain is a bad
   thing whether in humans or in sheep, pain in ecosystems is instrumental
@@ -73,8 +73,8 @@ Holmes Rolston III (1991), in F. Herbert Bormann and Stephen R. Kellert (eds.), 
 
 ## Standing in the record
 
-Registered on 2026-12-09 as a neighbour of LIT-3885 and read in
-NOTE-tmp90v1q. It stands in for the book's argument on the levels at
+Registered on 2026-12-09 as a neighbour of [LIT-3885](LIT-3885.md) and read in
+[NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md). It stands in for the book's argument on the levels at
 which value is reckoned and their ordering in wild nature; it does not
-carry the book's full chapters. THEORY-tmpyedz7 is filed from it and
-bears on QUESTION-tmph7lpw parts 1 and 2.
+carry the book's full chapters. [THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md) is filed from it and
+bears on [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) parts 1 and 2.

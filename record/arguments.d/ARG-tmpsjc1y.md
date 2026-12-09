@@ -31,10 +31,10 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  The support for CLAIM-tmptmnkt from three readings, filed by the lead's
+  The support for [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md) from three readings, filed by the lead's
   run of 2026-12-09. Nagasawa supplies the two senses; Rolston and
   Schopenhauer supply nature without moral agents. The step it cannot
-  make from them is that pain is bad simpliciter, which CLAIM-tmp4wvfv
+  make from them is that pain is bad simpliciter, which [CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md)
   denies. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -45,13 +45,13 @@ summary: >-
 
 ## The inference
 
-Nagasawa (THEORY-tmpvxx9c): on the axiological approach "evil is
+Nagasawa ([THEORY-tmpvxx9c](../theory.d/THEORY-tmpvxx9c.md)): on the axiological approach "evil is
 understood in terms of the undesirability of pain, which is deemed
 intrinsically bad" (p. 20); "Under the system pain and suffering are
 nomological necessities" (p. 122); the neutralized problem "does not
-mention God" (p. 156). Rolston (THEORY-tmpyedz7): "there are no moral
+mention God" (p. 156). Rolston ([THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md)): "there are no moral
 agents in nature" (p. 80), yet "intrinsic pain is a bad thing whether in
-humans or in sheep" (p. 77). Schopenhauer (THEORY-tmpztk04): "the will to
+humans or in sheep" (p. 77). Schopenhauer ([THEORY-tmpztk04](../theory.d/THEORY-tmpztk04.md)): "the will to
 live everywhere preys upon itself" (§27), with the ichneumon's brood as
 an instance, and "böse" kept for conscious beings (§65). Together: pain
 is bad without an agent, nature has no agent, so parasitoid harm is bad

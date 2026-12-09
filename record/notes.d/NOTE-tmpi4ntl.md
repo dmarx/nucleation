@@ -90,7 +90,7 @@ criterion of right action, set at the community.
 
 ## Bearing on the record
 
-- **QUESTION-tmph7lpw part 2.** The lead expected Leopold to place value
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 2.** The lead expected Leopold to place value
   in "communities, processes and relations" without a rule for conflicts
   with the organism. Confirmed, with a qualification. His criterion of
   right and wrong is at the community; but he also asks "respect for his
@@ -99,17 +99,17 @@ criterion of right action, set at the community.
   action ("A thing is right"), not events in nature: the parasitoid's
   harm to its host is not itself something right or wrong on his account;
   it is part of the "competition of its diverse parts" by which the
-  pyramid functions. This supports the reading in CLAIM-tmpic1lg (no
-  rule across levels in Leopold) and is consistent with CLAIM-tmpo25j2
+  pyramid functions. This supports the reading in [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md) (no
+  rule across levels in Leopold) and is consistent with [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md)
   (Rolston's rule for the wild, which quotes Leopold's maxim).
-  THEORY-tmppp3o8 is filed from it.
-- **QUESTION-tmpd5714 parts 1 and 3.** A harmful species is a member
+  [THEORY-tmppp3o8](../theory.d/THEORY-tmppp3o8.md) is filed from it.
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) parts 1 and 3.** A harmful species is a member
   "entitled to continuance" so far as the community's stability depends
   on it; "no special interest has the right to exterminate" predators for
   its own benefit. This bears against eliminating a kind for one party's
   benefit, as a contrast to the readings that allow a disease vector's
   extinction; it does not address disease vectors.
-- **Wille (LIT-3887, unread)**: Leopold rejects "the balance of nature"
+- **Wille ([LIT-3887](../literature.d/LIT-3887.md), unread)**: Leopold rejects "the balance of nature"
   as an image, which is the image Wille's eighteenth-century naturalists
   used for the ichneumon's providential role.
 

@@ -98,7 +98,7 @@ divide adults from larvae.
 
 ## Bearing on the record
 
-- **QUESTION-tmph7lpw part 3.** The lead asked which precautionary rule
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 3.** The lead asked which precautionary rule
   Birch proposes for invertebrates and whether it applies to the host, the
   parasitoid or both. The rule is Principles 1-2 with Proposal 18. For a
   lepidopteran host parasitized as a caterpillar, the host is a larva, an
@@ -109,14 +109,14 @@ divide adults from larvae.
   parasitoids for biological control creates, not the harm parasitoids do
   in the wild. A11's point, as the record reports it, that neither attributing
   severe suffering nor dismissing it is justified, fits the investigation-priority verdict.
-  This grounds CLAIM-tmpla60c; THEORY-tmp5t6fj is filed from it.
-- **QUESTION-tmpd5714.** On the harm side of eradicating a harmful insect,
+  This grounds [CLAIM-tmpla60c](../claims.d/CLAIM-tmpla60c.md); [THEORY-tmp5t6fj](../theory.d/THEORY-tmp5t6fj.md) is filed from it.
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md).** On the harm side of eradicating a harmful insect,
   Birch gives no measure of the suffering prevented in hosts; where the
   hosts are larvae, his framework counts it as uncertain and calls for
   investigation. An eradication by human means creates risks for the
   target insects themselves (adults are sentience candidates), which the
   framework would put to a proportionality debate.
-- **LIT-166** (the held review, NOTE-116) criticizes the sentience-candidate
+- **[LIT-166](../literature.d/LIT-166.md)** (the held review, [NOTE-116](NOTE-116.md)) criticizes the sentience-candidate
   criterion; this reading confirms the criterion as the review states it.
 
 ## Limitations

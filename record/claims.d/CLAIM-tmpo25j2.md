@@ -41,24 +41,24 @@ grounds:
 - THEORY-tmppp3o8
 - THEORY-tmpt5rac
 summary: >-
-  The first of two alternatives on part 2 of QUESTION-tmph7lpw, filed by
-  the lead's run of 2026-12-09; CLAIM-tmpic1lg objects to it. Rolston
-  (THEORY-tmpyedz7) holds that "pain in ecosystems is instrumental pain",
+  The first of two alternatives on part 2 of [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), filed by
+  the lead's run of 2026-12-09; [CLAIM-tmpic1lg](CLAIM-tmpic1lg.md) objects to it. Rolston
+  ([THEORY-tmpyedz7](../theory.d/THEORY-tmpyedz7.md)) holds that "pain in ecosystems is instrumental pain",
   that "the individual is subordinate to the species", and that a
   parasite is seldom bad "overall in the ecosystem"; Leopold
-  (THEORY-tmppp3o8) judges right what preserves the biotic community.
+  ([THEORY-tmppp3o8](../theory.d/THEORY-tmppp3o8.md)) judges right what preserves the biotic community.
   The record's earlier reading had no level privileged; on this claim
   that holds only between nature and culture. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-tmpn2a7o CLAIM-tmpic1lg THEORY-tmppp3o8 THEORY-tmpt5rac THEORY-tmpyedz7 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: ARG-tmpn2a7o CLAIM-tmpic1lg THEORY-tmppp3o8 THEORY-tmpyedz7 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-tmpo25j2: In wild nature the readings rank the system and the species above the individual's pain, and leave no level privileged only across the line between nature and culture
 
 ## The claim
 
-QUESTION-tmph7lpw part 2 asks at what level harm and value are reckoned.
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 2 asks at what level harm and value are reckoned.
 The readings answer with an ordering for the wild. Rolston: "pain in
 ecosystems is instrumental pain" (p. 77); "The individual is subordinate
 to the species" (p. 84); a species that "parasitizes" another is a "bad
@@ -74,12 +74,12 @@ strong in the wild.
 
 ## How the readings support it
 
-ARG-tmpn2a7o holds the support, as a generalization from the cases
+[ARG-tmpn2a7o](../arguments.d/ARG-tmpn2a7o.md) holds the support, as a generalization from the cases
 Rolston uses (the bison left to drown in Yellowstone, the bighorns left blind with pinkeye, the grizzlies taken off Frank Island) and
 from Leopold's land community. It names two limits: Leopold gives no
 rule for conflicts between member and community, and states his maxim
 for human action only; and Rolston's 1988 book, which the lead named,
-was not read (LIT-3885 is Unavailable), nor Wille (LIT-3887).
+was not read ([LIT-3885](../literature.d/LIT-3885.md) is Unavailable), nor Wille ([LIT-3887](../literature.d/LIT-3887.md)).
 
 ## What it does not say
 
@@ -87,7 +87,7 @@ That the ordering is right, only that the readings give one; nor that it
 licenses leaving suffering alone where people caused it: Rolston's
 ordering is for "the wild".
 
-## Bearing on QUESTION-tmpd5714
+## Bearing on [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md)
 
 On this ordering, a parasitoid species is good at the level that counts
 most in the wild, its system, whatever its hosts suffer, so ending it to

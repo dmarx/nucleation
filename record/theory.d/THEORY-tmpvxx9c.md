@@ -37,8 +37,8 @@ bears_on:
 - QUESTION-tmph7lpw
 - QUESTION-tmpd5714
 summary: >-
-  Nagasawa (2024), LIT-4102, chapters 5 and 7 and §1.5.1 read in
-  NOTE-tmpn5bx1 from the publisher's PDF in the Birmingham repository.
+  Nagasawa (2024), [LIT-4102](../literature.d/LIT-4102.md), chapters 5 and 7 and §1.5.1 read in
+  [NOTE-tmpn5bx1](../notes.d/NOTE-tmpn5bx1.md) from the publisher's PDF in the Birmingham repository.
   Interpretive: a philosophical argument. It answers the lead's question
   of it: systemic evil is an evil without a chooser in the axiological
   sense, and a problem for the modest optimist, not for the pessimist.
@@ -51,7 +51,7 @@ summary: >-
 ## Source
 
 Yujin Nagasawa (2024), *The Problem of Evil for Atheists*, Oxford
-University Press, LIT-4102. Read in NOTE-tmpn5bx1.
+University Press, [LIT-4102](../literature.d/LIT-4102.md). Read in [NOTE-tmpn5bx1](../notes.d/NOTE-tmpn5bx1.md).
 
 ## The account
 
@@ -77,7 +77,7 @@ not arise for pessimists" (p. 156).
 
 ## Bearing
 
-QUESTION-tmph7lpw part 1: grounds CLAIM-tmptmnkt, and is read in
-CLAIM-tmp4wvfv for its second half (the problem needs an expectation).
-QUESTION-tmpd5714 part 1: the harm prevented by ending a harmful species
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1: grounds [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md), and is read in
+[CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md) for its second half (the problem needs an expectation).
+[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) part 1: the harm prevented by ending a harmful species
 is evil only axiologically.

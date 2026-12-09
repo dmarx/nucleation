@@ -38,8 +38,8 @@ bears_on:
 grounds:
 - THEORY-tmp5t6fj
 summary: >-
-  An answer to part 3 of QUESTION-tmph7lpw, filed by the lead's run of
-  2026-12-09. Birch (THEORY-tmp5t6fj) names adult insects sentience
+  An answer to part 3 of [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), filed by the lead's run of
+  2026-12-09. Birch ([THEORY-tmp5t6fj](../theory.d/THEORY-tmp5t6fj.md)) names adult insects sentience
   candidates and insect larvae investigation priorities (p. 284), noting
   that "the central complex is not fully developed in larvae" (p. 272),
   and his precautions bind human activity. So the host whose suffering
@@ -54,7 +54,7 @@ summary: >-
 
 ## The claim
 
-QUESTION-tmph7lpw part 3 asks whose suffering counts. Birch's Proposal 18
+[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 3 asks whose suffering counts. Birch's Proposal 18
 (p. 284; also in the Summary) makes adult insects sentience candidates
 and insect larvae investigation priorities, citing that "the central
 complex is not fully developed in larvae" (p. 272). A parasitoid's host
@@ -73,7 +73,7 @@ going on feeding does not settle whether it suffers.
 
 ## How the readings support it
 
-ARG-tmptn7mq holds the support, as a source argument. Its weakest step is
+[ARG-tmptn7mq](../arguments.d/ARG-tmptn7mq.md) holds the support, as a source argument. Its weakest step is
 the application: Birch does not rule on parasitoids, and an investigation
 priority is not a finding that the larva does not suffer, only that the
 evidence is not yet enough for candidacy.
@@ -84,7 +84,7 @@ That caterpillars do not suffer, or that wild suffering does not matter:
 Birch's framework is for policy on human-caused risk, and is silent, not
 dismissive, on the rest.
 
-## Bearing on QUESTION-tmpd5714
+## Bearing on [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md)
 
 Birch gives no measure for a larval host's suffering that could be set
 against a species' value; on his framework the harm part 1 weighs is

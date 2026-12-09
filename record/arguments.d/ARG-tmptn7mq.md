@@ -27,13 +27,13 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  The support for CLAIM-tmpla60c from Birch's framework, filed by the
+  The support for [CLAIM-tmpla60c](../claims.d/CLAIM-tmpla60c.md) from Birch's framework, filed by the
   lead's run of 2026-12-09. The categories are Birch's; the mapping onto
   host and parasitoid is the claim's. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpla60c THEORY-tmp5t6fj — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmpla60c — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # ARG-tmptn7mq: Birch's Proposal 18 and his scope of precaution, as a source, place the parasitized caterpillar below candidacy and leave wild parasitism outside his framework's duties
 
