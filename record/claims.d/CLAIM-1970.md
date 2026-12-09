@@ -84,3 +84,15 @@ fails is the written proof.
 
 The wording is the assistant's (Claude, in this session); adopting it is
 the owner's call.
+
+## Note of 2026-12-09: Nissim and Stemmer (2015), read
+
+A contrast, not evidence for or against this claim. Nissim and
+Stemmer's approximate-privacy transfer ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md)) takes the other
+route this claim mentions: an expectation bound amplified by repeated
+runs and private selection, with no moment estimate, so Lemma 30 plays
+no part in it, and its proof holds. It does not repair the STOC
+paper's Theorem 10: at that theorem's ε = τ/4 it gives accuracy 13τ/4,
+not τ. The gap this claim records in the written proof of the
+Supplementary Material's Theorem 8 therefore remains, and Thresholdout's
+guarantee, which goes through Nissim and Stemmer, does not depend on it.
