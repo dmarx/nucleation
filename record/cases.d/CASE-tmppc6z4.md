@@ -27,11 +27,11 @@ reported_in:
 bears_on:
 - QUESTION-196
 summary: >-
-  Run on 2026-12-09 for LEAD-362 by scratch/studies/lead-362/transfer.py
+  Run on 2026-12-09 for [LEAD-362](../leads.d/LEAD-362.md) by scratch/studies/lead-362/transfer.py
   (tested by test_transfer.py, 9 tests; output in transfer_results.txt),
   CPU, numpy, under a second. Arithmetic on the formulas of Nissim and
   Stemmer's paper and of Lemma 24 and Theorem 25 of the NeurIPS paper, as
-  read in NOTE-tmpd9zw6 and NOTE-2519, not a simulation. The wording is
+  read in [NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md) and [NOTE-2519](../notes.d/NOTE-2519.md), not a simulation. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -81,7 +81,7 @@ That Nissim and Stemmer's proof budget closes as written, with ℓ
 rounded, and that the only defect in Thresholdout's use of it is the
 explicit constant of Lemma 24's n1, which matters in Theorem 25 only for
 budgets of 10⁵ or more and is cured by 87; the O-form of the bound is
-unaffected. It extends CASE-474's finding that the constant 80
+unaffected. It extends [CASE-474](CASE-474.md)'s finding that the constant 80
 suffices only for τβ below about 10⁻¹⁴ by saying where, inside Theorem
 25, that matters.
 
@@ -89,4 +89,4 @@ suffices only for τβ below about 10⁻¹⁴ by saying where, inside Theorem
 
 It is arithmetic at grid points on the papers' formulas, not a proof
 over all parameters, and it does not test the proofs' logic, which the
-reading checked (NOTE-tmpd9zw6). It does not run Thresholdout.
+reading checked ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md)). It does not run Thresholdout.
