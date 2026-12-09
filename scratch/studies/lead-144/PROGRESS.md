@@ -18,13 +18,34 @@
 ## Done (2026-12-09 run)
 
 - Read skill, lead, CASE-337, CLAIM-910, QUESTION-276 head, study code.
+- joint.py (Kalman/FFBS, joint Gibbs, three chains), hook in study.run_item
+  (joint_iters > 0 adds arms J and J-avg on a separate generator; the old
+  arms reproduce results.jsonl exactly, checked on seed 0 in each world),
+  test_joint.py (4 tests pass).
+- Main run launched: `study.py results_joint.jsonl 8 <world> 300`, one
+  process per world (about 60 s per item alone).
 
 ## Next
 
-- Write joint.py (joint state-space fit: x_{t+1} = A x_t + Lam f_{t+1} + e,
-  f AR(1) latent, A on graph, allocation under beta-Bernoulli prior),
-  tests, run 8 seeds x 3 worlds, summarize, file CASE + CLAIM alternatives,
-  dated notes.
+- Finish main run; summarize (summarize.py on results_joint.jsonl).
+- Small long-run supplement (T = 2400, two seeds, driver and coupled) to
+  tell a finite-sample failure from a structural one.
+- File CASE (executed-study) + CLAIM with alternatives, dated notes on
+  LEAD-144, CLAIM-910, CASE-337, QUESTION-276; changelog fragment.
+
+## Choices (2026-12-09 run)
+
+- Model: x_{t+1} = A x_t + Lam s_t + e, s_t = Phi s_{t-1} + eta (unit
+  innovations), A on graph+self, Lam = B o W under the same finite
+  beta-Bernoulli prior (K = 16, alpha = 3), phi ~ U(0, 0.99). Well
+  specified in all three worlds.
+- Intervention semantics are the model's own (drivers autonomous): pulse
+  through A; cut zeroes A within the group.
+- Chains started with no features never open one (single-site moves), so
+  three data-driven starts: graph-first, self-first, features-first (A held
+  diagonal for the first quarter). Best-likelihood sample over chains (J),
+  and posterior mean over that chain's thinned second half (J-avg).
+- Separate generator per item (10000 + seed) so old arms are unchanged.
 
 ## Choices (2026-11-22 run)
 

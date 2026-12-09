@@ -472,6 +472,8 @@ def run_item(world, seed, joint_iters=0):
     if joint_iters:
         # run of 2026-12-09: the joint state-space arm, on its own generator so
         # every arm above is as in the run of 2026-11-22
+        # python3 -I leaves the script's own directory off sys.path
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import joint
         rngj = np.random.default_rng(10_000 + seed)
         tj = time.time()
