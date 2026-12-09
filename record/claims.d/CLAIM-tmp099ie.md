@@ -1,81 +1,98 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
-title: 'Governance beats a matched router only where it trains its own specialists'
-
+title: 'Matched routers stay level with or ahead of governance through game-theoretic ratings, unknown propensities and entrenchment'
+statement: >-
+  Among specialist denoisers after a reversal of expertise, with the router
+  given the same audit records, delay and cost, governance whose procedure
+  is Nash averaging or alpha-Rank does worse than loss rates under cycles
+  and is moved more by duplicated members, Nash averaging's invariance to
+  copies failing when payoffs are estimated from few duels; unknown or
+  zero audit propensities and a grant reset leave the region-only router
+  ahead; and with continued training both entrench alike, the best router
+  matching governance within 0.2% and governance ahead by that margin in
+  one of twelve settings
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
+history:
+- version: 1
+  date: '2026-12-09'
+  note: >-
+    Filed 2026-12-09 by the assistant, carrying out the remainder of
+    LEAD-077, from the run filed beside it.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
-warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
+warrant: empirical
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A run of the same design in which governance with a game-theoretic
+  procedure, under unknown or zero audit propensities, or with continued
+  training, has lower held-out error after the reversal than every router
+  given the same audit records, delay, cost and context, each at the
+  temperature and forgetting rate it does best at before the reversal, by
+  more than 1% on most seeds; a win against a router at a setting tuned for
+  governance does not count.
 tags:
-- agency
-
+- self-governance
+- learning-theory
+- game-theory
 date: '2026-12-09'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- distributed-agency
+bears_on:
+- QUESTION-271
+grounds:
+- CASE-tmpud1z9
+- THEORY-946
+complements:
+- CLAIM-906
+summary: >-
+  The finding of the second run for LEAD-077: the four items its note of
+  2026-11-22 left, each run with the router matched. It extends CLAIM-906
+  to game-theoretic procedures, propensities, the grant reset and an
+  entrenchment arm swept over rate and capacity. Its one exception, a
+  margin of 0.2% for governance in one training setting, is what the
+  readings filed beside it divide on. The wording is the assistant's
+  (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-906 — Proposed; the first run's finding, which this one extends -->
+<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmpt72ic CLAIM-tmpn9ku2 — new; the run and the two readings filed with this claim -->
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
-
-# CLAIM-tmp099ie: Governance beats a matched router only where it trains its own specialists
+# CLAIM-tmp099ie: Matched routers stay level with or ahead of governance through game-theoretic ratings, unknown propensities and entrenchment
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+In CASE-tmpud1z9, with the router given the same audit records, the same
+one-episode delay and the same number of probes as governance, each method
+at its best pre-reversal temperature, 12 paired seeds, held-out truth:
+
+- **Cycles.** Nash averaging and alpha-Rank as governance's procedure do
+  worse than loss rates and than fixed allocation, 12 of 12. The router
+  allocating per item wins against all three, 12 of 12.
+- **Duplication.** Three copies of one member raise its operator's weight
+  under every mechanism, most under Nash averaging (by 0.18 of the largest
+  share, 0.0109 in error). THEORY-946's invariance to copies needs exact
+  payoffs. With payoffs estimated from 20 duels a pair, copies doubled the
+  copied class's Nash mass (0.33 to 0.68). With exact payoffs they left it
+  unchanged (0.35).
+- **Unknown propensities.** Governance beats the contextual router (10 of
+  12) and loses to the region-only router (12 of 12).
+- **Zero propensities.** Governance cannot reallocate and equals fixed
+  allocation; no mechanism learns where the audit never looks.
+- **Grant reset.** Resetting the grants at the reversal helps governance
+  (12 of 12) and still leaves it behind the region-only router (12 of 12).
+  The grants carry inertia and nothing a router lacks.
+- **Entrenchment.** With continued training both mechanisms entrench alike.
+  Where governance held the old incumbent more (next type, ρ 0.2, rank 4)
+  it lost by 0.027. In one setting of twelve (new types, ρ 0.05, rank 8)
+  governance had lower error than every router at every setting tried,
+  0.1976 against 0.1979, on 12 of 12 seeds against the region-only router.
+
+The 1% in the defeat condition is the assistant's choice, set above the
+one margin found. Whether that margin counts against CLAIM-467 and
+CLAIM-906 is what the readings filed beside this claim divide on:
+CLAIM-tmpt72ic and CLAIM-tmpn9ku2.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+- That no procedure or parameter could win. One target per game-theoretic
+  procedure and one intensity were tried.
+- Anything about the entrenchment loop in which access is the only way to
+  competence and the right member cannot be found without it.
+- Anything about real models or organizations.
