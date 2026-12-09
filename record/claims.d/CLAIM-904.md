@@ -51,6 +51,7 @@ summary: >-
   no timing to entrain. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CASE-tmpcoxc6 CLAIM-tmpe4geg CLAIM-tmpeiyb7 — new; the threshold study of 2026-12-09 and its two alternative verdicts -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion the study tests -->
 <!-- inactive-ok-file: CASE-334 — new; the study this claim states -->
 
@@ -109,3 +110,17 @@ block's joint mode, as the unit. This claim shows where finding that mode
 by grouping members fails while the marks of unity hold. In the kink the
 gap that sets the mode off is in the eigenbasis of the whole field, which
 is [CLAIM-164](CLAIM-164.md)'s object, and no grouping of sites carries it.
+
+## Note of 2026-12-09: τ, and what the h² fall is relative to
+
+CASE-tmpcoxc6 reran the threshold this claim left open. Point 3's fall of
+the kink's ratio as h² is common to every segment, the vacuum's included,
+since ε = 1/h² for all of them. Against vacuum segments of the same
+length the kink's advantage does not shrink: 2.4 to 2.8 at 6 units, and
+8.8 to 9.2 at 12. So "misses the kink in the continuum limit" holds for an
+absolute threshold, not for one read against other segments. With 2000
+random sets the cluster's comparison range on the realized signed
+Jacobian is 0.18 to 0.33, not 0.19 to 0.28. Whether the test misses the
+two modes is now filed as two alternatives, A (CLAIM-tmpe4geg) and B
+(CLAIM-tmpeiyb7), for the owner to choose between. The claim's text is
+unchanged.

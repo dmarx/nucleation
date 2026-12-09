@@ -30,6 +30,7 @@ summary: >-
   The direct defeat test of [CLAIM-157](../claims.d/CLAIM-157.md). Named in [QUESTION-218](../questions.d/QUESTION-218.md) and
   [QUESTION-219](../questions.d/QUESTION-219.md). Filed by the backlog audit of 2026-11-19.
 ---
+<!-- inactive-ok-file: CASE-tmpcoxc6 CLAIM-tmpe4geg CLAIM-tmpeiyb7 — new; the threshold study of 2026-12-09 and its two alternative verdicts -->
 <!-- inactive-ok-file: CASE-334 CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
 <!-- inactive-ok-file: CASE-269 CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
@@ -72,3 +73,28 @@ shape mode or a breather; noise, other load sizes and coupling
 strengths; a measured closure (transfer entropy) for both modes; and
 setting τ, without which the cluster's realized ratio of 0.81 has no
 verdict. The lead's status and stage are the owner's.
+
+## Note of 2026-12-09: τ, and a measured closure
+
+The second run took the self-contained part of what remained: setting τ,
+and a measured closure for both modes (CASE-tmpcoxc6). The record defines
+τ by τ² = ln(s²/σ²) (CLAIM-154, TERM-046). That needs a posterior, which a
+noise-free model lacks, and a prior, which CLAIM-154 calls an input. So the
+record does not fix τ here, and choosing it is the owner's. The two-block
+control does not fix it: any τ between 0.68 and 40 classifies it rightly,
+and the cluster's 0.81 lies inside that range. Two principled readings
+are filed as alternatives. A (CLAIM-tmpe4geg): an absolute
+unit-information threshold, τ² = ln n, as CASE-347 priced its own test.
+The cluster's 0.81 then fails at every n ≥ 2, and at h = 0.25 the kink is
+not singled out for any n. B (CLAIM-tmpeiyb7): a threshold against member
+sets of the same size. The cluster then stands out from all of 2000 random
+sets (0.81 against at most 0.33), and the kink stands out from vacuum
+segments by a factor that does not shrink with h. A linear-Gaussian
+transfer entropy finds neither mode closed: 0.13 nats into the cluster's
+order parameter from the drifting oscillators, and 0.09 into the kink's
+position from its shape. Neither is lower than the contrasts.
+
+What remains: the flux arm (QUESTION-219); entrainment for a field
+excitation (a breather or an underdamped shape mode); sweeps of noise,
+load size and coupling; and the owner's choice between A and B. The
+lead's status and stage are the owner's.

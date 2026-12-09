@@ -40,6 +40,7 @@ summary: >-
   out. The study and its wording are the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CASE-tmpcoxc6 CLAIM-tmpe4geg CLAIM-tmpeiyb7 — new; the threshold study of 2026-12-09 and its two alternative verdicts -->
 <!-- inactive-ok-file: CLAIM-157 CASE-269 CASE-266 — Proposed; the criterion tested and the testbed whose kink is used -->
 
 # CASE-334: Block test on a phi4 kink and Kuramoto cluster
@@ -222,3 +223,12 @@ the block by a factor of 70 or more.
 - **A flux arm.** [QUESTION-219](../questions.d/QUESTION-219.md)'s organized throughput was not simulated.
 - **Why "documented".** Every number is a computation any reader can
   repeat from the code.
+
+## Note of 2026-12-09: the comparison sets enlarged
+
+CASE-tmpcoxc6 redrew the random comparison sets 2000 times instead of 20.
+Realized signed: random sets 0.18 to 0.33 for B, and up to 0.68 for C.
+Realized absolute: 1.18 to 1.33 for B. The form's figures are unchanged.
+The h² fall in result 3 is shared by vacuum segments, and against them
+the kink's advantage holds at every spacing. CLAIM-tmpe4geg and
+CLAIM-tmpeiyb7 give the verdict under each candidate τ.

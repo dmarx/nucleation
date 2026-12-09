@@ -25,6 +25,7 @@ summary: >-
   the two come apart; [CASE-120](../cases.d/CASE-120.md) is the construction. The question is
   which of them the record's "one system" should track.
 ---
+<!-- inactive-ok-file: CASE-tmpcoxc6 CLAIM-tmpe4geg CLAIM-tmpeiyb7 — new; the threshold study of 2026-12-09 and its two alternative verdicts -->
 <!-- inactive-ok-file: CASE-334 CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-157 THEORY-257 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
@@ -155,3 +156,16 @@ computed level makes definite is a function of the whole state, a
 subspace, and it is definite only where the kept spectrum stands well above
 the residual. The bound says nothing about a basis of members inside the
 level, so it leaves the block side where [NOTE-984](../notes.d/NOTE-984.md) left it.
+
+## Note of 2026-12-09: the block verdict turns on τ, and closure was measured
+
+CASE-tmpcoxc6 set CASE-334's two closed modes against the candidate values
+of τ. Under an absolute unit-information threshold the block test misses
+both (CLAIM-tmpe4geg). Against member sets of the same size it picks out
+both on realized interaction (CLAIM-tmpeiyb7). The choice between them
+is the owner's. Measured by linear-Gaussian transfer entropy, neither
+mode is dynamically closed at these settings. The cluster's order
+parameter takes 0.13 nats from the drifting oscillators, and the kink's
+position takes 0.09 nats from its shape, no less than variables that are
+not modes. So the "dynamically closed" half of the question is approximate
+for both cases.
