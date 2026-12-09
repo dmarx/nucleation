@@ -1,0 +1,103 @@
+---
+status: Open
+title: 'Read Wienhues et al.''s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one'
+version: 1
+stage: specified
+method:
+- reading
+delegation: agent
+urgency: high
+priority: 10
+tags:
+- ethics
+- ecology
+- philosophy-of-biology
+date: '2026-12-09'
+line:
+- harmful-species
+advances:
+- QUESTION-tmpd5714
+- QUESTION-tmph7lpw
+summary: >-
+  A13 of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08)
+  sets the deliberate extinction of a parasitic species as "a conflict
+  between the moral value of existence and the moral value of preventing
+  harm". These five works carry the value side of that conflict, and
+  QUESTION-tmpd5714's other parts all weigh against it. All five are
+  registered Deferred and unread, and all have an open copy. Ranked first
+  because the batch that registered them named Wienhues et al. (2023) as
+  the survey to read before any other work of the line, because part 1
+  is the one the line's other parts presuppose, and because an agent can
+  do it alone. The plan is the assistant's (Claude, in this session).
+---
+
+# LEAD-tmphpys4: Read Wienhues et al.'s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one
+
+## The plan
+
+QUESTION-tmpd5714 part 1 asks whether a species or lineage has value
+beyond its members, so that extinction is a wrong of its own, and how
+that value is weighed against harm prevented. A13 reports its sources
+dividing on exactly this. Read in this order:
+
+1. Wienhues, Baard, Donoso and Oksanen (2023), "The ethics of species
+   extinctions" (LIT-3981). Open: the publisher's copy (CC BY) and PubMed
+   Central. A13's summary table lists it as a comprehensive review. Read
+   it for the map: which grounds for the value of a species the field
+   recognizes (intrinsic, final, instrumental, relational), which
+   positions deny any value beyond the members, and where it places
+   deliberate extinction of a harmful species. Use its map to frame the
+   other four, and note any work it names as decisive that the record
+   has not registered.
+2. Rolston (1985), "Duties to Endangered Species" (LIT-4016). Open: a
+   submitted version in Digital Collections of Colorado. A13 §6: species
+   have a value not reducible to their members' welfare, as historically
+   developed forms of life, so extinction ends an evolutionary process,
+   and a harmful species embodies such value too. Say whether Rolston
+   makes the lineage the bearer of value, and whether he allows that
+   value to be outweighed; that answers part 1 for the strongest
+   pro-existence position, and bears on QUESTION-tmph7lpw part 2 (the
+   lineage as a level of reckoning).
+3. Pugh (2016), "Driven to extinction?" (LIT-4162). Open: an accepted
+   version in the Oxford University Research Archive. A13 §4: neither the
+   sanctity of life nor the intrinsic wrongness of extinction establishes
+   a decisive prohibition, though ecological uncertainty remains; it
+   separates an individual's right to live from a species' supposed right
+   to exist. Say what Pugh concedes to the intrinsic value of a species
+   and on what grounds he holds it defeasible.
+4. Wienhues (2021), "The innocent mosquito?" (LIT-3918). Open: the
+   publisher's chapter (CC BY-NC-ND), Lirias and ZORA. A13 §3: a
+   biocentric case against "specicide" on four grounds, among them the
+   standing of individual organisms and the value of the species. List
+   the four grounds and say which turn on the species and which on its
+   members; the latter bear on part 2, the standing of the harmful
+   organism.
+5. Brown, Dunn, Quinnell, Clarke, Cunningham and Goodman (2025), "An
+   interdisciplinary approach to improving conservation outcomes for
+   parasites" (LIT-4030). Open: the publisher's copy (CC BY) and PubMed
+   Central. A13 §7: excluding parasites from conservation is inconsistent
+   with treating biodiversity as intrinsically valuable and with how
+   conservationists treat dangerous carnivores. Say whether the argument
+   is one of consistency only, or gives parasites a value of their own.
+
+Register each as read with a NOTE, and a THEORY where a work states a
+position the record can hold or reject.
+
+## Outcomes
+
+- If the survey and Rolston give a ground on which a lineage has value of
+  its own that its members' welfare does not exhaust, and Pugh concedes
+  it while holding it defeasible, part 1 of QUESTION-tmpd5714 can be
+  answered as a weighing, and a CLAIM stating that extinction is a
+  distinct but defeasible wrong is warranted.
+- If the survey shows no such ground survives (value of a species
+  reducible to its members' or to its uses), part 1 is answered the
+  other way, and extinction differs from killing every member only in
+  its consequences; A13's question "Is extinction morally different from
+  the cumulative killing of every member of a species?" is then answered
+  no.
+- Rolston's answer on the bearer of value moves QUESTION-tmph7lpw part 2:
+  if the lineage is a bearer, the organism is not the only level at
+  which value is reckoned.
+- Wienhues 2021's grounds that turn on individual organisms feed
+  part 2 of QUESTION-tmpd5714, which LEAD-tmpeumwb carries.
