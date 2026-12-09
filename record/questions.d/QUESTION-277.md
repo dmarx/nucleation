@@ -414,3 +414,33 @@ beside [TERM-088](../terms.d/TERM-088.md)'s four, which would be a term revision
 the clause read as the four together with aligned selection as a further
 condition of its own. Filed as a note, not a claim: the map is a reading of
 the definitions and adds no inference. No change of status. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A25 §III
+
+A25 §III (ChatGPT, 2026-12-08), mapping obligate parasitism onto this
+record, names the obligate parasite as the case this question's last
+clause needs on the negative side. After THEORY-1048 and THEORY-1051:
+"Endosymbiosis can also produce higher-order biological individuals whose
+constituents cannot independently survive", while "the same general
+process — increasing coupling accompanied by declining independent
+capacities — can participate in" parasitism, division of labour,
+domestication, obligate mutualism and higher-order individuation. Hence:
+
+> This suggests that **the evolution of dependence and the evolution of
+> individuality are connected but distinguishable processes.**
+>
+> An obligate parasite depends on another organism without necessarily
+> forming a reproductively cohesive individual with it. Conversely,
+> endosymbiotic partners can become constituent parts of a new biological
+> individual.
+
+That is this question's distinction between routes to dependence and a new
+evolutionary individual, with total one-way dependence and no
+co-reproduction as its plainest separating case; and CLAIM-474's partial
+order (no achievement implies the next) put biologically. A gives no
+reading for it; the five-outcome list is asserted, one case per outcome
+not supplied. The domestication case filed from the same exchange
+(CASE-tmpimi7r) is a sixth configuration: a dependence across generations
+whose reproduction one partner controls, without a shared individual. No
+change proposed. The note is the assistant's (Claude, in this session),
+reporting A's (ChatGPT's) text.
