@@ -6,6 +6,7 @@ scored post-reversal window). "A wins" counts seeds on which A had the lower
 error; p is a two-sided sign test over the seeds that are not tied. The "best" of a family is the member with
 the lowest pre-reversal error, each at its own best temperature.
 """
+import gzip
 import json
 import os
 from math import comb
@@ -13,7 +14,8 @@ from math import comb
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-rows = [json.loads(l) for l in open(os.path.join(HERE, 'results', 'runs2.jsonl'))]
+_p = os.path.join(HERE, 'results', 'runs2.jsonl')
+rows = [json.loads(l) for l in (open(_p) if os.path.exists(_p) else gzip.open(_p + '.gz', 'rt'))]
 by_arm = {}
 for r in rows:
     by_arm.setdefault(r['arm'], []).append(r)

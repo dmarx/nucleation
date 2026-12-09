@@ -18,6 +18,7 @@ Arms (see README, "Second run"):
   eval_<regime>           LEAD-350: full, incomplete, endogenous, contested
                           evaluation, with 2 of 8 audit slots independent
 """
+import gzip
 import json
 import os
 import sys
@@ -329,6 +330,9 @@ def main():
     arms = ARMS if len(sys.argv) < 2 else [a for a in ARMS if a.startswith(sys.argv[1])]
     seeds = SEEDS if len(sys.argv) < 3 else SEEDS[:int(sys.argv[2])]
     done = set()
+    if not os.path.exists(OUT) and os.path.exists(OUT + '.gz'):   # the committed copy
+        with gzip.open(OUT + '.gz', 'rt') as f, open(OUT, 'w') as g:
+            g.write(f.read())
     if os.path.exists(OUT):
         for line in open(OUT):
             j = json.loads(line); done.add((j['arm'], j['tau'], j['seed']))

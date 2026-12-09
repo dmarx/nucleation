@@ -92,6 +92,6 @@ truth weight 0.7; recusal of an evaluator from its own member). `_org` =
 all three; `gov_meta`, `gov_chal`, `gov_rev` one each; `_gold` uses the
 independent records only; `_naive` all records at full weight.
 
-    python3 -I study2.py        # appends to results/runs2.jsonl, resumes
+    python3 -I study2.py        # unpacks results/runs2.jsonl.gz if needed, appends, resumes
     python3 -I analyze2.py      # writes results/summary2.md
     python3 -m pytest -q test_model2.py
