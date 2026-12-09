@@ -12,7 +12,14 @@ statement: >-
   can evaluate, contest and reorganize it fail to develop commensurately
   or are diminished; it needs no malice, private ownership or poor
   present performance
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    The owner's ruling of 2026-12-09 on the alternative in CLAIM-445's note
+    of 2026-12-08: "keep CLAIM-tmp0y8ic". The body records it; the
+    statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -124,9 +131,10 @@ becomes "durable without becoming sovereign over the conditions of its own
 renewal". This claim adds two things. It states the conversion and the lag
 as one process, so that a case is scored on both; and it widens the scope
 from protective regimes, where the warrant is a threat, to any authority
-delegated for a contribution, where the warrant is a purpose. Whether the
-widening is a new claim or [CLAIM-445](CLAIM-445.md)'s scope read more broadly is the
-alternative [CLAIM-445](CLAIM-445.md)'s note of 2026-12-08 puts to the owner.
+delegated for a contribution, where the warrant is a purpose. [CLAIM-445](CLAIM-445.md)'s note of 2026-12-08 put a choice to the owner: is the
+widening a new claim, or [CLAIM-445](CLAIM-445.md)'s scope read more broadly? On 2026-12-09
+the owner answered "keep CLAIM-tmp0y8ic". The widening is this claim, and
+[CLAIM-445](CLAIM-445.md) is not widened.
 
 **Two orders of misalignment.** A3 §7 frames the thesis as a critique of
 Hart, Shleifer and Vishny's account of prison contracting:

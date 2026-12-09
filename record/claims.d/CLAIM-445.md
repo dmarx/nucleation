@@ -105,6 +105,7 @@ works:
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp0y8ic TERM-tmpkm87d — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 
@@ -343,3 +344,15 @@ participates in producing the evidence that could justify the continuation
 of its own activity". A3 §5's feedback through constituents' capacities is
 filed as [CLAIM-tmprjdj1](CLAIM-tmprjdj1.md), which rests on this claim. No status change. The
 wording of this note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-09: the owner's ruling on the alternative of 2026-12-08
+
+The note of 2026-12-08 put two readings of the thesis of the exchange
+"Academic Research on Prisons" to the owner: as a widening of this claim
+beyond protective regimes, or as a claim of its own. The owner answered on
+2026-12-09: "keep CLAIM-tmp0y8ic". This claim's statement is not widened.
+CLAIM-tmp0y8ic holds that the process is not confined to protective
+regimes. The term it is stated in, TERM-tmpkm87d, is being workshopped
+(`record/workbench.d/2026/12/09/020421.md`); one option there would make
+this claim its protective-regime case. No status change. The wording of
+this note is the assistant's (Claude, in this session).
