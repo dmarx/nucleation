@@ -34,7 +34,7 @@ summary: >-
 ## Contribution
 
 An encyclopaedia-style article for conservation biologists, by the author
-of *The Ethics of Species* (LIT-tmpaf5gt), stating the same typology and
+of *The Ethics of Species* ([LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)), stating the same typology and
 the same verdicts on species in about two thousand words. It answers three
 questions: what intrinsic value is, whether species, ecosystems or
 organisms have it, and why it matters for conservation.
@@ -89,10 +89,10 @@ worth; and that the subjective view's valuers are human.
 
 ## Connections
 
-A neighbour of Sandler 2012 (ADR-114). It restates the book's typology
+A neighbour of Sandler 2012 ([ADR-114](../decisions.d/ADR-114.md)). It restates the book's typology
 (chapter 2's subjective and objective value, natural historical value and
 inherent worth) and its two denials, as the book's Conclusion lists them
-(NOTE-tmpo21no), with the reason for each in a sentence. It does not
+([NOTE-tmpo21no](NOTE-tmpo21no.md)), with the reason for each in a sentence. It does not
 restate the book's division of subjective final value into preference
 and integral value, its argument against natural historical value in
 detail (book pp. 28-34), or its account of what follows for policy; and it
@@ -100,20 +100,20 @@ says nothing about extinction of harmful species.
 
 ## Bearing on the record
 
-- **CLAIM-tmpu0paj (evidence).** It gives the counter what the survey's
+- **[CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) (evidence).** It gives the counter what the survey's
   report did not: Sandler's reasons. A species' apparent good is its
   members' aggregate, so it has no inherent worth of its own; and the
   value Rolston assigns to its history is coherent but unjustified. What
   survives is value conferred by valuers, which the counter counts among
   the things that are not a species' own.
-- **CLAIM-tmp6xlma (objection to its main step).** Its "difficult to
+- **[CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) (objection to its main step).** Its "difficult to
   justify" is the record's finding about Rolston's step, put as a
   verdict; it does not show the step false, only unsupported.
-- **THEORY-tmpt5rac (critique).** Rolston 1986 is the named source of the
+- **[THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md) (critique).** Rolston 1986 is the named source of the
   natural-historical view Sandler finds unjustified.
-- **THEORY-tmpgepks (objection).** The aggregate objection is the one
+- **[THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md) (objection).** The aggregate objection is the one
   Smith's species flourishing has to meet.
-- THEORY-tmpco219 is filed from this reading. It does not carry an
+- [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md) is filed from this reading. It does not carry an
   instruction for machine-learning practice.
 
 ## Limitations

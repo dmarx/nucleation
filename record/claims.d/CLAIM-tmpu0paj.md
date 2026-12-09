@@ -98,23 +98,23 @@ does not, still counts.
 ## Note of 2026-12-09: Smith and Sandler, read (Smith through a review, Sandler in part)
 
 Read at the owner's request; neither book was reached whole (see
-LIT-tmp9o0ju and LIT-tmpaf5gt).
+[LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md) and [LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)).
 
 - **Sandler, confirmed and given reasons.** The survey's report that
   Sandler grants species only the value people place on them is
-  confirmed from the book's own Conclusion (NOTE-tmpo21no, p. 198):
+  confirmed from the book's own Conclusion ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), p. 198):
   instrumental value and "preference and integral subjective final
   value", no inherent worth, and no natural historical value; and from
   the Preface, species "are not sacred". The list matches this claim's
   statement item for item. His article of the same year
-  (NOTE-tmptsegm) gives the reasons, aimed at the thesis's step: a
+  ([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md)) gives the reasons, aimed at the thesis's step: a
   species' apparent good is its members' aggregate, and natural-historical
-  value is "difficult to justify". ARG-tmp71xxl finds that this supports
+  value is "difficult to justify". [ARG-tmp71xxl](../arguments.d/ARG-tmp71xxl.md) finds that this supports
   the counter as a reasoned denial that a species' own value has been
-  shown, more than ARG-tmpiypc1's grounds did, but not as a proof that none
-  could be; the book's chapter 2 was not read. THEORY-tmpux3x9 and
-  THEORY-tmpco219 corroborate this claim.
-- **Smith, the account the counter must answer.** Smith (NOTE-tmp4juri, via
+  shown, more than [ARG-tmpiypc1](../arguments.d/ARG-tmpiypc1.md)'s grounds did, but not as a proof that none
+  could be; the book's chapter 2 was not read. [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md) and
+  [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md) corroborate this claim.
+- **Smith, the account the counter must answer.** Smith ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md), via
   Donhauser's review) offers the kind of ground this claim's
   `defeated_if` names: value a species bears as a flourishing individual,
   not reducible to its members' interests (he denies species have

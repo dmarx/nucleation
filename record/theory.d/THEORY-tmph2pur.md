@@ -85,10 +85,10 @@ the authors' and is limited to the Western analytic literature.
 ## Note of 2026-12-09: Smith and Sandler, read in part
 
 Two of the accounts `promote_when` names were read, neither whole.
-Sandler's book (NOTE-tmpo21no) confirms the survey's report of him from its
+Sandler's book ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md)) confirms the survey's report of him from its
 own Conclusion: instrumental and subjective final value, no objective
 value, so his account too locates the value outside the species itself.
-Smith, through Donhauser's review (NOTE-tmp4juri), confirms that a defender of
+Smith, through Donhauser's review ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md)), confirms that a defender of
 a species' own value allows the exception, and states it more widely and
 more strongly than the survey: where preserving a species threatens human
 survival, letting it go extinct is required. Both halves of the account

@@ -1,9 +1,9 @@
 ---
 status: Active
 status_note: >-
-  Read 2026-12-09 in full (NOTE-tmptsegm) from Nature Education's Scitable
-  page. Registered as a neighbour of Sandler 2012 (LIT-tmpaf5gt), whose
-  lawful full text was not reached (ADR-114): Sandler's own short
+  Read 2026-12-09 in full ([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md)) from Nature Education's Scitable
+  page. Registered as a neighbour of Sandler 2012 ([LIT-tmpaf5gt](LIT-tmpaf5gt.md)), whose
+  lawful full text was not reached ([ADR-114](../decisions.d/ADR-114.md)): Sandler's own short
   statement, the same year, of the typology of value and the reasons the
   book gives against species' objective intrinsic value. Worth reading as
   that; it says nothing about harmful species.
@@ -60,7 +60,7 @@ Ronald Sandler (2012), "Intrinsic Value, Ecology, and Conservation",
 
 ## Key takeaways
 
-*From the reading, NOTE-tmptsegm.*
+*From the reading, [NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md).*
 
 - **Subjective intrinsic value is real and graded.** "Many people value
   species and ecosystems intrinsically ... As a result, species and
@@ -75,8 +75,8 @@ Ronald Sandler (2012), "Intrinsic Value, Ecology, and Conservation",
 
 ## Standing in the record
 
-A neighbour of Sandler 2012 (LIT-tmpaf5gt), standing in for the book's
-chapter 2 on the reasons, not the detail (ADR-114). Read for the owner's
+A neighbour of Sandler 2012 ([LIT-tmpaf5gt](LIT-tmpaf5gt.md)), standing in for the book's
+chapter 2 on the reasons, not the detail ([ADR-114](../decisions.d/ADR-114.md)). Read for the owner's
 request of 2026-12-09 to read Smith and Sandler. Not held in the
 Anthology of the SOTA; it carries no instruction for machine-learning
 practice.

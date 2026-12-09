@@ -114,13 +114,13 @@ killing, which is part 2's and part 3's.
 
 ## Note of 2026-12-09: Smith and Sandler, read (Smith through a review, Sandler in part)
 
-At the owner's request, Smith 2016 (LIT-tmp9o0ju) and Sandler 2012
-(LIT-tmpaf5gt), the two works the run of LEAD-tmphpys4 said would test
+At the owner's request, Smith 2016 ([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md)) and Sandler 2012
+([LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)), the two works the run of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) said would test
 this claim's unargued step, were sought. Neither book was reached whole
 from a lawful copy, and both are Unavailable. Smith was read through
-Donhauser's review essay (NOTE-tmp4juri, THEORY-tmpgepks); Sandler from
-the publisher's previews (NOTE-tmpo21no, Skimmed; THEORY-tmpux3x9) and
-his article of the same year (NOTE-tmptsegm, THEORY-tmpco219).
+Donhauser's review essay ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md), [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)); Sandler from
+the publisher's previews ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), Skimmed; [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md)) and
+his article of the same year ([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md), [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md)).
 
 - **The step from a lineage's identity to its value.** Smith argues for a
   value of the species itself, by a route that is not Rolston's: a
@@ -138,8 +138,8 @@ his article of the same year (NOTE-tmptsegm, THEORY-tmpco219).
   against, and they meet at one question, whether a species has a good
   of its own beyond its members' aggregate. Smith's answer to Sandler
   (his chapter 8) and Sandler's full argument (his chapter 2) were not
-  read, so the record cannot yet say which holds. ARG-tmpxdaig holds
-  Smith's support, conditional on that question; THEORY-tmpgepks
+  read, so the record cannot yet say which holds. [ARG-tmpxdaig](../arguments.d/ARG-tmpxdaig.md) holds
+  Smith's support, conditional on that question; [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)
   corroborates this claim.
 - **Defeasibility.** Both readings support it, Smith more strongly than
   the claim needs: where saving a species threatens human survival "we

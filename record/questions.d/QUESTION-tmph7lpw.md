@@ -98,11 +98,11 @@ the privileged one.
 
 ## Note of 2026-12-09: Smith and Sandler, read on the level of reckoning
 
-For part 2. Smith (through Donhauser's review, NOTE-tmp4juri) makes the
+For part 2. Smith (through Donhauser's review, [NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md)) makes the
 species a level at which good is reckoned: a Hennigian species is a real
 individual whose flourishing is its own good, though it has no
 interests; he extends the account to clades in his last chapter.
-Sandler (NOTE-tmpo21no, NOTE-tmptsegm) reckons inherent worth at "All individual
+Sandler ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), [NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md)) reckons inherent worth at "All individual
 living things ... as do some (nonspecies) collectives", not at the
 species, whose apparent good is its members' aggregate. The two
-alternatives on QUESTION-tmpd5714 part 1 divide on this question.
+alternatives on [QUESTION-tmpd5714](QUESTION-tmpd5714.md) part 1 divide on this question.

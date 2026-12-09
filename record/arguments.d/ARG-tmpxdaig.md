@@ -29,7 +29,7 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  Smith 2016's bearing on CLAIM-tmp6xlma, filed for the owner's request to
+  Smith 2016's bearing on [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md), filed for the owner's request to
   read Smith and Sandler. Smith argues where Rolston asserted, and by a
   different route; but the route passes through the claim that a
   species has a good of its own, which Sandler denies, and Smith's reply
@@ -44,8 +44,8 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmp6xlma rests chiefly on Rolston's step from a lineage's identity to
-its value, which ARG-tmpm8hl0 found asserted. Smith (THEORY-tmpgepks), as
+[CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) rests chiefly on Rolston's step from a lineage's identity to
+its value, which [ARG-tmpm8hl0](ARG-tmpm8hl0.md) found asserted. Smith ([THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)), as
 Donhauser reports him, argues for a value a species bears as such by
 another route: a species on the Hennigian concept is a real individual
 (p. 29); things go better or worse for it; its intrinsic goods are its
@@ -64,7 +64,7 @@ duty to prevent it gives way to human survival: the thesis's two halves.
   work: the book was not reached, and the review is the context. The
   review states the species concept, the premise and the conclusion of the
   positive account, and the exception, with page references; it declines
-  to restate chapters 6 to 9 in detail. The survey (NOTE-tmptcw3c) reports
+  to restate chapters 6 to 9 in detail. The survey ([NOTE-tmptcw3c](../notes.d/NOTE-tmptcw3c.md)) reports
   the same account and the exception for malaria mosquitoes
   independently, which is some check on the review.
 - **Is it said within the scope the claim needs?** Partly. Smith's species
@@ -80,7 +80,7 @@ duty to prevent it gives way to human survival: the thesis's two halves.
   if it cited Smith as closing the gap. The step that makes Smith's value
   a species' own and not its members' is the claim that a species'
   flourishing is more than its members' reproduction; Sandler's objection
-  (THEORY-tmpco219, THEORY-tmpux3x9) is that it is not, and Smith's reply
+  ([THEORY-tmpco219](../theory.d/THEORY-tmpco219.md), [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md)) is that it is not, and Smith's reply
   (chapter 8) is unread. A second weak premise is that living things'
   striving to live makes life valuable. So Smith shows the step can be
   argued, and where the argument must hold, not that it holds. The
@@ -91,5 +91,5 @@ duty to prevent it gives way to human survival: the thesis's two halves.
 
 Before this reading the thesis's distinctness rested on one asserted
 step. It now has a second, argued route, independent of Rolston's, whose
-crux is the same question that divides it from CLAIM-tmpu0paj: whether a
+crux is the same question that divides it from [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md): whether a
 species has a good of its own beyond its members' aggregate.

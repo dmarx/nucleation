@@ -137,12 +137,12 @@ The five works of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) were read in full
 
 ## Note of 2026-12-09: Smith and Sandler, read (Smith through a review, Sandler in part)
 
-The two works the run of LEAD-tmphpys4 named as tests of part 1 were sought
+The two works the run of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) named as tests of part 1 were sought
 at the owner's request. Neither book was reached whole from a lawful copy
-(LIT-tmp9o0ju, LIT-tmpaf5gt, both Unavailable). Smith was read through
-Donhauser's review (NOTE-tmp4juri, THEORY-tmpgepks); Sandler from the
-publisher's previews (NOTE-tmpo21no, THEORY-tmpux3x9) and his 2012 article
-(NOTE-tmptsegm, THEORY-tmpco219).
+([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md), [LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md), both Unavailable). Smith was read through
+Donhauser's review ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md), [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)); Sandler from the
+publisher's previews ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md)) and his 2012 article
+([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md), [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md)).
 
 - **Part 1, the value lost.** Smith gives an argument, not only an
   assertion, that a species bears value its members' value does not
@@ -159,9 +159,9 @@ publisher's previews (NOTE-tmpo21no, THEORY-tmpux3x9) and his 2012 article
   disease vector in detail (Smith's chapter 9 takes up mosquitoes, unread;
   Sandler's index has no entry for it).
 - **What this does to the choice.** The alternatives filed for part 1,
-  CLAIM-tmp6xlma and CLAIM-tmpu0paj, now each have an argued account
-  behind their contested premise (ARG-tmpxdaig for Smith's support of the
-  first, ARG-tmp71xxl for Sandler's of the second). The choice between them
+  [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) and [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md), now each have an argued account
+  behind their contested premise ([ARG-tmpxdaig](../arguments.d/ARG-tmpxdaig.md) for Smith's support of the
+  first, [ARG-tmp71xxl](../arguments.d/ARG-tmp71xxl.md) for Sandler's of the second). The choice between them
   narrows to one question: whether a species has a good of its own
   beyond the aggregate of its members' goods. Smith's chapter 8 answers
   Sandler on exactly this; it is unread. On the practical verdict for a

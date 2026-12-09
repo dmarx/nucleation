@@ -125,11 +125,11 @@ is asserted rather than argued; [CLAIM-tmp6xlma](CLAIM-tmp6xlma.md) and its alte
 
 ## Note of 2026-12-09: Smith and Sandler, read (background)
 
-Smith's case, through Donhauser's review (NOTE-tmp4juri), is the humpback
+Smith's case, through Donhauser's review ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md)), is the humpback
 chub, a species with no ecosystemic, aesthetic or useful value whose
 preservation he defends on its intrinsic value alone: an account on which
 a lineage has value its functions do not exhaust, which is this claim's
-antecedent. Sandler (NOTE-tmpo21no) denies species any objective value, so
+antecedent. Sandler ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md)) denies species any objective value, so
 on his account the antecedent fails and a functional substitute loses
 only what valuers valued. A parallel and a contrast; no relation is
 written.

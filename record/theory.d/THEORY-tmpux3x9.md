@@ -38,10 +38,10 @@ bears_on:
 corroborates:
 - CLAIM-tmpu0paj
 summary: >-
-  Sandler (2012), The Ethics of Species, LIT-tmpaf5gt, skimmed in
-  NOTE-tmpo21no from the publisher's previews: the theses as the Preface and
+  Sandler (2012), The Ethics of Species, [LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md), skimmed in
+  [NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md) from the publisher's previews: the theses as the Preface and
   the Conclusion state them, without chapter 2's arguments, for which
-  THEORY-tmpco219 gives the reasons in brief. Interpretive. The denial of a
+  [THEORY-tmpco219](THEORY-tmpco219.md) gives the reasons in brief. Interpretive. The denial of a
   species' objective value by the account the survey treats as its main
   alternative to Rolston and Smith.
 ---
@@ -53,7 +53,7 @@ summary: >-
 ## Source
 
 Ronald L. Sandler (2012), *The Ethics of Species: An Introduction*,
-LIT-tmpaf5gt. Skimmed in NOTE-tmpo21no: the front matter, pp. 1-10, the
+[LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md). Skimmed in [NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md): the front matter, pp. 1-10, the
 opening of each chapter and the index.
 
 ## The account
@@ -72,12 +72,12 @@ extinct (even when we are a cause of the extinction)".
 ## What it does not show
 
 - The arguments: chapter 2 was not read. The reasons, in brief, are in
-  THEORY-tmpco219: natural historical value is unjustified, and a
+  [THEORY-tmpco219](THEORY-tmpco219.md): natural historical value is unjustified, and a
   species' apparent good is its members' aggregate.
 - Anything about deliberately extinguishing a harmful species: the read
   text does not take it up, and the index has no entry for disease,
   pests or eradication.
 - That Sandler answers Rolston's lineage on its own terms: his species is
   a form of life, "not genes or lineages" (p. 8), and his treatment of
-  Rolston (pp. 27-38) was not read. Smith 2016 (THEORY-tmpgepks) answers
+  Rolston (pp. 27-38) was not read. Smith 2016 ([THEORY-tmpgepks](THEORY-tmpgepks.md)) answers
   Sandler in a chapter also not read.

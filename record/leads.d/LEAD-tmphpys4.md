@@ -174,13 +174,13 @@ What remains:
 ## Note of 2026-12-09: Smith 2016 and Sandler 2012, sought and read in part
 
 At the owner's request ("register smith and sandler and read them"), the
-two works this run said would test CLAIM-tmp6xlma's unargued step were
-registered and sought: Smith 2016 (LIT-tmp9o0ju) and Sandler 2012
-(LIT-tmpaf5gt), both now Unavailable. Smith was read through Donhauser's
-review (LIT-tmpbio9n); Sandler from the publisher's previews and his 2012
-article (LIT-tmpzctuq). The outcome is in the dated notes on
-CLAIM-tmp6xlma, CLAIM-tmpu0paj and QUESTION-tmpd5714, with ARG-tmpxdaig and
-ARG-tmp71xxl. The choice between the two claims remains the owner's; it now
+two works this run said would test [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md)'s unargued step were
+registered and sought: Smith 2016 ([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md)) and Sandler 2012
+([LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)), both now Unavailable. Smith was read through Donhauser's
+review ([LIT-tmpbio9n](../literature.d/LIT-tmpbio9n.md)); Sandler from the publisher's previews and his 2012
+article ([LIT-tmpzctuq](../literature.d/LIT-tmpzctuq.md)). The outcome is in the dated notes on
+[CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md), [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) and [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), with [ARG-tmpxdaig](../arguments.d/ARG-tmpxdaig.md) and
+[ARG-tmp71xxl](../arguments.d/ARG-tmp71xxl.md). The choice between the two claims remains the owner's; it now
 turns on whether a species has a good of its own beyond its members'
 aggregate, which Smith's chapter 8 and Sandler's chapter 2, unread, argue
 on opposite sides.

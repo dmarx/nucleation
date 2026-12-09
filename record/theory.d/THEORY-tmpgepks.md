@@ -40,8 +40,8 @@ bears_on:
 corroborates:
 - CLAIM-tmp6xlma
 summary: >-
-  Smith 2016 (LIT-tmp9o0ju) as Donhauser's review essay (LIT-tmpbio9n) reports
-  it, read in NOTE-tmp4juri; the book itself was not reached. Interpretive:
+  Smith 2016 ([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md)) as Donhauser's review essay ([LIT-tmpbio9n](../literature.d/LIT-tmpbio9n.md)) reports
+  it, read in [NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md); the book itself was not reached. Interpretive:
   a philosophical argument from a species concept and a virtue ethic.
   It gives an argued route to a species' own value, other than Rolston's,
   and a stronger exception for harmful species than the record's thesis
@@ -54,9 +54,9 @@ summary: >-
 ## Source
 
 Ian A. Smith (2016), *The Intrinsic Value of Endangered Species*,
-LIT-tmp9o0ju, as reported by Justin Donhauser (2019), "Endangered Species
+[LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md), as reported by Justin Donhauser (2019), "Endangered Species
 and Intrinsic Value: A Virtue-Centered Approach", *Humanimalia* 10(2),
-LIT-tmpbio9n. Read in NOTE-tmp4juri. Page numbers are the book's, as the
+[LIT-tmpbio9n](../literature.d/LIT-tmpbio9n.md). Read in [NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md). Page numbers are the book's, as the
 review gives them.
 
 ## The account
@@ -79,7 +79,7 @@ to let them go extinct" (review, pp. 245-246, citing p. 9).
 
 - That a species' flourishing is a good of the species and not the
   aggregate of its members' reproduction, which is Sandler's objection
-  (NOTE-tmpo21no); Smith answers it in chapter 8, which was not read.
+  ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md)); Smith answers it in chapter 8, which was not read.
 - That striving to live makes life valuable: the premise moves from
   living things' "valuing" life, in the sense of avoiding death, to life's
   being good, a step the review does not show argued.
