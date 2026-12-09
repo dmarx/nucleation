@@ -81,3 +81,4 @@ harm, evil needs chooser or expectation), tmpo25j2 (part 2: system
 privileged in wild nature, Rolston), tmpic1lg (part 2: no privileged
 level), tmpla60c (part 3: Birch); ARGs tmpsjc1y, tmpcc771, tmpn2a7o,
 tmptn7mq. Filed: Darwin (NOTE, THEORY, LIT-4091 v2).
+Filed: Nagasawa (NOTE, THEORY, LIT-4102 v2).
