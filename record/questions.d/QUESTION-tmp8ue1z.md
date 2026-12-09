@@ -12,9 +12,9 @@ line:
 summary: >-
   Filed on 2026-12-09 at the owner's ruling on the workshop of the term
   "recursive misalignment" (`record/workbench.d/2026/12/09/020421.md`, item 3(c)). It asks whether the two parts
-  of TERM-tmpkm87d go together or only coincide. CLAIM-tmp0y8ic's
+  of [TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md) go together or only coincide. [CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md)'s
   `status_note` raised that doubt, and splitting off warrant conversion
-  (TERM-tmpno1ex) leaves it open to be asked. The wording is the
+  ([TERM-tmpno1ex](../terms.d/TERM-tmpno1ex.md)) leaves it open to be asked. The wording is the
   assistant's (Claude, in this session).
 ---
 <!-- inactive-ok-file: TERM-tmpno1ex TERM-tmpkm87d CLAIM-tmp0y8ic CLAIM-1933 CASE-tmp8nltq — Proposed or new; the terms the question is stated in and the claims it bears on -->
@@ -23,9 +23,9 @@ summary: >-
 
 ## The question
 
-Recursive misalignment (TERM-tmpkm87d) is warrant conversion
-(TERM-tmpno1ex) together with a lag: the agent's effective answerability
-(TERM-126) to those whose purposes warrant it fails to grow with the
+Recursive misalignment ([TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md)) is warrant conversion
+([TERM-tmpno1ex](../terms.d/TERM-tmpno1ex.md)) together with a lag: the agent's effective answerability
+([TERM-126](../terms.d/TERM-126.md)) to those whose purposes warrant it fails to grow with the
 authority converted. The exchange "Academic Research on Prisons" joins the
 two parts without arguing that one brings the other. Three answers are
 possible:
@@ -33,14 +33,14 @@ possible:
 - **It brings the lag.** Conversion into authority over one's own evidence,
   judges, constituents or authorization is itself a loss of answerability,
   because what answerability would act through is what has been converted.
-  CLAIM-tmp0y8ic's `defeated_if` names this argument. If it holds, its
+  [CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md)'s `defeated_if` names this argument. If it holds, its
   second conjunct adds nothing.
-- **It tends to bring the lag, by a mechanism.** CLAIM-445's feedback
-  through constituents' capacities, CLAIM-1355's uneven development, and
-  CLAIM-tmprjdj1 in the incarceration case.
+- **It tends to bring the lag, by a mechanism.** [CLAIM-445](../claims.d/CLAIM-445.md)'s feedback
+  through constituents' capacities, [CLAIM-1355](../claims.d/CLAIM-1355.md)'s uneven development, and
+  [CLAIM-tmprjdj1](../claims.d/CLAIM-tmprjdj1.md) in the incarceration case.
 - **It does not.** Answerability can grow with the conversion. Social
-  Security builds its constituents' participation (CASE-tmp8nltq), and
-  CLAIM-1943 allows durable, concentrated authority that stays answerable.
+  Security builds its constituents' participation ([CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md)), and
+  [CLAIM-1943](../claims.d/CLAIM-1943.md) allows durable, concentrated authority that stays answerable.
 
 ## What would count as an answer
 
@@ -50,9 +50,9 @@ possible:
   (who can demand an account, contest and obtain redress, and whether that
   is consequential) is measured independently of the conversion. A5's
   indicators of evaluative independence, replacement cost and
-  contestability are candidates. LEAD-tmp8gugi would validate them.
+  contestability are candidates. [LEAD-tmp8gugi](../leads.d/LEAD-tmp8gugi.md) would validate them.
 - A case of conversion in which answerability grows with it, which would
   show that the lag is a separate condition.
 
-It bears on CLAIM-tmp0y8ic and CLAIM-445, and on whether CLAIM-1933's
+It bears on [CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md) and [CLAIM-445](../claims.d/CLAIM-445.md), and on whether [CLAIM-1933](../claims.d/CLAIM-1933.md)'s
 conversion is pathological in itself.

@@ -55,8 +55,8 @@ summary: >-
 
 ## The distinction
 
-TERM-066 is the record's word for an evaluation that has come to be driven
-by what it evaluates. TERM-tmpkm87d is the word for an agent whose authority
+[TERM-066](../terms.d/TERM-066.md) is the record's word for an evaluation that has come to be driven
+by what it evaluates. [TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md) is the word for an agent whose authority
 over its own continuation outgrows its answerability. Each reads easily as
 the other, because the commonest route of recursive misalignment in the
 exchange "Academic Research on Prisons" is through evaluation: disciplinary
@@ -67,7 +67,7 @@ practical autonomy", and A3 §5 names the capacities of those confined.
 
 ## The witness
 
-CASE-tmpnadyi rests on A's report of GAO work the record has not identified
+[CASE-tmpnadyi](../cases.d/CASE-tmpnadyi.md) rests on A's report of GAO work the record has not identified
 or read (see that case). The witness is as strong as that report. A read
 GAO report confirming dependence without biased evaluation would make it
 firm.

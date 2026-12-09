@@ -43,12 +43,12 @@ summary: >-
   "Academic Research on Prisons" (ChatGPT, 2026-12-08): "'recursive misalignment' probably merits a TERM". The phrase is
   A's, from A3 §8 ("An institution becomes recursively misaligned
   when...") and A4 §VI ("Recursive institutional misalignment is a
-  developmental process in which..."). CLAIM-tmp0y8ic files the thesis,
+  developmental process in which..."). [CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md) files the thesis,
   stated in this term. Version 2 is the definition the workshop recommended
   and the owner chose. The wording is the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: CLAIM-tmp0y8ic CLAIM-tmpjf4m6 CLAIM-1933 CLAIM-1778 CASE-tmp8nltq TERM-tmpno1ex TERM-248 TERM-066 QUESTION-tmp8ue1z DISTINCTION-tmp06c44 CASE-tmpnadyi — Proposed or new; the claims stated in the term, the term it refines and its neighbours -->
+<!-- inactive-ok-file: CLAIM-tmp0y8ic CLAIM-1778 CASE-tmp8nltq TERM-tmpno1ex TERM-248 TERM-066 DISTINCTION-tmp06c44 — Proposed or new; the claims stated in the term, the term it refines and its neighbours -->
 
 # TERM-tmpkm87d: recursive misalignment
 
@@ -71,26 +71,26 @@ to govern them."
 
 The term names that process. It has two parts:
 
-- **warrant conversion** (TERM-tmpno1ex), which this term refines: the
+- **warrant conversion** ([TERM-tmpno1ex](TERM-tmpno1ex.md)), which this term refines: the
   capabilities that exercising the authority yields come to bear on what
   decides whether the authority continues;
-- **the lag**: the agent's effective answerability (TERM-126) to those
+- **the lag**: the agent's effective answerability ([TERM-126](TERM-126.md)) to those
   whose purposes warrant it does not grow with the authority converted.
   Effective answerability is whether their demands for an account, their
   contests and their redress can become consequential. Their capacities
   need not decline in absolute terms. It is enough that answerability
   falls behind what has been converted.
 
-Its direction is effective sovereignty (TERM-248) over the agent's own
+Its direction is effective sovereignty ([TERM-248](TERM-248.md)) over the agent's own
 renewal: the place where control over the relations that decide its
-continuation comes to reside. CLAIM-1943 makes healthy authority the kind
+continuation comes to reside. [CLAIM-1943](../claims.d/CLAIM-1943.md) makes healthy authority the kind
 that becomes "durable without becoming sovereign over the conditions of its
 own renewal". Recursive misalignment is the process by which authority
 moves from the first condition toward the second.
 
 **Scope.** Any authority delegated for a purpose justified independently
 of the agent: a contribution to make (prison operators, credit raters,
-contractors) or a threat to avert (protective regimes, CLAIM-445, which
+contractors) or a threat to avert (protective regimes, [CLAIM-445](../claims.d/CLAIM-445.md), which
 states the process for that species). The bearer is any organized agent
 holding such authority: an institution, a firm, a person in office, a
 system of states.
@@ -100,35 +100,35 @@ That is not an agent's incentives diverging from its delegated purposes,
 which better contracts, metrics or oversight can address. It is the
 agent's accumulated authority changing "the processes through which its
 purposes, incentives, performance and legitimacy are subsequently
-determined". Among CLAIM-1606's six questions of alignment, it lies on
+determined". Among [CLAIM-1606](../claims.d/CLAIM-1606.md)'s six questions of alignment, it lies on
 the developmental axis: "when a relation that held can cease to hold".
-CLAIM-tmp0y8ic is stated in it, and says that the process is not confined
+[CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md) is stated in it, and says that the process is not confined
 to protective regimes. Whether conversion brings the lag, rather than
-merely coinciding with it, is QUESTION-tmp8ue1z. Because the two parts
+merely coinciding with it, is [QUESTION-tmp8ue1z](../questions.d/QUESTION-tmp8ue1z.md). Because the two parts
 are separate terms, that can be asked without assuming the answer.
 
 **What it is not.** It is not the growth of an agent's authority, nor
-self-reinforcement as such. CLAIM-1943 and A4 §IV hold that a positive
+self-reinforcement as such. [CLAIM-1943](../claims.d/CLAIM-1943.md) and A4 §IV hold that a positive
 feedback loop and durability do not establish capture: Social Security
-builds the participation of those it serves (CASE-tmp8nltq). Nor is it a
+builds the participation of those it serves ([CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md)). Nor is it a
 verdict of injustice. An agent can be recursively misaligned and serve
-just purposes, or be answerable and unjust, as CLAIM-1942 separates health
+just purposes, or be answerable and unjust, as [CLAIM-1942](../claims.d/CLAIM-1942.md) separates health
 from justice.
 
 ## Distinctions
 
-- **Interpretive capture (TERM-066)**: DISTINCTION-tmp06c44. Interpretive
+- **Interpretive capture ([TERM-066](TERM-066.md))**: [DISTINCTION-tmp06c44](../distinctions.d/DISTINCTION-tmp06c44.md). Interpretive
   capture is a condition of an evaluation; recursive misalignment is a
   trajectory of authority, and can run through dependency with no
   evaluation biased.
 - **First-order misalignment** (A3 §7): divergence of incentives from
   delegated purposes. It is not an entry, so there is no DISTINCTION. It
   is told apart by whether better contracts or metrics restore alignment.
-- **CLAIM-1778's "first-order" and "second-order"** name influence on a
+- **[CLAIM-1778](../claims.d/CLAIM-1778.md)'s "first-order" and "second-order"** name influence on a
   person: on what they do, and on which influences become effective on
   them. That is a different sense, and this term does not borrow those
   words.
-- **An unhealthy endorsement cycle (TERM-260)**: the same loop among
+- **An unhealthy endorsement cycle ([TERM-260](TERM-260.md))**: the same loop among
   evaluators. This term adds delegation, a warrant, and the lag of those
   whose purposes warrant it. No relation is written yet; see the workshop.
 

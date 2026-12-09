@@ -22,7 +22,7 @@ summary: >-
   Filed on 2026-12-09 at the owner's ruling on the workshop of the term
   "recursive misalignment" (`record/workbench.d/2026/12/09/020421.md`, item 3(c), "as recommended"): the
   conversion half of that term, named on its own so that whether it brings
-  the lag can be asked rather than settled by definition (QUESTION-tmp8ue1z).
+  the lag can be asked rather than settled by definition ([QUESTION-tmp8ue1z](../questions.d/QUESTION-tmp8ue1z.md)).
   It is A3's "generates capabilities through which it increasingly governs
   the conditions of its own evaluation, reproduction and further
   authorization" and A4's criterion 3, "recursive conversion", from the
@@ -38,31 +38,31 @@ Authority delegated for a purpose is warranted by that purpose. Exercising it
 yields capabilities: revenue, expertise, infrastructure, relationships, and
 others' dependence. Warrant conversion is those capabilities coming to bear on
 what decides whether the authority continues. There are four objects, after
-CLAIM-445's list:
+[CLAIM-445](../claims.d/CLAIM-445.md)'s list:
 
 - **the evidence by which it is judged**: the disciplinary record in the
-  Mississippi prisons (CASE-tmptk933), diagnostic coding in Medicare
-  Advantage (CASE-tmp2wxw7), the timing of defaults at for-profit colleges
-  (CASE-tmpoy3g4);
+  Mississippi prisons ([CASE-tmptk933](../cases.d/CASE-tmptk933.md)), diagnostic coding in Medicare
+  Advantage ([CASE-tmp2wxw7](../cases.d/CASE-tmp2wxw7.md)), the timing of defaults at for-profit colleges
+  ([CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md));
 - **the authority of those who judge it**: issuer-pays credit ratings
-  embedded in regulation (CASE-tmpjjvty);
+  embedded in regulation ([CASE-tmpjjvty](../cases.d/CASE-tmpjjvty.md));
 - **the capacities of those it affects**: incarceration and contestation
-  (CLAIM-tmprjdj1);
+  ([CLAIM-tmprjdj1](../claims.d/CLAIM-tmprjdj1.md));
 - **its further authorization**: the contractor's knowledge on which the
-  government depends to procure again (CASE-tmpnadyi).
+  government depends to procure again ([CASE-tmpnadyi](../cases.d/CASE-tmpnadyi.md)).
 
 **What job it does.** It names the conversion without the lag, so that the
-two can be asked about separately. Recursive misalignment (TERM-tmpkm87d)
+two can be asked about separately. Recursive misalignment ([TERM-tmpkm87d](TERM-tmpkm87d.md))
 `refines` it by adding the lag in answerability. Conversion alone is not a
 pathology by definition. An expert body's findings may rightly shape the
 standards it is later judged by, if those it serves can still contest them.
-Whether a conversion is warranted is a further question. CLAIM-tmpjf4m6
-argues it for conversion between kinds of authority, and CLAIM-1933 for
+Whether a conversion is warranted is a further question. [CLAIM-tmpjf4m6](../claims.d/CLAIM-tmpjf4m6.md)
+argues it for conversion between kinds of authority, and [CLAIM-1933](../claims.d/CLAIM-1933.md) for
 evaluative influence becoming constitutional authority in liquid delegation.
 
-**What it is not.** It is not interpretive capture (TERM-066), which is a
+**What it is not.** It is not interpretive capture ([TERM-066](TERM-066.md)), which is a
 condition of an evaluation. Conversion can run through dependency with no
-evaluation biased (CASE-tmpnadyi). Nor is it "conversion" in Mahoney and
+evaluation biased ([CASE-tmpnadyi](../cases.d/CASE-tmpnadyi.md)). Nor is it "conversion" in Mahoney and
 Thelen's sense, rules reinterpreted to new ends, which A5 cites. That is one
 route to warrant conversion, not the same thing.
 

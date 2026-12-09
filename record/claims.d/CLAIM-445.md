@@ -358,9 +358,9 @@ wording of this note is the assistant's (Claude, in this session).
 The note of 2026-12-08 put two readings of the thesis of the exchange
 "Academic Research on Prisons" to the owner: as a widening of this claim
 beyond protective regimes, or as a claim of its own. The owner answered on
-2026-12-09: "keep CLAIM-tmp0y8ic". This claim's statement is not widened.
-CLAIM-tmp0y8ic holds that the process is not confined to protective
-regimes. The term it is stated in, TERM-tmpkm87d, is being workshopped
+2026-12-09: "keep [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md)". This claim's statement is not widened.
+[CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) holds that the process is not confined to protective
+regimes. The term it is stated in, [TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md), is being workshopped
 (`record/workbench.d/2026/12/09/020421.md`); one option there would make
 this claim its protective-regime case. No status change. The wording of
 this note is the assistant's (Claude, in this session).
