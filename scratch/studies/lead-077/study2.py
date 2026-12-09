@@ -42,7 +42,7 @@ TRAIN = [f'train_{c}_r{r}_c{k}' for c in ('shift', 'novel') for r in (0.05, 0.2,
 EVAL = ['eval_full', 'eval_incomplete', 'eval_endogenous', 'eval_contested']
 SCARCE = [a + '_scarce' for a in EVAL]
 ARMS = ['cycles_g', 'cycles_dup', 'mnar', 'zero', 'full_reset'] + EVAL + TRAIN + SCARCE
-ARM_TAUS = {a: [0.3] for a in TRAIN}
+ARM_TAUS = {}
 
 BETA = np.array([0.0, 1.0, 2.0, 4.0])   # mnar: selectivity of each specialist's reports
 LAM_ENDO = 0.3                         # endogenous: weight of truth in the evaluator's target
@@ -63,7 +63,7 @@ def methods_for(arm):
     if arm == 'full_reset':
         return base + ['gov', 'gov_reset_rev', 'gov_reset_mid', 'router', 'router_region']
     if arm.startswith('train'):
-        return ['fixed', 'gov', 'gov_reset_mid', 'router', 'router_region']
+        return ['fixed', 'gov', 'gov_reset_mid', 'router', 'router_region', 'router_slow', 'router_region_slow']
     return base + ['router_naive', 'router_gold', 'router_org', 'router_region_naive', 'router_region_gold',
                    'router_region_org', 'gov_naive', 'gov_gold', 'gov_org', 'gov_meta', 'gov_chal', 'gov_rev']
 
@@ -122,7 +122,7 @@ def run_item(arm, seed, tau):
     st = {}
     for m in methods:
         st[m] = dict(ops=[(V.copy(), l.copy()) for V, l in ops0], C=[(V * l) @ V.T for V, l in ops0],
-                     gov=Gov2(R, M, tau=tau), router=Router2(R + 1 if 'region' in m else d, M, tau=tau),
+                     gov=Gov2(R, M, tau=tau), router=Router2(R + 1 if 'region' in m else d, M, tau=tau, forget=0.9 if m.endswith('_slow') else 0.7),
                      game=GovGame(R, M, m[4:]) if m in ('gov_nash', 'gov_arank') else None,
                      trust=1.0, revised=False, revised_at=None, trust_curve=[], top62=None)
     rec_m = {m: dict(curve=[], worst=[], serve_old=[], conc=[]) for m in methods}

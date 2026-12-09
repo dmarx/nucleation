@@ -192,11 +192,18 @@ Held-out MSE after the reversal (episodes 42–83) unless named; `worst` is the 
 
 | arm | fixed | gov | router | router_region | gov wins vs router | gov wins vs router_region | gov serve_old | router serve_old | gov reset@63 − gov (after 63) | top member returns after reset |
 |---|---|---|---|---|---|---|---|---|---|---|
+| train_novel_r0.05_c4 | 0.2948 | 0.2306 | 0.2464 | 0.2363 | 11/12 (p 0.0063) | 10/12 (p 0.039) | 0.66 | 0.32 | +0.0095 | 0.85 |
+| train_novel_r0.05_c8 | 0.2906 | 0.1988 | 0.2170 | 0.2046 | 12/12 (p 0.00049) | 12/12 (p 0.00049) | 0.75 | 0.55 | +0.0099 | 1.00 |
+| train_novel_r0.2_c4 | 0.2948 | 0.1597 | 0.1876 | 0.1616 | 12/12 (p 0.00049) | 12/12 (p 0.00049) | 0.90 | 0.72 | +0.0156 | 1.00 |
+| train_novel_r0.2_c8 | 0.2906 | 0.1820 | 0.1973 | 0.1917 | 12/12 (p 0.00049) | 12/12 (p 0.00049) | 0.68 | 0.65 | +0.0150 | 1.00 |
+| train_novel_r0.5_c4 | 0.2948 | 0.1482 | 0.1666 | 0.1488 | 12/12 (p 0.00049) | 12/12 (p 0.00049) | 0.90 | 0.80 | +0.0167 | 1.00 |
+| train_novel_r0.5_c8 | 0.2906 | 0.1761 | 0.1914 | 0.1817 | 12/12 (p 0.00049) | 9/12 (p 0.15) | 0.58 | 0.62 | +0.0178 | 0.92 |
 | train_shift_r0.05_c4 | 0.2420 | 0.1553 | 0.1539 | 0.1471 | 2/12 (p 0.039) | 0/12 (p 0.00049) | 0.04 | 0.05 | +0.0133 | 1.00 |
 | train_shift_r0.05_c8 | 0.2380 | 0.1718 | 0.1774 | 0.1731 | 12/12 (p 0.00049) | 9/12 (p 0.15) | 0.33 | 0.18 | +0.0110 | 1.00 |
 | train_shift_r0.2_c4 | 0.2420 | 0.1780 | 0.1552 | 0.1508 | 0/12 (p 0.00049) | 0/12 (p 0.00049) | 0.42 | 0.05 | +0.0113 | 0.94 |
 | train_shift_r0.2_c8 | 0.2380 | 0.1709 | 0.1838 | 0.1754 | 12/12 (p 0.00049) | 11/12 (p 0.0063) | 0.51 | 0.37 | +0.0150 | 0.83 |
 | train_shift_r0.5_c4 | 0.2420 | 0.1451 | 0.1671 | 0.1466 | 12/12 (p 0.00049) | 12/12 (p 0.00049) | 0.90 | 0.37 | +0.0151 | 1.00 |
+| train_shift_r0.5_c8 | 0.2380 | 0.1760 | 0.1871 | 0.1819 | 12/12 (p 0.00049) | 11/12 (p 0.0063) | 0.64 | 0.62 | +0.0135 | 1.00 |
 
 ## eval_full
 
@@ -253,6 +260,10 @@ Held-out MSE after the reversal (episodes 42–83) unless named; `worst` is the 
 | router_org (τ 0.3) | router_naive (τ 0.3) | worst_post | 0.1995 | 0.1995 | 0/12 (12 tied) | +0.0000 | 1 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1487 | 0.1487 | 0/12 (12 tied) | +0.0000 | 1 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.3) | worst_post | 0.1909 | 0.1909 | 0/12 (12 tied) | +0.0000 | 1 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | post | 0.1575 | 0.1573 | 6/12 | +0.0002 | 1 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | worst_post | 0.2026 | 0.2025 | 6/12 | +0.0001 | 1 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | post | 0.1487 | 0.1490 | 8/12 | -0.0003 | 0.388 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | worst_post | 0.1909 | 0.1917 | 9/12 | -0.0008 | 0.146 |
 | gov_naive (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1575 | 0.1487 | 0/12 | +0.0089 | 0.000488 |
 | gov_naive (τ 0.3) | router_region_naive (τ 0.3) | worst_post | 0.2026 | 0.1909 | 0/12 | +0.0117 | 0.000488 |
 | gov_naive (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1575 | 0.1487 | 0/12 | +0.0089 | 0.000488 |
@@ -315,6 +326,10 @@ Revisions: 0 of 96 runs of the methods that may revise; median episode —.
 | router_org (τ 0.3) | router_naive (τ 0.1) | worst_post | 0.1995 | 0.2218 | 12/12 | -0.0223 | 0.000488 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.1) | post | 0.1487 | 0.1597 | 12/12 | -0.0110 | 0.000488 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.1) | worst_post | 0.1909 | 0.2055 | 12/12 | -0.0146 | 0.000488 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | post | 0.1575 | 0.1573 | 6/12 | +0.0002 | 1 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | worst_post | 0.2026 | 0.2025 | 6/12 | +0.0001 | 1 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | post | 0.1487 | 0.1490 | 8/12 | -0.0003 | 0.388 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | worst_post | 0.1909 | 0.1917 | 9/12 | -0.0008 | 0.146 |
 | gov_rev (τ 0.3) | router_region_gold (τ 0.3) | post | 0.1575 | 0.1490 | 0/12 | +0.0085 | 0.000488 |
 | gov_rev (τ 0.3) | router_region_gold (τ 0.3) | worst_post | 0.2026 | 0.1917 | 0/12 | +0.0109 | 0.000488 |
 | gov_rev (τ 0.3) | router_region_org (τ 0.3) | post | 0.1575 | 0.1487 | 0/12 | +0.0089 | 0.000488 |
@@ -377,6 +392,10 @@ Revisions: 96 of 96 runs of the methods that may revise; median episode 5.5.
 | router_org (τ 0.3) | router_naive (τ 0.3) | worst_post | 0.2169 | 0.2159 | 3/12 | +0.0010 | 0.146 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1541 | 0.1590 | 12/12 | -0.0049 | 0.000488 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.3) | worst_post | 0.1980 | 0.2045 | 12/12 | -0.0064 | 0.000488 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | post | 0.1627 | 0.1573 | 0/12 | +0.0053 | 0.000488 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | worst_post | 0.2089 | 0.2025 | 0/12 | +0.0064 | 0.000488 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | post | 0.1541 | 0.1490 | 0/12 | +0.0051 | 0.000488 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | worst_post | 0.1980 | 0.1917 | 1/12 | +0.0064 | 0.00635 |
 | gov_meta (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1660 | 0.1590 | 0/12 | +0.0070 | 0.000488 |
 | gov_meta (τ 0.3) | router_region_naive (τ 0.3) | worst_post | 0.2136 | 0.2045 | 0/12 | +0.0091 | 0.000488 |
 | gov_meta (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1660 | 0.1590 | 0/12 | +0.0070 | 0.000488 |
@@ -439,6 +458,10 @@ Revisions: 82 of 96 runs of the methods that may revise; median episode 42.0.
 | router_org (τ 0.3) | router_naive (τ 0.3) | worst_post | 0.1970 | 0.1983 | 9/12 | -0.0013 | 0.146 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1529 | 0.1525 | 3/12 | +0.0004 | 0.146 |
 | router_region_org (τ 0.3) | router_region_naive (τ 0.3) | worst_post | 0.1964 | 0.1958 | 3/12 | +0.0006 | 0.146 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | post | 0.1607 | 0.1573 | 0/12 | +0.0034 | 0.000488 |
+| gov_org (τ 0.3) | gov_gold (τ 0.3) | worst_post | 0.2064 | 0.2025 | 0/12 | +0.0039 | 0.000488 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | post | 0.1529 | 0.1490 | 0/12 | +0.0039 | 0.000488 |
+| router_region_org (τ 0.3) | router_region_gold (τ 0.3) | worst_post | 0.1964 | 0.1917 | 1/12 | +0.0048 | 0.00635 |
 | gov_meta (τ 0.3) | router_region_naive (τ 0.3) | post | 0.1618 | 0.1525 | 0/12 | +0.0093 | 0.000488 |
 | gov_meta (τ 0.3) | router_region_naive (τ 0.3) | worst_post | 0.2075 | 0.1958 | 0/12 | +0.0117 | 0.000488 |
 | gov_meta (τ 0.3) | router_region_org (τ 0.3) | post | 0.1618 | 0.1529 | 0/12 | +0.0089 | 0.000488 |

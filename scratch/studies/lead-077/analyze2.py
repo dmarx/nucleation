@@ -127,21 +127,33 @@ if 'full_reset' in by_arm:
 # ---- training
 tr = [a for a in by_arm if a.startswith('train')]
 if tr:
-    out += ['## Continued training (τ 0.3), rate ρ and capacity swept', '',
-            '| arm | fixed | gov | router | router_region | gov wins vs router | gov wins vs router_region | '
-            'gov serve_old | router serve_old | gov reset@63 − gov (after 63) | top member returns after reset |',
-            '|---|---|---|---|---|---|---|---|---|---|---|']
+    RT = ['router', 'router_region', 'router_slow', 'router_region_slow']
+    out += ['## Continued training, rate ρ and capacity swept', '',
+            'Each method at its best pre-reversal τ. serve_old: operator weight still on each region\'s '
+            'pre-reversal specialist, last 10 episodes. Reset: gov_reset_mid − gov after episode 63, and the '
+            'share of regions whose top member returns after the reset.', '',
+            '| arm | fixed | gov | router | router_region | router_slow | router_region_slow | best router | '
+            'gov wins vs best router | gov serve_old | best router serve_old | reset cost | returns |',
+            '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
     for arm in sorted(tr):
         ar = by_arm[arm]
-        mean = lambda m, k='post': np.mean([r[m][k] for r in ar])
-
-        def wins(a, b):
-            d = np.array([r[a]['post'] - r[b]['post'] for r in ar])
-            return f'{int(np.sum(d < 0))}/{len(d)} (p {sign_p(int(np.sum(d < 0)), len(d)):.2g})'
-        dr = np.mean([r['gov_reset_mid']['post_after_mid'] - r['gov']['post_after_mid'] for r in ar])
-        out.append(f'| {arm} | {mean("fixed"):.4f} | {mean("gov"):.4f} | {mean("router"):.4f} | {mean("router_region"):.4f} | '
-                   f'{wins("gov", "router")} | {wins("gov", "router_region")} | {mean("gov", "serve_old_last10"):.2f} | '
-                   f'{mean("router", "serve_old_last10"):.2f} | {dr:+.4f} | {mean("gov_reset_mid", "top_return"):.2f} |')
+        mp = lambda m, k='post': np.mean(list(vals(ar, m, k).values()))
+        br = best_of(ar, RT)
+        G, Rv = vals(ar, 'gov', 'post'), vals(ar, br, 'post')
+        d = np.array([G[i] - Rv[i] for i in sorted(set(G) & set(Rv))])
+        w = int(np.sum(d < 0))
+        t = best_tau(ar, 'gov')
+        rr = [r for r in ar if r['tau'] == t]
+        dr = np.mean([r['gov_reset_mid']['post_after_mid'] - r['gov']['post_after_mid'] for r in rr])
+        ret = np.mean([r['gov_reset_mid']['top_return'] for r in rr])
+        out.append(f'| {arm} | {mp("fixed"):.4f} | {mp("gov"):.4f} (τ {t}) | ' + ' | '.join(f'{mp(m):.4f}' for m in RT) +
+                   f' | {br} (τ {best_tau(ar, br)}) | {w}/{len(d)} (p {sign_p(w, len(d)):.2g}, {d.mean():+.4f}) | '
+                   f'{mp("gov", "serve_old_last10"):.2f} | {mp(br, "serve_old_last10"):.2f} | {dr:+.4f} | {ret:.2f} |')
+    out += [''] + HEAD
+    for arm in sorted(tr):
+        out += [f'| {arm}: ' + line[2:] for line in
+                comps(arm, [('gov', 'router_region'), ('gov', 'router_region_slow'), ('gov', 'router_slow')],
+                      keys=('post',))[2:-1]]
     out.append('')
 
 # ---- LEAD-350
