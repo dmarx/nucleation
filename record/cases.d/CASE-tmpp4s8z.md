@@ -78,7 +78,7 @@ organizations.
 x_{t+1} = A·x_t + Λ·s_t + e_t, s_t = Φ·s_{t−1} + η_t,
 
 with A restricted to the communication graph and self, Λ = B∘W under
-CASE-165's finite beta-Bernoulli prior (K = 16, α = 3, as before), each
+[CASE-165](CASE-165.md)'s finite beta-Bernoulli prior (K = 16, α = 3, as before), each
 driver's persistence φ_k uniform on (0, 0.99), and member noise e. It
 contains every world: coupling is A with no features, the driver is a
 diagonal A with one feature per group, the mixed world is both. Each Gibbs
@@ -97,11 +97,11 @@ coupling row and loadings together, then the noise, π and φ.
   its diagonal for the first quarter of the sweeps ("features-first").
   300 sweeps each.
 - *Point summaries.* J is the sample of highest marginal likelihood in any
-  chain's second half, as CASE-337's sampler kept its best sample; J-avg is
+  chain's second half, as [CASE-337](CASE-337.md)'s sampler kept its best sample; J-avg is
   the posterior mean of each prediction over that chain's thinned second
   half. Both are reported.
 - *Intervention semantics.* The model fixes them, unlike the bare feature
-  model of CASE-337: the drivers evolve on their own, so a pulse to a
+  model of [CASE-337](CASE-337.md): the drivers evolve on their own, so a pulse to a
   member moves others only through A, and a cut zeroes A within the group
   and leaves the drivers as they are.
 
@@ -114,7 +114,7 @@ no worse than the truth's.
 ## What it found
 
 Means over seven organizations (± standard deviation across them); the
-other arms are CASE-337's, unchanged.
+other arms are [CASE-337](CASE-337.md)'s, unchanged.
 
 | | coupled | driver (null) | mixed |
 |---|---|---|---|
@@ -137,7 +137,7 @@ other arms are CASE-337's, unchanged.
    seven organizations the driver world gives more features (6 to 8,
    against 0 to 2) and a larger share of variance to them (0.24 to 0.49,
    against 0.04 to 0.11) than the coupled world; the mixed world falls
-   between. The two-stage fits of CASE-337 had more features under the
+   between. The two-stage fits of [CASE-337](CASE-337.md) had more features under the
    driver too, but under coupling as well (8.7 and 11.1 for the bare
    model); here coupling leaves almost nothing for the features to take.
 2. **They tell them apart the other way round from a perspective reading.**
@@ -193,17 +193,17 @@ organizations at 600 days in brackets.
 8. **The separation holds and sharpens.** The features are fewer and do not
    match the groups under coupling (Jaccard 0.16) and match them almost
    exactly under the driver (0.97).
-9. **A flaw in CASE-337's ceiling.** FR-oracle's cut is computed from its
+9. **A flaw in [CASE-337](CASE-337.md)'s ceiling.** FR-oracle's cut is computed from its
    fitted coupling alone, leaving the observed driver's contribution out of
    the covariance. Where the true cut effect is zero (the driver world) this
    costs little; in the mixed world it makes the "ceiling" err by 0.078 at
    both lengths, and J-avg beats it. The driver world's numbers, on which
-   CLAIM-910's defeater turns, are not affected.
+   [CLAIM-910](../claims.d/CLAIM-910.md)'s defeater turns, are not affected.
 
 ## What it can show
 
 In this family, a feature procedure that uses only activity and the graph
-can separate a shared driver from coupling, which CASE-337's two-stage
+can separate a shared driver from coupling, which [CASE-337](CASE-337.md)'s two-stage
 fits could not: fitted jointly, the features take the common cause and
 leave the interaction to the graph. What they separate it as is the
 reverse of what a perspective claimed from features needs, since the
@@ -221,8 +221,8 @@ grounds.
 ## What it cannot show
 
 - Anything outside the linear-Gaussian family, one size and one coupling
-  strength, as for CASE-337; the nonlinear simulator with team records and
-  authorization, and CASE-165's sticky allocation, per-member activations
+  strength, as for [CASE-337](CASE-337.md); the nonlinear simulator with team records and
+  authorization, and [CASE-165](CASE-165.md)'s sticky allocation, per-member activations
   and social and team terms, were not run.
 - That a better sampler would not do better at 600 days. The chains
   disagree; the mixed world's best chain is below the truth's likelihood.

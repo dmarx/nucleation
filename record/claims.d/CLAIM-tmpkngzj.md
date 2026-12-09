@@ -78,40 +78,40 @@ prior compete for the same movement. Then:
    half coupling is recovered; under coupling it equals the graph
    throughout.
 
-## Three readings for CLAIM-910
+## Three readings for [CLAIM-910](CLAIM-910.md)
 
 The result does not settle what it does to [CLAIM-910](CLAIM-910.md), and the readings
 would be filed differently. They are the owner's to choose between.
 
-- **A. CLAIM-910 is defeated in its first clause and should be narrowed.**
+- **A. [CLAIM-910](CLAIM-910.md) is defeated in its first clause and should be narrowed.**
   Its statement says features "do not tell them apart". That holds of the
   bare model and of the two-stage fit it was run on, and not of a joint
   fit, which does. Its defeater (a) asked for a statistic "larger in
   coupled worlds"; that wording assumed the separating feature would mark
   interaction, and a separation the other way round still refutes "do not
-  tell them apart". On this reading CLAIM-910 is revised to two-stage and
+  tell them apart". On this reading [CLAIM-910](CLAIM-910.md) is revised to two-stage and
   bare procedures, and this claim objects to its first clause.
-- **B. CLAIM-910 stands by its own defeater, and this corroborates its
+- **B. [CLAIM-910](CLAIM-910.md) stands by its own defeater, and this corroborates its
   point.** Defeat (a) is not met, since the statistic is larger under the
   driver. Defeat (b) is not met at the study's scale (600 days), nor by
   the letter at 2,400, where the cut error is still five to ten times the
-  observed driver's. And the result confirms what CLAIM-910 drew from
-  CASE-337: what the features under this prior track is the common cause,
+  observed driver's. And the result confirms what [CLAIM-910](CLAIM-910.md) drew from
+  [CASE-337](../cases.d/CASE-337.md): what the features under this prior track is the common cause,
   not the interaction; a perspective claimed from them gets no support. On
   this reading the relation is `corroborates`.
-- **C. CLAIM-910's negative is one of scale.** With four times the data the
+- **C. [CLAIM-910](CLAIM-910.md)'s negative is one of scale.** With four times the data the
   joint fit does what defeat (b) asks for in substance: pulses within twice
   the ceiling, cuts within a few hundredths of the truth where the graph
   errs by a fifth, no loss under coupling. The two-stage and 600-day
   failures are of sample size and search, not of the prior. On this
-  reading CLAIM-910 should state its scale, and its (b) is met for pulses
+  reading [CLAIM-910](CLAIM-910.md) should state its scale, and its (b) is met for pulses
   and missed for cuts only by a ratio to a near-zero ceiling.
 
 The assistant's lean, if one is wanted, is that the readings are not
 exclusive: A on the first clause, B on what the features mean, C on the
 intervention clause. Which to adopt is the owner's call.
 
-## What follows for QUESTION-276
+## What follows for [QUESTION-276](../questions.d/QUESTION-276.md)
 
 [QUESTION-276](../questions.d/QUESTION-276.md)'s condition (ii), separating modes from those a common cause
 produces, is met by the joint fit, but as a common-cause detector: what the
@@ -129,6 +129,6 @@ is not organization.
 - That 600 days could not suffice with a better sampler (split-merge,
   tempering): the chains disagreed, and the mixed world's best chain fell
   short of the truth's likelihood.
-- That CASE-165's dynamic model would behave alike: its sticky allocation,
+- That [CASE-165](../cases.d/CASE-165.md)'s dynamic model would behave alike: its sticky allocation,
   per-member activations and social and team terms were not run, nor was a
   nonlinear simulator.
