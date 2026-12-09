@@ -1,14 +1,18 @@
 ---
 number: 100
-status: Open
+status: Done
 formerly:
 - LEAD-tmphklt0
 title: 'Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -66,3 +70,7 @@ ideal informativeness) was not attempted; it is empirical and [CLAIM-199](../cla
 defeat condition holds it. No approximate (deficiency) version was
 attempted. Whether the result settles [ARG-019](../arguments.d/ARG-019.md) is the owner's call (its note
 of this date). The status and stage are unchanged.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [TERM-150](../terms.d/TERM-150.md), [CLAIM-944](../claims.d/CLAIM-944.md) (six results), [CASE-361](../cases.d/CASE-361.md). What remains: Second (empirical) route; deficiency version. Further work on it would be a new lead.

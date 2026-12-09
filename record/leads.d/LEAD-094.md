@@ -1,10 +1,15 @@
 ---
 number: 94
-status: Open
+status: Done
 formerly:
 - LEAD-tmpha13d
 title: 'Read the dynamics batch on scale separation and localized structure, with Ott and Antonsen''s reduction as a candidate defeater'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: high
@@ -121,3 +126,7 @@ a Cloudflare challenge), still Unfetched.
 [CLAIM-1088](../claims.d/CLAIM-1088.md); a copy of Fenichel, Knobloch, Haken or Yadav, if one can
 be supplied; and the full reading of the skimmed works, if wanted. The
 status and stage of this lead are unchanged.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: Read; [ARG-220](../arguments.d/ARG-220.md) with [CLAIM-1058](../claims.d/CLAIM-1058.md) / [CLAIM-1088](../claims.d/CLAIM-1088.md) alternatives. What remains: Owner's choice; [LIT-2254](../literature.d/LIT-2254.md), [LIT-2255](../literature.d/LIT-2255.md) no lawful copy. Further work on it would be a new lead.

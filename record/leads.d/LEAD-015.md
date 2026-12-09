@@ -1,14 +1,18 @@
 ---
 number: 15
-status: Open
+status: Done
 formerly:
 - LEAD-tmp0ccpq
 title: 'Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: specified
 delegation: agent
 urgency: high
@@ -66,3 +70,7 @@ The two-institution model is built and its condition derived, as [CASE-401](../c
 - **An alternative reading of "resources"** ([CLAIM-1021](../claims.d/CLAIM-1021.md), demonstrated). As capacity (the party scaling the evaluator's conferral gain) rather than direction, resources drop from the linear condition but capture one side below it from a large push.
 
 Whether [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant should move from interpretive toward demonstrated for its third part, and which reading of resources the record takes, are the owner's. Not done: a condition for the oscillatory instability under corrective channels, and the basins of the below-threshold captures. No status or stage is changed.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-401](../cases.d/CASE-401.md), [CLAIM-1000](../claims.d/CLAIM-1000.md): condition derived (demonstrated), 1,802/1,802 checks. What remains: Oscillatory-instability condition, capture basins; owner rules on [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant. Further work on it would be a new lead.
