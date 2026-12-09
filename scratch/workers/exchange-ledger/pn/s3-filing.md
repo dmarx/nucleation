@@ -63,3 +63,19 @@ record/questions.d/QUESTION-362.md
 record/questions.d/QUESTION-495.md
 record/claims.d/CLAIM-571.md
 record/claims.d/CLAIM-761.md
+
+## Addendum, second assignment (after d581fa8619): three more dated notes
+
+Each is headed "Note of 2026-12-09: the exchange "Paper Neighborhood Overview", ...". Each note's quotes were checked by script against exchange.txt. No status, statement, relation or version changed.
+
+- **LEAD-218** (A8 §7, A10 §5): A's five design questions from active learning, exploration theory and streaming bandits. The fixed-target caution, which this lead's target already meets. A suggested control from robust streaming: the reinforced questioner with an unbounded capacity budget, to tell narrowing caused by the coupling from decay caused by the budget. That control is the assistant's suggestion.
+- **QUESTION-395** (A8 §5, A10 §1): redundancy is relative to a query family and a transformation family. The threshold reserve is given as s2's CLAIM-tmp6fddv (r+1 largest). Also Dütting et al.'s summary size O(k + d log k / eps^2), as A reports it. What the note says this leaves open: the route moves the identification problem onto the declared disturbance family, and says nothing about cost or standing, which A concedes.
+- **CLAIM-576** (A8 §3): A's four grades of possibility mapped onto this claim's three ways the repertoire changes. A gives no criterion between "inefficiently accessible" and "inaccessible". The note proposes CLAIM-571's bottleneck budget as that criterion.
+
+For the retro (addendum): I loosened the quote check to ignore bullet markers so that a bulleted list quoted as running text would pass. That is a deliberate loosening, and the only one.
+
+## FILES (addendum)
+
+record/leads.d/LEAD-218.md
+record/questions.d/QUESTION-395.md
+record/claims.d/CLAIM-576.md
