@@ -1,18 +1,25 @@
 ---
 status: Open
 title: 'Read Darwin''s letter to Gray, Nagasawa, Schopenhauer and Gould for whether parasitoidism is an evil or nature is nonmoral, and Leopold, Rolston, Wille and Birch for the level at which its harm is reckoned and whose suffering counts'
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: the run of 2026-12-09; six works or neighbours read,
+    three without a lawful copy; what remains.
 stage: specified
 method:
 - reading
 delegation: human
 blocked_on: >-
   Copies of Gould's "Nonmoral Nature" (Hen's Teeth and Horse's Toes,
-  1983), Leopold's A Sand County Almanac (1949), Rolston's Environmental
-  Ethics (1988) and Wille (2015), for which no open copy is known, and an
-  English translation of Schopenhauer's World as Will and Representation
-  vol. I §27. Darwin's letter, Nagasawa (2024) and Birch (2024) are open
-  and can be read first.
+  1983), Rolston's Environmental Ethics (1988) and Wille (2015), for which
+  no lawful copy was found on 2026-12-09. Leopold's essay and Haldane and
+  Kemp's Schopenhauer were found and read.
 urgency: high
 priority: 15
 tags:
@@ -39,6 +46,8 @@ summary: >-
   them for the level of reckoning. The plan is the assistant's (Claude,
   in this session).
 ---
+
+<!-- inactive-ok-file: CLAIM-tmp4wvfv CLAIM-tmpic1lg CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt — Proposed or new; filed or sought by this lead's run of 2026-12-09 -->
 
 # LEAD-tmpuca35: Read Darwin's letter to Gray, Nagasawa, Schopenhauer and Gould for whether parasitoidism is an evil or nature is nonmoral, and Leopold, Rolston, Wille and Birch for the level at which its harm is reckoned and whose suffering counts
 
@@ -115,3 +124,46 @@ can be an evil, or is only a harm.
   part 2; a rule in Rolston for resolving conflicts would qualify it.
 - Birch's precaution, if it covers the host, sets part 3, and gives
   [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) a measure of the suffering on the harm side.
+
+## Note of 2026-12-09: the run, what was done and what remains
+
+Read from lawful copies, and filed with a NOTE and a Proposed THEORY each:
+
+- Darwin's letter ([LIT-4091](../literature.d/LIT-4091.md)), in full, from the Darwin Correspondence
+  Project's transcript ([NOTE-tmpg4925](../notes.d/NOTE-tmpg4925.md), Read).
+- Nagasawa ([LIT-4102](../literature.d/LIT-4102.md)), chapters 5 and 7 in full with §1.2 and §1.5, from
+  the University of Birmingham repository's copy of the publisher's PDF
+  (CC BY-NC-ND); the publisher's own PDF answered with a bot check, and
+  the run stopped there ([NOTE-tmpn5bx1](../notes.d/NOTE-tmpn5bx1.md), Skimmed).
+- Schopenhauer ([LIT-3962](../literature.d/LIT-3962.md)), §27 in full and parts of §§63, 65-67, in
+  Haldane and Kemp's translation from Project Gutenberg ([NOTE-tmpnj3oy](../notes.d/NOTE-tmpnj3oy.md),
+  Skimmed).
+- Leopold ([LIT-4071](../literature.d/LIT-4071.md)), "The Land Ethic" in full, from a faculty page and
+  a course page ([NOTE-tmpi4ntl](../notes.d/NOTE-tmpi4ntl.md), Skimmed: the essay, not the book).
+- Rolston: the 1988 book could not be had; its neighbour, his 1991
+  chapter ([LIT-tmpqoeh9](../literature.d/LIT-tmpqoeh9.md)), was read in full from Colorado State's
+  repository ([NOTE-tmp90v1q](../notes.d/NOTE-tmp90v1q.md), Read).
+- Birch ([LIT-3949](../literature.d/LIT-3949.md)), the Summary, §§6.3-6.4, chapter 13 and pp. 284-287,
+  from LSE's repository copy of the publisher's PDF (CC BY-NC-ND)
+  ([NOTE-tmp5zvz4](../notes.d/NOTE-tmp5zvz4.md), Skimmed).
+
+Not read, no lawful copy found: Gould ([LIT-3889](../literature.d/LIT-3889.md)), Rolston 1988
+([LIT-3885](../literature.d/LIT-3885.md): the repository holds covers and notices only) and Wille
+([LIT-3887](../literature.d/LIT-3887.md): abstract only), each now Unavailable.
+
+Filed from the readings: on [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) part 1, [CLAIM-tmptmnkt](../claims.d/CLAIM-tmptmnkt.md) and
+[CLAIM-tmp4wvfv](../claims.d/CLAIM-tmp4wvfv.md) as alternatives; on part 2, [CLAIM-tmpo25j2](../claims.d/CLAIM-tmpo25j2.md) and
+[CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md) as alternatives; on part 3, [CLAIM-tmpla60c](../claims.d/CLAIM-tmpla60c.md); with an ARG
+for each but [CLAIM-tmpic1lg](../claims.d/CLAIM-tmpic1lg.md); dated notes on both questions.
+
+The plan's outcomes, as they fell: Nagasawa's systemic evil holds
+without a chooser in his axiological sense, and Darwin's difficulty needs
+one; Gould could not be read, so whether he denies the evil or only the
+intent is open. Rolston has a rule for conflicts between levels in the
+wild, which qualifies A11's "no privileged level"; whether Wille's
+reversal is a change of level is open.
+
+`blocked_on` still holds for Gould, Rolston 1988 and Wille. It no longer
+holds for Leopold's essay or for an English Schopenhauer, both read; the
+rest of Leopold's book and of Schopenhauer's volume were not needed.
+Whether to narrow it is the owner's call.
