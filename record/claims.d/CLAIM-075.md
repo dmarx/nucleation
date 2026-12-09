@@ -6,11 +6,16 @@ formerly:
 title: 'Viability does not settle what ought to persist'
 statement: >-
   Viability does not establish what ought to persist
-version: 5
+version: 6
 history:
 - version: 5
   date: '2026-11-25'
   note: metadata
+- version: 6
+  date: '2026-12-09'
+  note: >-
+    Dated note: Rolston argues the step this claim disclaims, a
+    contrast.
 role: disclaimed
 warrant: interpretive
 tags:
@@ -153,3 +158,14 @@ reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.
 
 <!-- inactive-ok-file: CLAIM-1294 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever their standing -->
+
+## Note of 2026-12-09: Rolston argues the step this claim disclaims, a contrast
+
+Rolston (1985), read in NOTE-tmpkz0u2, argues from what a species is, a
+lineage "defending a form of life, resisting death, regeneration that
+maintains a normative identity over time" (p. 724), to "the conviction
+that a species ought to continue" (p. 723). That is the step from
+persistence to what ought to persist that this claim says viability does
+not settle. Rolston names the is-to-ought problem (p. 720) and does not
+otherwise bridge it, so the reading illustrates the gap rather than
+closing it. A contrast, so no relation is written.

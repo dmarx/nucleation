@@ -1,7 +1,17 @@
 ---
 status: Open
 title: 'When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?'
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: the five works of the lead on a species' value read,
+    with what each says on the four parts, and the two alternative
+    claims filed for part 1.
 tags:
 - ethics
 - ecology
@@ -21,6 +31,8 @@ summary: >-
   the owner's; the wording is the assistant's (Claude, in this session),
   from A13.
 ---
+
+<!-- inactive-ok-file: ARG-tmpiypc1 ARG-tmpm8hl0 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 
 # QUESTION-tmpd5714: When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?
 
@@ -75,3 +87,43 @@ grounds.
   parasite's kind.
 - [QUESTION-tmph7lpw](QUESTION-tmph7lpw.md), filed with this one, asks whether harm built into a
   way of life is an evil. Its answer bears on part 1.
+
+## Note of 2026-12-09: Wienhues et al., Rolston, Pugh, Wienhues and Brown et al., read
+
+The five works of LEAD-tmphpys4 were read in full from lawful copies
+(NOTE-tmptcw3c, NOTE-tmpkz0u2, NOTE-tmpjb123, NOTE-tmp8eh01,
+NOTE-tmp78ef6), and a THEORY filed from each. What they say on each part:
+
+- **Part 1, the value lost.** The survey (THEORY-tmph2pur) maps the
+  grounds: a species' own value (Rolston's objective value of a lineage,
+  Smith's species flourishing, Sandler's subjective preference and integral
+  value), harm to members, the loss of variety, and future generations;
+  and it finds that most accounts locate the value outside the species.
+  Rolston (THEORY-tmpt5rac) makes the lineage the bearer and the duty
+  prima facie, overridable "with pests or disease organisms". Wienhues
+  2021 (THEORY-tmp6484v) keeps the loss as a residue of a justified
+  eradication. Pugh (THEORY-tmp6yl09) doubts holistic moral status and
+  grants a species' value only as a supposition, outweighed by health.
+  Brown et al. (THEORY-tmpy0ydd) argue from consistency that, if species
+  are valuable, harmful ones are no less so. The readings support two
+  answers, filed as alternatives for the owner's choice: CLAIM-tmp6xlma
+  (extinction is a distinct but defeasible wrong; supported by
+  ARG-tmpm8hl0) and CLAIM-tmpu0paj (it differs from killing every member
+  only in its consequences; supported more weakly by ARG-tmpiypc1). On
+  both, a disease vector's extinction can be justified; they differ on
+  whether a loss of the species' own remains.
+- **Part 2, the standing of the harmful organism.** Wienhues 2021 gives
+  two senses in which a vector is an innocent threat, unaware and hostage
+  to the pathogen, and contests the self-defence framing; Pugh separates
+  the members' moral status from any value of the species, and notes that
+  an infertility drive kills no member. These are for LEAD-tmpeumwb.
+- **Part 3, scope.** Wienhues 2021 narrows the defender from "humanity" to
+  affected communities or third parties, and the hostage framing makes
+  the pathogen, not the vector, the source of harm; Pugh would prefer
+  pathogen resistance where it is as effective and less risky. The survey
+  treats local extinction of invasive populations as the other justified
+  case.
+- **Part 4, irreversibility and authority.** Pugh treats uncertainty as an
+  extrinsic reason, met with data and attention to probabilities;
+  Wienhues 2021 counts irreversibility as a risk and names group consent
+  and political legitimacy as the questions of authority.

@@ -1,7 +1,16 @@
 ---
 status: Open
 title: 'Read Wienhues et al.''s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one'
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: the five works read and filed; the outcome filed as
+    two alternative claims; what remains.
 stage: specified
 method:
 - reading
@@ -30,6 +39,8 @@ summary: >-
   is the one the line's other parts presuppose, and because an agent can
   do it alone. The plan is the assistant's (Claude, in this session).
 ---
+
+<!-- inactive-ok-file: ARG-tmpiypc1 ARG-tmpm8hl0 CLAIM-1984 CLAIM-1991 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 
 # LEAD-tmphpys4: Read Wienhues et al.'s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one
 
@@ -101,3 +112,55 @@ position the record can hold or reject.
   which value is reckoned.
 - Wienhues 2021's grounds that turn on individual organisms feed
   part 2 of [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), which [LEAD-tmpeumwb](LEAD-tmpeumwb.md) carries.
+
+## Note of 2026-12-09: the five works read
+
+Done by the lead worker's run of 2026-12-09, on branch
+`claude/lead-hpys4`:
+
+- **All five read in full from lawful copies**, none blocked: Wienhues et
+  al. 2023 and Brown et al. 2025 through the Europe PMC REST API (ADR-101);
+  Rolston 1985 from a scan of the published article in Colorado State's
+  repository; Pugh 2016 from the accepted manuscript in ORA; Wienhues 2021
+  from the publisher's open-access chapter. A NOTE and a Proposed THEORY
+  were filed for each (NOTE-tmptcw3c and THEORY-tmph2pur; NOTE-tmpkz0u2 and
+  THEORY-tmpt5rac; NOTE-tmpjb123 and THEORY-tmp6yl09; NOTE-tmp8eh01 and
+  THEORY-tmp6484v; NOTE-tmp78ef6 and THEORY-tmpy0ydd), and each LIT moved to
+  Active with a new history version. LIT-4030's first author is corrected
+  to Timothy M. Brown.
+- **What the plan asked of each.** The survey's map: intrinsic (Rolston,
+  Smith, Johnson), subjective final (Sandler), instrumental and
+  variety-based grounds, future generations; relational value in a
+  footnote only; Feinberg and the individualists deny value beyond the
+  members, and the survey finds most grounds locate it elsewhere;
+  deliberate extinction of disease vectors is the standard possible
+  exception. Rolston makes the lineage the bearer and allows the value to
+  be outweighed, naming pests and disease organisms. Pugh concedes a
+  species' value only as a supposition ("even if we accept"), and holds it
+  outweighed by health, as with variola; he does not concede it as the
+  first outcome expected. Wienhues 2021's four grounds: individual
+  mosquitoes (members), the species' value (species), character (us), risk
+  (consequences); her self-defence section, on the members, is for
+  LEAD-tmpeumwb. Brown et al.'s argument is one of consistency, conditional
+  on intrinsic value they hold open.
+- **Outcome.** The readings support both outcomes the plan named, so both
+  were filed as Proposed alternatives in the assistant's voice:
+  CLAIM-tmp6xlma (thesis: a distinct but defeasible wrong, with a residue),
+  argued by ARG-tmpm8hl0, and CLAIM-tmpu0paj (counter: extinction differs
+  from killing every member only in its consequences), argued more weakly
+  by ARG-tmpiypc1. Dated notes went on QUESTION-tmpd5714 (all four parts),
+  QUESTION-tmph7lpw (part 2, Rolston's answer), CLAIM-1991 (its unread
+  premise, now read), and, as parallels or contrasts without relations,
+  CLAIM-1984, CLAIM-075 and QUESTION-616.
+
+What remains:
+
+- **The owner's choice** between CLAIM-tmp6xlma and CLAIM-tmpu0paj.
+- **Works the survey and the chapters treat as central that the record
+  does not hold**, not registered by this run: Rolston 1995 (the
+  "superkilling" entry) and 2001 (the override for pests and disease
+  organisms, which Wienhues 2021 quotes), Smith 2016, Sandler 2012 (*The
+  Ethics of Species*), Johnson 1991, Agar 2001, Russow 1981, Sterba 1998 and 2005 (the record holds
+  only his 2019 book, LIT-4105), and Monaghan 2018.
+  Smith 2016 and Sandler 2012 would test the thesis's unargued step from
+  different sides.
