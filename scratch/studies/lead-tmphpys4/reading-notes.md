@@ -81,3 +81,33 @@
 - A13 says Pugh "separates an individual's right to live from a species'
   supposed right to exist": partly; he separates individual moral status
   from holistic status, and killing members from phasing out a species.
+
+## 4. Wienhues 2021 (LIT-3918)
+
+- Copy: the publisher's open-access chapter PDF (Taylor & Francis
+  oa-edit download, CC BY-NC-ND per OpenAlex), fetched 2026-12-09,
+  HTTP 200, 16 pp. (book pp. 195-210); read in full with notes.
+  The PDF's own footer prints DOI 10.4324/9781003056034-13; Crossref
+  gives -13 as another chapter (Morrison and Lemke) and -17 as this one
+  (pp. 195-210), so the record's DOI stands and the footer is a misprint.
+- Four grounds (p. 198): "(1) caring about each individual mosquito,
+  (2) the value of each species, (3) what eradication says about our
+  moral character and (4) whether the potential benefits outweigh the
+  risks of interventions". (1) turns on members (biocentric, Taylor);
+  (2) on the species (Rolston natural historical value; instrumental);
+  (3) on us (hubris, virtue); (4) on consequences (irreversibility).
+- On (2): quotes Rolston 2001: 410, "duty to species ... can be
+  overridden, for example with pests or disease organisms"; "things do
+  not look good for our mosquitoes" (p. 201); species value may vary by
+  distinctiveness (3,000+ mosquito species, few vectors).
+- Self-defence (pp. 203-206): Sterba's Principle of Human Defense;
+  mosquito innocent as unaware threat; or "hostage" of the pathogen,
+  closer to collateral damage / killing a bystander; scope: affected
+  communities, third-party defence. Not part of the four grounds but
+  the bulk of the members-side argument (bears on part 2, and part 3
+  via relationship vs organism: the pathogen is the "real aggressor").
+- Upshot (p. 207): even if eradication is needed, "something of moral
+  value will be lost (e.g. in terms of the species) and that something
+  of moral status has potentially been harmed (that is, individual
+  mosquitoes)". Footnote 3: species value not identical to individuals'
+  moral status (Sandler 2012).

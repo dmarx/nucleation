@@ -19,6 +19,7 @@
 - Rolston 1985 (LIT-4016): read in full from Colorado State's
   repository (scan of the published article).
 - Pugh 2016 (LIT-4162): read in full from ORA (accepted manuscript).
+- Wienhues 2021 (LIT-3918): read in full from the publisher's OA chapter PDF.
 
 ## Next
 
