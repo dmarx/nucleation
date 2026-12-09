@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'Is harm built into a way of life, as in parasitoidism, an evil, and at what level of organization are its harm and its value to be reckoned?'
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-12-09'
@@ -15,6 +15,11 @@ history:
   date: '2026-12-09'
   note: >-
     Dated note: Smith and Sandler on the level of reckoning.
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Dated note: the natural-evil lead's readings, by part, with
+    two alternative claims on each of parts 1 and 2 and one on part 3.
 tags:
 - ethics
 - philosophy-of-biology
@@ -34,6 +39,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp6xlma THEORY-tmph2pur THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: ARG-tmpcc771 ARG-tmpn2a7o ARG-tmpsjc1y ARG-tmptn7mq CLAIM-tmp4wvfv CLAIM-tmpic1lg CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt LIT-3885 LIT-3887 LIT-3889 NOTE-tmp5zvz4 NOTE-tmpi4ntl NOTE-tmpn5bx1 NOTE-tmpnj3oy THEORY-tmp5t6fj THEORY-tmpidt1t THEORY-tmppp3o8 THEORY-tmpvxx9c THEORY-tmpyedz7 THEORY-tmpztk04 — Proposed, Skimmed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # QUESTION-tmph7lpw: Is harm built into a way of life, as in parasitoidism, an evil, and at what level of organization are its harm and its value to be reckoned?
 
@@ -106,3 +112,52 @@ Sandler ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), [NOTE-tmptsegm](../notes.
 living things ... as do some (nonspecies) collectives", not at the
 species, whose apparent good is its members' aggregate. The two
 alternatives on [QUESTION-tmpd5714](QUESTION-tmpd5714.md) part 1 divide on this question.
+
+## Note of 2026-12-09: the natural-evil lead's readings, by part
+
+The run of LEAD-tmpuca35 read six of A11's eight works, or a neighbour in
+place of one, from lawful copies, and found no lawful copy of Gould
+(LIT-3889), Rolston 1988 (LIT-3885) or Wille (LIT-3887).
+
+- **Part 1, evil or nonmoral.** Darwin (NOTE-tmpg4925, THEORY-tmpidt1t)
+  poses the ichneumon as a difficulty for a "beneficent & omnipotent
+  God" who designed it, and infers doubt about design, not a verdict on
+  nature: his difficulty needs a chooser. Nagasawa (NOTE-tmpn5bx1,
+  THEORY-tmpvxx9c) separates an axiological sense of evil, "the
+  undesirability of pain, which is deemed intrinsically bad" (p. 20),
+  from a deontological one, and states systemic evil without God for
+  atheists who hold an affirmative attitude to existence; it "does not
+  arise for pessimists" (p. 156). Schopenhauer (NOTE-tmpnj3oy,
+  THEORY-tmpztk04) makes the ichneumon an instance of the will that
+  "everywhere preys upon itself" (§27), calls good "essentially
+  relative" and keeps blame for conscious beings (§65). Gould was not
+  read. The readings support two answers, filed as alternatives for the
+  owner's choice: CLAIM-tmptmnkt (an evil in the axiological sense, no
+  one's wrong; ARG-tmpsjc1y) and CLAIM-tmp4wvfv (a harm, not an evil;
+  ARG-tmpcc771, weaker). They differ on whether pain is bad apart from
+  any will or expectation, which none of the readings argues.
+- **Part 2, the level of reckoning.** Leopold (NOTE-tmpi4ntl,
+  THEORY-tmppp3o8) asks respect for the members and for the community,
+  judges right what preserves "the integrity, stability, and beauty of
+  the biotic community", and gives no rule for conflicts between them.
+  Rolston's 1991 chapter (NOTE-tmp90v1q, THEORY-tmpyedz7), read in place
+  of the 1988 book, ranks the wild: "pain in ecosystems is instrumental
+  pain" (p. 77), "The individual is subordinate to the species" (p. 84),
+  and a parasite is a bad kind from its victim's view but seldom
+  "overall in the ecosystem" (p. 81); across the line between nature and
+  culture he sets ecosystem ethics "alongside" humanistic ethics (p. 92).
+  So Rolston has the rule for conflicts that the lead's outcome said
+  would qualify A11's "no privileged level". Wille was not read. Two
+  alternatives are filed: CLAIM-tmpo25j2 (the readings rank system and
+  species above individual pain in the wild; ARG-tmpn2a7o) and
+  CLAIM-tmpic1lg (no level privileged; A11's answer, restated).
+- **Part 3, whose suffering counts.** Birch (NOTE-tmp5zvz4,
+  THEORY-tmp5t6fj) makes insects in the adult stage sentience
+  candidates and insect larvae investigation priorities (p. 284), and
+  owes precaution "where human activities create risks". CLAIM-tmpla60c
+  (ARG-tmptn7mq) applies this: the parasitized caterpillar and the
+  parasitoid larva are investigation priorities, the adult wasp a
+  candidate, and the framework binds biocontrol releases, not wild
+  parasitism. Birch quotes the old observation that caterpillars feed on
+  while tachinid larvae bore into them, and warns against concluding
+  from it that insects feel no pain (pp. 263-264).

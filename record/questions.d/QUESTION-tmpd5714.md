@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?'
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-12-09'
@@ -18,6 +18,11 @@ history:
     Dated note: Smith and Sandler read as far as lawful copies allow;
     part 1's choice narrows to whether a species has a good of its
     own.
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Dated note: what the natural-evil lead's readings bear on part 1:
+    harm prevented as evil or as harm, and where the burden lies.
 tags:
 - ethics
 - ecology
@@ -40,6 +45,7 @@ summary: >-
 
 <!-- inactive-ok-file: ARG-tmpiypc1 ARG-tmpm8hl0 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 <!-- inactive-ok-file: ARG-tmp71xxl ARG-tmpxdaig THEORY-tmpco219 THEORY-tmpgepks THEORY-tmpux3x9 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
+<!-- inactive-ok-file: CLAIM-tmp4wvfv CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt NOTE-tmp5zvz4 NOTE-tmpi4ntl THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpyedz7 — Proposed, Skimmed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # QUESTION-tmpd5714: When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?
 
@@ -172,3 +178,31 @@ publisher's previews ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), [THEORY-tmpu
   species has; Smith ranks human beings first as "the only species capable
   of doing virtuous, moral, things" (the review's words).
 - **Parts 3 and 4.** Nothing read bears on them.
+
+## Note of 2026-12-09: the natural-evil lead's readings, where they bear
+
+The run of LEAD-tmpuca35 answered QUESTION-tmph7lpw as far as its copies
+allowed. What bears here, all on part 1:
+
+- **What is prevented.** On CLAIM-tmptmnkt, ending a harmful species
+  prevents evil in the axiological sense, the badness of pain, but no
+  wrong; on CLAIM-tmp4wvfv, it prevents harm, and "evil" adds nothing to
+  the case. On neither is the harmful species a wrongdoer.
+- **Where the burden lies.** Rolston's 1991 chapter (NOTE-tmp90v1q,
+  THEORY-tmpyedz7) finds that a species that "parasitizes" another is a
+  bad kind "from the narrow perspective of its victim", but that "we
+  typically have difficulty in saying that any species is a bad kind
+  overall in the ecosystem" (p. 81). On CLAIM-tmpo25j2, which reads that
+  ordering as the readings' for wild nature, whoever would end a kind as
+  bad must show it bad at the system's level, not only at its victims'.
+  A disease vector harming people falls across the line between nature
+  and culture, where Rolston gives no ranking.
+- **Leopold.** Members of the biotic community, if its stability depends
+  on its integrity, "are entitled to continuance" (NOTE-tmpi4ntl,
+  THEORY-tmppp3o8), a standing for kinds, given regardless of their
+  economic value; he wrote it of wildflowers and songbirds, and by
+  parallel of predators, not of disease organisms.
+- **Birch.** CLAIM-tmpla60c: his framework gives no measure for a larval
+  host's suffering that could be set against a species' value; the harm
+  part 1 weighs is uncertain in kind, not only in size (NOTE-tmp5zvz4,
+  THEORY-tmp5t6fj).
