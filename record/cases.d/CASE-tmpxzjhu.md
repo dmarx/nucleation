@@ -197,5 +197,5 @@ superseded by [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) and [CLAIM-tmpktvg
 
 Reviewed by the owner on 2026-12-09: "the three arms look fine, go ahead
 and supersede claim-157 and launch the new experiment". The main run may
-start. Under ADR-tmpzir9r, the executed study cites this design and
+start. Under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), the executed study cites this design and
 reports every deviation from it.
