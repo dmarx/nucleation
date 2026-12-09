@@ -1,0 +1,1 @@
+LEAD-053, LEAD-094 and LEAD-100 are reopened. Each was closed on 2026-12-09 with the leads the triage found met, but its own criterion is met only once the owner rules: on the boundary choice for CLAIM-916's rule, on CLAIM-1058 against CLAIM-1088, and on whether TERM-150's order settles ARG-019. Each carries a dated note saying what it waits on.

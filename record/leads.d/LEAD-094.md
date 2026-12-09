@@ -1,15 +1,19 @@
 ---
 number: 94
-status: Done
+status: Open
 formerly:
 - LEAD-tmpha13d
 title: 'Read the dynamics batch on scale separation and localized structure, with Ott and Antonsen''s reduction as a candidate defeater'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-09'
   note: >-
     Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Reopened at the owner's word of 2026-12-09: whether Ott and Antonsen's reduction meets CLAIM-478's defeater (a) is the choice between CLAIM-1058 and CLAIM-1088, not yet made.
 stage: idea
 delegation: agent
 urgency: high
@@ -130,3 +134,7 @@ status and stage of this lead are unchanged.
 ## Note of 2026-12-09: done
 
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: Read; [ARG-220](../arguments.d/ARG-220.md) with [CLAIM-1058](../claims.d/CLAIM-1058.md) / [CLAIM-1088](../claims.d/CLAIM-1088.md) alternatives. What remains: Owner's choice; [LIT-2254](../literature.d/LIT-2254.md), [LIT-2255](../literature.d/LIT-2255.md) no lawful copy. Further work on it would be a new lead.
+
+## Note of 2026-12-09: reopened
+
+Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The reading is done, but this lead's criterion is whether Ott and Antonsen's reduction meets CLAIM-478's defeater (a), and that is the choice between CLAIM-1058 (it does not) and CLAIM-1088 (it does), argued in ARG-220. The lead waits on that ruling. The closing note above stands as the record of the work done.

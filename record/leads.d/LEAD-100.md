@@ -1,10 +1,10 @@
 ---
 number: 100
-status: Done
+status: Open
 formerly:
 - LEAD-tmphklt0
 title: 'Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-12-05'
@@ -13,6 +13,10 @@ history:
   date: '2026-12-09'
   note: >-
     Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Reopened at the owner's word of 2026-12-09: whether the order and its results settle ARG-019 is the owner's call, not yet made.
 stage: idea
 delegation: agent
 urgency: medium
@@ -74,3 +78,7 @@ of this date). The status and stage are unchanged.
 ## Note of 2026-12-09: done
 
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [TERM-150](../terms.d/TERM-150.md), [CLAIM-944](../claims.d/CLAIM-944.md) (six results), [CASE-361](../cases.d/CASE-361.md). What remains: Second (empirical) route; deficiency version. Further work on it would be a new lead.
+
+## Note of 2026-12-09: reopened
+
+Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. TERM-150 and CLAIM-944 give the order with its results, but whether they settle ARG-019, which is this lead's criterion, is the owner's call. The lead waits on that ruling. The closing note above stands as the record of the work done.

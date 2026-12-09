@@ -1,10 +1,10 @@
 ---
 number: 53
-status: Done
+status: Open
 formerly:
 - LEAD-tmp92u7x
 title: 'Find a non-arbitrary way to choose the constraint set for an agent''s regulatory capacities'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-12-05'
@@ -13,6 +13,10 @@ history:
   date: '2026-12-09'
   note: >-
     Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Reopened at the owner's word of 2026-12-09: its criterion is met only if the rule is adopted, and the boundary choice between CLAIM-915 and CLAIM-917 is the owner's, not yet made.
 stage: idea
 delegation: agent
 urgency: medium
@@ -77,3 +81,7 @@ owner's.
 ## Note of 2026-12-09: done
 
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-916](../claims.d/CLAIM-916.md) rule, [CASE-342](../cases.d/CASE-342.md) test. What remains: Owner's boundary choice ([CLAIM-915](../claims.d/CLAIM-915.md) vs [CLAIM-917](../claims.d/CLAIM-917.md)); a measured case. Further work on it would be a new lead.
+
+## Note of 2026-12-09: reopened
+
+Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The rule, CLAIM-916, meets ARG-007's weakest step only if it is adopted, up to the choice of the agent's boundary: CLAIM-917 (narrow) or CLAIM-915 (wide). Neither is ruled. The lead waits on that ruling. The closing note above stands as the record of the work done.
