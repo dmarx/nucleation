@@ -4,9 +4,11 @@ status: Open
 formerly:
 - LEAD-tmpczttv
 title: 'Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion'
-version: 1
-stage: idea
+version: 2
+stage: specified
 delegation: agent
+urgency: high
+priority: 12
 method:
 - reading
 tags:
@@ -66,3 +68,30 @@ memory bound, upper and lower. Then say of [CLAIM-1978](../claims.d/CLAIM-1978.m
 count is known (its status_note waits on this), and of [QUESTION-105](../questions.d/QUESTION-105.md) which
 retention bounds the literature already gives for declared revision
 families. Readings are filed as THEORY with their notes.
+
+## Note of 2026-12-09: the works registered, and the order
+
+The works A10 named are now registered, all Deferred and unread. Read
+them in this order:
+
+1. Cherapanamjeri et al., LIT-4028 (arXiv 2506.13048). Read it first: it
+   decides whether CLAIM-1978's count is already known, which the owner's
+   choice on that claim waits on.
+2. Ghazi et al., LIT-3894.
+3. "Data Streams with Bounded Deletions", LIT-4070, and "Streaming Maximal
+   Matching with Bounded Deletions", LIT-3978.
+4. Mirzasoleiman, Karbasi and Krause, LIT-4069, and "Coresets Remembered
+   and Items Forgotten", LIT-4006.
+
+Read these only if the first four leave CLAIM-1978's count or
+QUESTION-105's bounds open: LIT-4002 (deletion-robust submodular
+maximization over matroids), LIT-4157 (mergeable summaries), and the
+adversarially robust streaming papers LIT-4044, LIT-4159, LIT-4004 and
+LIT-3876. Demaine, Iacono and Langerman (LIT-3969) is read under
+LEAD-tmpmnalw, which plans the retroactive data structures.
+
+Priority 12 puts this lead just after the Hopkins lead (LEAD-tmp1d2jf,
+priority 10) among the reading leads for this exchange. Urgency is high
+because CLAIM-1978's standing waits on step 1. The plan and the ranking
+are the assistant's (Claude, in this session), at the owner's "file LEADs
+to prioritize readings of the recently added literature".
