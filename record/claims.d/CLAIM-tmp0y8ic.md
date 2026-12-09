@@ -12,7 +12,16 @@ statement: >-
   can evaluate, contest and reorganize it fail to develop commensurately
   or are diminished; it needs no malice, private ownership or poor
   present performance
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    The owner's ruling of 2026-12-09 on the alternative in CLAIM-445's note
+    of 2026-12-08: "keep CLAIM-tmp0y8ic". The body records it; the
+    statement is unchanged.
+    At the owner's ruling on the workshop of the term the same day, its
+    status_note names QUESTION-tmp8ue1z, which it now bears on.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,9 +35,9 @@ defeated_if: >-
   of the governing capacity, so that the second conjunct adds nothing to
   the first and the claim is CLAIM-445's mechanism restated.
 status_note: >-
-  Proposed: nothing on the record argues that conversion and the lag of
-  governing capacity, which TERM-tmpkm87d joins, co-occur rather than
-  happen to coincide; no
+  Proposed: nothing on the record argues that warrant conversion and the
+  lag in answerability, which TERM-tmpkm87d joins, co-occur rather than
+  happen to coincide (QUESTION-tmp8ue1z); no
   coding rule scores a case on A4's five criteria; and the widening beyond
   protective regimes rests on cases A gave from works the record has not
   read.
@@ -53,6 +62,7 @@ rests_on:
 - CLAIM-1943
 bears_on:
 - QUESTION-tmpqh8ru
+- QUESTION-tmp8ue1z
 summary: >-
   A3 §8 of the exchange "Academic Research on Prisons" (ChatGPT,
   2026-12-08), offered as "a candidate thesis connecting the two domains,
@@ -124,9 +134,10 @@ becomes "durable without becoming sovereign over the conditions of its own
 renewal". This claim adds two things. It states the conversion and the lag
 as one process, so that a case is scored on both; and it widens the scope
 from protective regimes, where the warrant is a threat, to any authority
-delegated for a contribution, where the warrant is a purpose. Whether the
-widening is a new claim or [CLAIM-445](CLAIM-445.md)'s scope read more broadly is the
-alternative [CLAIM-445](CLAIM-445.md)'s note of 2026-12-08 puts to the owner.
+delegated for a contribution, where the warrant is a purpose. [CLAIM-445](CLAIM-445.md)'s note of 2026-12-08 put a choice to the owner: is the
+widening a new claim, or [CLAIM-445](CLAIM-445.md)'s scope read more broadly? On 2026-12-09
+the owner answered "keep CLAIM-tmp0y8ic". The widening is this claim, and
+[CLAIM-445](CLAIM-445.md) is not widened.
 
 **Two orders of misalignment.** A3 §7 frames the thesis as a critique of
 Hart, Shleifer and Vishny's account of prison contracting:
