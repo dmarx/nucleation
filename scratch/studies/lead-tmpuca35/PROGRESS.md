@@ -35,6 +35,13 @@
   (insects; larvae investigation priorities, p. 272, Proposal 18 p. 284);
   ch. 14 pp. 285-287, 295. Key: Proposal 18 adults candidates, larvae
   investigation priorities; precautions concern "human activities".
+- Schopenhauer (LIT-3962): Haldane & Kemp translation, vol. 1, 7th ed.
+  1909 text, Project Gutenberg eBook #38427 (public domain),
+  https://www.gutenberg.org/cache/epub/38427/pg38427.txt. Read §27 in
+  full, §63, §65 (to the "bad" man), end of §66, opening of §67. Key:
+  ichneumon in §27 as the will's "variance with itself"; §65 good/bad
+  "essentially relative"; "böse" for conscious beings; §63 "The inflicter
+  of suffering and the sufferer are one".
 
 ## Next
 
