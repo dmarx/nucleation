@@ -1,10 +1,15 @@
 ---
 number: 118
-status: Open
+status: Done
 formerly:
 - LEAD-tmpjy9qg
 title: 'Retry the Unfetched works whose fetch stopped at a PMC or Europe PMC check, through the Europe PMC REST route'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: high
@@ -199,3 +204,7 @@ the leads that wait on this one ([LEAD-051](LEAD-051.md), [LEAD-092](LEAD-092.md
 whether a preprint copy may stand in for the published version ([LIT-1572](../literature.d/LIT-1572.md)
 and [LIT-1602](../literature.d/LIT-1602.md) for [LEAD-138](LEAD-138.md); [LIT-1158](../literature.d/LIT-1158.md); [LIT-2176](../literature.d/LIT-2176.md)), or whether PMC's own
 interface may be tried again by another route.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: All 48 looked up; 14 refused LITs noted. What remains: Owner supplies copies or rules on preprints. Further work on it would be a new lead.

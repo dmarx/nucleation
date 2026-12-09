@@ -1,14 +1,18 @@
 ---
 number: 63
-status: Open
+status: Done
 formerly:
 - LEAD-tmpat49k
 title: 'Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -65,3 +69,8 @@ comparison under IIT's own Phi on discrete models, a cluster-index
 (dynamic-core) measure, or an anti-nesting rule justified on other grounds;
 and empirical estimates of seam coupling in brains and in groups, which
 would say where real cases fall. Status and stage are left to the owner.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CASE-350 CLAIM-927 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-350, CLAIM-927: verdicts on both, Phi_AR. What remains: Other measures (beyond the lead's "one measure"). Further work on it would be a new lead.

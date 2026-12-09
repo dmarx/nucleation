@@ -1,10 +1,15 @@
 ---
 number: 158
-status: Open
+status: Done
 formerly:
 - LEAD-tmpt1nhh
 title: 'Read the works on the objectivity of relational norms, with Leffler on constitutivism as the adversarial test'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -86,3 +91,8 @@ unread.
 What remains: Massimi's book. The Edinburgh, OAPEN and Oxford Academic
 copies stopped at bot checks on 2026-10-29; a browser fetch or a copy
 the owner supplies would let it be read.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: ARG-217 CLAIM-987 CLAIM-988 CLAIM-989 LIT-1228 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: ARG-217; CLAIM-987, CLAIM-988, CLAIM-989 alternatives. What remains: Massimi's book (LIT-1228) unfetched; owner's choice. Further work on it would be a new lead.

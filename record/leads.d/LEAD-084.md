@@ -1,14 +1,18 @@
 ---
 number: 84
-status: Open
+status: Done
 formerly:
 - LEAD-tmpein2j
 title: 'Find conditions under which a reduced process has a finite-dimensional Markovian augmentation beyond the scalar linear Gaussian case'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -73,3 +77,8 @@ What remains:
 - **A proof that k_min equals the Mori–Zwanzig Hankel rank,** which
   [NOTE-989](../notes.d/NOTE-989.md) states and the study found on 16 models.
 - **Beyond the class:** observation noise, VAR(p), and nonlinear classes.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CASE-349 CLAIM-925 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-925 (demonstrated), CASE-349, VAR(1). What remains: Owner ruling on levels; Hankel-rank proof; wider classes. Further work on it would be a new lead.

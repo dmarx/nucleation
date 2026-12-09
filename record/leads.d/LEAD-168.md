@@ -1,20 +1,24 @@
 ---
 number: 168
-status: Open
+status: Done
 formerly:
 - LEAD-tmpu9xa3
 title: 'Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it'
-version: 3
 stage: idea
 delegation: agent
 urgency: medium
 method:
 - conceptual
 - formal
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 tags:
 - society-and-governance
 - social-ontology
@@ -65,3 +69,8 @@ bind. What remains: whether either reading, or a model of another kind,
 does better than a conventional game-theoretic account, which A9 doubted
 the construction would settle; and calibration to any case. No status or
 stage changed.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-978 CLAIM-979 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-380, CLAIM-978, CLAIM-979. What remains: Owner's choice of reading; calibration. Further work on it would be a new lead.

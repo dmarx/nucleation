@@ -1,14 +1,18 @@
 ---
 number: 103
-status: Open
+status: Done
 formerly:
 - LEAD-tmphutjc
 title: 'State the operational equivalences among renderings a pragmatic experiment assumes and derive the noncontextual inequality they imply'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -82,3 +86,8 @@ What remains, and was not attempted here:
 - A noise-robust version (OE1, OE2 are imposed exactly).
 
 The lead's status and stage are left for the owner.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-964 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-964, CASE-370: inequality derived and verified. What remains: Noise-robust version; Kunjwal-Spekkens unread. Further work on it would be a new lead.

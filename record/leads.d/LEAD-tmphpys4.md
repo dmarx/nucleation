@@ -1,7 +1,7 @@
 ---
-status: Open
+status: Done
 title: 'Read Wienhues et al.''s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one'
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-12-09'
@@ -16,6 +16,10 @@ history:
   note: >-
     Dated note: Smith 2016 and Sandler 2012 sought at the owner's
     request and read in part.
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: specified
 method:
 - reading
@@ -184,3 +188,8 @@ article ([LIT-tmpzctuq](../literature.d/LIT-tmpzctuq.md)). The outcome is in the
 turns on whether a species has a good of its own beyond its members'
 aggregate, which Smith's chapter 8 and Sandler's chapter 2, unread, argue
 on opposite sides.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-tmp6xlma CLAIM-tmpu0paj — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: All five read; CLAIM-tmp6xlma / CLAIM-tmpu0paj alternatives. What remains: Owner's choice between the claims. Further work on it would be a new lead.

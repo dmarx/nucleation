@@ -1,14 +1,18 @@
 ---
 number: 93
-status: Open
+status: Done
 formerly:
 - LEAD-tmpgzz38
 title: 'Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -91,3 +95,8 @@ Remaining:
 - a physical or documented system in place of an invented one.
 
 The status and stage are the owner's.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-956 CLAIM-958 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-365, CLAIM-953, CLAIM-957. What remains: Owner's choice CLAIM-956 vs CLAIM-958; inherited teaching error. Further work on it would be a new lead.

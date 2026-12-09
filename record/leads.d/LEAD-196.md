@@ -1,14 +1,18 @@
 ---
 number: 196
-status: Open
+status: Done
 formerly:
 - LEAD-tmpzg55g
 title: 'Read the consumer-resource competition works'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
   note: note
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: medium
@@ -78,3 +82,8 @@ owner; and the 1994 paper, which needs a copy. Whether the 2011 chapter
 settles [CASE-118](../cases.d/CASE-118.md)'s question for the 1990 paper, and whether [QUESTION-083](../questions.d/QUESTION-083.md)'s
 recommendation is met, are filed as two readings each on those entries,
 for the owner. The lead's status and stage are the owner's to change.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: ARG-236 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: LIT-3154 read; CLAIM-1181, ARG-236 ("They do"). What remains: Chesson 1990 and 1994 need copies. Further work on it would be a new lead.

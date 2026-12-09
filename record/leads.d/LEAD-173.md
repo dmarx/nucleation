@@ -1,14 +1,18 @@
 ---
 number: 173
-status: Open
+status: Done
 formerly:
 - LEAD-tmpuylfq
 title: 'For each closure condition, in a linear Gaussian VAR, construct a case that meets the other four and fails it, or prove that the other four entail it'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by derivation, construction or reading.
 stage: idea
 delegation: agent
 urgency: high
@@ -65,3 +69,8 @@ What remains: approximate versions with tolerances on P, D and M as well;
 classes beyond VAR(2) (state-space with observation noise, nonlinear);
 and A5's restricted-access form of the question. The stage and status are
 the owner's to change.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-893 CLAIM-894 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-893, CLAIM-894 for VAR(1), VAR(2). What remains: Approximate versions; wider classes. Further work on it would be a new lead.
