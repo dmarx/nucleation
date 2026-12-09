@@ -35,6 +35,8 @@ summary: >-
   "Paper Neighborhood Overview").
 ---
 
+<!-- inactive-ok-file: CLAIM-1978 — Proposed; the claim whose novelty check this lead carries -->
+
 # LEAD-464: Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion
 
 ## Where it comes from
