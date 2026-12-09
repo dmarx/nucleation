@@ -11,9 +11,30 @@
 
 ## Done (second run)
 
+- arXiv:1504.05800: v1 (22 Apr 2015, 11 pp.) read in full; v2 (10 Nov
+  2015) is a withdrawal: "merged with another manuscript and is now
+  subsumed by arXiv:1511.02513" (Bassily, Nissim, Smith, Steinke, Stemmer,
+  Ullman, Algorithmic Stability for Adaptive Data Analysis). So v1 is the
+  only version with content and the one Dwork et al. cite. Downloads in
+  the scratchpad's lead-362-transfer/ (not committed).
+- 1511.02513v1: abstract page, comments line and Theorem 7.2's statement
+  read (not the proofs). Not on the record (checked tree and all refs).
+- NeurIPS arXiv v2 re-fetched for Theorem 8, Lemmas 23-24, Theorem 25.
+- Checks: Theorem 8 = NS Theorem 1.2/3.1 constant by constant; two
+  transcription differences (output class [0,1] vs {0,1}; >= vs >), both
+  covered by the proof. Proof of Lemma 3.3, Claim 3.4, Lemma 3.5 checked
+  line by line; unstated conditions (integer ell, delta < eps/2, l d + 4
+  eps <= 1, eps <= 1.256) all hold or are trivial where they fail. Lower
+  tail by post-processing (1 - h). Lemma 24: parameters exact; side
+  condition unstated; constant 80 short by at most 8.5%, and only where
+  n1 < n0 (B >= 1e5).
+- transfer.py, test_transfer.py (8 pass), transfer_results.txt, README.
+
 ## Next (second run)
 
-- Fetch arXiv:1504.05800 versions into the scratchpad.
+- File: NOTE for LIT-3838, LIT-3838 to Active v2, THEORY, CLAIM on the
+  second branch, LIT for 1511.02513 (Deferred), dated notes on LEAD-362,
+  CLAIM-1968, QUESTION-196, changelog fragment.
 
 ---
 
