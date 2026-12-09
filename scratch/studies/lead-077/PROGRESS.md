@@ -90,7 +90,8 @@
 ## Choices made (second run)
 
 - Gate temperature 0.1 and 0.3 (0.03 dropped: neither does best there in
-  CASE-338); training arms at 0.3 only. 12 seeds.
+  CASE-338); training arms first at 0.3 only, then rerun at both with
+  slow-forgetting routers (0.9). 12 seeds (8 in the _each arms).
 - Nash averaging: governance's grants move toward the maximum-entropy Nash
   mixture of the per-region win-probability meta-game (not toward softmax of
   the Nash ratings, which give clones equal shares each). alpha-Rank: single
@@ -121,6 +122,24 @@
   gold-only and naive variants; routers contextual and region-only.
   Criteria: held-out MSE (all coordinates) and worst-region MSE.
 
+- Added after first results: scarce independent audits (1 slot per region
+  every 4th episode); per-procedure matched check (_each arms). Results
+  committed gzipped (runs2.jsonl.gz) to stay under 1 MB; earlier WIP
+  commits on the branch carry an uncompressed copy of up to 2 MB.
+
+## Done (second run, continued)
+
+- Grid complete: 648 items, about an hour of CPU; results/summary2.md;
+  clone_check.py (Nash invariance fails with estimated payoffs).
+- Filed CASE-tmpud1z9 (executed-study); CLAIM-tmp099ie (LEAD-077 finding),
+  CLAIM-tmpsq8sd (LEAD-350 finding); alternatives CLAIM-tmpt72ic /
+  CLAIM-tmpn9ku2 (CLAIM-467 defeat met / not met) and CLAIM-tmps8bnc /
+  CLAIM-tmp1xfnm (CLAIM-1754 supported / defeated). Bare codes, excuses
+  checked by script, frontmatter/title/H1 checked.
+- Dated notes of 2026-12-09 on LEAD-077, LEAD-350, CLAIM-467, CLAIM-906,
+  CLAIM-1754, CASE-158, CASE-338, QUESTION-271. Changelog fragment
+  record/changelog.d/lead-077-350.md.
+
 ## Next (second run)
 
-- Run the grid (study2.py, results/runs2.jsonl), analyze2.py, file.
+- Report to the lead. No pull request (the lead opens it).
