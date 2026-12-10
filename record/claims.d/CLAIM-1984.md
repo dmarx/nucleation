@@ -11,7 +11,15 @@ statement: >-
   right to the means of its survival: innocence bears on blame, harm on the
   state of affairs, and entitlement on what it may take, so none of the
   four settles another
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: Wienhues on the innocent mosquito, a parallel.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -53,7 +61,6 @@ summary: >-
   A's (ChatGPT, at A5 of the exchange "Parasitic life strategies").
 ---
 <!-- inactive-ok-file: CLAIM-1698 — Proposed; the claim whose line on need bears on the third clause -->
-
 # CLAIM-1984: Innocence of constitution, harm in existence and no entitlement to the means of survival can hold together
 
 ## The claim
@@ -89,3 +96,14 @@ That the being must die, or may live: the claim is about consistency, not
 about which way the conflict goes. A5's six-proposition "paradox" is
 consistent in the same way; the record files its question as
 [QUESTION-616](../questions.d/QUESTION-616.md), not as a paradox.
+
+## Note of 2026-12-09: Wienhues on the innocent mosquito, a parallel
+
+Wienhues (2021), read in [NOTE-tmp8eh01](../notes.d/NOTE-tmp8eh01.md), treats a disease-vector mosquito
+as innocent and harmful at once, which is the separation this claim
+draws between innocence (blame) and harm (the state of affairs). She adds
+a case the claim does not consider: the mosquito "taken hostage" by the
+pathogen, so that the harm belongs to another organism using the
+innocent one, and its elimination is closer to "killing a bystander or
+hostage" (pp. 204-205). An analogy from the harmful-species line, so no
+relation is written.

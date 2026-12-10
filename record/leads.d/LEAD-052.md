@@ -1,14 +1,18 @@
 ---
 number: 52
-status: Open
+status: Done
 formerly:
 - LEAD-tmp8w5n1
 title: 'Train on synthetic data with a known tree and spectral strength per level varied independently of the tree, and map when acquisition is coarse-first, fine-first, simultaneous or mixed'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: idea
 delegation: agent
 urgency: medium
@@ -67,3 +71,8 @@ compressed spread ([CLAIM-930](../claims.d/CLAIM-930.md)). What remains: data of
 symmetry, sampled or noisy items, hidden-layer probes as decoders, larger
 trees and networks, and explanations for the ReLU network's compression
 and the three-layer linear network's heavier weighting of target strength.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-351](../cases.d/CASE-351.md), [CLAIM-929](../claims.d/CLAIM-929.md), [CLAIM-930](../claims.d/CLAIM-930.md). What remains: Off-symmetry data, larger trees and networks. Further work on it would be a new lead.

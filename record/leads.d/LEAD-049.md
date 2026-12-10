@@ -1,14 +1,19 @@
 ---
 number: 49
-status: Open
+status: Done
 formerly:
 - LEAD-tmp89oxs
 title: 'Prove a restricted theorem for a population of adaptive operators: sufficient conditions, for symmetric competitive interactions and bounded niche adaptation, for a locally stable differentiated equilibrium in which every specialist can reinvade'
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09 ("mark those four leads
+    done"): its "what would count" was met.
 stage: idea
 delegation: agent
 urgency: high
@@ -95,3 +100,7 @@ owner's to decide.
 
 Status and stage are unchanged. Marking the lead Done is the owner's
 call.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09. [CASE-322](../cases.d/CASE-322.md) carried out the restricted theorem the lead asked for. [QUESTION-132](../questions.d/QUESTION-132.md)'s later steps (asymmetric interactions, delayed adaptation, influence-dependent training, invasion graphs, a trainable returning specialist) remain as extensions; whether the lone generalist is a further outcome is still the owner's. Extensions, if wanted, are new leads.

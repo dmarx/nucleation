@@ -1,6 +1,9 @@
 ---
 number: 157
-status: Proposed
+status: Superseded
+superseded_by:
+- CLAIM-tmplvfgm
+- CLAIM-tmpktvg0
 status_note: >-
   On 2026-10-29: Its `defeated_if` makes clearing the threshold
   necessary for one system, not only sufficient, and that half is
@@ -23,6 +26,15 @@ status_note: >-
   QUESTION-218 is still Open on whether such a mode is one system, and
   QUESTION-116 leaves to the owner whether CASE-347's lagged test
   answers it. The duration clause still has no window or tolerance.
+
+  On 2026-12-09: Superseded at the owner's word ("go ahead and supersede
+  claim-157"), by the owner's split of its biconditional into necessity
+  and sufficiency. CLAIM-tmpktvg0 denies that the block is sufficient,
+  since a passive criterion cannot certify interventional marks of unity.
+  CLAIM-tmplvfgm proposes relative separation on realized interaction, not
+  the absolute gap, as necessary. Neither carries the duration clause.
+  The claims that rest on this one (CLAIM-174, CLAIM-781, CLAIM-870,
+  CLAIM-1153) need another route.
 formerly:
 - CLAIM-tmp8tsw5
 title: 'A combined form is a gap-isolated block'
@@ -31,7 +43,7 @@ statement: >-
   dynamics are nearly decomposable with the form as a block whose gap beats
   the Occam factor, and it lasts as long as that block persists; the unit is
   the gap-isolated block, not any member
-version: 12
+version: 13
 history:
 - version: 2
   date: '2026-10-11'
@@ -94,6 +106,11 @@ history:
 - version: 12
   date: '2026-11-22'
   note: note
+- version: 13
+  date: '2026-12-09'
+  note: >-
+    Superseded by CLAIM-tmplvfgm and CLAIM-tmpktvg0, the owner's split
+    into necessity and sufficiency.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -447,3 +464,19 @@ members desynchronize and resynchronize under the slower modes. The
 gap-isolated block is the unit, with a numerical threshold for one network
 family; the paper does not compare the gap with an Occam factor. The
 criterion is unchanged.
+
+## Note of 2026-12-09: split into necessity and sufficiency
+
+<!-- inactive-ok-block: CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the split claims and the pre-registration that tests them -->
+The owner, 2026-12-09: "maybe the weakening we need is between whether gap
+isolated blocks are a necessary or sufficient condition ... a passive
+external witness can only make judgements about satisfaction of necessity
+and not sufficiency." Two claims were filed from it:
+- [CLAIM-tmpktvg0](CLAIM-tmpktvg0.md) denies that a block is sufficient, resting on [CLAIM-414](CLAIM-414.md)
+  and [CLAIM-1175](CLAIM-1175.md).
+- [CLAIM-tmplvfgm](CLAIM-tmplvfgm.md) holds that relative separation on realized interaction,
+  not the absolute gap this claim names, is necessary.
+
+[CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md) pre-registers the test of both, and of this claim's
+necessity half read absolutely. Whether this claim is superseded by the
+two is the owner's call. Its text and status are unchanged.

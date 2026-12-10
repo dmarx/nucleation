@@ -1,20 +1,24 @@
 ---
 number: 147
-status: Open
+status: Done
 formerly:
 - LEAD-tmpqgjya
 title: 'Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families'
-version: 3
 stage: idea
 delegation: agent
 urgency: high
 method:
 - formal
 - empirical
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by a derivation and by a measurement on a corpus, not by a simulation; closing it promotes nothing.
 tags:
 - representation-learning
 - mathematics
@@ -87,3 +91,7 @@ What remains:
 
 The status and stage are left to the owner.
 
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-902](../claims.d/CLAIM-902.md) (demonstrated), [CASE-344](../cases.d/CASE-344.md). What remains: Intervention arm of [QUESTION-178](../questions.d/QUESTION-178.md); frequency control. Further work on it would be a new lead.
