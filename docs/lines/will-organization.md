@@ -17,10 +17,10 @@ what organizes practical efficacy in an agent, and how that organization becomes
 | CLAIM | 120 | 132 | 5 | 0 | 257 |
 | QUESTION | 52 | 0 | 0 | 3 | 55 |
 | TERM | 15 | 14 | 1 | 0 | 30 |
-| CASE | 35 | 13 | 0 | 1 | 49 |
+| CASE | 35 | 14 | 0 | 1 | 50 |
 | ARG | 5 | 12 | 10 | 0 | 27 |
 | DISTINCTION | 0 | 5 | 1 | 0 | 6 |
-| LEAD | 59 | 0 | 0 | 2 | 61 |
+| LEAD | 61 | 0 | 0 | 2 | 63 |
 
 ## Open questions
 
@@ -84,31 +84,31 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-023](../../record/terms.d/TERM-023.md) — will-organization *(Active)*: 262 rest on it
-- [TERM-019](../../record/terms.d/TERM-019.md) — action-generating regime *(Active)*: 197 rest on it
-- [CASE-181](../../record/cases.d/CASE-181.md) — Frankfurt's unwilling addict *(Active)*: 195 rest on it
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 194 rest on it, interpretive
-- [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 194 rest on it, interpretive
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 192 rest on it, interpretive
-- [TERM-017](../../record/terms.d/TERM-017.md) — precedence, jurisdiction and suspension *(Active)*: 192 rest on it
-- [TERM-094](../../record/terms.d/TERM-094.md) — action readiness *(Active)*: 176 rest on it
-- [TERM-020](../../record/terms.d/TERM-020.md) — protective lock-in *(Active)*: 127 rest on it
-- [CLAIM-368](../../record/claims.d/CLAIM-368.md) — Frustration, not distress, is the primitive *(Active)*: 118 rest on it, interpretive
-- [CASE-112](../../record/cases.d/CASE-112.md) — Bistable authority with a tilt *(Active)*: 117 rest on it
-- [CLAIM-347](../../record/claims.d/CLAIM-347.md) — Frustration is ordinal before quantitative *(Active)*: 115 rest on it, interpretive
-- [CASE-036](../../record/cases.d/CASE-036.md) — Self-sustaining Northstar emergency governance *(Active)*: 115 rest on it
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 114 rest on it, interpretive
-- [TERM-100](../../record/terms.d/TERM-100.md) — provenance *(Active)*: 87 rest on it
+- [TERM-023](../../record/terms.d/TERM-023.md) — will-organization *(Active)*: 264 rest on it
+- [TERM-019](../../record/terms.d/TERM-019.md) — action-generating regime *(Active)*: 199 rest on it
+- [CASE-181](../../record/cases.d/CASE-181.md) — Frankfurt's unwilling addict *(Active)*: 197 rest on it
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 196 rest on it, interpretive
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 196 rest on it, interpretive
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 194 rest on it, interpretive
+- [TERM-017](../../record/terms.d/TERM-017.md) — precedence, jurisdiction and suspension *(Active)*: 194 rest on it
+- [TERM-094](../../record/terms.d/TERM-094.md) — action readiness *(Active)*: 178 rest on it
+- [TERM-020](../../record/terms.d/TERM-020.md) — protective lock-in *(Active)*: 129 rest on it
+- [CLAIM-368](../../record/claims.d/CLAIM-368.md) — Frustration, not distress, is the primitive *(Active)*: 120 rest on it, interpretive
+- [CASE-112](../../record/cases.d/CASE-112.md) — Bistable authority with a tilt *(Active)*: 119 rest on it
+- [CLAIM-347](../../record/claims.d/CLAIM-347.md) — Frustration is ordinal before quantitative *(Active)*: 117 rest on it, interpretive
+- [CASE-036](../../record/cases.d/CASE-036.md) — Self-sustaining Northstar emergency governance *(Active)*: 117 rest on it
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 116 rest on it, interpretive
+- [TERM-100](../../record/terms.d/TERM-100.md) — provenance *(Active)*: 89 rest on it
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md) — Stability does not entail viability *(Active)*: 60 rest on it, demonstrated
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
 - [CASE-116](../../record/cases.d/CASE-116.md) — Slow register, regeneration, archive *(Active)*: 53 rest on it
 - [CLAIM-345](../../record/claims.d/CLAIM-345.md) — Equal controllability rank, unequal cost *(Active)*: 36 rest on it, demonstrated
 - [CLAIM-349](../../record/claims.d/CLAIM-349.md) — Access, authority and action on a signal separate *(Active)*: 35 rest on it, interpretive
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 33 rest on it, demonstrated
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 35 rest on it, demonstrated
 - [TERM-179](../../record/terms.d/TERM-179.md) — greedy agency *(Active)*: 27 rest on it
+- [TERM-099](../../record/terms.d/TERM-099.md) — self-formation *(Active)*: 25 rest on it
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 24 rest on it, demonstrated
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 23 rest on it, interpretive
-- [TERM-099](../../record/terms.d/TERM-099.md) — self-formation *(Active)*: 23 rest on it
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)*: 22 rest on it, interpretive
 - [CLAIM-542](../../record/claims.d/CLAIM-542.md) — Sensitivity does not fix control's allocation *(Active)*: 22 rest on it, demonstrated
 - [CLAIM-550](../../record/claims.d/CLAIM-550.md) — Tolerance derives from activation threshold *(Active)*: 22 rest on it, demonstrated
@@ -116,12 +116,12 @@ luria's pending report counts.
 - [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 20 rest on it, interpretive
 - [CLAIM-404](../../record/claims.d/CLAIM-404.md) — Governing an organization through its evidence *(Active)*: 19 rest on it, interpretive
 - [CLAIM-443](../../record/claims.d/CLAIM-443.md) — A learned prior over who governs *(Active)*: 19 rest on it, interpretive
+- [CLAIM-540](../../record/claims.d/CLAIM-540.md) — Dirichlet persistence is observer learning *(Active)*: 18 rest on it, demonstrated
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 18 rest on it, demonstrated
 - [TERM-050](../../record/terms.d/TERM-050.md) — intrapersonal synchronization *(Active)*: 17 rest on it
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md) — Free will and autonomy come in degrees *(Active)*: 16 rest on it, interpretive
-- [CLAIM-540](../../record/claims.d/CLAIM-540.md) — Dirichlet persistence is observer learning *(Active)*: 16 rest on it, demonstrated
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 16 rest on it, interpretive
 - [TERM-118](../../record/terms.d/TERM-118.md) — disposition *(Proposed)*: 16 rest on it
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 14 rest on it, interpretive
 - [CASE-138](../../record/cases.d/CASE-138.md) — Challenger to Columbia *(Active)*: 14 rest on it
 - [CLAIM-446](../../record/claims.d/CLAIM-446.md) — Anxiety may be governance-maintained *(Active)*: 13 rest on it, interpretive
 - [CLAIM-533](../../record/claims.d/CLAIM-533.md) — Chaotic sensitivity is not control *(Active)*: 13 rest on it, interpretive
@@ -261,6 +261,7 @@ through it.
 - [THEORY-1657](../../record/theory.d/THEORY-1657.md) — There is no distinctive right to an open future *(Proposed)* ← [QUESTION-364](../../record/questions.d/QUESTION-364.md), [QUESTION-454](../../record/questions.d/QUESTION-454.md)
 - [THEORY-1686](../../record/theory.d/THEORY-1686.md) — Advance MAID for dementia can't be operationalized *(Proposed)* ← [QUESTION-364](../../record/questions.d/QUESTION-364.md), [QUESTION-454](../../record/questions.d/QUESTION-454.md)
 - [THEORY-1714](../../record/theory.d/THEORY-1714.md) — Parasitoids reset host growth via host hormones *(Proposed)* ← [CLAIM-660](../../record/claims.d/CLAIM-660.md), [CLAIM-661](../../record/claims.d/CLAIM-661.md)
+- [THEORY-1716](../../record/theory.d/THEORY-1716.md) — Ophiocordyceps steers ants without neural damage *(Proposed)* ← [QUESTION-455](../../record/questions.d/QUESTION-455.md), [LEAD-478](../../record/leads.d/LEAD-478.md)
 - [THEORY-1717](../../record/theory.d/THEORY-1717.md) — Mature helminths make hosts easier prey *(Proposed)* ← [CLAIM-660](../../record/claims.d/CLAIM-660.md), [CLAIM-661](../../record/claims.d/CLAIM-661.md)
 - [THEORY-1765](../../record/theory.d/THEORY-1765.md) — Forcing thought cuts AI overreliance, liked less *(Proposed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md), [CASE-188](../../record/cases.d/CASE-188.md)
 - [THEORY-1787](../../record/theory.d/THEORY-1787.md) — Grammar types laws reliably, components less so *(Active)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md), [CLAIM-890](../../record/claims.d/CLAIM-890.md)
@@ -314,6 +315,7 @@ through it.
 - [THEORY-536](../../record/theory.d/THEORY-536.md) — Group attitudes are real and non-redundant *(Proposed)* ← [TERM-079](../../record/terms.d/TERM-079.md)
 - [THEORY-538](../../record/theory.d/THEORY-538.md) — Belief is intentional-stance predictability *(Proposed)* ← [TERM-079](../../record/terms.d/TERM-079.md)
 - [THEORY-571](../../record/theory.d/THEORY-571.md) — Brain states are metastable landscape dynamics *(Proposed)* ← [QUESTION-079](../../record/questions.d/QUESTION-079.md)
+- [THEORY-582](../../record/theory.d/THEORY-582.md) — Coupling alone doesn't make cognition extended *(Active)* ← [LEAD-495](../../record/leads.d/LEAD-495.md)
 - [THEORY-593](../../record/theory.d/THEORY-593.md) — Perceptual learning can reshape individuation *(Proposed)* ← [CLAIM-341](../../record/claims.d/CLAIM-341.md)
 - [THEORY-654](../../record/theory.d/THEORY-654.md) — LQR has ≥60° margin, lost with observers *(Active)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-670](../../record/theory.d/THEORY-670.md) — Dispositions are restricted possibilities *(Proposed)* ← [TERM-118](../../record/terms.d/TERM-118.md)
@@ -390,7 +392,6 @@ through it.
 - [THEORY-1687](../../record/theory.d/THEORY-1687.md) — Fetal microchimeric cells heal maternal wounds *(Proposed)* ← [CLAIM-661](../../record/claims.d/CLAIM-661.md)
 - [THEORY-1698](../../record/theory.d/THEORY-1698.md) — Bracoviruses are obligate wasp symbionts *(Proposed)* ← [CLAIM-661](../../record/claims.d/CLAIM-661.md)
 - [THEORY-1713](../../record/theory.d/THEORY-1713.md) — LePage wouldn't have ended IVF; law overreacted *(Proposed)* ← [QUESTION-454](../../record/questions.d/QUESTION-454.md)
-- [THEORY-1716](../../record/theory.d/THEORY-1716.md) — Ophiocordyceps steers ants without neural damage *(Proposed)* ← [QUESTION-455](../../record/questions.d/QUESTION-455.md)
 - [THEORY-1746](../../record/theory.d/THEORY-1746.md) — AI-Newton rediscovers laws without priors *(Proposed)* ← [TERM-099](../../record/terms.d/TERM-099.md)
 - [THEORY-1751](../../record/theory.d/THEORY-1751.md) — LLM research ideas judged more novel *(Proposed)* ← [CASE-188](../../record/cases.d/CASE-188.md)
 - [THEORY-1763](../../record/theory.d/THEORY-1763.md) — LLMs rarely revise defeated conclusions *(Proposed)* ← [CASE-188](../../record/cases.d/CASE-188.md)
@@ -537,6 +538,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-256](../../record/questions.d/QUESTION-256.md): 0 relation(s) inside, 1 outside; also on organizational-normativity: What forms of continuity must a person keep to remain capable of governing changes in their own practical organization, and which of those forms can other processes, other people or the environment supply?
 - [QUESTION-587](../../record/questions.d/QUESTION-587.md): 0 relation(s) inside, 1 outside; also on rightful-power: Does revocability compromise the maintained organization that resolve needs?
 - [TERM-225](../../record/terms.d/TERM-225.md): 0 relation(s) inside, 1 outside; also on distributed-agency: volitional provenance
+- [CASE-499](../../record/cases.d/CASE-499.md): 0 relation(s) inside, 1 outside; also on distributed-agency, gamed-evaluators: Pre-registration: allocation and governing organization crossed
 - No relation at all: [QUESTION-561](../../record/questions.d/QUESTION-561.md), [QUESTION-573](../../record/questions.d/QUESTION-573.md), [QUESTION-574](../../record/questions.d/QUESTION-574.md), [QUESTION-589](../../record/questions.d/QUESTION-589.md), [QUESTION-590](../../record/questions.d/QUESTION-590.md), [QUESTION-593](../../record/questions.d/QUESTION-593.md), [QUESTION-618](../../record/questions.d/QUESTION-618.md), [TERM-258](../../record/terms.d/TERM-258.md), [CASE-014](../../record/cases.d/CASE-014.md)
 
 ## All members
@@ -548,17 +550,17 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 194 rest on it: Possessing a regime is not its being effective [grounds [CASE-181](../../record/cases.d/CASE-181.md); uses [TERM-019](../../record/terms.d/TERM-019.md); bears_on [QUESTION-367](../../record/questions.d/QUESTION-367.md); complements [CLAIM-459](../../record/claims.d/CLAIM-459.md)]
-- [CLAIM-080](../../record/claims.d/CLAIM-080.md), Active (interpretive, supposed), 194 rest on it: The agent is independently warranted
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 192 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md); uses [TERM-019](../../record/terms.d/TERM-019.md), [TERM-023](../../record/terms.d/TERM-023.md); answers [QUESTION-015](../../record/questions.d/QUESTION-015.md); complements [CLAIM-159](../../record/claims.d/CLAIM-159.md), [CLAIM-1951](../../record/claims.d/CLAIM-1951.md), [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-465](../../record/claims.d/CLAIM-465.md), [CLAIM-539](../../record/claims.d/CLAIM-539.md)]
-- [CLAIM-368](../../record/claims.d/CLAIM-368.md), Active (interpretive, thesis), 118 rest on it: Frustration, not distress, is the primitive [rests_on [CLAIM-027](../../record/claims.d/CLAIM-027.md)] (also: distributed-agency)
-- [CLAIM-347](../../record/claims.d/CLAIM-347.md), Active (interpretive, thesis), 115 rest on it: Frustration is ordinal before quantitative [rests_on [CLAIM-368](../../record/claims.d/CLAIM-368.md); complements [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: distributed-agency)
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis), 114 rest on it: Regime, governance and capacity fail separately [grounds [CASE-036](../../record/cases.d/CASE-036.md), [CASE-112](../../record/cases.d/CASE-112.md); uses [TERM-020](../../record/terms.d/TERM-020.md); complements [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), [CLAIM-445](../../record/claims.d/CLAIM-445.md), [CLAIM-540](../../record/claims.d/CLAIM-540.md)] (also: realizability)
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 196 rest on it: Possessing a regime is not its being effective [grounds [CASE-181](../../record/cases.d/CASE-181.md); uses [TERM-019](../../record/terms.d/TERM-019.md); bears_on [QUESTION-367](../../record/questions.d/QUESTION-367.md); complements [CLAIM-459](../../record/claims.d/CLAIM-459.md)]
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md), Active (interpretive, supposed), 196 rest on it: The agent is independently warranted
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 194 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md); uses [TERM-019](../../record/terms.d/TERM-019.md), [TERM-023](../../record/terms.d/TERM-023.md); answers [QUESTION-015](../../record/questions.d/QUESTION-015.md); complements [CLAIM-159](../../record/claims.d/CLAIM-159.md), [CLAIM-1951](../../record/claims.d/CLAIM-1951.md), [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-465](../../record/claims.d/CLAIM-465.md), [CLAIM-539](../../record/claims.d/CLAIM-539.md)]
+- [CLAIM-368](../../record/claims.d/CLAIM-368.md), Active (interpretive, thesis), 120 rest on it: Frustration, not distress, is the primitive [rests_on [CLAIM-027](../../record/claims.d/CLAIM-027.md)] (also: distributed-agency)
+- [CLAIM-347](../../record/claims.d/CLAIM-347.md), Active (interpretive, thesis), 117 rest on it: Frustration is ordinal before quantitative [rests_on [CLAIM-368](../../record/claims.d/CLAIM-368.md); complements [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: distributed-agency)
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis), 116 rest on it: Regime, governance and capacity fail separately [grounds [CASE-036](../../record/cases.d/CASE-036.md), [CASE-112](../../record/cases.d/CASE-112.md); uses [TERM-020](../../record/terms.d/TERM-020.md); complements [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), [CLAIM-445](../../record/claims.d/CLAIM-445.md), [CLAIM-540](../../record/claims.d/CLAIM-540.md)] (also: realizability)
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md), Active (demonstrated, thesis), 60 rest on it: Stability does not entail viability [grounds [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-134](../../record/theory.d/THEORY-134.md)] (also: formal-apparatus)
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 56 rest on it: Discrepancy to action needs three achievements [uses [TERM-023](../../record/terms.d/TERM-023.md); bears_on [QUESTION-364](../../record/questions.d/QUESTION-364.md); complements [CLAIM-344](../../record/claims.d/CLAIM-344.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md), [CLAIM-738](../../record/claims.d/CLAIM-738.md), [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: distributed-agency, self-correction, scholarly-publishing)
 - [CLAIM-345](../../record/claims.d/CLAIM-345.md), Active (demonstrated, thesis), 36 rest on it: Equal controllability rank, unequal cost (also: formal-apparatus)
 - [CLAIM-349](../../record/claims.d/CLAIM-349.md), Active (interpretive, thesis), 35 rest on it: Access, authority and action on a signal separate [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-027](../../record/claims.d/CLAIM-027.md); uses [TERM-020](../../record/terms.d/TERM-020.md); complements [CLAIM-443](../../record/claims.d/CLAIM-443.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 33 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-537](../../record/claims.d/CLAIM-537.md), [CLAIM-628](../../record/claims.d/CLAIM-628.md)] (also: formal-apparatus, distributed-agency, learning-and-inquiry, self-correction)
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 35 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-537](../../record/claims.d/CLAIM-537.md), [CLAIM-628](../../record/claims.d/CLAIM-628.md)] (also: formal-apparatus, distributed-agency, learning-and-inquiry, self-correction)
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 24 rest on it: Precedence, jurisdiction, suspension vary apart [uses [TERM-017](../../record/terms.d/TERM-017.md)]
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 23 rest on it: Constraints may not govern their own authority [uses [TERM-017](../../record/terms.d/TERM-017.md)]
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md), Active (interpretive, thesis), 22 rest on it: Acting and governing among regimes differ [uses [TERM-020](../../record/terms.d/TERM-020.md), [TERM-023](../../record/terms.d/TERM-023.md)] (also: governing-possibility)
@@ -568,10 +570,10 @@ lines.
 - [CLAIM-352](../../record/claims.d/CLAIM-352.md), Active (interpretive, thesis), 20 rest on it: Sen's two freedoms map reach and organization [rests_on [CLAIM-027](../../record/claims.d/CLAIM-027.md), [CLAIM-079](../../record/claims.d/CLAIM-079.md); complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-410](../../record/claims.d/CLAIM-410.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md)] (also: flourishing-and-meaning)
 - [CLAIM-404](../../record/claims.d/CLAIM-404.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 19 rest on it: Governing an organization through its evidence [rests_on [CLAIM-410](../../record/claims.d/CLAIM-410.md); grounds [THEORY-146](../../record/theory.d/THEORY-146.md), [THEORY-404](../../record/theory.d/THEORY-404.md), [THEORY-833](../../record/theory.d/THEORY-833.md), [THEORY-837](../../record/theory.d/THEORY-837.md), [THEORY-844](../../record/theory.d/THEORY-844.md), [THEORY-850](../../record/theory.d/THEORY-850.md), [THEORY-851](../../record/theory.d/THEORY-851.md), [THEORY-855](../../record/theory.d/THEORY-855.md), [THEORY-856](../../record/theory.d/THEORY-856.md); uses [TERM-100](../../record/terms.d/TERM-100.md); bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-359](../../record/claims.d/CLAIM-359.md), [CLAIM-533](../../record/claims.d/CLAIM-533.md), [CLAIM-627](../../record/claims.d/CLAIM-627.md), [CLAIM-703](../../record/claims.d/CLAIM-703.md)] (also: distributed-agency, gamed-evaluators)
 - [CLAIM-443](../../record/claims.d/CLAIM-443.md), Active (interpretive, thesis), 19 rest on it: A learned prior over who governs [complements [CLAIM-1233](../../record/claims.d/CLAIM-1233.md), [CLAIM-1341](../../record/claims.d/CLAIM-1341.md), [CLAIM-1415](../../record/claims.d/CLAIM-1415.md), [CLAIM-1557](../../record/claims.d/CLAIM-1557.md), [CLAIM-1791](../../record/claims.d/CLAIM-1791.md), [CLAIM-344](../../record/claims.d/CLAIM-344.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md), [CLAIM-358](../../record/claims.d/CLAIM-358.md), [CLAIM-364](../../record/claims.d/CLAIM-364.md)] (also: distributed-agency)
+- [CLAIM-540](../../record/claims.d/CLAIM-540.md), Active (demonstrated, disclaimed), 18 rest on it: Dirichlet persistence is observer learning [uses [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md); complements [CLAIM-025](../../record/claims.d/CLAIM-025.md)] (also: formal-apparatus)
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 18 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-1352](../../record/claims.d/CLAIM-1352.md)] (also: transient-support, flourishing-and-meaning)
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md), Active (interpretive, thesis), 16 rest on it: Free will and autonomy come in degrees [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-079](../../record/claims.d/CLAIM-079.md), [CLAIM-345](../../record/claims.d/CLAIM-345.md); grounds [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-654](../../record/theory.d/THEORY-654.md); complements [CLAIM-027](../../record/claims.d/CLAIM-027.md), [CLAIM-122](../../record/claims.d/CLAIM-122.md), [CLAIM-1737](../../record/claims.d/CLAIM-1737.md), [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-410](../../record/claims.d/CLAIM-410.md), [CLAIM-527](../../record/claims.d/CLAIM-527.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md), [CLAIM-537](../../record/claims.d/CLAIM-537.md), [CLAIM-542](../../record/claims.d/CLAIM-542.md)]
-- [CLAIM-540](../../record/claims.d/CLAIM-540.md), Active (demonstrated, disclaimed), 16 rest on it: Dirichlet persistence is observer learning [uses [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md); complements [CLAIM-025](../../record/claims.d/CLAIM-025.md)] (also: formal-apparatus)
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 14 rest on it: A discrepancy occasions self-formation [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-347](../../record/claims.d/CLAIM-347.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md), [CLAIM-540](../../record/claims.d/CLAIM-540.md); uses [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md), [TERM-100](../../record/terms.d/TERM-100.md); bears_on [QUESTION-364](../../record/questions.d/QUESTION-364.md), [QUESTION-488](../../record/questions.d/QUESTION-488.md); complements [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md)] (also: distributed-agency)
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 16 rest on it: A discrepancy occasions self-formation [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-347](../../record/claims.d/CLAIM-347.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md), [CLAIM-540](../../record/claims.d/CLAIM-540.md); uses [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md), [TERM-100](../../record/terms.d/TERM-100.md); bears_on [QUESTION-364](../../record/questions.d/QUESTION-364.md), [QUESTION-488](../../record/questions.d/QUESTION-488.md); complements [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md)] (also: distributed-agency)
 - [CLAIM-446](../../record/claims.d/CLAIM-446.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 13 rest on it: Anxiety may be governance-maintained [rests_on [CLAIM-349](../../record/claims.d/CLAIM-349.md), [CLAIM-443](../../record/claims.d/CLAIM-443.md); grounds [THEORY-285](../../record/theory.d/THEORY-285.md), [THEORY-901](../../record/theory.d/THEORY-901.md), [THEORY-903](../../record/theory.d/THEORY-903.md), [THEORY-920](../../record/theory.d/THEORY-920.md); uses [TERM-020](../../record/terms.d/TERM-020.md); bears_on [QUESTION-045](../../record/questions.d/QUESTION-045.md), [QUESTION-325](../../record/questions.d/QUESTION-325.md); complements [CLAIM-1233](../../record/claims.d/CLAIM-1233.md), [CLAIM-1469](../../record/claims.d/CLAIM-1469.md), [CLAIM-1566](../../record/claims.d/CLAIM-1566.md), [CLAIM-1567](../../record/claims.d/CLAIM-1567.md), [CLAIM-551](../../record/claims.d/CLAIM-551.md)] (also: organizational-affect)
 - [CLAIM-533](../../record/claims.d/CLAIM-533.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 13 rest on it: Chaotic sensitivity is not control [rests_on [CLAIM-345](../../record/claims.d/CLAIM-345.md), [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-542](../../record/claims.d/CLAIM-542.md); grounds [LIT-1958](../../record/literature.d/LIT-1958.md), [LIT-1961](../../record/literature.d/LIT-1961.md), [THEORY-121](../../record/theory.d/THEORY-121.md), [THEORY-1323](../../record/theory.d/THEORY-1323.md); bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-404](../../record/claims.d/CLAIM-404.md)]
 - [CLAIM-445](../../record/claims.d/CLAIM-445.md), Active (interpretive, thesis), 12 rest on it: Protective regimes become self-maintaining [rests_on [CLAIM-446](../../record/claims.d/CLAIM-446.md); grounds [LIT-1473](../../record/literature.d/LIT-1473.md), [LIT-1478](../../record/literature.d/LIT-1478.md), [LIT-1487](../../record/literature.d/LIT-1487.md), [LIT-1489](../../record/literature.d/LIT-1489.md), [THEORY-885](../../record/theory.d/THEORY-885.md), [THEORY-898](../../record/theory.d/THEORY-898.md), [THEORY-911](../../record/theory.d/THEORY-911.md); uses [TERM-020](../../record/terms.d/TERM-020.md); complements [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-1566](../../record/claims.d/CLAIM-1566.md), [CLAIM-1567](../../record/claims.d/CLAIM-1567.md), [CLAIM-359](../../record/claims.d/CLAIM-359.md), [CLAIM-423](../../record/claims.d/CLAIM-423.md)] (also: distributed-agency)
@@ -866,14 +868,14 @@ lines.
 
 ### TERM
 
-- [TERM-023](../../record/terms.d/TERM-023.md), Active, 262 rest on it: will-organization [complements [TERM-100](../../record/terms.d/TERM-100.md)]
-- [TERM-019](../../record/terms.d/TERM-019.md), Active, 197 rest on it: action-generating regime [complements [TERM-118](../../record/terms.d/TERM-118.md)]
-- [TERM-017](../../record/terms.d/TERM-017.md), Active, 192 rest on it: precedence, jurisdiction and suspension [complements [TERM-094](../../record/terms.d/TERM-094.md), [TERM-174](../../record/terms.d/TERM-174.md)]
-- [TERM-094](../../record/terms.d/TERM-094.md), Active, 176 rest on it: action readiness [complements [TERM-017](../../record/terms.d/TERM-017.md); draws_on [THEORY-055](../../record/theory.d/THEORY-055.md), [THEORY-2334](../../record/theory.d/THEORY-2334.md)]
-- [TERM-020](../../record/terms.d/TERM-020.md), Active, 127 rest on it: protective lock-in
-- [TERM-100](../../record/terms.d/TERM-100.md), Active, 87 rest on it: provenance [complements [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md)]
+- [TERM-023](../../record/terms.d/TERM-023.md), Active, 264 rest on it: will-organization [complements [TERM-100](../../record/terms.d/TERM-100.md)]
+- [TERM-019](../../record/terms.d/TERM-019.md), Active, 199 rest on it: action-generating regime [complements [TERM-118](../../record/terms.d/TERM-118.md)]
+- [TERM-017](../../record/terms.d/TERM-017.md), Active, 194 rest on it: precedence, jurisdiction and suspension [complements [TERM-094](../../record/terms.d/TERM-094.md), [TERM-174](../../record/terms.d/TERM-174.md)]
+- [TERM-094](../../record/terms.d/TERM-094.md), Active, 178 rest on it: action readiness [complements [TERM-017](../../record/terms.d/TERM-017.md); draws_on [THEORY-055](../../record/theory.d/THEORY-055.md), [THEORY-2334](../../record/theory.d/THEORY-2334.md)]
+- [TERM-020](../../record/terms.d/TERM-020.md), Active, 129 rest on it: protective lock-in
+- [TERM-100](../../record/terms.d/TERM-100.md), Active, 89 rest on it: provenance [complements [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md)]
 - [TERM-179](../../record/terms.d/TERM-179.md), Active, 27 rest on it: greedy agency (also: organizational-normativity)
-- [TERM-099](../../record/terms.d/TERM-099.md), Active, 23 rest on it: self-formation [complements [TERM-100](../../record/terms.d/TERM-100.md); draws_on [THEORY-1746](../../record/theory.d/THEORY-1746.md); refines [TERM-023](../../record/terms.d/TERM-023.md)]
+- [TERM-099](../../record/terms.d/TERM-099.md), Active, 25 rest on it: self-formation [complements [TERM-100](../../record/terms.d/TERM-100.md); draws_on [THEORY-1746](../../record/theory.d/THEORY-1746.md); refines [TERM-023](../../record/terms.d/TERM-023.md)]
 - [TERM-050](../../record/terms.d/TERM-050.md), Active, 17 rest on it: intrapersonal synchronization [complements [TERM-061](../../record/terms.d/TERM-061.md); draws_on [THEORY-062](../../record/theory.d/THEORY-062.md), [THEORY-067](../../record/theory.d/THEORY-067.md), [THEORY-070](../../record/theory.d/THEORY-070.md)]
 - [TERM-061](../../record/terms.d/TERM-061.md), Active, 10 rest on it: practical synchronization [complements [TERM-050](../../record/terms.d/TERM-050.md)]
 - [TERM-193](../../record/terms.d/TERM-193.md), Active, 8 rest on it: affective capture (also: organizational-affect)
@@ -899,9 +901,9 @@ lines.
 
 ### CASE
 
-- [CASE-181](../../record/cases.d/CASE-181.md), Active, 195 rest on it: Frankfurt's unwilling addict
-- [CASE-112](../../record/cases.d/CASE-112.md), Active, 117 rest on it: Bistable authority with a tilt [illustrates [CLAIM-122](../../record/claims.d/CLAIM-122.md); draws_on [THEORY-029](../../record/theory.d/THEORY-029.md)]
-- [CASE-036](../../record/cases.d/CASE-036.md), Active, 115 rest on it: Self-sustaining Northstar emergency governance [illustrates [CLAIM-025](../../record/claims.d/CLAIM-025.md)]
+- [CASE-181](../../record/cases.d/CASE-181.md), Active, 197 rest on it: Frankfurt's unwilling addict
+- [CASE-112](../../record/cases.d/CASE-112.md), Active, 119 rest on it: Bistable authority with a tilt [illustrates [CLAIM-122](../../record/claims.d/CLAIM-122.md); draws_on [THEORY-029](../../record/theory.d/THEORY-029.md)]
+- [CASE-036](../../record/cases.d/CASE-036.md), Active, 117 rest on it: Self-sustaining Northstar emergency governance [illustrates [CLAIM-025](../../record/claims.d/CLAIM-025.md)]
 - [CASE-116](../../record/cases.d/CASE-116.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 53 rest on it: Slow register, regeneration, archive [bears_on [QUESTION-440](../../record/questions.d/QUESTION-440.md)] (also: distributed-agency)
 - [CASE-138](../../record/cases.d/CASE-138.md), Active, 14 rest on it: Challenger to Columbia (also: distributed-agency, organization-of-perspective, self-correction)
 - [CASE-003](../../record/cases.d/CASE-003.md), Active, 11 rest on it: Northstar-A and Northstar-B
@@ -948,6 +950,7 @@ lines.
 - [CASE-195](../../record/cases.d/CASE-195.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Four organizations crossing leverage and culture [bears_on [QUESTION-372](../../record/questions.d/QUESTION-372.md)] (also: distributed-agency)
 - [CASE-250](../../record/cases.d/CASE-250.md), Proposed, 0 rest on it: Engagement design against users' commitments [illustrates [CLAIM-404](../../record/claims.d/CLAIM-404.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)] (also: distributed-agency, gamed-evaluators)
 - [CASE-485](../../record/cases.d/CASE-485.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: The conscious host [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md), [QUESTION-455](../../record/questions.d/QUESTION-455.md); draws_on [THEORY-1118](../../record/theory.d/THEORY-1118.md)] (also: distributed-agency)
+- [CASE-499](../../record/cases.d/CASE-499.md), Proposed, 0 rest on it: Pre-registration: allocation and governing organization crossed (also: distributed-agency, gamed-evaluators)
 
 ### ARG
 
@@ -1049,6 +1052,8 @@ lines.
 - [LEAD-435](../../record/leads.d/LEAD-435.md), Open, 0 rest on it: Compare attention with actual investigative follow-up across institutions with different continuity mechanisms, separating interruption from resumption and correction [advances [CLAIM-1893](../../record/claims.d/CLAIM-1893.md)] (also: distributed-agency)
 - [LEAD-441](../../record/leads.d/LEAD-441.md), Open, 0 rest on it: Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops [advances [CLAIM-541](../../record/claims.d/CLAIM-541.md)]
 - [LEAD-453](../../record/leads.d/LEAD-453.md), Open, 0 rest on it: Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command [advances [CLAIM-465](../../record/claims.d/CLAIM-465.md)]
+- [LEAD-478](../../record/leads.d/LEAD-478.md), Open, 0 rest on it: Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant's nervous tissue is intact and its last climb an adaptation of the fungus [advances [CLAIM-660](../../record/claims.d/CLAIM-660.md), [QUESTION-455](../../record/questions.d/QUESTION-455.md), [THEORY-1716](../../record/theory.d/THEORY-1716.md)] (also: distributed-agency)
+- [LEAD-495](../../record/leads.d/LEAD-495.md), Open, 0 rest on it: Read Fulda, Parise and Dawkins on the manipulated host, for in what sense a parasite sets the ends its host's own machinery pursues [advances [CLAIM-660](../../record/claims.d/CLAIM-660.md), [CLAIM-661](../../record/claims.d/CLAIM-661.md), [QUESTION-455](../../record/questions.d/QUESTION-455.md), [THEORY-582](../../record/theory.d/THEORY-582.md)] (also: distributed-agency)
 - [LEAD-089](../../record/leads.d/LEAD-089.md), Done, 0 rest on it: Model Northstar with control and metacontrol mechanisms alone and then with a will-organization over them, price the difference, and set planning, control and institutional theory beside the account [advances [CLAIM-024](../../record/claims.d/CLAIM-024.md), [CLAIM-487](../../record/claims.d/CLAIM-487.md), [QUESTION-056](../../record/questions.d/QUESTION-056.md)] (also: distributed-agency)
 - [LEAD-200](../../record/leads.d/LEAD-200.md), Done, 0 rest on it: Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie's account of will to the time geometry of a hierarchy [advances [THEORY-1117](../../record/theory.d/THEORY-1117.md)] (also: formal-apparatus)
 

@@ -35,7 +35,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 14 rest on it, interpretive
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 16 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -70,7 +70,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis), 14 rest on it: A discrepancy occasions self-formation
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis), 16 rest on it: A discrepancy occasions self-formation
 - [CLAIM-1627](../../record/claims.d/CLAIM-1627.md), Active (interpretive, thesis), 0 rest on it: A cycle class is an individuated obstruction while its offsets persist
 
 ## Retired, bearing on members

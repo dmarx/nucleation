@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 337 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 345 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -266,6 +266,20 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-302](../record/arguments.d/ARG-302.md) — From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object *(Proposed, generalization)*
 - [CLAIM-1971](../record/claims.d/CLAIM-1971.md) — A history of coupling can constitute present experience, not only produce it *(Proposed, counter)*
   - [ARG-291](../record/arguments.d/ARG-291.md) — Kirchhoff and Kiverstein's neural-duplicate twins, as evidence, show that a history of coupling can constitute present experience, not only produce it *(Rejected, evidence)*
+- [CLAIM-1992](../record/claims.d/CLAIM-1992.md) — Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss *(Proposed, thesis)*
+  - [ARG-320](../record/arguments.d/ARG-320.md) — Rolston's and Wienhues's readings, with the survey's map, as sources, ground extinction as a distinct but defeasible wrong *(Proposed, source)*
+  - [ARG-322](../record/arguments.d/ARG-322.md) — Smith's account of a species' flourishing as a real historical individual, as Donhauser reports it, as a source, gives the thesis an argued route to a species' own value and to its defeasibility, though not yet one the record can hold *(Proposed, source)*
+- [CLAIM-1993](../record/claims.d/CLAIM-1993.md) — Extinction differs from killing every member of a species only in its consequences *(Proposed, counter)*
+  - [ARG-319](../record/arguments.d/ARG-319.md) — Pugh's objection to holistic moral status and the survey's map, as sources, ground the denial that extinction differs from killing every member except in its consequences *(Proposed, source)*
+  - [ARG-321](../record/arguments.d/ARG-321.md) — Sandler's denials that species have inherent worth or natural historical value, from his book's Conclusion and his article's reasons, as sources, support the counter that extinction differs from killing every member only in its consequences *(Proposed, source)*
+- [CLAIM-1994](../record/claims.d/CLAIM-1994.md) — Harm no one chose and no one could have chosen otherwise is a harm, not an evil *(Proposed, counter)*
+  - [ARG-323](../record/arguments.d/ARG-323.md) — Darwin's difficulty for design, Schopenhauer's relative good and Nagasawa's pessimist, as sources, support the counter that agentless harm is no evil, more weakly than it reads them *(Proposed, source)*
+- [CLAIM-1996](../record/claims.d/CLAIM-1996.md) — Under Birch's framework, the parasitized caterpillar and the parasitoid larva are investigation priorities and the adult wasp a sentience candidate, and precaution binds only harm people cause *(Proposed, thesis)*
+  - [ARG-326](../record/arguments.d/ARG-326.md) — Birch's Proposal 18 and his scope of precaution, as a source, place the parasitized caterpillar below candidacy and leave wild parasitism outside his framework's duties *(Proposed, source)*
+- [CLAIM-1997](../record/claims.d/CLAIM-1997.md) — In wild nature the readings rank the system and the species above the individual's pain, and leave no level privileged only across the line between nature and culture *(Proposed, thesis)*
+  - [ARG-324](../record/arguments.d/ARG-324.md) — Rolston's Yellowstone cases, generalized with Leopold's land community, rank the system and species above individual pain in the wild, though the cases are one author's and the ranking his premise *(Proposed, generalization)*
+- [CLAIM-1998](../record/claims.d/CLAIM-1998.md) — Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong *(Proposed, thesis)*
+  - [ARG-325](../record/arguments.d/ARG-325.md) — Nagasawa's two senses of evil, Schopenhauer's and Rolston's agentless nature, as sources, support calling built-in harm an evil without a wrong, short of showing pain bad apart from any will *(Proposed, source)*
 - [CLAIM-202](../record/claims.d/CLAIM-202.md) — Context-indexed profile beats static pragmatics *(Proposed, thesis)*
   - [ARG-031](../record/arguments.d/ARG-031.md) — Discriminating study → indexed profile wins *(Rejected, evidence)*
     - [CLAIM-205](../record/claims.d/CLAIM-205.md) — Nida, Nord and Gutt need not fix one context *(Active, counter)*

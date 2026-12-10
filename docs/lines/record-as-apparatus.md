@@ -20,7 +20,7 @@ what an apparatus of record-keeping makes determinate and how its grammar is fix
 | CASE | 17 | 10 | 0 | 0 | 27 |
 | ARG | 0 | 19 | 5 | 0 | 24 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 56 | 0 | 0 | 0 | 56 |
+| LEAD | 56 | 0 | 0 | 1 | 57 |
 
 ## Open questions
 
@@ -565,7 +565,6 @@ lines.
 - [LEAD-140](../../record/leads.d/LEAD-140.md), Open, 0 rest on it: Compare an earlier and a later improver of a record-keeping collective from the same fresh state at the same budget, then damage its diagnostic machinery [advances [QUESTION-457](../../record/questions.d/QUESTION-457.md)] (also: distributed-agency)
 - [LEAD-155](../../record/leads.d/LEAD-155.md), Open, 0 rest on it: File one corpus under two apparatuses and test whether the change of apparatus changes later inquiry beyond visualization [advances [CLAIM-472](../../record/claims.d/CLAIM-472.md), [CLAIM-476](../../record/claims.d/CLAIM-476.md)] (also: distributed-agency)
 - [LEAD-193](../../record/leads.d/LEAD-193.md), Open, 0 rest on it: Run the study of investigators starting from an equilibrium-only schema on a synthetic oscillatory system, with three regimes on the same benchmarks [advances [CLAIM-470](../../record/claims.d/CLAIM-470.md)]
-- [LEAD-199](../../record/leads.d/LEAD-199.md), Open, 0 rest on it: Count, from the record's git history, how often each claim takes a substantive revision before and after its first inbound rests_on or grounds edge, to see whether entries settle as relations accrue [advances [CLAIM-768](../../record/claims.d/CLAIM-768.md), [CLAIM-778](../../record/claims.d/CLAIM-778.md)] (also: nucleating-argument)
 - [LEAD-201](../../record/leads.d/LEAD-201.md), Open, 0 rest on it: Measure how much of the owner's originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record's conventions [advances [CLAIM-768](../../record/claims.d/CLAIM-768.md), [CLAIM-772](../../record/claims.d/CLAIM-772.md), [CLAIM-778](../../record/claims.d/CLAIM-778.md)] (also: nucleating-argument)
 - [LEAD-206](../../record/leads.d/LEAD-206.md), Open, 0 rest on it: Have a human second coder recode the decision census's random sample of 30 decisions against its fixed codebook, and report agreement with the first coding field by field, to test whether the census's reliability survives a coder who is not an instance of the same model [advances [CLAIM-791](../../record/claims.d/CLAIM-791.md), [CLAIM-792](../../record/claims.d/CLAIM-792.md), [CLAIM-794](../../record/claims.d/CLAIM-794.md)] (also: records-of-inquiry)
 - [LEAD-213](../../record/leads.d/LEAD-213.md), Open, 0 rest on it: Judge retention and drift by triangulating three probe families, a mechanical retention measure, blind model raters and the owner on a subsample, and count a finding only where they agree [advances [CLAIM-768](../../record/claims.d/CLAIM-768.md), [CLAIM-772](../../record/claims.d/CLAIM-772.md), [CLAIM-778](../../record/claims.d/CLAIM-778.md)] (also: nucleating-argument)
@@ -610,6 +609,8 @@ lines.
 - [LEAD-390](../../record/leads.d/LEAD-390.md), Open, 0 rest on it: Settle whether an executive summary is an entry or a presentation of a synthesis, and fit the status vocabularies the argument schemes borrow [advances [QUESTION-579](../../record/questions.d/QUESTION-579.md)]
 - [LEAD-391](../../record/leads.d/LEAD-391.md), Open, 0 rest on it: Write up luria's coupling of schema change to a cited decision as a bounded paper, against ontology and metamodel evolution [advances [QUESTION-458](../../record/questions.d/QUESTION-458.md)]
 - [LEAD-397](../../record/leads.d/LEAD-397.md), Open, 0 rest on it: Promote the works and lines vocabularies to WORK and LINE schemes, keeping their pages, chains and slugs [advances [CLAIM-1834](../../record/claims.d/CLAIM-1834.md), [QUESTION-579](../../record/questions.d/QUESTION-579.md)]
+- [LEAD-471](../../record/leads.d/LEAD-471.md), Open, 0 rest on it: Read Rothe, Lake and Gureckis on question asking, with Markant et al. and Coenen et al., for whether formulating a question is a bound of its own beside answering it [advances [CLAIM-475](../../record/claims.d/CLAIM-475.md), [TERM-092](../../record/terms.d/TERM-092.md)] (also: learning-and-inquiry)
+- [LEAD-199](../../record/leads.d/LEAD-199.md), Done, 0 rest on it: Count, from the record's git history, how often each claim takes a substantive revision before and after its first inbound rests_on or grounds edge, to see whether entries settle as relations accrue [advances [CLAIM-768](../../record/claims.d/CLAIM-768.md), [CLAIM-778](../../record/claims.d/CLAIM-778.md)] (also: nucleating-argument)
 
 ## Existing accounts
 

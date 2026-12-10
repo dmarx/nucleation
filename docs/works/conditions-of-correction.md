@@ -43,8 +43,8 @@ luria's pending report counts.
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 33 rest on it, demonstrated
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 14 rest on it, interpretive
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 35 rest on it, demonstrated
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 16 rest on it, interpretive
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
 - [CLAIM-297](../../record/claims.d/CLAIM-297.md) — Authority feedback amplifies early advantage *(Active)*: 12 rest on it, interpretive
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 7 rest on it, interpretive
@@ -97,8 +97,8 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
+- [CLAIM-300](../../record/claims.d/CLAIM-300.md): 0 relation(s) inside, 9 outside; also on formal-apparatus, records-of-inquiry: Sufficiency voids history until it lapses
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md): 0 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
-- [CLAIM-300](../../record/claims.d/CLAIM-300.md): 0 relation(s) inside, 8 outside; also on formal-apparatus, records-of-inquiry: Sufficiency voids history until it lapses
 - [CLAIM-1906](../../record/claims.d/CLAIM-1906.md): 1 relation(s) inside, 4 outside; also on distributed-agency, self-correction, rightful-power: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability
 
 ## All members
@@ -113,8 +113,8 @@ lines.
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); complements [CLAIM-532](../../record/claims.d/CLAIM-532.md)]
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 56 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 33 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis), 14 rest on it: A discrepancy occasions self-formation [rests_on [CLAIM-535](../../record/claims.d/CLAIM-535.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md)]
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 35 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis), 16 rest on it: A discrepancy occasions self-formation [rests_on [CLAIM-535](../../record/claims.d/CLAIM-535.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
 - [CLAIM-297](../../record/claims.d/CLAIM-297.md), Active (interpretive, thesis), 12 rest on it: Authority feedback amplifies early advantage [complements [CLAIM-466](../../record/claims.d/CLAIM-466.md)]
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 7 rest on it: Five separable stages of epistemic inclusion [grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]

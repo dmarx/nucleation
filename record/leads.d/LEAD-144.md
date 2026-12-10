@@ -28,7 +28,7 @@ advances:
 operationalized_in:
 - CASE-165
 - CASE-337
-- CASE-tmphll8a
+- CASE-498
 summary: >-
   The question states that recovery under the model's own prior is not
   enough. Named in [QUESTION-276](../questions.d/QUESTION-276.md). Filed by the backlog audit of 2026-11-19.
@@ -88,11 +88,11 @@ In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A15 §8
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-tmphll8a ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
+<!-- inactive-ok-block: CASE-498 ADR-195 — new; the pre-registration and the decision it applies -->
 The joint state-space arm run on this date (pull request
 dmarx/nucleation#1083, not yet merged) was fitted to worlds its own model
 generated, and no world held a perspective realized by its members. Its
-pre-registration for the next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmphll8a](../cases.d/CASE-tmphll8a.md). It
+pre-registration for the next run, under [ADR-195](../decisions.d/ADR-195.md), is [CASE-498](../cases.d/CASE-498.md). It
 adds a realized-perspective world, generates every world by mechanisms none of
 the fitted models shares, and fixes the interventions that tell a realized
 perspective from a shared driver. The owner reviews it before the run. Status

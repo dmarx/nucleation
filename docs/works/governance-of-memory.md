@@ -54,7 +54,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-1639](../../record/claims.d/CLAIM-1639.md): 0 relation(s) inside, 13 outside; also on record-as-apparatus, learning-and-inquiry: A memory schema can be operationally adequate and developmentally inadequate
+- [CLAIM-1639](../../record/claims.d/CLAIM-1639.md): 0 relation(s) inside, 14 outside; also on record-as-apparatus, learning-and-inquiry: A memory schema can be operationally adequate and developmentally inadequate
 
 ## All members
 

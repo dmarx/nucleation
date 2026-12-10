@@ -489,7 +489,7 @@ The account of the distributed-agency line, over the accounts of its ten parts: 
 | component | kind | its status | what it holds |
 |---|---|---|---|
 | [QUESTION-035](../record/questions.d/QUESTION-035.md) | QUESTION | Open | Relative to a stated target, when is a combined form one system, where does its boundary lie, and how long does it last? |
-| [CLAIM-157](../record/claims.d/CLAIM-157.md) | CLAIM | Proposed | A combined form is a gap-isolated block |
+| [CLAIM-157](../record/claims.d/CLAIM-157.md) | CLAIM | Superseded | A combined form is a gap-isolated block |
 | [CLAIM-154](../record/claims.d/CLAIM-154.md) | CLAIM | Active | Reify when effect-to-noise beats Occam cost |
 | [CLAIM-164](../record/claims.d/CLAIM-164.md) | CLAIM | Active | A spectral gap fixes a subspace, not a vector |
 | [CLAIM-152](../record/claims.d/CLAIM-152.md) | CLAIM | Active | Sufficiency-based boundaries are target-relative |
@@ -4798,3 +4798,4 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 
 - Inherited trauma
 - Hyperbolic codes
+- Harmful species, natural evil and eradication

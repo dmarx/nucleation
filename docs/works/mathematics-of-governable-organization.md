@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 86 rest on it, demonstrated
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 88 rest on it, demonstrated
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -66,7 +66,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 86 rest on it: Judgment preserved iff constant on fibres
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 88 rest on it: Judgment preserved iff constant on fibres
 - [CLAIM-1627](../../record/claims.d/CLAIM-1627.md), Active (interpretive, thesis), 0 rest on it: A cycle class is an individuated obstruction while its offsets persist
 
 ## Retired, bearing on members

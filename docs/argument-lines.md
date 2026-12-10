@@ -773,6 +773,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
             - [CLAIM-1168](../record/claims.d/CLAIM-1168.md) — Regenerated variables defeat the structural answer *(Proposed)* — also rests on CLAIM-1172, CLAIM-165, CLAIM-327
               - [CLAIM-1126](../record/claims.d/CLAIM-1126.md) — Integration is a variable addressed as the whole's *(Proposed)* — also rests on CLAIM-327
                 - [CLAIM-1045](../record/claims.d/CLAIM-1045.md) — Migration leaves no plurality–ecosystem divide *(Proposed)* — also rests on CLAIM-1172, CLAIM-327
+            - [CLAIM-1999](../record/claims.d/CLAIM-1999.md) — A gap-isolated block is not sufficient for a combined form *(Proposed)* — also rests on CLAIM-414
+            - [CLAIM-2000](../record/claims.d/CLAIM-2000.md) — Relative separation on realized interaction is necessary for a combined form *(Proposed)* — also rests on CLAIM-414
           - [CLAIM-1228](../record/claims.d/CLAIM-1228.md) — Inquiry, representation and governance form a loop *(Proposed)* — also rests on CLAIM-469, CLAIM-470, CLAIM-523, CLAIM-535
           - [CLAIM-1229](../record/claims.d/CLAIM-1229.md) — Reward capacity for inquiry, not accumulation *(Proposed)* — also rests on CLAIM-1223, CLAIM-475
           - [CLAIM-1236](../record/claims.d/CLAIM-1236.md) — Reflexive self-governance can be seeded *(Active)* — also rests on CLAIM-1218, CLAIM-424, CLAIM-545
@@ -1111,7 +1113,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1517](../record/claims.d/CLAIM-1517.md) — A feed's coverage is its sampling rate over its arrival rate, so a better-connected position can see less of what reaches it *(Proposed)*
     - [CLAIM-1505](../record/claims.d/CLAIM-1505.md) — Influence is content-relative and set by a propagation matrix, not by consumption or resharing volume *(Proposed)* — also rests on CLAIM-272
 - [CLAIM-152](../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*
-  - [CLAIM-157](../record/claims.d/CLAIM-157.md) — A combined form is a gap-isolated block *(Proposed)* — also rests on CLAIM-154, CLAIM-164
+  - [CLAIM-157](../record/claims.d/CLAIM-157.md) — A combined form is a gap-isolated block *(Superseded)* — also rests on CLAIM-154, CLAIM-164
     - [CLAIM-1153](../record/claims.d/CLAIM-1153.md) — Pseudo-self or ecosystem is regime-relative *(Proposed)*
     - [CLAIM-174](../record/claims.d/CLAIM-174.md) — Three tests for agency, a fourth for will *(Proposed)* — also rests on CLAIM-154
       - [CLAIM-367](../record/claims.d/CLAIM-367.md) — Training regulation belongs to the unit governed *(Proposed)* — also rests on CLAIM-027, CLAIM-152, CLAIM-170

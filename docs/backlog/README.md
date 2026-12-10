@@ -10,46 +10,46 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## Delegable to an agent
 
-282 Open leads an agent could carry out alone. The most pressing:
+264 Open leads an agent could carry out alone. The most pressing:
 
 | priority | urgency | method | lead |
 |---|---|---|---|
+| 10 | high | reading | [LEAD-472](../../record/leads.d/LEAD-472.md): Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable |
+| 10 | high | reading | [LEAD-478](../../record/leads.d/LEAD-478.md): Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant's nervous tissue is intact and its last climb an adaptation of the fungus |
+| 10 | high | reading | [LEAD-485](../../record/leads.d/LEAD-485.md): Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay |
 | 10 |  | formal | [LEAD-252](../../record/leads.d/LEAD-252.md): Recompute, in a session other than the filer's, the demonstrated claims and executed studies the manuscript governance-of-becoming leans on that only their filers have checked, from their kept scripts where there are scripts and from their stated derivations where there are none, recording each result on its entry |
 | 10 |  | conceptual | [LEAD-382](../../record/leads.d/LEAD-382.md): Construct cases that tell apart the grounds on which reliance could make conduct owed: knowing inducement, reasonableness, control of what the reliance needs, and vulnerability |
 | 10 |  | conceptual | [LEAD-385](../../record/leads.d/LEAD-385.md): Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation |
 | 10 |  | reading | [LEAD-395](../../record/leads.d/LEAD-395.md): Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance |
+| 12 | high | reading | [LEAD-464](../../record/leads.d/LEAD-464.md): Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion |
 | 15 | high | empirical | [LEAD-140](../../record/leads.d/LEAD-140.md): Compare an earlier and a later improver of a record-keeping collective from the same fresh state at the same budget, then damage its diagnostic machinery |
 | 15 | medium | empirical | [LEAD-193](../../record/leads.d/LEAD-193.md): Run the study of investigators starting from an equilibrium-only schema on a synthetic oscillatory system, with three regimes on the same benchmarks |
 | 20 | medium | empirical, operationalization | [LEAD-377](../../record/leads.d/LEAD-377.md): Adapt the matched-cause design of CausalTrustBench to the governed schema adaptation study |
+| 20 | medium | reading | [LEAD-489](../../record/leads.d/LEAD-489.md): Read Demaine, Iacono and Langerman on retroactive data structures, with Chen et al., Chung et al., Kaplan et al. and Naor and Teague, for what revising a past costs beyond correcting the present |
 | 25 | high | empirical | [LEAD-085](../../record/leads.d/LEAD-085.md): Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks |
 | 25 | medium | historical, empirical | [LEAD-312](../../record/leads.d/LEAD-312.md): Measure the owner's own noticing of misfits over time against the share noticed by procedures |
-| 25 |  | formal | [LEAD-249](../../record/leads.d/LEAD-249.md): Model a second realizer with the Northstar construction's variables, a person such as the reluctant writer, whose relations of precedence, jurisdiction, suspension and override decide which regime becomes effective, and price it against the best model of that realizer's own field by the same log-evidence test |
-| 25 |  | conceptual, formal | [LEAD-376](../../record/leads.d/LEAD-376.md): Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact |
-| 25 |  | reading | [LEAD-386](../../record/leads.d/LEAD-386.md): Test the argument for justificatory stewardship against the literature on professional ethics, epistemic dependence, collective responsibility, maintenance and repair |
-| 25 |  | publication, formal | [LEAD-394](../../record/leads.d/LEAD-394.md): Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run |
-| 30 | high | empirical | [LEAD-077](../../record/leads.d/LEAD-077.md): Run audited governance against a contextual router, given the same audit delay and cost, after expertise reverses and in the arms where a router could lose |
-| 30 | medium | formal, empirical | [LEAD-350](../../record/leads.d/LEAD-350.md): Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria |
+| 25 | medium | reading | [LEAD-482](../../record/leads.d/LEAD-482.md): Read Hart, Shleifer and Vishny with Dorfman and Harel, Crewe, Cordelli and Burkhardt for whether privatization's harm lies beyond what its measured performance shows |
 
 ## [Reading](reading.md)
 
-138 Open leads. The most pressing:
+158 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
+| 10 | high | [LEAD-472](../../record/leads.d/LEAD-472.md): Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable |
+| 10 | high | [LEAD-478](../../record/leads.d/LEAD-478.md): Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant's nervous tissue is intact and its last climb an adaptation of the fungus |
+| 10 | high | [LEAD-485](../../record/leads.d/LEAD-485.md): Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay |
 | 10 |  | [LEAD-395](../../record/leads.d/LEAD-395.md): Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance |
-| 25 |  | [LEAD-386](../../record/leads.d/LEAD-386.md): Test the argument for justificatory stewardship against the literature on professional ethics, epistemic dependence, collective responsibility, maintenance and repair |
-| 30 |  | [LEAD-343](../../record/leads.d/LEAD-343.md): Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization |
-| 50 | high | [LEAD-025](../../record/leads.d/LEAD-025.md): Read the transient-support line's primaries and find episodes in which support was withdrawn |
-| 50 | high | [LEAD-046](../../record/leads.d/LEAD-046.md): Settle the residue of the intention-based rival for teasing and reproach: read the intention-based line and run the elicited test the sounding case names, holding intention fixed and varying the audience's standing |
-| 50 | high | [LEAD-047](../../record/leads.d/LEAD-047.md): Find a study that measures a defensive process's authority apart from threat belief, intervening on its authority or evidence access while the represented threat stays fixed |
-| 50 | high | [LEAD-054](../../record/leads.d/LEAD-054.md): Settle where flow's affect lies: in-episode reports of flow, and a measure that separates intrinsic pleasantness from goal-conduciveness valence |
-| 50 | high | [LEAD-058](../../record/leads.d/LEAD-058.md): Run HiddenBench hidden-profile tasks under conversation, the published structured protocol and a governed record, tracing each clue through admission, interpretation, credit and use |
-| 50 | high | [LEAD-062](../../record/leads.d/LEAD-062.md): Find or design a study that measures the self's extent apart from caring and tests whether concern for future people and for one's legacy follows it, including legacy priming where no one will know |
-| 50 | high | [LEAD-070](../../record/leads.d/LEAD-070.md): Find where the effort that positive affect frees goes, measured against an ordering that participants' own conflicts reveal, reading Carver first-hand |
+| 12 | high | [LEAD-464](../../record/leads.d/LEAD-464.md): Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion |
+| 15 | high | [LEAD-477](../../record/leads.d/LEAD-477.md): Read Vrousalis, van Donselaar, Wertheimer and Sample on exploitation, for the standard the record's term must declare and whether exploitation persists within mutual benefit |
+| 15 | high | [LEAD-488](../../record/leads.d/LEAD-488.md): Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead |
+| 15 | high | [LEAD-498](../../record/leads.d/LEAD-498.md): Read Darwin's letter to Gray, Nagasawa, Schopenhauer and Gould for whether parasitoidism is an evil or nature is nonmoral, and Leopold, Rolston, Wille and Birch for the level at which its harm is reckoned and whose suffering counts |
+| 20 | high | [LEAD-475](../../record/leads.d/LEAD-475.md): Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on |
+| 20 | medium | [LEAD-473](../../record/leads.d/LEAD-473.md): Read Serres's The Parasite, with Watkin, Burton and Tam, Thomson and Mill, for whether exploitation that is a condition of the exploiter's existence changes the verdict on it |
 
 ## [Conceptual](conceptual.md)
 
-48 Open leads. The most pressing:
+46 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -66,7 +66,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Formal](formal.md)
 
-124 Open leads. The most pressing:
+104 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -76,14 +76,14 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 25 |  | [LEAD-394](../../record/leads.d/LEAD-394.md): Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run |
 | 30 | medium | [LEAD-350](../../record/leads.d/LEAD-350.md): Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria |
 | 40 |  | [LEAD-378](../../record/leads.d/LEAD-378.md): State the operational and developmental adequacy of a memory schema as a standalone conditional result |
-| 50 | high | [LEAD-015](../../record/leads.d/LEAD-015.md): Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators |
 | 50 | high | [LEAD-029](../../record/leads.d/LEAD-029.md): Derive a prediction that follows from the shared organizational variables and not from phenomenon-specific or central-executive models, and a joint prediction of two lines through the mapping |
 | 50 | high | [LEAD-037](../../record/leads.d/LEAD-037.md): Measure the dancing couple: is the pair a gap-isolated block during the dance and not after it, with direction, compensation and the time-lagged form of the block criterion |
 | 50 | high | [LEAD-045](../../record/leads.d/LEAD-045.md): Separate the mechanisms that set acquisition order and timing by training the same unequal-frequency skills under gradient descent and under sign descent |
+| 50 | high | [LEAD-081](../../record/leads.d/LEAD-081.md): Run the discriminating experiment on governance-induced frustration: intervene on the allocation of influence while search and information stay fixed, with declared demands and a feasible-update oracle |
 
 ## [Empirical](empirical.md)
 
-240 Open leads. The most pressing:
+229 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -100,7 +100,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Historical](historical.md)
 
-40 Open leads. The most pressing:
+39 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -108,16 +108,16 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 50 | high | [LEAD-025](../../record/leads.d/LEAD-025.md): Read the transient-support line's primaries and find episodes in which support was withdrawn |
 | 50 | high | [LEAD-068](../../record/leads.d/LEAD-068.md): Compare two arrangements whose overseer has the same authority and resources and that differ only in how fast the acting institution can act |
 | 50 | high | [LEAD-295](../../record/leads.d/LEAD-295.md): Compare retention policies on a frozen snapshot of the record: complete corpus, standing-filtered retrieval, availability tiers, tiers with condensation and aggressive removal, on tasks drawn from the record's own work, with a historical replay |
-| 50 | medium | [LEAD-036](../../record/leads.d/LEAD-036.md): Model or trace the loop by which activity-based funding erodes rarely used capability, against a control that decouples maintenance funding from observed activity |
 | 50 | medium | [LEAD-044](../../record/leads.d/LEAD-044.md): Compare equal-budget interventions at different locations in an organization's constraint structure |
 | 50 | medium | [LEAD-099](../../record/leads.d/LEAD-099.md): Find out whether the league, the club or its supporters count the 2005 Washington Nationals as the original Senators' continuation |
 | 50 | medium | [LEAD-101](../../record/leads.d/LEAD-101.md): Test whether corporations changed only by sanction keep weighing others' harms once the sanction is lifted, with reputation and benefit held fixed |
 | 50 | medium | [LEAD-129](../../record/leads.d/LEAD-129.md): Compare institutions with and without effective means to revise their governing standards, matched on resources and independence of evidence |
 | 50 | medium | [LEAD-151](../../record/leads.d/LEAD-151.md): Test whether protective authority declines when an independently measured threat declines, in documented emergency regimes |
+| 50 | medium | [LEAD-153](../../record/leads.d/LEAD-153.md): Compare two theatrical organizations with similar artistic outputs and different labour arrangements, to tell exploitation from dependence and from domination |
 
 ## [Operationalization](operationalization.md)
 
-55 Open leads. The most pressing:
+54 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -127,10 +127,10 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 50 | high | [LEAD-235](../../record/leads.d/LEAD-235.md): Review for promotion the Proposed entries the record functionally treats as held, found from executed studies that reproduce, demonstrated claims whose premises are held, terms in settled use and entries that Active entries and manuscripts rely on, with reliance as a reason to review and never as warrant |
 | 50 | medium | [LEAD-017](../../record/leads.d/LEAD-017.md): Extend the synthetic separation with three organizations of matched behaviour and different endorsement relations, measuring registration apart from the experimenter's setting |
 | 50 | medium | [LEAD-087](../../record/leads.d/LEAD-087.md): Run the study of perspective without collective agency, after saying in advance what distinguishes a shared perspective from correlated responses |
-| 50 | medium | [LEAD-103](../../record/leads.d/LEAD-103.md): State the operational equivalences among renderings a pragmatic experiment assumes and derive the noncontextual inequality they imply |
 | 50 | medium | [LEAD-136](../../record/leads.d/LEAD-136.md): Specify measures that separate aggregate, shared orientation, norm and corporate judgment in a real fanbase, with a test of a visible minority holding a stance the private majority rejects |
 | 50 | medium | [LEAD-174](../../record/leads.d/LEAD-174.md): Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift |
 | 50 | medium | [LEAD-201](../../record/leads.d/LEAD-201.md): Measure how much of the owner's originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record's conventions |
+| 50 | medium | [LEAD-204](../../record/leads.d/LEAD-204.md): From the record's exchange history, trace ideas restated across sessions before they were coded, to tell which kind of drift they show (saturating at the collaborators' framings, linear, or undirected), whether ideas further from those framings are lost sooner, and whether drift accrues per restatement or per unit of time |
 
 ## [Publication](publication.md)
 

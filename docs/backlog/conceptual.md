@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-48 Open leads.
+46 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -28,12 +28,10 @@ leads, not this page.*
 | 50 | medium | specified | agent | [LEAD-076](../../record/leads.d/LEAD-076.md): Separate structural frustration from operative thwarting in each direction, and run the self-protecting sentry in full with hidden state and evidence restriction | [QUESTION-131](../../record/questions.d/QUESTION-131.md), [CLAIM-446](../../record/claims.d/CLAIM-446.md), [CLAIM-443](../../record/claims.d/CLAIM-443.md), [CLAIM-445](../../record/claims.d/CLAIM-445.md) |
 | 50 | medium | idea | human | [LEAD-096](../../record/leads.d/LEAD-096.md): Give receivers a report task and a re-performance task on the same renderings, and classify the line's central cases as reports or re-performances | [CLAIM-212](../../record/claims.d/CLAIM-212.md), [CLAIM-258](../../record/claims.d/CLAIM-258.md) |
 | 50 | medium | idea | human | [LEAD-097](../../record/leads.d/LEAD-097.md): State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test | [CLAIM-614](../../record/claims.d/CLAIM-614.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md), [QUESTION-441](../../record/questions.d/QUESTION-441.md) |
-| 50 | medium | idea | agent | [LEAD-109](../../record/leads.d/LEAD-109.md): Settle whether a fixed level and target can have several self-consistent factorizations into agents | [CLAIM-168](../../record/claims.d/CLAIM-168.md), [CLAIM-170](../../record/claims.d/CLAIM-170.md), [CLAIM-174](../../record/claims.d/CLAIM-174.md) |
 | 50 | medium | idea | human | [LEAD-111](../../record/leads.d/LEAD-111.md): Construct the operational cover as a family of contexts with restriction maps, or give the operational notion its own name | [CLAIM-251](../../record/claims.d/CLAIM-251.md), [CLAIM-201](../../record/claims.d/CLAIM-201.md), [CLAIM-257](../../record/claims.d/CLAIM-257.md) |
 | 50 | medium | idea | human | [LEAD-148](../../record/leads.d/LEAD-148.md): Show whether action readiness with control precedence can be had without hedonic valence, reading Veit first-hand | [CLAIM-039](../../record/claims.d/CLAIM-039.md) |
 | 50 | medium | idea | human | [LEAD-163](../../record/leads.d/LEAD-163.md): Close the open slot in the admission case that would otherwise defeat its claim | [CLAIM-615](../../record/claims.d/CLAIM-615.md) |
 | 50 | medium | idea | human | [LEAD-164](../../record/leads.d/LEAD-164.md): Find a held case that checks a measured correspondence against evidence the measurement did not itself produce | [CLAIM-510](../../record/claims.d/CLAIM-510.md), [CLAIM-471](../../record/claims.d/CLAIM-471.md) |
-| 50 | medium | idea | agent | [LEAD-168](../../record/leads.d/LEAD-168.md): Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it | [QUESTION-278](../../record/questions.d/QUESTION-278.md), [QUESTION-279](../../record/questions.d/QUESTION-279.md) |
 | 50 | medium | idea | human | [LEAD-194](../../record/leads.d/LEAD-194.md): Resolve the tension between the claims on curation as revision and on admission | [CLAIM-266](../../record/claims.d/CLAIM-266.md), [CLAIM-517](../../record/claims.d/CLAIM-517.md) |
 | 50 | medium | idea | human | [LEAD-195](../../record/leads.d/LEAD-195.md): Rule on whether a symmetry or conservation law, or a possibility fact in Deutsch and Marletto's sense, counts as realizing a constraint | [CLAIM-477](../../record/claims.d/CLAIM-477.md), [QUESTION-284](../../record/questions.d/QUESTION-284.md) |
 | 50 | medium | idea | agent | [LEAD-237](../../record/leads.d/LEAD-237.md): Extend the stored-work cost model with a store that its own use updates, and test whether contract invocation needs new cost terms or only a richer state | [CLAIM-1319](../../record/claims.d/CLAIM-1319.md), [QUESTION-531](../../record/questions.d/QUESTION-531.md), [CLAIM-891](../../record/claims.d/CLAIM-891.md) |

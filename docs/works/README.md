@@ -20,7 +20,7 @@ name a work in `works:`. Edit those, not this page.*
 | [Capability, Restraint, and Relational Freedom](capability-restraint-relational-freedom.md) | 29 | 23 | 0 | none yet |
 | [The Cost Structure of Possibility](cost-structure-of-possibility.md) | 21 | 21 | 1 | none yet |
 | [Regulation as the Governance of Possibility](governance-of-possibility.md) | 188 | 164 | 2 | none yet |
-| [The Governance of Becoming](governance-of-becoming.md) | 431 | 364 | 22 | none yet |
+| [The Governance of Becoming](governance-of-becoming.md) | 430 | 364 | 22 | none yet |
 | [Representation, Legibility, Learning, and the Conditions of Correction](conditions-of-correction.md) | 14 | 13 | 0 | none yet |
 | [Nucleation as a Case Study in Applying Luria beyond Software Development](luria-beyond-software.md) | 7 | 7 | 0 | none yet |
 | [Hyperarticles, Editorial Feeds, and Scientific Publishing over Governed Research Records](hyperarticles.md) | 23 | 8 | 0 | none yet |

@@ -39,11 +39,11 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 155 rest on it, interpretive
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 157 rest on it, interpretive
 - [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 78 rest on it, demonstrated
 - [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 52 rest on it, interpretive
 - [CLAIM-287](../../record/claims.d/CLAIM-287.md) — Persistence is capacity to reinstate *(Active)*: 40 rest on it, interpretive
-- [CLAIM-284](../../record/claims.d/CLAIM-284.md) — A self governs the conditions of its persistence *(Active)*: 32 rest on it, interpretive
+- [CLAIM-284](../../record/claims.d/CLAIM-284.md) — A self governs the conditions of its persistence *(Active)*: 34 rest on it, interpretive
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 23 rest on it, interpretive
 - [CLAIM-275](../../record/claims.d/CLAIM-275.md) — Intervention can precede interpretation *(Active)*: 14 rest on it, interpretive
 - [CLAIM-280](../../record/claims.d/CLAIM-280.md) — Product and producer persist separately *(Active)*: 11 rest on it, interpretive
@@ -108,11 +108,11 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 155 rest on it: Claimed precedence is not granted authority
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 157 rest on it: Claimed precedence is not granted authority
 - [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 78 rest on it: Self-grant bans do not stop self-amplification [complements [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
 - [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 52 rest on it: Trust as a regularity of earned grants [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md); complements [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
 - [CLAIM-287](../../record/claims.d/CLAIM-287.md), Active (interpretive, thesis), 40 rest on it: Persistence is capacity to reinstate [complements [CLAIM-280](../../record/claims.d/CLAIM-280.md)]
-- [CLAIM-284](../../record/claims.d/CLAIM-284.md), Active (interpretive, thesis), 32 rest on it: A self governs the conditions of its persistence [grounds [THEORY-1119](../../record/theory.d/THEORY-1119.md); complements [CLAIM-286](../../record/claims.d/CLAIM-286.md)]
+- [CLAIM-284](../../record/claims.d/CLAIM-284.md), Active (interpretive, thesis), 34 rest on it: A self governs the conditions of its persistence [grounds [THEORY-1119](../../record/theory.d/THEORY-1119.md); complements [CLAIM-286](../../record/claims.d/CLAIM-286.md)]
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 23 rest on it: Constraints may not govern their own authority [complements [CLAIM-272](../../record/claims.d/CLAIM-272.md)]
 - [CLAIM-275](../../record/claims.d/CLAIM-275.md), Active (interpretive, thesis), 14 rest on it: Intervention can precede interpretation
 - [CLAIM-280](../../record/claims.d/CLAIM-280.md), Active (interpretive, thesis), 11 rest on it: Product and producer persist separately [grounds [THEORY-214](../../record/theory.d/THEORY-214.md), [THEORY-216](../../record/theory.d/THEORY-216.md); complements [CLAIM-273](../../record/claims.d/CLAIM-273.md), [CLAIM-287](../../record/claims.d/CLAIM-287.md)]

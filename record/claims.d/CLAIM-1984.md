@@ -99,7 +99,7 @@ consistent in the same way; the record files its question as
 
 ## Note of 2026-12-09: Wienhues on the innocent mosquito, a parallel
 
-Wienhues (2021), read in [NOTE-tmp8eh01](../notes.d/NOTE-tmp8eh01.md), treats a disease-vector mosquito
+Wienhues (2021), read in [NOTE-2543](../notes.d/NOTE-2543.md), treats a disease-vector mosquito
 as innocent and harmful at once, which is the separation this claim
 draws between innocence (blame) and harm (the state of affairs). She adds
 a case the claim does not consider: the mosquito "taken hostage" by the

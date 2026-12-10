@@ -19,7 +19,7 @@ when support that establishes or sustains a party can be withdrawn without its d
 | TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 8 | 6 | 0 | 0 | 14 |
 | ARG | 0 | 3 | 1 | 0 | 4 |
-| LEAD | 17 | 0 | 0 | 2 | 19 |
+| LEAD | 15 | 0 | 0 | 4 | 19 |
 
 ## Open questions
 
@@ -249,9 +249,9 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
+- [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 6 outside; also on dependence-and-domination: A provider can grow more valuable by utilization as its relation grows less empowering
 - [CLAIM-1195](../../record/claims.d/CLAIM-1195.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, readiness: Holding a nucleus costs decay times level
 - [CLAIM-1513](../../record/claims.d/CLAIM-1513.md): 1 relation(s) inside, 4 outside; also on organizational-affect: A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion
-- [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 4 outside; also on dependence-and-domination: A provider can grow more valuable by utilization as its relation grows less empowering
 - [CASE-449](../../record/cases.d/CASE-449.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: Two engineers, one automates
 - [QUESTION-504](../../record/questions.d/QUESTION-504.md): 0 relation(s) inside, 2 outside; also on will-organization, distributed-agency: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it?
 - [LEAD-260](../../record/leads.d/LEAD-260.md): 1 relation(s) inside, 2 outside; also on distributed-agency, pragmatic-transport: Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline
@@ -391,8 +391,6 @@ lines.
 
 - [LEAD-025](../../record/leads.d/LEAD-025.md), Open, 0 rest on it: Read the transient-support line's primaries and find episodes in which support was withdrawn [advances [CLAIM-597](../../record/claims.d/CLAIM-597.md), [CLAIM-600](../../record/claims.d/CLAIM-600.md), [CLAIM-602](../../record/claims.d/CLAIM-602.md), [CLAIM-603](../../record/claims.d/CLAIM-603.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [QUESTION-398](../../record/questions.d/QUESTION-398.md), [QUESTION-399](../../record/questions.d/QUESTION-399.md)] (also: distributed-agency)
 - [LEAD-055](../../record/leads.d/LEAD-055.md), Open, 0 rest on it: Build the common testbed of continuous fields (a kink, vortices, a nucleus making a diffusing mediator), beginning with a Dirac field coupled to the kink and the support withdrawn [advances [QUESTION-398](../../record/questions.d/QUESTION-398.md), [QUESTION-399](../../record/questions.d/QUESTION-399.md), [QUESTION-490](../../record/questions.d/QUESTION-490.md)] (also: distributed-agency)
-- [LEAD-093](../../record/leads.d/LEAD-093.md), Open, 0 rest on it: Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes [advances [QUESTION-399](../../record/questions.d/QUESTION-399.md)] (also: distributed-agency, pragmatic-transport)
-- [LEAD-095](../../record/leads.d/LEAD-095.md), Open, 0 rest on it: Build a small stochastic assembly model in which support can be withdrawn at chosen intermediate states and the nucleus's relations switched on as a state and as a rate modifier separately [advances [QUESTION-398](../../record/questions.d/QUESTION-398.md)] (also: realizability, nucleating-argument)
 - [LEAD-166](../../record/leads.d/LEAD-166.md), Open, 0 rest on it: Test dependency against division of labour by the capability trajectory under withdrawal, in a microbial co-culture whose supplied metabolite can be removed [advances [CLAIM-602](../../record/claims.d/CLAIM-602.md), [CLAIM-603](../../record/claims.d/CLAIM-603.md)] (also: distributed-agency, readiness)
 - [LEAD-197](../../record/leads.d/LEAD-197.md), Open, 0 rest on it: Run the assisted-learning study: learners matched on starting skill, practising under an assistant that does the hard step for them or one that does not [advances [CLAIM-605](../../record/claims.d/CLAIM-605.md), [CLAIM-673](../../record/claims.d/CLAIM-673.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [QUESTION-398](../../record/questions.d/QUESTION-398.md)]
 - [LEAD-241](../../record/leads.d/LEAD-241.md), Open, 0 rest on it: Put a claimant's runway and a capacity learned by doing in one model, so that the cost of contesting and the cost of exit move together as substitutive supply erodes the claimant's capacity [advances [CLAIM-1237](../../record/claims.d/CLAIM-1237.md), [CLAIM-605](../../record/claims.d/CLAIM-605.md)] (also: dependence-and-domination)
@@ -406,6 +404,8 @@ lines.
 - [LEAD-455](../../record/leads.d/LEAD-455.md), Open, 0 rest on it: Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings [advances [THEORY-1507](../../record/theory.d/THEORY-1507.md)]
 - [LEAD-460](../../record/leads.d/LEAD-460.md), Open, 0 rest on it: Read Azam, Devarajan and O'Connell's own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction [advances [THEORY-1483](../../record/theory.d/THEORY-1483.md)]
 - [LEAD-461](../../record/leads.d/LEAD-461.md), Open, 0 rest on it: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names [advances [THEORY-1548](../../record/theory.d/THEORY-1548.md)]
+- [LEAD-093](../../record/leads.d/LEAD-093.md), Done, 0 rest on it: Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes [advances [QUESTION-399](../../record/questions.d/QUESTION-399.md)] (also: distributed-agency, pragmatic-transport)
+- [LEAD-095](../../record/leads.d/LEAD-095.md), Done, 0 rest on it: Build a small stochastic assembly model in which support can be withdrawn at chosen intermediate states and the nucleus's relations switched on as a state and as a rate modifier separately [advances [QUESTION-398](../../record/questions.d/QUESTION-398.md)] (also: realizability, nucleating-argument)
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: dependence-and-domination, rightful-power)
 - [LEAD-171](../../record/leads.d/LEAD-171.md), Done, 0 rest on it: Write a threshold version of the crowding-out model [advances [CLAIM-602](../../record/claims.d/CLAIM-602.md)] (also: readiness)
 

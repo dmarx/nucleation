@@ -19,7 +19,7 @@ what could show that a system, organized, non-biological or without a cortex, ha
 | TERM | 2 | 1 | 0 | 0 | 3 |
 | CASE | 3 | 3 | 0 | 0 | 6 |
 | ARG | 0 | 2 | 1 | 0 | 3 |
-| LEAD | 4 | 0 | 0 | 0 | 4 |
+| LEAD | 3 | 0 | 0 | 1 | 4 |
 
 ## Open questions
 
@@ -43,9 +43,9 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 53 rest on it
-- [TERM-073](../../record/terms.d/TERM-073.md) — interpretation *(Active)*: 29 rest on it
-- [CASE-126](../../record/cases.d/CASE-126.md) — Represented, authorized and self-maintained *(Active)*: 28 rest on it
-- [CLAIM-414](../../record/claims.d/CLAIM-414.md) — Matched trajectories can hide efficacy *(Active)*: 27 rest on it, demonstrated
+- [TERM-073](../../record/terms.d/TERM-073.md) — interpretation *(Active)*: 31 rest on it
+- [CASE-126](../../record/cases.d/CASE-126.md) — Represented, authorized and self-maintained *(Active)*: 30 rest on it
+- [CLAIM-414](../../record/claims.d/CLAIM-414.md) — Matched trajectories can hide efficacy *(Active)*: 29 rest on it, demonstrated
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -149,7 +149,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-414](../../record/claims.d/CLAIM-414.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 27 rest on it: Matched trajectories can hide efficacy [grounds [CASE-126](../../record/cases.d/CASE-126.md); uses [TERM-073](../../record/terms.d/TERM-073.md); bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md)] (also: formal-apparatus, distributed-agency)
+- [CLAIM-414](../../record/claims.d/CLAIM-414.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 29 rest on it: Matched trajectories can hide efficacy [grounds [CASE-126](../../record/cases.d/CASE-126.md); uses [TERM-073](../../record/terms.d/TERM-073.md); bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md)] (also: formal-apparatus, distributed-agency)
 - [CLAIM-413](../../record/claims.d/CLAIM-413.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Grounding is a relation, not a property [bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md); complements [CLAIM-412](../../record/claims.d/CLAIM-412.md)]
 - [CLAIM-355](../../record/claims.d/CLAIM-355.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); bears_on [QUESTION-442](../../record/questions.d/QUESTION-442.md); complements [CLAIM-412](../../record/claims.d/CLAIM-412.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md)] (also: organizational-affect)
 - [CLAIM-411](../../record/claims.d/CLAIM-411.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Broad interpretation admits unconscious processing [bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md); complements [CLAIM-1418](../../record/claims.d/CLAIM-1418.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md); objects_to [CLAIM-412](../../record/claims.d/CLAIM-412.md)]
@@ -182,12 +182,12 @@ lines.
 ### TERM
 
 - [TERM-072](../../record/terms.d/TERM-072.md), Active, 53 rest on it: perspective [complements [TERM-073](../../record/terms.d/TERM-073.md), [TERM-082](../../record/terms.d/TERM-082.md)] (also: organization-of-perspective)
-- [TERM-073](../../record/terms.d/TERM-073.md), Active, 29 rest on it: interpretation [complements [TERM-072](../../record/terms.d/TERM-072.md)]
+- [TERM-073](../../record/terms.d/TERM-073.md), Active, 31 rest on it: interpretation [complements [TERM-072](../../record/terms.d/TERM-072.md)]
 - [TERM-082](../../record/terms.d/TERM-082.md), Proposed, 0 rest on it: consciousness [complements [TERM-072](../../record/terms.d/TERM-072.md); draws_on [THEORY-091](../../record/theory.d/THEORY-091.md), [THEORY-103](../../record/theory.d/THEORY-103.md)]
 
 ### CASE
 
-- [CASE-126](../../record/cases.d/CASE-126.md), Active, 28 rest on it: Represented, authorized and self-maintained [illustrates [CLAIM-414](../../record/claims.d/CLAIM-414.md)] (also: distributed-agency)
+- [CASE-126](../../record/cases.d/CASE-126.md), Active, 30 rest on it: Represented, authorized and self-maintained [illustrates [CLAIM-414](../../record/claims.d/CLAIM-414.md)] (also: distributed-agency)
 - [CASE-107](../../record/cases.d/CASE-107.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Locked-in syndrome [bears_on [QUESTION-048](../../record/questions.d/QUESTION-048.md); draws_on [THEORY-090](../../record/theory.d/THEORY-090.md), [THEORY-298](../../record/theory.d/THEORY-298.md), [THEORY-500](../../record/theory.d/THEORY-500.md)] (also: distributed-agency)
 - [CASE-114](../../record/cases.d/CASE-114.md), Active, 0 rest on it: The imagined owner [illustrates [CLAIM-355](../../record/claims.d/CLAIM-355.md); draws_on [THEORY-646](../../record/theory.d/THEORY-646.md)]
 - [CASE-434](../../record/cases.d/CASE-434.md), Proposed, 2 rest on it: The withdrawal reflex and the baroreflex act on signals no one feels [illustrates [CLAIM-1472](../../record/claims.d/CLAIM-1472.md)] (also: organizational-affect)
@@ -202,10 +202,10 @@ lines.
 
 ### LEAD
 
-- [LEAD-063](../../record/leads.d/LEAD-063.md), Open, 0 rest on it: Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model [advances [QUESTION-046](../../record/questions.d/QUESTION-046.md)]
 - [LEAD-112](../../record/leads.d/LEAD-112.md), Open, 0 rest on it: Find cases where access and experience come apart and each kind of evidence follows one of them: superblindsight, inconspicuous rivalry recorded intracranially, a marker accepted in advance [advances [QUESTION-048](../../record/questions.d/QUESTION-048.md)] (also: organizational-affect)
 - [LEAD-134](../../record/leads.d/LEAD-134.md), Open, 0 rest on it: Run the imagined owner: a case with cause and report recorded apart, in which a unified self-model misdescribes who controls what [advances [CLAIM-355](../../record/claims.d/CLAIM-355.md)] (also: organizational-affect)
 - [LEAD-290](../../record/leads.d/LEAD-290.md), Open, 0 rest on it: Compare the information in J-space and J-orthogonal components against which consumers follow a swap [advances [CLAIM-1418](../../record/claims.d/CLAIM-1418.md), [THEORY-865](../../record/theory.d/THEORY-865.md)]
+- [LEAD-063](../../record/leads.d/LEAD-063.md), Done, 0 rest on it: Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model [advances [QUESTION-046](../../record/questions.d/QUESTION-046.md)]
 
 ## Existing accounts
 

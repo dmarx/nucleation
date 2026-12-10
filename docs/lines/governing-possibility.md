@@ -20,7 +20,7 @@ regulation as the governance of which organizations a system can attain, sustain
 | CASE | 3 | 1 | 0 | 0 | 4 |
 | ARG | 2 | 3 | 0 | 0 | 5 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 7 | 0 | 0 | 0 | 7 |
+| LEAD | 8 | 0 | 0 | 0 | 8 |
 
 ## Open questions
 
@@ -70,6 +70,7 @@ through it.
 - [THEORY-2261](../../record/theory.d/THEORY-2261.md) — Dual control trades performance for information *(Proposed)* ← [TERM-244](../../record/terms.d/TERM-244.md)
 - [THEORY-2424](../../record/theory.d/THEORY-2424.md) — Self-control strategies that act early, by selecting or modifying situations, can work better than willpower exercised against an impulse already under way *(Proposed)* ← [CLAIM-1737](../../record/claims.d/CLAIM-1737.md)
 - [THEORY-2450](../../record/theory.d/THEORY-2450.md) — When people freely choose among learning activities of varying difficulty, their choices track both their competence and their recent learning progress *(Proposed)* ← [CLAIM-1814](../../record/claims.d/CLAIM-1814.md)
+- [THEORY-2643](../../record/theory.d/THEORY-2643.md) — A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms *(Proposed)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -106,6 +107,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CASE-315](../../record/cases.d/CASE-315.md): 1 relation(s) inside, 3 outside; also on readiness, formal-apparatus, realizability: Readiness simulator: spend-matching, carry-over
 - [CASE-486](../../record/cases.d/CASE-486.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: Domestication transforms which capacities the domesticated have
 - [LEAD-234](../../record/leads.d/LEAD-234.md): 0 relation(s) inside, 3 outside; also on distributed-agency, realizability: Build a model industrial ecosystem with heterogeneous producers, a shared infrastructure bottleneck, an externality and a few declared public demands, and compare an unregulated baseline, a uniform conduct constraint and a regime that also changes infrastructure access, measuring the compatibility complex, realized violations and the recovery of rare capabilities
+- [LEAD-492](../../record/leads.d/LEAD-492.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination, flourishing-and-meaning: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it
 - [CLAIM-1414](../../record/claims.d/CLAIM-1414.md): 1 relation(s) inside, 2 outside; also on realizability, formal-apparatus: Entrenchment needs one-way moves or a lower budget
 - [CLAIM-1763](../../record/claims.d/CLAIM-1763.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: Intelligence can be read as an adequate model of an inquiry's developmental response operators, how each encounter changes the questions it will reach, and of their composition over time
 - [CLAIM-1783](../../record/claims.d/CLAIM-1783.md): 1 relation(s) inside, 2 outside; also on will-organization: Developmental autonomy cannot require reversibility, since much self-formation is irreversible; what it requires is that a formative process stay interruptible, revisable and contestable, and alternatives recoverable
@@ -115,7 +117,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [ARG-238](../../record/arguments.d/ARG-238.md): 1 relation(s) inside, 2 outside; also on readiness, realizability: Stored work → governance across time
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md): 0 relation(s) inside, 1 outside; also on realizability, formal-apparatus: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself?
 - [TERM-164](../../record/terms.d/TERM-164.md): 0 relation(s) inside, 1 outside; also on readiness, realizability: destructive lock-in
-- No relation at all: [CLAIM-1991](../../record/claims.d/CLAIM-1991.md), [QUESTION-528](../../record/questions.d/QUESTION-528.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-240](../../record/terms.d/TERM-240.md)
+- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-240](../../record/terms.d/TERM-240.md)
 
 ## All members
 
@@ -217,6 +219,7 @@ lines.
 - [LEAD-285](../../record/leads.d/LEAD-285.md), Open, 0 rest on it: Run separating cases for potential consequentiality: presently equivalent states that diverge after capability building, equally predictive compressions that differ in later learning cost, jointly but not separately consequential capacities, and a recognized distinction that loses efficacy under a change of authority without becoming less legible [advances [CLAIM-1370](../../record/claims.d/CLAIM-1370.md), [CLAIM-1432](../../record/claims.d/CLAIM-1432.md)] (also: realizability, learned-structure)
 - [LEAD-304](../../record/leads.d/LEAD-304.md), Open, 0 rest on it: Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances [advances [CLAIM-1453](../../record/claims.d/CLAIM-1453.md), [QUESTION-545](../../record/questions.d/QUESTION-545.md)] (also: organizational-normativity)
 - [LEAD-352](../../record/leads.d/LEAD-352.md), Open, 0 rest on it: Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts [advances [CLAIM-1777](../../record/claims.d/CLAIM-1777.md), [TERM-167](../../record/terms.d/TERM-167.md)] (also: formal-apparatus)
+- [LEAD-492](../../record/leads.d/LEAD-492.md), Open, 0 rest on it: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it [advances [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: dependence-and-domination, flourishing-and-meaning)
 
 ## Existing accounts
 

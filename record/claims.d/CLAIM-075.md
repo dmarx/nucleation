@@ -161,7 +161,7 @@ call.
 
 ## Note of 2026-12-09: Rolston argues the step this claim disclaims, a contrast
 
-Rolston (1985), read in [NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md), argues from what a species is, a
+Rolston (1985), read in [NOTE-2545](../notes.d/NOTE-2545.md), argues from what a species is, a
 lineage "defending a form of life, resisting death, regeneration that
 maintains a normative identity over time" (p. 724), to "the conviction
 that a species ought to continue" (p. 723). That is the step from

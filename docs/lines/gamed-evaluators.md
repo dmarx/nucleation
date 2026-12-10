@@ -14,13 +14,13 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 15 | 82 | 0 | 0 | 97 |
+| CLAIM | 15 | 83 | 0 | 0 | 98 |
 | QUESTION | 10 | 0 | 0 | 0 | 10 |
 | TERM | 3 | 4 | 0 | 0 | 7 |
-| CASE | 7 | 10 | 0 | 0 | 17 |
+| CASE | 8 | 11 | 0 | 0 | 19 |
 | ARG | 3 | 5 | 3 | 0 | 11 |
 | DISTINCTION | 3 | 3 | 0 | 0 | 6 |
-| LEAD | 19 | 0 | 0 | 0 | 19 |
+| LEAD | 21 | 0 | 0 | 2 | 23 |
 
 ## Open questions
 
@@ -81,6 +81,7 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-1127](../../record/claims.d/CLAIM-1127.md) — Training probes certify a property they bound *(Proposed)*: 0 rest on it
 - [CLAIM-1968](../../record/claims.d/CLAIM-1968.md) — Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out *(Proposed)*: 0 rest on it
 - [CLAIM-1970](../../record/claims.d/CLAIM-1970.md) — The moment lemma in the written proofs of the STOC paper's moment-method transfer theorems is false as stated *(Proposed)*: 0 rest on it
+- [CLAIM-2001](../../record/claims.d/CLAIM-2001.md) — Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -122,6 +123,7 @@ through it.
 - [THEORY-2588](../../record/theory.d/THEORY-2588.md) — Sycophantic agreement, genuine agreement and sycophantic praise are separately encoded and separately steerable *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md), [ARG-304](../../record/arguments.d/ARG-304.md)
 - [THEORY-2634](../../record/theory.d/THEORY-2634.md) — Measured as score compression among top models, saturation of language-model benchmarks goes with their age and small test sets, not with private test data *(Proposed)* ← [CASE-475](../../record/cases.d/CASE-475.md), [ARG-292](../../record/arguments.d/ARG-292.md)
 - [THEORY-2638](../../record/theory.d/THEORY-2638.md) — Human preference judgments reward sycophancy in part, and optimizing against them does not train it out *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2654](../../record/theory.d/THEORY-2654.md) — An approximately differentially private algorithm cannot output a predicate that overfits its sample, except with probability of order δ/ε up to a log factor *(Proposed)* ← [CLAIM-1968](../../record/claims.d/CLAIM-1968.md), [CLAIM-2001](../../record/claims.d/CLAIM-2001.md)
 - [THEORY-040](../../record/theory.d/THEORY-040.md) — Manipulation cases have no shown historical escape *(Proposed)* ← [QUESTION-071](../../record/questions.d/QUESTION-071.md)
 - [THEORY-049](../../record/theory.d/THEORY-049.md) — Control lowers motivation; competence info raises *(Proposed)* ← [CLAIM-1379](../../record/claims.d/CLAIM-1379.md)
 - [THEORY-121](../../record/theory.d/THEORY-121.md) — Guidance control suffices for responsibility *(Active)* ← [QUESTION-071](../../record/questions.d/QUESTION-071.md)
@@ -199,12 +201,14 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 0.
-- Members missing a line the rule implies: 5:
+- Members missing a line the rule implies: 7:
   - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md) lacks records-of-inquiry
   - [CLAIM-1968](../../record/claims.d/CLAIM-1968.md) lacks distributed-agency
   - [CLAIM-1970](../../record/claims.d/CLAIM-1970.md) lacks distributed-agency
+  - [CLAIM-2001](../../record/claims.d/CLAIM-2001.md) lacks distributed-agency
   - [CASE-474](../../record/cases.d/CASE-474.md) lacks distributed-agency
   - [CASE-496](../../record/cases.d/CASE-496.md) lacks organizational-normativity
+  - [CASE-501](../../record/cases.d/CASE-501.md) lacks distributed-agency
 
 ## Possible black sheep
 
@@ -217,6 +221,8 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1087](../../record/claims.d/CLAIM-1087.md): 1 relation(s) inside, 5 outside; also on readiness, formal-apparatus: Co-adapting standard converges to no target
 - [CLAIM-1476](../../record/claims.d/CLAIM-1476.md): 0 relation(s) inside, 5 outside; also on transient-support, organizational-affect, dependence-and-domination: Curation can substitute for its receivers' appraisal or develop it
 - [CLAIM-1909](../../record/claims.d/CLAIM-1909.md): 0 relation(s) inside, 4 outside; also on dependence-and-domination: Where deception raises private margins, assurance must constrain the ad auction rather than enter it as one performance signal
+- [LEAD-475](../../record/leads.d/LEAD-475.md): 0 relation(s) inside, 4 outside; also on rightful-power, self-correction: Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on
+- [LEAD-480](../../record/leads.d/LEAD-480.md): 0 relation(s) inside, 4 outside; also on organizational-normativity, scholarly-publishing: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation
 - [CLAIM-683](../../record/claims.d/CLAIM-683.md): 1 relation(s) inside, 3 outside; also on flourishing-and-meaning: Targeting measured meaning displaces it
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, scholarly-publishing: Record-based counts reproduce the proxy problem
 - [CLAIM-1492](../../record/claims.d/CLAIM-1492.md): 0 relation(s) inside, 3 outside; also on organizational-affect, distributed-agency: A recommendation is a claim to preferential consumption
@@ -232,8 +238,10 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1781](../../record/claims.d/CLAIM-1781.md): 1 relation(s) inside, 2 outside; also on learning-and-inquiry: Benchmark succession is a candidate instance of requirements developing through a community's own activity
 - [TERM-173](../../record/terms.d/TERM-173.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: measurement naivety
 - [LEAD-465](../../record/leads.d/LEAD-465.md): 1 relation(s) inside, 2 outside; also on rightful-power: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes
+- [LEAD-485](../../record/leads.d/LEAD-485.md): 1 relation(s) inside, 2 outside; also on dependence-and-domination: Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay
 - [CLAIM-1373](../../record/claims.d/CLAIM-1373.md): 0 relation(s) inside, 1 outside; also on flourishing-and-meaning, distributed-agency: Felt need satisfaction from a chatbot is need satisfaction
 - [CLAIM-1586](../../record/claims.d/CLAIM-1586.md): 0 relation(s) inside, 1 outside; also on pragmatic-transport: Fit with the conversation is not support for an idea
+- [CASE-499](../../record/cases.d/CASE-499.md): 0 relation(s) inside, 1 outside; also on distributed-agency, will-organization: Pre-registration: allocation and governing organization crossed
 
 ## All members
 
@@ -338,9 +346,10 @@ lines.
 - [CLAIM-1911](../../record/claims.d/CLAIM-1911.md), Proposed (interpretive, thesis), 0 rest on it: Valence-blind targeting turns content that exposes a practice into inventory for it [grounds [CASE-468](../../record/cases.d/CASE-468.md)] (also: distributed-agency)
 - [CLAIM-1921](../../record/claims.d/CLAIM-1921.md), Proposed (interpretive, thesis), 0 rest on it: Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority [complements [CLAIM-1901](../../record/claims.d/CLAIM-1901.md)] (also: distributed-agency, organizational-normativity)
 - [CLAIM-1966](../../record/claims.d/CLAIM-1966.md), Proposed (empirical, counter), 0 rest on it: Post-training stages with no rater in them also raise sycophancy [grounds [THEORY-2601](../../record/theory.d/THEORY-2601.md), [THEORY-2625](../../record/theory.d/THEORY-2625.md); bears_on [QUESTION-550](../../record/questions.d/QUESTION-550.md); objects_to [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: learned-structure)
-- [CLAIM-1968](../../record/claims.d/CLAIM-1968.md), Proposed (demonstrated, thesis), 0 rest on it: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out [grounds [CASE-474](../../record/cases.d/CASE-474.md), [THEORY-2462](../../record/theory.d/THEORY-2462.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md)] (also: formal-apparatus)
+- [CLAIM-1968](../../record/claims.d/CLAIM-1968.md), Proposed (demonstrated, thesis), 0 rest on it: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out [grounds [CASE-474](../../record/cases.d/CASE-474.md), [THEORY-2462](../../record/theory.d/THEORY-2462.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md), [THEORY-2654](../../record/theory.d/THEORY-2654.md); complements [CLAIM-2001](../../record/claims.d/CLAIM-2001.md)] (also: formal-apparatus)
 - [CLAIM-1970](../../record/claims.d/CLAIM-1970.md), Proposed (demonstrated, thesis), 0 rest on it: The moment lemma in the written proofs of the STOC paper's moment-method transfer theorems is false as stated [grounds [CASE-474](../../record/cases.d/CASE-474.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md)] (also: formal-apparatus)
 - [CLAIM-1980](../../record/claims.d/CLAIM-1980.md), Proposed (interpretive, thesis), 0 rest on it: The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on [grounds [CASE-478](../../record/cases.d/CASE-478.md), [CASE-484](../../record/cases.d/CASE-484.md), [CASE-487](../../record/cases.d/CASE-487.md), [CASE-491](../../record/cases.d/CASE-491.md), [THEORY-1927](../../record/theory.d/THEORY-1927.md); uses [TERM-261](../../record/terms.d/TERM-261.md); bears_on [QUESTION-625](../../record/questions.d/QUESTION-625.md)] (also: organizational-normativity, dependence-and-domination)
+- [CLAIM-2001](../../record/claims.d/CLAIM-2001.md), Proposed (demonstrated, thesis), 0 rest on it: Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short [grounds [CASE-501](../../record/cases.d/CASE-501.md), [THEORY-2654](../../record/theory.d/THEORY-2654.md); complements [CLAIM-1968](../../record/claims.d/CLAIM-1968.md)] (also: formal-apparatus)
 
 ### QUESTION
 
@@ -374,6 +383,7 @@ lines.
 - [CASE-431](../../record/cases.d/CASE-431.md), Active, 2 rest on it: Volkswagen's emissions defeat device [illustrates [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), [CLAIM-1645](../../record/claims.d/CLAIM-1645.md); draws_on [THEORY-2393](../../record/theory.d/THEORY-2393.md)] (also: organizational-normativity, self-correction)
 - [CASE-474](../../record/cases.d/CASE-474.md), Active, 2 rest on it: Numeric check of the reusable-holdout bounds (also: formal-apparatus)
 - [CASE-475](../../record/cases.d/CASE-475.md), Active, 2 rest on it: Checks on the published tables of the ImageNet re-collection, the Kaggle meta-analysis and the saturation index [draws_on [THEORY-2420](../../record/theory.d/THEORY-2420.md), [THEORY-2619](../../record/theory.d/THEORY-2619.md), [THEORY-2634](../../record/theory.d/THEORY-2634.md)]
+- [CASE-501](../../record/cases.d/CASE-501.md), Active, 1 rest on it: Numeric check of Nissim and Stemmer's transfer theorem and of its use in Thresholdout's guarantee (also: formal-apparatus)
 - [CASE-309](../../record/cases.d/CASE-309.md), Proposed, 3 rest on it: The manipulated will's unmanipulated twin [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); illustrates [CLAIM-868](../../record/claims.d/CLAIM-868.md); draws_on [THEORY-328](../../record/theory.d/THEORY-328.md)] (also: will-organization)
 - [CASE-310](../../record/cases.d/CASE-310.md), Proposed, 3 rest on it: A manipulated will [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); illustrates [CLAIM-868](../../record/claims.d/CLAIM-868.md); draws_on [THEORY-047](../../record/theory.d/THEORY-047.md), [THEORY-1118](../../record/theory.d/THEORY-1118.md), [THEORY-328](../../record/theory.d/THEORY-328.md)] (also: will-organization)
 - [CASE-429](../../record/cases.d/CASE-429.md), Proposed, 2 rest on it: Facebook's meaningful-interactions ranking, 2018 (also: distributed-agency, organizational-normativity)
@@ -384,6 +394,7 @@ lines.
 - [CASE-487](../../record/cases.d/CASE-487.md), Proposed, 1 rest on it: Credit rating agencies under issuer-pays and regulatory reliance [bears_on [QUESTION-625](../../record/questions.d/QUESTION-625.md); illustrates [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [CLAIM-1866](../../record/claims.d/CLAIM-1866.md)] (also: organizational-normativity)
 - [CASE-491](../../record/cases.d/CASE-491.md), Proposed, 1 rest on it: For-profit colleges managing the default rates that keep their aid [bears_on [QUESTION-625](../../record/questions.d/QUESTION-625.md); illustrates [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md)] (also: organizational-normativity)
 - [CASE-250](../../record/cases.d/CASE-250.md), Proposed, 0 rest on it: Engagement design against users' commitments [illustrates [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: will-organization, distributed-agency)
+- [CASE-499](../../record/cases.d/CASE-499.md), Proposed, 0 rest on it: Pre-registration: allocation and governing organization crossed (also: distributed-agency, will-organization)
 
 ### ARG
 
@@ -410,11 +421,11 @@ lines.
 
 ### LEAD
 
+- [LEAD-482](../../record/leads.d/LEAD-482.md), Open, 1 rest on it: Read Hart, Shleifer and Vishny with Dorfman and Harel, Crewe, Cordelli and Burkhardt for whether privatization's harm lies beyond what its measured performance shows [advances [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [TERM-261](../../record/terms.d/TERM-261.md)] (also: dependence-and-domination, rightful-power)
 - [LEAD-038](../../record/leads.d/LEAD-038.md), Open, 0 rest on it: Construct a manipulated will and its unmanipulated twin and find a present-structure feature that tells them apart, or argue that none can and state what a record of the will's formation must contain [advances [QUESTION-071](../../record/questions.d/QUESTION-071.md)] (also: will-organization)
 - [LEAD-074](../../record/leads.d/LEAD-074.md), Open, 0 rest on it: Read the works on manipulation and outside governance [advances [CLAIM-404](../../record/claims.d/CLAIM-404.md), [QUESTION-070](../../record/questions.d/QUESTION-070.md), [QUESTION-071](../../record/questions.d/QUESTION-071.md)] (also: distributed-agency)
 - [LEAD-097](../../record/leads.d/LEAD-097.md), Open, 0 rest on it: State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test (also: organizational-normativity, distributed-agency)
 - [LEAD-286](../../record/leads.d/LEAD-286.md), Open, 0 rest on it: Read Geirhos and colleagues on shortcut learning, and test whether shortcuts are the earliest-learnable reliable correlates [advances [CLAIM-1372](../../record/claims.d/CLAIM-1372.md), [CLAIM-1406](../../record/claims.d/CLAIM-1406.md)] (also: learned-structure)
-- [LEAD-288](../../record/leads.d/LEAD-288.md), Open, 0 rest on it: Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering [advances [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)] (also: learned-structure)
 - [LEAD-296](../../record/leads.d/LEAD-296.md), Open, 0 rest on it: Read the literatures on delusions with mathematical content: the phenomenology of delusion formation, delusions of invention, mathematical ability and psychosis, first-person accounts, mathematical cranks, and chatbot cases with transcripts [advances [CLAIM-1383](../../record/claims.d/CLAIM-1383.md), [DISTINCTION-006](../../record/distinctions.d/DISTINCTION-006.md), [QUESTION-547](../../record/questions.d/QUESTION-547.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: pragmatic-transport)
 - [LEAD-299](../../record/leads.d/LEAD-299.md), Open, 0 rest on it: Read the work on heightened meaningfulness under psychedelics, against apophany: meaning attribution, the noetic quality and false insights, relaxed beliefs, and psilocybin as a model of early psychosis [advances [CLAIM-1385](../../record/claims.d/CLAIM-1385.md), [CLAIM-1426](../../record/claims.d/CLAIM-1426.md), [CLAIM-1433](../../record/claims.d/CLAIM-1433.md), [QUESTION-547](../../record/questions.d/QUESTION-547.md)] (also: pragmatic-transport)
 - [LEAD-301](../../record/leads.d/LEAD-301.md), Open, 0 rest on it: Read the research on the felt quality of insight: the fluency account, the Eureka heuristic and its failures, false insights, and the illumination and verification of mathematical discovery [advances [CLAIM-1354](../../record/claims.d/CLAIM-1354.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [QUESTION-547](../../record/questions.d/QUESTION-547.md)] (also: pragmatic-transport)
@@ -423,12 +434,16 @@ lines.
 - [LEAD-311](../../record/leads.d/LEAD-311.md), Open, 0 rest on it: Read Goodhart, Strathern, Campbell, and Manheim and Garrabrant on what governing by an indicator does [advances [CLAIM-1397](../../record/claims.d/CLAIM-1397.md), [DISTINCTION-003](../../record/distinctions.d/DISTINCTION-003.md), [QUESTION-549](../../record/questions.d/QUESTION-549.md)] (also: organizational-normativity)
 - [LEAD-350](../../record/leads.d/LEAD-350.md), Open, 0 rest on it: Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria [advances [CLAIM-1754](../../record/claims.d/CLAIM-1754.md)] (also: will-organization)
 - [LEAD-361](../../record/leads.d/LEAD-361.md), Open, 0 rest on it: Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age [advances [CLAIM-1749](../../record/claims.d/CLAIM-1749.md), [CLAIM-1781](../../record/claims.d/CLAIM-1781.md), [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
-- [LEAD-362](../../record/leads.d/LEAD-362.md), Open, 0 rest on it: Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout's reuse guarantee [advances [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)]
 - [LEAD-370](../../record/leads.d/LEAD-370.md), Open, 0 rest on it: Run the improver-improving collective with its evaluation battery under different disclosure regimes, to see whether an unchanged battery loses its ability to tell real improvement from accommodation [advances [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)] (also: record-as-apparatus)
 - [LEAD-408](../../record/leads.d/LEAD-408.md), Open, 0 rest on it: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system [advances [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
 - [LEAD-416](../../record/leads.d/LEAD-416.md), Open, 0 rest on it: Measure whether health-claim and supplement advertising on video platforms has grown [advances [CLAIM-1901](../../record/claims.d/CLAIM-1901.md), [CLAIM-1911](../../record/claims.d/CLAIM-1911.md)]
 - [LEAD-428](../../record/leads.d/LEAD-428.md), Open, 0 rest on it: Compare advertising arrangements that vary only the governance of admissibility, by adjudicated misleading claims per impression [advances [CLAIM-1921](../../record/claims.d/CLAIM-1921.md)] (also: distributed-agency)
 - [LEAD-465](../../record/leads.d/LEAD-465.md), Open, 0 rest on it: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes [advances [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: rightful-power)
+- [LEAD-475](../../record/leads.d/LEAD-475.md), Open, 0 rest on it: Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on (also: rightful-power, self-correction)
+- [LEAD-480](../../record/leads.d/LEAD-480.md), Open, 0 rest on it: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation (also: organizational-normativity, scholarly-publishing)
+- [LEAD-485](../../record/leads.d/LEAD-485.md), Open, 0 rest on it: Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay [advances [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
+- [LEAD-288](../../record/leads.d/LEAD-288.md), Done, 0 rest on it: Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering [advances [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)] (also: learned-structure)
+- [LEAD-362](../../record/leads.d/LEAD-362.md), Done, 0 rest on it: Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout's reuse guarantee [advances [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)]
 
 ## Existing accounts
 

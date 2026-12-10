@@ -20,7 +20,7 @@ what a record of a developing argument or inquiry can secure through revision â€
 | CASE | 11 | 2 | 0 | 0 | 13 |
 | ARG | 1 | 2 | 0 | 0 | 3 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 18 | 0 | 0 | 0 | 18 |
+| LEAD | 22 | 0 | 0 | 0 | 22 |
 
 ## Open questions
 
@@ -310,6 +310,7 @@ lines.
 ### LEAD
 
 - [LEAD-289](../../record/leads.d/LEAD-289.md), Open, 3 rest on it: Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive [advances [QUESTION-552](../../record/questions.d/QUESTION-552.md)] (also: record-as-apparatus)
+- [LEAD-472](../../record/leads.d/LEAD-472.md), Open, 2 rest on it: Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: learning-and-inquiry, formal-apparatus)
 - [LEAD-014](../../record/leads.d/LEAD-014.md), Open, 0 rest on it: Run the curation-completeness study: an agent given a source and the record as it stood produces the filing's accounting, scored against the filing and its later corrections [advances [CLAIM-266](../../record/claims.d/CLAIM-266.md), [QUESTION-108](../../record/questions.d/QUESTION-108.md)]
 - [LEAD-091](../../record/leads.d/LEAD-091.md), Open, 0 rest on it: Run the memory ablation for revision on synthetic inquiries, with MEME's Cascade and Absence tasks as an external testbed, under two ingestion modes [advances [CLAIM-293](../../record/claims.d/CLAIM-293.md), [QUESTION-108](../../record/questions.d/QUESTION-108.md), [QUESTION-112](../../record/questions.d/QUESTION-112.md)]
 - [LEAD-194](../../record/leads.d/LEAD-194.md), Open, 0 rest on it: Resolve the tension between the claims on curation as revision and on admission [advances [CLAIM-266](../../record/claims.d/CLAIM-266.md)] (also: formal-apparatus, distributed-agency)
@@ -327,6 +328,9 @@ lines.
 - [LEAD-432](../../record/leads.d/LEAD-432.md), Open, 0 rest on it: Build and trial a creator-facing ledger of the advertisers, placements and revenue a channel's work facilitated (also: dependence-and-domination)
 - [LEAD-464](../../record/leads.d/LEAD-464.md), Open, 0 rest on it: Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1978](../../record/claims.d/CLAIM-1978.md), [QUESTION-105](../../record/questions.d/QUESTION-105.md)] (also: formal-apparatus)
 - [LEAD-468](../../record/leads.d/LEAD-468.md), Open, 0 rest on it: Characterize the memory a correction-safe condensation needs as a function of its declared correction family and correction budget, beyond the threshold class [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1978](../../record/claims.d/CLAIM-1978.md), [QUESTION-105](../../record/questions.d/QUESTION-105.md)] (also: formal-apparatus)
+- [LEAD-470](../../record/leads.d/LEAD-470.md), Open, 0 rest on it: Read Kleinberg and Mullainathan on language generation in the limit, with its bounded-memory successors (Kleinberg et al., Flammarion et al.) and the incremental-learning work they cite (Lange and Zeugmann, Jain et al.), for what a learner must retain to keep generating [advances [QUESTION-105](../../record/questions.d/QUESTION-105.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: learning-and-inquiry)
+- [LEAD-479](../../record/leads.d/LEAD-479.md), Open, 0 rest on it: Read Floyd and Warmuth, Moran and Yehudayoff, Hanneke and Kontorovich, and Attias, Hanneke and Ramaswami on sample compression, for which kinds of compression survive the removal of what they did not keep [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-300](../../record/claims.d/CLAIM-300.md), [QUESTION-112](../../record/questions.d/QUESTION-112.md)] (also: formal-apparatus)
+- [LEAD-489](../../record/leads.d/LEAD-489.md), Open, 0 rest on it: Read Demaine, Iacono and Langerman on retroactive data structures, with Chen et al., Chung et al., Kaplan et al. and Naor and Teague, for what revising a past costs beyond correcting the present [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1979](../../record/claims.d/CLAIM-1979.md), [QUESTION-105](../../record/questions.d/QUESTION-105.md)] (also: self-correction)
 
 ## Existing accounts
 

@@ -49,6 +49,7 @@ serve none.
 | Gamed evaluators | 5 |
 | Inherited trauma | 14 |
 | Hyperbolic codes | 4 |
+| Harmful species, natural evil and eradication | 0 |
 
 ## Distributed agency
 
@@ -166,7 +167,7 @@ serve none.
 - [THEORY-624](../record/theory.d/THEORY-624.md): Agent-or-device is observer-relative *(used by 3)*
 - [THEORY-649](../record/theory.d/THEORY-649.md): Peer averaging often leaves someone inconsistent *(used by 1)*
 - [THEORY-659](../record/theory.d/THEORY-659.md): State-attributed FIMI channels are a small core *(used by 1)*
-- [THEORY-661](../record/theory.d/THEORY-661.md): Near-decomposability separates fast and slow *(used by 5; also formal-apparatus)*
+- [THEORY-661](../record/theory.d/THEORY-661.md): Near-decomposability separates fast and slow *(used by 4; also formal-apparatus)*
 - [THEORY-662](../record/theory.d/THEORY-662.md): Fluency is inferred processing precision *(used by 3; also organizational-affect, pragmatic-transport)*
 - [THEORY-672](../record/theory.d/THEORY-672.md): TIT FOR TAT is stable when w is high enough *(used by 1)*
 - [THEORY-679](../record/theory.d/THEORY-679.md): Replication heat grows with durability, not info *(used by 1)*
@@ -325,7 +326,7 @@ serve none.
 - [THEORY-1108](../record/theory.d/THEORY-1108.md): Asgard ancestor was likely syntrophic *(used by 1)*
 - [THEORY-1109](../record/theory.d/THEORY-1109.md): LECA central carbon metabolism was chimeric *(used by 2)*
 - [THEORY-1114](../record/theory.d/THEORY-1114.md): Metacontrast sets salient self-categories *(used by 3)*
-- [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also dependence-and-domination, organizational-normativity)*
+- [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 6; also dependence-and-domination, organizational-normativity)*
 - [THEORY-1122](../record/theory.d/THEORY-1122.md): Weiss's variance mark is trivial for averages *(used by 1)*
 - [THEORY-1141](../record/theory.d/THEORY-1141.md): Sheaf class sets which labellings diffusion splits *(used by 1)*
 - [THEORY-1158](../record/theory.d/THEORY-1158.md): Holonomy path synchronization trails spectral *(used by 4; also formal-apparatus, pragmatic-transport)*
@@ -577,7 +578,7 @@ serve none.
 - [THEORY-495](../record/theory.d/THEORY-495.md): Obligation is internalized joint-agent pressure *(used by 2)*
 - [THEORY-835](../record/theory.d/THEORY-835.md): Firms adopt a shared ranking that hurts both *(used by 1)*
 - [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 7; also authenticity, will-organization)*
-- [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, dependence-and-domination)*
+- [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 6; also distributed-agency, dependence-and-domination)*
 - [THEORY-1165](../record/theory.d/THEORY-1165.md): Agency needs a self-revising standpoint *(used by 3; also distributed-agency)*
 - [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also distributed-agency, authenticity, will-organization)*
 - [THEORY-1463](../record/theory.d/THEORY-1463.md): Low-capability states need centuries to catch up *(used by 1)*
@@ -614,7 +615,7 @@ serve none.
 - [THEORY-470](../record/theory.d/THEORY-470.md): Enshittification follows weakened constraints *(used by 3; also organizational-normativity, distributed-agency)*
 - [THEORY-850](../record/theory.d/THEORY-850.md): Connected Hungarian outlets got state ads *(used by 3; also distributed-agency)*
 - [THEORY-857](../record/theory.d/THEORY-857.md): Access and transparency remedies can backfire *(used by 2)*
-- [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, organizational-normativity)*
+- [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 6; also distributed-agency, organizational-normativity)*
 - [THEORY-1814](../record/theory.d/THEORY-1814.md): Group obligations pass to successor agents *(used by 4; also organizational-normativity, distributed-agency)*
 - [THEORY-1818](../record/theory.d/THEORY-1818.md): Universal vulnerability makes states answerable *(used by 3; also organizational-normativity)*
 - [THEORY-1819](../record/theory.d/THEORY-1819.md): Organizations lack moral status; members have it *(used by 3; also organizational-normativity, distributed-agency)*
@@ -1135,7 +1136,7 @@ serve none.
 - [THEORY-623](../record/theory.d/THEORY-623.md): Language-data contextuality is not secured *(used by 5; also pragmatic-transport)*
 - [THEORY-634](../record/theory.d/THEORY-634.md): Catalyst ring parity decides pattern mode *(used by 1)*
 - [THEORY-641](../record/theory.d/THEORY-641.md): Transfer entropy is a likelihood-ratio statistic *(used by 3)*
-- [THEORY-661](../record/theory.d/THEORY-661.md): Near-decomposability separates fast and slow *(used by 5; also distributed-agency)*
+- [THEORY-661](../record/theory.d/THEORY-661.md): Near-decomposability separates fast and slow *(used by 4; also distributed-agency)*
 - [THEORY-696](../record/theory.d/THEORY-696.md): Pooling under multiplicative noise boosts growth *(used by 2; also distributed-agency)*
 - [THEORY-700](../record/theory.d/THEORY-700.md): Gaussian Granger causality is twice TE *(used by 4; also distributed-agency)*
 - [THEORY-701](../record/theory.d/THEORY-701.md): Transfer entropy is directional, unlike TDMI *(used by 1)*

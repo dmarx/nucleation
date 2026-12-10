@@ -98,9 +98,9 @@ Read these only if the first four leave [CLAIM-1978](../claims.d/CLAIM-1978.md)'
 maximization over matroids), [LIT-4157](../literature.d/LIT-4157.md) (mergeable summaries), and the
 adversarially robust streaming papers [LIT-4044](../literature.d/LIT-4044.md), [LIT-4159](../literature.d/LIT-4159.md), [LIT-4004](../literature.d/LIT-4004.md) and
 [LIT-3876](../literature.d/LIT-3876.md). Demaine, Iacono and Langerman ([LIT-3969](../literature.d/LIT-3969.md)) is read under
-[LEAD-tmpmnalw](LEAD-tmpmnalw.md), which plans the retroactive data structures.
+[LEAD-489](LEAD-489.md), which plans the retroactive data structures.
 
-Priority 12 puts this lead just after the Hopkins lead ([LEAD-tmp1d2jf](LEAD-tmp1d2jf.md),
+Priority 12 puts this lead just after the Hopkins lead ([LEAD-472](LEAD-472.md),
 priority 10) among the reading leads for this exchange. Urgency is high
 because [CLAIM-1978](../claims.d/CLAIM-1978.md)'s standing waits on step 1. The plan and the ranking
 are the assistant's (Claude, in this session), at the owner's "file LEADs

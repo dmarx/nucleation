@@ -37,7 +37,7 @@ grounds:
 - THEORY-2462
 - THEORY-2463
 - CASE-474
-- THEORY-tmp56jtl
+- THEORY-2654
 summary: >-
   From [LEAD-362](../leads.d/LEAD-362.md)'s reading of the two companion papers on 2026-12-08
   ([NOTE-2519](../notes.d/NOTE-2519.md), [NOTE-2512](../notes.d/NOTE-2512.md)): [QUESTION-196](../questions.d/QUESTION-196.md) answered yes, with the
@@ -46,7 +46,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1736 — Proposed; the expected readings of the two companion papers, whose promote_when this reading meets, and a claim named in prose -->
-<!-- inactive-ok-file: CLAIM-tmp54sd0 THEORY-tmp56jtl — Proposed; the reading and the claim filed by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: CLAIM-2001 THEORY-2654 — Proposed; the reading and the claim filed by the lead's run of 2026-12-09 -->
 
 # CLAIM-1968: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out
 
@@ -111,14 +111,14 @@ the owner's call.
 ## Note of 2026-12-09: Nissim and Stemmer (2015), read
 
 The transfer theorem this claim took as stated, Nissim and Stemmer's,
-which Lemma 24 uses for the second branch, is now read ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md),
-[THEORY-tmp56jtl](../theory.d/THEORY-tmp56jtl.md), added to this claim's grounds as the reading it
+which Lemma 24 uses for the second branch, is now read ([NOTE-2556](../notes.d/NOTE-2556.md),
+[THEORY-2654](../theory.d/THEORY-2654.md), added to this claim's grounds as the reading it
 needs). It holds as Dwork and colleagues use it: Theorem 8 has its
 constants, the proof holds and carries over from predicates to functions
 into [0, 1], and Lemma 24's parameters give exactly accuracy τ and
-confidence β ([CLAIM-tmp54sd0](CLAIM-tmp54sd0.md)). One qualification of this claim's
+confidence β ([CLAIM-2001](CLAIM-2001.md)). One qualification of this claim's
 "Lemma 24 with a union bound": Lemma 24's explicit n1 omits Theorem 8's
 side condition and its constant 80 is short; inside Theorem 25 this
 matters only where n1 < n0, for budgets B of 10⁵ or more, by at most
-8.5%, and 87 covers it ([CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md)). The O-form this claim states is
+8.5%, and 87 covers it ([CASE-501](../cases.d/CASE-501.md)). The O-form this claim states is
 unaffected, and the clause "taken here as stated" is discharged.

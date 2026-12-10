@@ -20,7 +20,7 @@ what a research record keeps when publishing separates communication, attributio
 | CASE | 2 | 1 | 0 | 0 | 3 |
 | ARG | 0 | 2 | 0 | 0 | 2 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 6 | 0 | 0 | 0 | 6 |
+| LEAD | 7 | 0 | 0 | 0 | 7 |
 
 ## Open questions
 
@@ -34,7 +34,7 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 187 rest on it
+- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 189 rest on it
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
 - [CASE-131](../../record/cases.d/CASE-131.md) — The graph that asserted an unmade inference *(Active)*: 27 rest on it
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
@@ -87,6 +87,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 
 - [CASE-131](../../record/cases.d/CASE-131.md): 1 relation(s) inside, 10 outside; also on record-as-apparatus: The graph that asserted an unmade inference
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md): 1 relation(s) inside, 7 outside; also on records-of-inquiry: Sufficiency, accountability, correctness split
+- [LEAD-480](../../record/leads.d/LEAD-480.md): 0 relation(s) inside, 4 outside; also on gamed-evaluators, organizational-normativity: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation
 - [CASE-484](../../record/cases.d/CASE-484.md): 1 relation(s) inside, 3 outside; also on gamed-evaluators: Journals influencing the citation metrics that justify their prestige
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument: The drafted manuscript dropped items unargued
 - [CASE-084](../../record/cases.d/CASE-084.md): 1 relation(s) inside, 2 outside; also on records-of-inquiry: The perfectly accountable false theory
@@ -155,7 +156,7 @@ lines.
 
 ### TERM
 
-- [TERM-064](../../record/terms.d/TERM-064.md), Active, 187 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
+- [TERM-064](../../record/terms.d/TERM-064.md), Active, 189 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
 - [TERM-202](../../record/terms.d/TERM-202.md), Active, 5 rest on it: quality assurance (filtering what is made available) (also: distributed-agency)
 - [TERM-177](../../record/terms.d/TERM-177.md), Superseded, 2 rest on it: feed [complements [TERM-175](../../record/terms.d/TERM-175.md)] (also: records-of-inquiry)
 - [TERM-175](../../record/terms.d/TERM-175.md), Proposed, 1 rest on it: hyperarticle [complements [TERM-177](../../record/terms.d/TERM-177.md)] (also: records-of-inquiry)
@@ -183,6 +184,7 @@ lines.
 - [LEAD-327](../../record/leads.d/LEAD-327.md), Open, 0 rest on it: Run a matched-task software experiment with a shared, bounded review budget under displaced, retained and automated assurance [advances [CLAIM-1530](../../record/claims.d/CLAIM-1530.md), [CLAIM-1534](../../record/claims.d/CLAIM-1534.md), [CLAIM-1539](../../record/claims.d/CLAIM-1539.md)] (also: distributed-agency)
 - [LEAD-340](../../record/leads.d/LEAD-340.md), Open, 0 rest on it: Add a version-pinned citation to luria, a code that names the version or commit it relied on beside the code that follows the entry [advances [CLAIM-1290](../../record/claims.d/CLAIM-1290.md)] (also: record-as-apparatus)
 - [LEAD-347](../../record/leads.d/LEAD-347.md), Open, 0 rest on it: Design automation that lowers the cost of establishing justified trust rather than raising the rate of production [advances [CLAIM-1528](../../record/claims.d/CLAIM-1528.md), [CLAIM-1530](../../record/claims.d/CLAIM-1530.md)] (also: distributed-agency)
+- [LEAD-480](../../record/leads.d/LEAD-480.md), Open, 0 rest on it: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation (also: gamed-evaluators, organizational-normativity)
 
 ## Existing accounts
 

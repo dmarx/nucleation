@@ -20,7 +20,7 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 | CASE | 6 | 6 | 0 | 0 | 12 |
 | ARG | 0 | 7 | 2 | 0 | 9 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 40 | 0 | 0 | 0 | 40 |
+| LEAD | 45 | 0 | 0 | 0 | 45 |
 
 ## Open questions
 
@@ -52,7 +52,7 @@ luria's pending report counts.
 - [TERM-092](../../record/terms.d/TERM-092.md) — inquiry frontier (formulable questions) *(Active)*: 105 rest on it
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 33 rest on it, demonstrated
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 35 rest on it, demonstrated
 - [CLAIM-1575](../../record/claims.d/CLAIM-1575.md) — A capability's utility is coverage under its own future *(Active)*: 32 rest on it, demonstrated
 - [CLAIM-1580](../../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Active)*: 23 rest on it, interpretive
 - [CLAIM-1360](../../record/claims.d/CLAIM-1360.md) — Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget *(Active)*: 20 rest on it, interpretive
@@ -267,9 +267,8 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-533](../../record/questions.d/QUESTION-533.md): 0 relation(s) inside, 2 outside; also on distributed-agency: What is a transactive capacity of an organization, a competence usable only through what its members know of who can do what, of what is legible to whom and of who may authorize its use, and can the same competences be differently usable under different governance arrangements while the members' own capabilities are unchanged?
 - [TERM-238](../../record/terms.d/TERM-238.md): 1 relation(s) inside, 2 outside; also on readiness: developmental causal resolution
 - [CASE-388](../../record/cases.d/CASE-388.md): 1 relation(s) inside, 2 outside; also on distributed-agency: Proposal review regimes compared
-- [QUESTION-611](../../record/questions.d/QUESTION-611.md): 0 relation(s) inside, 1 outside; also on records-of-inquiry: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable?
 - [LEAD-403](../../record/leads.d/LEAD-403.md): 0 relation(s) inside, 1 outside; also on learned-structure: Specialize a tokenizer step by step and measure at each step the cost of acquiring a held-out task family with held capabilities kept above a floor
-- No relation at all: [CLAIM-1235](../../record/claims.d/CLAIM-1235.md), [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), [QUESTION-535](../../record/questions.d/QUESTION-535.md), [QUESTION-578](../../record/questions.d/QUESTION-578.md), [TERM-233](../../record/terms.d/TERM-233.md), [TERM-236](../../record/terms.d/TERM-236.md)
+- No relation at all: [CLAIM-1235](../../record/claims.d/CLAIM-1235.md), [QUESTION-535](../../record/questions.d/QUESTION-535.md), [QUESTION-578](../../record/questions.d/QUESTION-578.md), [TERM-233](../../record/terms.d/TERM-233.md), [TERM-236](../../record/terms.d/TERM-236.md)
 
 ## All members
 
@@ -282,7 +281,7 @@ lines.
 
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); uses [TERM-095](../../record/terms.d/TERM-095.md); complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1811](../../record/claims.d/CLAIM-1811.md)] (also: record-as-apparatus)
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); uses [TERM-092](../../record/terms.d/TERM-092.md), [TERM-095](../../record/terms.d/TERM-095.md); complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1639](../../record/claims.d/CLAIM-1639.md)] (also: record-as-apparatus)
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 33 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md)] (also: will-organization, formal-apparatus, distributed-agency, self-correction)
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 35 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md)] (also: will-organization, formal-apparatus, distributed-agency, self-correction)
 - [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 32 rest on it: A capability's utility is coverage under its own future [bears_on [QUESTION-558](../../record/questions.d/QUESTION-558.md); complements [CLAIM-1717](../../record/claims.d/CLAIM-1717.md), [CLAIM-1755](../../record/claims.d/CLAIM-1755.md)] (also: readiness, formal-apparatus)
 - [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 23 rest on it: Intelligence is a model of how inquiry moves its questions [rests_on [CLAIM-1575](../../record/claims.d/CLAIM-1575.md); bears_on [QUESTION-558](../../record/questions.d/QUESTION-558.md); complements [CLAIM-1106](../../record/claims.d/CLAIM-1106.md), [CLAIM-1809](../../record/claims.d/CLAIM-1809.md), [CLAIM-1842](../../record/claims.d/CLAIM-1842.md), [CLAIM-1852](../../record/claims.d/CLAIM-1852.md)] (also: readiness)
 - [CLAIM-1360](../../record/claims.d/CLAIM-1360.md), Active (interpretive, thesis), 20 rest on it: Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget (also: readiness)
@@ -524,6 +523,7 @@ lines.
 
 ### LEAD
 
+- [LEAD-472](../../record/leads.d/LEAD-472.md), Open, 2 rest on it: Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable [advances [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: records-of-inquiry, formal-apparatus)
 - [LEAD-250](../../record/leads.d/LEAD-250.md), Open, 1 rest on it: Build a contract-governed distributed agent under matched architectures, from fixed priority to a reflexive contract ecology, and test whether revising contracts enlarges the set of jointly realizable demands and the joint inquiry frontier or only suppresses the demands that interfere [advances [CLAIM-1222](../../record/claims.d/CLAIM-1222.md), [CLAIM-1345](../../record/claims.d/CLAIM-1345.md)] (also: distributed-agency, will-organization)
 - [LEAD-359](../../record/leads.d/LEAD-359.md), Open, 1 rest on it: At self-play checkpoints, clone the whole learner, train branches under different curricula for equal budgets, return all of them to ordinary self-play, and compare their later trajectories with predictions made beforehand [advances [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [CLAIM-1751](../../record/claims.d/CLAIM-1751.md), [CLAIM-1788](../../record/claims.d/CLAIM-1788.md)]
 - [LEAD-229](../../record/leads.d/LEAD-229.md), Open, 0 rest on it: Design a test of counterfactual epistemic richness that holds current task performance fixed, perturbs the environment and introduces unencountered questions, and measures the breadth, cost, speed and reliability of the paths to renewed understanding; and read the definitions of intelligence it would compete with [advances [CLAIM-1102](../../record/claims.d/CLAIM-1102.md), [CLAIM-1106](../../record/claims.d/CLAIM-1106.md), [CLAIM-1156](../../record/claims.d/CLAIM-1156.md)] (also: distributed-agency)
@@ -564,6 +564,10 @@ lines.
 - [LEAD-408](../../record/leads.d/LEAD-408.md), Open, 0 rest on it: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system [advances [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [CLAIM-1849](../../record/claims.d/CLAIM-1849.md), [CLAIM-1853](../../record/claims.d/CLAIM-1853.md)] (also: gamed-evaluators)
 - [LEAD-433](../../record/leads.d/LEAD-433.md), Open, 0 rest on it: Test whether commercially supported questions gain investigative attention out of proportion to their independently assessed importance [advances [CLAIM-1865](../../record/claims.d/CLAIM-1865.md)]
 - [LEAD-445](../../record/leads.d/LEAD-445.md), Open, 0 rest on it: Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general [advances [CLAIM-1520](../../record/claims.d/CLAIM-1520.md)] (also: distributed-agency)
+- [LEAD-470](../../record/leads.d/LEAD-470.md), Open, 0 rest on it: Read Kleinberg and Mullainathan on language generation in the limit, with its bounded-memory successors (Kleinberg et al., Flammarion et al.) and the incremental-learning work they cite (Lange and Zeugmann, Jain et al.), for what a learner must retain to keep generating [advances [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: records-of-inquiry)
+- [LEAD-471](../../record/leads.d/LEAD-471.md), Open, 0 rest on it: Read Rothe, Lake and Gureckis on question asking, with Markant et al. and Coenen et al., for whether formulating a question is a bound of its own beside answering it [advances [CLAIM-475](../../record/claims.d/CLAIM-475.md), [QUESTION-524](../../record/questions.d/QUESTION-524.md), [TERM-092](../../record/terms.d/TERM-092.md)] (also: record-as-apparatus)
+- [LEAD-484](../../record/leads.d/LEAD-484.md), Open, 0 rest on it: Read Kontonis, Ma and Tzamos on simple questions, with Hopkins, Kane and Lovett, Ben-Eliezer et al., Diakonikolas, Kane and Ma, and Hanneke's star number, for how the query family fixes the cost of recovering a distinction [advances [CLAIM-1157](../../record/claims.d/CLAIM-1157.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md)] (also: formal-apparatus)
+- [LEAD-493](../../record/leads.d/LEAD-493.md), Open, 0 rest on it: Read Raz, Gonen, Lovett and Moshkovitz, Sharan, Sidford and Valiant, Marsden et al., Peng and Rubinstein, and Li et al. on memory lower bounds and trade-offs, for whether learning's resources trade along a frontier or each bind alone [advances [CLAIM-1157](../../record/claims.d/CLAIM-1157.md), [CLAIM-1977](../../record/claims.d/CLAIM-1977.md)] (also: realizability)
 
 ## Existing accounts
 

@@ -19,7 +19,7 @@ what makes a life go well for the one living it and what makes it meaningful —
 | TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 0 | 3 | 0 | 0 | 3 |
 | ARG | 0 | 7 | 0 | 0 | 7 |
-| LEAD | 2 | 0 | 0 | 0 | 2 |
+| LEAD | 3 | 0 | 0 | 0 | 3 |
 
 ## Open questions
 
@@ -285,6 +285,7 @@ lines.
 
 - [LEAD-062](../../record/leads.d/LEAD-062.md), Open, 0 rest on it: Find or design a study that measures the self's extent apart from caring and tests whether concern for future people and for one's legacy follows it, including legacy priming where no one will know [advances [CLAIM-492](../../record/claims.d/CLAIM-492.md), [QUESTION-299](../../record/questions.d/QUESTION-299.md), [QUESTION-300](../../record/questions.d/QUESTION-300.md), [QUESTION-301](../../record/questions.d/QUESTION-301.md)] (also: distributed-agency)
 - [LEAD-127](../../record/leads.d/LEAD-127.md), Open, 0 rest on it: Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention [advances [QUESTION-369](../../record/questions.d/QUESTION-369.md), [QUESTION-451](../../record/questions.d/QUESTION-451.md)] (also: distributed-agency)
+- [LEAD-492](../../record/leads.d/LEAD-492.md), Open, 0 rest on it: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it [advances [CLAIM-674](../../record/claims.d/CLAIM-674.md), [QUESTION-610](../../record/questions.d/QUESTION-610.md)] (also: dependence-and-domination, governing-possibility)
 
 ## Existing accounts
 

@@ -60,7 +60,7 @@ summary: >-
   (ChatGPT, at A25 of the exchange "Parasitic life strategies").
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: CLAIM-1992 CLAIM-1993 THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 
 # CLAIM-1991: Conserving a capability need not conserve what is valuable in a lineage
 
@@ -109,7 +109,7 @@ side: that a lineage can persist does not show it ought to.
 The status note says the claim rests on "a premise the record holds no
 reading of", that a lineage has value its ecological functions do not
 exhaust, attributed to Rolston. Rolston (1985) is now read
-([NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md)), and [THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md), filed from it, corroborates this
+([NOTE-2545](../notes.d/NOTE-2545.md)), and [THEORY-2643](../theory.d/THEORY-2643.md), filed from it, corroborates this
 claim. The attribution is confirmed: the value lies in "a living
 historical form", "the type is more important than the token", and
 reasons from a species' uses (rivets, resources) are "submoral". It
@@ -120,16 +120,16 @@ not to the functions a substitute could perform. A functional equivalent
 that kept the ecosystem's functions would not keep the lineage's place in
 that process, which is what the claim needs. The premise is now read,
 but it is Rolston's, and his step from a lineage's identity to its value
-is asserted rather than argued; [CLAIM-tmp6xlma](CLAIM-tmp6xlma.md) and its alternative
-[CLAIM-tmpu0paj](CLAIM-tmpu0paj.md), filed in the same run, put that premise to the owner.
+is asserted rather than argued; [CLAIM-1992](CLAIM-1992.md) and its alternative
+[CLAIM-1993](CLAIM-1993.md), filed in the same run, put that premise to the owner.
 
 ## Note of 2026-12-09: Smith and Sandler, read (background)
 
-Smith's case, through Donhauser's review ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md)), is the humpback
+Smith's case, through Donhauser's review ([NOTE-2547](../notes.d/NOTE-2547.md)), is the humpback
 chub, a species with no ecosystemic, aesthetic or useful value whose
 preservation he defends on its intrinsic value alone: an account on which
 a lineage has value its functions do not exhaust, which is this claim's
-antecedent. Sandler ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md)) denies species any objective value, so
+antecedent. Sandler ([NOTE-2548](../notes.d/NOTE-2548.md)) denies species any objective value, so
 on his account the antecedent fails and a functional substitute loses
 only what valuers valued. A parallel and a contrast; no relation is
 written.

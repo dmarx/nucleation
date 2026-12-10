@@ -88,7 +88,7 @@ the owner's call.
 ## Note of 2026-12-09: Nissim and Stemmer (2015), read
 
 A contrast, not evidence for or against this claim. Nissim and
-Stemmer's approximate-privacy transfer ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md)) takes the other
+Stemmer's approximate-privacy transfer ([NOTE-2556](../notes.d/NOTE-2556.md)) takes the other
 route this claim mentions: an expectation bound amplified by repeated
 runs and private selection, with no moment estimate, so Lemma 30 plays
 no part in it, and its proof holds. It does not repair the STOC

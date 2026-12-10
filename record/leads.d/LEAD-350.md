@@ -28,7 +28,7 @@ advances:
 - CLAIM-1754
 - CLAIM-467
 operationalized_in:
-- CASE-tmpsjfcm
+- CASE-499
 summary: >-
   A's, from the turn re-auditing the program's open problems against
   staging of the four turns of A the owner pasted on 2026-12-04 with the
@@ -51,11 +51,11 @@ The wording is A's; adopting it is the owner's call.
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-tmpsjfcm ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
+<!-- inactive-ok-block: CASE-499 ADR-195 — new; the pre-registration and the decision it applies -->
 Run on this date with [LEAD-077](LEAD-077.md) (pull request dmarx/nucleation#1085, not yet
 merged). That design tested the allocation rule a second time, not
 [CLAIM-1754](../claims.d/CLAIM-1754.md)'s governing organization, which any allocator can carry. Its
-pre-registration for the next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmpsjfcm](../cases.d/CASE-tmpsjfcm.md). It
+pre-registration for the next run, under [ADR-195](../decisions.d/ADR-195.md), is [CASE-499](../cases.d/CASE-499.md). It
 makes the procedures a factor of their own, crossed with the allocator and the
 evaluation regime, with a placebo of equal cost and a check that each degraded
 regime degrades. The owner reviews it before the run. Status and stage

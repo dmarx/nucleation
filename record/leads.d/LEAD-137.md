@@ -12,7 +12,7 @@ history:
 - version: 3
   date: '2026-12-09'
   note: >-
-    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-195 required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: idea
 delegation: agent
 urgency: medium
@@ -73,5 +73,5 @@ system, is left open. Status and stage unchanged; the owner marks the lead.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-970 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-375](../cases.d/CASE-375.md), [CLAIM-970](../claims.d/CLAIM-970.md): diverge off lattice. What remains: Uniqueness part; lagged or nonlinear readings. Further work on it would be a new lead.
+<!-- inactive-ok-block: CLAIM-970 ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-375](../cases.d/CASE-375.md), [CLAIM-970](../claims.d/CLAIM-970.md): diverge off lattice. What remains: Uniqueness part; lagged or nonlinear readings. Further work on it would be a new lead.

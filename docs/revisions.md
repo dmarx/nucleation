@@ -2,7 +2,7 @@
 
 # How the claims changed
 
-20 lines, walked from `supersedes_claim` (`(c:CLAIM)-[:supersedes]->(p:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+21 lines, walked from `supersedes_claim` (`(c:CLAIM)-[:supersedes]->(p:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 ## From Translations differ by delivery frame
 
@@ -104,6 +104,12 @@
 - [CLAIM-133](../record/claims.d/CLAIM-133.md) — Identity as relational continuity *(Superseded)*
   - [CLAIM-139](../record/claims.d/CLAIM-139.md) — Identity in relations; fidelity as what persists *(Superseded)*
     - [CLAIM-204](../record/claims.d/CLAIM-204.md) — Uptake-grounded kind, receiver-recovered fidelity *(Proposed)*
+
+## From A combined form is a gap-isolated block
+
+- [CLAIM-157](../record/claims.d/CLAIM-157.md) — A combined form is a gap-isolated block *(Superseded)*
+  - [CLAIM-1999](../record/claims.d/CLAIM-1999.md) — A gap-isolated block is not sufficient for a combined form *(Proposed)*
+  - [CLAIM-2000](../record/claims.d/CLAIM-2000.md) — Relative separation on realized interaction is necessary for a combined form *(Proposed)*
 
 ## From Intelligence is inferring where an inquiry is going
 

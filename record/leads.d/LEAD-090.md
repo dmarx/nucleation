@@ -9,7 +9,7 @@ history:
 - version: 2
   date: '2026-12-09'
   note: >-
-    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-195 required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium
@@ -74,5 +74,5 @@ The lead was carried out the same day. [CASE-363](../cases.d/CASE-363.md) writes
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-363](../cases.d/CASE-363.md), [CLAIM-947](../claims.d/CLAIM-947.md), [CLAIM-948](../claims.d/CLAIM-948.md): both halves met. What remains: Owner reads "adaptive networks"; omitted features. Further work on it would be a new lead.
+<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-363](../cases.d/CASE-363.md), [CLAIM-947](../claims.d/CLAIM-947.md), [CLAIM-948](../claims.d/CLAIM-948.md): both halves met. What remains: Owner reads "adaptive networks"; omitted features. Further work on it would be a new lead.

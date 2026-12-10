@@ -19,7 +19,7 @@ what it takes to keep, reach and pay for capacities whose value lies in rare cir
 | TERM | 11 | 7 | 0 | 0 | 18 |
 | CASE | 17 | 6 | 0 | 0 | 23 |
 | ARG | 3 | 2 | 2 | 0 | 7 |
-| LEAD | 25 | 0 | 0 | 1 | 26 |
+| LEAD | 22 | 0 | 0 | 4 | 26 |
 
 ## Open questions
 
@@ -219,10 +219,10 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 
 - [TERM-108](../../record/terms.d/TERM-108.md): 1 relation(s) inside, 7 outside: proxy objective
 - [CLAIM-1534](../../record/claims.d/CLAIM-1534.md): 1 relation(s) inside, 6 outside; also on scholarly-publishing: Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together
+- [CLAIM-1355](../../record/claims.d/CLAIM-1355.md): 1 relation(s) inside, 5 outside; also on governing-possibility: Governance can improve and still fall behind what it governs
 - [CLAIM-1853](../../record/claims.d/CLAIM-1853.md): 1 relation(s) inside, 5 outside; also on learning-and-inquiry: Resolution is several resolutions, observational, representational, evaluative, transformational, developmental and temporal, which need not develop together
 - [TERM-105](../../record/terms.d/TERM-105.md): 1 relation(s) inside, 5 outside; also on realizability: resource constraint
 - [CLAIM-1060](../../record/claims.d/CLAIM-1060.md): 1 relation(s) inside, 4 outside; also on realizability, governing-possibility: Governance allocates resources across time
-- [CLAIM-1355](../../record/claims.d/CLAIM-1355.md): 1 relation(s) inside, 4 outside; also on governing-possibility: Governance can improve and still fall behind what it governs
 - [CLAIM-1450](../../record/claims.d/CLAIM-1450.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry: Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others
 - [CLAIM-1539](../../record/claims.d/CLAIM-1539.md): 1 relation(s) inside, 4 outside; also on scholarly-publishing: Cheaper generation can set a reinforcing loop in which shallower review makes upstream diligence less rewarding
 - [TERM-242](../../record/terms.d/TERM-242.md): 0 relation(s) inside, 4 outside; also on learning-and-inquiry, learned-structure: developmental preconditioning
@@ -441,9 +441,6 @@ lines.
 ### LEAD
 
 - [LEAD-226](../../record/leads.d/LEAD-226.md), Open, 1 rest on it: Extend the readiness simulator with a redesign arm, a sweep of reserve sizes between holding cost and threshold, and a harm absent from the demand specification introduced mid-run [advances [CLAIM-1093](../../record/claims.d/CLAIM-1093.md), [CLAIM-1099](../../record/claims.d/CLAIM-1099.md), [QUESTION-395](../../record/questions.d/QUESTION-395.md)]
-- [LEAD-036](../../record/leads.d/LEAD-036.md), Open, 0 rest on it: Model or trace the loop by which activity-based funding erodes rarely used capability, against a control that decouples maintenance funding from observed activity [advances [QUESTION-386](../../record/questions.d/QUESTION-386.md)]
-- [LEAD-075](../../record/leads.d/LEAD-075.md), Open, 0 rest on it: Run the staging experiment: states A and B with a staging state C, measuring the bottleneck budget, the least time at budget and the readiness, to produce the four kinds of case [advances [QUESTION-392](../../record/questions.d/QUESTION-392.md)] (also: realizability)
-- [LEAD-080](../../record/leads.d/LEAD-080.md), Open, 0 rest on it: Run the readiness simulator twice, with each period's budget set to the last period's peak spending and with carry-over [advances [CLAIM-577](../../record/claims.d/CLAIM-577.md), [QUESTION-394](../../record/questions.d/QUESTION-394.md)] (also: formal-apparatus, realizability)
 - [LEAD-124](../../record/leads.d/LEAD-124.md), Open, 0 rest on it: Read the meta-analysis of procedural skill retention and decay [advances [CLAIM-558](../../record/claims.d/CLAIM-558.md), [QUESTION-433](../../record/questions.d/QUESTION-433.md)] (also: will-organization)
 - [LEAD-145](../../record/leads.d/LEAD-145.md), Open, 0 rest on it: Read dual control and the value-of-information literature for shared observe-and-act budgets [advances [CLAIM-572](../../record/claims.d/CLAIM-572.md)] (also: realizability, formal-apparatus)
 - [LEAD-166](../../record/leads.d/LEAD-166.md), Open, 0 rest on it: Test dependency against division of labour by the capability trajectory under withdrawal, in a microbial co-culture whose supplied metabolite can be removed [advances [CLAIM-602](../../record/claims.d/CLAIM-602.md)] (also: transient-support, distributed-agency)
@@ -465,6 +462,9 @@ lines.
 - [LEAD-406](../../record/leads.d/LEAD-406.md), Open, 0 rest on it: Price representational amendments by the experimental and developmental opportunities they open [advances [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [TERM-232](../../record/terms.d/TERM-232.md)] (also: learning-and-inquiry)
 - [LEAD-423](../../record/leads.d/LEAD-423.md), Open, 0 rest on it: Find observable indicators that an arrangement is approaching a threshold past which gradual reform loses its option value [advances [CLAIM-1246](../../record/claims.d/CLAIM-1246.md), [CLAIM-1895](../../record/claims.d/CLAIM-1895.md), [QUESTION-597](../../record/questions.d/QUESTION-597.md)] (also: dependence-and-domination)
 - [LEAD-438](../../record/leads.d/LEAD-438.md), Open, 0 rest on it: Sort attempted gradual reforms by which capabilities were still present when they began [advances [CLAIM-1936](../../record/claims.d/CLAIM-1936.md), [QUESTION-597](../../record/questions.d/QUESTION-597.md)] (also: self-correction)
+- [LEAD-036](../../record/leads.d/LEAD-036.md), Done, 0 rest on it: Model or trace the loop by which activity-based funding erodes rarely used capability, against a control that decouples maintenance funding from observed activity [advances [QUESTION-386](../../record/questions.d/QUESTION-386.md)]
+- [LEAD-075](../../record/leads.d/LEAD-075.md), Done, 0 rest on it: Run the staging experiment: states A and B with a staging state C, measuring the bottleneck budget, the least time at budget and the readiness, to produce the four kinds of case [advances [QUESTION-392](../../record/questions.d/QUESTION-392.md)] (also: realizability)
+- [LEAD-080](../../record/leads.d/LEAD-080.md), Done, 0 rest on it: Run the readiness simulator twice, with each period's budget set to the last period's peak spending and with carry-over [advances [CLAIM-577](../../record/claims.d/CLAIM-577.md), [QUESTION-394](../../record/questions.d/QUESTION-394.md)] (also: formal-apparatus, realizability)
 - [LEAD-171](../../record/leads.d/LEAD-171.md), Done, 0 rest on it: Write a threshold version of the crowding-out model [advances [CLAIM-602](../../record/claims.d/CLAIM-602.md)] (also: transient-support)
 
 ## Existing accounts

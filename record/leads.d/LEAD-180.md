@@ -12,7 +12,7 @@ history:
 - version: 4
   date: '2026-12-09'
   note: >-
-    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-195 required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium
@@ -92,5 +92,5 @@ rules and not only its parameters. Status and stage are the owner's.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-1018 CLAIM-1091 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-415](../cases.d/CASE-415.md), [CLAIM-1194](../claims.d/CLAIM-1194.md), [CLAIM-1077](../claims.d/CLAIM-1077.md). What remains: Owner's choice [CLAIM-1091](../claims.d/CLAIM-1091.md) vs [CLAIM-1018](../claims.d/CLAIM-1018.md); real testbed. Further work on it would be a new lead.
+<!-- inactive-ok-block: CLAIM-1018 CLAIM-1091 ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-415](../cases.d/CASE-415.md), [CLAIM-1194](../claims.d/CLAIM-1194.md), [CLAIM-1077](../claims.d/CLAIM-1077.md). What remains: Owner's choice [CLAIM-1091](../claims.d/CLAIM-1091.md) vs [CLAIM-1018](../claims.d/CLAIM-1018.md); real testbed. Further work on it would be a new lead.

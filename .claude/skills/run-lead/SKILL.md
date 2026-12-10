@@ -45,7 +45,7 @@ From here on, a stop at any moment must lose at most the step in hand.
   - Where a choice is genuinely the owner's (adoption, status, policy,
     choosing between readings the record leaves open), file the
     alternatives instead of choosing.
-- **Pre-registration (ADR-tmpzir9r).** A lead run by simulation or other
+- **Pre-registration (ADR-195).** A lead run by simulation or other
   computation needs a reviewed pre-registration: a `proposed-study` CASE
   the lead names in `operationalized_in`, stating the claim tested, the
   competing account, the prediction under each, the decision rule, a

@@ -17,7 +17,7 @@ whether the effects of trauma reach descendants who did not live through it, and
 | CLAIM | 0 | 4 | 0 | 0 | 4 |
 | QUESTION | 1 | 0 | 0 | 0 | 1 |
 | ARG | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 1 | 0 | 0 | 0 | 1 |
+| LEAD | 0 | 0 | 0 | 1 | 1 |
 
 ## Open questions
 
@@ -107,7 +107,7 @@ lines.
 
 ### LEAD
 
-- [LEAD-156](../../record/leads.d/LEAD-156.md), Open, 0 rest on it: Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants' distress against group identification [advances [QUESTION-297](../../record/questions.d/QUESTION-297.md)] (also: distributed-agency)
+- [LEAD-156](../../record/leads.d/LEAD-156.md), Done, 0 rest on it: Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants' distress against group identification [advances [QUESTION-297](../../record/questions.d/QUESTION-297.md)] (also: distributed-agency)
 
 ## Existing accounts
 

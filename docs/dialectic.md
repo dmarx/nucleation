@@ -288,10 +288,11 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From A combined form is a gap-isolated block
 
-- [CLAIM-157](../record/claims.d/CLAIM-157.md) — A combined form is a gap-isolated block *(thesis, Proposed)*
+- [CLAIM-157](../record/claims.d/CLAIM-157.md) — A combined form is a gap-isolated block *(thesis, Superseded)*
   - [CLAIM-173](../record/claims.d/CLAIM-173.md) — Coupling is not constitution *(counter, Rejected)*
     - [CLAIM-167](../record/claims.d/CLAIM-167.md) — One-way drive still makes one system *(thesis, Proposed)*
   - [CLAIM-194](../record/claims.d/CLAIM-194.md) — Gap test cannot tell made from imposed boundaries *(counter, Active)*
+  - [CLAIM-1999](../record/claims.d/CLAIM-1999.md) — A gap-isolated block is not sufficient for a combined form *(thesis, Proposed)*
 
 ## From Intended meaning is fixed at the write
 
@@ -903,6 +904,21 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 - [CLAIM-1678](../record/claims.d/CLAIM-1678.md) — Dependence can fix what a duty requires without grounding the duty *(thesis, Proposed)*
   - [CLAIM-1698](../record/claims.d/CLAIM-1698.md) — Dependence one is well placed to meet grounds a duty to meet it *(counter, Proposed)*
+
+## From Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss
+
+- [CLAIM-1992](../record/claims.d/CLAIM-1992.md) — Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss *(thesis, Proposed)*
+  - [CLAIM-1993](../record/claims.d/CLAIM-1993.md) — Extinction differs from killing every member of a species only in its consequences *(counter, Proposed)*
+
+## From In wild nature the readings rank the system and the species above the individual's pain, and leave no level privileged only across the line between nature and culture
+
+- [CLAIM-1997](../record/claims.d/CLAIM-1997.md) — In wild nature the readings rank the system and the species above the individual's pain, and leave no level privileged only across the line between nature and culture *(thesis, Proposed)*
+  - [CLAIM-1995](../record/claims.d/CLAIM-1995.md) — No level of reckoning is privileged, and no general rule settles conflicts between levels *(counter, Proposed)*
+
+## From Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong
+
+- [CLAIM-1998](../record/claims.d/CLAIM-1998.md) — Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong *(thesis, Proposed)*
+  - [CLAIM-1994](../record/claims.d/CLAIM-1994.md) — Harm no one chose and no one could have chosen otherwise is a harm, not an evil *(counter, Proposed)*
 
 ## Threads that close on themselves
 

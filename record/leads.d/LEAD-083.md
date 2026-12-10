@@ -26,10 +26,10 @@ advances:
 - QUESTION-218
 - QUESTION-219
 - CLAIM-157
-- CLAIM-tmplvfgm
-- CLAIM-tmpktvg0
+- CLAIM-2000
+- CLAIM-1999
 operationalized_in:
-- CASE-tmpxzjhu
+- CASE-500
 summary: >-
   The direct defeat test of [CLAIM-157](../claims.d/CLAIM-157.md). Named in [QUESTION-218](../questions.d/QUESTION-218.md) and
   [QUESTION-219](../questions.d/QUESTION-219.md). Filed by the backlog audit of 2026-11-19.
@@ -79,20 +79,20 @@ verdict. The lead's status and stage are the owner's.
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-tmpxzjhu ADR-tmpzir9r — new; the pre-registration, the decision it applies, and the split claims it tests -->
+<!-- inactive-ok-block: CASE-500 ADR-195 — new; the pre-registration, the decision it applies, and the split claims it tests -->
 The run of this date (pull request dmarx/nucleation#1082, not yet merged) found
 that τ is undefined for [CASE-334](../cases.d/CASE-334.md)'s noise-free models, and could only offer two
 thresholds after the ratios were in. Its pre-registration for the next run,
-under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md). It adds weak noise, so that [CLAIM-154](../claims.d/CLAIM-154.md)'s
+under [ADR-195](../decisions.d/ADR-195.md), is [CASE-500](../cases.d/CASE-500.md). It adds weak noise, so that [CLAIM-154](../claims.d/CLAIM-154.md)'s
 threshold is measured rather than chosen, and it fixes the prior band, the
 decision rule and the controls before the run.
 
 On the owner's split of [CLAIM-157](../claims.d/CLAIM-157.md) into a necessity claim and a sufficiency
 claim, the pre-registration has three arms:
 - absolute necessity, read with [CLAIM-154](../claims.d/CLAIM-154.md)'s threshold;
-- relative necessity, [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md), with a negative control for
+- relative necessity, [CLAIM-2000](../claims.d/CLAIM-2000.md), with a negative control for
   emptiness;
-- sufficiency, [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md), with a diffusive block that should clear the
+- sufficiency, [CLAIM-1999](../claims.d/CLAIM-1999.md), with a diffusive block that should clear the
   threshold without compensating.
 
 The owner reviews it before the run. Status and stage unchanged.

@@ -20,7 +20,7 @@ what makes power over others' capabilities rightful and keeps it so — when a c
 | CASE | 11 | 10 | 0 | 0 | 21 |
 | ARG | 1 | 7 | 3 | 0 | 11 |
 | DISTINCTION | 3 | 1 | 0 | 0 | 4 |
-| LEAD | 28 | 0 | 0 | 1 | 29 |
+| LEAD | 34 | 0 | 0 | 1 | 35 |
 
 ## Open questions
 
@@ -132,6 +132,7 @@ through it.
 - [THEORY-2548](../../record/theory.d/THEORY-2548.md) — Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md), [CLAIM-1620](../../record/claims.d/CLAIM-1620.md)
 - [THEORY-2552](../../record/theory.d/THEORY-2552.md) — Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md), [QUESTION-584](../../record/questions.d/QUESTION-584.md)
 - [THEORY-2577](../../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-144](../../record/theory.d/THEORY-144.md) — Drift to the boundary causes major accidents *(Proposed)* ← [LEAD-491](../../record/leads.d/LEAD-491.md)
 - [THEORY-850](../../record/theory.d/THEORY-850.md) — Connected Hungarian outlets got state ads *(Active)* ← [CLAIM-1867](../../record/claims.d/CLAIM-1867.md)
 - [THEORY-885](../../record/theory.d/THEORY-885.md) — Politics is more path dependent than markets *(Active)* ← [CLAIM-1253](../../record/claims.d/CLAIM-1253.md)
 - [THEORY-1652](../../record/theory.d/THEORY-1652.md) — OTOF therapy makes infant genetic testing needed *(Proposed)* ← [QUESTION-454](../../record/questions.d/QUESTION-454.md)
@@ -162,6 +163,7 @@ through it.
 - [THEORY-2345](../../record/theory.d/THEORY-2345.md) — Scientific management degrades work by separating conception from execution *(Proposed)* ← [CLAIM-1693](../../record/claims.d/CLAIM-1693.md)
 - [THEORY-2351](../../record/theory.d/THEORY-2351.md) — Work's visibility is made by its organization, and making it visible cuts both ways *(Proposed)* ← [CLAIM-1693](../../record/claims.d/CLAIM-1693.md)
 - [THEORY-2366](../../record/theory.d/THEORY-2366.md) — The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [THEORY-2379](../../record/theory.d/THEORY-2379.md) — Freedom is non-domination, not non-interference *(Proposed)* ← [LEAD-487](../../record/leads.d/LEAD-487.md)
 - [THEORY-2380](../../record/theory.d/THEORY-2380.md) — Any level of intelligence can pursue almost any final goal *(Active)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2389](../../record/theory.d/THEORY-2389.md) — Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2390](../../record/theory.d/THEORY-2390.md) — Moral obligation is accountability to others with standing to demand *(Proposed)* ← [QUESTION-480](../../record/questions.d/QUESTION-480.md)
@@ -500,6 +502,7 @@ lines.
 ### LEAD
 
 - [LEAD-343](../../record/leads.d/LEAD-343.md), Open, 1 rest on it: Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization [advances [CLAIM-1601](../../record/claims.d/CLAIM-1601.md), [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)] (also: distributed-agency)
+- [LEAD-482](../../record/leads.d/LEAD-482.md), Open, 1 rest on it: Read Hart, Shleifer and Vishny with Dorfman and Harel, Crewe, Cordelli and Burkhardt for whether privatization's harm lies beyond what its measured performance shows [advances [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)] (also: dependence-and-domination, gamed-evaluators)
 - [LEAD-033](../../record/leads.d/LEAD-033.md), Open, 0 rest on it: Work the matched constructions of A102 to test whether reasonable rejection explains them without importing principles of standing [advances [QUESTION-481](../../record/questions.d/QUESTION-481.md), [QUESTION-483](../../record/questions.d/QUESTION-483.md), [QUESTION-484](../../record/questions.d/QUESTION-484.md)] (also: organizational-normativity)
 - [LEAD-119](../../record/leads.d/LEAD-119.md), Open, 0 rest on it: Code a corpus of public postmortems for the highest organizational level named among contributing causes and for action items above the reviewing team's authority, internal reviews against independent ones [advances [CLAIM-750](../../record/claims.d/CLAIM-750.md), [CLAIM-751](../../record/claims.d/CLAIM-751.md), [QUESTION-476](../../record/questions.d/QUESTION-476.md)] (also: organizational-normativity)
 - [LEAD-189](../../record/leads.d/LEAD-189.md), Open, 0 rest on it: Read the blameless post-incident practice and check the Tempe prosecution [advances [CLAIM-750](../../record/claims.d/CLAIM-750.md), [CLAIM-751](../../record/claims.d/CLAIM-751.md), [QUESTION-476](../../record/questions.d/QUESTION-476.md)] (also: organizational-normativity)
@@ -527,6 +530,11 @@ lines.
 - [LEAD-465](../../record/leads.d/LEAD-465.md), Open, 0 rest on it: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes [advances [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: gamed-evaluators)
 - [LEAD-467](../../record/leads.d/LEAD-467.md), Open, 0 rest on it: Read the democratic-resilience works for the split between onset and breakdown resilience [advances [CLAIM-1975](../../record/claims.d/CLAIM-1975.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: organizational-normativity)
 - [LEAD-469](../../record/leads.d/LEAD-469.md), Open, 0 rest on it: Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman [advances [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: dependence-and-domination)
+- [LEAD-475](../../record/leads.d/LEAD-475.md), Open, 0 rest on it: Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on [advances [CLAIM-1975](../../record/claims.d/CLAIM-1975.md), [CLAIM-1986](../../record/claims.d/CLAIM-1986.md), [CLAIM-1990](../../record/claims.d/CLAIM-1990.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: self-correction, gamed-evaluators)
+- [LEAD-476](../../record/leads.d/LEAD-476.md), Open, 0 rest on it: Read Francione, Cochrane and Porcher on domestication, for whether benevolent sole say over an animal is wrong by its status or only by its risks [advances [CLAIM-911](../../record/claims.d/CLAIM-911.md), [CLAIM-913](../../record/claims.d/CLAIM-913.md)] (also: dependence-and-domination)
+- [LEAD-487](../../record/leads.d/LEAD-487.md), Open, 0 rest on it: Read Healey and Pepper, du Toit, Donaldson and Kymlicka, Tuan, Archer and Serpell on pet keeping, for whether a benevolent, mutually beneficial relation can still be domination [advances [CLAIM-1656](../../record/claims.d/CLAIM-1656.md), [THEORY-2379](../../record/theory.d/THEORY-2379.md)] (also: dependence-and-domination)
+- [LEAD-488](../../record/leads.d/LEAD-488.md), Open, 0 rest on it: Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead [advances [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), [CLAIM-1987](../../record/claims.d/CLAIM-1987.md)] (also: dependence-and-domination)
+- [LEAD-491](../../record/leads.d/LEAD-491.md), Open, 0 rest on it: Read Greif and Laitin, Repenning and Sterman, Morrison and Wears, Sedlar and Boettiger and Hastings for how ordinary operation erodes its own evaluation, and what can warn of it [advances [CLAIM-1988](../../record/claims.d/CLAIM-1988.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md), [THEORY-144](../../record/theory.d/THEORY-144.md)] (also: organizational-normativity, self-correction)
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: dependence-and-domination, transient-support)
 
 ## Existing accounts
