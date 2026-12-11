@@ -76,20 +76,20 @@ weights; value-based experts; sequential adversary.
 
 ## Bearing on the record
 
-- **QUESTION-611.** The memory model keeps facts, and a kept fact is
+- **[QUESTION-611](../questions.d/QUESTION-611.md).** The memory model keeps facts, and a kept fact is
   never retracted as false: Φ is fixed, so removal is eviction for room,
   not withdrawal of a conclusion. Nothing is inferred from a kept fact,
-  so nothing depends on another. The other regime QUESTION-611 names
+  so nothing depends on another. The other regime [QUESTION-611](../questions.d/QUESTION-611.md) names
   (value under an unknown stream) is this paper's; revision is absent
   from it too.
 - **A4 §8's contrast.** Neither the arXiv v1 nor the PMLR version cites
-  Hopkins et al. (LIT-4007), and LIT-4007 predates it without citing it;
+  Hopkins et al. ([LIT-4007](../literature.d/LIT-4007.md)), and [LIT-4007](../literature.d/LIT-4007.md) predates it without citing it;
   the papers share an institution (UCSD), not a discussion. So the
   contrast of "Structural redundancy" against "Anticipated future
   usefulness",
   and the proposal to combine them, are A's. Each side is described
   fairly: this paper's stream is "neverending and arbitrary" and its
-  measure is regret against experts; LIT-4007's target is a fixed
+  measure is regret against experts; [LIT-4007](../literature.d/LIT-4007.md)'s target is a fixed
   classifier in a realizable class.
 
 ## Limitations

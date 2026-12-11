@@ -166,10 +166,10 @@ pairs (n, r).
 ## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, read
 
 Background, no relation. Hopkins, Kane, Lovett and Moshkovitz (COLT
-2021, LIT-4007, read in NOTE-tmp3hao7) consider insertions only; no
+2021, [LIT-4007](../literature.d/LIT-4007.md), read in [NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md)) consider insertions only; no
 deletion or withdrawn answer appears anywhere in the model. Their
 rectangle scheme keeps the extreme point in each coordinate direction,
-the d-dimensional form of this claim's insertion-only end. CLAIM-tmprfmk0
+the d-dimensional form of this claim's insertion-only end. [CLAIM-tmprfmk0](CLAIM-tmprfmk0.md)
 shows that end holds for every label-only class with a lossless scheme
 (the compressed set keeps the version space), and fails by definition
 alone when the queries include comparisons. The paper offers nothing on

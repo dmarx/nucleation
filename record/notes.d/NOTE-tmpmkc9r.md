@@ -30,7 +30,7 @@ summary: >-
 ## Contribution
 
 An exposition by the first author of Hopkins, Kane, Lovett and
-Moshkovitz (COLT 2021, LIT-4007), for a general reader. Read for
+Moshkovitz (COLT 2021, [LIT-4007](../literature.d/LIT-4007.md)), for a general reader. Read for
 orientation only, as the lead asked; nothing on the record rests on it
 that the paper does not also say.
 
@@ -65,8 +65,8 @@ consistent classifiers label x the same"); odd-one-out query.
 
 ## Bearing on the record
 
-None of its own beyond the paper's (NOTE-tmp3hao7). It states in plain
-words that the method assumes noiseless answers, which is QUESTION-611's
+None of its own beyond the paper's ([NOTE-tmp3hao7](NOTE-tmp3hao7.md)). It states in plain
+words that the method assumes noiseless answers, which is [QUESTION-611](../questions.d/QUESTION-611.md)'s
 gap.
 
 ## Limitations

@@ -14,14 +14,14 @@ line:
 - learning-and-inquiry
 - realizability
 summary: >-
-  CLAIM-1977 cites Theorem 15 of Hopkins, Kane, Lovett and Moshkovitz
-  (LIT-4007) as "one point of evidence for a trade": logarithmic queries
+  [CLAIM-1977](../claims.d/CLAIM-1977.md) cites Theorem 15 of Hopkins, Kane, Lovett and Moshkovitz
+  ([LIT-4007](../literature.d/LIT-4007.md)) as "one point of evidence for a trade": logarithmic queries
   with constant memory while samples and runtime scale with 1/ε. Read,
   the theorem is a corner point for queries and memory: its query bound
   is Theorem 14's, the bound without any memory limit, and is optimal;
   the memory bound costs only compression time. The paper proves no
   lower bound on samples or time, so it shows no trade there either.
-  Rejected as an inference. CLAIM-1977, Proposed, holds the conclusion;
+  Rejected as an inference. [CLAIM-1977](../claims.d/CLAIM-1977.md), Proposed, holds the conclusion;
   this reading meets its defeated_if for the pair queries and memory on
   classes with a finite lossless compression scheme, which tells against
   it. The wording is the assistant's (Claude, in this session); adopting
@@ -34,7 +34,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-1977's body: "The paper A read is one point of evidence for a
+[CLAIM-1977](../claims.d/CLAIM-1977.md)'s body: "The paper A read is one point of evidence for a
 trade: logarithmic oracle interactions with constant memory, while
 'Unlabeled sample consumption and runtime still scale roughly with
 inverse error' (A2 §3)". The step is from three bounds attained together
@@ -44,7 +44,7 @@ to a frontier on which lowering one resource raises another.
 
 **Does the mapping premise hold?** A trade needs, for this problem, a
 bound on one resource that is attained only at the cost of another. In
-the paper (THEORY-tmpuj54i, from LIT-4007, Appendix A):
+the paper ([THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md), from [LIT-4007](../literature.d/LIT-4007.md), Appendix A):
 
 - Queries do not rise when memory is bounded. Theorem 14, with a perfect
   compression scheme and no memory bound, gives O(b(6k) log(1/(εδ)))
@@ -74,9 +74,9 @@ excluded.
 ## Verdict
 
 Rejected: the theorem is not evidence of a trade between queries and
-memory. It meets CLAIM-1977's `defeated_if` ("each bound is attained
+memory. It meets [CLAIM-1977](../claims.d/CLAIM-1977.md)'s `defeated_if` ("each bound is attained
 independently of the others, so the frontier is a single corner point")
 for queries and memory on classes with a finite scheme; for samples and
-time it says nothing either way. Whether that defeats CLAIM-1977, a
+time it says nothing either way. Whether that defeats [CLAIM-1977](../claims.d/CLAIM-1977.md), a
 thesis about the area, or narrows it to problems without such a scheme
-is the owner's call; the dated note on CLAIM-1977 says so.
+is the owner's call; the dated note on [CLAIM-1977](../claims.d/CLAIM-1977.md) says so.

@@ -82,12 +82,12 @@ t-local query; star dimension.
 
 ## Bearing on the record
 
-- **QUESTION-110.** Inference dimension is defined for a prescribed query
+- **[QUESTION-110](../questions.d/QUESTION-110.md).** Inference dimension is defined for a prescribed query
   set and changes with it, which supports the note of 2026-12-09 that it
-  is relative to the questions permitted, and gives LEAD-466 its query
+  is relative to the questions permitted, and gives [LEAD-466](../leads.d/LEAD-466.md) its query
   family as a parameter.
-- **QUESTION-611.** Background: the open question of §1.4.3 is the one
-  Hopkins et al. partly answer (NOTE-tmp3hao7).
+- **[QUESTION-611](../questions.d/QUESTION-611.md).** Background: the open question of §1.4.3 is the one
+  Hopkins et al. partly answer ([NOTE-tmp3hao7](NOTE-tmp3hao7.md)).
 
 ## Limitations
 

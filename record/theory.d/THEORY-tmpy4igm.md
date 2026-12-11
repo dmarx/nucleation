@@ -31,20 +31,19 @@ source:
 bears_on:
 - QUESTION-611
 summary: >-
-  Hopkins, Kane, Lovett and Mahajan (COLT 2020), LIT-4019, read in part
-  in NOTE-tmpxq9g4. It answers the lead's question of it: reliability
+  Hopkins, Kane, Lovett and Mahajan (COLT 2020), [LIT-4019](../literature.d/LIT-4019.md), read in part
+  in [NOTE-tmpxq9g4](../notes.d/NOTE-tmpxq9g4.md). It answers the lead's question of it: reliability
   under noise means no error with high probability, and a wrong answer is
   outvoted before it is admitted, never withdrawn after. Proofs not read.
 ---
 
-<!-- inactive-ok-file: NOTE-tmpxq9g4 — Skimmed; the reading this account is drawn from -->
 
 # THEORY-tmpy4igm: Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones
 
 ## Source
 
-Hopkins, Kane, Lovett and Mahajan (COLT 2020), LIT-4019, read in part in
-NOTE-tmpxq9g4 (arXiv v1).
+Hopkins, Kane, Lovett and Mahajan (COLT 2020), [LIT-4019](../literature.d/LIT-4019.md), read in part in
+[NOTE-tmpxq9g4](../notes.d/NOTE-tmpxq9g4.md) (arXiv v1).
 
 ## What was actually shown
 

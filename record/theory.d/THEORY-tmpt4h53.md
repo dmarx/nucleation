@@ -32,21 +32,20 @@ source:
 bears_on:
 - QUESTION-110
 summary: >-
-  Kane, Lovett, Moran and Zhang (FOCS 2017), LIT-4126, read in part in
-  NOTE-tmpv5poy: §2.2, Definition 3.1 and the statements of Theorems 1.5,
+  Kane, Lovett, Moran and Zhang (FOCS 2017), [LIT-4126](../literature.d/LIT-4126.md), read in part in
+  [NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md): §2.2, Definition 3.1 and the statements of Theorems 1.5,
   1.7 and 1.9. It confirms A8 §2 of the exchange "Paper Neighborhood
   Overview": the parameter "depends on the relations the learner can
   interrogate". Proofs not read.
 ---
 
-<!-- inactive-ok-file: NOTE-tmpv5poy — Skimmed; the reading this account is drawn from -->
 
 # THEORY-tmpt4h53: Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible
 
 ## Source
 
-Kane, Lovett, Moran and Zhang (FOCS 2017), LIT-4126, read in part in
-NOTE-tmpv5poy (arXiv v2).
+Kane, Lovett, Moran and Zhang (FOCS 2017), [LIT-4126](../literature.d/LIT-4126.md), read in part in
+[NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md) (arXiv v2).
 
 ## What was actually shown
 

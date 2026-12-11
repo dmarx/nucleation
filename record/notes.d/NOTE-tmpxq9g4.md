@@ -34,7 +34,7 @@ summary: >-
 
 ## Contribution
 
-Extends the inference-based learners of Kane et al. (LIT-4126) to
+Extends the inference-based learners of Kane et al. ([LIT-4126](../literature.d/LIT-4126.md)) to
 Massart and a generalized Tsybakov noise, keeping a reliability
 guarantee: Almost Reliable and Probably Useful (ARPU) learning.
 
@@ -83,16 +83,16 @@ pointwise movement; equitability; inference LP.
 
 ## Bearing on the record
 
-- **QUESTION-611.** A wrong answer is never withdrawn. It is excluded
+- **[QUESTION-611](../questions.d/QUESTION-611.md).** A wrong answer is never withdrawn. It is excluded
   before it enters, by keeping only the answers that aggregation over a
   sorted sample makes reliable; once a constraint is in the LP it stays,
   and if it is wrong (probability at most δr) the learner can mislabel.
   The LP grows with the rounds, so this is not bounded memory either.
   Nothing here narrows the question to a case where bounded memory keeps
   what withdrawal needs.
-- **QUESTION-110.** Theorem 1.4's hypothesis, inference dimension "with
+- **[QUESTION-110](../questions.d/QUESTION-110.md).** Theorem 1.4's hypothesis, inference dimension "with
   respect to comparison queries", is the query-relative parameter of
-  THEORY-tmpt4h53.
+  [THEORY-tmpt4h53](../theory.d/THEORY-tmpt4h53.md).
 
 ## Limitations
 

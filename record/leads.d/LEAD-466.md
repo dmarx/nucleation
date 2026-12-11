@@ -30,7 +30,6 @@ summary: >-
   (ChatGPT, at A7 of the exchange "Paper Neighborhood Overview").
 ---
 
-<!-- inactive-ok-file: NOTE-tmpv5poy — Skimmed; filed by the lead's run of 2026-12-11 -->
 
 # LEAD-466: Define the cost of recovering a distinction as an upward-closed region of resource budgets, and show that it recovers the rule-class and the computational case
 
@@ -67,9 +66,9 @@ or a claim that no single definition recovers both.
 
 ## Note of 2026-12-11: step 4's reading done
 
-Kane, Lovett, Moran and Zhang is registered as LIT-4126 and was read in
+Kane, Lovett, Moran and Zhang is registered as [LIT-4126](../literature.d/LIT-4126.md) and was read in
 part by the run of the lead to read Hopkins et al. on bounded-memory
-active learning (NOTE-tmpv5poy). Inference dimension is defined for a
+active learning ([NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md)). Inference dimension is defined for a
 prescribed query set Q(S), and its lower bound needs the queries to be
 t-local, so the query family enters both as what may be asked and as a
 property of it. The choice step 4 names remains this lead's.

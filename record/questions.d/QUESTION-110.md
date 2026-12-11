@@ -106,20 +106,20 @@ the work. The question stays Open.
 
 ## Note of 2026-12-11: Kane, Lovett, Moran and Zhang, read
 
-Kane, Lovett, Moran and Zhang (FOCS 2017, LIT-4126), now registered and
-read in part (THEORY-tmpt4h53), support the note of 2026-12-09 that
+Kane, Lovett, Moran and Zhang (FOCS 2017, [LIT-4126](../literature.d/LIT-4126.md)), now registered and
+read in part ([THEORY-tmpt4h53](../theory.d/THEORY-tmpt4h53.md)), support the note of 2026-12-09 that
 inference dimension is relative to the questions. The setting is "a
 prescribed set of queries Q" (§2.2), and S ⟹ x holds when "answered
 label queries of S and/or additional queries from Q(S) ... determine the
 label of x" (§3). Change Q and the parameter changes: with labels alone
 it is the star dimension; half-planes have it finite only with
 comparisons. Their lower bound also needs a property of the family,
-t-locality. Hopkins et al.'s lossless compression (LIT-4007) and the
-noise-tolerant learners of LIT-4019 (THEORY-tmpy4igm, "inference
+t-locality. Hopkins et al.'s lossless compression ([LIT-4007](../literature.d/LIT-4007.md)) and the
+noise-tolerant learners of [LIT-4019](../literature.d/LIT-4019.md) ([THEORY-tmpy4igm](../theory.d/THEORY-tmpy4igm.md), "inference
 dimension k with respect to comparison queries") take the same parameter.
 
 So a recovery cost in the sense of this question depends on the query
 family as well as on the encoding, procedures and success criterion.
 Whether it is a fourth parameter or a part of "a class of procedures" is
-LEAD-466's step 4; the reading says only that it cannot be left out. The
+[LEAD-466](../leads.d/LEAD-466.md)'s step 4; the reading says only that it cannot be left out. The
 question stays Open.

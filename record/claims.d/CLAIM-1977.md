@@ -104,8 +104,8 @@ a complete bibliometric crawl".
 ## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, read
 
 The body cites Theorem 15 of Hopkins, Kane, Lovett and Moshkovitz (COLT
-2021, LIT-4007) as "one point of evidence for a trade". Read
-(NOTE-tmp3hao7, THEORY-tmpuj54i), it is not: its query bound,
+2021, [LIT-4007](../literature.d/LIT-4007.md)) as "one point of evidence for a trade". Read
+([NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md), [THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md)), it is not: its query bound,
 O(b(6k) log(1/(εδ))), is the same as Theorem 14's with no memory bound,
 and is information-theoretically optimal; bounded memory costs only the
 time to compress. Samples and time scale with 1/ε in both theorems, and
@@ -115,7 +115,7 @@ on classes with a finite lossless compression scheme, the bounds are
 corner point", the case this claim's `defeated_if` names. For samples
 and time the paper says nothing either way, and for classes with finite
 inference dimension and no known scheme, bounded memory is open
-(Appendix C.1). ARG-tmptehwg files the rejected inference.
+(Appendix C.1). [ARG-tmptehwg](../arguments.d/ARG-tmptehwg.md) files the rejected inference.
 
 Whether one corner-point problem defeats the claim, a thesis about the
 area, or narrows it to the problems where a coupling is shown, is the

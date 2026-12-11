@@ -37,8 +37,8 @@ grounds:
 bears_on:
 - QUESTION-611
 summary: >-
-  The assistant's fill for the step LEAD-472 asked of the reading: whether
-  the lossless compression of Hopkins et al. (COLT 2021, LIT-4007) keeps
+  The assistant's fill for the step [LEAD-472](../leads.d/LEAD-472.md) asked of the reading: whether
+  the lossless compression of Hopkins et al. (COLT 2021, [LIT-4007](../literature.d/LIT-4007.md)) keeps
   the inference region "for every insertion sequence" or only for the
   stream seen. Definition 11 holds for every sample and response but is a
   property of one set; the paper composes it only through a union
@@ -56,18 +56,18 @@ summary: >-
 
 ## The gap
 
-LEAD-472 asked whether Hopkins et al.'s lossless compression keeps the
+[LEAD-472](../leads.d/LEAD-472.md) asked whether Hopkins et al.'s lossless compression keeps the
 inference region for every insertion sequence, which would make it
-CLAIM-1427's condensation safe for insertions under label queries, the
-insertion-only end of CLAIM-1978, or only for the stream the learner
-sees. The paper's Definition 11 (LIT-4007, Appendix A) quantifies over
+[CLAIM-1427](CLAIM-1427.md)'s condensation safe for insertions under label queries, the
+insertion-only end of [CLAIM-1978](CLAIM-1978.md), or only for the stream the learner
+sees. The paper's Definition 11 ([LIT-4007](../literature.d/LIT-4007.md), Appendix A) quantifies over
 every hypothesis h, every monochromatic S and every valid response q(S):
 some W ⊆ S with |W| ≤ k has IR(q(S)) = IR(q(S)|W). That is not
 stream-relative; but it is a condition on one set, and the paper never
 states what happens when points are added to W. Its proof of Theorem 15
 uses only IR(q(S)) ∪ IR(q(S′)) ⊆ IR(q(S ∪ S′)), so the memory is proved
 to keep the union of what each round inferred, not what the whole
-history infers jointly (THEORY-tmpuj54i).
+history infers jointly ([THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md)).
 
 ## Labels alone: exact under every insertion
 
@@ -79,11 +79,11 @@ W ⊆ S. So V(W) = V(S). For any inserted labelled set T,
 V(W ∪ T) = V(W) ∩ V(T) = V(S) ∩ V(T) = V(S ∪ T), and the inferred labels
 agree. By induction this holds after any sequence of insertions, and for
 a mixed sample kept as a positive and a negative compression, since
-V(W₊ ∪ W₋) = V(W₊) ∩ V(W₋) = V(S₊) ∩ V(S₋). In CLAIM-1427's terms, with
+V(W₊ ∪ W₋) = V(W₊) ∩ V(W₋) = V(S₊) ∩ V(S₋). In [CLAIM-1427](CLAIM-1427.md)'s terms, with
 records the labelled samples, corrections the insertions and queries
 "which label is inferred at x", S and W are indistinguishable under
 every correction sequence, so keeping W is safe. This is the
-insertion-only end of CLAIM-1978 for every label-only class with a
+insertion-only end of [CLAIM-1978](CLAIM-1978.md) for every label-only class with a
 lossless scheme, not only thresholds.
 
 ## Comparisons: not ensured
@@ -118,4 +118,4 @@ requires. Script and tests: scratch/studies/lead-472/insertion_check.py
 - Not that the paper is wrong: its coverage argument needs only the
   union containment, which holds.
 - Nothing about deletions or withdrawn answers, which no part of the
-  paper admits (QUESTION-611).
+  paper admits ([QUESTION-611](../questions.d/QUESTION-611.md)).

@@ -36,8 +36,8 @@ source:
 bears_on:
 - QUESTION-611
 summary: >-
-  Hopkins, Kane, Lovett and Moshkovitz (COLT 2021), LIT-4007, read in
-  NOTE-tmp3hao7: Definition 11, Algorithm 1 and Theorems 14 and 15 with
+  Hopkins, Kane, Lovett and Moshkovitz (COLT 2021), [LIT-4007](../literature.d/LIT-4007.md), read in
+  [NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md): Definition 11, Algorithm 1 and Theorems 14 and 15 with
   their proofs, and Appendix C. It confirms A2's account of the paper
   in the exchange "Paper Neighborhood Overview" on the definition, the
   assumptions and the open problem, and corrects it on one point: the
@@ -51,8 +51,8 @@ summary: >-
 
 ## Source
 
-Hopkins, Kane, Lovett and Moshkovitz (COLT 2021), LIT-4007, read in
-NOTE-tmp3hao7 in the PMLR and arXiv v1 copies.
+Hopkins, Kane, Lovett and Moshkovitz (COLT 2021), [LIT-4007](../literature.d/LIT-4007.md), read in
+[NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md) in the PMLR and arXiv v1 copies.
 
 ## What was actually shown
 
@@ -80,11 +80,11 @@ rectangles, trees and planar halfspaces the needed size does not grow.
 - Not that the memory keeps the inference region of everything the
   learner has seen: the proof keeps the union of each round's own
   inferences, and with enriched queries the definition does not give
-  more (CLAIM-tmprfmk0).
+  more ([CLAIM-tmprfmk0](../claims.d/CLAIM-tmprfmk0.md)).
 - Not that any answer can be withdrawn: dropped points go with their
   answers, and a wrong answer is outside the model.
 - Not that memory and queries trade: the bounded-memory query bound is
-  the unbounded one (ARG-tmptehwg, on CLAIM-1977).
+  the unbounded one ([ARG-tmptehwg](../arguments.d/ARG-tmptehwg.md), on [CLAIM-1977](../claims.d/CLAIM-1977.md)).
 - Not that finite inference dimension suffices for bounded memory: open
   (Appendix C.1).
 - No lower bound on memory, samples or time.

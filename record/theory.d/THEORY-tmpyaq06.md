@@ -29,22 +29,21 @@ source:
 bears_on:
 - QUESTION-611
 summary: >-
-  Bhattacharjee and Mahajan (ALT 2022), LIT-4111, read in part in
-  NOTE-tmpegj8f: the model, Remark 3.1, Assumption 4.1 and the statements
+  Bhattacharjee and Mahajan (ALT 2022), [LIT-4111](../literature.d/LIT-4111.md), read in part in
+  [NOTE-tmpegj8f](../notes.d/NOTE-tmpegj8f.md): the model, Remark 3.1, Assumption 4.1 and the statements
   of Theorems 3.1, 4.1 and 5.1. It answers the lead's question of it: the
   memory keeps facts that are true by construction and independent;
   removal is eviction, never retraction; and the paper does not cite
   Hopkins et al. Proofs not read.
 ---
 
-<!-- inactive-ok-file: NOTE-tmpegj8f — Skimmed; the reading this account is drawn from -->
 
 # THEORY-tmpyaq06: A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies
 
 ## Source
 
-Bhattacharjee and Mahajan (ALT 2022), LIT-4111, read in part in
-NOTE-tmpegj8f.
+Bhattacharjee and Mahajan (ALT 2022), [LIT-4111](../literature.d/LIT-4111.md), read in part in
+[NOTE-tmpegj8f](../notes.d/NOTE-tmpegj8f.md).
 
 ## What was actually shown
 
@@ -62,7 +61,7 @@ facts, the oracle is dropped at 4M memory (Theorem 4.1). A lower bound of
 
 - Nothing about inference: facts do not imply one another, so a kept
   fact never stands for a dropped one, as a compressed sample does in
-  LIT-4007.
+  [LIT-4007](../literature.d/LIT-4007.md).
 - Nothing about revision: facts are the graph of a fixed Φ, so nothing
   kept is ever withdrawn as false.
-- Not a contrast with LIT-4007: the paper does not cite it.
+- Not a contrast with [LIT-4007](../literature.d/LIT-4007.md): the paper does not cite it.

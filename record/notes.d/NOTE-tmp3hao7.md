@@ -128,28 +128,28 @@ query tape and work tape; odd-one-out, same-leaf and comparison queries.
 
 ## Bearing on the record
 
-- **QUESTION-611.** A2's two assumptions are the paper's: realizability
+- **[QUESTION-611](../questions.d/QUESTION-611.md).** A2's two assumptions are the paper's: realizability
   (Appendix C.2) and valid answers (§2.3). Nothing kept lets a
   conclusion be withdrawn: dropped points go with their answers, and the
   reliability guarantee is conditional on every answer being valid. The
   question's gap stands.
-- **CLAIM-1427.** Definition 11 quantifies over every hypothesis, sample
+- **[CLAIM-1427](../claims.d/CLAIM-1427.md).** Definition 11 quantifies over every hypothesis, sample
   and valid response, not only the stream the learner sees; but it is a
   property of one set, not of insertion sequences, and the paper
   composes it only through the union containment above. With label
   queries alone it does imply exactness under insertions; with enriched
-  queries it does not (CLAIM-tmprfmk0, the assistant's derivation and
+  queries it does not ([CLAIM-tmprfmk0](../claims.d/CLAIM-tmprfmk0.md), the assistant's derivation and
   check).
-- **CLAIM-1977.** Theorem 15 is a corner point for queries and memory:
-  the memory bound costs nothing in queries (ARG-tmptehwg).
-- **CLAIM-1978.** The paper considers insertions only, never a deletion;
+- **[CLAIM-1977](../claims.d/CLAIM-1977.md).** Theorem 15 is a corner point for queries and memory:
+  the memory bound costs nothing in queries ([ARG-tmptehwg](../arguments.d/ARG-tmptehwg.md)).
+- **[CLAIM-1978](../claims.d/CLAIM-1978.md).** The paper considers insertions only, never a deletion;
   its rectangle scheme for positives keeps the extreme point in each
   coordinate direction, the d-dimensional form of the insertion-only end
-  of CLAIM-1978's hierarchy (one extreme point per direction, here the
+  of [CLAIM-1978](../claims.d/CLAIM-1978.md)'s hierarchy (one extreme point per direction, here the
   "maximum and minimal value at every coordinate"). Background, no
   relation.
-- **QUESTION-110.** The query set Q is a parameter of every notion here,
-  as of inference dimension (THEORY-tmpt4h53).
+- **[QUESTION-110](../questions.d/QUESTION-110.md).** The query set Q is a parameter of every notion here,
+  as of inference dimension ([THEORY-tmpt4h53](../theory.d/THEORY-tmpt4h53.md)).
 
 ## Limitations
 
