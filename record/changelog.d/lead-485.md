@@ -10,6 +10,9 @@
   federal contract prisons: NOTE-tmpyknzz and THEORY-tmp8j45b.
 - ARG-tmp4g3ht, Rejected: the review does not carry the per-diem step
   beyond Mississippi, since federal contracts are fixed price.
+- LEAD-tmp5yg8i: compare contract forms within one jurisdiction, for
+  whether how a contractor is paid steers which way it distorts the
+  conduct record it writes.
 
 ### Changed
 
