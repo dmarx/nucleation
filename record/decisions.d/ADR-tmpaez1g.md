@@ -26,7 +26,7 @@ the assistant files the argument of an exchange as it goes rather than
 offering to file and waiting to be told. It called it the dialectic regime,
 switched by "dialectic on" and "dialectic off". On 2026-12-11 the owner
 switched it on and asked: "let's change the name of this mode from
-"dialectic" to "handsfree". so, handsfree on."
+'dialectic' to 'handsfree'. so, handsfree on."
 
 Two further reasons, the assistant's. The record already uses "dialectic"
 for something else: the `dialectic` view (`docs/dialectic.md`), which
