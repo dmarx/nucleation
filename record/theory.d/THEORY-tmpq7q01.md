@@ -48,8 +48,8 @@ summary: >-
   conditions or reporting, produces the violations, nor how a violation
   moves a release date.
 ---
+<!-- inactive-ok-file: CASE-496 ARG-316 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
-<!-- inactive-ok-file: CASE-496 ARG-316 NOTE-tmpv1tjc — Proposed or new; the case and argument it checks, and the reading, filed by the lead's run of 2026-12-11 -->
 
 # THEORY-tmpq7q01: Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite
 

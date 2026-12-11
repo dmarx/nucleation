@@ -35,8 +35,8 @@ summary: >-
   discipline in over 50 percent of incidents". The contracts are fixed
   price, not paid per day held.
 ---
+<!-- inactive-ok-file: CASE-496 ARG-316 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
-<!-- inactive-ok-file: CASE-496 ARG-316 THEORY-tmp8j45b — Proposed or new; the case and argument this reading checks, and the reading's account, filed by the lead's run of 2026-12-11 -->
 
 # NOTE-tmpyknzz: Inspector General — federal contract prisons recorded more incidents than comparable Bureau prisons, under monitoring that missed contractor failures
 

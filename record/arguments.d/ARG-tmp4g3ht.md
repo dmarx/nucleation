@@ -31,7 +31,7 @@ summary: >-
   ARG-316. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp8j45b CASE-496 ARG-316 NOTE-tmpyknzz — new or Proposed; the reading argued from, and the case and argument it was hoped to extend, filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: CASE-496 ARG-316 THEORY-tmp8j45b — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 # ARG-tmp4g3ht: The Inspector General's review of federal contract prisons, as a second jurisdiction, shows a contractor paid by the day held writing the conduct record that sets the days
 

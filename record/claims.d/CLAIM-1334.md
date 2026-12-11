@@ -63,6 +63,7 @@ summary: >-
   case A44 did not cite. The wording is A's (ChatGPT, in the exchange "Memes,
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CASE-496 ARG-316 ARG-tmp4g3ht — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 
 # CLAIM-1334: A governing metric allocates two powers
@@ -177,8 +178,6 @@ every disciplinary violation was deliberately manufactured for profit");
 [CLAIM-1287](CLAIM-1287.md) is the record's reason. No change to this claim is proposed.
 
 ## Note of 2026-12-11: Mukherjee and the Inspector General, read
-
-<!-- inactive-ok-block: NOTE-tmpv1tjc NOTE-tmpyknzz CASE-496 ARG-316 ARG-tmp4g3ht — new or Proposed; the readings, case and arguments of the lead's run of 2026-12-11 -->
 
 The step the note of 2026-12-08 left pending is settled in part. Mukherjee
 (NOTE-tmpv1tjc) says the private prison gives the infractions, nearly

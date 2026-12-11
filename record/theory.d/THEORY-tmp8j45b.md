@@ -38,8 +38,8 @@ summary: >-
   the contracts are fixed price, nor any link from discipline to time
   served.
 ---
+<!-- inactive-ok-file: CASE-496 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
-<!-- inactive-ok-file: CASE-496 NOTE-tmpyknzz — Proposed or new; the case it is read against, and the reading, filed by the lead's run of 2026-12-11 -->
 
 # THEORY-tmp8j45b: Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass
 

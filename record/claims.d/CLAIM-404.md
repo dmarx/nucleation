@@ -597,8 +597,6 @@ At the owner's word, [CLAIM-1438](CLAIM-1438.md) reads this claim's last clause 
 
 ## Note of 2026-12-11: Mississippi's Parole Board and the private prisons' infractions
 
-<!-- inactive-ok-block: NOTE-tmpv1tjc NOTE-tmpyknzz — new; the readings of the lead's run of 2026-12-11 -->
-
 An instance by analogy, no edge. In Mukherjee's Mississippi study
 (NOTE-tmpv1tjc) release is decided by the state Parole Board, whose
 chief evidence of conduct is the infractions that the private prison

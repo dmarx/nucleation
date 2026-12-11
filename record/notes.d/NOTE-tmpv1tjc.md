@@ -49,8 +49,8 @@ summary: >-
   adjudicates them, and the route from an infraction to a release date,
   the paper does not trace.
 ---
+<!-- inactive-ok-file: CASE-496 ARG-316 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
-<!-- inactive-ok-file: CASE-496 ARG-316 THEORY-tmpq7q01 — Proposed or new; the case and argument this reading checks, and the reading's account, filed by the lead's run of 2026-12-11 -->
 
 # NOTE-tmpv1tjc: Mukherjee — private prisons in Mississippi lengthen time served through conduct violations they cite
 

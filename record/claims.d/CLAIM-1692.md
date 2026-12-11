@@ -55,6 +55,7 @@ summary: >-
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CASE-496 THEORY-tmpq7q01 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the mechanisms this generalizes -->
 
 # CLAIM-1692: A provider can grow more valuable by utilization as its relation grows less empowering
@@ -111,8 +112,6 @@ recurrence the provider reproduces from recurrence of the need itself.
 The defeat condition names what such a test would have to do.
 
 ## Note of 2026-12-11: Mukherjee, read
-
-<!-- inactive-ok-block: THEORY-tmpq7q01 NOTE-tmpv1tjc CASE-496 — new or Proposed; the reading and the case of the lead's run of 2026-12-11 -->
 
 Independent evidence (THEORY-tmpq7q01 `corroborates` this claim). In
 Mississippi a provider paid per occupied bed held people about 90 days
