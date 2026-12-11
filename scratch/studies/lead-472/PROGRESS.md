@@ -24,6 +24,11 @@
   Active v2; CLAIM-tmprfmk0 (insertion-safety, demonstrated);
   ARG-tmptehwg (Rejected: Thm 15 not evidence of a trade).
 - Dated notes on CLAIM-1427, CLAIM-1977, CLAIM-1978.
+- Filed LIT-4093 (NOTE-tmpmkc9r), LIT-4126 (NOTE-tmpv5poy,
+  THEORY-tmpt4h53), LIT-4019 (NOTE-tmpxq9g4, THEORY-tmpy4igm), LIT-4111
+  (NOTE-tmpegj8f, THEORY-tmpyaq06); all five LITs Active v2.
+- Dated notes on QUESTION-611, QUESTION-110, LEAD-466, LEAD-472;
+  changelog fragment.
 
 ## Choices
 
@@ -53,8 +58,7 @@
 
 ## Next
 
-- NOTE + LIT for LIT-4093; NOTE+THEORY+LIT for LIT-4126, LIT-4019,
-  LIT-4111 (templates NOTE-tmpmkc9r, -tmpv5poy, -tmpxq9g4, -tmpegj8f;
-  THEORY-tmpt4h53, -tmpy4igm, -tmpyaq06 already scaffolded, untracked).
-- Dated notes: QUESTION-611, QUESTION-110, LEAD-466, LEAD-472.
-- Changelog fragment record/changelog.d/lead-472.md.
+- Nothing: all five read and filed; dated notes on QUESTION-611,
+  QUESTION-110, LEAD-466, LEAD-472, CLAIM-1427, CLAIM-1977, CLAIM-1978;
+  changelog fragment record/changelog.d/lead-472.md. Awaiting the lead's
+  pull request and the owner's rulings (CLAIM-1977 defeat or narrowing).
