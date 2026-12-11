@@ -24,7 +24,19 @@
   (Fredericksen 2017), 49 (Hughes et al. 2011), 79 (Mangold et al. 2019)
   for "nervous tissue remains intact": Fredericksen is evidence reviewed,
   not independent confirmation.
+- 2026-12-11: LIT-4031 copies: research.rug.nl (OpenAlex's OA URL) 403
+  Cloudflare challenge; both researchprofiles.ku.dk entries 403 Cloudflare;
+  scholar.archive.org search rate-limited (stopped, not retried). Read in
+  full from the Groningen Taverne copy (publisher's PDF, cover page
+  "University of Groningen") served at typeset.io (ADR-074 scholarly third
+  party): https://typeset.io/pdf/the-life-of-a-dead-ant-the-expression-of-an-adaptive-3ysch2eeho.pdf
+  Findings: relocation of newly dead infected ants: 16 to ground (14 gone
+  <24 h, 2 abnormal growth then gone), 7 to canopy at 15 m (abnormal grey
+  growth, no stroma); healthy colony in canopy at ~15 m; dead hosts at
+  25.2 cm, N-NW side, under leaf, 98% on a vein. Fitness link supplied, by
+  relocating dead hosts, with small n and no handling control in situ.
 
 ## Next
 
-- Locate and read LIT-4031 (research.rug.nl).
+- File NOTE + THEORY for each, move both LITs, dated notes on CASE-244,
+  THEORY-1716, CLAIM-660, QUESTION-455, CASE-485, LEAD-478; changelog.
