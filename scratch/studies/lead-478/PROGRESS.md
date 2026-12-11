@@ -38,5 +38,6 @@
 
 ## Next
 
+- (done for Fredericksen: NOTE-tmpc658k, THEORY-tmpysr2s)
 - File NOTE + THEORY for each, move both LITs, dated notes on CASE-244,
   THEORY-1716, CLAIM-660, QUESTION-455, CASE-485, LEAD-478; changelog.
