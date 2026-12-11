@@ -72,3 +72,20 @@ fixed capacity budgets), with evidence that it does so without moving
 the gain onto a measure the provider controls; or an argument that no
 such form exists while the provider holds any part of the authority that
 sets the quantity.
+
+## Note of 2026-12-11: Mukherjee, read
+
+<!-- inactive-ok-block: THEORY-tmpq7q01 NOTE-tmpv1tjc NOTE-tmpyknzz — new; the readings of the lead's run of 2026-12-11 -->
+
+Evidence on the question (THEORY-tmpq7q01 `bears_on` it). Mukherjee
+(NOTE-tmpv1tjc) finds that per-diem operators in Mississippi held people
+longer with no gain in recidivism, and that a guarantee of 90 percent
+occupancy, given to two prisons in 2001, did not change the effect,
+because occupancy stayed above it. The paper's own design targets: a
+state committee to check whether infractions are correctly granted,
+firmer rules for citing them, and pay-for-performance contracts like the
+UK's. A concrete target this gives the question: move the conduct record
+out of the payee's hands, or have it reviewed by a party not paid by the
+day. The Inspector General's review (NOTE-tmpyknzz) shows the fixed-price
+form in federal use, where the one recording failure found was too
+little discipline; an observation on payment form, not an answer.

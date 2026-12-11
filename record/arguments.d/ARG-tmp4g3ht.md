@@ -37,10 +37,10 @@ summary: >-
 
 ## The inference
 
-[CASE-496](../cases.d/CASE-496.md) is an instance of [CLAIM-1334](../claims.d/CLAIM-1334.md) only if the party paid by
+CASE-496 is an instance of CLAIM-1334 only if the party paid by
 the day held also writes the conduct record that sets the days
-([ARG-316](../arguments.d/ARG-316.md)). The lead asked whether the Inspector General's 2016
-review ([LIT-4107](../literature.d/LIT-4107.md), read in [NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md)) shows the same in federal
+(ARG-316). The lead asked whether the Inspector General's 2016
+review (LIT-4107, read in NOTE-tmpyknzz) shows the same in federal
 contract prisons, which would carry the step beyond one state.
 
 ## Critical questions
