@@ -20,11 +20,11 @@ advances:
 - CLAIM-1334
 - QUESTION-617
 summary: >-
-  The reading of LEAD-485 set two contract forms side by side. Under pay
-  per day held (Mississippi, Mukherjee, THEORY-tmpq7q01) the private
+  The reading of [LEAD-485](LEAD-485.md) set two contract forms side by side. Under pay
+  per day held (Mississippi, Mukherjee, [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md)) the private
   operator recorded more infractions, and the extra days served appear
   linked to them. Under fixed-price federal contracts (the Inspector
-  General's review, THEORY-tmp8j45b) the one recording failure found was
+  General's review, [THEORY-tmp8j45b](../theory.d/THEORY-tmp8j45b.md)) the one recording failure found was
   too little discipline: contractors failed to initiate it in over half of
   incidents. Read together, the two suggest that the payment form steers
   the direction in which a contractor distorts a record it writes: toward
@@ -34,9 +34,9 @@ summary: >-
   one recording failure in the federal case. This lead looks for a
   within-jurisdiction contrast, facilities of one system under different
   payment forms, or one facility before and after a change of contract,
-  with infraction rates and their review. The idea is the LEAD-485
+  with infraction rates and their review. The idea is the [LEAD-485](LEAD-485.md)
   worker's, relayed unfiled under read-and-file step 12 and filed under
-  the handsfree regime (ADR-127); the wording is the assistant's (Claude,
+  the handsfree regime ([ADR-127](../decisions.d/ADR-127.md)); the wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-tmpq7q01, THEORY-tmp8j45b — Proposed; filed with the same reading -->
@@ -55,8 +55,8 @@ one facility is the strongest design available from documents.
 ## What each outcome would move
 
 - More recorded infractions under per-diem pay and fewer under fixed
-  price, within one system: corroborates CLAIM-1334's concern that who
-  writes the record matters, and gives QUESTION-617 a direction-of-bias
+  price, within one system: corroborates [CLAIM-1334](../claims.d/CLAIM-1334.md)'s concern that who
+  writes the record matters, and gives [QUESTION-617](../questions.d/QUESTION-617.md) a direction-of-bias
   answer.
 - No difference: the Mississippi and federal contrast was the populations
   or the systems, not the payment form.

@@ -26,9 +26,9 @@ summary: >-
   The support the lead to read Mukherjee and the Inspector General hoped
   the report would add, checked on reading it and rejected. The report
   does confirm that contractor staff write and hear discipline in a
-  second jurisdiction. The conclusion's own standing lives on CLAIM-1334,
-  Active on other grounds, and the Mississippi instance on CASE-496 and
-  ARG-316. The wording is the assistant's (Claude, in this session);
+  second jurisdiction. The conclusion's own standing lives on [CLAIM-1334](../claims.d/CLAIM-1334.md),
+  Active on other grounds, and the Mississippi instance on [CASE-496](../cases.d/CASE-496.md) and
+  [ARG-316](ARG-316.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-496 ARG-316 THEORY-tmp8j45b — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
@@ -37,10 +37,10 @@ summary: >-
 
 ## The inference
 
-CASE-496 is an instance of CLAIM-1334 only if the party paid by
+[CASE-496](../cases.d/CASE-496.md) is an instance of [CLAIM-1334](../claims.d/CLAIM-1334.md) only if the party paid by
 the day held also writes the conduct record that sets the days
-(ARG-316). The lead asked whether the Inspector General's 2016
-review (LIT-4107, read in NOTE-tmpyknzz) shows the same in federal
+([ARG-316](ARG-316.md)). The lead asked whether the Inspector General's 2016
+review ([LIT-4107](../literature.d/LIT-4107.md), read in [NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md)) shows the same in federal
 contract prisons, which would carry the step beyond one state.
 
 ## Critical questions

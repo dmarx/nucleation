@@ -40,7 +40,7 @@ corroborates:
 bears_on:
 - QUESTION-617
 summary: >-
-  Mukherjee (2021), LIT-3972, read in part in NOTE-tmpv1tjc from the
+  Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md), read in part in [NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md) from the
   author's 2019 working-paper version, with the published abstract
   checked. Empirical: a natural experiment for the time served and
   recidivism, an association with an inmate fixed-effects panel for the
@@ -55,7 +55,7 @@ summary: >-
 
 ## Source
 
-Mukherjee (2021), LIT-3972, read in NOTE-tmpv1tjc in the
+Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md), read in [NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md) in the
 working-paper version "Does Prison Privatization Distort Justice?".
 
 ## What was actually shown
@@ -99,9 +99,9 @@ and pay-for-performance contracts.
 
 ## Bearing
 
-Independent evidence for CLAIM-1692 (`corroborates`): a provider paid
+Independent evidence for [CLAIM-1692](../claims.d/CLAIM-1692.md) (`corroborates`): a provider paid
 by use whose use grew by about 90 days a sentence while the need, measured
-by recidivism, did not change. It bears on QUESTION-617 (`bears_on`)
-through the paper's design remedies. On CLAIM-1334, through
-CASE-496 and ARG-316, see their dated notes: the step is
+by recidivism, did not change. It bears on [QUESTION-617](../questions.d/QUESTION-617.md) (`bears_on`)
+through the paper's design remedies. On [CLAIM-1334](../claims.d/CLAIM-1334.md), through
+[CASE-496](../cases.d/CASE-496.md) and [ARG-316](../arguments.d/ARG-316.md), see their dated notes: the step is
 half settled, and no edge is written.

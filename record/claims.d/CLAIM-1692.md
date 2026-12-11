@@ -113,12 +113,12 @@ The defeat condition names what such a test would have to do.
 
 ## Note of 2026-12-11: Mukherjee, read
 
-Independent evidence (THEORY-tmpq7q01 `corroborates` this claim). In
+Independent evidence ([THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md) `corroborates` this claim). In
 Mississippi a provider paid per occupied bed held people about 90 days
 longer than public prisons did, with no detectable change in recidivism,
-the measure of the need it serves (NOTE-tmpv1tjc). The billed use grew
+the measure of the need it serves ([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md)). The billed use grew
 and the need did not. It is evidence for the claim's last clause, that
 use is no measure of value; it is not evidence that the provider
 reproduces dependence, since the longer stay is extracted from the
 people held rather than a need they come back with, and recidivism did
-not rise. CASE-496 holds the instance.
+not rise. [CASE-496](../cases.d/CASE-496.md) holds the instance.

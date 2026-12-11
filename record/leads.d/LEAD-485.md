@@ -90,14 +90,14 @@ Read in this order:
 
 ## Note of 2026-12-11: what the lead's run did, and what remains
 
-Both works read in part and filed. LIT-3972 (Mukherjee) is the
-Mississippi study and LIT-4107 the Inspector General's review, as
+Both works read in part and filed. [LIT-3972](../literature.d/LIT-3972.md) (Mukherjee) is the
+Mississippi study and [LIT-4107](../literature.d/LIT-4107.md) the Inspector General's review, as
 registered.
 
 - **Mukherjee**, read in the author's 2019 working-paper version from the
   AEA's conference programme (the SSRN copy returned 403 and a Cloudflare
   check; the version of record is behind the AEA's subscription wall):
-  NOTE-tmpv1tjc, THEORY-tmpq7q01. (a) The private prison gives the
+  [NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md), [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md). (a) The private prison gives the
   infractions, "virtually all" are recorded guilty, and no state review
   is described; who hears them is not said. Release is the state Parole
   Board's. (b) The extra days "appear linked" to the infractions; the
@@ -108,23 +108,23 @@ registered.
   gives 60 to 90 days, 4 to 7 percent). (d) The model "incorporate[s]"
   one aspect of Hart, Shleifer and Vishny and adds the length of the stay
   the operator is paid for, which they leave out.
-- **The Inspector General**, read from the OIG's PDF: NOTE-tmpyknzz,
-  THEORY-tmp8j45b. Contractor staff write and hear discipline under
+- **The Inspector General**, read from the OIG's PDF: [NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md),
+  [THEORY-tmp8j45b](../theory.d/THEORY-tmp8j45b.md). Contractor staff write and hear discipline under
   Bureau policy, recorded in the Bureau's database, with no review of
   findings reported; the one recording failure the monitors found was
   too little discipline. The federal contracts are fixed price, so the
   per-diem step does not generalize through this report:
-  ARG-tmp4g3ht, Rejected.
-- **Outcome.** Between the plan's first and second outcomes. ARG-316's
+  [ARG-tmp4g3ht](../arguments.d/ARG-tmp4g3ht.md), Rejected.
+- **Outcome.** Between the plan's first and second outcomes. [ARG-316](../arguments.d/ARG-316.md)'s
   pending step holds for the record but not for the decision, and the
-  authorship-against-conditions question stays open; CASE-496 stands,
+  authorship-against-conditions question stays open; [CASE-496](../cases.d/CASE-496.md) stands,
   its last clause better read as the operator writing much of the record
-  the state weighs. THEORY-tmpq7q01 corroborates CLAIM-1692 and bears on
-  QUESTION-617. Dated notes on CASE-496, ARG-316, CLAIM-1334, CLAIM-1692,
-  QUESTION-617 and CLAIM-404.
+  the state weighs. [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md) corroborates [CLAIM-1692](../claims.d/CLAIM-1692.md) and bears on
+  [QUESTION-617](../questions.d/QUESTION-617.md). Dated notes on [CASE-496](../cases.d/CASE-496.md), [ARG-316](../arguments.d/ARG-316.md), [CLAIM-1334](../claims.d/CLAIM-1334.md), [CLAIM-1692](../claims.d/CLAIM-1692.md),
+  [QUESTION-617](../questions.d/QUESTION-617.md) and [CLAIM-404](../claims.d/CLAIM-404.md).
 - **What remains.** The published article's text (paywalled) and who
   adjudicates infractions in Mississippi's private prisons: MDOC's
   disciplinary policy of 1996-2004 would answer it. A design that
   separates authorship from conditions (facilities where a public officer
-  hears charges) would answer ARG-316's first critical question.
+  hears charges) would answer [ARG-316](../arguments.d/ARG-316.md)'s first critical question.
 

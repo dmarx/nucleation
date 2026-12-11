@@ -116,17 +116,17 @@ and missed.
 
 ## Bearing on the record
 
-- CASE-496 and ARG-316: a second jurisdiction in which the
+- [CASE-496](../cases.d/CASE-496.md) and [ARG-316](../arguments.d/ARG-316.md): a second jurisdiction in which the
   contractor's own staff write and hear discipline, under the buyer's
   policy, with no review of findings reported. It does not extend the
   per-diem step: the federal contracts are fixed price, and the one
   recording failure the monitors found was too little discipline, not too
   much. Nothing in the report connects discipline to time served.
-- CLAIM-404: the BOP governs its contractors largely through what
+- [CLAIM-404](../claims.d/CLAIM-404.md): the BOP governs its contractors largely through what
   the contractors report and its monitors observe; the SHU placements
   show a practice the reported categories did not flag. An instance, by
   analogy.
-- CLAIM-1202 and CLAIM-1355, which the LIT's registration
+- [CLAIM-1202](../claims.d/CLAIM-1202.md) and [CLAIM-1355](../claims.d/CLAIM-1355.md), which the LIT's registration
   named: too loose to note. The report says nothing about evaluator
   capture or about governance falling behind what it governs.
 

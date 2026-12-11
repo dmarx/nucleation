@@ -146,7 +146,7 @@ their sentences, received more conduct violations, and reoffended no less.
 
 ## Bearing on the record
 
-- CASE-496: its figures stand for the published version
+- [CASE-496](../cases.d/CASE-496.md): its figures stand for the published version
   (90 days, 4.8 percent, half the savings); the working paper gives a
   range, 60 to 90 days and 4 to 7 percent. Its last clause, that the
   operator "also records the conduct that decides how many days that
@@ -155,21 +155,21 @@ their sentences, received more conduct violations, and reoffended no less.
   describes no state review; it does not say who hears them or trace
   how an infraction moves a release date. The decision on release is
   the state Parole Board's.
-- ARG-316: the pending step (who writes the record) holds as far
+- [ARG-316](../arguments.d/ARG-316.md): the pending step (who writes the record) holds as far
   as the paper goes; the critical question the argument itself raises,
   whether authorship rather than conditions carries the effect, the
   paper names and leaves open.
-- CLAIM-1334: the author's own remedy, a state committee to check
+- [CLAIM-1334](../claims.d/CLAIM-1334.md): the author's own remedy, a state committee to check
   whether infractions are correctly granted, is that claim's safeguard of
   keeping the authority to define success apart from the authority to
   pursue it, proposed for this case; a parallel, not evidence.
-- CLAIM-1692: a measured instance of a provider paid by use whose
+- [CLAIM-1692](../claims.d/CLAIM-1692.md): a measured instance of a provider paid by use whose
   billed use grew (90 days) while the need it serves, measured by
   recidivism, did not change.
-- CLAIM-404: the Parole Board's decisions are governed through the
+- [CLAIM-404](../claims.d/CLAIM-404.md): the Parole Board's decisions are governed through the
   evidence they receive, part of it produced by the operator; an
   instance of the informational route, by analogy.
-- QUESTION-617: the paper's closing remarks name the design targets
+- [QUESTION-617](../questions.d/QUESTION-617.md): the paper's closing remarks name the design targets
   it sees, review of infractions, rules for citing them, and
   pay-for-performance contracts.
 

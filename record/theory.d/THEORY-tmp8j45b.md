@@ -31,7 +31,7 @@ source:
 - LIT-4107
 summary: >-
   U.S. Department of Justice, Office of the Inspector General (2016),
-  LIT-4107, read in part in NOTE-tmpyknzz from the OIG's own PDF.
+  [LIT-4107](../literature.d/LIT-4107.md), read in part in [NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md) from the OIG's own PDF.
   Empirical and descriptive: an unadjusted comparison and site visits. It
   shows that contractor staff record discipline in federal contract
   prisons; it does not show a payment incentive to lengthen stays, since
@@ -46,8 +46,8 @@ summary: >-
 ## Source
 
 U.S. Department of Justice, Office of the Inspector General, Evaluation
-and Inspections Division (2016), report 16-06, LIT-4107; read in
-NOTE-tmpyknzz.
+and Inspections Division (2016), report 16-06, [LIT-4107](../literature.d/LIT-4107.md); read in
+[NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md).
 
 ## What was actually shown
 
@@ -80,7 +80,7 @@ the report treats the findings as evidence of conduct.
 
 ## Bearing
 
-On CASE-496 and the step its argument waits on, see their dated notes:
+On [CASE-496](../cases.d/CASE-496.md) and the step its argument waits on, see their dated notes:
 the report confirms that contractors record discipline in a second
 jurisdiction, but not under a per-diem contract, so it does not carry the
 case's step beyond Mississippi. No relation is written.
