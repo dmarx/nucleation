@@ -63,6 +63,7 @@ summary: >-
   case A44 did not cite. The wording is A's (ChatGPT, in the exchange "Memes,
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CASE-496 ARG-316 ARG-tmp4g3ht — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 
 # CLAIM-1334: A governing metric allocates two powers
@@ -175,3 +176,18 @@ staff record the violations is not in A's text and waits on the reading.
 It needs no bad faith, as A says ("It does not, however, establish that
 every disciplinary violation was deliberately manufactured for profit");
 [CLAIM-1287](CLAIM-1287.md) is the record's reason. No change to this claim is proposed.
+
+## Note of 2026-12-11: Mukherjee and the Inspector General, read
+
+The step the note of 2026-12-08 left pending is settled in part. Mukherjee
+([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md)) says the private prison gives the infractions, nearly
+all recorded guilty, with no state review described, while the state
+Parole Board decides release. The operator thus writes part of the
+evidence for a decision it does not make, and is paid by its outcome.
+Whether that authorship, rather than worse conditions, produces the
+longer stays the paper leaves open, so [ARG-316](../arguments.d/ARG-316.md) stays Proposed and
+[CASE-496](../cases.d/CASE-496.md) an illustration. A parallel worth noting, not evidence: the
+author's own remedy is this claim's safeguard, "a committee to evaluate in
+greater detail whether infractions are correctly granted". The Inspector
+General's review ([NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md)) does not carry the instance to federal
+prisons ([ARG-tmp4g3ht](../arguments.d/ARG-tmp4g3ht.md), Rejected). No change to this claim.
