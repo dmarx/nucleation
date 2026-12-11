@@ -18,6 +18,20 @@
   (LIT-4111).
 - Read all five for the lead's questions (findings below).
 
+- Brute-force check run (insertion_check.py, README): label-only safe,
+  comparisons counterexample.
+- Filed LIT-4007: NOTE-tmp3hao7 (Read), THEORY-tmpuj54i, LIT moved to
+  Active v2; CLAIM-tmprfmk0 (insertion-safety, demonstrated);
+  ARG-tmptehwg (Rejected: Thm 15 not evidence of a trade).
+- Dated notes on CLAIM-1427, CLAIM-1977, CLAIM-1978.
+
+## Choices
+
+- PMLR numbering cited (the lead cites Thm 15, App. C).
+- No THEORY for the blog (LIT-4093): it restates the paper; the lead says
+  to say nothing from it the paper does not say (ADR-185: dropped, said).
+- CLAIM-1977: lean narrow, status left to owner.
+
 ## Findings so far
 
 - LIT-4007: Def. 11 quantifies over every h, every monochromatic S and
@@ -39,6 +53,8 @@
 
 ## Next
 
-- Check by brute force whether Def. 11 implies insertion-safety with
-  enriched queries; label-only case is a short derivation.
-- File LIT-4007 (NOTE, THEORY, LIT), then the others, then dated notes.
+- NOTE + LIT for LIT-4093; NOTE+THEORY+LIT for LIT-4126, LIT-4019,
+  LIT-4111 (templates NOTE-tmpmkc9r, -tmpv5poy, -tmpxq9g4, -tmpegj8f;
+  THEORY-tmpt4h53, -tmpy4igm, -tmpyaq06 already scaffolded, untracked).
+- Dated notes: QUESTION-611, QUESTION-110, LEAD-466, LEAD-472.
+- Changelog fragment record/changelog.d/lead-472.md.
