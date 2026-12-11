@@ -86,8 +86,9 @@ weights; value-based experts; sequential adversary.
   from it too.
 - **A4 §8's contrast.** Neither the arXiv v1 nor the PMLR version cites
   Hopkins et al. (LIT-4007), and LIT-4007 predates it without citing it;
-  the papers share an institution and Mahajan, not a discussion. So the
-  contrast of "deductive redundancy" against "anticipated usefulness",
+  the papers share an institution (UCSD), not a discussion. So the
+  contrast of "Structural redundancy" against "Anticipated future
+  usefulness",
   and the proposal to combine them, are A's. Each side is described
   fairly: this paper's stream is "neverending and arbitrary" and its
   measure is regret against experts; LIT-4007's target is a fixed
