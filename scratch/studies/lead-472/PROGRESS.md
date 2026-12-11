@@ -10,7 +10,35 @@
 
 ## Done
 
+- Copies fetched 2026-12-11 with no obstacle (scratchpad lead-472/):
+  arXiv 2102.05047v1 and PMLR v134 hopkins21a (LIT-4007; PMLR numbering
+  is the one the lead cites: Def. 11, Thm 15, App. C); blog post
+  (LIT-4093); arXiv 1704.03564v2 (LIT-4126); arXiv 2001.05497v1
+  (LIT-4019); arXiv 2201.03806v1 and PMLR v167 bhattacharjee22a
+  (LIT-4111).
+- Read all five for the lead's questions (findings below).
+
+## Findings so far
+
+- LIT-4007: Def. 11 quantifies over every h, every monochromatic S and
+  every valid response q(S); W exists with |W| <= k (not least). It is a
+  property of a set, not of insertion sequences; Thm 15's proof composes
+  it only via I(q(S)) u I(q(S')) subset I(q(S u S')). Realizable only
+  (App. C.2); the adversary picks among VALID responses (Sec. 2.3).
+  Thm 15 query bound equals Thm 14's (unbounded memory): no
+  queries-memory trade. App. C.1: open whether inference dim. =>
+  LCS; equivalent up to log|X| on finite X. PMLR Prop. 4 says 4d,
+  Prop. 16 says 2d (inconsistency).
+- LIT-4126: inference dimension defined relative to the query set Q
+  (Sec. 2.2, Def. 3.1); with labels only it is the star dimension.
+- LIT-4019: persistent noise; noisy sorting keeps only well-separated
+  comparisons (aggregation, not withdrawal); LP constraints accumulate;
+  reliability w.h.p.; no bounded memory.
+- LIT-4111: facts true by construction, removal is eviction; no
+  inference among facts; does not cite LIT-4007 (arXiv v1 nor PMLR).
+
 ## Next
 
-- Fetch copies (arXiv) to the scratchpad.
-- Read LIT-4007 and file it first.
+- Check by brute force whether Def. 11 implies insertion-safety with
+  enriched queries; label-only case is a short derivation.
+- File LIT-4007 (NOTE, THEORY, LIT), then the others, then dated notes.
