@@ -1,0 +1,1 @@
+- The regime of ADR-127, in which the assistant files an exchange's argument as it goes, is renamed the handsfree regime ("handsfree on", "handsfree off"), at the owner's request (ADR-tmpaez1g, Proposed). The old switch words still work; entries written before the rename keep the old name.
