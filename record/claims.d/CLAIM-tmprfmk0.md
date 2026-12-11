@@ -36,7 +36,6 @@ grounds:
 - THEORY-tmpuj54i
 bears_on:
 - QUESTION-611
-- QUESTION-105
 summary: >-
   The assistant's fill for the step LEAD-472 asked of the reading: whether
   the lossless compression of Hopkins et al. (COLT 2021, LIT-4007) keeps

@@ -29,6 +29,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 <!-- inactive-ok-file: THEORY-1780 — Proposed; cited as the reported failure the question turns on -->
+<!-- inactive-ok-file: THEORY-tmpuj54i THEORY-tmpy4igm THEORY-tmpyaq06 CLAIM-tmprfmk0 NOTE-tmpegj8f — Proposed, Skimmed or new; filed by the lead's run of 2026-12-11 -->
 
 # QUESTION-611: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable?
 
@@ -108,3 +109,41 @@ regret-based contrast is the other regime of [QUESTION-112](QUESTION-112.md): va
 unknown future stream rather than sufficiency for a known family, as
 [CLAIM-1575](../claims.d/CLAIM-1575.md) measures a capability by coverage under the questions an
 inquiry will reach.
+
+## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, with Hopkins, Kane, Lovett and Mahajan and with Bhattacharjee and Mahajan, read
+
+**The gap stands.** Hopkins, Kane, Lovett and Moshkovitz (COLT 2021,
+LIT-4007, read in NOTE-tmp3hao7, THEORY-tmpuj54i) make both assumptions
+A2 §9 lists. "In this work we study only realizable case learning"
+(Appendix C.2); and "when the learner queries T the adversary sends back
+a valid response from O(h, T)" (§2.3), so no answer is ever wrong. No
+result survives a withdrawn label: Algorithm 1 removes "all points in
+(and queries on)" what compression drops, and reliability holds because
+every answer is valid. Evidence that the question is posed rightly, not
+an answer to it.
+
+**One correction to the account the question is built on.** The paper
+does not prove that the memory keeps the whole history's inference
+region; its proof of Theorem 15 keeps the union of what each round
+inferred, which is all coverage needs. The "what would count as an
+answer" bullet on revisions that only add observations is now partly
+met: with label queries alone a lossless compression keeps the version
+space, so it stays exact after any insertions; with comparisons the
+definition does not ensure it (CLAIM-tmprfmk0, the assistant's). So even
+the add-only family needs more than the criterion as stated once the
+queries relate stored points to new ones.
+
+**Not narrowed by the noise-tolerant companion.** Hopkins, Kane, Lovett
+and Mahajan (COLT 2020, LIT-4019, THEORY-tmpy4igm) tolerate persistent
+wrong answers by admitting to their inference program only answers that
+noisy sorting makes reliable; nothing admitted is ever removed, and the
+program grows, so there is neither withdrawal nor bounded memory.
+
+**The other regime.** Bhattacharjee and Mahajan (ALT 2022, LIT-4111,
+NOTE-tmpegj8f, THEORY-tmpyaq06) keep facts that are true by
+construction and imply nothing of one another; removing one is
+eviction, not retraction. Neither of their versions cites LIT-4007, so
+A4 §8's contrast and its proposal to combine the two are A's.
+
+None of the three keeps anything that would let a conclusion be
+withdrawn in bounded memory. The question stays Open, unchanged.
