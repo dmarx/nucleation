@@ -36,8 +36,18 @@
   25.2 cm, N-NW side, under leaf, 98% on a vein. Fitness link supplied, by
   relocating dead hosts, with small n and no handling control in situ.
 
+- 2026-12-11: both LITs Active; dated notes on THEORY-1716, CASE-244,
+  CLAIM-660, QUESTION-455, CASE-485, LEAD-478; changelog fragment.
+
 ## Next
 
-- (done: Fredericksen NOTE-tmpc658k, THEORY-tmpysr2s; Andersen NOTE-tmpuflff, THEORY-tmpb0ri4, ARG-tmprba0l concluding CLAIM-660)
-- File NOTE + THEORY for each, move both LITs, dated notes on CASE-244,
-  THEORY-1716, CLAIM-660, QUESTION-455, CASE-485, LEAD-478; changelog.
+- Report to the lead (skill step 7). Nothing else remains.
+
+## Choices made
+
+- The narrowing of "intact" lives in dated notes, not an ARG: an ARG can
+  conclude only a CLAIM or TERM, and the lead's outcome names the dated
+  note on CASE-244.
+- LIT-3980 not added to CASE-244's reported_in: the 2026-12-09 note left
+  that to the owner.
+- Fredericksen gets no edge to CLAIM-660 (background only).
