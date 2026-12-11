@@ -36,6 +36,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CASE-496 ARG-316 — Proposed; the case and the argument whose pending step the reading settles -->
+<!-- inactive-ok-file: ARG-tmp4g3ht THEORY-tmpq7q01 THEORY-tmp8j45b — new; filed by the lead's run of 2026-12-11 -->
 
 # LEAD-485: Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay
 

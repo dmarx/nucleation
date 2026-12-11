@@ -46,9 +46,14 @@
   to INITIATE discipline in over 50 percent of incidents at one prison
   (under-recording); OIG reads guilty findings as conduct.
 
+- Filed: NOTE-tmpv1tjc, THEORY-tmpq7q01 (Mukherjee); NOTE-tmpyknzz,
+  THEORY-tmp8j45b (OIG); ARG-tmp4g3ht (Rejected); LIT-3972 and LIT-4107
+  Active v2; dated notes on CASE-496, ARG-316, CLAIM-1334, CLAIM-1692,
+  QUESTION-617, CLAIM-404, LEAD-485; changelog fragment lead-485.md.
+
 ## Next
 
-- File NOTEs, THEORYs, LIT moves, dated notes, changelog.
+- Nothing; report. The lead's status is the owner's.
 
 ## Choices
 
