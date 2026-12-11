@@ -37,6 +37,7 @@ summary: >-
   the test of whether one organism can set the ends another's machinery
   pursues ([QUESTION-455](../questions.d/QUESTION-455.md)).
 ---
+<!-- inactive-ok-file: THEORY-tmpysr2s THEORY-tmpb0ri4 — Proposed; the readings filed by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: ARG-094 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-1716 — Proposed; the reading of van Roosmalen and de Bekker this note compares with -->
@@ -141,3 +142,30 @@ intact during manipulation. Proposed change, waiting on the owner: add
 Fredericksen et al. (2017) to `reported_in` once it is registered. The
 conscious-host thought experiment filed from the same turn, [CASE-485](CASE-485.md),
 bears on the same question as this case.
+
+## Note of 2026-12-11: Fredericksen et al. (2017) and Andersen et al. (2009), read
+
+From the readings in NOTE-tmpc658k (LIT-3980, filed as THEORY-tmpysr2s)
+and NOTE-tmpuflff (LIT-4031, filed as THEORY-tmpb0ri4).
+
+**What "physically uninvaded" now rests on.** Fredericksen and colleagues
+imaged the brains of three laboratory-infected Camponotus castaneus caught
+in the manipulated bite, and three uninfected ants: fungal cells were
+"concentrated directly outside the brain, but no fungal cells were
+observed inside the brain". Elsewhere the fungus fills the body and enters
+the muscle fibres. So the case's wording is narrowed to this: at the bite,
+no fungal cells inside the brain, in three ants of one laboratory system.
+It does not say the nervous tissue is undamaged or unaffected; nothing in
+the study measured that, and A23's own caveat stands. The review that
+reports the tissue "intact" (NOTE-1766) cites this study among its three
+sources, so it adds no independent support.
+
+**What the climb is for.** Andersen and colleagues found the dead hosts
+biting leaf veins about 25 cm above the forest floor, far below the
+canopy where the colony lived, and dead hosts moved to the ground or the
+canopy lost the fungus its growth and stroma. **Supports** the case's
+"which places the fungus for spore release": the place serves the fungus.
+It does not show how the fungus brings the ant there.
+
+Proposed change, still waiting on the owner (from the note of
+2026-12-09): add LIT-3980 to `reported_in`; LIT-4031 could join it.

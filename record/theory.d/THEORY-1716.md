@@ -39,6 +39,7 @@ summary: >-
   predicted to bind ant GPCRs), and disruption and resetting of the host's
   biological clock.
 ---
+<!-- inactive-ok-file: THEORY-tmpysr2s — Proposed; the reading filed by the lead's run of 2026-12-11 -->
 
 # THEORY-1716: Ophiocordyceps steers ants without neural damage
 
@@ -49,3 +50,24 @@ van Roosmalen and de Bekker (2024) review evidence that Ophiocordyceps changes c
 ## Evidence
 
 The reading in [NOTE-1766](../notes.d/NOTE-1766.md); its key results are quoted there with locations.
+
+## Note of 2026-12-11: Fredericksen et al. (2017), read
+
+From the reading in NOTE-tmpc658k (LIT-3980), filed as THEORY-tmpysr2s:
+**leaves the promote_when unmet.** Two findings. First, the study shows
+the brain uninvaded, not nervous tissue intact: in three manipulated ants
+confocal imaging found fungal cells "concentrated directly outside the
+brain, but no fungal cells were observed inside the brain", and nothing
+measured neuronal health or function; its Significance's "leaves the brain
+intact" means no fungal cells inside it. Second, it is not independent of
+this review: the review's §3 sentence ("Various microscopy-centered
+investigations demonstrated that ant nervous tissue remains intact during
+Ophiocordyceps infection and manipulation") cites its references 40, 49
+and 79, which are this study, Hughes et al. (2011) and Mangold et al.
+(2019), all three with David Hughes among the authors. So the second half
+of the promote_when still asks for a study from another group, and for
+one that examines the tissue, not only the fungus's place; the account's
+"intact" rests, as far as the record has read, on absence of invasion.
+Andersen et al. (2009), read in NOTE-tmpuflff, is background to the
+account's adaptive framing and says nothing on tissue or mechanism.
+promote_when and status unchanged.
