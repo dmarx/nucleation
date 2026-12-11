@@ -69,11 +69,11 @@ represented ends.
 
 ## Note of 2026-12-11: Andersen et al. (2009) and Fredericksen et al. (2017), read
 
-From the readings in NOTE-tmpuflff (filed as THEORY-tmpb0ri4) and
-NOTE-tmpc658k (filed as THEORY-tmpysr2s): **bear on it, leave it open.**
+From the readings in [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md) (filed as [THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md)) and
+[NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md) (filed as [THEORY-tmpysr2s](../theory.d/THEORY-tmpysr2s.md)): **bear on it, leave it open.**
 In the first sense of goal the question fixes, a selected-for outcome,
 Andersen supplies evidence for the zombie ant: the place it dies serves
-the fungus, which a sickness response does not predict (ARG-tmprba0l).
+the fungus, which a sickness response does not predict ([ARG-tmprba0l](../arguments.d/ARG-tmprba0l.md)).
 Fredericksen locates the fungus at the bite outside the brain and inside
 the muscles, so whatever sets the ant's course, the brain that runs it is
 not occupied. Neither says anything about a represented end.

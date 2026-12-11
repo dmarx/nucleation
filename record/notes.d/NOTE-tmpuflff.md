@@ -104,23 +104,23 @@ necrotroph-like exploitation of the host.
 
 ## Bearing on the record
 
-- **CLAIM-660**, first half: **supports, for Ophiocordyceps**. Its
+- **[CLAIM-660](../claims.d/CLAIM-660.md)**, first half: **supports, for Ophiocordyceps**. Its
   defeater is that the behaviour is explained by nonspecific pathology,
   with no parasite adaptation that selectively alters behaviour to favour
   transmission. Here the endpoint of the behaviour is precise, unlike
   where healthy hosts live, and moving the host from it removes the
   fungus's reproduction: that is the fitness link, the evidence a
   sickness response does not predict. The test is of the site, not of
-  the climb itself; the relocations were done on dead ants. ARG-tmprba0l
+  the climb itself; the relocations were done on dead ants. [ARG-tmprba0l](../arguments.d/ARG-tmprba0l.md)
   weighs it.
-- **CASE-244**: **supports** "which places the fungus for spore release":
+- **[CASE-244](../cases.d/CASE-244.md)**: **supports** "which places the fungus for spore release":
   it shows the place matters to the fungus. Nothing on the brain.
-- **QUESTION-455**: **bears on it** in the selected-for sense of goal
+- **[QUESTION-455](../questions.d/QUESTION-455.md)**: **bears on it** in the selected-for sense of goal
   the question fixes first; the paper's "active fungal positioning" is
   the evolutionary sense, and nothing in it speaks to a represented end.
-- **THEORY-1716**: **background**. It supplies the adaptive framing the
+- **[THEORY-1716](../theory.d/THEORY-1716.md)**: **background**. It supplies the adaptive framing the
   review relies on; nothing on nervous tissue or mechanism.
-- **LIT-3980** cites this paper (its reference 5) for the death site;
+- **[LIT-3980](../literature.d/LIT-3980.md)** cites this paper (its reference 5) for the death site;
   David Hughes is an author of both.
 
 ## Limitations
@@ -138,6 +138,6 @@ necrotroph-like exploitation of the host.
 - **The bearing itself is not tested.** The authors say the north-
   northwest bias's effect on fitness is for further work.
 - **No host-side alternative is tested.** Sick ants leaving the colony to
-  die is a known host response (Heinze and Walter 2010, cited by LIT-3980
+  die is a known host response (Heinze and Walter 2010, cited by [LIT-3980](../literature.d/LIT-3980.md)
   as its reference 32); it could explain leaving the canopy, not
   the precise site, and the paper does not test it.

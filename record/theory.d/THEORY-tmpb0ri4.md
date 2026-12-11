@@ -37,12 +37,12 @@ bears_on:
 corroborates:
 - CLAIM-660
 summary: >-
-  Andersen et al. (2009), read in NOTE-tmpuflff. The manipulated death
+  Andersen et al. (2009), read in [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md). The manipulated death
   site is precise and unlike the healthy hosts' canopy, and dead hosts
   moved to the ground or the canopy lost the fungus its growth and
   stroma. The fitness link a sickness response does not predict, shown on
   23 relocated ants without a handling control. Independent evidence for
-  the first half of CLAIM-660, for this fungus.
+  the first half of [CLAIM-660](../claims.d/CLAIM-660.md), for this fungus.
 ---
 
 <!-- inactive-ok-file: CLAIM-660 — Proposed; the claim this account corroborates -->
@@ -52,8 +52,8 @@ summary: >-
 ## Source
 
 Andersen, Gerritsma, Yusah, Mayntz, Hywel-Jones, Billen, Boomsma and
-Hughes (2009), LIT-4031, a Natural History Note in The American
-Naturalist, read in full in NOTE-tmpuflff.
+Hughes (2009), [LIT-4031](../literature.d/LIT-4031.md), a Natural History Note in The American
+Naturalist, read in full in [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md).
 
 ## What was actually shown
 

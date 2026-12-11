@@ -27,7 +27,7 @@ line:
 summary: >-
   From the readings of Andersen et al. (2009) and Fredericksen et al.
   (2017) for the lead's run of 2026-12-11. The relocation result supplies
-  the fitness link the first half of CLAIM-660 needs, for this fungus: the
+  the fitness link the first half of [CLAIM-660](../claims.d/CLAIM-660.md) needs, for this fungus: the
   place the manipulated ant dies serves the fungus, and a sickness
   programme gives no reason to expect a place so precise and so far from
   where the hosts live. It is weaker than the authors' "confirms": small
@@ -44,14 +44,14 @@ summary: >-
 
 ## The inference
 
-CLAIM-660's first half holds that manipulating parasites show one
+[CLAIM-660](../claims.d/CLAIM-660.md)'s first half holds that manipulating parasites show one
 organism's selected adaptations controlling another's behaviour through
 the host's own machinery. Its defeater for that half is that the change is
 nonspecific pathology, with no parasite adaptation that selectively alters
-behaviour to favour transmission. ARG-094 found the discriminating
+behaviour to favour transmission. [ARG-094](ARG-094.md) found the discriminating
 evidence, dependence on the parasite's stage, only for trophically
-transmitted helminths, and left CASE-244's taxa open. This argument takes
-Andersen and colleagues' relocation result (THEORY-tmpb0ri4) as evidence
+transmitted helminths, and left [CASE-244](../cases.d/CASE-244.md)'s taxa open. This argument takes
+Andersen and colleagues' relocation result ([THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md)) as evidence
 for that half in Ophiocordyceps.
 
 ## Critical questions
@@ -74,7 +74,7 @@ for that half in Ophiocordyceps.
   to put it there), only in part: the paper tests no such alternative,
   and leaving the canopy fits it. What the host response does not
   predict is the precision. Fredericksen and colleagues
-  (THEORY-tmpysr2s) add a related separation inside the ant: a
+  ([THEORY-tmpysr2s](../theory.d/THEORY-tmpysr2s.md)) add a related separation inside the ant: a
   non-manipulating fungus produces the same muscle damage and load, so
   that damage is pathology, while only the manipulator forms networks
   around muscle; nothing yet ties the networks to the behaviour.
@@ -87,9 +87,9 @@ for that half in Ophiocordyceps.
 
 ## Verdict
 
-Proposed, as evidence of moderate weight for CLAIM-660's first half in
+Proposed, as evidence of moderate weight for [CLAIM-660](../claims.d/CLAIM-660.md)'s first half in
 Ophiocordyceps: the site of death serves the fungus. It does not show that
 the fungus causes the climb and bite, which needs the mechanism
-THEORY-1716's promote_when asks for, and it says nothing on the claim's
+[THEORY-1716](../theory.d/THEORY-1716.md)'s promote_when asks for, and it says nothing on the claim's
 second half (represented goals). Where the claim's own standing lives is
-CLAIM-660.
+[CLAIM-660](../claims.d/CLAIM-660.md).

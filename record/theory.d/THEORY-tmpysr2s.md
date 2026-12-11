@@ -31,12 +31,12 @@ source:
 bears_on:
 - QUESTION-455
 summary: >-
-  Fredericksen et al. (2017), read in NOTE-tmpc658k. Fungal cells
+  Fredericksen et al. (2017), read in [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md). Fungal cells
   throughout the manipulated ant's body and inside its muscle fibres,
   connected into networks a generalist fungus does not form, and absent
   from inside the brain in the three ants imaged. Its "leaves the brain
   intact" is absence of fungal cells, not a measure of nervous tissue. It
-  is one of three studies the 2024 review (THEORY-1716) cites for intact
+  is one of three studies the 2024 review ([THEORY-1716](THEORY-1716.md)) cites for intact
   nervous tissue, so it is not independent of that review.
 ---
 
@@ -47,7 +47,7 @@ summary: >-
 ## Source
 
 Fredericksen, Zhang, Hazen, Loreto, Mangold, Chen and Hughes (2017),
-LIT-3980, read in full (bar the SI) in NOTE-tmpc658k.
+[LIT-3980](../literature.d/LIT-3980.md), read in full (bar the SI) in [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md).
 
 ## What was actually shown
 
@@ -76,6 +76,6 @@ the ant's ganglia.
 - **That the networks cause the bite.** They are specific to the
   manipulating fungus; their role is conjecture (nutrient transport,
   "collective behavior").
-- **Independence from THEORY-1716.** The 2024 review cites this study,
+- **Independence from [THEORY-1716](THEORY-1716.md).** The 2024 review cites this study,
   with Hughes et al. (2011) and Mangold et al. (2019), for intact nervous
   tissue.

@@ -104,7 +104,7 @@ phenotype; peripheral control.
   neuronal integrity, cell death, inflammation or neural function was
   taken. The Significance's "leaves the brain intact" goes beyond the
   data in that sense: the paper shows the brain uninvaded, not undamaged.
-- **THEORY-1716** (van Roosmalen and de Bekker's review): **does not
+- **[THEORY-1716](../theory.d/THEORY-1716.md)** (van Roosmalen and de Bekker's review): **does not
   meet** the second half of its promote_when. The review's §3 sentence
   ("Various microscopy-centered investigations demonstrated that ant
   nervous tissue remains intact during Ophiocordyceps infection and
@@ -113,23 +113,23 @@ phenotype; peripheral control.
   (2019). So this study is evidence the review reviewed, not independent
   confirmation of it, and what it confirms is uninvaded, not intact.
   promote_when unchanged.
-- **CASE-244**: **supports, and narrows**. A19's and A23's "physically
+- **[CASE-244](../cases.d/CASE-244.md)**: **supports, and narrows**. A19's and A23's "physically
   uninvaded" brain is what the paper shows, in three ants; "unaffected"
   is not, as A23 itself said.
-- **CLAIM-660**: **bears on the first half's defeater, background
+- **[CLAIM-660](../claims.d/CLAIM-660.md)**: **bears on the first half's defeater, background
   only**. The B. bassiana control shows that the muscle interstices and
   fungal load are what a non-manipulating fungus also produces, so they
   are pathology, not adaptation; the networks are specific to the
   manipulator, but nothing ties them to the behaviour. It neither
   supplies nor removes evidence that the bite is a fungal adaptation.
-- **QUESTION-455**: bears on the route. If control is peripheral or
+- **[QUESTION-455](../questions.d/QUESTION-455.md)**: bears on the route. If control is peripheral or
   chemical, the host's brain is spared invasion and still runs the
   behaviour, which fits the question's picture of another organism's
   ends pursued by the host's own machinery, without settling how.
-- **CASE-485** (the conscious host): **contrast**. The thought experiment
+- **[CASE-485](../cases.d/CASE-485.md)** (the conscious host): **contrast**. The thought experiment
   stipulates a parasite that leaves consciousness intact; the real
   fungus is shown only to leave the brain uninvaded.
-- **Relation to LIT-4031.** It cites Andersen et al. (2009) (its
+- **Relation to [LIT-4031](../literature.d/LIT-4031.md).** It cites Andersen et al. (2009) (its
   reference 5) for the death site being suitable for the fungus; David
   Hughes is an author of both, and of two of the three studies the review
   cites for intact tissue.
