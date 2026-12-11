@@ -116,7 +116,7 @@ the `anthology-candidate` flag last ([ADR-005](record/decisions.d/ADR-005.md)).
     luria new lit --title "..."   # or: note, theory, question, claim, case,
                                   # term, arg, adr, dp, changelog, curation, workbench
 
-**The handsfree regime** ([ADR-127](record/decisions.d/ADR-127.md), renamed by ADR-tmpaez1g). The owner switches it on and off
+**The handsfree regime** ([ADR-127](record/decisions.d/ADR-127.md), renamed by [ADR-tmpaez1g](record/decisions.d/ADR-tmpaez1g.md)). The owner switches it on and off
 ("handsfree on", "handsfree off"; the old "dialectic on" and "dialectic off" still work); it is on until switched off. Its state is
 the conversation's: a restarted worker or a resumed or summarized
 conversation keeps it, and only a new conversation starts off. While it is on, file the argument the exchange develops

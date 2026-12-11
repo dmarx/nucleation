@@ -7,10 +7,10 @@ tags:
 - process
 date: '2026-12-11'
 summary: >-
-  At the owner's request of 2026-12-11, the regime of ADR-127, in which the
+  At the owner's request of 2026-12-11, the regime of [ADR-127](ADR-127.md), in which the
   assistant files the argument of an exchange as it goes without asking
   first, is called the handsfree regime, switched with "handsfree on" and
-  "handsfree off". Nothing else in ADR-127 changes. The old words "dialectic
+  "handsfree off". Nothing else in [ADR-127](ADR-127.md) changes. The old words "dialectic
   on" and "dialectic off" still switch it, and entries written before the
   rename keep the old name, since they record what was said at the time.
   Rejected: rewriting the old name throughout the record, and keeping the
@@ -60,9 +60,9 @@ owner's hands are off the filing step. "Handsfree" says that.
   them alters the record of past exchanges for a change of label, and the
   rule is to retire by status, never by rewriting history.
 - **Keep the old name.** The owner asked for the new one.
-- **Supersede ADR-127 with a full restatement under the new name.** It
+- **Supersede [ADR-127](ADR-127.md) with a full restatement under the new name.** It
   would copy a long decision to change one word, and a copy drifts from its
-  source (DP-2). A rename that cites ADR-127 keeps one text of the rules.
+  source ([DP-2](../../docs/design-principles.md#dp-2)). A rename that cites [ADR-127](ADR-127.md) keeps one text of the rules.
 
 ## Consequences
 
