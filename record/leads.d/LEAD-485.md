@@ -86,3 +86,44 @@ Read in this order:
 - The Inspector General finds contractor-written discipline records the
   Bureau did not check: the step generalizes beyond one state, which
   strengthens the case for [CLAIM-1334](../claims.d/CLAIM-1334.md).
+
+## Note of 2026-12-11: what the lead's run did, and what remains
+
+Both works read in part and filed. LIT-3972 (Mukherjee) is the
+Mississippi study and LIT-4107 the Inspector General's review, as
+registered.
+
+- **Mukherjee**, read in the author's 2019 working-paper version from the
+  AEA's conference programme (the SSRN copy returned 403 and a Cloudflare
+  check; the version of record is behind the AEA's subscription wall):
+  NOTE-tmpv1tjc, THEORY-tmpq7q01. (a) The private prison gives the
+  infractions, "virtually all" are recorded guilty, and no state review
+  is described; who hears them is not said. Release is the state Parole
+  Board's. (b) The extra days "appear linked" to the infractions; the
+  route is not traced, and the paper's own Table I gives parole as 1 to 2
+  percent of releases. Harsher conditions and fuller reporting are named
+  as rivals and not tested. (c) 90 days, 4.8 percent and "half of the
+  cost savings" are right for the published version (the working paper
+  gives 60 to 90 days, 4 to 7 percent). (d) The model "incorporate[s]"
+  one aspect of Hart, Shleifer and Vishny and adds the length of the stay
+  the operator is paid for, which they leave out.
+- **The Inspector General**, read from the OIG's PDF: NOTE-tmpyknzz,
+  THEORY-tmp8j45b. Contractor staff write and hear discipline under
+  Bureau policy, recorded in the Bureau's database, with no review of
+  findings reported; the one recording failure the monitors found was
+  too little discipline. The federal contracts are fixed price, so the
+  per-diem step does not generalize through this report:
+  ARG-tmp4g3ht, Rejected.
+- **Outcome.** Between the plan's first and second outcomes. ARG-316's
+  pending step holds for the record but not for the decision, and the
+  authorship-against-conditions question stays open; CASE-496 stands,
+  its last clause better read as the operator writing much of the record
+  the state weighs. THEORY-tmpq7q01 corroborates CLAIM-1692 and bears on
+  QUESTION-617. Dated notes on CASE-496, ARG-316, CLAIM-1334, CLAIM-1692,
+  QUESTION-617 and CLAIM-404.
+- **What remains.** The published article's text (paywalled) and who
+  adjudicates infractions in Mississippi's private prisons: MDOC's
+  disciplinary policy of 1996-2004 would answer it. A design that
+  separates authorship from conditions (facilities where a public officer
+  hears charges) would answer ARG-316's first critical question.
+
