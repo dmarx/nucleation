@@ -38,6 +38,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1977 CLAIM-1978 — Proposed; filed from the same exchange and named as what the reading checks -->
+<!-- inactive-ok-file: THEORY-tmpuj54i THEORY-tmpt4h53 THEORY-tmpy4igm THEORY-tmpyaq06 NOTE-tmpv5poy NOTE-tmpxq9g4 NOTE-tmpegj8f CLAIM-tmprfmk0 ARG-tmptehwg — Proposed, Skimmed, Rejected or new; filed by the lead's run of 2026-12-11 -->
 
 # LEAD-472: Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable
 
@@ -104,3 +105,39 @@ dated notes the outcomes below call for.
   are the corner point its `defeated_if` names, for this problem.
 - [LIT-4111](../literature.d/LIT-4111.md) against [LIT-4007](../literature.d/LIT-4007.md) settles whether A4 §8's contrast (deductive
   redundancy against anticipated usefulness) is the two papers' or A's.
+
+## Note of 2026-12-11: run by a lead worker; all five read and filed
+
+All five works were read from lawful copies fetched 2026-12-11 with no
+obstacle (arXiv; the PMLR proceedings for LIT-4007 and LIT-4111; the
+post's own address), and each LIT moved to Active.
+
+- LIT-4093, read in full (NOTE-tmpmkc9r) for orientation; no THEORY, as
+  it adds nothing the paper does not prove.
+- LIT-4007, read in full (NOTE-tmp3hao7, THEORY-tmpuj54i).
+- LIT-4126, in part (NOTE-tmpv5poy, THEORY-tmpt4h53).
+- LIT-4019, in part (NOTE-tmpxq9g4, THEORY-tmpy4igm).
+- LIT-4111, in part (NOTE-tmpegj8f, THEORY-tmpyaq06).
+
+The outcomes:
+
+- **QUESTION-611**: the gap stands. Realizable and valid answers, as A2
+  said; neither the noise-tolerant companion nor the regret model keeps
+  anything that lets a conclusion be withdrawn. Unchanged.
+- **CLAIM-1427**: the definition holds for every sample, not the stream
+  seen, but per set. With labels alone it is insertion-safe; with
+  comparisons it is not by definition alone (CLAIM-tmprfmk0, the
+  assistant's derivation and a brute-force counterexample, script in
+  scratch/studies/lead-472/).
+- **QUESTION-110**: inference dimension is query-relative, supporting the
+  note of 2026-12-09; LEAD-466 has its reading.
+- **CLAIM-1977**: Theorem 15 is a corner point for queries and memory,
+  meeting the claim's `defeated_if` for that pair on classes with a
+  finite scheme (ARG-tmptehwg, Rejected). Defeat or narrowing is the
+  owner's call; the lean is narrowing.
+- **A4 §8's contrast** is A's: LIT-4111 does not cite LIT-4007.
+
+Bearings left without a note: QUESTION-105, QUESTION-112, CLAIM-761,
+CLAIM-571, CLAIM-475 and CLAIM-1157, named in the registrations'
+summaries. The readings add nothing to them beyond what the notes on
+CLAIM-1427 and QUESTION-611 say. Nothing remains of the plan.
