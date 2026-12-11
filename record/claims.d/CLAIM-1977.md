@@ -47,6 +47,7 @@ summary: >-
   of the exchange "Paper Neighborhood Overview").
 ---
 <!-- inactive-ok-file: CLAIM-1197 — Proposed; cited for the general form this claim specializes -->
+<!-- inactive-ok-file: THEORY-tmpuj54i ARG-tmptehwg — Proposed or Rejected; filed by the lead's run of 2026-12-11 -->
 
 # CLAIM-1977: Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable
 
@@ -99,3 +100,26 @@ Not that any frontier is known. A's survey bounds each resource in its own
 branch; it gives no problem for which two of the five are traded on one
 curve, and A4 itself calls its traversal "a selected two-hop traversal, not
 a complete bibliometric crawl".
+
+## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, read
+
+The body cites Theorem 15 of Hopkins, Kane, Lovett and Moshkovitz (COLT
+2021, LIT-4007) as "one point of evidence for a trade". Read
+(NOTE-tmp3hao7, THEORY-tmpuj54i), it is not: its query bound,
+O(b(6k) log(1/(εδ))), is the same as Theorem 14's with no memory bound,
+and is information-theoretically optimal; bounded memory costs only the
+time to compress. Samples and time scale with 1/ε in both theorems, and
+the paper proves no lower bound on either. So for queries and memory,
+on classes with a finite lossless compression scheme, the bounds are
+"attained independently of the others" and the frontier is "a single
+corner point", the case this claim's `defeated_if` names. For samples
+and time the paper says nothing either way, and for classes with finite
+inference dimension and no known scheme, bounded memory is open
+(Appendix C.1). ARG-tmptehwg files the rejected inference.
+
+Whether one corner-point problem defeats the claim, a thesis about the
+area, or narrows it to the problems where a coupling is shown, is the
+owner's call. The assistant's lean: narrow, since the claim's own
+`status_note` already says that whether the resources trade "in a given
+problem" is not shown, and this is a problem in which two of them do
+not. Status unchanged.
