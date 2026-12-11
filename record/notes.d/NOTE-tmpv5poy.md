@@ -28,8 +28,6 @@ summary: >-
   memory beyond thresholds and planar halfspaces is left open.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpt4h53 — Proposed; filed by the lead's run of 2026-12-11 -->
-
 # NOTE-tmpv5poy: Kane, Lovett, Moran and Zhang — inference dimension, defined relative to the permitted queries, gives labels of n points in logarithmically many queries when finite and needs linearly many when not
 
 ## Contribution

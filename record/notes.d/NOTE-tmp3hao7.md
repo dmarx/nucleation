@@ -33,7 +33,7 @@ summary: >-
   planar halfspaces have small schemes under natural enriched queries.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpuj54i THEORY-tmpt4h53 CLAIM-tmprfmk0 ARG-tmptehwg CLAIM-1977 CLAIM-1978 — Proposed, Rejected or new; filed by the lead's run of 2026-12-11, or named as what the reading checks -->
+<!-- inactive-ok-file: THEORY-tmpt4h53 CLAIM-tmprfmk0 ARG-tmptehwg CLAIM-1977 CLAIM-1978 — Proposed, Rejected or new; filed by the lead's run of 2026-12-11, or named as what the reading checks -->
 
 # NOTE-tmp3hao7: Hopkins, Kane, Lovett and Moshkovitz — a constant-size subset that keeps every label its sample infers gives zero-error active learning in constant memory with logarithmic queries, for a realizable target and valid answers
 

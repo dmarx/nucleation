@@ -30,8 +30,6 @@ summary: >-
   neither version cites Hopkins et al.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpyaq06 — Proposed; filed by the lead's run of 2026-12-11 -->
-
 # NOTE-tmpegj8f: Bhattacharjee and Mahajan — a learner with room for a few facts, facing an arbitrary stream of facts and questions, can nearly match the best of several memory-bounded experts at choosing what to keep
 
 ## Contribution

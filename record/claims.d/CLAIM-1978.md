@@ -62,7 +62,7 @@ summary: >-
   (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: THEORY-tmpuj54i CLAIM-tmprfmk0 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: CLAIM-tmprfmk0 — Proposed; filed by the lead's run of 2026-12-11 -->
 
 # CLAIM-1978: Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded
 

@@ -28,7 +28,7 @@ summary: >-
   out by aggregation, not withdrawn; memory is not bounded.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpy4igm — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-tmpt4h53 — Proposed; filed by the lead's run of 2026-12-11 -->
 
 # NOTE-tmpxq9g4: Hopkins, Kane, Lovett and Mahajan — under bounded or low noise, comparisons let a learner make no errors with high probability by keeping only answers that noisy sorting has made reliable, never withdrawing any
 
