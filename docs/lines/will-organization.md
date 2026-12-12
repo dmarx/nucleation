@@ -18,7 +18,7 @@ what organizes practical efficacy in an agent, and how that organization becomes
 | QUESTION | 52 | 0 | 0 | 3 | 55 |
 | TERM | 15 | 14 | 1 | 0 | 30 |
 | CASE | 35 | 14 | 0 | 1 | 50 |
-| ARG | 5 | 12 | 10 | 0 | 27 |
+| ARG | 5 | 13 | 10 | 0 | 28 |
 | DISTINCTION | 0 | 5 | 1 | 0 | 6 |
 | LEAD | 61 | 0 | 0 | 2 | 63 |
 
@@ -220,6 +220,7 @@ through it.
 - [THEORY-1809](../../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Active)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md), [CLAIM-410](../../record/claims.d/CLAIM-410.md), [CLAIM-890](../../record/claims.d/CLAIM-890.md)
 - [THEORY-2578](../../record/theory.d/THEORY-2578.md) — Provisional PTSD shortens face-search scanpaths against unexposed controls *(Proposed)* ← [CLAIM-1069](../../record/claims.d/CLAIM-1069.md), [QUESTION-303](../../record/questions.d/QUESTION-303.md), [ARG-312](../../record/arguments.d/ARG-312.md)
 - [THEORY-2605](../../record/theory.d/THEORY-2605.md) — Momentary flow goes with momentary happiness at work *(Proposed)* ← [CLAIM-441](../../record/claims.d/CLAIM-441.md), [CLAIM-872](../../record/claims.d/CLAIM-872.md), [ARG-313](../../record/arguments.d/ARG-313.md)
+- [THEORY-2655](../../record/theory.d/THEORY-2655.md) — The zombie ant's death site is a fungal adaptation *(Proposed)* ← [CLAIM-660](../../record/claims.d/CLAIM-660.md), [QUESTION-455](../../record/questions.d/QUESTION-455.md), [ARG-327](../../record/arguments.d/ARG-327.md)
 - [THEORY-040](../../record/theory.d/THEORY-040.md) — Manipulation cases have no shown historical escape *(Proposed)* ← [QUESTION-071](../../record/questions.d/QUESTION-071.md), [CASE-191](../../record/cases.d/CASE-191.md)
 - [THEORY-050](../../record/theory.d/THEORY-050.md) — Psychological inflexibility is transdiagnostic *(Proposed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md), [QUESTION-045](../../record/questions.d/QUESTION-045.md)
 - [THEORY-051](../../record/theory.d/THEORY-051.md) — Self as context is how ACT reduces suffering *(Proposed)* ← [CLAIM-156](../../record/claims.d/CLAIM-156.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md)
@@ -276,6 +277,7 @@ through it.
 - [THEORY-2607](../../record/theory.d/THEORY-2607.md) — Lorazepam and amygdala lesions reduce loss-adaptive caution in a human approach-avoidance conflict task *(Proposed)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [ARG-303](../../record/arguments.d/ARG-303.md)
 - [THEORY-2622](../../record/theory.d/THEORY-2622.md) — Incentives and an instruction to test one's expectancy end avoidance before fear falls, and the approach that follows extinguishes it *(Proposed)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [ARG-311](../../record/arguments.d/ARG-311.md)
 - [THEORY-2632](../../record/theory.d/THEORY-2632.md) — Instructed threat search widens scanning of neutral scenes *(Proposed)* ← [CLAIM-1069](../../record/claims.d/CLAIM-1069.md), [QUESTION-303](../../record/questions.d/QUESTION-303.md)
+- [THEORY-2656](../../record/theory.d/THEORY-2656.md) — Ophiocordyceps manipulates the biting ant without entering its brain *(Proposed)* ← [QUESTION-455](../../record/questions.d/QUESTION-455.md), [ARG-327](../../record/arguments.d/ARG-327.md)
 - [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
 - [THEORY-026](../../record/theory.d/THEORY-026.md) — Only nonpredictive memory wastes driven work *(Active)* ← [CLAIM-1071](../../record/claims.d/CLAIM-1071.md)
 - [THEORY-027](../../record/theory.d/THEORY-027.md) — Liberalism and Pareto clash despite comparability *(Active)* ← [CLAIM-353](../../record/claims.d/CLAIM-353.md)
@@ -981,6 +983,7 @@ lines.
 - [ARG-311](../../record/arguments.d/ARG-311.md), Proposed, 0 rest on it: Pittig and Wong's incentive and instruction arms, as evidence, show avoidance given up with threat expectancy unchanged and then corrected by the evidence approach admits, but not a change in the defence's authority [grounds [THEORY-2622](../../record/theory.d/THEORY-2622.md); concludes [CLAIM-446](../../record/claims.d/CLAIM-446.md)]
 - [ARG-312](../../record/arguments.d/ARG-312.md), Rejected, 0 rest on it: Blekic's scanpaths, as evidence, show PTSD sampling less than trauma-exposed controls [grounds [THEORY-2578](../../record/theory.d/THEORY-2578.md); concludes [CLAIM-1076](../../record/claims.d/CLAIM-1076.md)]
 - [ARG-313](../../record/arguments.d/ARG-313.md), Proposed, 0 rest on it: Vargas et al.'s flow-happiness slope, from a flow score with an enjoyment item, corroborates that flow's positivity is during the episode only weakly [grounds [THEORY-2605](../../record/theory.d/THEORY-2605.md); concludes [CLAIM-872](../../record/claims.d/CLAIM-872.md)] (also: organizational-affect)
+- [ARG-327](../../record/arguments.d/ARG-327.md), Proposed, 0 rest on it: Relocating dead hosts out of the death zone, as evidence, shows the zombie ant's death site serves the fungus [grounds [THEORY-2655](../../record/theory.d/THEORY-2655.md), [THEORY-2656](../../record/theory.d/THEORY-2656.md); concludes [CLAIM-660](../../record/claims.d/CLAIM-660.md)] (also: distributed-agency)
 
 ### DISTINCTION
 

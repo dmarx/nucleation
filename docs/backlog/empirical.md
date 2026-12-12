@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-229 Open leads.
+230 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -172,6 +172,7 @@ leads, not this page.*
 | 50 | low | idea | human | [LEAD-431](../../record/leads.d/LEAD-431.md): Separate advertising-subsidy loss, ownership change and engagement incentives in designs that measure investigative staffing, output and public effects | [CLAIM-656](../../record/claims.d/CLAIM-656.md), [CLAIM-1898](../../record/claims.d/CLAIM-1898.md) |
 | 50 | low | idea | human | [LEAD-435](../../record/leads.d/LEAD-435.md): Compare attention with actual investigative follow-up across institutions with different continuity mechanisms, separating interruption from resumption and correction | [CLAIM-1890](../../record/claims.d/CLAIM-1890.md), [CLAIM-1893](../../record/claims.d/CLAIM-1893.md) |
 | 50 | low | idea | human | [LEAD-450](../../record/leads.d/LEAD-450.md): Measure whether the fans judged most typical shift toward the extreme while a dispute with an outside party is salient | [CLAIM-493](../../record/claims.d/CLAIM-493.md) |
+| 50 | low | idea | agent | [LEAD-500](../../record/leads.d/LEAD-500.md): Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes | [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [QUESTION-617](../../record/questions.d/QUESTION-617.md) |
 | 50 |  | specified | human | [LEAD-003](../../record/leads.d/LEAD-003.md): Study community formation on Reddit as it happens: monthly user and link graphs around the creation of new subreddits, tracking where founders come from, whether the community individuates and lasts, and whether it makes further communities cheaper to form | [QUESTION-252](../../record/questions.d/QUESTION-252.md), [CLAIM-762](../../record/claims.d/CLAIM-762.md) |
 | 50 |  | idea | agent | [LEAD-004](../../record/leads.d/LEAD-004.md): Test whether acquired organization changes which probes a learner can afford or chooses to make: random, uncertainty, information-gain, expected-free-energy and cost-aware probe selection after the environment changes, with a forced-probe condition separating inquiry failure from inference failure | [CLAIM-754](../../record/claims.d/CLAIM-754.md) |
 | 50 |  | idea | agent | [LEAD-006](../../record/leads.d/LEAD-006.md): Investigate task composition: whether a structure learned for one task lowers the cost of later tasks composed on it, with learners matched on first-stage performance, looking first for prior research that already runs the experiment | [CLAIM-756](../../record/claims.d/CLAIM-756.md) |

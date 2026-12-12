@@ -55,7 +55,7 @@ summary: >-
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-496 THEORY-tmpq7q01 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: CASE-496 THEORY-2658 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the mechanisms this generalizes -->
 
 # CLAIM-1692: A provider can grow more valuable by utilization as its relation grows less empowering
@@ -113,10 +113,10 @@ The defeat condition names what such a test would have to do.
 
 ## Note of 2026-12-11: Mukherjee, read
 
-Independent evidence ([THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md) `corroborates` this claim). In
+Independent evidence ([THEORY-2658](../theory.d/THEORY-2658.md) `corroborates` this claim). In
 Mississippi a provider paid per occupied bed held people about 90 days
 longer than public prisons did, with no detectable change in recidivism,
-the measure of the need it serves ([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md)). The billed use grew
+the measure of the need it serves ([NOTE-2559](../notes.d/NOTE-2559.md)). The billed use grew
 and the need did not. It is evidence for the claim's last clause, that
 use is no measure of value; it is not evidence that the provider
 reproduces dependence, since the longer stay is extracted from the

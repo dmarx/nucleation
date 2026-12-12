@@ -598,11 +598,11 @@ At the owner's word, [CLAIM-1438](CLAIM-1438.md) reads this claim's last clause 
 ## Note of 2026-12-11: Mississippi's Parole Board and the private prisons' infractions
 
 An instance by analogy, no edge. In Mukherjee's Mississippi study
-([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md)) release is decided by the state Parole Board, whose
+([NOTE-2559](../notes.d/NOTE-2559.md)) release is decided by the state Parole Board, whose
 chief evidence of conduct is the infractions that the private prison
 gives; the operator, paid per occupied bed, moves the Board's decisions
 through the evidence they receive, without making any of them. The
-Inspector General's review ([NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md)) shows the converse case of a
+Inspector General's review ([NOTE-2560](../notes.d/NOTE-2560.md)) shows the converse case of a
 buyer governing contractors largely through what they report, with a
 practice (new arrivals held in segregation units) that the reported
 categories did not flag.

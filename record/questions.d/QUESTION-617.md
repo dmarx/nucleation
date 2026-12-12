@@ -21,7 +21,7 @@ summary: >-
   service paid by the unit. A asks it and does not answer it. The wording
   is A's (ChatGPT, at A1 of the exchange "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: CASE-496 THEORY-tmpq7q01 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: CASE-496 THEORY-2658 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: CLAIM-1664 — Proposed; cited as a framing this question may fall under, not relied on -->
 
 # QUESTION-617: Can the commercial incentives of a provider paid per unit of a coercive service be aligned with reducing the need for it?
@@ -76,8 +76,8 @@ sets the quantity.
 
 ## Note of 2026-12-11: Mukherjee, read
 
-Evidence on the question ([THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md) `bears_on` it). Mukherjee
-([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md)) finds that per-diem operators in Mississippi held people
+Evidence on the question ([THEORY-2658](../theory.d/THEORY-2658.md) `bears_on` it). Mukherjee
+([NOTE-2559](../notes.d/NOTE-2559.md)) finds that per-diem operators in Mississippi held people
 longer with no gain in recidivism, and that a guarantee of 90 percent
 occupancy, given to two prisons in 2001, did not change the effect,
 because occupancy stayed above it. The paper's own design targets: a
@@ -85,6 +85,6 @@ state committee to check whether infractions are correctly granted,
 firmer rules for citing them, and pay-for-performance contracts like the
 UK's. A concrete target this gives the question: move the conduct record
 out of the payee's hands, or have it reviewed by a party not paid by the
-day. The Inspector General's review ([NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md)) shows the fixed-price
+day. The Inspector General's review ([NOTE-2560](../notes.d/NOTE-2560.md)) shows the fixed-price
 form in federal use, where the one recording failure found was too
 little discipline; an observation on payment form, not an answer.

@@ -1,5 +1,8 @@
 ---
+number: 2662
 status: Proposed
+formerly:
+- THEORY-tmpyaq06
 promote_when: >-
   A second reading of the proofs of Theorems 3.1, 4.1 and 5.1 (the ALT
   version) confirming that a learner with O(M) memory for facts can make
@@ -30,7 +33,7 @@ bears_on:
 - QUESTION-611
 summary: >-
   Bhattacharjee and Mahajan (ALT 2022), [LIT-4111](../literature.d/LIT-4111.md), read in part in
-  [NOTE-tmpegj8f](../notes.d/NOTE-tmpegj8f.md): the model, Remark 3.1, Assumption 4.1 and the statements
+  [NOTE-2562](../notes.d/NOTE-2562.md): the model, Remark 3.1, Assumption 4.1 and the statements
   of Theorems 3.1, 4.1 and 5.1. It answers the lead's question of it: the
   memory keeps facts that are true by construction and independent;
   removal is eviction, never retraction; and the paper does not cite
@@ -38,12 +41,12 @@ summary: >-
 ---
 
 
-# THEORY-tmpyaq06: A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies
+# THEORY-2662: A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies
 
 ## Source
 
 Bhattacharjee and Mahajan (ALT 2022), [LIT-4111](../literature.d/LIT-4111.md), read in part in
-[NOTE-tmpegj8f](../notes.d/NOTE-tmpegj8f.md).
+[NOTE-2562](../notes.d/NOTE-2562.md).
 
 ## What was actually shown
 

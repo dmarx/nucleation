@@ -36,7 +36,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CASE-496 ARG-316 — Proposed; the case and the argument whose pending step the reading settles -->
-<!-- inactive-ok-file: ARG-tmp4g3ht THEORY-tmpq7q01 THEORY-tmp8j45b — new; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: ARG-328 THEORY-2658 THEORY-2657 — new; filed by the lead's run of 2026-12-11 -->
 
 # LEAD-485: Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay
 
@@ -97,7 +97,7 @@ registered.
 - **Mukherjee**, read in the author's 2019 working-paper version from the
   AEA's conference programme (the SSRN copy returned 403 and a Cloudflare
   check; the version of record is behind the AEA's subscription wall):
-  [NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md), [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md). (a) The private prison gives the
+  [NOTE-2559](../notes.d/NOTE-2559.md), [THEORY-2658](../theory.d/THEORY-2658.md). (a) The private prison gives the
   infractions, "virtually all" are recorded guilty, and no state review
   is described; who hears them is not said. Release is the state Parole
   Board's. (b) The extra days "appear linked" to the infractions; the
@@ -108,18 +108,18 @@ registered.
   gives 60 to 90 days, 4 to 7 percent). (d) The model "incorporate[s]"
   one aspect of Hart, Shleifer and Vishny and adds the length of the stay
   the operator is paid for, which they leave out.
-- **The Inspector General**, read from the OIG's PDF: [NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md),
-  [THEORY-tmp8j45b](../theory.d/THEORY-tmp8j45b.md). Contractor staff write and hear discipline under
+- **The Inspector General**, read from the OIG's PDF: [NOTE-2560](../notes.d/NOTE-2560.md),
+  [THEORY-2657](../theory.d/THEORY-2657.md). Contractor staff write and hear discipline under
   Bureau policy, recorded in the Bureau's database, with no review of
   findings reported; the one recording failure the monitors found was
   too little discipline. The federal contracts are fixed price, so the
   per-diem step does not generalize through this report:
-  [ARG-tmp4g3ht](../arguments.d/ARG-tmp4g3ht.md), Rejected.
+  [ARG-328](../arguments.d/ARG-328.md), Rejected.
 - **Outcome.** Between the plan's first and second outcomes. [ARG-316](../arguments.d/ARG-316.md)'s
   pending step holds for the record but not for the decision, and the
   authorship-against-conditions question stays open; [CASE-496](../cases.d/CASE-496.md) stands,
   its last clause better read as the operator writing much of the record
-  the state weighs. [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md) corroborates [CLAIM-1692](../claims.d/CLAIM-1692.md) and bears on
+  the state weighs. [THEORY-2658](../theory.d/THEORY-2658.md) corroborates [CLAIM-1692](../claims.d/CLAIM-1692.md) and bears on
   [QUESTION-617](../questions.d/QUESTION-617.md). Dated notes on [CASE-496](../cases.d/CASE-496.md), [ARG-316](../arguments.d/ARG-316.md), [CLAIM-1334](../claims.d/CLAIM-1334.md), [CLAIM-1692](../claims.d/CLAIM-1692.md),
   [QUESTION-617](../questions.d/QUESTION-617.md) and [CLAIM-404](../claims.d/CLAIM-404.md).
 - **What remains.** The published article's text (paywalled) and who

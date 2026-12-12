@@ -18,9 +18,9 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 | QUESTION | 10 | 0 | 0 | 0 | 10 |
 | TERM | 3 | 4 | 0 | 0 | 7 |
 | CASE | 8 | 11 | 0 | 0 | 19 |
-| ARG | 3 | 5 | 3 | 0 | 11 |
+| ARG | 3 | 5 | 4 | 0 | 12 |
 | DISTINCTION | 3 | 3 | 0 | 0 | 6 |
-| LEAD | 21 | 0 | 0 | 2 | 23 |
+| LEAD | 22 | 0 | 0 | 2 | 24 |
 
 ## Open questions
 
@@ -193,6 +193,7 @@ through it.
 - [THEORY-2570](../../record/theory.d/THEORY-2570.md) — Affect is patterned in local arrangements whose set-up and live dynamics are one formation *(Proposed)* ← [QUESTION-070](../../record/questions.d/QUESTION-070.md)
 - [THEORY-2575](../../record/theory.d/THEORY-2575.md) — Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [THEORY-2577](../../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)* ← [QUESTION-568](../../record/questions.d/QUESTION-568.md)
+- [THEORY-2657](../../record/theory.d/THEORY-2657.md) — Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass *(Proposed)* ← [ARG-328](../../record/arguments.d/ARG-328.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -409,6 +410,7 @@ lines.
 - [ARG-306](../../record/arguments.d/ARG-306.md), Proposed, 0 rest on it: The ImageNet re-collection and the Kaggle private splits, as evidence, show that fresh evaluations separate capability gains from adaptive depreciation, fully only when the fresh set is i.i.d. with the reused one [grounds [CASE-475](../../record/cases.d/CASE-475.md), [THEORY-2420](../../record/theory.d/THEORY-2420.md), [THEORY-2619](../../record/theory.d/THEORY-2619.md); concludes [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
 - [ARG-309](../../record/arguments.d/ARG-309.md), Proposed, 0 rest on it: Perez et al.'s and Wei et al.'s base-model scaling, as evidence, supports imitation as a source of sycophancy [grounds [THEORY-2601](../../record/theory.d/THEORY-2601.md), [THEORY-2628](../../record/theory.d/THEORY-2628.md); concludes [CLAIM-1387](../../record/claims.d/CLAIM-1387.md)] (also: learned-structure)
 - [ARG-316](../../record/arguments.d/ARG-316.md), Proposed, 0 rest on it: The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it [grounds [CASE-496](../../record/cases.d/CASE-496.md); concludes [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
+- [ARG-328](../../record/arguments.d/ARG-328.md), Rejected, 0 rest on it: The Inspector General's review of federal contract prisons, as a second jurisdiction, shows a contractor paid by the day held writing the conduct record that sets the days [grounds [THEORY-2657](../../record/theory.d/THEORY-2657.md); concludes [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
 
 ### DISTINCTION
 
@@ -442,6 +444,7 @@ lines.
 - [LEAD-475](../../record/leads.d/LEAD-475.md), Open, 0 rest on it: Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on (also: rightful-power, self-correction)
 - [LEAD-480](../../record/leads.d/LEAD-480.md), Open, 0 rest on it: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation (also: organizational-normativity, scholarly-publishing)
 - [LEAD-485](../../record/leads.d/LEAD-485.md), Open, 0 rest on it: Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay [advances [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
+- [LEAD-500](../../record/leads.d/LEAD-500.md), Open, 0 rest on it: Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes [advances [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
 - [LEAD-288](../../record/leads.d/LEAD-288.md), Done, 0 rest on it: Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering [advances [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)] (also: learned-structure)
 - [LEAD-362](../../record/leads.d/LEAD-362.md), Done, 0 rest on it: Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout's reuse guarantee [advances [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)]
 

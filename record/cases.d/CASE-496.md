@@ -50,7 +50,7 @@ summary: >-
   A's (ChatGPT, at A1 and A2 of the exchange "Academic Research on
   Prisons"), with the assistant's (Claude, in this session) where marked.
 ---
-<!-- inactive-ok-file: ARG-tmp4g3ht THEORY-tmpq7q01 THEORY-tmp8j45b — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: ARG-328 THEORY-2658 THEORY-2657 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 # CASE-496: Mississippi's per-diem private prisons and the conduct violations that lengthen stays
 
@@ -142,7 +142,7 @@ contract form, and an effect A reports from a single study.
 
 ## Note of 2026-12-11: Mukherjee and the Inspector General, read
 
-Mukherjee (2021) is read in part ([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md), [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md)), in the
+Mukherjee (2021) is read in part ([NOTE-2559](../notes.d/NOTE-2559.md), [THEORY-2658](../theory.d/THEORY-2658.md)), in the
 author's 2019 working-paper version, with the published abstract checked.
 
 - **The figures stand** for the published version: "private prison
@@ -167,9 +167,9 @@ author's 2019 working-paper version, with the published abstract checked.
   conditions and fuller reporting as rival causes of the infraction gap
   and does not separate them from the operator's incentive.
 - **A second jurisdiction does not carry the step.** The Inspector
-  General's review ([NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md), [THEORY-tmp8j45b](../theory.d/THEORY-tmp8j45b.md)) finds contractor staff
+  General's review ([NOTE-2560](../notes.d/NOTE-2560.md), [THEORY-2657](../theory.d/THEORY-2657.md)) finds contractor staff
   writing and hearing discipline in federal contract prisons, but under
-  fixed-price contracts and with no link to time served; [ARG-tmp4g3ht](../arguments.d/ARG-tmp4g3ht.md)
+  fixed-price contracts and with no link to time served; [ARG-328](../arguments.d/ARG-328.md)
   rejects it as extending this case.
 
 No status change is proposed; the statement's last clause would read more

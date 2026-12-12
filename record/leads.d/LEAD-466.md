@@ -68,7 +68,7 @@ or a claim that no single definition recovers both.
 
 Kane, Lovett, Moran and Zhang is registered as [LIT-4126](../literature.d/LIT-4126.md) and was read in
 part by the run of the lead to read Hopkins et al. on bounded-memory
-active learning ([NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md)). Inference dimension is defined for a
+active learning ([NOTE-2564](../notes.d/NOTE-2564.md)). Inference dimension is defined for a
 prescribed query set Q(S), and its lower bound needs the queries to be
 t-local, so the query family enters both as what may be asked and as a
 property of it. The choice step 4 names remains this lead's.

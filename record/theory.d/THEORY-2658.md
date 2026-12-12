@@ -1,5 +1,8 @@
 ---
+number: 2658
 status: Proposed
+formerly:
+- THEORY-tmpq7q01
 promote_when: >-
   A reading of the published article, or a replication on another state's
   records, that finds people held in per-diem private prisons serving
@@ -40,7 +43,7 @@ corroborates:
 bears_on:
 - QUESTION-617
 summary: >-
-  Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md), read in part in [NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md) from the
+  Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md), read in part in [NOTE-2559](../notes.d/NOTE-2559.md) from the
   author's 2019 working-paper version, with the published abstract
   checked. Empirical: a natural experiment for the time served and
   recidivism, an association with an inmate fixed-effects panel for the
@@ -51,11 +54,11 @@ summary: >-
 <!-- inactive-ok-file: CASE-496 ARG-316 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 
-# THEORY-tmpq7q01: Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite
+# THEORY-2658: Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite
 
 ## Source
 
-Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md), read in [NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md) in the
+Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md), read in [NOTE-2559](../notes.d/NOTE-2559.md) in the
 working-paper version "Does Prison Privatization Distort Justice?".
 
 ## What was actually shown

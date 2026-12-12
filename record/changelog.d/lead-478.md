@@ -1,8 +1,8 @@
 ### Added
 
-- Read Fredericksen et al. (2017) on the zombie-ant fungus inside the manipulated ant: [NOTE-tmpc658k](record/notes.d/NOTE-tmpc658k.md) and [THEORY-tmpysr2s](record/theory.d/THEORY-tmpysr2s.md). The brain is shown uninvaded by fungal cells, in three ants, not shown undamaged.
-- Read Andersen et al. (2009) on where zombie ants die: [NOTE-tmpuflff](record/notes.d/NOTE-tmpuflff.md) and [THEORY-tmpb0ri4](record/theory.d/THEORY-tmpb0ri4.md). Dead hosts moved from the death site lost the fungus its reproduction.
-- [ARG-tmprba0l](record/arguments.d/ARG-tmprba0l.md): the relocation result as moderate evidence that the zombie ant's death site serves the fungus, for the first half of [CLAIM-660](record/claims.d/CLAIM-660.md).
+- Read Fredericksen et al. (2017) on the zombie-ant fungus inside the manipulated ant: [NOTE-2557](record/notes.d/NOTE-2557.md) and [THEORY-2656](record/theory.d/THEORY-2656.md). The brain is shown uninvaded by fungal cells, in three ants, not shown undamaged.
+- Read Andersen et al. (2009) on where zombie ants die: [NOTE-2558](record/notes.d/NOTE-2558.md) and [THEORY-2655](record/theory.d/THEORY-2655.md). Dead hosts moved from the death site lost the fungus its reproduction.
+- [ARG-327](record/arguments.d/ARG-327.md): the relocation result as moderate evidence that the zombie ant's death site serves the fungus, for the first half of [CLAIM-660](record/claims.d/CLAIM-660.md).
 
 ### Changed
 

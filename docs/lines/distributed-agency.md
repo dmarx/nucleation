@@ -18,7 +18,7 @@ what an organized whole is, and how its operative direction relates to its membe
 | QUESTION | 186 | 0 | 0 | 19 | 205 |
 | TERM | 31 | 28 | 1 | 0 | 60 |
 | CASE | 157 | 51 | 2 | 0 | 210 |
-| ARG | 9 | 45 | 14 | 0 | 68 |
+| ARG | 9 | 46 | 14 | 0 | 69 |
 | DISTINCTION | 0 | 7 | 0 | 0 | 7 |
 | LEAD | 139 | 0 | 0 | 20 | 159 |
 
@@ -652,6 +652,7 @@ through it.
 - [THEORY-2577](../../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [QUESTION-568](../../record/questions.d/QUESTION-568.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2597](../../record/theory.d/THEORY-2597.md) — Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing *(Proposed)* ← [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md)
 - [THEORY-2631](../../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)* ← [CLAIM-516](../../record/claims.d/CLAIM-516.md), [QUESTION-580](../../record/questions.d/QUESTION-580.md), [ARG-298](../../record/arguments.d/ARG-298.md)
+- [THEORY-2655](../../record/theory.d/THEORY-2655.md) — The zombie ant's death site is a fungal adaptation *(Proposed)* ← [CLAIM-660](../../record/claims.d/CLAIM-660.md), [QUESTION-455](../../record/questions.d/QUESTION-455.md), [ARG-327](../../record/arguments.d/ARG-327.md)
 - [LIT-439](../../record/literature.d/LIT-439.md) — The Computational Boundary of a "Self": Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition *(Active)* ← [CLAIM-045](../../record/claims.d/CLAIM-045.md), [CLAIM-110](../../record/claims.d/CLAIM-110.md), [CLAIM-172](../../record/claims.d/CLAIM-172.md)
 - [LIT-571](../../record/literature.d/LIT-571.md) — Participatory sense-making: An enactive approach to social cognition *(Active)* ← [CLAIM-165](../../record/claims.d/CLAIM-165.md), [CLAIM-172](../../record/claims.d/CLAIM-172.md), [CLAIM-175](../../record/claims.d/CLAIM-175.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-395](../../record/claims.d/CLAIM-395.md), [CLAIM-477](../../record/claims.d/CLAIM-477.md), [CLAIM-478](../../record/claims.d/CLAIM-478.md)
@@ -868,6 +869,7 @@ through it.
 - [THEORY-2592](../../record/theory.d/THEORY-2592.md) — Institutional agency rests on role holders' we-mode intentions, not on planning agency *(Proposed)* ← [QUESTION-260](../../record/questions.d/QUESTION-260.md), [ARG-310](../../record/arguments.d/ARG-310.md)
 - [THEORY-2600](../../record/theory.d/THEORY-2600.md) — Organisational closure of processes is a property of process-enablement graphs, whose strictly closed subgraphs are their cycles *(Proposed)* ← [QUESTION-086](../../record/questions.d/QUESTION-086.md), [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 - [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [CLAIM-566](../../record/claims.d/CLAIM-566.md), [QUESTION-399](../../record/questions.d/QUESTION-399.md)
+- [THEORY-2656](../../record/theory.d/THEORY-2656.md) — Ophiocordyceps manipulates the biting ant without entering its brain *(Proposed)* ← [QUESTION-455](../../record/questions.d/QUESTION-455.md), [ARG-327](../../record/arguments.d/ARG-327.md)
 - [LIT-097](../../record/literature.d/LIT-097.md) — The Extended Mind *(Active)* ← [CLAIM-172](../../record/claims.d/CLAIM-172.md), [CLAIM-175](../../record/claims.d/CLAIM-175.md)
 - [LIT-911](../../record/literature.d/LIT-911.md) — Agents and Devices: A Relative Definition of Agency *(Active)* ← [CLAIM-168](../../record/claims.d/CLAIM-168.md), [CLAIM-174](../../record/claims.d/CLAIM-174.md)
 - [LIT-1001](../../record/literature.d/LIT-1001.md) — Taken Out of Context: American Teen Sociality in Networked Publics *(Active)* ← [CLAIM-196](../../record/claims.d/CLAIM-196.md), [CLAIM-317](../../record/claims.d/CLAIM-317.md)
@@ -2841,6 +2843,7 @@ lines.
 - [ARG-310](../../record/arguments.d/ARG-310.md), Rejected, 0 rest on it: García-Godínez's role-based account of institutional action, read as a source, shows that a whole's operative intention is not the expectation of its members' intentions [grounds [THEORY-2592](../../record/theory.d/THEORY-2592.md); concludes [CLAIM-030](../../record/claims.d/CLAIM-030.md)]
 - [ARG-317](../../record/arguments.d/ARG-317.md), Rejected, 0 rest on it: Per-diem private incarceration, by analogy with programmatic allocation, does not show alienated conferral [concludes [CLAIM-1869](../../record/claims.d/CLAIM-1869.md)] (also: rightful-power, dependence-and-domination)
 - [ARG-318](../../record/arguments.d/ARG-318.md), Proposed, 0 rest on it: Journals influencing their own citation metrics, by analogy with programmatic allocation, show alienated conferral in coercive citation [concludes [CLAIM-1869](../../record/claims.d/CLAIM-1869.md)] (also: scholarly-publishing)
+- [ARG-327](../../record/arguments.d/ARG-327.md), Proposed, 0 rest on it: Relocating dead hosts out of the death zone, as evidence, shows the zombie ant's death site serves the fungus [grounds [THEORY-2655](../../record/theory.d/THEORY-2655.md), [THEORY-2656](../../record/theory.d/THEORY-2656.md); concludes [CLAIM-660](../../record/claims.d/CLAIM-660.md)] (also: will-organization)
 
 ### DISTINCTION
 

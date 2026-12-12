@@ -14,7 +14,7 @@ what a record of a developing argument or inquiry can secure through revision �
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 33 | 45 | 2 | 0 | 80 |
+| CLAIM | 33 | 46 | 2 | 0 | 81 |
 | QUESTION | 12 | 0 | 0 | 2 | 14 |
 | TERM | 3 | 6 | 1 | 0 | 10 |
 | CASE | 11 | 2 | 0 | 0 | 13 |
@@ -37,7 +37,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-471](../../record/questions.d/QUESTION-471.md) — How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect? *(Open)*: bearing on it: [CLAIM-1651](../../record/claims.d/CLAIM-1651.md)
 - [QUESTION-552](../../record/questions.d/QUESTION-552.md) — What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? *(Open)*: bearing on it: [CLAIM-1361](../../record/claims.d/CLAIM-1361.md), [CLAIM-1365](../../record/claims.d/CLAIM-1365.md), [CLAIM-1368](../../record/claims.d/CLAIM-1368.md), [CLAIM-1380](../../record/claims.d/CLAIM-1380.md), [CLAIM-1389](../../record/claims.d/CLAIM-1389.md), [CLAIM-1395](../../record/claims.d/CLAIM-1395.md), [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1412](../../record/claims.d/CLAIM-1412.md), [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1440](../../record/claims.d/CLAIM-1440.md), [CLAIM-1448](../../record/claims.d/CLAIM-1448.md), [CLAIM-1594](../../record/claims.d/CLAIM-1594.md)
 - [QUESTION-567](../../record/questions.d/QUESTION-567.md) — When a party's authority to withdraw information from a memory conflicts with the memory's keeping the history that makes past action accountable, what should govern removal, and what must removal leave behind? *(Open)*: no answer offered, no claim bearing on it
-- [QUESTION-611](../../record/questions.d/QUESTION-611.md) — Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-611](../../record/questions.d/QUESTION-611.md) — Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? *(Open)*: bearing on it: [CLAIM-2002](../../record/claims.d/CLAIM-2002.md)
 
 ## Load-bearing members
 
@@ -73,6 +73,7 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-1448](../../record/claims.d/CLAIM-1448.md) — Alternative support has no least retention requirement *(Proposed)*: 0 rest on it
 - [CLAIM-1573](../../record/claims.d/CLAIM-1573.md) — Only judgements need keeping in a feed's record *(Proposed)*: 0 rest on it
 - [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*: 0 rest on it
+- [CLAIM-2002](../../record/claims.d/CLAIM-2002.md) — A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -92,6 +93,7 @@ through it.
 - [THEORY-2004](../../record/theory.d/THEORY-2004.md) — Logical probability is analytic confirmation *(Proposed)* ← [CLAIM-293](../../record/claims.d/CLAIM-293.md), [CLAIM-294](../../record/claims.d/CLAIM-294.md)
 - [THEORY-2316](../../record/theory.d/THEORY-2316.md) — Presentation alone costs language models accuracy, and activations tell which presentation it was *(Active)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1408](../../record/claims.d/CLAIM-1408.md)
 - [THEORY-2336](../../record/theory.d/THEORY-2336.md) — Moral understanding is not transmitted by testimony *(Proposed)* ← [CLAIM-1683](../../record/claims.d/CLAIM-1683.md), [CASE-447](../../record/cases.d/CASE-447.md)
+- [THEORY-2660](../../record/theory.d/THEORY-2660.md) — Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal *(Proposed)* ← [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md)
 - [THEORY-311](../../record/theory.d/THEORY-311.md) — Groupware fails without a benefit to its users *(Active)* ← [ARG-282](../../record/arguments.d/ARG-282.md)
 - [THEORY-332](../../record/theory.d/THEORY-332.md) — Online index tuner is not three-competitive *(Active)* ← [CLAIM-789](../../record/claims.d/CLAIM-789.md)
 - [THEORY-337](../../record/theory.d/THEORY-337.md) — Comparative anchors pull estimates, and it lasts *(Active)* ← [CLAIM-790](../../record/claims.d/CLAIM-790.md)
@@ -130,6 +132,8 @@ through it.
 - [THEORY-2342](../../record/theory.d/THEORY-2342.md) — Patients are owed justification, not only explanation, of AI-supported decisions *(Proposed)* ← [CLAIM-1682](../../record/claims.d/CLAIM-1682.md)
 - [THEORY-2394](../../record/theory.d/THEORY-2394.md) — A language model can page its own context like virtual memory *(Proposed)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
 - [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [CLAIM-266](../../record/claims.d/CLAIM-266.md)
+- [THEORY-2661](../../record/theory.d/THEORY-2661.md) — Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones *(Proposed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
+- [THEORY-2662](../../record/theory.d/THEORY-2662.md) — A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies *(Proposed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
@@ -178,9 +182,9 @@ lines.
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md), Active (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-1314](../../record/claims.d/CLAIM-1314.md), [CLAIM-1602](../../record/claims.d/CLAIM-1602.md), [CLAIM-1684](../../record/claims.d/CLAIM-1684.md), [CLAIM-189](../../record/claims.d/CLAIM-189.md), [CLAIM-295](../../record/claims.d/CLAIM-295.md), [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md), Active (demonstrated, granted, [ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Support topology does not fix revision [grounds [CASE-089](../../record/cases.d/CASE-089.md); bears_on [QUESTION-258](../../record/questions.d/QUESTION-258.md); objects_to [CLAIM-295](../../record/claims.d/CLAIM-295.md)] (also: formal-apparatus)
 - [CLAIM-664](../../record/claims.d/CLAIM-664.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: The record computes no withdrawals [rests_on [CLAIM-293](../../record/claims.d/CLAIM-293.md); bears_on [QUESTION-108](../../record/questions.d/QUESTION-108.md)] (also: record-as-apparatus)
+- [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: A condensation is correction-safe only if no correction separates what it merges [bears_on [QUESTION-105](../../record/questions.d/QUESTION-105.md), [QUESTION-552](../../record/questions.d/QUESTION-552.md); complements [CLAIM-300](../../record/claims.d/CLAIM-300.md)] (also: formal-apparatus)
 - [CLAIM-294](../../record/claims.d/CLAIM-294.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Current belief is not sufficient for updating [grounds [CASE-093](../../record/cases.d/CASE-093.md), [THEORY-347](../../record/theory.d/THEORY-347.md), [THEORY-353](../../record/theory.d/THEORY-353.md); answers [QUESTION-289](../../record/questions.d/QUESTION-289.md)] (also: formal-apparatus, record-as-apparatus)
 - [CLAIM-300](../../record/claims.d/CLAIM-300.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Sufficiency voids history until it lapses [grounds [CASE-082](../../record/cases.d/CASE-082.md); answers [QUESTION-288](../../record/questions.d/QUESTION-288.md); complements [CLAIM-1427](../../record/claims.d/CLAIM-1427.md)] (also: formal-apparatus)
-- [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: A condensation is correction-safe only if no correction separates what it merges [bears_on [QUESTION-105](../../record/questions.d/QUESTION-105.md), [QUESTION-552](../../record/questions.d/QUESTION-552.md); complements [CLAIM-300](../../record/claims.d/CLAIM-300.md)] (also: formal-apparatus)
 - [CLAIM-1582](../../record/claims.d/CLAIM-1582.md), Active (interpretive, thesis), 1 rest on it: Integration is assembly, not co-location (also: record-as-apparatus)
 - [CLAIM-1677](../../record/claims.d/CLAIM-1677.md), Active (interpretive, thesis), 1 rest on it: The perpetual newcomer is the limiting case of the service triad [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md)] (also: nucleating-argument, distributed-agency)
 - [CLAIM-295](../../record/claims.d/CLAIM-295.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Records of justification widen sufficiency [rests_on [CLAIM-294](../../record/claims.d/CLAIM-294.md), [CLAIM-300](../../record/claims.d/CLAIM-300.md); bears_on [QUESTION-108](../../record/questions.d/QUESTION-108.md), [QUESTION-112](../../record/questions.d/QUESTION-112.md); complements [CLAIM-250](../../record/claims.d/CLAIM-250.md)]
@@ -250,6 +254,7 @@ lines.
 - [CLAIM-1830](../../record/claims.d/CLAIM-1830.md), Proposed (interpretive, thesis), 0 rest on it: A formal result should be held apart from its mechanism interpretation, its empirical hypothesis and its normative implication [complements [CLAIM-1724](../../record/claims.d/CLAIM-1724.md)] (also: formal-apparatus)
 - [CLAIM-1877](../../record/claims.d/CLAIM-1877.md), Proposed (interpretive, thesis), 0 rest on it: Personalized advertising removes the shared object a population needs to scrutinize a campaign collectively, while the advertiser keeps the aggregate view (also: distributed-agency)
 - [CLAIM-1978](../../record/claims.d/CLAIM-1978.md), Proposed (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded [rests_on [CLAIM-1427](../../record/claims.d/CLAIM-1427.md); bears_on [QUESTION-105](../../record/questions.d/QUESTION-105.md); complements [CLAIM-1979](../../record/claims.d/CLAIM-1979.md)] (also: formal-apparatus)
+- [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), Proposed (demonstrated, thesis), 0 rest on it: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost [rests_on [CLAIM-1427](../../record/claims.d/CLAIM-1427.md); grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md); bears_on [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: formal-apparatus, learning-and-inquiry)
 
 ### QUESTION
 

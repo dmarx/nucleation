@@ -69,7 +69,7 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
-<!-- inactive-ok-file: THEORY-tmpuj54i CLAIM-tmprfmk0 CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
+<!-- inactive-ok-file: THEORY-2660 CLAIM-2002 CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
 
 # CLAIM-1427: A condensation is correction-safe only if no correction separates what it merges
 
@@ -154,7 +154,7 @@ image and checks q′ for consistency over all reachable pairs.
 ## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, read
 
 Hopkins, Kane, Lovett and Moshkovitz (COLT 2021, [LIT-4007](../literature.d/LIT-4007.md)), read in
-[NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md) ([THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md)). The lead asked whether their lossless
+[NOTE-2561](../notes.d/NOTE-2561.md) ([THEORY-2660](../theory.d/THEORY-2660.md)). The lead asked whether their lossless
 compression is this claim's condensation safe for insertions under label
 queries, the insertion-only end of [CLAIM-1978](CLAIM-1978.md), and whether it holds for
 every insertion sequence or only the observed stream.
@@ -170,12 +170,12 @@ every insertion sequence or only the observed stream.
   same version space as S, so W and S are indistinguishable under every
   sequence of insertions followed by any label-inference query, the
   relation ~ of this claim with Δ the insertions. Keeping W is safe.
-  The derivation is the assistant's, filed as [CLAIM-tmprfmk0](CLAIM-tmprfmk0.md), which
+  The derivation is the assistant's, filed as [CLAIM-2002](CLAIM-2002.md), which
   rests on this claim.
 - **With comparisons it is qualified.** A subset meeting Definition 11
   can infer strictly less than S after one insertion, because the
   comparisons between dropped and new points are lost
-  ([CLAIM-tmprfmk0](CLAIM-tmprfmk0.md)'s counterexample). The definition then guarantees
+  ([CLAIM-2002](CLAIM-2002.md)'s counterexample). The definition then guarantees
   only the empty word of this claim's correction words, as logical
   forgetting does.
 

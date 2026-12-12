@@ -6,6 +6,7 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [11 Dec 22:34 — Staging with git add -A swept running workers' worktrees into a commit](2026-12.md#staging-with-git-add--a-swept-running-workers-worktrees-into-a-commit)
 - [9 Dec 21:21 — Running simulation leads, pre-registering them, and closing met leads: what went right and wrong](2026-12.md#running-simulation-leads-pre-registering-them-and-closing-met-leads-what-went-right-and-wrong)
 - [9 Dec 03:15 — Filing the exchange "Parasitic life strategies": what the readers, filers and registrars found going right and wrong](2026-12.md#filing-the-exchange-parasitic-life-strategies-what-the-readers-filers-and-registrars-found-going-right-and-wrong)
 - [9 Dec 03:05 — Filing the exchange "Paper Neighborhood Overview": what the readers and filers found going right and wrong](2026-12.md#filing-the-exchange-paper-neighborhood-overview-what-the-readers-and-filers-found-going-right-and-wrong)
@@ -43,9 +44,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-77 entries across 2 books, newest first.
+78 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 34 | 2026-12-02 | 2026-12-09 |
+| [2026-12](2026-12.md) | 35 | 2026-12-02 | 2026-12-11 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

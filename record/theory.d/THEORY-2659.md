@@ -1,5 +1,8 @@
 ---
+number: 2659
 status: Proposed
+formerly:
+- THEORY-tmpt4h53
 promote_when: >-
   A second reading of Definition 3.1 and its preamble in the FOCS 2017
   version, or a later paper restating it, confirming that inference
@@ -33,19 +36,19 @@ bears_on:
 - QUESTION-110
 summary: >-
   Kane, Lovett, Moran and Zhang (FOCS 2017), [LIT-4126](../literature.d/LIT-4126.md), read in part in
-  [NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md): §2.2, Definition 3.1 and the statements of Theorems 1.5,
+  [NOTE-2564](../notes.d/NOTE-2564.md): §2.2, Definition 3.1 and the statements of Theorems 1.5,
   1.7 and 1.9. It confirms A8 §2 of the exchange "Paper Neighborhood
   Overview": the parameter "depends on the relations the learner can
   interrogate". Proofs not read.
 ---
 
 
-# THEORY-tmpt4h53: Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible
+# THEORY-2659: Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible
 
 ## Source
 
 Kane, Lovett, Moran and Zhang (FOCS 2017), [LIT-4126](../literature.d/LIT-4126.md), read in part in
-[NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md) (arXiv v2).
+[NOTE-2564](../notes.d/NOTE-2564.md) (arXiv v2).
 
 ## What was actually shown
 

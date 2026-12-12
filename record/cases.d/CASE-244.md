@@ -37,7 +37,7 @@ summary: >-
   the test of whether one organism can set the ends another's machinery
   pursues ([QUESTION-455](../questions.d/QUESTION-455.md)).
 ---
-<!-- inactive-ok-file: THEORY-tmpysr2s THEORY-tmpb0ri4 — Proposed; the readings filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2656 THEORY-2655 — Proposed; the readings filed by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: ARG-094 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-1716 — Proposed; the reading of van Roosmalen and de Bekker this note compares with -->
@@ -145,8 +145,8 @@ bears on the same question as this case.
 
 ## Note of 2026-12-11: Fredericksen et al. (2017) and Andersen et al. (2009), read
 
-From the readings in [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md) ([LIT-3980](../literature.d/LIT-3980.md), filed as [THEORY-tmpysr2s](../theory.d/THEORY-tmpysr2s.md))
-and [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md) ([LIT-4031](../literature.d/LIT-4031.md), filed as [THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md)).
+From the readings in [NOTE-2557](../notes.d/NOTE-2557.md) ([LIT-3980](../literature.d/LIT-3980.md), filed as [THEORY-2656](../theory.d/THEORY-2656.md))
+and [NOTE-2558](../notes.d/NOTE-2558.md) ([LIT-4031](../literature.d/LIT-4031.md), filed as [THEORY-2655](../theory.d/THEORY-2655.md)).
 
 **What "physically uninvaded" now rests on.** Fredericksen and colleagues
 imaged the brains of three laboratory-infected Camponotus castaneus caught

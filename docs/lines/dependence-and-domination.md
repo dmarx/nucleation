@@ -18,9 +18,9 @@ what wholes and their parts owe and can claim of each other, and when a dependen
 | QUESTION | 40 | 0 | 0 | 2 | 42 |
 | TERM | 15 | 9 | 0 | 0 | 24 |
 | CASE | 32 | 18 | 0 | 0 | 50 |
-| ARG | 8 | 8 | 4 | 0 | 20 |
+| ARG | 8 | 8 | 5 | 0 | 21 |
 | DISTINCTION | 2 | 2 | 0 | 0 | 4 |
-| LEAD | 64 | 0 | 0 | 3 | 67 |
+| LEAD | 65 | 0 | 0 | 3 | 68 |
 
 ## Open questions
 
@@ -182,6 +182,7 @@ through it.
 - [THEORY-2372](../../record/theory.d/THEORY-2372.md) — The core of care ethics is a dependency principle that grounds duties in being well placed to meet another's important interest *(Proposed)* ← [CLAIM-1698](../../record/claims.d/CLAIM-1698.md), [QUESTION-538](../../record/questions.d/QUESTION-538.md)
 - [THEORY-2413](../../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-728](../../record/claims.d/CLAIM-728.md)
 - [THEORY-2582](../../record/theory.d/THEORY-2582.md) — Vulnerability to another's choices grounds that agent's obligation to protect *(Proposed)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md), [QUESTION-538](../../record/questions.d/QUESTION-538.md)
+- [THEORY-2658](../../record/theory.d/THEORY-2658.md) — Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite *(Proposed)* ← [CLAIM-1692](../../record/claims.d/CLAIM-1692.md), [QUESTION-617](../../record/questions.d/QUESTION-617.md)
 - [LIT-3234](../../record/literature.d/LIT-3234.md) — Service Level Objectives *(Deferred)* ← [CLAIM-1256](../../record/claims.d/CLAIM-1256.md), [ARG-257](../../record/arguments.d/ARG-257.md)
 - [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [QUESTION-610](../../record/questions.d/QUESTION-610.md)
 - [THEORY-152](../../record/theory.d/THEORY-152.md) — Exit and voice both aid recovery *(Active)* ← [CLAIM-686](../../record/claims.d/CLAIM-686.md)
@@ -262,6 +263,7 @@ through it.
 - [THEORY-2561](../../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)* ← [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)
 - [THEORY-2570](../../record/theory.d/THEORY-2570.md) — Affect is patterned in local arrangements whose set-up and live dynamics are one formation *(Proposed)* ← [QUESTION-461](../../record/questions.d/QUESTION-461.md)
 - [THEORY-2616](../../record/theory.d/THEORY-2616.md) — Epistemic exploitation and contributory injustice are willful ignorance *(Proposed)* ← [QUESTION-468](../../record/questions.d/QUESTION-468.md)
+- [THEORY-2657](../../record/theory.d/THEORY-2657.md) — Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass *(Proposed)* ← [ARG-328](../../record/arguments.d/ARG-328.md)
 - [LIT-1297](../../record/literature.d/LIT-1297.md) — The End of Ownership: Personal Property in the Digital Economy *(Active)* ← [CLAIM-1667](../../record/claims.d/CLAIM-1667.md)
 - [LIT-2283](../../record/literature.d/LIT-2283.md) — To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making *(Active)* ← [CLAIM-715](../../record/claims.d/CLAIM-715.md)
 - [LIT-3202](../../record/literature.d/LIT-3202.md) — Nobody Ever Gets Credit for Fixing Problems That Never Happened: Creating and Sustaining Process Improvement *(Deferred)* ← [CLAIM-1288](../../record/claims.d/CLAIM-1288.md)
@@ -724,6 +726,7 @@ lines.
 - [ARG-287](../../record/arguments.d/ARG-287.md), Rejected, 0 rest on it: Regulatory surplus capture, applied in reverse, does not show that a publisher delegating to an ad intermediary loses capability while the intermediary takes the surplus [rests_on [CLAIM-1244](../../record/claims.d/CLAIM-1244.md); concludes [CLAIM-1915](../../record/claims.d/CLAIM-1915.md)]
 - [ARG-316](../../record/arguments.d/ARG-316.md), Proposed, 0 rest on it: The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it [grounds [CASE-496](../../record/cases.d/CASE-496.md); concludes [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: gamed-evaluators)
 - [ARG-317](../../record/arguments.d/ARG-317.md), Rejected, 0 rest on it: Per-diem private incarceration, by analogy with programmatic allocation, does not show alienated conferral [grounds [CASE-492](../../record/cases.d/CASE-492.md), [CASE-496](../../record/cases.d/CASE-496.md)] (also: distributed-agency, rightful-power)
+- [ARG-328](../../record/arguments.d/ARG-328.md), Rejected, 0 rest on it: The Inspector General's review of federal contract prisons, as a second jurisdiction, shows a contractor paid by the day held writing the conduct record that sets the days [grounds [THEORY-2657](../../record/theory.d/THEORY-2657.md); concludes [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: gamed-evaluators)
 
 ### DISTINCTION
 
@@ -798,6 +801,7 @@ lines.
 - [LEAD-492](../../record/leads.d/LEAD-492.md), Open, 0 rest on it: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it [advances [CLAIM-1976](../../record/claims.d/CLAIM-1976.md), [QUESTION-610](../../record/questions.d/QUESTION-610.md), [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: flourishing-and-meaning, governing-possibility)
 - [LEAD-494](../../record/leads.d/LEAD-494.md), Open, 0 rest on it: Read Czechowski and Godzińska, Wheeler, Okasha and Godfrey-Smith on slave-making ants, for whether the captive workers resist and whom the parasite exploits [advances [CLAIM-686](../../record/claims.d/CLAIM-686.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md), [QUESTION-460](../../record/questions.d/QUESTION-460.md)] (also: distributed-agency)
 - [LEAD-496](../../record/leads.d/LEAD-496.md), Open, 0 rest on it: Read Taylor, McMahan, Vucetich and Nelson, Faria and Benatar for whether a harmful organism's innocence protects its kind, and whether preventing the suffering it causes can require its kind's end [advances [QUESTION-616](../../record/questions.d/QUESTION-616.md)] (also: harmful-species)
+- [LEAD-500](../../record/leads.d/LEAD-500.md), Open, 0 rest on it: Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes [advances [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [QUESTION-617](../../record/questions.d/QUESTION-617.md)] (also: gamed-evaluators)
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: transient-support, rightful-power)
 - [LEAD-110](../../record/leads.d/LEAD-110.md), Done, 0 rest on it: Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation [advances [QUESTION-460](../../record/questions.d/QUESTION-460.md)] (also: organizational-normativity)
 - [LEAD-168](../../record/leads.d/LEAD-168.md), Done, 0 rest on it: Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it (also: distributed-agency)

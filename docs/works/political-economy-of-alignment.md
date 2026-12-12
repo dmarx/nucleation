@@ -360,4 +360,5 @@ whether or not they carry the work.
 - [ARG-273](../../record/arguments.d/ARG-273.md), Rejected, concludes [CLAIM-1491](../../record/claims.d/CLAIM-1491.md): The softmax pursuit model, by formal application, separates feedback strength from its authority
 - [ARG-275](../../record/arguments.d/ARG-275.md), Rejected, concludes [CLAIM-1561](../../record/claims.d/CLAIM-1561.md): The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform
 - [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent
+- [ARG-328](../../record/arguments.d/ARG-328.md), Rejected, concludes [CLAIM-1334](../../record/claims.d/CLAIM-1334.md): The Inspector General's review of federal contract prisons, as a second jurisdiction, shows a contractor paid by the day held writing the conduct record that sets the days
 

@@ -1,5 +1,8 @@
 ---
+number: 2656
 status: Proposed
+formerly:
+- THEORY-tmpysr2s
 title: 'Ophiocordyceps manipulates the biting ant without entering its brain'
 statement: >-
   Fredericksen and colleagues (2017) report that at the manipulated bite
@@ -31,7 +34,7 @@ source:
 bears_on:
 - QUESTION-455
 summary: >-
-  Fredericksen et al. (2017), read in [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md). Fungal cells
+  Fredericksen et al. (2017), read in [NOTE-2557](../notes.d/NOTE-2557.md). Fungal cells
   throughout the manipulated ant's body and inside its muscle fibres,
   connected into networks a generalist fungus does not form, and absent
   from inside the brain in the three ants imaged. Its "leaves the brain
@@ -42,12 +45,12 @@ summary: >-
 
 <!-- inactive-ok-file: THEORY-1716 — Proposed; the review whose evidence this study is -->
 
-# THEORY-tmpysr2s: Ophiocordyceps manipulates the biting ant without entering its brain
+# THEORY-2656: Ophiocordyceps manipulates the biting ant without entering its brain
 
 ## Source
 
 Fredericksen, Zhang, Hazen, Loreto, Mangold, Chen and Hughes (2017),
-[LIT-3980](../literature.d/LIT-3980.md), read in full (bar the SI) in [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md).
+[LIT-3980](../literature.d/LIT-3980.md), read in full (bar the SI) in [NOTE-2557](../notes.d/NOTE-2557.md).
 
 ## What was actually shown
 

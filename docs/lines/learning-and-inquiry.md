@@ -14,11 +14,11 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 54 | 115 | 1 | 0 | 170 |
+| CLAIM | 54 | 116 | 1 | 0 | 171 |
 | QUESTION | 16 | 0 | 0 | 2 | 18 |
 | TERM | 4 | 11 | 0 | 1 | 16 |
 | CASE | 6 | 6 | 0 | 0 | 12 |
-| ARG | 0 | 7 | 2 | 0 | 9 |
+| ARG | 0 | 7 | 3 | 0 | 10 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 45 | 0 | 0 | 0 | 45 |
 
@@ -41,7 +41,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-578](../../record/questions.d/QUESTION-578.md) — Under what conditions does a system itself acquire and maintain a representation of a persistent obstruction, and does that representation enable transferable relief beyond what local repair or ordinary adaptation achieves? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-581](../../record/questions.d/QUESTION-581.md) — Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity? *(Open)*: bearing on it: [CLAIM-1839](../../record/claims.d/CLAIM-1839.md)
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md) — How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? *(Open)*: no answer offered, no claim bearing on it
-- [QUESTION-611](../../record/questions.d/QUESTION-611.md) — Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-611](../../record/questions.d/QUESTION-611.md) — Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? *(Open)*: bearing on it: [CLAIM-2002](../../record/claims.d/CLAIM-2002.md)
 
 ## Load-bearing members
 
@@ -103,6 +103,7 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-1817](../../record/claims.d/CLAIM-1817.md) — A learner that prices every capability to within ε cannot merge histories whose prices differ by more than 2ε, and need keep no other distinction *(Proposed)*: 0 rest on it
 - [CLAIM-1824](../../record/claims.d/CLAIM-1824.md) — Histories equated by a finite family of tests need not form a state space *(Proposed)*: 0 rest on it
 - [CLAIM-1825](../../record/claims.d/CLAIM-1825.md) — In a linear structural model with every variable excited, developmental prediction error bounds the error in the direct causal couplings, scaled by the conditioning of the response *(Proposed)*: 0 rest on it
+- [CLAIM-2002](../../record/claims.d/CLAIM-2002.md) — A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -110,6 +111,7 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [THEORY-2660](../../record/theory.d/THEORY-2660.md) — Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal *(Proposed)* ← [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md), [ARG-329](../../record/arguments.d/ARG-329.md)
 - [THEORY-2316](../../record/theory.d/THEORY-2316.md) — Presentation alone costs language models accuracy, and activations tell which presentation it was *(Active)* ← [CLAIM-1408](../../record/claims.d/CLAIM-1408.md), [CLAIM-1424](../../record/claims.d/CLAIM-1424.md)
 - [THEORY-2384](../../record/theory.d/THEORY-2384.md) — Production and consumption produce each other *(Proposed)* ← [CLAIM-1520](../../record/claims.d/CLAIM-1520.md), [QUESTION-555](../../record/questions.d/QUESTION-555.md)
 - [THEORY-2420](../../record/theory.d/THEORY-2420.md) — On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting *(Active)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [ARG-306](../../record/arguments.d/ARG-306.md)
@@ -205,6 +207,8 @@ through it.
 - [THEORY-2543](../../record/theory.d/THEORY-2543.md) — Alternating vocabulary expansion with model training makes language-model pretraining more efficient and puts long tokens on predictable text *(Proposed)* ← [CLAIM-1839](../../record/claims.d/CLAIM-1839.md)
 - [THEORY-2546](../../record/theory.d/THEORY-2546.md) — Sequential compression by matching against the recent past is universal: it approaches the compression of a code designed for the source without knowing the source *(Proposed)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md)
 - [THEORY-2547](../../record/theory.d/THEORY-2547.md) — A data-driven bandwidth choice for kernel density estimation satisfies an oracle inequality and is adaptive minimax over anisotropic smoothness classes *(Proposed)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md)
+- [THEORY-2661](../../record/theory.d/THEORY-2661.md) — Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones *(Proposed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
+- [THEORY-2662](../../record/theory.d/THEORY-2662.md) — A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies *(Proposed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
 - [LIT-3464](../../record/literature.d/LIT-3464.md) — Learning reinforces curiosity for related information *(Deferred)* ← [CLAIM-1761](../../record/claims.d/CLAIM-1761.md)
 - [LIT-3520](../../record/literature.d/LIT-3520.md) — Adaptive curiosity about metacognitive ability *(Deferred)* ← [CLAIM-1773](../../record/claims.d/CLAIM-1773.md)
 - [LIT-3586](../../record/literature.d/LIT-3586.md) — Adaptive mesh refinement for hyperbolic partial differential equations *(Deferred)* ← [CLAIM-1857](../../record/claims.d/CLAIM-1857.md)
@@ -449,6 +453,7 @@ lines.
 - [CLAIM-1858](../../record/claims.d/CLAIM-1858.md), Proposed (interpretive, thesis), 0 rest on it: No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it [rests_on [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: learned-structure)
 - [CLAIM-1865](../../record/claims.d/CLAIM-1865.md), Proposed (interpretive, thesis), 0 rest on it: Commercial selection favors questions with purchasable answers [rests_on [CLAIM-1500](../../record/claims.d/CLAIM-1500.md); complements [CLAIM-1003](../../record/claims.d/CLAIM-1003.md)] (also: distributed-agency)
 - [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), Proposed (interpretive, thesis), 0 rest on it: Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable (also: realizability)
+- [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), Proposed (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost [grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md); bears_on [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: records-of-inquiry, formal-apparatus)
 
 ### QUESTION
 
@@ -516,6 +521,7 @@ lines.
 - [ARG-285](../../record/arguments.d/ARG-285.md), Rejected, 0 rest on it: Shmueli's bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories [grounds [THEORY-2423](../../record/theory.d/THEORY-2423.md); concludes [CLAIM-1755](../../record/claims.d/CLAIM-1755.md)]
 - [ARG-286](../../record/arguments.d/ARG-286.md), Proposed, 0 rest on it: That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure [rests_on [CLAIM-1855](../../record/claims.d/CLAIM-1855.md); concludes [CLAIM-1844](../../record/claims.d/CLAIM-1844.md)] (also: learned-structure)
 - [ARG-306](../../record/arguments.d/ARG-306.md), Proposed, 0 rest on it: The ImageNet re-collection and the Kaggle private splits, as evidence, show that fresh evaluations separate capability gains from adaptive depreciation, fully only when the fresh set is i.i.d. with the reused one [grounds [THEORY-2420](../../record/theory.d/THEORY-2420.md), [THEORY-2619](../../record/theory.d/THEORY-2619.md); concludes [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: gamed-evaluators)
+- [ARG-329](../../record/arguments.d/ARG-329.md), Rejected, 0 rest on it: The bounded-memory theorem of Hopkins and colleagues, read as a point on a frontier, shows that queries, memory and samples trade against one another in active learning [grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md); concludes [CLAIM-1977](../../record/claims.d/CLAIM-1977.md)] (also: realizability)
 
 ### DISTINCTION
 

@@ -21,7 +21,7 @@ summary: >-
   and never fixed one.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpt4h53 THEORY-tmpy4igm — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2659 THEORY-2661 — Proposed; filed by the lead's run of 2026-12-11 -->
 
 # QUESTION-110: How should the cost of recovering a distinction from a representation be defined, relative to an encoding, a class of procedures and a success criterion?
 
@@ -107,7 +107,7 @@ the work. The question stays Open.
 ## Note of 2026-12-11: Kane, Lovett, Moran and Zhang, read
 
 Kane, Lovett, Moran and Zhang (FOCS 2017, [LIT-4126](../literature.d/LIT-4126.md)), now registered and
-read in part ([THEORY-tmpt4h53](../theory.d/THEORY-tmpt4h53.md)), support the note of 2026-12-09 that
+read in part ([THEORY-2659](../theory.d/THEORY-2659.md)), support the note of 2026-12-09 that
 inference dimension is relative to the questions. The setting is "a
 prescribed set of queries Q" (§2.2), and S ⟹ x holds when "answered
 label queries of S and/or additional queries from Q(S) ... determine the
@@ -115,7 +115,7 @@ label of x" (§3). Change Q and the parameter changes: with labels alone
 it is the star dimension; half-planes have it finite only with
 comparisons. Their lower bound also needs a property of the family,
 t-locality. Hopkins et al.'s lossless compression ([LIT-4007](../literature.d/LIT-4007.md)) and the
-noise-tolerant learners of [LIT-4019](../literature.d/LIT-4019.md) ([THEORY-tmpy4igm](../theory.d/THEORY-tmpy4igm.md), "inference
+noise-tolerant learners of [LIT-4019](../literature.d/LIT-4019.md) ([THEORY-2661](../theory.d/THEORY-2661.md), "inference
 dimension k with respect to comparison queries") take the same parameter.
 
 So a recovery cost in the sense of this question depends on the query

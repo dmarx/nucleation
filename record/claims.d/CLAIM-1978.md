@@ -62,7 +62,7 @@ summary: >-
   (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-tmprfmk0 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: CLAIM-2002 — Proposed; filed by the lead's run of 2026-12-11 -->
 
 # CLAIM-1978: Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded
 
@@ -166,10 +166,10 @@ pairs (n, r).
 ## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, read
 
 Background, no relation. Hopkins, Kane, Lovett and Moshkovitz (COLT
-2021, [LIT-4007](../literature.d/LIT-4007.md), read in [NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md)) consider insertions only; no
+2021, [LIT-4007](../literature.d/LIT-4007.md), read in [NOTE-2561](../notes.d/NOTE-2561.md)) consider insertions only; no
 deletion or withdrawn answer appears anywhere in the model. Their
 rectangle scheme keeps the extreme point in each coordinate direction,
-the d-dimensional form of this claim's insertion-only end. [CLAIM-tmprfmk0](CLAIM-tmprfmk0.md)
+the d-dimensional form of this claim's insertion-only end. [CLAIM-2002](CLAIM-2002.md)
 shows that end holds for every label-only class with a lossless scheme
 (the compressed set keeps the version space), and fails by definition
 alone when the queries include comparisons. The paper offers nothing on

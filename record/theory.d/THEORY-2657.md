@@ -1,5 +1,8 @@
 ---
+number: 2657
 status: Proposed
+formerly:
+- THEORY-tmp8j45b
 promote_when: >-
   A study of federal contract and Bureau prisons that adjusts for the
   population held and still finds more incidents per capita, guilty
@@ -31,7 +34,7 @@ source:
 - LIT-4107
 summary: >-
   U.S. Department of Justice, Office of the Inspector General (2016),
-  [LIT-4107](../literature.d/LIT-4107.md), read in part in [NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md) from the OIG's own PDF.
+  [LIT-4107](../literature.d/LIT-4107.md), read in part in [NOTE-2560](../notes.d/NOTE-2560.md) from the OIG's own PDF.
   Empirical and descriptive: an unadjusted comparison and site visits. It
   shows that contractor staff record discipline in federal contract
   prisons; it does not show a payment incentive to lengthen stays, since
@@ -41,13 +44,13 @@ summary: >-
 <!-- inactive-ok-file: CASE-496 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 
-# THEORY-tmp8j45b: Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass
+# THEORY-2657: Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass
 
 ## Source
 
 U.S. Department of Justice, Office of the Inspector General, Evaluation
 and Inspections Division (2016), report 16-06, [LIT-4107](../literature.d/LIT-4107.md); read in
-[NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md).
+[NOTE-2560](../notes.d/NOTE-2560.md).
 
 ## What was actually shown
 

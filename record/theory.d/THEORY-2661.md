@@ -1,5 +1,8 @@
 ---
+number: 2661
 status: Proposed
+formerly:
+- THEORY-tmpy4igm
 promote_when: >-
   A second reading of Definition 1.3, Algorithm 1 and the proof of
   Theorem 1.4 (the COLT version), confirming that the learner is reliable
@@ -32,18 +35,18 @@ bears_on:
 - QUESTION-611
 summary: >-
   Hopkins, Kane, Lovett and Mahajan (COLT 2020), [LIT-4019](../literature.d/LIT-4019.md), read in part
-  in [NOTE-tmpxq9g4](../notes.d/NOTE-tmpxq9g4.md). It answers the lead's question of it: reliability
+  in [NOTE-2565](../notes.d/NOTE-2565.md). It answers the lead's question of it: reliability
   under noise means no error with high probability, and a wrong answer is
   outvoted before it is admitted, never withdrawn after. Proofs not read.
 ---
 
 
-# THEORY-tmpy4igm: Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones
+# THEORY-2661: Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones
 
 ## Source
 
 Hopkins, Kane, Lovett and Mahajan (COLT 2020), [LIT-4019](../literature.d/LIT-4019.md), read in part in
-[NOTE-tmpxq9g4](../notes.d/NOTE-tmpxq9g4.md) (arXiv v1).
+[NOTE-2565](../notes.d/NOTE-2565.md) (arXiv v1).
 
 ## What was actually shown
 

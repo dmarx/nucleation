@@ -14,7 +14,7 @@ results that hold whatever any substantive line concludes — gluing and context
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 237 | 145 | 1 | 0 | 383 |
+| CLAIM | 237 | 146 | 1 | 0 | 384 |
 | QUESTION | 54 | 0 | 0 | 5 | 59 |
 | TERM | 18 | 10 | 0 | 0 | 28 |
 | CASE | 27 | 26 | 0 | 0 | 53 |
@@ -295,6 +295,7 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-1970](../../record/claims.d/CLAIM-1970.md) — The moment lemma in the written proofs of the STOC paper's moment-method transfer theorems is false as stated *(Proposed)*: 0 rest on it
 - [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*: 0 rest on it
 - [CLAIM-2001](../../record/claims.d/CLAIM-2001.md) — Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short *(Proposed)*: 0 rest on it
+- [CLAIM-2002](../../record/claims.d/CLAIM-2002.md) — A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -677,6 +678,8 @@ through it.
 - [THEORY-2547](../../record/theory.d/THEORY-2547.md) — A data-driven bandwidth choice for kernel density estimation satisfies an oracle inequality and is adaptive minimax over anisotropic smoothness classes *(Proposed)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md)
 - [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [CLAIM-266](../../record/claims.d/CLAIM-266.md)
 - [THEORY-2615](../../record/theory.d/THEORY-2615.md) — Instructed matching is CbD-contextual despite large signalling *(Proposed)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
+- [THEORY-2659](../../record/theory.d/THEORY-2659.md) — Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible *(Proposed)* ← [QUESTION-110](../../record/questions.d/QUESTION-110.md)
+- [THEORY-2660](../../record/theory.d/THEORY-2660.md) — Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal *(Proposed)* ← [CLAIM-2002](../../record/claims.d/CLAIM-2002.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-264](../../record/claims.d/CLAIM-264.md)
 - [LIT-230](../../record/literature.d/LIT-230.md) — Riesz representation theorem (Wikipedia) *(Active)* ← [CLAIM-291](../../record/claims.d/CLAIM-291.md)
 - [LIT-239](../../record/literature.d/LIT-239.md) — Kolmogorov's Structure Functions and Model Selection *(Active)* ← [CLAIM-289](../../record/claims.d/CLAIM-289.md)
@@ -933,6 +936,7 @@ lines.
 - [CLAIM-921](../../record/claims.d/CLAIM-921.md), Active (demonstrated, thesis), 2 rest on it: Use-following budgets can lose a capability [grounds [CASE-343](../../record/cases.d/CASE-343.md); complements [CLAIM-577](../../record/claims.d/CLAIM-577.md), [CLAIM-878](../../record/claims.d/CLAIM-878.md)] (also: readiness)
 - [CLAIM-1026](../../record/claims.d/CLAIM-1026.md), Active (demonstrated, thesis), 2 rest on it: One adopted line cannot settle the defeater (also: distributed-agency)
 - [CLAIM-1096](../../record/claims.d/CLAIM-1096.md), Active (demonstrated, thesis), 2 rest on it: Graded predicates against concept lattices [rests_on [CLAIM-1167](../../record/claims.d/CLAIM-1167.md)] (also: learned-structure)
+- [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), Active (demonstrated, thesis), 2 rest on it: A condensation is correction-safe only if no correction separates what it merges [complements [CLAIM-300](../../record/claims.d/CLAIM-300.md)] (also: records-of-inquiry)
 - [CLAIM-245](../../record/claims.d/CLAIM-245.md), Active (demonstrated, granted), 1 rest on it: Recoding can create or erase contextuality [grounds [LIT-777](../../record/literature.d/LIT-777.md), [LIT-851](../../record/literature.d/LIT-851.md), [THEORY-177](../../record/theory.d/THEORY-177.md), [THEORY-720](../../record/theory.d/THEORY-720.md); complements [CLAIM-895](../../record/claims.d/CLAIM-895.md), [CLAIM-896](../../record/claims.d/CLAIM-896.md)] (also: pragmatic-transport)
 - [CLAIM-268](../../record/claims.d/CLAIM-268.md), Active (demonstrated, thesis), 1 rest on it: Only reconstruction stitching orders information [grounds [LIT-363](../../record/literature.d/LIT-363.md), [LIT-850](../../record/literature.d/LIT-850.md)]
 - [CLAIM-269](../../record/claims.d/CLAIM-269.md), Active (demonstrated, thesis), 1 rest on it: Linear readouts distinguish only up to kernels [rests_on [CLAIM-379](../../record/claims.d/CLAIM-379.md), [CLAIM-385](../../record/claims.d/CLAIM-385.md); grounds [THEORY-004](../../record/theory.d/THEORY-004.md), [THEORY-008](../../record/theory.d/THEORY-008.md), [THEORY-018](../../record/theory.d/THEORY-018.md), [THEORY-019](../../record/theory.d/THEORY-019.md), [THEORY-723](../../record/theory.d/THEORY-723.md); complements [CLAIM-1163](../../record/claims.d/CLAIM-1163.md), [CLAIM-378](../../record/claims.d/CLAIM-378.md)]
@@ -973,7 +977,6 @@ lines.
 - [CLAIM-1259](../../record/claims.d/CLAIM-1259.md), Active (interpretive, thesis), 1 rest on it: Rarer capabilities are lost sooner [rests_on [CLAIM-921](../../record/claims.d/CLAIM-921.md); grounds [CASE-343](../../record/cases.d/CASE-343.md)] (also: readiness)
 - [CLAIM-1281](../../record/claims.d/CLAIM-1281.md), Active (demonstrated, thesis), 1 rest on it: Responses split under attribution reversal (also: distributed-agency)
 - [CLAIM-1333](../../record/claims.d/CLAIM-1333.md), Active (demonstrated, thesis), 1 rest on it: Circulation amplifies realization if gains win (also: distributed-agency)
-- [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), Active (demonstrated, thesis), 1 rest on it: A condensation is correction-safe only if no correction separates what it merges [complements [CLAIM-300](../../record/claims.d/CLAIM-300.md)] (also: records-of-inquiry)
 - [CLAIM-1439](../../record/claims.d/CLAIM-1439.md), Active (demonstrated, thesis), 1 rest on it: Resource composition fixes the modal logic of reach [rests_on [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-571](../../record/claims.d/CLAIM-571.md), [CLAIM-581](../../record/claims.d/CLAIM-581.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md); bears_on [QUESTION-546](../../record/questions.d/QUESTION-546.md)] (also: realizability)
 - [CLAIM-1598](../../record/claims.d/CLAIM-1598.md), Active (demonstrated, thesis), 1 rest on it: A monotone continuation value makes weakening a constraint instrumentally valuable (also: dependence-and-domination)
 - [CLAIM-041](../../record/claims.d/CLAIM-041.md), Active (demonstrated, granted), 0 rest on it: Order effects do not prove nonclassicality [grounds [LIT-312](../../record/literature.d/LIT-312.md), [THEORY-166](../../record/theory.d/THEORY-166.md), [THEORY-545](../../record/theory.d/THEORY-545.md); complements [CLAIM-037](../../record/claims.d/CLAIM-037.md)] (also: pragmatic-transport)
@@ -1218,6 +1221,7 @@ lines.
 - [CLAIM-1972](../../record/claims.d/CLAIM-1972.md), Proposed (interpretive, thesis), 0 rest on it: A reaction catalysed only by its own product is a RAF set, so catalytic closure does not bring organizational closure without a second constraint [rests_on [CLAIM-395](../../record/claims.d/CLAIM-395.md), [CLAIM-516](../../record/claims.d/CLAIM-516.md); grounds [THEORY-2612](../../record/theory.d/THEORY-2612.md)] (also: distributed-agency)
 - [CLAIM-1978](../../record/claims.d/CLAIM-1978.md), Proposed (demonstrated, thesis), 0 rest on it: Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded [rests_on [CLAIM-1427](../../record/claims.d/CLAIM-1427.md)] (also: records-of-inquiry)
 - [CLAIM-2001](../../record/claims.d/CLAIM-2001.md), Proposed (demonstrated, thesis), 0 rest on it: Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short [grounds [CASE-501](../../record/cases.d/CASE-501.md), [THEORY-2654](../../record/theory.d/THEORY-2654.md); complements [CLAIM-1968](../../record/claims.d/CLAIM-1968.md)] (also: gamed-evaluators)
+- [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), Proposed (demonstrated, thesis), 0 rest on it: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost [rests_on [CLAIM-1427](../../record/claims.d/CLAIM-1427.md); grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md)] (also: records-of-inquiry, learning-and-inquiry)
 
 ### QUESTION
 

@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-39 Open leads.
+40 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@ leads, not this page.*
 | 50 | low | idea | human | [LEAD-242](../../record/leads.d/LEAD-242.md): Test whether an institution's answerability to those it affects survives perturbations that make it unprofitable or unobserved, such as credible alternatives appearing, scrutiny ending, a hidden harm coming to light, costly internal objection and leadership turnover | [CLAIM-1322](../../record/claims.d/CLAIM-1322.md), [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) |
 | 50 | low | idea | human | [LEAD-413](../../record/leads.d/LEAD-413.md): Compare the donor disclosure available before and after consequential political decisions, measuring reconstructible provenance and capacity for scrutiny | [CLAIM-1923](../../record/claims.d/CLAIM-1923.md) |
 | 50 | low | idea | human | [LEAD-435](../../record/leads.d/LEAD-435.md): Compare attention with actual investigative follow-up across institutions with different continuity mechanisms, separating interruption from resumption and correction | [CLAIM-1890](../../record/claims.d/CLAIM-1890.md), [CLAIM-1893](../../record/claims.d/CLAIM-1893.md) |
+| 50 | low | idea | agent | [LEAD-500](../../record/leads.d/LEAD-500.md): Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes | [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [QUESTION-617](../../record/questions.d/QUESTION-617.md) |
 | 50 |  | specified | human | [LEAD-003](../../record/leads.d/LEAD-003.md): Study community formation on Reddit as it happens: monthly user and link graphs around the creation of new subreddits, tracking where founders come from, whether the community individuates and lasts, and whether it makes further communities cheaper to form | [QUESTION-252](../../record/questions.d/QUESTION-252.md), [CLAIM-762](../../record/claims.d/CLAIM-762.md) |
 | 50 |  | idea | agent | [LEAD-222](../../record/leads.d/LEAD-222.md): Measure, in one institution with a documented history of a governing rule and of the practice it governs, how fast the practice settles after the rule changes against how often the rule is revised, to test whether the rule is a slow variable in the sense of rate differences | [CLAIM-730](../../record/claims.d/CLAIM-730.md), [CLAIM-478](../../record/claims.d/CLAIM-478.md) |
 | 50 |  | idea | human | [LEAD-238](../../record/leads.d/LEAD-238.md): Compare across interpretive methodologies the actual distribution of interpretive authority, evidential burdens and correction costs, to test whether recovering historical meaning relocates discretion rather than eliminating it | [CLAIM-1315](../../record/claims.d/CLAIM-1315.md), [CLAIM-1301](../../record/claims.d/CLAIM-1301.md) |

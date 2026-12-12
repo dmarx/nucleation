@@ -95,9 +95,9 @@ is [CLAIM-661](../claims.d/CLAIM-661.md)'s caution ("independently specified" in
 
 ## Note of 2026-12-11: Fredericksen et al. (2017), read
 
-From the reading in [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md) ([LIT-3980](../literature.d/LIT-3980.md)): **contrast, no edge.** The
+From the reading in [NOTE-2557](../notes.d/NOTE-2557.md) ([LIT-3980](../literature.d/LIT-3980.md)): **contrast, no edge.** The
 case stipulates a parasite that could leave the host's consciousness
 intact. The real fungus is shown only to leave the brain uninvaded at the
 manipulated bite, with nothing measured of the brain's state; so the
 zombie ant does not yet instance even the case's premise. Andersen et al.
-(2009, [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md)) does not bear on it.
+(2009, [NOTE-2558](../notes.d/NOTE-2558.md)) does not bear on it.

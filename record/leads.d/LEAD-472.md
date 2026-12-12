@@ -38,7 +38,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1977 CLAIM-1978 — Proposed; filed from the same exchange and named as what the reading checks -->
-<!-- inactive-ok-file: THEORY-tmpuj54i THEORY-tmpt4h53 THEORY-tmpy4igm THEORY-tmpyaq06 CLAIM-tmprfmk0 ARG-tmptehwg — Proposed, Skimmed, Rejected or new; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2660 THEORY-2659 THEORY-2661 THEORY-2662 CLAIM-2002 ARG-329 — Proposed, Skimmed, Rejected or new; filed by the lead's run of 2026-12-11 -->
 
 # LEAD-472: Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable
 
@@ -112,12 +112,12 @@ All five works were read from lawful copies fetched 2026-12-11 with no
 obstacle (arXiv; the PMLR proceedings for [LIT-4007](../literature.d/LIT-4007.md) and [LIT-4111](../literature.d/LIT-4111.md); the
 post's own address), and each LIT moved to Active.
 
-- [LIT-4093](../literature.d/LIT-4093.md), read in full ([NOTE-tmpmkc9r](../notes.d/NOTE-tmpmkc9r.md)) for orientation; no THEORY, as
+- [LIT-4093](../literature.d/LIT-4093.md), read in full ([NOTE-2563](../notes.d/NOTE-2563.md)) for orientation; no THEORY, as
   it adds nothing the paper does not prove.
-- [LIT-4007](../literature.d/LIT-4007.md), read in full ([NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md), [THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md)).
-- [LIT-4126](../literature.d/LIT-4126.md), in part ([NOTE-tmpv5poy](../notes.d/NOTE-tmpv5poy.md), [THEORY-tmpt4h53](../theory.d/THEORY-tmpt4h53.md)).
-- [LIT-4019](../literature.d/LIT-4019.md), in part ([NOTE-tmpxq9g4](../notes.d/NOTE-tmpxq9g4.md), [THEORY-tmpy4igm](../theory.d/THEORY-tmpy4igm.md)).
-- [LIT-4111](../literature.d/LIT-4111.md), in part ([NOTE-tmpegj8f](../notes.d/NOTE-tmpegj8f.md), [THEORY-tmpyaq06](../theory.d/THEORY-tmpyaq06.md)).
+- [LIT-4007](../literature.d/LIT-4007.md), read in full ([NOTE-2561](../notes.d/NOTE-2561.md), [THEORY-2660](../theory.d/THEORY-2660.md)).
+- [LIT-4126](../literature.d/LIT-4126.md), in part ([NOTE-2564](../notes.d/NOTE-2564.md), [THEORY-2659](../theory.d/THEORY-2659.md)).
+- [LIT-4019](../literature.d/LIT-4019.md), in part ([NOTE-2565](../notes.d/NOTE-2565.md), [THEORY-2661](../theory.d/THEORY-2661.md)).
+- [LIT-4111](../literature.d/LIT-4111.md), in part ([NOTE-2562](../notes.d/NOTE-2562.md), [THEORY-2662](../theory.d/THEORY-2662.md)).
 
 The outcomes:
 
@@ -126,14 +126,14 @@ The outcomes:
   anything that lets a conclusion be withdrawn. Unchanged.
 - **[CLAIM-1427](../claims.d/CLAIM-1427.md)**: the definition holds for every sample, not the stream
   seen, but per set. With labels alone it is insertion-safe; with
-  comparisons it is not by definition alone ([CLAIM-tmprfmk0](../claims.d/CLAIM-tmprfmk0.md), the
+  comparisons it is not by definition alone ([CLAIM-2002](../claims.d/CLAIM-2002.md), the
   assistant's derivation and a brute-force counterexample, script in
   scratch/studies/lead-472/).
 - **[QUESTION-110](../questions.d/QUESTION-110.md)**: inference dimension is query-relative, supporting the
   note of 2026-12-09; [LEAD-466](LEAD-466.md) has its reading.
 - **[CLAIM-1977](../claims.d/CLAIM-1977.md)**: Theorem 15 is a corner point for queries and memory,
   meeting the claim's `defeated_if` for that pair on classes with a
-  finite scheme ([ARG-tmptehwg](../arguments.d/ARG-tmptehwg.md), Rejected). Defeat or narrowing is the
+  finite scheme ([ARG-329](../arguments.d/ARG-329.md), Rejected). Defeat or narrowing is the
   owner's call; the lean is narrowing.
 - **A4 §8's contrast** is A's: [LIT-4111](../literature.d/LIT-4111.md) does not cite [LIT-4007](../literature.d/LIT-4007.md).
 

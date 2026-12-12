@@ -9,7 +9,7 @@ Every reference in the record is a claim — "this is why things are the way the
 
 Only an `Active` document is in force. `Proposed` and `Deferred` mean *not in force yet* — an open question, being cited as if it were settled — while `Superseded` and `Rejected` mean *no longer in force*, which is often a perfectly good thing to cite: history, or a rejection worth pointing at. Either way the citation should be deliberate, and this section lists the ones nobody has vouched for yet.
 
-**1189 documents cited without acknowledgement.** Not listed: 36271 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
+**1190 documents cited without acknowledgement.** Not listed: 36422 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
 
 To vouch for one, put the reason where the citation is — `inactive-ok:` covers its own line and the line below it, `inactive-ok-block:` its paragraph, `inactive-ok-file:` the whole page:
 
@@ -707,41 +707,6 @@ An environment of immediately available options short-circuits an endorsed pursu
 - [`record/terms.d/TERM-258.md:27`](../../record/terms.d/TERM-258.md)
 - [`record/terms.d/TERM-258.md:54`](../../record/terms.d/TERM-258.md)
 
-### [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) — Proposed
-
-Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded
-
-28 citations in 15 files await a look; 12 other citations of it are acknowledged.
-
-- [`record/cases.d/CASE-497.md:36`](../../record/cases.d/CASE-497.md)
-- [`record/cases.d/CASE-497.md:71`](../../record/cases.d/CASE-497.md)
-- [`record/claims.d/CLAIM-758.md:372`](../../record/claims.d/CLAIM-758.md)
-- [`record/leads.d/LEAD-468.md:31`](../../record/leads.d/LEAD-468.md)
-- [`record/leads.d/LEAD-468.md:56`](../../record/leads.d/LEAD-468.md)
-- [`record/literature.d/LIT-3978.md:50`](../../record/literature.d/LIT-3978.md)
-- [`record/literature.d/LIT-3978.md:69`](../../record/literature.d/LIT-3978.md)
-- [`record/literature.d/LIT-3995.md:49`](../../record/literature.d/LIT-3995.md)
-- [`record/literature.d/LIT-3995.md:77`](../../record/literature.d/LIT-3995.md)
-- [`record/literature.d/LIT-4002.md:44`](../../record/literature.d/LIT-4002.md)
-- [`record/literature.d/LIT-4002.md:63`](../../record/literature.d/LIT-4002.md)
-- [`record/literature.d/LIT-4003.md:44`](../../record/literature.d/LIT-4003.md)
-- [`record/literature.d/LIT-4003.md:69`](../../record/literature.d/LIT-4003.md)
-- [`record/literature.d/LIT-4006.md:43`](../../record/literature.d/LIT-4006.md)
-- [`record/literature.d/LIT-4006.md:61`](../../record/literature.d/LIT-4006.md)
-- [`record/literature.d/LIT-4007.md:62`](../../record/literature.d/LIT-4007.md)
-- [`record/literature.d/LIT-4007.md:100`](../../record/literature.d/LIT-4007.md)
-- [`record/literature.d/LIT-4019.md:49`](../../record/literature.d/LIT-4019.md)
-- [`record/literature.d/LIT-4019.md:75`](../../record/literature.d/LIT-4019.md)
-- [`record/literature.d/LIT-4028.md:52`](../../record/literature.d/LIT-4028.md)
-- [`record/literature.d/LIT-4028.md:72`](../../record/literature.d/LIT-4028.md)
-- [`record/literature.d/LIT-4069.md:43`](../../record/literature.d/LIT-4069.md)
-- [`record/literature.d/LIT-4069.md:61`](../../record/literature.d/LIT-4069.md)
-- [`record/literature.d/LIT-4070.md:41`](../../record/literature.d/LIT-4070.md)
-- [`record/literature.d/LIT-4070.md:60`](../../record/literature.d/LIT-4070.md)
-- [`record/literature.d/LIT-4150.md:46`](../../record/literature.d/LIT-4150.md)
-- [`record/literature.d/LIT-4150.md:71`](../../record/literature.d/LIT-4150.md)
-- [`record/questions.d/QUESTION-395.md:109`](../../record/questions.d/QUESTION-395.md)
-
 ### [TERM-254](../../record/terms.d/TERM-254.md) — Proposed
 
 liquid-democratic patronage
@@ -877,38 +842,6 @@ Group agents are operationally closed, precarious systems
 - [`record/theory.d/THEORY-2592.md:127`](../../record/theory.d/THEORY-2592.md)
 - [`record/theory.d/THEORY-536.md:132`](../../record/theory.d/THEORY-536.md)
 
-### [CASE-485](../../record/cases.d/CASE-485.md) — Proposed
-
-The conscious host
-
-25 citations in 13 files await a look; 1 other citation of it is acknowledged.
-
-- [`record/cases.d/CASE-244.md:142`](../../record/cases.d/CASE-244.md)
-- [`record/literature.d/LIT-3956.md:37`](../../record/literature.d/LIT-3956.md)
-- [`record/literature.d/LIT-3956.md:59`](../../record/literature.d/LIT-3956.md)
-- [`record/literature.d/LIT-3959.md:42`](../../record/literature.d/LIT-3959.md)
-- [`record/literature.d/LIT-3959.md:67`](../../record/literature.d/LIT-3959.md)
-- [`record/literature.d/LIT-3980.md:42`](../../record/literature.d/LIT-3980.md)
-- [`record/literature.d/LIT-3980.md:69`](../../record/literature.d/LIT-3980.md)
-- [`record/literature.d/LIT-4031.md:36`](../../record/literature.d/LIT-4031.md)
-- [`record/literature.d/LIT-4031.md:59`](../../record/literature.d/LIT-4031.md)
-- [`record/literature.d/LIT-4047.md:40`](../../record/literature.d/LIT-4047.md)
-- [`record/literature.d/LIT-4047.md:64`](../../record/literature.d/LIT-4047.md)
-- [`record/literature.d/LIT-4064.md:35`](../../record/literature.d/LIT-4064.md)
-- [`record/literature.d/LIT-4064.md:58`](../../record/literature.d/LIT-4064.md)
-- [`record/literature.d/LIT-4068.md:41`](../../record/literature.d/LIT-4068.md)
-- [`record/literature.d/LIT-4068.md:67`](../../record/literature.d/LIT-4068.md)
-- [`record/literature.d/LIT-4074.md:38`](../../record/literature.d/LIT-4074.md)
-- [`record/literature.d/LIT-4074.md:60`](../../record/literature.d/LIT-4074.md)
-- [`record/literature.d/LIT-4124.md:39`](../../record/literature.d/LIT-4124.md)
-- [`record/literature.d/LIT-4124.md:64`](../../record/literature.d/LIT-4124.md)
-- [`record/literature.d/LIT-4129.md:40`](../../record/literature.d/LIT-4129.md)
-- [`record/literature.d/LIT-4129.md:62`](../../record/literature.d/LIT-4129.md)
-- [`record/literature.d/LIT-4144.md:37`](../../record/literature.d/LIT-4144.md)
-- [`record/literature.d/LIT-4144.md:60`](../../record/literature.d/LIT-4144.md)
-- [`record/literature.d/LIT-4145.md:38`](../../record/literature.d/LIT-4145.md)
-- [`record/literature.d/LIT-4145.md:58`](../../record/literature.d/LIT-4145.md)
-
 ### [CLAIM-157](../../record/claims.d/CLAIM-157.md) — Superseded
 
 A combined form is a gap-isolated block
@@ -1004,6 +937,37 @@ Commercial, political and technological selection can converge on eroding episte
 - [`record/literature.d/LIT-3704.md:62`](../../record/literature.d/LIT-3704.md)
 - [`record/literature.d/LIT-3705.md:39`](../../record/literature.d/LIT-3705.md)
 - [`record/literature.d/LIT-3705.md:61`](../../record/literature.d/LIT-3705.md)
+
+### [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) — Proposed
+
+Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded
+
+24 citations in 13 files await a look; 18 other citations of it are acknowledged.
+
+- [`record/cases.d/CASE-497.md:36`](../../record/cases.d/CASE-497.md)
+- [`record/cases.d/CASE-497.md:71`](../../record/cases.d/CASE-497.md)
+- [`record/claims.d/CLAIM-758.md:372`](../../record/claims.d/CLAIM-758.md)
+- [`record/leads.d/LEAD-468.md:31`](../../record/leads.d/LEAD-468.md)
+- [`record/leads.d/LEAD-468.md:56`](../../record/leads.d/LEAD-468.md)
+- [`record/literature.d/LIT-3978.md:50`](../../record/literature.d/LIT-3978.md)
+- [`record/literature.d/LIT-3978.md:69`](../../record/literature.d/LIT-3978.md)
+- [`record/literature.d/LIT-3995.md:49`](../../record/literature.d/LIT-3995.md)
+- [`record/literature.d/LIT-3995.md:77`](../../record/literature.d/LIT-3995.md)
+- [`record/literature.d/LIT-4002.md:44`](../../record/literature.d/LIT-4002.md)
+- [`record/literature.d/LIT-4002.md:63`](../../record/literature.d/LIT-4002.md)
+- [`record/literature.d/LIT-4003.md:44`](../../record/literature.d/LIT-4003.md)
+- [`record/literature.d/LIT-4003.md:69`](../../record/literature.d/LIT-4003.md)
+- [`record/literature.d/LIT-4006.md:43`](../../record/literature.d/LIT-4006.md)
+- [`record/literature.d/LIT-4006.md:61`](../../record/literature.d/LIT-4006.md)
+- [`record/literature.d/LIT-4028.md:52`](../../record/literature.d/LIT-4028.md)
+- [`record/literature.d/LIT-4028.md:72`](../../record/literature.d/LIT-4028.md)
+- [`record/literature.d/LIT-4069.md:43`](../../record/literature.d/LIT-4069.md)
+- [`record/literature.d/LIT-4069.md:61`](../../record/literature.d/LIT-4069.md)
+- [`record/literature.d/LIT-4070.md:41`](../../record/literature.d/LIT-4070.md)
+- [`record/literature.d/LIT-4070.md:60`](../../record/literature.d/LIT-4070.md)
+- [`record/literature.d/LIT-4150.md:46`](../../record/literature.d/LIT-4150.md)
+- [`record/literature.d/LIT-4150.md:71`](../../record/literature.d/LIT-4150.md)
+- [`record/questions.d/QUESTION-395.md:109`](../../record/questions.d/QUESTION-395.md)
 
 ### [THEORY-2571](../../record/theory.d/THEORY-2571.md) — Proposed
 
@@ -1155,6 +1119,34 @@ Kernel convergence fixes features up to symmetry
 - [`record/notes.d/NOTE-286.md:156`](../../record/notes.d/NOTE-286.md)
 - [`record/notes.d/NOTE-286.md:174`](../../record/notes.d/NOTE-286.md)
 - [`record/notes.d/NOTE-301.md:89`](../../record/notes.d/NOTE-301.md)
+
+### [CASE-485](../../record/cases.d/CASE-485.md) — Proposed
+
+The conscious host
+
+21 citations in 11 files await a look; 4 other citations of it are acknowledged.
+
+- [`record/cases.d/CASE-244.md:143`](../../record/cases.d/CASE-244.md)
+- [`record/literature.d/LIT-3956.md:37`](../../record/literature.d/LIT-3956.md)
+- [`record/literature.d/LIT-3956.md:59`](../../record/literature.d/LIT-3956.md)
+- [`record/literature.d/LIT-3959.md:42`](../../record/literature.d/LIT-3959.md)
+- [`record/literature.d/LIT-3959.md:67`](../../record/literature.d/LIT-3959.md)
+- [`record/literature.d/LIT-4047.md:40`](../../record/literature.d/LIT-4047.md)
+- [`record/literature.d/LIT-4047.md:64`](../../record/literature.d/LIT-4047.md)
+- [`record/literature.d/LIT-4064.md:35`](../../record/literature.d/LIT-4064.md)
+- [`record/literature.d/LIT-4064.md:58`](../../record/literature.d/LIT-4064.md)
+- [`record/literature.d/LIT-4068.md:41`](../../record/literature.d/LIT-4068.md)
+- [`record/literature.d/LIT-4068.md:67`](../../record/literature.d/LIT-4068.md)
+- [`record/literature.d/LIT-4074.md:38`](../../record/literature.d/LIT-4074.md)
+- [`record/literature.d/LIT-4074.md:60`](../../record/literature.d/LIT-4074.md)
+- [`record/literature.d/LIT-4124.md:39`](../../record/literature.d/LIT-4124.md)
+- [`record/literature.d/LIT-4124.md:64`](../../record/literature.d/LIT-4124.md)
+- [`record/literature.d/LIT-4129.md:40`](../../record/literature.d/LIT-4129.md)
+- [`record/literature.d/LIT-4129.md:62`](../../record/literature.d/LIT-4129.md)
+- [`record/literature.d/LIT-4144.md:37`](../../record/literature.d/LIT-4144.md)
+- [`record/literature.d/LIT-4144.md:60`](../../record/literature.d/LIT-4144.md)
+- [`record/literature.d/LIT-4145.md:38`](../../record/literature.d/LIT-4145.md)
+- [`record/literature.d/LIT-4145.md:58`](../../record/literature.d/LIT-4145.md)
 
 ### [CLAIM-229](../../record/claims.d/CLAIM-229.md) — Superseded
 
@@ -7208,16 +7200,6 @@ F-35 sustainment and the government's dependence on its contractor
 - [`record/terms.d/TERM-262.md:60`](../../record/terms.d/TERM-262.md)
 - [`record/terms.d/TERM-262.md:73`](../../record/terms.d/TERM-262.md)
 
-### [CASE-496](../../record/cases.d/CASE-496.md) — Proposed
-
-Mississippi's per-diem private prisons and the conduct violations that lengthen stays
-
-3 citations in 3 files await a look; 6 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1334.md:158`](../../record/claims.d/CLAIM-1334.md)
-- [`record/questions.d/QUESTION-617.md:61`](../../record/questions.d/QUESTION-617.md)
-- [`record/terms.d/TERM-262.md:52`](../../record/terms.d/TERM-262.md)
-
 ### [CLAIM-014](../../record/claims.d/CLAIM-014.md) — Proposed
 
 Krifka fixes the updates, Blackwell tests them
@@ -8556,6 +8538,15 @@ A claim that calls something organized, a perspective, an agent, effective, exha
 
 - [`record/decisions.d/ADR-120.md:44`](../../record/decisions.d/ADR-120.md)
 - [`record/decisions.d/ADR-127.md:130`](../../record/decisions.d/ADR-127.md)
+
+### [ADR-196](../../record/decisions.d/ADR-196.md) — Proposed
+
+The dialectic regime is renamed the handsfree regime
+
+2 citations in 2 files await a look.
+
+- [`CLAUDE.md:119`](../../CLAUDE.md)
+- [`record/decisions.d/ADR-127.md:282`](../../record/decisions.d/ADR-127.md)
 
 ### [ARG-013](../../record/arguments.d/ARG-013.md) — Rejected
 
@@ -10952,7 +10943,7 @@ Fire-alarm chain probed at four points
 
 Toxoplasma gondii and ant-manipulating fungi
 
-1 citation in 1 file awaits a look; 58 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 59 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-054.md:508`](../../record/syntheses.d/SYNTHESIS-054.md)
 
@@ -11059,6 +11050,14 @@ A confined person's compelled contribution to the operator's revenue
 1 citation in 1 file awaits a look; 2 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1869.md:121`](../../record/claims.d/CLAIM-1869.md)
+
+### [CASE-496](../../record/cases.d/CASE-496.md) — Proposed
+
+Mississippi's per-diem private prisons and the conduct violations that lengthen stays
+
+1 citation in 1 file awaits a look; 22 other citations of it are acknowledged.
+
+- [`record/terms.d/TERM-262.md:52`](../../record/terms.d/TERM-262.md)
 
 ### [CASE-500](../../record/cases.d/CASE-500.md) — Proposed
 
@@ -11792,7 +11791,7 @@ Microchimerism: separation unfinished at birth
 
 Parasite control is not intentional agency
 
-1 citation in 1 file awaits a look; 48 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 56 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-054.md:509`](../../record/syntheses.d/SYNTHESIS-054.md)
 

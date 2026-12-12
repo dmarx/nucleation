@@ -1,5 +1,8 @@
 ---
+number: 500
 status: Open
+formerly:
+- LEAD-tmp5yg8i
 title: 'Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes'
 version: 1
 stage: idea
@@ -21,10 +24,10 @@ advances:
 - QUESTION-617
 summary: >-
   The reading of [LEAD-485](LEAD-485.md) set two contract forms side by side. Under pay
-  per day held (Mississippi, Mukherjee, [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md)) the private
+  per day held (Mississippi, Mukherjee, [THEORY-2658](../theory.d/THEORY-2658.md)) the private
   operator recorded more infractions, and the extra days served appear
   linked to them. Under fixed-price federal contracts (the Inspector
-  General's review, [THEORY-tmp8j45b](../theory.d/THEORY-tmp8j45b.md)) the one recording failure found was
+  General's review, [THEORY-2657](../theory.d/THEORY-2657.md)) the one recording failure found was
   too little discipline: contractors failed to initiate it in over half of
   incidents. Read together, the two suggest that the payment form steers
   the direction in which a contractor distorts a record it writes: toward
@@ -39,9 +42,9 @@ summary: >-
   the handsfree regime ([ADR-127](../decisions.d/ADR-127.md)); the wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpq7q01, THEORY-tmp8j45b — Proposed; filed with the same reading -->
+<!-- inactive-ok-file: THEORY-2658, THEORY-2657 — Proposed; filed with the same reading -->
 
-# LEAD-tmp5yg8i: Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes
+# LEAD-500: Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes
 
 ## What to do
 

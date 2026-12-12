@@ -138,6 +138,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-1427](../record/claims.d/CLAIM-1427.md) — A condensation is correction-safe only if no correction separates what it merges *(Active)*
   - [CLAIM-1978](../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*
+  - [CLAIM-2002](../record/claims.d/CLAIM-2002.md) — A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost *(Proposed)*
 
 ### From Adjoint kernel is the conjugate transpose
 
@@ -510,6 +511,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-1427](../record/claims.d/CLAIM-1427.md) — A condensation is correction-safe only if no correction separates what it merges *(Active)*
   - [CLAIM-1978](../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*
+  - [CLAIM-2002](../record/claims.d/CLAIM-2002.md) — A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost *(Proposed)*
 
 ### From Integration is assembly, not co-location
 

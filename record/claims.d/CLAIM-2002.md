@@ -1,5 +1,8 @@
 ---
+number: 2002
 status: Proposed
+formerly:
+- CLAIM-tmprfmk0
 title: 'A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost'
 statement: >-
   For a class whose only queries are labels, a subset W of a
@@ -33,7 +36,7 @@ line:
 rests_on:
 - CLAIM-1427
 grounds:
-- THEORY-tmpuj54i
+- THEORY-2660
 bears_on:
 - QUESTION-611
 summary: >-
@@ -49,10 +52,10 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpuj54i — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2660 — Proposed; filed by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: CLAIM-1978 — Proposed; the insertion-only end this claim meets -->
 
-# CLAIM-tmprfmk0: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost
+# CLAIM-2002: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost
 
 ## The gap
 
@@ -67,7 +70,7 @@ stream-relative; but it is a condition on one set, and the paper never
 states what happens when points are added to W. Its proof of Theorem 15
 uses only IR(q(S)) ∪ IR(q(S′)) ⊆ IR(q(S ∪ S′)), so the memory is proved
 to keep the union of what each round inferred, not what the whole
-history infers jointly ([THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md)).
+history infers jointly ([THEORY-2660](../theory.d/THEORY-2660.md)).
 
 ## Labels alone: exact under every insertion
 

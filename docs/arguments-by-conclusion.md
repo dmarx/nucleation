@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 345 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 348 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -155,6 +155,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-246](../record/arguments.d/ARG-246.md) — Stored-work cost model → invoking changes relation *(Active, formal-application)*
 - [CLAIM-1334](../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Active, thesis)*
   - [ARG-316](../record/arguments.d/ARG-316.md) — The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it *(Proposed, evidence)*
+  - [ARG-328](../record/arguments.d/ARG-328.md) — The Inspector General's review of federal contract prisons, as a second jurisdiction, shows a contractor paid by the day held writing the conduct record that sets the days *(Rejected, evidence)*
 - [CLAIM-1343](../record/claims.d/CLAIM-1343.md) — Reliance on restraint makes departures costly *(Active, thesis)*
   - [ARG-251](../record/arguments.d/ARG-251.md) — Chubby and two-term norm → reliance on restraint *(Proposed, analogy)*
 - [CLAIM-1352](../record/claims.d/CLAIM-1352.md) — Competence and valuation can sustain an interest *(Proposed, thesis)*
@@ -266,6 +267,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-302](../record/arguments.d/ARG-302.md) — From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object *(Proposed, generalization)*
 - [CLAIM-1971](../record/claims.d/CLAIM-1971.md) — A history of coupling can constitute present experience, not only produce it *(Proposed, counter)*
   - [ARG-291](../record/arguments.d/ARG-291.md) — Kirchhoff and Kiverstein's neural-duplicate twins, as evidence, show that a history of coupling can constitute present experience, not only produce it *(Rejected, evidence)*
+- [CLAIM-1977](../record/claims.d/CLAIM-1977.md) — Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable *(Proposed, thesis)*
+  - [ARG-329](../record/arguments.d/ARG-329.md) — The bounded-memory theorem of Hopkins and colleagues, read as a point on a frontier, shows that queries, memory and samples trade against one another in active learning *(Rejected, formal-application)*
 - [CLAIM-1992](../record/claims.d/CLAIM-1992.md) — Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss *(Proposed, thesis)*
   - [ARG-320](../record/arguments.d/ARG-320.md) — Rolston's and Wienhues's readings, with the survey's map, as sources, ground extinction as a distinct but defeasible wrong *(Proposed, source)*
   - [ARG-322](../record/arguments.d/ARG-322.md) — Smith's account of a species' flourishing as a real historical individual, as Donhauser reports it, as a source, gives the thesis an argued route to a species' own value and to its defeasibility, though not yet one the record can hold *(Proposed, source)*
@@ -422,6 +425,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-660](../record/claims.d/CLAIM-660.md) — Parasite control is not intentional agency *(Proposed, thesis)*
   - [ARG-087](../record/arguments.d/ARG-087.md) — Parasite cases → no intentional agency *(Proposed, evidence)*
   - [ARG-094](../record/arguments.d/ARG-094.md) — Sickness behaviour → parasite control not agency *(Proposed, contrast)*
+  - [ARG-327](../record/arguments.d/ARG-327.md) — Relocating dead hosts out of the death zone, as evidence, shows the zombie ant's death site serves the fungus *(Proposed, evidence)*
 - [CLAIM-663](../record/claims.d/CLAIM-663.md) — PASS@(k,T) is resource-bounded realization *(Proposed, thesis)*
   - [ARG-093](../record/arguments.d/ARG-093.md) — PASS@(k,T) scoring → bounded realization *(Proposed, analogy)*
 - [CLAIM-666](../record/claims.d/CLAIM-666.md) — Faithful migration preserves accountability *(Active, thesis)*

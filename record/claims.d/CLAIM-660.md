@@ -56,7 +56,7 @@ summary: >-
   [ARG-087](../arguments.d/ARG-087.md) weighs the evidence. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpb0ri4 THEORY-tmpysr2s ARG-tmprba0l — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2655 THEORY-2656 ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: ARG-094 THEORY-1717 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: ARG-087 — filed from the same exchange, Proposed -->
@@ -169,8 +169,8 @@ the grounds (version 2). No status change.
 
 ## Note of 2026-12-11: Andersen et al. (2009) and Fredericksen et al. (2017), read
 
-From the readings in [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md) ([LIT-4031](../literature.d/LIT-4031.md), filed as [THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md))
-and [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md) ([LIT-3980](../literature.d/LIT-3980.md), filed as [THEORY-tmpysr2s](../theory.d/THEORY-tmpysr2s.md)).
+From the readings in [NOTE-2558](../notes.d/NOTE-2558.md) ([LIT-4031](../literature.d/LIT-4031.md), filed as [THEORY-2655](../theory.d/THEORY-2655.md))
+and [NOTE-2557](../notes.d/NOTE-2557.md) ([LIT-3980](../literature.d/LIT-3980.md), filed as [THEORY-2656](../theory.d/THEORY-2656.md)).
 
 **Andersen: supports the first half, for Ophiocordyceps.** The manipulated
 ant dies at a precise site (a leaf vein's underside, about 25 cm up)
@@ -178,10 +178,10 @@ unlike where its colony lives, in the one stratum where the fungus
 fruits, and dead hosts moved out of it lose the fungus its growth and
 stroma. That is the fitness link the first half's defeater says is
 missing under nonspecific pathology, and the evidence [ARG-094](../arguments.d/ARG-094.md) found only
-for helminths. [ARG-tmprba0l](../arguments.d/ARG-tmprba0l.md) weighs it: moderate, since the samples are
+for helminths. [ARG-327](../arguments.d/ARG-327.md) weighs it: moderate, since the samples are
 small (16 and 7), there is no handling control, and the relocations test
 the site, done on dead ants, not the fungus's causing the climb.
-[THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md) now `corroborates` the claim.
+[THEORY-2655](../theory.d/THEORY-2655.md) now `corroborates` the claim.
 
 **Fredericksen: background to the defeater, no edge.** A non-manipulating
 fungus in the same ant produces the same muscle load and damage, so those

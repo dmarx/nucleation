@@ -234,6 +234,7 @@ through it.
 - [THEORY-2625](../../record/theory.d/THEORY-2625.md) — Finetuning a model to be warmer, without changing what it says, makes it more likely to affirm users' false beliefs *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md)
 - [THEORY-2630](../../record/theory.d/THEORY-2630.md) — Amplitude death and oscillation death are distinct quenchings, both held by coupling *(Proposed)* ← [QUESTION-398](../../record/questions.d/QUESTION-398.md)
 - [THEORY-2631](../../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2658](../../record/theory.d/THEORY-2658.md) — Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite *(Proposed)* ← [CLAIM-1692](../../record/claims.d/CLAIM-1692.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -249,7 +250,6 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 6 outside; also on dependence-and-domination: A provider can grow more valuable by utilization as its relation grows less empowering
 - [CLAIM-1195](../../record/claims.d/CLAIM-1195.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, readiness: Holding a nucleus costs decay times level
 - [CLAIM-1513](../../record/claims.d/CLAIM-1513.md): 1 relation(s) inside, 4 outside; also on organizational-affect: A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion
 - [CASE-449](../../record/cases.d/CASE-449.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: Two engineers, one automates

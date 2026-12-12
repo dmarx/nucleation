@@ -29,7 +29,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 <!-- inactive-ok-file: THEORY-1780 — Proposed; cited as the reported failure the question turns on -->
-<!-- inactive-ok-file: THEORY-tmpuj54i THEORY-tmpy4igm THEORY-tmpyaq06 CLAIM-tmprfmk0 — Proposed, Skimmed or new; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2660 THEORY-2661 THEORY-2662 CLAIM-2002 — Proposed, Skimmed or new; filed by the lead's run of 2026-12-11 -->
 
 # QUESTION-611: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable?
 
@@ -113,7 +113,7 @@ inquiry will reach.
 ## Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, with Hopkins, Kane, Lovett and Mahajan and with Bhattacharjee and Mahajan, read
 
 **The gap stands.** Hopkins, Kane, Lovett and Moshkovitz (COLT 2021,
-[LIT-4007](../literature.d/LIT-4007.md), read in [NOTE-tmp3hao7](../notes.d/NOTE-tmp3hao7.md), [THEORY-tmpuj54i](../theory.d/THEORY-tmpuj54i.md)) make both assumptions
+[LIT-4007](../literature.d/LIT-4007.md), read in [NOTE-2561](../notes.d/NOTE-2561.md), [THEORY-2660](../theory.d/THEORY-2660.md)) make both assumptions
 A2 §9 lists. "In this work we study only realizable case learning"
 (Appendix C.2); and "when the learner queries T the adversary sends back
 a valid response from O(h, T)" (§2.3), so no answer is ever wrong. No
@@ -129,18 +129,18 @@ inferred, which is all coverage needs. The "what would count as an
 answer" bullet on revisions that only add observations is now partly
 met: with label queries alone a lossless compression keeps the version
 space, so it stays exact after any insertions; with comparisons the
-definition does not ensure it ([CLAIM-tmprfmk0](../claims.d/CLAIM-tmprfmk0.md), the assistant's). So even
+definition does not ensure it ([CLAIM-2002](../claims.d/CLAIM-2002.md), the assistant's). So even
 the add-only family needs more than the criterion as stated once the
 queries relate stored points to new ones.
 
 **Not narrowed by the noise-tolerant companion.** Hopkins, Kane, Lovett
-and Mahajan (COLT 2020, [LIT-4019](../literature.d/LIT-4019.md), [THEORY-tmpy4igm](../theory.d/THEORY-tmpy4igm.md)) tolerate persistent
+and Mahajan (COLT 2020, [LIT-4019](../literature.d/LIT-4019.md), [THEORY-2661](../theory.d/THEORY-2661.md)) tolerate persistent
 wrong answers by admitting to their inference program only answers that
 noisy sorting makes reliable; nothing admitted is ever removed, and the
 program grows, so there is neither withdrawal nor bounded memory.
 
 **The other regime.** Bhattacharjee and Mahajan (ALT 2022, [LIT-4111](../literature.d/LIT-4111.md),
-[NOTE-tmpegj8f](../notes.d/NOTE-tmpegj8f.md), [THEORY-tmpyaq06](../theory.d/THEORY-tmpyaq06.md)) keep facts that are true by
+[NOTE-2562](../notes.d/NOTE-2562.md), [THEORY-2662](../theory.d/THEORY-2662.md)) keep facts that are true by
 construction and imply nothing of one another; removing one is
 eviction, not retraction. Neither of their versions cites [LIT-4007](../literature.d/LIT-4007.md), so
 A4 §8's contrast and its proposal to combine the two are A's.

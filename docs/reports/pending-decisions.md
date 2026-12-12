@@ -5,11 +5,11 @@
 
 `Proposed` and `Deferred` both describe an open question. Neither says *since when*, and that is the signal: a decision proposed last week is pending; the same one a year later was either overdue or settled in code and never written back.
 
-**4070 document(s) awaiting a decision, 36 undated.**
+**4072 document(s) awaiting a decision, 36 undated.**
 
 ## LITs
 
-938 of the 4070.
+929 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -596,7 +596,6 @@
 | 2026-12-08 | Deferred | [LIT-3798](../../record/literature.d/LIT-3798.md) | 0 | 5 | 5 | Perceiving mental states |
 | 2026-12-08 | Deferred | [LIT-3807](../../record/literature.d/LIT-3807.md) | 0 | 5 | 5 | Social Ontology: Collective Intentionality and Group Agents |
 | 2026-12-08 | Deferred | [LIT-3808](../../record/literature.d/LIT-3808.md) | 0 | 5 | 5 | Sensorimotor Life: An Enactive Proposal |
-| 2026-12-08 | Deferred | [LIT-3972](../../record/literature.d/LIT-3972.md) | 0 | 5 | 5 | Impacts of Private Prison Contracting on Inmate Time Served and Recidivism |
 | 2026-12-08 | Deferred | [LIT-3781](../../record/literature.d/LIT-3781.md) | 0 | 4 | 4 | The Enactive Approach |
 | 2026-12-08 | Deferred | [LIT-3788](../../record/literature.d/LIT-3788.md) | 0 | 4 | 4 | On the role of social interaction in social cognition: a mechanistic alternative to enactivism |
 | 2026-12-08 | Deferred | [LIT-3834](../../record/literature.d/LIT-3834.md) | 0 | 4 | 4 | Sensitivity to social contingency or stability of interaction? Modelling the dynamics of perceptual crossing |
@@ -707,7 +706,6 @@
 | 2026-12-08 | Deferred | [LIT-4088](../../record/literature.d/LIT-4088.md) | 0 | 1 | 1 | The Privatized State |
 | 2026-12-08 | Deferred | [LIT-4094](../../record/literature.d/LIT-4094.md) | 0 | 1 | 1 | The Effectiveness of Juvenile Correctional Facilities: Public versus Private Management |
 | 2026-12-08 | Deferred | [LIT-4099](../../record/literature.d/LIT-4099.md) | 0 | 1 | 1 | Government Versus Private Ownership of Public Goods |
-| 2026-12-08 | Deferred | [LIT-4107](../../record/literature.d/LIT-4107.md) | 0 | 1 | 1 | Review of the Federal Bureau of Prisons' Monitoring of Contract Prisons |
 | 2026-12-08 | Deferred | [LIT-4121](../../record/literature.d/LIT-4121.md) | 0 | 1 | 1 | Episodes of regime transformation |
 | 2026-12-08 | Deferred | [LIT-4123](../../record/literature.d/LIT-4123.md) | 0 | 1 | 1 | Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy |
 | 2026-12-08 | Deferred | [LIT-4125](../../record/literature.d/LIT-4125.md) | 0 | 1 | 1 | Capability Traps and Self-Confirming Attribution Errors in the Dynamics of Process Improvement |
@@ -738,9 +736,6 @@
 | 2026-12-09 | Deferred | [LIT-4171](../../record/literature.d/LIT-4171.md) | 0 | 11 | 11 | Algorithmic Stability for Adaptive Data Analysis |
 | 2026-12-09 | Deferred | [LIT-3906](../../record/literature.d/LIT-3906.md) | 0 | 3 | 3 | On Language Generation in the Limit with Bounded Memory |
 | 2026-12-09 | Deferred | [LIT-3969](../../record/literature.d/LIT-3969.md) | 0 | 3 | 3 | Retroactive data structures |
-| 2026-12-09 | Deferred | [LIT-4007](../../record/literature.d/LIT-4007.md) | 0 | 3 | 3 | Bounded Memory Active Learning through Enriched Queries |
-| 2026-12-09 | Deferred | [LIT-4019](../../record/literature.d/LIT-4019.md) | 0 | 3 | 3 | Noise-tolerant, Reliable Active Classification with Comparison Queries |
-| 2026-12-09 | Deferred | [LIT-4111](../../record/literature.d/LIT-4111.md) | 0 | 3 | 3 | Learning What to Remember |
 | 2026-12-09 | Deferred | [LIT-3874](../../record/literature.d/LIT-3874.md) | 0 | 2 | 2 | Incremental Learning from Positive Data |
 | 2026-12-09 | Deferred | [LIT-3875](../../record/literature.d/LIT-3875.md) | 0 | 2 | 2 | Self-Directed Learning Favors Local, Rather Than Global, Uncertainty |
 | 2026-12-09 | Deferred | [LIT-3888](../../record/literature.d/LIT-3888.md) | 0 | 2 | 2 | Bayesian Program Learning by Decompiling Amortized Knowledge |
@@ -767,14 +762,12 @@
 | 2026-12-09 | Deferred | [LIT-4054](../../record/literature.d/LIT-4054.md) | 0 | 2 | 2 | Memory Bounds for Continual Learning |
 | 2026-12-09 | Deferred | [LIT-4055](../../record/literature.d/LIT-4055.md) | 0 | 2 | 2 | Asking the right questions about the psychology of human inquiry: Nine open challenges |
 | 2026-12-09 | Deferred | [LIT-4066](../../record/literature.d/LIT-4066.md) | 0 | 2 | 2 | Anti-persistence: history independent data structures |
-| 2026-12-09 | Deferred | [LIT-4093](../../record/literature.d/LIT-4093.md) | 0 | 2 | 2 | How to Actively Learn in Bounded Memory |
 | 2026-12-09 | Deferred | [LIT-4095](../../record/literature.d/LIT-4095.md) | 0 | 2 | 2 | Sample Compression, Learnability, and the Vapnik-Chervonenkis Dimension |
 | 2026-12-09 | Deferred | [LIT-4097](../../record/literature.d/LIT-4097.md) | 0 | 2 | 2 | Memory-Sample Tradeoffs for Linear Regression with Small Error |
 | 2026-12-09 | Deferred | [LIT-4098](../../record/literature.d/LIT-4098.md) | 0 | 2 | 2 | Active Learning Polynomial Threshold Functions |
 | 2026-12-09 | Deferred | [LIT-4112](../../record/literature.d/LIT-4112.md) | 0 | 2 | 2 | Near Optimal Memory-Regret Tradeoff for Online Learning |
 | 2026-12-09 | Deferred | [LIT-4114](../../record/literature.d/LIT-4114.md) | 0 | 2 | 2 | Do People Ask Good Questions? |
 | 2026-12-09 | Deferred | [LIT-4119](../../record/literature.d/LIT-4119.md) | 0 | 2 | 2 | Fast Learning Requires Good Memory: A Time-Space Lower Bound for Parity Learning |
-| 2026-12-09 | Deferred | [LIT-4126](../../record/literature.d/LIT-4126.md) | 0 | 2 | 2 | Active Classification with Comparison Queries |
 | 2026-12-09 | Deferred | [LIT-4128](../../record/literature.d/LIT-4128.md) | 0 | 2 | 2 | Tight Memory-Regret Lower Bounds for Streaming Bandits |
 | 2026-12-09 | Deferred | [LIT-4152](../../record/literature.d/LIT-4152.md) | 0 | 2 | 2 | Active Learning of General Halfspaces: Label Queries vs Membership Queries |
 | 2026-12-09 | Deferred | [LIT-4153](../../record/literature.d/LIT-4153.md) | 0 | 2 | 2 | A Theory of Justice |
@@ -803,7 +796,6 @@
 | 2026-12-09 | Deferred | [LIT-3968](../../record/literature.d/LIT-3968.md) | 0 | 1 | 1 | Staying Good While Playing God - The Ethics of Breeding Farm Animals |
 | 2026-12-09 | Deferred | [LIT-3975](../../record/literature.d/LIT-3975.md) | 0 | 1 | 1 | The Idea of the Domesticated Animal Contract |
 | 2026-12-09 | Deferred | [LIT-3978](../../record/literature.d/LIT-3978.md) | 0 | 1 | 1 | Streaming Maximal Matching with Bounded Deletions |
-| 2026-12-09 | Deferred | [LIT-3980](../../record/literature.d/LIT-3980.md) | 0 | 1 | 1 | Three-dimensional visualization and a deep-learning model reveal complex fungal parasite networks in behaviorally manipulated ants |
 | 2026-12-09 | Deferred | [LIT-3992](../../record/literature.d/LIT-3992.md) | 0 | 1 | 1 | On telos and genetic engineering |
 | 2026-12-09 | Deferred | [LIT-3993](../../record/literature.d/LIT-3993.md) | 0 | 1 | 1 | Why do people love their pets? |
 | 2026-12-09 | Deferred | [LIT-3997](../../record/literature.d/LIT-3997.md) | 0 | 1 | 1 | The unjust power dynamics of pet ownership |
@@ -816,7 +808,6 @@
 | 2026-12-09 | Deferred | [LIT-4024](../../record/literature.d/LIT-4024.md) | 0 | 1 | 1 | Is the Domestication of Animals Morally Justifiable? |
 | 2026-12-09 | Deferred | [LIT-4025](../../record/literature.d/LIT-4025.md) | 0 | 1 | 1 | Darwinian Populations and Natural Selection |
 | 2026-12-09 | Deferred | [LIT-4028](../../record/literature.d/LIT-4028.md) | 0 | 1 | 1 | The Space Complexity of Learning-Unlearning Algorithms |
-| 2026-12-09 | Deferred | [LIT-4031](../../record/literature.d/LIT-4031.md) | 0 | 1 | 1 | The Life of a Dead Ant: The Expression of an Adaptive Extended Phenotype |
 | 2026-12-09 | Deferred | [LIT-4032](../../record/literature.d/LIT-4032.md) | 0 | 1 | 1 | Exploitation: What It Is and Why It's Wrong |
 | 2026-12-09 | Deferred | [LIT-4035](../../record/literature.d/LIT-4035.md) | 0 | 1 | 1 | The Parasite |
 | 2026-12-09 | Deferred | [LIT-4037](../../record/literature.d/LIT-4037.md) | 0 | 1 | 1 | Nature |
@@ -954,7 +945,7 @@
 
 ## THEORYs
 
-1535 of the 4070.
+1543 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1074,6 +1065,7 @@
 | 2026-12-09 | Proposed | [THEORY-2640](../../record/theory.d/THEORY-2640.md) | 2 | 8 | 0 | Even a justified eradication of a disease-vector species loses something of moral value in the species and harms beings with moral status |
 | 2026-12-09 | Proposed | [THEORY-2649](../../record/theory.d/THEORY-2649.md) | 2 | 7 | 0 | Darwin finds the ichneumon incompatible with a beneficent and omnipotent designer who intended it, and draws from it doubt about design in detail, not a verdict that nature is evil |
 | 2026-12-09 | Proposed | [THEORY-2654](../../record/theory.d/THEORY-2654.md) | 2 | 4 | 0 | An approximately differentially private algorithm cannot output a predicate that overfits its sample, except with probability of order δ/ε up to a log factor |
+| 2026-12-11 | Proposed | [THEORY-2660](../../record/theory.d/THEORY-2660.md) | 2 | 9 | 0 | Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal |
 | undated | Proposed | [THEORY-1943](../../record/theory.d/THEORY-1943.md) | 2 | 5 | 0 | Coercive control is unfreedom, not violence |
 | 2026-09-30 | Proposed | [THEORY-023](../../record/theory.d/THEORY-023.md) | 1 | 162 | 4 | Evidence cannot settle AI consciousness |
 | 2026-10-03 | Proposed | [THEORY-056](../../record/theory.d/THEORY-056.md) | 1 | 105 | 7 | Regulation is not separate from emotion generation |
@@ -1245,6 +1237,9 @@
 | 2026-12-09 | Proposed | [THEORY-2646](../../record/theory.d/THEORY-2646.md) | 1 | 10 | 0 | Smith grounds a species' intrinsic value in its flourishing as a real historical individual, and holds that a species whose preservation threatens human survival should be let go extinct |
 | 2026-12-09 | Proposed | [THEORY-2645](../../record/theory.d/THEORY-2645.md) | 1 | 9 | 0 | Species have the intrinsic value valuers confer on them, but their objective intrinsic value is not shown, since natural-historical value is unjustified and a species' apparent good is its members' aggregate |
 | 2026-12-09 | Proposed | [THEORY-2647](../../record/theory.d/THEORY-2647.md) | 1 | 8 | 0 | Species have instrumental and subjective final value but neither inherent worth nor natural historical value, so they are not sacred and may sometimes be let go extinct |
+| 2026-12-11 | Proposed | [THEORY-2655](../../record/theory.d/THEORY-2655.md) | 1 | 10 | 0 | The zombie ant's death site is a fungal adaptation |
+| 2026-12-11 | Proposed | [THEORY-2656](../../record/theory.d/THEORY-2656.md) | 1 | 9 | 0 | Ophiocordyceps manipulates the biting ant without entering its brain |
+| 2026-12-11 | Proposed | [THEORY-2657](../../record/theory.d/THEORY-2657.md) | 1 | 6 | 0 | Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass |
 | undated | Proposed | [THEORY-1927](../../record/theory.d/THEORY-1927.md) | 1 | 9 | 0 | Predictive policing learns where it looked |
 | 2026-09-26 | Proposed | [THEORY-002](../../record/theory.d/THEORY-002.md) | 0 | 63 | 23 | Kernel convergence fixes features up to symmetry |
 | 2026-09-26 | Proposed | [THEORY-001](../../record/theory.d/THEORY-001.md) | 0 | 52 | 1 | Contrastive losses share one population optimum |
@@ -1815,7 +1810,7 @@
 | 2026-11-11 | Proposed | [THEORY-1560](../../record/theory.d/THEORY-1560.md) | 0 | 6 | 0 | Source verification can't stop compiler Trojans |
 | 2026-11-11 | Proposed | [THEORY-1561](../../record/theory.d/THEORY-1561.md) | 0 | 4 | 0 | Self-restoring compiler Trojan met in practice |
 | 2026-11-11 | Proposed | [THEORY-1631](../../record/theory.d/THEORY-1631.md) | 0 | 1 | 0 | Lived immortality modes predict their consolation |
-| 2026-11-12 | Proposed | [THEORY-1716](../../record/theory.d/THEORY-1716.md) | 0 | 12 | 0 | Ophiocordyceps steers ants without neural damage |
+| 2026-11-12 | Proposed | [THEORY-1716](../../record/theory.d/THEORY-1716.md) | 0 | 18 | 0 | Ophiocordyceps steers ants without neural damage |
 | 2026-11-12 | Proposed | [THEORY-1653](../../record/theory.d/THEORY-1653.md) | 0 | 11 | 0 | Algorithmic X feed shifts users conservative |
 | 2026-11-12 | Proposed | [THEORY-1672](../../record/theory.d/THEORY-1672.md) | 0 | 10 | 0 | Agentic RL helps only with ample turn budgets |
 | 2026-11-12 | Proposed | [THEORY-1778](../../record/theory.d/THEORY-1778.md) | 0 | 10 | 0 | ATMS labels data with minimal assumption sets |
@@ -2459,6 +2454,10 @@
 | 2026-12-08 | Proposed | [THEORY-2614](../../record/theory.d/THEORY-2614.md) | 0 | 3 | 0 | Signalling fraction of language-model parses tracks garden-path difficulty |
 | 2026-12-08 | Proposed | [THEORY-2608](../../record/theory.d/THEORY-2608.md) | 0 | 2 | 0 | State-of-the-art jumps on popular AI benchmarks go disproportionately to multi-institution, hybrid academia–industry and repeat-attempt communities |
 | 2026-12-09 | Proposed | [THEORY-2644](../../record/theory.d/THEORY-2644.md) | 0 | 6 | 0 | If species are intrinsically valuable, harmful parasites have the same value as their hosts, so excluding them from conservation should give way to case-by-case weighing |
+| 2026-12-11 | Proposed | [THEORY-2658](../../record/theory.d/THEORY-2658.md) | 0 | 9 | 0 | Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite |
+| 2026-12-11 | Proposed | [THEORY-2659](../../record/theory.d/THEORY-2659.md) | 0 | 7 | 0 | Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible |
+| 2026-12-11 | Proposed | [THEORY-2661](../../record/theory.d/THEORY-2661.md) | 0 | 6 | 0 | Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones |
+| 2026-12-11 | Proposed | [THEORY-2662](../../record/theory.d/THEORY-2662.md) | 0 | 5 | 0 | A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies |
 | undated | Proposed | [THEORY-1947](../../record/theory.d/THEORY-1947.md) | 0 | 17 | 0 | Automated decisions evade due process |
 | undated | Proposed | [THEORY-1946](../../record/theory.d/THEORY-1946.md) | 0 | 15 | 0 | Agency laundering wrongs accountability |
 | undated | Proposed | [THEORY-1915](../../record/theory.d/THEORY-1915.md) | 0 | 14 | 0 | AI support opens an attributability gap |
@@ -2496,7 +2495,7 @@
 
 ## ADRs
 
-4 of the 4070.
+5 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -2504,10 +2503,11 @@
 | 2026-12-08 | Proposed | [ADR-193](../../record/decisions.d/ADR-193.md) | 0 | 0 | 0 | The record declares no value views, so it generates no per-value pages |
 | 2026-12-09 | Proposed | [ADR-195](../../record/decisions.d/ADR-195.md) | 0 | 31 | 11 | Pre-register a simulation study before it runs |
 | 2026-12-09 | Proposed | [ADR-194](../../record/decisions.d/ADR-194.md) | 0 | 1 | 1 | A line is added for harmful species, natural evil and eradication, opened by the owner's two questions in the exchange "Parasitic life strategies" |
+| 2026-12-11 | Proposed | [ADR-196](../../record/decisions.d/ADR-196.md) | 0 | 2 | 2 | The dialectic regime is renamed the handsfree regime |
 
 ## QUESTIONs
 
-6 of the 4070.
+6 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -2520,7 +2520,7 @@
 
 ## CLAIMs
 
-997 of the 4070.
+998 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -2875,8 +2875,8 @@
 | 2026-11-11 | Proposed | [CLAIM-645](../../record/claims.d/CLAIM-645.md) | 0 | 2 | 1 | Structure-only fits hold only up to symmetry |
 | 2026-11-11 | Proposed | [CLAIM-642](../../record/claims.d/CLAIM-642.md) | 0 | 0 | 0 | Observer efficiency is not indistinguishability |
 | 2026-11-12 | Proposed | [CLAIM-648](../../record/claims.d/CLAIM-648.md) | 0 | 57 | 1 | Bickhard gives debugging an endogenous norm |
+| 2026-11-12 | Proposed | [CLAIM-660](../../record/claims.d/CLAIM-660.md) | 0 | 57 | 1 | Parasite control is not intentional agency |
 | 2026-11-12 | Proposed | [CLAIM-661](../../record/claims.d/CLAIM-661.md) | 0 | 52 | 0 | Origin does not settle self-governance |
-| 2026-11-12 | Proposed | [CLAIM-660](../../record/claims.d/CLAIM-660.md) | 0 | 49 | 1 | Parasite control is not intentional agency |
 | 2026-11-12 | Proposed | [CLAIM-653](../../record/claims.d/CLAIM-653.md) | 0 | 36 | 0 | Heaviest users set the content mainstream |
 | 2026-11-12 | Proposed | [CLAIM-659](../../record/claims.d/CLAIM-659.md) | 0 | 32 | 1 | Microchimerism: separation unfinished at birth |
 | 2026-11-12 | Proposed | [CLAIM-647](../../record/claims.d/CLAIM-647.md) | 0 | 20 | 0 | Reader turnover is a staleness term of its own |
@@ -3504,11 +3504,12 @@
 | 2026-12-08 | Proposed | [CLAIM-1986](../../record/claims.d/CLAIM-1986.md) | 0 | 5 | 1 | Defending against known mechanisms of capture is not the capacity to detect unrecognized ones |
 | 2026-12-08 | Proposed | [CLAIM-1966](../../record/claims.d/CLAIM-1966.md) | 0 | 3 | 0 | Post-training stages with no rater in them also raise sycophancy |
 | 2026-12-08 | Proposed | [CLAIM-1989](../../record/claims.d/CLAIM-1989.md) | 0 | 0 | 0 | Being harmed is not the only source of standing to contest an activity |
-| 2026-12-09 | Proposed | [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) | 0 | 40 | 28 | Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded |
+| 2026-12-09 | Proposed | [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) | 0 | 42 | 24 | Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded |
 | 2026-12-09 | Proposed | [CLAIM-1992](../../record/claims.d/CLAIM-1992.md) | 0 | 27 | 0 | Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss |
 | 2026-12-09 | Proposed | [CLAIM-1993](../../record/claims.d/CLAIM-1993.md) | 0 | 20 | 0 | Extinction differs from killing every member of a species only in its consequences |
 | 2026-12-09 | Proposed | [CLAIM-1994](../../record/claims.d/CLAIM-1994.md) | 0 | 16 | 0 | Harm no one chose and no one could have chosen otherwise is a harm, not an evil |
 | 2026-12-09 | Proposed | [CLAIM-1998](../../record/claims.d/CLAIM-1998.md) | 0 | 15 | 0 | Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong |
+| 2026-12-09 | Proposed | [CLAIM-1977](../../record/claims.d/CLAIM-1977.md) | 0 | 14 | 0 | Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable |
 | 2026-12-09 | Proposed | [CLAIM-1984](../../record/claims.d/CLAIM-1984.md) | 0 | 14 | 6 | Innocence of constitution, harm in existence and no entitlement to the means of survival can hold together |
 | 2026-12-09 | Proposed | [CLAIM-1999](../../record/claims.d/CLAIM-1999.md) | 0 | 14 | 3 | A gap-isolated block is not sufficient for a combined form |
 | 2026-12-09 | Proposed | [CLAIM-2000](../../record/claims.d/CLAIM-2000.md) | 0 | 13 | 3 | Relative separation on realized interaction is necessary for a combined form |
@@ -3518,13 +3519,13 @@
 | 2026-12-09 | Proposed | [CLAIM-1996](../../record/claims.d/CLAIM-1996.md) | 0 | 7 | 0 | Under Birch's framework, the parasitized caterpillar and the parasitoid larva are investigation priorities and the adult wasp a sentience candidate, and precaution binds only harm people cause |
 | 2026-12-09 | Proposed | [CLAIM-1991](../../record/claims.d/CLAIM-1991.md) | 0 | 5 | 0 | Conserving a capability need not conserve what is valuable in a lineage |
 | 2026-12-09 | Proposed | [CLAIM-2001](../../record/claims.d/CLAIM-2001.md) | 0 | 5 | 0 | Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short |
-| 2026-12-09 | Proposed | [CLAIM-1977](../../record/claims.d/CLAIM-1977.md) | 0 | 4 | 0 | Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable |
 | 2026-12-09 | Proposed | [CLAIM-1980](../../record/claims.d/CLAIM-1980.md) | 0 | 0 | 0 | The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on |
 | 2026-12-09 | Proposed | [CLAIM-1985](../../record/claims.d/CLAIM-1985.md) | 0 | 0 | 0 | The resources that make a system correctable need not be held by the system |
+| 2026-12-11 | Proposed | [CLAIM-2002](../../record/claims.d/CLAIM-2002.md) | 0 | 10 | 0 | A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost |
 
 ## CASEs
 
-161 of the 4070.
+161 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3536,7 +3537,7 @@
 | 2026-11-23 | Proposed | [CASE-391](../../record/cases.d/CASE-391.md) | 4 | 11 | 0 | Thermodynamics of prediction reproduced |
 | 2026-11-23 | Proposed | [CASE-399](../../record/cases.d/CASE-399.md) | 4 | 10 | 1 | The reappointed chief executive |
 | 2026-11-23 | Proposed | [CASE-417](../../record/cases.d/CASE-417.md) | 4 | 10 | 0 | BERT anaphora study reanalysed |
-| 2026-11-12 | Proposed | [CASE-244](../../record/cases.d/CASE-244.md) | 3 | 59 | 1 | Toxoplasma gondii and ant-manipulating fungi |
+| 2026-11-12 | Proposed | [CASE-244](../../record/cases.d/CASE-244.md) | 3 | 60 | 1 | Toxoplasma gondii and ant-manipulating fungi |
 | 2026-11-22 | Proposed | [CASE-310](../../record/cases.d/CASE-310.md) | 3 | 21 | 0 | A manipulated will |
 | 2026-11-22 | Proposed | [CASE-311](../../record/cases.d/CASE-311.md) | 3 | 16 | 0 | Block and eater against individuation criteria |
 | 2026-11-22 | Proposed | [CASE-385](../../record/cases.d/CASE-385.md) | 3 | 15 | 0 | Permutation-aligned MLPs and loss barriers |
@@ -3574,7 +3575,7 @@
 | 2026-12-05 | Proposed | [CASE-457](../../record/cases.d/CASE-457.md) | 2 | 2 | 2 | Adaptive tokenization recovers most of the gain of domain-adaptive pretraining |
 | 2026-12-05 | Proposed | [CASE-460](../../record/cases.d/CASE-460.md) | 2 | 1 | 1 | Vocabulary transfer for biomedical texts in place of more data |
 | 2026-12-06 | Proposed | [CASE-473](../../record/cases.d/CASE-473.md) | 2 | 5 | 5 | The pantry as a cache of the food-acquisition process |
-| 2026-12-08 | Proposed | [CASE-496](../../record/cases.d/CASE-496.md) | 2 | 9 | 3 | Mississippi's per-diem private prisons and the conduct violations that lengthen stays |
+| 2026-12-08 | Proposed | [CASE-496](../../record/cases.d/CASE-496.md) | 2 | 23 | 1 | Mississippi's per-diem private prisons and the conduct violations that lengthen stays |
 | 2026-12-08 | Proposed | [CASE-484](../../record/cases.d/CASE-484.md) | 2 | 3 | 0 | Journals influencing the citation metrics that justify their prestige |
 | 2026-10-26 | Proposed | [CASE-164](../../record/cases.d/CASE-164.md) | 1 | 26 | 3 | A 192-state organization's closure verdicts |
 | 2026-11-07 | Proposed | [CASE-227](../../record/cases.d/CASE-227.md) | 1 | 57 | 1 | Anti-phase mode kept by a decaying capacity |
@@ -3682,7 +3683,7 @@
 | 2026-12-08 | Proposed | [CASE-481](../../record/cases.d/CASE-481.md) | 0 | 5 | 1 | Social Security building the participation of the seniors who sustain it |
 | 2026-12-08 | Proposed | [CASE-495](../../record/cases.d/CASE-495.md) | 0 | 1 | 0 | Captive-market services inside public prisons |
 | 2026-12-09 | Proposed | [CASE-494](../../record/cases.d/CASE-494.md) | 0 | 50 | 44 | The perfect pet keeper |
-| 2026-12-09 | Proposed | [CASE-485](../../record/cases.d/CASE-485.md) | 0 | 26 | 25 | The conscious host |
+| 2026-12-09 | Proposed | [CASE-485](../../record/cases.d/CASE-485.md) | 0 | 25 | 21 | The conscious host |
 | 2026-12-09 | Proposed | [CASE-486](../../record/cases.d/CASE-486.md) | 0 | 15 | 13 | Domestication transforms which capacities the domesticated have |
 | 2026-12-09 | Proposed | [CASE-500](../../record/cases.d/CASE-500.md) | 0 | 9 | 1 | Pre-registration: necessity and sufficiency of the block test, with noise |
 | 2026-12-09 | Proposed | [CASE-483](../../record/cases.d/CASE-483.md) | 0 | 6 | 3 | Amazon ants dependent on the workers they capture |
@@ -3692,7 +3693,7 @@
 
 ## TERMs
 
-98 of the 4070.
+98 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3797,7 +3798,7 @@
 
 ## ARGs
 
-206 of the 4070.
+207 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3844,12 +3845,12 @@
 | 2026-11-12 | Proposed | [ARG-100](../../record/arguments.d/ARG-100.md) | 0 | 10 | 0 | Predatory inclusion → exploitation by inclusion |
 | 2026-11-12 | Proposed | [ARG-082](../../record/arguments.d/ARG-082.md) | 0 | 8 | 0 | Grice's factivity test → steam alarm content |
 | 2026-11-12 | Proposed | [ARG-079](../../record/arguments.d/ARG-079.md) | 0 | 7 | 1 | LoRA's frozen base → reader-turnover staleness |
+| 2026-11-12 | Proposed | [ARG-094](../../record/arguments.d/ARG-094.md) | 0 | 7 | 0 | Sickness behaviour → parasite control not agency |
 | 2026-11-12 | Proposed | [ARG-084](../../record/arguments.d/ARG-084.md) | 0 | 6 | 0 | Debugger's test → absent response diagnostic |
 | 2026-11-12 | Proposed | [ARG-085](../../record/arguments.d/ARG-085.md) | 0 | 6 | 0 | Fire-alarm probes → absent response diagnostic |
 | 2026-11-12 | Proposed | [ARG-087](../../record/arguments.d/ARG-087.md) | 0 | 6 | 0 | Parasite cases → no intentional agency |
 | 2026-11-12 | Proposed | [ARG-097](../../record/arguments.d/ARG-097.md) | 0 | 6 | 0 | Halpern and Moses → standing, not belief |
 | 2026-11-12 | Proposed | [ARG-083](../../record/arguments.d/ARG-083.md) | 0 | 5 | 0 | Bickhard's forager → endogenous debugging norm |
-| 2026-11-12 | Proposed | [ARG-094](../../record/arguments.d/ARG-094.md) | 0 | 5 | 0 | Sickness behaviour → parasite control not agency |
 | 2026-11-12 | Proposed | [ARG-086](../../record/arguments.d/ARG-086.md) | 0 | 4 | 0 | Trap edge → only budget-blind reach monotone |
 | 2026-11-12 | Proposed | [ARG-091](../../record/arguments.d/ARG-091.md) | 0 | 4 | 0 | Loot-box selection → attention vs investigation |
 | 2026-11-12 | Proposed | [ARG-078](../../record/arguments.d/ARG-078.md) | 0 | 3 | 0 | Chain vs complete graph → peaks don't fix costs |
@@ -3982,6 +3983,7 @@
 | 2026-12-05 | Proposed | [ARG-286](../../record/arguments.d/ARG-286.md) | 0 | 3 | 3 | That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure |
 | 2026-12-06 | Proposed | [ARG-288](../../record/arguments.d/ARG-288.md) | 0 | 1 | 1 | Quality assurance, as explication, covers admitting an advertiser without endorsing it, but not what admission tells an audience |
 | 2026-12-08 | Proposed | [ARG-296](../../record/arguments.d/ARG-296.md) | 0 | 15 | 7 | Four readings of the deficit, no-report and marker kinds, as evidence, leave experience undistinguished from access |
+| 2026-12-08 | Proposed | [ARG-316](../../record/arguments.d/ARG-316.md) | 0 | 13 | 0 | The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it |
 | 2026-12-08 | Proposed | [ARG-306](../../record/arguments.d/ARG-306.md) | 0 | 8 | 0 | The ImageNet re-collection and the Kaggle private splits, as evidence, show that fresh evaluations separate capability gains from adaptive depreciation, fully only when the fresh set is i.i.d. with the reused one |
 | 2026-12-08 | Proposed | [ARG-313](../../record/arguments.d/ARG-313.md) | 0 | 8 | 0 | Vargas et al.'s flow-happiness slope, from a flow score with an enjoyment item, corroborates that flow's positivity is during the episode only weakly |
 | 2026-12-08 | Proposed | [ARG-303](../../record/arguments.d/ARG-303.md) | 0 | 6 | 0 | Korn and colleagues' lorazepam trial, as evidence, shows defensive caution moving while rated threat probability does not, but not apart from the represented cost of capture |
@@ -3995,7 +3997,6 @@
 | 2026-12-08 | Proposed | [ARG-298](../../record/arguments.d/ARG-298.md) | 0 | 4 | 2 | Blokhuis, Lacoste and Nghe's survival analysis of autocatalytic cores, as evidence, shows that a production cycle is necessary and not sufficient for persistence |
 | 2026-12-08 | Proposed | [ARG-302](../../record/arguments.d/ARG-302.md) | 0 | 4 | 0 | From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object |
 | 2026-12-08 | Proposed | [ARG-315](../../record/arguments.d/ARG-315.md) | 0 | 3 | 3 | Alerting on SLOs, read, supports mobilization scaled by tolerance and horizon but not ranking by cost to the allowance |
-| 2026-12-08 | Proposed | [ARG-316](../../record/arguments.d/ARG-316.md) | 0 | 3 | 0 | The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it |
 | 2026-12-08 | Proposed | [ARG-318](../../record/arguments.d/ARG-318.md) | 0 | 2 | 0 | Journals influencing their own citation metrics, by analogy with programmatic allocation, show alienated conferral in coercive citation |
 | 2026-12-08 | Proposed | [ARG-309](../../record/arguments.d/ARG-309.md) | 0 | 1 | 0 | Perez et al.'s and Wei et al.'s base-model scaling, as evidence, supports imitation as a source of sycophancy |
 | 2026-12-08 | Proposed | [ARG-289](../../record/arguments.d/ARG-289.md) | 0 | 0 | 0 | Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide |
@@ -4007,10 +4008,11 @@
 | 2026-12-09 | Proposed | [ARG-324](../../record/arguments.d/ARG-324.md) | 0 | 2 | 0 | Rolston's Yellowstone cases, generalized with Leopold's land community, rank the system and species above individual pain in the wild, though the cases are one author's and the ranking his premise |
 | 2026-12-09 | Proposed | [ARG-325](../../record/arguments.d/ARG-325.md) | 0 | 2 | 0 | Nagasawa's two senses of evil, Schopenhauer's and Rolston's agentless nature, as sources, support calling built-in harm an evil without a wrong, short of showing pain bad apart from any will |
 | 2026-12-09 | Proposed | [ARG-326](../../record/arguments.d/ARG-326.md) | 0 | 2 | 0 | Birch's Proposal 18 and his scope of precaution, as a source, place the parasitized caterpillar below candidacy and leave wild parasitism outside his framework's duties |
+| 2026-12-11 | Proposed | [ARG-327](../../record/arguments.d/ARG-327.md) | 0 | 7 | 0 | Relocating dead hosts out of the death zone, as evidence, shows the zombie ant's death site serves the fungus |
 
 ## DISTINCTIONs
 
-20 of the 4070.
+20 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -4037,7 +4039,7 @@
 
 ## SYNTHESISs
 
-105 of the 4070.
+105 of the 4072.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|

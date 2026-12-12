@@ -25,7 +25,7 @@ summary: >-
   the owner's probe; the cases are [CASE-244](../cases.d/CASE-244.md), and A19's answer is
   [CLAIM-660](../claims.d/CLAIM-660.md).
 ---
-<!-- inactive-ok-file: THEORY-tmpb0ri4 THEORY-tmpysr2s ARG-tmprba0l — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- inactive-ok-file: THEORY-2655 THEORY-2656 ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
 <!-- inactive-ok-file: CASE-244 CLAIM-660 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-166 — Proposed; the owner's gut-microbiome thesis this probe comes from -->
 
@@ -69,11 +69,11 @@ represented ends.
 
 ## Note of 2026-12-11: Andersen et al. (2009) and Fredericksen et al. (2017), read
 
-From the readings in [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md) (filed as [THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md)) and
-[NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md) (filed as [THEORY-tmpysr2s](../theory.d/THEORY-tmpysr2s.md)): **bear on it, leave it open.**
+From the readings in [NOTE-2558](../notes.d/NOTE-2558.md) (filed as [THEORY-2655](../theory.d/THEORY-2655.md)) and
+[NOTE-2557](../notes.d/NOTE-2557.md) (filed as [THEORY-2656](../theory.d/THEORY-2656.md)): **bear on it, leave it open.**
 In the first sense of goal the question fixes, a selected-for outcome,
 Andersen supplies evidence for the zombie ant: the place it dies serves
-the fungus, which a sickness response does not predict ([ARG-tmprba0l](../arguments.d/ARG-tmprba0l.md)).
+the fungus, which a sickness response does not predict ([ARG-327](../arguments.d/ARG-327.md)).
 Fredericksen locates the fungus at the bite outside the brain and inside
 the muscles, so whatever sets the ant's course, the brain that runs it is
 not occupied. Neither says anything about a represented end.
