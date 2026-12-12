@@ -54,7 +54,7 @@ file is wrong.
   in the pull request it concerns; going right is as worth a note as going
   wrong ([ADR-115](record/decisions.d/ADR-115.md)). When the owner earmarks something for the
   retro, file a note tagged `retro` and `earmarked` quoting the earmark, at
-  once and regardless of the dialectic regime; the next RETRO answers each
+  once and regardless of the handsfree regime; the next RETRO answers each
   earmarked note ([ADR-126](record/decisions.d/ADR-126.md)).
 - `.claude/briefs/`: the briefs delegated workers are given (readers,
   filers, summary writers, checkers), versioned with the runs they were
@@ -116,8 +116,8 @@ the `anthology-candidate` flag last ([ADR-005](record/decisions.d/ADR-005.md)).
     luria new lit --title "..."   # or: note, theory, question, claim, case,
                                   # term, arg, adr, dp, changelog, curation, workbench
 
-**The dialectic regime** ([ADR-127](record/decisions.d/ADR-127.md)). The owner switches it on and off
-("dialectic on", "dialectic off"); it is on until switched off. Its state is
+**The handsfree regime** ([ADR-127](record/decisions.d/ADR-127.md), renamed by [ADR-tmpaez1g](record/decisions.d/ADR-tmpaez1g.md)). The owner switches it on and off
+("handsfree on", "handsfree off"; the old "dialectic on" and "dialectic off" still work); it is on until switched off. Its state is
 the conversation's: a restarted worker or a resumed or summarized
 conversation keeps it, and only a new conversation starts off. While it is on, file the argument the exchange develops
 as you go, without offering first: new entries in the argument schemes

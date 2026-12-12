@@ -594,3 +594,15 @@ wording is the assistant's (Claude, in this session).
 <!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 At the owner's word, [CLAIM-1438](CLAIM-1438.md) reads this claim's last clause as the loop of training on human approval. The evaluator, a rater or a reward model, scores a model whose responses are its evidence. Sycophancy acts on the evaluator's criteria, flattery on its evidence, and reward tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what generalizes up that ladder is specification gaming in general. An application; no change to this claim.
+
+## Note of 2026-12-11: Mississippi's Parole Board and the private prisons' infractions
+
+An instance by analogy, no edge. In Mukherjee's Mississippi study
+([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md)) release is decided by the state Parole Board, whose
+chief evidence of conduct is the infractions that the private prison
+gives; the operator, paid per occupied bed, moves the Board's decisions
+through the evidence they receive, without making any of them. The
+Inspector General's review ([NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md)) shows the converse case of a
+buyer governing contractors largely through what they report, with a
+practice (new arrivals held in segregation units) that the reported
+categories did not flag.

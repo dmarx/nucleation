@@ -50,6 +50,7 @@ summary: >-
   A's (ChatGPT, at A1 and A2 of the exchange "Academic Research on
   Prisons"), with the assistant's (Claude, in this session) where marked.
 ---
+<!-- inactive-ok-file: ARG-tmp4g3ht THEORY-tmpq7q01 THEORY-tmp8j45b — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 # CASE-496: Mississippi's per-diem private prisons and the conduct violations that lengthen stays
 
@@ -138,3 +139,39 @@ in conduct, is the step the reading above needs, and it is not in A's
 text: A names the association and the release rule only. Nor can it
 carry weight for either claim beyond an example: it is one state, one
 contract form, and an effect A reports from a single study.
+
+## Note of 2026-12-11: Mukherjee and the Inspector General, read
+
+Mukherjee (2021) is read in part ([NOTE-tmpv1tjc](../notes.d/NOTE-tmpv1tjc.md), [THEORY-tmpq7q01](../theory.d/THEORY-tmpq7q01.md)), in the
+author's 2019 working-paper version, with the published abstract checked.
+
+- **The figures stand** for the published version: "private prison
+  inmates serve 90 additional days. This is alternatively estimated as
+  4.8 percent of the average sentence. The delayed release erodes half of
+  the cost savings offered by private contracting". The working paper
+  gives a range, 60 to 90 days and 4 to 7 percent. "No clear change" in
+  recidivism stands: no significant effect, with a wide interval.
+- **The last clause stands in part.** The private prison writes the
+  record: infractions are broken down "by whether the infraction was
+  given by a private or public prison", private inmates are cited at 47
+  against 18 percent, and "virtually all reported infractions are recorded
+  as “guilty”". No state review of them is described; the author proposes
+  one. What the paper does not say: who hears a charge inside the private
+  prison, and how an infraction moves a release date. It names the state
+  Parole Board ("five state employees"), which weighs infractions, but its
+  own Table I gives parole as 1 to 2 percent of releases. So the operator
+  writes part of the evidence and the state decides; "records the conduct
+  that decides how many days that is" is right of the record, not of the
+  decision.
+- **The mechanism is open as the paper leaves it.** It names harsher
+  conditions and fuller reporting as rival causes of the infraction gap
+  and does not separate them from the operator's incentive.
+- **A second jurisdiction does not carry the step.** The Inspector
+  General's review ([NOTE-tmpyknzz](../notes.d/NOTE-tmpyknzz.md), [THEORY-tmp8j45b](../theory.d/THEORY-tmp8j45b.md)) finds contractor staff
+  writing and hearing discipline in federal contract prisons, but under
+  fixed-price contracts and with no link to time served; [ARG-tmp4g3ht](../arguments.d/ARG-tmp4g3ht.md)
+  rejects it as extending this case.
+
+No status change is proposed; the statement's last clause would read more
+exactly as "also writes much of the conduct record that the state weighs
+in deciding how many days that is", which is the owner's call.

@@ -34,6 +34,7 @@ summary: >-
   [CLAIM-660](../claims.d/CLAIM-660.md)'s defeater; neither needs a copy from the owner. The plan is
   the assistant's (Claude, in this session).
 ---
+<!-- inactive-ok-file: THEORY-tmpysr2s THEORY-tmpb0ri4 ARG-tmprba0l — Proposed; filed by the lead's run of 2026-12-11 -->
 
 <!-- inactive-ok-file: THEORY-1716 — Proposed; the reading named for its promote_when -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; the claim whose defeater the reading tests -->
@@ -88,3 +89,35 @@ saying what its "physically uninvaded" now rests on.
 - Neither paper speaks to whether the fungus represents goals, so neither
   moves [CLAIM-660](../claims.d/CLAIM-660.md)'s second half. In what sense the fungus sets the ant's
   ends ([QUESTION-455](../questions.d/QUESTION-455.md)) is [LEAD-495](LEAD-495.md)'s question.
+
+## Note of 2026-12-11: both works read
+
+Both read in full on 2026-12-11. Fredericksen et al. (2017), [LIT-3980](../literature.d/LIT-3980.md),
+from the Europe PMC REST full text (PMC5703306): [NOTE-tmpc658k](../notes.d/NOTE-tmpc658k.md),
+[THEORY-tmpysr2s](../theory.d/THEORY-tmpysr2s.md). Andersen et al. (2009), [LIT-4031](../literature.d/LIT-4031.md): the Groningen and
+Copenhagen repository pages answered 403 with a Cloudflare challenge, so
+it was read from the Groningen deposit of the publisher's PDF as served by
+typeset.io ([ADR-074](../decisions.d/ADR-074.md)): [NOTE-tmpuflff](../notes.d/NOTE-tmpuflff.md), [THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md).
+
+Outcomes, against the plan's list:
+
+- **Fredericksen shows only that no fungal cells were found in the
+  brain** (three manipulated ants, confocal), the plan's second outcome.
+  It took no measure of nervous tissue, and it is not independent of the
+  2024 review, which cites it with Hughes et al. (2011) and Mangold et
+  al. (2019), all from one group, for intact tissue. [CASE-244](../cases.d/CASE-244.md)'s wording is
+  narrowed in its dated note; [THEORY-1716](../theory.d/THEORY-1716.md)'s promote_when is unchanged.
+- **Andersen ties the fungus's fitness to the death site**: dead hosts
+  moved to the ground or the canopy lost the fungus its growth and
+  stroma. Support for the first half of [CLAIM-660](../claims.d/CLAIM-660.md), weighed as moderate in
+  [ARG-tmprba0l](../arguments.d/ARG-tmprba0l.md) (small samples, no handling control, the climb itself
+  untested); [THEORY-tmpb0ri4](../theory.d/THEORY-tmpb0ri4.md) `corroborates` the claim.
+- Neither speaks to represented goals; the second half of [CLAIM-660](../claims.d/CLAIM-660.md) and
+  [QUESTION-455](../questions.d/QUESTION-455.md)'s sense of a set end are [LEAD-495](LEAD-495.md)'s.
+
+What remains: an independent study of the manipulated ant's nervous
+tissue, for [THEORY-1716](../theory.d/THEORY-1716.md)'s promote_when, is not among the record's
+registered works; Hughes et al. (2011) and Mangold et al. (2019) are not
+registered either, and would not be independent. Adding [LIT-3980](../literature.d/LIT-3980.md) to
+[CASE-244](../cases.d/CASE-244.md)'s `reported_in` waits on the owner. Status and stage left for
+the owner.
