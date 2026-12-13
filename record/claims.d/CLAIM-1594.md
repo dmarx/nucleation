@@ -116,3 +116,10 @@ accountability he denies for the jurors, for whom after the verdict "it is no
 longer necessary to remember the reasons" (p. 50), though a court keeps that
 record for others. An analogy; no edge. The note is the assistant's (Claude,
 in this session).
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Chaitin's spill cost,
+uses "weighted by its estimated execution frequency" (§5, p. 100),
+prices the first ground, recurring economy; recomputation, where
+possible, is the reconstruction the other grounds are priced against.

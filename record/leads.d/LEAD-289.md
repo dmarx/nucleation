@@ -151,3 +151,10 @@ Background. The prototype traces a fixed tree and changes nothing, so the
 problem Dijkstra et al. solve (LIT-tmpq9pph, NOTE-tmpha6tx), collecting
 while the graph changes, does not arise; it would once a worklist is acted
 on while filing continues (LEAD-315).
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Supports (LIT-tmpq1jm6, NOTE-tmp6egnq). Weiser's "Useless" count (Table
+I, p. 356), statements in no slice of any output, is the list this lead
+would build, and his account of them (stubs, unreported statistics) is
+what it would compare with history.

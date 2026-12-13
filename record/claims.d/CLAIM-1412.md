@@ -153,3 +153,34 @@ concurrent collector correct using that the mutator "leaves garbage
 garbage" (§4, p. 971). A record's filers can revive any entry, so no such
 proof applies to it. Supports the claim's limit, by contrast, with Wilson
 (ARG-tmpy5jte).
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Background (LIT-tmpr8yno, NOTE-tmpa3yrd). Kildall's liveness is relative to
+declared entries and exits and conservative by construction: "A variable
+v is live at a node N if v could possibly be referenced in an expression
+subsequent to node N" (§6, p. 200). The only deletion the paper licenses
+is a node no entry reaches. The self-feeding case is the next note's.
+
+## Note of 2026-12-13: Pfenning and Platzer (2013), read
+
+Supports and narrows (LIT-tmpqzqcl, NOTE-tmp2lth6, THEORY-tmpvprs2, which
+corroborates this claim). Liveness keeps a variable whose value only
+feeds itself: "z is live in the loop (and before it) even though the
+value of z does not influence the final value returned" (L5 §3). Only
+neededness, seeded where "an instruction they are involved in may have an
+effect" (L5 §4) and passed back through needed users, finds it dead. The
+analogy supports this claim's contrast with counting and narrows its
+tracing: reachability from roots over any relation still keeps what a
+root merely uses. Argued in ARG-tmpj40tn.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Supports, with a qualification (LIT-tmpq1jm6, NOTE-tmp6egnq,
+THEORY-tmps0cc6, which corroborates this claim). What may be dropped is
+relative to a declared criterion; slicing deletes nothing from the
+original; the guarantee covers only the declared projection, on halting
+runs. But the dataflow slice can keep a statement that "can have no
+effect" on the criterion (Fig. 3, pp. 354-355): reachability over-keeps
+even for referential liveness, which supports "a candidate for review and
+not for disposal".

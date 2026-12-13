@@ -175,3 +175,12 @@ reclaimed and reused, it's likely to have been paged out". The owner's
 point that retired and idle content "still impacts retrieval cost and
 discoverability" is the record's counterpart: what is kept crowds the
 working set.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Supports the idle and redundant clauses, by analogy (LIT-tmpq1jm6,
+NOTE-tmp6egnq); no relation. Slicing 19 compilers on every output found a
+median of six statements per program in no slice, "usually either
+subroutine stubs which immediately returned or loops which computed
+statistics never written out", and clusters overlapping about half (Table
+I, p. 356).

@@ -231,3 +231,26 @@ Recovery fits the same frame: over a closed theory, contracting by x and
 adding x back restores the theory, since "every ¬x ∨ a survives" (NOTE-874),
 and bases lose this (THEORY-347). Instances, not new evidence; no relation is
 written. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel (LIT-tmpr8yno, NOTE-tmpa3yrd); no relation. Kildall's common
+subexpression pools are partitions into classes "known to have
+equivalent values" (§4, p. 198); the meet intersects classes, so two
+expressions stay merged only if they agree on every path. No minimality
+result is stated.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. A slice is a
+condensation exact for one declared family of observations and no other:
+"there is no way to guarantee that a slice will fail to halt whenever
+the original program fails to halt" (footnote 1, p. 353). Safety relative
+to a declared family, as here. Weiser's merging of slices within 30
+statements (p. 356) is a lossy condensation with no such condition.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Coalescing merges a
+copy's source and target "only if these nodes do not interfere with each
+other" (§2, p. 99): a merge safe because no use tells the two apart.

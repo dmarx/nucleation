@@ -119,3 +119,22 @@ characteristics of unsuccessful routes" (p. 56). Momentary acceptance in the
 course of an argument, against long-term acceptance (p. 61), is a two-level
 availability. He does not separate availability from fidelity. An analogy; no
 edge. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel (LIT-tmpr8yno, NOTE-tmpa3yrd); no relation. A displaced
+register's value stays live and correct in memory: availability changed,
+standing not.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. A slice is a view
+for one purpose; the original program keeps its standing.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Supports (LIT-tmpf5bts, NOTE-tmp7jf4l, THEORY-tmprh1iu, which corroborates
+this claim). A spilled computation is "kept in storage rather than in a
+register" (§2, p. 99), and "Spilling a computation is not the same as
+eliminating its node from the graph" (§5, p. 100): availability governed
+apart from standing, by a rule of its own.

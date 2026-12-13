@@ -112,3 +112,11 @@ expresses, as alternative support is a requirement on a set of grounds that
 no per-entry join expresses. The structures differ (no roots and no edges
 in, against at least one of two kept), and the derivation here is
 untouched.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. "statement-minimal
+slices are not unique" (p. 353): two minimal ways of meeting one
+observation and no least, the shape of this claim. Dataflow slicing
+resolves it by this claim's first horn, keeping every definition that may
+reach.

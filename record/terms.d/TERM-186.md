@@ -123,3 +123,10 @@ the older-first collector is incomplete because "cyclic garbage can
 permanently span multiple macro-nodes" (§6.4). A tiered record needs either
 a periodic review of the whole, or a rule that moves an entry referenced
 from another tier into that tier, as the train algorithm does (§6.3.2).
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Two tiers, register
+and storage, and a third option this term's grades lack: a value that
+"can be redone instead of spilling and reloading" (§5, p. 100),
+regenerated rather than retrieved, priced as cheaper than storing.

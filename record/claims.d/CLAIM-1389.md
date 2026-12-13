@@ -132,3 +132,34 @@ reference counting. The claim's text already asks for monotonicity in the
 source and iteration from the bottom; "unclassified relations defaulting to
 conservative retention" is safe as a per-edge default, not as a starting
 point. No relation written: an analogy.
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Supports the mechanism and qualifies what it computes (LIT-tmpr8yno,
+NOTE-tmpa3yrd, THEORY-tmpyuype, which corroborates this claim). Kildall's
+worklist iteration over a finite semilattice terminates and its result is
+independent of processing order; it equals the path-by-path answer only
+under his "homomorphism property" (§3, p. 196), whose dual here is that
+each relation's requirement rule distributes over the join. With
+monotonicity alone, as this claim's body states, the result is the least
+fixed point. Argued in ARG-tmpxrbrr.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Supports and qualifies (LIT-tmpq1jm6, NOTE-tmp6egnq); a parallel, so no
+relation. Weiser's slices combine by union, S⟨i, A⟩ ∪ S⟨i, B⟩ = S⟨i, A ∪ B⟩
+(p. 354), the distributivity that lets per-use requirements be joined.
+But his propagation is conditional (an operand becomes relevant only if
+what it defines is) and has a second channel, control: a branch is kept
+because it decides whether a kept statement runs (p. 354). The table of
+relations here carries neither; the record's analogue of control would be
+an entry kept because it decides whether another is in force.
+
+## Note of 2026-12-13: Pfenning and Platzer (2013), read
+
+Supports and qualifies (LIT-tmpqzqcl, NOTE-tmp2lth6); a parallel, so no
+relation. Rules saturated "in an arbitrary order" reach one result (L4
+§3). Neededness passes a requirement through a use only when the user is
+itself needed (L5 §4, rule N3): "y and z are needed if x is needed in the
+remaining computation". A `rests_on` from an entry nothing needs would
+then impose nothing, which the per-relation defaults here do not say.

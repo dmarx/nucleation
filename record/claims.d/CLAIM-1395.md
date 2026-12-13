@@ -126,3 +126,9 @@ must shade the target of each edge it redirects, and a counterexample shows
 when collection overlaps mutation: the barrier this claim proposes on every
 new relation is of the same kind, and some such check is unavoidable if
 review runs while filing continues.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. A spilled value must
+still be stored "at each definition point" and reloaded "at each use"
+(§5, p. 100): a demoted item stays wired to everything that uses it.

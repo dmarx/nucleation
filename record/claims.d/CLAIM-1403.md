@@ -166,3 +166,32 @@ often, and that means that space is not reclaimed as quickly", and the cost
 of holding garbage is locality, not space alone. Deferring review trades
 detection work against carrying cost, which here is attention in contexts
 that do not need the entry.
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel (LIT-tmpr8yno, NOTE-tmpa3yrd); no relation. Kildall displaces
+"the register containing the live expression with the largest distance
+to its occurrence" (§6, p. 201): a rule by when an item is next needed,
+not how often, with every reload costing the same, the case of this claim
+with constant recovery cost. The record's paging readings (THEORY-338)
+hold the bound such rules are measured against.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. Weiser weighs
+reusing earlier slicing work "at the expense of remembering the value of
+R for all slices" (p. 355): retention against reconstruction, named but
+not priced.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Supports and narrows (LIT-tmpf5bts, NOTE-tmp7jf4l, THEORY-tmprh1iu, which
+corroborates this claim). Chaitin's demotion cost is frequency-weighted
+recovery work, lowered when a value "can be redone" (§5, p. 100), which
+supports pricing by recovery. But the value spilled is the one whose cost
+"divided by its current degree is as small as possible": a price relative
+to the contention it relieves, not the entry's own sum. It also never
+demotes what "cannot help" and allows "negative cost". Argued in
+ARG-tmpx66c2; THEORY-375's finding that no compared replacement value
+"weighs what a region would cost to fetch again" marks the gap this
+claim's reactivation term fills.

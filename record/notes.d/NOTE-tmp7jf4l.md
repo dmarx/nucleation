@@ -27,7 +27,7 @@ summary: >-
   (QUESTION-552).
 ---
 
-<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 CLAIM-1395 CLAIM-1427 CLAIM-1440 TERM-186 ARG-262 — Proposed; the forgetting line's entries this reading bears on -->
+<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 CLAIM-1395 CLAIM-1427 CLAIM-1440 TERM-186 ARG-262 CLAIM-1389 CLAIM-1412 — Proposed; the forgetting line's entries this reading bears on -->
 
 # NOTE-tmp7jf4l: Chaitin — Register allocation and spilling via graph coloring
 

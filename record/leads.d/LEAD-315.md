@@ -137,3 +137,33 @@ appended to the free list" after shading was split from redirection (p.
 972), is what follows when the check is separated from the change it
 guards. Their correctness criteria, CC1 and CC2, are the form a `gc verify`
 could check.
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Supports the design (LIT-tmpr8yno, NOTE-tmpa3yrd). Analysis kept apart
+from transformation; a worklist that may run in any order and in
+parallel (Corollary 1, p. 197); unreachability from declared entries as
+the one outright candidate (§7, p. 201).
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Supports (LIT-tmpq1jm6, NOTE-tmp6egnq). A backward slice from an entry's
+roots is what `explain` reports; worst-case assumptions for unknown code
+(pp. 355-356) are the conservative default; and slicing 19 small
+compilers "took approximately 36 hours of CPU time" (p. 356), the cost
+this lead counts against itself.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Supports and adds (LIT-tmpf5bts, NOTE-tmp7jf4l). Iterate analysis and
+transformation until stable, rebuilding after each change (§5); a cheap,
+exactly safe pass before any judgement (removing low-degree nodes). Adds:
+a `cool` ranking by recovery cost per conflict relieved, with entries
+whose demotion "cannot help" excluded.
+
+## Note of 2026-12-13: Pfenning and Platzer (2013), read
+
+Supports and adds (LIT-tmpqzqcl, NOTE-tmp2lth6). Analyses "may have to be
+rerun after an optimization transformed the program" (L5 §7), which
+supports collecting against a commit. Adds: a "needed" mode beside
+`trace`, seeded from effects and propagated only through needed users.

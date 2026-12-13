@@ -147,3 +147,38 @@ is caught at best by the next. The paper also gives the form an answer
 should take: a safety criterion (CC2, nothing is removed that does not
 qualify) and a completeness criterion with a bound (CC1, everything that
 qualifies is removed within two passes).
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Background (LIT-tmpr8yno, NOTE-tmpa3yrd, THEORY-tmpyuype). Kildall gives
+the form a rule "the record can apply and check" could take: a local rule
+per kind of node and a mechanical closure, proved to terminate and to
+reach the same result in any processing order when the local rule
+distributes over the meet (Theorems 1-2, Corollary 1). The one deletion it
+licenses outright is a node no entry reaches (§7, p. 201). It answers none
+of the four sub-questions itself.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Bounds the rule this question asks for (LIT-tmpq1jm6, NOTE-tmp6egnq,
+THEORY-tmps0cc6). Weiser defines what may be deleted relative to a
+declared observation, and proves that "There does not exist an algorithm
+to find statement-minimal slices for arbitrary programs", and that such
+slices "are not unique" (p. 353); dataflow gives slices "with possibly too
+many statements". If the record's rule is computed over its relations, as
+LEAD-315 proposes, the analogy says it can be sound but not minimal: it
+will keep more than it must, and there may be no single least set to
+keep. His Table I (p. 356) also measures this question's "idle" kind in
+programs: a median of six statements per program in no output slice,
+"usually either subroutine stubs which immediately returned or loops
+which computed statistics never written out". The wording is the
+assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+The closest literal case of "what to cool" (LIT-tmpf5bts, NOTE-tmp7jf4l,
+THEORY-tmprh1iu): a value moved from registers to storage stays in force,
+"kept in storage rather than in a register" (§2, p. 99), and is reloaded
+at every use; the choice is mechanical, from the conflict graph and a
+cost table, and repeated after the graph is rebuilt. For sub-question 4,
+an instance of availability governed apart from standing.

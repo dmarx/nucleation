@@ -127,3 +127,13 @@ shows it does not. He changes which revisions are owed instead, on the
 ground that the record costs memory. No minimality result, and the setting is
 one mind, not a record. THEORY-tmpmbuf0 carries `bears_on` here. The note is
 the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Bears on it, by analogy (LIT-tmpq1jm6, NOTE-tmp6egnq, THEORY-tmps0cc6).
+Weiser's slice is the least program kept for a declared family of
+observations, and for programs that least is uncomputable and not unique
+(p. 353). If a record's revisions are as expressive as programs, the
+least retained state for a family of revisions may likewise have no
+computable or unique form; the record's revisions may be a narrower class
+where it does.

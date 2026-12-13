@@ -27,7 +27,7 @@ summary: >-
 status_note: 'Proposed: the mapping holds, but the stronger reading (equality with the chain-wise requirement) needs distributive rules, which CLAIM-1389 does not state.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim concluded -->
+<!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 — Proposed; the claim concluded and the claim on alternative support -->
 
 # ARG-tmpxrbrr: Kildall's dataflow theorems, applied to retention requirements, show that their join over uses reaches one fixed point in any order, and equals what each chain of uses requires only when every relation's rule distributes over the join
 

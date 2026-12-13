@@ -29,7 +29,7 @@ summary: >-
 status_note: 'Proposed: an analogy, and it narrows the claim it supports.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim concluded -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 — Proposed; the claim concluded and the claim on per-relation requirements -->
 
 # ARG-tmpj40tn: Pfenning and Platzer's neededness, by analogy, shows that which entries are live is relative to roots, provided the roots are what has effects and a use counts only when its user is needed
 
