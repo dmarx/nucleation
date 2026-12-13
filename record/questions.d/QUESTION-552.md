@@ -348,7 +348,7 @@ puts the choice to the owner.
 ## Note of 2026-12-13: the test-versus-timing claim filed
 
 At the owner's request, the step-12 offer in the closing note above is
-filed as CLAIM-tmp1emmw, which `bears_on` this question. In collectors and
+filed as [CLAIM-tmp1emmw](../claims.d/CLAIM-tmp1emmw.md), which `bears_on` this question. In collectors and
 compiler analyses, a criterion fixes what may go and the policy sets only
 when. A record lacks the criterion, so its review policy decides what goes.
 This bears on the first and fourth items: what to cool depends on declared
