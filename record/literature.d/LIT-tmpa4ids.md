@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmp4rk7n): chapters 1-30, from the author''s site and, for seven chapters whose pages served a bot check, the author''s own Markdown sources at github.com/munificent/craftinginterpreters. Appendix II and the figures were not read.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)): chapters 1-30, from the author''s site and, for seven chapters whose pages served a bot check, the author''s own Markdown sources at github.com/munificent/craftinginterpreters. Appendix II and the figures were not read.'
 title: 'Crafting Interpreters'
 version: 2
 history:
@@ -46,8 +46,8 @@ summary: >-
   Its running lesson is which work a pipeline settles ahead of time, what
   each stage keeps and discards, and what guards make a shortcut safe. The
   record reads it as the literal case behind its metaphor of compiling
-  (QUESTION-572) and behind its borrowing of garbage collection for
-  forgetting (CLAIM-1412).
+  ([QUESTION-572](../questions.d/QUESTION-572.md)) and behind its borrowing of garbage collection for
+  forgetting ([CLAIM-1412](../claims.d/CLAIM-1412.md)).
 ---
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1740 CLAIM-1832 THEORY-tmpnar6x — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
 
@@ -56,13 +56,13 @@ summary: >-
 Nystrom, R. (2021). *Crafting Interpreters*. Genever Benning. Online at
 craftinginterpreters.com.
 
-Read in full: NOTE-tmp4rk7n. The record's account of it: THEORY-tmpnar6x.
+Read in full: [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md). The record's account of it: [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md).
 
 ## Standing in the record
 
 Filed at the owner's request, 2026-12-13. A craft text, deliberately
 "lighter on theory than others", far from most of the record's argument.
 It is the literal original of two of the record's borrowings: "compiled"
-procedures and dispositions (QUESTION-572, CLAIM-1832, CLAIM-1740, DP-3)
-and garbage collection as a model of forgetting (CLAIM-1412,
-CLAIM-1389). It also gives a working instance of stored work (CLAIM-761).
+procedures and dispositions ([QUESTION-572](../questions.d/QUESTION-572.md), [CLAIM-1832](../claims.d/CLAIM-1832.md), [CLAIM-1740](../claims.d/CLAIM-1740.md), [DP-3](../../docs/design-principles.md#dp-3))
+and garbage collection as a model of forgetting ([CLAIM-1412](../claims.d/CLAIM-1412.md),
+[CLAIM-1389](../claims.d/CLAIM-1389.md)). It also gives a working instance of stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).

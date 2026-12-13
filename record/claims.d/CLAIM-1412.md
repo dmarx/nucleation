@@ -106,7 +106,7 @@ hypothesis on how long entries stay live.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Chapter 26 of Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) is the
+Chapter 26 of Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is the
 original of this claim's borrowing: memory is in use "if it could possibly
 be read in the future", approximated conservatively by tracing from roots.
 It adds a point the claim lacks and that strengthens its "review
@@ -117,5 +117,5 @@ cannot see ("the C stack is hidden to it"), and its bugs are absences,
 and the open upvalues. For a record, work kept alive by references outside its graph,
 such as a manuscript in progress or the owner's intent, is the hidden
 root. The book's remedy, collecting on every allocation to expose such
-bugs, has a counterpart in firing a guard (DP-4). A qualification by
+bugs, has a counterpart in firing a guard ([DP-4](../../docs/design-principles.md#dp-4)). A qualification by
 analogy.

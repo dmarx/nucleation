@@ -30,9 +30,9 @@ The other tensions A lists map to held entries. Prediction against discovery is 
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Nystrom's *Crafting Interpreters* (LIT-tmpa4ids, NOTE-tmp4rk7n) is the
+Nystrom's *Crafting Interpreters* ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is the
 literal case the question's metaphor borrows, and it bears on both halves.
-It is evidence on the question, so THEORY-tmpnar6x `bears_on` it.
+It is evidence on the question, so [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md) `bears_on` it.
 
 What compiling keeps and discards. A compiled chunk keeps behaviour and
 what the runtime needs: code, constants, late-bound names (globals keep
@@ -57,6 +57,6 @@ the compiler"); source and compiler stay the authority and the product is
 disposable. The loss the question asks about happens when the product
 outlives or replaces its producer: a bootstrapped compiler, once "you can
 discard the original one compiled from the other compiler", or Thompson's
-binary-only Trojan (LIT-2332). So the metaphor fits the question only for
+binary-only Trojan ([LIT-2332](../literature.d/LIT-2332.md)). So the metaphor fits the question only for
 products kept without their sources, which narrows what "compiled" should
 mean here. This is a reading, not an answer.

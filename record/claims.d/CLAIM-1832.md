@@ -61,7 +61,7 @@ without the intelligence that produced it. It rests on stored work
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) gives the literal
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) gives the literal
 counterpart of "compiled guidance" that serves without its model: a chunk
 of bytecode runs without the syntax tree or the resolver that shaped it.
 The book also shows what an organization keeps so that it stays

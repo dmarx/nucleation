@@ -100,7 +100,7 @@ this session); the quotations are A's. No status change.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) reports how
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) reports how
 programming languages treat their grammars: syntax "Once added, you can
 never take it away, so languages tend to sweeten with time" (ch. 9 Design
 Note); jlox keeps `print` so that earlier examples still run; languages

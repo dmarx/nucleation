@@ -32,10 +32,10 @@ bears_on:
 corroborates:
 - CLAIM-761
 summary: >-
-  Nystrom's Crafting Interpreters (NOTE-tmp4rk7n), as an account of what
+  Nystrom's Crafting Interpreters ([NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)), as an account of what
   an implementation fixes early and how it keeps that safe. It is the
-  literal case behind the record's metaphor of compiling (QUESTION-572),
-  and an instance of stored work (CLAIM-761).
+  literal case behind the record's metaphor of compiling ([QUESTION-572](../questions.d/QUESTION-572.md)),
+  and an instance of stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).
 ---
 
 # THEORY-tmpnar6x: An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard
@@ -45,7 +45,7 @@ summary: >-
 Each phase of an implementation transforms the program into a
 representation "where the semantics ... become more apparent", and drops
 what later phases do not need: whitespace, comments, unneeded productions,
-block structure, local names (NOTE-tmp4rk7n). Whatever "doesn’t rely on
+block structure, local names ([NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)). Whatever "doesn’t rely on
 state that’s only available at runtime" can be settled once: jlox's
 resolver computes how many environments separate a use from its
 declaration; clox's compiler assigns stack slots, decides whether a
@@ -69,9 +69,9 @@ benchmarks on one machine.
 
 ## What it bears on
 
-QUESTION-572: what literal compiling keeps and discards, and that the
+[QUESTION-572](../questions.d/QUESTION-572.md): what literal compiling keeps and discards, and that the
 producer, source and compiler, is normally kept and re-run, so the product
-is disposable. CLAIM-761: settling once what would be recomputed on every
+is disposable. [CLAIM-761](../claims.d/CLAIM-761.md): settling once what would be recomputed on every
 use is stored work, with the costs the claim's guards name (the coupling
 between resolver and interpreter, the restriction that keeps copy-down
 valid).

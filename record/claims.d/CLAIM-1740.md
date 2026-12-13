@@ -56,7 +56,7 @@ constraint. Not every judgment admits mechanical implementation.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) splits the work in
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) splits the work in
 the same place. Its resolver pass "can" settle what "doesn’t rely on state
 that’s only available at runtime" (a `return` outside a function, a
 `super` without a superclass); what depends on runtime values is checked

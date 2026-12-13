@@ -127,7 +127,7 @@ assistant's (Claude, in this session); adopting it is the owner's call.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) has a literal
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) has a literal
 compiled settlement that governs only while its assumption holds:
 copy-down inheritance copies a superclass's methods into the subclass at
 declaration and "works in Lox because Lox classes are closed"; monkey

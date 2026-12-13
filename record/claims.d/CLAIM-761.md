@@ -351,8 +351,8 @@ this session), reporting A's (ChatGPT's) text.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) is a working
-instance, so THEORY-tmpnar6x `corroborates` this claim. jlox's resolver
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is a working
+instance, so [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md) `corroborates` this claim. jlox's resolver
 computes each local's scope distance once instead of re-resolving it on
 every evaluation; clox assigns slots at compile time ("One of the biggest
 hammers in the optimizer's toolbox is pulling work forward into the

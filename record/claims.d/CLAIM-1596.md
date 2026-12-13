@@ -118,7 +118,7 @@ change and [LEAD-085](../leads.d/LEAD-085.md).
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) qualifies this claim
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) qualifies this claim
 from its Design Note "Considering Goto Harmful" (ch. 23). Structured
 control flow moved from argument into the grammar of most languages, and
 the author's complaint is the cost: the rule is now held without the

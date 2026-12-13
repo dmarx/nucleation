@@ -26,7 +26,7 @@ summary: >-
   recursive-descent parser, resolver pass, environments), and clox, a
   single-pass Pratt-parsing compiler to stack bytecode run by a C virtual
   machine (upvalues, open-addressing hash table, string interning,
-  mark-sweep collector, NaN boxing). Read for QUESTION-572 and the record's
+  mark-sweep collector, NaN boxing). Read for [QUESTION-572](../questions.d/QUESTION-572.md) and the record's
   borrowings of "compiling" and of garbage collection.
 ---
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1389 CLAIM-1412 CLAIM-1740 CLAIM-1832 THEORY-1560 THEORY-tmpnar6x — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
@@ -167,7 +167,7 @@ inheritance; bootstrapping, self-hosting.
 
 ## Bearing on the record
 
-- **QUESTION-572** (when a compiled procedure keeps earlier work without the
+- **[QUESTION-572](../questions.d/QUESTION-572.md)** (when a compiled procedure keeps earlier work without the
   intelligence that produced it): the book is the literal case. Compiling
   keeps behaviour and the data the runtime needs, a thin provenance kept
   only for failure (line numbers, function names), and late-bound names; it
@@ -178,32 +178,32 @@ inheritance; bootstrapping, self-hosting.
   compiler"): the producer is kept and authoritative, and the product is
   disposable. The loss the question asks about occurs when the product
   outlives or replaces its producer, the bootstrapped or binary-only case
-  of LIT-2332, not in compiling as such. A dated note on the question says
+  of [LIT-2332](../literature.d/LIT-2332.md), not in compiling as such. A dated note on the question says
   so.
-- **CLAIM-1832, CLAIM-1740, CLAIM-1341, CLAIM-1596**: parallels, not
+- **[CLAIM-1832](../claims.d/CLAIM-1832.md), [CLAIM-1740](../claims.d/CLAIM-1740.md), [CLAIM-1341](../claims.d/CLAIM-1341.md), [CLAIM-1596](../claims.d/CLAIM-1596.md)**: parallels, not
   evidence. The record's "compiled" guidance and heuristics have a literal
   counterpart here, and the book adds two things the claims leave
   implicit: a compiled shortcut stays safe only by a guard or by a rule
   that keeps its assumption true; and a debug side table is the deliberate
   provenance a compiled form keeps so its failures can be traced. Dated
   notes on each.
-- **CLAIM-761** (stored work): the resolver's hop count, copy-down
+- **[CLAIM-761](../claims.d/CLAIM-761.md)** (stored work): the resolver's hop count, copy-down
   inheritance and the superinstruction are literal stored work, each with
   the conditions the claim's guards name. Independent evidence by instance
-  (`corroborates`, from THEORY-tmpnar6x).
-- **CLAIM-1412, CLAIM-1389, CLAIM-1361** (the record's forgetting line,
+  (`corroborates`, from [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md)).
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md), [CLAIM-1389](../claims.d/CLAIM-1389.md), [CLAIM-1361](../claims.d/CLAIM-1361.md)** (the record's forgetting line,
   which borrows from garbage collection): chapter 26 is the original. It
-  qualifies CLAIM-1412: a collector's worst failures come from roots it
+  qualifies [CLAIM-1412](../claims.d/CLAIM-1412.md): a collector's worst failures come from roots it
   cannot see. Dated notes.
-- **QUESTION-567** (what removal must leave behind): the tombstone is the
+- **[QUESTION-567](../questions.d/QUESTION-567.md)** (what removal must leave behind): the tombstone is the
   data-structure answer, a removal that leaves a marker so chains through
   it still resolve. Parallel; dated note.
-- **QUESTION-564** (grammar migration): syntax once added is never taken
+- **[QUESTION-564](../questions.d/QUESTION-564.md)** (grammar migration): syntax once added is never taken
   away, and languages migrate by new languages. Parallel; dated note.
-- **LIT-2332, THEORY-1560**: background. The book defines bootstrapping and
+- **[LIT-2332](../literature.d/LIT-2332.md), [THEORY-1560](../theory.d/THEORY-1560.md)**: background. The book defines bootstrapping and
   lets clox's VM trust its compiler unchecked, the trust Thompson's attack
   exploits; it says nothing on trusting binaries. A dated note on
-  THEORY-1560.
+  [THEORY-1560](../theory.d/THEORY-1560.md).
 
 ## Limitations
 

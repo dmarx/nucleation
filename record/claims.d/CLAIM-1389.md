@@ -107,7 +107,7 @@ no join computes it.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n, §26.5.1) shows what a
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md), §26.5.1) shows what a
 weak relation costs in a collector: the string table holds strings by a
 reference that "should not be considered a root", and the dangling entries
 must then be cleared at a set moment, between marking and sweeping. A
