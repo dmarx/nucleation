@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'A unified approach to global program optimization'
 version: 1
 history:
@@ -22,9 +22,9 @@ keywords:
 - 'program optimization'
 implementations: []
 summary: >-
-  Kildall (POPL 1973): global dataflow analysis as a fixed point over a lattice, the frame in which liveness analysis and dead-code elimination are stated. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Kildall (POPL 1973): global dataflow analysis as a fixed point over a lattice, the frame in which liveness analysis and dead-code elimination are stated. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpr8yno: A unified approach to global program optimization
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'On-the-fly garbage collection: an exercise in cooperation'
 version: 1
 history:
@@ -21,9 +21,9 @@ keywords:
 - 'tricolor invariant'
 implementations: []
 summary: >-
-  Dijkstra, Lamport, Martin, Scholten and Steffens (CACM 1978): a collector that runs alongside the program that mutates the heap, kept correct by the tricolor invariant. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Dijkstra, Lamport, Martin, Scholten and Steffens (CACM 1978): a collector that runs alongside the program that mutates the heap, kept correct by the tricolor invariant. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpq9pph: On-the-fly garbage collection: an exercise in cooperation
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Generation Scavenging: A non-disruptive high performance storage reclamation algorithm'
 version: 1
 history:
@@ -20,9 +20,9 @@ keywords:
 - 'scavenging'
 implementations: []
 summary: >-
-  Ungar (1984): generation scavenging, collecting young objects often and old ones rarely because most objects die young. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Ungar (1984): generation scavenging, collecting young objects often and old ones rarely because most objects die young. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpoxvxq: Generation Scavenging: A non-disruptive high performance storage reclamation algorithm
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).
