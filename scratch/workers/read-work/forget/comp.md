@@ -673,3 +673,254 @@ promote_when: "A reading of a later survey of program slicing confirms
 Weiser's definition of a slice by preserved projection, the
 undecidability and non-uniqueness of statement-minimal slices, and the
 dataflow method's conservative over-inclusion."
+
+---
+
+## Work 3: Chaitin, "Register allocation & spilling via graph coloring" (LIT-tmpf5bts)
+
+### Provenance
+
+- Read: the Michigan EECS 583 course copy above, 8 pp., printed pages
+  98-105, with the ACM permission notice ("Permission to copy without fee
+  all or part of this material is granted provided that the copies are not
+  made or distributed for direct commercial advantage ...") and "© 1982
+  ACM 0-89791-074-5/82/006/0098". Born-digital-looking scan with a clean
+  text layer. Read whole: sections 1-6, the SETL appendix and the PL/I IL
+  appendix (skimmed for structure).
+- Metadata from the copy: author "G. J. Chaitin, IBM Research, P.O. Box
+  218, Yorktown Heights, NY"; the venue is not printed on the pages; the
+  ACM code's "/82/006/" agrees with June 1982. The LIT's
+  `published: 1982-06-01` stands; pages 98-105 can be added. The copy does
+  not say whether this is the Chaitin of algorithmic randomness whom
+  NOTE-190 and LIT-220 cite ("Chaitin (1975)"); the filer should not link
+  the two on this text alone.
+
+### Summary
+
+A progress report on the register allocator of the IBM 801 project's PL/I
+compiler (32 registers). Liveness from global dataflow gives the
+interference graph: two symbolic registers interfere "if one of them is
+live at a definition point of the other"; a 32-coloring is a register
+assignment. Copies are removed by coalescing non-interfering source and
+target ("subsumption"). Coloring proceeds by repeatedly removing any node
+of degree below 32, which cannot block coloring, then restoring nodes in
+reverse order and choosing colors. When every remaining node has degree 32
+or more, the allocator chooses a node to spill (keep in storage, with
+stores at definitions and reloads at uses), removes it, and continues; the
+node chosen minimizes spill cost divided by current degree, where cost is
+execution-frequency-weighted definitions and uses, reduced for values that
+can be recomputed and for copies spilling removes. Spill code is then
+inserted, the graph rebuilt and the process repeated until coloring
+succeeds. A SETL program in the appendix gives the algorithm.
+
+### Contribution
+
+Spilling (what to demote from fast to slow storage) decided by the same
+graph and simplification pass that decides assignment, with a price per
+item that combines the cost of demoting it with how much demoting it
+relieves the constraint.
+
+### Key results
+
+- **Interference from liveness** (§2, p. 99): "We must know which symbolic
+  registers are live at each point in the IL program"; two registers
+  "conflict or interfere, if they are ever live simultaneously, more
+  precisely, if one of them is live at a definition point of the other.
+  Thus a 32-coloring of the interference graph corresponds to a
+  permissible register allocation".
+- **Safe simplification** (§2, p. 99): "G is 32-colorable if and only if
+  the reduced graph G' from which N and all its edges have been omitted is
+  32-colorable. So our algorithm reduces the interference graph by
+  throwing away all nodes of degree less than 32. This often cascades
+  until the entire graph is thrown away". It runs in time "linear in the
+  size of the graph; a full NP-complete algorithm for obtaining
+  32-colorings is of course out of the question."
+- **Spill when blocked** (§2, p. 99): "If the algorithm is blocked because
+  all nodes are of high degree, it will pick a node to delete from the
+  graph in order to unblock things. Deleting this node will hopefully
+  produce a cascade"; "Deleting the node from the graph corresponds to
+  making the decision that the computation which it represents will be
+  spilled, that is, kept in storage rather than in a register."
+- **Demotion is not deletion** (§5, p. 100): "Spilling a computation is not
+  the same as eliminating its node from the graph, for it is still
+  necessary to reload it at each use and to store it away at each
+  definition point." The graph tracks the program only "in an approximate
+  manner", so spill code is inserted, the graph rebuilt, and the process
+  iterated: "Convergence is usually quite rapid ... all successive graphs
+  are substantially smaller."
+- **The choice of what to spill** (§5, p. 100): "Obviously one wishes to
+  insert as little spill code as possible. More precisely, we attempt to
+  increase the execution time of the object program as little as
+  possible." When blocked, "it decides to spill that node, among those
+  remaining, for which the cost of spilling it divided by its current
+  degree is as small as possible."
+- **The cost** (§5, p. 100): "the increase in execution time if it is
+  spilled, which is approximately equal to the number of definition points
+  plus the number of uses of that computation, where each definition and
+  use is weighted by its estimated execution frequency"; frequency assumes
+  "each instruction in a loop is executed ten more times". "The cost
+  estimates also take into account the fact that some computations can be
+  redone instead of spilling and reloading them, and that if the source or
+  target of a register copy operation is spilled then the copy operation
+  is no longer necessary. In fact spilling a computation that can be
+  recomputed and which is used as the source of a register copy operation
+  can have negative cost!"
+- **Spilling that cannot help is forbidden** (§5, p. 100-101): "if a
+  computation is local to a basic block, and if nothing goes dead between
+  its definition and its last use, then spilling the computation cannot
+  help to make the program colorable. We therefore set the cost of
+  spilling this node to infinity. This also keeps our algorithm from
+  spilling computations that have already been spilled."
+- **Coalescing** (§2, §4, p. 99-100): copy source and target are merged
+  "only if these nodes do not interfere with each other"; coalescing and
+  rebuilding repeat "until no more desirable coalesces are found ... In
+  practice two or three iterations will do."
+- **Outcome** (§6, p. 101): "thousands of programs have been run through
+  the compiler, and it is regularly bootstrapped through itself"; register
+  allocation with spilling "now takes an amount of compile time comparable
+  with the more traditional optimization algorithms"; but "a fair amount of
+  virtual storage is needed to hold the program IL and interference graph".
+- **Text and appendix differ** (reader's observation): the SETL
+  `decide_spills` (p. 103) picks a node with `cost(x) = min/{cost(y)}`,
+  plain minimum cost, not cost divided by degree as §5 states, and the
+  SETL `estimate_spill_costs` sums frequencies only, with no recompute or
+  copy adjustment. The appendix "outlines ... the main ideas"; the
+  ratio is the paper's stated rule.
+
+### Assumptions
+
+A fixed number of uniform registers (32); one-cycle instructions; loop
+weighting by a factor of ten as a frequency estimate; a spilled value is
+stored at every definition and reloaded at every use; the graph after
+spilling is approximated, not exact ("one node corresponding to a globally
+live computation would have to be replaced by several new nodes ... However
+it is too expensive to proceed in this more exact manner"); liveness as
+computed by standard dataflow.
+
+### Concepts
+
+Symbolic register; live, goes dead; register interference (conflict)
+graph; coloring; degree; simplification (removing nodes of degree < k);
+blocked graph; spill, reload, spill code; spill cost; cost/degree
+heuristic; recomputation (rematerialization, not named so); coalescing
+(subsumption, variable propagation).
+
+### Verdict on the LIT's registered summary
+
+"register allocation by coloring the interference graph of live ranges,
+and the choice of what to spill to memory when registers run short":
+right. Two refinements: the paper's nodes are symbolic registers
+("computations"), not "live ranges" by that name; and the paper's
+distinctive claim is that the spill choice is made inside the coloring
+pass, by least cost per unit of relief (cost/degree). Suggested summary:
+"Chaitin (SIGPLAN Symposium on Compiler Construction 1982): register
+allocation by coloring the graph of symbolic registers that are live at
+once; nodes of degree below the register count are removed safely, and
+when none remain the allocator spills to storage the node whose
+frequency-weighted reload cost, divided by its degree, is least, then
+rebuilds the graph and repeats."
+
+### Bearing on the entries
+
+- **QUESTION-552**: **supplies** the closest literal case of "what to cool"
+  under a capacity limit: an item stays in force (its value is still
+  computed and used) while being moved to slower storage, with an explicit
+  rule for which. Its sub-question 4 (governance of availability) has an
+  instance: the decision is made mechanically from the graph and costs,
+  and repeated after rebuilding.
+- **CLAIM-1403** (tier by noise and recovery; reconstruction over
+  frequency): **supports** and **qualifies**. Support: the demotion cost is
+  the expected recovery work (reloads weighted by execution frequency),
+  reduced when the item "can be redone instead", which is CLAIM-1403's
+  reactivation term with reconstruction priced in; and its transition term
+  appears as the stores and reloads spill code adds. Qualification, the
+  main finding for this claim: Chaitin's rule divides cost by **degree**,
+  the number of items the candidate conflicts with, so the item to demote
+  is the one whose demotion relieves the most contention per unit of
+  recovery cost. CLAIM-1403's J_e(k) prices each entry alone; Chaitin's
+  criterion is relational, which is CLAIM-1403's own "externality" point
+  (ΔC(e | S)) and ARG-262's narrowing (choose the hot set, not each entry's
+  tier), made operational by a greedy rule. Chaitin's cost is
+  frequency-weighted, so it does not separate rare-and-costly from
+  frequent-and-cheap as CLAIM-1403 wants; the "infinity" rule (never
+  demote what cannot help) and negative-cost cases are both absent from
+  CLAIM-1403's sum.
+- **CLAIM-1365** (standing, availability, fidelity separate): **supports**
+  from the source. Spilling changes where a live value is kept, not
+  whether it is computed or correct: "kept in storage rather than in a
+  register". Availability is governed separately from standing, as the
+  claim says; and the paper says demotion "is not the same as eliminating
+  its node", the claim's cooling-is-not-retiring.
+- **TERM-186** (availability tiers): **parallels**, two tiers (register,
+  storage), with a third option the term lacks: recompute instead of
+  store (the value is regenerated, not retrieved), which is closest to
+  "purged with reconstruction" and which Chaitin prices as cheaper than
+  storing when available.
+- **CLAIM-1440** (retention costs retrieval): **parallels**. The cost of
+  keeping too much in the fast tier is not storage but conflict: more
+  simultaneously live items than slots forces spill code. The analogue is
+  contention for a reader's attention, not bytes. Weak.
+- **CLAIM-1389** (requirements join over uses): **background**. Liveness,
+  the input, is the join over uses; the allocator itself does not join
+  requirements. The "infinite cost" rule is a pin.
+- **CLAIM-1412** (liveness relative to roots): **background**. Chaitin uses
+  liveness to decide what conflicts, not what may go; dead values are never
+  at issue.
+- **CLAIM-1427** (correction-safe condensation): **parallels**. Coalescing
+  merges two registers into one only if they "do not interfere", i.e. are
+  never live at once with different values; the merge is safe exactly
+  because no use can tell them apart, CLAIM-1427's condition in a small
+  instance. The paper states no minimality.
+- **LEAD-315**: **supports** two design choices and adds one. Iterate
+  analysis and transformation until stable, rebuilding the graph after each
+  change (collect against a commit; rerun after cooling); and a
+  cheap, safe first pass (remove the easy nodes) before any judgment call.
+  Adds: a `cool` candidate list ranked by recovery cost per unit of
+  relief, with "cannot help" entries excluded.
+- **Crafting Interpreters (NOTE-tmp4rk7n)**: **parallels** Nystrom's
+  "Upvalues" (a captured local moved from stack to heap when its scope ends,
+  one indirection added): a value demoted to slower storage while still
+  live. Nystrom's design note prefers a stack VM over registers for ease;
+  Chaitin is the cost on the other side.
+
+### Contribution to a theory of productive forgetting
+
+- **Criterion** for demotion (not deletion): when the fast tier is
+  over-subscribed, demote the item with least (recovery cost) / (number of
+  items it conflicts with); never demote an item whose demotion cannot
+  relieve the constraint; demote for free what can be recomputed.
+- **Cost counted**: added execution time of stores and reloads, weighted by
+  estimated frequency; recomputation as an alternative cost.
+- **Guarantee**: correctness is unaffected (a spilled value is reloaded at
+  every use); only speed is traded. Removing low-degree nodes is exactly
+  safe (if and only if); the spill choice is a heuristic with no optimality
+  claim.
+- **Failure guarded against**: two live values in one slot (clobbering);
+  and secondarily, spilling that costs reloads without relieving pressure.
+
+### Limitations
+
+- A progress report; no measurements are given beyond "thousands of
+  programs" and the compile time being "comparable"; no comparison of
+  heuristics.
+- The cost/degree rule is stated without argument or alternatives.
+- The graph after spilling is approximated; the process must iterate,
+  without a stated bound.
+- The appendix's algorithm does not implement the text's ratio rule.
+- Frequency estimates are static (loop depth times ten).
+
+### Candidate THEORY
+
+Sentence: "Chaitin allocates registers by coloring the graph of
+computations that are live at once, removing safely any node with fewer
+neighbours than registers and, when none remains, spilling to storage the
+computation whose frequency-weighted cost of storing and reloading,
+divided by its number of conflicts, is least, at no cost when it can be
+recomputed and never when spilling it could not relieve the conflict, so
+that what is demoted is chosen by recovery cost per unit of contention
+relieved while every value stays correct."
+
+promote_when: "A later treatment of graph-coloring register allocation (a
+textbook chapter or survey) confirms Chaitin's simplification by
+low-degree removal and his spill choice by least cost divided by degree,
+with spill cost as frequency-weighted definitions and uses."
