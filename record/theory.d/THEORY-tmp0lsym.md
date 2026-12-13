@@ -34,13 +34,13 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Wilson's survey (IWMM 1992, NOTE-tmp4uqhb), as an account of a
+  Wilson's survey (IWMM 1992, [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md)), as an account of a
   collector's guarantee and of what collecting costs. Interpretive: a
   survey's synthesis, its figures cited from other studies. Read for
-  LEAD-tmp7hpp8: its premise that garbage cannot be reached again is what
-  fails in a record (CLAIM-1412, ARG-tmpy5jte), and its account of which
-  pointers generational collectors remember qualifies CLAIM-1395's
-  borrowing (ARG-tmpnjs8j).
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md): its premise that garbage cannot be reached again is what
+  fails in a record ([CLAIM-1412](../claims.d/CLAIM-1412.md), [ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)), and its account of which
+  pointers generational collectors remember qualifies [CLAIM-1395](../claims.d/CLAIM-1395.md)'s
+  borrowing ([ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md)).
 ---
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 — Proposed; the claims the reading bears on -->
 
@@ -48,7 +48,7 @@ summary: >-
 
 ## Source
 
-Wilson (1992), LIT-tmpel7o9, read in NOTE-tmp4uqhb.
+Wilson (1992), [LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), read in [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md).
 
 ## The account
 

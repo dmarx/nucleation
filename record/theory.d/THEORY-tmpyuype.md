@@ -36,10 +36,10 @@ bears_on:
 corroborates:
 - CLAIM-1389
 summary: >-
-  Kildall (POPL 1973; NOTE-tmpa3yrd): the dataflow frame, local rule plus
+  Kildall (POPL 1973; [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)): the dataflow frame, local rule plus
   global closure, with termination, correctness against all paths and
   order independence proved. Read for the forgetting line: the closure
-  CLAIM-1389 proposes, exact only under distributivity (ARG-tmpxrbrr),
+  [CLAIM-1389](../claims.d/CLAIM-1389.md) proposes, exact only under distributivity ([ARG-tmpxrbrr](../arguments.d/ARG-tmpxrbrr.md)),
   and liveness as what licenses discarding a value.
 ---
 
@@ -49,7 +49,7 @@ summary: >-
 
 ## The account
 
-Kildall (LIT-tmpr8yno). The facts that may be assumed at a point are
+Kildall ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md)). The facts that may be assumed at a point are
 those that hold "no matter which flow of control occurs" (§2): the meet
 over every path from the entry. Paths are unbounded, so Algorithm A keeps
 an approximate pool per node and reprocesses a node only when its pool
@@ -63,10 +63,10 @@ node N. The variable v is dead otherwise" (§6, p. 200).
 ## Evidence
 
 Proofs in the paper (Theorems 1-2, Appendix B) and worked tables (Tables
-I-III, Appendix A). Read in NOTE-tmpa3yrd.
+I-III, Appendix A). Read in [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md).
 
 ## What it bears on
 
-QUESTION-552: the form a checkable rule could take, a local rule with a
-mechanical closure. CLAIM-1389: corroborates the propagation to a fixed
-point, and qualifies what it computes (ARG-tmpxrbrr).
+[QUESTION-552](../questions.d/QUESTION-552.md): the form a checkable rule could take, a local rule with a
+mechanical closure. [CLAIM-1389](../claims.d/CLAIM-1389.md): corroborates the propagation to a fixed
+point, and qualifies what it computes ([ARG-tmpxrbrr](../arguments.d/ARG-tmpxrbrr.md)).

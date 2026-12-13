@@ -168,8 +168,8 @@ A15 §III (exchange l.4869-4913) cites this claim, faithfully, as establishing "
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). A parallel. Karen's case (pp. 33-35) is this claim's
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel. Karen's case (pp. 33-35) is this claim's
 structure: the same current beliefs, with and without the remembered test
 report behind them, call for different revisions under the foundations
 theory. A second instance is the order of inference (pp. 59-60): the minimal

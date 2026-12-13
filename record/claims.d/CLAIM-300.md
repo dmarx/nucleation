@@ -94,8 +94,8 @@ line concludes ([ADR-040](../decisions.d/ADR-040.md)).
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). A parallel. Harman's closed inquiry is this claim's
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel. Harman's closed inquiry is this claim's
 sufficiency in a mind: after the verdict "it is no longer necessary to
 remember the reasons for the verdict, since the inquiry is now closed"
 (p. 50). Karen's withdrawn test report (pp. 33-35) is the lapse, and Harman

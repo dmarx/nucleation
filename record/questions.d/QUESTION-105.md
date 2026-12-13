@@ -113,8 +113,8 @@ What it adds and leaves open. The question's retained state is indexed to a fami
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0), qualifies the question for a bounded agent by giving two
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), qualifies the question for a bounded agent by giving two
 regimes. While an inquiry is open, "one needs to keep a record of reasons for
 various conclusions, possible counters to these reasons, counters to those
 counters, and so on" (p. 50): near enough the question's provenance,
@@ -125,12 +125,12 @@ believes one's reasons for believing P are no good" (p. 39). Harman does not
 claim the closed state supports the same revisions; Karen's case (pp. 33-35)
 shows it does not. He changes which revisions are owed instead, on the
 ground that the record costs memory. No minimality result, and the setting is
-one mind, not a record. THEORY-tmpmbuf0 carries `bears_on` here. The note is
+one mind, not a record. [THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md) carries `bears_on` here. The note is
 the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Bears on it, by analogy (LIT-tmpq1jm6, NOTE-tmp6egnq, THEORY-tmps0cc6).
+Bears on it, by analogy ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md), [THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md)).
 Weiser's slice is the least program kept for a declared family of
 observations, and for programs that least is uncomputable and not unique
 (p. 353). If a record's revisions are as expressive as programs, the

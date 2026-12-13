@@ -24,11 +24,11 @@ line:
 - records-of-inquiry
 - record-as-apparatus
 summary: >-
-  The first literature support for CLAIM-1412, from Bacon, Cheng and Rajan
-  (NOTE-tmpc8jq2), and its limit. It carries the cycle half of the claim's
+  The first literature support for [CLAIM-1412](../claims.d/CLAIM-1412.md), from Bacon, Cheng and Rajan
+  ([NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)), and its limit. It carries the cycle half of the claim's
   case against reference counting, at its source; it does not carry the
   claim's contrast with citation frequency, since the collectors' counting
-  is no frequency. The claim's own standing lives on CLAIM-1412. The
+  is no frequency. The claim's own standing lives on [CLAIM-1412](../claims.d/CLAIM-1412.md). The
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
@@ -38,11 +38,11 @@ summary: >-
 
 ## The inference
 
-CLAIM-1412 argues against reference counting that "An entire cluster of
+[CLAIM-1412](../claims.d/CLAIM-1412.md) argues against reference counting that "An entire cluster of
 obsolete claims might cite one another extensively. Reference counting
 would regard all of them as highly connected. Root-based tracing would
 recognize that none contributes to the activities we have explicitly chosen
-to maintain." Bacon, Cheng and Rajan (THEORY-tmpdwqgx) show at the source
+to maintain." Bacon, Cheng and Rajan ([THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md)) show at the source
 that this is the whole of the difference between the two methods: "while
 tracing computes the least fix-point ... reference counting computes the
 greatest fix-point. The set difference between these two solutions
@@ -65,7 +65,7 @@ comprises the cyclic garbage" (§3.4).
   counterpart in the collectors and the paper says nothing about it.
   (2) In a collector the roots are complete; in a record they are declared
   and partial, which the claim itself stresses. (3) A record's cited entry
-  can be cited again later; garbage cannot (ARG-tmpy5jte).
+  can be cited again later; garbage cannot ([ARG-tmpy5jte](ARG-tmpy5jte.md)).
 - **What transfers, and what does not?** Transfers: a rule that keeps an
   entry while anything refers to it keeps self-supporting clusters, and
   only a trace from roots, or a set-level test like Bacon's trial deletion

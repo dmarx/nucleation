@@ -103,8 +103,8 @@ the entry was reached, scores them near zero.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0), qualifies the split for one mind. His criterion is
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), qualifies the split for one mind. His criterion is
 interest, near the first ground, with a standing exception: "One always has a
 reason to be interested in avoiding inconsistency" (p. 56). Implicit belief,
 what is "easily inferable from one's explicit beliefs" (p. 13), is the
@@ -119,7 +119,7 @@ in this session).
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Chaitin's spill cost,
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Chaitin's spill cost,
 uses "weighted by its estimated execution frequency" (§5, p. 100),
 prices the first ground, recurring economy; recomputation, where
 possible, is the reconstruction the other grounds are priced against.

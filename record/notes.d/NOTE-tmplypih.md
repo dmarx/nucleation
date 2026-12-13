@@ -104,7 +104,7 @@ mechanism, fix what that ranking looks like.
   the previous presentation, reproduces the practice, spacing and additivity
   data; the form of its spacing equation is "a bit arbitrary" (p. 407).
 - **Why the environment looks like this** (p. 407, after Anderson and
-  Milson 1989, LIT-tmpoeeg7, and Burrell 1980): items vary in a "desirability" that sets
+  Milson 1989, [LIT-tmpoeeg7](../literature.d/LIT-tmpoeeg7.md), and Burrell 1980): items vary in a "desirability" that sets
   their rate of use and rises and falls with an item-specific volatility;
   "an item that has had a number of massed presentations a long while ago
   is identified as probably being a volatile item that had a momentary rise
@@ -122,42 +122,42 @@ mechanism, fix what that ranking looks like.
 ## Connections
 
 Anderson's rational analysis of memory (Anderson 1989, 1990) and Anderson
-and Milson (1989, LIT-tmpoeeg7, not read), whose model of need was borrowed from "library
+and Milson (1989, [LIT-tmpoeeg7](../literature.d/LIT-tmpoeeg7.md), not read), whose model of need was borrowed from "library
 borrowings and accesses to files in computer systems", which this paper
 calls "an argument by analogy" (p. 401). The record holds that earlier
-paper only second-hand: QUESTION-095 names Anderson and Milson's need
+paper only second-hand: [QUESTION-095](../questions.d/QUESTION-095.md) names Anderson and Milson's need
 probability as "the formal 'expected reuse' for internal memory", and
-NOTE-873 quotes Lieder and Griffiths' reading of it as a resource-rational
+[NOTE-873](NOTE-873.md) quotes Lieder and Griffiths' reading of it as a resource-rational
 stopping rule; this note's stopping rule is that rule from a primary
 source.
 
 ## Bearing on the record
 
-- **QUESTION-552**, partial answer to its first item, what to cool: a
+- **[QUESTION-552](../questions.d/QUESTION-552.md)**, partial answer to its first item, what to cool: a
   rule for lowering availability by estimated need, with a cost per
   consideration and a gain per retrieval. Silent on condensing, erasing
-  and governance. THEORY-tmpf2eat `bears_on` it.
-- **QUESTION-095**: the empirical companion of the Anderson and Milson
+  and governance. [THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md) `bears_on` it.
+- **[QUESTION-095](../questions.d/QUESTION-095.md)**: the empirical companion of the Anderson and Milson
   need probability the question cites; recency and spacing, not only
-  recurrence, are evidence of reuse. THEORY-tmpf2eat `bears_on` it.
-- **CLAIM-1368**: bounds it from the other side. The analysis is optimal
+  recurrence, are evidence of reuse. [THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md) `bears_on` it.
+- **[CLAIM-1368](../claims.d/CLAIM-1368.md)**: bounds it from the other side. The analysis is optimal
   because the demand stream is exogenous; it does not cover a store whose
-  retrieval shapes its later demand, which is CLAIM-1368's case. ARG-tmp0n928
+  retrieval shapes its later demand, which is [CLAIM-1368](../claims.d/CLAIM-1368.md)'s case. [ARG-tmp0n928](../arguments.d/ARG-tmp0n928.md)
   argues this.
-- **CLAIM-1440**: a parallel. The same premise for a mind: keeping costs
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)**: a parallel. The same premise for a mind: keeping costs
   access, not storage. An analogy; no edge.
-- **CLAIM-1403**: a parallel. C > pG is a one-term version of its cost: C is
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md)**: a parallel. C > pG is a one-term version of its cost: C is
   the attention an item takes where it is not needed, pG the value of
   having it at hand. With G uniform, what is most likely needed earns easy
-  reach, which CLAIM-1403 denies once G varies by entry.
-- **CLAIM-1594**: a parallel to its first ground, recurring economy,
+  reach, which [CLAIM-1403](../claims.d/CLAIM-1403.md) denies once G varies by entry.
+- **[CLAIM-1594](../claims.d/CLAIM-1594.md)**: a parallel to its first ground, recurring economy,
   estimated from frequency, recency and spacing; its other three grounds
   are cases of large G and small p that the uniform-G analysis cannot
   represent.
-- **CLAIM-1365, TERM-186**: a parallel on availability, which the paper
+- **[CLAIM-1365](../claims.d/CLAIM-1365.md), [TERM-186](../terms.d/TERM-186.md)**: a parallel on availability, which the paper
   grades continuously by need with one threshold set by C/G, closer to a
   ranking than to discrete tiers. Nothing on standing or fidelity.
-- **CLAIM-1455, CLAIM-758**: none.
+- **[CLAIM-1455](../claims.d/CLAIM-1455.md), [CLAIM-758](../claims.d/CLAIM-758.md)**: none.
 
 ## Limitations
 

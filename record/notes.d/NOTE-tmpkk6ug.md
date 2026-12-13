@@ -117,13 +117,13 @@ belief that one's reasons were bad.
    beliefs. What I am calling the foundations theory says yes; what I am
    calling the coherence theory says no." The foundations theory works by a
    "chain reaction" of withdrawals, worked out for an AI system by Doyle
-   (p. 31; LIT-2291); the coherence theory holds that "one is justified in
+   (p. 31; [LIT-2291](../literature.d/LIT-2291.md)); the coherence theory holds that "one is justified in
    continuing to believe something as long as one has no special reason to
    stop believing it" (p. 32).
 7. **Karen's case and perseverance** (pp. 33-37). Karen infers much from a
    misreported aptitude test, and the report is withdrawn. Intuition sides
    with the foundations theory; the debriefing experiments Harman quotes
-   from Ross and Anderson (LIT-tmplk0gy, at second hand) show that "beliefs
+   from Ross and Anderson ([LIT-tmplk0gy](../literature.d/LIT-tmplk0gy.md), at second hand) show that "beliefs
    can survive ... the total destruction of their original evidential
    bases" (p. 37).
 8. **Positive against negative undermining** (pp. 38-39, from the page
@@ -212,64 +212,64 @@ belief that one's reasons were bad.
 ## Connections
 
 Harman thanks Jon Doyle among the manuscript's readers, and the foundations
-theory's chain reaction is Doyle's truth maintenance (LIT-2291, Unfetched;
-THEORY-1753). Chapter 4 reprints part of Harman's "Positive versus Negative
+theory's chain reaction is Doyle's truth maintenance ([LIT-2291](../literature.d/LIT-2291.md), Unfetched;
+[THEORY-1753](../theory.d/THEORY-1753.md)). Chapter 4 reprints part of Harman's "Positive versus Negative
 Undermining in Belief Revision", Noûs 18 (1984). The coherence theory's
-conservatism is set against closure, which AGM's theories assume (LIT-1050,
-NOTE-874, condition (∸1)); Hansson warns that the split between belief bases
+conservatism is set against closure, which AGM's theories assume ([LIT-1050](../literature.d/LIT-1050.md),
+[NOTE-874](NOTE-874.md), condition (∸1)); Hansson warns that the split between belief bases
 and belief sets "should not be equated with that between foundationalism and
-coherentism" (THEORY-347), and Harman's split is about keeping justifications,
+coherentism" ([THEORY-347](../theory.d/THEORY-347.md)), and Harman's split is about keeping justifications,
 not about bases.
 
 ## Bearing on the record
 
-- **QUESTION-552** (what to cool, condense or erase): background and a
+- **[QUESTION-552](../questions.d/QUESTION-552.md)** (what to cool, condense or erase): background and a
   parallel. Harman's human answer is to keep conclusions and let steps,
   evidence and justification links go once a conclusion one cares about is
   drawn and its inquiry closed, keeping discovered inconsistencies and the
   "general characteristics of unsuccessful routes". He says nothing on
   governance or a middle tier; his only gradation is explicit against
   implicit.
-- **QUESTION-105** (least retained state for a family of revisions):
+- **[QUESTION-105](../questions.d/QUESTION-105.md)** (least retained state for a family of revisions):
   qualifies, for a bounded agent, with two regimes. Open inquiry keeps
   reasons, counters and dependencies; closed inquiry keeps conclusions, and
   revises by positive undermining. Harman does not claim the closed state
   supports the same revisions (Karen's case shows it does not); he changes
   which revisions are owed. No minimality result.
-- **CLAIM-1427** (correction-safe condensation): a parallel; the derivation
+- **[CLAIM-1427](../claims.d/CLAIM-1427.md)** (correction-safe condensation): a parallel; the derivation
   is untouched. Dropping justifications merges Karen with and without the
   report, and the correction "the report was wrong" separates them, so the
   merge is unsafe and Harman accepts the loss. His positive undermining is a
   correction that acts on what is kept, at the price of one correction per
   conclusion (process debriefing) where the foundations theory needed one.
   His open/closed split says when a family of corrections is declared.
-- **CLAIM-1440** (keeping costs retrieval): a parallel for minds. Cost (3)
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)** (keeping costs retrieval): a parallel for minds. Cost (3)
   is its first clause stated for a reasoner. No evidence about the record.
-- **CLAIM-1365** (standing, availability, fidelity separate): a parallel,
+- **[CLAIM-1365](../claims.d/CLAIM-1365.md)** (standing, availability, fidelity separate): a parallel,
   supporting in part. Forgetting is not counted as a change of view
   (result 15), and losing a belief's reasons leaves its standing alone. The
   "general characteristics of unsuccessful routes" are A27 §9's negative
-  knowledge capsule in a mind (also CLAIM-1403). He does not separate
+  knowledge capsule in a mind (also [CLAIM-1403](../claims.d/CLAIM-1403.md)). He does not separate
   availability from fidelity.
-- **CLAIM-1594** (four grounds for keeping): qualifies. Interest is close to
+- **[CLAIM-1594](../claims.d/CLAIM-1594.md)** (four grounds for keeping): qualifies. Interest is close to
   the first ground, with inconsistency as a standing exception; implicit
   belief is the feasibility ground read the other way (what is easily
   re-inferred need not be stored). Corrective readiness is denied for closed
   inquiries and kept for open ones; historical accountability is denied for
   the jurors, whose courts in fact keep the record.
-- **CLAIM-664** (the record computes no withdrawals): a parallel. The
+- **[CLAIM-664](../claims.d/CLAIM-664.md)** (the record computes no withdrawals): a parallel. The
   foundations theory computes withdrawals; the coherence theory keeps
   nothing to compute from. The record keeps dependency links and leaves each
   withdrawal to judgment, between the two.
-- **CLAIM-294** (current belief does not fix updating): a parallel. Karen's
+- **[CLAIM-294](../claims.d/CLAIM-294.md)** (current belief does not fix updating): a parallel. Karen's
   case, and the order dependence of result 14, are its structure; Harman's
   normative conclusion is that a bounded reasoner should revise without the
   missing state.
-- **CLAIM-295** (records of justification widen sufficiency) and
-  **CLAIM-300** (sufficiency voids history until it lapses): Harman denies
+- **[CLAIM-295](../claims.d/CLAIM-295.md)** (records of justification widen sufficiency) and
+  **[CLAIM-300](../claims.d/CLAIM-300.md)** (sufficiency voids history until it lapses): Harman denies
   for minds that the wider family is worth its memory once an inquiry
   closes, and his closed inquiry with Karen's withdrawn report is
-  CLAIM-300's lapse.
+  [CLAIM-300](../claims.d/CLAIM-300.md)'s lapse.
 - No instruction for machine-learning practice.
 
 ## Limitations

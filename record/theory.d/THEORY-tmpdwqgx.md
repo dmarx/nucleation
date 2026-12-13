@@ -36,13 +36,13 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Bacon, Cheng and Rajan's unified theory (OOPSLA 2004, NOTE-tmpc8jq2), as
+  Bacon, Cheng and Rajan's unified theory (OOPSLA 2004, [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)), as
   an account of what tracing and counting each keep and of why partitioned
   collection is counting at the boundary. Warrant demonstrated for the
   duality and the fix-points; the classification of all collectors as
-  hybrids is shown by cases. Read for LEAD-tmp7hpp8: it qualifies the
-  forgetting line's contrast of tracing and counting (CLAIM-1412,
-  ARG-tmpu0zl4) and its tiers and regional passes (TERM-186, LEAD-315).
+  hybrids is shown by cases. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md): it qualifies the
+  forgetting line's contrast of tracing and counting ([CLAIM-1412](../claims.d/CLAIM-1412.md),
+  [ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)) and its tiers and regional passes ([TERM-186](../terms.d/TERM-186.md), [LEAD-315](../leads.d/LEAD-315.md)).
 ---
 <!-- inactive-ok-file: CLAIM-1412 TERM-186 — Proposed; the claim and term the reading qualifies -->
 
@@ -50,7 +50,7 @@ summary: >-
 
 ## Source
 
-Bacon, Cheng and Rajan (2004), LIT-tmp94ci9, read in NOTE-tmpc8jq2.
+Bacon, Cheng and Rajan (2004), [LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), read in [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md).
 
 ## The account
 

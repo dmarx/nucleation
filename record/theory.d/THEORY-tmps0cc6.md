@@ -34,10 +34,10 @@ bears_on:
 corroborates:
 - CLAIM-1412
 summary: >-
-  Weiser (IEEE TSE 1984; NOTE-tmp6egnq): program slicing, read as an
+  Weiser (IEEE TSE 1984; [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)): program slicing, read as an
   account of criterion-relative forgetting with a proof that the least
-  safe forgetting cannot be computed. It bounds the rule QUESTION-552 asks
-  for, and corroborates CLAIM-1412's relativity to declared roots.
+  safe forgetting cannot be computed. It bounds the rule [QUESTION-552](../questions.d/QUESTION-552.md) asks
+  for, and corroborates [CLAIM-1412](../claims.d/CLAIM-1412.md)'s relativity to declared roots.
 ---
 
 <!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
@@ -46,7 +46,7 @@ summary: >-
 
 ## The account
 
-Weiser (LIT-tmpq1jm6). "A slice is now defined behaviorally as any subset
+Weiser ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md)). "A slice is now defined behaviorally as any subset
 of a program which preserves a specified projection of its behavior"
 (p. 353). "There does not exist an algorithm to find statement-minimal
 slices for arbitrary programs", and minimal slices "are not unique";
@@ -60,10 +60,10 @@ fixed point.
 
 The theorem's reduction from halting (p. 353); the algorithm and its
 complexity (p. 354); slices of 19 compilers (Table I, p. 356). Read in
-NOTE-tmp6egnq.
+[NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md).
 
 ## What it bears on
 
-QUESTION-552 and QUESTION-105: a checkable rule for what may go can be
-sound, not minimal. CLAIM-1412: what is useless is relative to the
+[QUESTION-552](../questions.d/QUESTION-552.md) and [QUESTION-105](../questions.d/QUESTION-105.md): a checkable rule for what may go can be
+sound, not minimal. [CLAIM-1412](../claims.d/CLAIM-1412.md): what is useless is relative to the
 declared outputs, and the original is kept.

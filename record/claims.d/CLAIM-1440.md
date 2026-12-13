@@ -157,8 +157,8 @@ named for a mnemonist whose total recall worked against abstraction
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). A parallel for a mind: the third of the costs his principle
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel for a mind: the third of the costs his principle
 of clutter avoidance presupposes is "that there are limits on "information
 retrieval," so the more one believes the more difficult it is to recall
 relevant beliefs when one needs them" (p. 12), this claim's first clause
@@ -168,7 +168,7 @@ note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-A parallel. Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, §2.7, p. 16) puts the cost
+A parallel. Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §2.7, p. 16) puts the cost
 of unreclaimed garbage in locality rather than space: "The problem is an
 indirect result of the use of garbage collection—by the time space is
 reclaimed and reused, it's likely to have been paged out". The owner's
@@ -178,8 +178,8 @@ working set.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Supports the idle and redundant clauses, by analogy (LIT-tmpq1jm6,
-NOTE-tmp6egnq); no relation. Slicing 19 compilers on every output found a
+Supports the idle and redundant clauses, by analogy ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md),
+[NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. Slicing 19 compilers on every output found a
 median of six statements per program in no slice, "usually either
 subroutine stubs which immediately returned or loops which computed
 statistics never written out", and clusters overlapping about half (Table

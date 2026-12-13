@@ -23,8 +23,8 @@ summary: >-
   differ by exactly the cyclic garbage; every practical collector is a
   hybrid that partitions memory and assigns one or the other to each
   partition and boundary, and any collector of a subset alone counts
-  references at that subset's boundary. Read for LEAD-tmp7hpp8, against
-  CLAIM-1412's contrast of tracing and counting.
+  references at that subset's boundary. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), against
+  [CLAIM-1412](../claims.d/CLAIM-1412.md)'s contrast of tracing and counting.
 ---
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1395 CLAIM-1403 TERM-186 — Proposed; the forgetting line's claims and term this reading bears on -->
 
@@ -40,7 +40,7 @@ whose counts were decremented) with counts too high and decrements them,
 finding the dead. From this the authors classify every practical collector
 as a hybrid, fixed by how it partitions memory and which method it uses in
 each partition and across each boundary, and give one cost model for all
-of them (THEORY-tmpdwqgx).
+of them ([THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md)).
 
 ## Key results
 
@@ -111,7 +111,7 @@ counts; train algorithm; older-first collection; space-time trade-off.
 
 ## Bearing on the record
 
-- **CLAIM-1412: supports one half, qualifies the other; by analogy.**
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md): supports one half, qualifies the other; by analogy.**
   Counting keeps exactly the cyclic garbage that tracing frees (§3.4), so a
   cluster of obsolete entries citing one another is what counting keeps
   and tracing from roots lets go. But the reference counting of the
@@ -119,9 +119,9 @@ counts; train algorithm; older-first collection; space-time trade-off.
   object has a reference from something itself counted live (ρ(w) > 0),
   both methods count the roots' contributions, and without cycles they
   agree. The contrast the claim draws, roots against citation counts, is a
-  contrast with a popularity score, which neither method is. ARG-tmpu0zl4
+  contrast with a popularity score, which neither method is. [ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)
   holds the support for the cycle half.
-- **CLAIM-1389: qualifies; a parallel in form.** The requirement join
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md): qualifies; a parallel in form.** The requirement join
   propagated to a fixed point is eq. 1 with a lattice in place of a count.
   In eq. 1 an edge counts only when its source is itself counted, and the
   least solution is the wanted one. A use that imposes its requirement
@@ -130,39 +130,39 @@ counts; train algorithm; older-first collection; space-time trade-off.
   self-sustaining clusters, which is counting. The claim's text already
   asks for monotonicity in the source and iteration from the bottom; the
   reading makes the condition explicit.
-- **CLAIM-1448: a weak parallel.** Cycle collection needs a condition on a
+- **[CLAIM-1448](../claims.d/CLAIM-1448.md): a weak parallel.** Cycle collection needs a condition on a
   set S, not per object, as alternative support needs a requirement on a
   set of grounds; the structures differ and the derivation is untouched.
-- **CLAIM-1395: supports the mechanism, qualifies its direction.** A
+- **[CLAIM-1395](../claims.d/CLAIM-1395.md): supports the mechanism, qualifies its direction.** A
   cross-tier index maintained by a barrier is a reference count at a tier
   boundary (§4.3.1), with counting's per-change cost. Collectors record
   only old-to-young pointers, so only the young region can be collected
-  alone. The claim's case is the other direction; ARG-tmpnjs8j.
-- **TERM-186 and its tiers: qualifies.** Tiers are Bacon's partitions. By
+  alone. The claim's case is the other direction; [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md).
+- **[TERM-186](../terms.d/TERM-186.md) and its tiers: qualifies.** Tiers are Bacon's partitions. By
   §6.1, reviewing one tier alone counts references at its boundary, and a
   cluster of dead entries spanning two tiers is never found by single-tier
   passes.
-- **CLAIM-1403: a parallel.** κ, φ, µ and σ are the cost of a review pass,
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md): a parallel.** κ, φ, µ and σ are the cost of a review pass,
   how often it runs, the cost added to each filing, and the bookkeeping
   kept; the claim prices a tier per entry, Bacon prices a collector.
-- **QUESTION-552: background, and a frame.** The three decisions,
+- **[QUESTION-552](../questions.d/QUESTION-552.md): background, and a frame.** The three decisions,
   partition, traversal per partition, trade-offs per partition, have the
   shape of the answer the question asks for.
-- **LEAD-289: supports.** Mark-and-review is the least fix-point from
+- **[LEAD-289](../leads.d/LEAD-289.md): supports.** Mark-and-review is the least fix-point from
   declared roots; the strongly connected components outside the closure
   are what counting would keep.
-- **LEAD-315: qualifies its regional and minor passes.** A pass over one
+- **[LEAD-315](../leads.d/LEAD-315.md): qualifies its regional and minor passes.** A pass over one
   region counts at the region boundary (§6.1), so clusters spanning regions
   need a periodic whole-record pass or a train-like rule.
-- **THEORY-380: a parallel.** Eq. 1 is a least fixed point of a monotone
+- **[THEORY-380](../theory.d/THEORY-380.md): a parallel.** Eq. 1 is a least fixed point of a monotone
   system, as Datalog provenance is.
-- **CLAIM-1427: none.**
+- **[CLAIM-1427](../claims.d/CLAIM-1427.md): none.**
 
 ## Limitations
 
 The "theory" is of detection, not of what liveness should mean: it takes
 liveness to be reachability from complete roots, which is the premise
-CLAIM-1412 denies for a record. Costs are linear forms with unstated
+[CLAIM-1412](../claims.d/CLAIM-1412.md) denies for a record. Costs are linear forms with unstated
 coefficients, so §7 compares structures, not numbers, under steady-state
 assumptions the authors call unrealistic. Concurrency is out of scope. The
 claim that "all" high-performance collectors are hybrids is shown by

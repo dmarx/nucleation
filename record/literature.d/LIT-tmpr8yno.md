@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmpa3yrd), from the Naval Postgraduate School''s Calhoun repository (hdl:10945/42162), a US Government work; pages 194-206.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)), from the Naval Postgraduate School''s Calhoun repository (hdl:10945/42162), a US Government work; pages 194-206.'
 title: 'A unified approach to global program optimization'
 version: 2
 history:
@@ -43,8 +43,8 @@ summary: >-
   each path guarantees. Instances: constant propagation, common
   subexpressions, redundant register loads, and live-expression analysis
   run backward with union, which also picks the register to displace by
-  distance to the next use. Read for LEAD-tmp7hpp8 (NOTE-tmpa3yrd,
-  THEORY-tmpyuype).
+  distance to the next use. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) ([NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md),
+  [THEORY-tmpyuype](../theory.d/THEORY-tmpyuype.md)).
 ---
 
 # LIT-tmpr8yno: A unified approach to global program optimization
@@ -52,12 +52,12 @@ summary: >-
 Gary A. Kildall, "A unified approach to global program optimization",
 POPL 1973 (venue and month from Crossref; the copy has no venue header),
 pp. 194-206. Read in full:
-NOTE-tmpa3yrd; the account: THEORY-tmpyuype.
+[NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md); the account: [THEORY-tmpyuype](../theory.d/THEORY-tmpyuype.md).
 
 ## Standing in the record
 
 The source of the record's dataflow frame for the forgetting line
-(QUESTION-552): a local rule plus a global closure with termination and
+([QUESTION-552](../questions.d/QUESTION-552.md)): a local rule plus a global closure with termination and
 order-independence guaranteed, and liveness as what licenses discarding a
-value. Read beside Pfenning and Platzer's course notes (LIT-tmpqzqcl) for
+value. Read beside Pfenning and Platzer's course notes ([LIT-tmpqzqcl](LIT-tmpqzqcl.md)) for
 dead-code elimination.

@@ -25,12 +25,12 @@ line:
 - record-as-apparatus
 - records-of-inquiry
 summary: >-
-  The support A29 §4 drew for CLAIM-1395's mechanism from generational
+  The support A29 §4 drew for [CLAIM-1395](../claims.d/CLAIM-1395.md)'s mechanism from generational
   garbage collection ("A small addition to the relation index might yield
   substantial savings in maintenance work"), checked against Bacon, Cheng
-  and Rajan (NOTE-tmpc8jq2) and Wilson (NOTE-tmp4uqhb) and rejected: the
+  and Rajan ([NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) and Wilson ([NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md)) and rejected: the
   barrier carries over, the economics and the direction do not. The claim's
-  own standing lives on CLAIM-1395, which may still hold on other grounds.
+  own standing lives on [CLAIM-1395](../claims.d/CLAIM-1395.md), which may still hold on other grounds.
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -40,7 +40,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-1395 takes its mechanism from A29 §4: "Suppose a cold claim is cited
+[CLAIM-1395](../claims.d/CLAIM-1395.md) takes its mechanism from A29 §4: "Suppose a cold claim is cited
 as a premise in a new hot claim. Luria need not scan the entire cold archive
 during every maintenance pass. It can maintain an index of cross-tier
 dependencies", with a barrier run on every new relation, change of sense,
@@ -56,7 +56,7 @@ relation index might yield substantial savings in maintenance work."
   remembered set is in fact a set representation of non-zero reference
   counts" (§4.3.1). That much transfers.
 - **Is that the respect the conclusion needs?** No. The conclusion needs
-  the index to be cheap and to serve CLAIM-1395's purpose, and on both the
+  the index to be cheap and to serve [CLAIM-1395](../claims.d/CLAIM-1395.md)'s purpose, and on both the
   cases differ.
 - **What relevant difference is there?** (1) Direction. Collectors record
   "all references from old to new memory" and not the reverse, because
@@ -69,7 +69,7 @@ relation index might yield substantial savings in maintenance work."
   citing a cold one is new-to-old, the direction collectors leave
   unrecorded because it is numerous; in a record, where new entries cite
   old ones as a matter of course, it is the bulk of the relations. (2)
-  Purpose. The remembered set lets the young side be collected alone. CLAIM-1395
+  Purpose. The remembered set lets the young side be collected alone. [CLAIM-1395](../claims.d/CLAIM-1395.md)
   wants the reverse: a change to a cold entry's grounds to raise review on
   its hot dependants. That is a dependency index in the common direction,
   not a remembered set.

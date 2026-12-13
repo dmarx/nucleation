@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  Read 2026-12-13 in NOTE-tmpkk6ug (THEORY-tmpmbuf0), from the whole book
+  Read 2026-12-13 in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md) ([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), from the whole book
   hosted by a course: http://fitelson.org/probability/harman_change_in_view.pdf,
   linked from the syllabus of Phil. 148, Probability and Induction (UC
   Berkeley, Spring 2008), http://fitelson.org/probability/syllabus.html
-  (ADR-113).
+  ([ADR-113](../decisions.d/ADR-113.md)).
 title: 'Change in View: Principles of Reasoning'
 version: 2
 history:
@@ -57,7 +57,7 @@ summary: >-
 
 # LIT-tmprudn6: Change in View: Principles of Reasoning
 
-Harman (1986). Read in NOTE-tmpkk6ug; its account is THEORY-tmpmbuf0.
+Harman (1986). Read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md); its account is [THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md).
 
 ## Key takeaways
 
@@ -73,6 +73,6 @@ Harman (1986). Read in NOTE-tmpkk6ug; its account is THEORY-tmpmbuf0.
 
 ## Standing in the record
 
-Registered for LEAD-tmp7hpp8 on QUESTION-552, and read: the belief-revision
+Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) on [QUESTION-552](../questions.d/QUESTION-552.md), and read: the belief-revision
 strand's source for a criterion (interest) and a cost (time, storage,
 retrieval) of forgetting what one has inferred.

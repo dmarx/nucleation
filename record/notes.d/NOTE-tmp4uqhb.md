@@ -33,7 +33,7 @@ summary: >-
   Its theses are that every strategy trades space for detection work, that
   constant factors and locality rather than asymptotic complexity decide
   among collectors, and that a collector frees only what no legal future
-  action can reach. Read for LEAD-tmp7hpp8.
+  action can reach. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 CLAIM-1361 CLAIM-1403 — Proposed; the forgetting line's claims this reading bears on -->
 
@@ -45,7 +45,7 @@ A shared vocabulary and a cost frame for collectors, written as an
 introduction: detection against reclamation, conservatism, floating
 garbage, tricolor marking, read and write barriers, snapshot-at-beginning
 against incremental update, generations and the pointers between them
-(THEORY-tmp0lsym). It states plainly the premise of a collector's guarantee
+([THEORY-tmp0lsym](../theory.d/THEORY-tmp0lsym.md)). It states plainly the premise of a collector's guarantee
 and the space-time trade-off common to all strategies.
 
 ## Key results
@@ -135,45 +135,45 @@ marking; space-time trade-off; locality.
 
 ## Bearing on the record
 
-- **CLAIM-1412: supports, by contrast.** The collector's guarantee rests on
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md): supports, by contrast.** The collector's guarantee rests on
   garbage being what "no legal sequence of program actions" can reach. In a
-  record a filer can cite any entry in the tree, and CLAIM-1412's
+  record a filer can cite any entry in the tree, and [CLAIM-1412](../claims.d/CLAIM-1412.md)'s
   developmental liveness ("A new root can emerge around something that had
   no path from any existing root") is that premise failing. So reachability
   gives review candidates, not disposals, for a reason the collectors' own
-  literature gives (ARG-tmpy5jte). Counting is confirmed as a conservative
+  literature gives ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)). Counting is confirmed as a conservative
   approximation of reachability, and reachability is set against the
-  compiler's finer liveness (§1.2), which is the frame of LEAD-tmp7hpp8's
+  compiler's finer liveness (§1.2), which is the frame of [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)'s
   compiler strand.
-- **CLAIM-1395: supports the barrier, qualifies the economics.** Remembered
+- **[CLAIM-1395](../claims.d/CLAIM-1395.md): supports the barrier, qualifies the economics.** Remembered
   pointers kept by a write barrier are A's mechanism (§4.2). But the
   collector records old-to-new pointers, the rare direction, so that young
   memory can be collected alone. The claim's case, a new hot claim citing a
   cold one, is new-to-old, the direction Wilson says is numerous and
   usually not recorded, and its purpose is different: to raise review on
-  hot dependants when a cold entry's grounds change. ARG-tmpnjs8j.
-- **CLAIM-1361: supports its source, as background.** The 80 to 98 percent
+  hot dependants when a cold entry's grounds change. [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md).
+- **[CLAIM-1361](../claims.d/CLAIM-1361.md): supports its source, as background.** The 80 to 98 percent
   figure and the long survival of what survives once are the original of
   A's analogy, as regularities of programs, attributed to other studies;
   they say nothing about records.
-- **CLAIM-1403 and CLAIM-1440: parallels.** Deferring review saves detection
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md) and [CLAIM-1440](../claims.d/CLAIM-1440.md): parallels.** Deferring review saves detection
   work and costs carrying cost, and the carrying cost that matters is
   locality, what crowds the working set; that is the owner's retrieval cost
-  (CLAIM-1440). Copying's cost in proportion to what survives says a pass is
+  ([CLAIM-1440](../claims.d/CLAIM-1440.md)). Copying's cost in proportion to what survives says a pass is
   cheapest where most of what it examines will go.
-- **QUESTION-552: background.** The trade-off and the three cost components
+- **[QUESTION-552](../questions.d/QUESTION-552.md): background.** The trade-off and the three cost components
   are the economic frame of "what to cool".
-- **LEAD-289: supports.** Mark-and-review is a stop-the-world trace, with
+- **[LEAD-289](../leads.d/LEAD-289.md): supports.** Mark-and-review is a stop-the-world trace, with
   Wilson's three cost components.
-- **LEAD-315: supports and names "collect against a commit".** Reviewing a
+- **[LEAD-315](../leads.d/LEAD-315.md): supports and names "collect against a commit".** Reviewing a
   fixed commit while filing goes on is snapshot-at-beginning: what was live
   at the commit is kept, and what is filed during the pass is kept. Its
   "revalidate ... before that plan is merged" is incremental update.
-- **CLAIM-1389, CLAIM-1448, CLAIM-1427: none** in this version.
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md), [CLAIM-1448](../claims.d/CLAIM-1448.md), [CLAIM-1427](../claims.d/CLAIM-1427.md): none** in this version.
 
 ## Limitations
 
 A survey: its quantitative claims are cited, not shown, and its cost
 argument is qualitative. It assumes liveness is reachability and says
-nothing of when that premise fails. Weak references, which CLAIM-1389's
+nothing of when that premise fails. Weak references, which [CLAIM-1389](../claims.d/CLAIM-1389.md)'s
 borrowing needs, are in the longer draft, not this paper.

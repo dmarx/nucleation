@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 as a work Harman''s Change in View (LIT-tmprudn6) quotes at length, read only at second hand in NOTE-tmpkk6ug; not yet sought or read.'
+status_note: 'Registered 2026-12-13 as a work Harman''s Change in View ([LIT-tmprudn6](LIT-tmprudn6.md)) quotes at length, read only at second hand in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md); not yet sought or read.'
 title: 'Shortcomings in the attribution process: On the origins and maintenance of erroneous social assessments'
 version: 1
 history:
@@ -39,6 +39,6 @@ summary: >-
 
 # LIT-tmplk0gy: Shortcomings in the attribution process: On the origins and maintenance of erroneous social assessments
 
-Not read. Registered as a work Harman quotes (LIT-tmprudn6, read in
-NOTE-tmpkk6ug), for the debriefing experiments he takes as evidence that
+Not read. Registered as a work Harman quotes ([LIT-tmprudn6](LIT-tmprudn6.md), read in
+[NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)), for the debriefing experiments he takes as evidence that
 people do not keep track of the justifications of their beliefs.

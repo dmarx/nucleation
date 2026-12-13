@@ -211,10 +211,10 @@ A25 §12 proposes "a hypothetical `luria impact` operation" and shows fictional 
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). A parallel. Harman's foundations theory computes
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel. Harman's foundations theory computes
 withdrawals by "a chain reaction when one loses justification for a belief on
-which other beliefs depend" (p. 31), citing Doyle (LIT-2291); his coherence
+which other beliefs depend" (p. 31), citing Doyle ([LIT-2291](../literature.d/LIT-2291.md)); his coherence
 theory keeps no justifications and so has nothing to compute from, and drops
 a belief only on a positive belief that its reasons were no good (p. 39). The
 record sits between: it keeps dependency links, as the foundations theory

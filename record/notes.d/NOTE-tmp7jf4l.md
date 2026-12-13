@@ -23,11 +23,11 @@ summary: >-
   Chaitin's graph-coloring register allocator with spilling: what leaves
   fast storage under a capacity limit, chosen by frequency-weighted
   recovery cost divided by the number of conflicts relieved, while every
-  value stays correct. Read for LEAD-tmp7hpp8 on the forgetting line
-  (QUESTION-552).
+  value stays correct. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) on the forgetting line
+  ([QUESTION-552](../questions.d/QUESTION-552.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 CLAIM-1395 CLAIM-1427 CLAIM-1440 TERM-186 ARG-262 CLAIM-1389 CLAIM-1412 — Proposed; the forgetting line's entries this reading bears on -->
+<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 CLAIM-1395 TERM-186 ARG-262 CLAIM-1389 CLAIM-1412 — Proposed; the forgetting line's entries this reading bears on -->
 
 # NOTE-tmp7jf4l: Chaitin — Register allocation and spilling via graph coloring
 
@@ -109,46 +109,46 @@ standard dataflow.
 
 ## Bearing on the record
 
-- **CLAIM-1403** (tier priced by recovery): supports and qualifies. The
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md)** (tier priced by recovery): supports and qualifies. The
   demotion cost is frequency-weighted recovery work, lowered when the
   value "can be redone", the claim's reactivation term with reconstruction
   priced in; spill code is its transition term. But the rule divides by
   degree: what is demoted is the item whose demotion relieves the most
   contention per unit of recovery cost, a relational price, where the
-  claim's J_e(k) prices each entry alone. Argued in ARG-tmpx66c2. Two cases
+  claim's J_e(k) prices each entry alone. Argued in [ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md). Two cases
   the claim's sum lacks: never demote what cannot help (infinite cost),
-  and demotion at negative cost. THEORY-375 (Dar et al.) found that none
+  and demotion at negative cost. [THEORY-375](../theory.d/THEORY-375.md) (Dar et al.) found that none
   of the cache replacement values it compared "weighs what a region would
   cost to fetch again"; Chaitin's does.
-- **ARG-262** (pricing over the working corpus, not entry by entry):
+- **[ARG-262](../arguments.d/ARG-262.md)** (pricing over the working corpus, not entry by entry):
   supports by analogy; cost/degree is a greedy rule for choosing the hot
   set, not each entry's tier. A dated note there.
-- **CLAIM-1365** (standing, availability, fidelity separate): supports.
+- **[CLAIM-1365](../claims.d/CLAIM-1365.md)** (standing, availability, fidelity separate): supports.
   Spilling changes where a live value is kept, not whether it is computed
   or correct: "kept in storage rather than in a register", and "not the
   same as eliminating its node".
-- **TERM-186** (availability tiers): parallel, two tiers, with a third
+- **[TERM-186](../terms.d/TERM-186.md)** (availability tiers): parallel, two tiers, with a third
   option the term lacks: recompute instead of store.
-- **CLAIM-1395** (cooling leaves dependencies visible): parallel. A spilled
+- **[CLAIM-1395](../claims.d/CLAIM-1395.md)** (cooling leaves dependencies visible): parallel. A spilled
   value keeps a store at every definition and a reload at every use; the
   demoted item stays wired to everything that uses it.
-- **CLAIM-1594** (four grounds for keeping): parallel. Frequency-weighted
+- **[CLAIM-1594](../claims.d/CLAIM-1594.md)** (four grounds for keeping): parallel. Frequency-weighted
   reload cost prices the first ground, recurring economy; recomputation is
   the reconstruction the other grounds are priced against.
-- **CLAIM-1427**: parallel. Coalescing merges two registers only if they
+- **[CLAIM-1427](../claims.d/CLAIM-1427.md)**: parallel. Coalescing merges two registers only if they
   never interfere, a merge safe because no use tells them apart.
-- **CLAIM-1440**: a weak parallel. Keeping too much in the fast tier costs
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)**: a weak parallel. Keeping too much in the fast tier costs
   conflict, not bytes.
-- **QUESTION-552**: the closest literal case of "what to cool" under a
+- **[QUESTION-552](../questions.d/QUESTION-552.md)**: the closest literal case of "what to cool" under a
   capacity limit; a dated note there.
-- **LEAD-315**: supports iterating analysis and transformation until
+- **[LEAD-315](../leads.d/LEAD-315.md)**: supports iterating analysis and transformation until
   stable, rebuilding after each change, and a cheap safe pass before any
   judgement; adds a `cool` ranking by recovery cost per conflict relieved,
   with "cannot help" entries excluded.
-- **Crafting Interpreters** (NOTE-tmp4rk7n): parallel. Nystrom's upvalues
+- **Crafting Interpreters** ([NOTE-tmp4rk7n](NOTE-tmp4rk7n.md)): parallel. Nystrom's upvalues
   move a live local from stack to heap behind one indirection, a demotion
   that keeps the value correct.
-- Left out: CLAIM-1389 and CLAIM-1412. The paper takes liveness as input
+- Left out: [CLAIM-1389](../claims.d/CLAIM-1389.md) and [CLAIM-1412](../claims.d/CLAIM-1412.md). The paper takes liveness as input
   and never decides what may go; nothing to say beyond background.
 
 ## Limitations

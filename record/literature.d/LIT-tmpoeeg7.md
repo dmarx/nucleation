@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 because NOTE-tmplypih relies on it at second hand (ADR-114); not yet sought or read.'
+status_note: 'Registered 2026-12-13 because [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md) relies on it at second hand ([ADR-114](../decisions.d/ADR-114.md)); not yet sought or read.'
 title: 'Human memory: An adaptive perspective'
 version: 1
 history:
@@ -32,8 +32,8 @@ summary: >-
   adaptive solution to the retrieval problem, the probability that an item
   is needed estimated from the frequency, recency and pattern of its past
   use, by a model first built for library loans and file access. Known so
-  far only through Anderson and Schooler 1991 (NOTE-tmplypih) and Lieder
-  and Griffiths (NOTE-873); unverified until read.
+  far only through Anderson and Schooler 1991 ([NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)) and Lieder
+  and Griffiths ([NOTE-873](../notes.d/NOTE-873.md)); unverified until read.
 ---
 
 # LIT-tmpoeeg7: Human memory: An adaptive perspective
@@ -41,5 +41,5 @@ summary: >-
 Anderson, J. R., and Milson, R. (1989). Human memory: An adaptive
 perspective. *Psychological Review* 96(4), 703-719.
 
-Not read. Registered because NOTE-tmplypih relies on its model of the
+Not read. Registered because [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md) relies on its model of the
 environment at second hand.

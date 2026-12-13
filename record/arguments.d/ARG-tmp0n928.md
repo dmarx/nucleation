@@ -43,7 +43,7 @@ line:
 
 ---
 
-<!-- unresolved-ok-file: CLAIM-000, THEORY-000 — the placeholder a new document replaces -->
+<!-- unresolved-ok-file: THEORY-000 — the placeholder a new document replaces -->
 
 # ARG-tmp0n928: Anderson and Schooler's need-probability analysis, by its scope, shows that retention by observed use is warranted only where retrieval does not shape later demand
 

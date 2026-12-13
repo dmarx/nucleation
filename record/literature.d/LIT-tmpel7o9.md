@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read 2026-12-13 (NOTE-tmp4uqhb), from a course copy of the author''s manuscript of the IWMM 1992 paper (LLNCS footnote), not the longer ACM Computing Surveys draft.'
+status_note: 'Read 2026-12-13 ([NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md)), from a course copy of the author''s manuscript of the IWMM 1992 paper (LLNCS footnote), not the longer ACM Computing Surveys draft.'
 title: 'Uniprocessor garbage collection techniques'
 version: 2
 history:
@@ -43,8 +43,8 @@ summary: >-
   collector frees only what no legal future action can reach, every
   strategy trades space for detection work, and constant factors and
   locality decide among collectors. Parallel, distributed and conservative
-  collection and weak pointers are out of scope. Read in NOTE-tmp4uqhb for
-  LEAD-tmp7hpp8.
+  collection and weak pointers are out of scope. Read in [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md) for
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: CLAIM-1395 — Proposed; the claim the reading qualifies -->
 
@@ -54,15 +54,15 @@ Wilson, P. R. (1992). Uniprocessor garbage collection techniques. In the
 proceedings of the 1992 International Workshop on Memory Management (St.
 Malo, France), LNCS 637. Springer-Verlag.
 
-Read: NOTE-tmp4uqhb, from the author's manuscript of this paper. The
-record's account of it: THEORY-tmp0lsym.
+Read: [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), from the author's manuscript of this paper. The
+record's account of it: [THEORY-tmp0lsym](../theory.d/THEORY-tmp0lsym.md).
 
 ## Standing in the record
 
-Registered and read for LEAD-tmp7hpp8, on QUESTION-552, for the costs and
+Registered and read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md), for the costs and
 vocabulary of garbage collection. It states the premise of a collector's
 guarantee, that garbage cannot be reached again, which a record lacks
-(ARG-tmpy5jte), and which pointers generational collectors remember, which
-qualifies CLAIM-1395's borrowing (ARG-tmpnjs8j). The longer draft of the
+([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)), and which pointers generational collectors remember, which
+qualifies [CLAIM-1395](../claims.d/CLAIM-1395.md)'s borrowing ([ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md)). The longer draft of the
 same survey submitted to ACM Computing Surveys is a different text and is
 not registered.

@@ -24,9 +24,9 @@ line:
 - records-of-inquiry
 - record-as-apparatus
 summary: >-
-  Support for CLAIM-1412's "a candidate for review and not for disposal"
+  Support for [CLAIM-1412](../claims.d/CLAIM-1412.md)'s "a candidate for review and not for disposal"
   from the collectors' own statement of their guarantee: Wilson
-  (NOTE-tmp4uqhb) and Dijkstra et al. (NOTE-tmpha6tx). The claim argues it
+  ([NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md)) and Dijkstra et al. ([NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)). The claim argues it
   from kinds of liveness a graph cannot show; this is a second line, from
   the premise that makes disposal safe in a collector and fails in a
   record. The wording is the assistant's (Claude, in this session);
@@ -38,17 +38,17 @@ summary: >-
 
 ## The inference
 
-Wilson (THEORY-tmp0lsym) states the collector's guarantee and its premise
+Wilson ([THEORY-tmp0lsym](../theory.d/THEORY-tmp0lsym.md)) states the collector's guarantee and its premise
 together: "Any object that is not reachable from the root set is garbage,
 i.e., useless, because there is no legal sequence of program actions that
 would allow the program to reach that object. Garbage objects therefore
 can't affect the future course of the computation" (§1.2, p. 3). Dijkstra
-et al. (THEORY-tmp9m3cy) prove their concurrent collector correct using
+et al. ([THEORY-tmp9m3cy](../theory.d/THEORY-tmp9m3cy.md)) prove their concurrent collector correct using
 that the mutator "only redirects edges towards already reachable nodes and,
 hence, leaves garbage garbage" (§4, p. 971).
 
 In a record the premise fails: any new entry may cite any entry in the
-tree, whether or not a declared root reaches it, and CLAIM-1412's
+tree, whether or not a declared root reaches it, and [CLAIM-1412](../claims.d/CLAIM-1412.md)'s
 developmental liveness is this ("A new root can emerge around something
 that had no path from any existing root"). With the premise gone, the
 guarantee does not follow, and unreachability is evidence for review only.
@@ -67,4 +67,4 @@ guarantee does not follow, and unreachability is evidence for review only.
   filing, and the record's rule of retirement by status, never deletion,
   already presumes it.
 - **What it does not show:** that unreached entries should be kept hot, or
-  how to choose among them; CLAIM-1403 and QUESTION-552 hold those.
+  how to choose among them; [CLAIM-1403](../claims.d/CLAIM-1403.md) and [QUESTION-552](../questions.d/QUESTION-552.md) hold those.

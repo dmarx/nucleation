@@ -31,10 +31,10 @@ source:
 corroborates:
 - CLAIM-1412
 summary: >-
-  Pfenning and Platzer's 15-411 notes (NOTE-tmp2lth6), a supplement to
-  Kildall (THEORY-tmpyuype): the difference between used and needed. It
-  corroborates CLAIM-1412's contrast between counting and tracing from
-  roots, and sharpens it (ARG-tmpj40tn).
+  Pfenning and Platzer's 15-411 notes ([NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md)), a supplement to
+  Kildall ([THEORY-tmpyuype](THEORY-tmpyuype.md)): the difference between used and needed. It
+  corroborates [CLAIM-1412](../claims.d/CLAIM-1412.md)'s contrast between counting and tracing from
+  roots, and sharpens it ([ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
@@ -43,7 +43,7 @@ summary: >-
 
 ## The account
 
-Pfenning and Platzer (LIT-tmpqzqcl). With z ← z + 1 in a loop, "z is live
+Pfenning and Platzer ([LIT-tmpqzqcl](../literature.d/LIT-tmpqzqcl.md)). With z ← z + 1 in a loop, "z is live
 in the loop (and before it) even though the value of z does not influence
 the final value returned" (L5 §3). Neededness starts from variables that
 are necessary because "an instruction they are involved in may have an
@@ -54,9 +54,9 @@ to raise an exception if x = 0" (L5 §3).
 
 ## Evidence
 
-The rules and worked examples of Lectures 4 and 5. Read in NOTE-tmp2lth6.
+The rules and worked examples of Lectures 4 and 5. Read in [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md).
 
 ## What it bears on
 
-CLAIM-1412: a self-citing cluster kept by counting is kept by liveness
-too; seeding from effects is what frees it (ARG-tmpj40tn).
+[CLAIM-1412](../claims.d/CLAIM-1412.md): a self-citing cluster kept by counting is kept by liveness
+too; seeding from effects is what frees it ([ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md)).

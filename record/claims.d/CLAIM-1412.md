@@ -122,13 +122,13 @@ analogy.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2, THEORY-tmpdwqgx) are
+Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), [THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md)) are
 the source of this claim's contrast, and they split it. **Supported, by
 analogy:** reference counting computes the greatest and tracing from roots
 the least solution of one fix-point equation, "The set difference between
 these two solutions comprises the cyclic garbage" (§3.4); a cluster of
 obsolete entries citing one another is exactly what counting keeps and
-tracing frees (ARG-tmpu0zl4). **Qualified:** the collectors' counting is not
+tracing frees ([ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)). **Qualified:** the collectors' counting is not
 "how often entries are cited". It asks only whether something itself
 counted refers to an object, both methods count the roots, and "in the
 absence of cycles, reference counting computes the graph complement of
@@ -137,26 +137,26 @@ popularity score that neither method is.
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, THEORY-tmp0lsym) states the premise of
+Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), [THEORY-tmp0lsym](../theory.d/THEORY-tmp0lsym.md)) states the premise of
 a collector's guarantee: an unreachable object is garbage "because there is
 no legal sequence of program actions that would allow the program to reach
 that object" (§1.2, p. 3). The developmental liveness of this claim is that
 premise failing in a record, where any filing may cite any entry. Supports
-"a candidate for review and not for disposal", by contrast (ARG-tmpy5jte).
+"a candidate for review and not for disposal", by contrast ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
 Wilson also confirms that counting is a conservative approximation of
 reachability (§2.1).
 
 ## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
 
-Dijkstra et al. (LIT-tmpq9pph, NOTE-tmpha6tx, THEORY-tmp9m3cy) prove their
+Dijkstra et al. ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md), [THEORY-tmp9m3cy](../theory.d/THEORY-tmp9m3cy.md)) prove their
 concurrent collector correct using that the mutator "leaves garbage
 garbage" (§4, p. 971). A record's filers can revive any entry, so no such
 proof applies to it. Supports the claim's limit, by contrast, with Wilson
-(ARG-tmpy5jte).
+([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Background (LIT-tmpr8yno, NOTE-tmpa3yrd). Kildall's liveness is relative to
+Background ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)). Kildall's liveness is relative to
 declared entries and exits and conservative by construction: "A variable
 v is live at a node N if v could possibly be referenced in an expression
 subsequent to node N" (§6, p. 200). The only deletion the paper licenses
@@ -164,7 +164,7 @@ is a node no entry reaches. The self-feeding case is the next note's.
 
 ## Note of 2026-12-13: Pfenning and Platzer (2013), read
 
-Supports and narrows (LIT-tmpqzqcl, NOTE-tmp2lth6, THEORY-tmpvprs2, which
+Supports and narrows ([LIT-tmpqzqcl](../literature.d/LIT-tmpqzqcl.md), [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md), [THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md), which
 corroborates this claim). Liveness keeps a variable whose value only
 feeds itself: "z is live in the loop (and before it) even though the
 value of z does not influence the final value returned" (L5 §3). Only
@@ -172,12 +172,12 @@ neededness, seeded where "an instruction they are involved in may have an
 effect" (L5 §4) and passed back through needed users, finds it dead. The
 analogy supports this claim's contrast with counting and narrows its
 tracing: reachability from roots over any relation still keeps what a
-root merely uses. Argued in ARG-tmpj40tn.
+root merely uses. Argued in [ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Supports, with a qualification (LIT-tmpq1jm6, NOTE-tmp6egnq,
-THEORY-tmps0cc6, which corroborates this claim). What may be dropped is
+Supports, with a qualification ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md),
+[THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md), which corroborates this claim). What may be dropped is
 relative to a declared criterion; slicing deletes nothing from the
 original; the guarantee covers only the declared projection, on halting
 runs. But the dataflow slice can keep a statement that "can have no

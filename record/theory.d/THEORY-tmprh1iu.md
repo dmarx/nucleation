@@ -35,10 +35,10 @@ corroborates:
 - CLAIM-1403
 - CLAIM-1365
 summary: >-
-  Chaitin (SIGPLAN 1982; NOTE-tmp7jf4l): the literal case of demotion
+  Chaitin (SIGPLAN 1982; [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)): the literal case of demotion
   under a capacity limit, availability changed while standing is not. It
-  corroborates CLAIM-1365 and CLAIM-1403, and narrows the latter's price
-  to a relational one (ARG-tmpx66c2).
+  corroborates [CLAIM-1365](../claims.d/CLAIM-1365.md) and [CLAIM-1403](../claims.d/CLAIM-1403.md), and narrows the latter's price
+  to a relational one ([ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading corroborates -->
@@ -47,7 +47,7 @@ summary: >-
 
 ## The account
 
-Chaitin (LIT-tmpf5bts). Two registers interfere "if one of them is live
+Chaitin ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md)). Two registers interfere "if one of them is live
 at a definition point of the other" (§2, p. 99). Nodes of degree below 32
 are removed safely, since "G is 32-colorable if and only if the reduced
 graph G' ... is 32-colorable". When blocked, the allocator spills "that
@@ -62,10 +62,10 @@ reloaded at each use.
 
 The method as used in the IBM 801 PL/I compiler: "thousands of programs",
 with the compiler "regularly bootstrapped through itself" (§6). No
-comparison of heuristics. Read in NOTE-tmp7jf4l.
+comparison of heuristics. Read in [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md).
 
 ## What it bears on
 
-QUESTION-552 (what to cool under a limit), CLAIM-1365 (cooling is not
-retiring) and CLAIM-1403 (recovery over frequency; narrowed in
-ARG-tmpx66c2).
+[QUESTION-552](../questions.d/QUESTION-552.md) (what to cool under a limit), [CLAIM-1365](../claims.d/CLAIM-1365.md) (cooling is not
+retiring) and [CLAIM-1403](../claims.d/CLAIM-1403.md) (recovery over frequency; narrowed in
+[ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md)).

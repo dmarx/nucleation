@@ -41,12 +41,12 @@ bears_on:
 - QUESTION-552
 - QUESTION-105
 summary: >-
-  Harman (MIT Press 1986), LIT-tmprudn6, read in NOTE-tmpkk6ug, chapters 2
+  Harman (MIT Press 1986), [LIT-tmprudn6](../literature.d/LIT-tmprudn6.md), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md), chapters 2
   and 4 to 6. The record's first reading that gives a criterion and a cost
   for forgetting what one has inferred: interest, against time, storage and
   retrieval. It is an argument for one human mind, by cases, with no formal
   result; the evidence on what people do is a survey Harman quotes (Ross and
-  Anderson 1982, LIT-tmplk0gy, not read).
+  Anderson 1982, [LIT-tmplk0gy](../literature.d/LIT-tmplk0gy.md), not read).
 ---
 
 # THEORY-tmpmbuf0: A bounded reasoner should keep no record of the justifications of what it fully accepts, and drop a belief only when it positively believes its reasons were no good
@@ -54,7 +54,7 @@ summary: >-
 ## Source
 
 Harman, Change in View: Principles of Reasoning (MIT Press 1986),
-LIT-tmprudn6, read in NOTE-tmpkk6ug from a course-hosted copy of the whole
+[LIT-tmprudn6](../literature.d/LIT-tmprudn6.md), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md) from a course-hosted copy of the whole
 book: chapters 1 to 6 and 10 in full.
 
 ## What was actually shown
@@ -92,7 +92,7 @@ minimizing change in view" (p. 61).
 ## What this does not say
 
 - **That a record should do the same.** The cost Harman counts is a mind's
-  memory. Where storage is cheap and retrieval is the cost, as CLAIM-1440 says
+  memory. Where storage is cheap and retrieval is the cost, as [CLAIM-1440](../claims.d/CLAIM-1440.md) says
   of this record, the balance he strikes is not shown.
 - **That nothing is lost.** Karen keeps beliefs whose ground is gone; Harman
   accepts this as what the coherence theory permits. Repair then needs a
@@ -105,13 +105,13 @@ minimizing change in view" (p. 61).
 - **A measure.** Whether giving up a premise and what rests only on it counts
   as one change or several is left open (p. 61).
 - **That the split is bases against belief sets.** It is about keeping
-  justifications (THEORY-347's warning).
+  justifications ([THEORY-347](THEORY-347.md)'s warning).
 
 ## Connections
 
-- QUESTION-552: a criterion (interest), a cost (time, storage, retrieval) and
+- [QUESTION-552](../questions.d/QUESTION-552.md): a criterion (interest), a cost (time, storage, retrieval) and
   what is never let go (inconsistencies; failed routes in condensed form).
-- QUESTION-105: a two-regime answer for a bounded agent, dependencies while
+- [QUESTION-105](../questions.d/QUESTION-105.md): a two-regime answer for a bounded agent, dependencies while
   an inquiry is open, conclusions once it closes.
-- CLAIM-1427: dropping justifications is an unsafe merge in its sense, which
+- [CLAIM-1427](../claims.d/CLAIM-1427.md): dropping justifications is an unsafe merge in its sense, which
   Harman accepts and answers by changing the corrections owed.

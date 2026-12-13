@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmp2lth6): Lectures 4 and 5 of CMU 15-411, Fall 2013, from the course site.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md)): Lectures 4 and 5 of CMU 15-411, Fall 2013, from the course site.'
 title: 'Lecture notes on liveness analysis and dataflow analysis (15-411 Compiler Design)'
 version: 1
 history:
@@ -37,8 +37,8 @@ summary: >-
   keeps a variable whose value only feeds itself, so dead-code elimination
   needs neededness, seeded from instructions that have an effect and
   propagated only through uses whose result is needed; and reaching
-  definitions. Read beside Kildall (LIT-tmpr8yno) for LEAD-tmp7hpp8
-  (NOTE-tmp2lth6, THEORY-tmpvprs2).
+  definitions. Read beside Kildall ([LIT-tmpr8yno](LIT-tmpr8yno.md)) for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)
+  ([NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md), [THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim whose reading relies on these notes -->
@@ -48,11 +48,11 @@ summary: >-
 Frank Pfenning and André Platzer, 15-411 Compiler Design, Carnegie Mellon
 University, Fall 2013: "Lecture Notes on Liveness Analysis" (Lecture 4,
 September 5, 2013) and "Lecture Notes on Dataflow Analysis" (Lecture 5,
-September 10, 2013). Read in full: NOTE-tmp2lth6; the account:
-THEORY-tmpvprs2.
+September 10, 2013). Read in full: [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md); the account:
+[THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md).
 
 ## Standing in the record
 
-A supplement (ADR-114): the record's account of the difference between
+A supplement ([ADR-114](../decisions.d/ADR-114.md)): the record's account of the difference between
 what is used and what is needed, on which its reading of root-relative
-liveness (CLAIM-1412) relies.
+liveness ([CLAIM-1412](../claims.d/CLAIM-1412.md)) relies.

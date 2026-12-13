@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmpc8jq2), from a course reading-list copy of the published OOPSLA ''04 pages 50-68; the ACM Digital Library served a bot check.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)), from a course reading-list copy of the published OOPSLA ''04 pages 50-68; the ACM Digital Library served a bot check.'
 title: 'A unified theory of garbage collection'
 version: 2
 history:
@@ -38,7 +38,7 @@ summary: >-
   remembered set being counting, so that collecting any subset
   independently counts references at its boundary and leaves cycles that
   cross it. With a uniform cost model (collection cost, frequency, mutation
-  overhead, space). Read in NOTE-tmpc8jq2 for LEAD-tmp7hpp8.
+  overhead, space). Read in [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md) for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: CLAIM-1412 TERM-186 CLAIM-1395 — Proposed; the claims and term the reading bears on -->
 
@@ -47,13 +47,13 @@ summary: >-
 Bacon, D. F., Cheng, P., and Rajan, V. T. (2004). A unified theory of
 garbage collection. *OOPSLA '04*, pp. 50-68. ACM.
 
-Read in full: NOTE-tmpc8jq2. The record's account of it: THEORY-tmpdwqgx.
+Read in full: [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md). The record's account of it: [THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md).
 
 ## Standing in the record
 
-Registered and read for LEAD-tmp7hpp8, on QUESTION-552. The original of the
+Registered and read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md). The original of the
 forgetting line's contrast between tracing and reference counting
-(CLAIM-1412): it carries the half about self-citing clusters
-(ARG-tmpu0zl4) and not the contrast with citation frequency. Its result
+([CLAIM-1412](../claims.d/CLAIM-1412.md)): it carries the half about self-citing clusters
+([ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)) and not the contrast with citation frequency. Its result
 that collecting a subset is counting at the subset's boundary bears on
-tiers and regional review passes (TERM-186, CLAIM-1395, LEAD-315).
+tiers and regional review passes ([TERM-186](../terms.d/TERM-186.md), [CLAIM-1395](../claims.d/CLAIM-1395.md), [LEAD-315](../leads.d/LEAD-315.md)).
