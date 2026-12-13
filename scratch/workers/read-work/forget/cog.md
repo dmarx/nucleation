@@ -234,3 +234,303 @@ finds need odds again a power function of recency and frequency with the
 spacing interaction, so that the parallel is not specific to the three
 sources.
 
+## 2. Bjork and Bjork 1992, "A new theory of disuse and an old theory of stimulus fluctuation" (LIT-tmpi6yze)
+
+### Provenance
+
+- Read: https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/RBjork_EBjork_1992.pdf
+  — a scan of the published chapter (Erlbaum, pp. 35-67), posted on the
+  Bjork Learning and Forgetting Lab's own site at UCLA, the authors' lab.
+  Kind: research-group page, authors' own posting (ADR-074). Located
+  through the lab site's WordPress media API
+  (`https://bjorklab.psych.ucla.edu/wp-json/wp/v2/media?search=1992`), the
+  site's own documented interface, since the lab's research page
+  (https://bjorklab.psych.ucla.edu/research/, the LIT's `url:`) summarizes
+  the theory but does not link the chapter and the lab has no publications
+  page (`/publications/` 404). Fetched 2026-12-13, HTTP 200, PDF, 1,638,957
+  bytes, 17 scanned leaves (a title page, then two-page spreads rotated),
+  no text layer. Text obtained by rotating each leaf and running tesseract
+  OCR, checked against page images of leaves 1-4. Read whole, pp. 35-66;
+  the scan ends partway through the references (p. 66), so the last
+  reference page (67) was not seen. OCR errors are corrected silently in
+  the quotes below where unambiguous ("retrieval" for "retricval").
+- Other copies located: https://andymatuschak.org/prompts/Bjork1992.pdf (a
+  personal site of a researcher who is neither author nor a course; not a
+  kind ADR-074 lists; not fetched, not needed). Lab summary page above
+  (read, for the record only; it adds Kornell, Bjork and Cheung 2009 and
+  later work, not quoted here).
+- Metadata check against the LIT: authors Robert A. Bjork and Elizabeth
+  Ligon Bjork (UCLA); chapter 2 of A. Healy, S. Kosslyn and R. Shiffrin
+  (eds.), From Learning Processes to Cognitive Processes: Essays in Honor
+  of William K. Estes, vol. 2, pp. 35-67, Hillsdale, NJ: Erlbaum, 1992 (the
+  scan's header gives this citation). The LIT's `url:` should become the
+  chapter's PDF address above; `published: '1992-01-01'` is to the year and
+  can stay; pages and publisher can be added. Title case on the LIT is
+  sentence case; the chapter's own is "A New Theory of Disuse and an Old
+  Theory of Stimulus Fluctuation".
+
+### Summary
+
+The chapter starts from three "peculiarities" of human memory that set it
+apart from a tape recorder or computer: storage capacity is "virtually
+unlimited" while retrieval is "erratic, highly fallible, and heavily cue
+dependent"; retrieval modifies memory, strengthening what is retrieved and
+weakening its competitors (retrieval practice and retrieval competition,
+from Bjork and Geiselman 1978 and Richardson-Klavehn 1988); and with disuse
+older representations regain access relative to newer ones (regression,
+spontaneous recovery, recency-to-primacy shifts in pigeons, monkeys and
+humans). The new theory of disuse gives each item two strengths. Storage
+strength (how well learned) only accumulates and is never lost; retrieval
+strength (current ease of access) alone determines recall, is limited in
+total and within a cue's set, and is lost through the learning and
+retrieval of other items, not through time alone. Storage strength slows
+the loss and speeds the regain of retrieval strength; high retrieval
+strength retards gains in storage strength. The authors argue the
+arrangement is adaptive: losing access to out-of-date items reduces
+interference and speeds access to current ones, while keeping them stored
+lets them be relearned fast when they become relevant again, and cue
+reinstatement restores them when one returns to their context. The second
+half compares the theory with Estes's (1955) stimulus-fluctuation model
+(habit strength vs response strength), setting out formal similarities and
+differences, and reports an unpublished AB-AC experiment the fluctuation
+model predicts against common sense.
+
+### Contribution
+
+A two-variable account of forgetting in which loss of access and loss of
+content are separate, with access competitive and capacity-limited and
+content cumulative; and an adaptive argument that forgetting by loss of
+access, not by erasure, is the better updating mechanism, since it removes
+interference while keeping fast relearning and cue-triggered recovery.
+
+### Key results
+
+- Storage and retrieval capacities differ (p. 36): storage "appears to be
+  one of virtually unlimited capacity. Rather than using up storage
+  capacity ... the act of storing new information in memory appears to
+  create the opportunities for additional storage"; overlearned items
+  become "nonretrievable over years of disuse, though it is a simple matter
+  via tests of relearning or recognition to demonstrate that such items
+  still exist in storage."
+- Retrieval modifies the store (p. 37): "The information retrieved becomes
+  more retrievable in the future, and other information can become less
+  retrievable"; benefits are "a positive function of retrieval
+  difficulty." Richardson-Klavehn's data (p. 39): List 1 recall 63%
+  untested, 84% when itself tested, 49% when the competing List 2 response
+  was tested.
+- Forgetting is adaptive (p. 41): "it is a mistake to view the frequent
+  retrieval failures that characterize human memory as simply a weakness
+  of the system. In terms of keeping the system current -- in part because
+  our storage capacity is so enormous -- it is adaptive that we lose
+  retrieval access to information with disuse." Prior addresses "have, for
+  the most part, become nonretrievable (though they remain stored)
+  [which] reduces confusion and speeds access to our current address" (pp.
+  41-42).
+- Assumption 1 (p. 42): two strengths; "The probability that an item can
+  be recalled ... is completely determined by its retrieval strength ...
+  storage strength is a latent variable that has no direct effects on
+  performance."
+- Assumption 2 (p. 42): "storage strength once accumulated is never lost
+  ... there is no limit on the amount of information that can be stored";
+  gains in storage strength fall with current storage and current
+  retrieval strength (p. 43).
+- Assumption 3 (p. 43): "Whereas there is no limit on storage capacity,
+  there is a limit on retrieval capacity", global ("a kind of dynamic
+  equilibrium is reached where any gain in retrieval strength ... is offset
+  by a corresponding loss ... summed across other items") and cue-specific
+  (discrimination by relative retrieval strength within "the cued set";
+  reconstruction by absolute retrieval strength). "As items are added to
+  memory, or as the retrieval strengths of certain items are increased,
+  other items become less recallable."
+- Assumptions 4-5 (pp. 43-44): retrieval is a more potent event than
+  study; gains in retrieval strength are larger for items low in retrieval
+  strength and high in storage strength; loss of retrieval strength is
+  greater for items high in retrieval strength and low in storage strength.
+- Loss of access is by competition, not time (p. 44): it "is not a
+  consequence of the mere passage of time, but, rather, is a consequence
+  of the learning and practice of other items." "The memory-as-a-box
+  analogy, which is so wrong on the storage side ... may have some truth on
+  the retrieval side" (pp. 44-45; the Jordan fish-names anecdote).
+- Cue-specific inhibition (p. 48, Anderson and Bjork 1990): recall of
+  practised items, unpractised categories and unpractised items in
+  practised categories .73, .49, .37: "the primary negative impact of the
+  retrievals of RP+ items is on RP- items in the same category."
+- Adaptive consequences (p. 49): "because the storage capacity of human
+  memory is so enormous, we need something to filter or direct access to
+  the subset of items most relevant to our current needs. In our theory of
+  disuse, retrieval strength plays that role." "It is also adaptive that
+  items lose retrieval strength rather than storage strength with disuse:
+  Because they become nonretrievable, they are noninterfering, but they
+  are relearnable at an accelerated rate should they become pertinent
+  again." Loss of retrieval strength "has several advantages over decay or
+  displacement processes that leave no representation of the item in
+  memory (such as the kind of destructive updating or overwriting
+  characteristic of a tape recorder or a computer memory" (pp. 49-50).
+- Cue reinstatement (p. 50): "By virtue of our very return to an old
+  context or situation, our need for access to information associated with
+  that setting becomes greater."
+- Regression adaptive, hedged (p. 50): "although the argument is somewhat
+  tenuous, the relative or absolute recovery of older memory
+  representations with time may frequently be adaptive."
+- Status of the theory (p. 44): "we stay at the qualitative level in this
+  chapter"; a formal version as "interdependent linear difference
+  equations" is promised. Concluding (p. 64): "our conjecture as to the
+  adaptive interplay of storage and retrieval processes"; adaptiveness
+  taken "as an article of faith".
+- Estes contrast (p. 61): "storage strength, once accumulated, is never
+  lost, whereas habit strength is reduced in the fluctuation model"; from
+  complete extinction relearning would be as slow as original learning in
+  Estes, much faster in the theory of disuse. Spacing as productive
+  forgetting (p. 54): forgetting before a second presentation "is exactly
+  what is necessary to maximize the effectiveness of the second
+  presentation" (Estes's fluctuation reading of Melton's paradox).
+- Allies itself with rational analysis (p. 41): cites Anderson (1989),
+  "Human memory behaves as an optimal solution to the
+  information-retrieval problems facing humans".
+
+### Assumptions
+
+- Storage is unlimited and lossless to a first approximation; all
+  forgetting is loss of access.
+- Retrieval capacity is bounded, so access is zero-sum within a cue's set
+  and globally.
+- Disuse correlates with irrelevance or replacement (the friend's maiden
+  name, the old locker combination); items stop being used because they
+  are replaced or their context is gone.
+- The cue set is fixed by the probe's context; reinstating the context
+  restores access.
+
+### Concepts
+
+storage strength; retrieval strength; retrieval capacity (global and
+cue-specific); retrieval practice; retrieval competition (later
+retrieval-induced forgetting); regression and spontaneous recovery;
+relearning savings; cue reinstatement, encoding specificity; disuse;
+habit strength and response strength (Estes); stimulus fluctuation.
+
+### Verdict on the LIT's registered summary
+
+Accurate in its core: "storage strength and retrieval strength separated;
+items are not lost from storage, they become hard to retrieve." Missing,
+and central to this lead: that retrieval capacity is limited and access is
+competitive, so loss of access is caused by the use of other items, not by
+time; that retrieval itself modifies strengths; and the adaptive argument
+that access-loss is better than erasure because stored items relearn fast
+and return on cue. "Never lost" is the authors' first approximation, not
+a finding. The venue and editors are right; pages 35-67 can be added.
+
+### Bearing on the entries
+
+- QUESTION-552: bears on items 1, 3 and 4. On erasure (item 3), the
+  strongest literature argument the line has for keeping content while
+  removing access: erasure loses relearning savings and cue-triggered
+  recovery. On governance and reactivation (item 4), cue reinstatement is
+  a reactivation mechanism of the kind TERM-186's triggers name. On what
+  to cool (item 1): disuse, here measured by the use of competitors, not
+  by time.
+- CLAIM-1365 (standing, availability, fidelity separate): supports the
+  split of availability from what is kept. Storage strength and retrieval
+  strength are separate variables with separate dynamics, and the chapter
+  argues adaptively for keeping them apart. It is an analogy at most for
+  "fidelity": storage strength is how well learned, not at what level of
+  detail; the chapter has nothing on condensation. Nothing on standing.
+  So: supports the availability/retention separation, silent on fidelity
+  as representation and on standing.
+- TERM-186 (availability tiers): supports and qualifies. Supports cold as
+  "in storage, out of retrieval", and reactivation by trigger (cue
+  reinstatement). Qualifies three ways: (a) availability in the chapter is
+  relative and competitive within a cue set, so an entry's tier cannot be
+  set alone; raising some entries lowers others (CLAIM-314's
+  non-independence, which QUESTION-552 already cites); (b) availability is
+  per cue, not per entry: an item can be cold to one probe and hot to
+  another, which the tiers' per-entry grading does not express; (c) the
+  purged tier is exactly what the chapter argues against: relearning
+  savings are lost only by erasure.
+- CLAIM-1368 (retention by use confirms itself): parallels and partly
+  supports the mechanism. In the theory, retrieval strengthens what is
+  retrieved and weakens its cue-set competitors ("retrieval competition"),
+  so use-driven availability is self-reinforcing within a cue set, the
+  same loop CLAIM-1368 names. The chapter treats this as adaptive, under
+  the assumption that disuse tracks replacement or loss of relevance; it
+  gives no guard against an item disused because of the loop itself.
+  Bounds CLAIM-1368's worry: in the theory nothing is lost from storage, so
+  the loop costs access, not content, and is recoverable by cue or
+  relearning.
+- CLAIM-1594 (four grounds): parallels "corrective readiness" through the
+  regression and recovery argument: an old procedure that comes back into
+  use when the new one is dropped (p. 50). Does not distinguish the four
+  grounds; its keeping ground is uniform (keep everything in storage).
+- CLAIM-1440 (keeping costs retrieval): supports, with a mechanism. "As
+  items are added to memory ... other items become less recallable"; the
+  cost of keeping is interference with retrieval, not storage, and it
+  falls on items in the same cue set. Qualifies: in the theory, the
+  remedy is lowered access to the old, not removal; the cost CLAIM-1440
+  names is met by access-loss alone.
+- CLAIM-1455 (condensation widens the frontier): background at most. The
+  spacing and "forgetting helps relearning" results (p. 54; Assumption 4:
+  larger gains for items low in retrieval strength) are a different
+  generative role for forgetting: lowered access makes later learning of
+  the same item stronger. Not condensation, and not new capabilities.
+- CLAIM-758 (overconsolidation): parallels a mechanism. Assumption 2's
+  "high retrieval strength is assumed to retard the accumulation of
+  additional storage strength" and the regression findings (entrenched old
+  habits return under stress, p. 39) are cases where strong prior learning
+  raises the cost of later updating. Background, not evidence, for
+  CLAIM-758's specific signature (rising acquisition cost under continued
+  stabilization, held capabilities kept).
+- CLAIM-1403 (tier priced by noise and recovery): supports two of its
+  terms. Retrieval noise: interference within a cue set. Recovery cost:
+  relearning savings make recovery cheap for items high in storage
+  strength. Qualifies the per-entry sum, as ARG-262 already does: the noise
+  term is relative to the cue set.
+
+### Contribution to a theory of productive forgetting
+
+- Criterion: an item loses access when other items in its cue set are
+  used and it is not; disuse relative to competitors, standing in for
+  replacement or loss of relevance. Erasure is not a criterion at all:
+  nothing should go from storage.
+- Cost counted: interference (confusion, intrusion of out-of-date items)
+  and retrieval time within a cue set; the bounded retrieval capacity.
+- Guarantee: reversibility. A forgotten item is relearned "at an
+  accelerated rate", may still be recognized, and returns when its cues
+  are reinstated. No guarantee that it is recalled when needed without
+  those cues.
+- Failure guarded against: interference by out-of-date items (proactive
+  interference), and the loss of relearning savings that destructive
+  overwriting would cause.
+
+### Limitations
+
+- Qualitative; the formal model is promised, not given. Predictions are
+  "accommodated", the authors say, not tested, except the cue-specific
+  inhibition experiment (Anderson and Bjork 1990) and the Estes AB-AC
+  study.
+- "Never lost" is assumed to a first approximation; the chapter gives
+  relearning and recognition as evidence, not a test of losslessness.
+- The adaptive argument rests on disuse tracking irrelevance; it is
+  "an article of faith", and the regression argument is "somewhat
+  tenuous" in the authors' words.
+- Unbounded storage is the crux. For a record, storage is cheap but the
+  chapter's argument does not price storage at all, so it cannot say when
+  erasure would be right.
+- The cue-set is not specified beyond context and semantic similarity.
+
+### Candidate THEORY
+
+Sentence: Bjork and Bjork (1992) propose that each item in memory has a
+storage strength, how well learned it is, which only accumulates, and a
+retrieval strength, its current accessibility, which alone determines
+recall, is limited in total and within the set of items a cue designates,
+and is lost through the learning and retrieval of other items rather than
+through time; they argue that losing access rather than storage is
+adaptive, because out-of-date items stop interfering while remaining
+quickly relearnable and recoverable when their cues are reinstated.
+
+promote_when: A formal statement of the theory, by the authors or
+others, fits data showing both that retrieving some items lowers the
+recall of their unretrieved cue-set competitors and that items no longer
+recallable are relearned faster than new items, so that the two-strength
+account is tested beyond the qualitative accommodation given in the
+chapter.
+
