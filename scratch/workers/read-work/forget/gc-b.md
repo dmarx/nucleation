@@ -480,3 +480,216 @@ objects mostly die; it names premature tenuring as the policy's failure.
 promote_when: a second reading of the paper confirms the figures quoted
 (13 to 1.5 percent; median 150 ms and maximum 330 ms pauses; 9.1 kb tenured
 of 3900 kb reclaimed) and the definition of the tenuring problem.
+
+## Work 3: LIT-tmp1h6bs, Hayes
+
+### Provenance
+
+- Read: https://static.aminer.org/pdf/PDF/000/522/273/ephemerons_a_new_finalization_mechanism.pdf
+  (address and kind above), PDF with text layer, 8 pages (pp. 176-183),
+  extracted with pdftotext. Read in full: all prose, the footnotes, the
+  legal notice, the pseudo-code appendix (p. 183). Not seen: figures 1-5
+  (captions and the prose describing them only). Some footnote text on
+  p. 180 is garbled in the extraction; nothing quoted from it.
+- Metadata check: Barry Hayes, PlaceWare (address Mountain View, CA);
+  OOPSLA '97, October 1997, Atlanta, Georgia ("OOPSLA '97 10/97 GA, USA",
+  p. 176), pp. 176-183. Two DOIs circulate: 10.1145/263698.263733 (the
+  LIT's) and 10.1145/263700.263733 (OpenAlex's PDF link; the SIGPLAN
+  Notices printing). The p. 176 notice: "Permission to make digital/hard
+  copy of part or all this work for personal or classroom use is granted
+  without fee".
+- Authorship to record: the paper says (p. 176) "The author of this paper
+  is just that, and is not the inventor of ephemerons. George Bosworth
+  invented ephemerons and designed the algorithms presented in this paper."
+  First implemented for VisualSmalltalk by Roger Thayer; by Hayes for
+  VisualWorks (Acknowledgments).
+
+### Summary
+
+Finalization is the collector telling an application that an object is
+"almost collectable", so that the application can, for instance, close the
+file a proxy object stands for. The usual definition, by two-phase tracing
+through weak pointers, calls an object almost collectable when it is
+reachable from the roots only through weak pointers. Hayes shows two cases
+where this gives the wrong answer: a finalizable proxy kept alive by its own
+executor (the data needed to finalize it), and a property table whose value
+refers to its own key, which keeps the key alive though no query can reach
+it. Ephemerons are key-value pairs traced in three phases: the value is
+traced only once the key is shown reachable by some other route; ephemerons
+whose keys are never so reached hold "unreachable properties" and are
+reported to the application.
+
+### Contribution
+
+A definition of conditional liveness: a value is kept because, and only
+while, its key is reachable by a route that does not pass through the
+association itself. The fixed-point iteration that computes it. The
+principle that the collector's job is to supply global topology that the
+application uses to decide.
+
+### Key results (proceedings pages)
+
+- Definition (p. 176, abstract): "Finalization occurs when a garbage
+  collector informs an application that an object is "almost collectable."
+  It is used to help an application maintain its invariants."
+- The collector as source of topology (p. 176): "In one view, the garbage
+  collector's purpose is to supply information of a global nature
+  concerning how objects are connected to one another."
+- Weak references' purpose (p. 176): they "allow a collector to free
+  certain objects, even when there are some bookkeeping pointers to them, as
+  will occur with object caching or property associations."
+- Two-phase tracing (p. 178): "The objects that are not reached in the first
+  phase, but are reached in the second are "almost collectable." These are
+  just those objects that can be reached from the roots, but would be
+  unreachable if all the weak pointers were replaced by tombstones."
+- The property-table criterion (p. 179): "We would like a key/value pair to
+  be collected when no series of "get value" operations starting with an
+  object reachable without the tables could reach the key."
+- Its precondition (p. 179, footnote 1): "This presupposes what it means to
+  be "useful." In particular, we assume that there is no way to ask the
+  table for the keys. So, for example, there is no "which keys have this
+  value" operator."
+- The failure of weak pairs (p. 179): "the presence of an object in a value
+  slot makes the object uncollectable"; making values weak fails the other
+  way: "If some object only exists as a value in a property table, the table
+  must keep that entry, since the key that maps to that value may not have
+  been collected". "the problem is inherent in two-phase tracing and the
+  definition of "almost collectable" that it imposes."
+- Unreachable property (p. 180): "if a property's key is only reachable
+  through unreachable properties, it is an unreachable property."
+- Three phases (p. 180): "The first phase traces up to ephemerons, but traces
+  none of their fields. The second phase repeatedly traces ephemerons that
+  can be classed as not maintaining unreachable properties. ... The third
+  phase traces all remaining reachable objects (or tombstones the pointers
+  to them)." The second phase iterates: tracing a value "may make it clear
+  that some ephemeron in the queue maintains a reachable property", so the
+  queue is re-inspected "until the queue contains only ephemerons that have
+  keys that have not yet been reached."
+- Guarding (p. 180): "The proxy in the key field guards the executor in the
+  value field. The collector will not trace the executor unless the proxy is
+  reachable anyway."
+- Cost (p. 180): "adds running time O(nd) where n is the number of
+  ephemerons and d is the length of the longest chain of ephemerons. In
+  practice, d is small"; footnote 2 gives a strictly linear variant with a
+  delay queue per unvisited key.
+- Not prompt, not complete (p. 177, footnote 1): in generational and
+  conservative collectors "not all unreachable and "almost collectable"
+  objects will be detected by each collection"; "Finalization is not
+  prompt".
+- Ordering is unsolved (p. 178, footnote 1): when finalizable objects that
+  point to one another are all almost collectable, "there is no general
+  agreement as to which, if any, should be informed. The difficulty is that
+  one may need another at finalization time, and if an inappropriate order
+  is chosen, it may find that the needed object has already been
+  finalized."
+
+### Assumptions
+
+A tracing collector (reference counting "not with great ease", p. 176); a
+complete root set; the application cannot enumerate the table's keys; the
+notification is exact enough to identify the slot. No measurements; the
+mechanism had shipped in Digitalk and ParcPlace-Digitalk products.
+
+### Concepts
+
+Finalization; "almost collectable"; container-based against object-based
+finalization; proxy and executor; resurrecting and non-resurrecting
+collectors; tombstone; weak pointer, weak pair; property table; reachable
+and unreachable property; ephemeron (key, value); three-phase tracing;
+guardians (cited, Dybvig et al. 1993).
+
+### Verdict on the LIT's registered summary
+
+"ephemerons, key-value references whose value is kept alive only while its
+key is reachable by other routes": correct. Add: the mechanism is
+Bosworth's, the paper Hayes's; the purpose is finalization, notifying the
+application rather than freeing silently; and the definition holds only for
+tables whose keys cannot be enumerated.
+
+### Bearing on the entries read against
+
+- QUESTION-552: bears on item 4 ("How to govern availability"). Hayes's
+  division of labour is a precedent for CLAIM-1412's "review candidate, not
+  disposal": the collector computes and reports almost-collectable objects,
+  and the application, which knows its invariants, acts.
+- CLAIM-1389: supports and extends, and also bounds. Supports: CLAIM-1389's
+  source passage ("not every reference must keep its target alive") is the
+  weak pair; the ephemeron is a relation whose retention requirement on its
+  value is conditional on its key, computed by repeated tracing to a fixed
+  point, as CLAIM-1389 proposes for its join. Extends (my analysis, not
+  Hayes's statement): an ephemeron's requirement depends on two sources, the
+  ephemeron and its key, and is their conjunction; CLAIM-1389 asks each
+  edge's requirement to be monotone in its one source. A conjunction of two
+  is still monotone, so a least fixed point still exists, and Hayes's phase
+  2 is the iteration that reaches it. So the join scheme can take
+  conditional (keyed) relations without losing its least solution. Bounds:
+  the ephemeron's criterion "presupposes" that the table's keys cannot be
+  asked for (p. 179, fn. 1). A record's relations are always enumerable (a
+  search of the tree returns every entry that cites another), so the
+  record has no relation that is unreachable by query in Hayes's sense; a
+  weak or conditional relation in a record can only be a policy declared on
+  retention, not a fact about what can be reached. This agrees with the
+  Wilson reading's point (NOTE-tmp4uqhb) that a collector's guarantee rests
+  on "no legal sequence of program actions" reaching garbage.
+- CLAIM-1448: bounds, by contrast (my analysis). The ephemeron is the one
+  conditional reference read here, and its condition is conjunctive (key
+  AND ephemeron live), inside the monotone fragment where a least solution
+  exists. Collectors never meet alternative support: a live object keeps
+  all its referents live, which is the over-retaining "keep both" CLAIM-1448
+  names as the conservative option. The garbage-collection literature read
+  here offers no precedent for a disjunctive retention requirement; that
+  supports CLAIM-1448's claim that it needs requirements on sets of entries
+  (de Kleer's labels, THEORY-1778), not a richer edge.
+- CLAIM-1412: supports and qualifies. Supports: the bookkeeping-pointer
+  problem is CLAIM-1412's point that being referred to is not being live:
+  an object kept by its own property's value is referenced but serves no
+  query. Qualifies: Hayes's criterion is relative to an operation ("no
+  series of "get value" operations starting with an object reachable
+  without the tables"), so liveness is relative to roots and to the
+  operations the application can perform, a refinement CLAIM-1412's
+  "relations followed from them" leaves implicit. The unsolved ordering of
+  finalization among mutually referring objects parallels condensing or
+  retiring a cluster of entries that cite each other: whichever goes first
+  may need another already gone.
+- CLAIM-1368: none.
+- LEAD-294: none directly.
+- CLAIM-1361: none (generational collection mentioned only as a context in
+  which finalization is not prompt).
+- NOTE-tmp4rk7n: parallels: clox's string table is the weak container
+  Hayes starts from, cleared between mark and sweep; Hayes's tombstoning of
+  weak slots is the same clean-up.
+
+### Toward a theory of productive forgetting
+
+- Criterion for what may go: an association may go when its key can no
+  longer be reached by any route that does not pass through associations;
+  more generally, bookkeeping references (caches, indexes, property tables)
+  should not count as uses.
+- Cost counted: O(nd) extra tracing, linear in practice.
+- Guarantee: an association is reported exactly when no application query
+  could reach it (given non-enumerable tables); nothing a query can reach
+  is reported.
+- Failure guarded against: retention by self-reference through bookkeeping
+  (the record's analogue: an entry kept "in use" only by indexes, views or
+  its own dated notes), and finalization that cannot run because the data
+  it needs was freed first.
+
+### Limitations
+
+No measurements. The definition depends on non-enumerable tables, stated
+only in a footnote. Ordering of finalization among cycles is left open.
+Reference counting is set aside. Two DOIs for one paper.
+
+### Candidate THEORY sentence
+
+Hayes (1997), describing Bosworth's design, defines an ephemeron as a
+key-value association whose value is traced only after its key has been
+reached by some route not through ephemerons, so that a three-phase trace
+iterated to a fixed point reports to the application every association whose
+key no query starting outside the tables can reach, which weak pairs cannot
+do when a value refers back to its key; the definition assumes that the
+table's keys cannot be enumerated.
+
+promote_when: a second reading confirms the three-phase definition, the
+property-table criterion (p. 179) and its footnoted precondition that keys
+cannot be asked for.
