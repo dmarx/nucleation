@@ -207,3 +207,17 @@ Carnap ([NOTE-2110](../notes.d/NOTE-2110.md), results on §§4 and 81) separates
 <!-- inactive-ok-file: CLAIM-1395 — filed from the same exchange on 2026-11-26 -->
 
 A25 §12 proposes "a hypothetical `luria impact` operation" and shows fictional output for retiring a claim: direct dependent claims, affected recommendations, dependent decisions, historical references needing no change, and "Two dependencies require substantive epistemic judgment. Effects outside the represented dependency graph are unknown." The second half already exists: retiring an entry reports what rests on it and leaves each dependant to judgment, as this claim says, and this claim's argument is why the report cannot do more. What A adds is the dry run, the report before the change is made, and its extension from status changes to changes of relations and of rules; [LEAD-300](../leads.d/LEAD-300.md) would build it. A27 §11 relies on this claim's behaviour for cooled entries: a cooled entry's dependants must still be reported ([CLAIM-1395](CLAIM-1395.md)). A parallel; no edge. The note is the assistant's (Claude, in this session). No status change.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0). A parallel. Harman's foundations theory computes
+withdrawals by "a chain reaction when one loses justification for a belief on
+which other beliefs depend" (p. 31), citing Doyle (LIT-2291); his coherence
+theory keeps no justifications and so has nothing to compute from, and drops
+a belief only on a positive belief that its reasons were no good (p. 39). The
+record sits between: it keeps dependency links, as the foundations theory
+does, and leaves each withdrawal to a judgment, as positive undermining does.
+Harman's reason for keeping no links is their cost, not their lack of
+weights. No edge. The note is the assistant's (Claude, in this session).

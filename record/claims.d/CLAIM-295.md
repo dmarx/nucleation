@@ -128,3 +128,18 @@ coordination, rather than by superior predictive updating."
 justifications is enough, and the body has said "Not that topology is
 enough" since the claim was filed. The title says what a kept record can
 add, not how to revise with it.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0), bears on the computational clause for minds, by argument,
+not test. A record of justifications would widen the revisions a reasoner
+could make (the foundations theory's answer in Karen's case), but for fully
+accepted beliefs, "It is more efficient not to try to retain these
+justifications" (p. 42), and though "it would be useful to have a record of one's
+reasons for various beliefs, this would involve too much record keeping"
+(p. 115). For working hypotheses in an open inquiry he keeps the record
+(p. 50). So for a bounded mind he holds the wider family worth its cost only
+while an inquiry is open. It neither meets nor tests the `defeated_if`. The
+note is the assistant's (Claude, in this session).

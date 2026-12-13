@@ -102,3 +102,20 @@ must be kept only where a later step uses it.
 - That the three must be stored as three fields. A27 §11: "Adding a `tier`
   field would not, by itself, accomplish much"; what matters is the
   operational meaning each value has for search, views, review and agents.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0). A parallel that supports part of the claim, for one mind.
+Harman keeps forgetting apart from revision: "not to count forgetting (that
+is, giving up something in which one is no longer interested) as inference
+that is subject to the principle of minimizing change in view" (p. 61). And
+losing a belief's reasons, a loss of fidelity, leaves its standing alone:
+under positive undermining a belief goes only when one "positively believes
+one's reasons for believing P are no good" (p. 39). His treatment of failed
+routes is A27 §9's negative knowledge capsule: "It is enough to note general
+characteristics of unsuccessful routes" (p. 56). Momentary acceptance in the
+course of an argument, against long-term acceptance (p. 61), is a two-level
+availability. He does not separate availability from fidelity. An analogy; no
+edge. The note is the assistant's (Claude, in this session).

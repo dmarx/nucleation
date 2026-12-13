@@ -153,3 +153,15 @@ tier ([CLAIM-1403](CLAIM-1403.md)) and the condition that cooling leave dependen
 visible ([CLAIM-1395](CLAIM-1395.md)). Luria's name already states the danger: it is
 named for a mnemonist whose total recall worked against abstraction
 ([LU-ADR-011](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-011.md), [LIT-3272](../literature.d/LIT-3272.md), unread).
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0). A parallel for a mind: the third of the costs his principle
+of clutter avoidance presupposes is "that there are limits on "information
+retrieval," so the more one believes the more difficult it is to recall
+relevant beliefs when one needs them" (p. 12), this claim's first clause
+stated for a reasoner, beside time to derive and storage. It is an argument
+about human memory, not evidence about the record's retrieval; no edge. The
+note is the assistant's (Claude, in this session).

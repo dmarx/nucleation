@@ -90,3 +90,15 @@ line concludes ([ADR-040](../decisions.d/ADR-040.md)).
 - A10 §2 noted what [CASE-087](../cases.d/CASE-087.md) needs is "a source-indexed data record", not
   the researcher's argument. That is an objection to reading this as a
   case for keeping justifications.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0). A parallel. Harman's closed inquiry is this claim's
+sufficiency in a mind: after the verdict "it is no longer necessary to
+remember the reasons for the verdict, since the inquiry is now closed"
+(p. 50). Karen's withdrawn test report (pp. 33-35) is the lapse, and Harman
+accepts what the lapse costs: beliefs survive their discredited evidence,
+repaired only by a positive belief about each conclusion's reasons. No edge.
+The note is the assistant's (Claude, in this session).

@@ -181,3 +181,53 @@ every insertion sequence or only the observed stream.
 
 A parallel and an instance, not evidence for the derivation above; no
 relation is written from the reading.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0). A parallel in a human reasoner; the derivation is
+untouched. Harman's coherence theory keeps no justifications for what one
+fully accepts (pp. 41-42), which merges Karen who believes her history course
+was easy because of a test report with a Karen who holds the same beliefs
+without it; the correction "the report was wrong" then separates them under
+the foundations theory (pp. 33-35). The merge is unsafe in this claim's sense,
+and Harman accepts the loss: beliefs persist after their evidence is
+discredited. His answer is to change the correction family, not to keep more:
+positive undermining acts on what is kept, a new belief that one's reasons
+"are no good" (p. 39), at the cost of one correction per conclusion, since a
+successful debriefing must "directly attack each of these conclusions
+themselves" (p. 40). His rule that dependencies are kept "Until an inquiry is
+ended" (p. 50) says when a family of corrections is declared. An analogy; no
+edge. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Alchourrón, Gärdenfors and Makinson (1985), reread for the forgetting lead
+
+No new reading: LIT-1050 as read in NOTE-874, with THEORY-347 and THEORY-353,
+reread against this claim. Two instances and one limit.
+
+- **Closure is an unsafe condensation of belief bases.** THEORY-347's bases
+  {p, q} and {p, p ↔ q} have one logical closure, so closing merges them; the
+  correction "revise by ¬p" followed by the query "is q held?" separates them.
+  That is this claim's only-if direction in a held reading, the same shape as
+  A's K₁ and K₂.
+- **For one AGM step, the least safe state keeps the whole selection
+  function.** Belief-set models keep a selection function with the closed set
+  instead of a base. NOTE-874, Observation 4.6: "If A is finite modulo Cn,
+  distinct selection functions give distinct contractions". So for the family
+  "one contraction by any x" with membership queries, no two distinct
+  selection functions are indistinguishable, and the quotient by ~ keeps all
+  of it.
+- **Iterated AGM change is outside the claim's application.** The derivation
+  needs corrections that are maps on records. AGM contraction is a map on a
+  theory together with its selection function, and NOTE-874: "Nothing
+  determines the selection function of the theory that results, so iterated
+  change is outside the paper." Until a rule for the next selection function
+  is declared, a sequence of AGM changes is not a map on any record, which is
+  the case this claim's `defeated_if` sets aside as leaving its application
+  unmade.
+
+Recovery fits the same frame: over a closed theory, contracting by x and
+adding x back restores the theory, since "every ¬x ∨ a survives" (NOTE-874),
+and bases lose this (THEORY-347). Instances, not new evidence; no relation is
+written. The note is the assistant's (Claude, in this session).

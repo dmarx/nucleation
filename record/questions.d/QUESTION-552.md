@@ -74,3 +74,39 @@ task needs without losing what corrections need ([LEAD-295](../leads.d/LEAD-295.
 [CLAIM-314](../claims.d/CLAIM-314.md)'s non-independence means the rule cannot be
 per entry alone: whether an entry is in the way depends on what else is
 in default retrieval.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0). Background and a parallel: a human answer to items 2 and
+3, for one mind, not a record. What may go is what one has no interest in:
+trivial consequences (clutter avoidance, "One should not clutter one's mind
+with trivialities", p. 12), intermediate steps, observational evidence once
+its conclusions are drawn (p. 63), and the justifications of what one fully
+accepts once an inquiry is closed (pp. 41-42, 50). What is never let go:
+discovered inconsistencies (p. 63), and, in condensed form, failed routes:
+"It is enough to note general characteristics of unsuccessful routes"
+(p. 56). The cost counted is time, storage and retrieval (p. 12). An open
+inquiry keeps its record of reasons and counters until it closes (pp.
+49-50), which is a rule for when condensing is allowed. The price is belief
+perseverance after discrediting. Harman says nothing on governance (item 4),
+and his only gradation between kept and gone is explicit against implicit,
+"easily inferable" (p. 13). THEORY-tmpmbuf0 carries `bears_on` here. The
+note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Alchourrón, Gärdenfors and Makinson (1985), reread for the forgetting lead
+
+No new reading: LIT-1050 as read in NOTE-874 (THEORY-353, THEORY-347), reread
+against item 2. AGM contraction gives a criterion for keeping, not for
+forgetting. It acts only on an input to be given up: vacuity, "(∸3) If x ∉
+Cn(A), then A ∸ x = A" (NOTE-874), means nothing is given up that no input
+names, so there is no operation for letting something go because it costs.
+Among the candidates for what to keep, the criterion is a selection function
+picking the "most important" remainders, with importance "left to
+Gärdenfors 1984" (NOTE-874). Recovery and Observation 2.7 bound from below
+how much may go, and AGM's minimal change aims to lose as little as
+possible, the reverse of culling. Every AGM operation changes standing; none
+changes availability or fidelity (CLAIM-1365's split), and its theories are
+logically closed sets, the idealization Harman's clutter avoidance rejects.
+The note is the assistant's (Claude, in this session).

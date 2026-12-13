@@ -99,3 +99,20 @@ the entry was reached, scores them near zero.
 - That A checked the neighbours. A itself says the connection "should be
   checked against the existing work on availability, correction-safe
   retention and retention tiers before filing anything new".
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
+(THEORY-tmpmbuf0), qualifies the split for one mind. His criterion is
+interest, near the first ground, with a standing exception: "One always has a
+reason to be interested in avoiding inconsistency" (p. 56). Implicit belief,
+what is "easily inferable from one's explicit beliefs" (p. 13), is the
+feasibility ground read the other way: what is cheap to rebuild need not be
+stored. Corrective readiness he denies for fully accepted beliefs, keeping no
+justifications and accepting that beliefs persist after their evidence is
+discredited (ch. 4), and keeps for an open inquiry (p. 50). Historical
+accountability he denies for the jurors, for whom after the verdict "it is no
+longer necessary to remember the reasons" (p. 50), though a court keeps that
+record for others. An analogy; no edge. The note is the assistant's (Claude,
+in this session).
