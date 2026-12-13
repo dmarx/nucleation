@@ -780,3 +780,128 @@ needs its own LIT (ADR-114).
   the filer has a version question to settle (ADR-114).
 - AMiner as a host: the filer should confirm it counts as a scholarly
   third-party site under ADR-074; I treated it so.
+
+## Filing (file-reading v2, into /home/user/nucleation on claude/lead-forgetting-theory)
+
+Nothing committed in the shared tree; the lead commits the files below.
+
+FILES CREATED
+record/literature.d/LIT-tmp5cmir.md
+record/notes.d/NOTE-tmp388wa.md
+record/notes.d/NOTE-tmph2o1v.md
+record/notes.d/NOTE-tmpech7c.md
+record/theory.d/THEORY-tmp89gzb.md
+record/theory.d/THEORY-tmp2muzl.md
+record/theory.d/THEORY-tmpex58u.md
+record/arguments.d/ARG-tmptwqrc.md
+record/arguments.d/ARG-tmpr4cl2.md
+record/arguments.d/ARG-tmpvs75s.md
+
+FILES EDITED
+record/literature.d/LIT-tmpdo3sd.md
+record/literature.d/LIT-tmpoxvxq.md
+record/literature.d/LIT-tmp1h6bs.md
+record/questions.d/QUESTION-552.md
+record/claims.d/CLAIM-1361.md
+record/claims.d/CLAIM-1389.md
+record/claims.d/CLAIM-1448.md
+record/claims.d/CLAIM-1412.md
+record/claims.d/CLAIM-1368.md
+record/claims.d/CLAIM-1395.md
+record/leads.d/LEAD-294.md
+record/terms.d/TERM-186.md
+record/notes.d/NOTE-tmp4rk7n.md
+
+What was filed:
+- LIT-tmp5cmir: MIT A.I. Memo 569A (October 1981), Active, url
+  https://hdl.handle.net/1721.1/6335, registered as a stand-in (ADR-114);
+  NOTE-tmp388wa (Read), THEORY-tmp89gzb (Proposed, interpretive).
+- LIT-tmpdo3sd: Unfetched (ADR-053), status_note with the dl.acm.org
+  address, the Cloudflare challenge and the date; history v2; "Standing in
+  the record" names LIT-tmp5cmir and how far it stands in.
+- LIT-tmpoxvxq: Active; `published` corrected to 1984-04-01 from the
+  copy's ACM line "0-89791-131-8/84/0400/0157"; NOTE-tmph2o1v (Read),
+  THEORY-tmp2muzl (Proposed, empirical).
+- LIT-tmp1h6bs: Active; DOI kept as 10.1145/263698.263733 (Crossref's
+  record for the OOPSLA '97 proceedings, whose ISBN 0-89791-908-4 the
+  copy's ACM line carries), 10.1145/263700.263733 (SIGPLAN Notices 32(10))
+  named in the history; Bosworth attribution quoted; AMiner recorded as a
+  scholarly third-party site (ADR-074) per the lead's ruling;
+  NOTE-tmpech7c (Read), THEORY-tmpex58u (Proposed, interpretive).
+- ARGs: ARG-tmptwqrc (Rejected, analogy, concludes CLAIM-1361: the
+  collectors' saving does not transfer); ARG-tmpr4cl2 (Proposed, analogy,
+  concludes CLAIM-1412: tracing frees cross-tier clusters only in a whole
+  review); ARG-tmpvs75s (Proposed, analogy, concludes CLAIM-1389: keyed,
+  conditional requirements keep a least fixed point; bounded by
+  enumerability).
+- Dated notes "Note of 2026-12-13" on the ten shared entries listed. The
+  main finding (policy changes only cost and timing; reachability decides;
+  in a record the policy becomes the decision) is in each NOTE's "Bearing
+  on the record" and the note on QUESTION-552, not a CLAIM. No note on
+  LEAD-tmp7hpp8.
+- Relations: each THEORY `bears_on` QUESTION-552. No `corroborates` or
+  `bounds`: the bearings on claims are analogies (notes and ARGs only).
+- Directives added: a new inactive-ok line on QUESTION-552 (ARG-tmpy5jte)
+  and on CLAIM-1395 (ARG-tmpnjs8j), each below the existing ones; no other
+  text of others touched. After the lead's merge of CI's repair, each
+  shared file was checked: my note present once, no line deleted against
+  HEAD.
+
+Quotes the filing leans on (titles, THEORYs, ARGs, status changes):
+- LH memo §5, p. 12: entry tables "are analogous to reference counts";
+  "would inherit the same inability to deal with circular structures";
+  "condemning a region implies condemning all regions younger than the
+  condemned region"; §10, p. 19: "this decision will have no effect upon
+  the semantics of the program, it will only affect the efficiency of
+  garbage collection"; §8, p. 17: "the plausible assumption that the
+  proportion of garbage is higher in younger generations"; §9, p. 18:
+  "must await actual implementation and measurement"; §4, pp. 9-10:
+  "The idea is to allow objects to point backward any number of
+  generations, but keep track of forward pointers", "only newer
+  generations must be scavenged", "We expect these pointers to be
+  relatively rare".
+- Ungar §8.1: "Its time cost is proportional to the number of live new
+  objects and thus is small"; tenuring definition; §8.4 tenuring problem;
+  §9: "Copying survivors is much cheaper than scanning corpses"; §11 the
+  two principles; §8: "from 13% to 1.5%"; Table 6 figures.
+- Hayes p. 176 (Bosworth attribution); p. 179 criterion and footnote "we
+  assume that there is no way to ask the table for the keys"; p. 180 three
+  phases, "The proxy in the key field guards the executor in the value
+  field", "O(nd)".
+- LIT-tmpdo3sd Unfetched: dl.acm.org PDF, HTTP 403, Cloudflare "Just a
+  moment...", 2026-12-13.
+
+promote_when met: none. (THEORY-tmp89gzb's asks for the CACM text, not
+read.)
+
+Bearings left out, with why:
+- SYNTHESIS-017: its line on CLAIM-1361 ("empirical and untested") is
+  confirmed by LH, but the bearing runs through CLAIM-1361's note; a
+  synthesis is revised in a synthesis review (ADR-078), not by a reading's
+  note.
+- CLAIM-1365, CLAIM-1403, CLAIM-1427, CLAIM-1440, LEAD-289, LEAD-315,
+  THEORY-380 (in {SHARED}): the readings say nothing specific about them.
+- ARG-tmpnjs8j: left as the lead asked; LH and Ungar bear on it through the
+  note on CLAIM-1395.
+- CLAIM-1448's bearing is an analogy: note only, no edge, no ARG.
+
+Correction to the reader's report above: it said LH "supports" CLAIM-1395
+(index small). Wrong direction: LH's entry tables hold the rare
+older-to-younger pointers; a hot new entry citing a cold old one is the
+common, backward direction. The filing (NOTE-tmp388wa, note on CLAIM-1395)
+states it as bearing against the claim's cost argument, with ARG-tmpnjs8j.
+
+Works quoted that could not be identified: none. Hayes's bibliography
+entry for LH (TM-184, 1980) is a mention, not registered.
+
+### For the retro (filing)
+
+- Went right: reading the existing ARGs before filing (ARG-tmpnjs8j,
+  ARG-tmpu0zl4, ARG-tmpxrbrr) placed the new ARGs beside them, not on top,
+  and caught my own report's error on CLAIM-1395.
+- Went wrong: textwrap in a scripted LIT edit split two URLs across lines
+  in folded YAML; caught on inspection and fixed. A script that wraps
+  prose should not break long words.
+- Wrong theory: that the collectors' remembered set supports a cheap
+  cross-tier index; found out by reading ARG-tmpnjs8j's direction argument
+  against LH's own text.
