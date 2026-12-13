@@ -699,3 +699,150 @@ list; nothing from it is quoted or relied on).
 - The reading most likely to change a claim is not one the lead aimed at
   that claim: Bacon's §6.1 (subset collection is counting) bears on
   CLAIM-1395 and LEAD-315 more than on CLAIM-1412, its assigned target.
+
+---
+
+## Filing (file-reading v2, 2026-12-13, in /home/user/nucleation on claude/lead-forgetting-theory; nothing committed there)
+
+FILES CREATED
+record/notes.d/NOTE-tmpc8jq2.md
+record/notes.d/NOTE-tmp4uqhb.md
+record/notes.d/NOTE-tmpha6tx.md
+record/theory.d/THEORY-tmpdwqgx.md
+record/theory.d/THEORY-tmp0lsym.md
+record/theory.d/THEORY-tmp9m3cy.md
+record/arguments.d/ARG-tmpu0zl4.md
+record/arguments.d/ARG-tmpy5jte.md
+record/arguments.d/ARG-tmpnjs8j.md
+
+FILES EDITED
+record/literature.d/LIT-tmp94ci9.md
+record/literature.d/LIT-tmpel7o9.md
+record/literature.d/LIT-tmpq9pph.md
+record/claims.d/CLAIM-1412.md
+record/claims.d/CLAIM-1389.md
+record/claims.d/CLAIM-1448.md
+record/claims.d/CLAIM-1395.md
+record/claims.d/CLAIM-1361.md
+record/claims.d/CLAIM-1403.md
+record/claims.d/CLAIM-1440.md
+record/terms.d/TERM-186.md
+record/questions.d/QUESTION-552.md
+record/leads.d/LEAD-289.md
+record/leads.d/LEAD-315.md
+record/theory.d/THEORY-380.md
+
+(The created files show as modified in git status, not untracked: the
+lead's work-in-progress commit 9f737bbf3f picked up the stubs `luria new`
+made. Their content is mine.)
+
+### What was filed
+- **LIT-tmp94ci9 (Bacon et al.)**: Deferred to Active, v2; pages 50-68
+  added; summary rewritten; body gives the citation and standing.
+  NOTE-tmpc8jq2 (Read); THEORY-tmpdwqgx (Proposed, demonstrated).
+- **LIT-tmpel7o9 (Wilson)**: Active, v2; history says the text read is the
+  author's manuscript of the IWMM paper (LLNCS footnote quoted), not the
+  ACM Computing Surveys draft (CHANGES 2); OpenAlex's 2005 explained,
+  `published:` kept. NOTE-tmp4uqhb (Read; §2.5 and §§3.2-3.3 skimmed, said
+  in its history); THEORY-tmp0lsym (Proposed, interpretive).
+- **LIT-tmpq9pph (Dijkstra et al.)**: Active, v2; pages 966-975; summary
+  corrected to say the final solution keeps P2/P3, not the strict tricolor
+  P1 (CHANGES 1). NOTE-tmpha6tx (Read); THEORY-tmp9m3cy (Proposed,
+  demonstrated on the authors' informal proof).
+- **ARGs** (CHANGES 4):
+  - ARG-tmpu0zl4, Proposed, analogy, THEORY-tmpdwqgx → CLAIM-1412: carries
+    the cycle half (counting keeps self-citing clusters), not the contrast
+    with citation frequency.
+  - ARG-tmpy5jte, Proposed, contrast, THEORY-tmp0lsym + THEORY-tmp9m3cy →
+    CLAIM-1412: the collectors' premise that garbage stays unreachable
+    fails in a record, so reachability gives review candidates only.
+  - ARG-tmpnjs8j, Rejected, analogy, THEORY-tmpdwqgx + THEORY-tmp0lsym →
+    CLAIM-1395: remembered sets do not show a cheap cross-tier index
+    (direction and purpose differ); the claim's own standing is untouched.
+- **Dated notes** (appended, one heading per work): CLAIM-1412 (all three),
+  CLAIM-1389 (Bacon), CLAIM-1448 (Bacon), CLAIM-1395 (all three),
+  CLAIM-1361 (Wilson; CHANGES 3), TERM-186 (Bacon), CLAIM-1403 (Bacon,
+  Wilson), CLAIM-1440 (Wilson), QUESTION-552 (all three), LEAD-289 (all
+  three), LEAD-315 (all three), THEORY-380 (Bacon). None on LEAD-tmp7hpp8
+  (CHANGES 5).
+- Relations: each THEORY `bears_on: QUESTION-552`. No `corroborates` or
+  `bounds`: every bearing on a claim is by analogy, carried by an ARG or a
+  note (step 8: "An analogy gets a note and no edge").
+- Directive added to THEORY-380 (`inactive-ok-file: CLAIM-1389`), the only
+  edit above another filer's text there: one line under the frontmatter,
+  needed because its new note cites a Proposed claim. Directives on the
+  LITs for the Proposed codes their bodies cite.
+- Titles and H1s checked for the 12 entries created or rewritten with
+  `luria.lint.check_title`: all pass.
+
+### Quotes the filing leans on (titles, THEORYs, ARGs, status changes)
+- Bacon et al. §3.4: "while tracing computes the least fix-point ...
+  reference counting computes the greatest fix-point. The set difference
+  between these two solutions comprises the cyclic garbage."
+- Bacon et al. §3.1: "Formally, in the absence of cycles, reference counting
+  computes the graph complement of tracing."
+- Bacon et al. §3.2: "Clearly, we wish to collect the garbage identified by
+  the least fix-point."
+- Bacon et al. §4: "the only fundamental differences between various
+  collectors are in the division of storage, and in the assignment of
+  responsibility for maintenance of reference counts in the different
+  divisions to either tracing or reference counting."
+- Bacon et al. §4.3.1: "The remembered set is in fact a set representation
+  of non-zero reference counts"; "Since we do not keep track of pointers
+  from the nursery into the mature space, the mature space can not be
+  collected independently."
+- Bacon et al. §6.1: "any algorithm that collects some subset of objects
+  independently is fundamentally making use of reference counting."
+- Bacon et al. §6.4: "cyclic garbage can permanently span multiple
+  macro-nodes".
+- Wilson §1.2, p. 3: "Any object that is not reachable from the root set is
+  garbage, i.e., useless, because there is no legal sequence of program
+  actions that would allow the program to reach that object."
+- Wilson §2.7, p. 16: "All garbage collection strategies involve similar
+  space-time tradeoffs—garbage collections are postponed so that garbage
+  detection work is done less often, and that means that space is not
+  reclaimed as quickly."
+- Wilson §4.2, p. 29: "all references from old to new memory must be
+  located at scavenge time"; "there are typically many more pointers from
+  new to old than from old to new. This is a consequence of the way
+  references are typically created—by creating a new object that refers to
+  other objects which already exist."
+- Wilson §3.1, p. 18; §3, p. 17: the tricolor invariant and floating garbage
+  "guaranteed to be collected at the next cycle".
+- Wilson manuscript footnote (p. 1): "This paper will appear in the
+  proceedings of the 1992 International Workshop on Memory Management (St.
+  Malo, France, September 1992) in the Springer-Verlag Lecture Notes in
+  Computer Science series."
+- Dijkstra et al. §3, p. 969: CC1 and CC2 (as quoted in the NOTE).
+- Dijkstra et al. §4, p. 970: "A counterexample taught us that the goal 'no
+  extra overhead for the mutator' is unattainable."
+- Dijkstra et al. §4, p. 971: "M1 only redirects edges towards already
+  reachable nodes and, hence, leaves garbage garbage."
+- Dijkstra et al. §4, p. 972: "total absence of an edge from a black node to
+  a white one was a stronger relation than we could maintain"; §5, p. 972:
+  P2 and P3 as quoted.
+- Dijkstra et al. p. 974: "do not regard as an adequate substitute for a
+  formal correctness proof" (in the THEORY as "do not regard [it] as ...").
+
+### promote_when met
+None. No reading here meets a THEORY's promote_when; the three new THEORYs
+each ask for a second source.
+
+### Bearings left out, and why
+- CLAIM-1427: none of the three bears on it (no condensation or correction
+  in any of them).
+- CLAIM-1389 from Wilson and Dijkstra; CLAIM-1448 from Wilson and Dijkstra:
+  no bearing (Wilson's version omits weak pointers; Dijkstra's fixed-point
+  colouring is a parallel in form only), said in the NOTEs.
+- QUESTION-105, CLAIM-1365, CLAIM-1594, CLAIM-1368 (in SHARED): too loose to
+  say anything from these readings.
+- No ARG for CLAIM-1389: the claim's own text already asks for monotonicity
+  in the source and iteration from the bottom, so Bacon sharpens it rather
+  than narrowing its support; a dated note carries it. No ARG for LEAD-315
+  (an ARG concludes only a CLAIM or TERM): dated note instead.
+- No counter CLAIM was needed: each ARG concludes a held claim.
+
+### Works quoted that I could not identify
+None. No second-hand work is quoted or relied on (the works the three
+papers cite, such as the train algorithm or Yuasa's collector, are
+mentions); no new LIT registered.
