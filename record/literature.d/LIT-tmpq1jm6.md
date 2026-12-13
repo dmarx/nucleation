@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Program Slicing'
 version: 1
 history:
@@ -20,9 +20,9 @@ keywords:
 - 'dependence'
 implementations: []
 summary: >-
-  Weiser (IEEE TSE 1984; first at ICSE 1981): a slice keeps only the statements that can affect a chosen variable at a chosen point, computed from data and control dependence. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Weiser (IEEE TSE 1984; first at ICSE 1981): a slice keeps only the statements that can affect a chosen variable at a chosen point, computed from data and control dependence. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpq1jm6: Program Slicing
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

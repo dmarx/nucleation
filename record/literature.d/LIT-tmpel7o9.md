@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Uniprocessor garbage collection techniques'
 version: 1
 history:
@@ -20,9 +20,9 @@ keywords:
 - 'survey'
 implementations: []
 summary: >-
-  Wilson (IWMM 1992): a survey of reference counting, mark-sweep, copying, incremental and generational collection, and their costs. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Wilson (IWMM 1992): a survey of reference counting, mark-sweep, copying, incremental and generational collection, and their costs. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpel7o9: Uniprocessor garbage collection techniques
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

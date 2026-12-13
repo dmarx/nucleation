@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Reflections of the Environment in Memory'
 version: 1
 history:
@@ -21,9 +21,9 @@ keywords:
 - 'need probability'
 implementations: []
 summary: >-
-  Anderson and Schooler (Psychological Science 1991): the odds that an item will be needed in the environment fall with time and rise with use as memory retention does, so forgetting tracks need. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Anderson and Schooler (Psychological Science 1991): the odds that an item will be needed in the environment fall with time and rise with use as memory retention does, so forgetting tracks need. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpxnb1l: Reflections of the Environment in Memory
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

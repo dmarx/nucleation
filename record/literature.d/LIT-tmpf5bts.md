@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Register allocation & spilling via graph coloring'
 version: 1
 history:
@@ -21,9 +21,9 @@ keywords:
 - 'graph coloring'
 implementations: []
 summary: >-
-  Chaitin (SIGPLAN 1982): register allocation by coloring the interference graph of live ranges, and the choice of what to spill to memory when registers run short. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Chaitin (SIGPLAN 1982): register allocation by coloring the interference graph of live ranges, and the choice of what to spill to memory when registers run short. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpf5bts: Register allocation & spilling via graph coloring
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

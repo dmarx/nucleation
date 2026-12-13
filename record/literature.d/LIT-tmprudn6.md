@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Change in View: Principles of Reasoning'
 version: 1
 history:
@@ -21,9 +21,9 @@ keywords:
 - 'reasoning'
 implementations: []
 summary: >-
-  Harman (MIT Press 1986): reasoning as change in view, with a principle of clutter avoidance, that one should not clutter one's mind with trivialities, and a defence of not keeping track of justifications. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Harman (MIT Press 1986): reasoning as change in view, with a principle of clutter avoidance, that one should not clutter one's mind with trivialities, and a defence of not keeping track of justifications. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmprudn6: Change in View: Principles of Reasoning
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

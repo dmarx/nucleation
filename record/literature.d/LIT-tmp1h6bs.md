@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'Ephemerons: a new finalization mechanism'
 version: 1
 history:
@@ -21,9 +21,9 @@ keywords:
 - 'finalization'
 implementations: []
 summary: >-
-  Hayes (OOPSLA 1997): ephemerons, key-value references whose value is kept alive only while its key is reachable by other routes. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Hayes (OOPSLA 1997): ephemerons, key-value references whose value is kept alive only while its key is reachable by other routes. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmp1h6bs: Ephemerons: a new finalization mechanism
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).

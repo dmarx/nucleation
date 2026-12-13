@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting (LEAD-tmp7hpp8); not yet sought or read.'
+status_note: 'Registered 2026-12-13 for the lead on a theory of productive forgetting ([LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)); not yet sought or read.'
 title: 'A real-time garbage collector based on the lifetimes of objects'
 version: 1
 history:
@@ -20,9 +20,9 @@ keywords:
 - 'object lifetimes'
 implementations: []
 summary: >-
-  Lieberman and Hewitt (CACM 1983): the first generational collector, collecting regions by age on the observation that young objects die sooner. Registered for LEAD-tmp7hpp8; what it says is unverified until read.
+  Lieberman and Hewitt (CACM 1983): the first generational collector, collecting regions by age on the observation that young objects die sooner. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); what it says is unverified until read.
 ---
 
 # LIT-tmpdo3sd: A real-time garbage collector based on the lifetimes of objects
 
-Not read. Registered for LEAD-tmp7hpp8, on QUESTION-552.
+Not read. Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md).
