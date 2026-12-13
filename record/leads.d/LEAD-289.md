@@ -124,3 +124,30 @@ that judgement, as A31 puts it: "Review, not reclaim."
 The structural half: an afternoon, most of it already done in the checks
 above. The comparison: an hour once the activity data exist, and the
 blind reading.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+Supports the design. The trace from declared roots is the least fixed point
+of Bacon, Cheng and Rajan's equation (LIT-tmp94ci9, NOTE-tmpc8jq2, §3.2),
+and strongly connected clusters outside the closure are what reference
+counting would keep (§3.4). Their remark that counting the roots pays "if
+the cost of writing a root pointer was already fairly high, and finding the
+roots by scanning was very expensive" (§4.2) bears on keeping declared roots
+as patterns rather than recomputing them.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+Supports. Mark-and-review is a stop-the-world trace, priced by Wilson's
+three components, "the initial work required at each collection, such as
+root set scanning", the work per unit of allocation, and "the work done
+during garbage detection" (LIT-tmpel7o9, NOTE-tmp4uqhb, §2.6, p. 15). And
+the lead's "Review, not reclaim" has the reason Wilson's guarantee names:
+reclaiming is safe only where garbage cannot be reached again (§1.2;
+ARG-tmpy5jte).
+
+## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
+
+Background. The prototype traces a fixed tree and changes nothing, so the
+problem Dijkstra et al. solve (LIT-tmpq9pph, NOTE-tmpha6tx), collecting
+while the graph changes, does not arise; it would once a worklist is acted
+on while filing continues (LEAD-315).

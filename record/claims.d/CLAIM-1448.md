@@ -102,3 +102,13 @@ their meet (0, 0) is not among them.
   truth-maintenance machinery") is the general form: de Kleer's labels
   are sets of minimal assumption sets ([THEORY-1778](../theory.d/THEORY-1778.md)), a disjunction of
   conjunctions, which is exactly what a disjunctive requirement needs.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+A weak parallel. In Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2,
+§5.2, eq. 3) cyclic garbage is a condition on a set S, "a set which contains
+no roots and only internal references", which no per-object count
+expresses, as alternative support is a requirement on a set of grounds that
+no per-entry join expresses. The structures differ (no roots and no edges
+in, against at least one of two kept), and the derivation here is
+untouched.

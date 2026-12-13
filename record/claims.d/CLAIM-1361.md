@@ -97,3 +97,13 @@ Chapter 26's Design Note of Crafting Interpreters ([LIT-tmpa4ids](../literature.
 that "most objects are very short-lived", as empirical, as this claim
 does, and describes promotion after "often just a single collection".
 Background: it says nothing about records.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+Wilson's survey (LIT-tmpel7o9, NOTE-tmp4uqhb, §4, pp. 24-25) states the
+software original of this claim's analogy: "usually between 80 and 98
+percent of all newly-allocated objects die within a few million
+instructions", and "Of the ones that do survive to be copied once, however,
+a large fraction survive through many collections." Both are cited from
+other studies of programs, and stated as empirical, as this claim is.
+Background: it says nothing about records.

@@ -146,3 +146,23 @@ hot.
 
 
 [THEORY-2316](../theory.d/THEORY-2316.md) corroborates this claim's term for "the attention it consumes in contexts that do not need it" and gives it a magnitude. On contract question answering, adding distractor documents from K=1 to K=50 lowers F1 from 74.3 to 47.5, averaged over four models including two frontier ones ([NOTE-2425](../notes.d/NOTE-2425.md)). For a record read into a model's context, entries the task does not need are this cost.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+A parallel. Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2, §7) price
+a collector by its collection cost κ, frequency φ, mutation overhead µ and
+metadata space σ, with total time τ = φκ + µ (eq. 6): the cost of a review
+pass, how often it runs, the cost added to every filing, and the
+bookkeeping kept. This claim prices a tier per entry; Bacon prices the
+policy that maintains tiers, which this claim's transition term only
+touches.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+A parallel. Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, §2.7, p. 16): "All garbage
+collection strategies involve similar space-time tradeoffs—garbage
+collections are postponed so that garbage detection work is done less
+often, and that means that space is not reclaimed as quickly", and the cost
+of holding garbage is locality, not space alone. Deferring review trades
+detection work against carrying cost, which here is attention in contexts
+that do not need the entry.

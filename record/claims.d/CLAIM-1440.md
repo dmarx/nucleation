@@ -165,3 +165,13 @@ relevant beliefs when one needs them" (p. 12), this claim's first clause
 stated for a reasoner, beside time to derive and storage. It is an argument
 about human memory, not evidence about the record's retrieval; no edge. The
 note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Wilson (1992), read
+
+A parallel. Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, §2.7, p. 16) puts the cost
+of unreclaimed garbage in locality rather than space: "The problem is an
+indirect result of the use of garbage collection—by the time space is
+reclaimed and reused, it's likely to have been paged out". The owner's
+point that retired and idle content "still impacts retrieval cost and
+discoverability" is the record's counterpart: what is kept crowds the
+working set.

@@ -110,3 +110,16 @@ indiscriminately would bypass the policy"; luria "would need to provide
 suitable retrieval surfaces, not merely conventions about how agents ought
 to search." MemGPT ([LIT-3269](../literature.d/LIT-3269.md), unread) is prior work on tiers an agent
 manages for itself.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+A qualification, by analogy. In Bacon, Cheng and Rajan (LIT-tmp94ci9,
+NOTE-tmpc8jq2) tiers are partitions, and "any algorithm that collects some
+subset of objects independently is fundamentally making use of reference
+counting" (§6.1). Reviewing one tier alone therefore counts references at
+its boundary, at a cost on every change (CLAIM-1395), and a cluster of
+obsolete entries that spans two tiers is never found by single-tier review:
+the older-first collector is incomplete because "cyclic garbage can
+permanently span multiple macro-nodes" (§6.4). A tiered record needs either
+a periodic review of the whole, or a rule that moves an entry referenced
+from another tier into that tier, as the train algorithm does (§6.3.2).

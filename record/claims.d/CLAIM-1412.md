@@ -119,3 +119,37 @@ such as a manuscript in progress or the owner's intent, is the hidden
 root. The book's remedy, collecting on every allocation to expose such
 bugs, has a counterpart in firing a guard ([DP-4](../../docs/design-principles.md#dp-4)). A qualification by
 analogy.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2, THEORY-tmpdwqgx) are
+the source of this claim's contrast, and they split it. **Supported, by
+analogy:** reference counting computes the greatest and tracing from roots
+the least solution of one fix-point equation, "The set difference between
+these two solutions comprises the cyclic garbage" (§3.4); a cluster of
+obsolete entries citing one another is exactly what counting keeps and
+tracing frees (ARG-tmpu0zl4). **Qualified:** the collectors' counting is not
+"how often entries are cited". It asks only whether something itself
+counted refers to an object, both methods count the roots, and "in the
+absence of cycles, reference counting computes the graph complement of
+tracing" (§3.1). Roots against citation frequency contrasts tracing with a
+popularity score that neither method is.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, THEORY-tmp0lsym) states the premise of
+a collector's guarantee: an unreachable object is garbage "because there is
+no legal sequence of program actions that would allow the program to reach
+that object" (§1.2, p. 3). The developmental liveness of this claim is that
+premise failing in a record, where any filing may cite any entry. Supports
+"a candidate for review and not for disposal", by contrast (ARG-tmpy5jte).
+Wilson also confirms that counting is a conservative approximation of
+reachability (§2.1).
+
+## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
+
+Dijkstra et al. (LIT-tmpq9pph, NOTE-tmpha6tx, THEORY-tmp9m3cy) prove their
+concurrent collector correct using that the mutator "leaves garbage
+garbage" (§4, p. 971). A record's filers can revive any entry, so no such
+proof applies to it. Supports the claim's limit, by contrast, with Wilson
+(ARG-tmpy5jte).

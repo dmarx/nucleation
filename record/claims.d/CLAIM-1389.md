@@ -114,3 +114,21 @@ must then be cleared at a set moment, between marking and sweeping. A
 record that lets a weak relation impose no retention requirement needs the
 matching step, or it is left with references to entries it no longer
 keeps. A parallel.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2) write collection as a
+fix-point: ρ(x) = [x : x ∈ R] ⊎ [(w, x) : (w, x) ∈ E ∧ ρ(w) > 0] (§3.2,
+eq. 1), and "we wish to collect the garbage identified by the least
+fix-point"; counting computes the greatest, which keeps the cyclic garbage
+(§3.4). This claim's join is the same propagation over a lattice. A
+qualification, in parallel: an edge must impose its requirement only when
+its source is itself required (as eq. 1 counts an edge only from a counted
+source), and the iteration must start from the bottom with pins as the only
+roots. A use that imposes its requirement whatever its user's, or an
+iteration started from conservative retention, computes a greater fixed
+point and keeps clusters of entries that require one another, which is
+reference counting. The claim's text already asks for monotonicity in the
+source and iteration from the bottom; "unclassified relations defaulting to
+conservative retention" is safe as a per-edge default, not as a starting
+point. No relation written: an analogy.

@@ -110,3 +110,40 @@ possible, the reverse of culling. Every AGM operation changes standing; none
 changes availability or fidelity (CLAIM-1365's split), and its theories are
 logically closed sets, the idealization Harman's clutter avoidance rejects.
 The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2, THEORY-tmpdwqgx) give
+a frame for an answer: a collector is fixed by three decisions, "Partition",
+"Traversal" (tracing or counting in each partition) and "Trade-offs" (§9),
+and priced by pass cost, frequency, per-change overhead and space (§7). In
+the question's terms: which tiers, how each is reviewed (from roots, or by
+references in), and what each costs. Two results bound the design. What to
+cool by tracing from declared roots is the least fixed point, and counting
+references keeps self-citing clusters (ARG-tmpu0zl4); and reviewing a tier
+alone counts references at its boundary and misses clusters that cross it
+(§6.1). Background, by analogy.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, THEORY-tmp0lsym) gives the economics of
+"what to cool": every strategy postpones detection to do it less often and
+so holds garbage longer (§2.7), and a copying pass costs in proportion to
+what survives it (§2.4), so review is cheapest where most of what it
+examines will go. And its premise, that garbage cannot be reached again, is
+what a record lacks (ARG-tmpy5jte): a cooled entry can always be cited
+again, which is why the question asks how a cooled entry is found again.
+Background.
+
+## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
+
+Dijkstra et al. (LIT-tmpq9pph, NOTE-tmpha6tx, THEORY-tmp9m3cy) bound review
+while filing continues. Each filing that cites an entry must mark it, or a
+review in progress can miss it ("the goal 'no extra overhead for the
+mutator' is unattainable", §4, p. 970); a review's safety must be argued as
+an invariant, since designs that looked right "sometimes even for weeks and
+to many people" were wrong (p. 974); and an entry unreached during a pass
+is caught at best by the next. The paper also gives the form an answer
+should take: a safety criterion (CC2, nothing is removed that does not
+qualify) and a completeness criterion with a bound (CC1, everything that
+qualifies is removed within two passes).

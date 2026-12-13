@@ -100,3 +100,40 @@ alternative support reported, not joined ([CLAIM-1448](../claims.d/CLAIM-1448.md
 [QUESTION-552](../questions.d/QUESTION-552.md) needs a candidate list before it needs a policy; the
 diagnostic is the cheapest way to see how many entries no root reaches.
 Its own cost counts against it ([CLAIM-1403](../claims.d/CLAIM-1403.md)'s transition term).
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+Qualifies the regional and minor passes. "any algorithm that collects some
+subset of objects independently is fundamentally making use of reference
+counting" (LIT-tmp94ci9, NOTE-tmpc8jq2, §6.1): a pass over one region counts
+references at the region's boundary, and a cluster of obsolete entries
+spanning two regions is never found by regional passes, as the older-first
+collector is incomplete because "cyclic garbage can permanently span
+multiple macro-nodes" (§6.4). The design needs a periodic whole-record pass
+(its "major" pass, then required rather than optional) or a train-like
+rule that moves an entry referenced from another region into that region
+(§6.3.2). The strongly connected components the diagnostic computes are the
+right report for this.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+Supports "collect against a commit", and names it. Reviewing a fixed commit
+while filing goes on is snapshot-at-beginning: "the graph of reachable
+objects is fixed at the moment garbage collection starts", which is "more
+conservative": "no objects can be freed during collection" (LIT-tmpel7o9,
+NOTE-tmp4uqhb, §3.4, pp. 22-23). "Revalidate its assumptions before that
+plan is merged" is incremental update, which rechecks what was stored into
+already-scanned objects (§3.5). Wilson's trade-off applies: snapshot is
+simpler, update frees more.
+
+## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
+
+Supports and bounds "collect against a commit". A review of a fixed commit
+is Dijkstra et al.'s coarse-grained case, the whole trace one atomic step
+with respect to filings (LIT-tmpq9pph, NOTE-tmpha6tx). Revalidation before
+merge is the cooperation they prove necessary once a plan meets a tree that
+has moved on (§4, p. 970), and their bug, a reachable node "erroneously
+appended to the free list" after shading was split from redirection (p.
+972), is what follows when the check is separated from the change it
+guards. Their correctness criteria, CC1 and CC2, are the form a `gc verify`
+could check.
