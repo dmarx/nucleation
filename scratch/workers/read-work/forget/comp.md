@@ -1,6 +1,8 @@
 # Findings: compiler literature for LEAD-tmp7hpp8 (shard "comp")
 
-Reader's findings for the filer (read-and-file, ADR-068). In progress.
+Reader's findings for the filer (read-and-file, ADR-068), LEAD-tmp7hpp8.
+All three works read in full from lawful copies; one supplement read
+(ADR-114). Reader: a delegated worker, 2026-12-13.
 
 ## Copies located (2026-12-13)
 
@@ -924,3 +926,112 @@ promote_when: "A later treatment of graph-coloring register allocation (a
 textbook chapter or survey) confirms Chaitin's simplification by
 low-degree removal and his spill choice by least cost divided by degree,
 with spill cost as frequency-weighted definitions and uses."
+
+---
+
+## Recheck (after reading)
+
+Searched record/ case-insensitively for: slicing, program slice, spill,
+register allocation, interference graph, coalesce, recompute and
+rematerialize, fixed point, semilattice, Belady / next use, dead code,
+unreachable code, over-approximation, undecidable, neededness, 15-411.
+
+- **Held, missed by the first search, and bearing on these readings:**
+  - THEORY-338 (Active; Sleator and Tarjan, NOTE-903, LIT-1093):
+    move-to-front 2-competitive; for paging, no online rule beats the
+    offline optimum MIN by less than n/(n - n_MIN + 1), and LRU meets the
+    bound. Bears on Kildall's displacement rule ("largest distance to its
+    occurrence" is displacement by furthest next use, the offline rule the
+    paging bound is stated against; in Kildall the distance is a static
+    program distance computed at compile time, which is why a compiler can
+    use what is offline for a cache) and on CLAIM-1403.
+  - THEORY-375 (Active; NOTE-904, Dar et al., semantic caching): no
+    replacement value function was best on every workload, and "none of
+    the functions weighs what a region would cost to fetch again".
+    Chaitin's spill cost does weigh the cost to fetch again (reloads), and
+    recomputation; the two together mark the gap CLAIM-1403's
+    reconstruction term fills. Also THEORY-376 (semantic caching answers
+    queries partly locally) and THEORY-382 (greedy fragment
+    materialization, NOTE-911, Labrinidis and Roussopoulos), not read
+    beyond titles.
+  - NOTE-1231 (Read; Clarke et al., counterexample-guided abstraction
+    refinement): over-approximating abstraction refined on spurious
+    counterexamples; **parallels** Weiser's conservative slices and the
+    supplement's value-insensitive liveness (keep too much, refine when the
+    excess is shown spurious).
+  - None of CLAIM-1389, -1412, -1440, -1403, -1365, -1427, TERM-186,
+    QUESTION-552 or LEAD-315 cites THEORY-338, -375, -376, -382 or
+    NOTE-1231. So the lead's "no literature grounds" is right of those
+    entries, but the record does hold caching literature they could cite;
+    the filer may propose the ties (proposal, not decision).
+- **Not held**: program slicing (the only hits are LIT-tmpq1jm6 and an
+  unrelated use of "slice" elsewhere), register allocation or spilling
+  (only LIT-tmpf5bts), dead-code elimination (only LIT-tmpr8yno and the
+  LEAD), neededness, Kildall's dataflow frame (the record's "semilattice"
+  hits are in category theory and CSPs, NOTE-588, NOTE-1572, NOTE-1602,
+  NOTE-313). No "not held" verdict above is overturned.
+- **Name clash to avoid**: "Chaitin" also appears in NOTE-190 and LIT-220
+  (Dennett, "Real Patterns", citing Chaitin 1975 on randomness). The 1982
+  copy names "G. J. Chaitin, IBM Research" and does not settle identity;
+  do not link on this text.
+
+## Neighbours
+
+None needed: every work was read in full. The one other work read and
+quoted is the supplement to Work 1 (Pfenning and Platzer, CMU 15-411
+Lectures 4-5), reported above with its provenance; it needs its own LIT
+and NOTE (ADR-114), since the bearings on CLAIM-1412, CLAIM-1389 and
+LEAD-315 rely on it. Search results also named a Harvard copy of the 2004
+reprint of Chaitin with his retrospective (address above); not read.
+
+## Across the shard: what the three works give a theory of productive forgetting
+
+Reported for the lead, not filed by the reader.
+
+1. **Relative to declared observations.** All three discard relative to
+   something declared: Kildall's and the supplement's liveness to the
+   program's exit and uses, Weiser's slices to a criterion, Chaitin's
+   spilling to the register count. Supports CLAIM-1412's root relativity.
+2. **Use is not enough; use by something needed is.** The supplement's
+   neededness (seeded from effects, propagated only through uses whose
+   result is needed) and Weiser's relevance (operands become relevant only
+   if what they define is relevant) both reject a self-feeding cluster
+   that plain liveness keeps. This is a sharper answer to CLAIM-1412's
+   cycle problem than tracing alone.
+3. **The least safe forgetting is uncomputable** (Weiser's theorem; the
+   supplement on liveness): every checkable rule over-keeps. Bounds
+   QUESTION-552: the rule it asks for can be sound, not minimal.
+4. **Demotion is priced relationally.** Chaitin's cost/degree is the
+   working form of CLAIM-1403's externality and ARG-262's narrowing, and
+   it adds two cases CLAIM-1403 lacks: never demote what cannot relieve
+   the constraint, and demote at negative cost what can be recomputed.
+5. **Analysis separated from transformation, rerun after each change**
+   (Kildall's frame, the supplement's L5 §7, Chaitin's rebuild loop):
+   supports LEAD-315's design.
+
+## For the retro (ADR-115)
+
+- Going right: the repositories' machine interface was the way in for
+  Kildall (Calhoun's DSpace 7 page is a script shell; its REST API served
+  the PDF and its rights statement). Worth adding to the brief's "known
+  routes": DSpace 7 `server/api/pid/find?id=hdl:...`, then bundles,
+  then bitstream content.
+- Going right: course reading folders (CMU, Michigan, a GitHub Pages
+  course site) held all three, found by one web search each; the CMU
+  course yielded a better supplement than the brief's "a course text".
+- Going wrong: the ACM Digital Library PDF request was refused by this
+  session's permission system (auto-mode classifier) as "Unauthorized
+  Access"; not worked around. ACM's backfile may now be open, and the
+  owner may want to allow dl.acm.org for readers; noted for the curation
+  entry.
+- Going wrong, small: a course folder at the University of Washington
+  answered with a Shibboleth sign-in redirect, which looks like a copy in
+  search results; a redirect to a sign-in is a gate, recorded as such.
+- Noticed: Chaitin's SETL appendix does not implement the ratio rule its
+  text states; a reader who read only the appendix would report the wrong
+  rule. Reading code appendices against the text is worth a line in the
+  reader's brief.
+- Noticed: the first search against the record missed the caching
+  literature (THEORY-338, THEORY-375) because the brief's {AGAINST} list
+  is the forgetting line only; the recheck found it. A lead on forgetting
+  could name the record's caching readings in its {AGAINST}.
