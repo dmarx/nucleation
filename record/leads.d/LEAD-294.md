@@ -117,11 +117,11 @@ survival curves.
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
 
-Supports the design. Lieberman and Hewitt's §9 (NOTE-tmp388wa, p. 18) is
+Supports the design. Lieberman and Hewitt's §9 ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), p. 18) is
 the software case's own measurement programme: creation rate, "Average
 lifetime of objects", the "Proportion of forward vs. backward pointers".
 Two measures this replay could add. Ungar's ratio of tenured to reclaimed
-storage (NOTE-tmph2o1v, Table 6: 9.1 to 3900 kb), and his tenuring problem,
+storage ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md), Table 6: 9.1 to 3900 kb), and his tenuring problem,
 "a promoted object soon becomes unreachable" (§8.4), as a failure mode:
 claims promoted, or surviving several reviews, that are retired soon after.
 And Ungar counts age in collections survived, not days; counting reviews

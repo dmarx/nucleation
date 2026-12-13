@@ -136,11 +136,11 @@ still be stored "at each definition point" and reloaded "at each use"
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
 
-Bears against the mechanism's cost, with ARG-tmpnjs8j. Lieberman and
-Hewitt's entry tables (NOTE-tmp388wa, §4, pp. 9-10), the first remembered
+Bears against the mechanism's cost, with [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md). Lieberman and
+Hewitt's entry tables ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), §4, pp. 9-10), the first remembered
 set, hold only pointers from older to younger objects, because creation
 makes backward pointers and "We expect these pointers to be relatively
-rare". Ungar's remembered set (NOTE-tmph2o1v, Table 6) held 320 objects and
+rare". Ungar's remembered set ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md), Table 6) held 320 objects and
 cost 0.1 percent of CPU time for the same reason. A new hot entry citing an
 old cold one is a backward pointer, the common direction, so neither
 figure carries over to an index of such references. Lieberman and Hewitt's

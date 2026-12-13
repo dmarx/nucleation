@@ -32,7 +32,7 @@ summary: >-
   hold most garbage, and keeps condemning a young region cheap by routing
   the rare pointers from older to younger objects, and weak pointers,
   through entry tables. The age policy changes only when the unreachable is
-  found, never which objects are kept. Read for LEAD-tmp7hpp8.
+  found, never which objects are kept. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1389 CLAIM-1412 CLAIM-1368 CLAIM-1395 CLAIM-1448 TERM-186 THEORY-tmpdwqgx ARG-tmpy5jte ARG-tmpnjs8j — Proposed; the forgetting line's entries this reading bears on, and a sibling reading -->
 
@@ -141,52 +141,52 @@ renting against buying storage.
 policy (how often a region is condemned, by its age) decides only when and
 at what cost the unreachable is found; what may go is fixed by
 reachability, and the policy "will have no effect upon the semantics of the
-program" (p. 19). Ungar (NOTE-tmph2o1v) and Hayes (NOTE-tmpech7c) have the
+program" (p. 19). Ungar ([NOTE-tmph2o1v](NOTE-tmph2o1v.md)) and Hayes ([NOTE-tmpech7c](NOTE-tmpech7c.md)) have the
 same structure. The record's borrowings take the policy, but a record has
 no counterpart of reachability that settles what can never be used again
-(ARG-tmpy5jte), so in a record the policy becomes the retention decision
-itself; that is where CLAIM-1368's loop enters. Offered to the owner by the
-lead, not filed as a claim; dated note on QUESTION-552.
+([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)), so in a record the policy becomes the retention decision
+itself; that is where [CLAIM-1368](../claims.d/CLAIM-1368.md)'s loop enters. Offered to the owner by the
+lead, not filed as a claim; dated note on [QUESTION-552](../questions.d/QUESTION-552.md).
 
-- **CLAIM-1361: supports its form and its caution, qualifies its
-  transfer.** The source held the generational premise as CLAIM-1361 does,
+- **[CLAIM-1361](../claims.d/CLAIM-1361.md): supports its form and its caution, qualifies its
+  transfer.** The source held the generational premise as [CLAIM-1361](../claims.d/CLAIM-1361.md) does,
   as empirical and untested: a "plausible assumption" awaiting
   "measurement" (pp. 17-18). The "thinking material" passage (p. 3) is
   close to A's "Many newly formulated distinctions are exploratory". The
   qualification: here age changes only cost, never what is kept; in a
   record that reviews young entries often and cools old ones, age changes
-  what is met. ARG-tmptwqrc, with Ungar.
-- **CLAIM-1412: qualifies.** Entry tables count references at the
+  what is met. [ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md), with Ungar.
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md): qualifies.** Entry tables count references at the
   generational boundary and keep cross-generation cycles until an
   occasional collection of everything younger. A record reviewed tier by
   tier with a cross-tier index would keep a self-citing cluster spanning
-  the tiers in the same way. ARG-tmpr4cl2; the general form is
-  THEORY-tmpdwqgx's.
-- **CLAIM-1395: bears against its cost argument, with ARG-tmpnjs8j.** LH
+  the tiers in the same way. [ARG-tmpr4cl2](../arguments.d/ARG-tmpr4cl2.md); the general form is
+  [THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md)'s.
+- **[CLAIM-1395](../claims.d/CLAIM-1395.md): bears against its cost argument, with [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md).** LH
   keep only forward-in-time pointers in entry tables because they are rare
   (p. 10). A record's new hot entry citing an old cold one is a backward
   pointer, the common direction, so an index of such references is not
-  small. This supports the rejection in ARG-tmpnjs8j; the reader's report
+  small. This supports the rejection in [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md); the reader's report
   first read it the other way and is corrected here.
-- **CLAIM-1389: parallel.** Weak pointers that do not protect their target
-  and must be set to null when it goes (p. 13) are CLAIM-1389's relations
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md): parallel.** Weak pointers that do not protect their target
+  and must be set to null when it goes (p. 13) are [CLAIM-1389](../claims.d/CLAIM-1389.md)'s relations
   that impose no retention requirement, with the clean-up step Crafting
-  Interpreters also shows (NOTE-tmp4rk7n, §26.5.1). The paper's first use
+  Interpreters also shows ([NOTE-tmp4rk7n](NOTE-tmp4rk7n.md), §26.5.1). The paper's first use
   of a weak pointer is an index of all objects of a kind, which is what the
   record's generated views are.
-- **CLAIM-1368: bounds, by contrast.** The collector's age policy cannot
+- **[CLAIM-1368](../claims.d/CLAIM-1368.md): bounds, by contrast.** The collector's age policy cannot
   confirm itself because it never decides liveness.
-- **LEAD-294: supports its design, and adds a measure.** §9 is the software
+- **[LEAD-294](../leads.d/LEAD-294.md): supports its design, and adds a measure.** §9 is the software
   case's measurement programme. Its third item has a record analogue
-  LEAD-294 lacks: the share of relations pointing forward in time (an older
+  [LEAD-294](../leads.d/LEAD-294.md) lacks: the share of relations pointing forward in time (an older
   entry revised to cite a newer one), which sets the size of any cross-tier
   index.
-- **TERM-186: parallel.** "storage hierarchies which make older data
+- **[TERM-186](../terms.d/TERM-186.md): parallel.** "storage hierarchies which make older data
   progressively harder to access, but never impossible" (p. 20) is a
   source statement of availability tiers without erasure.
-- **CLAIM-1448: none.** In a collector every pointer of a live object keeps
+- **[CLAIM-1448](../claims.d/CLAIM-1448.md): none.** In a collector every pointer of a live object keeps
   its target live; there is no alternative support.
-- **NOTE-tmp4rk7n: parallel.** Crafting Interpreters' Design Note states the
+- **[NOTE-tmp4rk7n](NOTE-tmp4rk7n.md): parallel.** Crafting Interpreters' Design Note states the
   same premise as empirical; this is its origin.
 
 ## Limitations

@@ -31,11 +31,11 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Hayes (OOPSLA '97), read in NOTE-tmpech7c; the design is George
+  Hayes (OOPSLA '97), read in [NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md); the design is George
   Bosworth's, as the paper states. Interpretive: a definition with an
   algorithm and an informal argument that it meets it, neither proved nor
-  measured. Read for LEAD-tmp7hpp8: it is the source of the
-  ephemeron CLAIM-1389 cites (ARG-tmpvs75s), and its non-enumerability
+  measured. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md): it is the source of the
+  ephemeron [CLAIM-1389](../claims.d/CLAIM-1389.md) cites ([ARG-tmpvs75s](../arguments.d/ARG-tmpvs75s.md)), and its non-enumerability
   condition is what a record lacks.
 ---
 <!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim the reading bears on -->
@@ -44,7 +44,7 @@ summary: >-
 
 ## Source
 
-Hayes (1997), LIT-tmp1h6bs, read in NOTE-tmpech7c. "George Bosworth
+Hayes (1997), [LIT-tmp1h6bs](../literature.d/LIT-tmp1h6bs.md), read in [NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md). "George Bosworth
 invented ephemerons and designed the algorithms presented in this paper"
 (p. 176).
 

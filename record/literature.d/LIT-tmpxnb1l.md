@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmplypih), from a course-hosted scan of the published article; no copy on the ACT-R site.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)), from a course-hosted scan of the published article; no copy on the ACT-R site.'
 title: 'Reflections of the Environment in Memory'
 version: 2
 history:
@@ -40,8 +40,8 @@ summary: >-
   retrieving it (C > pG). In newspaper headlines, speech to children and
   e-mail, need odds fall as a power function of time since last use, rise
   as a power function of past frequency, and fall more slowly after spaced
-  than after massed use, as human retention does. Read in NOTE-tmplypih
-  for LEAD-tmp7hpp8.
+  than after massed use, as human retention does. Read in [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)
+  for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 
 # LIT-tmpxnb1l: Reflections of the Environment in Memory
@@ -49,4 +49,4 @@ summary: >-
 Anderson, J. R., and Schooler, L. J. (1991). Reflections of the
 environment in memory. *Psychological Science* 2(6), 396-408.
 
-Read in full: NOTE-tmplypih. The record's account of it: THEORY-tmpf2eat.
+Read in full: [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md). The record's account of it: [THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md).

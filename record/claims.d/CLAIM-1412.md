@@ -187,14 +187,14 @@ not for disposal".
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
 
-Lieberman and Hewitt (NOTE-tmp388wa) qualify the contrast with counting:
+Lieberman and Hewitt ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md)) qualify the contrast with counting:
 their entry tables "are analogous to reference counts" and "would inherit
 the same inability to deal with circular structures", cured only by
 condemning a region with all younger ones "from time to time" (§5, p. 12).
 A record reviewed tier by tier, taking references from other tiers as
 roots, keeps a self-citing cluster that spans tiers until a whole review
-(ARG-tmpr4cl2). Ungar (NOTE-tmph2o1v, §6.1), a parallel: counting "cannot
-reclaim cycles of unreachable objects". Hayes (NOTE-tmpech7c) supports
+([ARG-tmpr4cl2](../arguments.d/ARG-tmpr4cl2.md)). Ungar ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md), §6.1), a parallel: counting "cannot
+reclaim cycles of unreachable objects". Hayes ([NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md)) supports
 "review candidate, not disposal": the collector reports objects as "almost
 collectable" and the application acts. He also makes liveness relative to
 operations as well as roots: a pair should go when "no series of "get

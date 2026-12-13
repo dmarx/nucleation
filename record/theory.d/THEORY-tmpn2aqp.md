@@ -33,10 +33,10 @@ bears_on:
 - QUESTION-552
 summary: >-
   Yalnizyan-Carson and Richards (Frontiers in Computational Neuroscience
-  2022, NOTE-tmpgsg2o), read as a stand-in for Richards and Frankland 2017
-  (LIT-tmpprimi): forgetting helps a memory-driven agent when what is kept
+  2022, [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md)), read as a stand-in for Richards and Frankland 2017
+  ([LIT-tmpprimi](../literature.d/LIT-tmpprimi.md)): forgetting helps a memory-driven agent when what is kept
   can stand in for what is forgotten and the rule forgets what is rarely
-  used. Read for LEAD-tmp7hpp8.
+  used. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 
 # THEORY-tmpn2aqp: A capped episodic memory that forgets its least recently used entries can outperform an unbounded one, when its states are stored with structure
@@ -56,11 +56,11 @@ visited on the policies" (Abstract).
 ## Evidence
 
 Simulations in four 20x20 gridworlds with four state representations and
-several capacity caps (NOTE-tmpgsg2o). The gains are modest; the task is
+several capacity caps ([NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md)). The gains are modest; the task is
 stationary.
 
 ## What it bears on
 
-QUESTION-552, its first item, by analogy: a recency rule worked where the
+[QUESTION-552](../questions.d/QUESTION-552.md), its first item, by analogy: a recency rule worked where the
 demand on the store came from a task it did not shape, and where the kept
 entries could answer for the forgotten ones.

@@ -133,7 +133,7 @@ regenerated rather than retrieved, priced as cheaper than storing.
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-Qualifies the term (LIT-tmpi6yze, NOTE-tmpx4xos, THEORY-tmp2msrw); no
+Qualifies the term ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md), [THEORY-tmp2msrw](../theory.d/THEORY-tmp2msrw.md)); no
 relation, being an analogy from human memory. It supports the cold tier as
 in storage and out of retrieval, and reactivation by trigger: reinstated
 cues restore access (p. 50). It qualifies the tiers in three respects.
@@ -149,7 +149,7 @@ should they become pertinent again" (p. 49). The note is the assistant's
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel (LIT-tmpxnb1l, NOTE-tmplypih); no relation. Availability graded
+A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. Availability graded
 continuously by estimated need, with one threshold set by the ratio of the
 cost of considering an item to the gain of retrieving it (p. 400), and
 resources allocated "according to their need probability" (p. 400): closer
@@ -158,9 +158,9 @@ in this session).
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Hayes (1997), read
 
-Parallels. Lieberman and Hewitt (NOTE-tmp388wa, §10, p. 20) describe
+Parallels. Lieberman and Hewitt ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), §10, p. 20) describe
 "storage hierarchies which make older data progressively harder to access,
 but never impossible", a source statement of availability without erasure.
-Hayes (NOTE-tmpech7c, p. 180) tombstones the pointers to what a collector
+Hayes ([NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md), p. 180) tombstones the pointers to what a collector
 releases, as this term's tombstones do. The note is the assistant's
 (Claude, in this session).

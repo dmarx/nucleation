@@ -299,8 +299,8 @@ repeats ([CLAIM-892](../claims.d/CLAIM-892.md), Proposed). No status change.
 
 The empirical companion of the Anderson and Milson need probability this
 question names as "the formal 'expected reuse' for internal memory"
-(LIT-tmpxnb1l, NOTE-tmplypih, THEORY-tmpf2eat, which `bears_on` this
-question; Anderson and Milson registered as LIT-tmpoeeg7, not read). In
+([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md), [THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md), which `bears_on` this
+question; Anderson and Milson registered as [LIT-tmpoeeg7](../literature.d/LIT-tmpoeeg7.md), not read). In
 three environmental streams the odds an item is needed next are a power
 function of its past frequency and of the time since its last use, and
 fall more slowly after spaced than after massed use (pp. 402-405), so

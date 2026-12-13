@@ -251,8 +251,8 @@ cannot see: the hidden effect that neededness seeds from.
 ## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
 
 Parallels. The book's generational Design Note restates Lieberman and
-Hewitt's premise (NOTE-tmp388wa), and its promotion "after often just a
+Hewitt's premise ([NOTE-tmp388wa](NOTE-tmp388wa.md)), and its promotion "after often just a
 single collection" is Ungar's tenuring with a threshold of one
-(NOTE-tmph2o1v). The clox string table is the weak container Hayes starts
-from (NOTE-tmpech7c), cleared between mark and sweep as his tombstoning
+([NOTE-tmph2o1v](NOTE-tmph2o1v.md)). The clox string table is the weak container Hayes starts
+from ([NOTE-tmpech7c](NOTE-tmpech7c.md)), cleared between mark and sweep as his tombstoning
 clears weak slots. The note is the assistant's (Claude, in this session).

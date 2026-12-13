@@ -1,6 +1,6 @@
 ---
 status: Unfetched
-status_note: 'Sought 2026-12-13 for LEAD-tmp7hpp8. A lawful free copy exists: the publisher''s open archive, https://www.cell.com/article/S0896627317303653/pdf (OpenAlex and Semantic Scholar: bronze open access). cell.com (the full-text and showPdf addresses) and sciencedirect.com (pii S0896627317303653) each answered 403 with a Cloudflare challenge on 2026-12-13, so it is not read and no NOTE is filed. Europe PMC holds no full text (PMID 28641107, no PMCID). The MIT CBMM course copy (cbmm.mit.edu/sites/default/files/documents/Week3_RichardsFrankland2017.pdf) now returns 404. Personal sites that are not an author''s (such as andymatuschak.org) are treated as not counting under ADR-074, the owner''s ruling pending; on that ground an anonymous Basecamp attachment and a copy on sherpapg.com, a company site, were set aside (neither the authors'', a course''s nor a listed scholarly host, and no permission stated). Two later open-access papers by its authors were read as stand-ins (LIT-tmp0ozha, LIT-tmpft3pf). It stays Unfetched until a copy is supplied or cell.com is reachable.'
+status_note: 'Sought 2026-12-13 for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md). A lawful free copy exists: the publisher''s open archive, https://www.cell.com/article/S0896627317303653/pdf (OpenAlex and Semantic Scholar: bronze open access). cell.com (the full-text and showPdf addresses) and sciencedirect.com (pii S0896627317303653) each answered 403 with a Cloudflare challenge on 2026-12-13, so it is not read and no NOTE is filed. Europe PMC holds no full text (PMID 28641107, no PMCID). The MIT CBMM course copy (cbmm.mit.edu/sites/default/files/documents/Week3_RichardsFrankland2017.pdf) now returns 404. Personal sites that are not an author''s (such as andymatuschak.org) are treated as not counting under [ADR-074](../decisions.d/ADR-074.md), the owner''s ruling pending; on that ground an anonymous Basecamp attachment and a copy on sherpapg.com, a company site, were set aside (neither the authors'', a course''s nor a listed scholarly host, and no permission stated). Two later open-access papers by its authors were read as stand-ins ([LIT-tmp0ozha](LIT-tmp0ozha.md), [LIT-tmpft3pf](LIT-tmpft3pf.md)). It stays Unfetched until a copy is supplied or cell.com is reachable.'
 title: 'The Persistence and Transience of Memory'
 version: 2
 history:
@@ -38,7 +38,7 @@ summary: >-
   information faithfully, and forgetting serves it by dropping outdated
   detail and aiding generalization. Unfetched; what it says is unverified,
   though two later papers by its authors cite it for this "beneficial
-  forgetting" hypothesis (LIT-tmp0ozha, LIT-tmpft3pf).
+  forgetting" hypothesis ([LIT-tmp0ozha](LIT-tmp0ozha.md), [LIT-tmpft3pf](LIT-tmpft3pf.md)).
 ---
 
 # LIT-tmpprimi: The Persistence and Transience of Memory
@@ -46,19 +46,19 @@ summary: >-
 Richards, B. A., and Frankland, P. W. (2017). The persistence and
 transience of memory. *Neuron* 94(6), 1071-1084.
 
-Not read: Unfetched (see the status note). Registered for LEAD-tmp7hpp8,
-on QUESTION-552.
+Not read: Unfetched (see the status note). Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md),
+on [QUESTION-552](../questions.d/QUESTION-552.md).
 
 ## Standing in the record
 
-Two later open-access papers stand in for it, partly (ADR-114):
+Two later open-access papers stand in for it, partly ([ADR-114](../decisions.d/ADR-114.md)):
 
-- Tran, Santoro, Liu, Josselyn, Richards and Frankland 2022 (LIT-tmp0ozha,
-  NOTE-tmp4gulr, THEORY-tmpppus8) cites it for forgetting as
+- Tran, Santoro, Liu, Josselyn, Richards and Frankland 2022 ([LIT-tmp0ozha](LIT-tmp0ozha.md),
+  [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md), [THEORY-tmpppus8](../theory.d/THEORY-tmpppus8.md)) cites it for forgetting as
   regularization and tests that idea in a network model. It stands in for
   that idea only.
-- Yalnizyan-Carson and Richards 2022 (LIT-tmpft3pf, NOTE-tmpgsg2o,
-  THEORY-tmpn2aqp) cites it for the hypothesis that transient memory is a
+- Yalnizyan-Carson and Richards 2022 ([LIT-tmpft3pf](LIT-tmpft3pf.md), [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md),
+  [THEORY-tmpn2aqp](../theory.d/THEORY-tmpn2aqp.md)) cites it for the hypothesis that transient memory is a
   better substrate for decision-making, removing outdated or noisy
   information, and tests it in a stationary reinforcement-learning task.
   It stands in for that hypothesis, not for the claim about changing

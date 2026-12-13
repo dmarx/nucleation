@@ -29,7 +29,7 @@ summary: >-
   remembered set of old objects that point to them, survivors of enough
   scavenges are tenured to an old space reclaimed only offline, and
   reclamation falls from 13 to 1.5 percent of CPU time with pauses under a
-  third of a second. Names premature tenuring. Read for LEAD-tmp7hpp8.
+  third of a second. Names premature tenuring. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1412 CLAIM-1368 CLAIM-1395 ARG-tmpnjs8j — Proposed or Rejected; the forgetting line's entries this reading bears on -->
 
@@ -105,42 +105,42 @@ against scanning corpses.
 
 ## Bearing on the record
 
-**The finding across this lead's collector readings** (NOTE-tmp388wa,
-NOTE-tmpech7c): tenuring decides where and how often the collector looks,
+**The finding across this lead's collector readings** ([NOTE-tmp388wa](NOTE-tmp388wa.md),
+[NOTE-tmpech7c](NOTE-tmpech7c.md)): tenuring decides where and how often the collector looks,
 never what is live; an old object is still kept while reachable, only
 exempt from online reclamation. A record that cools by age takes the policy
 without a criterion that settles what can never be used, so the policy
-becomes the decision. Dated note on QUESTION-552.
+becomes the decision. Dated note on [QUESTION-552](../questions.d/QUESTION-552.md).
 
-- **CLAIM-1361: supports the software original, qualifies the transfer.**
+- **[CLAIM-1361](../claims.d/CLAIM-1361.md): supports the software original, qualifies the transfer.**
   The saving rests as much on the second principle as on the first:
   "fatalities overwhelm survivors" makes a copying scavenge cost grow with
   what survives, and the dead cost nothing to find. A record's review of
   young entries reads every young entry, the dead included; it scans
   corpses. So the collector's saving does not carry over unless a review
-  touches only what is reached from roots. ARG-tmptwqrc, Rejected. Also,
-  tenuring exempts an object from review, while CLAIM-1361's promotion "by
+  touches only what is reached from roots. [ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md), Rejected. Also,
+  tenuring exempts an object from review, while [CLAIM-1361](../claims.d/CLAIM-1361.md)'s promotion "by
   corroboration, downstream use" is a judgment of worth. And Ungar's
   "proved" rests on data the paper does not show, so it is evidence for the
   collector's cost on one workload, not for the lifetime premise.
-- **LEAD-294: supports, with two measures.** The ratio of tenured to
+- **[LEAD-294](../leads.d/LEAD-294.md): supports, with two measures.** The ratio of tenured to
   reclaimed storage (9.1 to 3900 kb) is the analogue of the later use of
   cooled claims. The tenuring problem is a failure mode A34's list lacks:
   entries promoted, or surviving several reviews, that are retired soon
   after. Ungar counts age in collections survived, not in time; counting
-  reviews survived is the closer analogue of LEAD-294's age policy.
-- **CLAIM-1412: parallel.** Counting's failure on cycles is Ungar's decisive
-  case against it (§§6.1-6.2), the software form of CLAIM-1412's cluster of
+  reviews survived is the closer analogue of [LEAD-294](../leads.d/LEAD-294.md)'s age policy.
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md): parallel.** Counting's failure on cycles is Ungar's decisive
+  case against it (§§6.1-6.2), the software form of [CLAIM-1412](../claims.d/CLAIM-1412.md)'s cluster of
   obsolete entries. The remembered set adds roots at the boundary: the
   roots of a partial review include every old object pointing into it.
-- **CLAIM-1395: parallel, and with ARG-tmpnjs8j.** A remembered set kept by
+- **[CLAIM-1395](../claims.d/CLAIM-1395.md): parallel, and with [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md).** A remembered set kept by
   a store check cost 0.1% of CPU time and held 320 objects, because it
   records the rare direction, old to new. A record's index of hot entries
   citing cold ones would record the common direction; the cost figure does
   not carry over.
-- **CLAIM-1368: bounds, by contrast.** Tenuring never decides liveness, so
+- **[CLAIM-1368](../claims.d/CLAIM-1368.md): bounds, by contrast.** Tenuring never decides liveness, so
   nothing in it confirms itself.
-- **NOTE-tmp4rk7n: parallel.** The book's promotion "after often just a
+- **[NOTE-tmp4rk7n](NOTE-tmp4rk7n.md): parallel.** The book's promotion "after often just a
   single collection" is tenuring with a threshold of one.
 
 ## Limitations

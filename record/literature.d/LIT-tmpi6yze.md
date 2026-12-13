@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read 2026-12-13 (NOTE-tmpx4xos), pp. 35-66, from the authors'' lab site''s scan of the published chapter; the scan lacks the last reference page, p. 67.'
+status_note: 'Read 2026-12-13 ([NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)), pp. 35-66, from the authors'' lab site''s scan of the published chapter; the scan lacks the last reference page, p. 67.'
 title: 'A new theory of disuse and an old theory of stimulus fluctuation'
 version: 2
 history:
@@ -47,7 +47,7 @@ summary: >-
   rather than storage is argued adaptive: out-of-date items stop
   interfering, yet are relearned fast and return when their cues are
   reinstated. Compared with Estes's stimulus-fluctuation model. Read in
-  NOTE-tmpx4xos for LEAD-tmp7hpp8.
+  [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md) for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 
 # LIT-tmpi6yze: A new theory of disuse and an old theory of stimulus fluctuation
@@ -57,5 +57,5 @@ theory of stimulus fluctuation. In A. Healy, S. Kosslyn and R. Shiffrin
 (eds.), *From Learning Processes to Cognitive Processes: Essays in Honor
 of William K. Estes*, vol. 2, pp. 35-67. Hillsdale, NJ: Erlbaum.
 
-Read, pp. 35-66: NOTE-tmpx4xos. The record's account of it:
-THEORY-tmp2msrw.
+Read, pp. 35-66: [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md). The record's account of it:
+[THEORY-tmp2msrw](../theory.d/THEORY-tmp2msrw.md).

@@ -37,12 +37,12 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Lieberman and Hewitt's design, read in their 1981 memo (NOTE-tmp388wa) as
-  a stand-in for the CACM 1983 article (LIT-tmpdo3sd). Interpretive: a
+  Lieberman and Hewitt's design, read in their 1981 memo ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md)) as
+  a stand-in for the CACM 1983 article ([LIT-tmpdo3sd](../literature.d/LIT-tmpdo3sd.md)). Interpretive: a
   proposal, argued and not measured; the memo calls its premise a
-  "plausible assumption". Read for LEAD-tmp7hpp8: it is the origin of
-  CLAIM-1361's borrowing, and its entry tables qualify CLAIM-1412
-  (ARG-tmpr4cl2).
+  "plausible assumption". Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md): it is the origin of
+  [CLAIM-1361](../claims.d/CLAIM-1361.md)'s borrowing, and its entry tables qualify [CLAIM-1412](../claims.d/CLAIM-1412.md)
+  ([ARG-tmpr4cl2](../arguments.d/ARG-tmpr4cl2.md)).
 ---
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1412 — Proposed; the claims the reading bears on -->
 
@@ -50,9 +50,9 @@ summary: >-
 
 ## Source
 
-Lieberman and Hewitt (1981), MIT A.I. Memo 569A, LIT-tmp5cmir, read in
-NOTE-tmp388wa; the memo is an earlier version of their CACM 1983 paper,
-LIT-tmpdo3sd.
+Lieberman and Hewitt (1981), MIT A.I. Memo 569A, [LIT-tmp5cmir](../literature.d/LIT-tmp5cmir.md), read in
+[NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md); the memo is an earlier version of their CACM 1983 paper,
+[LIT-tmpdo3sd](../literature.d/LIT-tmpdo3sd.md).
 
 ## The account
 
