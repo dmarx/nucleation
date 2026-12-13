@@ -534,3 +534,286 @@ recallable are relearned faster than new items, so that the two-strength
 account is tested beyond the qualitative accommodation given in the
 chapter.
 
+## 3. Richards and Frankland 2017, "The Persistence and Transience of Memory" (LIT-tmpprimi)
+
+### Provenance: not read; Unfetched
+
+- Located, lawful, not read: the publisher's free copy. Neuron's open
+  archive makes the article free to read (OpenAlex `oa_status: bronze`,
+  `pdf_url` https://www.cell.com/article/S0896627317303653/pdf; Semantic
+  Scholar `openAccessPdf` the same address). Tried 2026-12-13:
+  https://www.cell.com/neuron/fulltext/S0896-6273(17)30365-3 and
+  https://www.cell.com/action/showPdf?pii=S0896-6273%2817%2930365-3 both
+  returned 403 with a Cloudflare "Just a moment..." challenge;
+  https://www.sciencedirect.com/science/article/pii/S0896627317303653
+  returned 403 with a Cloudflare-marked "There was a problem providing the
+  content" page. Stopped there, as the brief says; the bronze PDF address
+  is on the same host, so not retried. **Status for the filer: Unfetched
+  (ADR-053), at https://www.cell.com/article/S0896627317303653/pdf,
+  obstacle Cloudflare challenge at cell.com and sciencedirect.com,
+  2026-12-13.**
+- Europe PMC (REST search on the DOI, 2026-12-13): PMID 28641107, no PMCID,
+  `isOpenAccess: N`, `inEPMC: N`. No PMC route.
+- Course copy, gone: http://cbmm.mit.edu/sites/default/files/documents/Week3_RichardsFrankland2017.pdf
+  (MIT CBMM, a course's week-3 reading; would count under ADR-074)
+  redirects to https and returns 404 (2026-12-13). Not a copy any longer.
+- Located, not a kind that counts, not fetched:
+  https://public.3.basecamp.com/p/8vUmWMnbvEhA5bz7X7qSaEkS/attachments/33022474-9435-11ee-9030-82252566b7e4/download/persistence-transience-memory.pdf
+  (an anonymous Basecamp attachment; no course, author or permission
+  shown) and https://sherpapg.com/wp-content/uploads/2017/12/Persistance-and-Transience-of-Memory-STUDY.pdf
+  (a company's site, no permission statement). SciSpace's page
+  (https://scispace.com/papers/the-persistence-and-transience-of-memory-5676m7h68c)
+  lists the paper but carries no PDF. ResearchGate lists it (expected
+  challenge; not tried). No copy found on either author's lab pages by
+  search.
+- Metadata from the indexes (not from the text): Blake A. Richards and
+  Paul W. Frankland, Neuron 94(6), 1071-1084, 21 June 2017, a Perspective.
+  Agrees with the LIT. Nothing here is from the text: the LIT's summary
+  stays unverified.
+
+### Neighbours read instead (step 5)
+
+Neither restates the Perspective as a whole. Both are later open-access
+papers co-authored by Richards (one also by Frankland) that cite it for
+the hypothesis they test, so they show what its authors take it to claim
+and test two of its ideas in models. Neither is held in the record
+(grep for titles, "neurogenesis", "episodic control", "beneficial
+forgetting": NOTE-1249 is a moth-metamorphosis paper, NOTE-865 Dasgupta and
+Gershman; neither is these).
+
+#### 3a. Tran, Santoro, Liu, Josselyn, Richards and Frankland 2022, "Adult neurogenesis acts as a neural regularizer", PNAS 119(45) e2206704119
+
+- Provenance: Europe PMC REST,
+  https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9659416/fullTextXML
+  (ADR-101 route; search filter OPEN_ACCESS:y), 2026-12-13, HTTP 200,
+  JATS XML; licence in the XML: "Copyright © 2022 the Author(s). Published
+  by PNAS. This article is distributed under Creative Commons
+  Attribution-NonCommercial-NoDerivatives License 4.0 (CC BY-NC-ND)."
+  Read: abstract, significance, introduction, results, discussion, figure
+  captions. Skipped: methods detail, SI.
+- Summary: models adult hippocampal neurogenesis as turnover, reinitialising
+  the weights of a small random subset of hidden units during training of
+  a CNN on CIFAR-10, and finds it improves test accuracy (74.36 ± 0.16% to
+  76.20 ± 0.20%) while lowering training accuracy, i.e. it regularizes, as
+  well as dropout and better than weight decay or Gaussian noise. Targeting
+  turnover at low-L1 units does no better than random; at high-L1 units it
+  hurts. Neurogenic networks are less robust to ablation and to turnover
+  after training.
+- Key passages: "these new neurons are naive and therefore do not encode
+  any aspects of past experience. Second, their integration gradually
+  reconfigures hippocampal networks"; "neurogenic networks do not improve
+  training accuracy, and in fact, they sacrifice training accuracy in
+  order to achieve the previously observed higher test accuracy";
+  "turning over 3.2% of neurons every 640 minibatch updates ... had the
+  greatest impact"; "whereas low levels of neurogenesis may promote
+  overfitting (i.e., memorization or no forgetting), high levels of
+  neurogenesis may promote underfitting (i.e., forgetting). In between
+  these extremes, moderate levels of neurogenesis may prevent overfitting
+  and promote generalization"; "when neurogenesis-like turnover occurs at
+  the time of testing we observed a decrease in performance ... neurogenic
+  networks need to keep training if they are to retain high performance."
+  It cites Richards and Frankland 2017 (its ref. 5) for "neural noise may
+  be one such strategy by which the brain performs regularization".
+- What of the original it restates: the regularization reading of
+  forgetting (transience prevents overfitting to particular episodes and
+  aids generalization), attributed to the Perspective and to the authors'
+  group. What it does not restate: the Perspective's framing that memory's
+  goal is decision-making, not faithful transmission; its review of
+  forgetting mechanisms; any claim about outdated information in changing
+  environments.
+- Bearing: CLAIM-758 parallels and bounds (an inverted U: no forgetting
+  overfits, too much underfits; forgetting as protection against
+  overfitting, inside the training distribution, which is the case
+  CLAIM-758 is kept apart from); CLAIM-1455 parallels weakly (lost detail
+  buys generalization, not new capabilities, and it is noise, not
+  condensation); CLAIM-1365, TERM-186, CLAIM-1368, CLAIM-1594, CLAIM-1440,
+  CLAIM-1403, QUESTION-552: none, except that the "targeting by importance
+  did not help" finding is a caution for any importance-scored pruning.
+- Theory of productive forgetting: criterion: none per item; a rate of
+  random turnover tuned on held-out data. Cost: training fit, and
+  robustness to later perturbation. Guarantee: none; an empirical optimum
+  on one task. Failure guarded: overfitting to the training set.
+- Limitations: one dataset, one architecture; turnover is weight reset,
+  not forgetting of memories; the link to hippocampus is by analogy, as
+  the authors say ("caution is warranted").
+- Candidate THEORY: Tran and colleagues (2022) find that resetting the
+  weights of a small random fraction of a network's hidden units during
+  training, as a model of adult neurogenesis, raises test accuracy while
+  lowering training accuracy, as dropout does, and argue that moderate
+  turnover regularizes memory while too little overfits and too much
+  forgets. promote_when: The regularizing effect of turnover is found
+  again on another task or architecture, or in an animal study that
+  manipulates neurogenesis and measures generalization.
+
+#### 3b. Yalnizyan-Carson and Richards 2022, "Forgetting Enhances Episodic Control With Structured Memories", Frontiers in Computational Neuroscience 16:757244
+
+- Provenance: Europe PMC REST,
+  https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8991683/fullTextXML,
+  2026-12-13, HTTP 200, JATS XML; licence: "This is an open-access article
+  distributed under the terms of the Creative Commons Attribution License
+  (CC BY)." Read: abstract, introduction, methods (environments,
+  controller, forgetting rule, representations), results, discussion.
+  Skipped: equations of the representations, supplementary figures.
+- Summary: an episodic-control RL agent keeps a dictionary of states and
+  returns, capped at a fraction of the environment's states; when full it
+  overwrites the least recently accessed entry. With structured state
+  representations (place cell, successor representation) moderate
+  forgetting (cap at 60-70%) slightly improves foraging over unbounded
+  memory; with unstructured ones any cap hurts. Random overwriting removes
+  the benefit; least-recently-accessed overwriting keeps bottleneck states
+  and states near the reward and drops peripheral ones.
+- Key passages: "the mammalian brain forgets more than is required based
+  on limitations of mnemonic capacity"; "forgetting reduces the influence
+  of outdated information and states which are not frequently visited on
+  the policies"; "restricting the size of the memory bank to 60-70% of its
+  full capacity conferred the greatest advantage in most environments";
+  "the structured representation performance advantage was eliminated
+  when random items were deleted from memory, and instead, more forgetting
+  always led to performance reductions"; "Agents which replaced the oldest
+  entry in memory showed a greater tendency to preserve bottleneck states
+  and states near the reward location"; "our forgetting mechanism did not
+  use anything other than time since last retrieval to determine what gets
+  over-written"; "It is possible that systems with a 'meta' process on the
+  storage and recall of memories ... but without forgetting, could perform,
+  as well as our model with partial forgetting." It cites Richards and
+  Frankland 2017 for the "beneficial forgetting" hypothesis that
+  "transient memories may provide a better substrate for decision making,
+  as they would render animals more flexible and better at generalization",
+  and for forgetting that "minimizes interference from outdated or noisy
+  information".
+- What of the original it restates: the normative hypothesis that
+  forgetting serves decision-making by removing outdated and noisy
+  information and aiding generalization, in its own words, attributed to
+  the Perspective. What it does not: the review of mechanisms
+  (neurogenesis, synaptic decay, interference), and the claim about
+  changing environments is in its discussion only; its mazes are
+  stationary (one fixed reward location).
+- Bearing: CLAIM-1368 qualifies: a recency rule (LRU) worked here, but
+  only because access is driven by an exogenous task through a fixed
+  environment, and with the representation doing the work: forgetting
+  helps only when what remains can stand in for what went (structured
+  representations let neighbours answer for forgotten states). CLAIM-1455
+  parallels: forgetting under a cap improved behaviour when the kept
+  representation preserved relational structure, a weak analogue of
+  "condensation that preserves operational capability"; the paper's own
+  caveat (a meta-process without forgetting might do as well) is the
+  CLAIM-1455 defeater's shape. CLAIM-1440 supports in the model: unbounded
+  memory performed worse than capped memory, through interference of
+  outdated or rarely visited entries. TERM-186, CLAIM-1403: background
+  (eviction by recency; no tiers, no recovery). CLAIM-1594: bounds: the
+  agents' kept states were the high-traffic bottlenecks, so recency served
+  recurring economy; nothing here tests the rare-but-critical grounds.
+  CLAIM-758: background (generalization, not acquisition cost).
+- Theory of productive forgetting: criterion: least recently accessed,
+  under a capacity cap. Cost: interference of outdated or rarely visited
+  entries on the policy. Guarantee: none; it holds when the representation
+  lets kept neighbours stand in for forgotten items. Failure guarded:
+  incoherent, low-confidence policy from noisy or outdated entries.
+- Limitations: small gridworlds; stationary task; forgetting is
+  overwrite, not access loss; effect sizes "modest".
+- Candidate THEORY: Yalnizyan-Carson and Richards (2022) find that an
+  episodic-control agent whose memory is capped and overwrites its least
+  recently accessed entries forages slightly better than one with
+  unbounded memory when states are stored with structured representations,
+  and worse when they are not or when entries are overwritten at random,
+  because recency-based forgetting keeps bottleneck and near-goal states
+  and drops rarely visited ones. promote_when: The benefit of capped,
+  recency-based forgetting over unbounded memory for structured
+  representations is found again in another task, or a non-stationary
+  version of these.
+
+### What the record can and cannot say of the original
+
+Through the neighbours, only that its authors and a co-author cite it for
+the "beneficial forgetting" hypothesis: transience aids generalization and
+decision-making by removing outdated or noisy information. The LIT's
+registered summary ("memory's goal is to optimize decisions, not to
+transmit information faithfully") is consistent with how the neighbours
+cite it, but is not verified from the text. No bearing on the entries is
+claimed for the original itself.
+
+## Recheck (grep of record/, case-insensitive, after reading)
+
+Terms: rational analysis, need probability, Anderson and Milson, Schooler,
+retrieval-induced, retrieval strength, storage strength, spacing effect,
+relearning, encoding specificity, proactive interference, neurogenesis,
+episodic control, beneficial/active/adaptive forgetting, transience,
+noise injection, dropout, least recently, Burrell, library loan.
+
+Held entries the first search (by the LEAD's plan) missed:
+
+- QUESTION-095 (lines 146-149) already names "Anderson and Milson 1989,
+  whose need probability is the formal 'expected reuse' for internal
+  memory", unread. Anderson and Schooler 1991 is the empirical companion
+  of Anderson and Milson; its reading bears on QUESTION-095 and on
+  CLAIM-303's expected reuse (recurrence as evidence of reuse: the paper
+  shows recency and spacing are evidence too).
+- NOTE-873 / THEORY-359 (Lieder and Griffiths, resource-rational analysis,
+  Active): quote Anderson and Milson second-hand ("presorts memories
+  optimally ... a resource-rational stopping rule that trades off the cost
+  of continued memory search"). Anderson and Schooler's C > pG is that
+  stopping rule from a primary source; NOTE-873 can now be tied to it.
+- NOTE-865 (Dasgupta and Gershman, "Memory as a computational resource",
+  Read): bias and interference among reused results in a capacity-limited
+  network, and episodic control "most valuable when experience is scarce";
+  a neighbour of both Bjork (interference) and Yalnizyan-Carson (episodic
+  control under forgetting).
+- NOTE-887 (Risko and Gilbert, cognitive offloading): names proactive
+  interference; Bjork and Bjork give the mechanism and the adaptive reading.
+- CLAIM-074 (Active, "Fidelity is relative to learning history") uses
+  "fidelity" in a different sense from CLAIM-1365 (fidelity of an
+  interpreter, not level of detail kept); a terminological neighbour only,
+  not evidence. Worth a filer's note so the two senses are not conflated.
+- NOTE-864 (Gray and Fu) uses "retrieval strength" informally (a group
+  differs "in more than retrieval strength"); not the Bjorks' construct.
+
+Not held (searches empty): retrieval-induced forgetting; storage strength
+and retrieval strength as constructs (only in LIT-tmpi6yze and NOTE-864's
+informal use); "beneficial forgetting" or "active forgetting"; Burrell's
+library-loan model; least-recently-used eviction by name. "Spacing effect"
+appears only in two systematic reviews of spaced training (LIT-2094,
+LIT-2102) and NOTE-1610, not as a memory-theory account. No "not held"
+verdict above is overturned.
+
+## Across the strand: what it offers a theory of productive forgetting
+
+- Two separable questions the line already separates (CLAIM-1365), now
+  with literature behind them: how available an item is (Anderson and
+  Schooler; Bjork retrieval strength) and whether it is kept at all
+  (Bjork storage strength). Both cognitive sources argue for lowering
+  access, not erasing; Bjork argues explicitly that erasure loses fast
+  relearning and cue-triggered recovery.
+- A rule for access (Anderson and Schooler): lower access when estimated
+  need falls below the cost-to-gain ratio; estimate need from frequency,
+  recency and spacing. Valid where demand is exogenous; CLAIM-1368 is the
+  case where it is not, and none of the readings addresses that case.
+- A cost the line names (CLAIM-1440) with a mechanism (Bjork; Yalnizyan-
+  Carson): interference within a cue set, which makes access relative,
+  not per entry (CLAIM-314, ARG-262, CLAIM-1403's caveat).
+- Forgetting as generalization (the neighbours of Richards and Frankland):
+  a different benefit, protection against overfitting, bounded by an
+  optimum (too little overfits, too much underfits), and depending on a
+  representation that lets what is kept stand in for what went.
+- Gaps the strand leaves: none of the works prices a rare, high-value need
+  (CLAIM-1594's last three grounds; CLAIM-1403's unavailability loss);
+  none treats a store whose retrieval shapes its own demand.
+
+## For the retro
+
+- Going right: the lab site's WordPress media API found the Bjork chapter
+  when the lab's pages did not link it and no publications page exists;
+  worth adding to the brief's known routes ("for a WordPress lab site, try
+  /wp-json/wp/v2/media?search=<year or name>").
+- Going right: OCR of a rotated, text-less scan with tesseract worked once
+  the leaves were rotated and run in parallel; the first unrotated serial
+  run stalled for minutes and produced nothing. Note for briefs: rotate
+  first, `xargs -P`, `OMP_THREAD_LIMIT=1`.
+- Going wrong: the one course copy of Richards and Frankland (MIT CBMM)
+  has gone 404, and the publisher's bronze copy sits behind Cloudflare, so
+  a work that is free to read is Unfetched; the owner can supply it or
+  allow cell.com.
+- Judgement call to check: I treated andymatuschak.org, a Basecamp
+  attachment and sherpapg.com as copies that do not count under ADR-074
+  (none is a course, author, group or listed scholarly host, and none
+  states permission). The filer may want a ruling on personal researcher
+  sites that host papers for their own study notes.
