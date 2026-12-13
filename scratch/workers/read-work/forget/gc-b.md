@@ -693,3 +693,90 @@ table's keys cannot be enumerated.
 promote_when: a second reading confirms the three-phase definition, the
 property-table criterion (p. 179) and its footnoted precondition that keys
 cannot be asked for.
+
+## Recheck (grep of record/, case-insensitive, after reading)
+
+Terms searched: ephemeron, weak reference, weak pointer, finaliz, tenur,
+remembered set, write barrier, entry table, nursery, premature promotion,
+almost collectable, generational hypothesis, die young, Lieberman, Ungar,
+Bosworth, Hayes, property table, tombstone, reachab.
+
+Held entries the first search (the {AGAINST} list) missed:
+
+- CLAIM-1395 (Proposed), "Cooling must leave dependencies visible": its
+  mechanism, an index of cross-tier references kept by a check on each new
+  relation, is LH's entry table and Ungar's remembered set. LH supports it
+  (creation makes only backward pointers, so the index stays small) and
+  qualifies it (the index counts, so cross-tier cycles survive until an
+  occasional whole review); Ungar supports it by measurement (0.1% of CPU,
+  320 remembered objects). Not on the reader's list; the filer should add it.
+- ARG-tmpnjs8j (Proposed), "Generational collectors' remembered sets, by
+  analogy, show that a record can keep dependencies on cold entries visible
+  by a cross-tier index instead of a rescan": an UNFILLED TEMPLATE on the
+  default branch (rests_on and concludes are CLAIM-000, line
+  will-organization, body placeholders). Ungar and LH would be its
+  `grounds`. Flag for the lead: it needs filling or retiring.
+- TERM-186 (Proposed, "availability"): its "Grace periods, pins and
+  tombstones" (A29 §12) has a source parallel in Hayes's tombstoning of weak
+  slots, and LH §10's "storage hierarchies which make older data
+  progressively harder to access, but never impossible" is a source
+  statement of tiers. Parallel.
+- SYNTHESIS-017 (Proposed) states CLAIM-1361 as "empirical and untested";
+  LH confirms the source held its premise the same way.
+- Sibling readings already on the default branch, not to be duplicated:
+  NOTE-tmp4uqhb / THEORY-tmp0lsym (Wilson 1992; cites 80-98 percent of new
+  objects dying young, from other studies) and NOTE-tmpc8jq2 / THEORY-tmpdwqgx
+  (Bacon, Cheng and Rajan 2004; remembered sets are counting). Both agree
+  with the qualifications above; THEORY-tmpdwqgx states in general the
+  point LH make about entry tables and cycles.
+- No held entry for entry tables, premature promotion (tenuring problem),
+  "almost collectable", or Bosworth. "Not held" verdicts above stand.
+  ("weak reference" in NOTE-242 is an unrelated usage.)
+
+## Neighbours and other works read
+
+None needed: all three works were reached. No other work was read or
+quoted. Hayes's bibliography is used only to place the LH memo
+(TM-184, 1980; AI Memo 569, 1981; CACM 1983); the memo itself is a version
+of LIT-tmpdo3sd (see Work 1, Provenance) and the filer decides whether it
+needs its own LIT (ADR-114).
+
+## Across the shard: what the three works say about productive forgetting
+
+1. In all three, the policy (age, survival count, conditional reference)
+   decides only how cheaply and when the unreachable is found; what may go
+   is fixed by reachability, and the policy "will have no effect upon the
+   semantics of the program" (LH p. 19). The record's borrowings (CLAIM-1361,
+   CLAIM-1389, CLAIM-1365's tiers) borrow the policy, while the record has
+   no counterpart of reachability that settles what can never be used:
+   every entry can be found by search (Hayes's enumerable-table caveat;
+   Wilson's "no legal sequence"). So in a record the policy becomes the
+   retention decision itself, which is where CLAIM-1368's self-confirmation
+   enters. Candidate claim for the lead (offered, not filed).
+2. Productive forgetting in these sources is cheap in proportion to what is
+   kept, not to what is dropped ("Copying survivors is much cheaper than
+   scanning corpses"). A record's review of young entries reads them all.
+3. Each source names its own failure: lingering old garbage (LH), premature
+   tenuring (Ungar), retention through bookkeeping and unordered
+   finalization (Hayes). Two have record analogues worth measuring under
+   LEAD-294: entries promoted and soon retired; entries kept "in use" only by
+   views, indexes or their own notes.
+
+## For the retro
+
+- Went right: DSpace's REST interface (ADR-101) gave the MIT memo when ACM
+  was behind Cloudflare; a course copy and a scholarly third-party copy
+  were found by one web search each. Committing after each step kept the
+  file recoverable.
+- Went wrong / cost: the MIT memo is a scan with no text layer; reading it
+  needed tesseract, installed in the session (apt). A brief could say that
+  DSpace memos from the AI Lab are often image-only and OCR is needed.
+- Wrong theory found out: I first took the record's {AGAINST} list as
+  complete; the recheck found CLAIM-1395, the claim these works bear on
+  most directly, and an unfilled ARG template (ARG-tmpnjs8j) on the
+  default branch. A lead's brief for this strand could list CLAIM-1395.
+- The version read for LIT-tmpdo3sd (1981 memo) differs from the LIT's
+  CACM 1983 citation; the brief's "check dspace.mit.edu" pointed there, so
+  the filer has a version question to settle (ADR-114).
+- AMiner as a host: the filer should confirm it counts as a scholarly
+  third-party site under ADR-074; I treated it so.
