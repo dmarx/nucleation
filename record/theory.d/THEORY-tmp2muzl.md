@@ -35,11 +35,11 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Ungar's Generation Scavenging (SDE 1984), read in NOTE-tmph2o1v.
+  Ungar's Generation Scavenging (SDE 1984), read in [NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md).
   Empirical, from one system, one benchmark suite and one run; the
   lifetime premise is asserted on data the paper does not show. Read for
-  LEAD-tmp7hpp8: its economics, the saving coming from what survives, are
-  what CLAIM-1361's borrowing does not carry (ARG-tmptwqrc).
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md): its economics, the saving coming from what survives, are
+  what [CLAIM-1361](../claims.d/CLAIM-1361.md)'s borrowing does not carry ([ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md)).
 ---
 <!-- inactive-ok-file: ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 — Proposed; the claim the reading bears on -->
@@ -48,7 +48,7 @@ summary: >-
 
 ## Source
 
-Ungar (1984), LIT-tmpoxvxq, read in NOTE-tmph2o1v.
+Ungar (1984), [LIT-tmpoxvxq](../literature.d/LIT-tmpoxvxq.md), read in [NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md).
 
 ## The account
 

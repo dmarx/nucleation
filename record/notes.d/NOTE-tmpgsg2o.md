@@ -89,7 +89,7 @@ forgetting removes what matters as often as what does not.
 
 ## Connections
 
-Cites Richards and Frankland 2017 (LIT-tmpprimi) for the hypothesis that
+Cites Richards and Frankland 2017 ([LIT-tmpprimi](../literature.d/LIT-tmpprimi.md)) for the hypothesis that
 "transient memories may provide a better substrate for decision making, as
 they would render animals more flexible and better at generalization", and
 for forgetting that "minimizes interference from outdated or noisy
@@ -100,25 +100,25 @@ discussed, not tested.
 
 ## Bearing on the record
 
-- **CLAIM-1368**: qualifies it. A recency rule worked here because access
+- **[CLAIM-1368](../claims.d/CLAIM-1368.md)**: qualifies it. A recency rule worked here because access
   is driven by a task through a fixed environment, not by the store's own
   retrieval, and because the representation did the work. An analogy; no
   edge.
-- **CLAIM-1440**: a parallel in a model: unbounded memory did worse than
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)**: a parallel in a model: unbounded memory did worse than
   capped memory, through the interference of outdated or rarely visited
   entries. No edge.
-- **CLAIM-1455**: a parallel: forgetting under a cap improved behaviour
+- **[CLAIM-1455](../claims.d/CLAIM-1455.md)**: a parallel: forgetting under a cap improved behaviour
   when the kept representation preserved relational structure, a weak
   analogue of condensation that preserves operational capability; the
   authors' own caveat, that a store without forgetting but with a better
-  recall process might do as well, has the shape of CLAIM-1455's
+  recall process might do as well, has the shape of [CLAIM-1455](../claims.d/CLAIM-1455.md)'s
   defeater. No edge.
-- **CLAIM-1594**: a parallel that bounds nothing: the kept states were the
+- **[CLAIM-1594](../claims.d/CLAIM-1594.md)**: a parallel that bounds nothing: the kept states were the
   high-traffic bottlenecks, so recency served recurring economy; nothing
   tests the rare-but-critical grounds.
-- **TERM-186, CLAIM-1403**: background: eviction by recency, with no tiers
+- **[TERM-186](../terms.d/TERM-186.md), [CLAIM-1403](../claims.d/CLAIM-1403.md)**: background: eviction by recency, with no tiers
   and no recovery.
-- **CLAIM-758**: background.
+- **[CLAIM-758](../claims.d/CLAIM-758.md)**: background.
 
 ## Limitations
 

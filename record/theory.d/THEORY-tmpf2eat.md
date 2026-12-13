@@ -40,11 +40,11 @@ bears_on:
 - QUESTION-095
 summary: >-
   Anderson and Schooler's rational analysis of forgetting (Psychological
-  Science 1991, NOTE-tmplypih), as an account of what a memory should keep
+  Science 1991, [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)), as an account of what a memory should keep
   accessible: availability by estimated need, need estimated from the
   pattern of past use, under an exogenous demand stream. Read for
-  LEAD-tmp7hpp8; its limit for a record whose retrieval shapes its own
-  demand is ARG-tmp0n928.
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); its limit for a record whose retrieval shapes its own
+  demand is [ARG-tmp0n928](../arguments.d/ARG-tmp0n928.md).
 ---
 <!-- inactive-ok-file: ARG-tmp0n928 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1368 — Proposed; the claim the argument filed with this reading concludes -->
@@ -78,9 +78,9 @@ parameters.
 
 ## What it bears on
 
-QUESTION-552, its first item: a rule for cooling by estimated need, with a
-price per consideration. QUESTION-095: the empirical side of the need
+[QUESTION-552](../questions.d/QUESTION-552.md), its first item: a rule for cooling by estimated need, with a
+price per consideration. [QUESTION-095](../questions.d/QUESTION-095.md): the empirical side of the need
 probability the question names as "expected reuse"; recency and spacing,
 and not only recurrence, are evidence of it. The account assumes the
-demand stream is exogenous; ARG-tmp0n928 argues what that means for
-CLAIM-1368.
+demand stream is exogenous; [ARG-tmp0n928](../arguments.d/ARG-tmp0n928.md) argues what that means for
+[CLAIM-1368](../claims.d/CLAIM-1368.md).

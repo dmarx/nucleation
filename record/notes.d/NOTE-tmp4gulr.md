@@ -82,7 +82,7 @@ noise injection, and at a tuned rate it prevents overfitting.
 
 ## Connections
 
-Cites Richards and Frankland 2017 (LIT-tmpprimi, its ref. 5) for "neural
+Cites Richards and Frankland 2017 ([LIT-tmpprimi](../literature.d/LIT-tmpprimi.md), its ref. 5) for "neural
 noise may be one such strategy by which the brain performs regularization".
 Of the original's results it restates only this regularization reading of
 forgetting; it does not restate its framing of memory's goal as
@@ -91,15 +91,15 @@ outdated information in changing environments.
 
 ## Bearing on the record
 
-- **CLAIM-758**: a parallel that marks a contrast. Forgetting here
+- **[CLAIM-758](../claims.d/CLAIM-758.md)**: a parallel that marks a contrast. Forgetting here
   protects against overfitting inside the training distribution, the
-  failure CLAIM-758 is kept apart from; the inverted U (too little
+  failure [CLAIM-758](../claims.d/CLAIM-758.md) is kept apart from; the inverted U (too little
   forgetting overfits, too much underfits) is the regularization picture,
   not overconsolidation. An analogy; no edge.
-- **CLAIM-1455**: a weak parallel: lost detail buys generalization. It is
+- **[CLAIM-1455](../claims.d/CLAIM-1455.md)**: a weak parallel: lost detail buys generalization. It is
   random noise, not capability-preserving condensation, and no new
   capability forms. No edge.
-- **QUESTION-552** and the other forgetting claims: none, beyond a caution
+- **[QUESTION-552](../questions.d/QUESTION-552.md)** and the other forgetting claims: none, beyond a caution
   for any importance-scored pruning: aiming the reset at low-importance
   units did no better than random.
 

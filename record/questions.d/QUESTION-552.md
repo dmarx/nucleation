@@ -187,21 +187,21 @@ an instance of availability governed apart from standing.
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A partial answer to the first item, what to cool (LIT-tmpxnb1l,
-NOTE-tmplypih, THEORY-tmpf2eat, which `bears_on` this question). A memory
+A partial answer to the first item, what to cool ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md),
+[NOTE-tmplypih](../notes.d/NOTE-tmplypih.md), [THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md), which `bears_on` this question). A memory
 "would be behaving optimally if it made most available those items that
 were most likely to be needed" (p. 396), considering items in order of need
 probability p and stopping "when C > pG", C the cost of considering an item
 and G the gain of retrieving it (p. 400). Need is estimated from frequency,
 recency and spacing of past use. The rule assumes a demand stream the
-memory does not produce; ARG-tmp0n928 argues what that leaves for a record.
+memory does not produce; [ARG-tmp0n928](../arguments.d/ARG-tmp0n928.md) argues what that leaves for a record.
 Nothing on condensing, erasing or governance. The note is the assistant's
 (Claude, in this session).
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-Bears on the third and fourth items (LIT-tmpi6yze, NOTE-tmpx4xos,
-THEORY-tmp2msrw, which `bears_on` this question). On erasure: the theory
+Bears on the third and fourth items ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md),
+[THEORY-tmp2msrw](../theory.d/THEORY-tmp2msrw.md), which `bears_on` this question). On erasure: the theory
 holds that disuse costs an item its retrieval strength, not its storage
 strength, and argues that this beats "decay or displacement processes that
 leave no representation of the item in memory" (pp. 49-50), because
@@ -218,23 +218,23 @@ access is caused by "the learning and practice of other items", not by time
 
 ## Note of 2026-12-13: Tran et al. (2022) and Yalnizyan-Carson and Richards (2022), read
 
-Read as stand-ins for Richards and Frankland 2017 (LIT-tmpprimi,
+Read as stand-ins for Richards and Frankland 2017 ([LIT-tmpprimi](../literature.d/LIT-tmpprimi.md),
 Unfetched). Background to the first item, by analogy. In a network model,
 turnover of a small fraction of units regularizes, with an optimum between
-overfitting and forgetting (LIT-tmp0ozha, NOTE-tmp4gulr, THEORY-tmpppus8).
+overfitting and forgetting ([LIT-tmp0ozha](../literature.d/LIT-tmp0ozha.md), [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md), [THEORY-tmpppus8](../theory.d/THEORY-tmpppus8.md)).
 In a reinforcement-learning agent, a capped memory that overwrites its
 least recently accessed entries does slightly better than an unbounded one
 when what it keeps can stand in for what it drops, and worse under random
-overwriting (LIT-tmpft3pf, NOTE-tmpgsg2o, THEORY-tmpn2aqp). Both THEORYs
+overwriting ([LIT-tmpft3pf](../literature.d/LIT-tmpft3pf.md), [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md), [THEORY-tmpn2aqp](../theory.d/THEORY-tmpn2aqp.md)). Both THEORYs
 `bears_on` this question. The note is the assistant's (Claude, in this
 session).
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
 
-Read for LEAD-tmp7hpp8: Lieberman and Hewitt's memo (LIT-tmp5cmir,
-NOTE-tmp388wa, THEORY-tmp89gzb, standing in for the CACM 1983 paper
-LIT-tmpdo3sd), Ungar (LIT-tmpoxvxq, NOTE-tmph2o1v, THEORY-tmp2muzl) and
-Hayes (LIT-tmp1h6bs, NOTE-tmpech7c, THEORY-tmpex58u). Each THEORY `bears_on`
+Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md): Lieberman and Hewitt's memo ([LIT-tmp5cmir](../literature.d/LIT-tmp5cmir.md),
+[NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), [THEORY-tmp89gzb](../theory.d/THEORY-tmp89gzb.md), standing in for the CACM 1983 paper
+[LIT-tmpdo3sd](../literature.d/LIT-tmpdo3sd.md)), Ungar ([LIT-tmpoxvxq](../literature.d/LIT-tmpoxvxq.md), [NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md), [THEORY-tmp2muzl](../theory.d/THEORY-tmp2muzl.md)) and
+Hayes ([LIT-tmp1h6bs](../literature.d/LIT-tmp1h6bs.md), [NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md), [THEORY-tmpex58u](../theory.d/THEORY-tmpex58u.md)). Each THEORY `bears_on`
 this question.
 
 Across the three, a finding for the first and fourth items, offered to the
@@ -246,15 +246,15 @@ nothing else: a lifetime choice "will have no effect upon the semantics of
 the program, it will only affect the efficiency of garbage collection"
 (Lieberman and Hewitt §10, p. 19). The record's borrowings take the policy
 without the criterion: a record has no counterpart of reachability that
-settles what can never be used again (ARG-tmpy5jte), and Hayes's criterion
+settles what can never be used again ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)), and Hayes's criterion
 holds only where "there is no way to ask the table for the keys" (p. 179),
 while a record can always be searched. So in a record the policy becomes
-the retention decision itself, which is where CLAIM-1368's loop enters.
+the retention decision itself, which is where [CLAIM-1368](../claims.d/CLAIM-1368.md)'s loop enters.
 
 Two further points. The collectors' saving is in proportion to what is
 kept, not to what goes: "Copying survivors is much cheaper than scanning
 corpses" (Ungar §9); a review of a record's young entries reads them all
-(ARG-tmptwqrc). And each source names its failure: old garbage lingering
+([ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md)). And each source names its failure: old garbage lingering
 (Lieberman and Hewitt), premature tenuring (Ungar), retention through
 bookkeeping references and unordered finalization (Hayes). On the fourth
 item, Hayes's collector reports objects as "almost collectable" and leaves

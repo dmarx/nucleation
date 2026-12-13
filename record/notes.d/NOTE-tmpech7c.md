@@ -29,7 +29,7 @@ summary: >-
   or a proxy's executor refers to the proxy; ephemerons, traced in three
   phases to a fixed point, keep a value only while its key is reachable by
   another route. The definition assumes the tables' keys cannot be
-  enumerated. Read for LEAD-tmp7hpp8.
+  enumerated. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: ARG-tmpvs75s — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 CLAIM-1412 CLAIM-1361 CLAIM-1368 THEORY-1778 ARG-tmpxrbrr — Proposed; the forgetting line's entries this reading bears on -->
@@ -123,50 +123,50 @@ guardians (cited).
 
 ## Bearing on the record
 
-**The finding across this lead's collector readings** (NOTE-tmp388wa,
-NOTE-tmph2o1v): an ephemeron, like a generation, is a policy over a fixed
+**The finding across this lead's collector readings** ([NOTE-tmp388wa](NOTE-tmp388wa.md),
+[NOTE-tmph2o1v](NOTE-tmph2o1v.md)): an ephemeron, like a generation, is a policy over a fixed
 criterion, reachability by the operations the application has. Hayes's
 footnote makes the criterion's precondition explicit: it holds only if the
 tables cannot be asked for their keys. A record can always be searched for
 every entry that cites another, so a weak or conditional relation in a
 record is a declared policy on retention, not a fact about what can be
-reached. Dated note on QUESTION-552.
+reached. Dated note on [QUESTION-552](../questions.d/QUESTION-552.md).
 
-- **CLAIM-1389: supports and extends; also bounds.** CLAIM-1389 takes its
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md): supports and extends; also bounds.** [CLAIM-1389](../claims.d/CLAIM-1389.md) takes its
   starting point from weak references and ephemerons ("not every reference
   must keep its target alive"). The ephemeron is a relation whose retention
   requirement on its value is conditional on its key, and phase 2 is
-  iteration to a fixed point, as CLAIM-1389 proposes. The requirement has
+  iteration to a fixed point, as [CLAIM-1389](../claims.d/CLAIM-1389.md) proposes. The requirement has
   two sources, the ephemeron and its key, joined by "and"; that is still
-  monotone, so the least fixed point exists and CLAIM-1389's scheme can take
+  monotone, so the least fixed point exists and [CLAIM-1389](../claims.d/CLAIM-1389.md)'s scheme can take
   keyed relations (the assistant's analysis, not Hayes's statement;
-  ARG-tmpvs75s, beside Kildall's ARG-tmpxrbrr). The bound is the
+  [ARG-tmpvs75s](../arguments.d/ARG-tmpvs75s.md), beside Kildall's [ARG-tmpxrbrr](../arguments.d/ARG-tmpxrbrr.md)). The bound is the
   enumerability precondition above.
-- **CLAIM-1448: supports, by contrast (analogy; no edge).** The only
+- **[CLAIM-1448](../claims.d/CLAIM-1448.md): supports, by contrast (analogy; no edge).** The only
   conditional reference read in this lead is conjunctive (key and
   ephemeron), inside the monotone fragment. Collectors never meet
   alternative support: a live object keeps all its referents, the
-  over-retaining "keep both" CLAIM-1448 names. The collector literature read
+  over-retaining "keep both" [CLAIM-1448](../claims.d/CLAIM-1448.md) names. The collector literature read
   here gives no precedent for a disjunctive retention requirement, which
-  agrees with CLAIM-1448's turn to requirements on sets of entries
-  (THEORY-1778).
-- **CLAIM-1412: supports and qualifies.** Supports its point that being
+  agrees with [CLAIM-1448](../claims.d/CLAIM-1448.md)'s turn to requirements on sets of entries
+  ([THEORY-1778](../theory.d/THEORY-1778.md)).
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md): supports and qualifies.** Supports its point that being
   referred to is not being live: an object kept only by its own property's
   value is referenced and serves no query. Qualifies its roots: Hayes's
   criterion is relative to an operation ("no series of "get value"
   operations"), so liveness is relative to roots and to what can be done
   from them. And the division of labour, the collector reporting "almost
   collectable" objects and the application acting, is a precedent for
-  CLAIM-1412's "review candidate, not disposal". The unsolved ordering of
+  [CLAIM-1412](../claims.d/CLAIM-1412.md)'s "review candidate, not disposal". The unsolved ordering of
   finalization among mutually referring objects parallels retiring or
   condensing a cluster of entries that cite each other.
-- **QUESTION-552, item 4 (governing availability): bears.** Notification
+- **[QUESTION-552](../questions.d/QUESTION-552.md), item 4 (governing availability): bears.** Notification
   before disposal, by the party that knows the invariants, is a governance
   pattern.
-- **NOTE-tmp4rk7n: parallel.** The clox string table is Hayes's weak
+- **[NOTE-tmp4rk7n](NOTE-tmp4rk7n.md): parallel.** The clox string table is Hayes's weak
   container, cleared between mark and sweep; tombstoning a weak slot is
   the same clean-up.
-- **CLAIM-1361, CLAIM-1368, LEAD-294: none.** Generational collection
+- **[CLAIM-1361](../claims.d/CLAIM-1361.md), [CLAIM-1368](../claims.d/CLAIM-1368.md), [LEAD-294](../leads.d/LEAD-294.md): none.** Generational collection
   appears only as a context where finalization is not prompt.
 
 ## Limitations

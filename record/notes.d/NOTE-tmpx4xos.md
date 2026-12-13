@@ -151,50 +151,50 @@ interferes but is relearned fast and returns when its cues come back.
 
 The authors align their approach with Anderson's rational analysis (p.
 41), whose environmental side is Anderson and Schooler 1991
-(NOTE-tmplypih). Their storage and retrieval strengths correspond to
+([NOTE-tmplypih](NOTE-tmplypih.md)). Their storage and retrieval strengths correspond to
 Estes's habit and response strengths, Hull's habit strength and momentary
 reaction potential, and Skinner's reflex reserve and reflex strength (p.
 42).
 
 ## Bearing on the record
 
-- **QUESTION-552**: bears on its third item, what to erase, with the
+- **[QUESTION-552](../questions.d/QUESTION-552.md)**: bears on its third item, what to erase, with the
   strongest argument the record holds for keeping content while removing
   access: erasure loses fast relearning and cue-triggered recovery. On its
   fourth, cue reinstatement is a reactivation mechanism of the kind
-  TERM-186's triggers name. On its first, disuse is measured against
-  competitors, not by time. THEORY-tmp2msrw `bears_on` it.
-- **CLAIM-1365**: a parallel for the separation of availability from what
+  [TERM-186](../terms.d/TERM-186.md)'s triggers name. On its first, disuse is measured against
+  competitors, not by time. [THEORY-tmp2msrw](../theory.d/THEORY-tmp2msrw.md) `bears_on` it.
+- **[CLAIM-1365](../claims.d/CLAIM-1365.md)**: a parallel for the separation of availability from what
   is kept; storage and retrieval strength are separate variables with
   separate dynamics, argued adaptive. Storage strength is how well
   learned, not at what level of detail, so nothing on fidelity as
   representation, and nothing on standing. An analogy; no edge.
-- **TERM-186**: qualifies it, in three respects: availability is relative
+- **[TERM-186](../terms.d/TERM-186.md)**: qualifies it, in three respects: availability is relative
   and competitive within a cued set, so one entry's tier cannot be set
   alone; it is per cue, not per entry; and the purged tier gives up
   exactly what the chapter argues should be kept, fast relearning.
   Supports cold as "in storage, out of retrieval" and reactivation by
   trigger.
-- **CLAIM-1368**: a parallel to its loop: retrieval strengthens what is
+- **[CLAIM-1368](../claims.d/CLAIM-1368.md)**: a parallel to its loop: retrieval strengthens what is
   retrieved and weakens its competitors, so use-driven access reinforces
   itself within a cued set. The chapter calls this adaptive on the
   assumption that disuse tracks replacement; it has no guard for an item
   disused because of the loop. In the theory the loop costs access, not
   content.
-- **CLAIM-1440**: a parallel with a mechanism: the cost of keeping is
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)**: a parallel with a mechanism: the cost of keeping is
   interference with retrieval, falling on items in the same cued set. In
   the theory lowered access alone meets it, without removal.
-- **CLAIM-1403**: a parallel to two of its terms, retrieval noise
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md)**: a parallel to two of its terms, retrieval noise
   (interference within a cued set) and recovery cost (cheap for items high
   in storage strength), and to its caveat that the noise term is relative
-  to the rest of the corpus (ARG-262).
-- **CLAIM-1594**: a parallel to corrective readiness: an old procedure
+  to the rest of the corpus ([ARG-262](../arguments.d/ARG-262.md)).
+- **[CLAIM-1594](../claims.d/CLAIM-1594.md)**: a parallel to corrective readiness: an old procedure
   regains access when the new one is dropped (p. 50).
-- **CLAIM-758**: background: high retrieval strength retards gains in
+- **[CLAIM-758](../claims.d/CLAIM-758.md)**: background: high retrieval strength retards gains in
   storage strength, and entrenched old habits return under stress (p. 39),
   cases where strong prior learning raises the cost of updating; not
-  CLAIM-758's signature.
-- **CLAIM-1455**: background: forgetting before a repetition makes the
+  [CLAIM-758](../claims.d/CLAIM-758.md)'s signature.
+- **[CLAIM-1455](../claims.d/CLAIM-1455.md)**: background: forgetting before a repetition makes the
   repetition more effective (p. 54, Estes's reading of the spacing
   effect), a different generative role for forgetting, not condensation.
 

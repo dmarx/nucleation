@@ -31,9 +31,9 @@ bears_on:
 - QUESTION-552
 summary: >-
   Tran, Santoro, Liu, Josselyn, Richards and Frankland (PNAS 2022,
-  NOTE-tmp4gulr), read as a stand-in for Richards and Frankland 2017
-  (LIT-tmpprimi): forgetting by unit turnover as regularization, with an
-  optimum between overfitting and forgetting. Read for LEAD-tmp7hpp8.
+  [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md)), read as a stand-in for Richards and Frankland 2017
+  ([LIT-tmpprimi](../literature.d/LIT-tmpprimi.md)): forgetting by unit turnover as regularization, with an
+  optimum between overfitting and forgetting. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 
 # THEORY-tmpppus8: Turnover of a small fraction of a network's units during training regularizes it, as dropout does
@@ -54,10 +54,10 @@ neurogenesis may promote underfitting (i.e., forgetting)" (Discussion).
 
 Twenty paired networks per condition on one dataset and architecture;
 comparisons with dropout, weight decay and Gaussian noise; ablation and
-targeting experiments (NOTE-tmp4gulr).
+targeting experiments ([NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md)).
 
 ## What it bears on
 
-QUESTION-552 only at a distance: a second benefit of forgetting, against
+[QUESTION-552](../questions.d/QUESTION-552.md) only at a distance: a second benefit of forgetting, against
 overfitting, and a caution that pruning aimed at low-importance units did
 no better than random. For a record, an analogy.

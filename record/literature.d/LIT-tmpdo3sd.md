@@ -1,6 +1,6 @@
 ---
 status: Unfetched
-status_note: 'Located 2026-12-13 at https://dl.acm.org/doi/pdf/10.1145/358141.358147 (the publisher''s copy, open per OpenAlex); not fetched: HTTP 403 with a Cloudflare challenge ("Just a moment..."). Read instead: the authors'' 1981 memo, LIT-tmp5cmir (NOTE-tmp388wa).'
+status_note: 'Located 2026-12-13 at https://dl.acm.org/doi/pdf/10.1145/358141.358147 (the publisher''s copy, open per OpenAlex); not fetched: HTTP 403 with a Cloudflare challenge ("Just a moment..."). Read instead: the authors'' 1981 memo, [LIT-tmp5cmir](LIT-tmp5cmir.md) ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md)).'
 title: 'A real-time garbage collector based on the lifetimes of objects'
 version: 2
 history:
@@ -40,9 +40,9 @@ summary: >-
   generational garbage collection, a real-time copying collector that
   condemns young regions often and old ones seldom, with entry tables for
   pointers from older to younger objects. Not fetched (Cloudflare
-  challenge); read in its 1981 memo version, LIT-tmp5cmir, which presents
+  challenge); read in its 1981 memo version, [LIT-tmp5cmir](LIT-tmp5cmir.md), which presents
   it as a proposal whose lifetime premise awaits measurement. Registered
-  for LEAD-tmp7hpp8.
+  for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 — Proposed; the claim this work was registered to read against -->
@@ -56,10 +56,10 @@ Not read: the publisher's copy served a bot check (see the status note).
 
 ## Standing in the record
 
-Registered for LEAD-tmp7hpp8, on QUESTION-552, as the origin of
-generational collection, against CLAIM-1361. It is read through its
-earlier version, MIT A.I. Memo 569A of October 1981 (LIT-tmp5cmir,
-NOTE-tmp388wa, THEORY-tmp89gzb), which stands in for its design: regions by
+Registered for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md), as the origin of
+generational collection, against [CLAIM-1361](../claims.d/CLAIM-1361.md). It is read through its
+earlier version, MIT A.I. Memo 569A of October 1981 ([LIT-tmp5cmir](LIT-tmp5cmir.md),
+[NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), [THEORY-tmp89gzb](../theory.d/THEORY-tmp89gzb.md)), which stands in for its design: regions by
 generation, condemnation falling with age, entry tables for pointers from
 older to younger objects and for weak pointers. The memo is a proposal
 without measurements, and says the lifetime premise must "await actual

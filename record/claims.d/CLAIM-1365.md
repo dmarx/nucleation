@@ -142,8 +142,8 @@ apart from standing, by a rule of its own.
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-A parallel for separating availability from what is kept (LIT-tmpi6yze,
-NOTE-tmpx4xos); no relation, being an analogy from human memory. Storage
+A parallel for separating availability from what is kept ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md),
+[NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation, being an analogy from human memory. Storage
 strength, which "once accumulated is never lost" (p. 42), and retrieval
 strength, which alone fixes recall and is lost to the use of competitors
 (pp. 42-44), are separate variables with separate dynamics, and the
@@ -154,7 +154,7 @@ nothing of standing. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel on availability alone (LIT-tmpxnb1l, NOTE-tmplypih); no
+A parallel on availability alone ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no
 relation. Availability is graded by estimated need, independent of any
 truth-value; nothing on standing or fidelity. The note is the assistant's
 (Claude, in this session).

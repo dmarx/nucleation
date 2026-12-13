@@ -111,7 +111,7 @@ Background: it says nothing about records.
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
 
-The originals of this claim's analogy (NOTE-tmp388wa, NOTE-tmph2o1v).
+The originals of this claim's analogy ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), [NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md)).
 Supports the claim's caution: Lieberman and Hewitt held the premise as this
 claim does, as "the plausible assumption that the proportion of garbage is
 higher in younger generations" (§8, p. 17), whose test "must await actual
@@ -123,7 +123,7 @@ Qualifies the transfer: the collectors' saving comes from a scavenge whose
 "time cost is proportional to the number of live new objects" (Ungar
 §8.1), and from a schedule that changes only when the unreachable is found.
 A review of young entries reads every one, and changes what is in view.
-ARG-tmptwqrc, Rejected, files the judgement: the analogy carries the
+[ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md), Rejected, files the judgement: the analogy carries the
 hypothesis, not the saving. Ungar's tenuring problem, "a promoted object
 soon becomes unreachable and wastes old space" (§8.4), is the matching
 risk for promotion "by corroboration, downstream use": an entry promoted

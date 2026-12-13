@@ -36,11 +36,11 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Bjork and Bjork's new theory of disuse (1992, NOTE-tmpx4xos), as an
+  Bjork and Bjork's new theory of disuse (1992, [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)), as an
   account of forgetting that separates loss of access from loss of content
   and argues for the first. Warrant interpretive: the chapter is
   qualitative, its assumptions built to fit known phenomena. Read for
-  LEAD-tmp7hpp8; it qualifies the record's availability tiers (TERM-186)
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); it qualifies the record's availability tiers ([TERM-186](../terms.d/TERM-186.md))
   and argues against its purged tier.
 ---
 <!-- inactive-ok-file: TERM-186 — Proposed; the term the reading qualifies -->
@@ -81,6 +81,6 @@ model is promised, not given.
 
 ## What it bears on
 
-QUESTION-552: on erasure, the record's strongest argument for keeping
+[QUESTION-552](../questions.d/QUESTION-552.md): on erasure, the record's strongest argument for keeping
 content while removing access; on reactivation, cue reinstatement. Its
-bearing on TERM-186's tiers is a qualification, in a dated note there.
+bearing on [TERM-186](../terms.d/TERM-186.md)'s tiers is a qualification, in a dated note there.

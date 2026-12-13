@@ -199,7 +199,7 @@ claim's reactivation term fills.
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel (LIT-tmpxnb1l, NOTE-tmplypih); no relation. Their stopping rule,
+A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. Their stopping rule,
 "stop when C > pG" (p. 400), is a one-term version of this claim's cost: C
 the attention an item takes where it is not needed, pG the expected value
 of having it at hand. With G the same for every item, what is most likely
@@ -210,7 +210,7 @@ session).
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-A parallel to two terms (LIT-tmpi6yze, NOTE-tmpx4xos); no relation.
+A parallel to two terms ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation.
 Retrieval noise is interference within the set of items a cue designates
 (p. 43), so an item's noise depends on its competitors, the
 non-independence this claim's own caveat names. Recovery is cheap for what

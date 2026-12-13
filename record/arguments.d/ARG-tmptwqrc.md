@@ -26,13 +26,13 @@ line:
 - records-of-inquiry
 - record-as-apparatus
 summary: >-
-  The support A29 §3 drew for CLAIM-1361's review schedule from generational
+  The support A29 §3 drew for [CLAIM-1361](../claims.d/CLAIM-1361.md)'s review schedule from generational
   collection ("They collect young objects frequently while avoiding the
   cost of repeatedly inspecting long-lived ones"), checked against Ungar
-  (NOTE-tmph2o1v) and Lieberman and Hewitt (NOTE-tmp388wa) and rejected for
+  ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md)) and Lieberman and Hewitt ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md)) and rejected for
   the saving: the form transfers, the economics do not. Whether the
   record's entries are short-lived is untouched; that standing lives on
-  CLAIM-1361 and its test on LEAD-294. The wording is the assistant's
+  [CLAIM-1361](../claims.d/CLAIM-1361.md) and its test on [LEAD-294](../leads.d/LEAD-294.md). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-tmp2muzl THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
@@ -42,7 +42,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-1361, from A29 §3: generational collectors "exploit the empirical
+[CLAIM-1361](../claims.d/CLAIM-1361.md), from A29 §3: generational collectors "exploit the empirical
 observation that many newly allocated computational objects die relatively
 quickly. They collect young objects frequently while avoiding the cost of
 repeatedly inspecting long-lived ones", and a record could exploit a
@@ -71,16 +71,16 @@ rarely".
   and a lifetime choice "will have no effect upon the semantics of the
   program, it will only affect the efficiency of garbage collection"
   (Lieberman and Hewitt §10, p. 19). Reviewing young entries often and
-  cooling old ones changes what the record's readers meet (CLAIM-1368).
+  cooling old ones changes what the record's readers meet ([CLAIM-1368](../claims.d/CLAIM-1368.md)).
 - **What transfers, and what does not?** Transfers: the hypothesis's form,
   its status as empirical, and two failure modes worth measuring, Ungar's
   premature tenuring ("a promoted object soon becomes unreachable and
   wastes old space", §8.4) and old garbage lingering. Does not transfer:
   the saving, unless a review visits only what is reached from declared
-  roots (CLAIM-1412), and the guarantee that the schedule changes nothing
+  roots ([CLAIM-1412](../claims.d/CLAIM-1412.md)), and the guarantee that the schedule changes nothing
   but cost.
 
 ## Verdict
 
 Rejected: the analogy carries the hypothesis, not the saving the claim
-draws from it. CLAIM-1361's empirical part stands or falls on LEAD-294.
+draws from it. [CLAIM-1361](../claims.d/CLAIM-1361.md)'s empirical part stands or falls on [LEAD-294](../leads.d/LEAD-294.md).

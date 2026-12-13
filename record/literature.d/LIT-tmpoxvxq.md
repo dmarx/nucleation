@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmph2o1v), from a course reading-list copy of the published pages 157-167; the ACM Digital Library served a bot check.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md)), from a course reading-list copy of the published pages 157-167; the ACM Digital Library served a bot check.'
 title: 'Generation Scavenging: A non-disruptive high performance storage reclamation algorithm'
 version: 2
 history:
@@ -40,7 +40,7 @@ summary: >-
   survivors of enough scavenges are tenured to an old space reclaimed only
   offline. On the Smalltalk-80 benchmarks it cut reclamation from 13 to
   1.5 percent of CPU time, with pauses under a third of a second. It names
-  premature tenuring as the policy's failure. Read for LEAD-tmp7hpp8.
+  premature tenuring as the policy's failure. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 <!-- inactive-ok-file: ARG-tmptwqrc THEORY-tmp2muzl — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 — Proposed; the claim the reading qualifies -->
@@ -52,13 +52,13 @@ storage reclamation algorithm. In Proceedings of the First ACM
 SIGSOFT/SIGPLAN Software Engineering Symposium on Practical Software
 Development Environments, 157-167. ACM.
 
-Read: NOTE-tmph2o1v. The record's account of it: THEORY-tmp2muzl.
+Read: [NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md). The record's account of it: [THEORY-tmp2muzl](../theory.d/THEORY-tmp2muzl.md).
 
 ## Standing in the record
 
-Registered and read for LEAD-tmp7hpp8, on QUESTION-552, against
-CLAIM-1361's borrowing of the generational hypothesis. It carries the
+Registered and read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md), against
+[CLAIM-1361](../claims.d/CLAIM-1361.md)'s borrowing of the generational hypothesis. It carries the
 software original and its economics, and shows that the saving comes from
 a scavenge's cost growing with survivors, which a record's review of young
-entries does not share (ARG-tmptwqrc). Its tenuring problem names a failure
-LEAD-294 could measure.
+entries does not share ([ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md)). Its tenuring problem names a failure
+[LEAD-294](../leads.d/LEAD-294.md) could measure.

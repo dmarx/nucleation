@@ -26,14 +26,14 @@ line:
 - records-of-inquiry
 - record-as-apparatus
 summary: >-
-  Filed from the reading of Anderson and Schooler 1991 (NOTE-tmplypih) for
-  LEAD-tmp7hpp8. The record's forgetting line borrows use-based cooling
-  from caches (TERM-186, CLAIM-1403); the cognitive source of the same
+  Filed from the reading of Anderson and Schooler 1991 ([NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)) for
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md). The record's forgetting line borrows use-based cooling
+  from caches ([TERM-186](../terms.d/TERM-186.md), [CLAIM-1403](../claims.d/CLAIM-1403.md)); the cognitive source of the same
   idea is Anderson and Schooler's rational analysis, and this argument
-  says how far it carries to a record: it supports CLAIM-1368's scope
+  says how far it carries to a record: it supports [CLAIM-1368](../claims.d/CLAIM-1368.md)'s scope
   condition rather than the use-based rule. Proposed: the step from the
   paper's assumption to the record's case is the filer's, and whether a
-  record's retrieval in fact shapes its use is CLAIM-1368's own untested
+  record's retrieval in fact shapes its use is [CLAIM-1368](../claims.d/CLAIM-1368.md)'s own untested
   `defeated_if`. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -44,7 +44,7 @@ summary: >-
 
 ## The inference
 
-Anderson and Schooler (THEORY-tmpf2eat) argue that a memory "would be
+Anderson and Schooler ([THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md)) argue that a memory "would be
 behaving optimally if it made most available those items that were most
 likely to be needed" (p. 396), and estimate need from the pattern of past
 use in three streams: newspaper headlines, speech to children, and e-mail
@@ -53,13 +53,13 @@ headline appears whether or not the reader recalled the word yesterday.
 The analysis "parallels a correct statistical inference" (p. 400) about a
 stream it does not alter.
 
-CLAIM-1368 holds that in a record its readers search, "how often an entry
+[CLAIM-1368](../claims.d/CLAIM-1368.md) holds that in a record its readers search, "how often an entry
 is retrieved is partly produced by how available the record makes it".
 Where that holds, past use is evidence of past availability as well as of
 need, and an estimate of need from use carries the record's own earlier
 allocation forward. The rational analysis then gives no reason to think
 the use-based rule optimal, and its optimality argument is silent rather
-than favourable. That is the scope condition CLAIM-1368 states: retention
+than favourable. That is the scope condition [CLAIM-1368](../claims.d/CLAIM-1368.md) states: retention
 by use is safe where use is exogenous, and self-confirming where it is
 not.
 
@@ -69,20 +69,20 @@ not.
   cannot keep everything equally at hand, rank items for retrieval, and
   pay a cost per item considered; Anderson and Schooler's C > pG (p. 400)
   is the record's retrieval noise against the value of having an entry at
-  hand (CLAIM-1403).
+  hand ([CLAIM-1403](../claims.d/CLAIM-1403.md)).
 - **What transfers?** The criterion (availability by expected need), the
   cost structure, and the finding that recency and spacing, and not only
   frequency, carry information about need.
 - **What relevant difference is there?** The source of demand. The paper's
   streams are exogenous by construction, and the paper does not consider a
   system whose retrieval produces its own later demand. A record read by
-  agents who retrieve what it shows them is such a system, if CLAIM-1368's
+  agents who retrieve what it shows them is such a system, if [CLAIM-1368](../claims.d/CLAIM-1368.md)'s
   premise holds. The paper's model of the environment also lets an item's
   desirability rise and fall for reasons outside its use history (p. 407),
-  which is the case CLAIM-1368's protected exploration is for.
+  which is the case [CLAIM-1368](../claims.d/CLAIM-1368.md)'s protected exploration is for.
 - **Does the difference defeat the conclusion?** It defeats the use of the
   paper as support for use-based cooling in a record, which is what this
-  argument concludes. It does not show CLAIM-1368's own premise, that a
+  argument concludes. It does not show [CLAIM-1368](../claims.d/CLAIM-1368.md)'s own premise, that a
   record's use follows its availability; that remains the claim's
   `defeated_if`, to be tested by changing availability at random.
 
@@ -90,5 +90,5 @@ not.
 
 That retention by need is wrong for a record. A record could estimate need
 from evidence its own retrieval does not produce (new questions, changed
-premises, the reactivation triggers of TERM-186), and the rational
+premises, the reactivation triggers of [TERM-186](../terms.d/TERM-186.md)), and the rational
 analysis would then apply.

@@ -188,7 +188,7 @@ I, p. 356).
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel (LIT-tmpxnb1l, NOTE-tmplypih); no relation. The same premise for
+A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. The same premise for
 a mind: "It is just too expensive to maintain access to an unbounded number
 of items", and "In any system responsible for managing a vast data base
 there must be failures of retrieval" (p. 396). The cost is per item
@@ -197,7 +197,7 @@ this session).
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-A parallel with a mechanism (LIT-tmpi6yze, NOTE-tmpx4xos); no relation.
+A parallel with a mechanism ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation.
 "As items are added to memory, or as the retrieval strengths of certain
 items are increased, other items become less recallable" (p. 43): the cost
 of keeping is interference with retrieval, falling on items under the same
@@ -206,7 +206,7 @@ note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read
 
-A parallel in a model (LIT-tmpft3pf, NOTE-tmpgsg2o); no relation. An agent
+A parallel in a model ([LIT-tmpft3pf](../literature.d/LIT-tmpft3pf.md), [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md)); no relation. An agent
 with unbounded episodic memory did worse than one whose memory was capped
 and forgot its least recently accessed entries, when states were stored
 with structure; the authors put it down to "the influence of outdated
