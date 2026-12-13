@@ -24,11 +24,11 @@ summary: >-
   Weiser's program slicing: what may be deleted from a program relative to
   a declared observation, defined by the behaviour preserved; the smallest
   such deletion is uncomputable and not unique, and dataflow computes a
-  conservative one. Read for LEAD-tmp7hpp8 on the forgetting line
-  (QUESTION-552).
+  conservative one. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) on the forgetting line
+  ([QUESTION-552](../questions.d/QUESTION-552.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1440 CLAIM-1403 CLAIM-1365 CLAIM-1427 CLAIM-1448 — Proposed; the forgetting line's claims this reading bears on -->
+<!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1403 CLAIM-1365 CLAIM-1448 — Proposed; the forgetting line's claims this reading bears on -->
 
 # NOTE-tmp6egnq: Weiser — Program Slicing
 
@@ -114,49 +114,49 @@ uninterpreted by the dataflow.
 
 ## Bearing on the record
 
-- **QUESTION-552**: bounds the rule it asks for; a dated note there. The
+- **[QUESTION-552](../questions.d/QUESTION-552.md)**: bounds the rule it asks for; a dated note there. The
   least safe deletion relative to declared observations is uncomputable
   and not unique, so a checkable rule can be sound, not minimal.
-- **CLAIM-1412** (liveness relative to roots; a review candidate, not
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md)** (liveness relative to roots; a review candidate, not
   disposal): supports, with a qualification. What is useless is relative
   to the chosen outputs; slicing deletes nothing from the original; the
   guarantee covers only the projection. But the dataflow answer can keep
   what provably cannot affect the criterion (Fig. 3): reachability
   over-keeps even for referential liveness.
-- **CLAIM-1448** (alternative support has no least requirement): parallel.
+- **[CLAIM-1448](../claims.d/CLAIM-1448.md)** (alternative support has no least requirement): parallel.
   "statement-minimal slices are not unique" is the same shape, two minimal
   ways of meeting one observation and no least; dataflow resolves it as
-  CLAIM-1448's first horn does, by keeping every definition that may reach.
-- **CLAIM-1389** (requirements join over uses): supports and qualifies.
+  [CLAIM-1448](../claims.d/CLAIM-1448.md)'s first horn does, by keeping every definition that may reach.
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md)** (requirements join over uses): supports and qualifies.
   The union property is the distributivity that lets per-use requirements
   be joined. Weiser's relevance is conditional (operands become relevant
   only if what they define is), and has a second channel, control: a
-  branch kept because it governs whether a kept statement runs. CLAIM-1389's
+  branch kept because it governs whether a kept statement runs. [CLAIM-1389](../claims.d/CLAIM-1389.md)'s
   table of relations carries neither.
-- **CLAIM-1440** (keeping costs retrieval): supports its idle and
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)** (keeping costs retrieval): supports its idle and
   redundant clauses for programs: a median of six statements in no output
   slice, mostly stubs and unreported statistics, and heavy overlap
   between slices.
-- **CLAIM-1403**: parallel. Remembering R against recomputing slices is the
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md)**: parallel. Remembering R against recomputing slices is the
   retention-against-reconstruction trade, priced only in words.
-- **CLAIM-1365**: parallel. A slice is a view for a purpose; the original
+- **[CLAIM-1365](../claims.d/CLAIM-1365.md)**: parallel. A slice is a view for a purpose; the original
   keeps its standing.
-- **CLAIM-1427** (correction-safe condensation): parallel. A slice is a
+- **[CLAIM-1427](../claims.d/CLAIM-1427.md)** (correction-safe condensation): parallel. A slice is a
   condensation exact for one declared family of observations and no other
-  (it may halt where the original loops), as CLAIM-1427 makes safety
+  (it may halt where the original loops), as [CLAIM-1427](../claims.d/CLAIM-1427.md) makes safety
   relative to declared queries and corrections. Weiser's merging of
   slices within 30 statements is a lossy condensation with no such
   condition.
-- **QUESTION-105** (the least an inquiry must retain for a family of
+- **[QUESTION-105](../questions.d/QUESTION-105.md)** (the least an inquiry must retain for a family of
   revisions): bounds, by analogy; a dated note there.
-- **LEAD-315** and **LEAD-289**: support. A backward slice from an entry's
-  roots is `luria gc explain`; "Useless" is the candidate list LEAD-289
+- **[LEAD-315](../leads.d/LEAD-315.md)** and **[LEAD-289](../leads.d/LEAD-289.md)**: support. A backward slice from an entry's
+  roots is `luria gc explain`; "Useless" is the candidate list [LEAD-289](../leads.d/LEAD-289.md)
   would compare with history; worst-case assumptions for unknown code are
-  CLAIM-1389's conservative default; and the 36 CPU hours on small
-  programs are the cost caveat LEAD-315 carries. NOTE-1231 (abstraction
+  [CLAIM-1389](../claims.d/CLAIM-1389.md)'s conservative default; and the 36 CPU hours on small
+  programs are the cost caveat [LEAD-315](../leads.d/LEAD-315.md) carries. [NOTE-1231](NOTE-1231.md) (abstraction
   refinement) is the record's held account of refining such an
   over-approximation when its excess is shown spurious.
-- **Crafting Interpreters** (NOTE-tmp4rk7n): parallel. An AST "elides
+- **Crafting Interpreters** ([NOTE-tmp4rk7n](NOTE-tmp4rk7n.md)): parallel. An AST "elides
   productions that aren't needed by later phases"; slicing is discarding
   relative to a stated consumer, licensed by preserving one projection of
   meaning, not all of it.

@@ -94,7 +94,7 @@ agents ought to search".
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2) confirm the mechanism
+Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) confirm the mechanism
 and show what it is: "The remembered set is in fact a set representation of
 non-zero reference counts" (§4.3.1), and "any algorithm that collects some
 subset of objects independently is fundamentally making use of reference
@@ -102,11 +102,11 @@ counting" (§6.1). A cross-tier index is a reference count at the tier
 boundary, with counting's per-change cost and its blindness to cycles that
 cross the boundary. They also note the direction: "Since we do not keep
 track of pointers from the nursery into the mature space, the mature space
-can not be collected independently." Qualifies; see ARG-tmpnjs8j.
+can not be collected independently." Qualifies; see [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md).
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, §4.2, p. 29) gives the direction
+Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §4.2, p. 29) gives the direction
 collectors remember and why: "all references from old to new memory must be
 located at scavenge time", and tracking new-to-old "is more costly, however,
 because there are typically many more pointers from new to old than from
@@ -114,13 +114,13 @@ old to new". This claim's case, "a cold claim is cited as a premise in a new
 hot claim", is new-to-old, the direction collectors leave unrecorded, and
 its purpose, review of hot dependants when a cold entry's grounds change,
 is not the remembered set's. The barrier carries over; A29 §4's "small
-addition to the relation index" does not. ARG-tmpnjs8j, Rejected, holds
+addition to the relation index" does not. [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md), Rejected, holds
 the judgement; the claim's statement is not thereby defeated, and its
 `defeated_if` (an index no cheaper than a rescan) is still open.
 
 ## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
 
-A parallel. In Dijkstra et al. (LIT-tmpq9pph, NOTE-tmpha6tx) the mutator
+A parallel. In Dijkstra et al. ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)) the mutator
 must shade the target of each edge it redirects, and a counterexample shows
 "the goal 'no extra overhead for the mutator' is unattainable" (§4, p. 970)
 when collection overlaps mutation: the barrier this claim proposes on every
@@ -129,6 +129,6 @@ review runs while filing continues.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. A spilled value must
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. A spilled value must
 still be stored "at each definition point" and reloaded "at each use"
 (§5, p. 100): a demoted item stays wired to everything that uses it.

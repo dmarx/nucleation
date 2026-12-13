@@ -21,8 +21,8 @@ summary: >-
   Course notes separating liveness (a later instruction uses the value)
   from neededness (the value reaches an instruction with an effect): only
   the second finds code whose results feed only themselves. Read for
-  LEAD-tmp7hpp8; the record's reading of root-relative liveness
-  (CLAIM-1412) relies on it.
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); the record's reading of root-relative liveness
+  ([CLAIM-1412](../claims.d/CLAIM-1412.md)) relies on it.
 ---
 
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 — Proposed; the claims this reading bears on -->
@@ -85,26 +85,26 @@ control flow taken without regard to values.
 
 ## Bearing on the record
 
-- **CLAIM-1412** (liveness relative to roots): supports and sharpens.
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md)** (liveness relative to roots): supports and sharpens.
   Liveness by use keeps alive a self-feeding variable whose value reaches
   no effect, the analogue of the cluster of obsolete entries citing one
-  another that CLAIM-1412 says counting keeps. The cure here is seeding
+  another that [CLAIM-1412](../claims.d/CLAIM-1412.md) says counting keeps. The cure here is seeding
   from effects (the claim's roots) and propagating only through uses whose
   result is itself needed: use is not enough, use by something needed is.
   The effect seed (an unused division kept because it may fault) parallels
   the claim's corrective and normative liveness, reasons to keep that no
-  use edge carries. Argued in ARG-tmpj40tn.
-- **CLAIM-1389**: supports (saturation in any order reaches one result)
+  use edge carries. Argued in [ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md).
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md)**: supports (saturation in any order reaches one result)
   and qualifies: a requirement passes through a use only if the user is
   itself needed, a conditional propagation the claim's per-relation table
   does not express.
-- **LEAD-315**: supports collecting against a commit (analyses must be
+- **[LEAD-315](../leads.d/LEAD-315.md)**: supports collecting against a commit (analyses must be
   rerun after a change); suggests a "needed" mode beside `trace`, seeded
   from effects and propagated only through needed users.
-- **THEORY-380** (Datalog provenance as least fixed point): parallel. The
+- **[THEORY-380](../theory.d/THEORY-380.md)** (Datalog provenance as least fixed point): parallel. The
   notes state liveness as Datalog-like rules saturated to their least
   model.
-- **Crafting Interpreters** (NOTE-tmp4rk7n): parallel. Nystrom's "GC bugs
+- **Crafting Interpreters** ([NOTE-tmp4rk7n](NOTE-tmp4rk7n.md)): parallel. Nystrom's "GC bugs
   are absences", a root the collector cannot see, is the hidden effect
   this account seeds from.
 

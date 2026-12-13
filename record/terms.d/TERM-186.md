@@ -113,11 +113,11 @@ manages for itself.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-A qualification, by analogy. In Bacon, Cheng and Rajan (LIT-tmp94ci9,
-NOTE-tmpc8jq2) tiers are partitions, and "any algorithm that collects some
+A qualification, by analogy. In Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md),
+[NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) tiers are partitions, and "any algorithm that collects some
 subset of objects independently is fundamentally making use of reference
 counting" (§6.1). Reviewing one tier alone therefore counts references at
-its boundary, at a cost on every change (CLAIM-1395), and a cluster of
+its boundary, at a cost on every change ([CLAIM-1395](../claims.d/CLAIM-1395.md)), and a cluster of
 obsolete entries that spans two tiers is never found by single-tier review:
 the older-first collector is incomplete because "cyclic garbage can
 permanently span multiple macro-nodes" (§6.4). A tiered record needs either
@@ -126,7 +126,7 @@ from another tier into that tier, as the train algorithm does (§6.3.2).
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Two tiers, register
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Two tiers, register
 and storage, and a third option this term's grades lack: a value that
 "can be redone instead of spilling and reloading" (§5, p. 100),
 regenerated rather than retrieved, priced as cheaper than storing.

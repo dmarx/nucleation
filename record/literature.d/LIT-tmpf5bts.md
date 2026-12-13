@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmp7jf4l), pp. 98-105, from a course readings folder at the University of Michigan.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)), pp. 98-105, from a course readings folder at the University of Michigan.'
 title: 'Register allocation & spilling via graph coloring'
 version: 2
 history:
@@ -38,7 +38,7 @@ summary: >-
   safely; when none remain, the allocator spills to storage the node whose
   frequency-weighted cost of stores and reloads, divided by its degree, is
   least, counting recomputation and removed copies, then rebuilds the graph
-  and repeats. Read for LEAD-tmp7hpp8 (NOTE-tmp7jf4l, THEORY-tmprh1iu).
+  and repeats. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) ([NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading bears on most -->
@@ -47,11 +47,11 @@ summary: >-
 
 G. J. Chaitin, "Register allocation & spilling via graph coloring",
 SIGPLAN Symposium on Compiler Construction, June 1982 (venue from
-Crossref; the pages print none), pp. 98-105. Read in full: NOTE-tmp7jf4l; the account:
-THEORY-tmprh1iu.
+Crossref; the pages print none), pp. 98-105. Read in full: [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md); the account:
+[THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md).
 
 ## Standing in the record
 
 The literal case of demotion under a capacity limit: what leaves fast
 storage while staying in force, chosen by recovery cost per unit of
-contention relieved (CLAIM-1403, CLAIM-1365).
+contention relieved ([CLAIM-1403](../claims.d/CLAIM-1403.md), [CLAIM-1365](../claims.d/CLAIM-1365.md)).

@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read 2026-12-13 (NOTE-tmp4gulr) through Europe PMC''s REST interface (PMC9659416, CC BY-NC-ND), as a stand-in for Richards and Frankland 2017 (LIT-tmpprimi), which was Unfetched.'
+status_note: 'Read 2026-12-13 ([NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md)) through Europe PMC''s REST interface (PMC9659416, CC BY-NC-ND), as a stand-in for Richards and Frankland 2017 ([LIT-tmpprimi](LIT-tmpprimi.md)), which was Unfetched.'
 title: 'Adult neurogenesis acts as a neural regularizer'
 version: 1
 history:
@@ -39,8 +39,8 @@ summary: >-
   test accuracy on CIFAR-10 while lowering training accuracy, a
   regularization effect comparable to dropout; turnover aimed at
   low-importance units does no better than random, and neurogenic networks
-  are less robust to ablation. Read in NOTE-tmp4gulr as a stand-in for
-  LIT-tmpprimi.
+  are less robust to ablation. Read in [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md) as a stand-in for
+  [LIT-tmpprimi](LIT-tmpprimi.md).
 ---
 
 # LIT-tmp0ozha: Adult neurogenesis acts as a neural regularizer
@@ -49,12 +49,12 @@ Tran, L. M., Santoro, A., Liu, L., Josselyn, S. A., Richards, B. A., and
 Frankland, P. W. (2022). Adult neurogenesis acts as a neural regularizer.
 *Proceedings of the National Academy of Sciences* 119(45), e2206704119.
 
-Read in full: NOTE-tmp4gulr. The record's account of it: THEORY-tmpppus8.
+Read in full: [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md). The record's account of it: [THEORY-tmpppus8](../theory.d/THEORY-tmpppus8.md).
 
 ## Standing in the record
 
-Registered as a stand-in for Richards and Frankland 2017 (LIT-tmpprimi),
-read for LEAD-tmp7hpp8 when the original could not be fetched. It tests
+Registered as a stand-in for Richards and Frankland 2017 ([LIT-tmpprimi](LIT-tmpprimi.md)),
+read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) when the original could not be fetched. It tests
 one idea the original is cited for, forgetting as regularization; it does
 not restate the original's account of memory's goal or its review of
 forgetting mechanisms.

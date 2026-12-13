@@ -78,8 +78,8 @@ in default retrieval.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). Background and a parallel: a human answer to items 2 and
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). Background and a parallel: a human answer to items 2 and
 3, for one mind, not a record. What may go is what one has no interest in:
 trivial consequences (clutter avoidance, "One should not clutter one's mind
 with trivialities", p. 12), intermediate steps, observational evidence once
@@ -92,52 +92,52 @@ inquiry keeps its record of reasons and counters until it closes (pp.
 49-50), which is a rule for when condensing is allowed. The price is belief
 perseverance after discrediting. Harman says nothing on governance (item 4),
 and his only gradation between kept and gone is explicit against implicit,
-"easily inferable" (p. 13). THEORY-tmpmbuf0 carries `bears_on` here. The
+"easily inferable" (p. 13). [THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md) carries `bears_on` here. The
 note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Alchourrón, Gärdenfors and Makinson (1985), reread for the forgetting lead
 
-No new reading: LIT-1050 as read in NOTE-874 (THEORY-353, THEORY-347), reread
+No new reading: [LIT-1050](../literature.d/LIT-1050.md) as read in [NOTE-874](../notes.d/NOTE-874.md) ([THEORY-353](../theory.d/THEORY-353.md), [THEORY-347](../theory.d/THEORY-347.md)), reread
 against item 2. AGM contraction gives a criterion for keeping, not for
 forgetting. It acts only on an input to be given up: vacuity, "(∸3) If x ∉
-Cn(A), then A ∸ x = A" (NOTE-874), means nothing is given up that no input
+Cn(A), then A ∸ x = A" ([NOTE-874](../notes.d/NOTE-874.md)), means nothing is given up that no input
 names, so there is no operation for letting something go because it costs.
 Among the candidates for what to keep, the criterion is a selection function
 picking the "most important" remainders, with importance "left to
-Gärdenfors 1984" (NOTE-874). Recovery and Observation 2.7 bound from below
+Gärdenfors 1984" ([NOTE-874](../notes.d/NOTE-874.md)). Recovery and Observation 2.7 bound from below
 how much may go, and AGM's minimal change aims to lose as little as
 possible, the reverse of culling. Every AGM operation changes standing; none
-changes availability or fidelity (CLAIM-1365's split), and its theories are
+changes availability or fidelity ([CLAIM-1365](../claims.d/CLAIM-1365.md)'s split), and its theories are
 logically closed sets, the idealization Harman's clutter avoidance rejects.
 The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2, THEORY-tmpdwqgx) give
+Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), [THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md)) give
 a frame for an answer: a collector is fixed by three decisions, "Partition",
 "Traversal" (tracing or counting in each partition) and "Trade-offs" (§9),
 and priced by pass cost, frequency, per-change overhead and space (§7). In
 the question's terms: which tiers, how each is reviewed (from roots, or by
 references in), and what each costs. Two results bound the design. What to
 cool by tracing from declared roots is the least fixed point, and counting
-references keeps self-citing clusters (ARG-tmpu0zl4); and reviewing a tier
+references keeps self-citing clusters ([ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)); and reviewing a tier
 alone counts references at its boundary and misses clusters that cross it
 (§6.1). Background, by analogy.
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, THEORY-tmp0lsym) gives the economics of
+Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), [THEORY-tmp0lsym](../theory.d/THEORY-tmp0lsym.md)) gives the economics of
 "what to cool": every strategy postpones detection to do it less often and
 so holds garbage longer (§2.7), and a copying pass costs in proportion to
 what survives it (§2.4), so review is cheapest where most of what it
 examines will go. And its premise, that garbage cannot be reached again, is
-what a record lacks (ARG-tmpy5jte): a cooled entry can always be cited
+what a record lacks ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)): a cooled entry can always be cited
 again, which is why the question asks how a cooled entry is found again.
 Background.
 
 ## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
 
-Dijkstra et al. (LIT-tmpq9pph, NOTE-tmpha6tx, THEORY-tmp9m3cy) bound review
+Dijkstra et al. ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md), [THEORY-tmp9m3cy](../theory.d/THEORY-tmp9m3cy.md)) bound review
 while filing continues. Each filing that cites an entry must mark it, or a
 review in progress can miss it ("the goal 'no extra overhead for the
 mutator' is unattainable", §4, p. 970); a review's safety must be argued as
@@ -150,7 +150,7 @@ qualifies is removed within two passes).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Background (LIT-tmpr8yno, NOTE-tmpa3yrd, THEORY-tmpyuype). Kildall gives
+Background ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md), [THEORY-tmpyuype](../theory.d/THEORY-tmpyuype.md)). Kildall gives
 the form a rule "the record can apply and check" could take: a local rule
 per kind of node and a mechanical closure, proved to terminate and to
 reach the same result in any processing order when the local rule
@@ -160,13 +160,13 @@ of the four sub-questions itself.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Bounds the rule this question asks for (LIT-tmpq1jm6, NOTE-tmp6egnq,
-THEORY-tmps0cc6). Weiser defines what may be deleted relative to a
+Bounds the rule this question asks for ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md),
+[THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md)). Weiser defines what may be deleted relative to a
 declared observation, and proves that "There does not exist an algorithm
 to find statement-minimal slices for arbitrary programs", and that such
 slices "are not unique" (p. 353); dataflow gives slices "with possibly too
 many statements". If the record's rule is computed over its relations, as
-LEAD-315 proposes, the analogy says it can be sound but not minimal: it
+[LEAD-315](../leads.d/LEAD-315.md) proposes, the analogy says it can be sound but not minimal: it
 will keep more than it must, and there may be no single least set to
 keep. His Table I (p. 356) also measures this question's "idle" kind in
 programs: a median of six statements per program in no output slice,
@@ -176,8 +176,8 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-The closest literal case of "what to cool" (LIT-tmpf5bts, NOTE-tmp7jf4l,
-THEORY-tmprh1iu): a value moved from registers to storage stays in force,
+The closest literal case of "what to cool" ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md),
+[THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md)): a value moved from registers to storage stays in force,
 "kept in storage rather than in a register" (§2, p. 99), and is reloaded
 at every use; the choice is mechanical, from the conflict graph and a
 cost table, and repeated after the graph is rebuilt. For sub-question 4,

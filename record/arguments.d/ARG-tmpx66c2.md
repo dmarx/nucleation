@@ -15,11 +15,11 @@ line:
 - records-of-inquiry
 - record-as-apparatus
 summary: >-
-  Chaitin (THEORY-tmprh1iu) demotes a value from registers to storage by
+  Chaitin ([THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md)) demotes a value from registers to storage by
   its frequency-weighted cost of storing and reloading, lowered when it
-  can be recomputed, which supports CLAIM-1403's pricing by recovery. But
+  can be recomputed, which supports [CLAIM-1403](../claims.d/CLAIM-1403.md)'s pricing by recovery. But
   the rule divides by the number of conflicts the value has, so the price
-  is relational, as ARG-262 argues CLAIM-1403 must be where attention is
+  is relational, as [ARG-262](ARG-262.md) argues [CLAIM-1403](../claims.d/CLAIM-1403.md) must be where attention is
   not additive, and it adds two cases the claim's sum lacks: demotion that
   cannot help, and demotion at negative cost. The wording is the
   assistant's (Claude, in this session).
@@ -32,10 +32,10 @@ status_note: 'Proposed: an analogy across a capacity-limited allocator and a rec
 
 ## The inference
 
-CLAIM-1403 chooses an entry's tier by J_e(k), the sum of its
+[CLAIM-1403](../claims.d/CLAIM-1403.md) chooses an entry's tier by J_e(k), the sum of its
 maintenance, retrieval noise, expected reactivation, expected loss and
 transition costs, so that "what saves most reconstruction, not what is
-used most often, earns easy reach". Chaitin (LIT-tmpf5bts, §5, p. 100)
+used most often, earns easy reach". Chaitin ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), §5, p. 100)
 spills "that node, among those remaining, for which the cost of spilling
 it divided by its current degree is as small as possible", the cost being
 "the increase in execution time if it is spilled": definitions and uses
@@ -48,15 +48,15 @@ computations can be redone instead of spilling and reloading them".
 needs?** Both choose what leaves the fast tier while staying in force, by
 what bringing it back would cost. Chaitin's cost is recurrence times
 per-use reload cost, with reconstruction (recomputation) as a cheaper
-alternative: CLAIM-1403's reactivation and transition terms, and its
+alternative: [CLAIM-1403](../claims.d/CLAIM-1403.md)'s reactivation and transition terms, and its
 "recurrence weighted by reconstruction cost".
 
 **What relevant difference is there?** The register file is a hard
 capacity; a record's hot tier is a soft one, priced by attention
 (retrieval noise). And Chaitin's denominator, degree, counts the items a
 value is live alongside: demoting a high-degree value relieves the most
-contention. CLAIM-1403's J_e(k) has no such term; its body concedes the
-fit fails unless noise is additive, and ARG-262 restates the rule over
+contention. [CLAIM-1403](../claims.d/CLAIM-1403.md)'s J_e(k) has no such term; its body concedes the
+fit fails unless noise is additive, and [ARG-262](ARG-262.md) restates the rule over
 the working corpus. Chaitin's rule is a working, greedy version of that
 corpus-level choice.
 
@@ -72,6 +72,6 @@ alternatives.
 
 ## Verdict
 
-Proposed: supports CLAIM-1403's pricing by recovery (THEORY-tmprh1iu
-`corroborates` CLAIM-1403) and narrows its per-entry sum to a price
+Proposed: supports [CLAIM-1403](../claims.d/CLAIM-1403.md)'s pricing by recovery ([THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md)
+`corroborates` [CLAIM-1403](../claims.d/CLAIM-1403.md)) and narrows its per-entry sum to a price
 relative to the contention the entry adds.

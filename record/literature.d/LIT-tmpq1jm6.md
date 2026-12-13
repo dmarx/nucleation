@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmp6egnq), the IEEE TSE 1984 text, pp. 352-357, from a course readings folder; the 1981 ICSE version was not read (its course copy redirected to a sign-in).'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)), the IEEE TSE 1984 text, pp. 352-357, from a course readings folder; the 1981 ICSE version was not read (its course copy redirected to a sign-in).'
 title: 'Program Slicing'
 version: 2
 history:
@@ -40,17 +40,17 @@ summary: >-
   by propagating relevance back from the criterion and adding the branches
   that govern relevant statements. Slicing 19 student compilers on every
   output found statements in no slice and heavy overlap between slices.
-  Read for LEAD-tmp7hpp8 (NOTE-tmp6egnq, THEORY-tmps0cc6).
+  Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) ([NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md), [THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md)).
 ---
 
 # LIT-tmpq1jm6: Program Slicing
 
 Mark Weiser, "Program Slicing", IEEE Transactions on Software
 Engineering SE-10(4), July 1984, pp. 352-357. Read in full:
-NOTE-tmp6egnq; the account: THEORY-tmps0cc6.
+[NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md); the account: [THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md).
 
 ## Standing in the record
 
 What may be dropped relative to a declared observation, with the proof
 that the least such dropping cannot be computed: the bound on the rule
-QUESTION-552 asks for.
+[QUESTION-552](../questions.d/QUESTION-552.md) asks for.

@@ -27,7 +27,7 @@ summary: >-
   reclaimed and every garbage node within two appending phases, kept by
   a weakened tricolor invariant and a mutator that shades the target of
   each edge it redirects. Mutator cooperation is shown to be unavoidable,
-  and a plausible finer-grained design was wrong. Read for LEAD-tmp7hpp8,
+  and a plausible finer-grained design was wrong. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md),
   on pruning a record while filing continues.
 ---
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 CLAIM-1389 — Proposed; the forgetting line's claims this reading bears on -->
@@ -41,7 +41,7 @@ that changes the graph, and, as the authors stress, an exercise in proving
 fine-grained concurrent programs: "no practical significance is claimed for
 our solution". It gives the correctness criteria for collecting during
 mutation, the tricolor marking and its invariant, and the result that the
-program must cooperate (THEORY-tmp9m3cy).
+program must cooperate ([THEORY-tmp9m3cy](../theory.d/THEORY-tmp9m3cy.md)).
 
 ## Key results
 
@@ -107,32 +107,32 @@ an appending phase.
 
 ## Bearing on the record
 
-- **CLAIM-1412: supports, by contrast.** The proof needs the mutator to
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md): supports, by contrast.** The proof needs the mutator to
   leave "garbage garbage". A record's filers can cite any entry in the
   tree, reached or not; the record's mutator can revive garbage, which no
   on-the-fly collector tolerates. So the entries no root reaches are not
-  garbage in the collector's sense (ARG-tmpy5jte).
-- **CLAIM-1395: a parallel.** The mutator's duty to shade the target of
+  garbage in the collector's sense ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
+- **[CLAIM-1395](../claims.d/CLAIM-1395.md): a parallel.** The mutator's duty to shade the target of
   each new edge is the write barrier the claim proposes on adding a
   relation; the paper proves some such duty unavoidable when collection
   overlaps mutation.
-- **QUESTION-552: bounds pruning while filing continues.** If review runs
+- **[QUESTION-552](../questions.d/QUESTION-552.md): bounds pruning while filing continues.** If review runs
   while filing goes on, each filing that cites an entry must mark it or a
   review in progress can miss it; the review's safety must be argued as an
   invariant, since plausible designs failed for weeks; and an entry that
   becomes unreached during a pass can be caught at best by the next. The
   paper also gives the form an answer should take: a safety criterion
   (CC2) and a completeness criterion with a bound (CC1).
-- **LEAD-315: supports "collect against a commit", and bounds it.** A
+- **[LEAD-315](../leads.d/LEAD-315.md): supports "collect against a commit", and bounds it.** A
   review of a fixed commit is the coarse-grained solution, the whole trace
   one atomic step with respect to filings. "Revalidate ... before that plan
   is merged" is the cooperation the paper proves necessary once a plan
   meets a tree that has moved on; its bug is what follows when that check
   is split from the change it guards.
-- **LEAD-289: background.** The prototype runs on a fixed tree and changes
+- **[LEAD-289](../leads.d/LEAD-289.md): background.** The prototype runs on a fixed tree and changes
   nothing, so the problem does not arise.
-- **CLAIM-1389: none**; monotone colouring to a fixed point is a parallel
-  in form only. **CLAIM-1448, CLAIM-1427: none.**
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md): none**; monotone colouring to a fixed point is a parallel
+  in form only. **[CLAIM-1448](../claims.d/CLAIM-1448.md), [CLAIM-1427](../claims.d/CLAIM-1427.md): none.**
 
 ## Limitations
 

@@ -106,8 +106,8 @@ must be kept only where a later step uses it.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). A parallel that supports part of the claim, for one mind.
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel that supports part of the claim, for one mind.
 Harman keeps forgetting apart from revision: "not to count forgetting (that
 is, giving up something in which one is no longer interested) as inference
 that is subject to the principle of minimizing change in view" (p. 61). And
@@ -122,18 +122,18 @@ edge. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Parallel (LIT-tmpr8yno, NOTE-tmpa3yrd); no relation. A displaced
+Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. A displaced
 register's value stays live and correct in memory: availability changed,
 standing not.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. A slice is a view
+Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. A slice is a view
 for one purpose; the original program keeps its standing.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Supports (LIT-tmpf5bts, NOTE-tmp7jf4l, THEORY-tmprh1iu, which corroborates
+Supports ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which corroborates
 this claim). A spilled computation is "kept in storage rather than in a
 register" (§2, p. 99), and "Spilling a computation is not the same as
 eliminating its node from the graph" (§5, p. 100): availability governed

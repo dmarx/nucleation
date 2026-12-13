@@ -224,7 +224,7 @@ inheritance; bootstrapping, self-hosting.
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Parallel (NOTE-tmpa3yrd). Resolving once what does not depend on runtime
+Parallel ([NOTE-tmpa3yrd](NOTE-tmpa3yrd.md)). Resolving once what does not depend on runtime
 is a static analysis that must hold on every path; Kildall gives the
 general frame. Nystrom's reachability as "a conservative stand-in for
 future use" is the heap's version of Kildall's "could possibly be
@@ -232,18 +232,18 @@ referenced".
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel (NOTE-tmp6egnq). An AST "elides productions that aren't needed
+Parallel ([NOTE-tmp6egnq](NOTE-tmp6egnq.md)). An AST "elides productions that aren't needed
 by later phases"; slicing is discarding relative to a stated consumer,
 licensed by preserving one projection of meaning.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel (NOTE-tmp7jf4l). Upvalues move a live local from stack to heap
+Parallel ([NOTE-tmp7jf4l](NOTE-tmp7jf4l.md)). Upvalues move a live local from stack to heap
 behind one indirection, a demotion that keeps the value correct; Chaitin
 is the register machine's version, and the cost Nystrom's preference for
 a stack machine avoids.
 
 ## Note of 2026-12-13: Pfenning and Platzer (2013), read
 
-Parallel (NOTE-tmp2lth6). "GC bugs are absences", a root the collector
+Parallel ([NOTE-tmp2lth6](NOTE-tmp2lth6.md)). "GC bugs are absences", a root the collector
 cannot see: the hidden effect that neededness seeds from.

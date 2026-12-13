@@ -149,7 +149,7 @@ hot.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-A parallel. Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2, §7) price
+A parallel. Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), §7) price
 a collector by its collection cost κ, frequency φ, mutation overhead µ and
 metadata space σ, with total time τ = φκ + µ (eq. 6): the cost of a review
 pass, how often it runs, the cost added to every filing, and the
@@ -159,7 +159,7 @@ touches.
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-A parallel. Wilson (LIT-tmpel7o9, NOTE-tmp4uqhb, §2.7, p. 16): "All garbage
+A parallel. Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §2.7, p. 16): "All garbage
 collection strategies involve similar space-time tradeoffs—garbage
 collections are postponed so that garbage detection work is done less
 often, and that means that space is not reclaimed as quickly", and the cost
@@ -169,30 +169,30 @@ that do not need the entry.
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Parallel (LIT-tmpr8yno, NOTE-tmpa3yrd); no relation. Kildall displaces
+Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. Kildall displaces
 "the register containing the live expression with the largest distance
 to its occurrence" (§6, p. 201): a rule by when an item is next needed,
 not how often, with every reload costing the same, the case of this claim
-with constant recovery cost. The record's paging readings (THEORY-338)
+with constant recovery cost. The record's paging readings ([THEORY-338](../theory.d/THEORY-338.md))
 hold the bound such rules are measured against.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. Weiser weighs
+Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. Weiser weighs
 reusing earlier slicing work "at the expense of remembering the value of
 R for all slices" (p. 355): retention against reconstruction, named but
 not priced.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Supports and narrows (LIT-tmpf5bts, NOTE-tmp7jf4l, THEORY-tmprh1iu, which
+Supports and narrows ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which
 corroborates this claim). Chaitin's demotion cost is frequency-weighted
 recovery work, lowered when a value "can be redone" (§5, p. 100), which
 supports pricing by recovery. But the value spilled is the one whose cost
 "divided by its current degree is as small as possible": a price relative
 to the contention it relieves, not the entry's own sum. It also never
 demotes what "cannot help" and allows "negative cost". Argued in
-ARG-tmpx66c2; THEORY-375's finding that no compared replacement value
+[ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md); [THEORY-375](../theory.d/THEORY-375.md)'s finding that no compared replacement value
 "weighs what a region would cost to fetch again" marks the gap this
 claim's reactivation term fills.
 

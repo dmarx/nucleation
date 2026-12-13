@@ -33,12 +33,12 @@ summary: >-
   "optimizing function" per straight-line block, a finite meet-semilattice
   of facts, and a worklist iteration proved to halt, in any order, at the
   meet over all paths when the local function distributes over the meet.
-  Read for LEAD-tmp7hpp8 on the record's forgetting line (QUESTION-552):
-  the closure CLAIM-1389 proposes, and liveness as what licenses
+  Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) on the record's forgetting line ([QUESTION-552](../questions.d/QUESTION-552.md)):
+  the closure [CLAIM-1389](../claims.d/CLAIM-1389.md) proposes, and liveness as what licenses
   discarding a value.
 ---
 
-<!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1403 CLAIM-1365 CLAIM-1427 CLAIM-1440 TERM-186 — Proposed; the forgetting line's claims and term this reading bears on -->
+<!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1403 CLAIM-1365 TERM-186 — Proposed; the forgetting line's claims and term this reading bears on -->
 
 # NOTE-tmpa3yrd: Kildall — A unified approach to global program optimization
 
@@ -90,7 +90,7 @@ global answer, termination and independence from processing order.
   generally reduce partition size and improve the convergence rate".
 - **An open problem** (§6, p. 200): "No complete solution to the global
   register allocation problem is known by the author at this time"
-  (Chaitin's paper, LIT-tmpf5bts, takes it up).
+  (Chaitin's paper, [LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), takes it up).
 
 ## Assumptions
 
@@ -111,44 +111,44 @@ ones included.
 
 ## Bearing on the record
 
-- **CLAIM-1389** (requirements join over uses, to a fixed point):
+- **[CLAIM-1389](../claims.d/CLAIM-1389.md)** (requirements join over uses, to a fixed point):
   supports and qualifies. Theorems 1-2 and Corollary 1 are the
   propagation the claim proposes, in another lattice: finite, terminating,
   order-free. But equality with the requirement carried along each chain
   of uses needs the local rule to distribute over the join, which is more
-  than the monotonicity CLAIM-1389's body relies on (monotonicity gives a
+  than the monotonicity [CLAIM-1389](../claims.d/CLAIM-1389.md)'s body relies on (monotonicity gives a
   least fixed point, not equality with the path-wise answer). Argued in
-  ARG-tmpxrbrr.
-- **CLAIM-1412** (liveness relative to roots): supports. Liveness here is
+  [ARG-tmpxrbrr](../arguments.d/ARG-tmpxrbrr.md).
+- **[CLAIM-1412](../claims.d/CLAIM-1412.md)** (liveness relative to roots): supports. Liveness here is
   relative to declared entries and exits and conservative by
   construction ("could possibly be referenced"); the one deletion the
   paper licenses is what no entry reaches. It says nothing of the claim's
   graph-invisible livenesses. The self-feeding case is the supplement's
-  (NOTE-tmp2lth6).
-- **CLAIM-1403** (tier priced by recovery, not frequency): parallel. The
+  ([NOTE-tmp2lth6](NOTE-tmp2lth6.md)).
+- **[CLAIM-1403](../claims.d/CLAIM-1403.md)** (tier priced by recovery, not frequency): parallel. The
   register-displacement rule chooses by when an item is next needed, not
   how often, and counts every reload alike: the case of the claim with
   constant recovery cost. The record holds the paging literature this
-  rule belongs to: THEORY-338 (Sleator and Tarjan) states the bound for
+  rule belongs to: [THEORY-338](../theory.d/THEORY-338.md) (Sleator and Tarjan) states the bound for
   online rules against the offline optimum MIN; Kildall's distance is
   static, computed before execution, which is how a compiler can use an
   offline rule. The paper cites no paging work.
-- **CLAIM-1365** and **TERM-186**: parallel. A displaced register's value
+- **[CLAIM-1365](../claims.d/CLAIM-1365.md)** and **[TERM-186](../terms.d/TERM-186.md)**: parallel. A displaced register's value
   stays live and correct in memory: availability changed, standing not.
-- **CLAIM-1427** (correction-safe condensation): parallel. Common
+- **[CLAIM-1427](../claims.d/CLAIM-1427.md)** (correction-safe condensation): parallel. Common
   subexpression pools are partitions into classes "known to have
   equivalent values"; the meet intersects classes, so two expressions stay
   merged only if equivalent on every path. No minimality result is
   stated.
-- **CLAIM-1440** (keeping costs retrieval): a weak parallel. §8 prunes the
+- **[CLAIM-1440](../claims.d/CLAIM-1440.md)** (keeping costs retrieval): a weak parallel. §8 prunes the
   analysis's own working state to live expressions because size slows
   every later pass.
-- **LEAD-315** (dry-run retention diagnostic): supports its design.
+- **[LEAD-315](../leads.d/LEAD-315.md)** (dry-run retention diagnostic): supports its design.
   Analysis kept apart from transformation, a worklist that may run in any
   order and in parallel, and unreachability from declared entries as the
   one outright candidate.
-- **QUESTION-552**: background; a dated note there.
-- **Crafting Interpreters** (NOTE-tmp4rk7n): parallel. Nystrom's
+- **[QUESTION-552](../questions.d/QUESTION-552.md)**: background; a dated note there.
+- **Crafting Interpreters** ([NOTE-tmp4rk7n](NOTE-tmp4rk7n.md)): parallel. Nystrom's
   resolving once what does not depend on runtime is a static analysis
   that must hold on every path; his reachability as "a conservative
   stand-in for future use" is the heap's version of "could possibly be

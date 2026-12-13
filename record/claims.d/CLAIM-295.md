@@ -132,8 +132,8 @@ add, not how to revise with it.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0), bears on the computational clause for minds, by argument,
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), bears on the computational clause for minds, by argument,
 not test. A record of justifications would widen the revisions a reasoner
 could make (the foundations theory's answer in Karen's case), but for fully
 accepted beliefs, "It is more efficient not to try to retain these

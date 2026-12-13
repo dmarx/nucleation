@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-13 (NOTE-tmpha6tx), from co-author Lamport''s own copy of the CACM pages 966-975; the ACM Digital Library served a bot check.'
+status_note: 'Read in full 2026-12-13 ([NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)), from co-author Lamport''s own copy of the CACM pages 966-975; the ACM Digital Library served a bot check.'
 title: 'On-the-fly garbage collection: an exercise in cooperation'
 version: 2
 history:
@@ -43,8 +43,8 @@ summary: >-
   invariant (no edge from a black node to a white one), which they could
   not maintain at fine grain, but the weaker P2 and P3 (a path of
   white-targeted edges from a gray node to each white reachable node; at
-  most the last placed edge black to white). Read in NOTE-tmpha6tx for
-  LEAD-tmp7hpp8.
+  most the last placed edge black to white). Read in [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md) for
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
 
 # LIT-tmpq9pph: On-the-fly garbage collection: an exercise in cooperation
@@ -53,12 +53,12 @@ Dijkstra, E. W., Lamport, L., Martin, A. J., Scholten, C. S., and
 Steffens, E. F. M. (1978). On-the-fly garbage collection: an exercise in
 cooperation. *Communications of the ACM* 21(11), 966-975.
 
-Read in full: NOTE-tmpha6tx. The record's account of it: THEORY-tmp9m3cy.
+Read in full: [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md). The record's account of it: [THEORY-tmp9m3cy](../theory.d/THEORY-tmp9m3cy.md).
 
 ## Standing in the record
 
-Registered and read for LEAD-tmp7hpp8, on QUESTION-552, for pruning a
+Registered and read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), on [QUESTION-552](../questions.d/QUESTION-552.md), for pruning a
 record while filing continues. It gives the correctness criteria for
 collecting during mutation and proves the mutator's cooperation
 unavoidable; its proof needs a mutator that never revives garbage, which a
-record's filers are not (ARG-tmpy5jte).
+record's filers are not ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).

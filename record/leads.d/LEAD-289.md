@@ -128,7 +128,7 @@ blind reading.
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
 Supports the design. The trace from declared roots is the least fixed point
-of Bacon, Cheng and Rajan's equation (LIT-tmp94ci9, NOTE-tmpc8jq2, §3.2),
+of Bacon, Cheng and Rajan's equation ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), §3.2),
 and strongly connected clusters outside the closure are what reference
 counting would keep (§3.4). Their remark that counting the roots pays "if
 the cost of writing a root pointer was already fairly high, and finding the
@@ -140,21 +140,21 @@ as patterns rather than recomputing them.
 Supports. Mark-and-review is a stop-the-world trace, priced by Wilson's
 three components, "the initial work required at each collection, such as
 root set scanning", the work per unit of allocation, and "the work done
-during garbage detection" (LIT-tmpel7o9, NOTE-tmp4uqhb, §2.6, p. 15). And
+during garbage detection" ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §2.6, p. 15). And
 the lead's "Review, not reclaim" has the reason Wilson's guarantee names:
 reclaiming is safe only where garbage cannot be reached again (§1.2;
-ARG-tmpy5jte).
+[ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
 
 ## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
 
 Background. The prototype traces a fixed tree and changes nothing, so the
-problem Dijkstra et al. solve (LIT-tmpq9pph, NOTE-tmpha6tx), collecting
+problem Dijkstra et al. solve ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)), collecting
 while the graph changes, does not arise; it would once a worklist is acted
-on while filing continues (LEAD-315).
+on while filing continues ([LEAD-315](LEAD-315.md)).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Supports (LIT-tmpq1jm6, NOTE-tmp6egnq). Weiser's "Useless" count (Table
+Supports ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)). Weiser's "Useless" count (Table
 I, p. 356), statements in no slice of any output, is the list this lead
 would build, and his account of them (stubs, unreported statistics) is
 what it would compare with history.

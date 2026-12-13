@@ -38,12 +38,12 @@ source:
 bears_on:
 - QUESTION-552
 summary: >-
-  Dijkstra et al. (CACM 1978, NOTE-tmpha6tx), as an account of when
+  Dijkstra et al. (CACM 1978, [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)), as an account of when
   collection can overlap mutation. Warrant demonstrated, on the authors'
   informal proof, which they say is no substitute for a formal one. Read for
-  LEAD-tmp7hpp8 on pruning a record while filing continues: its premise
-  that garbage is never revived fails in a record (CLAIM-1412,
-  ARG-tmpy5jte), and its mutator duty is the barrier CLAIM-1395 proposes.
+  [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) on pruning a record while filing continues: its premise
+  that garbage is never revived fails in a record ([CLAIM-1412](../claims.d/CLAIM-1412.md),
+  [ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)), and its mutator duty is the barrier [CLAIM-1395](../claims.d/CLAIM-1395.md) proposes.
 ---
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 — Proposed; the claims the reading bears on -->
 
@@ -51,8 +51,8 @@ summary: >-
 
 ## Source
 
-Dijkstra, Lamport, Martin, Scholten and Steffens (1978), LIT-tmpq9pph, read
-in NOTE-tmpha6tx.
+Dijkstra, Lamport, Martin, Scholten and Steffens (1978), [LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), read
+in [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md).
 
 ## The account
 

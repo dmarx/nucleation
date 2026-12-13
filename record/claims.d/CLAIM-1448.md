@@ -105,7 +105,7 @@ their meet (0, 0) is not among them.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-A weak parallel. In Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2,
+A weak parallel. In Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md),
 §5.2, eq. 3) cyclic garbage is a condition on a set S, "a set which contains
 no roots and only internal references", which no per-object count
 expresses, as alternative support is a requirement on a set of grounds that
@@ -115,7 +115,7 @@ untouched.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. "statement-minimal
+Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. "statement-minimal
 slices are not unique" (p. 353): two minimal ways of meeting one
 observation and no least, the shape of this claim. Dataflow slicing
 resolves it by this claim's first horn, keeping every definition that may

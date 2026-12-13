@@ -117,7 +117,7 @@ keeps. A parallel.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-Bacon, Cheng and Rajan (LIT-tmp94ci9, NOTE-tmpc8jq2) write collection as a
+Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) write collection as a
 fix-point: ρ(x) = [x : x ∈ R] ⊎ [(w, x) : (w, x) ∈ E ∧ ρ(w) > 0] (§3.2,
 eq. 1), and "we wish to collect the garbage identified by the least
 fix-point"; counting computes the greatest, which keeps the cyclic garbage
@@ -135,18 +135,18 @@ point. No relation written: an analogy.
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Supports the mechanism and qualifies what it computes (LIT-tmpr8yno,
-NOTE-tmpa3yrd, THEORY-tmpyuype, which corroborates this claim). Kildall's
+Supports the mechanism and qualifies what it computes ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md),
+[NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md), [THEORY-tmpyuype](../theory.d/THEORY-tmpyuype.md), which corroborates this claim). Kildall's
 worklist iteration over a finite semilattice terminates and its result is
 independent of processing order; it equals the path-by-path answer only
 under his "homomorphism property" (§3, p. 196), whose dual here is that
 each relation's requirement rule distributes over the join. With
 monotonicity alone, as this claim's body states, the result is the least
-fixed point. Argued in ARG-tmpxrbrr.
+fixed point. Argued in [ARG-tmpxrbrr](../arguments.d/ARG-tmpxrbrr.md).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Supports and qualifies (LIT-tmpq1jm6, NOTE-tmp6egnq); a parallel, so no
+Supports and qualifies ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); a parallel, so no
 relation. Weiser's slices combine by union, S⟨i, A⟩ ∪ S⟨i, B⟩ = S⟨i, A ∪ B⟩
 (p. 354), the distributivity that lets per-use requirements be joined.
 But his propagation is conditional (an operand becomes relevant only if
@@ -157,7 +157,7 @@ an entry kept because it decides whether another is in force.
 
 ## Note of 2026-12-13: Pfenning and Platzer (2013), read
 
-Supports and qualifies (LIT-tmpqzqcl, NOTE-tmp2lth6); a parallel, so no
+Supports and qualifies ([LIT-tmpqzqcl](../literature.d/LIT-tmpqzqcl.md), [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md)); a parallel, so no
 relation. Rules saturated "in an arbitrary order" reach one result (L4
 §3). Neededness passes a requirement through a use only when the user is
 itself needed (L5 §4, rule N3): "y and z are needed if x is needed in the

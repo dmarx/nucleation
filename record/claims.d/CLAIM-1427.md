@@ -185,8 +185,8 @@ relation is written from the reading.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View (LIT-tmprudn6), read in NOTE-tmpkk6ug
-(THEORY-tmpmbuf0). A parallel in a human reasoner; the derivation is
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel in a human reasoner; the derivation is
 untouched. Harman's coherence theory keeps no justifications for what one
 fully accepts (pp. 41-42), which merges Karen who believes her history course
 was easy because of a test report with a Karen who holds the same beliefs
@@ -203,24 +203,24 @@ edge. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Alchourrón, Gärdenfors and Makinson (1985), reread for the forgetting lead
 
-No new reading: LIT-1050 as read in NOTE-874, with THEORY-347 and THEORY-353,
+No new reading: [LIT-1050](../literature.d/LIT-1050.md) as read in [NOTE-874](../notes.d/NOTE-874.md), with [THEORY-347](../theory.d/THEORY-347.md) and [THEORY-353](../theory.d/THEORY-353.md),
 reread against this claim. Two instances and one limit.
 
-- **Closure is an unsafe condensation of belief bases.** THEORY-347's bases
+- **Closure is an unsafe condensation of belief bases.** [THEORY-347](../theory.d/THEORY-347.md)'s bases
   {p, q} and {p, p ↔ q} have one logical closure, so closing merges them; the
   correction "revise by ¬p" followed by the query "is q held?" separates them.
   That is this claim's only-if direction in a held reading, the same shape as
   A's K₁ and K₂.
 - **For one AGM step, the least safe state keeps the whole selection
   function.** Belief-set models keep a selection function with the closed set
-  instead of a base. NOTE-874, Observation 4.6: "If A is finite modulo Cn,
+  instead of a base. [NOTE-874](../notes.d/NOTE-874.md), Observation 4.6: "If A is finite modulo Cn,
   distinct selection functions give distinct contractions". So for the family
   "one contraction by any x" with membership queries, no two distinct
   selection functions are indistinguishable, and the quotient by ~ keeps all
   of it.
 - **Iterated AGM change is outside the claim's application.** The derivation
   needs corrections that are maps on records. AGM contraction is a map on a
-  theory together with its selection function, and NOTE-874: "Nothing
+  theory together with its selection function, and [NOTE-874](../notes.d/NOTE-874.md): "Nothing
   determines the selection function of the theory that results, so iterated
   change is outside the paper." Until a rule for the next selection function
   is declared, a sequence of AGM changes is not a map on any record, which is
@@ -228,13 +228,13 @@ reread against this claim. Two instances and one limit.
   unmade.
 
 Recovery fits the same frame: over a closed theory, contracting by x and
-adding x back restores the theory, since "every ¬x ∨ a survives" (NOTE-874),
-and bases lose this (THEORY-347). Instances, not new evidence; no relation is
+adding x back restores the theory, since "every ¬x ∨ a survives" ([NOTE-874](../notes.d/NOTE-874.md)),
+and bases lose this ([THEORY-347](../theory.d/THEORY-347.md)). Instances, not new evidence; no relation is
 written. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Parallel (LIT-tmpr8yno, NOTE-tmpa3yrd); no relation. Kildall's common
+Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. Kildall's common
 subexpression pools are partitions into classes "known to have
 equivalent values" (§4, p. 198); the meet intersects classes, so two
 expressions stay merged only if they agree on every path. No minimality
@@ -242,7 +242,7 @@ result is stated.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel (LIT-tmpq1jm6, NOTE-tmp6egnq); no relation. A slice is a
+Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. A slice is a
 condensation exact for one declared family of observations and no other:
 "there is no way to guarantee that a slice will fail to halt whenever
 the original program fails to halt" (footnote 1, p. 353). Safety relative
@@ -251,6 +251,6 @@ statements (p. 356) is a lossy condensation with no such condition.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Coalescing merges a
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Coalescing merges a
 copy's source and target "only if these nodes do not interfere with each
 other" (§2, p. 99): a merge safe because no use tells the two apart.
