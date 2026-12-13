@@ -1035,3 +1035,171 @@ Reported for the lead, not filed by the reader.
   literature (THEORY-338, THEORY-375) because the brief's {AGAINST} list
   is the forgetting line only; the recheck found it. A lead on forgetting
   could name the record's caching readings in its {AGAINST}.
+
+---
+
+## Filing (file-reading v2, 2026-12-13)
+
+Filed in /home/user/nucleation on claude/lead-forgetting-theory; nothing
+committed there by the filer.
+
+FILES CREATED
+record/literature.d/LIT-tmpqzqcl.md
+record/notes.d/NOTE-tmpa3yrd.md
+record/notes.d/NOTE-tmp6egnq.md
+record/notes.d/NOTE-tmp7jf4l.md
+record/notes.d/NOTE-tmp2lth6.md
+record/theory.d/THEORY-tmpyuype.md
+record/theory.d/THEORY-tmps0cc6.md
+record/theory.d/THEORY-tmprh1iu.md
+record/theory.d/THEORY-tmpvprs2.md
+record/arguments.d/ARG-tmpxrbrr.md
+record/arguments.d/ARG-tmpj40tn.md
+record/arguments.d/ARG-tmpx66c2.md
+
+FILES EDITED
+record/literature.d/LIT-tmpr8yno.md
+record/literature.d/LIT-tmpq1jm6.md
+record/literature.d/LIT-tmpf5bts.md
+record/questions.d/QUESTION-552.md
+record/questions.d/QUESTION-105.md
+record/claims.d/CLAIM-1389.md
+record/claims.d/CLAIM-1412.md
+record/claims.d/CLAIM-1440.md
+record/claims.d/CLAIM-1403.md
+record/claims.d/CLAIM-1365.md
+record/claims.d/CLAIM-1427.md
+record/claims.d/CLAIM-1448.md
+record/claims.d/CLAIM-1395.md
+record/claims.d/CLAIM-1594.md
+record/terms.d/TERM-186.md
+record/leads.d/LEAD-315.md
+record/leads.d/LEAD-289.md
+record/notes.d/NOTE-tmp4rk7n.md
+record/theory.d/THEORY-380.md
+record/arguments.d/ARG-262.md
+
+### What was filed
+
+- Work | NOTE | THEORY | relations
+- Kildall, LIT-tmpr8yno (Active) | NOTE-tmpa3yrd (Read) | THEORY-tmpyuype,
+  demonstrated | bears_on QUESTION-552; corroborates CLAIM-1389
+- Weiser, LIT-tmpq1jm6 (Active) | NOTE-tmp6egnq (Read) | THEORY-tmps0cc6,
+  demonstrated | bears_on QUESTION-552, QUESTION-105; corroborates CLAIM-1412
+- Chaitin, LIT-tmpf5bts (Active) | NOTE-tmp7jf4l (Read) | THEORY-tmprh1iu,
+  empirical | bears_on QUESTION-552; corroborates CLAIM-1403, CLAIM-1365
+- Pfenning and Platzer, LIT-tmpqzqcl (new, Active; supplement, ADR-114) |
+  NOTE-tmp2lth6 (Read) | THEORY-tmpvprs2, demonstrated | corroborates
+  CLAIM-1412
+- ARGs (all Proposed): ARG-tmpxrbrr (Kildall, formal-application,
+  concludes CLAIM-1389: order-free fixed point; equal to the chain-wise
+  requirement only with distributive rules); ARG-tmpj40tn (neededness and
+  Weiser, analogy, concludes CLAIM-1412: supports, narrowed to propagation
+  through needed users); ARG-tmpx66c2 (Chaitin, analogy, concludes
+  CLAIM-1403: recovery pricing, narrowed to cost per contention relieved).
+- Weiser's theorem against QUESTION-552's rule: a dated note on
+  QUESTION-552 (and one on QUESTION-105), no ARG, per {CHANGES} 5.
+- Dated notes, 40 sections: QUESTION-552 (3), CLAIM-1389 (3), CLAIM-1412
+  (3), CLAIM-1403 (3), CLAIM-1365 (3), CLAIM-1427 (3), LEAD-315 (4),
+  NOTE-tmp4rk7n (4), and one each on CLAIM-1440, TERM-186, CLAIM-1448,
+  CLAIM-1395, CLAIM-1594, QUESTION-105, LEAD-289, THEORY-380, ARG-262.
+  None on LEAD-tmp7hpp8 ({CHANGES} 6). No notes or relations on
+  THEORY-338, -375, -376, -382 or NOTE-1231; they are cited in prose
+  where a bearing uses them (NOTE-tmpa3yrd, NOTE-tmp6egnq, NOTE-tmp7jf4l,
+  and the notes on CLAIM-1403).
+- LIT changes: status Active, status_note, history v2, summary rewritten,
+  page ranges in the body citation (the scheme has no `pages` field);
+  Weiser's summary carries the uncomputability result. The venues of
+  Kildall and Chaitin are marked as Crossref's, since neither copy prints
+  one.
+- Kildall NOTE history names the Calhoun DSpace REST route (ADR-101) and
+  the ACM DL refusal; Weiser NOTE history names the 1981 ICSE copy's
+  sign-in redirect. No link to the Chaitin of NOTE-190 and LIT-220; the
+  Chaitin NOTE's history says the text does not settle it.
+- Narrow checks run: `luria.ref_status.scan` on all 32 files (no
+  dangling, lost, unlinted or unused); `check_title` on the 15 created or
+  read LITs, NOTEs, THEORYs and ARGs (all ok).
+
+### For the curation entry (lead)
+
+- **ACM DL refusal**: https://dl.acm.org/doi/pdf/10.1145/512927.512945
+  was refused by this session's permission system (auto-mode classifier,
+  "Unauthorized Access"), 2026-12-13; not worked around. The owner may
+  allow dl.acm.org for readers.
+- **UW course folder**: the Weiser 1981 copy at courses.cs.washington.edu
+  redirects to a Shibboleth sign-in; a gate, not a lawful open copy.
+
+### Quotes the filing leans on
+
+- Kildall: "homomorphism property" (§3, p. 196); "A variable v is live at
+  a node N if v could possibly be referenced in an expression subsequent
+  to node N. The variable v is dead otherwise." (§6, p. 200); "the
+  register containing the live expression with the largest distance to
+  its occurrence is displaced" (§6, p. 201); Corollary 1, "uniquely
+  determined, independent of the order of choice" (p. 197); "Any nodes of
+  N which do not appear in column N cannot be reached from an entry node,
+  and can be eliminated from the program graph" (§7, p. 201).
+- Weiser: "A slice is now defined behaviorally as any subset of a program
+  which preserves a specified projection of its behavior" (p. 353);
+  "There does not exist an algorithm to find statement-minimal slices for
+  arbitrary programs" (p. 353); "statement-minimal slices are not unique"
+  (p. 353); "conservative slices, guaranteed to have the slice properties
+  but with possibly too many statements" (p. 353); "can have no effect on
+  the value of Z at 10" (Fig. 3 caption, p. 355); the "Useless"
+  explanation and figures (Table I, p. 356; % figures read from a damaged
+  scan layer); the union property S⟨i,A⟩ ∪ S⟨i,B⟩ = S⟨i,A∪B⟩ (p. 354) is
+  rendered from a garbled formula, not quoted.
+- Chaitin: "if one of them is live at a definition point of the other"
+  (§2, p. 99); "kept in storage rather than in a register" (§2, p. 99);
+  "the cost of spilling it divided by its current degree is as small as
+  possible" (§5, p. 100); "Spilling a computation is not the same as
+  eliminating its node from the graph" (§5, p. 100); "can have negative
+  cost!" and "set the cost of spilling this node to infinity" (§5, pp.
+  100-101); the SETL appendix's `min/{cost(y)}` rule (p. 103), paraphrased
+  from a garbled code layer.
+- Pfenning and Platzer: "z is live in the loop (and before it) even
+  though the value of z does not influence the final value returned" (L5
+  §3); "some variables are needed because an instruction they are
+  involved in may have an effect" (L5 §4); "y and z are needed if x is
+  needed in the remaining computation" (L5 §4); "required to raise an
+  exception if x = 0" (L5 §3); "liveness is undecidable if the language we
+  are analyzing is Turing-complete" (L4 §1).
+
+### promote_when met
+
+None. Each new THEORY asks for a second, independent treatment; none of
+the held THEORYs' promote_when is met by these readings.
+
+### Bearings left out, and why
+
+- Chaitin on CLAIM-1389 and CLAIM-1412: background only (the paper takes
+  liveness as given and never decides what may go); stated in
+  NOTE-tmp7jf4l.
+- Kildall and Chaitin on CLAIM-1440: weak parallels, too loose for a
+  note; stated in their NOTEs.
+- Kildall on TERM-186: covered better by Chaitin's note there; stated in
+  NOTE-tmpa3yrd.
+- CLAIM-1361, CLAIM-1368, LEAD-tmp7hpp8 (by ruling): no bearing / the
+  lead's.
+
+### Works quoted that could not be identified
+
+None. Works mentioned in passing, no LIT needed (ADR-114 point 3):
+Kildall's 1972 University of Washington technical report (his [33]);
+Kennedy 1971; Weiser's 1979 thesis (his [20]); Appel's Modern Compiler
+Implementation (the notes' textbook); Chaitin's 2004 reprint with
+retrospective (located, not read).
+
+### For the retro (filing)
+
+- Going right: the reader's per-entry bearing lists mapped directly onto
+  dated notes; writing them by a script from one table kept the 40
+  sections append-only and checkable in one diff.
+- Going wrong, small: the lead's work-in-progress commits picked up the
+  filer's files mid-filing (232bb1bfae holds early ARG drafts); harmless,
+  but the lead's next commit must take the final versions.
+- Wrong theory, caught: I first took a two-filer collision risk on the
+  shared files as low and wrote by read-modify-write; checking `git diff`
+  afterwards showed only appends, but a filer appending at the same
+  instant could be lost. An append-only write (open with mode "a") would
+  remove the risk.
