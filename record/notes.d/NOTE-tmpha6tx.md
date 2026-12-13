@@ -1,121 +1,144 @@
 ---
-# Don't copy this file by hand — run `luria new note`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A NOTE is a READING of a paper: what it contains, what it assumes, what it
-# proves, and how strongly. It is not the paper's standing in this record
-# — that is the LIT note's job, and the two are allowed to disagree
-# (ANTH-ADR-025).
-
-# Read | Skimmed | Unread | Superseded, from statuses.yaml beside this file.
-# This says HOW DEEPLY THE PAPER WAS READ, not whether it is any good.
-# Be honest here. `Skimmed` is a useful, respectable status and is
-# deliberately not in force: it is not enough to source a practice from,
-# and the whole scheme exists because the record could not previously tell
-# a read paper from an unread one.
-status: Skimmed
-
-# REQUIRED. The LIT code this is a reading of. The bibliography — title,
-# authors, year, arxiv — lives there and is NOT repeated here.
-paper: LIT-000
-
-# Repeat the paper's short name as the body's `# NOTE-xxx:` heading; the
-# lint checks that the two agree.
+status: Read
+paper: LIT-tmpq9pph
 title: 'Dijkstra, Lamport, Martin, Scholten and Steffens — On-the-fly garbage collection: an exercise in cooperation'
-
 version: 1
-
-# There is deliberately no `tags:` line here either, for the same reason and a
-# stronger one. A reading's topics are DERIVED from the paper named in `paper:`
-# above — a note and its paper are the same paper, so a second copy of its
-# subject is a second copy free to disagree, and four of them were
-# (ANTH-ADR-038). Retag the LIT note; the reading follows.
-
+history:
+- version: 1
+  date: '2026-12-13'
+  note: >-
+    Read in full by a delegated reader for LEAD-tmp7hpp8, from co-author
+    Lamport's own site (ADR-074): https://lamport.azurewebsites.net/pubs/garbage.pdf,
+    a scan of CACM 21(11), pp. 966-975, with OCR text, including the
+    Glossary of Names. The scan's first page carries the end of the
+    preceding article and its last pages ACM's calendar; both were skipped.
+    OCR errors were corrected from context in the quotations below; none
+    changed a reading. EWD 630 in the EWD archive at
+    https://www.cs.utexas.edu/~EWD/ewd06xx/EWD630.PDF holds the same CACM
+    text as images, prefaced "© 1978 Association for Computing Machinery.
+    Reprinted by permission." (a rights-holder statement, ADR-102); it was
+    opened only to confirm that. The earlier drafts EWD 496A/B, 520 and 595
+    were not read. The publisher's copy at dl.acm.org served a Cloudflare
+    challenge on 2026-12-13 and was not retried.
 date: '2026-12-13'
-
-# There is deliberately no `published:` line here. A reading's publication date
-# is DERIVED from the paper named in `paper:` above, and writing it down is a
-# lint violation — the value has one home and this is not it.
-
-# What the index table shows. One or two sentences: the finding, not the
-# subject area. Prose, so bare codes get linked by `luria link --fix`.
+summary: >-
+  A collector marks and reclaims on a second processor while the program
+  rewires the graph; correctness is two criteria, only garbage is
+  reclaimed and every garbage node within two appending phases, kept by
+  a weakened tricolor invariant and a mutator that shades the target of
+  each edge it redirects. Mutator cooperation is shown to be unavoidable,
+  and a plausible finer-grained design was wrong. Read for LEAD-tmp7hpp8,
+  on pruning a record while filing continues.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new note replaces -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 CLAIM-1389 — Proposed; the forgetting line's claims this reading bears on -->
 
 # NOTE-tmpha6tx: Dijkstra, Lamport, Martin, Scholten and Steffens — On-the-fly garbage collection: an exercise in cooperation
 
 ## Contribution
 
-Two to four sentences. What did this add that did not exist before? Not what
-field it is in — what is true after it that was not true before.
-
-## Key insight
-
-One paragraph. The single mental model this paper installs: the thing to
-remember if everything else is forgotten.
-
-## Assumptions
-
-The formal conditions the main results require. State them as conditions,
-with the expressions where they have them.
-
-- `L`-smooth gradients: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖
-- Bounded stochastic variance: E[‖g − ∇f‖²] ≤ σ²
-- IID data across workers, or the heterogeneity bound if not
-
-Where a paper's setting is narrower than its title suggests, say so here
-rather than letting a reader assume it transfers.
+A collector argued correct while running alongside the program
+that changes the graph, and, as the authors stress, an exercise in proving
+fine-grained concurrent programs: "no practical significance is claimed for
+our solution". It gives the correctness criteria for collecting during
+mutation, the tricolor marking and its invariant, and the result that the
+program must cooperate (THEORY-tmp9m3cy).
 
 ## Key results
 
-Theorem-level, with the **exact expressions**. `O(1/√(nK))` is more useful
-than "converges at the same rate as centralized". Give the regime each holds
-in.
+- **Two simplifications** (§3, p. 968). A NIL root, and the free list made
+  reachable from a special root, which "is again no mere coding trick": the
+  mutator is left one operation, "redirect an outgoing edge of a reachable
+  node towards an already reachable one".
+- **Correctness criteria** (§3, p. 969): "CC1: Every garbage node is
+  eventually appended to the free list. More precisely, every garbage node
+  present at the beginning of an appending phase will have been appended by
+  the end of the next appending phase. CC2: Appending a garbage node to the
+  free list is the collector's only modification of (the shape of) the data
+  structure."
+- **Promptness required** (§1, p. 968): "we have rejected solutions in which
+  garbage created during a marking phase was guaranteed not to be appended
+  during the next appending phase" (and Note 1, p. 970).
+- **Cooperation is unavoidable** (§4, p. 970): "A counterexample taught us
+  that the goal 'no extra overhead for the mutator' is unattainable." A node
+  kept reachable alternately through A and through B may never be seen
+  reachable by a collector that "observes nodes one at a time"; "We
+  therefore expect that the mutator may have to mark in some way the target
+  nodes of edges it redirects."
+- **The invariant and termination** (§4, p. 970): "P1: 'no edge points from
+  a black node to a white one.'" and "during the marking phase no node will
+  become lighter."
+- **Garbage stays garbage** (§4, p. 971): the mutator cannot make "a (white)
+  garbage node into nongarbage ... because M1 only redirects edges towards
+  already reachable nodes and, hence, leaves garbage garbage."
+- **The bug** (§4, p. 972). Splitting the mutator's shade-and-redirect into
+  two atomic steps let a reachable node be "erroneously appended to the
+  free list" (found by Stenning and Woodger). Hence "total absence of an
+  edge from a black node to a white one was a stronger relation than we
+  could maintain", and gray is kept "as representing an unfulfilled marking
+  obligation".
+- **The weaker invariant** (§5, p. 972): "P2: 'for each white reachable
+  node, there exists a propagation path leading to it.'" and "P3: 'only the
+  last edge placed by the mutator may lead from a black node to a white
+  one.'" The mutator shades the target of its previous redirection before
+  the next (M2).
+- **In Retrospect** (p. 974): "It was only too easy to design what
+  looked—sometimes even for weeks and to many people—like a perfectly valid
+  solution, until the effort to prove it to be correct revealed a
+  (sometimes deep) bug." "to believe that such solutions can be found
+  without a very careful justification is optimism on the verge of
+  foolishness."
 
-- **Theorem 1** — statement. *Holds when:* the parameter regime.
+## Assumptions
 
-## Claims
-
-Only a `Read` note may fill this in. `strength` is about the *support*, not
-about how much you believe it.
-
-| id | claim | strength | support |
-|---|---|---|---|
-| C1 | plain English | strong / moderate / weak | Theorem 2 / experiment in §5 / informal argument |
-
-## Method
-
-*(Omit this section entirely for empirical or survey papers.)*
-
-The algorithm, its steps, and its components.
+A fixed number of nodes with at most two out-edges each; a fixed root set;
+a mutator that never makes garbage reachable again; atomic reads and writes
+of single variables; one mutator and one collector. The proof is informal,
+which the authors "do not regard as an adequate substitute for a formal
+correctness proof".
 
 ## Concepts
 
-Terms as *this paper* defines them, which is not always as the field uses
-them.
-
-- **term** — precise definition as used here.
-
-## Connections
-
-How this builds on prior work, in prose. Machine-readable lineage —
-`extends:`, `corrects:`, `compared_against:` — is declared on the LIT and
-must not be duplicated here.
+Mutator; collector; on-the-fly collection; grain of action; atomic
+operation; shading; white, gray and black; the invariants P1, P2 and P3;
+propagation path; the correctness criteria CC1 and CC2; ghost variable
+(the C-edges, defined "for our benefit"). What later literature calls
+floating garbage appears here as the D-nodes, black garbage at the start of
+an appending phase.
 
 ## Bearing on the record
 
-Which THEORY documents this reading supports, contradicts, or should
-produce. Name the codes. If a document cites this paper for something the
-paper does not say, this is where that gets written down. If the paper
-carries an instruction for machine-learning practice, it belongs in the
-Anthology of the SOTA, and this is where that is noted.
+- **CLAIM-1412: supports, by contrast.** The proof needs the mutator to
+  leave "garbage garbage". A record's filers can cite any entry in the
+  tree, reached or not; the record's mutator can revive garbage, which no
+  on-the-fly collector tolerates. So the entries no root reaches are not
+  garbage in the collector's sense (ARG-tmpy5jte).
+- **CLAIM-1395: a parallel.** The mutator's duty to shade the target of
+  each new edge is the write barrier the claim proposes on adding a
+  relation; the paper proves some such duty unavoidable when collection
+  overlaps mutation.
+- **QUESTION-552: bounds pruning while filing continues.** If review runs
+  while filing goes on, each filing that cites an entry must mark it or a
+  review in progress can miss it; the review's safety must be argued as an
+  invariant, since plausible designs failed for weeks; and an entry that
+  becomes unreached during a pass can be caught at best by the next. The
+  paper also gives the form an answer should take: a safety criterion
+  (CC2) and a completeness criterion with a bound (CC1).
+- **LEAD-315: supports "collect against a commit", and bounds it.** A
+  review of a fixed commit is the coarse-grained solution, the whole trace
+  one atomic step with respect to filings. "Revalidate ... before that plan
+  is merged" is the cooperation the paper proves necessary once a plan
+  meets a tree that has moved on; its bug is what follows when that check
+  is split from the change it guards.
+- **LEAD-289: background.** The prototype runs on a fixed tree and changes
+  nothing, so the problem does not arise.
+- **CLAIM-1389: none**; monotone colouring to a fixed point is a parallel
+  in form only. **CLAIM-1448, CLAIM-1427: none.**
 
 ## Limitations
 
-What the paper does not establish, including what its own authors say it
-does not.
-
-## Open questions
-
-What it leaves open, and what result would close it.
+An informal proof on a toy graph, with one mutator and no costs measured.
+The authors doubt the approach's reach ("Whether our stepwise approach is
+more generally applicable, is at the moment of writing still an open
+question") and suggest "constructions that give rise to such tricky
+problems are not to be recommended". Its premise that garbage is never
+revived is the one a record breaks.

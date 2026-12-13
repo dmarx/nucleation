@@ -1,73 +1,91 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmp9m3cy:` heading; the lint checks
-# that the two agree.
+  A mechanized proof, or a published formal proof, of the final algorithm
+  of the paper (mutator M2, collector with C1 split into its atomic steps)
+  establishing CC1 and CC2 under the paper's assumptions; or a
+  counterexample to either. The paper's claim that some mutator cooperation
+  is unavoidable is asked only as far as its counterexample shows it.
 title: 'A collector can reclaim concurrently with a program that rewires the graph only if the program cooperates and never revives garbage'
-
+statement: >-
+  Dijkstra, Lamport, Martin, Scholten and Steffens give a collector that
+  marks and reclaims concurrently with a mutator that only redirects edges
+  of reachable nodes towards reachable nodes, so that garbage is never made
+  reachable again; it reclaims only garbage, and every garbage node present
+  at the start of an appending phase by the end of the next, provided the
+  mutator shades the target of each edge it redirects before redirecting
+  another; some such cooperation is unavoidable, since a node can stay
+  reachable while a collector that inspects one node at a time never sees
+  it so; and the invariant kept is not the strict tricolor one (no edge
+  from black to white), which the authors could not maintain at fine
+  grain, but a weaker one (a path of white-targeted edges from a gray node
+  to every white reachable node, and at most the last placed edge black to
+  white)
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: demonstrated
+defeated_if: >-
+  An interleaving of the final mutator (M2.1, M2.2) and collector (C1.1 to
+  C1.5) in which a reachable node is appended to the free list, or a
+  garbage node present at the start of an appending phase is not appended
+  by the end of the next; or a collector that inspects nodes one at a time,
+  with no action by the mutator, and reclaims correctly under arbitrary
+  edge redirection.
 tags:
-- complex-systems
-
+- software-engineering
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpq9pph
+bears_on:
+- QUESTION-552
+summary: >-
+  Dijkstra et al. (CACM 1978, NOTE-tmpha6tx), as an account of when
+  collection can overlap mutation. Warrant demonstrated, on the authors'
+  informal proof, which they say is no substitute for a formal one. Read for
+  LEAD-tmp7hpp8 on pruning a record while filing continues: its premise
+  that garbage is never revived fails in a record (CLAIM-1412,
+  ARG-tmpy5jte), and its mutator duty is the barrier CLAIM-1395 proposes.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 — Proposed; the claims the reading bears on -->
 
 # THEORY-tmp9m3cy: A collector can reclaim concurrently with a program that rewires the graph only if the program cooperates and never revives garbage
 
 ## Source
 
-Author et al. (YEAR), LIT-000.
+Dijkstra, Lamport, Martin, Scholten and Steffens (1978), LIT-tmpq9pph, read
+in NOTE-tmpha6tx.
+
+## The account
+
+The correctness criteria are "CC1: Every garbage node is eventually
+appended to the free list. More precisely, every garbage node present at
+the beginning of an appending phase will have been appended by the end of
+the next appending phase" and "CC2: Appending a garbage node to the free
+list is the collector's only modification of (the shape of) the data
+structure" (§3, p. 969). The proof of CC2 uses that the mutator "only
+redirects edges towards already reachable nodes and, hence, leaves garbage
+garbage" (§4, p. 971).
+
+"A counterexample taught us that the goal 'no extra overhead for the
+mutator' is unattainable" (§4, p. 970). The first invariant, "P1: 'no edge
+points from a black node to a white one'", was "a stronger relation than we
+could maintain" at fine grain (§4, p. 972), after a design that split
+shading from redirection let a reachable node be "erroneously appended to
+the free list". The final solution keeps "P2: 'for each white reachable
+node, there exists a propagation path leading to it'" and "P3: 'only the
+last edge placed by the mutator may lead from a black node to a white
+one'" (§5, p. 972), with a mutator that shades the target of the previously
+redirected edge (M2).
 
 ## What was actually shown
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+An informal invariant proof, stepwise from coarse-grained to fine-grained
+solutions, on a graph of fixed size with two out-edges per node and one
+mutator. The authors "do not regard [it] as an adequate substitute for a
+formal correctness proof". The necessity of cooperation is shown by one
+counterexample against a collector that observes one node at a time.
 
 ## What this does not say
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+Anything about cost or practice ("no practical significance is claimed");
+anything about a mutator that can revive garbage, which its proof
+excludes.

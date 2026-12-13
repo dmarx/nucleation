@@ -1,57 +1,83 @@
 ---
-# Don't copy this file by hand — run `luria new arg`. An ARG holds what the
-# record says about support between its entries: that these premises do, or
-# do not, establish this conclusion (ADR-061). File one when the record
-# argues a support relation, doubts one, concedes one fails, or needs one as
-# a second line. "X does not show Y" is the ARG from X to Y, Rejected, with
-# the failing critical question answered in the body. A claim's own
-# `rests_on` still needs no ARG (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the
-# INFERENCE holds, which is not whether its conclusion is true.
-status: Proposed
-
-title: "Generational collectors' remembered sets, by analogy, show that a record can keep dependencies on cold entries visible by a cross-tier index instead of a rescan"
-
+status: Rejected
+title: 'Generational collectors'' remembered sets, by analogy, show that a record can keep dependencies on cold entries visible by a cross-tier index instead of a rescan'
+statement: >-
+  Generational collectors keep a remembered set of pointers across
+  generations, maintained by a write barrier, so that a young generation can
+  be collected without scanning the old; by analogy a record can keep the
+  dependencies of hot entries on cold ones visible, without rescanning what
+  is cold, by an index of cross-tier references updated on every change, at
+  small cost. It does not follow: collectors remember only old-to-young
+  pointers, the rare direction, and for a different purpose, while the
+  record's case is a new hot entry citing a cold one, the common direction
 version: 1
-
-# analogy | contrast | existence | formal-application | generalization |
-# abduction | cause-to-effect | reductio. The form's critical questions are
-# in luria.yaml; answer each in the body, or expect an objection.
 form: analogy
-
-# Premises: the record's own claims in `rests_on`, readings, cases and works
-# in `grounds`. At least one of the two.
-rests_on:
-- CLAIM-000
-# grounds:
-# - THEORY-000
-# The thesis or theses the inference arrives at: several when the same
-# premises bear on each in the same way, so the verdict is filed once.
+grounds:
+- THEORY-tmpdwqgx
+- THEORY-tmp0lsym
 concludes:
-- CLAIM-000
-# The TERMs the inference is stated in, and the manuscripts it is argued in.
-# uses: [TERM-000]
-# works: [organization-of-will]
-
+- CLAIM-1395
 tags:
-- agency
+- software-engineering
+- databases
 date: '2026-12-13'
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml, primary first.
 line:
-- will-organization
-
+- record-as-apparatus
+- records-of-inquiry
+summary: >-
+  The support A29 §4 drew for CLAIM-1395's mechanism from generational
+  garbage collection ("A small addition to the relation index might yield
+  substantial savings in maintenance work"), checked against Bacon, Cheng
+  and Rajan (NOTE-tmpc8jq2) and Wilson (NOTE-tmp4uqhb) and rejected: the
+  barrier carries over, the economics and the direction do not. The claim's
+  own standing lives on CLAIM-1395, which may still hold on other grounds.
+  The wording is the assistant's (Claude, in this session); adopting it is
+  the owner's call.
 ---
-
-<!-- unresolved-ok-file: CLAIM-000, THEORY-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1395 — Proposed; the claim this argument concludes -->
 
 # ARG-tmpnjs8j: Generational collectors' remembered sets, by analogy, show that a record can keep dependencies on cold entries visible by a cross-tier index instead of a rescan
 
 ## The inference
 
-How the premises yield the conclusion.
+CLAIM-1395 takes its mechanism from A29 §4: "Suppose a cold claim is cited
+as a premise in a new hot claim. Luria need not scan the entire cold archive
+during every maintenance pass. It can maintain an index of cross-tier
+dependencies", with a barrier run on every new relation, change of sense,
+change of tier, consolidation or change of root; "A small addition to the
+relation index might yield substantial savings in maintenance work."
 
 ## Critical questions
 
-Each question the form raises, and its answer. For an analogy: the respect
-in which the cases are alike, what transfers, and what does not.
+- **In what respect are they alike?** Both keep a record of references
+  that cross a boundary, maintained by a check on every change, so that
+  one side can be processed without scanning the other. Bacon, Cheng and
+  Rajan confirm the barrier is a reference count at the boundary: "The
+  remembered set is in fact a set representation of non-zero reference
+  counts" (§4.3.1). That much transfers.
+- **Is that the respect the conclusion needs?** No. The conclusion needs
+  the index to be cheap and to serve CLAIM-1395's purpose, and on both the
+  cases differ.
+- **What relevant difference is there?** (1) Direction. Collectors record
+  "all references from old to new memory" and not the reverse, because
+  "there are typically many more pointers from new to old than from old to
+  new. This is a consequence of the way references are typically
+  created—by creating a new object that refers to other objects which
+  already exist" (Wilson §4.2, p. 29). "Since we do not keep track of
+  pointers from the nursery into the mature space, the mature space can
+  not be collected independently" (Bacon et al. §4.3.1). A new hot claim
+  citing a cold one is new-to-old, the direction collectors leave
+  unrecorded because it is numerous; in a record, where new entries cite
+  old ones as a matter of course, it is the bulk of the relations. (2)
+  Purpose. The remembered set lets the young side be collected alone. CLAIM-1395
+  wants the reverse: a change to a cold entry's grounds to raise review on
+  its hot dependants. That is a dependency index in the common direction,
+  not a remembered set.
+- **What transfers, and what does not?** The barrier transfers: every new
+  relation, change of tier or consolidation must update whatever index
+  there is. The claim that the index is "a small addition" and the
+  collectors' savings do not; nor does the claim's alternative, that the
+  index is cheaper than a rescan, which its own `defeated_if` leaves to be
+  shown. Whether the record already has the needed index in the converse
+  relations luria derives from each `rests_on` and `grounds` is a separate
+  question this argument does not settle.

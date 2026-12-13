@@ -1,57 +1,70 @@
 ---
-# Don't copy this file by hand — run `luria new arg`. An ARG holds what the
-# record says about support between its entries: that these premises do, or
-# do not, establish this conclusion (ADR-061). File one when the record
-# argues a support relation, doubts one, concedes one fails, or needs one as
-# a second line. "X does not show Y" is the ARG from X to Y, Rejected, with
-# the failing critical question answered in the body. A claim's own
-# `rests_on` still needs no ARG (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the
-# INFERENCE holds, which is not whether its conclusion is true.
 status: Proposed
-
-title: "The collectors' premise that garbage stays unreachable, failing in a record, shows by contrast that reachability yields review candidates, not disposals"
-
+title: 'The collectors'' premise that garbage stays unreachable, failing in a record, shows by contrast that reachability yields review candidates, not disposals'
+statement: >-
+  A garbage collector may reclaim what no root reaches because no legal
+  sequence of program actions can reach it again, and concurrent collectors
+  are proved correct only for a mutator that never makes garbage reachable;
+  a record differs in that one respect, since a filer can cite any entry in
+  the tree, so in a record unreachability from declared roots does not
+  license disposal and gives at most a candidate for review, as CLAIM-1412
+  holds
 version: 1
-
-# analogy | contrast | existence | formal-application | generalization |
-# abduction | cause-to-effect | reductio. The form's critical questions are
-# in luria.yaml; answer each in the body, or expect an objection.
-form: analogy
-
-# Premises: the record's own claims in `rests_on`, readings, cases and works
-# in `grounds`. At least one of the two.
-rests_on:
-- CLAIM-000
-# grounds:
-# - THEORY-000
-# The thesis or theses the inference arrives at: several when the same
-# premises bear on each in the same way, so the verdict is filed once.
+form: contrast
+grounds:
+- THEORY-tmp0lsym
+- THEORY-tmp9m3cy
 concludes:
-- CLAIM-000
-# The TERMs the inference is stated in, and the manuscripts it is argued in.
-# uses: [TERM-000]
-# works: [organization-of-will]
-
+- CLAIM-1412
 tags:
-- agency
+- software-engineering
+- databases
 date: '2026-12-13'
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml, primary first.
 line:
-- will-organization
-
+- records-of-inquiry
+- record-as-apparatus
+summary: >-
+  Support for CLAIM-1412's "a candidate for review and not for disposal"
+  from the collectors' own statement of their guarantee: Wilson
+  (NOTE-tmp4uqhb) and Dijkstra et al. (NOTE-tmpha6tx). The claim argues it
+  from kinds of liveness a graph cannot show; this is a second line, from
+  the premise that makes disposal safe in a collector and fails in a
+  record. The wording is the assistant's (Claude, in this session);
+  adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: CLAIM-000, THEORY-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1403 — Proposed; the claim this argument concludes, and one cited -->
 
 # ARG-tmpy5jte: The collectors' premise that garbage stays unreachable, failing in a record, shows by contrast that reachability yields review candidates, not disposals
 
 ## The inference
 
-How the premises yield the conclusion.
+Wilson (THEORY-tmp0lsym) states the collector's guarantee and its premise
+together: "Any object that is not reachable from the root set is garbage,
+i.e., useless, because there is no legal sequence of program actions that
+would allow the program to reach that object. Garbage objects therefore
+can't affect the future course of the computation" (§1.2, p. 3). Dijkstra
+et al. (THEORY-tmp9m3cy) prove their concurrent collector correct using
+that the mutator "only redirects edges towards already reachable nodes and,
+hence, leaves garbage garbage" (§4, p. 971).
+
+In a record the premise fails: any new entry may cite any entry in the
+tree, whether or not a declared root reaches it, and CLAIM-1412's
+developmental liveness is this ("A new root can emerge around something
+that had no path from any existing root"). With the premise gone, the
+guarantee does not follow, and unreachability is evidence for review only.
 
 ## Critical questions
 
-Each question the form raises, and its answer. For an analogy: the respect
-in which the cases are alike, what transfers, and what does not.
+- **Is everything said to be held fixed really fixed?** The two cases
+  share the structure: items, references, a root set, a trace. They differ
+  also in that a record's roots are declared and partial, which makes the
+  conclusion stronger, not weaker.
+- **Does changing the factor change anything else?** Allowing references
+  to unreachable items is what breaks the guarantee; the collectors'
+  literature names it as the premise (Wilson) and uses it in the proof
+  (Dijkstra et al.).
+- **Is the case realistic?** Yes: citing an old, uncited entry is ordinary
+  filing, and the record's rule of retirement by status, never deletion,
+  already presumes it.
+- **What it does not show:** that unreached entries should be kept hot, or
+  how to choose among them; CLAIM-1403 and QUESTION-552 hold those.

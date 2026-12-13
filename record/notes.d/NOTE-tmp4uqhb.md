@@ -1,121 +1,179 @@
 ---
-# Don't copy this file by hand — run `luria new note`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A NOTE is a READING of a paper: what it contains, what it assumes, what it
-# proves, and how strongly. It is not the paper's standing in this record
-# — that is the LIT note's job, and the two are allowed to disagree
-# (ANTH-ADR-025).
-
-# Read | Skimmed | Unread | Superseded, from statuses.yaml beside this file.
-# This says HOW DEEPLY THE PAPER WAS READ, not whether it is any good.
-# Be honest here. `Skimmed` is a useful, respectable status and is
-# deliberately not in force: it is not enough to source a practice from,
-# and the whole scheme exists because the record could not previously tell
-# a read paper from an unread one.
-status: Skimmed
-
-# REQUIRED. The LIT code this is a reading of. The bibliography — title,
-# authors, year, arxiv — lives there and is NOT repeated here.
-paper: LIT-000
-
-# Repeat the paper's short name as the body's `# NOTE-xxx:` heading; the
-# lint checks that the two agree.
+status: Read
+paper: LIT-tmpel7o9
 title: 'Wilson — Uniprocessor garbage collection techniques'
-
 version: 1
-
-# There is deliberately no `tags:` line here either, for the same reason and a
-# stronger one. A reading's topics are DERIVED from the paper named in `paper:`
-# above — a note and its paper are the same paper, so a second copy of its
-# subject is a second copy free to disagree, and four of them were
-# (ANTH-ADR-038). Retag the LIT note; the reading follows.
-
+history:
+- version: 1
+  date: '2026-12-13'
+  note: >-
+    Read by a delegated reader for LEAD-tmp7hpp8, from the copy on a course
+    page (Tanter, CC5116, Universidad de Chile, ADR-074):
+    https://users.dcc.uchile.cl/~etanter/CC5116/gcsurvey.pdf, a PDF of 34
+    pages. The text read is the author's manuscript of the IWMM 1992 paper
+    itself, in LLNCS style, with the footnote "This paper will appear in the
+    proceedings of the 1992 International Workshop on Memory Management
+    (St. Malo, France, September 1992) in the Springer-Verlag Lecture Notes
+    in Computer Science series"; it is not the longer draft "[Submitted to
+    ACM Computing Surveys]" that most mirrors carry under the name bigsurv
+    or gcsurvey. That draft, 67 pages, was located on a faculty page
+    (https://people.cs.umass.edu/~emery/memory/papers/wils92c/paper.pdf) and
+    opened only to confirm that it is a different text (its contents add
+    §7.1 Weak Pointers and §7.2 Finalization); nothing from it is quoted or
+    relied on. A course copy of the draft at cs.tufts.edu returned no bytes
+    on 2026-12-13. Read in full: §§1-5; §2.5 (Baker's treadmill) and
+    §§3.2-3.3 (Baker's read barrier, the treadmill) skimmed; references
+    skipped. Pages cited are the manuscript's. Quotations restore the
+    ligatures (fi, ff, ffi) that text extraction dropped.
 date: '2026-12-13'
-
-# There is deliberately no `published:` line here. A reading's publication date
-# is DERIVED from the paper named in `paper:` above, and writing it down is a
-# lint violation — the value has one home and this is not it.
-
-# What the index table shows. One or two sentences: the finding, not the
-# subject area. Prose, so bare codes get linked by `luria link --fix`.
+summary: >-
+  An introductory survey of uniprocessor garbage collection: reference
+  counting, mark-sweep, mark-compact, copying, incremental tracing through
+  tricolor marking and read or write barriers, and generational collection.
+  Its theses are that every strategy trades space for detection work, that
+  constant factors and locality rather than asymptotic complexity decide
+  among collectors, and that a collector frees only what no legal future
+  action can reach. Read for LEAD-tmp7hpp8.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new note replaces -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 CLAIM-1361 CLAIM-1403 — Proposed; the forgetting line's claims this reading bears on -->
 
 # NOTE-tmp4uqhb: Wilson — Uniprocessor garbage collection techniques
 
 ## Contribution
 
-Two to four sentences. What did this add that did not exist before? Not what
-field it is in — what is true after it that was not true before.
-
-## Key insight
-
-One paragraph. The single mental model this paper installs: the thing to
-remember if everything else is forgotten.
-
-## Assumptions
-
-The formal conditions the main results require. State them as conditions,
-with the expressions where they have them.
-
-- `L`-smooth gradients: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖
-- Bounded stochastic variance: E[‖g − ∇f‖²] ≤ σ²
-- IID data across workers, or the heterogeneity bound if not
-
-Where a paper's setting is narrower than its title suggests, say so here
-rather than letting a reader assume it transfers.
+A shared vocabulary and a cost frame for collectors, written as an
+introduction: detection against reclamation, conservatism, floating
+garbage, tricolor marking, read and write barriers, snapshot-at-beginning
+against incremental update, generations and the pointers between them
+(THEORY-tmp0lsym). It states plainly the premise of a collector's guarantee
+and the space-time trade-off common to all strategies.
 
 ## Key results
 
-Theorem-level, with the **exact expressions**. `O(1/√(nK))` is more useful
-than "converges at the same rate as centralized". Give the regime each holds
-in.
+- **Liveness is reachability, a conservative criterion** (§1.2, p. 2):
+  "garbage collectors use a 'liveness' criterion that is somewhat more
+  conservative than those used by other systems. In an optimizing compiler,
+  a value may be considered dead at the point that it can never be used
+  again ... A garbage collector typically uses a simpler, less dynamic
+  criterion, defined in terms of a root set and reachability from these
+  roots."
+- **The guarantee and its premise** (§1.2, p. 3): "Any object that is not
+  reachable from the root set is garbage, i.e., useless, because there is
+  no legal sequence of program actions that would allow the program to
+  reach that object. Garbage objects therefore can't affect the future
+  course of the computation".
+- **Liveness is global** (§1.1, p. 1): "Since liveness is a global
+  property, this introduces nonlocal bookkeeping into routines that might
+  otherwise be orthogonal".
+- **Counting is conservative** (§2.1, p. 5): "reference counting really
+  only determines a conservative approximation of true liveness. If an
+  object is not pointed to by any variable or other object, it is clearly
+  garbage, but the converse is often not true." Programmers using counting
+  systems "have modified their programming style to avoid the creation of
+  cyclic garbage, or to break cycles before they become a nuisance."
+- **Three cost components** (§2.6, p. 15): "(1) the initial work required
+  at each collection, such as root set scanning, (2) the work done at per
+  unit of allocation ... and (3) the work done during garbage detection
+  (e.g., tracing)."
+- **Copying costs in proportion to what survives** (§2.4, p. 13): "The work
+  done at each collection is proportional to the amount of live data at the
+  time of garbage collection ... decreasing the frequency of garbage
+  collections will decrease the total amount of garbage collection effort."
+- **The trade-off is universal** (§2.7, p. 16): "All garbage collection
+  strategies involve similar space-time tradeoffs—garbage collections are
+  postponed so that garbage detection work is done less often, and that
+  means that space is not reclaimed as quickly."
+- **The cost of keeping is locality** (§2.7, p. 16): "The problem is an
+  indirect result of the use of garbage collection—by the time space is
+  reclaimed and reused, it's likely to have been paged out".
+- **Floating garbage** (§3, p. 17): "Some floating garbage may go
+  unreclaimed because the collector has already categorized the object as
+  live before the mutator frees it. This garbage is guaranteed to be
+  collected at the next cycle".
+- **Tricolor invariant** (§3.1, p. 18): the mutator must "preserve the
+  invariant that no black object hold a pointer directly to a white
+  object"; to defeat the collector it must both "1) write a pointer to a
+  white object into a black object and 2) destroy the original pointer
+  before the collector sees it."
+- **Snapshot against incremental update** (§§3.4-3.5, pp. 22-23). A
+  snapshot collector fixes "the graph of reachable objects ... at the moment
+  garbage collection starts" and is "more conservative": "no objects can be
+  freed during collection". Incremental update "attempts to retain the
+  objects that are live at the end of garbage collection", rescanning
+  objects the mutator stored into.
+- **Generations** (§4, pp. 24-25): "usually between 80 and 98 percent of
+  all newly-allocated objects die within a few million instructions"; "Of
+  the ones that do survive to be copied once, however, a large fraction
+  survive through many collections."
+- **Which direction is remembered** (§4.2, p. 29): "all references from old
+  to new memory must be located at scavenge time, and used as roots";
+  tracking new-to-old "is more costly, however, because there are typically
+  many more pointers from new to old than from old to new. This is a
+  consequence of the way references are typically created—by creating a
+  new object that refers to other objects which already exist."
+- **Remembered pointers are conservative** (§4.2, p. 29): "An object in old
+  memory may already have died, but that fact is unknown until the next
+  time old memory is scavenged. Thus some garbage objects may be
+  preserved".
 
-- **Theorem 1** — statement. *Holds when:* the parameter regime.
+## Assumptions
 
-## Claims
-
-Only a `Read` note may fill this in. `strength` is about the *support*, not
-about how much you believe it.
-
-| id | claim | strength | support |
-|---|---|---|---|
-| C1 | plain English | strong / moderate / weak | Theorem 2 / experiment in §5 / informal argument |
-
-## Method
-
-*(Omit this section entirely for empirical or survey papers.)*
-
-The algorithm, its steps, and its components.
+A uniprocessor; self-identifying objects; a complete, known root set (the
+program's variables and registers); reachability as the liveness
+criterion; heap allocation as the clock. Parallel, distributed and
+conservative collection are set aside (§5), and this version does not treat
+weak pointers.
 
 ## Concepts
 
-Terms as *this paper* defines them, which is not always as the field uses
-them.
-
-- **term** — precise definition as used here.
-
-## Connections
-
-How this builds on prior work, in prose. Machine-readable lineage —
-`extends:`, `corrects:`, `compared_against:` — is declared on the LIT and
-must not be duplicated here.
+Garbage detection and reclamation; root set; conservatism; floating
+garbage; deferred reference counting; semispace, scavenging, forwarding
+pointer; tricolor marking (white, grey, black); read barrier; write barrier;
+snapshot-at-beginning; incremental update; allocating black or white;
+generational collection, advancement, intergenerational pointer, card
+marking; space-time trade-off; locality.
 
 ## Bearing on the record
 
-Which THEORY documents this reading supports, contradicts, or should
-produce. Name the codes. If a document cites this paper for something the
-paper does not say, this is where that gets written down. If the paper
-carries an instruction for machine-learning practice, it belongs in the
-Anthology of the SOTA, and this is where that is noted.
+- **CLAIM-1412: supports, by contrast.** The collector's guarantee rests on
+  garbage being what "no legal sequence of program actions" can reach. In a
+  record a filer can cite any entry in the tree, and CLAIM-1412's
+  developmental liveness ("A new root can emerge around something that had
+  no path from any existing root") is that premise failing. So reachability
+  gives review candidates, not disposals, for a reason the collectors' own
+  literature gives (ARG-tmpy5jte). Counting is confirmed as a conservative
+  approximation of reachability, and reachability is set against the
+  compiler's finer liveness (§1.2), which is the frame of LEAD-tmp7hpp8's
+  compiler strand.
+- **CLAIM-1395: supports the barrier, qualifies the economics.** Remembered
+  pointers kept by a write barrier are A's mechanism (§4.2). But the
+  collector records old-to-new pointers, the rare direction, so that young
+  memory can be collected alone. The claim's case, a new hot claim citing a
+  cold one, is new-to-old, the direction Wilson says is numerous and
+  usually not recorded, and its purpose is different: to raise review on
+  hot dependants when a cold entry's grounds change. ARG-tmpnjs8j.
+- **CLAIM-1361: supports its source, as background.** The 80 to 98 percent
+  figure and the long survival of what survives once are the original of
+  A's analogy, as regularities of programs, attributed to other studies;
+  they say nothing about records.
+- **CLAIM-1403 and CLAIM-1440: parallels.** Deferring review saves detection
+  work and costs carrying cost, and the carrying cost that matters is
+  locality, what crowds the working set; that is the owner's retrieval cost
+  (CLAIM-1440). Copying's cost in proportion to what survives says a pass is
+  cheapest where most of what it examines will go.
+- **QUESTION-552: background.** The trade-off and the three cost components
+  are the economic frame of "what to cool".
+- **LEAD-289: supports.** Mark-and-review is a stop-the-world trace, with
+  Wilson's three cost components.
+- **LEAD-315: supports and names "collect against a commit".** Reviewing a
+  fixed commit while filing goes on is snapshot-at-beginning: what was live
+  at the commit is kept, and what is filed during the pass is kept. Its
+  "revalidate ... before that plan is merged" is incremental update.
+- **CLAIM-1389, CLAIM-1448, CLAIM-1427: none** in this version.
 
 ## Limitations
 
-What the paper does not establish, including what its own authors say it
-does not.
-
-## Open questions
-
-What it leaves open, and what result would close it.
+A survey: its quantitative claims are cited, not shown, and its cost
+argument is qualitative. It assumes liveness is reachability and says
+nothing of when that premise fails. Weak references, which CLAIM-1389's
+borrowing needs, are in the longer draft, not this paper.

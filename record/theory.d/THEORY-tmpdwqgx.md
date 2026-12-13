@@ -1,73 +1,91 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmpdwqgx:` heading; the lint checks
-# that the two agree.
+  A second account of garbage-collection theory (a handbook or a later
+  formal treatment) that states the same fix-point formulation, with
+  tracing as its least and reference counting as its greatest solution
+  differing by the cyclic garbage, and the result that collecting a subset
+  of the heap independently requires counting references at the subset's
+  boundary; or that finds an error in either. Whether every high-performance
+  collector is a hybrid, and the cost model's numbers, are not asked.
 title: 'Tracing and reference counting solve one fix-point equation from opposite ends, and every collector of a subset counts at its boundary'
-
+statement: >-
+  Bacon, Cheng and Rajan formulate garbage collection as a fix-point
+  equation in which an object's count sums the roots that point to it and
+  the edges from objects whose own count is positive; tracing computes the
+  least solution from the roots, reference counting the greatest from the
+  objects whose counts fell, and the two differ by exactly the cyclic
+  garbage; every practical collector partitions memory and assigns tracing
+  or counting to each partition and boundary, so that a write barrier or a
+  remembered set is counting, and any collector that reclaims a subset
+  independently counts references at its boundary and cannot find garbage
+  cycles that cross it
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: demonstrated
+defeated_if: >-
+  An error in the derivation: an object graph on which the tracing
+  algorithm of Figure 3 does not compute the least solution of eq. 1, or
+  the counting algorithm of Figure 4 not the greatest; or a collector that
+  reclaims a subset of the heap without consulting the rest and without
+  any count or record of references into the subset.
 tags:
-- complex-systems
-
+- software-engineering
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmp94ci9
+bears_on:
+- QUESTION-552
+summary: >-
+  Bacon, Cheng and Rajan's unified theory (OOPSLA 2004, NOTE-tmpc8jq2), as
+  an account of what tracing and counting each keep and of why partitioned
+  collection is counting at the boundary. Warrant demonstrated for the
+  duality and the fix-points; the classification of all collectors as
+  hybrids is shown by cases. Read for LEAD-tmp7hpp8: it qualifies the
+  forgetting line's contrast of tracing and counting (CLAIM-1412,
+  ARG-tmpu0zl4) and its tiers and regional passes (TERM-186, LEAD-315).
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1412 TERM-186 — Proposed; the claim and term the reading qualifies -->
 
 # THEORY-tmpdwqgx: Tracing and reference counting solve one fix-point equation from opposite ends, and every collector of a subset counts at its boundary
 
 ## Source
 
-Author et al. (YEAR), LIT-000.
+Bacon, Cheng and Rajan (2004), LIT-tmp94ci9, read in NOTE-tmpc8jq2.
+
+## The account
+
+Garbage collection is the fix-point of eq. 1 (§3.2): ρ(x) = [x : x ∈ R] ⊎
+[(w, x) : (w, x) ∈ E ∧ ρ(w) > 0], with the zero-count objects reclaimed.
+Tracing starts from the roots with counts at zero and increments; counting
+starts from over-estimates and decrements. "while tracing computes the
+least fix-point ... reference counting computes the greatest fix-point. The
+set difference between these two solutions comprises the cyclic garbage"
+(§3.4); without cycles "reference counting computes the graph complement
+of tracing" (§3.1).
+
+Every practical collector is a hybrid: "the only fundamental differences
+between various collectors are in the division of storage, and in the
+assignment of responsibility for maintenance of reference counts in the
+different divisions to either tracing or reference counting" (§4). A
+remembered set "is in fact a set representation of non-zero reference
+counts" (§4.3.1), and "any algorithm that collects some subset of objects
+independently is fundamentally making use of reference counting" (§6.1),
+which is why cycles across partitions defeat partition-local collection
+(§6.4) unless objects are moved together, as the train algorithm does
+(§6.3.2).
 
 ## What was actually shown
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+The duality is shown by writing both algorithms in one notation (Figures 3
+and 4) and checking that each computes a solution of eq. 1; the
+least/greatest characterization follows. The hybrid classification is shown
+collector by collector (deferred counting, generational variants, train,
+older-first, distributed, log-structured filesystem). The cost model is a
+framework with implicit coefficients, not a measurement.
 
 ## What this does not say
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+That liveness ought to be reachability: the account takes a complete root
+set as given. That counting is a popularity score: it asks whether any
+counted object refers to an object, not how many do. Nothing about records;
+the bearing on the forgetting line is by analogy.

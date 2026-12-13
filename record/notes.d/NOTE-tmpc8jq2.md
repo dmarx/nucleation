@@ -1,121 +1,169 @@
 ---
-# Don't copy this file by hand — run `luria new note`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A NOTE is a READING of a paper: what it contains, what it assumes, what it
-# proves, and how strongly. It is not the paper's standing in this record
-# — that is the LIT note's job, and the two are allowed to disagree
-# (ANTH-ADR-025).
-
-# Read | Skimmed | Unread | Superseded, from statuses.yaml beside this file.
-# This says HOW DEEPLY THE PAPER WAS READ, not whether it is any good.
-# Be honest here. `Skimmed` is a useful, respectable status and is
-# deliberately not in force: it is not enough to source a practice from,
-# and the whole scheme exists because the record could not previously tell
-# a read paper from an unread one.
-status: Skimmed
-
-# REQUIRED. The LIT code this is a reading of. The bibliography — title,
-# authors, year, arxiv — lives there and is NOT repeated here.
-paper: LIT-000
-
-# Repeat the paper's short name as the body's `# NOTE-xxx:` heading; the
-# lint checks that the two agree.
+status: Read
+paper: LIT-tmp94ci9
 title: 'Bacon, Cheng and Rajan — A unified theory of garbage collection'
-
 version: 1
-
-# There is deliberately no `tags:` line here either, for the same reason and a
-# stronger one. A reading's topics are DERIVED from the paper named in `paper:`
-# above — a note and its paper are the same paper, so a second copy of its
-# subject is a second copy free to disagree, and four of them were
-# (ANTH-ADR-038). Retag the LIT note; the reading follows.
-
+history:
+- version: 1
+  date: '2026-12-13'
+  note: >-
+    Read in full by a delegated reader for LEAD-tmp7hpp8, §§1-9, from the
+    copy on a course reading list (Weimer, University of Michigan, ADR-074):
+    https://web.eecs.umich.edu/~weimerw/2012-4610/reading/bacon-garbage.pdf,
+    a PDF of the published OOPSLA '04 pages 50-68 with ACM's notice. The
+    cost formulae of §7 were read for their structure and not checked term
+    by term; the references were skipped. The publisher's copy at
+    dl.acm.org served a Cloudflare challenge on 2026-12-13 and was not
+    retried; a second copy on the same course site (2014 offering) was not
+    fetched, being a duplicate.
 date: '2026-12-13'
-
-# There is deliberately no `published:` line here. A reading's publication date
-# is DERIVED from the paper named in `paper:` above, and writing it down is a
-# lint violation — the value has one home and this is not it.
-
-# What the index table shows. One or two sentences: the finding, not the
-# subject area. Prose, so bare codes get linked by `luria link --fix`.
+summary: >-
+  Tracing and reference counting compute one fix-point equation over the
+  object graph, tracing its least and counting its greatest solution, which
+  differ by exactly the cyclic garbage; every practical collector is a
+  hybrid that partitions memory and assigns one or the other to each
+  partition and boundary, and any collector of a subset alone counts
+  references at that subset's boundary. Read for LEAD-tmp7hpp8, against
+  CLAIM-1412's contrast of tracing and counting.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new note replaces -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1395 CLAIM-1403 TERM-186 — Proposed; the forgetting line's claims and term this reading bears on -->
 
 # NOTE-tmpc8jq2: Bacon, Cheng and Rajan — A unified theory of garbage collection
 
 ## Contribution
 
-Two to four sentences. What did this add that did not exist before? Not what
-field it is in — what is true after it that was not true before.
-
-## Key insight
-
-One paragraph. The single mental model this paper installs: the thing to
-remember if everything else is forgotten.
-
-## Assumptions
-
-The formal conditions the main results require. State them as conditions,
-with the expressions where they have them.
-
-- `L`-smooth gradients: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖
-- Bounded stochastic variance: E[‖g − ∇f‖²] ≤ σ²
-- IID data across workers, or the heterogeneity bound if not
-
-Where a paper's setting is narrower than its title suggests, say so here
-rather than letting a reader assume it transfers.
+The two classical ways of finding garbage, tracing from roots and counting
+references, are shown to be one algorithm run from opposite ends: tracing
+starts from the roots with counts at zero and increments them to the true
+count of the live objects; counting starts from the "anti-roots" (objects
+whose counts were decremented) with counts too high and decrements them,
+finding the dead. From this the authors classify every practical collector
+as a hybrid, fixed by how it partitions memory and which method it uses in
+each partition and across each boundary, and give one cost model for all
+of them (THEORY-tmpdwqgx).
 
 ## Key results
 
-Theorem-level, with the **exact expressions**. `O(1/√(nK))` is more useful
-than "converges at the same rate as centralized". Give the regime each holds
-in.
+- **The fix-point equation** (§3.2, eq. 1). ρ(x) = [x : x ∈ R] ⊎
+  [(w, x) : (w, x) ∈ E ∧ ρ(w) > 0]; reclaimed are the vertices with
+  ρ(v) = 0. "In general, there may be many such fix-points ... Clearly, we
+  wish to collect the garbage identified by the least fix-point."
+- **Duality** (§3.1). "Formally, in the absence of cycles, reference
+  counting computes the graph complement of tracing." (§3.4) "By changing
+  two characters in the heart of the algorithm, we have changed from
+  tracing to reference counting!"
+- **Least against greatest** (§3.4). "while tracing computes the least
+  fix-point ... reference counting computes the greatest fix-point. The set
+  difference between these two solutions comprises the cyclic garbage."
+- **Cycle collection is a condition on sets** (§5.2, eq. 3). Cyclic garbage
+  is a set S with no roots and no edges into it from outside: "S is a set
+  which contains no roots and only internal references." With n strongly
+  connected components of cyclic garbage there are between n + 1 and 2^n
+  fix-points (the copy's text reads "2n"; its superscript is lost).
+- **All real collectors are hybrids** (§4). "the only fundamental
+  differences between various collectors are in the division of storage,
+  and in the assignment of responsibility for maintenance of reference
+  counts in the different divisions to either tracing or reference
+  counting."
+- **Barriers and remembered sets are counting** (§4.2, §4.3.1). "the
+  presence of a write barrier is an indication of some sort of reference
+  count-like behavior"; "The remembered set is in fact a set representation
+  of non-zero reference counts". And "Since we do not keep track of pointers
+  from the nursery into the mature space, the mature space can not be
+  collected independently."
+- **Collecting a subset is counting at its boundary** (§6.1). "any algorithm
+  that collects some subset of objects independently is fundamentally
+  making use of reference counting." Hence cycles that cross partitions: the
+  older-first collector is incomplete because "cyclic garbage can
+  permanently span multiple macro-nodes" (§6.4), while the train algorithm
+  is complete because it moves each externally referenced object into the
+  referring train until a whole train is dead (§6.3.2).
+- **The right design depends on the domain** (§4.2, §6.6). Counting the
+  roots and tracing the heap is bad in a language runtime, but "if the cost
+  of writing a root pointer was already fairly high, and finding the roots
+  by scanning was very expensive, then reference counting the roots might
+  be the best solution"; "'obviously bad' garbage collection algorithms may
+  work very well when garbage collection is applied to other domains". The
+  log-structured filesystem cleans "old segments with low reference
+  counts".
+- **The cost model** (§7). Collection cost κ, frequency φ, mutation
+  overhead µ and metadata space σ, with total time τ = φκ + µ (eq. 6);
+  coefficients left implicit.
+- **Conclusions** (§9). Three design decisions: Partition, Traversal and
+  Trade-offs. "the existence of cycles is what makes garbage collection
+  inherently non-incremental: cycle collection is 'trace-like'."
 
-- **Theorem 1** — statement. *Holds when:* the parameter regime.
+## Assumptions
 
-## Claims
-
-Only a `Read` note may fill this in. `strength` is about the *support*, not
-about how much you believe it.
-
-| id | claim | strength | support |
-|---|---|---|---|
-| C1 | plain English | strong / moderate / weak | Theorem 2 / experiment in §5 / informal argument |
-
-## Method
-
-*(Omit this section entirely for empirical or survey papers.)*
-
-The algorithm, its steps, and its components.
+Fixed-size objects (fragmentation ignored); collection triggered only when
+the free list is empty; for §7, a steady-state mutator with constant
+allocation rate and garbage fraction, which the authors call "unrealistic";
+uniprocessor and non-concurrent collectors; liveness taken to be
+reachability from a known, complete root set.
 
 ## Concepts
 
-Terms as *this paper* defines them, which is not always as the field uses
-them.
-
-- **term** — precise definition as used here.
-
-## Connections
-
-How this builds on prior work, in prose. Machine-readable lineage —
-`extends:`, `corrects:`, `compared_against:` — is declared on the LIT and
-must not be duplicated here.
+Fix-point formulation; least and greatest fix-point; anti-roots; "matter"
+and "anti-matter"; deferred reference counting and the zero count table;
+partial tracing; macro-node and macro-node edge; remembered set as a
+reference count; trial deletion and "purple" candidate roots; sticky
+counts; train algorithm; older-first collection; space-time trade-off.
 
 ## Bearing on the record
 
-Which THEORY documents this reading supports, contradicts, or should
-produce. Name the codes. If a document cites this paper for something the
-paper does not say, this is where that gets written down. If the paper
-carries an instruction for machine-learning practice, it belongs in the
-Anthology of the SOTA, and this is where that is noted.
+- **CLAIM-1412: supports one half, qualifies the other; by analogy.**
+  Counting keeps exactly the cyclic garbage that tracing frees (§3.4), so a
+  cluster of obsolete entries citing one another is what counting keeps
+  and tracing from roots lets go. But the reference counting of the
+  collectors is not "how often entries are cited": it asks only whether an
+  object has a reference from something itself counted live (ρ(w) > 0),
+  both methods count the roots' contributions, and without cycles they
+  agree. The contrast the claim draws, roots against citation counts, is a
+  contrast with a popularity score, which neither method is. ARG-tmpu0zl4
+  holds the support for the cycle half.
+- **CLAIM-1389: qualifies; a parallel in form.** The requirement join
+  propagated to a fixed point is eq. 1 with a lattice in place of a count.
+  In eq. 1 an edge counts only when its source is itself counted, and the
+  least solution is the wanted one. A use that imposes its requirement
+  whatever the user's own requirement, or an iteration started from
+  conservative retention, computes a greater fix-point and keeps
+  self-sustaining clusters, which is counting. The claim's text already
+  asks for monotonicity in the source and iteration from the bottom; the
+  reading makes the condition explicit.
+- **CLAIM-1448: a weak parallel.** Cycle collection needs a condition on a
+  set S, not per object, as alternative support needs a requirement on a
+  set of grounds; the structures differ and the derivation is untouched.
+- **CLAIM-1395: supports the mechanism, qualifies its direction.** A
+  cross-tier index maintained by a barrier is a reference count at a tier
+  boundary (§4.3.1), with counting's per-change cost. Collectors record
+  only old-to-young pointers, so only the young region can be collected
+  alone. The claim's case is the other direction; ARG-tmpnjs8j.
+- **TERM-186 and its tiers: qualifies.** Tiers are Bacon's partitions. By
+  §6.1, reviewing one tier alone counts references at its boundary, and a
+  cluster of dead entries spanning two tiers is never found by single-tier
+  passes.
+- **CLAIM-1403: a parallel.** κ, φ, µ and σ are the cost of a review pass,
+  how often it runs, the cost added to each filing, and the bookkeeping
+  kept; the claim prices a tier per entry, Bacon prices a collector.
+- **QUESTION-552: background, and a frame.** The three decisions,
+  partition, traversal per partition, trade-offs per partition, have the
+  shape of the answer the question asks for.
+- **LEAD-289: supports.** Mark-and-review is the least fix-point from
+  declared roots; the strongly connected components outside the closure
+  are what counting would keep.
+- **LEAD-315: qualifies its regional and minor passes.** A pass over one
+  region counts at the region boundary (§6.1), so clusters spanning regions
+  need a periodic whole-record pass or a train-like rule.
+- **THEORY-380: a parallel.** Eq. 1 is a least fixed point of a monotone
+  system, as Datalog provenance is.
+- **CLAIM-1427: none.**
 
 ## Limitations
 
-What the paper does not establish, including what its own authors say it
-does not.
-
-## Open questions
-
-What it leaves open, and what result would close it.
+The "theory" is of detection, not of what liveness should mean: it takes
+liveness to be reachability from complete roots, which is the premise
+CLAIM-1412 denies for a record. Costs are linear forms with unstated
+coefficients, so §7 compares structures, not numbers, under steady-state
+assumptions the authors call unrealistic. Concurrency is out of scope. The
+claim that "all" high-performance collectors are hybrids is shown by
+classifying the collectors surveyed, not proved.
