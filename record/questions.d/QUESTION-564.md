@@ -97,3 +97,16 @@ miss. For this question the peak form is the one that matters; A's form
 fits a budget that pays for migrations from outside ([CLAIM-577](../claims.d/CLAIM-577.md)'s
 "raised from outside"). The comparison is the assistant's (Claude, in
 this session); the quotations are A's. No status change.
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) reports how
+programming languages treat their grammars: syntax "Once added, you can
+never take it away, so languages tend to sweeten with time" (ch. 9 Design
+Note); jlox keeps `print` so that earlier examples still run; languages
+that erred patched by addition (strict mode, `nonlocal`); and a real
+migration happens by starting a new language. The ch. 28 Design Note puts
+the cost on the users' side, a "novelty budget" for what they must
+relearn. That is consistent with the question's freeze but explains it by
+compatibility with existing programs and users, not by a budget set from
+use. A parallel, not evidence.

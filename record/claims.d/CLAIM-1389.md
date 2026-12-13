@@ -104,3 +104,13 @@ A29 §16: "An argument may depend on two premises jointly, or it may have
 two independently sufficient grounds. Those structures are not
 equivalent." [CLAIM-1448](CLAIM-1448.md) shows the second has no least requirement, so
 no join computes it.
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n, §26.5.1) shows what a
+weak relation costs in a collector: the string table holds strings by a
+reference that "should not be considered a root", and the dangling entries
+must then be cleared at a set moment, between marking and sweeping. A
+record that lets a weak relation impose no retention requirement needs the
+matching step, or it is left with references to entries it no longer
+keeps. A parallel.

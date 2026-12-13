@@ -1,8 +1,8 @@
 ---
-status: Deferred
-status_note: 'Registered 2026-12-13 at the owner''s request ("read and file https://craftinginterpreters.com/contents.html"); being read. Lawful copies: the author''s site, craftinginterpreters.com (32 pages fetched; seven chapter pages served a "One moment, please..." bot check, not retried), and the author''s own Markdown sources at github.com/munificent/craftinginterpreters (book/<chapter>.md), used for those seven chapters.'
+status: Active
+status_note: 'Read in full 2026-12-13 (NOTE-tmp4rk7n): chapters 1-30, from the author''s site and, for seven chapters whose pages served a bot check, the author''s own Markdown sources at github.com/munificent/craftinginterpreters. Appendix II and the figures were not read.'
 title: 'Crafting Interpreters'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-13'
@@ -14,6 +14,17 @@ history:
     `published:` is that date, the earliest exact date a source gives;
     the free web edition was serialized from 2015 and finished before
     the print edition, on no exact date checked.
+- version: 2
+  date: '2026-12-13'
+  note: >-
+    Read in full the same day by three delegated readers, one per part
+    (NOTE-tmp4rk7n); status Deferred to Active. The site pages for
+    Scanning, Statements and State, Classes, Chunks of Bytecode,
+    Compiling Expressions, Local Variables and Scanning on Demand served
+    a "One moment, please..." bot check and were not retried; those
+    chapters were read from the author's Markdown sources in his own
+    repository, a separate copy (ADR-074's author's own upload), not
+    another address of the challenged site.
 tags:
 - software-engineering
 date: '2026-12-13'
@@ -30,16 +41,28 @@ implementations: []
 summary: >-
   Robert Nystrom's book, free online and in print (2021): one small dynamically
   typed language, Lox, implemented twice, as a tree-walking interpreter in
-  Java and as a single-pass compiler to bytecode and a virtual machine in
-  C, with closures, classes and a garbage collector. Filed at the owner's
-  request; being read.
+  Java and as a single-pass compiler to bytecode with a stack virtual
+  machine in C, with closures, classes and a mark-sweep garbage collector.
+  Its running lesson is which work a pipeline settles ahead of time, what
+  each stage keeps and discards, and what guards make a shortcut safe. The
+  record reads it as the literal case behind its metaphor of compiling
+  (QUESTION-572) and behind its borrowing of garbage collection for
+  forgetting (CLAIM-1412).
 ---
+<!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1740 CLAIM-1832 THEORY-tmpnar6x — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
 
 # LIT-tmpa4ids: Crafting Interpreters
 
 Nystrom, R. (2021). *Crafting Interpreters*. Genever Benning. Online at
 craftinginterpreters.com.
 
+Read in full: NOTE-tmp4rk7n. The record's account of it: THEORY-tmpnar6x.
+
 ## Standing in the record
 
-Filed at the owner's request, 2026-12-13. Being read.
+Filed at the owner's request, 2026-12-13. A craft text, deliberately
+"lighter on theory than others", far from most of the record's argument.
+It is the literal original of two of the record's borrowings: "compiled"
+procedures and dispositions (QUESTION-572, CLAIM-1832, CLAIM-1740, DP-3)
+and garbage collection as a model of forgetting (CLAIM-1412,
+CLAIM-1389). It also gives a working instance of stored work (CLAIM-761).

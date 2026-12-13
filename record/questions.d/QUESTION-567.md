@@ -67,3 +67,14 @@ honouring the withdrawal. A partial answer would separate the cases where
 restricted access meets both demands from those where only deletion meets
 the withdrawal. [QUESTION-552](QUESTION-552.md)'s third part asks the economic version; an
 answer to this one has to be checked against it.
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n, §20.4.5) gives the
+data-structure answer to "what must removal leave behind": in an
+open-addressed table, deleting an entry outright breaks the probe chains
+that pass through it, so deletion leaves a tombstone with "some of the
+characteristics of a present entry, and some of the characteristics of an
+empty one", counted against capacity until the table is rebuilt. What a
+removal must leave is what others' lookups pass through. A parallel only;
+the question's conflict of authority has no counterpart in it.

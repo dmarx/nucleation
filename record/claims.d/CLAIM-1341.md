@@ -124,3 +124,18 @@ adds only that the allocation is a protocol among processes. Not
 superseded, because the contract reading links the heuristic to
 [CLAIM-1239](CLAIM-1239.md), which the earlier claim does not. The wording is the
 assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) has a literal
+compiled settlement that governs only while its assumption holds:
+copy-down inheritance copies a superclass's methods into the subclass at
+declaration and "works in Lox because Lox classes are closed"; monkey
+patching would leave the subclass with a stale table. The book shows two
+remedies the claim does not name: make the assumption a rule of the
+language so it cannot fail, or guard the shortcut with a runtime check
+that falls back to the general path ("Guard the optimized code with some
+conditional logic that validates that the pattern actually applies"). It
+also gives rules that outlived their conditions (C's precedence, languages
+built for single-pass memory), but explains their persistence by
+familiarity and compatibility, not by a settled conflict. A parallel.

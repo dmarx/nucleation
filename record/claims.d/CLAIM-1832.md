@@ -58,3 +58,15 @@ of intelligence that no longer consults the model. This claim answers the
 question filed in the pull request filing the synthesis on the governance of becoming, when a compiled procedure keeps earlier work
 without the intelligence that produced it. It rests on stored work
 ([CLAIM-761](CLAIM-761.md)) and learned authority ([CLAIM-443](CLAIM-443.md)).
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) gives the literal
+counterpart of "compiled guidance" that serves without its model: a chunk
+of bytecode runs without the syntax tree or the resolver that shaped it.
+The book also shows what an organization keeps so that it stays
+susceptible to evidence that compiled guidance has failed: a side table of
+line numbers kept only for runtime errors, and the author's advice that
+the consuming stage assert the producer's contract. A parallel, not
+evidence: software compiling keeps its source and recompiles, which the
+claim's dispositions do not.

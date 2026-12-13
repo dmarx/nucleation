@@ -115,3 +115,15 @@ forms against one another. A three-arm comparison (note, procedure, typed
 relation) on a task where the distinction decides what follows a
 retirement would test it. It belongs beside [CLAIM-667](CLAIM-667.md)'s governed schema
 change and [LEAD-085](../leads.d/LEAD-085.md).
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters (LIT-tmpa4ids, NOTE-tmp4rk7n) qualifies this claim
+from its Design Note "Considering Goto Harmful" (ch. 23). Structured
+control flow moved from argument into the grammar of most languages, and
+the author's complaint is the cost: the rule is now held without the
+understanding needed to revise it, so "we’re making language design and
+engineering decisions today based on fear". The claim says filing still
+needs the distinction understood; the book adds that revising the rule
+does too, and that the third form can erode the understanding. A
+qualification by analogy, not evidence.
