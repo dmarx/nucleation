@@ -104,6 +104,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
+<!-- inactive-ok-file: THEORY-tmpnar6x — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -347,3 +348,17 @@ from the reduction of search depth through reusable abstractions." The
 second split is a finer cut of this claim's "cheaper operations" than the
 claim makes. No change proposed. The note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) text.
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is a working
+instance, so [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md) `corroborates` this claim. jlox's resolver
+computes each local's scope distance once instead of re-resolving it on
+every evaluation; clox assigns slots at compile time ("One of the biggest
+hammers in the optimizer's toolbox is pulling work forward into the
+compiler"), copies inherited methods down at declaration, and fuses
+property access and call into one instruction. Each carries the costs the
+claim's guards name: the resolver and interpreter must be kept in step (a
+verifying cost the author paid in bugs), copy-down is valid only while
+classes stay closed (a revising cost), and superinstructions are limited by
+the opcode space.

@@ -89,3 +89,11 @@ still maintained, are the test; [LEAD-305](../leads.d/LEAD-305.md)'s event log w
 events and [LEAD-294](../leads.d/LEAD-294.md)'s replay the analysis, with recent entries
 right-censored. A's chart of such curves is labelled "Hypothetical curves
 illustrating the empirical question, not repository data".
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Chapter 26's Design Note of Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md),
+[NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) states the software original, the generational hypothesis
+that "most objects are very short-lived", as empirical, as this claim
+does, and describes promotion after "often just a single collection".
+Background: it says nothing about records.
