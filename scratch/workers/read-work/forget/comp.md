@@ -400,3 +400,276 @@ reaches no effect, not code that nothing uses."
 promote_when: "A compiler textbook or a second course's notes confirm the
 liveness/neededness distinction: that liveness keeps a self-feeding
 variable live and that effect-seeded neededness eliminates it."
+
+---
+
+## Work 2: Weiser, "Program Slicing" (LIT-tmpq1jm6)
+
+### Provenance
+
+- Read: the course copy above (se421-fall2018.github.io), the IEEE TSE
+  article, vol. SE-10, no. 4, July 1984, pp. 352-357, 6 pp.; an IEEE Xplore
+  download stamped for a university licence. Scanned PDF with a text
+  layer, extracted twice (layout and reading order). Read whole. The text
+  layer garbles the formulas for B_C and S_C^i (p. 354), Fig. 5 and parts
+  of Table I; what is quoted below extracted cleanly, and Table I figures
+  marked "scan" are read from a damaged layer.
+- Metadata confirmed from the copy: Mark Weiser, Department of Computer
+  Science, University of Maryland, College Park; manuscript received
+  August 27, 1982, revised June 28, 1983. The footnote on p. 352 says "A
+  previous version of this paper was presented at the 5th International
+  Conference on Software [Engineering]"; reference [21] gives it as "Proc.
+  Fifth Int. Conf Software Eng., San Diego, CA, Mar. 1981". The formal
+  definitions derive from Weiser's 1979 Michigan PhD thesis ([20]). The
+  1981 ICSE text was not read (copy behind a sign-in, above). The LIT's
+  `published: 1984-07-01` agrees with the issue date.
+
+### Summary
+
+A slice of a program on a criterion (a statement i and a set of variables
+V) is any executable program obtained by deleting zero or more statements
+which, on every input where the original halts, gives the same values of V
+at i (at the nearest surviving successor of i) as the original. The
+definition is behavioural: a slice preserves a projection of the
+state trajectory. Finding statement-minimal slices is undecidable (a
+reduction from halting), and minimal slices are not unique; dataflow
+analysis yields conservative slices, "guaranteed to have the slice
+properties but with possibly too many statements". The algorithm
+propagates "relevant variables" backward from the criterion, adds the
+statements that define them, then adds branches that control included
+statements (via INFL, the statements between a branch and its nearest
+inverse dominator), and iterates to a least fixed point. It extends across
+procedures by generating new criteria for callers and callees until none
+are new, and handles separately compiled code by worst-case assumptions.
+Applied to 19 student compilers (500-900 statements), slicing on every
+output statement found statements in no slice ("Useless") and heavy
+overlap between slices.
+
+### Contribution
+
+A criterion-relative, behaviour-preserving notion of what in a program can
+be deleted, with a proof that the least such deletion cannot be computed
+and a sound over-approximation that can.
+
+### Key results
+
+- **Slice defined by projection** (p. 352-353): the criterion's projection
+  "throws out of the state trajectory all ordered pairs except those
+  starting with i, and from the remaining pairs throws out everything
+  except values of variables in V". "A slice is now defined behaviorally
+  as any subset of a program which preserves a specified projection of its
+  behavior." Abstract: slicing "reduces that program to a minimal form
+  which still produces that behavior"; a slice "is an independent program
+  guaranteed to represent faithfully the original program within the
+  domain of the specified subset of behavior."
+- **Only halting runs are covered** (footnote 1, p. 353): "there is no way
+  to guarantee that a slice will fail to halt whenever the original
+  program fails to halt."
+- **The program is always a slice** (p. 353): "There is always at least
+  one slice for a given slicing criterion-the program itself."
+- **Minimality undecidable, and not unique** (Theorem, p. 353): "There does
+  not exist an algorithm to find statement-minimal slices for arbitrary
+  programs"; "A similar argument demonstrates that statement-minimal slices
+  are not unique."
+- **Conservative slices by dataflow** (p. 353): "Data flow analysis can be
+  used to construct conservative slices, guaranteed to have the slice
+  properties but with possibly too many statements."
+- **Two kinds of relevance** (p. 353-354): data (relevant variables,
+  propagated backward: if w is relevant after n and defined at n, "then w
+  is no longer relevant and all the variables used to define w's value are
+  relevant") and control: "any branch statement which can choose to execute
+  or not execute some statement in S_C should also be in the slice". S_C^0
+  "does not include indirect effects on the slicing criterion and therefore
+  is a sufficient but not necessary condition for including statements in
+  the slice."
+- **Least fixed point** (p. 354): R_C^i and S_C^i are "nondecreasing
+  subsets and are bounded above by the set of variables and set of program
+  statements, respectively. Therefore, each has a least fixed point".
+- **Slices combine by union** (p. 354): S(i,A) ∪ S(i,B) = S(i, A ∪ B), and
+  likewise for R. (Extracted cleanly as "5(IA) U (i,B> = 5(i,A U B)";
+  the operator is union.)
+- **Dataflow-smallest is not the smallest** (p. 354-355, Fig. 3): an
+  example where a statement is in S_C "but cannot affect the values of Z";
+  "only anomolous cases like Fig. 3" do this.
+- **Interprocedural closure** (p. 355): new criteria for callers and
+  callees; "The process stops when no new slicing criteria are seen";
+  "(UP ∪ DOWN)* will map any set of criteria into all those criteria
+  necessary".
+- **Remember or recompute** (p. 355): "Other improvements in speed at the
+  expense of accuracy and memory might make use of the value of R from
+  previous slices to avoid recomputing slices. This seems to have the
+  potential for eliminating quite a bit of slicing work, at the expense of
+  remembering the value of R for all slices."
+- **Unknown code forces worst-case retention** (p. 355-356): for external
+  procedures "worst case assumptions must be made": calls "must be assumed
+  to both reference and change any external variables", making slices "at
+  least as large as necessary".
+- **Empirical** (p. 356, Table I): per program, Useless (statements in no
+  slice) mean 9.16, median 6; Common (in all slices) mean 14.32, median 0;
+  Slices mean 37.26, median 32; Clusters mean 9.74, median 7; per cluster,
+  Contig mean 11.78 (the text: "The average of 11.8"); % Size and %
+  Overlap read from the scan as 44.6/40.1 and 52/51 (decimal points lost;
+  scan). "The useless statements were usually either subroutine stubs
+  which immediately returned or loops which computed statistics never
+  written out." "The low uniqueness of slices reflects the high degree of
+  interrelatedness of compilers, as does the pairwise overlap." Slices
+  differing by fewer than 30 statements were merged into clusters.
+  The whole run "took approximately 36 hours of CPU time on a VAX-11/780".
+- **Strengths and problems** (p. 357): slices "can be found automatically",
+  are "generally smaller", "execute independently", and each "reproduces
+  exactly a projection of the original program's behavior"; problems: "1)
+  they can be expensive to find, 2) a program may have no significant
+  slices, and 3) their total independence may cause additional complexity
+  in each slice that could be cleaned up if simple dependencies could be
+  represented."
+- **Neighbour idea** (p. 357): King's input-domain reduction "is close in
+  spirit to slicing, which uses projections from the output domain to
+  eliminate statements."
+
+### Assumptions
+
+Single-entry single-exit (hammock) flowgraphs; REF and DEF sets known per
+statement; only halting executions; variables, not heap or pointers;
+dataflow treats branches as uninterpreted.
+
+### Concepts
+
+Slicing criterion; projection of a state trajectory; slice;
+statement-minimal slice; relevant variables (R_C); directly and indirectly
+relevant statements; INFL (range of influence of a branch, via nearest
+inverse dominator); branch statement criterion; UP, DOWN, ENT criterion
+maps; useless statements; clusters; splicing.
+
+### Verdict on the LIT's registered summary
+
+"a slice keeps only the statements that can affect a chosen variable at a
+chosen point, computed from data and control dependence": right in
+substance, with three corrections. (1) The definition is behavioural
+(preserves a projection of the trajectory on halting inputs), and what is
+computed is a conservative superset of the statements that can affect the
+criterion; "keeps only" overstates the algorithm. (2) The minimal slice is
+uncomputable and not unique; that is a central result the summary omits.
+(3) The paper speaks of relevant variables and branch influence, not of
+"control dependence" by that name. Suggested summary: "Weiser (IEEE TSE
+1984; first at ICSE 1981): a slice on a criterion (a point and some
+variables) is any deletion of statements that preserves the values of
+those variables at that point on every halting run; minimal slices are
+uncomputable and not unique, so dataflow computes conservative ones, by
+propagating relevance back from the criterion and adding the branches
+that govern relevant statements. Slicing 19 compilers on every output
+found statements in no slice and heavy overlap between slices."
+
+### Bearing on the entries
+
+- **QUESTION-552**: **supplies** a criterion for "what to erase": relative
+  to a declared set of observations (criteria), an item may go when it is
+  in no slice; Table I's "Useless" (in no slice of any output) is exactly
+  the record's "entries no root reaches" measured on real programs, and
+  the paper's account of them ("stubs", "statistics never written out")
+  is the record's "idle" entries. It also **bounds** the question: the
+  least deletion is uncomputable, so any rule the record checks will be an
+  over-approximation of what it may keep.
+- **CLAIM-1389**: **supports** and **qualifies**. Support: slicing is a
+  backward propagation from uses to a least fixed point, and the
+  combining property S(i,A) ∪ S(i,B) = S(i, A ∪ B) is the distributivity
+  that lets per-criterion requirements be joined (the union of what each
+  use needs is what the joined use needs). Qualification: Weiser's
+  propagation is relevance-conditional (a statement's operands become
+  relevant only if what it defines is relevant), like neededness in the
+  supplement, and has a second channel, control: a branch is kept because
+  it governs whether a kept statement runs, though it defines nothing
+  used. CLAIM-1389's per-relation requirements carry only the first kind;
+  the record's analogue of control relevance (an entry kept because it
+  decides whether another is in force, such as a superseding decision or a
+  `defeated_if`) has no relation type listed in its table.
+- **CLAIM-1412**: **supports** and **qualifies**. Liveness relative to a
+  declared set: a slice is relative to a criterion, and what is useless is
+  relative to the chosen outputs; change the criteria and a different set
+  is useless. "A review candidate, not disposal": Weiser's slice is a
+  separate program; the original is kept, and slicing deletes nothing from
+  it. Its guarantee also covers only the projection and only halting runs,
+  which supports CLAIM-1412's point that tracing establishes only what the
+  declared relations see. Qualification: Weiser shows the dataflow answer
+  can keep what provably cannot affect the criterion (Fig. 3), so
+  reachability over-keeps even for referential liveness.
+- **CLAIM-1440**: **supports** the redundancy clause empirically for
+  programs: per program a median of 6 statements were in no output slice
+  and clusters overlapped about half; the useless were stubs and computed
+  but unreported statistics.
+- **CLAIM-1403**: **parallels**, directly: "remembering the value of R for
+  all slices" against recomputing slices is the retention-versus-
+  reconstruction trade, stated in the source with memory as its cost. It
+  is not priced.
+- **CLAIM-1365**: **parallels**. Slicing changes neither the original nor
+  its meaning; a slice is a view for a purpose (debugging, parallel
+  execution), which is availability by criterion separate from standing.
+- **TERM-186**: none, beyond the parallel above.
+- **CLAIM-1427**: **parallels** and **supports** by analogy. A slice is a
+  condensation (deleted statements) that is exact for one declared family
+  of observations (the criterion's projection) and nothing else: it may
+  halt where the original loops (footnote 1). CLAIM-1427's "safe for a
+  declared family of queries and of corrections" is the same shape:
+  safety is relative to the declared family. Weiser's merging of slices
+  "differing by less than 30 statements" is a lossy condensation without a
+  safety condition, an example of what CLAIM-1427 would flag. The paper's
+  third problem (independence duplicates shared parts that "simple
+  dependencies" would factor out) is the cost of condensing per query
+  rather than once.
+- **LEAD-315**: **supports**. `luria gc explain CODE` is a backward slice
+  from an entry's roots; "useless" per Table I is `luria gc candidates`;
+  the interprocedural closure (criteria generated until none are new) is
+  how a per-region trace would extend across regions (A29 §14); worst-case
+  assumptions for unknown code are the record's "unclassified relations
+  default to conservative retention" (CLAIM-1389). The 36 CPU hours for
+  19 small programs, and "they can be expensive to find", support the
+  LEAD's own cost caveat (CLAIM-1403's transition term).
+- **Crafting Interpreters (NOTE-tmp4rk7n)**: **parallels** "What a stage
+  discards": an AST "elides productions that aren't needed by later
+  phases"; slicing is the general form, discarding relative to a stated
+  consumer. **Background** to "Preserved meaning licenses rewriting"
+  (§2.1.5): Weiser's slice is a rewriting licensed by preserving one
+  projection of meaning, not all of it.
+
+### Contribution to a theory of productive forgetting
+
+- **Criterion**: relative to a declared set of observations (criteria),
+  drop what no observation's slice contains; keep conservatively when
+  dependence is unknown (worst-case external calls).
+- **Cost counted**: size of the kept program (statements), and the expense
+  of finding slices (CPU hours; remembering R versus recomputing).
+- **Guarantee**: for every halting input, the kept part produces exactly
+  the declared projection of the original's behaviour. Nothing about other
+  observations, nor about non-halting inputs.
+- **Failure guarded against**: dropping a statement that can change an
+  observed value, including through control (a branch that decides whether
+  a kept statement runs).
+- **Limit**: the least safe forgetting is uncomputable and not unique; any
+  checkable rule keeps more than it must.
+
+### Limitations
+
+- Empirical section is descriptive (19 student compilers, one language
+  family); no measure of how useful slices were to a person.
+- The over-approximation is said to fail only in "anomolous cases like Fig.
+  3", proved in the thesis [20], not here.
+- No treatment of pointers, aliasing or the heap; procedure handling uses
+  summary dataflow.
+- The guarantee excludes non-halting runs; a slice may terminate where the
+  program does not.
+- "Control dependence" in the later sense is approximated by INFL via
+  inverse dominators; the paper does not argue it is exact.
+
+### Candidate THEORY
+
+Sentence: "Weiser defines a slice as any deletion of statements from a
+program that preserves, on every halting input, the values of chosen
+variables at a chosen point; he shows the smallest slice is uncomputable
+and not unique, and computes conservative slices by propagating relevance
+backward from the criterion through data and through the branches that
+govern relevant statements, so what may be dropped is relative to a
+declared observation and is always over-kept."
+
+promote_when: "A reading of a later survey of program slicing confirms
+Weiser's definition of a slice by preserved projection, the
+undecidability and non-uniqueness of statement-minimal slices, and the
+dataflow method's conservative over-inclusion."
