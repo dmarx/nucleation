@@ -1,57 +1,73 @@
 ---
-# Don't copy this file by hand — run `luria new arg`. An ARG holds what the
-# record says about support between its entries: that these premises do, or
-# do not, establish this conclusion (ADR-061). File one when the record
-# argues a support relation, doubts one, concedes one fails, or needs one as
-# a second line. "X does not show Y" is the ARG from X to Y, Rejected, with
-# the failing critical question answered in the body. A claim's own
-# `rests_on` still needs no ARG (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the
-# INFERENCE holds, which is not whether its conclusion is true.
 status: Proposed
-
-title: 'a2'
-
+title: 'Pfenning and Platzer''s neededness, by analogy, shows that which entries are live is relative to roots, provided the roots are what has effects and a use counts only when its user is needed'
 version: 1
-
-# analogy | contrast | existence | formal-application | generalization |
-# abduction | cause-to-effect | reductio. The form's critical questions are
-# in luria.yaml; answer each in the body, or expect an objection.
 form: analogy
-
-# Premises: the record's own claims in `rests_on`, readings, cases and works
-# in `grounds`. At least one of the two.
-rests_on:
-- CLAIM-000
-# grounds:
-# - THEORY-000
-# The thesis or theses the inference arrives at: several when the same
-# premises bear on each in the same way, so the verdict is filed once.
+grounds:
+- THEORY-tmpvprs2
+- THEORY-tmps0cc6
 concludes:
-- CLAIM-000
-# The TERMs the inference is stated in, and the manuscripts it is argued in.
-# uses: [TERM-000]
-# works: [organization-of-will]
-
+- CLAIM-1412
 tags:
-- agency
+- software-engineering
+- databases
 date: '2026-12-13'
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml, primary first.
 line:
-- will-organization
-
+- records-of-inquiry
+- record-as-apparatus
+summary: >-
+  CLAIM-1412 contrasts counting references, which keeps a cluster of
+  obsolete entries alive by their citing one another, with tracing from
+  roots. Pfenning and Platzer (THEORY-tmpvprs2) show the compiler's
+  version: liveness keeps a variable that only feeds itself, and only
+  neededness, seeded from effects and passed through needed users, frees
+  it. The analogy supports the claim and narrows it: reachability from
+  roots over any relation still keeps whatever a root merely uses, so the
+  claim's tracing must be conditional. Weiser (THEORY-tmps0cc6) adds that
+  even then the result over-keeps. The wording is the assistant's (Claude,
+  in this session).
+status_note: 'Proposed: an analogy, and it narrows the claim it supports.'
 ---
 
-<!-- unresolved-ok-file: CLAIM-000, THEORY-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim concluded -->
 
-# ARG-tmpj40tn: a2
+# ARG-tmpj40tn: Pfenning and Platzer's neededness, by analogy, shows that which entries are live is relative to roots, provided the roots are what has effects and a use counts only when its user is needed
 
 ## The inference
 
-How the premises yield the conclusion.
+CLAIM-1412: "tracing from roots finds what present work reaches, where
+counting references keeps alive a cluster of obsolete entries that cite
+one another". In Pfenning and Platzer (LIT-tmpqzqcl, L5 §3), z ← z + 1
+in a loop keeps z live "even though the value of z does not influence the
+final value returned"; neededness, seeded where "an instruction they are
+involved in may have an effect" (L5 §4) and passed back only when the
+defined value is itself needed, finds the assignment dead.
 
 ## Critical questions
 
-Each question the form raises, and its answer. For an analogy: the respect
-in which the cases are alike, what transfers, and what does not.
+**In what respect are they alike, and is that the respect the conclusion
+needs?** In both, a use-closure seeded by every use keeps a self-supporting
+cluster, and a closure seeded only by designated sinks (effects; the
+record's roots) does not. That is the respect CLAIM-1412 needs.
+
+**What relevant difference is there?** Program effects are fixed by the
+instruction set; a record's roots are declared and contestable, and the
+claim's corrective, developmental and normative liveness have no
+counterpart in a program beyond the effect seed (a division kept because
+it may fault), which the analogy maps to corrective and normative
+reasons to keep.
+
+**What transfers, and what does not?** What transfers is the
+narrowing: plain tracing from roots over every relation is liveness, not
+neededness, and keeps whatever a root uses in passing; the record's
+tracing should pass through a relation only when the user is itself
+needed, as in CLAIM-1389's per-relation requirements. Weiser
+(THEORY-tmps0cc6, Fig. 3) shows that even conditional propagation keeps
+some statements that cannot affect the criterion, which supports the
+claim's "candidate for review and not for disposal". What does not
+transfer: any count of how much a record's tracing over-keeps.
+
+## Verdict
+
+Proposed: supports CLAIM-1412 against counting, and narrows its tracing
+to propagation through needed users.
