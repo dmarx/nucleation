@@ -54,7 +54,7 @@ summary: >-
   working hypotheses while an inquiry is open; forgetting is not a change in
   view; belief perseverance is the price.
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmprudn6: Change in View: Principles of Reasoning
 

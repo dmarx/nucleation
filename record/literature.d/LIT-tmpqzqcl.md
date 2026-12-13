@@ -40,7 +40,7 @@ summary: >-
   definitions. Read beside Kildall ([LIT-tmpr8yno](LIT-tmpr8yno.md)) for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md)
   ([NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md), [THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md)).
 ---
-<!-- inactive-ok-file: THEORY-tmpvprs2 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmpvprs2 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim whose reading relies on these notes -->
 

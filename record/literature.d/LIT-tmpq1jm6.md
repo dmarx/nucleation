@@ -42,7 +42,7 @@ summary: >-
   output found statements in no slice and heavy overlap between slices.
   Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) ([NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md), [THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md)).
 ---
-<!-- inactive-ok-file: THEORY-tmps0cc6 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmps0cc6 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmpq1jm6: Program Slicing
 

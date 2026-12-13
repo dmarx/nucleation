@@ -32,7 +32,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: ARG-tmpy5jte THEORY-tmpdwqgx — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpy5jte THEORY-tmpdwqgx — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this argument concludes -->
 
 # ARG-tmpu0zl4: Bacon, Cheng and Rajan's fix-point duality, by analogy, shows that counting references keeps self-citing clusters that tracing from roots frees

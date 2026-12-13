@@ -32,7 +32,7 @@ summary: >-
   record. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp0lsym THEORY-tmp9m3cy — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmp0lsym THEORY-tmp9m3cy — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1403 — Proposed; the claim this argument concludes, and one cited -->
 
 # ARG-tmpy5jte: The collectors' premise that garbage stays unreachable, failing in a record, shows by contrast that reachability yields review candidates, not disposals

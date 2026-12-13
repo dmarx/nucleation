@@ -37,7 +37,7 @@ summary: >-
   [LIT-3310](../literature.d/LIT-3310.md)). The wording is A's (ChatGPT, in the exchange of
   2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1365 CLAIM-1395 CLAIM-1068 CLAIM-1403 — Proposed or Deferred; filed from the same exchange on 2026-11-26, and a held claim cited -->
 
 # TERM-186: availability

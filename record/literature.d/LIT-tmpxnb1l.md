@@ -43,7 +43,7 @@ summary: >-
   than after massed use, as human retention does. Read in [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)
   for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmpxnb1l: Reflections of the Environment in Memory
 

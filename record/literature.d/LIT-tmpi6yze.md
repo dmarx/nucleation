@@ -49,7 +49,7 @@ summary: >-
   reinstated. Compared with Estes's stimulus-fluctuation model. Read in
   [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md) for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmpi6yze: A new theory of disuse and an old theory of stimulus fluctuation
 

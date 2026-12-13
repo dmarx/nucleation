@@ -40,7 +40,7 @@ summary: >-
   corroborates [CLAIM-1365](../claims.d/CLAIM-1365.md) and [CLAIM-1403](../claims.d/CLAIM-1403.md), and narrows the latter's price
   to a relational one ([ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md)).
 ---
-<!-- inactive-ok-file: ARG-tmpx66c2 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpx66c2 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading corroborates -->
 

@@ -46,7 +46,7 @@ summary: >-
   most the last placed edge black to white). Read in [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md) for
   [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmpy5jte THEORY-tmp9m3cy — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpy5jte THEORY-tmp9m3cy — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmpq9pph: On-the-fly garbage collection: an exercise in cooperation
 

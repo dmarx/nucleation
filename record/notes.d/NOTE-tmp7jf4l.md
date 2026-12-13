@@ -26,7 +26,7 @@ summary: >-
   value stays correct. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) on the forgetting line
   ([QUESTION-552](../questions.d/QUESTION-552.md)).
 ---
-<!-- inactive-ok-file: ARG-tmpx66c2 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpx66c2 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 CLAIM-1395 TERM-186 ARG-262 CLAIM-1389 CLAIM-1412 — Proposed; the forgetting line's entries this reading bears on -->
 

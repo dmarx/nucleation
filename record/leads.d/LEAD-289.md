@@ -48,7 +48,7 @@ summary: >-
   the checks and the corrected design are the assistant's (Claude, in this
   session), and adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-tmpy5jte — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpy5jte — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LEAD-289: Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive
 

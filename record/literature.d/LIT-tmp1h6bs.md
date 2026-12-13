@@ -40,7 +40,7 @@ summary: >-
   to its key. Assumes the tables' keys cannot be enumerated. Read for
   [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmpvs75s THEORY-tmpex58u — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpvs75s THEORY-tmpex58u — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim the reading bears on -->
 
 # LIT-tmp1h6bs: Ephemerons: a new finalization mechanism

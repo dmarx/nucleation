@@ -44,7 +44,7 @@ summary: >-
   [CLAIM-1361](../claims.d/CLAIM-1361.md)'s borrowing, and its entry tables qualify [CLAIM-1412](../claims.d/CLAIM-1412.md)
   ([ARG-tmpr4cl2](../arguments.d/ARG-tmpr4cl2.md)).
 ---
-<!-- inactive-ok-file: ARG-tmpr4cl2 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpr4cl2 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1412 — Proposed; the claims the reading bears on -->
 
 # THEORY-tmp89gzb: A collector that condemns small regions less often as they age, routing the rare pointers from older to younger objects through entry tables, makes short-lived storage cheap without changing which objects are kept

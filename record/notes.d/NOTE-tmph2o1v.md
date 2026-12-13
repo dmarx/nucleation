@@ -31,7 +31,7 @@ summary: >-
   reclamation falls from 13 to 1.5 percent of CPU time with pauses under a
   third of a second. Names premature tenuring. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1412 CLAIM-1368 CLAIM-1395 ARG-tmpnjs8j — Proposed or Rejected; the forgetting line's entries this reading bears on -->
 
 # NOTE-tmph2o1v: Ungar — Generation Scavenging: A non-disruptive high performance storage reclamation algorithm

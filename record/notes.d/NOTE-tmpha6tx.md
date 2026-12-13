@@ -30,7 +30,7 @@ summary: >-
   and a plausible finer-grained design was wrong. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md),
   on pruning a record while filing continues.
 ---
-<!-- inactive-ok-file: ARG-tmpy5jte CLAIM-1448 THEORY-tmp9m3cy — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpy5jte CLAIM-1448 THEORY-tmp9m3cy — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 CLAIM-1389 — Proposed; the forgetting line's claims this reading bears on -->
 
 # NOTE-tmpha6tx: Dijkstra, Lamport, Martin, Scholten and Steffens — On-the-fly garbage collection: an exercise in cooperation

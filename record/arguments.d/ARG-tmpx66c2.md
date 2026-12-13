@@ -25,7 +25,7 @@ summary: >-
   assistant's (Claude, in this session).
 status_note: 'Proposed: an analogy across a capacity-limited allocator and a record''s attention; it narrows the claim it supports.'
 ---
-<!-- inactive-ok-file: THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1403 ARG-262 — Proposed; the claim concluded and the argument that narrows it the same way -->
 

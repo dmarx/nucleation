@@ -40,7 +40,7 @@ summary: >-
   least, counting recomputation and removed copies, then rebuilds the graph
   and repeats. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) ([NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md)).
 ---
-<!-- inactive-ok-file: THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading bears on most -->
 

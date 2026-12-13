@@ -29,7 +29,7 @@ summary: >-
   argued to be adaptive: out-of-date items stop interfering yet stay
   quickly relearnable and come back when their cues are reinstated.
 ---
-<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1365 CLAIM-1368 CLAIM-1403 TERM-186 ARG-262 — Proposed; the claims and term the reading bears on, and the argument on one of them -->
 
 # NOTE-tmpx4xos: Bjork & Bjork — A new theory of disuse and an old theory of stimulus fluctuation

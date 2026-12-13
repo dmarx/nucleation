@@ -40,7 +40,7 @@ summary: >-
   region needs only younger memory scanned. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) as a
   stand-in for [LIT-tmpdo3sd](LIT-tmpdo3sd.md).
 ---
-<!-- inactive-ok-file: THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmp5cmir: A Real Time Garbage Collector Based on the Lifetimes of Objects (MIT A.I. Memo 569A)
 

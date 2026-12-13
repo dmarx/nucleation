@@ -46,7 +46,7 @@ summary: >-
   collection and weak pointers are out of scope. Read in [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md) for
   [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmpnjs8j ARG-tmpy5jte THEORY-tmp0lsym — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpnjs8j ARG-tmpy5jte THEORY-tmp0lsym — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1395 — Proposed; the claim the reading qualifies -->
 
 # LIT-tmpel7o9: Uniprocessor garbage collection techniques

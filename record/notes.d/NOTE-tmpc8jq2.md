@@ -26,7 +26,7 @@ summary: >-
   references at that subset's boundary. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md), against
   [CLAIM-1412](../claims.d/CLAIM-1412.md)'s contrast of tracing and counting.
 ---
-<!-- inactive-ok-file: ARG-tmpnjs8j ARG-tmpu0zl4 THEORY-tmpdwqgx — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpnjs8j ARG-tmpu0zl4 THEORY-tmpdwqgx — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1395 CLAIM-1403 TERM-186 — Proposed; the forgetting line's claims and term this reading bears on -->
 
 # NOTE-tmpc8jq2: Bacon, Cheng and Rajan — A unified theory of garbage collection

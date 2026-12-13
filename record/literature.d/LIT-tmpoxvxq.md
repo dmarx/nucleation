@@ -42,7 +42,7 @@ summary: >-
   1.5 percent of CPU time, with pauses under a third of a second. It names
   premature tenuring as the policy's failure. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmptwqrc THEORY-tmp2muzl — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmptwqrc THEORY-tmp2muzl — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 — Proposed; the claim the reading qualifies -->
 
 # LIT-tmpoxvxq: Generation Scavenging: A non-disruptive high performance storage reclamation algorithm

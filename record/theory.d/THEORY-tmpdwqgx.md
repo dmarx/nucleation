@@ -44,7 +44,7 @@ summary: >-
   forgetting line's contrast of tracing and counting ([CLAIM-1412](../claims.d/CLAIM-1412.md),
   [ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)) and its tiers and regional passes ([TERM-186](../terms.d/TERM-186.md), [LEAD-315](../leads.d/LEAD-315.md)).
 ---
-<!-- inactive-ok-file: ARG-tmpu0zl4 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpu0zl4 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 TERM-186 — Proposed; the claim and term the reading qualifies -->
 
 # THEORY-tmpdwqgx: Tracing and reference counting solve one fix-point equation from opposite ends, and every collector of a subset counts at its boundary

@@ -34,7 +34,7 @@ summary: >-
   through entry tables. The age policy changes only when the unreachable is
   found, never which objects are kept. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmpr4cl2 ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpr4cl2 ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1389 CLAIM-1412 CLAIM-1368 CLAIM-1395 CLAIM-1448 TERM-186 THEORY-tmpdwqgx ARG-tmpy5jte ARG-tmpnjs8j — Proposed; the forgetting line's entries this reading bears on, and a sibling reading -->
 
 # NOTE-tmp388wa: Lieberman and Hewitt — A Real Time Garbage Collector Based on the Lifetimes of Objects (A.I. Memo 569A)

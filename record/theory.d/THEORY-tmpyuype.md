@@ -42,7 +42,7 @@ summary: >-
   [CLAIM-1389](../claims.d/CLAIM-1389.md) proposes, exact only under distributivity ([ARG-tmpxrbrr](../arguments.d/ARG-tmpxrbrr.md)),
   and liveness as what licenses discarding a value.
 ---
-<!-- inactive-ok-file: ARG-tmpxrbrr — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpxrbrr — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim this reading corroborates and qualifies -->
 

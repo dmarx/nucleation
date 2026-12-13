@@ -40,7 +40,7 @@ summary: >-
   though two later papers by its authors cite it for this "beneficial
   forgetting" hypothesis ([LIT-tmp0ozha](LIT-tmp0ozha.md), [LIT-tmpft3pf](LIT-tmpft3pf.md)).
 ---
-<!-- inactive-ok-file: THEORY-tmpn2aqp THEORY-tmpppus8 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmpn2aqp THEORY-tmpppus8 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LIT-tmpprimi: The Persistence and Transience of Memory
 

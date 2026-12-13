@@ -34,7 +34,7 @@ summary: >-
   and a fixed family of communicative decisions. This asks it of an inquiry whose
   decisions are revisions.
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmps0cc6 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmps0cc6 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # QUESTION-105: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else?
 

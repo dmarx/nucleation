@@ -31,7 +31,7 @@ summary: >-
   another route. The definition assumes the tables' keys cannot be
   enumerated. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: ARG-tmpvs75s — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpvs75s — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 CLAIM-1412 CLAIM-1361 CLAIM-1368 THEORY-1778 ARG-tmpxrbrr — Proposed; the forgetting line's entries this reading bears on -->
 
 # NOTE-tmpech7c: Hayes — Ephemerons: a new finalization mechanism

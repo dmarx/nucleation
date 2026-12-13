@@ -44,7 +44,7 @@ summary: >-
   it as a proposal whose lifetime premise awaits measurement. Registered
   for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
-<!-- inactive-ok-file: THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 — Proposed; the claim this work was registered to read against -->
 
 # LIT-tmpdo3sd: A real-time garbage collector based on the lifetimes of objects

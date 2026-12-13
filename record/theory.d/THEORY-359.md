@@ -46,7 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-095
 ---
-<!-- inactive-ok-file: ARG-tmp0n928 — Proposed; an argument of the forgetting lead (LEAD-tmp7hpp8), cited with its standing -->
+<!-- inactive-ok-file: ARG-tmp0n928 — Proposed; an argument of the forgetting lead, cited with its standing -->
 
 # THEORY-359: Resource-rational analysis rederives heuristics
 

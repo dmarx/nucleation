@@ -43,7 +43,7 @@ summary: >-
   where the cache analogy breaks. The wording is A's (ChatGPT, in the
   exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-tmp0n928 THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmp0n928 THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1223 CLAIM-1369 — Proposed or Deferred; held claims and a work cited -->
 
 # CLAIM-1368: Retention by observed use confirms itself

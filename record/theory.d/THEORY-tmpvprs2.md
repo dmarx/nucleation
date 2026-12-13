@@ -36,7 +36,7 @@ summary: >-
   corroborates [CLAIM-1412](../claims.d/CLAIM-1412.md)'s contrast between counting and tracing from
   roots, and sharpens it ([ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md)).
 ---
-<!-- inactive-ok-file: ARG-tmpj40tn THEORY-tmpyuype — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmpj40tn THEORY-tmpyuype — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
 

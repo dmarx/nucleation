@@ -46,7 +46,7 @@ summary: >-
   [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); its limit for a record whose retrieval shapes its own
   demand is [ARG-tmp0n928](../arguments.d/ARG-tmp0n928.md).
 ---
-<!-- inactive-ok-file: ARG-tmp0n928 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
+<!-- inactive-ok-file: ARG-tmp0n928 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1368 — Proposed; the claim the argument filed with this reading concludes -->
 
 # THEORY-tmpf2eat: Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing
