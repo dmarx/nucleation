@@ -120,3 +120,13 @@ its demand came from a task through a fixed maze, not from its own
 retrieval, and the benefit depended on a representation that let kept
 neighbours stand in for forgotten states. The note is the assistant's
 (Claude, in this session).
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
+
+Bounds, by contrast. In the collectors (NOTE-tmp388wa, NOTE-tmph2o1v) age
+and tenuring decide only how often an object is examined, never whether it
+is kept, so no allocation of attention can confirm itself: a lifetime
+choice "will have no effect upon the semantics of the program" (Lieberman
+and Hewitt §10, p. 19). This claim's loop needs the step the record adds,
+a policy that decides what stays in view. The note is the assistant's
+(Claude, in this session).

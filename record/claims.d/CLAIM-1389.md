@@ -163,3 +163,21 @@ relation. Rules saturated "in an arbitrary order" reach one result (L4
 itself needed (L5 §4, rule N3): "y and z are needed if x is needed in the
 remaining computation". A `rests_on` from an entry nothing needs would
 then impose nothing, which the per-relation defaults here do not say.
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Hayes (1997), read
+
+Hayes (NOTE-tmpech7c, THEORY-tmpex58u) is the source of the ephemeron this
+claim starts from. Supports and extends: an ephemeron's value is traced
+only once its key is reached by another route, and the trace repeats until
+no queued key is newly reached (p. 180), a fixed-point propagation of a
+requirement with two sources joined by "and". That is monotone, so the
+claim's least fixed point survives relations whose requirement depends on
+a second entry (ARG-tmpvs75s; the step is the assistant's). Bounds: Hayes's
+criterion "presupposes" that "there is no way to ask the table for the
+keys" (p. 179); a record can always be searched, so a weak or keyed relation
+in it is a declared policy, not a finding that the target cannot be
+reached. Lieberman and Hewitt (NOTE-tmp388wa, §6, p. 13), a parallel: a
+weak pointer "does not protect the object pointed to", must "be set to
+null" when it goes, and so has "to be controlled"; their first use of one
+is an index of all objects of a kind, which is what the record's generated
+views are. The note is the assistant's (Claude, in this session).

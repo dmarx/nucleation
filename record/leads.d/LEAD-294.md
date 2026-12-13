@@ -114,3 +114,16 @@ months old, so a nursery period longer than a few weeks cannot be seen.
 
 Once [LEAD-305](LEAD-305.md) and [LEAD-289](LEAD-289.md) exist: a day for the replay and the
 survival curves.
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
+
+Supports the design. Lieberman and Hewitt's §9 (NOTE-tmp388wa, p. 18) is
+the software case's own measurement programme: creation rate, "Average
+lifetime of objects", the "Proportion of forward vs. backward pointers".
+Two measures this replay could add. Ungar's ratio of tenured to reclaimed
+storage (NOTE-tmph2o1v, Table 6: 9.1 to 3900 kb), and his tenuring problem,
+"a promoted object soon becomes unreachable" (§8.4), as a failure mode:
+claims promoted, or surviving several reviews, that are retired soon after.
+And Ungar counts age in collections survived, not days; counting reviews
+survived may be the closer analogue for the age policy. The note is the
+assistant's (Claude, in this session).

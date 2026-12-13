@@ -184,3 +184,20 @@ runs. But the dataflow slice can keep a statement that "can have no
 effect" on the criterion (Fig. 3, pp. 354-355): reachability over-keeps
 even for referential liveness, which supports "a candidate for review and
 not for disposal".
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
+
+Lieberman and Hewitt (NOTE-tmp388wa) qualify the contrast with counting:
+their entry tables "are analogous to reference counts" and "would inherit
+the same inability to deal with circular structures", cured only by
+condemning a region with all younger ones "from time to time" (§5, p. 12).
+A record reviewed tier by tier, taking references from other tiers as
+roots, keeps a self-citing cluster that spans tiers until a whole review
+(ARG-tmpr4cl2). Ungar (NOTE-tmph2o1v, §6.1), a parallel: counting "cannot
+reclaim cycles of unreachable objects". Hayes (NOTE-tmpech7c) supports
+"review candidate, not disposal": the collector reports objects as "almost
+collectable" and the application acts. He also makes liveness relative to
+operations as well as roots: a pair should go when "no series of "get
+value" operations starting with an object reachable without the tables
+could reach the key" (p. 179). The note is the assistant's (Claude, in
+this session).

@@ -155,3 +155,12 @@ cost of considering an item to the gain of retrieving it (p. 400), and
 resources allocated "according to their need probability" (p. 400): closer
 to a ranking than to discrete tiers. The note is the assistant's (Claude,
 in this session).
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Hayes (1997), read
+
+Parallels. Lieberman and Hewitt (NOTE-tmp388wa, §10, p. 20) describe
+"storage hierarchies which make older data progressively harder to access,
+but never impossible", a source statement of availability without erasure.
+Hayes (NOTE-tmpech7c, p. 180) tombstones the pointers to what a collector
+releases, as this term's tombstones do. The note is the assistant's
+(Claude, in this session).

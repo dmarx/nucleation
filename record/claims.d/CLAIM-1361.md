@@ -107,3 +107,24 @@ instructions", and "Of the ones that do survive to be copied once, however,
 a large fraction survive through many collections." Both are cited from
 other studies of programs, and stated as empirical, as this claim is.
 Background: it says nothing about records.
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
+
+The originals of this claim's analogy (NOTE-tmp388wa, NOTE-tmph2o1v).
+Supports the claim's caution: Lieberman and Hewitt held the premise as this
+claim does, as "the plausible assumption that the proportion of garbage is
+higher in younger generations" (§8, p. 17), whose test "must await actual
+implementation and measurement" (§9, p. 18); their "thinking material"
+for "hypothetical worlds, which may eventually be thrown away" (§1, p. 3)
+is close to A's exploratory distinctions. Ungar's "Measurements of object
+lifetimes proved that young objects die young" (§8) gives no data.
+Qualifies the transfer: the collectors' saving comes from a scavenge whose
+"time cost is proportional to the number of live new objects" (Ungar
+§8.1), and from a schedule that changes only when the unreachable is found.
+A review of young entries reads every one, and changes what is in view.
+ARG-tmptwqrc, Rejected, files the judgement: the analogy carries the
+hypothesis, not the saving. Ungar's tenuring problem, "a promoted object
+soon becomes unreachable and wastes old space" (§8.4), is the matching
+risk for promotion "by corroboration, downstream use": an entry promoted
+after a few reviews and retired soon after. The note is the assistant's
+(Claude, in this session).

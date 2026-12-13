@@ -120,3 +120,15 @@ slices are not unique" (p. 353): two minimal ways of meeting one
 observation and no least, the shape of this claim. Dataflow slicing
 resolves it by this claim's first horn, keeping every definition that may
 reach.
+
+## Note of 2026-12-13: Hayes (1997), read
+
+Supports, by contrast; an analogy, so no edge. The one conditional
+reference in the collector readings, Hayes's ephemeron (NOTE-tmpech7c), is
+conjunctive: the value is kept if the ephemeron and its key are, which is
+monotone and has a least solution. Collectors never meet alternative
+support: a live object keeps every object it refers to, the over-retaining
+"keep both" this claim names. The literature read for LEAD-tmp7hpp8 gives
+no precedent for a disjunctive retention requirement, which agrees with
+this claim's turn to requirements on sets of entries. The note is the
+assistant's (Claude, in this session).

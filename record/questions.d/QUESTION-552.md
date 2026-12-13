@@ -28,6 +28,7 @@ summary: >-
   express ([CLAIM-1448](../claims.d/CLAIM-1448.md)). Filed in the owner's voice.
 ---
 <!-- inactive-ok-file: CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1368 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
+<!-- inactive-ok-file: ARG-tmpy5jte — Proposed; cited in the note of 2026-12-13 on the collector readings -->
 
 # QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses?
 
@@ -226,3 +227,36 @@ when what it keeps can stand in for what it drops, and worse under random
 overwriting (LIT-tmpft3pf, NOTE-tmpgsg2o, THEORY-tmpn2aqp). Both THEORYs
 `bears_on` this question. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
+
+Read for LEAD-tmp7hpp8: Lieberman and Hewitt's memo (LIT-tmp5cmir,
+NOTE-tmp388wa, THEORY-tmp89gzb, standing in for the CACM 1983 paper
+LIT-tmpdo3sd), Ungar (LIT-tmpoxvxq, NOTE-tmph2o1v, THEORY-tmp2muzl) and
+Hayes (LIT-tmp1h6bs, NOTE-tmpech7c, THEORY-tmpex58u). Each THEORY `bears_on`
+this question.
+
+Across the three, a finding for the first and fourth items, offered to the
+owner by the lead and not filed as a claim. In each collector the policy
+(how often a region is examined, by age; when an object is tenured; when an
+association counts) decides only when, and at what cost, the unreachable
+is found. What may go is fixed by reachability, and the policy changes
+nothing else: a lifetime choice "will have no effect upon the semantics of
+the program, it will only affect the efficiency of garbage collection"
+(Lieberman and Hewitt §10, p. 19). The record's borrowings take the policy
+without the criterion: a record has no counterpart of reachability that
+settles what can never be used again (ARG-tmpy5jte), and Hayes's criterion
+holds only where "there is no way to ask the table for the keys" (p. 179),
+while a record can always be searched. So in a record the policy becomes
+the retention decision itself, which is where CLAIM-1368's loop enters.
+
+Two further points. The collectors' saving is in proportion to what is
+kept, not to what goes: "Copying survivors is much cheaper than scanning
+corpses" (Ungar §9); a review of a record's young entries reads them all
+(ARG-tmptwqrc). And each source names its failure: old garbage lingering
+(Lieberman and Hewitt), premature tenuring (Ungar), retention through
+bookkeeping references and unordered finalization (Hayes). On the fourth
+item, Hayes's collector reports objects as "almost collectable" and leaves
+the action to the application, which knows its invariants: notification
+before disposal by the party that holds the reasons. The note is the
+assistant's (Claude, in this session).
