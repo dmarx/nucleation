@@ -46,6 +46,7 @@ summary: >-
   dependency, or a protected root changes. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ARG-tmpnjs8j — Rejected; the argument on this claim's mechanism, cited in the note of 2026-12-13 on Lieberman and Hewitt and Ungar -->
 
 # CLAIM-1395: Cooling must leave dependencies visible
 
@@ -91,3 +92,58 @@ only the views would miss a dependency the views leave out. So the claim
 needs luria to provide the retrieval surfaces, a search that honours tiers
 and a dependency check that ignores them, "not merely conventions about how
 agents ought to search".
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) confirm the mechanism
+and show what it is: "The remembered set is in fact a set representation of
+non-zero reference counts" (§4.3.1), and "any algorithm that collects some
+subset of objects independently is fundamentally making use of reference
+counting" (§6.1). A cross-tier index is a reference count at the tier
+boundary, with counting's per-change cost and its blindness to cycles that
+cross the boundary. They also note the direction: "Since we do not keep
+track of pointers from the nursery into the mature space, the mature space
+can not be collected independently." Qualifies; see [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md).
+
+## Note of 2026-12-13: Wilson (1992), read
+
+Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §4.2, p. 29) gives the direction
+collectors remember and why: "all references from old to new memory must be
+located at scavenge time", and tracking new-to-old "is more costly, however,
+because there are typically many more pointers from new to old than from
+old to new". This claim's case, "a cold claim is cited as a premise in a new
+hot claim", is new-to-old, the direction collectors leave unrecorded, and
+its purpose, review of hot dependants when a cold entry's grounds change,
+is not the remembered set's. The barrier carries over; A29 §4's "small
+addition to the relation index" does not. [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md), Rejected, holds
+the judgement; the claim's statement is not thereby defeated, and its
+`defeated_if` (an index no cheaper than a rescan) is still open.
+
+## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
+
+A parallel. In Dijkstra et al. ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)) the mutator
+must shade the target of each edge it redirects, and a counterexample shows
+"the goal 'no extra overhead for the mutator' is unattainable" (§4, p. 970)
+when collection overlaps mutation: the barrier this claim proposes on every
+new relation is of the same kind, and some such check is unavoidable if
+review runs while filing continues.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. A spilled value must
+still be stored "at each definition point" and reloaded "at each use"
+(§5, p. 100): a demoted item stays wired to everything that uses it.
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
+
+Bears against the mechanism's cost, with [ARG-tmpnjs8j](../arguments.d/ARG-tmpnjs8j.md). Lieberman and
+Hewitt's entry tables ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), §4, pp. 9-10), the first remembered
+set, hold only pointers from older to younger objects, because creation
+makes backward pointers and "We expect these pointers to be relatively
+rare". Ungar's remembered set ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md), Table 6) held 320 objects and
+cost 0.1 percent of CPU time for the same reason. A new hot entry citing an
+old cold one is a backward pointer, the common direction, so neither
+figure carries over to an index of such references. Lieberman and Hewitt's
+§9 asks for the "Proportion of forward vs. backward pointers"; its record
+analogue, the share of relations from older entries to newer ones, would
+size the index. The note is the assistant's (Claude, in this session).

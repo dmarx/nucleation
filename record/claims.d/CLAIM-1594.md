@@ -55,6 +55,7 @@ summary: >-
   A18 of the exchange "Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1403 — Proposed or Open; the neighbours on retrieval cost, correction-safe condensation and tiers -->
 
 # CLAIM-1594: Retrieval frequency prices one of four grounds for keeping an entry
@@ -99,3 +100,46 @@ the entry was reached, scores them near zero.
 - That A checked the neighbours. A itself says the connection "should be
   checked against the existing work on availability, correction-safe
   retention and retention tiers before filing anything new".
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), qualifies the split for one mind. His criterion is
+interest, near the first ground, with a standing exception: "One always has a
+reason to be interested in avoiding inconsistency" (p. 56). Implicit belief,
+what is "easily inferable from one's explicit beliefs" (p. 13), is the
+feasibility ground read the other way: what is cheap to rebuild need not be
+stored. Corrective readiness he denies for fully accepted beliefs, keeping no
+justifications and accepting that beliefs persist after their evidence is
+discredited (ch. 4), and keeps for an open inquiry (p. 50). Historical
+accountability he denies for the jurors, for whom after the verdict "it is no
+longer necessary to remember the reasons" (p. 50), though a court keeps that
+record for others. An analogy; no edge. The note is the assistant's (Claude,
+in this session).
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Chaitin's spill cost,
+uses "weighted by its estimated execution frequency" (§5, p. 100),
+prices the first ground, recurring economy; recomputation, where
+possible, is the reconstruction the other grounds are priced against.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel to the first ground ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation.
+Need probability is recurring economy estimated from use, and the paper
+shows recency and spacing carry information about it beyond frequency
+(pp. 402-405). Its stopping rule, "stop when C > pG" (p. 400), takes the
+gain G as the same for every item, so the other three grounds, rare needs
+whose loss is large, cannot appear in it. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to corrective readiness ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no
+relation. When a new procedure is dropped and the old one becomes relevant
+again, "the recovery of access to the old procedure, with disuse of the new
+procedure, would be adaptive" (p. 50); the theory keeps everything in
+storage and so serves rare returns without pricing them. The note is the
+assistant's (Claude, in this session).

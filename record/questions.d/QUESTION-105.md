@@ -34,6 +34,7 @@ summary: >-
   and a fixed family of communicative decisions. This asks it of an inquiry whose
   decisions are revisions.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmps0cc6 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # QUESTION-105: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else?
 
@@ -109,3 +110,31 @@ A27 §6 states this question's criterion for condensing a record R to R′: Loss
 A9 §15 adapts this question's decision-relative framing to service between agents. With H a service-relevant history, S the current state, M the retained justificatory representation, Q_B the decisions B may need to make and r_B B's resources, the value to B of keeping M for decision q is Δ_B(M,q) = R_B^{r_B}(S,q) − R_B^{r_B}(S,M,q), "the best attainable expected decision loss for B under the specified resource constraint". So "The value of preserving a representation is not an intrinsic property of its content. It depends on the recipient, their decision family, and their resources." It then splits the cost of M: K(M) = K_A^produce + K_org^maintain + K_B^retrieve + K_C^residual, borne by the original agent, the organization, the recipient and the beneficiary. "A minimal-cost representation need not allocate those costs justly. Two documentary arrangements might have identical aggregate costs while one systematically transfers burdens from more powerful agents to less powerful agents."
 
 What it adds and leaves open. The question's retained state is indexed to a family of revisions. A indexes it to a recipient as well, through r_B, which is the resource-bounded legibility of [TERM-064](../terms.d/TERM-064.md). The cost split adds who pays, which the quotient construction does not see. Both are schematic: the terms are not commensurated (A says "appropriately commensurated costs" and does not say how), and no result is derived. A's limit is the point: such a model "cannot independently establish that a particular distribution is morally justified. The moral premise remains indispensable." The question stays Open. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), qualifies the question for a bounded agent by giving two
+regimes. While an inquiry is open, "one needs to keep a record of reasons for
+various conclusions, possible counters to these reasons, counters to those
+counters, and so on" (p. 50): near enough the question's provenance,
+dependencies and defeated alternatives. Once it is closed, the agent keeps
+its conclusions and not their justifications (pp. 41-42), and revises by
+positive undermining, "One should stop believing P whenever one positively
+believes one's reasons for believing P are no good" (p. 39). Harman does not
+claim the closed state supports the same revisions; Karen's case (pp. 33-35)
+shows it does not. He changes which revisions are owed instead, on the
+ground that the record costs memory. No minimality result, and the setting is
+one mind, not a record. [THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md) carries `bears_on` here. The note is
+the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Bears on it, by analogy ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md), [THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md)).
+Weiser's slice is the least program kept for a declared family of
+observations, and for programs that least is uncomputable and not unique
+(p. 353). If a record's revisions are as expressive as programs, the
+least retained state for a family of revisions may likewise have no
+computable or unique form; the record's revisions may be a narrower class
+where it does.

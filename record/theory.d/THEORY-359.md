@@ -46,6 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-095
 ---
+<!-- inactive-ok-file: ARG-tmp0n928 — Proposed; an argument of the forgetting lead, cited with its standing -->
 
 # THEORY-359: Resource-rational analysis rederives heuristics
 
@@ -135,3 +136,17 @@ The cost of that search is not in Eq. 3 or 4.
   that belief to be wrong.
 - [THEORY-331](THEORY-331.md): the scaling-law papers price two of the terms this
   objective lacks, expected reuse and per-use cost, in a different domain.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+Background ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)). This reading cites Anderson and
+Milson's memory as having "a resource-rational stopping rule that trades
+off the cost of continued memory search against its expected benefits"
+([NOTE-873](../notes.d/NOTE-873.md)). Anderson and Schooler state the rule from the source: "one
+should stop when C > pG" (p. 400), with need probability p estimated from
+the frequency, recency and spacing of past use. So the citation holds. One
+condition the resource-rational reading does not mention: the analysis
+assumes demands set by an environment the memory does not produce, which
+[ARG-tmp0n928](../arguments.d/ARG-tmp0n928.md) argues bounds its use for a store whose retrieval shapes its
+later demand. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md). The note is the assistant's (Claude,
+in this session).

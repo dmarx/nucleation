@@ -32,6 +32,7 @@ summary: >-
   the request. This asks whether those are one trade, and which literature has formalized
   it.
 ---
+<!-- inactive-ok-file: THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: THEORY-2007 THEORY-2023 THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-1639 THEORY-1643 THEORY-1645 THEORY-1644 THEORY-1641 THEORY-1640 — Proposed; the readings of 2026-11-12, cited in its note -->
 <!-- inactive-ok-file: CASE-235 CASE-234 CLAIM-647 — Proposed; filed on 2026-11-12 from "Identify Synthesis Opportunities", cited in its note -->
@@ -294,3 +295,18 @@ it is done, with the budget for each demand. The bugs pay by moving work out
 of the busy approach as much as by reuse. Erosion of the alternative weighs
 as the chance of falling back on it, plus the share of it that checking
 repeats ([CLAIM-892](../claims.d/CLAIM-892.md), Proposed). No status change.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+The empirical companion of the Anderson and Milson need probability this
+question names as "the formal 'expected reuse' for internal memory"
+([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md), [THEORY-tmpf2eat](../theory.d/THEORY-tmpf2eat.md), which `bears_on` this
+question; Anderson and Milson registered as [LIT-tmpoeeg7](../literature.d/LIT-tmpoeeg7.md), not read). In
+three environmental streams the odds an item is needed next are a power
+function of its past frequency and of the time since its last use, and
+fall more slowly after spaced than after massed use (pp. 402-405), so
+recency and spacing, not only recurrence, are evidence of reuse. The
+stopping rule, "stop when C > pG" (p. 400), prices keeping a result at hand
+by the cost of considering it against the expected gain of retrieving it.
+Internal memory only; nothing on the world as a store. The note is the
+assistant's (Claude, in this session).

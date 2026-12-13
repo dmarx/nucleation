@@ -48,6 +48,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # CLAIM-300: Sufficiency voids history until it lapses
 
@@ -90,3 +91,15 @@ line concludes ([ADR-040](../decisions.d/ADR-040.md)).
 - A10 §2 noted what [CASE-087](../cases.d/CASE-087.md) needs is "a source-indexed data record", not
   the researcher's argument. That is an objection to reading this as a
   case for keeping justifications.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel. Harman's closed inquiry is this claim's
+sufficiency in a mind: after the verdict "it is no longer necessary to
+remember the reasons for the verdict, since the inquiry is now closed"
+(p. 50). Karen's withdrawn test report (pp. 33-35) is the lapse, and Harman
+accepts what the lapse costs: beliefs survive their discredited evidence,
+repaired only by a positive belief about each conclusion's reasons. No edge.
+The note is the assistant's (Claude, in this session).

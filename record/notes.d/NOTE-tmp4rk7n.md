@@ -221,3 +221,38 @@ inheritance; bootstrapping, self-hosting.
   thresholds are "arbitrary"; some GC bugs are left in on purpose.
 - The goto Design Note faults Dijkstra for unsupported argument, concedes
   its own counter is weak, and closes on a charge given without evidence.
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel ([NOTE-tmpa3yrd](NOTE-tmpa3yrd.md)). Resolving once what does not depend on runtime
+is a static analysis that must hold on every path; Kildall gives the
+general frame. Nystrom's reachability as "a conservative stand-in for
+future use" is the heap's version of Kildall's "could possibly be
+referenced".
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel ([NOTE-tmp6egnq](NOTE-tmp6egnq.md)). An AST "elides productions that aren't needed
+by later phases"; slicing is discarding relative to a stated consumer,
+licensed by preserving one projection of meaning.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel ([NOTE-tmp7jf4l](NOTE-tmp7jf4l.md)). Upvalues move a live local from stack to heap
+behind one indirection, a demotion that keeps the value correct; Chaitin
+is the register machine's version, and the cost Nystrom's preference for
+a stack machine avoids.
+
+## Note of 2026-12-13: Pfenning and Platzer (2013), read
+
+Parallel ([NOTE-tmp2lth6](NOTE-tmp2lth6.md)). "GC bugs are absences", a root the collector
+cannot see: the hidden effect that neededness seeds from.
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
+
+Parallels. The book's generational Design Note restates Lieberman and
+Hewitt's premise ([NOTE-tmp388wa](NOTE-tmp388wa.md)), and its promotion "after often just a
+single collection" is Ungar's tenuring with a threshold of one
+([NOTE-tmph2o1v](NOTE-tmph2o1v.md)). The clox string table is the weak container Hayes starts
+from ([NOTE-tmpech7c](NOTE-tmpech7c.md)), cleared between mark and sweep as his tombstoning
+clears weak slots. The note is the assistant's (Claude, in this session).

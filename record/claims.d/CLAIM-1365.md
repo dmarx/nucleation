@@ -48,6 +48,7 @@ summary: >-
   truth"); no principle is filed. The wording is A's (ChatGPT, in the
   exchange of 2026-11-26); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: TERM-186 CLAIM-1361 CLAIM-1403 CLAIM-1208 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1365: Standing, availability and fidelity are separate
@@ -102,3 +103,58 @@ must be kept only where a later step uses it.
 - That the three must be stored as three fields. A27 §11: "Adding a `tier`
   field would not, by itself, accomplish much"; what matters is the
   operational meaning each value has for search, views, review and agents.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel that supports part of the claim, for one mind.
+Harman keeps forgetting apart from revision: "not to count forgetting (that
+is, giving up something in which one is no longer interested) as inference
+that is subject to the principle of minimizing change in view" (p. 61). And
+losing a belief's reasons, a loss of fidelity, leaves its standing alone:
+under positive undermining a belief goes only when one "positively believes
+one's reasons for believing P are no good" (p. 39). His treatment of failed
+routes is A27 §9's negative knowledge capsule: "It is enough to note general
+characteristics of unsuccessful routes" (p. 56). Momentary acceptance in the
+course of an argument, against long-term acceptance (p. 61), is a two-level
+availability. He does not separate availability from fidelity. An analogy; no
+edge. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. A displaced
+register's value stays live and correct in memory: availability changed,
+standing not.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. A slice is a view
+for one purpose; the original program keeps its standing.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Supports ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which corroborates
+this claim). A spilled computation is "kept in storage rather than in a
+register" (§2, p. 99), and "Spilling a computation is not the same as
+eliminating its node from the graph" (§5, p. 100): availability governed
+apart from standing, by a rule of its own.
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel for separating availability from what is kept ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md),
+[NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation, being an analogy from human memory. Storage
+strength, which "once accumulated is never lost" (p. 42), and retrieval
+strength, which alone fixes recall and is lost to the use of competitors
+(pp. 42-44), are separate variables with separate dynamics, and the
+chapter argues that keeping them apart is adaptive (p. 49). Storage
+strength is how well learned an item is, not at what level of detail it is
+kept, so the chapter says nothing of fidelity as representation, and
+nothing of standing. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel on availability alone ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no
+relation. Availability is graded by estimated need, independent of any
+truth-value; nothing on standing or fidelity. The note is the assistant's
+(Claude, in this session).
