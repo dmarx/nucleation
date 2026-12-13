@@ -64,7 +64,7 @@ context: LEAD-tmp7hpp8, CLAIM-1361, TERM-186, CLAIM-1403, CLAIM-664.
   the same course site (duplicate).
 
 ### Metadata check
-Crossref's record is right: David F. Bacon, Perry Cheng, V.T. Rajan, IBM T.J.
+The registered metadata is right: David F. Bacon, Perry Cheng, V.T. Rajan, IBM T.J.
 Watson Research Center; OOPSLA 2004 (SIGPLAN Notices 39(10)), pp. 50-68.
 `published: 2004-10-01` stands (conference 24-28 Oct). Add pages 50-68.
 
@@ -262,11 +262,11 @@ duality or the boundary claim."
 - Located, not used for the findings: the long draft "[Submitted to ACM
   Computing Surveys]", 67 pp., https://people.cs.umass.edu/~emery/memory/papers/wils92c/paper.pdf
   (faculty page). A different and longer text (its contents list adds §7.1 Weak Pointers
-  and finalization, conservative collection); not the registered work, not
+  and §7.2 Finalization); not the registered work, not
   quoted. The Tufts copy of the same draft returned no bytes (2026-12-13).
 
 ### Metadata check
-Crossref is right on title, author and LNCS 637; OpenAlex gives 2005 (the
+The registered title, author and LNCS 637 are right; OpenAlex gives 2005 (the
 Springer ebook date), which is wrong for the work: the manuscript dates it
 to the workshop of September 1992. `published: 1992-09-01` stands. Affiliation
 University of Texas at Austin. Page range not verifiable from the manuscript.
@@ -471,7 +471,7 @@ pointers generational collectors record, with no contrary finding."
 - dl.acm.org: Cloudflare challenge, 2026-12-13.
 
 ### Metadata check
-Crossref is right: CACM 21(11), November 1978, pp. 966-975; "Received July
+The registered metadata is right: CACM 21(11), November 1978, pp. 966-975; "Received July
 1977; revised February 1978". Affiliations: Dijkstra, Burroughs; Lamport, SRI
 International; Martin, Scholten, Steffens, Philips Research Laboratories.
 OpenAlex spells "Carel S. Schölten"; the paper has "C.S. Scholten".
