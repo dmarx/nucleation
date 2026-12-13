@@ -544,3 +544,110 @@ read or quoted.
   rereading still found something new (closure as an unsafe condensation,
   γ as the one-step quotient), which suggests reading old notes against
   new claims is cheap and productive.
+
+---
+
+## Filing
+
+Filed 2026-12-13 in /home/user/nucleation on claude/lead-forgetting-theory,
+under brief file-reading v2 and the lead's changes 1-5. Nothing staged or
+committed there. NOTE-tmpkk6ug, THEORY-tmpmbuf0 and LIT-tmplk0gy were
+scaffolded with `luria new`. The lead's WIP commit 9f737bbf3f already holds
+LIT-tmplk0gy in its final form, and the other two as scaffolds; the rest of
+my changes are in the working tree.
+
+FILES CREATED
+record/notes.d/NOTE-tmpkk6ug.md
+record/theory.d/THEORY-tmpmbuf0.md
+record/literature.d/LIT-tmplk0gy.md
+
+FILES EDITED
+record/literature.d/LIT-tmprudn6.md
+record/questions.d/QUESTION-552.md
+record/questions.d/QUESTION-105.md
+record/claims.d/CLAIM-1427.md
+record/claims.d/CLAIM-1440.md
+record/claims.d/CLAIM-1365.md
+record/claims.d/CLAIM-1594.md
+record/claims.d/CLAIM-664.md
+record/claims.d/CLAIM-294.md
+record/claims.d/CLAIM-295.md
+record/claims.d/CLAIM-300.md
+
+What each is:
+- NOTE-tmpkk6ug: status Read, paper LIT-tmprudn6. The history names the
+  course copy, the pages read from images, and what was read and skipped.
+  Positive and negative undermining and belief perseverance are held here
+  and in the THEORY only (change 3).
+- THEORY-tmpmbuf0: Proposed, warrant interpretive, source LIT-tmprudn6,
+  bears_on QUESTION-552 and QUESTION-105. No corroborates or bounds: the
+  bearings on claims are about minds, not the record, so they are analogies.
+- LIT-tmplk0gy: Ross and Anderson 1982, doi:10.1017/cbo9780511809477.010,
+  Deferred. NOTE-tmpkk6ug quotes it at second hand through Harman (p. 37),
+  and relies on it. Not found in the tree or on any remote head.
+- LIT-tmprudn6: Active, with the course copy in status_note; history v2
+  corrects the citation (ISBN 0-262-08155-5 from the scan; url kept;
+  published stays 1986). Summary, keywords and body rewritten, and the
+  `cognition` tag added after `epistemology`.
+- Harman dated notes ("Note of 2026-12-13: Harman (1986), read") on
+  QUESTION-552, QUESTION-105, CLAIM-1427, CLAIM-1440, CLAIM-1365,
+  CLAIM-1594, CLAIM-664, CLAIM-294, CLAIM-295 and CLAIM-300 (the last two
+  are recheck hits). Each says what kind of bearing it is. No version bumps.
+- AGM notes headed "Note of 2026-12-13: Alchourrón, Gärdenfors and Makinson
+  (1985), reread for the forgetting lead" on CLAIM-1427 (the two instances,
+  the iterated-change limit, and recovery) and on QUESTION-552 (a criterion
+  for keeping, not for forgetting). Both quote NOTE-874 only (change 2).
+
+Quotes the filing leans on (THEORY, titles, status):
+- p. 29 (from the page image): "The key issue is whether one needs to keep
+  track of one's original justifications for beliefs. What I am calling the
+  foundations theory says yes; what I am calling the coherence theory says
+  no."
+- p. 39 (from the page image): "Principle of Positive Undermining One should
+  stop believing P whenever one positively believes one's reasons for
+  believing P are no good." The Principle of Negative Undermining "says that
+  one should stop believing almost everything one believes, which is
+  absurd."
+- p. 42: "It is more efficient not to try to retain these justifications and
+  the accompanying justifying beliefs."
+- p. 12: "One should not clutter one's mind with trivialities"; and cost (3),
+  limits on "information retrieval".
+- pp. 49-50: "something like the foundations theory applies"; "Until an
+  inquiry is ended, one needs to keep a record of reasons for various
+  conclusions, possible counters to these reasons, counters to those
+  counters, and so on."
+- p. 61: "not to count forgetting (that is, giving up something in which one
+  is no longer interested) as inference that is subject to the principle of
+  minimizing change in view".
+- NOTE-874 (for AGM): Observation 4.6, "If A is finite modulo Cn, distinct
+  selection functions give distinct contractions"; "Nothing determines the
+  selection function of the theory that results, so iterated change is
+  outside the paper."; (∸3) as transcribed there.
+
+promote_when met: none. No THEORY's condition is met by this reading.
+
+Bearings left out, and why:
+- No relations to claims: every bearing on a claim is an analogy from one
+  mind to the record (step 8: "An analogy gets a note and no edge").
+- No ARG: the filing makes no support judgement that is load-bearing or
+  contested. Nothing cited Harman before this reading, and the AGM notes
+  give instances, not support.
+- No note on LEAD-tmp7hpp8 (change 4).
+- No note on CLAIM-1403 or LEAD-294 (negative knowledge): too loose beyond
+  the CLAIM-1365 note, which names it.
+- No notes on THEORY-347 or THEORY-353: the reread adds nothing to them.
+- No new CLAIM or TERM (change 3).
+- The two critiques of clutter avoidance (Balcerak Jackson et al., Ergo;
+  Rasmussen, Aporia) are not quoted, so no LIT (change 5).
+
+Works quoted that I could not identify: none. Doyle 1979 is LIT-2291
+(held, Unfetched); the Noûs 1984 article is a mention in the LIT history,
+not quoted.
+
+### For the retro (filing)
+
+- The lead's WIP commit and CI repair landed on the shared tree between my
+  read and my write of LIT-tmprudn6. A scripted replace that assumed the
+  old status line silently matched nothing; I caught it by printing the
+  file. Filers in a shared tree should assert that each replacement
+  matched.
