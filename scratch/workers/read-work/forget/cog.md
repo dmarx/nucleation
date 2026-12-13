@@ -817,3 +817,143 @@ verdict above is overturned.
   (none is a course, author, group or listed scholarly host, and none
   states permission). The filer may want a ruling on personal researcher
   sites that host papers for their own study notes.
+
+## Filing
+
+Filed 2026-12-13 in /home/user/nucleation on claude/lead-forgetting-theory,
+under brief file-reading v2 and the lead's {CHANGES}. Nothing committed by
+me there; some of these files already appear in the lead's
+work-in-progress commits.
+
+FILES CREATED
+record/literature.d/LIT-tmp0ozha.md
+record/literature.d/LIT-tmpft3pf.md
+record/literature.d/LIT-tmpoeeg7.md
+record/notes.d/NOTE-tmplypih.md
+record/notes.d/NOTE-tmpx4xos.md
+record/notes.d/NOTE-tmp4gulr.md
+record/notes.d/NOTE-tmpgsg2o.md
+record/theory.d/THEORY-tmpf2eat.md
+record/theory.d/THEORY-tmp2msrw.md
+record/theory.d/THEORY-tmpppus8.md
+record/theory.d/THEORY-tmpn2aqp.md
+record/arguments.d/ARG-tmp0n928.md
+
+FILES EDITED
+record/literature.d/LIT-tmpxnb1l.md
+record/literature.d/LIT-tmpi6yze.md
+record/literature.d/LIT-tmpprimi.md
+record/questions.d/QUESTION-552.md
+record/questions.d/QUESTION-095.md
+record/claims.d/CLAIM-1368.md
+record/claims.d/CLAIM-1440.md
+record/claims.d/CLAIM-1365.md
+record/claims.d/CLAIM-1594.md
+record/claims.d/CLAIM-1403.md
+record/claims.d/CLAIM-1455.md
+record/claims.d/CLAIM-758.md
+record/terms.d/TERM-186.md
+
+### What was filed
+
+- LIT-tmpxnb1l: Deferred to Active, version 2; pages 396-408 added;
+  summary rewritten. NOTE-tmplypih (Read), THEORY-tmpf2eat (Proposed,
+  empirical, `bears_on` QUESTION-552 and QUESTION-095).
+- LIT-tmpi6yze: Deferred to Active, version 2; `url:` replaced by the
+  chapter PDF on the Bjork lab site; Erlbaum, pp. 35-67 (read to p. 66)
+  added; version 2's history says version 1's url was the lab's research
+  page, not a copy (version 1's note left as written). NOTE-tmpx4xos
+  (Read), THEORY-tmp2msrw (Proposed, interpretive, `bears_on`
+  QUESTION-552).
+- LIT-tmpprimi: Deferred to Unfetched (ADR-053), version 2; status note
+  gives https://www.cell.com/article/S0896627317303653/pdf, the Cloudflare
+  challenge at cell.com and sciencedirect.com, 2026-12-13, the dead CBMM
+  copy, and the ruling that non-author personal sites (andymatuschak.org
+  and the like) do not count, owner's ruling pending; "Standing in the
+  record" names both stand-ins and how far each stands in. No NOTE or
+  THEORY.
+- Stand-ins (ADR-114), each registered with `luria new lit`, Active, with
+  history saying so: LIT-tmp0ozha (Tran et al. 2022, NOTE-tmp4gulr,
+  THEORY-tmpppus8) and LIT-tmpft3pf (Yalnizyan-Carson and Richards 2022,
+  NOTE-tmpgsg2o, THEORY-tmpn2aqp). Both THEORYs `bears_on` QUESTION-552.
+  Searched first by DOI across the tree and every remote head
+  (10.1073/pnas.2206704119, 10.3389/fncom.2022.757244): not held.
+- LIT-tmpoeeg7: Anderson and Milson 1989, Deferred, registered because
+  NOTE-tmplypih relies on its model of the environment at second hand
+  (ADR-114); not held before (tree and the 40 most recent remote heads
+  searched by DOI and title).
+- ARG-tmp0n928 (Proposed, form analogy, grounds THEORY-tmpf2eat, concludes
+  CLAIM-1368): Anderson and Schooler's optimality rests on exogenous
+  demand, so it lends no support to use-based availability in a record.
+  Change 3: filed as an ARG rather than `bounds`, since CLAIM-1368's own
+  text does not cite this paper as its limit. Bjork qualifying TERM-186 is
+  a dated note, per the lead.
+- Dated notes, each appended below the existing ones: QUESTION-552 (3),
+  QUESTION-095 (1), CLAIM-1368 (3), CLAIM-1440 (3), CLAIM-1365 (2),
+  CLAIM-1594 (2), CLAIM-1403 (2), TERM-186 (2), CLAIM-1455 (3),
+  CLAIM-758 (2). All analogies or parallels from human memory or models,
+  so no `corroborates` or `bounds` edge was written; the only relations are
+  the THEORYs' `bears_on` to QUESTION-552 and QUESTION-095, and the ARG.
+  No note on LEAD-tmp7hpp8 (change 4).
+
+### Quotes the filing leans on
+
+- THEORY-tmpf2eat and ARG-tmp0n928: "would be behaving optimally if it
+  made most available those items that were most likely to be needed" (p.
+  396); "one should stop when C > pG" (p. 400); "in each case the data do
+  not satisfy an exponential relationship" (p. 403); "steeper for more
+  massed practice" (p. 405); the causal hedge (p. 405); desirability and
+  volatility (p. 407). Pages from the scan's page breaks.
+- THEORY-tmp2msrw and the TERM-186 note: Assumption 1 "completely
+  determined by its retrieval strength ... a latent variable" (p. 42);
+  "storage strength once accumulated is never lost" (p. 42); "Whereas
+  there is no limit on storage capacity, there is a limit on retrieval
+  capacity" and "As items are added to memory ... other items become less
+  recallable" (p. 43); "not a consequence of the mere passage of time"
+  (p. 44); "relearnable at an accelerated rate should they become
+  pertinent again" (p. 49); "decay or displacement processes that leave no
+  representation" (pp. 49-50). Quotes are from OCR of the scan, with
+  unambiguous OCR errors corrected; the lead may want to check them
+  against the page images.
+- THEORY-tmpppus8: 74.36 ± 0.16% vs 76.20 ± 0.20%; "sacrifice training
+  accuracy"; the overfitting/underfitting passage (Discussion). Checked
+  verbatim against the XML text.
+- THEORY-tmpn2aqp: "60–70% of its full capacity"; "eliminated when random
+  items were deleted from memory"; "bottleneck states and states near the
+  reward location" (Results 3.1, 3.5). Checked verbatim against the XML
+  text.
+
+### promote_when met
+
+None. No held THEORY's `promote_when` is met by these readings.
+
+### Bearings left out
+
+- CLAIM-1427, CLAIM-1389, CLAIM-1412, CLAIM-1361, QUESTION-105: none of
+  the four readings bears on correction-safe condensation, retention
+  requirements, roots and liveness, or generations beyond a loose
+  analogy; left out as too loose.
+- CLAIM-1440 from Tran et al., CLAIM-1594 and CLAIM-1403 from Tran et al.:
+  none.
+- NOTE-873 / THEORY-359 (Lieder and Griffiths): the stopping rule there is
+  quoted second-hand from Anderson and Milson; the tie is named in
+  NOTE-tmplypih's Connections, with no dated note on THEORY-359 (Active,
+  not in {SHARED}); the lead may add one.
+
+### Works quoted that I could not identify
+
+None. Works mentioned only in passing (Glenberg 1976, Burrell 1980,
+Estes 1955, Richardson-Klavehn 1988, Anderson and Bjork 1990, Woodworth
+and Schlosberg 1954) are not quoted or relied on and have no LIT.
+
+### For the retro (filing)
+
+- Going right: checking each neighbour's quotes programmatically against
+  the extracted XML text caught one quote-mark difference (“meta” vs
+  'meta') before filing.
+- Going wrong: the remote-head search over all 1,174 heads by `git grep`
+  ran past two minutes; I cut it to recent heads after the DOI searches had
+  finished across all heads. A brief could say: search by DOI across all
+  heads, by title across the recent ones.
+- Going wrong: I created the two stand-in LITs before the remote-head
+  search had finished; it came back clean, but the order was wrong.
