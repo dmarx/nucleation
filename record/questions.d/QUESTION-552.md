@@ -29,7 +29,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1368 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
 <!-- inactive-ok-file: ARG-tmpy5jte — Proposed; cited in the note of 2026-12-13 on the collector readings -->
-<!-- inactive-ok-file: ARG-tmpu0zl4 ARG-tmpj40tn ARG-tmpr4cl2 ARG-tmpxrbrr ARG-tmpvs75s ARG-tmpx66c2 ARG-tmp0n928 ARG-tmptwqrc ARG-tmpnjs8j CLAIM-1361 THEORY-tmpmbuf0 THEORY-tmp0lsym THEORY-tmp2msrw THEORY-tmp2muzl THEORY-tmp89gzb THEORY-tmp9m3cy THEORY-tmpdwqgx THEORY-tmpex58u THEORY-tmpf2eat THEORY-tmpn2aqp THEORY-tmpppus8 THEORY-tmprh1iu THEORY-tmps0cc6 THEORY-tmpyuype — Proposed; the readings and arguments of the forgetting lead, cited in its notes of 2026-12-13 -->
+<!-- inactive-ok-file: CLAIM-tmp1emmw ARG-tmpu0zl4 ARG-tmpj40tn ARG-tmpr4cl2 ARG-tmpxrbrr ARG-tmpvs75s ARG-tmpx66c2 ARG-tmp0n928 ARG-tmptwqrc ARG-tmpnjs8j CLAIM-1361 THEORY-tmpmbuf0 THEORY-tmp0lsym THEORY-tmp2msrw THEORY-tmp2muzl THEORY-tmp89gzb THEORY-tmp9m3cy THEORY-tmpdwqgx THEORY-tmpex58u THEORY-tmpf2eat THEORY-tmpn2aqp THEORY-tmpppus8 THEORY-tmprh1iu THEORY-tmps0cc6 THEORY-tmpyuype — Proposed; the readings and arguments of the forgetting lead, cited in its notes of 2026-12-13 -->
 
 # QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses?
 
@@ -344,3 +344,13 @@ The compiler filings wrote `corroborates` from four THEORYs to
 [CLAIM-1389](../claims.d/CLAIM-1389.md), [CLAIM-1412](../claims.d/CLAIM-1412.md), [CLAIM-1365](../claims.d/CLAIM-1365.md) and [CLAIM-1403](../claims.d/CLAIM-1403.md), while the other strands
 treated like bearings as analogies with notes only; the curation entry
 puts the choice to the owner.
+
+## Note of 2026-12-13: the test-versus-timing claim filed
+
+At the owner's request, the step-12 offer in the closing note above is
+filed as CLAIM-tmp1emmw, which `bears_on` this question. In collectors and
+compiler analyses, a criterion fixes what may go and the policy sets only
+when. A record lacks the criterion, so its review policy decides what goes.
+This bears on the first and fourth items: what to cool depends on declared
+roots, and governing availability means governing the review policy itself.
+The note is the assistant's (Claude, in this session).
