@@ -288,3 +288,195 @@ promote_when: a reading of the CACM 1983 text confirms that it keeps the
 memo's design (regions by generation, condemnation rate falling with age,
 entry tables for forward pointers) and its statement that the lifetime
 premise is a hypothesis awaiting measurement.
+
+## Work 2: LIT-tmpoxvxq, Ungar
+
+### Provenance
+
+- Read: https://people.cs.umass.edu/~emery/classes/cmpsci691s-fall2004/papers/p157-ungar.pdf
+  (course copy, address and kind above), PDF with text layer, 11 pages
+  (pp. 157-167 of the proceedings), extracted with pdftotext.
+- Read in full: §§1-12 with Tables 1-7. Skimmed: the C code appendix
+  (scavenge, copyAndForwardObject). Not read: the reference list beyond
+  checking [LiH].
+- Metadata check: David Ungar, Computer Science Division, EECS, University
+  of California, Berkeley. The ACM line on p. 157 reads "©1984 ACM
+  0-89791-131-8/84/0400/0157", so April 1984, not the 1984-01-01 Crossref
+  date the LIT carries. Venue (per the search listings, not the copy's own
+  running head, which the extraction lost): Proceedings of the First ACM
+  SIGSOFT/SIGPLAN Software Engineering Symposium on Practical Software
+  Development Environments, pp. 157-167; the same text is also indexed as
+  SIGPLAN Notices (DOI prefix 10.1145/390011). The p. 157 notice:
+  "Permission to copy without fee all or part of this material is granted
+  provided that the copies are not made or distributed for direct
+  commercial advantage".
+
+### Summary
+
+Ungar reports a collector built into Berkeley Smalltalk and measured on the
+Smalltalk-80 macro benchmarks. Objects are new or old. New objects are
+created in NewSpace and copied at each scavenge, with survivors from
+earlier scavenges, into a survivor space; NewSpace is then empty again. Old
+objects that point to new ones form the remembered set, kept by a check on
+stores, and serve as roots of the scavenge. An object that survives enough
+scavenges is tenured: moved to old space, which is no longer collected
+while the system runs but reclaimed offline by mark-and-sweep. The paper
+compares reference counting (immediate and deferred), mark-and-sweep,
+Ballard's semispaces and Lieberman-Hewitt, and finds Generation Scavenging
+cheapest in CPU time and main memory, with pauses short enough for
+interactive use.
+
+### Contribution
+
+The first measured generational collector, and the design that became the
+standard (nursery, survivor spaces, remembered set kept by a store check,
+tenuring by survival count). It names the tenuring problem: premature
+promotion.
+
+### Key results (proceedings pages)
+
+- The premise, asserted as measured (§8, p. 160-161): "Measurements of
+  object lifetimes proved that young objects die young and old objects
+  continue to live." No lifetime data or distribution is shown in the paper.
+- The result of switching from reference counting (§8): "an eightfold
+  reduction in the percentage of time spent reclaiming storage-from 13% to
+  1.5%"; "BS ran 1.7 times faster than before."
+- Remembered set (§8.1): "All old objects that reference new ones are
+  members of the remembered set. Objects are added to this set as a side
+  effect of store instructions." "a traversal in new space, starting at the
+  remembered set can find all live new objects."
+- Cost proportional to survivors (§8.1): "The scavenge incurs a space cost of
+  only one bit per object. Its time cost is proportional to the number of
+  live new objects and thus is small."
+- Tenuring (§8.1): "If a new object survives enough scavenges, it moves to
+  the old object area and is no longer subject to online automatic
+  reclamation. This promotion to old status is called tenuring."
+- Two generations, two regimes (Table 5): new space 200 Kb, in main memory,
+  reclaimed by scavenging every 16 s in 0.16 s; old space 940 Kb, demand
+  paged, reclaimed by mark-and-sweep every 3-8 hours, taking 5 minutes.
+- Measurements (Table 6): 3900 kb reclaimed, 9.1 kb tenured, 32 scavenges,
+  mean survivors 4.8 Kwords, 320 remembered objects, 190 k checked stores,
+  0.1% of time checking stores, median pause 150 ms, max 330 ms.
+- The tenuring problem (§8.4): "new objects that have survived several
+  scavenges are awarded old status, with the expectation that their
+  usefulness will continue. Sometimes this is not the case, and a promoted
+  object soon becomes unreachable and wastes old space." In the run, 9100
+  bytes, "0.2% of all garbage collected". Remedies proposed: "a stricter
+  tenuring policy, an adaptive tenuring policy, or hints from the executing
+  program."
+- Reference counting's limit (§6.1): "This algorithm cannot reclaim cycles
+  of unreachable objects. Even though the whole cycle is unreachable, each
+  object in it has a nonzero count."
+- Lieberman-Hewitt described (§7.2): "exploits the observation that many
+  young objects die quickly"; "At present, there are no published
+  performance data on this algorithm."
+- Conclusions (§11): "High performance storage reclamation relies on two
+  principles: Young objects die young. Therefore a reclamation algorithm
+  should not waste time on old objects. For young objects, fatalities
+  overwhelm survivors." And (§9): "Copying survivors is much cheaper than
+  scanning corpses."
+- Credit (§12): Peter Deutsch "first suggested storage reclamation based on
+  two generations".
+
+### Assumptions
+
+Reachability from the roots and remembered set is liveness. One system
+(Berkeley Smalltalk on a SUN 1.5), one workload (the Smalltalk-80 macro
+benchmarks), one run. Interactive use with idle time for offline work.
+Stores of new pointers into old objects are rare (320 remembered objects).
+
+### Concepts
+
+Generation Scavenging; NewSpace, PastSurvivorSpace, FutureSurvivorSpace;
+scavenge; remembered set; store check; tenuring; tenuring problem
+(premature promotion); offline reclamation of old space; pause time;
+"copying survivors" against "scanning corpses".
+
+### Verdict on the LIT's registered summary
+
+"collecting young objects often and old ones rarely because most objects die
+young": right in outline, with one correction: old objects are not collected
+"rarely" online but not at all; they are reclaimed offline, by a different
+algorithm, every few hours. The summary also omits what the paper is mostly
+about: measurement, and the comparison of reclamation strategies. Date:
+April 1984, not January.
+
+### Bearing on the entries read against
+
+- QUESTION-552: background. The two-regime design (cheap frequent review
+  of the new, rare offline whole review of the old) is a concrete form of
+  "what to cool": old space is still reachable and kept, only exempt from
+  online reclamation.
+- CLAIM-1361: supports the software original, and qualifies the transfer
+  in two ways. (1) The payoff comes from the second principle as much as
+  the first: "fatalities overwhelm survivors" makes a copying scavenge cost
+  proportional to what survives, and dead objects cost nothing to find. A
+  record that reviews young entries reads every young entry, dead or not
+  (it "scans corpses"), so the saving the collector gets does not transfer
+  unless the review touches only what is reached from roots. (2) Tenuring
+  in the source exempts an object from review; CLAIM-1361's promotion "by
+  corroboration, downstream use" is a judgment of worth. The tenuring
+  problem is the transferable risk: an entry promoted after surviving a few
+  reviews that is soon superseded. Also: Ungar's "proved" rests on
+  measurements not shown, so the paper is not itself evidence for the
+  lifetime premise, only for the collector's cost on one workload.
+- CLAIM-1389: none directly (no weak references in the paper).
+- CLAIM-1448: none.
+- CLAIM-1412: parallels. Ref counting's cycle failure is stated as the
+  decisive drawback (§6.1, §6.2), the software form of CLAIM-1412's
+  obsolete cluster. The remembered set is a root set added at the boundary,
+  a qualification of "roots" in CLAIM-1412: in a generational scheme the
+  roots of a partial review include every old object that points into the
+  reviewed part.
+- CLAIM-1368: bounds, as for LH: tenuring decides where the collector
+  looks, not what is live; nothing self-confirms.
+- LEAD-294: supports, and offers two measures. Table 6's ratio, tenured
+  storage to storage reclaimed (9.1 to 3900 kb), is the analogue of
+  LEAD-294's later use of cooled claims; and the tenuring problem gives a
+  failure mode A34's list lacks: entries promoted (to Active, or by
+  surviving reviews) that are retired soon after. Ungar's age threshold
+  ("survives enough scavenges") is counted in collections survived, not
+  time; LEAD-294's age policy uses days. Counting reviews survived is the
+  closer analogue.
+- NOTE-tmp4rk7n: parallels; the book's "promotion after often just a single
+  collection" is Ungar's tenuring with a threshold of one.
+- CLAIM-1395 (found in the recheck): supports the mechanism by measurement:
+  a remembered set maintained by a store check cost 0.1% of CPU time and
+  held 320 objects. ARG-tmpnjs8j, which argues this analogy, is an unfilled
+  template (its rests_on and concludes are CLAIM-000); this paper would be a
+  ground for it.
+
+### Toward a theory of productive forgetting
+
+- Criterion for what may go: unreachability, checked often where most
+  objects die and rarely (offline) where few do; survival count decides
+  when an object stops being checked online.
+- Cost counted: CPU share, main memory, paging, and pause length; the cost
+  of a scavenge is proportional to survivors, not to garbage.
+- Guarantee: no reachable object is lost; pauses bounded in practice (not by
+  construction, since it is not incremental).
+- Failure guarded against: distracting pauses, thrashing, uncollected
+  cycles; and, by name, premature promotion, which wastes old space until
+  the offline collection.
+
+### Limitations
+
+One system, one benchmark suite, one run; no confidence intervals. The
+lifetime premise is asserted with data not shown. The tenuring threshold
+("enough scavenges") is not given a value or analysed. Old-space garbage is
+deferred to offline reclamation, possible because a personal computer has
+idle time; the design assumes it.
+
+### Candidate THEORY sentence
+
+Ungar (1984) reports that a two-generation copying collector in Berkeley
+Smalltalk, which scavenges new objects from a remembered set of old objects
+pointing to them and tenures objects that survive enough scavenges into an
+old space reclaimed only offline, cut reclamation time from 13 to 1.5
+percent of CPU with pauses under a third of a second on the Smalltalk-80
+benchmarks, because a scavenge's cost grows with the survivors and young
+objects mostly die; it names premature tenuring as the policy's failure.
+
+promote_when: a second reading of the paper confirms the figures quoted
+(13 to 1.5 percent; median 150 ms and maximum 330 ms pauses; 9.1 kb tenured
+of 3900 kb reclaimed) and the definition of the tenuring problem.
