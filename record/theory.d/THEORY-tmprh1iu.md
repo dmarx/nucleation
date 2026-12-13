@@ -1,73 +1,71 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmprh1iu:` heading; the lint checks
-# that the two agree.
-title: 'x3'
-
+  A later treatment of graph-coloring register allocation (a textbook
+  chapter or survey) confirms that Chaitin's allocator removes nodes of
+  degree below the register count, spills when blocked the node of least
+  spill cost divided by degree, with spill cost as frequency-weighted
+  definitions and uses adjusted for recomputation, and keeps every
+  spilled value correct by stores and reloads.
+title: 'A register allocator demotes the value whose recovery costs least per conflict relieved, keeping every value correct'
+statement: >-
+  Chaitin allocates registers by coloring the graph of computations that
+  are live at once, removing safely any node with fewer neighbours than
+  registers and, when none remains, spilling to storage the computation
+  whose frequency-weighted cost of storing and reloading, divided by its
+  number of conflicts, is least, at no cost or less when it can be
+  recomputed and never when spilling it could not relieve the conflict, so
+  that what is demoted is chosen by recovery cost per unit of contention
+  relieved while every value stays correct
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: empirical
+defeated_if: >-
+  A reading of the paper, or of Chaitin's later account of the same
+  allocator, showing that the spill choice is not cost divided by degree
+  (the SETL appendix's plain minimum cost being the rule actually used), or
+  that spilled values are not reloaded at every use.
 tags:
-- complex-systems
-
+- software-engineering
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpf5bts
+bears_on:
+- QUESTION-552
+corroborates:
+- CLAIM-1403
+- CLAIM-1365
+summary: >-
+  Chaitin (SIGPLAN 1982; NOTE-tmp7jf4l): the literal case of demotion
+  under a capacity limit, availability changed while standing is not. It
+  corroborates CLAIM-1365 and CLAIM-1403, and narrows the latter's price
+  to a relational one (ARG-tmpx66c2).
 ---
 
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading corroborates -->
 
-# THEORY-tmprh1iu: x3
+# THEORY-tmprh1iu: A register allocator demotes the value whose recovery costs least per conflict relieved, keeping every value correct
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+Chaitin (LIT-tmpf5bts). Two registers interfere "if one of them is live
+at a definition point of the other" (§2, p. 99). Nodes of degree below 32
+are removed safely, since "G is 32-colorable if and only if the reduced
+graph G' ... is 32-colorable". When blocked, the allocator spills "that
+node, among those remaining, for which the cost of spilling it divided by
+its current degree is as small as possible" (§5, p. 100), the cost being
+frequency-weighted definitions and uses, with recomputation and removed
+copies counted and an infinite cost where spilling "cannot help". A
+spilled value is "kept in storage rather than in a register" and
+reloaded at each use.
 
-## What was actually shown
+## Evidence
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+The method as used in the IBM 801 PL/I compiler: "thousands of programs",
+with the compiler "regularly bootstrapped through itself" (§6). No
+comparison of heuristics. Read in NOTE-tmp7jf4l.
 
-## What this does not say
+## What it bears on
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+QUESTION-552 (what to cool under a limit), CLAIM-1365 (cooling is not
+retiring) and CLAIM-1403 (recovery over frequency; narrowed in
+ARG-tmpx66c2).

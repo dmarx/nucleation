@@ -1,73 +1,69 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmps0cc6:` heading; the lint checks
-# that the two agree.
-title: 'x2'
-
+  A reading of a later survey of program slicing confirms Weiser's
+  definition of a slice as a statement deletion preserving a declared
+  projection of behaviour on halting runs, the undecidability and
+  non-uniqueness of statement-minimal slices, and that dataflow slicing
+  includes every statement that can affect the criterion, possibly with
+  more.
+title: 'What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable'
+statement: >-
+  Weiser defines a slice as any deletion of statements from a program
+  that preserves, on every halting input, the values of chosen variables
+  at a chosen point; he shows that the smallest slice is uncomputable and
+  not unique, and computes conservative slices by propagating relevance
+  backward from the criterion through data and through the branches that
+  govern relevant statements, so that what may be dropped is relative to
+  a declared observation and is always over-kept
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: demonstrated
+defeated_if: >-
+  An algorithm that finds statement-minimal slices for arbitrary
+  programs, or a flaw in the reduction from halting on p. 353; or a
+  program on which Weiser's dataflow slice omits a statement that can
+  change the criterion's values on some halting input.
 tags:
-- complex-systems
-
+- software-engineering
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpq1jm6
+bears_on:
+- QUESTION-552
+- QUESTION-105
+corroborates:
+- CLAIM-1412
+summary: >-
+  Weiser (IEEE TSE 1984; NOTE-tmp6egnq): program slicing, read as an
+  account of criterion-relative forgetting with a proof that the least
+  safe forgetting cannot be computed. It bounds the rule QUESTION-552 asks
+  for, and corroborates CLAIM-1412's relativity to declared roots.
 ---
 
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
 
-# THEORY-tmps0cc6: x2
+# THEORY-tmps0cc6: What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+Weiser (LIT-tmpq1jm6). "A slice is now defined behaviorally as any subset
+of a program which preserves a specified projection of its behavior"
+(p. 353). "There does not exist an algorithm to find statement-minimal
+slices for arbitrary programs", and minimal slices "are not unique";
+dataflow builds "conservative slices, guaranteed to have the slice
+properties but with possibly too many statements" (p. 353). Relevance runs
+backward through definitions and through branches that "can choose to
+execute or not execute some statement" in the slice (p. 354), to a least
+fixed point.
 
-## What was actually shown
+## Evidence
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+The theorem's reduction from halting (p. 353); the algorithm and its
+complexity (p. 354); slices of 19 compilers (Table I, p. 356). Read in
+NOTE-tmp6egnq.
 
-## What this does not say
+## What it bears on
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+QUESTION-552 and QUESTION-105: a checkable rule for what may go can be
+sound, not minimal. CLAIM-1412: what is useless is relative to the
+declared outputs, and the original is kept.

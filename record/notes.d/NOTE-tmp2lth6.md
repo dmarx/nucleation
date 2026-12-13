@@ -1,121 +1,115 @@
 ---
-# Don't copy this file by hand — run `luria new note`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A NOTE is a READING of a paper: what it contains, what it assumes, what it
-# proves, and how strongly. It is not the paper's standing in this record
-# — that is the LIT note's job, and the two are allowed to disagree
-# (ANTH-ADR-025).
-
-# Read | Skimmed | Unread | Superseded, from statuses.yaml beside this file.
-# This says HOW DEEPLY THE PAPER WAS READ, not whether it is any good.
-# Be honest here. `Skimmed` is a useful, respectable status and is
-# deliberately not in force: it is not enough to source a practice from,
-# and the whole scheme exists because the record could not previously tell
-# a read paper from an unread one.
-status: Skimmed
-
-# REQUIRED. The LIT code this is a reading of. The bibliography — title,
-# authors, year, arxiv — lives there and is NOT repeated here.
-paper: LIT-000
-
-# Repeat the paper's short name as the body's `# NOTE-xxx:` heading; the
-# lint checks that the two agree.
+status: Read
+paper: LIT-tmpqzqcl
 title: 'Pfenning and Platzer — Liveness analysis and dataflow analysis'
-
 version: 1
-
-# There is deliberately no `tags:` line here either, for the same reason and a
-# stronger one. A reading's topics are DERIVED from the paper named in `paper:`
-# above — a note and its paper are the same paper, so a second copy of its
-# subject is a second copy free to disagree, and four of them were
-# (ANTH-ADR-038). Retag the LIT note; the reading follows.
-
+history:
+- version: 1
+  date: '2026-12-13'
+  note: >-
+    Read in full by a delegated reader for LEAD-tmp7hpp8, as a supplement
+    to Kildall (LIT-tmpr8yno, NOTE-tmpa3yrd) for liveness and dead-code
+    elimination (ADR-114). Copies: the course site's PDFs,
+    https://www.cs.cmu.edu/~fp/courses/15411-f13/lectures/04-liveness.pdf
+    (Lecture 4, 11 pp.) and
+    https://www.cs.cmu.edu/~fp/courses/15411-f13/lectures/05-dataflow.pdf
+    (Lecture 5, 10 pp.), linked from
+    https://www.cs.cmu.edu/~fp/courses/15411-f13/schedule.html (ADR-074,
+    ADR-113). Every section, example and question read.
 date: '2026-12-13'
-
-# There is deliberately no `published:` line here. A reading's publication date
-# is DERIVED from the paper named in `paper:` above, and writing it down is a
-# lint violation — the value has one home and this is not it.
-
-# What the index table shows. One or two sentences: the finding, not the
-# subject area. Prose, so bare codes get linked by `luria link --fix`.
+summary: >-
+  Course notes separating liveness (a later instruction uses the value)
+  from neededness (the value reaches an instruction with an effect): only
+  the second finds code whose results feed only themselves. Read for
+  LEAD-tmp7hpp8; the record's reading of root-relative liveness
+  (CLAIM-1412) relies on it.
 ---
 
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new note replaces -->
+<!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 — Proposed; the claims this reading bears on -->
 
 # NOTE-tmp2lth6: Pfenning and Platzer — Liveness analysis and dataflow analysis
 
 ## Contribution
 
-Two to four sentences. What did this add that did not exist before? Not what
-field it is in — what is true after it that was not true before.
-
-## Key insight
-
-One paragraph. The single mental model this paper installs: the thing to
-remember if everything else is forgotten.
-
-## Assumptions
-
-The formal conditions the main results require. State them as conditions,
-with the expressions where they have them.
-
-- `L`-smooth gradients: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖
-- Bounded stochastic variance: E[‖g − ∇f‖²] ≤ σ²
-- IID data across workers, or the heterogeneity bound if not
-
-Where a paper's setting is narrower than its title suggests, say so here
-rather than letting a reader assume it transfers.
+A clean statement, as inference rules run to saturation, of the
+difference between a value that is used later and one that is needed,
+with the example that separates them.
 
 ## Key results
 
-Theorem-level, with the **exact expressions**. `O(1/√(nK))` is more useful
-than "converges at the same rate as centralized". Give the regime each holds
-in.
+- **Liveness, and its undecidability** (L4 §1): "A variable is live at a
+  given program point if it will be used during the remainder of the
+  computation, starting at this point"; "liveness is undecidable if the
+  language we are analyzing is Turing-complete. The approximation we
+  describe here is standard".
+- **Saturation in any order** (L4 §3): rules are applied "in an arbitrary
+  order" until "the database is saturated"; the cost is O(L · V).
+- **Conservative** (L4 §4, §6): "a variable is designated live at a given
+  line only if we have definitive reason to believe it might be live";
+  control flow that ignores values keeps live what cannot be reached: "we
+  deduce that both y and z may be live at l + 1 even though only return y
+  can actually be reached."
+- **Live but not needed** (L5 §3): with z ← z + 1 in a loop, "z is live
+  in the loop (and before it) even though the value of z does not
+  influence the final value returned"; "liveness is not precise enough to
+  eliminate even simple redundant instructions".
+- **Dead code needs more than non-use** (L5 §3): an unused assignment may
+  still be required, "such as z ← p/x which is required to raise an
+  exception if x = 0".
+- **Neededness** (L5 §4): "some variables are needed because an
+  instruction they are involved in may have an effect"; in x ← y ⊕ z, "y
+  and z are needed if x is needed in the remaining computation"; "Since
+  the right-hand side of z ← z + 1 does not have an effect, and z is not
+  needed at any successor line, this statement is dead code and can be
+  optimized away."
+- **Analyses go stale** (L5 §7): "dataflow analysis may have to be rerun
+  after an optimization transformed the program"; adapting it in place is
+  possible "but correctness is less obvious".
+- **Optimizations in concert** (L5 §5): constant propagation, copy
+  propagation and dead-code elimination enable one another: "many
+  different kinds of optimizations have to work in concert".
 
-- **Theorem 1** — statement. *Holds when:* the parameter regime.
+## Assumptions
 
-## Claims
-
-Only a `Read` note may fill this in. `strength` is about the *support*, not
-about how much you believe it.
-
-| id | claim | strength | support |
-|---|---|---|---|
-| C1 | plain English | strong / moderate / weak | Theorem 2 / experiment in §5 / informal argument |
-
-## Method
-
-*(Omit this section entirely for empirical or survey papers.)*
-
-The algorithm, its steps, and its components.
+A three-address language of moves, binary operations, loads, stores,
+jumps and returns; effects enumerated per instruction for that language;
+control flow taken without regard to values.
 
 ## Concepts
 
-Terms as *this paper* defines them, which is not always as the field uses
-them.
-
-- **term** — precise definition as used here.
-
-## Connections
-
-How this builds on prior work, in prose. Machine-readable lineage —
-`extends:`, `corrects:`, `compared_against:` — is declared on the LIT and
-must not be duplicated here.
+- **live**: used later on some path.
+- **necessary** (nec): involved in an instruction that may have an effect.
+- **needed**: necessary, or used to compute something needed.
+- **dead code**: an effect-free instruction whose result is not needed.
+- **reaching definitions**: a forward analysis.
 
 ## Bearing on the record
 
-Which THEORY documents this reading supports, contradicts, or should
-produce. Name the codes. If a document cites this paper for something the
-paper does not say, this is where that gets written down. If the paper
-carries an instruction for machine-learning practice, it belongs in the
-Anthology of the SOTA, and this is where that is noted.
+- **CLAIM-1412** (liveness relative to roots): supports and sharpens.
+  Liveness by use keeps alive a self-feeding variable whose value reaches
+  no effect, the analogue of the cluster of obsolete entries citing one
+  another that CLAIM-1412 says counting keeps. The cure here is seeding
+  from effects (the claim's roots) and propagating only through uses whose
+  result is itself needed: use is not enough, use by something needed is.
+  The effect seed (an unused division kept because it may fault) parallels
+  the claim's corrective and normative liveness, reasons to keep that no
+  use edge carries. Argued in ARG-tmpj40tn.
+- **CLAIM-1389**: supports (saturation in any order reaches one result)
+  and qualifies: a requirement passes through a use only if the user is
+  itself needed, a conditional propagation the claim's per-relation table
+  does not express.
+- **LEAD-315**: supports collecting against a commit (analyses must be
+  rerun after a change); suggests a "needed" mode beside `trace`, seeded
+  from effects and propagated only through needed users.
+- **THEORY-380** (Datalog provenance as least fixed point): parallel. The
+  notes state liveness as Datalog-like rules saturated to their least
+  model.
+- **Crafting Interpreters** (NOTE-tmp4rk7n): parallel. Nystrom's "GC bugs
+  are absences", a root the collector cannot see, is the hidden effect
+  this account seeds from.
 
 ## Limitations
 
-What the paper does not establish, including what its own authors say it
-does not.
-
-## Open questions
-
-What it leaves open, and what result would close it.
+- Lecture notes: soundness of neededness is motivated by its rules, not
+  proved.
+- Effects are listed for this course's instruction set.

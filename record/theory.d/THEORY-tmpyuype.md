@@ -1,73 +1,72 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmpyuype:` heading; the lint checks
-# that the two agree.
-title: 'x1'
-
+  A reading of a later treatment of dataflow analysis (a textbook chapter
+  or survey) confirms that Kildall's worklist algorithm, over a finite
+  meet-semilattice with a local function that distributes over the meet,
+  halts in any processing order at the meet over all paths, and that
+  live-expression analysis is an instance of it run backward with union.
+  Whether distributivity holds for any particular analysis is not asked.
+title: 'A global program analysis is a local rule closed over all paths, exact when the rule distributes over the meet'
+statement: >-
+  Kildall builds global program analysis from a local function giving
+  what one straight-line block does to a set of facts: over a finite
+  meet-semilattice, with a local function that distributes over the meet,
+  a worklist iteration halts, in any processing order, at the meet over
+  every path from the entry of the facts each path guarantees, which
+  covers constant propagation, common subexpressions and, run backward
+  with union, the live expressions whose absence licenses discarding a
+  value
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: demonstrated
+defeated_if: >-
+  A counterexample within the paper's own conditions (a finite
+  semilattice and a local function with the homomorphism property) on
+  which Algorithm A halts at pools other than the meet over all paths, or
+  at different pools for different processing orders; or a showing that
+  the paper's proof of Theorem 2 uses a premise it does not state.
 tags:
-- complex-systems
-
+- software-engineering
+- mathematics
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpr8yno
+bears_on:
+- QUESTION-552
+corroborates:
+- CLAIM-1389
+summary: >-
+  Kildall (POPL 1973; NOTE-tmpa3yrd): the dataflow frame, local rule plus
+  global closure, with termination, correctness against all paths and
+  order independence proved. Read for the forgetting line: the closure
+  CLAIM-1389 proposes, exact only under distributivity (ARG-tmpxrbrr),
+  and liveness as what licenses discarding a value.
 ---
 
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim this reading corroborates and qualifies -->
 
-# THEORY-tmpyuype: x1
+# THEORY-tmpyuype: A global program analysis is a local rule closed over all paths, exact when the rule distributes over the meet
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+Kildall (LIT-tmpr8yno). The facts that may be assumed at a point are
+those that hold "no matter which flow of control occurs" (§2): the meet
+over every path from the entry. Paths are unbounded, so Algorithm A keeps
+an approximate pool per node and reprocesses a node only when its pool
+shrinks. Over a finite meet-semilattice with a homomorphic local function
+it halts (Theorem 1), equals the all-paths meet (Theorem 2), and does not
+depend on processing order (Corollary 1). Live expressions are the same
+algorithm on the reversed graph with union: "A variable v is live at a
+node N if v could possibly be referenced in an expression subsequent to
+node N. The variable v is dead otherwise" (§6, p. 200).
 
-## What was actually shown
+## Evidence
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+Proofs in the paper (Theorems 1-2, Appendix B) and worked tables (Tables
+I-III, Appendix A). Read in NOTE-tmpa3yrd.
 
-## What this does not say
+## What it bears on
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+QUESTION-552: the form a checkable rule could take, a local rule with a
+mechanical closure. CLAIM-1389: corroborates the propagation to a fixed
+point, and qualifies what it computes (ARG-tmpxrbrr).

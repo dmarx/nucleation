@@ -1,73 +1,62 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmpvprs2:` heading; the lint checks
-# that the two agree.
-title: 'x4'
-
+  A compiler textbook or a second course's notes confirm that liveness
+  analysis keeps live a variable whose value only feeds itself, and that
+  neededness analysis, seeded from instructions with effects and
+  propagated only through uses whose result is needed, finds that
+  variable's assignment dead.
+title: 'Dead code is code that reaches no effect, not code that nothing uses'
+statement: >-
+  Pfenning and Platzer show that liveness, which keeps whatever a later
+  instruction uses, cannot find code whose results feed only themselves,
+  and that neededness, seeded from instructions that have an effect and
+  propagated only through uses whose result is itself needed, can; so
+  that dead code is code that reaches no effect, and an unused computation
+  that may have an effect, such as a division that may fault, is still
+  needed
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: demonstrated
+defeated_if: >-
+  A program in the notes' instruction language on which neededness, by
+  the rules of Lecture 5, marks as not needed an instruction whose removal
+  changes the program's returned value or its effects; or one on which
+  liveness finds dead the self-feeding assignment the notes say it keeps
+  live.
 tags:
-- complex-systems
-
+- software-engineering
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpqzqcl
+corroborates:
+- CLAIM-1412
+summary: >-
+  Pfenning and Platzer's 15-411 notes (NOTE-tmp2lth6), a supplement to
+  Kildall (THEORY-tmpyuype): the difference between used and needed. It
+  corroborates CLAIM-1412's contrast between counting and tracing from
+  roots, and sharpens it (ARG-tmpj40tn).
 ---
 
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
 
-# THEORY-tmpvprs2: x4
+# THEORY-tmpvprs2: Dead code is code that reaches no effect, not code that nothing uses
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+Pfenning and Platzer (LIT-tmpqzqcl). With z ← z + 1 in a loop, "z is live
+in the loop (and before it) even though the value of z does not influence
+the final value returned" (L5 §3). Neededness starts from variables that
+are necessary because "an instruction they are involved in may have an
+effect" (L5 §4), and in x ← y ⊕ z, "y and z are needed if x is needed in
+the remaining computation". The self-feeding assignment "is dead code and
+can be optimized away". An unused z ← p/x is kept, since it is "required
+to raise an exception if x = 0" (L5 §3).
 
-## What was actually shown
+## Evidence
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+The rules and worked examples of Lectures 4 and 5. Read in NOTE-tmp2lth6.
 
-## What this does not say
+## What it bears on
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+CLAIM-1412: a self-citing cluster kept by counting is kept by liveness
+too; seeding from effects is what frees it (ARG-tmpj40tn).
