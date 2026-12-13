@@ -103,7 +103,7 @@ crossing partitions defeat partition-local collection.
 - **Many fix-points** (§5.2): with n non-trivial strongly connected
   components in the cyclic garbage "there will be between n + 1 and 2^n
   solutions" (the extracted text reads "2n"; the superscript is lost, and
-  2^n is the only reading consistent with "between n + 1"); cycle collection is finding S with "(S ∩ R = ∅)" and no edges
+  read here as 2^n); cycle collection is finding S with "(S ∩ R = ∅)" and no edges
   into S from outside (eq. 3): "S is a set which contains no roots and only
   internal references."
 - **All real collectors are hybrids** (§4): "the only fundamental
@@ -261,7 +261,7 @@ duality or the boundary claim."
   skimmed; references skipped. Page numbers below are the manuscript's.
 - Located, not used for the findings: the long draft "[Submitted to ACM
   Computing Surveys]", 67 pp., https://people.cs.umass.edu/~emery/memory/papers/wils92c/paper.pdf
-  (faculty page). A different and longer text (it adds e.g. weak pointers
+  (faculty page). A different and longer text (its contents list adds §7.1 Weak Pointers
   and finalization, conservative collection); not the registered work, not
   quoted. The Tufts copy of the same draft returned no bytes (2026-12-13).
 
@@ -452,3 +452,250 @@ promote_when: "A second survey or handbook of garbage collection (Jones,
 Hosking and Moss, for instance) confirms the survey's account of the
 snapshot and incremental-update barriers and of which intergenerational
 pointers generational collectors record, with no contrary finding."
+
+---
+
+## 3. LIT-tmpq9pph: Dijkstra, Lamport, Martin, Scholten and Steffens, "On-the-Fly Garbage Collection: An Exercise in Cooperation"
+
+### Provenance
+- Read: https://lamport.azurewebsites.net/pubs/garbage.pdf (co-author
+  Lamport's own site). PDF, 10 pp.: a scan of CACM 21(11), pp. 966-975,
+  with OCR text, read in full including the Glossary; the first page carries
+  the end of the preceding article and the last pages ACM's calendar, both
+  skipped. OCR errors (e.g. "t'megrained", "Cl.la") corrected against
+  context in quotes below; nothing turned on them.
+- Located and opened, not read for content: https://www.cs.utexas.edu/~EWD/ewd06xx/EWD630.PDF
+  (EWD archive), the CACM text, image only, prefaced "© 1978 Association
+  for Computing Machinery. Reprinted by permission." (a rights-holder
+  statement, ADR-102). Earlier drafts EWD 496A/B, 520, 595 not read.
+- dl.acm.org: Cloudflare challenge, 2026-12-13.
+
+### Metadata check
+Crossref is right: CACM 21(11), November 1978, pp. 966-975; "Received July
+1977; revised February 1978". Affiliations: Dijkstra, Burroughs; Lamport, SRI
+International; Martin, Scholten, Steffens, Philips Research Laboratories.
+OpenAlex spells "Carel S. Schölten"; the paper has "C.S. Scholten".
+`published: 1978-11-01` stands. Add pages 966-975.
+
+### Summary
+A collector runs on a second processor concurrently with the program (the
+"mutator") that rewires a graph with a fixed set of roots. After two
+simplifications (a NIL root; the free list made reachable from a special
+root, leaving the mutator one operation, "redirect an outgoing edge of a
+reachable node towards an already reachable one"), the collector repeatedly
+marks (white, gray, black) and appends white nodes to the free list. A
+first coarse-grained solution keeps P1, "no edge points from a black node to
+a white one", with the mutator shading each new target. A finer-grained
+version of it was wrong (bug found by Stenning and Woodger). The final
+solution weakens the invariant to P2 (each white reachable node has a
+"propagation path" from a gray node) and P3 (only the last edge the mutator
+placed may go black-to-white); the mutator shades the target of its
+previous redirection before the next. The paper is as much about method,
+proving invariants for fine-grained concurrency, as about collection; "no
+practical significance is claimed".
+
+### Contribution
+The tricolor invariant and the correctness criteria for collecting while the
+graph changes: a safety criterion, an eventual-completeness criterion with a
+one-cycle bound on floating garbage, and the proof that some mutator
+cooperation is unavoidable.
+
+### Key results (section, page, quote)
+- **Correctness criteria** (§3, p. 969): "CC1: Every garbage node is
+  eventually appended to the free list. More precisely, every garbage node
+  present at the beginning of an appending phase will have been appended by
+  the end of the next appending phase. CC2: Appending a garbage node to the
+  free list is the collector's only modification of (the shape of) the data
+  structure."
+- **Promptness was a requirement** (§1, p. 968): "we have rejected solutions
+  in which garbage created during a marking phase was guaranteed not to be
+  appended during the next appending phase." Note 1 (p. 970) rejects
+  shading the old target for this reason.
+- **Garbage stays garbage** (§4 proof, p. 971): the mutator cannot make "a
+  (white) garbage node into nongarbage ... because M1 only redirects edges
+  towards already reachable nodes and, hence, leaves garbage garbage."
+- **Cooperation is unavoidable** (§4, p. 970): "A counterexample taught us
+  that the goal 'no extra overhead for the mutator' is unattainable" (node C
+  kept reachable alternately via A and B, which "may never" be seen
+  reachable by a collector that "observes nodes one at a time"). "We
+  therefore expect that the mutator may have to mark in some way the target
+  nodes of edges it redirects."
+- **The invariant** (§4, p. 970): "P1: 'no edge points from a black node to a
+  white one.'" Termination by monotonicity: "during the marking phase no
+  node will become lighter."
+- **The bug** (§4, p. 972): a finer-grained split of shading and redirection
+  let a reachable node be "erroneously appended to the free list"; hence
+  "total absence of an edge from a black node to a white one was a stronger
+  relation than we could maintain", and gray is kept as "an unfulfilled
+  marking obligation".
+- **Weakened invariant** (§5, p. 972): "P2: 'for each white reachable node,
+  there exists a propagation path leading to it.'" "P3: 'only the last edge
+  placed by the mutator may lead from a black node to a white one.'"
+- **Free list as reachable** (§3, p. 968): viewing free nodes "as part of the
+  data structure" by a special root "is again no mere coding trick".
+- **Ghost variables** (§6, Note 6, p. 973): the set of C-edges is defined
+  "for our benefit", "not explicitly updated".
+- **In Retrospect** (p. 974): "It was only too easy to design what
+  looked—sometimes even for weeks and to many people—like a perfectly valid
+  solution, until the effort to prove it to be correct revealed a
+  (sometimes deep) bug." "to believe that such solutions can be found
+  without a very careful justification is optimism on the verge of
+  foolishness."
+
+### Assumptions
+A fixed number of nodes, each with at most two out-edges; a fixed root set;
+the mutator never makes garbage reachable again (it redirects only toward
+reachable nodes, once the free list is a root's); atomic reads and writes of
+single variables; one mutator and one collector. Informal proof, which the
+authors "do not regard as an adequate substitute for a formal correctness
+proof".
+
+### Concepts
+mutator; collector; on-the-fly collection; grain of action (coarser,
+finer); atomic operation; shading; white, gray, black; tricolor invariant
+(P1); propagation path (P2); correctness criteria CC1, CC2; floating
+garbage (not so named; the "D-nodes"); ghost variable (C-edges).
+
+### Verdict on the LIT's registered summary
+Accurate in outline. Correct "kept correct by the tricolor invariant": the
+final solution keeps not P1 (no black-to-white edge), which the authors
+found they could not maintain at fine grain, but the weaker P2 and P3 (a
+propagation path to each white reachable node; at most the last placed edge
+black-to-white). Add the correctness criteria and the unavoidable mutator
+overhead.
+
+### Bearing on the entries
+- **CLAIM-1412: supports, by the premise it lacks.** The proof rests on the
+  mutator leaving "garbage garbage": nothing unreachable is ever made
+  reachable again. In a record a filer can cite any entry in the tree,
+  reached or not; the record's mutator can reach garbage. No on-the-fly
+  collector tolerates that, so a record's unreached entries are not
+  garbage in the collector's sense, which is CLAIM-1412's "candidate for
+  review and not for disposal" on a second ground.
+- **CLAIM-1395: parallel.** The mutator's duty to shade the target of each
+  new edge is the write barrier CLAIM-1395 proposes ("a new relation is
+  added"). The paper proves some such duty is unavoidable when collection
+  overlaps mutation (the A, B, C counterexample).
+- **CLAIM-1389: none.** Monotone coloring to a fixed point is a parallel in
+  form only.
+- **CLAIM-1448, CLAIM-1427: none.**
+- **QUESTION-552: bounds** pruning while filing continues (the lead's
+  question for this work). If the record reviews while filing goes on, then
+  (a) each filing that cites an entry must mark it, or a review in progress
+  can miss it (the counterexample); (b) the review's safety must be argued
+  as an invariant, not by inspection, since plausible designs failed for
+  weeks; (c) an entry that becomes unreached during a pass can at best be
+  caught by the next pass (CC1's one-cycle bound). It gives the form an
+  answer should take: a safety criterion (CC2: the pass removes only what
+  qualifies) and a completeness criterion with a bound (CC1).
+- **LEAD-289: background.** The prototype runs on a fixed tree and changes
+  nothing; the concurrency problem does not arise.
+- **LEAD-315: supports "collect against a commit", and bounds it.**
+  Collecting against a commit is the coarse-grained solution: the whole
+  trace is one atomic step with respect to filings. "Revalidate before
+  merge" is the mutator cooperation the paper proves necessary once the
+  plan is applied to a tree that has moved on; the paper's bug is what
+  happens when that revalidation is split from the change it guards.
+
+### Toward a theory of productive forgetting
+- **Criterion:** unreachable at the end of a marking that the mutator could
+  not hide anything from.
+- **Cost counted:** the mutator's added work per change (shading), the
+  synchronization between the two, and the delay of garbage by at most one
+  cycle; the paper minimizes exclusion and synchronization above all.
+- **Guarantee:** CC2 (only garbage is removed) always; CC1 (all garbage is
+  removed within two appending phases).
+- **Failure guarded against:** a live node appended to the free list because
+  the mutator moved its only reference behind the collector's scan.
+
+### Limitations
+Informal proof; a toy graph (two out-edges, fixed node count); a single
+mutator; no costs measured; the authors doubt the approach's generality
+("Whether our stepwise approach is more generally applicable, is at the
+moment of writing still an open question") and suggest "constructions that
+give rise to such tricky problems are not to be recommended". Its premise
+that garbage cannot be revived is the very one a record breaks.
+
+### Candidate THEORY
+Sentence: "A collector can mark and reclaim concurrently with a program that
+rewires the graph, removing only garbage and every piece of garbage within
+two collection cycles, provided the program never makes garbage reachable
+again and shades the target of each edge it redirects; some such
+cooperation by the program is unavoidable, and maintaining a weaker
+invariant than 'no black-to-white edge' (a gray-rooted path to each white
+reachable node) suffices."
+promote_when: "A mechanized or published formal proof of the final
+algorithm (for instance one of the later verifications of the Dijkstra et
+al. collector), or a second source confirming the correctness criteria,
+the necessity of mutator cooperation and the P2/P3 invariant as stated."
+
+---
+
+## Recheck (after reading; grep -ri over record/, 2026-12-13)
+
+Searched: tricolor, write barrier, remembered set, floating garbage,
+snapshot-at, incremental update, mutator, reference count, trial deletion,
+cycle collect, least/greatest fixed point, on-the-fly, deferred reference,
+anti-root, train algorithm, macro-node, space-time trade, zero count table,
+Bacon, Wilson.
+
+- Held and on point: CLAIM-1395 and curation 2026/11/26/073100 (remembered
+  set, write barrier); NOTE-tmp4rk7n (tricolor, from Crafting Interpreters);
+  CLAIM-1412 (reference counting).
+- Missed by the first search, related: **THEORY-380** ("Datalog provenance is
+  formal power series"), which holds the least fixed point of a finite
+  polynomial system; Bacon's eq. 1 is a fix-point equation of the same
+  kind, and CLAIM-1389's join is too. A parallel the filer may want to note
+  on CLAIM-1389, not evidence. **CLAIM-1361** (generations; in the lead,
+  not this shard's list): Wilson §4 is its source (see above).
+- Not held, and the readings surfaced them: floating garbage; snapshot-at-
+  beginning vs incremental update; least vs greatest fix-point as the
+  choice between tracing and counting; boundary counting under partition
+  (Bacon §6.1) and cross-partition cycles; the mutator duty (Dijkstra).
+  None was found under another name.
+- Hits on "mutator", "incremental update", "Bacon", "train algorithm" and
+  "greatest fixed point" elsewhere are other senses (mutation in other
+  domains, the tuned lens, Francis Bacon, other works, common knowledge in
+  THEORY-1732); not related.
+- No "not held" verdict above is overturned.
+
+## Neighbours
+None needed: all three works were read in lawful copies. No other work was
+read or quoted (Wilson's long draft was opened only to confirm its contents
+list; nothing from it is quoted or relied on).
+
+## For the shard: what the three together say for the lead
+1. **Tracing vs counting is a choice of fix-point, and the difference is
+   cycles** (Bacon). CLAIM-1412's point about obsolete self-citing clusters
+   is right at its source; its "not how often entries are cited" contrasts
+   tracing with popularity, which GC does not use.
+2. **The GC guarantee rests on garbage staying unreachable** (Wilson §1.2;
+   Dijkstra's "leaves garbage garbage"). A record's filers can revive any
+   entry, so reachability gives review candidates, not disposals (CLAIM-1412,
+   LEAD-289), on a ground the collectors themselves state.
+3. **Partitioned collection counts at the boundary and leaks cross-boundary
+   cycles** (Bacon §6.1, §6.4). Bears on TERM-186's tiers, CLAIM-1395 and
+   LEAD-315's regional passes.
+4. **Remembered sets record the rare direction** (Wilson §4.2; Bacon
+   §4.3.1). CLAIM-1395's index records the common direction; the barrier
+   carries over, the cheapness does not.
+5. **Reviewing while filing needs a barrier on filing and an invariant**
+   (Dijkstra); against a commit it is snapshot-at-beginning (Wilson §3.4).
+6. **A theory's skeleton**: criterion (outside the least fix-point from
+   declared roots), cost (per-pass κ, frequency φ, per-change µ, metadata σ;
+   carrying cost as locality), guarantee (safety always, completeness within
+   a bounded delay), failure (premature removal through an unseen root or a
+   hidden rewiring; leaks through cycles and partitions).
+
+## For the retro
+- Going right: the course and co-author copies were found in one search per
+  work, and the ACM DL challenge was hit once per work and not retried.
+  Checking the Wilson copy's footnote distinguished the IWMM paper from the
+  better-known long draft, which most mirrors carry and which OpenAlex does
+  not separate; a reader taking the first "bigsurv" PDF would have read the
+  wrong text.
+- Worth a note for briefs: OCR scans (Lamport's copy) carry the preceding
+  and following articles' pages; the reader must trim them.
+- The reading most likely to change a claim is not one the lead aimed at
+  that claim: Bacon's §6.1 (subset collection is counting) bears on
+  CLAIM-1395 and LEAD-315 more than on CLAIM-1412, its assigned target.
