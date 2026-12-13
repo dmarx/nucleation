@@ -243,13 +243,13 @@ call.
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel for the clause "recurrence is evidence of reuse" (LIT-tmpxnb1l,
-NOTE-tmplypih); no relation, being about human memory and the texts people
-meet. NOTE-873 said Anderson and Milson's need probability "could be read
+A parallel for the clause "recurrence is evidence of reuse" ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md),
+[NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation, being about human memory and the texts people
+meet. [NOTE-873](../notes.d/NOTE-873.md) said Anderson and Milson's need probability "could be read
 for" this inference. Anderson and Schooler measure it. In newspaper
 headlines, speech to children and mail, the chance that an item is needed
 again is proportional to its past frequency (p. 402), and falls as a power
 function of the time since it was last needed (p. 403). Their stopping rule,
 "stop when C > pG" (p. 400), gives every item the same gain G, so it has no
 term for this claim's weighting by reconstruction cost. Read for
-LEAD-tmp7hpp8. The note is the assistant's (Claude, in this session).
+[LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md). The note is the assistant's (Claude, in this session).

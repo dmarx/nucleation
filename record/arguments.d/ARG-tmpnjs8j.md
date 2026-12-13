@@ -34,7 +34,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp0lsym THEORY-tmpdwqgx — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1395 — Proposed; the claim this argument concludes -->
 
 # ARG-tmpnjs8j: Generational collectors' remembered sets, by analogy, show that a record can keep dependencies on cold entries visible by a cross-tier index instead of a rescan

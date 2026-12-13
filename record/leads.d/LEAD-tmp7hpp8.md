@@ -112,10 +112,10 @@ what is offered to the owner rather than filed (read-and-file step 12).
 ## Note of 2026-12-13: done
 
 Every work is read or its obstacle recorded: eleven read, Lieberman and
-Hewitt's CACM paper (LIT-tmpdo3sd) read through their MIT memo
-(LIT-tmp5cmir), and Richards and Frankland (LIT-tmpprimi) Unfetched, with
+Hewitt's CACM paper ([LIT-tmpdo3sd](../literature.d/LIT-tmpdo3sd.md)) read through their MIT memo
+([LIT-tmp5cmir](../literature.d/LIT-tmp5cmir.md)), and Richards and Frankland ([LIT-tmpprimi](../literature.d/LIT-tmpprimi.md)) Unfetched, with
 two stand-ins read. Each reading is filed with its NOTE, THEORY, dated
 notes and, where a support judgement is load-bearing or contested, its ARG.
-The closing note is on QUESTION-552, "the forgetting lead's readings, taken
+The closing note is on [QUESTION-552](../questions.d/QUESTION-552.md), "the forgetting lead's readings, taken
 together"; what the strands suggest jointly is offered to the owner there
 and not filed. Status set to Done.
