@@ -1,73 +1,63 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmpppus8:` heading; the lint checks
-# that the two agree.
-title: "Turnover of a small fraction of a network's units during training regularizes it, as dropout does"
-
+  The regularizing effect of resetting a small fraction of a network's
+  units during training (higher test accuracy with training accuracy no
+  higher) is found again on another task or architecture, or in an animal
+  study that manipulates adult neurogenesis and measures generalization.
+  Whether neurogenesis is the brain's regularizer is not asked.
+title: 'Turnover of a small fraction of a network''s units during training regularizes it, as dropout does'
+statement: >-
+  Tran and colleagues find that resetting the weights of a small random
+  fraction of a convolutional network's hidden units during training, as a
+  model of adult hippocampal neurogenesis, raises test accuracy on unseen
+  data while lowering training accuracy, as well as dropout does, and argue
+  that moderate turnover regularizes memory, too little leaving it to
+  overfit and too much to forget
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: empirical
+defeated_if: >-
+  A replication in which turnover at the tuned rate gives no gain in test
+  accuracy over an identically initialized network without it, or a gain
+  that comes with higher training accuracy, so that it is not
+  regularization.
 tags:
-- complex-systems
-
+- neuroscience
+- learning-theory
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmp0ozha
+bears_on:
+- QUESTION-552
+summary: >-
+  Tran, Santoro, Liu, Josselyn, Richards and Frankland (PNAS 2022,
+  NOTE-tmp4gulr), read as a stand-in for Richards and Frankland 2017
+  (LIT-tmpprimi): forgetting by unit turnover as regularization, with an
+  optimum between overfitting and forgetting. Read for LEAD-tmp7hpp8.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
 
 # THEORY-tmpppus8: Turnover of a small fraction of a network's units during training regularizes it, as dropout does
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+New neurons "are naive and therefore do not encode any aspects of past
+experience", and their integration reconfigures the network: a form of
+noise injection. Modelled as the reset of a random subset of one hidden
+layer's units, turnover raised CIFAR-10 test accuracy from 74.36% to
+76.20% while the networks "sacrifice training accuracy in order to achieve
+the previously observed higher test accuracy", matching dropout. The
+authors' picture is an optimum: "low levels of neurogenesis may promote
+overfitting (i.e., memorization or no forgetting), high levels of
+neurogenesis may promote underfitting (i.e., forgetting)" (Discussion).
 
-## What was actually shown
+## Evidence
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+Twenty paired networks per condition on one dataset and architecture;
+comparisons with dropout, weight decay and Gaussian noise; ablation and
+targeting experiments (NOTE-tmp4gulr).
 
-## What this does not say
+## What it bears on
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+QUESTION-552 only at a distance: a second benefit of forgetting, against
+overfitting, and a caution that pruning aimed at low-importance units did
+no better than random. For a record, an analogy.

@@ -130,3 +130,28 @@ Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Two tiers, register
 and storage, and a third option this term's grades lack: a value that
 "can be redone instead of spilling and reloading" (§5, p. 100),
 regenerated rather than retrieved, priced as cheaper than storing.
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Qualifies the term (LIT-tmpi6yze, NOTE-tmpx4xos, THEORY-tmp2msrw); no
+relation, being an analogy from human memory. It supports the cold tier as
+in storage and out of retrieval, and reactivation by trigger: reinstated
+cues restore access (p. 50). It qualifies the tiers in three respects.
+(1) Availability is relative: retrieval capacity is limited overall and
+within the set a cue designates, so "as the retrieval strengths of certain
+items are increased, other items become less recallable" (p. 43), and one
+entry's tier cannot be set alone. (2) It is per cue, not per entry: an
+item inaccessible to one cue is reached by another. (3) The purged tier
+gives up what the chapter argues should be kept: items that lose retrieval
+strength but not storage strength "are relearnable at an accelerated rate
+should they become pertinent again" (p. 49). The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel (LIT-tmpxnb1l, NOTE-tmplypih); no relation. Availability graded
+continuously by estimated need, with one threshold set by the ratio of the
+cost of considering an item to the gain of retrieving it (p. 400), and
+resources allocated "according to their need probability" (p. 400): closer
+to a ranking than to discrete tiers. The note is the assistant's (Claude,
+in this session).

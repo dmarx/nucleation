@@ -1,73 +1,86 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmp2msrw:` heading; the lint checks
-# that the two agree.
+  A formal statement of the two-strength account, by the authors or
+  others, fits data showing both that retrieving some items lowers the
+  recall of their unretrieved competitors under the same cue, and that
+  items no longer recallable are relearned faster than new ones, so that
+  the account is tested beyond the qualitative accommodation the chapter
+  gives. Whether storage strength is literally never lost, and whether the
+  arrangement is adaptive, are not asked.
 title: 'Disuse costs an item its retrieval strength, not its storage strength, and the loss of access is caused by the use of its competitors'
-
+statement: >-
+  Bjork and Bjork propose that each item in memory has a storage strength,
+  how well learned it is, which only accumulates, and a retrieval strength,
+  its current accessibility, which alone determines recall, is limited in
+  total and within the set of items a cue designates, and is lost through
+  the learning and retrieval of other items rather than through time; they
+  argue that losing access rather than storage is adaptive, because
+  out-of-date items stop interfering while remaining quickly relearnable
+  and recoverable when their cues are reinstated
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: interpretive
+defeated_if: >-
+  Evidence that items no longer recallable are relearned no faster than
+  new items, so that nothing distinguishes lost access from lost content;
+  or that retrieving some items does not lower the recall of their
+  competitors under the same cue more than of unrelated items, so that
+  access is not competitive within a cued set; or that forgetting proceeds
+  with time alone when the learning and retrieval of other items is held
+  fixed.
 tags:
-- complex-systems
-
+- cognition
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpi6yze
+bears_on:
+- QUESTION-552
+summary: >-
+  Bjork and Bjork's new theory of disuse (1992, NOTE-tmpx4xos), as an
+  account of forgetting that separates loss of access from loss of content
+  and argues for the first. Warrant interpretive: the chapter is
+  qualitative, its assumptions built to fit known phenomena. Read for
+  LEAD-tmp7hpp8; it qualifies the record's availability tiers (TERM-186)
+  and argues against its purged tier.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: TERM-186 — Proposed; the term the reading qualifies -->
 
 # THEORY-tmp2msrw: Disuse costs an item its retrieval strength, not its storage strength, and the loss of access is caused by the use of its competitors
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+"An item in memory can be characterized by two 'strengths,' a storage
+strength and a retrieval strength"; recall "is completely determined by its
+retrieval strength", storage strength being "a latent variable that has no
+direct effects on performance" (p. 42). Storage strength "once accumulated
+is never lost" (p. 42). "Whereas there is no limit on storage capacity,
+there is a limit on retrieval capacity" (p. 43), both overall and within
+the items a cue designates, so that "As items are added to memory, or as
+the retrieval strengths of certain items are increased, other items become
+less recallable." Loss of access "is not a consequence of the mere passage
+of time, but, rather, is a consequence of the learning and practice of
+other items" (p. 44). Storage strength speeds the regain and slows the loss
+of retrieval strength.
 
-## What was actually shown
+The arrangement is argued adaptive: "we need something to filter or direct
+access to the subset of items most relevant to our current needs" (p. 49),
+and items that lose retrieval rather than storage strength "are
+noninterfering, but they are relearnable at an accelerated rate should
+they become pertinent again" (p. 49), an advantage over "decay or
+displacement processes that leave no representation of the item in memory"
+(pp. 49-50). Reinstated cues restore access when the old context returns
+(p. 50).
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+## Evidence
 
-## What this does not say
+The chapter's own summary of laboratory and observational findings
+(retrieval practice and competition, regression and spontaneous recovery,
+relearning savings), which its assumptions were formed to fit, and one
+test of cue-specific competition it reports. It is qualitative: a formal
+model is promised, not given.
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+## What it bears on
+
+QUESTION-552: on erasure, the record's strongest argument for keeping
+content while removing access; on reactivation, cue reinstatement. Its
+bearing on TERM-186's tiers is a qualification, in a dated note there.

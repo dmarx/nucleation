@@ -1,121 +1,133 @@
 ---
-# Don't copy this file by hand — run `luria new note`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A NOTE is a READING of a paper: what it contains, what it assumes, what it
-# proves, and how strongly. It is not the paper's standing in this record
-# — that is the LIT note's job, and the two are allowed to disagree
-# (ANTH-ADR-025).
-
-# Read | Skimmed | Unread | Superseded, from statuses.yaml beside this file.
-# This says HOW DEEPLY THE PAPER WAS READ, not whether it is any good.
-# Be honest here. `Skimmed` is a useful, respectable status and is
-# deliberately not in force: it is not enough to source a practice from,
-# and the whole scheme exists because the record could not previously tell
-# a read paper from an unread one.
-status: Skimmed
-
-# REQUIRED. The LIT code this is a reading of. The bibliography — title,
-# authors, year, arxiv — lives there and is NOT repeated here.
-paper: LIT-000
-
-# Repeat the paper's short name as the body's `# NOTE-xxx:` heading; the
-# lint checks that the two agree.
+status: Read
+paper: LIT-tmpft3pf
 title: 'Yalnizyan-Carson & Richards — Forgetting enhances episodic control with structured memories'
-
 version: 1
-
-# There is deliberately no `tags:` line here either, for the same reason and a
-# stronger one. A reading's topics are DERIVED from the paper named in `paper:`
-# above — a note and its paper are the same paper, so a second copy of its
-# subject is a second copy free to disagree, and four of them were
-# (ANTH-ADR-038). Retag the LIT note; the reading follows.
-
+history:
+- version: 1
+  date: '2026-12-13'
+  note: >-
+    Read by a delegated reader for LEAD-tmp7hpp8, as a stand-in for
+    Richards and Frankland 2017 (LIT-tmpprimi, Unfetched; ADR-114).
+    Copy: Europe PMC REST,
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8991683/fullTextXML
+    (ADR-101), licence CC BY, fetched 2026-12-13. Read: abstract,
+    introduction, methods (environments, controller, forgetting rule,
+    representations), results and discussion. Skipped: the equations of
+    the state representations and the supplementary figures.
 date: '2026-12-13'
-
-# There is deliberately no `published:` line here. A reading's publication date
-# is DERIVED from the paper named in `paper:` above, and writing it down is a
-# lint violation — the value has one home and this is not it.
-
-# What the index table shows. One or two sentences: the finding, not the
-# subject area. Prose, so bare codes get linked by `luria link --fix`.
+summary: >-
+  An episodic-control agent foraging in gridworld mazes, its memory capped
+  and overwriting the least recently accessed entry, does slightly better
+  than with unbounded memory when states are stored with structured
+  representations, and worse with unstructured ones or with random
+  overwriting; recency-based forgetting keeps bottleneck and near-goal
+  states and drops rarely visited ones.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new note replaces -->
+<!-- inactive-ok-file: CLAIM-1368 CLAIM-1403 TERM-186 — Proposed; the claims and term the reading bears on -->
 
 # NOTE-tmpgsg2o: Yalnizyan-Carson & Richards — Forgetting enhances episodic control with structured memories
 
 ## Contribution
 
-Two to four sentences. What did this add that did not exist before? Not what
-field it is in — what is true after it that was not true before.
+A model test of the "beneficial forgetting" hypothesis Richards and
+Frankland's Perspective is cited for: a reinforcement-learning agent that
+acts from a store of past episodes does better when it forgets some of
+them, provided what it keeps can stand in for what it forgot.
 
 ## Key insight
 
-One paragraph. The single mental model this paper installs: the thing to
-remember if everything else is forgotten.
+Forgetting helps when the representation lets kept neighbours answer for
+forgotten states, and when the rule forgets what is rarely used; random
+forgetting removes what matters as often as what does not.
 
 ## Assumptions
 
-The formal conditions the main results require. State them as conditions,
-with the expressions where they have them.
-
-- `L`-smooth gradients: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖
-- Bounded stochastic variance: E[‖g − ∇f‖²] ≤ σ²
-- IID data across workers, or the heterogeneity bound if not
-
-Where a paper's setting is narrower than its title suggests, say so here
-rather than letting a reader assume it transfers.
+- Four stationary 20x20 gridworlds with one fixed reward location; start
+  positions random.
+- The memory bank is a dictionary of states and Monte-Carlo returns,
+  capped at a percentage of the environment's states; when full, the
+  least recently accessed entry is overwritten (random entries in a
+  control).
+- Recall takes the nearest stored states by Chebyshev distance between
+  state vectors.
 
 ## Key results
 
-Theorem-level, with the **exact expressions**. `O(1/√(nK))` is more useful
-than "converges at the same rate as centralized". Give the regime each holds
-in.
-
-- **Theorem 1** — statement. *Holds when:* the parameter regime.
-
-## Claims
-
-Only a `Read` note may fill this in. `strength` is about the *support*, not
-about how much you believe it.
-
-| id | claim | strength | support |
-|---|---|---|---|
-| C1 | plain English | strong / moderate / weak | Theorem 2 / experiment in §5 / informal argument |
-
-## Method
-
-*(Omit this section entirely for empirical or survey papers.)*
-
-The algorithm, its steps, and its components.
+- **Capacity** (Results 3.1): "restricting the size of the memory bank to
+  60–70% of its full capacity conferred the greatest advantage in most
+  environments" for structured representations; "Any restrictions in
+  memory capacity impaired performance of agents using unstructured
+  representations."
+- **Random forgetting** (Results 3.5): "the structured representation
+  performance advantage was eliminated when random items were deleted from
+  memory, and instead, more forgetting always led to performance
+  reductions."
+- **What recency keeps** (Results 3.5): "Agents which replaced the oldest
+  entry in memory showed a greater tendency to preserve bottleneck states
+  and states near the reward location"; they replaced peripheral states,
+  "much less likely to be used in navigating to the reward", at a higher
+  rate.
+- **Mechanism** (Abstract): "forgetting reduces the influence of outdated
+  information and states which are not frequently visited on the policies
+  produced by the episodic control system"; policies became more coherent
+  across neighbouring states and lower in entropy near the goal (Results
+  3.3, 3.4).
+- **Its own caveats** (Discussion): "our forgetting mechanism did not use
+  anything other than time since last retrieval to determine what gets
+  over-written"; "It is possible that systems with a “meta” process on the
+  storage and recall of memories ... but without forgetting, could perform,
+  as well as our model with partial forgetting."
 
 ## Concepts
 
-Terms as *this paper* defines them, which is not always as the field uses
-them.
-
-- **term** — precise definition as used here.
+- **episodic control** — acting from one-shot memories of past returns
+  rather than a learned value function.
+- **structured representation** — a state vector that encodes the state's
+  relation to others (place cells, successor representation), so that
+  nearby states have nearby vectors.
 
 ## Connections
 
-How this builds on prior work, in prose. Machine-readable lineage —
-`extends:`, `corrects:`, `compared_against:` — is declared on the LIT and
-must not be duplicated here.
+Cites Richards and Frankland 2017 (LIT-tmpprimi) for the hypothesis that
+"transient memories may provide a better substrate for decision making, as
+they would render animals more flexible and better at generalization", and
+for forgetting that "minimizes interference from outdated or noisy
+information". It restates that hypothesis; it does not restate the
+Perspective's review of forgetting mechanisms, and its mazes do not change,
+so the claim about outdated information in changing environments is
+discussed, not tested.
 
 ## Bearing on the record
 
-Which THEORY documents this reading supports, contradicts, or should
-produce. Name the codes. If a document cites this paper for something the
-paper does not say, this is where that gets written down. If the paper
-carries an instruction for machine-learning practice, it belongs in the
-Anthology of the SOTA, and this is where that is noted.
+- **CLAIM-1368**: qualifies it. A recency rule worked here because access
+  is driven by a task through a fixed environment, not by the store's own
+  retrieval, and because the representation did the work. An analogy; no
+  edge.
+- **CLAIM-1440**: a parallel in a model: unbounded memory did worse than
+  capped memory, through the interference of outdated or rarely visited
+  entries. No edge.
+- **CLAIM-1455**: a parallel: forgetting under a cap improved behaviour
+  when the kept representation preserved relational structure, a weak
+  analogue of condensation that preserves operational capability; the
+  authors' own caveat, that a store without forgetting but with a better
+  recall process might do as well, has the shape of CLAIM-1455's
+  defeater. No edge.
+- **CLAIM-1594**: a parallel that bounds nothing: the kept states were the
+  high-traffic bottlenecks, so recency served recurring economy; nothing
+  tests the rare-but-critical grounds.
+- **TERM-186, CLAIM-1403**: background: eviction by recency, with no tiers
+  and no recovery.
+- **CLAIM-758**: background.
 
 ## Limitations
 
-What the paper does not establish, including what its own authors say it
-does not.
+- Small gridworlds, a stationary task, "modest" gains; forgetting is
+  overwriting, not loss of access.
+- The rule is recency only; salience and surprise are not modelled, as
+  the authors say.
 
 ## Open questions
 
-What it leaves open, and what result would close it.
+Whether the benefit holds in non-stationary tasks, which is where the
+hypothesis says forgetting matters most.

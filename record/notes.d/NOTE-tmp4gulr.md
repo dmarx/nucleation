@@ -1,121 +1,118 @@
 ---
-# Don't copy this file by hand — run `luria new note`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A NOTE is a READING of a paper: what it contains, what it assumes, what it
-# proves, and how strongly. It is not the paper's standing in this record
-# — that is the LIT note's job, and the two are allowed to disagree
-# (ANTH-ADR-025).
-
-# Read | Skimmed | Unread | Superseded, from statuses.yaml beside this file.
-# This says HOW DEEPLY THE PAPER WAS READ, not whether it is any good.
-# Be honest here. `Skimmed` is a useful, respectable status and is
-# deliberately not in force: it is not enough to source a practice from,
-# and the whole scheme exists because the record could not previously tell
-# a read paper from an unread one.
-status: Skimmed
-
-# REQUIRED. The LIT code this is a reading of. The bibliography — title,
-# authors, year, arxiv — lives there and is NOT repeated here.
-paper: LIT-000
-
-# Repeat the paper's short name as the body's `# NOTE-xxx:` heading; the
-# lint checks that the two agree.
+status: Read
+paper: LIT-tmp0ozha
 title: 'Tran, Santoro, Liu, Josselyn, Richards & Frankland — Adult neurogenesis acts as a neural regularizer'
-
 version: 1
-
-# There is deliberately no `tags:` line here either, for the same reason and a
-# stronger one. A reading's topics are DERIVED from the paper named in `paper:`
-# above — a note and its paper are the same paper, so a second copy of its
-# subject is a second copy free to disagree, and four of them were
-# (ANTH-ADR-038). Retag the LIT note; the reading follows.
-
+history:
+- version: 1
+  date: '2026-12-13'
+  note: >-
+    Read by a delegated reader for LEAD-tmp7hpp8, as a stand-in for
+    Richards and Frankland 2017 (LIT-tmpprimi, Unfetched; ADR-114).
+    Copy: Europe PMC REST,
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9659416/fullTextXML
+    (ADR-101), licence CC BY-NC-ND 4.0, fetched 2026-12-13. Read: the
+    significance statement, abstract, introduction, results, discussion
+    and figure captions. Skipped: the methods' detail and the supplementary
+    information.
 date: '2026-12-13'
-
-# There is deliberately no `published:` line here. A reading's publication date
-# is DERIVED from the paper named in `paper:` above, and writing it down is a
-# lint violation — the value has one home and this is not it.
-
-# What the index table shows. One or two sentences: the finding, not the
-# subject area. Prose, so bare codes get linked by `luria link --fix`.
+summary: >-
+  Resetting the weights of a small random fraction of a CNN's hidden units
+  during training, as a model of adult neurogenesis, raised CIFAR-10 test
+  accuracy from 74.36% to 76.20% while lowering training accuracy, a
+  regularization effect comparable to dropout; aiming the turnover at
+  low-importance units did no better than random, and neurogenic networks
+  were less robust to ablation.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new note replaces -->
-
 # NOTE-tmp4gulr: Tran, Santoro, Liu, Josselyn, Richards & Frankland — Adult neurogenesis acts as a neural regularizer
 
 ## Contribution
 
-Two to four sentences. What did this add that did not exist before? Not what
-field it is in — what is true after it that was not true before.
+A computational test of one idea Richards and Frankland's Perspective is
+cited for: that forgetting, here the turnover of units by neurogenesis,
+regularizes memory, trading fit to past experience for generalization.
 
 ## Key insight
 
-One paragraph. The single mental model this paper installs: the thing to
-remember if everything else is forgotten.
+New neurons "are naive and therefore do not encode any aspects of past
+experience", and their integration reconfigures the network; that is
+noise injection, and at a tuned rate it prevents overfitting.
 
 ## Assumptions
 
-The formal conditions the main results require. State them as conditions,
-with the expressions where they have them.
-
-- `L`-smooth gradients: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖
-- Bounded stochastic variance: E[‖g − ∇f‖²] ≤ σ²
-- IID data across workers, or the heterogeneity bound if not
-
-Where a paper's setting is narrower than its title suggests, say so here
-rather than letting a reader assume it transfers.
+- Neurogenesis is modelled as replacement: a randomly chosen subset of
+  units in one hidden layer has its input and output weights reset,
+  keeping the network's size constant.
+- CIFAR-10 category learning in a CNN stands in for hippocampal learning.
 
 ## Key results
 
-Theorem-level, with the **exact expressions**. `O(1/√(nK))` is more useful
-than "converges at the same rate as centralized". Give the regime each holds
-in.
-
-- **Theorem 1** — statement. *Holds when:* the parameter regime.
-
-## Claims
-
-Only a `Read` note may fill this in. `strength` is about the *support*, not
-about how much you believe it.
-
-| id | claim | strength | support |
-|---|---|---|---|
-| C1 | plain English | strong / moderate / weak | Theorem 2 / experiment in §5 / informal argument |
-
-## Method
-
-*(Omit this section entirely for empirical or survey papers.)*
-
-The algorithm, its steps, and its components.
+- **Regularization** (Results): test accuracy 74.36 ± 0.16% without
+  neurogenesis, 76.20 ± 0.20% with; "the neurogenic networks do not
+  improve training accuracy, and in fact, they sacrifice training accuracy
+  in order to achieve the previously observed higher test accuracy on
+  held-back data."
+- **Rate** (Results): "turning over 3.2% of neurons every 640 minibatch
+  updates to the model had the greatest impact on performance"; in the
+  discussion, turnover of "<1%" was enough to improve generalization.
+- **Against other regularizers**: neurogenic networks "performed similarly
+  to dropout and outperformed weight decay and neural noise"; combining
+  them with another regularizer reduced performance.
+- **Targeting** (Results): resetting the highest-L1 units "impaired
+  generalization performance below that of the control"; resetting the
+  lowest-L1 units "did not further enhance performance" over random
+  turnover.
+- **Vulnerability** (Results): neurogenic networks "were less resilient"
+  to ablation, and "posttraining neurogenesis reduced performance of the
+  neurogenic networks, but not the control networks."
+- **The optimum** (Discussion): "whereas low levels of neurogenesis may
+  promote overfitting (i.e., memorization or no forgetting), high levels of
+  neurogenesis may promote underfitting (i.e., forgetting). In between
+  these extremes, moderate levels of neurogenesis may prevent overfitting
+  and promote generalization."
+- **Keep training** (Discussion): "neurogenic networks need to keep
+  training if they are to retain high performance."
 
 ## Concepts
 
-Terms as *this paper* defines them, which is not always as the field uses
-them.
-
-- **term** — precise definition as used here.
+- **regularization** — preventing overfitting to training data so that
+  learning generalizes to unseen data.
+- **replacement/turnover neurogenesis** — resetting a subset of units'
+  weights, the network's size unchanged.
 
 ## Connections
 
-How this builds on prior work, in prose. Machine-readable lineage —
-`extends:`, `corrects:`, `compared_against:` — is declared on the LIT and
-must not be duplicated here.
+Cites Richards and Frankland 2017 (LIT-tmpprimi, its ref. 5) for "neural
+noise may be one such strategy by which the brain performs regularization".
+Of the original's results it restates only this regularization reading of
+forgetting; it does not restate its framing of memory's goal as
+decision-making, its review of forgetting mechanisms, or its claim about
+outdated information in changing environments.
 
 ## Bearing on the record
 
-Which THEORY documents this reading supports, contradicts, or should
-produce. Name the codes. If a document cites this paper for something the
-paper does not say, this is where that gets written down. If the paper
-carries an instruction for machine-learning practice, it belongs in the
-Anthology of the SOTA, and this is where that is noted.
+- **CLAIM-758**: a parallel that marks a contrast. Forgetting here
+  protects against overfitting inside the training distribution, the
+  failure CLAIM-758 is kept apart from; the inverted U (too little
+  forgetting overfits, too much underfits) is the regularization picture,
+  not overconsolidation. An analogy; no edge.
+- **CLAIM-1455**: a weak parallel: lost detail buys generalization. It is
+  random noise, not capability-preserving condensation, and no new
+  capability forms. No edge.
+- **QUESTION-552** and the other forgetting claims: none, beyond a caution
+  for any importance-scored pruning: aiming the reset at low-importance
+  units did no better than random.
 
 ## Limitations
 
-What the paper does not establish, including what its own authors say it
-does not.
+- One dataset and one architecture; turnover is a weight reset, not the
+  forgetting of memories; the link to the hippocampus is by analogy, and
+  the authors say "caution is warranted when generalizing from abstracted
+  models such as these".
+- The optimum is found by tuning on held-out data; nothing says how to set
+  it without one.
 
 ## Open questions
 
-What it leaves open, and what result would close it.
+Whether the effect holds for other tasks and architectures, and in animals
+whose neurogenesis is manipulated.

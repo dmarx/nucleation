@@ -1,73 +1,66 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmpn2aqp:` heading; the lint checks
-# that the two agree.
+  The advantage of a capped memory that overwrites its least recently
+  accessed entries over an unbounded one, for structured state
+  representations and not for unstructured ones or random overwriting, is
+  found again in another task or in a non-stationary version of these
+  mazes. Whether biological forgetting serves this end is not asked.
 title: 'A capped episodic memory that forgets its least recently used entries can outperform an unbounded one, when its states are stored with structure'
-
+statement: >-
+  Yalnizyan-Carson and Richards find that an episodic-control agent
+  foraging in gridworld mazes, its memory capped and overwriting the least
+  recently accessed entry, does slightly better than with unbounded memory
+  when states are stored with structured representations, and worse when
+  they are not or when entries are overwritten at random, because
+  recency-based forgetting keeps bottleneck and near-goal states, drops
+  rarely visited ones, and leaves policies more coherent across
+  neighbouring states
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: empirical
+defeated_if: >-
+  A replication in which capped, recency-based forgetting gives no
+  advantage over unbounded memory for structured representations, or an
+  equal advantage under random overwriting, so that neither the
+  representation nor the rule matters.
 tags:
-- complex-systems
-
+- neuroscience
+- cognition
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpft3pf
+bears_on:
+- QUESTION-552
+summary: >-
+  Yalnizyan-Carson and Richards (Frontiers in Computational Neuroscience
+  2022, NOTE-tmpgsg2o), read as a stand-in for Richards and Frankland 2017
+  (LIT-tmpprimi): forgetting helps a memory-driven agent when what is kept
+  can stand in for what is forgotten and the rule forgets what is rarely
+  used. Read for LEAD-tmp7hpp8.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
 
 # THEORY-tmpn2aqp: A capped episodic memory that forgets its least recently used entries can outperform an unbounded one, when its states are stored with structure
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+With structured representations, "restricting the size of the memory bank
+to 60–70% of its full capacity conferred the greatest advantage in most
+environments", while with unstructured ones "Any restrictions in memory
+capacity impaired performance" (Results 3.1). The advantage "was eliminated
+when random items were deleted from memory" (Results 3.5). Forgetting the
+least recently accessed entry kept "bottleneck states and states near the
+reward location" and dropped peripheral ones, so that "forgetting reduces
+the influence of outdated information and states which are not frequently
+visited on the policies" (Abstract).
 
-## What was actually shown
+## Evidence
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+Simulations in four 20x20 gridworlds with four state representations and
+several capacity caps (NOTE-tmpgsg2o). The gains are modest; the task is
+stationary.
 
-## What this does not say
+## What it bears on
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+QUESTION-552, its first item, by analogy: a recency rule worked where the
+demand on the store came from a task it did not shape, and where the kept
+entries could answer for the forgotten ones.

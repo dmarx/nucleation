@@ -123,3 +123,22 @@ Parallel (LIT-tmpf5bts, NOTE-tmp7jf4l); no relation. Chaitin's spill cost,
 uses "weighted by its estimated execution frequency" (§5, p. 100),
 prices the first ground, recurring economy; recomputation, where
 possible, is the reconstruction the other grounds are priced against.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel to the first ground (LIT-tmpxnb1l, NOTE-tmplypih); no relation.
+Need probability is recurring economy estimated from use, and the paper
+shows recency and spacing carry information about it beyond frequency
+(pp. 402-405). Its stopping rule, "stop when C > pG" (p. 400), takes the
+gain G as the same for every item, so the other three grounds, rare needs
+whose loss is large, cannot appear in it. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to corrective readiness (LIT-tmpi6yze, NOTE-tmpx4xos); no
+relation. When a new procedure is dropped and the old one becomes relevant
+again, "the recovery of access to the old procedure, with disuse of the new
+procedure, would be adaptive" (p. 50); the theory keeps everything in
+storage and so serves rare returns without pricing them. The note is the
+assistant's (Claude, in this session).

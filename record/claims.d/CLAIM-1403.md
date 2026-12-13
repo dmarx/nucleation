@@ -195,3 +195,23 @@ demotes what "cannot help" and allows "negative cost". Argued in
 ARG-tmpx66c2; THEORY-375's finding that no compared replacement value
 "weighs what a region would cost to fetch again" marks the gap this
 claim's reactivation term fills.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel (LIT-tmpxnb1l, NOTE-tmplypih); no relation. Their stopping rule,
+"stop when C > pG" (p. 400), is a one-term version of this claim's cost: C
+the attention an item takes where it is not needed, pG the expected value
+of having it at hand. With G the same for every item, what is most likely
+to be needed earns easy reach, the use-based choice this claim denies once
+the loss of missing an entry varies by entry. The two agree when G varies;
+the paper does not let it. The note is the assistant's (Claude, in this
+session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to two terms (LIT-tmpi6yze, NOTE-tmpx4xos); no relation.
+Retrieval noise is interference within the set of items a cue designates
+(p. 43), so an item's noise depends on its competitors, the
+non-independence this claim's own caveat names. Recovery is cheap for what
+is high in storage strength, "relearnable at an accelerated rate" (p. 49).
+The note is the assistant's (Claude, in this session).

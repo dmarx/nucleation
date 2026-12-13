@@ -184,3 +184,30 @@ median of six statements per program in no slice, "usually either
 subroutine stubs which immediately returned or loops which computed
 statistics never written out", and clusters overlapping about half (Table
 I, p. 356).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel (LIT-tmpxnb1l, NOTE-tmplypih); no relation. The same premise for
+a mind: "It is just too expensive to maintain access to an unbounded number
+of items", and "In any system responsible for managing a vast data base
+there must be failures of retrieval" (p. 396). The cost is per item
+considered, not per item stored. The note is the assistant's (Claude, in
+this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel with a mechanism (LIT-tmpi6yze, NOTE-tmpx4xos); no relation.
+"As items are added to memory, or as the retrieval strengths of certain
+items are increased, other items become less recallable" (p. 43): the cost
+of keeping is interference with retrieval, falling on items under the same
+cue. In the theory lowered access alone meets it; nothing is removed. The
+note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read
+
+A parallel in a model (LIT-tmpft3pf, NOTE-tmpgsg2o); no relation. An agent
+with unbounded episodic memory did worse than one whose memory was capped
+and forgot its least recently accessed entries, when states were stored
+with structure; the authors put it down to "the influence of outdated
+information and states which are not frequently visited". The note is the
+assistant's (Claude, in this session).

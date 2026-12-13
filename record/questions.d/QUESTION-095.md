@@ -294,3 +294,18 @@ it is done, with the budget for each demand. The bugs pay by moving work out
 of the busy approach as much as by reuse. Erosion of the alternative weighs
 as the chance of falling back on it, plus the share of it that checking
 repeats ([CLAIM-892](../claims.d/CLAIM-892.md), Proposed). No status change.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+The empirical companion of the Anderson and Milson need probability this
+question names as "the formal 'expected reuse' for internal memory"
+(LIT-tmpxnb1l, NOTE-tmplypih, THEORY-tmpf2eat, which `bears_on` this
+question; Anderson and Milson registered as LIT-tmpoeeg7, not read). In
+three environmental streams the odds an item is needed next are a power
+function of its past frequency and of the time since its last use, and
+fall more slowly after spaced than after massed use (pp. 402-405), so
+recency and spacing, not only recurrence, are evidence of reuse. The
+stopping rule, "stop when C > pG" (p. 400), prices keeping a result at hand
+by the cost of considering it against the expected gain of retrieving it.
+Internal memory only; nothing on the world as a store. The note is the
+assistant's (Claude, in this session).

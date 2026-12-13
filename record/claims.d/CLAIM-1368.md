@@ -85,3 +85,38 @@ use follows availability, the loop is real (the `defeated_if`).
 Survival curves from the record's history ([LEAD-294](../leads.d/LEAD-294.md)) cannot show it
 alone, since they observe
 use under one availability policy.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+Bounds it from the other side (LIT-tmpxnb1l, NOTE-tmplypih,
+THEORY-tmpf2eat). The best-known account of retention by use, availability
+by need estimated from frequency, recency and spacing of past use, is
+optimal for a memory whose demands come from an environment it does not
+produce: headlines, speech heard, mail received. It does not consider a
+store whose retrieval shapes its later demand, which is this claim's case.
+ARG-tmp0n928 argues that the account therefore lends no support to granting
+a record's availability by observed use. The paper's model of the
+environment also lets an item's desirability rise and fall for reasons
+outside its use history (p. 407), the case this claim's exploration budget
+is for. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to the loop (LIT-tmpi6yze, NOTE-tmpx4xos); no relation.
+Retrieval strengthens what is retrieved and weakens its competitors under
+the same cue: "The information retrieved becomes more retrievable in the
+future, and other information can become less retrievable" (p. 37). Use
+then reinforces access within a cued set. The chapter calls this adaptive
+on the assumption that disuse tracks replacement or a context left behind,
+and has no guard for an item disused because of the loop itself. In the
+theory the loop costs access, not content. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read
+
+Qualifies, by analogy (LIT-tmpft3pf, NOTE-tmpgsg2o); no relation. Forgetting
+the least recently accessed entries helped an episodic-control agent, but
+its demand came from a task through a fixed maze, not from its own
+retrieval, and the benefit depended on a representation that let kept
+neighbours stand in for forgotten states. The note is the assistant's
+(Claude, in this session).

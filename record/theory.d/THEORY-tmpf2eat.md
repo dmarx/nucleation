@@ -1,73 +1,85 @@
 ---
-# Don't copy this file by hand — run `luria new theory`, which assigns the
-# code and fills in what a machine can compute.
-#
-# A theory is a claim about WHY something happens, or about what is true of
-# these systems. State it as a finding, not as an instruction: "Batch
-# normalization helps by smoothing the optimization landscape" rather than
-# "Use batch normalization". If what you are about to write tells the reader
-# what to do in machine learning, it is a practice, and it belongs in the
-# Anthology of the SOTA (ANTH-ADR-031).
-
-# Active | Proposed | Deferred | Superseded | Rejected, optionally " — note".
-# What each one means here is in luria.yaml, and it is NOT what the same word
-# means on a practice: this status says whether the record believes the
-# ACCOUNT, and an explanation can be `Rejected` while the thing it explained
-# goes on working exactly as well as it ever did.
 status: Proposed
-
-# REQUIRED while the status is Proposed or Deferred; delete it when the
-# explanation goes Active. What would settle it — a KIND of result, not a
-# quantity of them (ANTH-ADR-014). An explanation that cannot say what would show
-# it wrong is a story, and this field is where that shows up.
 promote_when: >-
-  The kind of result that would settle this, stated so that the wrong kind
-  of result cannot satisfy it.
-
-# The claim. Repeat it as the body's `# THEORY-tmpf2eat:` heading; the lint checks
-# that the two agree.
+  A second analysis of environmental demand on memory (Schooler and
+  Anderson's fuller report, or a later study of another demand stream)
+  finds again that the odds an item is needed fall as a power function of
+  time since its last use, rise as a power function of its past frequency,
+  and fall more slowly after spaced than after massed use, so that the
+  match is not peculiar to the three sources. Whether memory's form is
+  caused by the environment's, and whether the stopping rule is how memory
+  works, are not asked.
 title: 'Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing'
-
+statement: >-
+  Anderson and Schooler argue that a memory too large to keep everything
+  accessible behaves optimally by making most available the items most
+  likely to be needed, considering items in order of need probability and
+  stopping when the cost of considering one exceeds its need probability
+  times the gain of retrieving it (C > pG); in newspaper headlines, speech
+  to children and e-mail, the odds that an item is needed next fall as a
+  power function of time since its last use, rise as a power function of
+  its past frequency, and fall more slowly after spaced than after massed
+  use, as human retention does, so that memory's forgetting tracks the
+  statistics of need in its environment
 version: 1
-
-# One or more topics from luria.yaml, primary first — the same table the
-# reading list uses. Take the topic of what the account is about.
+warrant: empirical
+defeated_if: >-
+  A reanalysis of these or comparable demand streams in which need odds
+  are better fit by exponential than power functions of recency, or show no
+  spacing-by-delay interaction, so that the environment does not have the
+  form memory has; or a showing that the stated functions come from the
+  fitting window (the 100-day window, frequencies under 50) and not the
+  streams.
 tags:
-- complex-systems
-
+- cognition
 date: '2026-12-13'
-
-# There is deliberately no `published:` line. It is DERIVED from the first
-# entry in `source:` below, and writing it down is a lint violation, because
-# the value has one home and this is not it.
-
-# REQUIRED, and a LIST. The papers this account rests on, primary first. An
-# explanation with no paper behind it is a hunch, and the lint will say so.
 source:
-- LIT-000
-
-# What the index table shows. The title already carries the claim, so spend
-# this on provenance and on the sharp edge: who said it, and what it does not
-# say. Prose, so bare codes in it get linked by `luria link --fix`.
+- LIT-tmpxnb1l
+bears_on:
+- QUESTION-552
+- QUESTION-095
+summary: >-
+  Anderson and Schooler's rational analysis of forgetting (Psychological
+  Science 1991, NOTE-tmplypih), as an account of what a memory should keep
+  accessible: availability by estimated need, need estimated from the
+  pattern of past use, under an exogenous demand stream. Read for
+  LEAD-tmp7hpp8; its limit for a record whose retrieval shapes its own
+  demand is ARG-tmp0n928.
 ---
-
-<!-- unresolved-ok-file: LIT-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1368 — Proposed; the claim the argument filed with this reading concludes -->
 
 # THEORY-tmpf2eat: Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing
 
-## Source
+## The account
 
-Author et al. (YEAR), LIT-000.
+A system "faced with a huge data base of items" that "cannot make all of
+them instantaneously available" behaves optimally "if it made most
+available those items that were most likely to be needed" (p. 396). Items
+are considered in order of need probability p, and one should "stop when C
+> pG", C the cost of considering a memory and G the gain of retrieving it
+(p. 400). Recall odds and latency then follow need odds in functional form.
 
-## What was actually shown
+The need odds of an item in three environmental streams are a power
+function of its frequency in the past 100 days and of the time since its
+last occurrence (exponents .73, .77, .83; "in each case the data do not
+satisfy an exponential relationship", p. 403), with practice and delay
+roughly additive and retention "steeper for more massed practice" (p. 405).
+Human memory shows the same three regularities. The authors conclude that
+memory has its structure "because the environment has the structure it
+has", while allowing that the match could be accidental (p. 405).
 
-The experiment or argument, and its conditions. An explanation is only as
-good as what would have falsified it, so say what the paper did that could
-have come out the other way.
+## Evidence
 
-## What this does not say
+Three environmental streams analysed by the authors, set beside classic
+laboratory data (Ebbinghaus, Glenberg, Hellyer and others), and a strength
+model fitted to the laboratory data. The match is of functional forms, not
+parameters.
 
-The reading the result invites and does not support. This section is the one
-that earns the document — a finding filed without it becomes the stronger
-claim nobody checked, which is how "sharpness correlates with test error"
-gets cited as "flatten the minimum and it generalizes".
+## What it bears on
+
+QUESTION-552, its first item: a rule for cooling by estimated need, with a
+price per consideration. QUESTION-095: the empirical side of the need
+probability the question names as "expected reuse"; recency and spacing,
+and not only recurrence, are evidence of it. The account assumes the
+demand stream is exogenous; ARG-tmp0n928 argues what that means for
+CLAIM-1368.

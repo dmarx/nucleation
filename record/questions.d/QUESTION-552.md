@@ -182,3 +182,47 @@ THEORY-tmprh1iu): a value moved from registers to storage stays in force,
 at every use; the choice is mechanical, from the conflict graph and a
 cost table, and repeated after the graph is rebuilt. For sub-question 4,
 an instance of availability governed apart from standing.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A partial answer to the first item, what to cool (LIT-tmpxnb1l,
+NOTE-tmplypih, THEORY-tmpf2eat, which `bears_on` this question). A memory
+"would be behaving optimally if it made most available those items that
+were most likely to be needed" (p. 396), considering items in order of need
+probability p and stopping "when C > pG", C the cost of considering an item
+and G the gain of retrieving it (p. 400). Need is estimated from frequency,
+recency and spacing of past use. The rule assumes a demand stream the
+memory does not produce; ARG-tmp0n928 argues what that leaves for a record.
+Nothing on condensing, erasing or governance. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Bears on the third and fourth items (LIT-tmpi6yze, NOTE-tmpx4xos,
+THEORY-tmp2msrw, which `bears_on` this question). On erasure: the theory
+holds that disuse costs an item its retrieval strength, not its storage
+strength, and argues that this beats "decay or displacement processes that
+leave no representation of the item in memory" (pp. 49-50), because
+forgotten items "are noninterfering, but they are relearnable at an
+accelerated rate should they become pertinent again" (p. 49). It is the
+record's strongest reading for keeping content while removing access, and
+against a purged tier that gives up the savings. On reactivation:
+reinstated cues restore access, since "By virtue of our very return to an
+old context or situation, our need for access to information associated
+with that setting becomes greater" (p. 50). On what to cool: loss of
+access is caused by "the learning and practice of other items", not by time
+(p. 44), so disuse is relative to competitors. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Tran et al. (2022) and Yalnizyan-Carson and Richards (2022), read
+
+Read as stand-ins for Richards and Frankland 2017 (LIT-tmpprimi,
+Unfetched). Background to the first item, by analogy. In a network model,
+turnover of a small fraction of units regularizes, with an optimum between
+overfitting and forgetting (LIT-tmp0ozha, NOTE-tmp4gulr, THEORY-tmpppus8).
+In a reinforcement-learning agent, a capped memory that overwrites its
+least recently accessed entries does slightly better than an unbounded one
+when what it keeps can stand in for what it drops, and worse under random
+overwriting (LIT-tmpft3pf, NOTE-tmpgsg2o, THEORY-tmpn2aqp). Both THEORYs
+`bears_on` this question. The note is the assistant's (Claude, in this
+session).

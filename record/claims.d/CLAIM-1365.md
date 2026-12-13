@@ -138,3 +138,22 @@ this claim). A spilled computation is "kept in storage rather than in a
 register" (§2, p. 99), and "Spilling a computation is not the same as
 eliminating its node from the graph" (§5, p. 100): availability governed
 apart from standing, by a rule of its own.
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel for separating availability from what is kept (LIT-tmpi6yze,
+NOTE-tmpx4xos); no relation, being an analogy from human memory. Storage
+strength, which "once accumulated is never lost" (p. 42), and retrieval
+strength, which alone fixes recall and is lost to the use of competitors
+(pp. 42-44), are separate variables with separate dynamics, and the
+chapter argues that keeping them apart is adaptive (p. 49). Storage
+strength is how well learned an item is, not at what level of detail it is
+kept, so the chapter says nothing of fidelity as representation, and
+nothing of standing. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel on availability alone (LIT-tmpxnb1l, NOTE-tmplypih); no
+relation. Availability is graded by estimated need, independent of any
+truth-value; nothing on standing or fidelity. The note is the assistant's
+(Claude, in this session).
