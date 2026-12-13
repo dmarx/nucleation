@@ -28,6 +28,7 @@ summary: >-
   spaced than after massed use, as human retention does; a system paying C
   to consider an item of gain G should stop when C > pG.
 ---
+<!-- inactive-ok-file: ARG-tmp0n928 THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1365 CLAIM-1368 CLAIM-1403 TERM-186 — Proposed; the claims and term the reading bears on -->
 
 # NOTE-tmplypih: Anderson & Schooler — Reflections of the environment in memory

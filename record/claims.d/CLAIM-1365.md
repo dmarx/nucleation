@@ -48,6 +48,7 @@ summary: >-
   truth"); no principle is filed. The wording is A's (ChatGPT, in the
   exchange of 2026-11-26); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: TERM-186 CLAIM-1361 CLAIM-1403 CLAIM-1208 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1365: Standing, availability and fidelity are separate

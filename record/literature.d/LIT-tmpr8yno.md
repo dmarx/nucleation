@@ -46,6 +46,7 @@ summary: >-
   distance to the next use. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) ([NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md),
   [THEORY-tmpyuype](../theory.d/THEORY-tmpyuype.md)).
 ---
+<!-- inactive-ok-file: THEORY-tmpyuype — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 # LIT-tmpr8yno: A unified approach to global program optimization
 

@@ -1,5 +1,5 @@
 ---
-status: Open
+status: Done
 title: 'Read the garbage-collection, compiler, belief-revision and cognitive literatures on forgetting, for a theory of productive pruning that the record''s forgetting claims can rest on'
 stage: specified
 delegation: agent
@@ -108,3 +108,14 @@ filed, and a closing note on [QUESTION-552](../questions.d/QUESTION-552.md) says
 the line's borrowings the sources carry, which they qualify, and what
 theory of productive forgetting the four strands together suggest, with
 what is offered to the owner rather than filed (read-and-file step 12).
+
+## Note of 2026-12-13: done
+
+Every work is read or its obstacle recorded: eleven read, Lieberman and
+Hewitt's CACM paper (LIT-tmpdo3sd) read through their MIT memo
+(LIT-tmp5cmir), and Richards and Frankland (LIT-tmpprimi) Unfetched, with
+two stand-ins read. Each reading is filed with its NOTE, THEORY, dated
+notes and, where a support judgement is load-bearing or contested, its ARG.
+The closing note is on QUESTION-552, "the forgetting lead's readings, taken
+together"; what the strands suggest jointly is offered to the owner there
+and not filed. Status set to Done.

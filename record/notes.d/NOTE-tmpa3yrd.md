@@ -37,6 +37,7 @@ summary: >-
   the closure [CLAIM-1389](../claims.d/CLAIM-1389.md) proposes, and liveness as what licenses
   discarding a value.
 ---
+<!-- inactive-ok-file: ARG-tmpxrbrr — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1412 CLAIM-1403 CLAIM-1365 TERM-186 — Proposed; the forgetting line's claims and term this reading bears on -->
 

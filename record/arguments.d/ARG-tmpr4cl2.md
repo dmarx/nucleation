@@ -34,6 +34,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 THEORY-tmpdwqgx ARG-tmpu0zl4 TERM-186 — Proposed; the claim this argument concludes, and entries it cites -->
 
 # ARG-tmpr4cl2: Lieberman and Hewitt's entry tables, by analogy, show that tracing from roots frees self-citing clusters across tiers only when a review traces every tier at once

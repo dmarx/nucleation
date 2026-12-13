@@ -48,6 +48,7 @@ summary: >-
   conjunctive requirements. The wording is A's (ChatGPT, in the exchange
   of 2026-11-26); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ARG-tmpvs75s ARG-tmpxrbrr THEORY-tmpex58u THEORY-tmpyuype — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1448 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1389: Retention requirements join over an entry's uses

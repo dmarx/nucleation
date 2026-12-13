@@ -41,6 +41,7 @@ summary: >-
   keeps bottleneck and near-goal states. Read in [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md) as a
   stand-in for [LIT-tmpprimi](LIT-tmpprimi.md).
 ---
+<!-- inactive-ok-file: THEORY-tmpn2aqp — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 # LIT-tmpft3pf: Forgetting Enhances Episodic Control With Structured Memories
 

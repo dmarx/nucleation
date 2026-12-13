@@ -42,6 +42,7 @@ summary: >-
   are less robust to ablation. Read in [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md) as a stand-in for
   [LIT-tmpprimi](LIT-tmpprimi.md).
 ---
+<!-- inactive-ok-file: THEORY-tmpppus8 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 # LIT-tmp0ozha: Adult neurogenesis acts as a neural regularizer
 

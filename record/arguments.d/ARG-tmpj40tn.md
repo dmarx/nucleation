@@ -28,6 +28,7 @@ summary: >-
   in this session).
 status_note: 'Proposed: an analogy, and it narrows the claim it supports.'
 ---
+<!-- inactive-ok-file: THEORY-tmps0cc6 THEORY-tmpvprs2 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 — Proposed; the claim concluded and the claim on per-relation requirements -->
 

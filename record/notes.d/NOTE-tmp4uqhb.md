@@ -35,6 +35,7 @@ summary: >-
   among collectors, and that a collector frees only what no legal future
   action can reach. Read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
+<!-- inactive-ok-file: ARG-tmpnjs8j ARG-tmpy5jte CLAIM-1389 CLAIM-1448 THEORY-tmp0lsym — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 CLAIM-1361 CLAIM-1403 — Proposed; the forgetting line's claims this reading bears on -->
 
 # NOTE-tmp4uqhb: Wilson — Uniprocessor garbage collection techniques

@@ -45,6 +45,7 @@ summary: >-
   corrective, developmental and normative. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ARG-tmpj40tn ARG-tmpr4cl2 ARG-tmpu0zl4 ARG-tmpy5jte THEORY-tmp0lsym THEORY-tmp9m3cy THEORY-tmpdwqgx THEORY-tmps0cc6 THEORY-tmpvprs2 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 CLAIM-1361 — Proposed; held and filed claims cited -->
 
 # CLAIM-1412: Liveness is relative to roots, and partly developmental

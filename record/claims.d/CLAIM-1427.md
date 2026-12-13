@@ -68,6 +68,7 @@ summary: >-
   information-theoretic form open. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
 <!-- inactive-ok-file: THEORY-2660 CLAIM-2002 CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
 

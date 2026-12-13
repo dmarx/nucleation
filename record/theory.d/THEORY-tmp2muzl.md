@@ -41,6 +41,7 @@ summary: >-
   LEAD-tmp7hpp8: its economics, the saving coming from what survives, are
   what CLAIM-1361's borrowing does not carry (ARG-tmptwqrc).
 ---
+<!-- inactive-ok-file: ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 — Proposed; the claim the reading bears on -->
 
 # THEORY-tmp2muzl: Scavenging young objects from a remembered set and tenuring survivors cuts reclamation cost because a scavenge costs in proportion to survivors and young objects mostly die

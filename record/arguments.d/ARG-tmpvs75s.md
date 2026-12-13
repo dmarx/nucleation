@@ -36,6 +36,7 @@ summary: >-
   general. The claim's own standing lives on CLAIM-1389. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpex58u — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 ARG-tmpxrbrr — Proposed; the claim this argument concludes, and entries it cites -->
 
 # ARG-tmpvs75s: Hayes's ephemerons, by analogy, show that a relation can impose a retention requirement conditional on another entry, still computed as a least fixed point

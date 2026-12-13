@@ -37,6 +37,7 @@ summary: >-
   `defeated_if`. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpf2eat — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1368 TERM-186 CLAIM-1403 — Proposed; the claim this argument concludes, and the entries that borrow use-based cooling -->
 
 # ARG-tmp0n928: Anderson and Schooler's need-probability analysis, by its scope, shows that retention by observed use is warranted only where retrieval does not shape later demand

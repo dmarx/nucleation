@@ -26,6 +26,7 @@ summary: >-
   assistant's (Claude, in this session).
 status_note: 'Proposed: the mapping holds, but the stronger reading (equality with the chain-wise requirement) needs distributive rules, which [CLAIM-1389](../claims.d/CLAIM-1389.md) does not state.'
 ---
+<!-- inactive-ok-file: THEORY-tmpyuype — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 — Proposed; the claim concluded and the claim on alternative support -->
 

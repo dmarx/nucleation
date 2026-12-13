@@ -24,6 +24,7 @@ summary: >-
   [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md); the record's reading of root-relative liveness
   ([CLAIM-1412](../claims.d/CLAIM-1412.md)) relies on it.
 ---
+<!-- inactive-ok-file: ARG-tmpj40tn — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 — Proposed; the claims this reading bears on -->
 

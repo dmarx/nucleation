@@ -55,6 +55,7 @@ summary: >-
   A18 of the exchange "Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1403 — Proposed or Open; the neighbours on retrieval cost, correction-safe condensation and tiers -->
 
 # CLAIM-1594: Retrieval frequency prices one of four grounds for keeping an entry

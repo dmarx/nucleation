@@ -74,6 +74,7 @@ bears_on:
 - QUESTION-108
 - QUESTION-112
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 
 # CLAIM-295: Records of justification widen sufficiency
 

@@ -40,6 +40,7 @@ summary: >-
   cross it. With a uniform cost model (collection cost, frequency, mutation
   overhead, space). Read in [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md) for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md).
 ---
+<!-- inactive-ok-file: ARG-tmpu0zl4 THEORY-tmpdwqgx — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1412 TERM-186 CLAIM-1395 — Proposed; the claims and term the reading bears on -->
 
 # LIT-tmp94ci9: A unified theory of garbage collection

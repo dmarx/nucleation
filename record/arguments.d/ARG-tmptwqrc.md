@@ -35,6 +35,7 @@ summary: >-
   CLAIM-1361 and its test on LEAD-294. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmp2muzl THEORY-tmp89gzb — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1361 CLAIM-1368 CLAIM-1412 — Proposed; the claim this argument concludes, and claims it cites -->
 
 # ARG-tmptwqrc: Generational collectors' savings, by analogy, show that a record would save review work by reviewing young entries often and old ones rarely

@@ -38,6 +38,7 @@ summary: >-
   ephemeron CLAIM-1389 cites (ARG-tmpvs75s), and its non-enumerability
   condition is what a record lacks.
 ---
+<!-- inactive-ok-file: ARG-tmpvs75s — Proposed; readings and arguments of the forgetting lead (LEAD-tmp7hpp8), cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim the reading bears on -->
 
 # THEORY-tmpex58u: An ephemeron keeps its value only while its key is reachable by another route, which frees associations no query can reach where weak pairs cannot

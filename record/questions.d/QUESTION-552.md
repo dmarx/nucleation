@@ -29,6 +29,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1368 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
 <!-- inactive-ok-file: ARG-tmpy5jte — Proposed; cited in the note of 2026-12-13 on the collector readings -->
+<!-- inactive-ok-file: ARG-tmpu0zl4 ARG-tmpj40tn ARG-tmpr4cl2 ARG-tmpxrbrr ARG-tmpvs75s ARG-tmpx66c2 ARG-tmp0n928 ARG-tmptwqrc ARG-tmpnjs8j CLAIM-1361 THEORY-tmpmbuf0 THEORY-tmp0lsym THEORY-tmp2msrw THEORY-tmp2muzl THEORY-tmp89gzb THEORY-tmp9m3cy THEORY-tmpdwqgx THEORY-tmpex58u THEORY-tmpf2eat THEORY-tmpn2aqp THEORY-tmpppus8 THEORY-tmprh1iu THEORY-tmps0cc6 THEORY-tmpyuype — Proposed; the readings and arguments of the forgetting lead, cited in its notes of 2026-12-13 -->
 
 # QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses?
 
@@ -260,3 +261,86 @@ item, Hayes's collector reports objects as "almost collectable" and leaves
 the action to the application, which knows its invariants: notification
 before disposal by the party that holds the reasons. The note is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-13: the forgetting lead's readings, taken together
+
+The closing note of LEAD-tmp7hpp8, which read thirteen works in four
+strands and filed them in the notes above. It says, claim by claim, what
+the sources do to the line's borrowings. Every bearing below is by analogy
+unless it says otherwise: the sources are about programs, minds and
+networks, not records. The note is the assistant's (Claude, in this
+session).
+
+**Carried, and sharpened.**
+
+- CLAIM-1412, liveness relative to roots. Bacon, Cheng and Rajan give the
+  contrast exactly: counting computes the greatest and tracing the least
+  solution of one fixed-point equation, and the difference is the
+  self-citing cluster (ARG-tmpu0zl4). Pfenning and Platzer's neededness
+  frees more than liveness does, by counting a use only when its user is
+  needed (ARG-tmpj40tn). The collectors' guarantee rests on garbage staying
+  unreachable, which fails in a record, so reachability yields review
+  candidates, not disposals (Wilson, Dijkstra et al.; ARG-tmpy5jte).
+  Qualified twice: a review of one tier at a time is counting at the tier's
+  boundary and keeps clusters that span tiers until a whole-record review
+  (Bacon §6.1, Lieberman and Hewitt; ARG-tmpr4cl2), and a minimal set to
+  drop is neither computable nor unique (Weiser), so any checkable rule
+  over-keeps.
+- CLAIM-1389, requirements joined over uses. Kildall's theorems carry the
+  mechanism: one fixed point in any order (ARG-tmpxrbrr). Qualified: it
+  equals what each chain of uses requires only when every relation's rule
+  distributes, and a requirement should pass through a use only when the
+  user is itself required (Bacon eq. 1, neededness). Extended: Hayes's
+  ephemeron, a requirement conditional on a second entry, is still monotone
+  (ARG-tmpvs75s).
+- CLAIM-1448, no least requirement under alternative support. No source
+  has a disjunctive requirement; collectors keep both, the claim's first
+  horn. Agrees.
+- CLAIM-1365 and TERM-186, availability apart from standing. Chaitin's
+  spilling is a literal instance, and Bjork and Bjork's storage and
+  retrieval strength a cognitive one. TERM-186 is qualified: availability
+  is relative to competitors under the same cue (Bjork), regenerating can
+  be cheaper than retrieving (Chaitin), tiers reviewed alone miss clusters
+  that span them (Bacon), and need is graded more than tiered (Anderson
+  and Schooler).
+- CLAIM-1403, a tier's price. Chaitin prices a spill per unit of
+  contention relieved, not by the entry's own cost (ARG-tmpx66c2).
+- CLAIM-1440, CLAIM-1427 and CLAIM-1594: parallels only, from Harman,
+  Wilson, Weiser, Anderson and Schooler, Bjork and Bjork, AGM, Kildall and
+  Chaitin; their derivations are untouched. Anderson and Schooler's
+  stopping rule gives every item the same gain, so it prices only
+  CLAIM-1594's first ground.
+
+**Rejected or bounded.**
+
+- CLAIM-1361, short-lived entries. The sources hold the premise as the
+  claim does, as an assumption to measure. But the saving does not
+  transfer: a copying collector's cost is in proportion to what survives,
+  while reviewing a record's young entries reads them all (ARG-tmptwqrc,
+  Rejected).
+- CLAIM-1395, visible dependencies. A cheap cross-tier index modelled on
+  remembered sets fails, because in a record the common reference runs from
+  new to old, the direction collectors do not index (ARG-tmpnjs8j,
+  Rejected). Dijkstra et al. add that filing during a review must mark
+  what it cites, or the review can miss it.
+- CLAIM-1368, retention by use confirms itself. Anderson and Schooler's
+  optimality assumes demand the memory does not produce (ARG-tmp0n928).
+  In the collectors, policy cannot confirm itself because it never decides
+  what is kept. Bjork and Bjork's retrieval-induced forgetting is the
+  loop's mechanism within a cued set.
+- CLAIM-1455 and CLAIM-758: only weak parallels and a contrast, from two
+  stand-ins. Richards and Frankland (LIT-tmpprimi) and the CACM text of
+  Lieberman and Hewitt (LIT-tmpdo3sd) are Unfetched.
+
+**What the strands suggest together** is offered to the owner, not filed
+(read-and-file step 12). The lead's reading: in every source the
+criterion for what may go (reachability, neededness, a declared slice) is
+separate from the policy that sets when and at what cost it is found; a
+record lacks a criterion that settles what can never be used again, so its
+policy becomes the retention decision itself, and with it CLAIM-1368's
+loop. A record can have the separation only by declaring its roots.
+
+The compiler filings wrote `corroborates` from four THEORYs to
+CLAIM-1389, CLAIM-1412, CLAIM-1365 and CLAIM-1403, while the other strands
+treated like bearings as analogies with notes only; the curation entry
+puts the choice to the owner.
