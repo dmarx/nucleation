@@ -164,3 +164,26 @@ Both draw on Tuomela, and both count a university among the cases that
 qualify (his researcher, p. 16). They differ on why: for this account a
 university passes because its processes sustain one another, for his
 because its members are committed to their roles.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A25 §2
+
+A25 §2 (ChatGPT), answering the owner's U19 "tell me more about
+enactivism", applies this account's two conditions to a feud, with a
+caveat: "not every self-maintaining process is autopoietic in the strict
+biological sense. A feud could maintain its organization without
+literally producing its human constituents as a cell produces its
+molecular components. The broader concept of **operational closure**
+allows enactivists to investigate forms of autonomy beyond cellular
+life."
+
+This is the account's own move: group individuality rests on operational
+closure and precariousness among the group's processes, not on producing
+its members. The exchange makes a feud a candidate for it, as
+CLAIM-tmpga8oe proposes a feud is an organization in its own right. On
+this account the test is whether the feud's processes (retaliation,
+the transmission of grievance, each family's mobilization) produce and
+sustain one another and would run down without one another; what
+enables them without being enabled by them, such as the families' wider
+livelihoods, lies outside the feud. Whether a feud passes is not shown
+in the exchange. In A's voice; the reading of the test is the
+assistant's (Claude, in this session).

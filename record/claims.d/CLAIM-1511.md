@@ -78,3 +78,30 @@ readiness, which is collective readiness in [CLAIM-1376](CLAIM-1376.md)'s sense 
 the collective's governance grants the parts' claims together. A24 §4's
 condition holds it in check: "Network membership alone does not establish
 organizational containment" ([QUESTION-260](../questions.d/QUESTION-260.md)).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A23 §§1-2
+
+A23 (ChatGPT), after the owner's U17 tied Bowen's family systems theory
+to the record's organizational affect, offers a domain for this claim.
+§1: a family in which "One parent becomes increasingly protective", "The
+other withdraws", one child is compliant and another rebellious: "The
+individuals need not experience the same emotion. Nevertheless, the
+family can become collectively predisposed toward a characteristic class
+of responses", so "The family could exhibit an anxious organizational
+disposition even if no single member experiences the entirety of that
+anxiety." §2 cites this claim and reads Bowen's overfunctioning
+("Anxiety motivates greater intervention") and underfunctioning
+("Uncertainty motivates greater reliance") as complementary readiness
+composing one collective readiness, "Preserve the dependent arrangement".
+A's generalization: "Collective affect may be distributed by
+differentiation of function rather than by synchronization of
+experience."
+
+It supports the claim with a second instance, after the recommendation
+networks of the claim's own exchange, and a clinical literature in which
+the complementarity is described (Bowen and his successors; no reading
+filed). It leaves open what the claim's defeater asks: A asserts, and does
+not show, that the over- and underfunctioning partners' readiness composes
+into one collective readiness rather than two opposed ones. In A's voice,
+except this last sentence, which is the assistant's (Claude, in this
+session).

@@ -169,3 +169,38 @@ persistence to what ought to persist that this claim says viability does
 not settle. Rolston names the is-to-ought problem (p. 720) and does not
 otherwise bridge it, so the reading illustrates the gap rather than
 closing it. A contrast, so no relation is written.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A26 §8 and A27 §4
+
+The exchange derives this claim's disclaimer twice more, in A's voice
+(ChatGPT), from the owner's U20 and U21 on precariousness and the
+anthropic principle.
+
+- **A26 §8**, its developmental form: "**The conditions that made an
+  individual possible need not be the conditions that ought to govern
+  what it subsequently becomes.**" A sets four frameworks by temporal
+  orientation: the anthropic principle "Retrospective", precarious
+  autonomy "Ongoing", nucleation "Generative", the governance of becoming
+  "Prospective", and says the last question "cannot be answered solely by
+  reference to the persistence of the existing organization". A26 §5
+  cites this claim for normative survivorship bias, filed as
+  CLAIM-tmp2tkhi, which rests on it.
+- **A27 §4**, after the owner's U21 called precariousness "definitionally
+  true": "Existence being conditional on certain processes does not
+  establish that the organization evaluates those processes, grants them
+  authority, or ought to continue realizing them." "The anthropic analogy
+  makes this particularly clear. Our existence is conditional on physical
+  constants compatible with life. It does not follow that the universe
+  has a concern for maintaining those constants. Likewise, an
+  organization's persistence conditions do not necessarily constitute its
+  concerns." A distinguishes constitutive, regulatory, affective and
+  ethical normativity, and: "Even if antagonism is constitutive of its
+  existence, that does not establish that the feud possesses affect, much
+  less that anyone ought to maintain it."
+
+A27's point extends the disclaimer one step back: before viability fails
+to settle what ought to persist, persistence conditions fail to settle
+what the organization is concerned with. That is a step this claim does
+not state; whether to file it as its own claim, beside this one, waits on
+the owner and on what filer s6 files from U21. In A's voice; the
+comparison is the assistant's (Claude, in this session).
