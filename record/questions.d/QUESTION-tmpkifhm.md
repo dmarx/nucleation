@@ -96,3 +96,18 @@ of persistence.
 What none of them settles is whether [TERM-071](../terms.d/TERM-071.md)'s senses dissociate and
 serve one role, which is what an answer in this question's currency
 needs. No change. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar; THEORY-tmptzjwd bears on this question. **A frame
+for its answers.** Guizzardi separates classifiers that identify and count
+(kinds) from those that only apply (p. 98), and among the latter those
+that restrict one kind (phases, roles) from those that span kinds
+(mixins). In those terms the question's answers become: the profile
+classifies across kinds and identifies nothing (CLAIM-tmpuuwxk); the
+profile is a kind, at the cost that an organization cannot change its
+profile and survive (CLAIM-tmpfehmw); or the profile is one axis within
+kinds fixed otherwise, which is Guizzardi's own picture, phases and
+subkinds crossing under one kind (p. 110). His kinds are "left to the
+model designer" (p. 108), so he gives no test for which organizations'
+profiles are kinds. The question is unchanged.

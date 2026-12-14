@@ -210,3 +210,13 @@ with objects emergent, and is not this claim's. The non-eliminative
 precedent in the same neighbourhood is Bohr on Faye and Jaksland's reading,
 whose relational properties are properties of real relata
 ([THEORY-1076](../theory.d/THEORY-1076.md)).
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar (LIT-tmpwgdsm). **A rival view, not an objection
+filed.** Guizzardi's relators are moments that "can only exist in other
+individuals" (p. 213), and the chain of inherence ends in substantials
+that inhere in nothing (pp. 213-214): relata come first and relations
+depend on them, the opposite of this claim's relata with "no identity
+beyond what their relations differentiate". He argues it for conceptual
+modeling, not against structural realism. No change.

@@ -81,3 +81,18 @@ wrote of Santelices's criteria, not of these.
   to be shown for the objection to bite.
 - Anything against the narrower reading the claim itself offers, that the
   profile is a necessary part of a classification.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar; THEORY-tmptzjwd corroborates this claim, argued in
+ARG-tmphsiui. **Supports, by analogy, from another tradition.** Guizzardi
+separates universals that "supply both a principle of application and a
+principle of identity" from those that supply "only a principle of
+application" (p. 98), with a reason: a principle of identity must be
+unique to the individual and apply in every world (pp. 99-101). That is
+this objection's split between counting and "how a particular thing
+lives". He also bounds it: classifiers of different roles combine under
+one kind (Figure 4-4, p. 110), so what the analogy carries is that such
+criteria do not combine into identity-giving kinds, not that their
+combinations classify nothing. The note is the assistant's (Claude, in
+this session).

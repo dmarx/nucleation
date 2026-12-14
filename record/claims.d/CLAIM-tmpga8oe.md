@@ -350,3 +350,29 @@ lineage of its own, ending "while both parties survive". The difference
 is the bond, metabolic and mutualist there, antagonistic here, so this is
 an analogy and no relation is written. The note is the assistant's
 (Claude, in this session).
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar (LIT-tmpwgdsm). **Three alternative placements of
+the feud, filed as claims, for the owner to choose between.** The
+thesis's ontology has three places a feud could go, and each says
+something different about what the feud depends on and what ends it:
+
+- **A relator**, CLAIM-tmppy3iw, from THEORY-tmpy0ael (the reader's best
+  fit): an individual relational property, "relational moments depend on a
+  plurality of individuals" (p. 213), founded on an event (p. 239).
+  Dependent on both families; ends with either, or dissolves while both
+  survive; outlasts members because its relata are families.
+- **A collective**, CLAIM-tmph8s62: a whole whose members "play the same
+  role type" (p. 183). A poor fit, since each act casts the parties in
+  opposite roles.
+- **A perdurant**, CLAIM-tmpwz4gm: like "the Second World War", composed
+  of temporal parts, which "cannot exhibit change in time in a genuine
+  sense" (pp. 210-211). Then the claim's persistence conditions apply only
+  loosely.
+
+None objects_to this claim; the relator reading agrees with its
+statement's "distinct from either party" and "can end while both parties
+survive", and adds that the feud depends on its parties. No change to the
+claim or its status. The note is the assistant's (Claude, in this
+session).

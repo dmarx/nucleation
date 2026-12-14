@@ -185,3 +185,26 @@ the space only through his own later texts ([NOTE-tmpdke7p](../notes.d/NOTE-tmpd
 
 No change of status. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar; THEORY-tmptzjwd. **Qualifies, by forcing a choice
+of what "kind" means; two alternatives filed.** In Guizzardi's typology a
+classifier either supplies a principle of identity or only "a principle
+of application" (p. 98); each individual has exactly one identity-giving
+kind (p. 100), which is rigid (p. 101); a classifier that spans things of
+different kinds is a mixin and "cannot have direct instances" (p. 105).
+This claim's examples, "a feud, a firm, a dormant coalition, an archived
+rule", are things of different kinds. So:
+
+- **Reading A, CLAIM-tmpuuwxk**: profiles classify across kinds, as
+  mixins do, and identify nothing. The claim survives as a classification.
+- **Reading B, CLAIM-tmpfehmw**: profiles are identity-giving kinds; then
+  each is rigid, and an organization that changes profile, as a feud going
+  dormant does, ceases and is succeeded.
+
+Neither objects_to this claim: each is a reading of it. The objection
+CLAIM-tmpieood gains independent support from the same typology
+(ARG-tmphsiui), narrowed to "do not combine into identity-giving kinds".
+No change of status. The note is the assistant's (Claude, in this
+session).

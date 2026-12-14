@@ -202,3 +202,36 @@ term's senses ([THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)). Bearing on th
 classifier ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)): in his scheme persistence is one role among
 two, not the whole classifier. A parallel; no relation, and no change to
 the definition.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar (LIT-tmpwgdsm; pages are the thesis's printed
+pages). **Consistent with "Not a criterion of individuality", and a
+mapping of the senses; the mapping is the assistant's.** In Guizzardi's
+typology (THEORY-tmptzjwd) a principle of identity comes only from a kind,
+a classifier that applies to its instances "necessarily, i.e., in every
+possible world" (p. 101), never from a property an individual can gain or
+lose. Sense by sense:
+
+1. **State** and 2. **dynamical**: where an organization has them at some
+   times and not others, they are phase-like, conditions on intrinsic
+   properties that an individual passes in and out of (pp. 102-104).
+   Active and dormant would be a phase partition of one organization.
+3. **Historical**: the only sense about which later thing is the same one,
+   so the only candidate for a kind's principle of identity, and then only
+   where transmission does not branch (next point).
+4. **Viable**: relational, to a constraint set on an environment; but a
+   role in Guizzardi's sense needs a material relation to specific others
+   (pp. 104, 135), which an environment's constraint set is not obviously.
+   A mismatch, not a fit.
+5. **Reinstatable**: a disposition, which Guizzardi counts as an intrinsic
+   moment (p. 213), kept across the phases. It "can branch, and so is not
+   identity", as this term says; Guizzardi's rule agrees from the other
+   side: the separation requirement he takes from Gupta "prevents unlawful
+   conceptualizations in which a substantial individual splits or in which
+   two individuals can become one while maintaining the same identity"
+   (p. 124). Whatever can branch cannot be identity on his view.
+
+Which way the term's senses classify, across kinds or as kinds, is filed
+as two alternatives, CLAIM-tmpuuwxk and CLAIM-tmpfehmw. A note, not a
+change: the definition is unchanged.

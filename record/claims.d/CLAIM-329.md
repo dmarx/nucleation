@@ -409,3 +409,16 @@ something new" ([LIT-tmpbpyjo](../literature.d/LIT-tmpbpyjo.md), [NOTE-tmpb59sn]
 persisting through turnover and reproducing something new, divide
 continuation from reproduction; this claim's divide, transmission
 against resemblance, falls within continuation.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar (LIT-tmpwgdsm). **Parallels.** Guizzardi separates
+numerical from qualitative sameness: a quantity with the same volume or
+weight is the same "in a very loose sense ... In other words, in this
+case, the relation between A and B is one of equivalence, not one of
+numerical identity" (p. 176), and two qualitatively indistinguishable
+moments are two (pp. 214-215). That is this claim's line between
+resemblance and continuation in another setting. On the relator reading
+of a feud (CLAIM-tmppy3iw) the line would fall at the foundation: a
+revived feud is the same if it shares the founding event (p. 240), which
+is the assistant's inference. No change.

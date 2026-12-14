@@ -295,3 +295,12 @@ closure plus genealogical control of everything the model leaves out, the
 part written χ, which is assumed rather than tested. Neither names an
 intervention that separates a self-maintained from an externally maintained
 constraint. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From NOTE-tmp5vbar; THEORY-tmptzjwd bears on this question. **Supports
+the "yes" in form, not in content.** Guizzardi's statue and lump of clay
+share every property at a world and differ in kind, so in identity
+conditions (pp. 127-128): matching at a time does not fix kind. He says
+nothing of constraint production or of a test by intervention, which is
+the question's content.
