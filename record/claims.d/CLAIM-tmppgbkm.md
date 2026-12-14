@@ -64,7 +64,7 @@ conflicts can acquire momentum independent of their initiating issues and
 parasitize family communication." A ties it to "Bramsen and Wæver's
 conflictualization theory", from an earlier turn of the same exchange.
 Neither work is read on the record; both are named as A gives them, the
-Bramsen and Wæver work registered in this filing.
+Bramsen and Wæver work registered in this filing as LIT-tmpfig5q.
 
 A's case is hypothetical: "Two siblings initially disagree about dividend
 policy. Their dispute subsequently becomes organized around fairness,

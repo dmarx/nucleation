@@ -341,7 +341,7 @@ No relation. The question stays Open.
 
 A's (ChatGPT), at A20 §14 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), from Suddaby and Jaskiewicz,
-"Managing Traditions" (2020, registered in this filing, unread). Two
+"Managing Traditions" (2020, registered in this filing as LIT-tmp5k8km, unread). Two
 paradoxes. The Theseus paradox: "How can a family business transform its
 practices, products and structure while remaining recognizably the same
 organization?" The Oedipus paradox: "How can successors acquire genuine

@@ -184,7 +184,7 @@ claim's summary confirms. Three passages, all A's, bear on it.
   new and is A's.
 - **Superordinate goals (A15 §4, at the owner's U11 on resolving
   intractable conflict).** Sherif's Robbers Cave experiment (registered in
-  this filing): goals "that both groups value but neither can achieve
+  this filing as LIT-tmps82f9): goals "that both groups value but neither can achieve
   independently" reportedly reduced hostility; "The intervention changes
   the relation through which the participants become mutually
   consequential. Rather than merely persuading the participants to adopt

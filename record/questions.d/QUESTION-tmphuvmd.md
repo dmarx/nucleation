@@ -31,7 +31,7 @@ shared image of an ancestral injury "at the hands of an enemy" becomes, over
 generations, a chosen trauma, a marker of identity that a threat to the
 identity brings up. A20 §15 sets the other direction beside it from family
 business research: Jaskiewicz, Combs and Rau's "Entrepreneurial Legacy"
-(2015, registered in this filing, unread) "investigates how narratives of
+(2015, registered in this filing as LIT-tmpjhhom, unread) "investigates how narratives of
 past entrepreneurial achievements and resilience can contribute to the
 development of entrepreneurial capacities in successive generations". A
 gives no condition that decides which way a narrative goes. QUESTION-297

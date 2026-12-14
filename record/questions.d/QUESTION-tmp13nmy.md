@@ -46,7 +46,7 @@ Three things the record holds make it hard rather than merely open.
 - **Exit must be real.** CLAIM-682 counts the lack of "justified
   withdrawal" among the conditions of dominating dependence; Sharma and
   Irving's "imperative" commitment ("I have no viable alternative", A20 §9,
-  registered in this filing) is that condition met.
+  registered in this filing as LIT-tmpx0p8k) is that condition met.
 - **The organization must be able to end.** CLAIM-1425: an institution
   governs its purpose only if it can find that it should not continue and
   act on that. An organization whose members are free not to continue it

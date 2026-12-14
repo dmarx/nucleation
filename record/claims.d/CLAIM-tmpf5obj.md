@@ -52,7 +52,7 @@ summary: >-
 ## The claim
 
 A12 §2A, "Binary reorganization", from Bramsen and Wæver's
-"Conflictualization" (2025, registered in this filing, unread): "Before the
+"Conflictualization" (2025, registered in this filing as LIT-tmpfig5q, unread): "Before the
 feud, individuals might evaluate their relationships according to
 friendship, commercial interests, personal affinity, kinship, religious
 affiliation or political commitments. After the feud nucleates, these

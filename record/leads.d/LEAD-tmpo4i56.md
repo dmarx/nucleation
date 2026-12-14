@@ -55,7 +55,7 @@ take vengeance, the removal of one branch to another district.
 
 1. Assemble feud histories detailed enough to date events by party:
    the ethnographies A11 names (Boehm on Montenegro, Wilson on Corsica,
-   Tsantiropoulos on Crete, all registered in this filing), and the
+   Tsantiropoulos on Crete, all registered in this filing as LIT-tmp9v05k, LIT-tmpeed1n and LIT-tmpuukcs), and the
    Hatfield-McCoy record (CASE-tmpeo1iz).
 2. Code each of the five events where it occurs, and the course of
    hostile acts in a window before and after it.

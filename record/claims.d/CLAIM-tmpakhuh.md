@@ -117,7 +117,7 @@ CLAIM-1561 (transformative).
 
 A12 §6, later in the same exchange, gives the same point from Collins's
 time-dynamics of conflict (Collins 2012, "C-Escalation and D-Escalation",
-registered in this filing): conflict generates solidarity, polarization
+registered in this filing as LIT-tmpayyvn): conflict generates solidarity, polarization
 and mobilization, and "prolonged stalemate can generate new divisions
 within the original adversaries, including factions favoring victory
 versus negotiation". So "the conflict can participate in producing its own

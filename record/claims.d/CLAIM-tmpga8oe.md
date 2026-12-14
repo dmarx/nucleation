@@ -138,8 +138,8 @@ eliminating the conflict would be desirable."
 
 A11 and A12 say the literature already treats conflict as "an independent
 unity", above all Bramsen and Wæver, "Conflictualization" (2025,
-Cooperation and Conflict), which A12 calls "substantial prior art for the
+Cooperation and Conflict; LIT-tmpfig5q), which A12 calls "substantial prior art for the
 particular hypothesis you've articulated", with Luhmann's Social Systems
 (chapter 9), Simmel's "The Sociology of Conflict" and Bateson's
-schismogenesis; registered in this filing, all unread. Their statements of
+schismogenesis; registered in this filing as LIT-tmp5li7t, LIT-tmpo8vxl and LIT-tmpvvu9b, all unread. Their statements of
 the idea are A's report of them.

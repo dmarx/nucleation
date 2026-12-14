@@ -83,7 +83,7 @@ independence, the tradition's own answer. The wording is A's; adopting it is the
 
 A's (ChatGPT), at A20 §9 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory). From Sharma and Irving's four
-bases of successor commitment (2005, registered in this filing, unread):
+bases of successor commitment (2005, registered in this filing as LIT-tmpx0p8k, unread):
 "Affective: I want to. Normative: I ought to. Calculative: Leaving would
 cost me too much. Imperative: I have no viable alternative." A: "These may
 generate indistinguishable outward behavior while reflecting very different

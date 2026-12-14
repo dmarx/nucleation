@@ -62,6 +62,6 @@ For each pair the answer separates, a conflict, historical or modelled, in
 which one holds and the other does not, read by the criterion in the
 table; for each pair it does not, an argument that one entails the other.
 The separations A asserts are the first to look for: individuated without
-pathology (Gluckman's "peace in the feud", as A11 reports it, is the
+pathology (Gluckman's "peace in the feud", LIT-tmpvb0zc, as A11 reports it, is the
 candidate), self-maintaining without strong autonomy, and colonizing
 without closure (TERM-070).

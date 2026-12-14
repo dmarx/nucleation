@@ -410,7 +410,7 @@ its user's susceptibility, are [CLAIM-1712](CLAIM-1712.md). Governing how one le
 A's (ChatGPT), at A20 §13 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), from the family-business
 "ability-willingness paradox" (Rondi, De Massis and Kotlar 2019,
-registered in this filing, unread): "A family firm might have the necessary
+registered in this filing as LIT-tmpiqonb, unread): "A family firm might have the necessary
 capital, expertise and market access to undertake a transformation. Yet its
 governing organization may prevent those capacities from becoming
 effective. Conversely, its members may desire transformation while lacking

@@ -243,7 +243,7 @@ stays here. The question stays Open.
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A12 §2C
 
 A12 §2C, reporting Bramsen and Wæver's "Conflictualization" (2025,
-registered in this filing, unread): a conflict "progressively recruits
+registered in this filing as LIT-tmpfig5q, unread): a conflict "progressively recruits
 matters that were previously unrelated to it. A marriage, a business
 transaction, a political appointment or a religious ceremony becomes
 another site through which the antagonistic relationship is enacted." A

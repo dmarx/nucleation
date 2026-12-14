@@ -33,7 +33,7 @@ summary: >-
 ## Definition
 
 Bowen's term, as A21 reports it (Bowen's own texts are registered in this
-filing, unread). Two capacities: "Distinguishing one's reflective judgments
+filing as LIT-tmphwpoz and LIT-tmp2oezk, unread). Two capacities: "Distinguishing one's reflective judgments
 from immediate emotional pressures" and "Maintaining one's own commitments
 while remaining meaningfully connected to others." A21: "A highly
 differentiated person can disagree without needing to dominate, withdraw,
@@ -64,5 +64,5 @@ DISTINCTION-tmp688fz.
 Not independence or distance: A20 §10 has it separate "autonomy from
 isolation", and A21's 2x2 sets "Autonomous distance" apart from it. Not a
 validated measure: A21 §10 reports that a 2022 scoping review (Calatrava and
-colleagues, registered in this filing) found its correlates well studied and
+colleagues, registered in this filing as LIT-tmp3k0zm) found its correlates well studied and
 its causes, stability and transmission not.

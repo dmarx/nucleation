@@ -14,7 +14,7 @@ refines:
 summary: >-
   A11 §8 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), on
   Vallacher, Coleman, Nowak and Bui-Wrzosinska's dynamical-systems account
-  of intractable conflict (2010, registered in this filing, unread): "The
+  of intractable conflict (2010, registered in this filing as LIT-tmpqadia, unread): "The
   conceptual distinction worth pursuing is whether identifying an
   attractor is sufficient to individuate a conflict, or whether additional
   causal and organizational properties are necessary." The tie to

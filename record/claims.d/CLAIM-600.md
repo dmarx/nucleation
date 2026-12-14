@@ -593,7 +593,7 @@ A's (ChatGPT), in two turns of the exchange "Wars of the Roses" (2026-12-14).
 
 **A founder as support nobody named.** A20 §3, at the owner's U14 (family
 business theory), after Nagel, Roth and Kleve's "Theory of the Third"
-(2024, registered in this filing, unread): "Consider a founder who has
+(2024, registered in this filing as LIT-tmpbwhd9, unread): "Consider a founder who has
 always mediated between two children. Following the founder's death, the
 children enter a destructive conflict. The founder may have been
 maintaining an apparent organizational capacity for cooperation that the
@@ -610,7 +610,7 @@ change at the same moment (inheritance, grief, the end of the authority
 that settled disputes), so escalation after it does not by itself show the
 heirs lacked the capacity. A handover while the founder is alive, the
 mutual role adjustment A20 §7 reports from Handler (1990, registered in
-this filing), separates the two, and is the version this claim's
+this filing as LIT-tmpegb6n), separates the two, and is the version this claim's
 "persistence after withdrawal is needed to tell which" asks for.
 
 **Dissolution needs a successor in place.** A15, closing its section on
