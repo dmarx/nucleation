@@ -472,8 +472,8 @@ promote_when: checked against Chapter 3 of the book.
 
 ## Work 4 (supplement): Santelices 1999, "How many kinds of individual are there?", Trends in Ecology & Evolution 14(4): 152-155 (doi 10.1016/S0169-5347(98)01519-5)
 
-Not held as a LIT (named in LIT-168's note NOTE-114? no: mentioned in
-LIT-426, LIT-1932 and LIT-168 text only). Cited by Work 1 (p. 21) and
+Not held as a LIT; named only in the texts of LIT-426, LIT-1932 and
+LIT-168. Cited by Work 1 (p. 21) and
 Work 2 (fn. 13). Read because it is the work that states the
 hypothesis's form.
 
