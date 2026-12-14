@@ -122,3 +122,25 @@ permanent: A's §3, before this case, puts a regulating "third element"
 ("a parent, consultant, employee, shared threat, symbolic object or
 governance procedure") as what can hold an antagonistic relationship in
 check.
+
+## Note of 2026-12-14: Bramsen and Wæver (2025), abstract only
+
+Resting on the abstract only (LIT-tmpfig5q Unfetched; abstract from the
+Lund University record). None of its three processes ("(1) forming social
+relationships, (2) displacing the focus toward “winning” the conflict, and
+(3) making an increasing number of issues into objects of contestation")
+is the capture of how proposals are judged; (3) is the nearest, an issue
+drawn into contestation. A's tie of this claim to "Bramsen and Wæver's
+conflictualization theory" stays unverified.
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel,
+for the phenomenon, not the mechanism or the test.** Tense bonds produce
+"rigid opposition, and the actions of the opponent are considered
+“untrustworthy and threatening.”" (Holmes and Wheeler, quoted p. 45);
+"parties tend to misunderstand each other or even disregard each other’s
+intentions (Deutsch 1973)" (p. 45); a conciliatory act "may not be
+understood as such because the other party is still in a conﬂict mode"
+(p. 28). Nothing on judging a proposal by its source with its content held
+fixed, or on the refusal feeding the conflict.

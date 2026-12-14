@@ -1,16 +1,15 @@
 ---
-status: Deferred
+status: Active
 status_note: >-
-  Registered 2026-12-14 from the exchange "Wars of the Roses" (A12); not
-  read, at the owner's instruction that every work the exchange names be
-  filed Deferred, to be prioritized for reading later. Open: OpenAlex
-  lists the book in the Directory of Open Access Books,
-  https://directory.doabooks.org/handle/20.500.12854/142980 (repository,
-  CC BY-NC), and chapter 1 as a free publisher PDF on Cambridge Core,
-  https://www.cambridge.org/core/services/aop-cambridge-core/content/view/55E3B59DEDCA567062F3B59F7DD0AA00/9781009282697c1_18-52.pdf/the-theory-of-micro-sociology.pdf
-  (publisher, bronze); a Lund University record is listed, not open.
+  Chapters 1 and 5 read 2026-12-14 (NOTE-tmpt53bp, THEORY-tmpkpljh), from
+  Cambridge Core's open-access chapter PDFs (publisher, CC BY-NC 4.0), for
+  LEAD-tmp5wc3y; the other chapters are unread. The DOAB record,
+  https://directory.doabooks.org/handle/20.500.12854/142980, showed a bot
+  check, and the DOAB and OAPEN APIs refused this session; the whole book
+  is open on Cambridge Core,
+  https://www.cambridge.org/core/books/microsociology-of-peace-and-conflict/9208EBE6FAE669844F7F4F91C9072232.
 title: 'The Micro-Sociology of Peace and Conflict'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-14'
@@ -26,6 +25,17 @@ history:
     the chapter, is registered, since A12 recommends two chapters of it.
     The exchange's attribution is correct. No email address was sent to
     any service.
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    Chapters 1 and 5 read (NOTE-tmpt53bp) and the account filed
+    (THEORY-tmpkpljh); status Deferred to Active. The summary and the
+    standing are rewritten from the reading. A12's description of the two
+    chapters is confirmed; what it left out is that the web of
+    interactions includes friendly interaction within each party (p. 49).
+    The chapters do not mention "conflictualization" and cite Wæver and
+    Bramsen 2019, not LIT-tmpfig5q, so the book cannot stand in for that
+    paper. No email address was sent to any service.
 tags:
 - social-science
 - emotion-and-affect
@@ -37,21 +47,20 @@ keywords: ['micro-sociology', 'interaction rituals', 'conflict transformation', 
 implementations: []
 summary: >-
   Isabel Bramsen (2023), The Micro-Sociology of Peace and Conflict,
-  Cambridge: Cambridge University Press. Chapter 1, "The Theory of
-  Micro-sociology", 18-52 (doi:10.1017/9781009282710.002). Named in A12
-  of the exchange "Wars of the Roses" (2026-12-14): A12 recommends
-  chapters 1 (the theory of micro-sociology: rhythmic entrainment,
-  collective attention, emotional energy and the boundary between
-  participants and outsiders) and 5 (conflict transformation, conflict
-  as a web of maintained interactions rather than root causes), and says
-  Bramsen finds the same structure in friendly and conflictual
-  interaction: mutual attention, rhythmic coordination and a boundary
-  against outsiders. Unverified until read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md)
-  (when a combined form is one system), [QUESTION-622](../questions.d/QUESTION-622.md) (whether the
-  objectives organizing a relationship come to be represented in its
-  participants) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
-  process); and on the filing of this exchange, whose entries on feuds
-  as self-maintaining conflict systems are filed alongside.
+  Cambridge: Cambridge University Press; open access, CC BY-NC 4.0.
+  Chapters 1, "The Theory of Micro-sociology" (pp. 18-52), and 5, "The
+  Micro-sociology of Conflict Transformation" (pp. 132-158), read
+  (NOTE-tmpt53bp). Conflict is a mode of interaction, a "no" that follows
+  another "no", with the ritual structure of friendly interaction
+  (rhythmic entrainment, mutual focus, a barrier to outsiders); it
+  energizes the parties and produces an intersubjective tension that "can
+  characterize a relationship over time", is stored in symbols, gathers a
+  self-reinforcing momentum and is fed by solidarity rituals within each
+  party. So a conflict is "a web of interactions", transformed by changing
+  its interaction patterns rather than its root causes (THEORY-tmpkpljh).
+  The conflict is never named an individual or given persistence
+  conditions of its own. It bears on CLAIM-tmpga8oe, CLAIM-tmpakhuh,
+  CLAIM-172, CLAIM-tmpi6kh5, QUESTION-035 and QUESTION-218.
 ---
 
 # LIT-tmppg24p: The Micro-Sociology of Peace and Conflict
@@ -62,21 +71,24 @@ Cambridge University Press. Chapter 1, "The Theory of Micro-sociology",
 
 ## Key takeaways
 
-- Not read.
+- Conflict is a mode of interaction, a "no" that follows a "no" (p. 37),
+  sharing "rhythmic entrainment, barriers to outsiders, and mutual focus
+  of attention" with friendly interaction (p. 38).
+- It produces tension, "which, unlike emotional energy, is
+  intersubjective" (p. 40), stored in symbols and nodal points (p. 46).
+- It is self-reinforcing (p. 136) and "sustained through mechanisms of
+  friendly interaction within each party" (p. 49); it is "a web of
+  interactions", not a tree of root causes (p. 132).
+- It is not given persistence conditions of its own, and the macro is not
+  "a vertical layer above the micro" (p. 19).
 
 ## Standing in the record
 
-Deferred, at the owner's instruction that every work the exchange names be
-filed Deferred, to be prioritized for reading later; unread, it grounds
-nothing. Named in A12 of the exchange "Wars of the Roses": A12 recommends
-chapters 1 (the theory of micro-sociology: rhythmic entrainment, collective
-attention, emotional energy and the boundary between participants and
-outsiders) and 5 (conflict transformation, conflict as a web of maintained
-interactions rather than root causes), and says Bramsen finds the same
-structure in friendly and conflictual interaction: mutual attention,
-rhythmic coordination and a boundary against outsiders. It bears on
-[QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system), [QUESTION-622](../questions.d/QUESTION-622.md) (whether the
-objectives organizing a relationship come to be represented in its
-participants) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
-process); and on the filing of this exchange, whose entries on feuds as
-self-maintaining conflict systems are filed alongside.
+Active: chapters 1 and 5 read for LEAD-tmp5wc3y (NOTE-tmpt53bp), the
+account filed as THEORY-tmpkpljh; the other chapters are unread. Named in
+A12 of the exchange "Wars of the Roses", whose description of the two
+chapters the reading confirms. It is the record's footing for conflict as
+an interaction ritual, and the nearest read work to Bramsen and Wæver's
+"Conflictualization" (LIT-tmpfig5q), for which it cannot stand in: neither
+chapter uses the word, and both cite Wæver and Bramsen 2019 for the ideas
+the paper is said to develop.

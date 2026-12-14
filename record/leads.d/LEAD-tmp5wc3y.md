@@ -40,3 +40,17 @@ A12 calls the 2025 paper "substantial prior art for the particular hypothesis yo
 ## What would count
 
 For: the paper states that a conflict persists as a unity apart from its parties' grievances, with conditions under which it ends while they survive. Against: it treats conflictualization as a property of relations, issues or societies, with no unit whose persistence it states.
+
+## Note of 2026-12-14: Bramsen and Wæver (2025) Unfetched; Bramsen (2023), read
+
+The paper (LIT-tmpfig5q) is Unfetched: the SAGE publisher's PDF and the
+Copenhagen repository copy are both behind a Cloudflare challenge, and
+CORE's API withholds the text; only the abstract is read, from the Lund
+University record. The lead's question is open until the paper is read.
+Bramsen 2023, chapters 1 and 5 (LIT-tmppg24p; NOTE-tmpt53bp,
+THEORY-tmpkpljh), was read beside it and cannot stand in for it: it never
+uses "conflictualization" and cites Wæver and Bramsen 2019. On the book
+alone the "against" branch fits better: a conflict is a mode of
+interaction and a "web of interactions", with conditions under which its
+antagonistic mode ends while the parties go on, but no unit whose
+persistence it states (ARG-tmpcsbbc). The lead stays Open.

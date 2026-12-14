@@ -278,3 +278,12 @@ behavioral states, which bias fast movement, as metastable basins in a
 transfer operator's slow eigenvectors: slowness as an operational mark of
 a behavioral level. They add a caution: where the gap between fast and
 slow rates is wide, a single-resolution analysis misses the slow level.
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel.**
+Bramsen's tension is a slow relational variable produced by faster
+interactions: it "emerges from conﬂictual interaction (...) but it also
+reinforces and generates conﬂictual interaction", and "can characterize a
+relationship over time" (p. 41), while momentum of any one mode "is lost at
+some point" (p. 44). An instance of the temporal facet in a conflict.

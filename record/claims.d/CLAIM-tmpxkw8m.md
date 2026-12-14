@@ -117,3 +117,14 @@ doubts about the magnitude and generalizability of the cooperation effect,
 however. Shared pain is not a universally reliable mechanism of bonding."
 A13 §6: "That does not imply that suffering is necessary, beneficial or
 justified."
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel,
+supplying a mechanism.** The opponent's acts are this claim's hardship on
+each side of a conflict: emotional energy "is often generated in intense
+interaction, where outrage over actions by the component [sic; opponent]
+(socioemotional discredit) is transformed into in-group social bonding and
+energized individuals (Collins 2012)", and "Without internal solidarity,
+groups lack the energy to engage in conﬂict with others" (p. 49). The
+reading says nothing on the bonds outlasting the conflict.
