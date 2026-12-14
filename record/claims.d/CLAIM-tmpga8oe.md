@@ -1,27 +1,39 @@
 ---
 status: Proposed
 status_note: >-
-  No feud has been put to the record's individuation tests. Whether one is
-  one system turns on [QUESTION-035](../questions.d/QUESTION-035.md), which is Open, and on [CLAIM-1999](CLAIM-1999.md) and
-  [CLAIM-2000](CLAIM-2000.md), which are Proposed. The work the exchange names as the
-  closest prior statement, Bramsen and Wæver 2025, is unread.
+  The position is held in systems sociology (Luhmann's conflicts as social
+  systems, Simmel's conflict as a form of association, Bramsen and Wæver's
+  conflictualization), but every report of those works here is ChatGPT's
+  and none is read. The record has no single test of individuation; no
+  feud's profile across the kinds of persistence (TERM-071) has been
+  worked out from a feud's record.
 title: 'A sustained feud can be an organization in its own right, distinct from either party to it'
 statement: >-
   A feud sustained across generations can be an organization in its own
   right, with dynamics, persistence conditions and a history of its own
   that are not those of either party: it can outlast the deaths of some of
   its carriers, and it can end while both parties survive
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    At the owner's correction (the record has no single test; it
+    characterizes individuation by kinds of persistence): the status note,
+    the defeat condition and "What it must meet" reframed by the feud's
+    persistence profile; the statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
-  A study of a long feud's record in which every change in its course is
-  predicted as well by the two parties' separate dispositions, each taking
-  the other's acts as outside input, as by a model whose state is the
-  relation between them; or a showing that no feud's antagonism can be
-  ended while both parties survive, short of removing or remaking one of
-  them, so that its persistence conditions are theirs. A long-lived feud
-  whose parties merely stay hostile does not count either way.
+  A study of a long feud's record showing that each kind of persistence it
+  has (TERM-071) is one party's or the other's and none is the relation's:
+  its course predicted as well by the two parties' separate dispositions,
+  each taking the other's acts as outside input, as by a model whose state
+  is the relation between them; what passes between generations being each
+  family's own grievance, not obligations, accounts or terms between the
+  families; and its antagonism ending or reviving only by removing or
+  remaking one of them. A long-lived feud whose parties merely stay
+  hostile does not count either way.
 tags:
 - individuation
 - social-ontology
@@ -31,9 +43,12 @@ line:
 - distributed-agency
 complements:
 - CLAIM-tmpakhuh
+uses:
+- TERM-071
 bears_on:
 - QUESTION-035
 - QUESTION-218
+- QUESTION-tmpkifhm
 summary: >-
   The owner, U6 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14),
   answering A8's "the protective regime is distributed across two mutually
@@ -49,7 +64,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1999 CLAIM-2000 — Proposed; the record's current tests for a combined form, named as the tests this claim must meet -->
+<!-- inactive-ok-file: CLAIM-1999 CLAIM-2000 — Proposed; two of the record's criteria for a combined form, among those the claim is judged by -->
 
 # CLAIM-tmpga8oe: A sustained feud can be an organization in its own right, distinct from either party to it
 
@@ -94,8 +109,11 @@ individuated organization maintains itself".
 
 ## What it must meet (the assistant's)
 
-U6 says "identifiable thing" and gives no criterion. The record's are
-these, and the claim is stated to be judged by them:
+U6 says "identifiable thing" and gives no criterion. The record has no
+single test of individuation. It has several criteria, each separating a
+different sense of being one thing, and the claim is judged by the feud's
+profile across them: chiefly the kinds of persistence of TERM-071, worked
+through in the note of 2026-12-14 below, and the combined-form criteria:
 
 - **[QUESTION-035](../questions.d/QUESTION-035.md)**, relative to a stated target: when a combined form is
   one system, where its boundary lies and how long it lasts. The target
@@ -143,3 +161,43 @@ particular hypothesis you've articulated", with Luhmann's Social Systems
 (chapter 9), Simmel's "The Sociology of Conflict" and Bateson's
 schismogenesis; registered in this filing as [LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md), [LIT-tmpo8vxl](../literature.d/LIT-tmpo8vxl.md) and [LIT-tmpvvu9b](../literature.d/LIT-tmpvvu9b.md), all unread. Their statements of
 the idea are A's report of them.
+
+## Note of 2026-12-14: the feud's persistence profile
+
+The owner, correcting the lead's "the record's own test" in this session:
+"there is no single "the record's own test" at present. I think instead
+we're currently characterizing this relative to something like 5
+different kinds of persistence, and our current hypothesis is that
+relevant classifications of individual correspond to different
+combinations of these persistence classes." That hypothesis is
+CLAIM-tmptxj4f, and its open form QUESTION-tmpkifhm.
+
+The claim then asks, for each sense of TERM-071, whether a feud has it,
+and whether it is the feud's, persistence of the relation, or only each
+family's. The reading below is the assistant's (Claude, in this session),
+from the exchange and the record, not from a feud's record:
+
+1. **State.** A slowly changing level of hostility between the families,
+   while individual hatred "can fluctuate, disappear and be regenerated"
+   (A9). Likely present; whose it is turns on whether the level is a
+   variable of the pair or the sum of each family's.
+2. **Dynamical.** Characteristic responses continue: retaliation in kind,
+   and A9's "One participant moderates | Other processes restore the
+   antagonistic regime". Likely present; this is the sense CLAIM-1999's
+   compensation under load tests.
+3. **Historical.** Carried by members born after the founding harm
+   (CASE-tmpeo1iz; CASE-098 for a rivalry outliving its carriers). The
+   clearest of the five. It is the relation's only where what is
+   transmitted is between the families (debts of blood, truce terms,
+   accounts kept on both sides), not each family's own told grievance.
+4. **Viable.** Unclear. A feud's constraint set would include both parties
+   surviving and staying in contact; nothing in the exchange says which
+   trajectories keep it satisfied apart from the dynamics.
+5. **Reinstatable.** Dormant feuds revive, and the corrected A8 model
+   (CLAIM-tmpgj3yx) gives a reignition threshold that falls as capacity is
+   lost. Whether the revived feud is the same one or a new one between the
+   same families is CLAIM-329's line between transmission and recurrence.
+
+So the claim is likeliest in senses 3 and 5, provided what is transmitted
+or reinstated is relational. The readings ranked first (LEAD-tmp5wc3y,
+LEAD-tmpel4ju, LEAD-tmpenow6) are where a feud's record would show it.
