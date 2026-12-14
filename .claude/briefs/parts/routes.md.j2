@@ -33,6 +33,13 @@ persistence readings of 2026-12-14.
 - A paper's open HTML on its publisher's site can be read when the PDF
   route is challenged; locate quotes by section (Pellis et al. 2018 on
   Ovid).
+- When a closed work cannot be reached, find open works that quote it
+  with page numbers (OpenAlex `cites:` with `is_oa:true`), and file what
+  they quote as second-hand, with their pages (Gould via Mascini 2006;
+  Luhmann via Pellis et al. and Gonnet). The Semantic Scholar API's
+  `abstract` field gives a publisher's abstract verbatim.
+- A journal's own static site may serve a text when its aggregators
+  (SciELO, Redalyc) and its OJS host challenge (Cinta de Moebio).
 
 **Traps.**
 
@@ -54,6 +61,12 @@ persistence readings of 2026-12-14.
   change headers to get past it; report it, and the owner rules whether
   another fetcher served without a challenge counts (Godfrey-Smith,
   2026-12-14).
+- A second-hand quotation can state the view its author rejects: say in
+  the filing which direction the author's sentence runs, or do not rely
+  on it (Operti et al. quoting Gould 1999, p. 358).
+- A course copy behind a login wall, whose content cannot be seen, is
+  not a located copy until the owner rules on it (Gould 1999 on a USP
+  Moodle).
 - A "captcha" string in a page's HTML may be a form setting, not a
   challenge; a challenge is a refused or interstitial response.
 - Check that the copy is the registered text and not another version: a
