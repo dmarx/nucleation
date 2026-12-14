@@ -23,7 +23,7 @@
   .controls { display: flex; gap: 12px; align-items: center; padding: 6px 16px; border-top: 1px solid var(--rule); }
   .controls button, .controls select { background: var(--surface-2); color: var(--text-primary);
     border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; font: inherit; }
-  #date { font-variant-numeric: tabular-nums; min-width: 128px; }
+  #date { font-variant-numeric: tabular-nums; min-width: 150px; white-space: nowrap; }
   canvas#strip { flex: 1; height: 36px; cursor: pointer; }
   .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 4px 16px 10px; color: var(--text-secondary);
     font-size: 12px; }
@@ -57,7 +57,7 @@ const map = document.getElementById("map"), ctx = map.getContext("2d");
 const strip = document.getElementById("strip"), sctx = strip.getContext("2d");
 const tip = document.getElementById("tip");
 document.getElementById("sub").textContent =
-  `${N.toLocaleString()} entries placed by AlignedUMAP on weekly graph snapshots · colour: community · ` +
+  `${N.toLocaleString()} entries placed by AlignedUMAP on graph snapshots every ${META.step_days} days · colour: community · ` +
   `glow: fitted Hawkes intensity (β = ${META.beta}/day; α self ${META.alpha.self}, neighbour ${META.alpha.nbr}, ` +
   `community ${META.alpha.comm}, global ${META.alpha.glob})`;
 document.getElementById("legend").innerHTML = META.names.map((n, i) =>
@@ -102,8 +102,8 @@ function draw() {
     if (A[i] <= 0) continue;
     const b = (INT[i * F + f0] * (1 - u) + INT[i * F + f1] * u) / 255; B[i] = b;
     const c = RGB[COMM[i]];
-    ctx.fillStyle = `rgba(${c[0]},${c[1]},${c[2]},${(0.10 + 0.9 * b * b) * A[i]})`;
-    const s = (1.2 + 3.5 * b) * r;
+    ctx.fillStyle = `rgba(${c[0]},${c[1]},${c[2]},${(0.22 + 0.78 * b) * A[i]})`;
+    const s = (1.5 + 3.5 * b) * r;
     ctx.fillRect(X[i] - s / 2, Y[i] - s / 2, s, s);
   }
   ctx.globalCompositeOperation = "lighter";

@@ -4,7 +4,7 @@
 Reads embed.npz and hawkes-fit.pkl from OUTDIR. Positions come from the
 weekly AlignedUMAP layouts, interpolated; colour is the entry's tip
 community; brightness and size are its fitted Hawkes intensity at that
-moment, on a log scale. Writes OUTDIR/1-weather-map.html.
+moment, on a log scale from its 5th to its 99.9th percentile. Writes OUTDIR/1-weather-map.html.
 """
 from __future__ import annotations
 
@@ -24,7 +24,6 @@ from style import OTHER, SERIES  # noqa: E402
 
 DARK = dict(zip(SERIES, ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]))
 DARK[OTHER] = "#7a7a7a"
-LO, HI = -2.5, 1.0  # log10 intensity (per day) mapped to 0..255
 
 
 def b64(a: np.ndarray) -> str:
@@ -58,6 +57,8 @@ def main(ds: str, out: str, grid_hours: float = 12.0) -> None:
     tstart = (times[0] - fit_t0(raw)) / DAY
     grid = np.arange(tstart, d.T, grid_hours / 24)
     lam = intensity_grid(d, best, grid)[keep]
+    pos_l = np.log10(lam[lam > 0])
+    LO, HI = (float(x) for x in np.percentile(pos_l, [5, 99.9]))  # log10 intensity mapped to 0..255
     q = np.clip((np.log10(np.maximum(lam, 1e-9)) - LO) / (HI - LO), 0, 1)
     q[lam <= 0] = 0
     inten = np.round(q * 255).astype(np.uint8)  # node-major
@@ -70,6 +71,7 @@ def main(ds: str, out: str, grid_hours: float = 12.0) -> None:
     cidx = np.array([named.index(c) if c in named else len(named) for c in comm], np.uint8)
     meta = {
         "n": int(keep.size), "K": K, "F": int(grid.size),
+        "step_days": round(float(np.median(np.diff(times))) / DAY, 1),
         "slice_days": ((times - times[0]) / DAY).tolist(),
         "grid_days": (grid - grid[0]).tolist(),
         "start": float(times[0]),
