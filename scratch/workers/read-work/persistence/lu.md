@@ -309,3 +309,429 @@ coupling. Found, beyond WHY:
   -424, QUESTION-046, -519, -555) and parasit* hits (CLAIM-060, -166,
   -1744, -1902, -1976, -1983, -1984, -1991, -1994, -1996) were listed but
   are opened under Work 2's recheck below.
+
+---
+
+## Work 2: LIT-tmp5li7t, Luhmann, Social Systems, ch. 9 "Contradiction and Conflict"
+
+### Status: not read. Proposed status: Unfetched (ADR-053, ADR-074)
+
+A lawful copy was located at an exact address and not read; so the work
+is Unfetched, not Unavailable. **Nothing below is from Luhmann's text
+read first-hand.** What follows is (a) Luhmann as quoted, with pages, by
+two works that were read (Pellis et al. 2018, Work 1, in English, Stanford
+1995 pages; Gonnet 2018, the neighbour below, in the Spanish translation,
+Anthropos 1998 pages), and (b) the neighbour's reading.
+
+### Copies located (2026-12-14)
+
+- **Course copy, TU Eindhoven**:
+  https://rauterberg.employee.id.tue.nl/lecturenotes/DDM110%20CAS/Luhmann-1984%20Social_Systems.pdf
+  — a faculty member's lecture-notes folder for course DDM110 (whole
+  English translation, per the search snippet's title). Kind: course-hosted
+  (ADR-113). Stopped: HTTP 403, "Off-site access blocked ... you must be at
+  TU/e (or use its VPN ...)". Not retried, not worked around. This makes
+  the work **Unfetched**.
+- **raggeduniversity.co.uk**:
+  https://raggeduniversity.co.uk/wp-content/uploads/2025/03/1_x_NiklasLuhmannSocialSystems1995-StanfordUniversityPress_compressed.pdf
+  — whole Stanford 1995 book uploaded to the WordPress media of "Ragged
+  University", a community free-education project (my understanding of
+  the site, not checked). **Kind unsure**: not a university course in the
+  ADR-113 sense as far as I can tell, and no rights statement seen. Not
+  fetched; for the owner to rule on.
+- **Scribd**, https://www.scribd.com/doc/138352177/Luhmann-Niklas-Social-Systems
+  — a user upload of the whole in-copyright book; not a kind that counts
+  (not the author's own upload). Not fetched.
+- Spanish translation (Sistemas sociales, Anthropos 1998) and German
+  original: no open copy sought or seen.
+
+### What Luhmann ch. 9 says, as quoted by works read (second-hand)
+
+English, Stanford 1995, quoted by Pellis et al. 2018 (Theorising):
+- p. 388: "A conflict [then becomes] the operative autonomisation of a
+  contradiction through communication".
+- p. 394: "... as social systems, conflicts are autopoietic,
+  self-reproducing unities. Once they are established, one can expect them
+  to continue rather than to end. Their end cannot ensue from autopoiesis,
+  but only from the system's environment as when one party in the
+  conflict kills the other, who then cannot continue the social system of
+  conflict."
+- p. 392: some conflicts have a "greater social career".
+
+Spanish, Anthropos 1998, quoted by Gonnet 2018 (my translations in
+brackets; the quotes themselves are Gonnet's text of the translation):
+- p. 350: "Los conflictos, por tanto, sirven, precisamente, para la
+  continuación de la comunicación por medio de una de las posibilidades
+  que mantiene abiertas: la utilización del no" [conflicts serve the
+  continuation of communication by one of the possibilities it keeps
+  open: the use of "no"].
+- p. 351: "lo que daña a alter es considerado por ego ... como su propia
+  ventaja, cosa que vale para alter" [what harms alter is taken by ego as
+  his own advantage, and likewise for alter] — the conflict's own
+  structure, which replaces the normal expectations.
+- p. 351: "es apropiada la metáfora de la existencia parasitaria de
+  conflictos; aunque, por lo general, se distingue del parasitismo por el
+  hecho de que no persigue simbiosis, dado que tiende a la absorción del
+  sistema anfitrión por parte del conflicto" [the metaphor of the
+  parasitic existence of conflicts fits, though it differs from
+  parasitism in not seeking symbiosis: it tends to absorb the host system].
+- p. 335: "El sistema no se inmuniza contra la negación, sino con ayuda de
+  la negación ... El sistema de inmunidad no protege la estructura, sino
+  la autopoiesis" [the system immunizes itself with the help of negation,
+  not against it; the immune system protects not the structure but the
+  autopoiesis] — conflict as society's immune system.
+- p. 336: "las contradicciones siempre presuponen una relación entre
+  estructura y elemento (acontecimiento)" [contradictions always
+  presuppose a relation between structure and element (event)]: no
+  standing "structural contradictions" apart from events.
+- p. 353: a few conflicts have an "carrera social importante" [important
+  social career], with "consecuencias importantes durante un largo
+  periodo con efectos en gran escala social".
+- p. 355: "Para que una sociedad reproduzca su sistema de inmunidad, debe
+  ofrecer suficientes posibilidades de conflictos aún abiertas ... por
+  medio del condicionamiento de las perspectivas de reproducción del
+  conflicto que comenzaron por causas fútiles" [a society must condition
+  the reproduction prospects of conflicts begun for trivial causes].
+- p. 362: law and social movements as the two complementary means of
+  reinforcing negation.
+- Unattributed in the HTML, apparently a block quote whose markup the
+  page lost (it reads as Luhmann's voice and is not cited): "Los
+  conflictos logran algo que en vano se ha buscado mediante llamados a la
+  lealtad: un efecto de unión muy considerable ... no solo válido para la
+  solidaridad en el interior en los partidos en disputa, sino, y
+  justamente también, para la rivalidad misma. Quien pierde a su enemigo,
+  siente un vacío peculiar, pues le faltan motivos de acción a los que él
+  mismo se había obligado." [Conflicts achieve a considerable binding
+  effect ... for the rivalry itself; whoever loses his enemy feels a
+  peculiar void, lacking motives for action to which he had bound
+  himself.] **The filer must not attribute this to Luhmann without the
+  book**; on the page it is Gonnet's text.
+
+### Verdict on the source's characterization (A11, in LIT-tmp5li7t)
+
+"Luhmann is said to characterize conflicts as autopoietic,
+self-reproducing social systems whose communications become organized
+around opposition, and as potentially parasitic, appropriating the
+resources of their host system; ... individuates social systems by
+communication alone." On the second-hand evidence: **right** on all four
+points — p. 394 ("autopoietic, self-reproducing unities"), p. 351 (ego
+takes alter's harm as his advantage: organized around opposition), p. 351
+(parasitic, absorbing the host), and communication as the element
+(p. 388, "through communication"). One correction to the gloss: Luhmann's
+parasite "no persigue simbiosis" — it tends to absorb the host, which is
+stronger than "appropriating resources". Chapter number (9) and title
+are confirmed by the Scribd and search-snippet table of contents
+("Contradiction and Conflict", p. 357), not by the text.
+
+### Bearing on the lead's question (second-hand; to be checked against ch. 9)
+
+- **A conflict's persistence stated apart from its parties'**: yes, in
+  theory. A conflict is a social system; its elements are communications,
+  and persons (psychic systems) are in its environment (Gonnet, section 1:
+  "los sistemas son sistemas autónomos con respecto a los seres humanos,
+  quienes se hayan ubicados en el entorno de éstos"). Once established,
+  it is expected "to continue rather than to end" (p. 394). Bearing on
+  CLAIM-tmpga8oe: **supports**, as a theory, not as an observation.
+- **Conditions under which it ends while the parties continue**: p. 394
+  says the end comes "only from the system's environment", and the one
+  example given (as quoted) is the end of a party. That is the opposite
+  case to the one the lead wants. Gonnet adds (his gloss, not a quote)
+  that a party who tires and leaves the interaction ends it ("cuando
+  alguien se cansa de discutir y decide abandonar la interacción") —
+  read in context he says this of the *host* system's death, so it is
+  ambiguous. Luhmann's p. 355 adds a society-level condition: conflicts'
+  "perspectivas de reproducción" are conditioned by law, politics,
+  organizations and social movements; withdrawing these would be an end
+  from outside while parties continue. Bearing: **bounds** (ending only
+  from outside; the reported text does not show it ending by the
+  conflict's own operations).
+- **Revival**: nothing in the quoted passages on dormancy or revival.
+  Luhmann's p. 336 (no contradiction without an event) cuts against a
+  standing latent conflict between events: on this reading a lapse of
+  communication is the end of the system, and a revival is a new one,
+  unless an expectation structure carries over. **Bounds** TERM-071 sense
+  5 for a Luhmannian conflict; check in ch. 9.
+- **Relation versus parties**: the conflict's structure is the pair's
+  mutual expectation (p. 351, harm to alter as ego's advantage, "cosa que
+  vale para alter"): it is a relational expectation, not each side's
+  disposition. And the conflict "vuelve altamente interdependientes a las
+  partes" (Gonnet). This is CLAIM-tmpga8oe's "a model whose state is the
+  relation between them" in Luhmann's terms. **Supports**, as theory.
+- **TERM-071 senses** (my mapping): state — none; dynamical — the
+  conflict's expectation ("no hago lo que quieres si no haces lo que
+  quiero", Gonnet's paraphrase) is a characteristic response, and
+  autopoiesis is continuing reproduction: **supports** sense 2;
+  historical — the "social career" (pp. 353, 392) and law and movements
+  "permiten que los conflictos se extiendan en el tiempo" (Gonnet's
+  paraphrase): a route for sense 3 through institutions, **parallel**;
+  viable — none stated; reinstatable — **bounds**, as above.
+- **CLAIM-445** (protective regimes become self-maintaining): Luhmann's
+  immune-system function (p. 335) and the parasite's absorption of its
+  host (p. 351) are a **parallel** with a twist: for Luhmann the conflict
+  protects the host's autopoiesis while threatening to absorb it.
+- **QUESTION-035 / QUESTION-218**: Luhmann individuates the conflict by
+  communication, and its boundary runs through the host system's
+  communications, not between sets of persons; **bears on QUESTION-218**
+  (a boundary that is not a subset of members) as a held theoretical
+  form of it.
+- **LIT-3560 / THEORY-2483** (Mingers): every "supports" above inherits
+  the open question whether communication systems are autopoietic in
+  more than name.
+
+### Candidate THEORY sentence (for when ch. 9 is read)
+
+Luhmann (1984; 1995) holds that a conflict is the communication of a
+contradiction, a social system of its own whose structure is each side's
+expectation that harm to the other is its advantage, which, once
+established, reproduces itself and is expected to continue, can absorb
+its host system, and ends only through its environment.
+
+promote_when: ch. 9 is read and pp. 388, 394 and the Spanish 351 passage
+are found as quoted, and the end condition is read in full (whether it
+includes endings while both parties continue).
+
+---
+
+## Neighbour: Gonnet 2018 (not held; a work in its own right, ADR-114)
+
+Juan Pablo Gonnet, "Orden social y conflicto en la teoría de los
+sistemas de Niklas Luhmann" [Conflict and social order in Niklas
+Luhmann's systems theory], Cinta de Moebio 61 (2018): 110–122,
+doi:10.4067/S0717-554X2018000100110. In Spanish, English abstract.
+Searched record/literature.d by author, DOI: not held.
+
+### Provenance
+
+- Read: the journal's own full-text HTML, https://moebio.uchile.cl/61/gonnet.html
+  (2026-12-14). Kind: publisher's open copy (the journal's site; Cinta de
+  Moebio is open access). Converted to text; read in full, abstract to
+  bibliography. No page numbers in the HTML; quotes are located by
+  section.
+- Other copies located: Redalyc PDF,
+  https://www.redalyc.org/journal/101/10157126009/10157126009.pdf —
+  connection reset, 2026-12-14 (Unfetched route; not retried); SciELO
+  Chile, https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-554X2018000100110
+  — Cloudflare "Just a moment..." challenge, 2026-12-14, stopped;
+  the U. Chile OJS page,
+  https://revistaderechoeconomico.uchile.cl/index.php/CDM/article/view/48584/51207
+  — "Verificando acceso" challenge, stopped.
+
+### How far it stands in
+
+It reconstructs ch. 9 from the Spanish translation with page-cited
+quotations (pp. 326–362), in its sections "El sistema social y el
+conflicto", "El conflicto como sistema social" and "El conflicto y la
+sociedad". It stands in for the chapter's account of what a conflict is,
+its structure, its parasitic and immune functions, and how some conflicts
+gain a social career. It does **not** quote the p. 394 passage on
+continuation and ending (that comes only via Pellis et al.), and says
+nothing on dormancy or revival. It is a critic's reading: its thesis is
+that Luhmann explains how conflicts are handled, not why they arise.
+
+### Summary and contribution
+
+Luhmann integrates conflict into a theory of order: conflict is the
+communication of a "no", a resolution of double contingency in its own
+right, so conflicts are social systems. Gonnet's thesis: "si bien el
+conflicto se encuentra formalmente integrado en esta teoría del orden, el
+mismo es explicado de un modo deficiente puesto que solo pueden
+reconocerse parcialmente aquellas condiciones sociales que lo viabilizan"
+(Resumen), because Luhmann keeps a "concepción regulativa de orden
+social" (order as control). Conflicts appear "como un acontecimiento
+residual" whose origin is uncertain (Introducción).
+
+### Key results (by section)
+
+1. Conflict as a social system ("El conflicto como sistema social"):
+   "Una de las tesis centrales del sociólogo alemán en torno al conflicto
+   es que éstos configuran verdaderos sistemas sociales debido a que, a
+   su manera, dan lugar al orden social a partir de una resolución
+   particular al problema de la contingencia social."
+2. The conflict replaces structure: "El conflicto ocupa el lugar de las
+   estructuras en el sistema; las partes ya no se orientan ... por
+   expectativas específicas de comportamiento, sino por medio de una
+   expectativa más amplia y general que remite al patrón de conflicto: no
+   hago lo que quieres si no haces lo que quiero."
+3. Integration and interdependence: such systems are "fuertemente
+   integradores al tender a subordinar toda acción a la lucha", and "los
+   conflictos vuelven altamente interdependientes a las partes, debido a
+   que las motivaciones para la acción se encuentran atadas a los
+   comportamientos del contrincante."
+4. Expansive and parasitic (same section): "el conflicto es expansivo en
+   tanto puede dar lugar a una dinámica de apropiación de todo tipo de
+   elementos y recursos del sistema para reproducirse"; with the p. 351
+   quotation above.
+5. Social career ("El conflicto y la sociedad"): most conflicts
+   "se desactivan rápidamente"; others "parecen estabilizarse"; law and
+   social movements "permiten que los conflictos se extiendan en el
+   tiempo a partir del logro de adhesiones y compromisos individuales".
+6. Conflict as immune system (section "El sistema social y el
+   conflicto", p. 335 quotation above).
+
+### Bearing
+
+As under Work 2 above (it is the source of the Spanish quotations). On
+CLAIM-tmpga8oe: Result 3 is the claim's relational reading (each party's
+motives tied to the other's conduct), and the unattributed "Quien pierde
+a su enemigo, siente un vacío peculiar" is a parallel to CLAIM-tmpakhuh
+(opposition as the process by which the joint organization persists) —
+**supports, as theory**. On CLAIM-1976 (a relationship changes what its
+participants are): Result 3, **parallel**. Gonnet's own critique (origin
+unexplained) **qualifies** any use of Luhmann for how a feud nucleates
+(CLAIM-tmpakhuh's transient injury): Luhmann gives no account of which
+"no" becomes a system.
+
+### Limitations
+
+Spanish secondary reading; its quotations follow a translation, not the
+German. It reads for a theory of order, not for persistence, and so says
+nothing on ending or revival. One passage appears to be an uncited block
+quote.
+
+### Candidate THEORY sentence
+
+Gonnet (2018) argues that Luhmann integrates conflict into his theory of
+social order, as a social system that resolves double contingency by the
+expectation that each side's harm is the other's advantage, but explains
+only how conflicts are handled and conditioned, not why they arise,
+because he keeps a conception of order as control.
+
+promote_when: the thesis and the section quotations above are checked
+against the journal's PDF (pages 110–122).
+
+---
+
+## Supplement read and not used: Poli 2010
+
+Roberto Poli, *The Complexity of Self-reference: A Critical Evaluation of
+Luhmann's Theory of Social Systems*, Quaderno 50, Dipartimento di
+Sociologia e Ricerca Sociale, Università di Trento, April 2010.
+https://iris.unitn.it/retrieve/05161674-4dd1-4028-9263-3d6c9fa8757e/quad50.pdf
+(institutional repository, working paper; fetched 2026-12-14). Read: the
+contents and section 12, "Conflicts" (pp. 35–36). It treats conflict
+through anticipation ("Conflicts, as based on anticipations, embody
+people's habits, dispositions, tendencies, and attitudes", p. 36) and
+not Luhmann's conflict systems; **not a neighbour**, no bearing. Not
+quoted elsewhere in this report; listed so the filer knows it was opened.
+Not held in the record (not searched beyond this run's grep for the
+title; the filer may skip it).
+
+## Neighbours located, not read
+
+- Baraldi, Corsi and Esposito, *Unlocking Luhmann: A Keyword Introduction
+  to Systems Theory* (transcript, 2021, open access), with an entry
+  "Conflict (Konflikt)" (p. 53 per search snippet). OAPEN:
+  https://library.oapen.org/bitstream/20.500.12657/48859/1/9783839456743.pdf
+  — HTTP 429 rate limit, 2026-12-14, stopped. Publisher:
+  https://doi.org/10.14361/9783839456743 → transcript-open.de, HTTP 403,
+  stopped. Open-access book (kind: publisher/repository); Unfetched. The
+  best next neighbour: by Luhmann's own collaborators.
+- Messmer 2003 (held as LIT-tmp63h7y, Deferred, no open copy) and
+  Collins 2012 (LIT-tmpayyvn): not sought.
+
+---
+
+## The recheck (both works)
+
+Searched after reading, by the readings' terms: Luhmann, parasit*,
+immun*, structural/loose/tight coupling, feud, rival*, enemy, and opened
+the statements of the hits. Held entries the first list missed:
+
+- **CLAIM-621** (Active): "communities that use it against one another,
+  and contest whom it describes, can keep it in circulation ... a durable
+  dispute over a term shows a durable relation among its uses". The
+  closest held analogue to Luhmann's conflict as communication reproduced
+  by its "no": persistence of the contested item by contest. **Parallel**,
+  and a candidate link for a THEORY from ch. 9.
+- **CLAIM-428** (Active): material interdependence "can be organized as
+  mutual opportunity, as competitive vulnerability or as coercive
+  leverage". Loisaba's grazing dependence organized first as partnership
+  (Koija Starbeds) and then as conflict is a **case** of it (Work 1,
+  Results 5–6) — supports.
+- **CLAIM-445** (Active, protective regimes self-maintaining): Loisaba's
+  "conflicts ... may paradoxically become persistent due to these
+  attempts" (Conclusion) and Result 5 (resolution feeds conflict) are a
+  **parallel**; Luhmann's immune function, a parallel with the twist
+  noted.
+- **CLAIM-1976** (Proposed, a relationship changes its participants):
+  Loisaba's "Actors ... are likewise constituted in discourses" and
+  Gonnet Result 3 — **parallel**.
+- **CLAIM-173** (Rejected: coupling is not constitution). Loisaba's
+  coupling between conflicts is in exactly this sense coupling, not
+  constitution: its coupled conflicts are not claimed to form one system.
+  Do not use Loisaba's "tight coupling" for QUESTION-035's one-system
+  question.
+- **CLAIM-tmpgj3yx** (Active, reignition threshold): Loisaba's
+  "resonance" of the 2004 invasions and the 1904/1911 treaties in
+  2015–2017 is a qualitative case of reignition along old lines; the
+  paper gives no capacity measure, so **parallel only**.
+- **CASE-098** (a rivalry that outlives its carriers): new fans inherit
+  the antagonism; parallel to the treaties invoked a century on (Work 1,
+  Result 7). **Parallel**.
+- **QUESTION-284** (constraints on relations constituting identity):
+  parallel, as noted under Work 1.
+- **THEORY-2483** (Mingers, anticipated, Proposed): bears on every use
+  of "autopoietic" above.
+
+No "not held" verdict from WHY was overturned: no held entry already
+reads Luhmann's ch. 9 or the Loisaba study.
+
+## Counts
+
+- Works assigned: 2. Read: 1 (Loisaba, in full). Unfetched: 1 (Luhmann
+  ch. 9).
+- Neighbours read: 1 (Gonnet 2018). Supplements opened and not used: 1
+  (Poli 2010). Neighbours located, not read: 1 (Unlocking Luhmann).
+- Copies located: Loisaba 3 (1 read); Luhmann 3 (0 read; 1 lawful
+  course copy blocked, 1 of unsure kind, 1 excluded); Gonnet 4 (1 read);
+  Unlocking Luhmann 2 (0 read).
+- Held entries found by the recheck beyond WHY: 12 (LIT-tmp63h7y,
+  LIT-tmpayyvn, THEORY-2483, QUESTION-284, CLAIM-621, CLAIM-428,
+  CLAIM-445, CLAIM-1976, CLAIM-173, CLAIM-tmpgj3yx, CASE-098,
+  QUESTION-218 as a bearing).
+- Candidate THEORY sentences: 3 (Loisaba; Luhmann, for when read;
+  Gonnet).
+
+## Main finding
+
+Neither work observes what the lead asks for. Luhmann, as quoted, gives
+the theory: a conflict is a social system of communications, with
+persons in its environment, whose structure is relational (each side
+takes the other's harm as its own advantage), expected "to continue
+rather than to end", ending "only from the system's environment" — and
+the one quoted example of an end is the death of a party, not an end
+while both continue. Nothing quoted covers dormancy or revival, and his
+"contradictions always presuppose ... event" cuts against a latent
+conflict persisting between episodes (bounds TERM-071 sense 5). Loisaba
+is not a study of one persisting conflict but of couplings among
+several; its nearest observation is a grazing conflict "temporarily set
+aside" and "recoupled" while the parties continue, on two interview
+quotes, with no criterion for the recoupled conflict being the same one.
+Its clearest relational transmission (the 1904/1911 treaties invoked in
+2015–2017) it calls resonance between distinct conflicts, running
+together CLAIM-329's transmission and resemblance.
+
+## For the retro
+
+- Right: the assigned paper's citations were a route to the unread
+  book: Pellis et al. quote ch. 9 with Stanford pages, and a second,
+  Spanish neighbour quoted it with other pages, so the two give
+  complementary second-hand coverage. Worth adding to the brief's
+  routes: "when a book is unreachable, mine the read works that cite it
+  with page numbers, and say the quotes are second-hand".
+- Right: the journal's own static site (moebio.uchile.cl) served the
+  full text when SciELO, Redalyc and the journal's OJS host all stopped
+  at challenges or resets.
+- Wrong: the publisher's open article came only as HTML without page
+  breaks (Ovid's PDF route returned a challenge-scripted page), so the
+  Loisaba quotes are located by section, not page.
+- Wrong theory: I expected the search's "course copy" of Social Systems
+  (TU/e lecture notes) to be readable; it is restricted to on-campus
+  access. A course copy behind an institutional IP block is still a
+  located lawful copy, so the work is Unfetched, not Unavailable; the
+  brief does not name this case among the stops, and might.
+- A host of unsure kind (Ragged University's WordPress uploads) needs the
+  owner's ruling; I did not fetch it.
+- The HTML conversion of Gonnet lost one blockquote's markup, leaving an
+  apparently Luhmann passage unattributed: the converted-text trap again,
+  in a new form.
