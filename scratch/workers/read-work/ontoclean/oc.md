@@ -857,3 +857,139 @@ and "Identity and subsumption" papers are mentions.
 - Went wrong: the lead's requested THEORY wording ("an individual's kind
   is fixed by") overstated the text; it was kept to the authors' words, and
   that is flagged above for the lead.
+
+## Filing (phase 2), 2026-12-14
+
+Filed in /home/user/nucleation on claude/ontoclean-reading-1797284134, the
+only filer in the tree; nothing staged or committed. Dated notes are
+headed "Note of 2026-12-14: OntoClean, read" and appended below the
+Guizzardi notes, referring to them by date and title rather than
+repeating them. No status of any held entry changed.
+
+FILES CREATED
+record/claims.d/CLAIM-tmp7h2wc.md
+record/arguments.d/ARG-tmpevun2.md
+record/arguments.d/ARG-tmp22krr.md
+
+FILES EDITED
+record/theory.d/THEORY-tmpjkc97.md
+record/terms.d/TERM-071.md
+record/claims.d/CLAIM-tmptxj4f.md
+record/claims.d/CLAIM-tmpfehmw.md
+record/claims.d/CLAIM-tmpuuwxk.md
+record/questions.d/QUESTION-tmpkifhm.md
+record/claims.d/CLAIM-tmpieood.md
+record/claims.d/CLAIM-tmpga8oe.md
+record/claims.d/CLAIM-tmppy3iw.md
+record/claims.d/CLAIM-tmph8s62.md
+record/claims.d/CLAIM-tmpwz4gm.md
+record/claims.d/CLAIM-329.md
+record/claims.d/CLAIM-615.md
+record/theory.d/THEORY-549.md
+record/questions.d/QUESTION-035.md
+record/theory.d/THEORY-589.md
+record/claims.d/CLAIM-195.md
+record/arguments.d/ARG-tmphsiui.md
+
+Decisions, step by step:
+
+1. **Narrower form of the hypothesis: a condition on Reading B, not a new
+   claim.** "The profile classifies kinds only where its senses are
+   essential to their bearers" is CLAIM-tmpfehmw confined to the profiles
+   it can hold of. Dated note on CLAIM-tmpfehmw, adding OntoClean's
+   further condition: rigidity is not enough, a rigid property carrying no
+   identity criterion is a category (LIT-tmpomwny §5.1.1; Definition 8).
+   A refinement went on CLAIM-tmpuuwxk as a note: a profile spanning kinds
+   is a mixin, an attribution or a category by its rigidity, and its
+   restriction to one kind is a phase ("RED APPLE is ~R +I -D, being
+   therefore a phased sortal", §5.1.7). No new alternative, so no lines
+   added to A's and B's summaries.
+2. **Feud reading: a fourth alternative, CLAIM-tmp7h2wc** (Proposed,
+   thesis, interpretive, grounds THEORY-tmpjkc97, bears_on QUESTION-035
+   and QUESTION-tmpkifhm). It matches none of the three: unlike the
+   relator it is a substantial whole, not a moment, and depends on the
+   families only generically; unlike the collective its constituents are
+   the people and the families are outside it; unlike the perdurant it
+   endures and changes phase. It names all three; each of the three got a
+   short dated note naming it.
+3. **ARGs on CLAIM-tmpieood:**
+   - ARG-tmpevun2 (analogy, Proposed; grounds THEORY-tmpjkc97,
+     THEORY-tmpw4iqv): the meta-properties do different work and unity is
+     no axis, so criteria of being one thing can differ in role. Says it
+     is not independent of ARG-tmphsiui.
+   - ARG-tmp22krr (analogy, Rejected; grounds THEORY-tmpw4iqv): OntoClean
+     does not show that combinations of different-role criteria fail to
+     classify; its eight kinds of property are such a classification. Not
+     a defeater (cells predict subsumption, not behaviour); the
+     objection's standing stays in CLAIM-tmpieood.
+   - THEORY-tmpjkc97 now `corroborates` CLAIM-tmpieood (ADR-058, ADR-093).
+   - ARG-tmphsiui got a note: OntoClean bears on it, since Guizzardi's
+     identity/application split is OntoClean's +I/-I, so the two ARGs are
+     one tradition, not two independent supports.
+4. **Dated notes:** TERM-071 (identity against unity, sense by sense),
+   CLAIM-tmptxj4f, CLAIM-tmpfehmw, CLAIM-tmpuuwxk, QUESTION-tmpkifhm,
+   CLAIM-tmpieood, CLAIM-tmpga8oe, CLAIM-tmppy3iw, CLAIM-tmph8s62,
+   CLAIM-tmpwz4gm, CLAIM-329, CLAIM-615, THEORY-549, QUESTION-035,
+   THEORY-589, CLAIM-195, ARG-tmphsiui: 17 notes.
+5. **THEORY-tmpw4iqv and CLAIM-tmptxj4f:** a parallel in form only (kinds
+   of property, not of individual), so a note on the claim, no ARG.
+6. No status changes.
+
+Relations written: THEORY-tmpjkc97 `corroborates: CLAIM-tmpieood` and
+`bears_on: QUESTION-035` added (the notes on those name it as evidence).
+
+Bearings left out, and why:
+- CLAIM-287: the Guizzardi note already gives the parallel (identity cannot
+  branch); OntoClean's equivalence-relation point adds nothing beyond it,
+  and is put on TERM-071 instead.
+- QUESTION-118: the Guizzardi note's bound (identity cannot split) is the
+  bearing; OntoClean's "identical forever" (LIT-tmp87u4s, p. 56) repeats it.
+- CLAIM-983, CLAIM-986, CLAIM-280: parallels too loose to say anything
+  (constitution against maintainer; two entities where one was conceived).
+- TERM-046: a homonym ("unity" as block-finding), no bearing.
+- DISTINCTION-020, QUESTION-086, QUESTION-093, THEORY-590, THEORY-531,
+  CLAIM-185, CLAIM-210, CLAIM-694, CLAIM-1165, CLAIM-158, TERM-045,
+  CLAIM-331, CLAIM-tmpakhuh: OntoClean says nothing about them.
+
+Quotes the filing leans on (titles, claim, ARGs):
+- "a bridge club and a poker club. These are clearly two separate
+  entities, even though precisely the same people may participate in both
+  ... a club is constituted of a group of people" (LIT-tmph1bqh, p. 164).
+- Organization "+O+U+R"; Social Entity "-I+U+R" (LIT-tmph1bqh, p. 162).
+- "a common subsuming property providing an identity criterion across
+  phases" (p. 165); "So there are two entities: the Country Prussia and
+  the Geographical Region Prussia" (pp. 165-166).
+- "RED APPLE is ~R +I -D, being therefore a phased sortal" (LIT-tmpomwny,
+  §5.1.7); "they can be only sufficient or only necessary", "they can only
+  be supplied by rigid properties", "Since identity is an equivalence
+  relation ... ρ restricted to φ must also be an equivalence relation"
+  (§3.2); Definition 8 (PDF p. 7); categories "rigid but do not carry
+  identity" (§5.1.1); mixins "carry identity and are semi-rigid"
+  (§5.1.9); the 24/14/8 passage (§5.1).
+- Definition 11, external dependence, "neither a part nor a constituent",
+  and "only an approximation" (LIT-tmp87u4s, p. 60); "Properties with
+  incompatible ICs/UCs are disjoint" (p. 61); Definition 8, unity (p. 59);
+  Group of people "when the people change it is a different group" (Table
+  3, p. 69); "Rigidity is also intuitively tied to existence ..." (p. 58).
+
+promote_when met: none.
+
+Checks: check_title on all 21 changed files, ok; frontmatter of the new
+files parses. Inactive-ok directives: none needed (every non-temporary
+code cited in the new prose is Active or Open).
+
+Counts: 3 files created (1 CLAIM, 2 ARGs), 18 edited (1 own THEORY's
+relations, 17 dated notes).
+
+### For the retro (phase 2)
+
+- Went right: reading the Guizzardi notes first kept the OntoClean notes to
+  what they add (identity against unity; rigidity not sufficient; phases by
+  restriction), and showed that the two traditions' ARGs are not
+  independent, which the Guizzardi ARG did not say.
+- Went wrong, caught: a first draft of the note on CLAIM-tmpieood named
+  the wrong ARG (ARG-tmpihelz, Santelices) beside ARG-tmphsiui; fixed
+  before reporting.
+- Open for the lead: whether the narrower form deserved a code of its own
+  (I judged it a condition on Reading B, per ADR-072's "not already
+  held").
