@@ -436,3 +436,133 @@ property. Found and opened:
   meta-properties) fits OntoClean's own papers better than this thesis.
 - **Note for the lead:** the record's "kind of individual" (CLAIM-tmptxj4f)
   and Guizzardi's "kind" are different words; any filing should say which.
+
+## Filing
+
+Filed 2026-12-14 under brief file-reading v2 in /home/user/nucleation,
+branch claude/ontoclean-reading-1797284134, uncommitted for the lead,
+following the lead's CHANGES 1-5.
+
+FILES CREATED
+record/notes.d/NOTE-tmp5vbar.md
+record/theory.d/THEORY-tmptzjwd.md
+record/theory.d/THEORY-tmpy0ael.md
+record/claims.d/CLAIM-tmpuuwxk.md
+record/claims.d/CLAIM-tmpfehmw.md
+record/claims.d/CLAIM-tmppy3iw.md
+record/claims.d/CLAIM-tmph8s62.md
+record/claims.d/CLAIM-tmpwz4gm.md
+record/arguments.d/ARG-tmphsiui.md
+
+FILES EDITED
+record/literature.d/LIT-tmpwgdsm.md
+record/terms.d/TERM-071.md
+record/claims.d/CLAIM-tmptxj4f.md
+record/questions.d/QUESTION-tmpkifhm.md
+record/claims.d/CLAIM-tmpieood.md
+record/claims.d/CLAIM-tmpga8oe.md
+record/claims.d/CLAIM-tmpakhuh.md
+record/theory.d/THEORY-549.md
+record/questions.d/QUESTION-035.md
+record/questions.d/QUESTION-118.md
+record/questions.d/QUESTION-086.md
+record/claims.d/CLAIM-287.md
+record/claims.d/CLAIM-329.md
+record/theory.d/THEORY-575.md
+record/claims.d/CLAIM-136.md
+
+What each is:
+- **NOTE-tmp5vbar** (Read, 195 lines). History names the copy, what was
+  read and what skipped, and both page schemes (printed; PDF = printed +
+  23). "Read" is the lead's ruling and applies to chapter 4; the history
+  says chapters 5 and 6 were read only in the sections named.
+- **THEORY-tmptzjwd** (Proposed): chapter 4's typology. It corroborates
+  CLAIM-tmpieood and bears_on QUESTION-tmpkifhm, QUESTION-086 and
+  QUESTION-118.
+- **THEORY-tmpy0ael** (Proposed): relators (6.2.7). This is a second
+  THEORY beyond the lead's one. I filed it because the relator alternative
+  claim needs a reading to rest its grounds on; drop it if unwanted, and
+  CLAIM-tmppy3iw's grounds fall back to LIT-tmpwgdsm. It bears_on
+  QUESTION-035.
+- **LIT-tmpwgdsm**: Deferred to Active, history v2, summary rewritten.
+  "OntoUML" was removed from the summary and the correction recorded in
+  history; the citation was checked against the title page.
+- **Alternatives** (all Proposed, thesis, interpretive, with defeated_if,
+  in the assistant's voice; each summary names the others):
+  - Readings A and B: CLAIM-tmpuuwxk (mixin) and CLAIM-tmpfehmw (kind; the
+    cost, a dormant feud becoming a new individual, is under "Its cost").
+    Both bear_on QUESTION-tmpkifhm.
+  - Feud: CLAIM-tmppy3iw (relator), CLAIM-tmph8s62 (collective) and
+    CLAIM-tmpwz4gm (perdurant). Each states what the feud depends on and
+    what ends it, and each bears_on QUESTION-035. The relator and
+    collective claims also bear_on QUESTION-218.
+  - None uses objects_to: none contradicts CLAIM-tmptxj4f or
+    CLAIM-tmpga8oe.
+- **ARG-tmphsiui** (analogy, Proposed): grounds THEORY-tmptzjwd, concludes
+  CLAIM-tmpieood.
+- **Dated notes** ("Note of 2026-12-14: Guizzardi (2005), read") on all 14
+  edited entries other than the LIT. Each was appended after any note
+  already there, and each file was reread just before. No status changed
+  on any held entry.
+
+Quotes the filing leans on (printed pages):
+- p. 98: sortals "supply both a principle of application and a principle
+  of identity"; characterizing universals "only a principle of
+  application" (THEORY-tmptzjwd, ARG-tmphsiui, CLAIM-tmpuuwxk).
+- p. 100: Postulate 4.2, "exactly one CM-Type representing an ultimate
+  Substance Sortal"; "instances of Person cannot cease to be so without
+  ceasing to exist" (CLAIM-tmpfehmw).
+- p. 101: "A rigid universal is one that applies to its instances
+  necessarily, i.e., in every possible world".
+- p. 102: phased sortals "anti-rigid universals".
+- p. 104: phase condition "depends solely on intrinsic properties"; role
+  condition "depends on extrinsic (relational) properties".
+- p. 105: dispersive universals "cannot have direct instances".
+- p. 108: the Beatles passage; "left to the model designer".
+- p. 124: the separation requirement (TERM-071, QUESTION-118, CLAIM-287).
+- p. 183: collectives, "all member parts play the same role type".
+- pp. 210-211: perdurants "cannot exhibit change in time in a genuine
+  sense" (CLAIM-tmpwz4gm).
+- p. 213: "relational moments depend on a plurality of individuals".
+- p. 239: foundation as "a type of historical dependence"; "founding
+  individuals are typically perdurants" (CLAIM-tmpakhuh, CLAIM-tmppy3iw).
+- p. 240: "an aggregate of all qua individuals that share the same
+  foundation"; the bearer is "the mereological sum".
+- p. 382: "UFO-A: essentially the foundational ontology proposed here".
+
+promote_when met: none.
+
+Bearings left out, and why:
+- CLAIM-694 and CLAIM-195: parallels too general to say anything (a
+  principle of application without identity; the kind as the modeler's
+  choice).
+- CLAIM-134 and CLAIM-477: the bearing is the same as CLAIM-136's and
+  says nothing more.
+- QUESTION-218: it gets bears_on from two alternative claims but no dated
+  note.
+- The context file's entries with no bearing (THEORY-590, THEORY-531,
+  CLAIM-185, CLAIM-210, CLAIM-1165, CLAIM-158, TERM-046, TERM-045,
+  QUESTION-093, DISTINCTION-020, CLAIM-331) got no note.
+
+Works quoted that need their own LIT: none. The NOTE quotes only
+Guizzardi. Gupta, Wiggins and Bunge are named as his sources, and that is
+a mention under ADR-114 point 3, not a quote. Unidentified works: none.
+
+Directive: one inactive-ok-file directive, in the NOTE, for THEORY-549,
+THEORY-575 and CLAIM-136 (all Proposed). The dated notes cite only
+temporary codes, Active entries and Open questions, so they need none.
+
+Checked: `luria.lint.check_title` passes on all 10 created files and the
+LIT. No luria repair, link, index or lint was run. No email address was
+sent anywhere.
+
+### For the retro (filing)
+
+- **Went right:** the reader's report had the alternatives already
+  separated, so each became a claim with no rereading. The quotes were
+  rechecked against the text while drafting, and two overreaches were
+  caught and fixed: an enrollment example the thesis does not give, and a
+  "distinct from the pair as a group" that CLAIM-tmpga8oe does not say.
+- **Went wrong:** the lead asked for one THEORY, and the relator claim
+  needed a second. I filed it and flagged it, not asked first.
+- **Theory found wrong:** none.
