@@ -735,3 +735,181 @@ together CLAIM-329's transmission and resemblance.
 - The HTML conversion of Gonnet lost one blockquote's markup, leaving an
   apparently Luhmann passage unattributed: the converted-text trap again,
   in a new form.
+
+---
+
+## Filing
+
+Brief: file-reading v2. Tree /home/user/nucleation, branch
+claude/persistence-readings-1797268290. Nothing committed there; the lead
+commits. Date 2026-12-14. No email address was sent to any service
+(ADR-008); the one outside call made while filing was Crossref, for
+Gonnet's metadata, without mailto.
+
+FILES CREATED
+record/literature.d/LIT-tmpofps6.md
+record/notes.d/NOTE-tmpcwmqy.md
+record/notes.d/NOTE-tmpb2434.md
+record/theory.d/THEORY-tmpxi468.md
+record/theory.d/THEORY-tmpdsq94.md
+record/arguments.d/ARG-tmpoz92l.md
+record/arguments.d/ARG-tmp2u3pt.md
+
+FILES EDITED
+record/literature.d/LIT-tmp2k3pw.md
+record/literature.d/LIT-tmp5li7t.md
+record/claims.d/CLAIM-tmpga8oe.md
+record/terms.d/TERM-071.md
+record/claims.d/CLAIM-329.md
+record/claims.d/CLAIM-tmptxj4f.md
+record/questions.d/QUESTION-tmpkifhm.md
+record/claims.d/CLAIM-173.md
+record/claims.d/CLAIM-428.md
+record/claims.d/CLAIM-445.md
+record/claims.d/CLAIM-621.md
+record/claims.d/CLAIM-1976.md
+record/claims.d/CLAIM-tmpakhuh.md
+record/claims.d/CLAIM-tmpgj3yx.md
+record/cases.d/CASE-098.md
+record/questions.d/QUESTION-218.md
+record/questions.d/QUESTION-284.md
+record/questions.d/QUESTION-035.md
+record/leads.d/LEAD-tmpleugl.md
+
+Every edited entry except the two LITs was edited only by appending one
+dated note at its end, below the other filers' notes. Several of these
+files also carry other filers' notes in the working tree (Bramsen,
+Gould); those are not mine. In QUESTION-218 my note first said "(the note
+above)" for the A9 §4 note; a Bramsen note now sits between, so I
+replaced the phrase with the note's date and title.
+
+What was filed:
+- Loisaba: LIT-tmp2k3pw Deferred → Active, version 2. The summary and
+  body are rewritten from the reading. The citation is corrected to
+  pp. 387–396, and `published` moves to 2018-10-01 (the Oct–Dec issue).
+  The history corrects LEAD-tmpleugl's "one persisting conflict".
+  NOTE-tmpcwmqy (Read). THEORY-tmpxi468 (Proposed, empirical, bears_on
+  QUESTION-tmpkifhm).
+- Luhmann: LIT-tmp5li7t Deferred → Unfetched, version 2. The status note
+  gives the TU/e course copy (403 "Off-site access blocked", 2026-12-14),
+  names the Ragged University upload as awaiting the owner's ruling under
+  ADR-074 (not fetched), and names Gonnet as the stand-in, with how far
+  it stands in. No NOTE or THEORY.
+- Gonnet: LIT-tmpofps6 (Active; history: registered as a stand-in for
+  ch. 9). NOTE-tmpb2434 (Read). THEORY-tmpdsq94 (Proposed, interpretive,
+  corroborates CLAIM-tmpga8oe, bears_on QUESTION-218).
+- ARG-tmpoz92l (Rejected, evidence): the Loisaba decoupled and recoupled
+  conflict does not show persistence apart from the parties; it concludes
+  CLAIM-tmpga8oe. ARG-tmp2u3pt (Proposed, source): Luhmann, second-hand,
+  supports the claim's first half and not its persistence conditions; it
+  concludes CLAIM-tmpga8oe.
+- Dated notes, with the kind of bearing named in each:
+  - CLAIM-tmpga8oe: supports as theory, second-hand / does not show.
+  - TERM-071: bounds sense 5. A note, not a change to the definition.
+  - CLAIM-329: qualifies; resonance runs together transmission and
+    resemblance.
+  - CLAIM-tmptxj4f: parallel.
+  - QUESTION-tmpkifhm: bears on it, as a difficulty of method.
+  - CLAIM-173: parallel; coupling, not constitution.
+  - Parallels: CLAIM-428, CLAIM-445, CLAIM-621, CLAIM-1976,
+    CLAIM-tmpakhuh, CLAIM-tmpgj3yx, CASE-098, QUESTION-284.
+  - QUESTION-218: bears on it.
+  - QUESTION-035: a caution.
+  - LEAD-tmpleugl: left Open, with what remains.
+
+Quotes the filing leans on. Luhmann's are second-hand throughout, and
+say so where used:
+- Luhmann 1995: 394, through Pellis et al., Theorising ("Conflicts as
+  Parasitical Discourses"): "as social systems, conflicts are autopoietic,
+  self-reproducing unities. Once they are established, one can expect them
+  to continue rather than to end. Their end cannot ensue from autopoiesis,
+  but only from the system's environment as when one party in the
+  conflict kills the other, who then cannot continue the social system of
+  conflict." Used in ARG-tmp2u3pt, CLAIM-tmpga8oe note, TERM-071 note.
+- Luhmann 1998: 351, through Gonnet, "El conflicto como sistema social":
+  "lo que daña a alter es considerado por ego (en principio,
+  limitadamente, luego de manera general) como su propia ventaja, cosa que
+  vale para alter". Used in THEORY-tmpdsq94, ARG-tmp2u3pt and the
+  CLAIM-tmpga8oe note.
+- Luhmann 1998: 336, through Gonnet, "El sistema social y el conflicto":
+  "las contradicciones siempre presuponen una relación entre estructura y
+  elemento (acontecimiento)". Used in the TERM-071 note (bounds sense 5)
+  and ARG-tmp2u3pt.
+- Gonnet, "El conflicto como sistema social": "Una de las tesis centrales
+  del sociólogo alemán en torno al conflicto es que éstos configuran
+  verdaderos sistemas sociales ..."; "los conflictos vuelven altamente
+  interdependientes a las partes ...". Used in THEORY-tmpdsq94 and
+  ARG-tmp2u3pt.
+- Gonnet, "El conflicto y la sociedad": "no es por qué emergen los
+  conflictos, sino cómo la sociedad los canaliza y los utiliza para su
+  supervivencia". Used in THEORY-tmpdsq94.
+- Pellis et al., Conclusion and discussion: conflicts "emerge, develop
+  and persist semi-independently of their 'sources' or 'subjects'". Used
+  in THEORY-tmpxi468 and ARG-tmpoz92l.
+- Pellis et al., Results ("Conflicts that 'Overpower'"): "Previously
+  institutionalised conflicts related to Koija GR were, as such,
+  temporarily set aside". ("Conflicts that 'Resist'"): "the resistance
+  against the past coupling and decoupling of grazing conflicts in Koija
+  led to interesting recoupling of this conflict over time". Used in
+  ARG-tmpoz92l, the title of which names it.
+- Pellis et al., Results ("Grazing Conflict in Loisaba and Koija"):
+  "its resolution formed a basis for the development of further
+  conflict". Used in THEORY-tmpxi468 and the CLAIM-428 note.
+- Pellis et al., Results ("Conflicts that 'Resonate'"): "This MP argued
+  the Anglo- Maasai treaties had expired". The source text has a space
+  after the hyphen; I wrote "Anglo-Maasai" without it. The lead should
+  check this. Used in the CLAIM-329, CLAIM-tmpga8oe and CASE-098 notes.
+- Pellis et al., Conclusion and discussion: resonating is "when a notion
+  of conflict resonates, and possibly becomes intensified, with other
+  notions of conflict that are observed elsewhere or before". Used in
+  the CLAIM-329 note.
+
+No page numbers for either work: both were read as HTML without page
+breaks. Every quote is located by section. The lead's check needs the
+PDFs for pages.
+
+promote_when met: none.
+
+Bearings left out, and why:
+- THEORY-2483 (Mingers, anticipated): no dated note. The bearing is only
+  that both works take autopoiesis at face value, which is too loose for
+  a note on the THEORY. It is named in NOTE-tmpcwmqy and ARG-tmp2u3pt,
+  with directives.
+- LIT-3560 (Mingers, Deferred): no note; context only, as the lead's WHY
+  said.
+- CASE-tmpeo1iz: not in my recheck. CASE-098's note carries the parallel.
+- LIT-tmp63h7y, LIT-tmpayyvn: named in the LEAD note as next steps. No
+  notes, since nothing read bears on them.
+- The uncited "Quien pierde a su enemigo..." passage is not attributed to
+  Luhmann anywhere, and is not used in any entry.
+
+Works quoted and not separately registered: Seidl 2004, Teubner, Hajer
+and Versteeg, Foucault and Demmers are quoted by Pellis et al. I quote
+none of them in the filing; they are mentions (ADR-114, point 3). Luhmann
+1998 (Spanish) is the same work as LIT-tmp5li7t and gets no LIT of its
+own. Poli 2010 was opened, has no bearing, and is not registered. No work
+quoted is left unidentified.
+
+Directives: NOTE-tmpcwmqy has directives for CLAIM-173 (Rejected),
+CLAIM-1976 and THEORY-2483 (Proposed). NOTE-tmpb2434 has one for
+CLAIM-1976. ARG-tmp2u3pt has one for THEORY-2483. The appended notes
+cite no out-of-force code other than temporary codes and CLAIM-173 in its
+own file. luria.lint.check_title passes on all nine created or rewritten
+files.
+
+Counts: 7 files created, 19 edited (2 LITs rewritten, 17 entries
+appended to). Readings: 2 NOTEs, 2 THEORYs, 1 new LIT. ARGs: 2, 1
+Rejected and 1 Proposed. Dated notes: 17, 16 on claims, terms, cases and
+questions, plus 1 on the LEAD. Relations: 1 corroborates, 2 bears_on.
+
+### For the retro (filing)
+
+- Right: filing from my own reading report was quick, because the report
+  already sorted each bearing by kind. Most notes were a transcription.
+- Wrong: an appended note that points to "the note above" breaks when
+  another filer appends in between, as one did in QUESTION-218. In a
+  shared tree, a note should name what it refers to by date and title.
+- Unsure: the ARG for a source read only second-hand. I used form
+  `source` with the quoting works' THEORYs as grounds, and said in its
+  status note that the original is unread. The brief does not say how to
+  file support from a quotation of an Unfetched work.
