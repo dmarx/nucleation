@@ -2,7 +2,8 @@
     Included by every brief whose worker looks for copies. Add a route or a
     trap here, with the run that found it, in that run's pull request. -#}
 Gathered from past runs: the "Susan Hurley Themes" batches of 2026-12-08,
-and *Crafting Interpreters* and the forgetting lead of 2026-12-13.
+*Crafting Interpreters* and the forgetting lead of 2026-12-13, and the
+persistence readings of 2026-12-14.
 
 **Routes.**
 
@@ -25,6 +26,13 @@ and *Crafting Interpreters* and the forgetting lead of 2026-12-13.
   book, not only its title.
 - A lab site built on WordPress may hold files its pages do not link:
   `/wp-json/wp/v2/media?search=<author or year>`.
+- Cambridge Core serves open-access chapters of a CUP book as PDFs, one
+  per chapter, when DOAB and OAPEN do not (Bramsen 2023).
+- An author's site may offer one chapter of a closed book as a sample, a
+  draft whose pages are its own (Godfrey-Smith 2009, chapter 4).
+- A paper's open HTML on its publisher's site can be read when the PDF
+  route is challenged; locate quotes by section (Pellis et al. 2018 on
+  Ovid).
 
 **Traps.**
 
@@ -36,6 +44,16 @@ and *Crafting Interpreters* and the forgetting lead of 2026-12-13.
   PhilArchive, ResearchGate, academia.edu, CORE, PMC's web pages, UK Pure
   and EPrints repositories, and Ergo's host. CiteSeerX's PDF links
   redirect to web.archive.org, which this session cannot reach.
+- CORE's API answers a search and then gives no text ("Not available for
+  public API users"); DOAB shows a bot check, and the DOAB and OAPEN REST
+  APIs refuse this session or rate-limit it (429). Unpaywall needs an
+  email address: do without it (ADR-008).
+- A university course copy can be blocked off-site (403, "Off-site access
+  blocked", TU Eindhoven): the copy is located, so the work is Unfetched.
+- An author's site behind mod_security may answer curl with 406. Do not
+  change headers to get past it; report it, and the owner rules whether
+  another fetcher served without a challenge counts (Godfrey-Smith,
+  2026-12-14).
 - A "captcha" string in a page's HTML may be a form setting, not a
   challenge; a challenge is a refused or interstitial response.
 - Check that the copy is the registered text and not another version: a
