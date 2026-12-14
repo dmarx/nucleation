@@ -37,4 +37,4 @@ All are registered Deferred in this filing, unread.
 
 ## Note of 2026-12-14: re-ranked
 
-Re-ranked to urgency high, priority 14, after the owner's persistence-profile hypothesis (CLAIM-tmptxj4f) reframed the feud claim (CLAIM-tmpga8oe) by kinds of persistence: readings that give a feud's record, and so its profile, move ahead of those grounding the owner's other claims. The ranking is the assistant's (Claude, in this session).
+Re-ranked to urgency high, priority 14, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: readings that give a feud's record, and so its profile, move ahead of those grounding the owner's other claims. The ranking is the assistant's (Claude, in this session).

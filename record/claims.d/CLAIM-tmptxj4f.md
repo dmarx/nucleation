@@ -49,7 +49,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: DISTINCTION-020 — Proposed; named as a candidate defeater -->
-<!-- inactive-ok-file: LIT-4025 — Deferred; the unread work a reading lead names -->
 
 # CLAIM-tmptxj4f: Kinds of individual organization correspond to combinations of the kinds of persistence an organization has
 
@@ -118,13 +117,13 @@ The assistant's (Claude, in this session), on the owner's question of
 which readings to prioritize.
 
 - **Read: Krakauer et al., "The information theory of individuality"**
-  (NOTE-1400). It reads kinds of individuality off combinations of
+  ([NOTE-1400](../notes.d/NOTE-1400.md)). It reads kinds of individuality off combinations of
   information terms: A* organismal, A colonial and nC environmentally
   determined, a system scoring high on one and low on another. It is the
   hypothesis's form in another currency, kinds as combinations of
   dissociable measures, but its measures are of predictive information,
-  not of TERM-071's kinds of persistence. An analogy, so a note and no
+  not of [TERM-071](../terms.d/TERM-071.md)'s kinds of persistence. An analogy, so a note and no
   edge.
-- **Unread: Godfrey-Smith's Darwinian space** (LIT-4025), reported to
+- **Unread: Godfrey-Smith's Darwinian space** ([LIT-4025](../literature.d/LIT-4025.md)), reported to
   place individuals in a space of graded dimensions. Whether it already
   states the hypothesis is the first reading lead on it.

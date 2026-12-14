@@ -40,4 +40,4 @@ For: field or archival evidence that indiscriminate policing preceded and predic
 
 ## Note of 2026-12-14: re-ranked
 
-Re-ranked to urgency high, priority 20, after the owner's persistence-profile hypothesis (CLAIM-tmptxj4f) reframed the feud claim (CLAIM-tmpga8oe) by kinds of persistence: it stays high, behind the readings on persistence profiles and the feud's record. The ranking is the assistant's (Claude, in this session).
+Re-ranked to urgency high, priority 20, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: it stays high, behind the readings on persistence profiles and the feud's record. The ranking is the assistant's (Claude, in this session).
