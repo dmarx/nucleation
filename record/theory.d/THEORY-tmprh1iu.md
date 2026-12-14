@@ -31,18 +31,15 @@ source:
 - LIT-tmpf5bts
 bears_on:
 - QUESTION-552
-corroborates:
-- CLAIM-1403
-- CLAIM-1365
 summary: >-
   Chaitin (SIGPLAN 1982; [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)): the literal case of demotion
   under a capacity limit, availability changed while standing is not. It
-  corroborates [CLAIM-1365](../claims.d/CLAIM-1365.md) and [CLAIM-1403](../claims.d/CLAIM-1403.md), and narrows the latter's price
+  parallels, by analogy, [CLAIM-1365](../claims.d/CLAIM-1365.md) and [CLAIM-1403](../claims.d/CLAIM-1403.md), and narrows the latter's price
   to a relational one ([ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md)).
 ---
 <!-- inactive-ok-file: ARG-tmpx66c2 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
-<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading corroborates -->
+<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading parallels -->
 
 # THEORY-tmprh1iu: A register allocator demotes the value whose recovery costs least per conflict relieved, keeping every value correct
 

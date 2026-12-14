@@ -186,8 +186,8 @@ not priced.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Supports and narrows ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which
-corroborates this claim). Chaitin's demotion cost is frequency-weighted
+Supports and narrows ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), an analogy, so no edge (the owner's ruling of 2026-12-14)
+). Chaitin's demotion cost is frequency-weighted
 recovery work, lowered when a value "can be redone" (§5, p. 100), which
 supports pricing by recovery. But the value spilled is the one whose cost
 "divided by its current degree is as small as possible": a price relative

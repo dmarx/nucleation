@@ -134,8 +134,8 @@ for one purpose; the original program keeps its standing.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Supports ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which corroborates
-this claim). A spilled computation is "kept in storage rather than in a
+Supports ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md),
+an analogy, so no edge (the owner's ruling of 2026-12-14)). A spilled computation is "kept in storage rather than in a
 register" (§2, p. 99), and "Spilling a computation is not the same as
 eliminating its node from the graph" (§5, p. 100): availability governed
 apart from standing, by a rule of its own.

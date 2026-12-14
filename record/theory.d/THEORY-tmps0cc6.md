@@ -31,16 +31,14 @@ source:
 bears_on:
 - QUESTION-552
 - QUESTION-105
-corroborates:
-- CLAIM-1412
 summary: >-
   Weiser (IEEE TSE 1984; [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)): program slicing, read as an
   account of criterion-relative forgetting with a proof that the least
   safe forgetting cannot be computed. It bounds the rule [QUESTION-552](../questions.d/QUESTION-552.md) asks
-  for, and corroborates [CLAIM-1412](../claims.d/CLAIM-1412.md)'s relativity to declared roots.
+  for, and parallels, by analogy, [CLAIM-1412](../claims.d/CLAIM-1412.md)'s relativity to declared roots.
 ---
 
-<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
+<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading parallels -->
 
 # THEORY-tmps0cc6: What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable
 

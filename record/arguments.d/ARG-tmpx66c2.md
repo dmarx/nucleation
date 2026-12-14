@@ -74,5 +74,5 @@ alternatives.
 ## Verdict
 
 Proposed: supports [CLAIM-1403](../claims.d/CLAIM-1403.md)'s pricing by recovery ([THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md)
-`corroborates` [CLAIM-1403](../claims.d/CLAIM-1403.md)) and narrows its per-entry sum to a price
+bears on [CLAIM-1403](../claims.d/CLAIM-1403.md) by analogy, with no edge) and narrows its per-entry sum to a price
 relative to the contention the entry adds.

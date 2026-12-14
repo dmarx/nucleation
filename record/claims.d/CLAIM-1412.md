@@ -165,8 +165,8 @@ is a node no entry reaches. The self-feeding case is the next note's.
 
 ## Note of 2026-12-13: Pfenning and Platzer (2013), read
 
-Supports and narrows ([LIT-tmpqzqcl](../literature.d/LIT-tmpqzqcl.md), [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md), [THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md), which
-corroborates this claim). Liveness keeps a variable whose value only
+Supports and narrows ([LIT-tmpqzqcl](../literature.d/LIT-tmpqzqcl.md), [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md), [THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md), an analogy, so no edge (the owner's ruling of 2026-12-14)
+). Liveness keeps a variable whose value only
 feeds itself: "z is live in the loop (and before it) even though the
 value of z does not influence the final value returned" (L5 §3). Only
 neededness, seeded where "an instruction they are involved in may have an
@@ -178,7 +178,7 @@ root merely uses. Argued in [ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md).
 ## Note of 2026-12-13: Weiser (1984), read
 
 Supports, with a qualification ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md),
-[THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md), which corroborates this claim). What may be dropped is
+[THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md), an analogy, so no edge (the owner's ruling of 2026-12-14)). What may be dropped is
 relative to a declared criterion; slicing deletes nothing from the
 original; the guarantee covers only the declared projection, on halting
 runs. But the dataflow slice can keep a statement that "can have no
