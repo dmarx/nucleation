@@ -93,3 +93,27 @@ into an intervention on the specification.
 - That [CLAIM-477](../claims.d/CLAIM-477.md) is false. It says which warrant [CLAIM-477](../claims.d/CLAIM-477.md) needs in each
   domain: a constitutive one, which [CLAIM-405](../claims.d/CLAIM-405.md) does not supply.
 - That the three are exhaustive. A says "at least three".
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A18 §2
+
+After the owner's U13 (a police response turning a demonstration into a
+riot, filed as CLAIM-tmpcvegt), A18 §2 proposes four relations of a
+classification to an organization: "Descriptive | Identifies an
+organization that already exists", "Constitutive | Contributes to
+bringing an organization into existence", "Reproductive | Helps maintain
+the organization it identifies", and "Transformative | Changes the
+organization being identified". It adds: "A police assessment of a crowd is
+potentially all four."
+
+Mapped onto this distinction, A18's "descriptive" is classifying. Its
+"constitutive" names a causal contribution, which is this distinction's
+*producing* and not its *constituting*. Its "reproductive" and
+"transformative" are producing in its maintaining and changing forms. So
+A18's four are this distinction's classifying, plus producing split three
+ways, and the two uses of "constitutive" clash. This entry's
+`tells_apart` says the productive side is "A's, unexampled on the record".
+CLAIM-tmpcvegt is a claim on that side: an assessment, once acted on,
+helps produce the collective it assessed. A18's term "performative
+individuation" is not filed. The assistant's mapping (Claude, in this
+session). Proposed change, waiting on the owner: once a CASE for crowd
+policing is filed, it could be this distinction's `witnessed_by`.
