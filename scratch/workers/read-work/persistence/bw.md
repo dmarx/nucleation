@@ -516,3 +516,171 @@ zone (result 5).
   partly stand in for the paper. It cites Wæver and Bramsen 2019, not the
   2025 concept, and never uses "conflictualization", which I checked by
   search of both chapters' text. So it does not stand in for the paper.
+
+## Filing
+
+Filed 2026-12-14 under the file-reading brief (v2) in /home/user/nucleation,
+branch claude/persistence-readings-1797268290, uncommitted for the lead.
+
+FILES CREATED
+record/notes.d/NOTE-tmpt53bp.md
+record/theory.d/THEORY-tmpkpljh.md
+record/arguments.d/ARG-tmpcsbbc.md
+record/arguments.d/ARG-tmpmujv1.md
+record/arguments.d/ARG-tmpeh5vv.md
+record/arguments.d/ARG-tmp3hxeq.md
+record/literature.d/LIT-tmpmohty.md
+record/literature.d/LIT-tmpphvfq.md
+
+FILES EDITED
+record/literature.d/LIT-tmppg24p.md
+record/literature.d/LIT-tmpfig5q.md
+record/claims.d/CLAIM-tmpga8oe.md
+record/claims.d/CLAIM-tmpakhuh.md
+record/claims.d/CLAIM-172.md
+record/claims.d/CLAIM-tmpi6kh5.md
+record/claims.d/CLAIM-tmpf5obj.md
+record/claims.d/CLAIM-tmpjg8t9.md
+record/claims.d/CLAIM-tmppgbkm.md
+record/claims.d/CLAIM-175.md
+record/claims.d/CLAIM-165.md
+record/claims.d/CLAIM-tmpxkw8m.md
+record/claims.d/CLAIM-331.md
+record/claims.d/CLAIM-445.md
+record/questions.d/QUESTION-218.md
+record/questions.d/QUESTION-035.md
+record/leads.d/LEAD-tmp5wc3y.md
+
+What was filed:
+
+- **LIT-tmpfig5q** goes from Deferred to **Unfetched** (ADR-053), with
+  history v2 (abstract only). The status note gives the SAGE and KU Pure
+  addresses, the Cloudflare 403 and the date, the Lund Pure portal (also
+  challenged), the Lund LUP record (abstract, no file), CORE's refusal, and
+  that the book cannot stand in for the paper. The body's takeaways and
+  standing are updated. No NOTE or THEORY.
+- **LIT-tmppg24p** goes from Deferred to **Active**, with history v2, the
+  summary rewritten from the reading, and the takeaways and standing
+  rewritten.
+- **NOTE-tmpt53bp** (Read; its history says only chapters 1 and 5 were
+  read, from Cambridge Core's open PDFs, and names the stopped DOAB and
+  OAPEN routes). **THEORY-tmpkpljh** (Proposed, interpretive), with
+  `corroborates` CLAIM-tmpi6kh5 and `bears_on` QUESTION-218 and
+  QUESTION-035.
+- **ARGs.**
+  - ARG-tmpcsbbc (source, **Rejected**): the book does not show the feud
+    is an organization in its own right. It concludes CLAIM-tmpga8oe.
+  - ARG-tmpeh5vv (formal-application through CLAIM-172, **Rejected**):
+    the entrainment route reaches an episode, not a feud. It concludes
+    CLAIM-tmpga8oe.
+  - ARG-tmpmujv1 (evidence, **Rejected**): in-group rituals fed by the
+    opponent do not show one organization. It concludes CLAIM-tmpakhuh.
+  - ARG-tmp3hxeq (evidence, **Proposed**): self-referential conflict
+    supports the second route of CLAIM-tmpi6kh5.
+- **Deferred LITs for works quoted at second hand** (ADR-114), each
+  searched in the tree and on 1,198 remote heads by title, with no hit:
+  - LIT-tmpmohty, Holmes and Wheeler 2020, "Social bonding in diplomacy",
+    doi 10.1017/S1752971919000162.
+  - LIT-tmpphvfq, Bramsen and Wæver 2019, "Introduction: Revitalizing
+    Conflict Studies", doi 10.4324/9781315102009-1. This is the paper's
+    nearest neighbour, and is noted as the next reading to try.
+  - Works the NOTE quotes at second hand that were already held are named
+    beside the quotations: LIT-tmpeni45 (Messmer 2007), LIT-tmpjtadf
+    (Collins 2004), LIT-tmpayyvn (Collins 2012), LIT-tmpu5mk3 (Stetter
+    2014) and LIT-tmp7dpok (Lederach).
+- **Dated notes** headed "Note of 2026-12-14: Bramsen (2023), read",
+  appended at the end of each entry:
+  - CLAIM-tmpga8oe: qualifies. The "against" branch fits, yet the book
+    supplies the mechanisms the claim uses, by TERM-071 sense, including
+    the historical sense through symbols.
+  - CLAIM-tmpakhuh: qualifies the criterion. The book describes an
+    intra-party cycle fed by the other party's acts.
+  - CLAIM-172: an instance of the mark for one episode, bounded at feud
+    scale.
+  - CLAIM-tmpi6kh5: supports.
+  - CLAIM-175: analogy only.
+  - CLAIM-165, CLAIM-tmpxkw8m, CLAIM-331 and CLAIM-445: parallels.
+  - QUESTION-218 and QUESTION-035: evidence or bearing, with the relation
+    written on the THEORY.
+  - Abstract-level notes headed "Bramsen and Wæver (2025), abstract only"
+    on CLAIM-tmpf5obj (no obvious match to any of the three processes),
+    CLAIM-tmpjg8t9 (matches process 2) and CLAIM-tmppgbkm (matches none;
+    process 3 is the nearest). Each is followed by a Bramsen 2023 parallel
+    note.
+  - LEAD-tmp5wc3y: left Open, with a note that the paper is Unfetched,
+    the book was read and the lead's question is open.
+- No status change on any held entry except the two LITs.
+  `inactive-ok-file` directives for CLAIM-165 are in NOTE-tmpt53bp and
+  ARG-tmpeh5vv.
+
+Quotes the filing leans on (page in Bramsen 2023):
+
+- "conﬂict in the Luhmanian sense is a “no” that follows another “no”" (p.
+  37).
+- "shares the same characteristics of rhythmic entrainment, barriers to
+  outsiders, and mutual focus of attention" (p. 38).
+- "conﬂictual interaction produces tension, which, unlike emotional
+  energy, is intersubjective" (p. 40).
+- "it can characterize a relationship over time" (p. 41).
+- "Keeping parties separate (e.g., through a buffer zone) is a well-known
+  tension-reduction strategy" (p. 41).
+- "resembles a dancelike sequence whereby the parties respond rhythmically
+  to each other’s attacks" (p. 43).
+- "it can therefore be very difﬁcult to sustain momentum of any given mode
+  of interaction if it is not continuously cultivated" (p. 44).
+- "conﬂictual tension is often stored in particular symbols or nodal
+  points" (p. 46).
+- "the conﬂict is sustained through mechanisms of friendly interaction
+  within each party" (p. 49), and "outrage over actions by the component
+  [sic] ... is transformed into in-group social bonding" (p. 49).
+- "a system of rhizomes; that is, a web of interactions" (p. 132).
+- "the rationalities of engaging in conﬂict emerge in and with the process
+  of conﬂict" (p. 134).
+- "producing and reproducing its own prerequisite" (p. 135).
+- "the opposing positioning of the parties – not the actual deprivation"
+  (p. 135).
+- "very much a product of its previous conﬂict history" (p. 135).
+- "develops its own momentum and tends to become a self-reinforcing
+  process" (p. 136).
+- "an abstract, “vertical layer above the micro”" (p. 19).
+- From the 2025 abstract (Lund record): "a threefold process of (1)
+  forming social relationships, (2) displacing the focus toward “winning”
+  the conflict, and (3) making an increasing number of issues into objects
+  of contestation".
+
+No `promote_when` was met.
+
+Bearings left out, and why:
+
+- **CLAIM-173.** It is Rejected (retired), so no note. My reader's report
+  above leaned on it as a bound; that was wrong, and it is corrected in
+  the filing, where only CLAIM-165 is used.
+- **TERM-020.** The parallel through the Northern Ireland Assembly is too
+  loose for a term's sense; the note went on CLAIM-445 only.
+- **TERM-071, CLAIM-tmptxj4f, QUESTION-tmpkifhm, CASE-tmpeo1iz, CASE-098
+  and CLAIM-329.** The sense-by-sense bearing is in CLAIM-tmpga8oe's note,
+  which applies the profile. A separate note on each would only repeat it.
+- **CLAIM-428.** It was named in SHARED, but neither my report nor the
+  filing found a bearing on it.
+
+Works quoted in passing and treated as mentions (ADR-114, point 3), with
+no LIT: Collins 2009a ("vertical layer above the micro", p. 19), Deutsch
+1973, Kelman 2008, Norrick and Spitz 2008, McQuaid 2015 and Wilson 2010.
+No quoted work was unidentified.
+
+For the lead:
+
+- **A counter CLAIM may be wanted.** ARG-tmpeh5vv's episode-scale
+  conclusion is held by no entry: "a conflictual interaction ritual is a
+  combined form of peers while it lasts". It is recorded only in
+  CLAIM-172's note. Say whether to file it as a claim.
+
+### For the retro (filing)
+
+- **Went right.** Opening each entry before citing it caught that
+  CLAIM-173 is Rejected. My reader's report had used it as a bound.
+- **Went wrong.** In the reading I wrote "supports CLAIM-172" when what the
+  book gives is an instance of CLAIM-172's antecedent, not evidence for its
+  sufficiency. A `corroborates` edge to CLAIM-172 was drafted and then
+  removed, and the judgement was filed instead as a Rejected application
+  to the feud.
