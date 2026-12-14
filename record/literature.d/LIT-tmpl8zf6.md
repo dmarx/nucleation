@@ -32,8 +32,8 @@ summary: >-
   systems, bridging the two traditions; unverified until read. The
   exchange carries its account of self-perpetuating conflict into family
   business theory and Bowen family systems theory; this work bears on
-  QUESTION-053 (whether organizational affect needs a group subject), on
-  affect as a property of the system, and CLAIM-600 (safe withdrawal
+  [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject), on
+  affect as a property of the system, and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal
   needs a self-sustaining process).
 ---
 
@@ -50,6 +50,6 @@ Daniel V. Papero (2024), Australian and New Zealand Journal of Family Therapy.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22, A23); it bears on
-QUESTION-053 (whether organizational affect needs a group subject), on
-affect as a property of the system, and CLAIM-600 (safe withdrawal needs a
+[QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject), on
+affect as a property of the system, and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
 self-sustaining process).

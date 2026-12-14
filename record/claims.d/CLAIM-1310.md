@@ -176,7 +176,7 @@ receptivity in μ, through the window and the height of the threshold, and
 similar antagonistic organizations" is true of the model trivially, since
 the meme enters only as a scalar forcing and the model cannot say "which
 organization a seed nucleates"; it is not evidence that feuds of different
-origin converge. The application is filed as CLAIM-tmpakhuh, which rests on
-this claim, and A8's two-variable extension was run as CLAIM-tmpgj3yx. No
+origin converge. The application is filed as [CLAIM-tmpakhuh](CLAIM-tmpakhuh.md), which rests on
+this claim, and A8's two-variable extension was run as [CLAIM-tmpgj3yx](CLAIM-tmpgj3yx.md). No
 change to this claim is proposed. This note is the assistant's (Claude, in
 this session), relaying A's text.

@@ -38,10 +38,10 @@ summary: >-
 
 A6: "Simply observing a long-lived feud would not settle that question.
 Nor would forgetting the original grievance necessarily demonstrate
-self-maintenance." CLAIM-tmpakhuh says a feud can be maintained by its own
-organization after the injury that began it; CASE-tmpeo1iz's examples are
-stipulated and cannot show it. CLAIM-1339 tells maintenance provenance
-"by withdrawing the circulation once the realization has formed"; LEAD-244
+self-maintenance." [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md) says a feud can be maintained by its own
+organization after the injury that began it; [CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)'s examples are
+stipulated and cannot show it. [CLAIM-1339](../claims.d/CLAIM-1339.md) tells maintenance provenance
+"by withdrawing the circulation once the realization has formed"; [LEAD-244](LEAD-244.md)
 looks for such a withdrawal for a hyperstition. A feud whose originating
 grievance stopped being recalled is the same kind of natural experiment.
 
@@ -61,8 +61,8 @@ grievance stops circulating (no longer recounted, contested or cited):
 
 1. Find feuds with dated incident records over two or more generations:
    court and police records, newspaper series. A4 names Corsican judicial
-   records (Stephen Wilson, LIT-tmpeed1n) and Cretan feuds followed over
-   four or five generations (Aris Tsantiropoulos, LIT-tmpuukcs); the Kentucky feuds have court
+   records (Stephen Wilson, [LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md)) and Cretan feuds followed over
+   four or five generations (Aris Tsantiropoulos, [LIT-tmpuukcs](../literature.d/LIT-tmpuukcs.md)); the Kentucky feuds have court
    records.
 2. For each, date when the originating grievance stopped being cited in
    testimony or press, and the intensity of any outside conflict.
@@ -73,6 +73,6 @@ grievance stops circulating (no longer recounted, contested or cited):
 ## What it would not settle
 
 That the regenerating organization spans both parties rather than running
-inside each (CLAIM-tmpakhuh's criterion needs the cross-party channel cut,
+inside each ([CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)'s criterion needs the cross-party channel cut,
 which a historical record rarely shows); a separation, migration or
 imprisonment that cut contact is the case to look for.

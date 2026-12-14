@@ -36,7 +36,7 @@ summary: >-
   the same organization) and an Oedipus paradox (how successors gain
   authority without undermining their predecessors' legacy), and proposes
   that managing the interpretation and transmission of tradition is an
-  organizational capability. Unverified until read. It bears on CLAIM-329
+  organizational capability. Unverified until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md)
   (persistence by transmission, not resemblance), and on the new entries on
   family business theory filed alongside.
 ---
@@ -58,5 +58,5 @@ nothing. Named in the exchange "Wars of the Roses" (A20, lines 3590 and
 while staying the same organization) and an Oedipus paradox (how successors
 gain authority without undermining their predecessors' legacy), and proposes
 that managing the interpretation and transmission of tradition is an
-organizational capability. It bears on CLAIM-329 (persistence by
+organizational capability. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by
 transmission, not resemblance).

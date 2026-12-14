@@ -44,7 +44,7 @@ summary: >-
   2026-12-14) proposed, "an illustrative new model, not a result already
   demonstrated in the repository", to let "the conflict alter the system's
   capacity to escape it". As written it cannot give A8 §6's "The second can
-  outlast the first"; with CASE-364's use-dependent capacity it does, with a
+  outlast the first"; with [CASE-364](../cases.d/CASE-364.md)'s use-dependent capacity it does, with a
   deadline. The construction, run and correction are the assistant's
   (Claude, in this session).
 ---
@@ -53,13 +53,13 @@ summary: >-
 
 ## What A8 proposed
 
-A8 §7, extending CLAIM-1310's fold: ḃ = μb + κb² − b³ − γcb + m(t) and
+A8 §7, extending [CLAIM-1310](CLAIM-1310.md)'s fold: ḃ = μb + κb² − b³ − γcb + m(t) and
 ċ = ρ(C − c) − ηbc, "Where b represents antagonism and c represents the
 capacity for relational transformation. High antagonism consumes
 transformative capacity. Low transformative capacity weakens the processes
 that could reduce antagonism." A8 §6 had claimed of the feud: "Active
 reproduction" and "Destruction of alternatives", and "The second can
-outlast the first", after CLAIM-1561.
+outlast the first", after [CLAIM-1561](CLAIM-1561.md).
 
 ## Result 1: as written, capacity always comes back
 
@@ -74,7 +74,7 @@ that outlasts hostility.
 
 ## Result 2: capacity sustained by use has a deadline
 
-Replace the recovery with CASE-364's (CLAIM-605's) capacity, learned by
+Replace the recovery with [CASE-364](../cases.d/CASE-364.md)'s ([CLAIM-605](CLAIM-605.md)'s) capacity, learned by
 doing and decaying with disuse: ċ = λ·min(τc, 1)·c(1 − c) − δc − ηbc, with
 λ = 1, τ = 1.5, δ = 0.3. With b = 0 its steady states are c = 0 (stable),
 c_low = (1 − √(1 − 4δ/(λτ)))/2 = 0.276 (unstable) and c_high = 1 − δ/λ =
@@ -92,8 +92,8 @@ c_low = (1 − √(1 − 4δ/(λτ)))/2 = 0.276 (unstable) and c_high = 1 − δ
 The recoverability deadline is T_dead = 1.129, where c at the truce is
 0.277 = c_low. After it, the capacity decays to zero with hostility gone:
 the truce ends the active reproduction and not the destruction of
-alternatives. This is CASE-364's deadline, reached through hostility
-rather than restriction, and it is the condition under which CLAIM-1561's
+alternatives. This is [CASE-364](../cases.d/CASE-364.md)'s deadline, reached through hostility
+rather than restriction, and it is the condition under which [CLAIM-1561](CLAIM-1561.md)'s
 "lifting the restriction does not recreate perspectives that have ceased
 to be reproduced" holds in this model.
 
@@ -195,4 +195,4 @@ That any feud has these parameters, or that capacity for relational
 transformation is learned by use; the deadline's length depends on η and
 the hostility level, chosen for illustration. Nor does it model a feud
 ending by itself: in the bistable window hostility past the threshold
-stays, so the truce here is exogenous. LEAD-tmpk1xud holds what is open.
+stays, so the truce here is exogenous. [LEAD-tmpk1xud](../leads.d/LEAD-tmpk1xud.md) holds what is open.

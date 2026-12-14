@@ -55,10 +55,10 @@ summary: >-
   displacing even winning, and to reread Galtung's
   attitude-behaviour-contradiction triangle as having no privileged
   vertex. A12 calls it substantial prior art for the exchange's
-  hypothesis. Unverified until read. It bears on CLAIM-445 (protective
-  regimes become self-maintaining), TERM-020 (protective lock-in),
-  CLAIM-1231 (normative capture is self-sealing), QUESTION-035 (when a
-  combined form is one system) and CLAIM-329 (persistence by
+  hypothesis. Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective
+  regimes become self-maintaining), [TERM-020](../terms.d/TERM-020.md) (protective lock-in),
+  [CLAIM-1231](../claims.d/CLAIM-1231.md) (normative capture is self-sealing), [QUESTION-035](../questions.d/QUESTION-035.md) (when a
+  combined form is one system) and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by
   transmission, not resemblance); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -88,9 +88,9 @@ further relations, activities and issues, to distinguish conflictualization
 Clausewitz how resistance can become an end displacing even winning, and to
 reread Galtung's attitude-behaviour-contradiction triangle as having no
 privileged vertex. A12 calls it substantial prior art for the exchange's
-hypothesis. It bears on CLAIM-445 (protective regimes become
-self-maintaining), TERM-020 (protective lock-in), CLAIM-1231 (normative
-capture is self-sealing), QUESTION-035 (when a combined form is one system)
-and CLAIM-329 (persistence by transmission, not resemblance); and on the
+hypothesis. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+self-maintaining), [TERM-020](../terms.d/TERM-020.md) (protective lock-in), [CLAIM-1231](../claims.d/CLAIM-1231.md) (normative
+capture is self-sealing), [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system)
+and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance); and on the
 filing of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.

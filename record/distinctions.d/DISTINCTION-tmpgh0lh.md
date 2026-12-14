@@ -45,10 +45,10 @@ line:
 - transient-support
 summary: >-
   A8 §2 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), reading
-  CLAIM-445 in a feud: "This suggests a distinction between: Adaptation to
+  [CLAIM-445](../claims.d/CLAIM-445.md) in a feud: "This suggests a distinction between: Adaptation to
   an environment. Adaptation to an environment partially produced by one's
-  own adaptations." The record's niche-construction readings (THEORY-446,
-  THEORY-469, THEORY-473, THEORY-612) concern evolutionary niches and do
+  own adaptations." The record's niche-construction readings ([THEORY-446](../theory.d/THEORY-446.md),
+  [THEORY-469](../theory.d/THEORY-469.md), [THEORY-473](../theory.d/THEORY-473.md), [THEORY-612](../theory.d/THEORY-612.md)) concern evolutionary niches and do
   not draw this distinction. The criterion and the withdrawal test are the
   assistant's (Claude, in this session); the sides are A's (ChatGPT, at A8
   of the exchange "Wars of the Roses").
@@ -59,9 +59,9 @@ summary: >-
 
 ## The sides
 
-- **Exogenous adaptation** (TERM-tmp19cnn). The environment is given; the
+- **Exogenous adaptation** ([TERM-tmp19cnn](../terms.d/TERM-tmp19cnn.md)). The environment is given; the
   present environment is the right standard.
-- **Reflexive adaptation** (TERM-tmpokwr8). The environment is partly the
+- **Reflexive adaptation** ([TERM-tmpokwr8](../terms.d/TERM-tmpokwr8.md)). The environment is partly the
   response's product. A8: "Evaluating the appropriateness of the adaptation
   against the present environment alone cannot establish whether it is
   developmentally beneficial." Its consequence for the feud: "locally
@@ -71,9 +71,9 @@ summary: >-
 ## Telling them apart
 
 The criterion is counterfactual and the test is a withdrawal, the same
-shape as CLAIM-1339's test of maintenance provenance and TERM-020's step
+shape as [CLAIM-1339](../claims.d/CLAIM-1339.md)'s test of maintenance provenance and [TERM-020](../terms.d/TERM-020.md)'s step
 4, where the protective regime's effects "satisfy conditions that support
-continued activation". CLAIM-445 already names the failure: a protective
+continued activation". [CLAIM-445](../claims.d/CLAIM-445.md) already names the failure: a protective
 regime fails "only where the regime has become less responsive to evidence
 that it is no longer needed". This distinction says why that evidence is
 hard to get: under reflexive adaptation the present environment always

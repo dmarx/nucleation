@@ -417,6 +417,6 @@ separation of access from authority rather than, say, lower reactivity.
 What the exchange supports is a candidate individual-scale instance of
 the claim's adaptive regime (access kept, authority conditional), with
 fusion as its overcontrolled or undercontrolled counterpart. It would bear
-on QUESTION-045, the individual-scale side, once a reading of Bowen's
+on [QUESTION-045](../questions.d/QUESTION-045.md), the individual-scale side, once a reading of Bowen's
 differentiation and its measures is filed. The assessment is the
 assistant's (Claude, in this session); the quotations are A's.

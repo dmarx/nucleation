@@ -24,10 +24,10 @@ summary: >-
 
 ## Works
 
-Calatrava et al. 2022, "Differentiation of Self: A Scoping Review" (LIT-tmp3k0zm).
+Calatrava et al. 2022, "Differentiation of Self: A Scoping Review" ([LIT-tmp3k0zm](../literature.d/LIT-tmp3k0zm.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-A21 §10 reports 295 studies, with differentiation correlating with well-being but little causal, longitudinal or transmission evidence. Every Bowen-derived entry of this filing (TERM-tmp60e4g, DISTINCTION-tmp688fz and the notes on held claims) carries that standing; reading the review fixes it.
+A21 §10 reports 295 studies, with differentiation correlating with well-being but little causal, longitudinal or transmission evidence. Every Bowen-derived entry of this filing ([TERM-tmp60e4g](../terms.d/TERM-tmp60e4g.md), [DISTINCTION-tmp688fz](../distinctions.d/DISTINCTION-tmp688fz.md) and the notes on held claims) carries that standing; reading the review fixes it.

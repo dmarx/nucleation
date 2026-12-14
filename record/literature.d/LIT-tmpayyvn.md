@@ -39,9 +39,9 @@ summary: >-
   factions for victory and for negotiation, so that the conflict helps
   produce its own constituent subdivisions; A12 calls it a
   micro-sociological counterpart to Luhmann. Unverified until read. It
-  bears on QUESTION-622 (whether the objectives organizing a
-  relationship come to be represented in its participants), CLAIM-445
-  (protective regimes become self-maintaining) and QUESTION-035 (when a
+  bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives organizing a
+  relationship come to be represented in its participants), [CLAIM-445](../claims.d/CLAIM-445.md)
+  (protective regimes become self-maintaining) and [QUESTION-035](../questions.d/QUESTION-035.md) (when a
   combined form is one system); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -65,9 +65,9 @@ study the feedback by which conflict generates solidarity, polarization and
 mobilization and the processes by which these decay, and how prolonged
 stalemate splits each side into factions for victory and for negotiation, so
 that the conflict helps produce its own constituent subdivisions; A12 calls
-it a micro-sociological counterpart to Luhmann. It bears on QUESTION-622
+it a micro-sociological counterpart to Luhmann. It bears on [QUESTION-622](../questions.d/QUESTION-622.md)
 (whether the objectives organizing a relationship come to be represented in
-its participants), CLAIM-445 (protective regimes become self-maintaining)
-and QUESTION-035 (when a combined form is one system); and on the filing of
+its participants), [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining)
+and [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system); and on the filing of
 this exchange, whose entries on feuds as self-maintaining conflict systems
 are filed alongside.

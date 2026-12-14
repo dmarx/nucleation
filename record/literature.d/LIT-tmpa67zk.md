@@ -31,7 +31,7 @@ summary: >-
   Roses" (2026-12-14), A17 (line 2901), named as Gould's broader treatment
   of the relation between violence, status, honor and social structure,
   named in passing after his two Corsican papers; unverified until read. It
-  bears on CASE-098 (a rivalry that outlives its carriers), alongside
+  bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers), alongside
   Gould's two Corsican papers registered in the filing of this exchange.
 ---
 
@@ -50,6 +50,6 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. In the exchange "Wars of the Roses" (2026-12-14), A17 (line 2901),
 it is named as Gould's broader treatment of the relation between violence,
 status, honor and social structure, named in passing after his two Corsican
-papers. It bears on CASE-098 (a rivalry that outlives its carriers),
+papers. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers),
 alongside Gould's two Corsican papers registered in the filing of this
 exchange.

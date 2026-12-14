@@ -38,11 +38,11 @@ summary: >-
   attached to conflictual relationships because the routines stabilize
   identity, even while threatening physical security, so that the
   conflict comes to maintain its parties and dissolving it requires
-  reorganizing them. Unverified until read. It bears on QUESTION-622
+  reorganizing them. Unverified until read. It bears on [QUESTION-622](../questions.d/QUESTION-622.md)
   (whether the objectives organizing a relationship come to be
-  represented in its participants), QUESTION-284 (when the constraints
+  represented in its participants), [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints
   on an entity's relations constitute its identity or boundary) and
-  CLAIM-600 (safe withdrawal needs a self-sustaining process); and on
+  [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process); and on
   the filing of this exchange, whose entries on feuds as
   self-maintaining conflict systems are filed alongside.
 ---
@@ -65,9 +65,9 @@ nothing. Named in A11 and A30 of the exchange "Wars of the Roses": said to
 argue that states can become attached to conflictual relationships because
 the routines stabilize identity, even while threatening physical security,
 so that the conflict comes to maintain its parties and dissolving it
-requires reorganizing them. It bears on QUESTION-622 (whether the objectives
+requires reorganizing them. It bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives
 organizing a relationship come to be represented in its participants),
-QUESTION-284 (when the constraints on an entity's relations constitute its
-identity or boundary) and CLAIM-600 (safe withdrawal needs a self-sustaining
+[QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's relations constitute its
+identity or boundary) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
 process); and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

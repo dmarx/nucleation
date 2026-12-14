@@ -341,7 +341,7 @@ No relation. The question stays Open.
 
 A's (ChatGPT), at A20 §14 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), from Suddaby and Jaskiewicz,
-"Managing Traditions" (2020, registered in this filing as LIT-tmp5k8km, unread). Two
+"Managing Traditions" (2020, registered in this filing as [LIT-tmp5k8km](../literature.d/LIT-tmp5k8km.md), unread). Two
 paradoxes. The Theseus paradox: "How can a family business transform its
 practices, products and structure while remaining recognizably the same
 organization?" The Oedipus paradox: "How can successors acquire genuine
@@ -354,8 +354,8 @@ through which its previous identity was realized."
 
 Bearing: a candidate for what must stay causally continuous is not any
 structure but a capacity, the capacity to reinterpret what is inherited,
-which fits CLAIM-329 (transmission of what produces the organization, not
-resemblance) and A20 §6's fourth achievement (noted on CLAIM-420). The
+which fits [CLAIM-329](../claims.d/CLAIM-329.md) (transmission of what produces the organization, not
+resemblance) and A20 §6's fourth achievement (noted on [CLAIM-420](../claims.d/CLAIM-420.md)). The
 Oedipus paradox adds what this question does not ask: that the successor's
 authority, not only the organization's structure, has to pass, and can be
 withheld by the predecessor's legacy. It answers nothing; it names a

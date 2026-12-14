@@ -35,7 +35,7 @@ summary: >-
   Unverified until read. It bears on the argument this filing adds
   alongside, without a code yet, that the owner likens enactivism's
   self-maintenance to the anthropic principle and calls it definitionally
-  true (U20-U21), and beside LIT-1017 (Di Paolo 2005, autopoiesis,
+  true (U20-U21), and beside [LIT-1017](LIT-1017.md) (Di Paolo 2005, autopoiesis,
   adaptivity and agency).
 ---
 
@@ -54,5 +54,5 @@ is named at A26 (line 5825), in a table of research programs, as the
 "general theory of observation selection effects". Unverified until read. It
 bears on the argument this filing adds alongside, without a code yet, that
 the owner likens enactivism's self-maintenance to the anthropic principle
-and calls it definitionally true (U20-U21), and beside LIT-1017 (Di Paolo
+and calls it definitionally true (U20-U21), and beside [LIT-1017](LIT-1017.md) (Di Paolo
 2005, autopoiesis, adaptivity and agency).

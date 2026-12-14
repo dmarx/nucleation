@@ -31,8 +31,8 @@ summary: >-
   Massis (2025), *Journal of Family Business Strategy* 16(2), 100660. Named
   in the exchange "Wars of the Roses" (A20, line 3743), which says it a
   multilevel framework for research on conflict in family businesses.
-  Unverified until read. It bears on TERM-020 (protective lock-in) and
-  CLAIM-673 (an arrangement can erode the capacity to govern it), and on the
+  Unverified until read. It bears on [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and
+  [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to govern it), and on the
   new entries on family business theory filed alongside.
 ---
 
@@ -50,5 +50,5 @@ Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3743) for what
 it is said to show: it a multilevel framework for research on conflict in
-family businesses. It bears on TERM-020 (protective lock-in) and CLAIM-673
+family businesses. It bears on [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-673](../claims.d/CLAIM-673.md)
 (an arrangement can erode the capacity to govern it).

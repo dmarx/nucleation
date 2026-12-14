@@ -13,7 +13,7 @@ summary: >-
   A's, A25 §9 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14),
   answering the owner's U19 "tell me more about enactivism", from its
   report of Werz's 2026 "From Function to Freedom" (registered in this
-  filing as LIT-tmppzlqs). The wording is A's (ChatGPT, at A25 of the exchange "Wars of the
+  filing as [LIT-tmppzlqs](../literature.d/LIT-tmppzlqs.md)). The wording is A's (ChatGPT, at A25 of the exchange "Wars of the
   Roses").
 ---
 <!-- inactive-ok-file: CLAIM-1694 — Proposed; the provider's obligation, one case of the question -->
@@ -35,9 +35,9 @@ the organizations that produce them."
 
 A proposes that "*Nucleation's* distinction between organizational
 viability and normative legitimacy could provide resources for
-addressing this tension", without saying how. CLAIM-075 keeps viability
-from settling what ought to persist; QUESTION-441 asks what the
-counter-normativity of a self-maintaining organization is; CLAIM-1694
+addressing this tension", without saying how. [CLAIM-075](../claims.d/CLAIM-075.md) keeps viability
+from settling what ought to persist; [QUESTION-441](QUESTION-441.md) asks what the
+counter-normativity of a self-maintaining organization is; [CLAIM-1694](../claims.d/CLAIM-1694.md)
 gives one obligation of this shape. None says whether a norm grounded in
 self-maintenance can endorse its ground's ending.
 
@@ -47,5 +47,5 @@ Either a derivation of the endorsement from self-maintenance (the
 organization's concern extends to what its constituents or successors
 carry on, so its supersession continues what it maintains), or a showing
 that it needs a second source of normativity, with that source named. A
-reading of Werz, and of Di Paolo's Enactive Becoming (LIT-tmplmqe9), would supply the
+reading of Werz, and of Di Paolo's Enactive Becoming ([LIT-tmplmqe9](../literature.d/LIT-tmplmqe9.md)), would supply the
 positions.

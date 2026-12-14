@@ -48,15 +48,14 @@ summary: >-
   around opposition, and as potentially parasitic, appropriating the
   resources of their host system; A11 notes that Luhmann individuates
   social systems by communication alone. Unverified until read. It bears
-  on QUESTION-035 (when a combined form is one system), QUESTION-218
+  on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system), [QUESTION-218](../questions.d/QUESTION-218.md)
   (whether a dynamically closed collective mode is one system) and
-  CLAIM-445 (protective regimes become self-maintaining), beside the
-  held critique by Mingers (LIT-3560, Deferred); and on the filing of
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), beside the
+  held critique by Mingers ([LIT-3560](LIT-3560.md), Deferred); and on the filing of
   this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
 ---
 
-<!-- inactive-ok-file: LIT-3560 — Deferred; named as the held critique beside this work, nothing here rests on it -->
 
 # LIT-tmp5li7t: Social Systems
 
@@ -79,8 +78,8 @@ Luhmann is said to characterize conflicts as autopoietic, self-reproducing
 social systems whose communications become organized around opposition, and
 as potentially parasitic, appropriating the resources of their host system;
 A11 notes that Luhmann individuates social systems by communication alone.
-It bears on QUESTION-035 (when a combined form is one system), QUESTION-218
-(whether a dynamically closed collective mode is one system) and CLAIM-445
+It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system), [QUESTION-218](../questions.d/QUESTION-218.md)
+(whether a dynamically closed collective mode is one system) and [CLAIM-445](../claims.d/CLAIM-445.md)
 (protective regimes become self-maintaining), beside the held critique by
-Mingers (LIT-3560, Deferred); and on the filing of this exchange, whose
+Mingers ([LIT-3560](LIT-3560.md), Deferred); and on the filing of this exchange, whose
 entries on feuds as self-maintaining conflict systems are filed alongside.

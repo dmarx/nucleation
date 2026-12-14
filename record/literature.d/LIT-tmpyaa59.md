@@ -29,7 +29,7 @@ summary: >-
   the TIES programme, that emotions are temporal interpersonal systems;
   unverified until read. The exchange carries its account of
   self-perpetuating conflict into family business theory and Bowen
-  family systems theory; this work bears on QUESTION-053 (whether
+  family systems theory; this work bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether
   organizational affect needs a group subject).
 ---
 
@@ -46,4 +46,4 @@ Emily A. Butler (2017), Current Opinion in Psychology.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-QUESTION-053 (whether organizational affect needs a group subject).
+[QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject).

@@ -26,9 +26,9 @@ illustrates:
 - CLAIM-602
 summary: >-
   A23 §3 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), after
-  the owner's U17, reading Bowen's chronic anxiety through CLAIM-446's
-  governance-maintained anxiety. It is CLAIM-446's regime in a family firm,
-  with CLAIM-602's erosion of a capacity learned by doing as what the
+  the owner's U17, reading Bowen's chronic anxiety through [CLAIM-446](../claims.d/CLAIM-446.md)'s
+  governance-maintained anxiety. It is [CLAIM-446](../claims.d/CLAIM-446.md)'s regime in a family firm,
+  with [CLAIM-602](../claims.d/CLAIM-602.md)'s erosion of a capacity learned by doing as what the
   regime costs. The wording is A's (ChatGPT, at A23 of the exchange "Wars
   of the Roses").
 ---
@@ -52,10 +52,10 @@ relative influence, not measured data."
 
 ## What it shows
 
-CLAIM-446's parts, each present: belief corrected (the family thinks the
+[CLAIM-446](../claims.d/CLAIM-446.md)'s parts, each present: belief corrected (the family thinks the
 successor competent) while defensive authority persists; the evidence
 that would correct it not gathered, because the regime it would correct
-decides what is tried. CLAIM-602 supplies the cost: where a capacity is
+decides what is tried. [CLAIM-602](../claims.d/CLAIM-602.md) supplies the cost: where a capacity is
 learned by doing the work, supply that does the work first "lowers the
 capacity kept", so the founder's covering for the successor erodes what
 it protects against losing.
@@ -64,5 +64,5 @@ it protects against losing.
 
 Held fixed: the successor's ability, the market, the founder's sincerity.
 The case is fictional; it shows the regime is coherent, not that family
-firms run on it. Measuring "authority" as CLAIM-446 defines it is what the
+firms run on it. Measuring "authority" as [CLAIM-446](../claims.d/CLAIM-446.md) defines it is what the
 record's readings have not done.

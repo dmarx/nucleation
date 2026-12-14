@@ -1,9 +1,9 @@
 ---
 status: Proposed
 status_note: >-
-  The specimen is stipulated (CASE-tmpeo1iz), and the analogy from
-  CLAIM-1231 holds only with its asymmetry moved inside each party
-  (ARG-tmpswb5x).
+  The specimen is stipulated ([CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)), and the analogy from
+  [CLAIM-1231](CLAIM-1231.md) holds only with its asymmetry moved inside each party
+  ([ARG-tmpswb5x](../arguments.d/ARG-tmpswb5x.md)).
 title: 'A conflict can supply, inside each party, the norms by which its own continuation is judged'
 statement: >-
   A sustained conflict can transform each party's norms of loyalty,
@@ -40,12 +40,12 @@ complements:
 - CLAIM-tmpakhuh
 summary: >-
   A8 §5 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), which
-  read a feud through CLAIM-1231: "The arrangement acquires normative
-  authority over the interpretation of objections to itself." CLAIM-1231 is
+  read a feud through [CLAIM-1231](CLAIM-1231.md): "The arrangement acquires normative
+  authority over the interpretation of objections to itself." [CLAIM-1231](CLAIM-1231.md) is
   stated for an asymmetric arrangement whose stronger party interprets it;
   A8 dropped the asymmetry. This claim states the in-party form, with A4's
   "in-group policing" and A2's "reconciliation feel like a betrayal" as its
-  other sources; ARG-tmpswb5x says how far CLAIM-1231 carries it. The
+  other sources; [ARG-tmpswb5x](../arguments.d/ARG-tmpswb5x.md) says how far [CLAIM-1231](CLAIM-1231.md) carries it. The
   wording is A's (ChatGPT, at A8 of the exchange "Wars of the Roses").
 ---
 
@@ -75,11 +75,11 @@ group."
 
 ## Why it seals
 
-CLAIM-1279: a discrepancy with an operative norm recruits correction of
+[CLAIM-1279](CLAIM-1279.md): a discrepancy with an operative norm recruits correction of
 the behaviour, not revision of the norm. Once the conflict's norms are the
 party's operative norms, a peacemaker's discrepancy recruits correction of
-the peacemaker. This is CLAIM-1231's self-sealing, reached without the
-asymmetry CLAIM-1231 starts from (ARG-tmpswb5x).
+the peacemaker. This is [CLAIM-1231](CLAIM-1231.md)'s self-sealing, reached without the
+asymmetry [CLAIM-1231](CLAIM-1231.md) starts from ([ARG-tmpswb5x](../arguments.d/ARG-tmpswb5x.md)).
 
 ## What it does not say
 

@@ -1,8 +1,8 @@
 ---
 status: Proposed
 status_note: >-
-  No organization A names has been shown to meet CLAIM-1470's three
-  conditions, and A says so at A23 §10; it rests on CLAIM-1502, which is
+  No organization A names has been shown to meet [CLAIM-1470](CLAIM-1470.md)'s three
+  conditions, and A says so at A23 §10; it rests on [CLAIM-1502](CLAIM-1502.md), which is
   Proposed.
 title: 'Affective relations can individuate the organization that bears the affect'
 statement: >-
@@ -44,8 +44,8 @@ summary: >-
   A23 §10 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), after
   the owner's U17 tied the feud and family-systems material to the record's
   theory of organizational affect: "Affective relations may themselves be
-  mechanisms of individuation." It generalizes CLAIM-1502, which holds the
-  reciprocal loop for curation and cultural communities, and TERM-198,
+  mechanisms of individuation." It generalizes [CLAIM-1502](CLAIM-1502.md), which holds the
+  reciprocal loop for curation and cultural communities, and [TERM-198](../terms.d/TERM-198.md),
   which names the formation around a curator's object, to any population
   of interacting perspectives. The last clause of the statement, when the
   relations count as established, is the assistant's (Claude, in this
@@ -71,7 +71,7 @@ A's candidate thesis:
 > participates in regulating and developing those constituents.
 
 A names the condition itself: the thesis "would need to satisfy the
-conditions in CLAIM-1470: identifiable concern-relative significance,
+conditions in [CLAIM-1470](CLAIM-1470.md): identifiable concern-relative significance,
 coupling to action dispositions, and evidence that those dispositions
 belong to the proposed organizational perspective." It also says what it
 has not done: it has not "established that Bowenian emotional systems
@@ -91,10 +91,10 @@ further individuals."
 
 ## What the record held
 
-CLAIM-1502: "the network produces affective organization and affective
-organization reproduces the network", for curation. TERM-198 names the
-outcome around a curator's object and requires, by CLAIM-1503, more than
-persistence after the curator withdraws. TERM-192 gives the levels:
+[CLAIM-1502](CLAIM-1502.md): "the network produces affective organization and affective
+organization reproduces the network", for curation. [TERM-198](../terms.d/TERM-198.md) names the
+outcome around a curator's object and requires, by [CLAIM-1503](CLAIM-1503.md), more than
+persistence after the curator withdraws. [TERM-192](../terms.d/TERM-192.md) gives the levels:
 compositional affect is the organization's, constituent affect its
 members'. This claim drops the curator and the object: any affective
 interaction can start the loop.
@@ -105,7 +105,7 @@ A gave no criterion for when interaction has "established" regulatory
 relations, as opposed to members having each learned dispositions. The
 statement's last clause supplies it, in the assistant's voice: the
 relations are established where intervening on them, with each member
-held fixed, changes the members' affect. That is CLAIM-1503's lesson,
+held fixed, changes the members' affect. That is [CLAIM-1503](CLAIM-1503.md)'s lesson,
 that persistence alone is equally produced by "learned individual
 dispositions, residual exposure or continued authority", applied to
 formation.

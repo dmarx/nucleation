@@ -39,9 +39,9 @@ summary: >-
   at A23 (line 4703), in the table of literature for the
   organizational-affect line, as "emotional labor and feeling rules", with
   the point of contact "institutional governance of affect". Unverified
-  until read. It bears on QUESTION-053 (whether organizational affect needs
-  a group subject), CLAIM-1564 (affective governance can transform its
-  members' concerns, not only select among them) and CLAIM-1503 (shared
+  until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs
+  a group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective governance can transform its
+  members' concerns, not only select among them) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared
   affect can outlast a withdrawn hub).
 ---
 
@@ -61,7 +61,7 @@ Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named only by its author at A23 (line 4703), in the table of literature
 for the organizational-affect line, as "emotional labor and feeling rules",
 with the point of contact "institutional governance of affect". Unverified
-until read. It bears on QUESTION-053 (whether organizational affect needs a
-group subject), CLAIM-1564 (affective governance can transform its members'
-concerns, not only select among them) and CLAIM-1503 (shared affect can
+until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a
+group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective governance can transform its members'
+concerns, not only select among them) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can
 outlast a withdrawn hub).

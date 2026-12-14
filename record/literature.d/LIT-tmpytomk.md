@@ -33,8 +33,8 @@ summary: >-
   assuming their existence and boundaries in advance, for the point that
   labels like gang membership or territory may be poor proxies for the
   actual causal organization of overlapping conflicts; unverified until
-  read. It bears on CLAIM-1600 (an obstruction is individuated by a
-  generating relation that outlasts its manifestations) and CASE-098 (a
+  read. It bears on [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a
+  generating relation that outlasts its manifestations) and [CASE-098](../cases.d/CASE-098.md) (a
   rivalry that outlives its carriers).
 ---
 
@@ -55,6 +55,6 @@ it is named as a 2024 handbook chapter that advocates measuring gang
 structures rather than assuming their existence and boundaries in advance,
 for the point that labels like gang membership or territory may be poor
 proxies for the actual causal organization of overlapping conflicts. It
-bears on CLAIM-1600 (an obstruction is individuated by a generating relation
-that outlasts its manifestations) and CASE-098 (a rivalry that outlives its
+bears on [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a generating relation
+that outlasts its manifestations) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its
 carriers).

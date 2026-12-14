@@ -39,9 +39,9 @@ grounds:
 summary: >-
   A14 §4 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), "An
   organization that cannot afford to heal", after the owner's U10 on
-  victim identity. It is CLAIM-025's separation of operating a regime from
+  victim identity. It is [CLAIM-025](CLAIM-025.md)'s separation of operating a regime from
   the capacity to transform it, applied to a collective organized around a
-  harm, and A names it "a particular form of protective lock-in" (TERM-020).
+  harm, and A names it "a particular form of protective lock-in" ([TERM-020](../terms.d/TERM-020.md)).
   A15 §2 adds Rumelili's peace anxieties, which the record has not read: a
   conflict's end can threaten the ontological security it gave. The wording
   is A's (ChatGPT, at A14 and A15 of the exchange "Wars of the Roses"); the
@@ -77,17 +77,17 @@ coherence."
 
 ## What it rests on
 
-CLAIM-025: an operative regime, the governing organization among regimes,
+[CLAIM-025](CLAIM-025.md): an operative regime, the governing organization among regimes,
 and the capacity to transform that organization fail separately. Here the
 regime is the organized contest of the harm, and the missing capacity is
-the capacity to transform the identity the contest organized. CLAIM-1425
+the capacity to transform the identity the contest organized. [CLAIM-1425](CLAIM-1425.md)
 states the normative side: an institution governs its purpose only if it
-can end or transform it, with its obligations kept. CLAIM-445 is the
+can end or transform it, with its obligations kept. [CLAIM-445](CLAIM-445.md) is the
 protective form in which the regime also shifts the evidence of its own
 necessity. This claim needs none of that shifting; it needs only the
 missing capacity.
 
-A15 §2, on Rumelili's *Peace Anxieties* (LIT-tmpou5bw, not read): prolonged conflicts "can provide **ontological
+A15 §2, on Rumelili's *Peace Anxieties* ([LIT-tmpou5bw](../literature.d/LIT-tmpou5bw.md), not read): prolonged conflicts "can provide **ontological
 security** — a stable sense of identity, continuity and meaning. Their
 termination can consequently generate anxiety." That is a mechanism by
 which the second-order problem is felt.

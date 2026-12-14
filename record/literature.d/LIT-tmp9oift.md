@@ -35,8 +35,8 @@ summary: >-
   reflect constraints the relationship imposes rather than an
   undeveloped capacity; unverified until read. The exchange carries its
   account of self-perpetuating conflict into family business theory and
-  Bowen family systems theory; this work bears on CLAIM-349 (access,
-  authority and action on a signal separate) and CLAIM-673 (an
+  Bowen family systems theory; this work bears on [CLAIM-349](../claims.d/CLAIM-349.md) (access,
+  authority and action on a signal separate) and [CLAIM-673](../claims.d/CLAIM-673.md) (an
   arrangement can erode the capacity to govern it), on the distinction
   between a capacity and the conditions for its realization.
 ---
@@ -54,6 +54,6 @@ Carmen Knudson-Martin, Melissa A. Wells and Sarah K. Samman (2015), SpringerBrie
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-349 (access, authority and action on a signal separate) and CLAIM-673
+[CLAIM-349](../claims.d/CLAIM-349.md) (access, authority and action on a signal separate) and [CLAIM-673](../claims.d/CLAIM-673.md)
 (an arrangement can erode the capacity to govern it), on the distinction
 between a capacity and the conditions for its realization.

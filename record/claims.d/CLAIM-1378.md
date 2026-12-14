@@ -119,7 +119,7 @@ change proposed.
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A15 §2
 
 A15 §2, on Rumelili's *Conflict Resolution and Ontological Security:
-Peace Anxieties* (LIT-tmpou5bw, not read): prolonged
+Peace Anxieties* ([LIT-tmpou5bw](../literature.d/LIT-tmpou5bw.md), not read): prolonged
 conflicts "can provide **ontological security** — a stable sense of
 identity, continuity and meaning. Their termination can consequently
 generate anxiety." It continues: "In *Nucleation's* terminology, an
@@ -132,7 +132,7 @@ readiness for it.
 What A15 adds is a different missing component. This claim lists
 coordination, memory, reserves, trust and the ability to survive
 retaliation. Rumelili's is continuity of identity: peace is a transition
-whose cost includes losing who one is. NOTE-1133 (Ku and Finch) and
-THEORY-1202 hold the record's reading of ontological security in
+whose cost includes losing who one is. [NOTE-1133](../notes.d/NOTE-1133.md) (Ku and Finch) and
+[THEORY-1202](../theory.d/THEORY-1202.md) hold the record's reading of ontological security in
 securitized publics. The assistant's reading (Claude, in this session);
 no change proposed.

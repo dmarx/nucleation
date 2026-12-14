@@ -44,9 +44,9 @@ summary: >-
   of identity, continuity and meaning, so that peace itself becomes
   destabilizing and generates anxiety; A15 draws from it that an
   organization can be ready for conflict without being ready for peace.
-  Unverified until read. It bears on CLAIM-600 (safe withdrawal needs a
-  self-sustaining process), CLAIM-1425 (governing a purpose includes
-  being able to end it) and QUESTION-622 (whether the objectives
+  Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
+  self-sustaining process), [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes
+  being able to end it) and [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives
   organizing a relationship come to be represented in its participants);
   and on the filing of this exchange, whose entries on feuds as
   self-maintaining conflict systems are filed alongside.
@@ -70,9 +70,9 @@ extend the ontological-security argument to conflict termination: a
 prolonged conflict can supply a stable sense of identity, continuity and
 meaning, so that peace itself becomes destabilizing and generates anxiety;
 A15 draws from it that an organization can be ready for conflict without
-being ready for peace. It bears on CLAIM-600 (safe withdrawal needs a
-self-sustaining process), CLAIM-1425 (governing a purpose includes being
-able to end it) and QUESTION-622 (whether the objectives organizing a
+being ready for peace. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
+self-sustaining process), [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being
+able to end it) and [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives organizing a
 relationship come to be represented in its participants); and on the filing
 of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.

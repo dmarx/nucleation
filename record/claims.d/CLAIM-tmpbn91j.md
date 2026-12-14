@@ -2,10 +2,10 @@
 status: Proposed
 status_note: >-
   The cooperative side's self-reproduction is asserted in the exchange and
-  not shown: the nearest evidence (NOTE-1403, read for CLAIM-428) is
+  not shown: the nearest evidence ([NOTE-1403](../notes.d/NOTE-1403.md), read for [CLAIM-428](CLAIM-428.md)) is
   silent on whether trade changes what the parties care about, and
   whether the feud side is an organization of its own is
-  CLAIM-tmpga8oe's open question.
+  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s open question.
 title: 'A feud and a peaceful trading community are alternative organizations of interdependence, each able to reproduce its enabling conditions and neither able to establish its own legitimacy'
 statement: >-
   Interdependence that makes two parties consequential to each other can be
@@ -49,7 +49,7 @@ summary: >-
   owner's U23, "relate this to theories involving how trade relations
   (i.e. interdependence) discourages conflict": its opening and its §11,
   "The unified picture". The owner's own idea that trade promotes peace by
-  coupling interests is CLAIM-428, which A29 found and credited; the
+  coupling interests is [CLAIM-428](CLAIM-428.md), which A29 found and credited; the
   pairing with the feud, and the reading of each as an organization that
   reproduces itself, are A's. The criterion of when a relationship counts
   as an organization spanning its parties is the assistant's fill (Claude,
@@ -94,33 +94,33 @@ normative differences."
 
 ## What it rests on
 
-- CLAIM-428: the same material dependence can be organized "as mutual
+- [CLAIM-428](CLAIM-428.md): the same material dependence can be organized "as mutual
   opportunity, as competitive vulnerability or as coercive leverage", and
   its body already carries "cooperation may produce its own future reasons
   for cooperating", the cooperative side's loop. A29 §4 restates it as new
   ("cooperation can produce its own future reasons for cooperating ...
   the constructive counterpart to the feud's production of its own future
   reasons for fighting").
-- CLAIM-445: a protective regime "in a person, an institution or a system
+- [CLAIM-445](CLAIM-445.md): a protective regime "in a person, an institution or a system
   of states" becomes self-maintaining when what it authorizes shifts the
   threat environment in its favour; its threat-producing route is the
   security dilemma. That is the antagonistic side's loop.
-- That persisting does not legitimate is CLAIM-725's (an institution's
+- That persisting does not legitimate is [CLAIM-725](CLAIM-725.md)'s (an institution's
   maintained requirements "cannot certify their own authority") and
-  CLAIM-075's; the claim uses them and does not rest on them.
+  [CLAIM-075](CLAIM-075.md)'s; the claim uses them and does not rest on them.
 
 ## Gaps the argument left, filled
 
 The assistant's (Claude, in this session).
 
 - **When a relationship is an organization spanning the parties.** A29
-  says "in sufficiently developed cases" and gives no test. TERM-088's
+  says "in sufficiently developed cases" and gives no test. [TERM-088](../terms.d/TERM-088.md)'s
   senses supply one: dynamical individuation, that the relationship's
   organization persists under perturbation with its own identity; for the
   stronger "individual", constitutive individuation, that it helps fix the
-  parties' identities. CLAIM-418 bars the further step to a collective
+  parties' identities. [CLAIM-418](CLAIM-418.md) bars the further step to a collective
   agent: a perspective reproduced across institutions need not be one,
-  as CLAIM-428's body says of trade.
+  as [CLAIM-428](CLAIM-428.md)'s body says of trade.
 - **The cooperative loop is asserted.** Neither A29 nor the record shows a
   trading relationship reproducing its own reasons for cooperating; the
   status note says so, and the defeater names the evidence that would
@@ -128,6 +128,6 @@ The assistant's (Claude, in this session).
 
 ## What it does not say
 
-- Not that trade makes peace: CLAIM-428's competitive-vulnerability and
+- Not that trade makes peace: [CLAIM-428](CLAIM-428.md)'s competitive-vulnerability and
   coercive-leverage organizations are interdependence too.
 - Not that the two organizations have the same dynamics.

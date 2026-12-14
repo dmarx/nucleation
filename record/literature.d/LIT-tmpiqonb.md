@@ -35,7 +35,7 @@ summary: >-
   "Wars of the Roses" (A20, line 3576), which says it examines how family
   cohesion, attachment to tradition, risk-taking and goal diversity bear on
   the paradox of family firms able but unwilling to innovate. Unverified
-  until read. It bears on CLAIM-349 (access, authority and action on a
+  until read. It bears on [CLAIM-349](../claims.d/CLAIM-349.md) (access, authority and action on a
   signal separate), and on the new entries on family business theory filed
   alongside.
 ---
@@ -55,5 +55,5 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3576) for what
 it is said to show: it examines how family cohesion, attachment to
 tradition, risk-taking and goal diversity bear on the paradox of family
-firms able but unwilling to innovate. It bears on CLAIM-349 (access,
+firms able but unwilling to innovate. It bears on [CLAIM-349](../claims.d/CLAIM-349.md) (access,
 authority and action on a signal separate).

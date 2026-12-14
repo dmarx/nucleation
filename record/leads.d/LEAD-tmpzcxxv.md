@@ -25,12 +25,12 @@ advances:
 - CLAIM-tmpfchq0
 summary: >-
   A17 §2 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14) offers
-  Gravel and colleagues' 2023 relational event models of Los Angeles gang violence (LIT-tmp6f397, not read) as "an empirical opening
+  Gravel and colleagues' 2023 relational event models of Los Angeles gang violence ([LIT-tmp6f397](../literature.d/LIT-tmp6f397.md), not read) as "an empirical opening
   for distinguishing a sequence of responses to specific harms from an
   established relational organization with its own persistence dynamics",
   and says it "does not yet establish that the conflict satisfies the
   project's stronger criteria for individuality". This lead maps those
-  models onto CLAIM-1600's three conditions for an individuated generating
+  models onto [CLAIM-1600](../claims.d/CLAIM-1600.md)'s three conditions for an individuated generating
   relation. The pointer is A's (ChatGPT, at A17); the design is the
   assistant's (Claude, in this session).
 ---
@@ -52,8 +52,8 @@ violence**." A: "This provides an empirical opening for distinguishing a
 sequence of responses to specific harms from an established relational
 organization with its own persistence dynamics."
 
-The exchange's question, from the owner's U6 (CLAIM-tmpga8oe), is whether
-a feud is an organization in its own right. CLAIM-1600 gives a criterion
+The exchange's question, from the owner's U6 ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)), is whether
+a feud is an organization in its own right. [CLAIM-1600](../claims.d/CLAIM-1600.md) gives a criterion
 for when a recurring conflict is individuated: a relation generates its
 manifestations, persists while they turn over, and supports predictions or
 interventions that treating each manifestation separately would miss. A
@@ -72,13 +72,13 @@ relational event model can estimate each of these three.
    in which the individuals involved are wholly replaced, compared with the
    periods before and after. A rivalry carried by particular people falls
    when they leave. A rivalry carried by the relation does not. This is
-   CASE-098's pattern, a rivalry that outlives its carriers, put to
+   [CASE-098](../cases.d/CASE-098.md)'s pattern, a rivalry that outlives its carriers, put to
    measurement.
 3. **Predictive gain.** On held-out later periods, compare the next-event
    prediction of a model with the dyad-level terms against one with only
    event-to-event retaliation. Condition 3 holds if the first does better.
 4. **Both levels.** Where the data carry a measure of group cohesion, add
-   cross-lagged terms for CLAIM-tmpfchq0's two paths: hostility received
+   cross-lagged terms for [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md)'s two paths: hostility received
    predicting later cohesion, and cohesion predicting later attacks.
 
 Gravel and colleagues' finding of little dominance hierarchy is a reminder
@@ -88,7 +88,7 @@ individual-level data that the published models may not use.
 ## What it would settle
 
 If conditions 1 to 3 hold for some dyads, those rivalries are individuated
-relations in CLAIM-1600's sense, which is evidence for CLAIM-tmpga8oe's
+relations in [CLAIM-1600](../claims.d/CLAIM-1600.md)'s sense, which is evidence for [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s
 feud as an organization at the dyad level. If only retaliation is needed,
 the conflict is a chain of responses, and the feud-as-organization reading
 has no support in that system.

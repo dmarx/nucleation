@@ -47,8 +47,8 @@ summary: >-
   justifies the next; the book is recommended as the academic treatment
   of conflict spirals and of the psychological and structural changes
   that make conflicts persist. Unverified until read. It bears on
-  CLAIM-445 (protective regimes become self-maintaining), TERM-020
-  (protective lock-in) and CASE-098 (a rivalry that outlives its
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), [TERM-020](../terms.d/TERM-020.md)
+  (protective lock-in) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its
   carriers); and on the filing of this exchange, whose entries on feuds
   as self-maintaining conflict systems are filed alongside.
 ---
@@ -73,7 +73,7 @@ the original issues are almost irrelevant and each retaliation creates a
 fresh grievance that independently justifies the next; the book is
 recommended as the academic treatment of conflict spirals and of the
 psychological and structural changes that make conflicts persist. It bears
-on CLAIM-445 (protective regimes become self-maintaining), TERM-020
-(protective lock-in) and CASE-098 (a rivalry that outlives its carriers);
+on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), [TERM-020](../terms.d/TERM-020.md)
+(protective lock-in) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers);
 and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

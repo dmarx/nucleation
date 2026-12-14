@@ -33,8 +33,8 @@ summary: >-
   battalions as strong as with their families while logistical support
   personnel were more fused with their families; observational, but support
   for studying shared danger as a mechanism of collective identity
-  formation; unverified until read. It bears on LIT-1735 (Swann, identity
-  fusion, read in NOTE-1256) and CLAIM-1503 (shared affect can outlast a
+  formation; unverified until read. It bears on [LIT-1735](LIT-1735.md) (Swann, identity
+  fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a
   withdrawn hub).
 ---
 
@@ -56,5 +56,5 @@ revolution in which frontline fighters reported bonds with their battalions
 as strong as with their families while logistical support personnel were
 more fused with their families; observational, but support for studying
 shared danger as a mechanism of collective identity formation. It bears on
-LIT-1735 (Swann, identity fusion, read in NOTE-1256) and CLAIM-1503 (shared
+[LIT-1735](LIT-1735.md) (Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared
 affect can outlast a withdrawn hub).

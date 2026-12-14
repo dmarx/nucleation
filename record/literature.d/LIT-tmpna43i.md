@@ -36,9 +36,9 @@ summary: >-
   work of affective enactivism, "intrinsic affectivity of cognition".
   Unverified until read. It bears on the exchange's account of enactivism
   (autonomy, precariousness, participatory sense-making), beside the held
-  enactive works LIT-571 (De Jaegher and Di Paolo, participatory
-  sense-making) and LIT-1017 (Di Paolo 2005), and on the
-  organizational-affect line, QUESTION-053.
+  enactive works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo, participatory
+  sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005), and on the
+  organizational-affect line, [QUESTION-053](../questions.d/QUESTION-053.md).
 ---
 
 # LIT-tmpna43i: The Feeling Body: Affective Science Meets the Enactive Mind
@@ -56,6 +56,6 @@ is named at A25 (lines 5341, 5533) as developing the affective implications
 of enactivism, and in its table of schools as the work of affective
 enactivism, "intrinsic affectivity of cognition". Unverified until read. It
 bears on the exchange's account of enactivism (autonomy, precariousness,
-participatory sense-making), beside the held enactive works LIT-571 (De
-Jaegher and Di Paolo, participatory sense-making) and LIT-1017 (Di Paolo
-2005), and on the organizational-affect line, QUESTION-053.
+participatory sense-making), beside the held enactive works [LIT-571](LIT-571.md) (De
+Jaegher and Di Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo
+2005), and on the organizational-affect line, [QUESTION-053](../questions.d/QUESTION-053.md).

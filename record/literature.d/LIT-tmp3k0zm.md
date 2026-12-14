@@ -30,7 +30,7 @@ summary: >-
   supported claims of Bowen theory from its more speculative theoretical
   commitments; unverified until read. The exchange carries its account
   of self-perpetuating conflict into family business theory and Bowen
-  family systems theory; this work bears on CLAIM-329 (persistence by
+  family systems theory; this work bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by
   transmission, not resemblance) and the new entries on differentiation
   filed alongside, as the evidence base for the construct.
 ---
@@ -48,5 +48,5 @@ María Calatrava, Mariana Veloso Martins, Maria L. Schweer-Collins, Carla Duch-C
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A21); it bears on
-CLAIM-329 (persistence by transmission, not resemblance) and the new entries
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and the new entries
 on differentiation filed alongside, as the evidence base for the construct.

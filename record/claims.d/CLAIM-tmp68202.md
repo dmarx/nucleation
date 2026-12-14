@@ -30,10 +30,10 @@ summary: >-
   A17 §5 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), on
   Roger Gould's studies of nineteenth-century Corsican feuding (Gould 1999,
   "Collective Violence and Group Solidarity"; Gould 2000, "Revenge as
-  Sanction and Solidarity Display"; LIT-tmppngrd and LIT-tmp790dm). A17
+  Sanction and Solidarity Display"; [LIT-tmppngrd](../literature.d/LIT-tmppngrd.md) and [LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)). A17
   says Gould "challenges the assumption that intergroup hostility
   automatically produces internal solidarity", which A13 had assumed four
-  turns earlier. It objects to CLAIM-tmpfchq0's path from hostility to
+  turns earlier. It objects to [CLAIM-tmpfchq0](CLAIM-tmpfchq0.md)'s path from hostility to
   cohesion. The wording is A's (ChatGPT, at A17 of the exchange "Wars of
   the Roses").
 ---
@@ -60,7 +60,7 @@ experienced as evidence that the group is incapable of acting as a group."
 
 ## Against what
 
-CLAIM-tmpfchq0 has two paths: the rival's hostility integrates each group,
+[CLAIM-tmpfchq0](CLAIM-tmpfchq0.md) has two paths: the rival's hostility integrates each group,
 and each group's cohesion reproduces the hostility. This claim denies the
 first path as a general mechanism. On Gould's account, cohesion in doubt
 produces the hostility, and the hostility, as a display, shores up
@@ -70,12 +70,12 @@ adversity strengthens cooperative relations"; A17 cites Gould against it
 without saying so.
 
 What the two share: both make retaliation serve the group's own
-maintenance. That is the owner's U3 point (CLAIM-tmpi6kh5), that the feud's
+maintenance. That is the owner's U3 point ([CLAIM-tmpi6kh5](CLAIM-tmpi6kh5.md)), that the feud's
 opposition comes to be pursued for its own sake, in a different form.
 
 ## What would settle it
 
-The cross-lagged design in CLAIM-tmpfchq0 tells the two apart. If Gould is
+The cross-lagged design in [CLAIM-tmpfchq0](CLAIM-tmpfchq0.md) tells the two apart. If Gould is
 right, measured cohesion before an episode is lower ahead of collective
 retaliation than ahead of non-response, and it rises after the
 retaliation. If A13 is right, received hostility raises cohesion whatever

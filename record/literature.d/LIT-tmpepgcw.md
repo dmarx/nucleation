@@ -37,7 +37,7 @@ summary: >-
   "existence-conditioned observation". Unverified until read. It bears on
   the argument this filing adds alongside, without a code yet, that the
   owner likens enactivism's self-maintenance to the anthropic principle and
-  calls it definitionally true (U20-U21), and beside LIT-1017 (Di Paolo
+  calls it definitionally true (U20-U21), and beside [LIT-1017](LIT-1017.md) (Di Paolo
   2005, autopoiesis, adaptivity and agency).
 ---
 
@@ -57,5 +57,5 @@ is named at A26 (line 5824), in a table of research programs, for
 "existence-conditioned observation". Unverified until read. It bears on the
 argument this filing adds alongside, without a code yet, that the owner
 likens enactivism's self-maintenance to the anthropic principle and calls it
-definitionally true (U20-U21), and beside LIT-1017 (Di Paolo 2005,
+definitionally true (U20-U21), and beside [LIT-1017](LIT-1017.md) (Di Paolo 2005,
 autopoiesis, adaptivity and agency).

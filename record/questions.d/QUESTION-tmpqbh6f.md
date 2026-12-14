@@ -44,17 +44,17 @@ A12 §8 gives each achievement "a proposed organizational criterion":
 A11's version adds autonomy ("Which aspects of its dynamics admit an
 approximately independent description?") and regeneration after
 "constituent turnover". A's "co-individuation" is not the record's word in
-the sense the record uses it (CLAIM-403, CLAIM-418: an action credited
+the sense the record uses it ([CLAIM-403](../claims.d/CLAIM-403.md), [CLAIM-418](../claims.d/CLAIM-418.md): an action credited
 jointly to member and organization); here it means the conflict remaking
 its parties.
 
 A says the achievements come apart and gives no case in which one holds
-without another. QUESTION-281 asks the general form for any individual:
+without another. [QUESTION-281](QUESTION-281.md) asks the general form for any individual:
 whether a form's creation, its stabilization and its coming to have a
 constitutive role are three achievements. This asks it for conflicts,
-where the record has a specimen (CASE-tmpeo1iz) and claims about
-formation (CLAIM-tmpakhuh), individuation (CLAIM-tmpga8oe) and pathology
-(CLAIM-tmpi6kh5, CLAIM-tmpjg8t9).
+where the record has a specimen ([CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)) and claims about
+formation ([CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)), individuation ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) and pathology
+([CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md), [CLAIM-tmpjg8t9](../claims.d/CLAIM-tmpjg8t9.md)).
 
 ## What would count as an answer
 
@@ -62,6 +62,6 @@ For each pair the answer separates, a conflict, historical or modelled, in
 which one holds and the other does not, read by the criterion in the
 table; for each pair it does not, an argument that one entails the other.
 The separations A asserts are the first to look for: individuated without
-pathology (Gluckman's "peace in the feud", LIT-tmpvb0zc, as A11 reports it, is the
+pathology (Gluckman's "peace in the feud", [LIT-tmpvb0zc](../literature.d/LIT-tmpvb0zc.md), as A11 reports it, is the
 candidate), self-maintaining without strong autonomy, and colonizing
-without closure (TERM-070).
+without closure ([TERM-070](../terms.d/TERM-070.md)).

@@ -26,7 +26,7 @@ summary: >-
 
 ## Works
 
-Drury and Reicher 2000 (LIT-tmpdhill); Stott and Reicher 1998 (LIT-tmpscd2r); Reicher 1996, "The Battle of Westminster" (LIT-tmprpne3); Drury and Reicher 1999 (LIT-tmpx2jge); Stott et al. 2018 (LIT-tmp9sd8g).
+Drury and Reicher 2000 ([LIT-tmpdhill](../literature.d/LIT-tmpdhill.md)); Stott and Reicher 1998 ([LIT-tmpscd2r](../literature.d/LIT-tmpscd2r.md)); Reicher 1996, "The Battle of Westminster" ([LIT-tmprpne3](../literature.d/LIT-tmprpne3.md)); Drury and Reicher 1999 ([LIT-tmpx2jge](../literature.d/LIT-tmpx2jge.md)); Stott et al. 2018 ([LIT-tmp9sd8g](../literature.d/LIT-tmp9sd8g.md)).
 
 All are registered Deferred in this filing, unread.
 

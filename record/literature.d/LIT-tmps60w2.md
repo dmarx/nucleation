@@ -41,8 +41,8 @@ summary: >-
   the argument this filing adds alongside, without a code yet, that the
   owner likens enactivism's self-maintenance to the anthropic principle and
   calls it definitionally true (U20-U21), and on the exchange's account of
-  enactivism, beside the held enactive works LIT-571 (De Jaegher and Di
-  Paolo, participatory sense-making) and LIT-1017 (Di Paolo 2005,
+  enactivism, beside the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di
+  Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005,
   autopoiesis, adaptivity and agency).
 ---
 
@@ -66,5 +66,5 @@ persists. Unverified until read. It bears on the argument this filing adds
 alongside, without a code yet, that the owner likens enactivism's
 self-maintenance to the anthropic principle and calls it definitionally true
 (U20-U21), and on the exchange's account of enactivism, beside the held
-enactive works LIT-571 (De Jaegher and Di Paolo, participatory sense-making)
-and LIT-1017 (Di Paolo 2005, autopoiesis, adaptivity and agency).
+enactive works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo, participatory sense-making)
+and [LIT-1017](LIT-1017.md) (Di Paolo 2005, autopoiesis, adaptivity and agency).

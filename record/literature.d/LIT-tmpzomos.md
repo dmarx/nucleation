@@ -38,8 +38,8 @@ summary: >-
   empirical study of rivalry maintenance weighing recent conflict events
   against accumulated relational history, a possible bridge to
   quantitative tests of whether a rivalry has its own maintenance
-  dynamics. Unverified until read. It bears on CASE-098 (a rivalry that
-  outlives its carriers) and CLAIM-445 (protective regimes become
+  dynamics. Unverified until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that
+  outlives its carriers) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining); and on the filing of this exchange, whose entries
   on feuds as self-maintaining conflict systems are filed alongside.
 ---
@@ -61,7 +61,7 @@ nothing. Named in A11 of the exchange "Wars of the Roses": placed among the
 works that challenge the hypothesis: an empirical study of rivalry
 maintenance weighing recent conflict events against accumulated relational
 history, a possible bridge to quantitative tests of whether a rivalry has
-its own maintenance dynamics. It bears on CASE-098 (a rivalry that outlives
-its carriers) and CLAIM-445 (protective regimes become self-maintaining);
+its own maintenance dynamics. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives
+its carriers) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining);
 and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

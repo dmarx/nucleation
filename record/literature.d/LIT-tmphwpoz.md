@@ -32,9 +32,9 @@ summary: >-
   conception of the family emotional system and of differentiation;
   unverified until read. The exchange carries its account of
   self-perpetuating conflict into family business theory and Bowen
-  family systems theory; this work bears on CLAIM-329 (persistence by
+  family systems theory; this work bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by
   transmission, not resemblance), through multigenerational
-  transmission, and QUESTION-053 (whether organizational affect needs a
+  transmission, and [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a
   group subject), through the family emotional system.
 ---
 
@@ -51,6 +51,6 @@ Murray Bowen (1978), New York: Jason Aronson.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A21); it bears on
-CLAIM-329 (persistence by transmission, not resemblance), through
-multigenerational transmission, and QUESTION-053 (whether organizational
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance), through
+multigenerational transmission, and [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational
 affect needs a group subject), through the family emotional system.

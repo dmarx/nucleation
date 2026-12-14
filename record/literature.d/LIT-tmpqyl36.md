@@ -37,9 +37,9 @@ summary: >-
   American Behavioral Scientist 50(11), 1454-1475. Named in A11 of the
   exchange "Wars of the Roses" (2026-12-14): named as a related work of
   the 2010 paper, intractable conflict as an attractor. Unverified until
-  read. It bears on CLAIM-1310 (seeds persist only past the unstable
-  threshold), CLAIM-327 (collective variables are dynamics when read)
-  and QUESTION-218 (whether a dynamically closed collective mode is one
+  read. It bears on [CLAIM-1310](../claims.d/CLAIM-1310.md) (seeds persist only past the unstable
+  threshold), [CLAIM-327](../claims.d/CLAIM-327.md) (collective variables are dynamics when read)
+  and [QUESTION-218](../questions.d/QUESTION-218.md) (whether a dynamically closed collective mode is one
   system); and on the filing of this exchange, whose entries on feuds as
   self-maintaining conflict systems are filed alongside.
 ---
@@ -63,8 +63,8 @@ Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A11 of the exchange "Wars of the Roses": named as a
 related work of the 2010 paper, intractable conflict as an attractor. It
-bears on CLAIM-1310 (seeds persist only past the unstable threshold),
-CLAIM-327 (collective variables are dynamics when read) and QUESTION-218
+bears on [CLAIM-1310](../claims.d/CLAIM-1310.md) (seeds persist only past the unstable threshold),
+[CLAIM-327](../claims.d/CLAIM-327.md) (collective variables are dynamics when read) and [QUESTION-218](../questions.d/QUESTION-218.md)
 (whether a dynamically closed collective mode is one system); and on the
 filing of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.

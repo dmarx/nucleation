@@ -36,12 +36,11 @@ summary: >-
   "two nations who traffic with each other become reciprocally dependent":
   reciprocal needs found peaceful relations, and commerce transforms
   manners, prejudices and dispositions ("commerce transforming
-  dispositions"). Unverified until read. It bears on CLAIM-428
-  (interdependence does not fix its organization) and CLAIM-1607, beside the
-  held trade-and-security works LIT-1400, LIT-1401, LIT-1416 and LIT-1418.
+  dispositions"). Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md)
+  (interdependence does not fix its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the
+  held trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md).
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmp3ql19: The Spirit of the Laws
 
@@ -59,6 +58,6 @@ is named at A29 (lines 6329, 6642) for Book XX, quoted as "two nations who
 traffic with each other become reciprocally dependent": reciprocal needs
 found peaceful relations, and commerce transforms manners, prejudices and
 dispositions ("commerce transforming dispositions"). Unverified until read.
-It bears on CLAIM-428 (interdependence does not fix its organization) and
-CLAIM-1607, beside the held trade-and-security works LIT-1400, LIT-1401,
-LIT-1416 and LIT-1418.
+It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix its organization) and
+[CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md),
+[LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md).

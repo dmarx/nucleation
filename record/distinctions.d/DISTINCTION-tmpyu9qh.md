@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  Its tells_apart is shown in a model (CLAIM-tmp5mirj), not yet on an
+  Its tells_apart is shown in a model ([CLAIM-tmp5mirj](../claims.d/CLAIM-tmp5mirj.md)), not yet on an
   organization the record has examined.
 title: 'Persistence explained by selection differs from persistence explained by self-maintenance'
 between:
@@ -46,7 +46,7 @@ summary: >-
   answering the owner's U20, which likened enactive precariousness to the
   anthropic principle: "The first two are selection effects. The third is
   a causal property of the organization." The selection side is
-  CLAIM-tmp5mirj; the maintenance side is CLAIM-566's regeneration, which
+  [CLAIM-tmp5mirj](../claims.d/CLAIM-tmp5mirj.md); the maintenance side is [CLAIM-566](../claims.d/CLAIM-566.md)'s regeneration, which
   holds that a structure that persists without producing the constraints
   that would regenerate it does not show closure. The intervention in
   tells_apart is the assistant's (Claude, in this session). The wording is
@@ -72,9 +72,9 @@ exist."
 
 The two sides bound here are the selection side (anthropic and
 organizational selection, one kind at two scales) and the maintenance
-side. CLAIM-tmp5mirj states the selection side for organizations: survival
+side. [CLAIM-tmp5mirj](../claims.d/CLAIM-tmp5mirj.md) states the selection side for organizations: survival
 conditioning over-represents compatible configurations whether or not any
-organization keeps them. CLAIM-566 states what the maintenance side
+organization keeps them. [CLAIM-566](../claims.d/CLAIM-566.md) states what the maintenance side
 needs: "a structure that assembles and persists without producing the
 constraints that would regenerate it does not show organizational
 closure".
@@ -83,7 +83,7 @@ closure".
 
 A26 §3: "The fact that a structure is necessary for an organization's
 existence does not establish that the organization produces or maintains
-that structure." CLAIM-1503 makes the same point for withdrawal of an
+that structure." [CLAIM-1503](../claims.d/CLAIM-1503.md) makes the same point for withdrawal of an
 initiating stimulus, and asks for interventions on relations. The
 intervention here, displacement and restoration, is run in
-CLAIM-tmp5mirj's model.
+[CLAIM-tmp5mirj](../claims.d/CLAIM-tmp5mirj.md)'s model.

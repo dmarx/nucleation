@@ -28,7 +28,7 @@ summary: >-
 
 ## Why it is a question
 
-A20 draws it from the development side of DISTINCTION-tmpptlor: an
+A20 draws it from the development side of [DISTINCTION-tmpptlor](../distinctions.d/DISTINCTION-tmpptlor.md): an
 organization that "participates in producing those capacities and
 dispositions in its future constituents" relies for its continuation on the
 members it forms. If it forms them well enough, they continue it; if they
@@ -37,17 +37,17 @@ intergenerational family enterprise".
 
 Three things the record holds make it hard rather than merely open.
 
-- **Endorsement does not settle it.** CLAIM-1705: a formative relationship
+- **Endorsement does not settle it.** [CLAIM-1705](../claims.d/CLAIM-1705.md): a formative relationship
   "cannot establish its legitimacy solely by producing a subsequent
   individual who endorses it". A successor who wants to inherit because the
   family shaped the wanting is A20 §9's own case: "what if the successor
   genuinely wants to inherit the business because the family's
   organizational processes have shaped the development of their desires?"
-- **Exit must be real.** CLAIM-682 counts the lack of "justified
+- **Exit must be real.** [CLAIM-682](../claims.d/CLAIM-682.md) counts the lack of "justified
   withdrawal" among the conditions of dominating dependence; Sharma and
   Irving's "imperative" commitment ("I have no viable alternative", A20 §9,
-  registered in this filing as LIT-tmpx0p8k) is that condition met.
-- **The organization must be able to end.** CLAIM-1425: an institution
+  registered in this filing as [LIT-tmpx0p8k](../literature.d/LIT-tmpx0p8k.md)) is that condition met.
+- **The organization must be able to end.** [CLAIM-1425](../claims.d/CLAIM-1425.md): an institution
   governs its purpose only if it can find that it should not continue and
   act on that. An organization whose members are free not to continue it
   is one whose continuation is a live question for them.
@@ -70,13 +70,13 @@ persist.
 
 The synchronic form is A21's closing question: "Can an organization
 maintain its unity not by limiting the autonomy of its constituents, but by
-developing their capacity for autonomy?" CLAIM-tmpubpyv answers it in part:
+developing their capacity for autonomy?" [CLAIM-tmpubpyv](../claims.d/CLAIM-tmpubpyv.md) answers it in part:
 integration that runs through the constituents' own exercise of judgement
 need not cost their individuation. The question here adds time and
 formation: the members are the organization's own products.
 
 ## Where it bears
 
-QUESTION-622 (whether a relationship's objectives come to be represented in
-its participants) and QUESTION-071 (what in a will's history tells a
+[QUESTION-622](QUESTION-622.md) (whether a relationship's objectives come to be represented in
+its participants) and [QUESTION-071](QUESTION-071.md) (what in a will's history tells a
 manipulated will from an effective one) are its neighbours.

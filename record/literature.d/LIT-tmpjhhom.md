@@ -35,8 +35,8 @@ summary: >-
   the Roses" (A20, line 3653), which says it investigates how narratives of
   past entrepreneurial achievement and resilience can develop
   entrepreneurial capacities in later generations. Unverified until read. It
-  bears on CLAIM-329 (persistence by transmission, not resemblance) and
-  CASE-365 (nuclei that make their own teachers), and on the new entries on
+  bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and
+  [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers), and on the new entries on
   family business theory filed alongside.
 ---
 
@@ -55,5 +55,5 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3653) for what
 it is said to show: it investigates how narratives of past entrepreneurial
 achievement and resilience can develop entrepreneurial capacities in later
-generations. It bears on CLAIM-329 (persistence by transmission, not
-resemblance) and CASE-365 (nuclei that make their own teachers).
+generations. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not
+resemblance) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers).

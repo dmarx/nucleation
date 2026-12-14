@@ -32,9 +32,9 @@ summary: >-
   37-52. Named in the exchange "Wars of the Roses" (A20, line 3444), which
   says it conceives succession as a relational process of mutual role
   adjustment between incumbent and successor rather than a discrete transfer
-  of authority. Unverified until read. It bears on CLAIM-600 (safe
-  withdrawal needs a self-sustaining process), CLAIM-605 (capacity support
-  has a withdrawal deadline) and CASE-365 (nuclei that make their own
+  of authority. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+  withdrawal needs a self-sustaining process), [CLAIM-605](../claims.d/CLAIM-605.md) (capacity support
+  has a withdrawal deadline) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own
   teachers), and on the new entries on family business theory filed
   alongside.
 ---
@@ -54,6 +54,6 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3444) for what
 it is said to show: it conceives succession as a relational process of
 mutual role adjustment between incumbent and successor rather than a
-discrete transfer of authority. It bears on CLAIM-600 (safe withdrawal needs
-a self-sustaining process), CLAIM-605 (capacity support has a withdrawal
-deadline) and CASE-365 (nuclei that make their own teachers).
+discrete transfer of authority. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs
+a self-sustaining process), [CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has a withdrawal
+deadline) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers).

@@ -42,9 +42,9 @@ summary: >-
   summarize (conflict episode, issue conflict, relational conflict,
   power conflict), the transitions being qualitative changes in the
   conflict's organization rather than increases in intensity. Unverified
-  until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining), QUESTION-035 (when a combined form is one system)
-  and CLAIM-329 (persistence by transmission, not resemblance); and on
+  until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining), [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system)
+  and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance); and on
   the filing of this exchange, whose entries on feuds as
   self-maintaining conflict systems are filed alongside.
 ---
@@ -67,8 +67,8 @@ nothing. Named in A11 (and the priority table closing it) of the exchange
 emerge and transform, in four stages that Bramsen and Wæver summarize
 (conflict episode, issue conflict, relational conflict, power conflict), the
 transitions being qualitative changes in the conflict's organization rather
-than increases in intensity. It bears on CLAIM-445 (protective regimes
-become self-maintaining), QUESTION-035 (when a combined form is one system)
-and CLAIM-329 (persistence by transmission, not resemblance); and on the
+than increases in intensity. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
+become self-maintaining), [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system)
+and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance); and on the
 filing of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.

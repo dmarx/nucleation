@@ -18,8 +18,8 @@ summary: >-
   A28 §2 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), at the
   owner's U22, "Nucleation has a useful account of from whence this ethical
   consideration arises", as A's example of relational normative standing
-  (TERM-210). The paired child and what is held fixed are the assistant's
-  (Claude, in this session), after DISTINCTION-012's own paired
+  ([TERM-210](../terms.d/TERM-210.md)). The paired child and what is held fixed are the assistant's
+  (Claude, in this session), after [DISTINCTION-012](../distinctions.d/DISTINCTION-012.md)'s own paired
   histories. The wording is A's (ChatGPT, at A28 of the exchange "Wars of
   the Roses").
 ---
@@ -44,21 +44,21 @@ founder's encouragement.
 
 ## What is held fixed
 
-Both children have the same moral standing (TERM-083) and, while the firm
-runs as before, the same operational standing (TERM-174): the same say,
+Both children have the same moral standing ([TERM-083](../terms.d/TERM-083.md)) and, while the firm
+runs as before, the same operational standing ([TERM-174](../terms.d/TERM-174.md)): the same say,
 pay and eligibility under its rules. They differ in relational normative
-standing (TERM-210): the first holds claims against the founder grounded
+standing ([TERM-210](../terms.d/TERM-210.md)): the first holds claims against the founder grounded
 in reliance the founder knowingly induced. The difference shows when the
 founder changes course, sells the firm or passes the child over: the first
 child has a claim to be answered, the second does not. That is
-DISTINCTION-012's tells_apart with a family firm in place of a provider
+[DISTINCTION-012](../distinctions.d/DISTINCTION-012.md)'s tells_apart with a family firm in place of a provider
 and its consumer.
 
 ## What it illustrates
 
-- CLAIM-1316: cooperation "creates new dependencies, vulnerabilities and
+- [CLAIM-1316](../claims.d/CLAIM-1316.md): cooperation "creates new dependencies, vulnerabilities and
   claims".
-- CLAIM-671: a transformation that increases a constituent's
+- [CLAIM-671](../claims.d/CLAIM-671.md): a transformation that increases a constituent's
   vulnerability to a responsible agent's discretion can strengthen that
   agent's responsibilities toward it.
 - A28's further point: "This gives us a distinction between **the
@@ -73,6 +73,6 @@ It is stipulated, so it shows that the three standings can come apart
 in a coherent description, not how often induced reliance grounds
 enforceable claims in actual family firms.
 
-A28 credits the three-way split to TERM-210 ("distinguishes three kinds of
-standing"); TERM-210 defines the middle one, and the split is
-DISTINCTION-012's.
+A28 credits the three-way split to [TERM-210](../terms.d/TERM-210.md) ("distinguishes three kinds of
+standing"); [TERM-210](../terms.d/TERM-210.md) defines the middle one, and the split is
+[DISTINCTION-012](../distinctions.d/DISTINCTION-012.md)'s.

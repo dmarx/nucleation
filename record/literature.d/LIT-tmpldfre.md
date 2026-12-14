@@ -35,10 +35,10 @@ summary: >-
   identity and lasting reciprocal obligations, with initiation read through
   Weber's status contract, so that membership transforms an individual's
   identity and obligations rather than setting up a transaction; unverified
-  until read. It bears on DISTINCTION-013 (classifying, constituting and
+  until read. It bears on [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md) (classifying, constituting and
   producing an entity are different relations; here, membership that
-  transforms rather than selects its members) and LIT-1735 (Swann, identity
-  fusion, read in NOTE-1256).
+  transforms rather than selects its members) and [LIT-1735](LIT-1735.md) (Swann, identity
+  fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).
 ---
 
 <!-- inactive-ok-file: DISTINCTION-013 — Proposed; named as an entry this work bears on, nothing rests on it -->
@@ -61,6 +61,6 @@ merely a business: ritual brotherhood, artificial kinship, collective
 identity and lasting reciprocal obligations, with initiation read through
 Weber's status contract, so that membership transforms an individual's
 identity and obligations rather than setting up a transaction. It bears on
-DISTINCTION-013 (classifying, constituting and producing an entity are
+[DISTINCTION-013](../distinctions.d/DISTINCTION-013.md) (classifying, constituting and producing an entity are
 different relations; here, membership that transforms rather than selects
-its members) and LIT-1735 (Swann, identity fusion, read in NOTE-1256).
+its members) and [LIT-1735](LIT-1735.md) (Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).

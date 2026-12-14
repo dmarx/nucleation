@@ -35,8 +35,8 @@ summary: >-
   gender, power and social inequality in constituting the self;
   unverified until read. The exchange carries its account of
   self-perpetuating conflict into family business theory and Bowen
-  family systems theory; this work bears on CLAIM-349 (access, authority
-  and action on a signal separate) and CLAIM-673 (an arrangement can
+  family systems theory; this work bears on [CLAIM-349](../claims.d/CLAIM-349.md) (access, authority
+  and action on a signal separate) and [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can
   erode the capacity to govern it), on possessing a capacity against
   possessing the conditions to exercise it.
 ---
@@ -54,6 +54,6 @@ Carmen Knudson-Martin (1994), Journal of Marital and Family Therapy.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-349 (access, authority and action on a signal separate) and CLAIM-673
+[CLAIM-349](../claims.d/CLAIM-349.md) (access, authority and action on a signal separate) and [CLAIM-673](../claims.d/CLAIM-673.md)
 (an arrangement can erode the capacity to govern it), on possessing a
 capacity against possessing the conditions to exercise it.

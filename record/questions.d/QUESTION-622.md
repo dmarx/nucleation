@@ -80,7 +80,7 @@ The exchange returns to this question four times, in A's voice (ChatGPT).
   "Intergenerational transmission", and "It can help form individuals for
   whom those objectives are already significant."
 - **A26 §4**, after the owner's U20: selection and formation, "an
-  anthropic selection effect made endogenous" (noted on CLAIM-1564).
+  anthropic selection effect made endogenous" (noted on [CLAIM-1564](../claims.d/CLAIM-1564.md)).
 
 A caveat the question's wording needs, the assistant's (Claude, in this
 session): a feud has no single objective that could be represented in

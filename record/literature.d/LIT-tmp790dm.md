@@ -31,7 +31,7 @@ summary: >-
   retaliation can be organized around maintaining the group rather than
   around restitution for the injury, and a failure to respond reads as
   evidence that the group cannot act as one; unverified until read. It bears
-  on CASE-098 (a rivalry that outlives its carriers) and CLAIM-445
+  on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers) and [CLAIM-445](../claims.d/CLAIM-445.md)
   (protective regimes become self-maintaining).
 ---
 
@@ -51,6 +51,6 @@ nothing. In the exchange "Wars of the Roses" (2026-12-14), A17 (line 2891),
 it is named for vengeance as a means of demonstrating a group's cohesion, so
 that retaliation can be organized around maintaining the group rather than
 around restitution for the injury, and a failure to respond reads as
-evidence that the group cannot act as one. It bears on CASE-098 (a rivalry
-that outlives its carriers) and CLAIM-445 (protective regimes become
+evidence that the group cannot act as one. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry
+that outlives its carriers) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
 self-maintaining).

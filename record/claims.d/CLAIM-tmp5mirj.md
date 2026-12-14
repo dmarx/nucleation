@@ -34,9 +34,9 @@ summary: >-
   answering the owner's U20, which likened enactive precariousness to the
   anthropic principle: "The fact that a structure is necessary for an
   organization's existence does not establish that the organization
-  produces or maintains that structure." CLAIM-1838 holds the converse
+  produces or maintains that structure." [CLAIM-1838](CLAIM-1838.md) holds the converse
   caution (self-reproduction is no evidence that the conditions of
-  reproduction are maintained) and CLAIM-566 that assembly, persistence and
+  reproduction are maintained) and [CLAIM-566](CLAIM-566.md) that assembly, persistence and
   regeneration differ; neither states the survivorship form. The model in
   the body, its script and numbers, and the intervention clause are the
   assistant's (Claude, in this session). The wording is A's (ChatGPT, at
@@ -63,7 +63,7 @@ their histories were compatible with continued existence. Only the third
 explanation identifies an endogenous regulatory capacity."
 
 The Bayes step is standard and holds. What the claim adds is its use on
-organizational explanation, beside CLAIM-1838 and CLAIM-566.
+organizational explanation, beside [CLAIM-1838](CLAIM-1838.md) and [CLAIM-566](CLAIM-566.md).
 
 ## Run (the assistant's)
 
@@ -110,4 +110,4 @@ differs from B's only in degree, and the degree cannot be read without
 the founding population. The intervention separates them cleanly: only C
 restores the trait. So the statement's last clause: displacement and
 restoration, not the survivors' profile, tells maintenance from
-selection. This is DISTINCTION-tmpyu9qh's tells_apart.
+selection. This is [DISTINCTION-tmpyu9qh](../distinctions.d/DISTINCTION-tmpyu9qh.md)'s tells_apart.

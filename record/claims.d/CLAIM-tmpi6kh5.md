@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   "For its own sake" has two readings, an end the participants come to hold
-  and a persistence no object explains; the specimen (CASE-tmpeo1iz) is
+  and a persistence no object explains; the specimen ([CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)) is
   stipulated, and no case yet separates the two.
 title: 'In a self-perpetuating feud, opposition comes to be pursued for its own sake'
 statement: >-
@@ -58,10 +58,10 @@ then the dispute develops its own momentum and they ultimately oppose each
 other essentially for the sake of it."
 
 Three things in it go beyond the general account of maintenance after
-withdrawal (CLAIM-1310, TERM-100): it is a pathology; its trigger is a
+withdrawal ([CLAIM-1310](CLAIM-1310.md), [TERM-100](../terms.d/TERM-100.md)): it is a pathology; its trigger is a
 harm or a sequence of harms; and the opposition ends up as its own end,
 "for the sake of it". A4 took the last as the mark of its third kind of
-conflict (DISTINCTION-tmpymxt7): "We oppose each other because we are
+conflict ([DISTINCTION-tmpymxt7](../distinctions.d/DISTINCTION-tmpymxt7.md)): "We oppose each other because we are
 enemies, and being enemies continually produces new reasons for
 opposition."
 
@@ -77,11 +77,11 @@ The claim has two readings, and they are filed together as alternatives:
   become our enemy", "We cannot allow you to prevail", and last, "We must
   oppose you, regardless of the outcome." Its family "seeking restitution
   for an injury" comes to strengthen its position for its own sake: "A
-  means has become an end." CLAIM-tmpjg8t9 states the mechanism: a
+  means has become an end." [CLAIM-tmpjg8t9](CLAIM-tmpjg8t9.md) states the mechanism: a
   conflict's instrumental goals can gain regulatory precedence over the
   aim that recruited them.
 - **Functional.** No one holds opposition as an end; the opposition is
-  maintained by the organization it forms (CLAIM-tmpakhuh), and the
+  maintained by the organization it forms ([CLAIM-tmpakhuh](CLAIM-tmpakhuh.md)), and the
   participants' stated reasons, each new grievance, are produced by it. The
   feud is "for its own sake" in the sense that its maintenance provenance
   is itself.
@@ -91,7 +91,7 @@ object. Under both readings the opposition goes on. Under the intentional
 reading the participants' reasons for going on name the opposition itself
 ("regardless of the outcome"); under the functional one they name fresh,
 live grievances, and the opposition ends if those stop being produced,
-which cutting the cross-party channel would show (CLAIM-tmpakhuh).
+which cutting the cross-party channel would show ([CLAIM-tmpakhuh](CLAIM-tmpakhuh.md)).
 
 ## What it does not say
 

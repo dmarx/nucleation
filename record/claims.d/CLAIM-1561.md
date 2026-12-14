@@ -169,9 +169,9 @@ conflict's suppression of relations across it. The route differs, as the
 note above found for another case: the loss is by disuse, not by
 selection.
 
-A8 §7's model of it does not show it. CLAIM-tmpgj3yx ran the model: as A8
+A8 §7's model of it does not show it. [CLAIM-tmpgj3yx](CLAIM-tmpgj3yx.md) ran the model: as A8
 wrote it, capacity returns once hostility stops; only with capacity
-sustained by use (CLAIM-605's dynamics, as CASE-364 runs them) does the
+sustained by use ([CLAIM-605](CLAIM-605.md)'s dynamics, as [CASE-364](../cases.d/CASE-364.md) runs them) does the
 loss outlast hostility, and then only past a recoverability deadline. That
 supports this claim's outcome for feuds under that condition. No change
 proposed. This note is the assistant's (Claude, in this session), relaying

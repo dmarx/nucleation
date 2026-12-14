@@ -47,8 +47,8 @@ summary: >-
   superordinate goals that both value and neither can reach alone;
   repeated cooperative challenges reportedly reduced hostility. A15
   warns that the experiment was small, managed and methodologically
-  criticized. Unverified until read. It bears on CLAIM-600 (safe
-  withdrawal needs a self-sustaining process) and QUESTION-035 (when a
+  criticized. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+  withdrawal needs a self-sustaining process) and [QUESTION-035](../questions.d/QUESTION-035.md) (when a
   combined form is one system); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -74,7 +74,7 @@ only, for the Robbers Cave experiment: whether antagonism between groups
 could be reduced by superordinate goals that both value and neither can
 reach alone; repeated cooperative challenges reportedly reduced hostility.
 A15 warns that the experiment was small, managed and methodologically
-criticized. It bears on CLAIM-600 (safe withdrawal needs a self-sustaining
-process) and QUESTION-035 (when a combined form is one system); and on the
+criticized. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
+process) and [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system); and on the
 filing of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.

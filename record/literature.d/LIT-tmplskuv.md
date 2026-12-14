@@ -30,8 +30,8 @@ summary: >-
   of gangs and to later violence, a mechanism of multilevel reproduction in
   which external conflict supplies conditions for internal organization and
   internal organization supplies capacities that reproduce the external
-  conflict; unverified until read. It bears on CASE-098 (a rivalry that
-  outlives its carriers) and CLAIM-445 (protective regimes become
+  conflict; unverified until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that
+  outlives its carriers) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining).
 ---
 
@@ -52,6 +52,6 @@ nothing. In the exchange "Wars of the Roses" (2026-12-14), A17 (lines
 contribute both to the growth of gangs and to later violence, a mechanism of
 multilevel reproduction in which external conflict supplies conditions for
 internal organization and internal organization supplies capacities that
-reproduce the external conflict. It bears on CASE-098 (a rivalry that
-outlives its carriers) and CLAIM-445 (protective regimes become
+reproduce the external conflict. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that
+outlives its carriers) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
 self-maintaining).

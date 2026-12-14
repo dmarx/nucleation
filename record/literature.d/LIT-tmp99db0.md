@@ -34,14 +34,13 @@ summary: >-
   insights to processes within one mind; unverified until read. The
   exchange carries its account of self-perpetuating conflict into family
   business theory and Bowen family systems theory; this work bears on
-  LIT-579 (Evolution of the Internal Family Systems Model) and
-  THEORY-409 (mind is protective parts led by a Self), as the history of
-  where IFS came from; LIT-591, the IFS book, names this article in its
+  [LIT-579](LIT-579.md) (Evolution of the Internal Family Systems Model) and
+  [THEORY-409](../theory.d/THEORY-409.md) (mind is protective parts led by a Self), as the history of
+  where IFS came from; [LIT-591](LIT-591.md), the IFS book, names this article in its
   status note as closed and not reached, which is not a holding of it.
 ---
 
 <!-- inactive-ok-file: THEORY-409 — Proposed; the IFS account this history bears on -->
-<!-- inactive-ok-file: LIT-591 — Unavailable; the IFS book whose status note names this article -->
 
 # LIT-tmp99db0: Development of the Internal Family Systems Model: Honoring Contributions from Family Systems Therapies
 
@@ -56,7 +55,7 @@ Elizabeth G. Brenner, Richard C. Schwartz and Carol Becker (2023), Family Proces
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-LIT-579 (Evolution of the Internal Family Systems Model) and THEORY-409
+[LIT-579](LIT-579.md) (Evolution of the Internal Family Systems Model) and [THEORY-409](../theory.d/THEORY-409.md)
 (mind is protective parts led by a Self), as the history of where IFS came
-from; LIT-591, the IFS book, names this article in its status note as closed
+from; [LIT-591](LIT-591.md), the IFS book, names this article in its status note as closed
 and not reached, which is not a holding of it.

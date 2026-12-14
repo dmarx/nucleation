@@ -46,10 +46,10 @@ summary: >-
   as a web of maintained interactions rather than root causes), and says
   Bramsen finds the same structure in friendly and conflictual
   interaction: mutual attention, rhythmic coordination and a boundary
-  against outsiders. Unverified until read. It bears on QUESTION-035
-  (when a combined form is one system), QUESTION-622 (whether the
+  against outsiders. Unverified until read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md)
+  (when a combined form is one system), [QUESTION-622](../questions.d/QUESTION-622.md) (whether the
   objectives organizing a relationship come to be represented in its
-  participants) and CLAIM-600 (safe withdrawal needs a self-sustaining
+  participants) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
   process); and on the filing of this exchange, whose entries on feuds
   as self-maintaining conflict systems are filed alongside.
 ---
@@ -75,8 +75,8 @@ outsiders) and 5 (conflict transformation, conflict as a web of maintained
 interactions rather than root causes), and says Bramsen finds the same
 structure in friendly and conflictual interaction: mutual attention,
 rhythmic coordination and a boundary against outsiders. It bears on
-QUESTION-035 (when a combined form is one system), QUESTION-622 (whether the
+[QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system), [QUESTION-622](../questions.d/QUESTION-622.md) (whether the
 objectives organizing a relationship come to be represented in its
-participants) and CLAIM-600 (safe withdrawal needs a self-sustaining
+participants) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
 process); and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

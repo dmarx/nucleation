@@ -34,8 +34,8 @@ summary: >-
 
 ## Why
 
-CLAIM-tmpga8oe holds that a sustained feud can be an organization of its
-own. CLAIM-1999 says such a claim is shown by interventions, not by the
+[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) holds that a sustained feud can be an organization of its
+own. [CLAIM-1999](../claims.d/CLAIM-1999.md) says such a claim is shown by interventions, not by the
 regularity of the hostility. A9 §5 names the interventions:
 
 | Perturbation | A9: "Evidence of the feud's organizational autonomy" |
@@ -55,8 +55,8 @@ take vengeance, the removal of one branch to another district.
 
 1. Assemble feud histories detailed enough to date events by party:
    the ethnographies A11 names (Boehm on Montenegro, Wilson on Corsica,
-   Tsantiropoulos on Crete, all registered in this filing as LIT-tmp9v05k, LIT-tmpeed1n and LIT-tmpuukcs), and the
-   Hatfield-McCoy record (CASE-tmpeo1iz).
+   Tsantiropoulos on Crete, all registered in this filing as [LIT-tmp9v05k](../literature.d/LIT-tmp9v05k.md), [LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md) and [LIT-tmpuukcs](../literature.d/LIT-tmpuukcs.md)), and the
+   Hatfield-McCoy record ([CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)).
 2. Code each of the five events where it occurs, and the course of
    hostile acts in a window before and after it.
 3. Compare. A feud that is an organization of its own predicts the
@@ -66,7 +66,7 @@ take vengeance, the removal of one branch to another district.
    good, and that one side's moderation is not met by renewed provocation
    from within the feud's relations (allies, in-laws, the next
    generation) on the moderating side.
-4. Transmission check, from CLAIM-329: where antagonism resumes after the
+4. Transmission check, from [CLAIM-329](../claims.d/CLAIM-329.md): where antagonism resumes after the
    principals are replaced, look for its causal route (an inherited
    obligation to avenge, a told grievance, a named enemy). A resumption
    with no such route, from the same pressures acting afresh, is a new
@@ -80,4 +80,4 @@ take vengeance, the removal of one branch to another district.
 The five events are coded in at least three feuds from different
 societies, each comparison is reported with the alternative's
 prediction beside it, and the result is filed as a CASE with a dated note
-on CLAIM-tmpga8oe.
+on [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md).

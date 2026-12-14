@@ -32,8 +32,8 @@ summary: >-
   says it proposes Luhmann's theory of social systems as a framework for
   family businesses; the exchange ranks it first of the works to read, for a
   general organizational ontology. Unverified until read. It bears on
-  QUESTION-053 (whether organizational affect needs a group subject) and
-  CLAIM-329 (persistence by transmission, not resemblance), and on the new
+  [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject) and
+  [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance), and on the new
   entries on family business theory filed alongside.
 ---
 
@@ -52,6 +52,6 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3734) for what
 it is said to show: it proposes Luhmann's theory of social systems as a
 framework for family businesses; the exchange ranks it first of the works to
-read, for a general organizational ontology. It bears on QUESTION-053
-(whether organizational affect needs a group subject) and CLAIM-329
+read, for a general organizational ontology. It bears on [QUESTION-053](../questions.d/QUESTION-053.md)
+(whether organizational affect needs a group subject) and [CLAIM-329](../claims.d/CLAIM-329.md)
 (persistence by transmission, not resemblance).

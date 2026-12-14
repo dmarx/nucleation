@@ -35,8 +35,8 @@ summary: >-
   capacity to regulate conflict: a counterexample to a simple
   positive-feedback account, since an organization that depends on a
   capacity for violence may build governance that restrains it; unverified
-  until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining) and CASE-098 (a rivalry that outlives its carriers), on
+  until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers), on
   the point that a mafia's persistence and a feud's need not align.
 ---
 
@@ -58,6 +58,6 @@ mafia research, associating differences in organizational architecture with
 differences in the capacity to regulate conflict: a counterexample to a
 simple positive-feedback account, since an organization that depends on a
 capacity for violence may build governance that restrains it. It bears on
-CLAIM-445 (protective regimes become self-maintaining) and CASE-098 (a
+[CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and [CASE-098](../cases.d/CASE-098.md) (a
 rivalry that outlives its carriers), on the point that a mafia's persistence
 and a feud's need not align.

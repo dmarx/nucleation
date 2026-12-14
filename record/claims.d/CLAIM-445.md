@@ -403,7 +403,7 @@ all are A's.
   very threats that its participants are attempting to regulate." The
   claim holds the security dilemma as its third route; that the loop
   spanning the two states is an organization of its own is
-  CLAIM-tmpga8oe's question about the feud, and CLAIM-tmpbn91j pairs it
+  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s question about the feud, and [CLAIM-tmpbn91j](CLAIM-tmpbn91j.md) pairs it
   with its cooperative counterpart. A30 gives no criterion for
   "relatively autonomous".
 - **Securitization as a grant of precedence (A30 §5).** A30 maps
@@ -412,16 +412,16 @@ all are A's.
   regulatory precedence", "Institutionalized security" to "Persistent
   protective regime", and says "recognizing a threat and authorizing a
   particular response to it are different achievements ... That is almost
-  exactly CLAIM-349". The nearer codes are this claim's own paragraph on
+  exactly [CLAIM-349](CLAIM-349.md)". The nearer codes are this claim's own paragraph on
   securitization ("calling an issue an existential threat, where an
   audience accepts it, changes the permissible decision procedure and who
-  decides") and DISTINCTION-019 (claimed precedence, a grant of authority,
-  practical authority and legitimate jurisdiction come apart). CLAIM-349
+  decides") and [DISTINCTION-019](../distinctions.d/DISTINCTION-019.md) (claimed precedence, a grant of authority,
+  practical authority and legitimate jurisdiction come apart). [CLAIM-349](CLAIM-349.md)
   is about an organization's access to a signal, the signal's authority
   over action and action on it, an analogue; "almost exactly" overstates
   it. A30 calls its own table "interpretive".
 
 None of the four changes the claim. The first two would be instances of
-CLAIM-1974's wider process as much as of this claim's protective one;
+[CLAIM-1974](CLAIM-1974.md)'s wider process as much as of this claim's protective one;
 whether to add the integration route to the body waits on the owner. The
 wording of this note is the assistant's (Claude, in this session).

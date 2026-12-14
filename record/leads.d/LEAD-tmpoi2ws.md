@@ -27,7 +27,7 @@ summary: >-
 
 ## Works
 
-Beer and Di Paolo 2023, "The Theoretical Foundations of Enaction: Precariousness" (LIT-tmps60w2).
+Beer and Di Paolo 2023, "The Theoretical Foundations of Enaction: Precariousness" ([LIT-tmps60w2](../literature.d/LIT-tmps60w2.md)).
 
 All are registered Deferred in this filing, unread.
 

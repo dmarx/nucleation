@@ -31,7 +31,7 @@ summary: >-
   (2026-12-14), A18 (line 3188), named for the regulating organization's
   part in producing crowd dynamics, in a table of works on how a police
   response can turn a peaceful demonstration into a riot; unverified until
-  read. It bears on CLAIM-445 (protective regimes become self-maintaining),
+  read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
   on a regulating body producing the conduct it guards against.
 ---
 
@@ -50,6 +50,6 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. In the exchange "Wars of the Roses" (2026-12-14), A18 (line 3188),
 it is named for the regulating organization's part in producing crowd
 dynamics, in a table of works on how a police response can turn a peaceful
-demonstration into a riot. It bears on CLAIM-445 (protective regimes become
+demonstration into a riot. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
 self-maintaining), on a regulating body producing the conduct it guards
 against.

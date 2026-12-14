@@ -37,12 +37,11 @@ summary: >-
   without representational content at its basic levels". Unverified until
   read. It bears on the exchange's account of enactivism (autonomy,
   precariousness, participatory sense-making), beside the held enactive
-  works LIT-571 (De Jaegher and Di Paolo, participatory sense-making) and
-  LIT-1017 (Di Paolo 2005), and beside the held LIT-3800 (Hutto 2005,
+  works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo, participatory sense-making) and
+  [LIT-1017](LIT-1017.md) (Di Paolo 2005), and beside the held [LIT-3800](LIT-3800.md) (Hutto 2005,
   radical versus conservative enactivism), a different work.
 ---
 
-<!-- inactive-ok-file: LIT-3800 — Deferred; held works and claims this work is registered beside -->
 
 # LIT-tmp6xfcy: Radicalizing Enactivism: Basic Minds without Content
 
@@ -59,7 +58,7 @@ is named only by its authors at A25 (line 5484), in a table of enactivist
 schools, as radical enactivism, "cognition without representational content
 at its basic levels". Unverified until read. It bears on the exchange's
 account of enactivism (autonomy, precariousness, participatory
-sense-making), beside the held enactive works LIT-571 (De Jaegher and Di
-Paolo, participatory sense-making) and LIT-1017 (Di Paolo 2005), and beside
-the held LIT-3800 (Hutto 2005, radical versus conservative enactivism), a
+sense-making), beside the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di
+Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005), and beside
+the held [LIT-3800](LIT-3800.md) (Hutto 2005, radical versus conservative enactivism), a
 different work.

@@ -167,7 +167,7 @@ memory": "Only some aspects of each family's organization participate in
 constituting the feud. The same individuals simultaneously participate in
 other organizations with quite different dynamics." And: "its
 organizational boundaries potentially **cross-cut the boundaries of its
-constituent individuals**." A cites this question and CLAIM-388 for it.
+constituent individuals**." A cites this question and [CLAIM-388](../claims.d/CLAIM-388.md) for it.
 
 The assistant's reading (Claude, in this session): the bearing is an
 analogy. Φ is not specified, and nothing shows that a feud is a mode of
@@ -176,5 +176,5 @@ fighting age of both families, say), which the block test could find.
 Which it is would show in a feud's record where the same persons act
 inside and outside it: a block predicts that their other dealings follow
 the feud's line, a mode predicts that only some of each person's
-activity does. CLAIM-tmpga8oe, filed from the exchange, takes the feud as
+activity does. [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), filed from the exchange, takes the feud as
 an organization and leaves its boundary here. The question is unchanged.

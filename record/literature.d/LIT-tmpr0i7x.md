@@ -39,9 +39,9 @@ summary: >-
   for the feud's boundaries, its recruitment of participants and how far
   feuding constitutes rather than expresses group identity, the title
   pointing at antagonistic integration. Unverified until read. It bears
-  on QUESTION-284 (when the constraints on an entity's relations
-  constitute its identity or boundary), QUESTION-035 (when a combined
-  form is one system) and CASE-098 (a rivalry that outlives its
+  on [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's relations
+  constitute its identity or boundary), [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined
+  form is one system) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its
   carriers); and on the filing of this exchange, whose entries on feuds
   as self-maintaining conflict systems are filed alongside.
 ---
@@ -64,8 +64,8 @@ nothing. Named in A11 of the exchange "Wars of the Roses": said to examine
 feuding comparatively as a socially organized phenomenon; A11 would read it
 for the feud's boundaries, its recruitment of participants and how far
 feuding constitutes rather than expresses group identity, the title pointing
-at antagonistic integration. It bears on QUESTION-284 (when the constraints
-on an entity's relations constitute its identity or boundary), QUESTION-035
-(when a combined form is one system) and CASE-098 (a rivalry that outlives
+at antagonistic integration. It bears on [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints
+on an entity's relations constitute its identity or boundary), [QUESTION-035](../questions.d/QUESTION-035.md)
+(when a combined form is one system) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives
 its carriers); and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

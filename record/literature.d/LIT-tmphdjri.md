@@ -37,8 +37,8 @@ summary: >-
   the owner described: how ordinary disagreements mutate into
   all-consuming, self-perpetuating conflicts, drawn from family feuds,
   gang rivalries, divorce and political disputes. Unverified until read.
-  It bears on CASE-098 (a rivalry that outlives its carriers), CLAIM-445
-  (protective regimes become self-maintaining) and QUESTION-622 (whether
+  It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers), [CLAIM-445](../claims.d/CLAIM-445.md)
+  (protective regimes become self-maintaining) and [QUESTION-622](../questions.d/QUESTION-622.md) (whether
   the objectives organizing a relationship come to be represented in its
   participants); and on the filing of this exchange, whose entries on
   feuds as self-maintaining conflict systems are filed alongside.
@@ -61,8 +61,8 @@ nothing. Named in A4 of the exchange "Wars of the Roses": recommended as
 "almost exactly" the pathology the owner described: how ordinary
 disagreements mutate into all-consuming, self-perpetuating conflicts, drawn
 from family feuds, gang rivalries, divorce and political disputes. It bears
-on CASE-098 (a rivalry that outlives its carriers), CLAIM-445 (protective
-regimes become self-maintaining) and QUESTION-622 (whether the objectives
+on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers), [CLAIM-445](../claims.d/CLAIM-445.md) (protective
+regimes become self-maintaining) and [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives
 organizing a relationship come to be represented in its participants); and
 on the filing of this exchange, whose entries on feuds as self-maintaining
 conflict systems are filed alongside.

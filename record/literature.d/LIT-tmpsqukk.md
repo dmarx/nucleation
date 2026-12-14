@@ -35,12 +35,11 @@ summary: >-
   named at A30 (lines 6988, 6990) as investigating how different systems of
   security governance can overlap rather than form mutually exclusive orders
   ("coexistence of distinct security organizations"). Unverified until read.
-  It bears on CLAIM-445 (protective regimes become self-maintaining),
-  CLAIM-1607 and CLAIM-349, beside the held security works LIT-1475 (Jervis
-  1978), LIT-1499 (Buzan, Wæver and de Wilde 1997) and LIT-1416.
+  It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
+  [CLAIM-1607](../claims.d/CLAIM-1607.md) and [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security works [LIT-1475](LIT-1475.md) (Jervis
+  1978), [LIT-1499](LIT-1499.md) (Buzan, Wæver and de Wilde 1997) and [LIT-1416](LIT-1416.md).
 ---
 
-<!-- inactive-ok-file: LIT-1475 LIT-1499 — Unavailable; held works and claims this work is registered beside -->
 
 # LIT-tmpsqukk: When security community meets balance of power: overlapping regional mechanisms of security governance
 
@@ -57,6 +56,6 @@ Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A30 (lines 6988, 6990) as investigating how different systems of
 security governance can overlap rather than form mutually exclusive orders
 ("coexistence of distinct security organizations"). Unverified until read.
-It bears on CLAIM-445 (protective regimes become self-maintaining),
-CLAIM-1607 and CLAIM-349, beside the held security works LIT-1475 (Jervis
-1978), LIT-1499 (Buzan, Wæver and de Wilde 1997) and LIT-1416.
+It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
+[CLAIM-1607](../claims.d/CLAIM-1607.md) and [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security works [LIT-1475](LIT-1475.md) (Jervis
+1978), [LIT-1499](LIT-1499.md) (Buzan, Wæver and de Wilde 1997) and [LIT-1416](LIT-1416.md).

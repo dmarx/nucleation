@@ -36,8 +36,8 @@ summary: >-
   A11 of the exchange "Wars of the Roses" (2026-12-14): linked as the
   shorter 2007 paper of the argument of Bar-Tal's 2013 book, the
   socio-psychological infrastructure that comes to reproduce a conflict.
-  Unverified until read. It bears on CLAIM-445 (protective regimes
-  become self-maintaining), TERM-020 (protective lock-in) and CLAIM-329
+  Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
+  become self-maintaining), [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-329](../claims.d/CLAIM-329.md)
   (persistence by transmission, not resemblance); and on the filing of
   this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
@@ -59,7 +59,7 @@ filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A11 of the exchange "Wars of the Roses": linked as the
 shorter 2007 paper of the argument of Bar-Tal's 2013 book, the
 socio-psychological infrastructure that comes to reproduce a conflict. It
-bears on CLAIM-445 (protective regimes become self-maintaining), TERM-020
-(protective lock-in) and CLAIM-329 (persistence by transmission, not
+bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), [TERM-020](../terms.d/TERM-020.md)
+(protective lock-in) and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not
 resemblance); and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

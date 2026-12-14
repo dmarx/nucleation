@@ -34,8 +34,8 @@ summary: >-
   intergroup conflict that persists independently of any particular
   individual's participation or motivation, so that a newcomer inherits
   antagonistic relations established before they joined; unverified until
-  read. It bears on CASE-098 (a rivalry that outlives its carriers) and
-  CLAIM-1600 (an obstruction is individuated by a generating relation that
+  read. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers) and
+  [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a generating relation that
   outlasts its manifestations).
 ---
 
@@ -57,6 +57,6 @@ paper of the discussion: it reconstructs networks of gang homicide in
 Chicago and argues that acts of violence produce an institutionalized
 network of intergroup conflict that persists independently of any particular
 individual's participation or motivation, so that a newcomer inherits
-antagonistic relations established before they joined. It bears on CASE-098
-(a rivalry that outlives its carriers) and CLAIM-1600 (an obstruction is
+antagonistic relations established before they joined. It bears on [CASE-098](../cases.d/CASE-098.md)
+(a rivalry that outlives its carriers) and [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is
 individuated by a generating relation that outlasts its manifestations).

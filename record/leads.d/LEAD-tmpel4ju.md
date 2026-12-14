@@ -27,13 +27,13 @@ summary: >-
 
 ## Works
 
-Gould 1999, "Collective Violence and Group Solidarity" (LIT-tmppngrd); Gould 2000, "Revenge as Sanction and Solidarity Display" (LIT-tmp790dm); Gould 2003, *Collision of Wills* (LIT-tmpa67zk).
+Gould 1999, "Collective Violence and Group Solidarity" ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)); Gould 2000, "Revenge as Sanction and Solidarity Display" ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)); Gould 2003, *Collision of Wills* ([LIT-tmpa67zk](../literature.d/LIT-tmpa67zk.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-CLAIM-tmpfchq0 says intergroup antagonism integrates each group and the relation between them at once; CLAIM-tmp68202, from A17's report of Gould, objects that hostility does not of itself make a group cohesive, and that collective retaliation follows where cohesion is in doubt. Both are Proposed and rest on A's reports. Gould's quantitative work on a feuding society is the evidence that decides between them, and bears on the owner's U3 claim that feud opposition comes to be pursued for its own sake.
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md) says intergroup antagonism integrates each group and the relation between them at once; [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md), from A17's report of Gould, objects that hostility does not of itself make a group cohesive, and that collective retaliation follows where cohesion is in doubt. Both are Proposed and rest on A's reports. Gould's quantitative work on a feuding society is the evidence that decides between them, and bears on the owner's U3 claim that feud opposition comes to be pursued for its own sake.
 
 ## What would count
 

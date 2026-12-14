@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  Its relational side is CLAIM-tmpga8oe's feud as an organization, filed
+  Its relational side is [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s feud as an organization, filed
   in the same exchange; the interventions that tell the sides apart are
   designed, not run.
 title: 'Hostility in a conflict can be individual, collective or relational affect'
@@ -76,17 +76,17 @@ characterized by aggregating the anger of its members. The organization
 might remain highly disposed toward escalation even when many of its
 participants sincerely desire peace."
 
-The individual and collective sides are TERM-192's constituent and
-compositional affect, with the party as the level; CLAIM-039 says an
+The individual and collective sides are [TERM-192](../terms.d/TERM-192.md)'s constituent and
+compositional affect, with the party as the level; [CLAIM-039](../claims.d/CLAIM-039.md) says an
 organized system can bear the collective side. The relational side's
-bearer is the feud as CLAIM-tmpga8oe has it, an organization distinct from
+bearer is the feud as [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) has it, an organization distinct from
 either party.
 
 ## Telling them apart
 
 A sets the task: "The remaining challenge is to demonstrate that the
 antagonistic disposition belongs to the feud itself", and cites
-CLAIM-1503 for why withdrawal of the initiating stimulus will not do it:
+[CLAIM-1503](../claims.d/CLAIM-1503.md) for why withdrawal of the initiating stimulus will not do it:
 persistence after withdrawal "is equally produced by learned individual
 dispositions, residual exposure or continued authority", and telling a
 self-maintaining collective apart "needs interventions on the relations

@@ -16,8 +16,8 @@ line:
 summary: >-
   A4 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14): "Ordinary
   rivalry: We oppose each other because we want the same thing." The first
-  side of DISTINCTION-tmpymxt7. Narrower than the record's other uses of
-  the word: CASE-098's sports rivalry is held fixed in its stakes and is
+  side of [DISTINCTION-tmpymxt7](../distinctions.d/DISTINCTION-tmpymxt7.md). Narrower than the record's other uses of
+  the word: [CASE-098](../cases.d/CASE-098.md)'s sports rivalry is held fixed in its stakes and is
   institutionalized. The wording is A's (ChatGPT, at A4 of the exchange
   "Wars of the Roses").
 ---
@@ -28,6 +28,6 @@ summary: >-
 
 A4: "**Ordinary rivalry:** We oppose each other because we want the same
 thing." What maintains the opposition is the contested object. Not to be
-confused with retaliatory conflict (TERM-tmpee1tv), maintained by an
-injury, or a self-perpetuating feud (TERM-tmprxg15), maintained by the
-enmity itself; DISTINCTION-tmpymxt7 binds the three.
+confused with retaliatory conflict ([TERM-tmpee1tv](TERM-tmpee1tv.md)), maintained by an
+injury, or a self-perpetuating feud ([TERM-tmprxg15](TERM-tmprxg15.md)), maintained by the
+enmity itself; [DISTINCTION-tmpymxt7](../distinctions.d/DISTINCTION-tmpymxt7.md) binds the three.

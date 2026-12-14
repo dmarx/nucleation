@@ -2,8 +2,8 @@
 status: Proposed
 status_note: >-
   The claim needs a case that meets the record's tests for one system and
-  whose integrating relation is opposition. The dancing couple (CLAIM-175)
-  meets them by cooperation, and the feud (CLAIM-tmpga8oe) is untested.
+  whose integrating relation is opposition. The dancing couple ([CLAIM-175](CLAIM-175.md))
+  meets them by cooperation, and the feud ([CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)) is untested.
 title: 'Integration of a combined form does not require shared ends among its constituents'
 statement: >-
   The relation that integrates a combined form need not be cooperation
@@ -34,7 +34,7 @@ bears_on:
 - QUESTION-035
 summary: >-
   A9 §6 and A12 §9 of the exchange "Wars of the Roses" (ChatGPT,
-  2026-12-14), developing the owner's U6 (CLAIM-tmpga8oe):
+  2026-12-14), developing the owner's U6 ([CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)):
   "**organizational integration need not entail harmony among the
   integrated constituents**. Indeed, antagonism may be the integrating
   relation", and "**Organizational unity does not require unity of
@@ -74,16 +74,16 @@ require unity of will.**"
 
 ## How the record bears on it
 
-- CLAIM-172 makes mutual entrainment a mark of a combined form and allows
+- [CLAIM-172](CLAIM-172.md) makes mutual entrainment a mark of a combined form and allows
   one-way drive; neither condition mentions ends. Nothing in the record's
-  criteria for one system (QUESTION-035, CLAIM-1999, CLAIM-2000) asks for
+  criteria for one system ([QUESTION-035](../questions.d/QUESTION-035.md), [CLAIM-1999](CLAIM-1999.md), [CLAIM-2000](CLAIM-2000.md)) asks for
   a shared end, so the claim says what those criteria already leave open.
-- CLAIM-280 holds a pattern maintained while "some constituents work
+- [CLAIM-280](CLAIM-280.md) holds a pattern maintained while "some constituents work
   against it". This claim goes further: the opposition is the maintaining
   relation, not friction the pattern survives.
-- CLAIM-418 (a perspective does not make an agent) and CLAIM-1220 (unity
+- [CLAIM-418](CLAIM-418.md) (a perspective does not make an agent) and [CLAIM-1220](CLAIM-1220.md) (unity
   of activity is not unity of authority) separate integration from agency
-  in other settings; CLAIM-1962 separates integration from the autonomy of
+  in other settings; [CLAIM-1962](CLAIM-1962.md) separates integration from the autonomy of
   the integrated.
 
 ## The gap (the assistant's)
@@ -95,7 +95,7 @@ dispositions. Each family's actions generate evidence supporting the other
 family's expectations." That loop is reciprocal production, which is what
 the interventional marks would detect: if one side moderates and the other
 side's provocations restore the antagonism, that is compensation. So the
-claim is tested on the same evidence as CLAIM-tmpga8oe, and A12 §9's other
+claim is tested on the same evidence as [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md), and A12 §9's other
 rows (market, arms race, codependency) are labels until each is put to
 those tests.
 

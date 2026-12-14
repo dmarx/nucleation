@@ -41,15 +41,14 @@ summary: >-
   and integration without merging into one state; said there to be even
   closer to Nucleation than commercial peace theory, as an instance of
   organizational individuation without dissolving the constituents.
-  Unverified until read. It bears on CLAIM-428 (interdependence does not fix
-  its organization) and CLAIM-1607, beside the held trade-and-security works
-  LIT-1400, LIT-1401, LIT-1416 and LIT-1418; and it bears on CLAIM-445
-  (protective regimes become self-maintaining), CLAIM-1607 and CLAIM-349,
-  beside the held security works LIT-1475 (Jervis 1978), LIT-1499 (Buzan,
-  Wæver and de Wilde 1997) and LIT-1416.
+  Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix
+  its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works
+  [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md); and it bears on [CLAIM-445](../claims.d/CLAIM-445.md)
+  (protective regimes become self-maintaining), [CLAIM-1607](../claims.d/CLAIM-1607.md) and [CLAIM-349](../claims.d/CLAIM-349.md),
+  beside the held security works [LIT-1475](LIT-1475.md) (Jervis 1978), [LIT-1499](LIT-1499.md) (Buzan,
+  Wæver and de Wilde 1997) and [LIT-1416](LIT-1416.md).
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 LIT-1475 LIT-1499 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmpv3nf4: Political Community and the North Atlantic Area: International Organization in the Light of Historical Experience
 
@@ -68,9 +67,9 @@ resolve disputes peacefully, developed through transactions, mutual
 responsiveness, trust and integration without merging into one state; said
 there to be even closer to Nucleation than commercial peace theory, as an
 instance of organizational individuation without dissolving the
-constituents. Unverified until read. It bears on CLAIM-428 (interdependence
-does not fix its organization) and CLAIM-1607, beside the held
-trade-and-security works LIT-1400, LIT-1401, LIT-1416 and LIT-1418; and it
-bears on CLAIM-445 (protective regimes become self-maintaining), CLAIM-1607
-and CLAIM-349, beside the held security works LIT-1475 (Jervis 1978),
-LIT-1499 (Buzan, Wæver and de Wilde 1997) and LIT-1416.
+constituents. Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence
+does not fix its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held
+trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md); and it
+bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), [CLAIM-1607](../claims.d/CLAIM-1607.md)
+and [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security works [LIT-1475](LIT-1475.md) (Jervis 1978),
+[LIT-1499](LIT-1499.md) (Buzan, Wæver and de Wilde 1997) and [LIT-1416](LIT-1416.md).

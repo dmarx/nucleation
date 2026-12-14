@@ -32,9 +32,9 @@ summary: >-
   which anxiety, triangulation and dependence shape governance;
   unverified until read. The exchange carries its account of
   self-perpetuating conflict into family business theory and Bowen
-  family systems theory; this work bears on CLAIM-673 (an arrangement
+  family systems theory; this work bears on [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement
   can erode the capacity to govern it), on the leader organized by the
-  anxiety they are meant to regulate, and QUESTION-053 (whether
+  anxiety they are meant to regulate, and [QUESTION-053](../questions.d/QUESTION-053.md) (whether
   organizational affect needs a group subject).
 ---
 
@@ -51,6 +51,6 @@ Edwin H. Friedman (1985), New York: Guilford Press.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A21, A22); it bears on
-CLAIM-673 (an arrangement can erode the capacity to govern it), on the
-leader organized by the anxiety they are meant to regulate, and QUESTION-053
+[CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to govern it), on the
+leader organized by the anxiety they are meant to regulate, and [QUESTION-053](../questions.d/QUESTION-053.md)
 (whether organizational affect needs a group subject).

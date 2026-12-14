@@ -41,8 +41,8 @@ summary: >-
   right within the larger organization of world politics, which A11
   takes as bearing on how a newly individuated conflict recruits the
   resources and activities of existing institutions. Unverified until
-  read. It bears on QUESTION-035 (when a combined form is one system),
-  CLAIM-1231 (normative capture is self-sealing) and CLAIM-445
+  read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system),
+  [CLAIM-1231](../claims.d/CLAIM-1231.md) (normative capture is self-sealing) and [CLAIM-445](../claims.d/CLAIM-445.md)
   (protective regimes become self-maintaining); and on the filing of
   this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
@@ -65,7 +65,7 @@ nothing. Named in A11 of the exchange "Wars of the Roses": said to examine
 conflict explicitly as a social system in its own right within the larger
 organization of world politics, which A11 takes as bearing on how a newly
 individuated conflict recruits the resources and activities of existing
-institutions. It bears on QUESTION-035 (when a combined form is one system),
-CLAIM-1231 (normative capture is self-sealing) and CLAIM-445 (protective
+institutions. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system),
+[CLAIM-1231](../claims.d/CLAIM-1231.md) (normative capture is self-sealing) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective
 regimes become self-maintaining); and on the filing of this exchange, whose
 entries on feuds as self-maintaining conflict systems are filed alongside.

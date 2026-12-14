@@ -27,10 +27,10 @@ summary: >-
 
 ## Works
 
-Tsantiropoulos 2008, on Cretan blood feud (LIT-tmpuukcs); Wilson 1988, on Corsica (LIT-tmpeed1n); Boehm 1984, *Blood Revenge* (LIT-tmp9v05k); Gluckman 1955, "The Peace in the Feud" (LIT-tmpvb0zc); Black-Michaud 1975, *Cohesive Force* (LIT-tmpr0i7x).
+Tsantiropoulos 2008, on Cretan blood feud ([LIT-tmpuukcs](../literature.d/LIT-tmpuukcs.md)); Wilson 1988, on Corsica ([LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md)); Boehm 1984, *Blood Revenge* ([LIT-tmp9v05k](../literature.d/LIT-tmp9v05k.md)); Gluckman 1955, "The Peace in the Feud" ([LIT-tmpvb0zc](../literature.d/LIT-tmpvb0zc.md)); Black-Michaud 1975, *Cohesive Force* ([LIT-tmpr0i7x](../literature.d/LIT-tmpr0i7x.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-LEAD-tmp4nl98 and LEAD-tmpo4i56 need feud records that date events by party across generations, and the owner's U3 claim (opposition pursued for its own sake) needs a case read, not reported. Most of these are books that may need a copy from the owner, hence delegation human. Gluckman is the counterweight A11 names: a self-maintaining conflict that is not pathological.
+[LEAD-tmp4nl98](LEAD-tmp4nl98.md) and [LEAD-tmpo4i56](LEAD-tmpo4i56.md) need feud records that date events by party across generations, and the owner's U3 claim (opposition pursued for its own sake) needs a case read, not reported. Most of these are books that may need a copy from the owner, hence delegation human. Gluckman is the counterweight A11 names: a self-maintaining conflict that is not pathological.

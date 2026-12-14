@@ -26,15 +26,15 @@ summary: >-
 
 ## Why it is a question
 
-The record holds one direction. THEORY-1597 (Volkan): a large group's
+The record holds one direction. [THEORY-1597](../theory.d/THEORY-1597.md) (Volkan): a large group's
 shared image of an ancestral injury "at the hands of an enemy" becomes, over
 generations, a chosen trauma, a marker of identity that a threat to the
 identity brings up. A20 §15 sets the other direction beside it from family
 business research: Jaskiewicz, Combs and Rau's "Entrepreneurial Legacy"
-(2015, registered in this filing as LIT-tmpjhhom, unread) "investigates how narratives of
+(2015, registered in this filing as [LIT-tmpjhhom](../literature.d/LIT-tmpjhhom.md), unread) "investigates how narratives of
 past entrepreneurial achievements and resilience can contribute to the
 development of entrepreneurial capacities in successive generations". A
-gives no condition that decides which way a narrative goes. QUESTION-297
+gives no condition that decides which way a narrative goes. [QUESTION-297](QUESTION-297.md)
 asks by which route trauma's effects reach descendants; on its identity
 route, this asks what the transmitted narrative then does.
 
@@ -43,12 +43,12 @@ route, this asks what the transmitted narrative then does.
 The two sources differ in whom the narrative casts as acting. Volkan's
 chosen trauma is an injury "at the hands of an enemy": its agent is the
 injurer, and keeping it alive keeps the enemy present, so it can serve an
-antagonistic organization of the kind CLAIM-tmpakhuh describes. The
+antagonistic organization of the kind [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md) describes. The
 entrepreneurial legacy is a narrative of "achievements and resilience": its
 agent is the group's own capacity, and retelling it is practice of that
 capacity's self-description. The candidate answer is that a narrative of
 injury builds capacity when its subject is what the group did in response,
-and regenerates adversity when its subject is who did the injury. CLAIM-420
+and regenerates adversity when its subject is who did the injury. [CLAIM-420](../claims.d/CLAIM-420.md)
 separates a story's persistence from a perspective's; the candidate says
 which perspective a story carries depends on its agent.
 

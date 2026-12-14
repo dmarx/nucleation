@@ -50,8 +50,8 @@ summary: >-
   privileged vertex, so that the vertices' contents can change while the
   productive relations between them persist; A12 reads it as a candidate
   architecture of mutually maintained constraints. Unverified until
-  read. It bears on CLAIM-329 (persistence by transmission, not
-  resemblance) and CLAIM-445 (protective regimes become
+  read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not
+  resemblance) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining); and on the filing of this exchange, whose entries
   on feuds as self-maintaining conflict systems are filed alongside.
 ---
@@ -74,7 +74,7 @@ only, for his conflict triangle as Bramsen and Wæver reinterpret it:
 attitudes, behaviour and contradiction mutually productive, with no
 privileged vertex, so that the vertices' contents can change while the
 productive relations between them persist; A12 reads it as a candidate
-architecture of mutually maintained constraints. It bears on CLAIM-329
-(persistence by transmission, not resemblance) and CLAIM-445 (protective
+architecture of mutually maintained constraints. It bears on [CLAIM-329](../claims.d/CLAIM-329.md)
+(persistence by transmission, not resemblance) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective
 regimes become self-maintaining); and on the filing of this exchange, whose
 entries on feuds as self-maintaining conflict systems are filed alongside.

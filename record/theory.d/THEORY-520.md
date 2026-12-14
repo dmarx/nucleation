@@ -196,7 +196,7 @@ point". A feud's violence aims at the other party's capacity to act, so
 whether a feud stays inside the account, or becomes something the
 account does not cover, is open. A names, and does not specify, the
 "historical and reproductive capacities" that turn a dissolving encounter
-into a persisting one; CLAIM-tmpga8oe and CLAIM-tmpakhuh, filed from the
+into a persisting one; [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) and [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md), filed from the
 same exchange, are the record's claims for that persistence. In A's
 voice; the bearing of the condition is the assistant's (Claude, in this
 session).

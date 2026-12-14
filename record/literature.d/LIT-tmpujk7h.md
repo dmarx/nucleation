@@ -35,9 +35,9 @@ summary: >-
   gang as "an interstitial group formed spontaneously and then integrated
   through conflict": conflict as a mechanism by which the collective comes
   into existence, not something an existing collective meets; unverified
-  until read. It bears on CASE-098 (a rivalry that outlives its carriers),
-  and the shared-adversity reading of this exchange, alongside LIT-1735
-  (Swann, identity fusion, read in NOTE-1256).
+  until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers),
+  and the shared-adversity reading of this exchange, alongside [LIT-1735](LIT-1735.md)
+  (Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).
 ---
 
 # LIT-tmpujk7h: The Gang: A Study of 1,313 Gangs in Chicago
@@ -57,6 +57,6 @@ nothing. In the exchange "Wars of the Roses" (2026-12-14), A17 (lines
 Chicago gangs, quoting its definition of the gang as "an interstitial group
 formed spontaneously and then integrated through conflict": conflict as a
 mechanism by which the collective comes into existence, not something an
-existing collective meets. It bears on CASE-098 (a rivalry that outlives its
+existing collective meets. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its
 carriers), and the shared-adversity reading of this exchange, alongside
-LIT-1735 (Swann, identity fusion, read in NOTE-1256).
+[LIT-1735](LIT-1735.md) (Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).

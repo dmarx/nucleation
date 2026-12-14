@@ -40,8 +40,8 @@ summary: >-
   Routledge, 101-124. Named in A11 of the exchange "Wars of the Roses"
   (2026-12-14): named as Messmer's English-language chapter on the
   emergence and transformation of conflict, carrying the four-stage
-  account of his 2003 book. Unverified until read. It bears on CLAIM-445
-  (protective regimes become self-maintaining) and QUESTION-035 (when a
+  account of his 2003 book. Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md)
+  (protective regimes become self-maintaining) and [QUESTION-035](../questions.d/QUESTION-035.md) (when a
   combined form is one system); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -65,7 +65,7 @@ filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A11 of the exchange "Wars of the Roses": named as
 Messmer's English-language chapter on the emergence and transformation of
 conflict, carrying the four-stage account of his 2003 book. It bears on
-CLAIM-445 (protective regimes become self-maintaining) and QUESTION-035
+[CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and [QUESTION-035](../questions.d/QUESTION-035.md)
 (when a combined form is one system); and on the filing of this exchange,
 whose entries on feuds as self-maintaining conflict systems are filed
 alongside.

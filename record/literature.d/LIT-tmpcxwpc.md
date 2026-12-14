@@ -33,7 +33,7 @@ summary: >-
   (A20, line 3692), which says it a qualitative study of 76 members of 19
   family firms on how collective goals emerge from interactions among people
   in different roles, finding goal diversity salient around generational
-  transitions. Unverified until read. It bears on QUESTION-053 (whether
+  transitions. Unverified until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether
   organizational affect needs a group subject), and on the new entries on
   family business theory filed alongside.
 ---
@@ -54,4 +54,4 @@ nothing. Named in the exchange "Wars of the Roses" (A20, line 3692) for what
 it is said to show: it a qualitative study of 76 members of 19 family firms
 on how collective goals emerge from interactions among people in different
 roles, finding goal diversity salient around generational transitions. It
-bears on QUESTION-053 (whether organizational affect needs a group subject).
+bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject).

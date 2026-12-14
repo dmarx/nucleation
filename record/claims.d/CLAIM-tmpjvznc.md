@@ -68,9 +68,9 @@ individual. I'm not sure if this is "profound" so much as it is
 "definitionally true"."
 
 The readings it is aimed at use precariousness as a criterion of
-individuality and more: THEORY-2567 (a group is an individual "only when"
-its processes are operationally closed and precarious) and THEORY-666
-(self-production gives an organism intrinsic purpose). THEORY-2606 reports
+individuality and more: [THEORY-2567](../theory.d/THEORY-2567.md) (a group is an individual "only when"
+its processes are operationally closed and precarious) and [THEORY-666](../theory.d/THEORY-666.md)
+(self-production gives an organism intrinsic purpose). [THEORY-2606](../theory.d/THEORY-2606.md) reports
 Nave's view that closure of precarious processes is not enough for goals
 of one's own, an objection from another side.
 
@@ -96,9 +96,9 @@ first two tell us almost nothing about the mechanisms responsible for
 persistence. But the third and fourth are not necessarily tautological,
 unless we have already built them into our definition of individuality."
 Its examples: "a crystal, a whirlpool, a living cell and a feud" persist
-by different mechanisms. DISTINCTION-020 is the record's split of those
+by different mechanisms. [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md) is the record's split of those
 mechanisms (supplied, self-maintaining, organizationally closed), and
-DISTINCTION-tmpyu9qh, filed from A26, separates persistence explained by
+[DISTINCTION-tmpyu9qh](../distinctions.d/DISTINCTION-tmpyu9qh.md), filed from A26, separates persistence explained by
 selection from persistence explained by self-maintenance.
 
 A27 put the owner's criticism as a rule, "an **existence-conditioned
@@ -106,7 +106,7 @@ inference constraint**": "The observation of an organizational individual
 establishes that its existence conditions have been realized, but does not
 establish the causal provenance of that realization, the individual's
 participation in it, or its regulatory orientation toward its
-continuation." Provenance here is TERM-100's: formation and maintenance
+continuation." Provenance here is [TERM-100](../terms.d/TERM-100.md)'s: formation and maintenance
 provenance, whose process produced and whose keeps it. A27 §5 states the
 method that follows: "The danger in each case is treating a
 characterization of an organizational achievement as an explanation of
@@ -120,21 +120,21 @@ These are the assistant's (Claude, in this session).
 
 - **Definitional relative to which definition.** U21 is true where
   individuality is defined by self-recreation, the enactive definition.
-  Under TERM-088's descriptive and dynamical senses an observed individual
-  need not take part in its own upkeep (a whirlpool, DISTINCTION-020's
+  Under [TERM-088](../terms.d/TERM-088.md)'s descriptive and dynamical senses an observed individual
+  need not take part in its own upkeep (a whirlpool, [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md)'s
   supplied structure), and there the observation leaves open whether it
   does: that is A27's qualification, and the statement's scope and last
   clause carry it.
 - **The analogy's premise.** The weak anthropic principle selects
   observers. Here the selection is on what is observed: an entity is
   picked out as an individual only if it persists long enough to be
-  tracked (TERM-088's descriptive sense). That premise is what makes the
+  tracked ([TERM-088](../terms.d/TERM-088.md)'s descriptive sense). That premise is what makes the
   analogy hold, and the exchange does not state it.
 - **Whom it is against.** A27 conceded: "This is my interpretation of the
   methodological tension, rather than a demonstrated refutation of
   enactivism. The more formal treatments of precariousness are explicitly
   trying to avoid this problem", naming Beer and Di Paolo's 2023 paper on
-  precariousness (LIT-tmps60w2), which separates systemic
+  precariousness ([LIT-tmps60w2](../literature.d/LIT-tmps60w2.md)), which separates systemic
   from processual fragility. The claim is against precariousness offered
   as an explanation, and the defeater says what a formal treatment must
   show to escape it.
@@ -145,7 +145,7 @@ These are the assistant's (Claude, in this session).
   interesting phenomenon is not that individuals exist under conditions
   compatible with their existence. It is that some individuals acquire the
   capacity to participate in determining those conditions", which is
-  TERM-088's organizational-autonomy sense. How that capacity forms is
-  CLAIM-tmpnshue's model.
+  [TERM-088](../terms.d/TERM-088.md)'s organizational-autonomy sense. How that capacity forms is
+  [CLAIM-tmpnshue](CLAIM-tmpnshue.md)'s model.
 - Not that persistence conditions are concerns. A27 §4 draws that further
-  consequence for normativity; the record holds it as CLAIM-075.
+  consequence for normativity; the record holds it as [CLAIM-075](CLAIM-075.md).

@@ -37,8 +37,8 @@ summary: >-
   prolonged conflict (collective memory, emotional orientations,
   legitimating beliefs, an ethos of conflict), which, adaptive at first,
   becomes a main mechanism of the conflict's reproduction. Unverified
-  until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining), TERM-020 (protective lock-in) and CLAIM-329
+  until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining), [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-329](../claims.d/CLAIM-329.md)
   (persistence by transmission, not resemblance); and on the filing of
   this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
@@ -61,8 +61,8 @@ nothing. Named in A11 of the exchange "Wars of the Roses": said to study the
 socio-psychological infrastructure that lets a society function in prolonged
 conflict (collective memory, emotional orientations, legitimating beliefs,
 an ethos of conflict), which, adaptive at first, becomes a main mechanism of
-the conflict's reproduction. It bears on CLAIM-445 (protective regimes
-become self-maintaining), TERM-020 (protective lock-in) and CLAIM-329
+the conflict's reproduction. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
+become self-maintaining), [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-329](../claims.d/CLAIM-329.md)
 (persistence by transmission, not resemblance); and on the filing of this
 exchange, whose entries on feuds as self-maintaining conflict systems are
 filed alongside.

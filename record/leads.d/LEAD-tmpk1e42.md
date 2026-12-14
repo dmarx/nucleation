@@ -28,10 +28,10 @@ summary: >-
 
 ## Works
 
-Papachristos 2009, "Murder by Structure" (LIT-tmpbl9db); Gravel et al. 2023, relational event models of gang violence (LIT-tmp6f397); Papachristos, Leverso and Hureau 2024 (LIT-tmpytomk); Decker 1996 (LIT-tmplskuv); Thrasher 1927 (LIT-tmpujk7h); Gambetta 1993 (LIT-tmpes46e); Catino 2014 (LIT-tmpu2emg); Kang 2025 (LIT-tmpgunpt).
+Papachristos 2009, "Murder by Structure" ([LIT-tmpbl9db](../literature.d/LIT-tmpbl9db.md)); Gravel et al. 2023, relational event models of gang violence ([LIT-tmp6f397](../literature.d/LIT-tmp6f397.md)); Papachristos, Leverso and Hureau 2024 ([LIT-tmpytomk](../literature.d/LIT-tmpytomk.md)); Decker 1996 ([LIT-tmplskuv](../literature.d/LIT-tmplskuv.md)); Thrasher 1927 ([LIT-tmpujk7h](../literature.d/LIT-tmpujk7h.md)); Gambetta 1993 ([LIT-tmpes46e](../literature.d/LIT-tmpes46e.md)); Catino 2014 ([LIT-tmpu2emg](../literature.d/LIT-tmpu2emg.md)); Kang 2025 ([LIT-tmpgunpt](../literature.d/LIT-tmpgunpt.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-The owner, U12: "I'm surprised organized crime hasn't been a bigger part of this discussion. I would've expected people who study the sociology of gangs and mafia type stuff would be prominent in this space". A17 then reported this literature, and Papachristos and Gravel are the strongest empirical work the exchange names on rivalry persisting apart from its members: a gang-scale sibling of CASE-098, and the data LEAD-tmpzcxxv would need. Start with Papachristos 2009 and Gravel 2023; the rest as they bear on the claims named.
+The owner, U12: "I'm surprised organized crime hasn't been a bigger part of this discussion. I would've expected people who study the sociology of gangs and mafia type stuff would be prominent in this space". A17 then reported this literature, and Papachristos and Gravel are the strongest empirical work the exchange names on rivalry persisting apart from its members: a gang-scale sibling of [CASE-098](../cases.d/CASE-098.md), and the data [LEAD-tmpzcxxv](LEAD-tmpzcxxv.md) would need. Start with Papachristos 2009 and Gravel 2023; the rest as they bear on the claims named.

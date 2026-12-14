@@ -327,29 +327,29 @@ individuals are precarious, but because individuals with standing can
 participate in determining one another's conditions of existence and
 becoming."
 
-What the record holds for it, each opened: CLAIM-1316 (cooperation
+What the record holds for it, each opened: [CLAIM-1316](../claims.d/CLAIM-1316.md) (cooperation
 "creates new dependencies, vulnerabilities and claims", and morality
-evaluates its terms); DISTINCTION-012 (moral, relational and operational
-standing differ in what grounds them); CLAIM-1548 (constitutive, affective
+evaluates its terms); [DISTINCTION-012](../distinctions.d/DISTINCTION-012.md) (moral, relational and operational
+standing differ in what grounds them); [CLAIM-1548](../claims.d/CLAIM-1548.md) (constitutive, affective
 and normative integration of a part come apart, so "a whole cannot shed an
-obligation by failing to develop concern"); CLAIM-1607 (justice can be
+obligation by failing to develop concern"); [CLAIM-1607](../claims.d/CLAIM-1607.md) (justice can be
 developing an organization so justified demands become jointly
-realizable); CLAIM-725 (an institution's maintained requirements "cannot
-certify their own authority"); DISTINCTION-014 (a norm's genesis, validity
+realizable); [CLAIM-725](../claims.d/CLAIM-725.md) (an institution's maintained requirements "cannot
+certify their own authority"); [DISTINCTION-014](../distinctions.d/DISTINCTION-014.md) (a norm's genesis, validity
 and realization are separate questions), which A28's table of "apparent
-obligations" restates without citing; and CLAIM-1940 (conferral as a
+obligations" restates without citing; and [CLAIM-1940](../claims.d/CLAIM-1940.md) (conferral as a
 mechanism of individuation, justice a constraint on it), which A28 cites
-with its standing. CASE-tmp5vp94, filed from A28 §2, is A's founder
+with its standing. [CASE-tmp5vp94](../cases.d/CASE-tmp5vp94.md), filed from A28 §2, is A's founder
 example. So U22 asserts nothing the record does not hold, and no claim is
 filed for it.
 
 A28 kept this question's limit: "The ultimate grounds of moral standing
-and legitimate authority remain open in QUESTION-128 and QUESTION-485.
+and legitimate authority remain open in QUESTION-128 and [QUESTION-485](QUESTION-485.md).
 Having checked these entries, I would not characterize *Nucleation* as
 having completed a derivation of ethics from physical first principles."
-That matches this question's summary. One misattribution: A28 says TERM-210
-"distinguishes three kinds of standing"; TERM-210 defines relational
-normative standing only, and the three-way split is DISTINCTION-012.
+That matches this question's summary. One misattribution: A28 says [TERM-210](../terms.d/TERM-210.md)
+"distinguishes three kinds of standing"; [TERM-210](../terms.d/TERM-210.md) defines relational
+normative standing only, and the three-way split is [DISTINCTION-012](../distinctions.d/DISTINCTION-012.md).
 
 The note is the assistant's (Claude, in this session), quoting the owner
 and A. The question stays Open.

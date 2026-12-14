@@ -32,10 +32,10 @@ summary: >-
   fragmentation of gangs has made disengagement easier in some respects but
   durable desistance harder, since weak boundaries make it hard for a former
   member to show they are out of the conflict: leaving the gang does not end
-  one's standing in the feud; unverified until read. It bears on CASE-098 (a
-  rivalry that outlives its carriers), CLAIM-1600 (an obstruction is
+  one's standing in the feud; unverified until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a
+  rivalry that outlives its carriers), [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is
   individuated by a generating relation that outlasts its manifestations)
-  and CLAIM-600 (safe withdrawal needs a self-sustaining process).
+  and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process).
 ---
 
 # LIT-tmpgunpt: Weaker the gang, harder the exit
@@ -56,7 +56,7 @@ gang-affiliated people in Chicago, arguing that the fragmentation of gangs
 has made disengagement easier in some respects but durable desistance
 harder, since weak boundaries make it hard for a former member to show they
 are out of the conflict: leaving the gang does not end one's standing in the
-feud. It bears on CASE-098 (a rivalry that outlives its carriers),
-CLAIM-1600 (an obstruction is individuated by a generating relation that
-outlasts its manifestations) and CLAIM-600 (safe withdrawal needs a
+feud. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers),
+[CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a generating relation that
+outlasts its manifestations) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
 self-sustaining process).

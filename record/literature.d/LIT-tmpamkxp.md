@@ -39,8 +39,8 @@ summary: >-
   of family life, ownership and business, which the exchange reads as the
   business family emerging as a fourth organizational individual beside
   family, firm and ownership collective. Unverified until read. It bears on
-  QUESTION-053 (whether organizational affect needs a group subject) and
-  CLAIM-329 (persistence by transmission, not resemblance), and on the new
+  [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject) and
+  [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance), and on the new
   entries on family business theory filed alongside.
 ---
 
@@ -62,6 +62,6 @@ theory to how a business family develops increasingly differentiated
 organizational structures in response to the complexities of family life,
 ownership and business, which the exchange reads as the business family
 emerging as a fourth organizational individual beside family, firm and
-ownership collective. It bears on QUESTION-053 (whether organizational
-affect needs a group subject) and CLAIM-329 (persistence by transmission,
+ownership collective. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational
+affect needs a group subject) and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission,
 not resemblance).

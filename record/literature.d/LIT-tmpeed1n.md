@@ -41,10 +41,10 @@ summary: >-
   coincide with genealogical families or form from kinship, marriage,
   neighbourhood and alliance, and recommends the chapters on obligation
   and organization in the feud, the incidence of feuds, and conciliation
-  and peacemaking. Unverified until read. It bears on QUESTION-035 (when
-  a combined form is one system), QUESTION-284 (when the constraints on
+  and peacemaking. Unverified until read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when
+  a combined form is one system), [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on
   an entity's relations constitute its identity or boundary) and
-  CASE-098 (a rivalry that outlives its carriers); and on the filing of
+  [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers); and on the filing of
   this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
 ---
@@ -69,8 +69,8 @@ lawsuits and denunciations becoming instruments of the feud; A11 adds that
 it asks whether feuding groups coincide with genealogical families or form
 from kinship, marriage, neighbourhood and alliance, and recommends the
 chapters on obligation and organization in the feud, the incidence of feuds,
-and conciliation and peacemaking. It bears on QUESTION-035 (when a combined
-form is one system), QUESTION-284 (when the constraints on an entity's
-relations constitute its identity or boundary) and CASE-098 (a rivalry that
+and conciliation and peacemaking. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined
+form is one system), [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's
+relations constitute its identity or boundary) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that
 outlives its carriers); and on the filing of this exchange, whose entries on
 feuds as self-maintaining conflict systems are filed alongside.

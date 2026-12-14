@@ -174,7 +174,7 @@ without experiencing a threat to their identity?"
 
 The third is this term's test for maintenance provenance, a knockout of the
 supply. The fourth is not provenance but governance of the conviction
-(CLAIM-545), and A says so: "This does not mean that socially acquired
+([CLAIM-545](../claims.d/CLAIM-545.md)), and A says so: "This does not mean that socially acquired
 convictions are inauthentic. The significant question is whether the person
 has acquired effective governance over those convictions." So A keeps
 formation provenance (social) apart from maintenance provenance and from

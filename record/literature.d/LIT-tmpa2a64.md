@@ -42,9 +42,9 @@ summary: >-
   feud as symmetrical schismogenesis and the participants as
   differentiated by the relationship they enact, a close antecedent of
   what the exchange calls adversarial co-individuation. Unverified until
-  read. It bears on QUESTION-622 (whether the objectives organizing a
+  read. It bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives organizing a
   relationship come to be represented in its participants) and
-  QUESTION-284 (when the constraints on an entity's relations constitute
+  [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's relations constitute
   its identity or boundary); and on the filing of this exchange, whose
   entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -71,9 +71,9 @@ individuals or groups through cumulative interaction, symmetrical (rivalry
 answered in kind) or complementary (dominance and submission); A11 reads the
 feud as symmetrical schismogenesis and the participants as differentiated by
 the relationship they enact, a close antecedent of what the exchange calls
-adversarial co-individuation. It bears on QUESTION-622 (whether the
+adversarial co-individuation. It bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the
 objectives organizing a relationship come to be represented in its
-participants) and QUESTION-284 (when the constraints on an entity's
+participants) and [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's
 relations constitute its identity or boundary); and on the filing of this
 exchange, whose entries on feuds as self-maintaining conflict systems are
 filed alongside.

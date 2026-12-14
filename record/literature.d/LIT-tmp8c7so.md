@@ -36,8 +36,8 @@ summary: >-
   governance in terms of the integration and differentiation of family and
   business identities; the exchange reads such governance as second-order,
   deciding which standards govern a decision. Unverified until read. It
-  bears on CLAIM-673 (an arrangement can erode the capacity to govern it)
-  and CLAIM-349 (access, authority and action on a signal separate), and on
+  bears on [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to govern it)
+  and [CLAIM-349](../claims.d/CLAIM-349.md) (access, authority and action on a signal separate), and on
   the new entries on family business theory filed alongside.
 ---
 
@@ -57,6 +57,6 @@ nothing. Named in the exchange "Wars of the Roses" (A20, lines 3667 and
 3742) for what it is said to show: it examines family business governance in
 terms of the integration and differentiation of family and business
 identities; the exchange reads such governance as second-order, deciding
-which standards govern a decision. It bears on CLAIM-673 (an arrangement can
-erode the capacity to govern it) and CLAIM-349 (access, authority and action
+which standards govern a decision. It bears on [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can
+erode the capacity to govern it) and [CLAIM-349](../claims.d/CLAIM-349.md) (access, authority and action
 on a signal separate).

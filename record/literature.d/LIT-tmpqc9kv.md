@@ -30,12 +30,11 @@ summary: >-
   exchange "Wars of the Roses" (2026-12-14) it is named at A30 (lines 6800,
   6985) as developing regional security complex theory, "individuation
   through security interdependence". Unverified until read. It bears on
-  CLAIM-445 (protective regimes become self-maintaining), CLAIM-1607 and
-  CLAIM-349, beside the held security works LIT-1475 (Jervis 1978), LIT-1499
-  (Buzan, Wæver and de Wilde 1997) and LIT-1416.
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), [CLAIM-1607](../claims.d/CLAIM-1607.md) and
+  [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security works [LIT-1475](LIT-1475.md) (Jervis 1978), [LIT-1499](LIT-1499.md)
+  (Buzan, Wæver and de Wilde 1997) and [LIT-1416](LIT-1416.md).
 ---
 
-<!-- inactive-ok-file: LIT-1475 LIT-1499 — Unavailable; held works and claims this work is registered beside -->
 
 # LIT-tmpqc9kv: Regions and Powers: The Structure of International Security
 
@@ -50,6 +49,6 @@ Barry Buzan and Ole Wæver (2003), Cambridge University Press.
 Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A30 (lines 6800, 6985) as developing regional security complex
 theory, "individuation through security interdependence". Unverified until
-read. It bears on CLAIM-445 (protective regimes become self-maintaining),
-CLAIM-1607 and CLAIM-349, beside the held security works LIT-1475 (Jervis
-1978), LIT-1499 (Buzan, Wæver and de Wilde 1997) and LIT-1416.
+read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
+[CLAIM-1607](../claims.d/CLAIM-1607.md) and [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security works [LIT-1475](LIT-1475.md) (Jervis
+1978), [LIT-1499](LIT-1499.md) (Buzan, Wæver and de Wilde 1997) and [LIT-1416](LIT-1416.md).

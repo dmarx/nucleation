@@ -39,8 +39,8 @@ summary: >-
   Building Peace, New York: Oxford University Press. Named in A15 of the
   exchange "Wars of the Roses" (2026-12-14): listed in A15's priority
   reading for "relational reconstruction"; the exchange says nothing
-  more of it. Unverified until read. It bears on CLAIM-600 (safe
-  withdrawal needs a self-sustaining process) and CLAIM-1425 (governing
+  more of it. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+  withdrawal needs a self-sustaining process) and [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing
   a purpose includes being able to end it); and on the filing of this
   exchange, whose entries on feuds as self-maintaining conflict systems
   are filed alongside.
@@ -61,7 +61,7 @@ Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A15 of the exchange "Wars of the Roses": listed in A15's
 priority reading for "relational reconstruction"; the exchange says nothing
-more of it. It bears on CLAIM-600 (safe withdrawal needs a self-sustaining
-process) and CLAIM-1425 (governing a purpose includes being able to end it);
+more of it. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
+process) and [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being able to end it);
 and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

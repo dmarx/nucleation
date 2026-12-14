@@ -37,10 +37,10 @@ summary: >-
   the table of literature for the organizational-affect line, as "group
   dynamics and basic assumptions", with the point of contact "group-level
   emotional organization that may diverge from declared purposes".
-  Unverified until read. It bears on QUESTION-053 (whether organizational
-  affect needs a group subject), CLAIM-1564 (affective governance can
+  Unverified until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational
+  affect needs a group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective governance can
   transform its members' concerns, not only select among them) and
-  CLAIM-1503 (shared affect can outlast a withdrawn hub).
+  [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub).
 ---
 
 <!-- inactive-ok-file: CLAIM-1564 — Proposed; held works and claims this work is registered beside -->
@@ -60,7 +60,7 @@ is named only by its author at A23 (line 4705), in the table of literature
 for the organizational-affect line, as "group dynamics and basic
 assumptions", with the point of contact "group-level emotional organization
 that may diverge from declared purposes". Unverified until read. It bears on
-QUESTION-053 (whether organizational affect needs a group subject),
-CLAIM-1564 (affective governance can transform its members' concerns, not
-only select among them) and CLAIM-1503 (shared affect can outlast a
+[QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject),
+[CLAIM-1564](../claims.d/CLAIM-1564.md) (affective governance can transform its members' concerns, not
+only select among them) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a
 withdrawn hub).

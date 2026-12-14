@@ -31,8 +31,8 @@ summary: >-
   3187), named for the emergence and reconstruction of collective identity
   through conflict, in a table of works on how a police response can turn a
   peaceful demonstration into a riot; unverified until read. It bears on
-  CLAIM-445 (protective regimes become self-maintaining), on a regulating
-  body producing the conduct it guards against, and DISTINCTION-013
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), on a regulating
+  body producing the conduct it guards against, and [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md)
   (classifying, constituting and producing an entity are different
   relations).
 ---
@@ -54,7 +54,7 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. In the exchange "Wars of the Roses" (2026-12-14), A18 (line 3187),
 it is named for the emergence and reconstruction of collective identity
 through conflict, in a table of works on how a police response can turn a
-peaceful demonstration into a riot. It bears on CLAIM-445 (protective
+peaceful demonstration into a riot. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective
 regimes become self-maintaining), on a regulating body producing the conduct
-it guards against, and DISTINCTION-013 (classifying, constituting and
+it guards against, and [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md) (classifying, constituting and
 producing an entity are different relations).

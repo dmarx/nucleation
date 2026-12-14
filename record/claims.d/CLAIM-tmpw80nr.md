@@ -34,19 +34,19 @@ grounds:
 summary: >-
   A14 §3 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), after
   the owner's U10 ("this sounds related to victim identity"), on Noor and
-  colleagues' 2012 review "When Suffering Begets Suffering" (LIT-tmp3j9jb, not
+  colleagues' 2012 review "When Suffering Begets Suffering" ([LIT-tmp3j9jb](../literature.d/LIT-tmp3j9jb.md), not
   read): suffering becomes "a dimension along which the
   groups compete for moral recognition", and "The resulting dynamic can
   reinforce both constituent identities and the larger conflict." It is
-  CLAIM-tmpfchq0's two-level loop with victim identity as the medium.
-  THEORY-1597 is the record's reading of how one side's remembered injury
+  [CLAIM-tmpfchq0](CLAIM-tmpfchq0.md)'s two-level loop with victim identity as the medium.
+  [THEORY-1597](../theory.d/THEORY-1597.md) is the record's reading of how one side's remembered injury
   becomes an identity marker. The wording is A's (ChatGPT, at A14 of the
   exchange "Wars of the Roses"); the section on what the loop does not show
   is the assistant's (Claude, in this session). Filed Active by the
   assistant.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpfchq0 CLAIM-tmpakhuh — Proposed; claims of this filing on the two-level loop and the feud as an organization -->
+<!-- inactive-ok-file: CLAIM-tmpfchq0 — Proposed; claims of this filing on the two-level loop and the feud as an organization -->
 
 # CLAIM-tmpw80nr: Competitive victimhood can reproduce both parties' identities and the conflict between them
 
@@ -79,12 +79,12 @@ acquires."
 ## What the loop does not show
 
 A calls the three "self-maintaining organizations". The loop as described
-shows only that each is reproduced through the others. By CLAIM-566,
+shows only that each is reproduced through the others. By [CLAIM-566](CLAIM-566.md),
 persistence and reproduction do not show organizational closure: that
 needs each to produce the constraints that regenerate it. Filling the
 gap, in the assistant's voice: the claim is stated at the level of
 reproduction. Whether the relation is an individual in the stronger sense
-is CLAIM-tmpga8oe's question, not this one's.
+is [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s question, not this one's.
 
 A14 §5 adds the corresponding caution about evidence: "Nor should the
 persistence of victim identity be treated as evidence that victimization
@@ -97,5 +97,5 @@ other two.
 
 That either side's suffering is less real, or that the sides are
 symmetrical. Vollhardt's inclusive victim consciousness, as A14 §5
-reports it (LIT-tmpxqg4f, not read), is the case where
+reports it ([LIT-tmpxqg4f](../literature.d/LIT-tmpxqg4f.md), not read), is the case where
 remembered suffering supports solidarity across the division instead.

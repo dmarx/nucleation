@@ -45,8 +45,8 @@ summary: >-
   structure, norms and dynamics, so that enemies may form a social unity
   through their antagonism; offered as the classical precedent for an
   integrated relational form made of incompatible objectives. Unverified
-  until read. It bears on QUESTION-035 (when a combined form is one
-  system) and QUESTION-622 (whether the objectives organizing a
+  until read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one
+  system) and [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives organizing a
   relationship come to be represented in its participants); and on the
   filing of this exchange, whose entries on feuds as self-maintaining
   conflict systems are filed alongside.
@@ -71,7 +71,7 @@ conflict is itself a form of sociation: opposition can constitute a
 relationship with its own structure, norms and dynamics, so that enemies may
 form a social unity through their antagonism; offered as the classical
 precedent for an integrated relational form made of incompatible objectives.
-It bears on QUESTION-035 (when a combined form is one system) and
-QUESTION-622 (whether the objectives organizing a relationship come to be
+It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system) and
+[QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives organizing a relationship come to be
 represented in its participants); and on the filing of this exchange, whose
 entries on feuds as self-maintaining conflict systems are filed alongside.

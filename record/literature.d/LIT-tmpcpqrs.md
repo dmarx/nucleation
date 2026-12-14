@@ -38,14 +38,13 @@ summary: >-
   exchange "Wars of the Roses" (2026-12-14) it is named at A29 (line 6510)
   by authors and year only, "Oneal & Russett (1999)", for the finding that
   trade is associated with reduced conflict among politically relevant pairs
-  of states. Unverified until read. It bears on CLAIM-428 (interdependence
-  does not fix its organization) and CLAIM-1607, beside the held
-  trade-and-security works LIT-1400, LIT-1401, LIT-1416 and LIT-1418, and
-  beside the held LIT-1421 (Oneal, Russett and Berbaum 2003), a different
+  of states. Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence
+  does not fix its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held
+  trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md), and
+  beside the held [LIT-1421](LIT-1421.md) (Oneal, Russett and Berbaum 2003), a different
   work.
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 LIT-1421 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmpcpqrs: The Kantian Peace: The Pacific Benefits of Democracy, Interdependence, and International Organizations, 1885–1992
 
@@ -61,7 +60,7 @@ Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A29 (line 6510) by authors and year only, "Oneal & Russett
 (1999)", for the finding that trade is associated with reduced conflict
 among politically relevant pairs of states. Unverified until read. It bears
-on CLAIM-428 (interdependence does not fix its organization) and CLAIM-1607,
-beside the held trade-and-security works LIT-1400, LIT-1401, LIT-1416 and
-LIT-1418, and beside the held LIT-1421 (Oneal, Russett and Berbaum 2003), a
+on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md),
+beside the held trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and
+[LIT-1418](LIT-1418.md), and beside the held [LIT-1421](LIT-1421.md) (Oneal, Russett and Berbaum 2003), a
 different work.

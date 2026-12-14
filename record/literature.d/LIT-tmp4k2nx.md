@@ -44,8 +44,8 @@ summary: >-
   (A20, line 3477), which says it develops the FIBER framework, five
   dimensions of socioemotional wealth (family control, identification with
   the firm, binding social ties, emotional attachment, renewal across
-  generations). Unverified until read. It bears on QUESTION-053 (whether
-  organizational affect needs a group subject) and TERM-020 (protective
+  generations). Unverified until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether
+  organizational affect needs a group subject) and [TERM-020](../terms.d/TERM-020.md) (protective
   lock-in), and on the new entries on family business theory filed
   alongside.
 ---
@@ -66,5 +66,5 @@ nothing. Named in the exchange "Wars of the Roses" (A20, line 3477) for what
 it is said to show: it develops the FIBER framework, five dimensions of
 socioemotional wealth (family control, identification with the firm, binding
 social ties, emotional attachment, renewal across generations). It bears on
-QUESTION-053 (whether organizational affect needs a group subject) and
-TERM-020 (protective lock-in).
+[QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject) and
+[TERM-020](../terms.d/TERM-020.md) (protective lock-in).

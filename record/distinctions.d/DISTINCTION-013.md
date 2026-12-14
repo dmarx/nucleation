@@ -97,7 +97,7 @@ into an intervention on the specification.
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A18 §2
 
 After the owner's U13 (a police response turning a demonstration into a
-riot, filed as CLAIM-tmpcvegt), A18 §2 proposes four relations of a
+riot, filed as [CLAIM-tmpcvegt](../claims.d/CLAIM-tmpcvegt.md)), A18 §2 proposes four relations of a
 classification to an organization: "Descriptive | Identifies an
 organization that already exists", "Constitutive | Contributes to
 bringing an organization into existence", "Reproductive | Helps maintain
@@ -112,7 +112,7 @@ Mapped onto this distinction, A18's "descriptive" is classifying. Its
 A18's four are this distinction's classifying, plus producing split three
 ways, and the two uses of "constitutive" clash. This entry's
 `tells_apart` says the productive side is "A's, unexampled on the record".
-CLAIM-tmpcvegt is a claim on that side: an assessment, once acted on,
+[CLAIM-tmpcvegt](../claims.d/CLAIM-tmpcvegt.md) is a claim on that side: an assessment, once acted on,
 helps produce the collective it assessed. A18's term "performative
 individuation" is not filed. The assistant's mapping (Claude, in this
 session). Proposed change, waiting on the owner: once a CASE for crowd

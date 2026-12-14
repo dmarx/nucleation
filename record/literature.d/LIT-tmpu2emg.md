@@ -30,8 +30,8 @@ summary: >-
   named as Catino's earlier paper comparing the organizational structures of
   Cosa Nostra, the Camorra and the 'Ndrangheta, linking differences in
   architecture to differences in the capacity to regulate conflict;
-  unverified until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining) and CASE-098 (a rivalry that outlives its carriers); his
+  unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers); his
   2019 book is registered alongside it in the filing of this exchange.
 ---
 
@@ -51,6 +51,6 @@ nothing. In the exchange "Wars of the Roses" (2026-12-14), A17 (lines
 2948-2952), it is named as Catino's earlier paper comparing the
 organizational structures of Cosa Nostra, the Camorra and the 'Ndrangheta,
 linking differences in architecture to differences in the capacity to
-regulate conflict. It bears on CLAIM-445 (protective regimes become
-self-maintaining) and CASE-098 (a rivalry that outlives its carriers); his
+regulate conflict. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+self-maintaining) and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers); his
 2019 book is registered alongside it in the filing of this exchange.

@@ -33,8 +33,8 @@ summary: >-
   3423), which says it a study of more than 1,000 family business owners
   that associates the continuing influence of earlier generations,
   especially the founder, with conflict in the firm. Unverified until read.
-  It bears on CLAIM-600 (safe withdrawal needs a self-sustaining process)
-  and CLAIM-602 (supplied work erodes learned capacity), and on the new
+  It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process)
+  and [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes learned capacity), and on the new
   entries on family business theory filed alongside.
 ---
 
@@ -53,6 +53,6 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3423) for what
 it is said to show: it a study of more than 1,000 family business owners
 that associates the continuing influence of earlier generations, especially
-the founder, with conflict in the firm. It bears on CLAIM-600 (safe
-withdrawal needs a self-sustaining process) and CLAIM-602 (supplied work
+the founder, with conflict in the firm. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+withdrawal needs a self-sustaining process) and [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work
 erodes learned capacity).

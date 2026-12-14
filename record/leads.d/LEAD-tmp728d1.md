@@ -40,15 +40,15 @@ summary: >-
 
 ## Why
 
-TERM-100 separates formation provenance (whose process produced an
+[TERM-100](../terms.d/TERM-100.md) separates formation provenance (whose process produced an
 organization) from maintenance provenance (whose process keeps it).
-CLAIM-tmpjvznc holds that observing an organization persist cannot tell
+[CLAIM-tmpjvznc](../claims.d/CLAIM-tmpjvznc.md) holds that observing an organization persist cannot tell
 them apart: it shows only that its existence conditions were realized.
 The withdrawal of a forming condition can: an organization that outlasts
-it is maintained by something else, as CLAIM-tmpnshue's seeded pair is
+it is maintained by something else, as [CLAIM-tmpnshue](../claims.d/CLAIM-tmpnshue.md)'s seeded pair is
 once its source is off. A security community formed against a common
 threat that later ended is that withdrawal, done by history. It also
-tests CLAIM-tmpbn91j's cooperative side: whether a cooperative
+tests [CLAIM-tmpbn91j](../claims.d/CLAIM-tmpbn91j.md)'s cooperative side: whether a cooperative
 organization comes to reproduce its own conditions.
 
 ## Design (idea)
@@ -57,7 +57,7 @@ organization comes to reproduce its own conditions.
   cooperation against an identified common threat, where the threat then
   ended or receded by a datable event, so that before and after can be
   compared. Candidates are to be chosen from the security-community
-  literature (Deutsch et al. 1957, LIT-tmpv3nf4; Adler and Barnett 1998, LIT-tmpl8lsj, the works A30
+  literature (Deutsch et al. 1957, [LIT-tmpv3nf4](../literature.d/LIT-tmpv3nf4.md); Adler and Barnett 1998, [LIT-tmpl8lsj](../literature.d/LIT-tmpl8lsj.md), the works A30
   §2-3 cites), including groupings that dissolved, so that survivors are
   not the only cases.
 - **Outcome.** Deutsch's criterion as A30 gives it, "dependable
@@ -71,7 +71,7 @@ organization comes to reproduce its own conditions.
   formative, survival rises with what the cooperation had built by then
   (transactions, joint institutions, the shared-identity measures Adler
   and Barnett use), with a threshold below which they fail, as
-  CLAIM-tmpnshue's model predicts for its seed.
+  [CLAIM-tmpnshue](../claims.d/CLAIM-tmpnshue.md)'s model predicts for its seed.
 - **Confounds.** A new common threat that replaces the old one (the
   maintenance condition renewed, not dropped); an outside guarantor; and
   selection, since only groupings that formed are seen.
@@ -79,5 +79,5 @@ organization comes to reproduce its own conditions.
 ## What it would not settle
 
 That a surviving community is an organization with dynamics of its own
-in TERM-088's stronger senses; only that the forming threat was not what
+in [TERM-088](../terms.d/TERM-088.md)'s stronger senses; only that the forming threat was not what
 kept it.

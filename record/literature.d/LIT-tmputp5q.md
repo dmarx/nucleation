@@ -34,8 +34,8 @@ summary: >-
   Business Review* 25(2), 136-155 (2012). Named in the exchange "Wars of the
   Roses" (A20, lines 3626 and 3740), which says it proposes moving the unit
   of analysis from the enduring firm to the enduring entrepreneurial family.
-  Unverified until read. It bears on CLAIM-329 (persistence by transmission,
-  not resemblance) and CASE-365 (nuclei that make their own teachers), and
+  Unverified until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission,
+  not resemblance) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers), and
   on the new entries on family business theory filed alongside.
 ---
 
@@ -54,5 +54,5 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, lines 3626 and
 3740) for what it is said to show: it proposes moving the unit of analysis
 from the enduring firm to the enduring entrepreneurial family. It bears on
-CLAIM-329 (persistence by transmission, not resemblance) and CASE-365
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and [CASE-365](../cases.d/CASE-365.md)
 (nuclei that make their own teachers).

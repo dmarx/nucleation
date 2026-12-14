@@ -42,10 +42,10 @@ summary: >-
   energy, collective symbols and shared moral standards; the owner's U9
   likened Collins's conflict-generated solidarity to bonding through shared
   stress such as military training; unverified until read. It bears on
-  CLAIM-1503 (shared affect can outlast a withdrawn hub), CLAIM-600 (safe
+  [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub), [CLAIM-600](../claims.d/CLAIM-600.md) (safe
   withdrawal needs a self-sustaining process; A13's point that hardship may
-  belong to a group's formation and not its maintenance) and LIT-1735
-  (Swann, identity fusion, read in NOTE-1256).
+  belong to a group's formation and not its maintenance) and [LIT-1735](LIT-1735.md)
+  (Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).
 ---
 
 # LIT-tmpjtadf: Interaction Ritual Chains
@@ -67,8 +67,8 @@ copresence, a boundary against outsiders, mutual focus of attention and
 shared emotional experience), intensified by rhythmic coordination, produce
 solidarity, emotional energy, collective symbols and shared moral standards;
 the owner's U9 likened Collins's conflict-generated solidarity to bonding
-through shared stress such as military training. It bears on CLAIM-1503
-(shared affect can outlast a withdrawn hub), CLAIM-600 (safe withdrawal
+through shared stress such as military training. It bears on [CLAIM-1503](../claims.d/CLAIM-1503.md)
+(shared affect can outlast a withdrawn hub), [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal
 needs a self-sustaining process; A13's point that hardship may belong to a
-group's formation and not its maintenance) and LIT-1735 (Swann, identity
-fusion, read in NOTE-1256).
+group's formation and not its maintenance) and [LIT-1735](LIT-1735.md) (Swann, identity
+fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).

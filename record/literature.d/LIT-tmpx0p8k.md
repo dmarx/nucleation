@@ -37,8 +37,8 @@ summary: >-
   successor's commitment to the family firm, affective, normative,
   calculative and imperative, which the exchange reads as outwardly alike
   behaviour reflecting different forms of agency. Unverified until read. It
-  bears on CLAIM-349 (access, authority and action on a signal separate) and
-  CLAIM-673 (an arrangement can erode the capacity to govern it), and on the
+  bears on [CLAIM-349](../claims.d/CLAIM-349.md) (access, authority and action on a signal separate) and
+  [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to govern it), and on the
   new entries on family business theory filed alongside.
 ---
 
@@ -58,6 +58,6 @@ nothing. Named in the exchange "Wars of the Roses" (A20, lines 3499 and
 3741) for what it is said to show: it distinguishes four bases of a
 successor's commitment to the family firm, affective, normative, calculative
 and imperative, which the exchange reads as outwardly alike behaviour
-reflecting different forms of agency. It bears on CLAIM-349 (access,
-authority and action on a signal separate) and CLAIM-673 (an arrangement can
+reflecting different forms of agency. It bears on [CLAIM-349](../claims.d/CLAIM-349.md) (access,
+authority and action on a signal separate) and [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can
 erode the capacity to govern it).

@@ -19,8 +19,8 @@ summary: >-
   a pathological one, in which "The enemy comes to perform an
   organizational function for the group". A15 §6 finds the same difficulty
   raised by Bramsen and Wæver on agonistic peace. The record holds the
-  general condition for withdrawing support safely (CLAIM-600) and the
-  protective regime that keeps its threat (CLAIM-445), and not this case.
+  general condition for withdrawing support safely ([CLAIM-600](../claims.d/CLAIM-600.md)) and the
+  protective regime that keeps its threat ([CLAIM-445](../claims.d/CLAIM-445.md)), and not this case.
   The wording is A's (ChatGPT, at A13 of the exchange "Wars of the
   Roses").
 ---
@@ -41,7 +41,7 @@ comes to perform an organizational function for the group." "The threat
 has become constitutive of how the organization maintains its unity."
 
 A15 §6 meets it again in the literature on agonistic peace: Bramsen and
-Wæver's conflictualization paper (LIT-tmpfig5q) "explicitly raise the difficulty of preserving conflict-generated
+Wæver's conflictualization paper ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md)) "explicitly raise the difficulty of preserving conflict-generated
 solidarity and mobilization while moving beyond the conflict that produced
 them. This is almost exactly the problem we identified through shared
 adversity."
@@ -50,14 +50,14 @@ adversity."
 
 The record holds the parts and not the answer.
 
-- CLAIM-tmpxkw8m (the owner's): shared hardship can nucleate bonds that
+- [CLAIM-tmpxkw8m](../claims.d/CLAIM-tmpxkw8m.md) (the owner's): shared hardship can nucleate bonds that
   outlast it. That is the first trajectory's possibility.
-- CLAIM-445: a protective regime can become self-maintaining by shifting
+- [CLAIM-445](../claims.d/CLAIM-445.md): a protective regime can become self-maintaining by shifting
   the threat environment in its favour. That is the second trajectory.
-- CLAIM-600: transient support can be withdrawn safely only if it started a
+- [CLAIM-600](../claims.d/CLAIM-600.md): transient support can be withdrawn safely only if it started a
   process that keeps itself going and outlasted the threat it stood in for.
   That is the general condition.
-- QUESTION-561 asks whether such regimes are one kind with addiction.
+- [QUESTION-561](QUESTION-561.md) asks whether such regimes are one kind with addiction.
 
 What none of them says is which features of the collective decide the
 trajectory.
@@ -66,10 +66,10 @@ trajectory.
 
 A condition, stated on the collective's organization, that predicts which
 trajectory a collective formed against an enemy takes when the enemy goes.
-DISTINCTION-tmpgsurp gives one candidate. Solidarity that came by
+[DISTINCTION-tmpgsurp](../distinctions.d/DISTINCTION-tmpgsurp.md) gives one candidate. Solidarity that came by
 regulating the adversity together leaves capacities that do not refer to
 the enemy. Solidarity that came only by suffering it together may have
 nothing to run on but the enemy. A15 §4's superordinate goals (Sherif,
-LIT-tmps82f9)
+[LIT-tmps82f9](../literature.d/LIT-tmps82f9.md))
 and §6's agonistic peace are two further candidates: give the solidarity a
 different task, or keep the opposition and change its form.

@@ -1,8 +1,8 @@
 ---
 status: Proposed
 status_note: >-
-  It rests on CLAIM-1471, which is Proposed, and the record has no
-  documented case yet, only the thought experiment CASE-tmpgt7k5.
+  It rests on [CLAIM-1471](CLAIM-1471.md), which is Proposed, and the record has no
+  documented case yet, only the thought experiment [CASE-tmpgt7k5](../cases.d/CASE-tmpgt7k5.md).
 title: "An organization's stability can depend on keeping some of its constituents in distress"
 statement: >-
   Because affect is level-conditional, one reorganization of regulation can
@@ -36,10 +36,10 @@ summary: >-
   A23 §6 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), on
   Bowen's triangles, after the owner's U17: "There may even be cases where
   an organization's stability depends upon maintaining distress in some of
-  its constituents." CLAIM-1471 holds that one event can be positive at
-  one level and negative at another, and CLAIM-060 that the whole's success
+  its constituents." [CLAIM-1471](CLAIM-1471.md) holds that one event can be positive at
+  one level and negative at another, and [CLAIM-060](CLAIM-060.md) that the whole's success
   does not establish its parts' good; neither says the whole can depend on
-  a part's distress. CASE-tmpgt7k5 is the thought experiment. The test in
+  a part's distress. [CASE-tmpgt7k5](../cases.d/CASE-tmpgt7k5.md) is the thought experiment. The test in
   the last clause of the statement is the assistant's (Claude, in this
   session), filling the gap that A offered no case or test. The wording is
   A's (ChatGPT, at A23 of the exchange "Wars of the Roses").
@@ -72,9 +72,9 @@ may reduce one form of distress while generating another."
 
 ## Premises
 
-CLAIM-1471: "one event can be positively significant at one level,
+[CLAIM-1471](CLAIM-1471.md): "one event can be positively significant at one level,
 negatively at another and irrelevant at a third, and affect at one level
-neither entails nor is inherited by affect at another". CLAIM-060: "An
+neither entails nor is inherited by affect at another". [CLAIM-060](CLAIM-060.md): "An
 encompassing organization's success does not establish the well-being,
 viability or autonomy of its constituents". This claim is stronger than
 either: the whole's stability is not merely compatible with a part's
@@ -85,7 +85,7 @@ distress but depends on it.
 A says "may even be cases" and offers none. What would show dependence
 rather than coincidence: relieve the distressed constituent's distress
 while holding the other relations fixed, and watch the level it served.
-In CASE-tmpgt7k5, help the child out of the performance pressure (a
+In [CASE-tmpgt7k5](../cases.d/CASE-tmpgt7k5.md), help the child out of the performance pressure (a
 change of school, say) without touching the marriage: the claim predicts
 that the marital conflict the triangle had absorbed returns. The
 family-therapy observation that the identified patient's improvement is

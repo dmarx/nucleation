@@ -100,7 +100,7 @@ cross-level readiness can be what a demanding situation needs.
 
 A's (ChatGPT), at A22 §2 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U16 (schools descended from Bowen), reporting Edwin
-Friedman (whose books are registered in this filing as LIT-tmpog8l8 and LIT-tmp3vf1f, unread). Friedman
+Friedman (whose books are registered in this filing as [LIT-tmpog8l8](../literature.d/LIT-tmpog8l8.md) and [LIT-tmp3vf1f](../literature.d/LIT-tmp3vf1f.md), unread). Friedman
 "treats organizations as emotional systems in which anxiety, triangulation,
 reactive behavior and dependence influence governance", and his
 "**differentiated leader**" is "someone capable of remaining engaged with an

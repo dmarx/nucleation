@@ -27,10 +27,10 @@ summary: >-
 
 ## Works
 
-Adler and Barnett 1998, *Security Communities* (LIT-tmpl8lsj); Deutsch et al. 1957, *Political Community and the North Atlantic Area* (LIT-tmpv3nf4); Adler and Greve 2009 (LIT-tmpsqukk).
+Adler and Barnett 1998, *Security Communities* ([LIT-tmpl8lsj](../literature.d/LIT-tmpl8lsj.md)); Deutsch et al. 1957, *Political Community and the North Atlantic Area* ([LIT-tmpv3nf4](../literature.d/LIT-tmpv3nf4.md)); Adler and Greve 2009 ([LIT-tmpsqukk](../literature.d/LIT-tmpsqukk.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-LEAD-tmp728d1 traces security communities past the end of the threat they formed against; these works supply its cases and phases. They also bear on CLAIM-428 and on the feud and trading community as two organizations of interdependence (CLAIM-tmpbn91j). A29 and A30 note the record holds securitization and the security dilemma but not security-community theory.
+[LEAD-tmp728d1](LEAD-tmp728d1.md) traces security communities past the end of the threat they formed against; these works supply its cases and phases. They also bear on [CLAIM-428](../claims.d/CLAIM-428.md) and on the feud and trading community as two organizations of interdependence ([CLAIM-tmpbn91j](../claims.d/CLAIM-tmpbn91j.md)). A29 and A30 note the record holds securitization and the security dilemma but not security-community theory.

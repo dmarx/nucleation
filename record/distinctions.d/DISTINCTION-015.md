@@ -169,7 +169,7 @@ A parallel, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-245
 A's (ChatGPT), at A20 §16 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), after Sundaramurthy and
 Kreiner, "Governing by Managing Identity Boundaries" (2008, registered in
-this filing as LIT-tmp8c7so, unread). Family councils and constitutions are "attempts to
+this filing as [LIT-tmp8c7so](../literature.d/LIT-tmp8c7so.md), unread). Family councils and constitutions are "attempts to
 regulate which organizational logic has authority under which
 circumstances": care by "Family membership and need", promotion by
 "Competence and professional contribution", dividends by "Ownership rights

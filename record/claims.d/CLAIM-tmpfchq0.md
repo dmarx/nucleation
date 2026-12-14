@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   The mutual reinforcement of the two levels is asserted in the exchange,
-  not shown. CLAIM-tmp68202, from Gould's Corsican records as A reports
+  not shown. [CLAIM-tmp68202](CLAIM-tmp68202.md), from Gould's Corsican records as A reports
   them, says that hostility makes for cohesion only under conditions. The
   record holds no observation of both levels together.
 title: 'Intergroup antagonism can integrate each group within and the relation between them at once, each level sustaining the other'
@@ -48,8 +48,8 @@ summary: >-
   that in a feud each group's adversity "is supplied by the other
   constituent group", and A24 generalizes it: "Antagonism, dependence and
   complementary regulatory functions may be constitutive of organizational
-  integration." THEORY-1113 is the record's reading of the within-group
-  side in fandom. CLAIM-tmp68202 objects to it. The wording is A's
+  integration." [THEORY-1113](../theory.d/THEORY-1113.md) is the record's reading of the within-group
+  side in fandom. [CLAIM-tmp68202](CLAIM-tmp68202.md) objects to it. The wording is A's
   (ChatGPT, at A13, A18 and A24 of the exchange "Wars of the Roses"); the
   section on what reinforcement requires is the assistant's (Claude, in
   this session).
@@ -72,12 +72,12 @@ constituent organizations. And those more cohesive constituent
 organizations may become increasingly effective at reproducing the larger
 antagonistic organization."
 
-A17, on Decker's gang research (Decker 1996, LIT-tmplskuv):
+A17, on Decker's gang research (Decker 1996, [LIT-tmplskuv](../literature.d/LIT-tmplskuv.md)):
 "The external conflict supplies conditions conducive to internal
 organization. Internal organization supplies capacities conducive to the
 reproduction of external conflict." A captions its loop "Conceptual
 synthesis", so the loop is A's and not Decker's. A17 also quotes Thrasher's
-1927 definition (LIT-tmpujk7h) of the gang as "An interstitial group formed spontaneously
+1927 definition ([LIT-tmpujk7h](../literature.d/LIT-tmpujk7h.md)) of the gang as "An interstitial group formed spontaneously
 and then integrated through conflict."
 
 A18 §6 names what makes the feud special: "the adversity conducive to the
@@ -93,17 +93,17 @@ organizational integration."
 
 ## What the record holds
 
-- THEORY-1113 (fandom): perceived rivalry raises in-group cohesion and
+- [THEORY-1113](../theory.d/THEORY-1113.md) (fandom): perceived rivalry raises in-group cohesion and
   distinctiveness, through the perception that the rivalry is
   reciprocated. This is the within-group side, with reciprocity as the
-  route. QUESTION-298 asks whether the reciprocity is real or only
+  route. [QUESTION-298](../questions.d/QUESTION-298.md) asks whether the reciprocity is real or only
   perceived.
-- CASE-098: a rivalry that outlives its carriers. This is the
+- [CASE-098](../cases.d/CASE-098.md): a rivalry that outlives its carriers. This is the
   between-group side persisting.
-- CLAIM-547: cooperation within groups and the coexistence of groups are
+- [CLAIM-547](CLAIM-547.md): cooperation within groups and the coexistence of groups are
   distinct achievements that can trade off.
-- CLAIM-tmpakhuh holds that the antagonistic organization spans the two
-  collectives. CLAIM-tmpga8oe holds that it is distinct from either party.
+- [CLAIM-tmpakhuh](CLAIM-tmpakhuh.md) holds that the antagonistic organization spans the two
+  collectives. [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md) holds that it is distinct from either party.
   This claim adds that it and its parties sustain one another.
 
 ## What reinforcement requires
@@ -117,14 +117,14 @@ Two cross-lagged paths are needed:
 - hostility received predicts later cohesion;
 - cohesion predicts later hostility given.
 
-A gang conflict panel (LEAD-tmpzcxxv's data) or a fan panel (THEORY-1113's
+A gang conflict panel ([LEAD-tmpzcxxv](../leads.d/LEAD-tmpzcxxv.md)'s data) or a fan panel ([THEORY-1113](../theory.d/THEORY-1113.md)'s
 setting) could estimate both. If only the first path holds, the groups use
 the conflict and the conflict does not depend on them. If only the second
 holds, cohesive groups make conflicts without being made by them.
 
 ## The objection
 
-CLAIM-tmp68202 draws on Gould, as A17 reports him. Hostility does not
+[CLAIM-tmp68202](CLAIM-tmp68202.md) draws on Gould, as A17 reports him. Hostility does not
 automatically produce solidarity, and collective violence follows where
 cohesion is in question. On that account the first path holds only under
 conditions, and the arrow can run the other way: doubt about cohesion

@@ -38,10 +38,10 @@ summary: >-
   violence, while calling for stronger evaluations; with the question
   whether such interventions change individual behaviour, change intergroup
   dynamics or dismantle the organization that reproduces the violence;
-  unverified until read. It bears on CLAIM-1600 (an obstruction is
+  unverified until read. It bears on [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is
   individuated by a generating relation that outlasts its manifestations),
   on whether an intervention ends the relation or only its manifestations,
-  and CASE-098 (a rivalry that outlives its carriers).
+  and [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers).
 ---
 
 # LIT-tmp9gf12: Focused deterrence strategies effects on crime: A systematic review
@@ -62,7 +62,7 @@ reductions in crime with focused-deterrence programmes, most promising for
 recurring group-based violence, while calling for stronger evaluations; with
 the question whether such interventions change individual behaviour, change
 intergroup dynamics or dismantle the organization that reproduces the
-violence. It bears on CLAIM-1600 (an obstruction is individuated by a
+violence. It bears on [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a
 generating relation that outlasts its manifestations), on whether an
-intervention ends the relation or only its manifestations, and CASE-098 (a
+intervention ends the relation or only its manifestations, and [CASE-098](../cases.d/CASE-098.md) (a
 rivalry that outlives its carriers).

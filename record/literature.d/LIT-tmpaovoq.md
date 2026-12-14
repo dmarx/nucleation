@@ -41,8 +41,8 @@ summary: >-
   Quarterly* 52(1), 106-137. Named in the exchange "Wars of the Roses" (A20,
   line 3475), which says it found that family firms could accept greater
   risks to business performance in order to preserve family control.
-  Unverified until read. It bears on TERM-020 (protective lock-in) and
-  QUESTION-053 (whether organizational affect needs a group subject), and on
+  Unverified until read. It bears on [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and
+  [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group subject), and on
   the new entries on family business theory filed alongside.
 ---
 
@@ -61,5 +61,5 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3475) for what
 it is said to show: it found that family firms could accept greater risks to
 business performance in order to preserve family control. It bears on
-TERM-020 (protective lock-in) and QUESTION-053 (whether organizational
+[TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational
 affect needs a group subject).

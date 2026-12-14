@@ -46,9 +46,9 @@ summary: >-
   source with Messmer through whom Bramsen and Wæver develop the
   displacement of the objective that first motivated a conflict by
   objectives the conflict generates, resistance becoming an end in
-  itself. Unverified until read. It bears on QUESTION-622 (whether the
+  itself. Unverified until read. It bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the
   objectives organizing a relationship come to be represented in its
-  participants) and CLAIM-1231 (normative capture is self-sealing); and
+  participants) and [CLAIM-1231](../claims.d/CLAIM-1231.md) (normative capture is self-sealing); and
   on the filing of this exchange, whose entries on feuds as
   self-maintaining conflict systems are filed alongside.
 ---
@@ -71,7 +71,7 @@ nothing. Named in A12 of the exchange "Wars of the Roses": Clausewitz is
 named only, as a source with Messmer through whom Bramsen and Wæver develop
 the displacement of the objective that first motivated a conflict by
 objectives the conflict generates, resistance becoming an end in itself. It
-bears on QUESTION-622 (whether the objectives organizing a relationship come
-to be represented in its participants) and CLAIM-1231 (normative capture is
+bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives organizing a relationship come
+to be represented in its participants) and [CLAIM-1231](../claims.d/CLAIM-1231.md) (normative capture is
 self-sealing); and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

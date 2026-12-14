@@ -64,7 +64,7 @@ conflicts can acquire momentum independent of their initiating issues and
 parasitize family communication." A ties it to "Bramsen and Wæver's
 conflictualization theory", from an earlier turn of the same exchange.
 Neither work is read on the record; both are named as A gives them, the
-Bramsen and Wæver work registered in this filing as LIT-tmpfig5q.
+Bramsen and Wæver work registered in this filing as [LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md).
 
 A's case is hypothetical: "Two siblings initially disagree about dividend
 policy. Their dispute subsequently becomes organized around fairness,
@@ -87,11 +87,11 @@ ordinary distrust. Two fills, in the assistant's voice.
   terms (recognition, fairness). So each act of the captured procedure
   supplies the grievance that keeps the procedure captured. This is the
   loop that makes it a case of a regime producing the conditions of its
-  own continuation, as in CLAIM-445, with a deliberative procedure where
-  CLAIM-445 has a protective one.
+  own continuation, as in [CLAIM-445](CLAIM-445.md), with a deliberative procedure where
+  [CLAIM-445](CLAIM-445.md) has a protective one.
 - **How to tell it from distrust.** Distrust of a party with a record of
   bad proposals is evaluation by grounds: the source is evidence about the
-  content (CLAIM-425 asks that authority come from grounds, not from who
+  content ([CLAIM-425](CLAIM-425.md) asks that authority come from grounds, not from who
   speaks). Capture is present when the same proposal is judged differently
   by attribution alone, with the proposer's record held fixed. The design
   is an attribution swap: the same proposal shown once as the opposing
@@ -99,18 +99,18 @@ ordinary distrust. Two fills, in the assistant's voice.
 
 ## Where it meets the record
 
-- **CLAIM-445**: a protective regime becomes self-maintaining by shifting
+- **[CLAIM-445](CLAIM-445.md)**: a protective regime becomes self-maintaining by shifting
   the evidence and the authority used to judge it. This claim is the same
   shape for a conflict and the procedure for judging proposals.
-- **CLAIM-1231**: an arrangement supplies the standard by which complaints
+- **[CLAIM-1231](CLAIM-1231.md)**: an arrangement supplies the standard by which complaints
   against it are judged. Here the conflict, not an arrangement, supplies
   the standard, and the standard is the proposal's source. A cited
-  CLAIM-1231 and TERM-020 for the dividend case; both are near, neither
+  [CLAIM-1231](CLAIM-1231.md) and [TERM-020](../terms.d/TERM-020.md) for the dividend case; both are near, neither
   states it.
-- **CLAIM-tmpakhuh**: the antagonistic organization spread across two
+- **[CLAIM-tmpakhuh](CLAIM-tmpakhuh.md)**: the antagonistic organization spread across two
   opposed collectives, from the same exchange. This claim names one route
   by which such an organization takes over its parties' deliberation.
-- **CLAIM-415**: a judgement can shape a person who rejects it. Refusing a
+- **[CLAIM-415](CLAIM-415.md)**: a judgement can shape a person who rejects it. Refusing a
   proposal because the other side made it is governed by that side as
   surely as accepting it for the same reason would be.
 

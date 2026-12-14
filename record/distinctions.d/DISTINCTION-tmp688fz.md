@@ -55,7 +55,7 @@ summary: >-
   other-governed"), Differentiation ("Connected and self-governing"),
   Reactive cutoff ("Distant but still other-governed") and Autonomous
   distance ("Self-governing with less contact"); and "The important insight is that connectedness and autonomy
-  are not mutually exclusive." A cites CLAIM-425 for the successor table.
+  are not mutually exclusive." A cites [CLAIM-425](../claims.d/CLAIM-425.md) for the successor table.
   The wording is A's (ChatGPT, at A21 of the exchange "Wars of the Roses");
   the criterion and the test are the assistant's (Claude, in this session).
 ---
@@ -65,7 +65,7 @@ summary: >-
 
 ## The sides
 
-- **Differentiation** (TERM-tmp60e4g; CLAIM-425's self-governance, held
+- **Differentiation** ([TERM-tmp60e4g](../terms.d/TERM-tmp60e4g.md); [CLAIM-425](../claims.d/CLAIM-425.md)'s self-governance, held
   inside a close relationship). A21's differentiated successor "Evaluates
   the founder's judgment according to its merits", and "does not need to
   disagree with the founder to demonstrate independence. Agreement can be an
@@ -73,15 +73,15 @@ summary: >-
   dependence."
 - **Fusion**, in two faces. Compliance: "Does what the founder wants because
   the founder wants it". Reactive opposition: "Rejects what the founder
-  wants because the founder wants it". CLAIM-415 is the record's statement
+  wants because the founder wants it". [CLAIM-415](../claims.d/CLAIM-415.md) is the record's statement
   of the second: a judgement can shape a person who rejects it, "because
-  resisting it makes it consequential". CASE-142, the label confirmed by
+  resisting it makes it consequential". [CASE-142](../cases.d/CASE-142.md), the label confirmed by
   resistance, shows the reactive face working on the resister.
 
 A21's 2x2 adds that distance is a separate axis: "Reactive cutoff" is
 distant and still other-governed, "Autonomous distance" distant and
 self-governed. How leaving a relationship comes apart from being free of
-it is DISTINCTION-tmpd19rg.
+it is [DISTINCTION-tmpd19rg](DISTINCTION-tmpd19rg.md).
 
 ## Telling them apart
 
@@ -91,7 +91,7 @@ be differentiated or fused. The observation is two-way variation (the
 assistant's): vary the grounds with the source fixed, and vary the source
 with the grounds fixed. Differentiation follows the grounds; both faces of
 fusion follow the source, with opposite signs. The same attribution swap is
-CLAIM-tmppgbkm's test for a conflict that judges proposals by who made them;
+[CLAIM-tmppgbkm](../claims.d/CLAIM-tmppgbkm.md)'s test for a conflict that judges proposals by who made them;
 that claim is reactive fusion at the scale of two parties.
 
 ## What it does not say
@@ -99,4 +99,4 @@ that claim is reactive fusion at the scale of two parties.
 That differentiation is always attainable, or that the person lacking it
 lacks a capacity: A22 §4 reports Knudson-Martin's objection that "someone may
 possess considerable capacity for independent judgment while lacking the
-social power to exercise it safely" (CLAIM-1565 holds the general form).
+social power to exercise it safely" ([CLAIM-1565](../claims.d/CLAIM-1565.md) holds the general form).

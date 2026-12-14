@@ -41,8 +41,8 @@ summary: >-
   proposal, not yet an evidence-based school; unverified until read. The
   exchange carries its account of self-perpetuating conflict into family
   business theory and Bowen family systems theory; this work bears on
-  CLAIM-605 (capacity support has a withdrawal deadline), CLAIM-602
-  (supplied work erodes learned capacity) and CLAIM-600 (safe withdrawal
+  [CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has a withdrawal deadline), [CLAIM-602](../claims.d/CLAIM-602.md)
+  (supplied work erodes learned capacity) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal
   needs a self-sustaining process), on support that builds the capacity
   it will be withdrawn from.
 ---
@@ -60,7 +60,7 @@ Elizabeth A. Miller and Camille R. Elder (2024; issue 2025), Family Process.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-605 (capacity support has a withdrawal deadline), CLAIM-602 (supplied
-work erodes learned capacity) and CLAIM-600 (safe withdrawal needs a
+[CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has a withdrawal deadline), [CLAIM-602](../claims.d/CLAIM-602.md) (supplied
+work erodes learned capacity) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
 self-sustaining process), on support that builds the capacity it will be
 withdrawn from.

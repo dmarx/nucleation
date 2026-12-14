@@ -33,13 +33,12 @@ summary: >-
   peaceful change should apply within states as well as between them, since
   interstate peace is insufficient while constituent populations remain
   subject to large-scale violence ("security across organizational levels").
-  Unverified until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining), CLAIM-1607 and CLAIM-349, beside the held security
-  works LIT-1475 (Jervis 1978), LIT-1499 (Buzan, Wæver and de Wilde 1997)
-  and LIT-1416.
+  Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining), [CLAIM-1607](../claims.d/CLAIM-1607.md) and [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security
+  works [LIT-1475](LIT-1475.md) (Jervis 1978), [LIT-1499](LIT-1499.md) (Buzan, Wæver and de Wilde 1997)
+  and [LIT-1416](LIT-1416.md).
 ---
 
-<!-- inactive-ok-file: LIT-1475 LIT-1499 — Unavailable; held works and claims this work is registered beside -->
 
 # LIT-tmpjpi5o: Domestic Instability and Security Communities
 
@@ -57,7 +56,7 @@ is named at A30 (lines 6923, 6987) as arguing that the criterion of
 dependable peaceful change should apply within states as well as between
 them, since interstate peace is insufficient while constituent populations
 remain subject to large-scale violence ("security across organizational
-levels"). Unverified until read. It bears on CLAIM-445 (protective regimes
-become self-maintaining), CLAIM-1607 and CLAIM-349, beside the held security
-works LIT-1475 (Jervis 1978), LIT-1499 (Buzan, Wæver and de Wilde 1997) and
-LIT-1416.
+levels"). Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
+become self-maintaining), [CLAIM-1607](../claims.d/CLAIM-1607.md) and [CLAIM-349](../claims.d/CLAIM-349.md), beside the held security
+works [LIT-1475](LIT-1475.md) (Jervis 1978), [LIT-1499](LIT-1499.md) (Buzan, Wæver and de Wilde 1997) and
+[LIT-1416](LIT-1416.md).

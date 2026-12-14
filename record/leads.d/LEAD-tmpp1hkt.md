@@ -29,13 +29,13 @@ summary: >-
 
 ## Works
 
-Vallacher, Coleman, Nowak and Bui-Wrzosinska 2010 (LIT-tmpqadia); Coleman et al. 2007, "Intractable Conflict as an Attractor" (LIT-tmpqyl36); Vallacher et al. 2013, *Attracted to Conflict* (LIT-tmp2wmmx); Coleman 2011, *The Five Percent* (LIT-tmpybfol).
+Vallacher, Coleman, Nowak and Bui-Wrzosinska 2010 ([LIT-tmpqadia](../literature.d/LIT-tmpqadia.md)); Coleman et al. 2007, "Intractable Conflict as an Attractor" ([LIT-tmpqyl36](../literature.d/LIT-tmpqyl36.md)); Vallacher et al. 2013, *Attracted to Conflict* ([LIT-tmp2wmmx](../literature.d/LIT-tmp2wmmx.md)); Coleman 2011, *The Five Percent* ([LIT-tmpybfol](../literature.d/LIT-tmpybfol.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-A4 and A11 report this programme as the closest formal model of a self-perpetuating conflict, and it is the model nearest CLAIM-1310's fold. QUESTION-tmptdr37 asks whether a basin of attraction in a conflict's dynamics suffices for the conflict to be one system; the record's line (CLAIM-1999) is that passive regularity does not certify unity.
+A4 and A11 report this programme as the closest formal model of a self-perpetuating conflict, and it is the model nearest [CLAIM-1310](../claims.d/CLAIM-1310.md)'s fold. [QUESTION-tmptdr37](../questions.d/QUESTION-tmptdr37.md) asks whether a basin of attraction in a conflict's dynamics suffices for the conflict to be one system; the record's line ([CLAIM-1999](../claims.d/CLAIM-1999.md)) is that passive regularity does not certify unity.
 
 ## What would count
 

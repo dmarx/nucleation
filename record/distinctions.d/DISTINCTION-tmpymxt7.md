@@ -55,14 +55,14 @@ summary: >-
 
 ## The sides
 
-- **Rivalry** (TERM-tmpu48aw). "We oppose each other because we want the
-  same thing." CASE-098's sports rivalry sits here as long as its
+- **Rivalry** ([TERM-tmpu48aw](../terms.d/TERM-tmpu48aw.md)). "We oppose each other because we want the
+  same thing." [CASE-098](../cases.d/CASE-098.md)'s sports rivalry sits here as long as its
   competitive stakes are held fixed.
-- **Retaliatory conflict** (TERM-tmpee1tv). "We oppose each other because
+- **Retaliatory conflict** ([TERM-tmpee1tv](../terms.d/TERM-tmpee1tv.md)). "We oppose each other because
   you harmed us."
-- **Self-perpetuating feud** (TERM-tmprxg15). "We oppose each other because
+- **Self-perpetuating feud** ([TERM-tmprxg15](../terms.d/TERM-tmprxg15.md)). "We oppose each other because
   we are enemies, and being enemies continually produces new reasons for
-  opposition." CASE-tmpeo1iz is its specimen.
+  opposition." [CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md) is its specimen.
 
 A4 credits the owner with the distinction ("The distinction you're drawing
 is important"); the owner's U3 named the pathology, the third side, and A4

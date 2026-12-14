@@ -38,7 +38,7 @@ which route it means.
 
 1. **By recruitment.** The capacities and dispositions the organization's
    continuation needs are formed elsewhere, and the organization selects
-   for them at entry. In TERM-100's terms, the formation provenance of the
+   for them at entry. In [TERM-100](TERM-100.md)'s terms, the formation provenance of the
    member's dispositions is not the organization's.
 2. **By development.** The organization's own processes take part in
    forming them in its future members. The formation provenance is, at
@@ -53,10 +53,10 @@ given capacity took, not to sort organizations.
 
 ## What it is not
 
-Not the persistence of the organization (CLAIM-329): an organization can
+Not the persistence of the organization ([CLAIM-329](../claims.d/CLAIM-329.md)): an organization can
 reproduce its membership by either route and still fail to transmit what
 produces it. Not maintenance provenance: a developed disposition can come to
-be kept by the member alone (TERM-100's CASE-191 shape).
+be kept by the member alone ([TERM-100](TERM-100.md)'s [CASE-191](../cases.d/CASE-191.md) shape).
 
 How the two routes differ, and how to tell them apart, is the distinction
-DISTINCTION-tmpptlor.
+[DISTINCTION-tmpptlor](../distinctions.d/DISTINCTION-tmpptlor.md).

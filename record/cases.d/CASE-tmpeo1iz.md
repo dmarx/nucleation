@@ -31,7 +31,7 @@ summary: >-
   whose dispute "develops its own momentum". A4 supplied the Sutton-Taylor,
   Graham-Tewksbury, Baker-Howard and San Luca feuds and the Cretan and
   Corsican vendettas; A2 the Hatfield-McCoy feud among intergenerational
-  rivalries. It varies CASE-098 in one respect: there the competitive stakes
+  rivalries. It varies [CASE-098](CASE-098.md) in one respect: there the competitive stakes
   are held fixed and only the carriers change; here the dispute that began
   the antagonism is itself gone or forgotten. The facts are A's, from its
   web search, unverified here. The framing is the owner's; the examples are
@@ -75,11 +75,11 @@ resolve the conflict."
 ## What it can show
 
 That the record's account of an organization maintained after its
-initiating stimulus is withdrawn (CLAIM-1310, TERM-100's maintenance
+initiating stimulus is withdrawn ([CLAIM-1310](../claims.d/CLAIM-1310.md), [TERM-100](../terms.d/TERM-100.md)'s maintenance
 provenance) has a social specimen with two opposed collectives, and so
 that a claim about such an organization spread across opponents
-(CLAIM-tmpakhuh), or about opposition pursued for its own sake
-(CLAIM-tmpi6kh5), has an instance to be tested on.
+([CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)), or about opposition pursued for its own sake
+([CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md)), has an instance to be tested on.
 
 Given its standing, it cannot show that any of these feuds was in fact
 maintained by its own organization. A6 said as much: "Simply observing a
@@ -87,11 +87,11 @@ long-lived feud would not settle that question. Nor would forgetting the
 original grievance necessarily demonstrate self-maintenance." A forgotten
 origin is compatible with slow decay of inherited hostility, with an
 outside conflict that feeds it, and with endogenous regeneration;
-LEAD-tmp4nl98 is the search for records that tell these apart. Nor can it
+[LEAD-tmp4nl98](../leads.d/LEAD-tmp4nl98.md) is the search for records that tell these apart. Nor can it
 show that the feud is one organization rather than two coupled ones
-(CASE-098 makes the same reservation for a rivalry).
+([CASE-098](CASE-098.md) makes the same reservation for a rivalry).
 
 The works A4 names for the Cretan and Corsican vendettas are registered,
 unread, in this filing: Tsantiropoulos, "Collective Memory and Blood Feud:
-The Case of Mountainous Crete" (LIT-tmpuukcs), and Wilson, "Feuding,
-Conflict and Banditry in Nineteenth-Century Corsica" (LIT-tmpeed1n).
+The Case of Mountainous Crete" ([LIT-tmpuukcs](../literature.d/LIT-tmpuukcs.md)), and Wilson, "Feuding,
+Conflict and Banditry in Nineteenth-Century Corsica" ([LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md)).

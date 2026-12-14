@@ -69,13 +69,13 @@ summary: >-
 
 ## The sides
 
-- **Recruitment** (TERM-tmpptcox, sense 1). The organization "finds
+- **Recruitment** ([TERM-tmpptcox](../terms.d/TERM-tmpptcox.md), sense 1). The organization "finds
   individuals possessing the capacities and dispositions it requires" (A20).
   Whatever it does to its members, it is not the cause of what it selected
   them for.
-- **Development** (TERM-tmpptcox, sense 2). The organization "participates
+- **Development** ([TERM-tmpptcox](../terms.d/TERM-tmpptcox.md), sense 2). The organization "participates
   in producing those capacities and dispositions in its future
-  constituents" (A20). CLAIM-1744 is the record's statement of this side
+  constituents" (A20). [CLAIM-1744](../claims.d/CLAIM-1744.md) is the record's statement of this side
   for an institution with developmental foresight about others: it can
   "reorganize the conditions under which they learn, attend, evaluate and
   form intentions". A20's family firm is the older and plainer case: A says
@@ -85,7 +85,7 @@ summary: >-
 
 ## Telling them apart
 
-The criterion is formation provenance (TERM-100): whose process produced
+The criterion is formation provenance ([TERM-100](../terms.d/TERM-100.md)): whose process produced
 the disposition. A comparison of raised and recruited members in the same
 role, before and after tenure, is the observation; the family firm offers it
 ready-made, since it fills the same posts with successors and with hired
@@ -94,12 +94,12 @@ managers. The record holds no reading that runs it.
 ## Why it matters
 
 Only the development side raises A20's question, filed as
-QUESTION-tmp13nmy: an organization that forms the dispositions it then
+[QUESTION-tmp13nmy](../questions.d/QUESTION-tmp13nmy.md): an organization that forms the dispositions it then
 relies on is in a position to make its continuation look chosen.
-CLAIM-1705 holds that a person's endorsement of dispositions a formative
+[CLAIM-1705](../claims.d/CLAIM-1705.md) holds that a person's endorsement of dispositions a formative
 relationship produced does not show they were autonomously formed; the
 recruitment side leaves that problem with whoever formed the recruit.
-QUESTION-622 asks whether a relationship's objectives come to be
+[QUESTION-622](../questions.d/QUESTION-622.md) asks whether a relationship's objectives come to be
 represented in its participants; development is the route by which they
 would.
 

@@ -139,7 +139,7 @@ reproduce the motivations responsible for its continuation." Its lesson:
 "if the conditions of an individual's existence were not realized, we
 would not observe its continued existence. But this does not establish
 who or what realizes those conditions." The claim filed from that turn
-is CLAIM-tmpjvznc; this distinction is the record's answer to "who or
+is [CLAIM-tmpjvznc](../claims.d/CLAIM-tmpjvznc.md); this distinction is the record's answer to "who or
 what".
 
 Placed on it: the whirlpool is this distinction's supplied kind, like the
@@ -154,8 +154,8 @@ producing the other, and the feud is closed; if what renews the
 grievances comes from outside the pair (an instigator, a wider rivalry
 the feud is a front of), it is supplied. Whether the pair is the right
 unit to read it at, rather than two parties each taking the other's acts
-as outside input, is what CLAIM-tmpga8oe's defeater asks of a feud's
-record; CLAIM-tmpnshue's two-process model is the closed case in
+as outside input, is what [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s defeater asks of a feud's
+record; [CLAIM-tmpnshue](../claims.d/CLAIM-tmpnshue.md)'s two-process model is the closed case in
 miniature. No
 change to the distinction; the placement is the assistant's (Claude, in
 this session).

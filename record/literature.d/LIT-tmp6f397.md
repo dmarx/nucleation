@@ -37,8 +37,8 @@ summary: >-
   rivalry and inertia predict later violence more strongly, with little sign
   of an emerging dominance hierarchy; an opening for telling a sequence of
   responses to particular harms from an established relation with its own
-  persistence; unverified until read. It bears on CASE-098 (a rivalry that
-  outlives its carriers) and CLAIM-1600 (an obstruction is individuated by a
+  persistence; unverified until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that
+  outlives its carriers) and [CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a
   generating relation that outlasts its manifestations).
 ---
 
@@ -61,6 +61,6 @@ recurrent violence, and finding that retaliation matters but established
 rivalry and inertia predict later violence more strongly, with little sign
 of an emerging dominance hierarchy; an opening for telling a sequence of
 responses to particular harms from an established relation with its own
-persistence. It bears on CASE-098 (a rivalry that outlives its carriers) and
-CLAIM-1600 (an obstruction is individuated by a generating relation that
+persistence. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers) and
+[CLAIM-1600](../claims.d/CLAIM-1600.md) (an obstruction is individuated by a generating relation that
 outlasts its manifestations).

@@ -37,12 +37,11 @@ summary: >-
   production under a common authority so that war between them would become
   "not merely unthinkable, but materially impossible", transforming the
   relations through which conflict was possible rather than merely raising
-  its cost. Unverified until read. It bears on CLAIM-428 (interdependence
-  does not fix its organization) and CLAIM-1607, beside the held
-  trade-and-security works LIT-1400, LIT-1401, LIT-1416 and LIT-1418.
+  its cost. Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence
+  does not fix its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held
+  trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md).
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmpcgqai: Schuman Declaration
 
@@ -61,6 +60,6 @@ security-community idea: pooling French and German coal and steel production
 under a common authority so that war between them would become "not merely
 unthinkable, but materially impossible", transforming the relations through
 which conflict was possible rather than merely raising its cost. Unverified
-until read. It bears on CLAIM-428 (interdependence does not fix its
-organization) and CLAIM-1607, beside the held trade-and-security works
-LIT-1400, LIT-1401, LIT-1416 and LIT-1418.
+until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix its
+organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works
+[LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md).

@@ -168,23 +168,23 @@ claim's summary confirms. Three passages, all A's, bear on it.
   shared political identity. It is a change in the organization of
   significance." That is a reading of this claim's perspectival level in
   the organizational-affect line's terms. It offers no evidence, and the
-  note of 2026-10-29 stands: the nearest evidence (NOTE-1403) is silent
+  note of 2026-10-29 stands: the nearest evidence ([NOTE-1403](../notes.d/NOTE-1403.md)) is silent
   on the perspectival level. A29 then calls "cooperation can produce its
   own future reasons for cooperating" "the particularly interesting
   hypothesis"; that sentence is already this claim's, in "What it does
   not say" (A6 of 2026-10-22), and is not new.
 - **Expected access and the security dilemma (A29 §5).** Of Copeland's
-  trade expectations (LIT-1418, cited here already): "The underlying
+  trade expectations ([LIT-1418](../literature.d/LIT-1418.md), cited here already): "The underlying
   material dependence need not change. What changes is its anticipated
   significance and the resulting distribution of action readiness. This
   connects commercial peace theory to Nucleation's accounts of anxiety,
   protective lock-in and regulatory precedence. Interdependence can
   nucleate cooperation, but it can also nucleate a security dilemma." The
-  link from competitive vulnerability to CLAIM-445's protective regime is
+  link from competitive vulnerability to [CLAIM-445](CLAIM-445.md)'s protective regime is
   new and is A's.
 - **Superordinate goals (A15 §4, at the owner's U11 on resolving
   intractable conflict).** Sherif's Robbers Cave experiment (registered in
-  this filing as LIT-tmps82f9): goals "that both groups value but neither can achieve
+  this filing as [LIT-tmps82f9](../literature.d/LIT-tmps82f9.md)): goals "that both groups value but neither can achieve
   independently" reportedly reduced hostility; "The intervention changes
   the relation through which the participants become mutually
   consequential. Rather than merely persuading the participants to adopt
@@ -196,8 +196,8 @@ claim's summary confirms. Three passages, all A's, bear on it.
   to methodological criticism. It should be treated as a research lead,
   not definitive evidence for a universal mechanism."
 
-CLAIM-tmpbn91j, filed from A29, rests on this claim and pairs its
+[CLAIM-tmpbn91j](CLAIM-tmpbn91j.md), filed from A29, rests on this claim and pairs its
 cooperative organizations with the feud's antagonistic one;
-DISTINCTION-tmpwg7ge separates mutual captivity from just
+[DISTINCTION-tmpwg7ge](../distinctions.d/DISTINCTION-tmpwg7ge.md) separates mutual captivity from just
 interdependence at equal integration. No change to the claim. The wording
 of this note is the assistant's (Claude, in this session).

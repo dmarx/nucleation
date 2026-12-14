@@ -85,25 +85,25 @@ interdependence" ("High integration, effective autonomy"),
 "Independence" ("Autonomy with limited integration"). The distinction is
 the top row.
 
-- **Dependence** is TERM-222's: "the conditioning of what the first can
+- **Dependence** is [TERM-222](../terms.d/TERM-222.md)'s: "the conditioning of what the first can
   realize on the second's continued provision or conduct ... descriptive,
   and not by itself domination, which turns on control over its terms".
   Integration, the vertical axis, is how much of it there is, both ways.
-- **Domination** is TERM-124's: a capacity "to set or change the terms on
+- **Domination** is [TERM-124](../terms.d/TERM-124.md)'s: a capacity "to set or change the terms on
   which the party can act, exit, contest or renegotiate", not answerable
   to the party. Captivity is mutual dependence where recourse is missing;
   it need not be one party's domination of the other, since both can be
   captive.
-- **Just interdependence** is TERM-162's harmonious integration at a high
+- **Just interdependence** is [TERM-162](../terms.d/TERM-162.md)'s harmonious integration at a high
   degree of dependence: viability, accommodation and correctability
   together.
 
-A29 then cites CLAIM-687: "As the relationship becomes increasingly
+A29 then cites [CLAIM-687](../claims.d/CLAIM-687.md): "As the relationship becomes increasingly
 indispensable, the parties controlling its enabling conditions acquire
 stronger responsibilities of justification and accountability", and
 concludes: "The ethical problem is therefore not simply how to create
 interdependence, but how to govern the interdependence that has been
-created." CLAIM-428's three organizations of one dependence (mutual
+created." [CLAIM-428](../claims.d/CLAIM-428.md)'s three organizations of one dependence (mutual
 opportunity, competitive vulnerability, coercive leverage) are the same
 point seen from the parties' perspectives; this distinction is its
 structural side.
@@ -117,7 +117,7 @@ eliminating the gains." Its formula (vulnerability = specialization ×
 estimate". The observation in `tells_apart` is the assistant's: change the
 terms against one party with integration held fixed, and see whether it
 complies, fights or renegotiates. A neighbouring distinction filed from
-the Bowenian part of this exchange, DISTINCTION-tmp2uq87, separates
+the Bowenian part of this exchange, [DISTINCTION-tmp2uq87](DISTINCTION-tmp2uq87.md), separates
 integrating through constituents' dependence from integrating through
 their developing autonomy, which is about how an organization integrates;
 this one is about what recourse its parties keep once integrated.

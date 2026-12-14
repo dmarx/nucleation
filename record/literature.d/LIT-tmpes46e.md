@@ -36,7 +36,7 @@ summary: >-
   protection can itself reproduce distrust, undermining other forms of
   cooperation and sustaining demand for its services: an organization that
   arises from an inadequacy in its environment and then helps reproduce it;
-  unverified until read. It bears on CLAIM-445 (protective regimes become
+  unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining).
 ---
 
@@ -57,5 +57,5 @@ it is named for the mafia as an institution that emerges where trust is
 deficient and protection unreliable, and whose protection can itself
 reproduce distrust, undermining other forms of cooperation and sustaining
 demand for its services: an organization that arises from an inadequacy in
-its environment and then helps reproduce it. It bears on CLAIM-445
+its environment and then helps reproduce it. It bears on [CLAIM-445](../claims.d/CLAIM-445.md)
 (protective regimes become self-maintaining).

@@ -24,17 +24,17 @@ an individual, or does it become an individual partly through acquiring
 an organization of affect?**"
 
 The record's claims about organizational affect mostly take the bearer as
-given: CLAIM-039 says organized systems can have affective states, and
-CLAIM-1470 sets conditions for attributing affect at a declared level.
-Neither says which comes first. CLAIM-1502 and TERM-198 hold one case of
+given: [CLAIM-039](../claims.d/CLAIM-039.md) says organized systems can have affective states, and
+[CLAIM-1470](../claims.d/CLAIM-1470.md) sets conditions for attributing affect at a declared level.
+Neither says which comes first. [CLAIM-1502](../claims.d/CLAIM-1502.md) and [TERM-198](../terms.d/TERM-198.md) hold one case of
 the second answer, curation forming a community around an object, and
-CLAIM-tmpno5yy generalizes it.
+[CLAIM-tmpno5yy](../claims.d/CLAIM-tmpno5yy.md) generalizes it.
 
 ## What would count as an answer
 
 An answer for a kind of organization says whether its affect, as
-CLAIM-1470's three conditions pick it out, appears before or only after
-it is individuated by some other route (TERM-088's senses), and whether
+[CLAIM-1470](../claims.d/CLAIM-1470.md)'s three conditions pick it out, appears before or only after
+it is individuated by some other route ([TERM-088](../terms.d/TERM-088.md)'s senses), and whether
 interventions on its affective relations change its individuation. The
 answer may differ by kind: a firm founded by contract may be an
 individual first, a feud or a fandom affect first.

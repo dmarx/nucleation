@@ -36,9 +36,9 @@ summary: >-
   at A23 (line 4698), in a table of literature for the organizational-affect
   research line, as "interpersonal emotion regulation", with the point of
   contact "regulation realized through other individuals". Unverified until
-  read. It bears on QUESTION-053 (whether organizational affect needs a
-  group subject), CLAIM-1564 (affective governance can transform its
-  members' concerns, not only select among them) and CLAIM-1503 (shared
+  read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a
+  group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective governance can transform its
+  members' concerns, not only select among them) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared
   affect can outlast a withdrawn hub).
 ---
 
@@ -58,7 +58,7 @@ Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named only by its authors at A23 (line 4698), in a table of literature
 for the organizational-affect research line, as "interpersonal emotion
 regulation", with the point of contact "regulation realized through other
-individuals". Unverified until read. It bears on QUESTION-053 (whether
-organizational affect needs a group subject), CLAIM-1564 (affective
+individuals". Unverified until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether
+organizational affect needs a group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective
 governance can transform its members' concerns, not only select among them)
-and CLAIM-1503 (shared affect can outlast a withdrawn hub).
+and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub).

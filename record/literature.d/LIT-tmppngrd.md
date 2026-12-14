@@ -31,8 +31,8 @@ summary: >-
   assumption that intergroup hostility automatically produces internal
   solidarity: collective violence was likelier where a group's earlier
   collective actions had failed to resolve a confrontation, putting its
-  cohesion in question; unverified until read. It bears on CASE-098 (a
-  rivalry that outlives its carriers) and CLAIM-1503 (shared affect can
+  cohesion in question; unverified until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a
+  rivalry that outlives its carriers) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can
   outlast a withdrawn hub).
 ---
 
@@ -53,5 +53,5 @@ it is named as drawing on nineteenth-century Corsican court records to
 challenge the assumption that intergroup hostility automatically produces
 internal solidarity: collective violence was likelier where a group's
 earlier collective actions had failed to resolve a confrontation, putting
-its cohesion in question. It bears on CASE-098 (a rivalry that outlives its
-carriers) and CLAIM-1503 (shared affect can outlast a withdrawn hub).
+its cohesion in question. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its
+carriers) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub).

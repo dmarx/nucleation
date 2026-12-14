@@ -22,7 +22,7 @@ status_note: >-
   A offers the first sentence as "a proposed extension of Bowen's theory",
   with no case and no condition; the condition (integration that takes over
   the constituents' regulatory work) is the assistant's fill, drawn from
-  CLAIM-602 and CLAIM-673.
+  [CLAIM-602](CLAIM-602.md) and [CLAIM-673](CLAIM-673.md).
 version: 1
 tags:
 - individuation
@@ -74,16 +74,16 @@ interdependence" (A's synthesis, "not Bowen's original formal model").
 
 A gives "may" with no condition, and its closing matrix says the cost is
 avoidable, so the two passages need a condition between them. The record
-supplies one. CLAIM-602 holds that outside supply that does an
+supplies one. [CLAIM-602](CLAIM-602.md) holds that outside supply that does an
 organization's work lowers the capacity it keeps when that capacity is
-learned by doing and decays with disuse; CLAIM-673 that an arrangement doing
+learned by doing and decays with disuse; [CLAIM-673](CLAIM-673.md) that an arrangement doing
 the work through which a collective's governing capacities are exercised
 can erode them. Read across levels: where a group becomes cohesive by doing
 its members' regulating for them (deciding what is a threat, what to think
 of an outsider, when to act), the members' own regulation is unexercised and
 declines, and integration at one level costs individuation at the other.
 Where the group's coordination runs through the members' exercise of their
-own judgement, as in differentiated jurisdictions (CLAIM-1220), the cost
+own judgement, as in differentiated jurisdictions ([CLAIM-1220](CLAIM-1220.md)), the cost
 need not fall. That is the claim's second clause, in the assistant's voice.
 
 The test follows: remove the group's regulation (a member leaves, the group
@@ -93,13 +93,13 @@ route.
 
 ## Where it meets the record
 
-- **CLAIM-060**: a whole's success does not establish its parts' good,
+- **[CLAIM-060](CLAIM-060.md)**: a whole's success does not establish its parts' good,
   "and the converse holds too". This claim names one mechanism by which
   they part, for individuation in particular.
-- **CLAIM-1962**: a member's capacities can grow while its governance of
+- **[CLAIM-1962](CLAIM-1962.md)**: a member's capacities can grow while its governance of
   their ends shrinks. That is one constituent under an outside structure;
   this is the whole's own integration against its members'.
-- **CLAIM-1880**: collective autonomy as reproducing the capabilities
+- **[CLAIM-1880](CLAIM-1880.md)**: collective autonomy as reproducing the capabilities
   through which members govern their interdependence, the second route
   stated as an achievement.
 

@@ -38,8 +38,8 @@ summary: >-
   replication published in 2022 that raised doubts about the magnitude and
   generalizability of the cooperation effect of Bastian, Jetten and Ferris
   (2014), so that shared pain is not a universally reliable mechanism of
-  bonding; unverified until read. It bears on LIT-1735 (Swann, identity
-  fusion, read in NOTE-1256) and CLAIM-1503 (shared affect can outlast a
+  bonding; unverified until read. It bears on [LIT-1735](LIT-1735.md) (Swann, identity
+  fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a
   withdrawn hub), as a check on the shared-adversity reading this exchange
   takes from the original study, which is registered alongside it in the
   filing of this exchange.
@@ -61,8 +61,8 @@ nothing. In the exchange "Wars of the Roses" (2026-12-14), A13 (line 2257),
 it is named without naming it, as a preregistered replication published in
 2022 that raised doubts about the magnitude and generalizability of the
 cooperation effect of Bastian, Jetten and Ferris (2014), so that shared pain
-is not a universally reliable mechanism of bonding. It bears on LIT-1735
-(Swann, identity fusion, read in NOTE-1256) and CLAIM-1503 (shared affect
+is not a universally reliable mechanism of bonding. It bears on [LIT-1735](LIT-1735.md)
+(Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect
 can outlast a withdrawn hub), as a check on the shared-adversity reading
 this exchange takes from the original study, which is registered alongside
 it in the filing of this exchange.

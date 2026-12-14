@@ -45,7 +45,7 @@ summary: >-
   develops it through the Elaborated Social Identity Model of crowd
   behaviour (Reicher, Drury and Stott), which the record has not read, and
   names it "involuntary collective nucleation", the inadvertent counterpart
-  of military training (CLAIM-tmpxkw8m). The claim is the owner's; its
+  of military training ([CLAIM-tmpxkw8m](CLAIM-tmpxkw8m.md)). The claim is the owner's; its
   development is A's (ChatGPT, at A18); the section on what shows a change
   of organization is the assistant's (Claude, in this session). Filed
   Active by the assistant.
@@ -81,21 +81,21 @@ conventional self-fulfilling prophecy. The prediction is fulfilled through
 a change in the organizational structure of the population being
 predicted."
 
-A18 §4's works, none read by the record: Reicher 1996 (LIT-tmprpne3),
-Stott and Reicher 1998 (LIT-tmpscd2r), Drury and Reicher 1999
-(LIT-tmpx2jge) and 2000 (LIT-tmpdhill), and Stott and colleagues 2018
-(LIT-tmp9sd8g).
+A18 §4's works, none read by the record: Reicher 1996 ([LIT-tmprpne3](../literature.d/LIT-tmprpne3.md)),
+Stott and Reicher 1998 ([LIT-tmpscd2r](../literature.d/LIT-tmpscd2r.md)), Drury and Reicher 1999
+([LIT-tmpx2jge](../literature.d/LIT-tmpx2jge.md)) and 2000 ([LIT-tmpdhill](../literature.d/LIT-tmpdhill.md)), and Stott and colleagues 2018
+([LIT-tmp9sd8g](../literature.d/LIT-tmp9sd8g.md)).
 
 ## Involuntary nucleation
 
-A18 §3 sets it beside the owner's U9 (CLAIM-tmpxkw8m): "Military training
+A18 §3 sets it beside the owner's U9 ([CLAIM-tmpxkw8m](CLAIM-tmpxkw8m.md)): "Military training
 intentionally establishes conditions for collective integration.
 Indiscriminate crowd suppression may inadvertently establish those same
 conditions among the population it is intended to disperse." Further
 candidates are "political repression generating organized resistance,
 persecution strengthening minority identity, or an external threat
 consolidating a previously fragmented alliance". Its name for the class is
-"involuntary collective nucleation". In TERM-100's terms, the authority is
+"involuntary collective nucleation". In [TERM-100](../terms.d/TERM-100.md)'s terms, the authority is
 in the collective's formation provenance without being part of it.
 
 A18 §6 generalizes, marking it as "my synthesis rather than an established
@@ -103,17 +103,17 @@ result of crowd psychology": "An organization attempting to regulate a
 population may inadvertently nucleate a new individual within that
 population by imposing common conditions that make its members mutually
 consequential." Its pathological case, "An organization can produce the
-adversary whose existence justifies its own organization", is CLAIM-445's
+adversary whose existence justifies its own organization", is [CLAIM-445](CLAIM-445.md)'s
 protective regime shifting "the threat environment itself" in its own
 favour.
 
-In DISTINCTION-013's terms, the assessment produces its object, and does
+In [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md)'s terms, the assessment produces its object, and does
 not only classify it.
 
 ## What shows a change of organization
 
 A18 asserts that this goes beyond a self-fulfilling prophecy but gives no
-criterion. Filling the gap, in the assistant's voice: in CASE-141 one
+criterion. Filling the gap, in the assistant's voice: in [CASE-141](../cases.d/CASE-141.md) one
 pupil's conduct changes under a label. Here the claim is that relations
 among people change. So what would show it is relational, not individual.
 After the intervention, subgroups that before had different concerns and
@@ -125,7 +125,7 @@ few ties would:
   predicts.
 
 A rise in each person's hostility with no new ties is the self-fulfilling
-judgement at person scale, which CASE-141 and CLAIM-426 treat, and not this
+judgement at person scale, which [CASE-141](../cases.d/CASE-141.md) and [CLAIM-426](CLAIM-426.md) treat, and not this
 claim.
 
 ## What it does not say

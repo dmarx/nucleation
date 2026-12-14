@@ -43,9 +43,9 @@ summary: >-
   differentiation, moral orientation, continuity, mobilization and
   authority; A14 infers that overcoming the original adversity might
   deprive the organization formed against it of coherence. Unverified
-  until read. It bears on CLAIM-1425 (governing a purpose includes being
-  able to end it), CLAIM-600 (safe withdrawal needs a self-sustaining
-  process) and TERM-020 (protective lock-in); and on the filing of this
+  until read. It bears on [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being
+  able to end it), [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
+  process) and [TERM-020](../terms.d/TERM-020.md) (protective lock-in); and on the filing of this
   exchange, whose entries on feuds as self-maintaining conflict systems
   are filed alongside.
 ---
@@ -70,7 +70,7 @@ beliefs and historical memory by which societies sustain prolonged conflict,
 serving belonging, differentiation, moral orientation, continuity,
 mobilization and authority; A14 infers that overcoming the original
 adversity might deprive the organization formed against it of coherence. It
-bears on CLAIM-1425 (governing a purpose includes being able to end it),
-CLAIM-600 (safe withdrawal needs a self-sustaining process) and TERM-020
+bears on [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being able to end it),
+[CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process) and [TERM-020](../terms.d/TERM-020.md)
 (protective lock-in); and on the filing of this exchange, whose entries on
 feuds as self-maintaining conflict systems are filed alongside.

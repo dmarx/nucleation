@@ -32,7 +32,7 @@ summary: >-
   readings on differentiation within a couple; unverified until read.
   The exchange carries its account of self-perpetuating conflict into
   family business theory and Bowen family systems theory; this work
-  bears on CASE-365 (nuclei that make their own teachers) and CLAIM-600
+  bears on [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers) and [CLAIM-600](../claims.d/CLAIM-600.md)
   (safe withdrawal needs a self-sustaining process).
 ---
 
@@ -49,5 +49,5 @@ David M. Schnarch (2009), New York: Beaufort Books.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CASE-365 (nuclei that make their own teachers) and CLAIM-600 (safe
+[CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
 withdrawal needs a self-sustaining process).

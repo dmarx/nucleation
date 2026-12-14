@@ -17,7 +17,7 @@ summary: >-
   of the Roses" (ChatGPT, 2026-12-14), after the owner's U10 ("this sounds
   related to victim identity"). A marks the extension beyond victim
   identity as "a hypothesis, not an established consequence of the cited
-  research". It sharpens QUESTION-087 by naming a standard internal to the
+  research". It sharpens [QUESTION-087](QUESTION-087.md) by naming a standard internal to the
   organization, the conditions it was organized to achieve, and asks when
   its maintenance comes to obstruct them. The wording is A's (ChatGPT, at
   A14 of the exchange "Wars of the Roses").
@@ -42,27 +42,27 @@ reproduce itself while failing to reproduce the conditions under which it
 could become unnecessary.**"
 
 Three forms of dependence are distinguished: on the adversity's
-"actuality, anticipation or representation". Chosen trauma (THEORY-1597)
+"actuality, anticipation or representation". Chosen trauma ([THEORY-1597](../theory.d/THEORY-1597.md))
 is dependence on its representation.
 
 ## Where it sits
 
-- QUESTION-087 asks whether a self-reproducing authority can be
+- [QUESTION-087](QUESTION-087.md) asks whether a self-reproducing authority can be
   pathological by a standard grounded in the organization itself. This
   question names such a standard: obstruction of what it was organized to
   achieve. It asks when the standard is met.
-- QUESTION-561 asks whether protective lock-in and addiction are one kind
+- [QUESTION-561](QUESTION-561.md) asks whether protective lock-in and addiction are one kind
   of regime that reproduces the conditions of its own precedence.
-- Held parts: CLAIM-445 (protective regimes become self-maintaining),
-  CLAIM-1425 (governing a purpose includes being able to end it), CLAIM-1974
+- Held parts: [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
+  [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being able to end it), [CLAIM-1974](../claims.d/CLAIM-1974.md)
   (recursive misalignment of authority warranted by a contribution), and
-  CLAIM-tmp8255a (a collective organized around a harm can lack the
+  [CLAIM-tmp8255a](../claims.d/CLAIM-tmp8255a.md) (a collective organized around a harm can lack the
   capacity to survive its repair).
 
 ## What would count as an answer
 
 Conditions on the organization, observable before the adversity ends,
-that predict obstruction after it. CLAIM-tmp8255a's test, in which
+that predict obstruction after it. [CLAIM-tmp8255a](../claims.d/CLAIM-tmp8255a.md)'s test, in which
 cohesion after redress tracks the capacity to reorganize, is one route.
-CLAIM-445's markers, such as the regime's authority over the evidence of
+[CLAIM-445](../claims.d/CLAIM-445.md)'s markers, such as the regime's authority over the evidence of
 its own necessity, are another.

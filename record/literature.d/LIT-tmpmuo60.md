@@ -34,13 +34,12 @@ summary: >-
   Copeland's 1996 article, for the point that expectations of future trade
   determine whether dependence encourages peace or conflict ("anticipated
   access and defensive readiness"). Unverified until read. It bears on
-  CLAIM-428 (interdependence does not fix its organization) and CLAIM-1607,
-  beside the held trade-and-security works LIT-1400, LIT-1401, LIT-1416 and
-  LIT-1418; the record holds Copeland's 1996 article of the same main title,
-  LIT-1418, a different work.
+  [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md),
+  beside the held trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and
+  [LIT-1418](LIT-1418.md); the record holds Copeland's 1996 article of the same main title,
+  [LIT-1418](LIT-1418.md), a different work.
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmpmuo60: Economic Interdependence and War
 
@@ -56,7 +55,7 @@ Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A29 (lines 6512, 6650), with Copeland's 1996 article, for the
 point that expectations of future trade determine whether dependence
 encourages peace or conflict ("anticipated access and defensive readiness").
-Unverified until read. It bears on CLAIM-428 (interdependence does not fix
-its organization) and CLAIM-1607, beside the held trade-and-security works
-LIT-1400, LIT-1401, LIT-1416 and LIT-1418; the record holds Copeland's 1996
-article of the same main title, LIT-1418, a different work.
+Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix
+its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works
+[LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md); the record holds Copeland's 1996
+article of the same main title, [LIT-1418](LIT-1418.md), a different work.

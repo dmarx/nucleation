@@ -44,8 +44,8 @@ summary: >-
   histories, collective mourning and inherited obligation; A11 proposes
   it as the strongest ethnographic case of an antagonism regenerated
   across a turnover of its carriers. Unverified until read. It bears on
-  CASE-098 (a rivalry that outlives its carriers), CLAIM-329
-  (persistence by transmission, not resemblance) and QUESTION-035 (when
+  [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers), [CLAIM-329](../claims.d/CLAIM-329.md)
+  (persistence by transmission, not resemblance) and [QUESTION-035](../questions.d/QUESTION-035.md) (when
   a combined form is one system); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -70,8 +70,8 @@ reconstruct Cretan feuds spanning four or five generations, including men
 avenging relatives killed before they were born, sustained by fragmented
 family histories, collective mourning and inherited obligation; A11 proposes
 it as the strongest ethnographic case of an antagonism regenerated across a
-turnover of its carriers. It bears on CASE-098 (a rivalry that outlives its
-carriers), CLAIM-329 (persistence by transmission, not resemblance) and
-QUESTION-035 (when a combined form is one system); and on the filing of this
+turnover of its carriers. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its
+carriers), [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and
+[QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system); and on the filing of this
 exchange, whose entries on feuds as self-maintaining conflict systems are
 filed alongside.

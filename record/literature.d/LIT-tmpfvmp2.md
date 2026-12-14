@@ -43,7 +43,7 @@ summary: >-
   the Roses" (A20, line 3377), which says it addresses how conflicts in
   business families acquire momentum independent of the issues that started
   them and parasitize family communication. Unverified until read. It bears
-  on TERM-020 (protective lock-in) and CLAIM-673 (an arrangement can erode
+  on [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode
   the capacity to govern it), and on the new entries on family business
   theory filed alongside.
 ---
@@ -63,5 +63,5 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3377) for what
 it is said to show: it addresses how conflicts in business families acquire
 momentum independent of the issues that started them and parasitize family
-communication. It bears on TERM-020 (protective lock-in) and CLAIM-673 (an
+communication. It bears on [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-673](../claims.d/CLAIM-673.md) (an
 arrangement can erode the capacity to govern it).

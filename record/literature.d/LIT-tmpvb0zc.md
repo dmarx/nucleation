@@ -37,8 +37,8 @@ summary: >-
   and can contribute to, larger social order; offered as a counterweight
   to treating every self-maintaining conflict as pathological, since a
   feud's consequences may differ by level. Unverified until read. It
-  bears on CLAIM-445 (protective regimes become self-maintaining) and
-  QUESTION-035 (when a combined form is one system); and on the filing
+  bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and
+  [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system); and on the filing
   of this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
 ---
@@ -59,7 +59,7 @@ nothing. Named in A11 of the exchange "Wars of the Roses": said to examine
 how systems of conflict and vengeance coexist with, and can contribute to,
 larger social order; offered as a counterweight to treating every
 self-maintaining conflict as pathological, since a feud's consequences may
-differ by level. It bears on CLAIM-445 (protective regimes become
-self-maintaining) and QUESTION-035 (when a combined form is one system); and
+differ by level. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+self-maintaining) and [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system); and
 on the filing of this exchange, whose entries on feuds as self-maintaining
 conflict systems are filed alongside.

@@ -35,8 +35,8 @@ summary: >-
   until read. It bears on the argument this filing adds alongside, without a
   code yet, that the owner likens enactivism's self-maintenance to the
   anthropic principle and calls it definitionally true (U20-U21), and beside
-  LIT-1017 (Di Paolo 2005, autopoiesis, adaptivity and agency), and on
-  CLAIM-445 (protective regimes become self-maintaining).
+  [LIT-1017](LIT-1017.md) (Di Paolo 2005, autopoiesis, adaptivity and agency), and on
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining).
 ---
 
 # LIT-tmpb2m1v: The Population Ecology of Organizations
@@ -56,5 +56,5 @@ is named at A26 (line 5828), in a table of research programs, for
 until read. It bears on the argument this filing adds alongside, without a
 code yet, that the owner likens enactivism's self-maintenance to the
 anthropic principle and calls it definitionally true (U20-U21), and beside
-LIT-1017 (Di Paolo 2005, autopoiesis, adaptivity and agency), and on
-CLAIM-445 (protective regimes become self-maintaining).
+[LIT-1017](LIT-1017.md) (Di Paolo 2005, autopoiesis, adaptivity and agency), and on
+[CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining).

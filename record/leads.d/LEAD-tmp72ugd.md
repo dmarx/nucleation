@@ -26,10 +26,10 @@ summary: >-
 
 ## Works
 
-Boszormenyi-Nagy and Spark 1973, *Invisible Loyalties* (LIT-tmplffx3).
+Boszormenyi-Nagy and Spark 1973, *Invisible Loyalties* ([LIT-tmplffx3](../literature.d/LIT-tmplffx3.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-A22 calls contextual therapy "high-priority" for the record, and its destructive entitlement (an injury giving rise to a felt entitlement exercised on third parties) is not held. QUESTION-tmphuvmd asks when an inherited narrative of injury regenerates adversity and when it builds capacity; this is the clinical literature's account of the first branch.
+A22 calls contextual therapy "high-priority" for the record, and its destructive entitlement (an injury giving rise to a felt entitlement exercised on third parties) is not held. [QUESTION-tmphuvmd](../questions.d/QUESTION-tmphuvmd.md) asks when an inherited narrative of injury regenerates adversity and when it builds capacity; this is the clinical literature's account of the first branch.

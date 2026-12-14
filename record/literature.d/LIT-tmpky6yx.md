@@ -38,9 +38,9 @@ summary: >-
   the reconstitution of its relationships; unverified until read. The
   exchange carries its account of self-perpetuating conflict into family
   business theory and Bowen family systems theory; this work bears on
-  CLAIM-605 (capacity support has a withdrawal deadline) and CLAIM-600
+  [CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has a withdrawal deadline) and [CLAIM-600](../claims.d/CLAIM-600.md)
   (safe withdrawal needs a self-sustaining process), on transitions that
-  reorganize the system, and CLAIM-329 (persistence by transmission, not
+  reorganize the system, and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not
   resemblance).
 ---
 
@@ -57,6 +57,6 @@ Monica McGoldrick, Nydia Garcia Preto and Betty Carter (eds.) (2015/2016), 5th e
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-605 (capacity support has a withdrawal deadline) and CLAIM-600 (safe
+[CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has a withdrawal deadline) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
 withdrawal needs a self-sustaining process), on transitions that reorganize
-the system, and CLAIM-329 (persistence by transmission, not resemblance).
+the system, and [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance).

@@ -42,10 +42,10 @@ summary: >-
   nonlinear transitions and the conditions of transformation; A15 adds
   the attractor-landscape tasks: find the feedback that maintains a
   conflict, the interventions that disrupt it, and sustainable
-  alternative attractors. Unverified until read. It bears on CLAIM-1310
-  (seeds persist only past the unstable threshold), CLAIM-327
-  (collective variables are dynamics when read), QUESTION-218 (whether a
-  dynamically closed collective mode is one system) and CLAIM-600 (safe
+  alternative attractors. Unverified until read. It bears on [CLAIM-1310](../claims.d/CLAIM-1310.md)
+  (seeds persist only past the unstable threshold), [CLAIM-327](../claims.d/CLAIM-327.md)
+  (collective variables are dynamics when read), [QUESTION-218](../questions.d/QUESTION-218.md) (whether a
+  dynamically closed collective mode is one system) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
   withdrawal needs a self-sustaining process); and on the filing of this
   exchange, whose entries on feuds as self-maintaining conflict systems
   are filed alongside.
@@ -73,9 +73,9 @@ by interacting processes at several scales, using attractors for
 persistence, resistance to perturbation, nonlinear transitions and the
 conditions of transformation; A15 adds the attractor-landscape tasks: find
 the feedback that maintains a conflict, the interventions that disrupt it,
-and sustainable alternative attractors. It bears on CLAIM-1310 (seeds
-persist only past the unstable threshold), CLAIM-327 (collective variables
-are dynamics when read), QUESTION-218 (whether a dynamically closed
-collective mode is one system) and CLAIM-600 (safe withdrawal needs a
+and sustainable alternative attractors. It bears on [CLAIM-1310](../claims.d/CLAIM-1310.md) (seeds
+persist only past the unstable threshold), [CLAIM-327](../claims.d/CLAIM-327.md) (collective variables
+are dynamics when read), [QUESTION-218](../questions.d/QUESTION-218.md) (whether a dynamically closed
+collective mode is one system) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
 self-sustaining process); and on the filing of this exchange, whose entries
 on feuds as self-maintaining conflict systems are filed alongside.

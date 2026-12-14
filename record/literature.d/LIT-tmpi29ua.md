@@ -32,8 +32,8 @@ summary: >-
   Review* 12(1), 1-25. Named in the exchange "Wars of the Roses" (A20, line
   3558), which says it introduces familiness, the resources distinctive to a
   firm because of the interactions among its family, its members and its
-  business. Unverified until read. It bears on CLAIM-329 (persistence by
-  transmission, not resemblance) and QUESTION-053 (whether organizational
+  business. Unverified until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by
+  transmission, not resemblance) and [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational
   affect needs a group subject), and on the new entries on family business
   theory filed alongside.
 ---
@@ -53,6 +53,6 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3558) for what
 it is said to show: it introduces familiness, the resources distinctive to a
 firm because of the interactions among its family, its members and its
-business. It bears on CLAIM-329 (persistence by transmission, not
-resemblance) and QUESTION-053 (whether organizational affect needs a group
+business. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not
+resemblance) and [QUESTION-053](../questions.d/QUESTION-053.md) (whether organizational affect needs a group
 subject).

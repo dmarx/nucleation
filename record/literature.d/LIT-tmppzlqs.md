@@ -36,8 +36,8 @@ summary: >-
   question whether grounding normativity in self-maintenance can account for
   genuinely open-ended transformation. Unverified until read. It bears on
   the exchange's account of enactivism (autonomy, precariousness,
-  participatory sense-making), beside the held enactive works LIT-571 (De
-  Jaegher and Di Paolo, participatory sense-making) and LIT-1017 (Di Paolo
+  participatory sense-making), beside the held enactive works [LIT-571](LIT-571.md) (De
+  Jaegher and Di Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo
   2005).
 ---
 
@@ -56,6 +56,6 @@ is named at A25 (lines 5429, 5541) as an active dispute within enactivism:
 said to question whether grounding normativity in self-maintenance can
 account for genuinely open-ended transformation. Unverified until read. It
 bears on the exchange's account of enactivism (autonomy, precariousness,
-participatory sense-making), beside the held enactive works LIT-571 (De
-Jaegher and Di Paolo, participatory sense-making) and LIT-1017 (Di Paolo
+participatory sense-making), beside the held enactive works [LIT-571](LIT-571.md) (De
+Jaegher and Di Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo
 2005).

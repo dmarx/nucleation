@@ -26,10 +26,10 @@ summary: >-
 
 ## Works
 
-Werz 2026, "From Function to Freedom" (LIT-tmppzlqs); Di Paolo 2021, "Enactive Becoming" (LIT-tmplmqe9); Di Paolo and De Jaegher 2022, "Enactive Ethics" (LIT-tmprvwe6).
+Werz 2026, "From Function to Freedom" ([LIT-tmppzlqs](../literature.d/LIT-tmppzlqs.md)); Di Paolo 2021, "Enactive Becoming" ([LIT-tmplmqe9](../literature.d/LIT-tmplmqe9.md)); Di Paolo and De Jaegher 2022, "Enactive Ethics" ([LIT-tmprvwe6](../literature.d/LIT-tmprvwe6.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-A25 reports Werz as raising the question QUESTION-tmpp0h9g files: if normativity rests on self-maintenance, how can an organization endorse its own transformation or dissolution. Reading them answers whether enactivism already holds the record's developmental account, a novelty check A25 itself urged.
+A25 reports Werz as raising the question [QUESTION-tmpp0h9g](../questions.d/QUESTION-tmpp0h9g.md) files: if normativity rests on self-maintenance, how can an organization endorse its own transformation or dissolution. Reading them answers whether enactivism already holds the record's developmental account, a novelty check A25 itself urged.

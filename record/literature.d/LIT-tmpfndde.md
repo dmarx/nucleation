@@ -40,11 +40,11 @@ summary: >-
   shared adversity, interpersonal resources and collective structures bind
   individual regulatory capacities into team-level resilience: adversity
   making optional coordination necessary, after which the collective
-  capacities may outlive it; unverified until read. It bears on CLAIM-600
+  capacities may outlive it; unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md)
   (safe withdrawal needs a self-sustaining process; A13's "productive
-  nucleation followed by stimulus-independent maintenance"), CLAIM-1503
-  (shared affect can outlast a withdrawn hub) and LIT-1735 (Swann, identity
-  fusion, read in NOTE-1256).
+  nucleation followed by stimulus-independent maintenance"), [CLAIM-1503](../claims.d/CLAIM-1503.md)
+  (shared affect can outlast a withdrawn hub) and [LIT-1735](LIT-1735.md) (Swann, identity
+  fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).
 ---
 
 # LIT-tmpfndde: Team resilience emergence: Perspectives and experiences of military personnel selected for elite military training
@@ -65,7 +65,7 @@ elite military training describing how shared adversity, interpersonal
 resources and collective structures bind individual regulatory capacities
 into team-level resilience: adversity making optional coordination
 necessary, after which the collective capacities may outlive it. It bears on
-CLAIM-600 (safe withdrawal needs a self-sustaining process; A13's
+[CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process; A13's
 "productive nucleation followed by stimulus-independent maintenance"),
-CLAIM-1503 (shared affect can outlast a withdrawn hub) and LIT-1735 (Swann,
-identity fusion, read in NOTE-1256).
+[CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub) and [LIT-1735](LIT-1735.md) (Swann,
+identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)).

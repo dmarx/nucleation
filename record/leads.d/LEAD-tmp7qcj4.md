@@ -25,10 +25,10 @@ summary: >-
 
 ## Works
 
-Butler 2011, "Temporal Interpersonal Emotion Systems" (LIT-tmpmuz6k); Butler 2017, "Emotions Are Temporal Interpersonal Systems" (LIT-tmpyaa59).
+Butler 2011, "Temporal Interpersonal Emotion Systems" ([LIT-tmpmuz6k](../literature.d/LIT-tmpmuz6k.md)); Butler 2017, "Emotions Are Temporal Interpersonal Systems" ([LIT-tmpyaa59](../literature.d/LIT-tmpyaa59.md)).
 
 All are registered Deferred in this filing, unread.
 
 ## Why
 
-A22 and A23 offer TIES as the operational form of Bowen's "family emotional system": emotion as a coupled dynamical system between people. QUESTION-053 asks whether organizational affect needs a group subject; a coupled-system criterion that the record's combined-form tests accept would bear on it directly.
+A22 and A23 offer TIES as the operational form of Bowen's "family emotional system": emotion as a coupled dynamical system between people. [QUESTION-053](../questions.d/QUESTION-053.md) asks whether organizational affect needs a group subject; a coupled-system criterion that the record's combined-form tests accept would bear on it directly.

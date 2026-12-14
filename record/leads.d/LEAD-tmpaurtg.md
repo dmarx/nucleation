@@ -27,7 +27,7 @@ summary: >-
 
 ## Works
 
-Whitehouse et al. 2017 (LIT-tmpweb56); Whitehouse et al. 2014, "Brothers in Arms" (LIT-tmpb3x2o); Bastian, Jetten and Ferris 2014, "Pain as Social Glue" (LIT-tmpjbkqa); Procházka et al. 2022, its preregistered replication (LIT-tmpis3h7); Chapman et al. 2021, on team resilience in military training (LIT-tmpfndde, identified from A13's description only).
+Whitehouse et al. 2017 ([LIT-tmpweb56](../literature.d/LIT-tmpweb56.md)); Whitehouse et al. 2014, "Brothers in Arms" ([LIT-tmpb3x2o](../literature.d/LIT-tmpb3x2o.md)); Bastian, Jetten and Ferris 2014, "Pain as Social Glue" ([LIT-tmpjbkqa](../literature.d/LIT-tmpjbkqa.md)); Procházka et al. 2022, its preregistered replication ([LIT-tmpis3h7](../literature.d/LIT-tmpis3h7.md)); Chapman et al. 2021, on team resilience in military training ([LIT-tmpfndde](../literature.d/LIT-tmpfndde.md), identified from A13's description only).
 
 All are registered Deferred in this filing, unread.
 

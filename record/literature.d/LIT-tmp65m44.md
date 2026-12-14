@@ -33,10 +33,10 @@ summary: >-
   studies resistance to succession planning in founder-led family firms,
   resistance shared by stakeholders other than the founder, which the
   exchange reads as founder dependence being a distributed organizational
-  achievement. Unverified until read. It bears on CLAIM-600 (safe withdrawal
-  needs a self-sustaining process), CLAIM-605 (capacity support has a
-  withdrawal deadline), CLAIM-673 (an arrangement can erode the capacity to
-  govern it) and CASE-365 (nuclei that make their own teachers), and on the
+  achievement. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal
+  needs a self-sustaining process), [CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has a
+  withdrawal deadline), [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to
+  govern it) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers), and on the
   new entries on family business theory filed alongside.
 ---
 
@@ -56,7 +56,7 @@ nothing. Named in the exchange "Wars of the Roses" (A20, lines 3401 and
 3738) for what it is said to show: it studies resistance to succession
 planning in founder-led family firms, resistance shared by stakeholders
 other than the founder, which the exchange reads as founder dependence being
-a distributed organizational achievement. It bears on CLAIM-600 (safe
-withdrawal needs a self-sustaining process), CLAIM-605 (capacity support has
-a withdrawal deadline), CLAIM-673 (an arrangement can erode the capacity to
-govern it) and CASE-365 (nuclei that make their own teachers).
+a distributed organizational achievement. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+withdrawal needs a self-sustaining process), [CLAIM-605](../claims.d/CLAIM-605.md) (capacity support has
+a withdrawal deadline), [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to
+govern it) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers).

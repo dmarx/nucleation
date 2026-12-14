@@ -37,10 +37,10 @@ which of these it means.
 
 1. **Physical separation.** Contact and proximity have ended.
 2. **Functional independence.** The party no longer relies on the other for
-   resources or services: in TERM-100's terms, the maintenance provenance of
+   resources or services: in [TERM-100](TERM-100.md)'s terms, the maintenance provenance of
    what it needs is no longer the other's.
 3. **Emotional differentiation.** The relationship's regulatory dynamics no
-   longer set the party's responses (TERM-tmp60e4g).
+   longer set the party's responses ([TERM-tmp60e4g](TERM-tmp60e4g.md)).
 
 A21: "Someone can achieve the first two without achieving the third." Bowen's
 emotional cutoff, as A reports it, is the first, or the first two, sought in
@@ -54,4 +54,4 @@ be a legitimate exercise of autonomy, and continued contact is not a
 prerequisite for healthy functioning." Leaving in the first sense can be
 exactly what self-governance requires.
 
-How the three come apart is DISTINCTION-tmpd19rg.
+How the three come apart is [DISTINCTION-tmpd19rg](../distinctions.d/DISTINCTION-tmpd19rg.md).

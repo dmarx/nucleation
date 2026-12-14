@@ -1,8 +1,8 @@
 ---
 status: Proposed
 status_note: >-
-  It rests on CLAIM-tmpga8oe, filed in the same exchange, and on
-  CLAIM-1378, both Proposed; no conflict has been examined for it.
+  It rests on [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md), filed in the same exchange, and on
+  [CLAIM-1378](CLAIM-1378.md), both Proposed; no conflict has been examined for it.
 title: 'Ending a self-maintaining conflict can require organizational succession, not only removing its causes'
 statement: >-
   Once a conflict maintains itself as an organization, removing the
@@ -37,9 +37,9 @@ summary: >-
   A24 §7 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), in its
   answer to the owner's U18 "tie it all together", returning to the
   intractable conflict resolution of U11: "Resolution can therefore require
-  more than cessation, suppression or settlement." CLAIM-600 gives the
+  more than cessation, suppression or settlement." [CLAIM-600](CLAIM-600.md) gives the
   conditions under which a supporting arrangement can be withdrawn safely,
-  and CLAIM-1378 that a population can want a transition and lack the
+  and [CLAIM-1378](CLAIM-1378.md) that a population can want a transition and lack the
   readiness for it; this applies both to the withdrawal of a conflict. The
   condition of readiness in the statement's last clause is the
   assistant's (Claude, in this session), filling the gap that A gave no
@@ -73,13 +73,13 @@ dependence, regulation and concern realization."
 
 ## Premises
 
-CLAIM-tmpga8oe supplies the antecedent, a feud as an organization in its
-own right. CLAIM-600 says when a supporting arrangement can be withdrawn
+[CLAIM-tmpga8oe](CLAIM-tmpga8oe.md) supplies the antecedent, a feud as an organization in its
+own right. [CLAIM-600](CLAIM-600.md) says when a supporting arrangement can be withdrawn
 safely: only if what it started "keeps itself going on a flux that will
 stay available", carried the party "past any threshold", and "outlasted
 the threat it stood in for". Read with the conflict as the arrangement
 being withdrawn, the alternative must already carry the concerns the
-conflict served. CLAIM-1378: a population can share dissatisfaction and
+conflict served. [CLAIM-1378](CLAIM-1378.md): a population can share dissatisfaction and
 know of alternatives "and still have no viable transition to another
 regime", for want of reorganization readiness.
 

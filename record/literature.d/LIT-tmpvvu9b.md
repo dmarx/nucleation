@@ -40,10 +40,10 @@ summary: >-
   cumulative differentiation of groups through their interaction,
   symmetrical or complementary, and ranks it fourth in its reading
   priorities for "cumulative relational differentiation". Unverified
-  until read. It bears on QUESTION-622 (whether the objectives
+  until read. It bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives
   organizing a relationship come to be represented in its participants),
-  QUESTION-284 (when the constraints on an entity's relations constitute
-  its identity or boundary) and CLAIM-445 (protective regimes become
+  [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's relations constitute
+  its identity or boundary) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining); and on the filing of this exchange, whose entries
   on feuds as self-maintaining conflict systems are filed alongside.
 ---
@@ -66,9 +66,9 @@ nothing. Named in A11 (and the priority table closing it) of the exchange
 to an Ecology of Mind, for schismogenesis, the cumulative differentiation of
 groups through their interaction, symmetrical or complementary, and ranks it
 fourth in its reading priorities for "cumulative relational
-differentiation". It bears on QUESTION-622 (whether the objectives
+differentiation". It bears on [QUESTION-622](../questions.d/QUESTION-622.md) (whether the objectives
 organizing a relationship come to be represented in its participants),
-QUESTION-284 (when the constraints on an entity's relations constitute its
-identity or boundary) and CLAIM-445 (protective regimes become
+[QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an entity's relations constitute its
+identity or boundary) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
 self-maintaining); and on the filing of this exchange, whose entries on
 feuds as self-maintaining conflict systems are filed alongside.

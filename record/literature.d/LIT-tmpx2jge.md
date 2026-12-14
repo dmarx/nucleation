@@ -29,7 +29,7 @@ summary: >-
   Relations 2(4), 381-402. In the exchange "Wars of the Roses" (2026-12-14),
   A18 (line 3189), named for collective capacities as products, not merely
   prerequisites, of collective action; unverified until read. It bears on
-  CLAIM-445 (protective regimes become self-maintaining) and CLAIM-1503
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and [CLAIM-1503](../claims.d/CLAIM-1503.md)
   (shared affect can outlast a withdrawn hub).
 ---
 
@@ -47,6 +47,6 @@ Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. In the exchange "Wars of the Roses" (2026-12-14), A18 (line 3189),
 it is named for collective capacities as products, not merely prerequisites,
-of collective action. It bears on CLAIM-445 (protective regimes become
-self-maintaining) and CLAIM-1503 (shared affect can outlast a withdrawn
+of collective action. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+self-maintaining) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn
 hub).

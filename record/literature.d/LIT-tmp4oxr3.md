@@ -31,8 +31,8 @@ summary: >-
   secure attachment or through differentiation; unverified until read.
   The exchange carries its account of self-perpetuating conflict into
   family business theory and Bowen family systems theory; this work
-  bears on CLAIM-602 (supplied work erodes learned capacity) and
-  CLAIM-600 (safe withdrawal needs a self-sustaining process), on
+  bears on [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes learned capacity) and
+  [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process), on
   regulation by another against regulation of oneself within a bond.
 ---
 
@@ -49,6 +49,6 @@ Nathan Hardy and Adam R. Fisher (2018), Family Process.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-602 (supplied work erodes learned capacity) and CLAIM-600 (safe
+[CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes learned capacity) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
 withdrawal needs a self-sustaining process), on regulation by another
 against regulation of oneself within a bond.

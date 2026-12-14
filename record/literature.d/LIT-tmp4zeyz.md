@@ -33,12 +33,11 @@ summary: >-
   Robert O. Keohane and Joseph S. Nye (1977), Little, Brown. In the exchange
   "Wars of the Roses" (2026-12-14) it is named at A29 (line 6646) for
   "asymmetric dependence and political power". Unverified until read. It
-  bears on CLAIM-428 (interdependence does not fix its organization) and
-  CLAIM-1607, beside the held trade-and-security works LIT-1400, LIT-1401,
-  LIT-1416 and LIT-1418.
+  bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix its organization) and
+  [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md),
+  [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md).
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmp4zeyz: Power and Interdependence: World Politics in Transition
 
@@ -52,6 +51,6 @@ Robert O. Keohane and Joseph S. Nye (1977), Little, Brown.
 
 Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A29 (line 6646) for "asymmetric dependence and political power".
-Unverified until read. It bears on CLAIM-428 (interdependence does not fix
-its organization) and CLAIM-1607, beside the held trade-and-security works
-LIT-1400, LIT-1401, LIT-1416 and LIT-1418.
+Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix
+its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works
+[LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md).

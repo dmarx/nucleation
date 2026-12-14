@@ -35,9 +35,9 @@ summary: >-
   conditioned on shared experiences, tested in military veterans, martial
   artists, fraternity members and football supporters, on the hypothesis
   that collectively experienced adversity produces unusually durable,
-  family-like bonds; unverified until read. It bears on LIT-1735 (Swann,
-  identity fusion, read in NOTE-1256), CLAIM-1503 (shared affect can outlast
-  a withdrawn hub) and CLAIM-600 (safe withdrawal needs a self-sustaining
+  family-like bonds; unverified until read. It bears on [LIT-1735](LIT-1735.md) (Swann,
+  identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)), [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast
+  a withdrawn hub) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
   process).
 ---
 
@@ -59,6 +59,6 @@ identity-fusion programme to add: a mathematical account of cooperation
 conditioned on shared experiences, tested in military veterans, martial
 artists, fraternity members and football supporters, on the hypothesis that
 collectively experienced adversity produces unusually durable, family-like
-bonds. It bears on LIT-1735 (Swann, identity fusion, read in NOTE-1256),
-CLAIM-1503 (shared affect can outlast a withdrawn hub) and CLAIM-600 (safe
+bonds. It bears on [LIT-1735](LIT-1735.md) (Swann, identity fusion, read in [NOTE-1256](../notes.d/NOTE-1256.md)),
+[CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
 withdrawal needs a self-sustaining process).

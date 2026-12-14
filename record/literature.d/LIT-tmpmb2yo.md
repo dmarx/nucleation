@@ -36,7 +36,7 @@ summary: >-
   without a work; the lookup does not confirm that the model is stated in
   this paper or commonly cited from it (the abstract does not mention it),
   so that attribution is left open. Unverified until read. It bears on
-  TERM-020 (protective lock-in) and CLAIM-673 (an arrangement can erode the
+  [TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the
   capacity to govern it), and on the new entries on family business theory
   filed alongside.
 ---
@@ -60,6 +60,6 @@ are the source of both its advantages and its disadvantages. The exchange
 also names Tagiuri and Davis's three-circle model (family, business,
 ownership) without a work; the lookup does not confirm that the model is
 stated in this paper or commonly cited from it (the abstract does not
-mention it), so that attribution is left open. It bears on TERM-020
-(protective lock-in) and CLAIM-673 (an arrangement can erode the capacity to
+mention it), so that attribution is left open. It bears on [TERM-020](../terms.d/TERM-020.md)
+(protective lock-in) and [CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to
 govern it).

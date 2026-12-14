@@ -42,7 +42,7 @@ partially independent concerns. After conflictualization, a growing
 proportion of those concerns become organized along a common antagonistic
 axis." For a covariance Σ of a population's evaluations of p issues, A
 proposes D_eff = (tr Σ)² / tr(Σ²), which is the participation ratio the
-record holds for representations (TERM-136, CLAIM-847), and
+record holds for representations ([TERM-136](../terms.d/TERM-136.md), [CLAIM-847](../claims.d/CLAIM-847.md)), and
 
 C_F = v_Fᵀ Σ v_F / tr Σ,
 
@@ -73,7 +73,7 @@ variance in evaluations lies along the conflict-associated axis." A adds:
   common-cause reading predicts that it follows the outside shock and
   loads alike on members of both sides. The lagged comparison is the
   control.
-- **The individual-level form.** CLAIM-tmpf5obj's test (does an
+- **The individual-level form.** [CLAIM-tmpf5obj](../claims.d/CLAIM-tmpf5obj.md)'s test (does an
   evaluation such as friendship predict trust differently across the
   line than within it) is the same change seen in one member's judgements.
   Both should be run on one panel.

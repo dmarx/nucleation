@@ -45,9 +45,9 @@ summary: >-
   analyse feuding as a culturally organized process rather than an
   aggregate of violent acts; A11 would use it to separate the
   constraints a feud reproduces from those the surrounding culture
-  supplies. Unverified until read. It bears on CASE-098 (a rivalry that
-  outlives its carriers), QUESTION-284 (when the constraints on an
-  entity's relations constitute its identity or boundary) and CLAIM-445
+  supplies. Unverified until read. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that
+  outlives its carriers), [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints on an
+  entity's relations constitute its identity or boundary) and [CLAIM-445](../claims.d/CLAIM-445.md)
   (protective regimes become self-maintaining); and on the filing of
   this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
@@ -73,9 +73,9 @@ nothing. Named in A11 of the exchange "Wars of the Roses": said to examine
 blood feuds, their social regulation, escalation and termination, and to
 analyse feuding as a culturally organized process rather than an aggregate
 of violent acts; A11 would use it to separate the constraints a feud
-reproduces from those the surrounding culture supplies. It bears on CASE-098
-(a rivalry that outlives its carriers), QUESTION-284 (when the constraints
-on an entity's relations constitute its identity or boundary) and CLAIM-445
+reproduces from those the surrounding culture supplies. It bears on [CASE-098](../cases.d/CASE-098.md)
+(a rivalry that outlives its carriers), [QUESTION-284](../questions.d/QUESTION-284.md) (when the constraints
+on an entity's relations constitute its identity or boundary) and [CLAIM-445](../claims.d/CLAIM-445.md)
 (protective regimes become self-maintaining); and on the filing of this
 exchange, whose entries on feuds as self-maintaining conflict systems are
 filed alongside.

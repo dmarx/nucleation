@@ -187,7 +187,7 @@ A6 §1 (ChatGPT) cited this case for feuds: "The Hatfield–McCoy phenomenon
 extends this example in an important direction: the rivalry can
 potentially outlive not only its participants, but also the substantive
 dispute that established it." That is a variation of this case, filed as
-CASE-tmpeo1iz: here the competitive stakes are held fixed, there the
+[CASE-tmpeo1iz](CASE-tmpeo1iz.md): here the competitive stakes are held fixed, there the
 originating dispute is gone. A2 of the same exchange gave this case's
 point for family rivalries: "eventually, the descendants may have no
 personal connection to the original injustice, yet feel a profound
@@ -197,11 +197,11 @@ injury. It is a capacity to participate in, reproduce and teach an
 antagonistic relationship."
 
 A6 §3 went further, to "the feud itself as a candidate organization,
-distributed across both families" (CLAIM-tmpakhuh). This case's reservation
+distributed across both families" ([CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)). This case's reservation
 stands against that step as it stands against the rivalry: it "cannot
-show ... that it is a system". CLAIM-tmpakhuh states the observation that
+show ... that it is a system". [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md) states the observation that
 would, which is this case's A5 variation applied across the parties: cut
 the channel between them with each side's transmission intact. In
-DISTINCTION-tmpymxt7's terms this case is a rivalry while its stakes are
+[DISTINCTION-tmpymxt7](../distinctions.d/DISTINCTION-tmpymxt7.md)'s terms this case is a rivalry while its stakes are
 fixed. No change proposed. This note is the assistant's (Claude, in this
 session), relaying A's text.

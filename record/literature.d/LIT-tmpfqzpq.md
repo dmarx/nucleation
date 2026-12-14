@@ -32,8 +32,8 @@ summary: >-
   and intergenerational transmission into organizational consulting to
   family businesses; unverified until read. The exchange carries its
   account of self-perpetuating conflict into family business theory and
-  Bowen family systems theory; this work bears on CLAIM-673 (an
-  arrangement can erode the capacity to govern it) and CLAIM-329
+  Bowen family systems theory; this work bears on [CLAIM-673](../claims.d/CLAIM-673.md) (an
+  arrangement can erode the capacity to govern it) and [CLAIM-329](../claims.d/CLAIM-329.md)
   (persistence by transmission, not resemblance), through succession in
   the business family.
 ---
@@ -51,6 +51,6 @@ Katharine G. Baker and Kathleen K. Wiseman (1998), Family Business Review.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A21); it bears on
-CLAIM-673 (an arrangement can erode the capacity to govern it) and CLAIM-329
+[CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to govern it) and [CLAIM-329](../claims.d/CLAIM-329.md)
 (persistence by transmission, not resemblance), through succession in the
 business family.

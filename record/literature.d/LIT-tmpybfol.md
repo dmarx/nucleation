@@ -38,9 +38,9 @@ summary: >-
   intractable conflicts by dynamical systems theory, conflict becoming
   an attractor state into which relationships repeatedly fall, even
   after attempts at resolution. Unverified until read. It bears on
-  CLAIM-1310 (seeds persist only past the unstable threshold), CLAIM-445
-  (protective regimes become self-maintaining), TERM-020 (protective
-  lock-in) and CLAIM-600 (safe withdrawal needs a self-sustaining
+  [CLAIM-1310](../claims.d/CLAIM-1310.md) (seeds persist only past the unstable threshold), [CLAIM-445](../claims.d/CLAIM-445.md)
+  (protective regimes become self-maintaining), [TERM-020](../terms.d/TERM-020.md) (protective
+  lock-in) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
   process); and on the filing of this exchange, whose entries on feuds
   as self-maintaining conflict systems are filed alongside.
 ---
@@ -61,8 +61,8 @@ filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A4 of the exchange "Wars of the Roses": said to treat
 intractable conflicts by dynamical systems theory, conflict becoming an
 attractor state into which relationships repeatedly fall, even after
-attempts at resolution. It bears on CLAIM-1310 (seeds persist only past the
-unstable threshold), CLAIM-445 (protective regimes become self-maintaining),
-TERM-020 (protective lock-in) and CLAIM-600 (safe withdrawal needs a
+attempts at resolution. It bears on [CLAIM-1310](../claims.d/CLAIM-1310.md) (seeds persist only past the
+unstable threshold), [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
+[TERM-020](../terms.d/TERM-020.md) (protective lock-in) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
 self-sustaining process); and on the filing of this exchange, whose entries
 on feuds as self-maintaining conflict systems are filed alongside.

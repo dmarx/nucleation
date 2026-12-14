@@ -38,8 +38,8 @@ summary: >-
   entitlement exercised against others, so that historical harm becomes
   a mechanism of further harm; unverified until read. The exchange
   carries its account of self-perpetuating conflict into family business
-  theory and Bowen family systems theory; this work bears on CLAIM-329
-  (persistence by transmission, not resemblance) and TERM-020
+  theory and Bowen family systems theory; this work bears on [CLAIM-329](../claims.d/CLAIM-329.md)
+  (persistence by transmission, not resemblance) and [TERM-020](../terms.d/TERM-020.md)
   (protective lock-in), on how historical harm reproduces itself across
   generations.
 ---
@@ -57,6 +57,6 @@ Ivan Boszormenyi-Nagy and Geraldine M. Spark (1973), New York: Harper & Row; rei
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-329 (persistence by transmission, not resemblance) and TERM-020
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and [TERM-020](../terms.d/TERM-020.md)
 (protective lock-in), on how historical harm reproduces itself across
 generations.

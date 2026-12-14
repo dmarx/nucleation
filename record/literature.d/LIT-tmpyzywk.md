@@ -34,7 +34,7 @@ summary: >-
   (2017). Named in the exchange "Wars of the Roses" (A20, line 3326), which
   says it a systems-theoretic account of how family governance and
   business-family identity contribute to the intention to keep family
-  control across generations. Unverified until read. It bears on CLAIM-329
+  control across generations. Unverified until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md)
   (persistence by transmission, not resemblance), and on the new entries on
   family business theory filed alongside.
 ---
@@ -54,5 +54,5 @@ filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A20, line 3326) for what
 it is said to show: it a systems-theoretic account of how family governance
 and business-family identity contribute to the intention to keep family
-control across generations. It bears on CLAIM-329 (persistence by
+control across generations. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by
 transmission, not resemblance).

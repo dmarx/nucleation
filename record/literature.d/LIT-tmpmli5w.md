@@ -37,10 +37,10 @@ summary: >-
   study said to show how the organization of nursing work serves defensive
   psychological functions while generating further difficulties, so that the
   organizational structure becomes part of the apparatus of emotional
-  regulation. Unverified until read. It bears on QUESTION-053 (whether
-  organizational affect needs a group subject), CLAIM-1564 (affective
+  regulation. Unverified until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether
+  organizational affect needs a group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective
   governance can transform its members' concerns, not only select among
-  them) and CLAIM-1503 (shared affect can outlast a withdrawn hub).
+  them) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub).
 ---
 
 <!-- inactive-ok-file: CLAIM-1564 — Proposed; held works and claims this work is registered beside -->
@@ -61,7 +61,7 @@ is named at A23 (lines 4706-4708) as "particularly worth pursuing": a
 classic 1960 study said to show how the organization of nursing work serves
 defensive psychological functions while generating further difficulties, so
 that the organizational structure becomes part of the apparatus of emotional
-regulation. Unverified until read. It bears on QUESTION-053 (whether
-organizational affect needs a group subject), CLAIM-1564 (affective
+regulation. Unverified until read. It bears on [QUESTION-053](../questions.d/QUESTION-053.md) (whether
+organizational affect needs a group subject), [CLAIM-1564](../claims.d/CLAIM-1564.md) (affective
 governance can transform its members' concerns, not only select among them)
-and CLAIM-1503 (shared affect can outlast a withdrawn hub).
+and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn hub).

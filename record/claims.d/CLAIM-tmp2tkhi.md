@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  The over-representation is shown for configurations (CLAIM-tmp5mirj),
+  The over-representation is shown for configurations ([CLAIM-tmp5mirj](CLAIM-tmp5mirj.md)),
   not yet for norms; whether members inside an organization take its
   persisting norms as legitimate because they persist is an empirical
   premise no reading supplies.
@@ -39,9 +39,9 @@ summary: >-
   A26 §5 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14),
   answering the owner's U20, which likened enactive precariousness to the
   anthropic principle: "This is a possible account of **normative
-  survivorship bias**." CLAIM-075 holds that viability does not settle
+  survivorship bias**." [CLAIM-075](CLAIM-075.md) holds that viability does not settle
   what ought to persist; this names the selection that makes the step
-  tempting. CLAIM-1561 holds the same appearance for knowledge, newcomers
+  tempting. [CLAIM-1561](CLAIM-1561.md) holds the same appearance for knowledge, newcomers
   meeting a narrowed environment "as the natural one". The wording is A's
   (ChatGPT, at A26 of the exchange "Wars of the Roses").
 ---
@@ -75,13 +75,13 @@ to appear as the conditions of all meaningful or legitimate activity."
 
 ## Premises
 
-CLAIM-075, which the record holds as a disclaimer: viability does not
-establish what ought to persist. CLAIM-tmp5mirj: survival conditioning
+[CLAIM-075](CLAIM-075.md), which the record holds as a disclaimer: viability does not
+establish what ought to persist. [CLAIM-tmp5mirj](CLAIM-tmp5mirj.md): survival conditioning
 over-represents persistence-compatible configurations whatever maintains
-them; a norm is one such configuration. CLAIM-1561: once members who
+them; a norm is one such configuration. [CLAIM-1561](CLAIM-1561.md): once members who
 remember the alternatives have left, newcomers meet the narrowed
 environment as the natural one, "with no trace of the selection that
-produced it". This claim joins the three: the selection CLAIM-tmp5mirj
-describes is what makes CLAIM-075's step tempting, and CLAIM-1561's
+produced it". This claim joins the three: the selection [CLAIM-tmp5mirj](CLAIM-tmp5mirj.md)
+describes is what makes [CLAIM-075](CLAIM-075.md)'s step tempting, and [CLAIM-1561](CLAIM-1561.md)'s
 erasure of alternatives is how it comes to look like legitimacy from
 inside.

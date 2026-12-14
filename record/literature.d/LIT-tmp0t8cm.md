@@ -35,7 +35,7 @@ summary: >-
   says it applies Bowen's differentiation of self to successor autonomy,
   sibling relationships and the capacity to accept talent and leadership
   from within the next generation. Unverified until read. It bears on
-  CLAIM-602 (supplied work erodes learned capacity) and CLAIM-600 (safe
+  [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes learned capacity) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
   withdrawal needs a self-sustaining process), and the new entries on Bowen
   family systems theory filed alongside, and on the new entries on family
   business theory filed alongside.
@@ -57,6 +57,6 @@ nothing. Named in the exchange "Wars of the Roses" (A20, line 3522, and A21,
 line 4109) for what it is said to show: it applies Bowen's differentiation
 of self to successor autonomy, sibling relationships and the capacity to
 accept talent and leadership from within the next generation. It bears on
-CLAIM-602 (supplied work erodes learned capacity) and CLAIM-600 (safe
+[CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes learned capacity) and [CLAIM-600](../claims.d/CLAIM-600.md) (safe
 withdrawal needs a self-sustaining process), and the new entries on Bowen
 family systems theory filed alongside.

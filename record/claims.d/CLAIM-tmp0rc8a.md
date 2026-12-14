@@ -37,15 +37,14 @@ summary: >-
   A17's closing synthesis in the exchange "Wars of the Roses" (ChatGPT,
   2026-12-14), "conflict as organizational ecology", after the owner's U12
   asked why the sociology of gangs and mafias had not come up, with Kang's
-  2025 study of gang exit (LIT-tmpgunpt, not read) as its
-  case. CLAIM-405 already holds that differently fixed criteria can pick
+  2025 study of gang exit ([LIT-tmpgunpt](../literature.d/LIT-tmpgunpt.md), not read) as its
+  case. [CLAIM-405](CLAIM-405.md) already holds that differently fixed criteria can pick
   out units whose boundaries "cross rather than nest"; this applies it to
   conflict ecologies and adds that a person's standing in one organization
   can outlast release from another. The wording is A's (ChatGPT, at A17 of
   the exchange "Wars of the Roses"). Filed Active by the assistant.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpga8oe — Proposed; the claim of this filing on the feud as an organization -->
 
 # CLAIM-tmp0rc8a: Organizations formed in conflict can overlap without nesting, so membership labels can misplace their boundaries
 
@@ -65,7 +64,7 @@ boundaries do not necessarily coincide."
 The methodological consequence: "conventional labels like gang membership
 or territorial affiliation may be poor proxies for actual causal
 organization". A cites the 2024 handbook chapter "A Relational Approach to
-Street Gangs" (LIT-tmpytomk) as advocating "measuring gang
+Street Gangs" ([LIT-tmpytomk](../literature.d/LIT-tmpytomk.md)) as advocating "measuring gang
 structures rather than assuming their existence and boundaries in
 advance".
 
@@ -84,11 +83,11 @@ disengagement, which "can fail separately".
 
 ## What it rests on
 
-- CLAIM-405: an individuation is fixed by its criterion, and differently
+- [CLAIM-405](CLAIM-405.md): an individuation is fixed by its criterion, and differently
   fixed criteria can pick out units "whose boundaries cross rather than
   nest, none of them less real for it". This claim says the gang and the
   feud are two such units in one system.
-- CLAIM-1600: a recurring conflict is individuated by a generating relation
+- [CLAIM-1600](CLAIM-1600.md): a recurring conflict is individuated by a generating relation
   that persists while its manifestations turn over. That is the criterion
   under which the feud, and not only the gang, is a unit here.
-  LEAD-tmpzcxxv would measure it.
+  [LEAD-tmpzcxxv](../leads.d/LEAD-tmpzcxxv.md) would measure it.

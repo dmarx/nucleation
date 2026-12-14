@@ -41,8 +41,8 @@ summary: >-
   suffering, from inclusive victim consciousness, which recognizes
   similar suffering in other groups and can support solidarity across
   divisions; A14 reads the two as different developmental trajectories
-  of a victim identity. Unverified until read. It bears on CLAIM-600
-  (safe withdrawal needs a self-sustaining process) and CLAIM-1425
+  of a victim identity. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md)
+  (safe withdrawal needs a self-sustaining process) and [CLAIM-1425](../claims.d/CLAIM-1425.md)
   (governing a purpose includes being able to end it); and on the filing
   of this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
@@ -67,7 +67,7 @@ distinguish exclusive victim consciousness, the uniqueness of one's group's
 suffering, from inclusive victim consciousness, which recognizes similar
 suffering in other groups and can support solidarity across divisions; A14
 reads the two as different developmental trajectories of a victim identity.
-It bears on CLAIM-600 (safe withdrawal needs a self-sustaining process) and
-CLAIM-1425 (governing a purpose includes being able to end it); and on the
+It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process) and
+[CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being able to end it); and on the
 filing of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.

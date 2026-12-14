@@ -30,8 +30,8 @@ summary: >-
   Psychology 48(6), 834-849. In the exchange "Wars of the Roses"
   (2026-12-14), A18 (line 3191), named for positive feedback between
   collective empowerment, action and changing norms in a riot; unverified
-  until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining) and CLAIM-1503 (shared affect can outlast a withdrawn
+  until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn
   hub).
 ---
 
@@ -49,6 +49,6 @@ Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. In the exchange "Wars of the Roses" (2026-12-14), A18 (line 3191),
 it is named for positive feedback between collective empowerment, action and
-changing norms in a riot. It bears on CLAIM-445 (protective regimes become
-self-maintaining) and CLAIM-1503 (shared affect can outlast a withdrawn
+changing norms in a riot. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+self-maintaining) and [CLAIM-1503](../claims.d/CLAIM-1503.md) (shared affect can outlast a withdrawn
 hub).

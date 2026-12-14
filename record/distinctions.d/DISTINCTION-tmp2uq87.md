@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  Both sides are Proposed claims (CLAIM-670, CLAIM-1694), and no case yet
+  Both sides are Proposed claims ([CLAIM-670](../claims.d/CLAIM-670.md), [CLAIM-1694](../claims.d/CLAIM-1694.md)), and no case yet
   witnesses the same organization's integration on each side.
 title: "An organization can integrate through its constituents' dependence or through their developing autonomy"
 between:
@@ -45,9 +45,9 @@ rests_on:
 summary: >-
   A24 §6 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), in its
   answer to the owner's U18 "tie it all together", generalizing Bowen's
-  fusion and differentiation across organizational scales. CLAIM-670 holds
+  fusion and differentiation across organizational scales. [CLAIM-670](../claims.d/CLAIM-670.md) holds
   the dependence side (an arrangement producing the reliance through which
-  it exploits), CLAIM-1694 the autonomy side for a service provider (an
+  it exploits), [CLAIM-1694](../claims.d/CLAIM-1694.md) the autonomy side for a service provider (an
   obligation to reduce its own indispensability). The measures in
   tells_apart are the assistant's (Claude, in this session). The wording
   is A's (ChatGPT, at A24 of the exchange "Wars of the Roses").
@@ -80,12 +80,12 @@ whose activity constitutes it."
 
 ## What the record held
 
-CLAIM-670: an arrangement "can produce the dependence through which it
-exploits". CLAIM-1694: a provider can owe "the reduction of its own
-indispensability". CLAIM-602 gives the mechanism that separates them for a
+[CLAIM-670](../claims.d/CLAIM-670.md): an arrangement "can produce the dependence through which it
+exploits". [CLAIM-1694](../claims.d/CLAIM-1694.md): a provider can owe "the reduction of its own
+indispensability". [CLAIM-602](../claims.d/CLAIM-602.md) gives the mechanism that separates them for a
 learned capacity: supply that does the work first lowers the capacity
 kept, supply that covers only what the party cannot yet do leaves its
-learning untouched. CLAIM-060: the whole's success does not establish the
+learning untouched. [CLAIM-060](../claims.d/CLAIM-060.md): the whole's success does not establish the
 parts' good. What was not held is the distinction itself, as two routes
 to the same integration.
 

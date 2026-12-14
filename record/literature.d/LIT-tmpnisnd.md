@@ -31,8 +31,8 @@ summary: >-
   reading for Bowenian organizational leadership, on differentiation of
   self as the cornerstone concept; unverified until read. The exchange
   carries its account of self-perpetuating conflict into family business
-  theory and Bowen family systems theory; this work bears on CLAIM-673
-  (an arrangement can erode the capacity to govern it) and CLAIM-349
+  theory and Bowen family systems theory; this work bears on [CLAIM-673](../claims.d/CLAIM-673.md)
+  (an arrangement can erode the capacity to govern it) and [CLAIM-349](../claims.d/CLAIM-349.md)
   (access, authority and action on a signal separate).
 ---
 
@@ -49,5 +49,5 @@ Roberta M. Gilbert (2008), Leading Systems Press.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-673 (an arrangement can erode the capacity to govern it) and CLAIM-349
+[CLAIM-673](../claims.d/CLAIM-673.md) (an arrangement can erode the capacity to govern it) and [CLAIM-349](../claims.d/CLAIM-349.md)
 (access, authority and action on a signal separate).

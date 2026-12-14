@@ -35,13 +35,12 @@ summary: >-
   exchange "Wars of the Roses" (2026-12-14) it is named at A29 (lines 6511,
   6644) for the point that trade relations can generate dependence,
   influence and domination ("dependence and domination"). Unverified until
-  read. It bears on CLAIM-428 (interdependence does not fix its
-  organization) and CLAIM-1607, beside the held trade-and-security works
-  LIT-1400, LIT-1401, LIT-1416 and LIT-1418, and beside the held Hirschman
-  works LIT-748 and LIT-750, different works.
+  read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix its
+  organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works
+  [LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md), and beside the held Hirschman
+  works [LIT-748](LIT-748.md) and [LIT-750](LIT-750.md), different works.
 ---
 
-<!-- inactive-ok-file: LIT-1400 LIT-1401 LIT-1418 LIT-748 — Unavailable, Unfetched; held works and claims this work is registered beside -->
 
 # LIT-tmpb3ux4: National Power and the Structure of Foreign Trade
 
@@ -56,7 +55,7 @@ Albert O. Hirschman (1945), University of California Press.
 Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A29 (lines 6511, 6644) for the point that trade relations can
 generate dependence, influence and domination ("dependence and domination").
-Unverified until read. It bears on CLAIM-428 (interdependence does not fix
-its organization) and CLAIM-1607, beside the held trade-and-security works
-LIT-1400, LIT-1401, LIT-1416 and LIT-1418, and beside the held Hirschman
-works LIT-748 and LIT-750, different works.
+Unverified until read. It bears on [CLAIM-428](../claims.d/CLAIM-428.md) (interdependence does not fix
+its organization) and [CLAIM-1607](../claims.d/CLAIM-1607.md), beside the held trade-and-security works
+[LIT-1400](LIT-1400.md), [LIT-1401](LIT-1401.md), [LIT-1416](LIT-1416.md) and [LIT-1418](LIT-1418.md), and beside the held Hirschman
+works [LIT-748](LIT-748.md) and [LIT-750](LIT-750.md), different works.

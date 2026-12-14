@@ -41,7 +41,7 @@ summary: >-
   feud doesn't simply add another concern to the participants' existing
   concerns. It increasingly determines how their other concerns acquire
   practical significance." Its reading as a change of organizational
-  perspective (TERM-072, sense 1) in place of A's "governing constraint",
+  perspective ([TERM-072](../terms.d/TERM-072.md), sense 1) in place of A's "governing constraint",
   and the test that tells it from an added concern, are the assistant's
   (Claude, in this session). The wording is A's (ChatGPT, at A12 of the
   exchange "Wars of the Roses").
@@ -52,7 +52,7 @@ summary: >-
 ## The claim
 
 A12 §2A, "Binary reorganization", from Bramsen and Wæver's
-"Conflictualization" (2025, registered in this filing as LIT-tmpfig5q, unread): "Before the
+"Conflictualization" (2025, registered in this filing as [LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md), unread): "Before the
 feud, individuals might evaluate their relationships according to
 friendship, commercial interests, personal affinity, kinship, religious
 affiliation or political commitments. After the feud nucleates, these
@@ -65,19 +65,19 @@ This is a transformation of the organization of evaluation itself."
 ## In the record's terms (the assistant's)
 
 A calls the result "a higher-level **governing constraint**". The record
-has a closer word. A perspective in TERM-072's organizational sense is "a
+has a closer word. A perspective in [TERM-072](../terms.d/TERM-072.md)'s organizational sense is "a
 dynamically realized regime of interpretive relationships in which the
 availability, significance, and efficacy of local interpretations are
 mutually conditioned". A conflict that makes every other evaluation depend
 on the ally/enemy line has changed that regime, which is more than adding
-an item for it to weigh. CLAIM-1371 holds a neighbouring case: a purpose
+an item for it to weigh. [CLAIM-1371](CLAIM-1371.md) holds a neighbouring case: a purpose
 that comes to govern the mechanisms of its own reconsideration.
 
 The difference is testable. If the conflict adds a concern, the line
 enters members' judgements as one more term. If it reorganizes them, it
 interacts with the others: friendship predicts trust within a side and
 stops predicting it, or reverses, across the line. A12 §5's diagnostic is
-the aggregate form of the same change, as LEAD-tmp11ol4 specifies, and the
+the aggregate form of the same change, as [LEAD-tmp11ol4](../leads.d/LEAD-tmp11ol4.md) specifies, and the
 interaction form above is its individual-level complement.
 
 ## What it does not say
@@ -86,4 +86,4 @@ That the reorganization is irreversible, or that it reaches every member
 or every domain. A12 §2C's colonization, the conflict recruiting
 activities into its reproduction, is a further step; this claim is about
 how members evaluate, not about where the conflict's boundary lies
-(QUESTION-284).
+([QUESTION-284](../questions.d/QUESTION-284.md)).

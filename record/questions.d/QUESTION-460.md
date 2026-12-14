@@ -436,7 +436,7 @@ question.
   benefit from it", and applies it: "a whole need not be an agent to be
   normatively significant. The feud may constitute circumstances that
   give rise to obligations among its participants without itself being a
-  moral agent." The feud is a whole of the kind CLAIM-tmpga8oe (filed
+  moral agent." The feud is a whole of the kind [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) (filed
   from U6 of the same exchange) holds may be an organization of its own;
   if it is, it is a whole that grounds norms concerning its parties and
   cannot bear them, so the question's ground-and-bearer section applies
@@ -451,13 +451,13 @@ question.
   mafia's "Fear of defection" at the cost of "Members' freedom to leave",
   a fused family, a founder-led firm, a security alliance, a protective
   bureaucracy. A30 cites Laurie Nathan's "Domestic Instability and
-  Security Communities" (2006, LIT-tmpjpi5o), on dependable peaceful change "within
+  Security Communities" (2006, [LIT-tmpjpi5o](../literature.d/LIT-tmpjpi5o.md)), on dependable peaceful change "within
   states as well as between them", and asks: "Security of what, against
   what, through what organization, and at whose expense?" That is the
   question's ground side for one good, security: the whole's viability
   can be bought by its constituents' exposure, and that a constituent's
   activity makes the whole secure (constitutive integration) does not
-  settle what it is owed (normative integration), CLAIM-1548's
+  settle what it is owed (normative integration), [CLAIM-1548](../claims.d/CLAIM-1548.md)'s
   separation. The table's rows are
   illustrations, not findings.
 

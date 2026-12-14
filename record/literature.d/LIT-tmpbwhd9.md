@@ -38,9 +38,9 @@ summary: >-
   families, and on the role of a third element (a parent, consultant, shared
   threat or procedure) in regulating an antagonistic relation; the exchange
   reads a founder's death as the withdrawal of such a regulating third.
-  Unverified until read. It bears on CLAIM-600 (safe withdrawal needs a
-  self-sustaining process), CLAIM-602 (supplied work erodes learned
-  capacity) and TERM-020 (protective lock-in), and on the new entries on
+  Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
+  self-sustaining process), [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes learned
+  capacity) and [TERM-020](../terms.d/TERM-020.md) (protective lock-in), and on the new entries on
   family business theory filed alongside.
 ---
 
@@ -61,6 +61,6 @@ nothing. Named in the exchange "Wars of the Roses" (A20, lines 3336 and
 study conflict escalation and de-escalation in business families, and on the
 role of a third element (a parent, consultant, shared threat or procedure)
 in regulating an antagonistic relation; the exchange reads a founder's death
-as the withdrawal of such a regulating third. It bears on CLAIM-600 (safe
-withdrawal needs a self-sustaining process), CLAIM-602 (supplied work erodes
-learned capacity) and TERM-020 (protective lock-in).
+as the withdrawal of such a regulating third. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+withdrawal needs a self-sustaining process), [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work erodes
+learned capacity) and [TERM-020](../terms.d/TERM-020.md) (protective lock-in).

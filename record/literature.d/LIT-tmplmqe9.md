@@ -42,8 +42,8 @@ summary: >-
   constitution and transformation, drawing on Simondon's philosophy of
   individuation. Unverified until read. It bears on the exchange's account
   of enactivism (autonomy, precariousness, participatory sense-making),
-  beside the held enactive works LIT-571 (De Jaegher and Di Paolo,
-  participatory sense-making) and LIT-1017 (Di Paolo 2005).
+  beside the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo,
+  participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005).
 ---
 
 # LIT-tmplmqe9: Enactive becoming
@@ -64,6 +64,6 @@ discussion: said to extend enactivism from a theory of self-maintaining
 individuals to one of their ongoing constitution and transformation, drawing
 on Simondon's philosophy of individuation. Unverified until read. It bears
 on the exchange's account of enactivism (autonomy, precariousness,
-participatory sense-making), beside the held enactive works LIT-571 (De
-Jaegher and Di Paolo, participatory sense-making) and LIT-1017 (Di Paolo
+participatory sense-making), beside the held enactive works [LIT-571](LIT-571.md) (De
+Jaegher and Di Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo
 2005).

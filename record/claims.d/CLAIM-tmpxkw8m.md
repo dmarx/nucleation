@@ -38,8 +38,8 @@ summary: >-
   people can bond through shared stress, like military training". A13
   develops it: "Shared stress can be a nucleating condition through which
   previously independent individuals become a causally integrated
-  collective", and puts the hardship in TERM-100's formation provenance
-  and not necessarily its maintenance provenance. CLAIM-1503 holds the
+  collective", and puts the hardship in [TERM-100](../terms.d/TERM-100.md)'s formation provenance
+  and not necessarily its maintenance provenance. [CLAIM-1503](CLAIM-1503.md) holds the
   caveat that persistence after a common drive is withdrawn does not by
   itself show a collective. The claim is the owner's; the provenance
   reading is A's (ChatGPT, at A13); the section on what would tell the
@@ -61,13 +61,13 @@ which previously independent individuals become a causally integrated
 collective." And: "Military basic training is a particularly interesting
 example because the stressful conditions are temporary, yet the
 relationships, dispositions and collective identity they help establish
-can persist for decades." In TERM-100's senses: "the hardship may belong
+can persist for decades." In [TERM-100](../terms.d/TERM-100.md)'s senses: "the hardship may belong
 to the group's formation provenance without necessarily belonging to its
 maintenance provenance."
 
 The owner's analogue moves the source of solidarity from conflict between
 groups to hardship undergone inside one. A13 §3 points to Whitehouse and colleagues' 2017 account of
-bonding through shared dysphoric experience (LIT-tmpweb56) as the
+bonding through shared dysphoric experience ([LIT-tmpweb56](../literature.d/LIT-tmpweb56.md)) as the
 literature closest to the owner's analogue. A13 §1 reads military training
 through Collins's ingredients of interaction ritual (copresence, a
 boundary, mutual focus, shared emotion, rhythmic coordination).
@@ -81,9 +81,9 @@ resulting organization may acquire capacities that persist independently
 of the adversity, remain dependent on its continuation, or participate in
 regenerating it." This claim is the first outcome. The second and third,
 in which "The enemy comes to perform an organizational function for the
-group", are CLAIM-445's protective regime turned on group cohesion, and
-QUESTION-tmpam27t asks whether the first can be had without them.
-DISTINCTION-tmpgsurp separates suffering adversity together from
+group", are [CLAIM-445](CLAIM-445.md)'s protective regime turned on group cohesion, and
+[QUESTION-tmpam27t](../questions.d/QUESTION-tmpam27t.md) asks whether the first can be had without them.
+[DISTINCTION-tmpgsurp](../distinctions.d/DISTINCTION-tmpgsurp.md) separates suffering adversity together from
 regulating it together, which A13 §4 says is what yields collective
 capacities.
 
@@ -99,7 +99,7 @@ and they are told apart by different interventions.
   returns, with contact held fixed.
 - **Individual dispositions only**: each member keeps a learned
   disposition (loyalty, a self-description) that does not depend on the
-  others. Separating the members does not change it. This is CLAIM-1503's
+  others. Separating the members does not change it. This is [CLAIM-1503](CLAIM-1503.md)'s
   caveat: withdrawal of the common drive alone cannot tell it from a
   collective.
 - **A self-maintaining collective**: the bonds persist through the members'
@@ -112,7 +112,7 @@ first. Which one has not been measured on the record.
 ## What it does not say
 
 That hardship is necessary, good or reliable. A13 §3, on Bastian, Jetten
-and Ferris 2014 (LIT-tmpjbkqa) and its replication (LIT-tmpis3h7): "A preregistered replication published in 2022 raised
+and Ferris 2014 ([LIT-tmpjbkqa](../literature.d/LIT-tmpjbkqa.md)) and its replication ([LIT-tmpis3h7](../literature.d/LIT-tmpis3h7.md)): "A preregistered replication published in 2022 raised
 doubts about the magnitude and generalizability of the cooperation effect,
 however. Shared pain is not a universally reliable mechanism of bonding."
 A13 §6: "That does not imply that suffering is necessary, beneficial or

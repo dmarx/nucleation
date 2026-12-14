@@ -35,7 +35,7 @@ summary: >-
   autonomy can itself be an organizational product; unverified until
   read. The exchange carries its account of self-perpetuating conflict
   into family business theory and Bowen family systems theory; this work
-  bears on CASE-365 (nuclei that make their own teachers) and CLAIM-602
+  bears on [CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers) and [CLAIM-602](../claims.d/CLAIM-602.md)
   (supplied work erodes learned capacity), on autonomy produced by a
   relationship rather than achieved against it.
 ---
@@ -53,6 +53,6 @@ Mona DeKoven Fishbane (2013), Norton Series on Interpersonal Neurobiology, New Y
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CASE-365 (nuclei that make their own teachers) and CLAIM-602 (supplied work
+[CASE-365](../cases.d/CASE-365.md) (nuclei that make their own teachers) and [CLAIM-602](../claims.d/CLAIM-602.md) (supplied work
 erodes learned capacity), on autonomy produced by a relationship rather than
 achieved against it.

@@ -29,7 +29,7 @@ summary: >-
 
 ## Works
 
-Bramsen and Wæver 2025, "Conflictualization" (LIT-tmpfig5q); Bramsen 2023, *The Micro-Sociology of Peace and Conflict* (LIT-tmppg24p), chapters 1 and 5.
+Bramsen and Wæver 2025, "Conflictualization" ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md)); Bramsen 2023, *The Micro-Sociology of Peace and Conflict* ([LIT-tmppg24p](../literature.d/LIT-tmppg24p.md)), chapters 1 and 5.
 
 All are registered Deferred in this filing, unread.
 

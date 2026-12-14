@@ -41,8 +41,8 @@ summary: >-
   three levels of peacemaking: settlement (the parties' incompatible
   interests), resolution (their relationship) and reconciliation (their
   identities), the last addressing the developmental dependence of the
-  parties on the conflict. Unverified until read. It bears on CLAIM-600
-  (safe withdrawal needs a self-sustaining process) and CLAIM-1425
+  parties on the conflict. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md)
+  (safe withdrawal needs a self-sustaining process) and [CLAIM-1425](../claims.d/CLAIM-1425.md)
   (governing a purpose includes being able to end it); and on the filing
   of this exchange, whose entries on feuds as self-maintaining conflict
   systems are filed alongside.
@@ -66,7 +66,7 @@ nothing. Named in A15 of the exchange "Wars of the Roses": said to
 distinguish three levels of peacemaking: settlement (the parties'
 incompatible interests), resolution (their relationship) and reconciliation
 (their identities), the last addressing the developmental dependence of the
-parties on the conflict. It bears on CLAIM-600 (safe withdrawal needs a
-self-sustaining process) and CLAIM-1425 (governing a purpose includes being
+parties on the conflict. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
+self-sustaining process) and [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being
 able to end it); and on the filing of this exchange, whose entries on feuds
 as self-maintaining conflict systems are filed alongside.

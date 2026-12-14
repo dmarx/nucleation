@@ -33,8 +33,8 @@ summary: >-
   5183, and in a diagram at line 5460) as the foundational text of
   enactivism. Unverified until read. It bears on the exchange's account of
   enactivism (autonomy, precariousness, participatory sense-making), beside
-  the held enactive works LIT-571 (De Jaegher and Di Paolo, participatory
-  sense-making) and LIT-1017 (Di Paolo 2005).
+  the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo, participatory
+  sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005).
 ---
 
 # LIT-tmp75hfn: The Embodied Mind: Cognitive Science and Human Experience
@@ -51,5 +51,5 @@ Deferred. Unread, it grounds nothing. In the exchange "Wars of the Roses" it
 is named at A25 (line 5183, and in a diagram at line 5460) as the
 foundational text of enactivism. Unverified until read. It bears on the
 exchange's account of enactivism (autonomy, precariousness, participatory
-sense-making), beside the held enactive works LIT-571 (De Jaegher and Di
-Paolo, participatory sense-making) and LIT-1017 (Di Paolo 2005).
+sense-making), beside the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di
+Paolo, participatory sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005).

@@ -37,17 +37,17 @@ summary: >-
   A17 §8 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), on
   Maurizio Catino's comparative studies of Cosa Nostra, Camorra and
   'Ndrangheta (Catino 2014 and 2019,
-  LIT-tmpu2emg and LIT-tmpejij6, not read):
+  [LIT-tmpu2emg](../literature.d/LIT-tmpu2emg.md) and [LIT-tmpejij6](../literature.d/LIT-tmpejij6.md), not read):
   "The persistence of the mafia and the persistence of a feud among mafia
-  factions are not necessarily aligned." CLAIM-060 holds that a whole's
+  factions are not necessarily aligned." [CLAIM-060](CLAIM-060.md) holds that a whole's
   success does not establish its constituents' good; this is a converse
   failure, a constituent organization that threatens the whole. The
-  record's biological counterpart is THEORY-135, multicellularity as
+  record's biological counterpart is [THEORY-135](../theory.d/THEORY-135.md), multicellularity as
   cheater suppression. The wording is A's (ChatGPT, at A17 of the exchange
   "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: THEORY-135 CLAIM-tmp0rc8a — Proposed; the biological reading of cheater suppression, and the claim of this filing on overlapping organizations -->
+<!-- inactive-ok-file: THEORY-135 — Proposed; the biological reading of cheater suppression, and the claim of this filing on overlapping organizations -->
 
 # CLAIM-tmpz9c65: A feud among an organization's factions can compete with the organization it arose in
 
@@ -65,11 +65,11 @@ consumes the capacities of the larger organization within which it arose."
 
 ## Where it sits
 
-It sets a limit on CLAIM-tmpfchq0's loop. Inside one host, the feud's
+It sets a limit on [CLAIM-tmpfchq0](CLAIM-tmpfchq0.md)'s loop. Inside one host, the feud's
 reproduction draws on the same members and capacities as the host's, so
-integration at one level can cost the other. CLAIM-547 holds the
+integration at one level can cost the other. [CLAIM-547](CLAIM-547.md) holds the
 corresponding trade-off between cooperation within groups and the
-coexistence of groups. THEORY-135 reads multicellularity as a system for
+coexistence of groups. [THEORY-135](../theory.d/THEORY-135.md) reads multicellularity as a system for
 suppressing cells that thrive at the organism's expense. Catino's
 architectures that "regulate conflict" are the social counterpart, if A's
 summary is right.

@@ -40,12 +40,12 @@ Can a community preserve solidarity without needing an enemy? Can a
 protective institution successfully eliminate the conditions that justify
 its existence?"
 
-The record holds parts. CLAIM-1694: a service provider can owe the
-reduction of its own indispensability. CLAIM-1453: a platform for
+The record holds parts. [CLAIM-1694](../claims.d/CLAIM-1694.md): a service provider can owe the
+reduction of its own indispensability. [CLAIM-1453](../claims.d/CLAIM-1453.md): a platform for
 institutional alignment must let constituents keep governing the
-conditions under which new capacities are exercised. CLAIM-1904: a reform
+conditions under which new capacities are exercised. [CLAIM-1904](../claims.d/CLAIM-1904.md): a reform
 is promising when it keeps or enlarges the viable reorganizations
-reachable. CLAIM-060 and CLAIM-075 keep viability apart from the parts'
+reachable. [CLAIM-060](../claims.d/CLAIM-060.md) and [CLAIM-075](../claims.d/CLAIM-075.md) keep viability apart from the parts'
 good and from legitimacy. None says whether an organization can persist
 by this route, or what "health" would mean beside them.
 
@@ -53,7 +53,7 @@ by this route, or what "health" would mean beside them.
 
 Two parts. Whether it can: a case or model of an organization whose
 persistence is carried by constituents whose capacity to do without it
-grows (DISTINCTION-tmp2uq87's autonomy side), against the worry that such
+grows ([DISTINCTION-tmp2uq87](../distinctions.d/DISTINCTION-tmp2uq87.md)'s autonomy side), against the worry that such
 an organization selects itself out. What "healthier" means: whether the
-criterion is a kind of viability, a kind of legitimacy in CLAIM-075's
+criterion is a kind of viability, a kind of legitimacy in [CLAIM-075](../claims.d/CLAIM-075.md)'s
 sense, or a third standard; A leaves it undefined.

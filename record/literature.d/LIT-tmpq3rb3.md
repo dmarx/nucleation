@@ -38,8 +38,8 @@ summary: >-
   sensorimotor enactivism, "perception constituted through skilled
   activity". Unverified until read. It bears on the exchange's account of
   enactivism (autonomy, precariousness, participatory sense-making), beside
-  the held enactive works LIT-571 (De Jaegher and Di Paolo, participatory
-  sense-making) and LIT-1017 (Di Paolo 2005).
+  the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo, participatory
+  sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005).
 ---
 
 # LIT-tmpq3rb3: A sensorimotor account of vision and visual consciousness
@@ -58,5 +58,5 @@ is named only by its authors at A25 (line 5483), in a table of enactivist
 schools, as sensorimotor enactivism, "perception constituted through skilled
 activity". Unverified until read. It bears on the exchange's account of
 enactivism (autonomy, precariousness, participatory sense-making), beside
-the held enactive works LIT-571 (De Jaegher and Di Paolo, participatory
-sense-making) and LIT-1017 (Di Paolo 2005).
+the held enactive works [LIT-571](LIT-571.md) (De Jaegher and Di Paolo, participatory
+sense-making) and [LIT-1017](LIT-1017.md) (Di Paolo 2005).

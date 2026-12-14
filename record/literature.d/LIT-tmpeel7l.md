@@ -32,8 +32,8 @@ summary: >-
   a key reading in the biological and evolutionary continuation of
   Bowen's scientific programme; unverified until read. The exchange
   carries its account of self-perpetuating conflict into family business
-  theory and Bowen family systems theory; this work bears on CLAIM-329
-  (persistence by transmission, not resemblance) and QUESTION-053
+  theory and Bowen family systems theory; this work bears on [CLAIM-329](../claims.d/CLAIM-329.md)
+  (persistence by transmission, not resemblance) and [QUESTION-053](../questions.d/QUESTION-053.md)
   (whether organizational affect needs a group subject), as the methods
   by which Bowen theory's claims could be tested.
 ---
@@ -51,6 +51,6 @@ Mignonette N. Keller and Robert J. Noone (eds.) (2019/2020), New York: Routledge
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-329 (persistence by transmission, not resemblance) and QUESTION-053
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and [QUESTION-053](../questions.d/QUESTION-053.md)
 (whether organizational affect needs a group subject), as the methods by
 which Bowen theory's claims could be tested.

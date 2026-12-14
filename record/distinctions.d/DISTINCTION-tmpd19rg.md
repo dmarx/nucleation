@@ -65,7 +65,7 @@ summary: >-
 
 ## The sides
 
-The three senses of TERM-tmpxs8r5. A21's case is a successor who "might
+The three senses of [TERM-tmpxs8r5](../terms.d/TERM-tmpxs8r5.md). A21's case is a successor who "might
 leave the business and establish a competing company, while continuing to
 evaluate every achievement against the founder's approval": separated and
 functionally independent, not differentiated.
@@ -73,10 +73,10 @@ functionally independent, not differentiated.
 Two claims the record holds state the third sense's failure in other
 settings.
 
-- **CLAIM-420**: "a movement founded to oppose someone can descend from them
+- **[CLAIM-420](../claims.d/CLAIM-420.md)**: "a movement founded to oppose someone can descend from them
   without continuing their perspective". A21's rival firm is that descent at
   the scale of one successor: caused by and organized against the founder.
-- **CLAIM-415**: a judgement can shape a person who rejects it, "because
+- **[CLAIM-415](../claims.d/CLAIM-415.md)**: a judgement can shape a person who rejects it, "because
   resisting it makes it consequential". Measuring oneself against a former
   authority's approval after leaving is that.
 
@@ -84,7 +84,7 @@ settings.
 
 Contact and supply are observable directly; whether a relationship still
 sets one's responses is not, and needs the source-and-grounds variation of
-DISTINCTION-tmp688fz, run after contact and supply have ended. A21's
+[DISTINCTION-tmp688fz](DISTINCTION-tmp688fz.md), run after contact and supply have ended. A21's
 successor would fail it in the reactive direction: choices made to exceed
 or defy the founder whatever their merits.
 
@@ -96,4 +96,4 @@ forms of estrangement. Distancing from an abusive or dangerous relationship
 can be a legitimate exercise of autonomy". A calls the point "particularly
 pertinent to *Nucleation's* inquiry into antagonistic dependence"; the
 record has no entry by that name, and the antagonistic organization of
-CLAIM-tmpakhuh, from the same exchange, is the nearest.
+[CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md), from the same exchange, is the nearest.

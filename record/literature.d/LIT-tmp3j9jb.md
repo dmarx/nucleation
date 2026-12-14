@@ -39,9 +39,9 @@ summary: >-
   groups compete over the recognition of their suffering and how the
   competition helps a conflict persist, suffering becoming a dimension
   of moral competition that reinforces both the groups' identities and
-  the conflict. Unverified until read. It bears on CLAIM-600 (safe
-  withdrawal needs a self-sustaining process), CLAIM-1425 (governing a
-  purpose includes being able to end it) and CLAIM-445 (protective
+  the conflict. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe
+  withdrawal needs a self-sustaining process), [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a
+  purpose includes being able to end it) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective
   regimes become self-maintaining); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -66,8 +66,8 @@ nothing. Named in A14 of the exchange "Wars of the Roses": said to review
 how adversarial groups compete over the recognition of their suffering and
 how the competition helps a conflict persist, suffering becoming a dimension
 of moral competition that reinforces both the groups' identities and the
-conflict. It bears on CLAIM-600 (safe withdrawal needs a self-sustaining
-process), CLAIM-1425 (governing a purpose includes being able to end it) and
-CLAIM-445 (protective regimes become self-maintaining); and on the filing of
+conflict. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining
+process), [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being able to end it) and
+[CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining); and on the filing of
 this exchange, whose entries on feuds as self-maintaining conflict systems
 are filed alongside.

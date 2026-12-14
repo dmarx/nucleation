@@ -31,9 +31,9 @@ summary: >-
   among the crowd works, for interactions transforming constituent
   identities: how an organization with the power to impose its understanding
   of social relations can thereby transform other people's identities;
-  unverified until read. It bears on DISTINCTION-013 (classifying,
+  unverified until read. It bears on [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md) (classifying,
   constituting and producing an entity are different relations of a
-  specification to it) and CLAIM-445 (protective regimes become
+  specification to it) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining).
 ---
 
@@ -55,7 +55,7 @@ nothing. In the exchange "Wars of the Roses" (2026-12-14), A18 (lines 3190,
 3192), it is named as the paper to prioritize among the crowd works, for
 interactions transforming constituent identities: how an organization with
 the power to impose its understanding of social relations can thereby
-transform other people's identities. It bears on DISTINCTION-013
+transform other people's identities. It bears on [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md)
 (classifying, constituting and producing an entity are different relations
-of a specification to it) and CLAIM-445 (protective regimes become
+of a specification to it) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
 self-maintaining).

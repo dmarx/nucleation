@@ -55,19 +55,19 @@ executive".
 
 ## What it shows
 
-- **CLAIM-075**: viability does not establish what ought to persist. The
+- **[CLAIM-075](../claims.d/CLAIM-075.md)**: viability does not establish what ought to persist. The
   triangle is the more viable arrangement and not the better one. A21 cited
-  CLAIM-075 for it.
-- **CLAIM-060**: a whole's success does not establish its parts' good. The
+  [CLAIM-075](../claims.d/CLAIM-075.md) for it.
+- **[CLAIM-060](../claims.d/CLAIM-060.md)**: a whole's success does not establish its parts' good. The
   family's regulation succeeds at the child's cost.
-- **CLAIM-tmp1qhq6**: an organization's stability can depend on keeping
+- **[CLAIM-tmp1qhq6](../claims.d/CLAIM-tmp1qhq6.md)**: an organization's stability can depend on keeping
   some constituents in distress. The triangle is its specimen: the
   marriage's stability rests on the child's difficulties continuing.
 
 The assistant adds one step A leaves implicit: once the child's
 difficulties do regulatory work, the arrangement has a use for them, so
 their easing would unsettle the marriage again. That is what makes the case
-a candidate for a self-maintaining arrangement (CLAIM-445's shape) and not
+a candidate for a self-maintaining arrangement ([CLAIM-445](../claims.d/CLAIM-445.md)'s shape) and not
 only an unlucky equilibrium; the case stipulates it, it does not show it.
 
 ## What it cannot show

@@ -43,8 +43,8 @@ summary: >-
   symbols that reinforce peaceful conduct), which A15 takes as an
   empirical counterpart to a self-maintaining peace, an organization
   with maintenance dynamics of its own. Unverified until read. It bears
-  on CLAIM-600 (safe withdrawal needs a self-sustaining process) and
-  CLAIM-445 (protective regimes become self-maintaining); and on the
+  on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process) and
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining); and on the
   filing of this exchange, whose entries on feuds as self-maintaining
   conflict systems are filed alongside.
 ---
@@ -70,7 +70,7 @@ the characteristics of enduring peace systems (overlapping identities,
 interdependence, shared norms, positive historical relationships, symbols
 that reinforce peaceful conduct), which A15 takes as an empirical
 counterpart to a self-maintaining peace, an organization with maintenance
-dynamics of its own. It bears on CLAIM-600 (safe withdrawal needs a
-self-sustaining process) and CLAIM-445 (protective regimes become
+dynamics of its own. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a
+self-sustaining process) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
 self-maintaining); and on the filing of this exchange, whose entries on
 feuds as self-maintaining conflict systems are filed alongside.

@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  Rests on CLAIM-425, itself Proposed; and the step from a person's
+  Rests on [CLAIM-425](CLAIM-425.md), itself Proposed; and the step from a person's
   response to judgements to a group's whole orientation is the assistant's
   derivation, not A's.
 title: 'A group that organizes its conduct around opposing another takes its ends from the other'
@@ -42,7 +42,7 @@ bears_on:
 - QUESTION-tmpphwqs
 summary: >-
   A8 §3 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), carrying
-  CLAIM-425's point about resisting social judgement over to groups in a
+  [CLAIM-425](CLAIM-425.md)'s point about resisting social judgement over to groups in a
   feud: "Antagonism can become a form of heteronomy." The derivation from a
   relative standard of success, which fills the step A8 asserted, is the
   assistant's (Claude, in this session). The wording is A's (ChatGPT, at
@@ -64,25 +64,25 @@ can become a form of heteronomy. The group may retain considerable
 first-order agency while losing control over the conditions that determine
 which ends its agency serves."
 
-CLAIM-425 holds that "neither absorbing every judgement nor resisting every
+[CLAIM-425](CLAIM-425.md) holds that "neither absorbing every judgement nor resisting every
 one" is self-governance, "since both let the judgements set the terms of
 response". A8 carries that from a perspective's response to others'
 judgements to a group's whole orientation.
 
 ## The step A8 asserted
 
-CLAIM-425 concerns judgements; a feud's group answers acts, not only
+[CLAIM-425](CLAIM-425.md) concerns judgements; a feud's group answers acts, not only
 judgements, so the carrying-over needs a step. The assistant's: when the
 standard by which a group ranks its options is relative ("does this harm
 them more than us?"), the value of each option depends on the other's
 position. Every move the other makes re-ranks the group's options without
-any change in the group's own concerns. That is CLAIM-425's condition, a
+any change in the group's own concerns. That is [CLAIM-425](CLAIM-425.md)'s condition, a
 response whose terms are set by something other than its grounds, met for
 ends rather than beliefs. It holds whether the group resists or imitates;
 what makes it heteronomy is that the other's conduct is the variable the
 group's ends are a function of.
 
-This connects to CLAIM-099 and CLAIM-1737, which A8 cites: resisting each
+This connects to [CLAIM-099](CLAIM-099.md) and [CLAIM-1737](CLAIM-1737.md), which A8 cites: resisting each
 occurrence of an influence differs from governing the conditions under
 which it becomes effective. The feuding group answers every occurrence and
 governs none of the conditions.

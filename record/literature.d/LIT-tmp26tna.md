@@ -30,8 +30,8 @@ summary: >-
   relationships, and how those relationships can become environments for
   transforming them; unverified until read. The exchange carries its
   account of self-perpetuating conflict into family business theory and
-  Bowen family systems theory; this work bears on CLAIM-329 (persistence
-  by transmission, not resemblance) and CASE-365 (nuclei that make their
+  Bowen family systems theory; this work bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence
+  by transmission, not resemblance) and [CASE-365](../cases.d/CASE-365.md) (nuclei that make their
   own teachers).
 ---
 
@@ -48,5 +48,5 @@ Mona DeKoven Fishbane (2019), Family Process.
 Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later. Unread, it grounds
 nothing. Named in the exchange "Wars of the Roses" (A22); it bears on
-CLAIM-329 (persistence by transmission, not resemblance) and CASE-365
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance) and [CASE-365](../cases.d/CASE-365.md)
 (nuclei that make their own teachers).

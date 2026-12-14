@@ -43,8 +43,8 @@ summary: >-
   approach to persistent resource conflicts at a Kenyan conservancy and
   to study relations between conflicts as well as between parties: how
   distinct conflict systems become coupled by resistance, resonance and
-  overpowering. Unverified until read. It bears on QUESTION-035 (when a
-  combined form is one system) and QUESTION-218 (whether a dynamically
+  overpowering. Unverified until read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a
+  combined form is one system) and [QUESTION-218](../questions.d/QUESTION-218.md) (whether a dynamically
   closed collective mode is one system); and on the filing of this
   exchange, whose entries on feuds as self-maintaining conflict systems
   are filed alongside.
@@ -68,7 +68,7 @@ nothing. Named in A11 of the exchange "Wars of the Roses": said to apply
 Luhmann's approach to persistent resource conflicts at a Kenyan conservancy
 and to study relations between conflicts as well as between parties: how
 distinct conflict systems become coupled by resistance, resonance and
-overpowering. It bears on QUESTION-035 (when a combined form is one system)
-and QUESTION-218 (whether a dynamically closed collective mode is one
+overpowering. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system)
+and [QUESTION-218](../questions.d/QUESTION-218.md) (whether a dynamically closed collective mode is one
 system); and on the filing of this exchange, whose entries on feuds as
 self-maintaining conflict systems are filed alongside.

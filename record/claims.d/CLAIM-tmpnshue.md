@@ -115,16 +115,16 @@ Residuals at each equilibrium ≤ 1.1e−16.
 Every number A gives checks. What A left out and the run adds: the lower
 branch is a saddle, so in two dimensions the threshold is its stable
 manifold, not a level, and a one-sided seed must be stronger than a
-symmetric one; a briefer seed must be stronger, as in CLAIM-1310.
+symmetric one; a briefer seed must be stronger, as in [CLAIM-1310](CLAIM-1310.md).
 
 ## Relation to the record
 
 A27: "This is closely related to Nucleation's existing seeded-fold model
-in CLAIM-1310." It is the same lesson in a different architecture.
-CLAIM-1310's model is one variable whose upkeep depends on its own level,
-DISTINCTION-020's self-maintaining structure; here two processes each
+in [CLAIM-1310](CLAIM-1310.md)." It is the same lesson in a different architecture.
+[CLAIM-1310](CLAIM-1310.md)'s model is one variable whose upkeep depends on its own level,
+[DISTINCTION-020](../distinctions.d/DISTINCTION-020.md)'s self-maintaining structure; here two processes each
 produce the other, its organizationally closed one. The formation and
-sustaining conditions are TERM-100's formation and maintenance provenance:
+sustaining conditions are [TERM-100](../terms.d/TERM-100.md)'s formation and maintenance provenance:
 the seed forms the organization, the mutual promotion maintains it.
 
 ## What it does not say

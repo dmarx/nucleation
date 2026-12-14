@@ -40,8 +40,8 @@ summary: >-
   victimization and perpetration threaten different resources of
   identity, the victim's agency, power and dignity and the perpetrator's
   moral image, so that reconciliation restores each by a different
-  means. Unverified until read. It bears on CLAIM-600 (safe withdrawal
-  needs a self-sustaining process) and CLAIM-1425 (governing a purpose
+  means. Unverified until read. It bears on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal
+  needs a self-sustaining process) and [CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose
   includes being able to end it); and on the filing of this exchange,
   whose entries on feuds as self-maintaining conflict systems are filed
   alongside.
@@ -66,7 +66,7 @@ nothing. Named in A15 of the exchange "Wars of the Roses": said to propose
 that victimization and perpetration threaten different resources of
 identity, the victim's agency, power and dignity and the perpetrator's moral
 image, so that reconciliation restores each by a different means. It bears
-on CLAIM-600 (safe withdrawal needs a self-sustaining process) and
-CLAIM-1425 (governing a purpose includes being able to end it); and on the
+on [CLAIM-600](../claims.d/CLAIM-600.md) (safe withdrawal needs a self-sustaining process) and
+[CLAIM-1425](../claims.d/CLAIM-1425.md) (governing a purpose includes being able to end it); and on the
 filing of this exchange, whose entries on feuds as self-maintaining conflict
 systems are filed alongside.
