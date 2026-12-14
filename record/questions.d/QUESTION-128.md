@@ -36,6 +36,7 @@ summary: >-
   function from the dynamics and tells it from mere contribution to
   persistence, and an account of what a standard needs beyond it.
 ---
+<!-- inactive-ok-file: CLAIM-1940 — Proposed; cited with its standing by A28 of "Wars of the Roses" -->
 <!-- inactive-ok-file: THEORY-2268 CLAIM-987 CLAIM-989 CLAIM-988 ARG-217 — Proposed; Leffler's reading and the three readings of the test, filed for LEAD-158 -->
 <!-- inactive-ok-file: THEORY-220 THEORY-071 THEORY-628 CLAIM-648 — Proposed; the record's route to self-generated norms -->
 
@@ -312,3 +313,43 @@ keep it open each time; the filing adds four claims that bear on it.
   cooperation that cooperative success does not supply.
 
 The question stays Open.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A27 §4 and A28
+
+A27 §4 (ChatGPT, 2026-12-14) separated four kinds of normativity,
+"Constitutive", "Regulatory", "Affective" and "Ethical", and said of the
+last three that they "require further explanation". The owner answered at
+U22: "Nucleation has a useful account of from whence this ethical
+consideration arises". A28 conceded, "I think I underrepresented
+*Nucleation's* positive normative account in my previous response", and
+put the account as relational: "Ethics enters not simply because
+individuals are precarious, but because individuals with standing can
+participate in determining one another's conditions of existence and
+becoming."
+
+What the record holds for it, each opened: CLAIM-1316 (cooperation
+"creates new dependencies, vulnerabilities and claims", and morality
+evaluates its terms); DISTINCTION-012 (moral, relational and operational
+standing differ in what grounds them); CLAIM-1548 (constitutive, affective
+and normative integration of a part come apart, so "a whole cannot shed an
+obligation by failing to develop concern"); CLAIM-1607 (justice can be
+developing an organization so justified demands become jointly
+realizable); CLAIM-725 (an institution's maintained requirements "cannot
+certify their own authority"); DISTINCTION-014 (a norm's genesis, validity
+and realization are separate questions), which A28's table of "apparent
+obligations" restates without citing; and CLAIM-1940 (conferral as a
+mechanism of individuation, justice a constraint on it), which A28 cites
+with its standing. CASE-tmp5vp94, filed from A28 §2, is A's founder
+example. So U22 asserts nothing the record does not hold, and no claim is
+filed for it.
+
+A28 kept this question's limit: "The ultimate grounds of moral standing
+and legitimate authority remain open in QUESTION-128 and QUESTION-485.
+Having checked these entries, I would not characterize *Nucleation* as
+having completed a derivation of ethics from physical first principles."
+That matches this question's summary. One misattribution: A28 says TERM-210
+"distinguishes three kinds of standing"; TERM-210 defines relational
+normative standing only, and the three-way split is DISTINCTION-012.
+
+The note is the assistant's (Claude, in this session), quoting the owner
+and A. The question stays Open.

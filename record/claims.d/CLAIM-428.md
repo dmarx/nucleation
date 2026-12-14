@@ -53,6 +53,8 @@ summary: >-
   coupling.
 ---
 
+<!-- inactive-ok-file: CLAIM-tmpbn91j DISTINCTION-tmpwg7ge — new, named in the note of 2026-12-14 -->
+
 # CLAIM-428: Interdependence does not fix its organization
 
 ## The claim
@@ -144,3 +146,58 @@ for a production, while the singer's opportunity to perform depends on
 the director's permission" ([CASE-257](../cases.d/CASE-257.md)). When such a dependence
 becomes the dependent-upon party's authority is [QUESTION-461](../questions.d/QUESTION-461.md), A's.
 No status changes.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A15 §4 and A29 §§3-5
+
+The exchange (ChatGPT, 2026-12-14) found this claim at the owner's U23,
+"relate this to theories involving how trade relations (i.e.
+interdependence) discourages conflict", and credited it accurately: A29 §3
+gives its three levels of coupling and its three organizations of one
+dependence, and says it "originated in the October 22, 2026 discussion of
+the Ben Franklin effect ... when you proposed that trade might promote
+peace by coupling interests through coupled economies", which this
+claim's summary confirms. Three passages, all A's, bear on it.
+
+- **The perspectival level as affective individuation (A29 §4).** Through
+  sustained exchange, "Trade participates in forming preferences", "New
+  complementary capacities develop", and "The other participates in one's
+  constitution"; "circumstances affecting B increasingly acquire
+  concern-relative significance for A. A's regulatory processes may become
+  disposed toward maintaining B's productive activity, stability and
+  accessibility. This does not necessarily require affection, empathy or
+  shared political identity. It is a change in the organization of
+  significance." That is a reading of this claim's perspectival level in
+  the organizational-affect line's terms. It offers no evidence, and the
+  note of 2026-10-29 stands: the nearest evidence (NOTE-1403) is silent
+  on the perspectival level. A29 then calls "cooperation can produce its
+  own future reasons for cooperating" "the particularly interesting
+  hypothesis"; that sentence is already this claim's, in "What it does
+  not say" (A6 of 2026-10-22), and is not new.
+- **Expected access and the security dilemma (A29 §5).** Of Copeland's
+  trade expectations (LIT-1418, cited here already): "The underlying
+  material dependence need not change. What changes is its anticipated
+  significance and the resulting distribution of action readiness. This
+  connects commercial peace theory to Nucleation's accounts of anxiety,
+  protective lock-in and regulatory precedence. Interdependence can
+  nucleate cooperation, but it can also nucleate a security dilemma." The
+  link from competitive vulnerability to CLAIM-445's protective regime is
+  new and is A's.
+- **Superordinate goals (A15 §4, at the owner's U11 on resolving
+  intractable conflict).** Sherif's Robbers Cave experiment (registered in
+  this filing): goals "that both groups value but neither can achieve
+  independently" reportedly reduced hostility; "The intervention changes
+  the relation through which the participants become mutually
+  consequential. Rather than merely persuading the participants to adopt
+  different attitudes, it establishes conditions in which different
+  organizational dynamics become possible." That is this claim's point,
+  that cooperation can change the coupling and not only its payoffs, in
+  two small groups instead of two economies. A15 keeps the limit:
+  "Sherif's experiment was small, highly managed and historically subject
+  to methodological criticism. It should be treated as a research lead,
+  not definitive evidence for a universal mechanism."
+
+CLAIM-tmpbn91j, filed from A29, rests on this claim and pairs its
+cooperative organizations with the feud's antagonistic one;
+DISTINCTION-tmpwg7ge separates mutual captivity from just
+interdependence at equal integration. No change to the claim. The wording
+of this note is the assistant's (Claude, in this session).
