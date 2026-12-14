@@ -52,3 +52,29 @@ conditions under which it ends or revives while they continue, and a
 case where that is observed. Against: the conflict system is a
 description of the parties' communications with no persistence
 conditions of its own.
+
+## Note of 2026-12-14: the first readings
+
+Loisaba read: Pellis, Pas and Duineveld (2018), LIT-tmp2k3pw, now
+Active, read in full (NOTE-tmpcwmqy; THEORY-tmpxi468). It studies
+couplings among several conflicts, not one persisting conflict, and does
+not show a conflict persisting apart from its parties (ARG-tmpoz92l,
+Rejected).
+
+Luhmann Unfetched: Social Systems, LIT-tmp5li7t, ADR-053. A course copy
+at TU Eindhoven refused off-site access; an upload on Ragged University's
+site awaits the owner's ruling under ADR-074. A neighbour was read in its
+place, Gonnet (2018), LIT-tmpofps6 (NOTE-tmpb2434; THEORY-tmpdsq94),
+which with Pellis and colleagues gives chapter 9 second-hand, by page:
+a conflict is a social system of its own with a relational structure,
+expected to continue, ending only from its environment (ARG-tmp2u3pt,
+Proposed).
+
+What remains open, and keeps the lead Open: what chapter 9 says, read
+first-hand, of a conflict ending while both parties continue and of
+dormancy and revival (the quoted passages bound TERM-071's reinstatable
+sense for a conflict and say nothing of revival); and a case where a
+conflict's persistence apart from its parties is observed, which neither
+work supplies. The next steps: the chapter itself, through a copy the
+owner can supply or rules lawful; and Messmer 2003 (LIT-tmp63h7y), the
+Luhmannian account of conflict stages.

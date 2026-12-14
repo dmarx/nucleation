@@ -1,0 +1,82 @@
+---
+status: Proposed
+promote_when: >-
+  A reading of the published text (the PDF, pp. 387–396) confirms that
+  the paper argues conflicts persist as discourses semi-independent of
+  their parties through their couplings with other conflicts, and that it
+  reports the three forms of coupling (overpowering, resisting,
+  resonating) with the decoupling and recoupling of the Koija grazing
+  conflict as its case of resisting. Whether conflicts in fact persist so
+  is not asked: that is the claims' business, not this reading's.
+title: 'Conflicts persist as semi-independent discourses through their couplings with other conflicts'
+statement: >-
+  Pellis, Pas and Duineveld argue, from fieldwork around Loisaba
+  conservancy in Kenya and a reading of Luhmann, that conflicts are
+  discourses which emerge, develop and persist semi-independently of their
+  parties, enduring as other discourses become available to feed them;
+  that conflicts are coupled, tightly or loosely, so that one may
+  overpower another, a set-aside conflict may resist and be recoupled, and
+  one may resonate with conflicts observed elsewhere or before; and that a
+  conflict's resolution can feed its continuation
+version: 1
+tags:
+- social-science
+- society-and-governance
+- ecology
+date: '2026-12-14'
+source:
+- LIT-tmp2k3pw
+bears_on:
+- QUESTION-tmpkifhm
+warrant: empirical
+defeated_if: >-
+  A reading of the published text showing that the paper does not hold
+  conflicts to persist semi-independently of their parties (that
+  "semi-independently" is a passing phrase its analysis drops), or that
+  its three couplings are not offered as forms of relation between
+  distinct conflicts. Disagreement with the account's truth does not
+  defeat it as a reading.
+summary: >-
+  Pellis, Pas and Duineveld (2018), LIT-tmp2k3pw, read in full in
+  NOTE-tmpcwmqy from the publisher's open HTML (no page breaks, so located
+  by section). The sharp edge: it studies couplings among several
+  conflicts, not one persisting conflict, and does not say what makes a
+  conflict the same over time; its Luhmann is quoted second-hand and
+  mixed with Foucault. Its recoupled grazing conflict rests on two
+  interview quotations.
+---
+
+# THEORY-tmpxi468: Conflicts persist as semi-independent discourses through their couplings with other conflicts
+
+## Source
+
+Pellis, A., Pas, A. and Duineveld, M. (2018), "The Persistence of Tightly
+Coupled Conflicts. The Case of Loisaba, Kenya", Conservation and Society
+16(4): 387–396, LIT-tmp2k3pw, read in full in NOTE-tmpcwmqy.
+
+## What was actually shown
+
+The argument is theoretical, after Luhmann (quoted second-hand from Social
+Systems, LIT-tmp5li7t) and Foucault: conflicts "emerge, develop and
+persist semi-independently of their 'sources' or 'subjects'" (Conclusion
+and discussion), are operationally closed and structurally open, and
+endure as "related discourses become available as fuel" (Theorising). The
+fieldwork gives one case of each coupling (Results): the upland invasions
+overpowering the Koija grazing conflict, which was "temporarily set aside";
+that conflict's "recoupling ... over time" as resisting; and the 2015–2017
+invasions resonating with those of 2004 and with the treaties of 1904 and
+1911. Its evidence for each is interviews and press reports; none of the
+couplings could have been found absent by the method, since the
+researchers identified the conflicts and their links by interpretation.
+
+## What this does not say
+
+- That any one conflict persisted apart from its parties: the parties
+  (Loisaba, Koija Group Ranch, Samburu pastoralists) continued throughout,
+  and the paper does not test whether the recoupled grazing conflict is
+  the one set aside or a new one between the same parties.
+- That "resonance" is transmission: the paper uses it alike for claims
+  carried from the treaties a century earlier and for a parallel drawn
+  with Zimbabwe, which is resemblance (CLAIM-329's line, not drawn).
+- That coupled conflicts form one system: coupling here is coupling, not
+  constitution.

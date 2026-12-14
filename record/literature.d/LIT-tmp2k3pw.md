@@ -1,15 +1,10 @@
 ---
-status: Deferred
+status: Active
 status_note: >-
-  Registered 2026-12-14 from the exchange "Wars of the Roses" (A11); not
-  read, at the owner's instruction that every work the exchange names be
-  filed Deferred, to be prioritized for reading later. Open: the
-  publisher's copy at https://doi.org/10.4103/cs.cs_17_38 (publisher,
-  gold, CC BY), a Wageningen University listing of an Ovid PDF,
-  https://www.ovid.com/jnls/coas/pdf/10.4103/cs.cs_17_38~the-persistence-of-tightly-coupled-conflicts-the-case-of
-  (repository, CC BY), and a DOAJ entry, as OpenAlex lists them.
+  Read in full on 2026-12-14 (NOTE-tmpcwmqy; THEORY-tmpxi468) from the
+  publisher's open full-text HTML on Ovid, for LEAD-tmpleugl.
 title: 'The Persistence of Tightly Coupled Conflicts. The Case of Loisaba, Kenya'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-14'
@@ -25,12 +20,28 @@ history:
     Pellis, Pas and Duineveld. The exchange's JSTOR address
     (stable/26500653) was not checked. No email address was sent to any
     service.
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    Read in full (NOTE-tmpcwmqy) from the publisher's open full-text
+    HTML, https://www.ovid.com/jnls/coas/fulltext/10.4103/cs.cs_17_38~the-persistence-of-tightly-coupled-conflicts-the-case-of
+    (gold open access, CC BY per OpenAlex). Status Deferred → Active.
+    The Ovid PDF address returned an HTML page carrying challenge
+    scripts, not a PDF, and was not pursued (2026-12-14). Citation
+    corrected from the article page: pp. 387–396, the Oct–Dec 2018
+    issue, so `published` is moved to the first of October. The summary
+    is rewritten from the reading. Correction to what the record said
+    before reading: LEAD-tmpleugl reported it as applying Luhmann's
+    account "to one persisting conflict"; it studies several conflicts
+    and the couplings among them (A11's description of the couplings was
+    right), and does not ask what persists when one conflict persists.
+    No email address was sent to any service (ADR-008).
 tags:
 - social-science
 - society-and-governance
 - ecology
 date: '2026-12-14'
-published: '2018-01-01'
+published: '2018-10-01'
 doi: '10.4103/cs.cs_17_38'
 first_author: 'Pellis'
 keywords: ['conflict systems', 'coupled conflicts', 'conservation', 'Luhmann', 'Kenya']
@@ -38,37 +49,44 @@ implementations: []
 summary: >-
   Arjaan Pellis, Annemiek Pas and Martijn Duineveld (2018), "The
   Persistence of Tightly Coupled Conflicts. The Case of Loisaba, Kenya",
-  Conservation and Society 16(4), from p. 387. Named in A11 of the
-  exchange "Wars of the Roses" (2026-12-14): said to apply Luhmann's
-  approach to persistent resource conflicts at a Kenyan conservancy and
-  to study relations between conflicts as well as between parties: how
-  distinct conflict systems become coupled by resistance, resonance and
-  overpowering. Unverified until read. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a
-  combined form is one system) and [QUESTION-218](../questions.d/QUESTION-218.md) (whether a dynamically
-  closed collective mode is one system); and on the filing of this
-  exchange, whose entries on feuds as self-maintaining conflict systems
-  are filed alongside.
+  Conservation and Society 16(4): 387–396. An ethnographic study, after
+  Luhmann and Foucault, of conflicts around a private conservancy in
+  northern Laikipia: conflicts are discourses that persist
+  semi-independently of their parties and endure through couplings with
+  other conflicts, which may overpower, resist or resonate with one
+  another; a 1999 partnership meant to resolve a grazing conflict fed it.
+  Its object is the couplings among several conflicts, not one persisting
+  conflict, and it gives no criterion of a conflict's identity over time.
+  Read in NOTE-tmpcwmqy.
 ---
 
 # LIT-tmp2k3pw: The Persistence of Tightly Coupled Conflicts. The Case of Loisaba, Kenya
 
 Arjaan Pellis, Annemiek Pas and Martijn Duineveld (2018), "The Persistence
 of Tightly Coupled Conflicts. The Case of Loisaba, Kenya", Conservation and
-Society 16(4), from p. 387.
+Society 16(4): 387–396, doi:10.4103/cs.cs_17_38.
 
 ## Key takeaways
 
-- Not read.
+- Conflicts are treated as discourses that "emerge, develop and persist
+  semi-independently of their 'sources' or 'subjects'" (Conclusion and
+  discussion), operationally closed yet unable to exist without the
+  actors and resources that "feed" them.
+- Conflicts are coupled, tightly or loosely: one may overpower another, a
+  conflict set aside may resist and be recoupled, and one may resonate
+  with conflicts "observed elsewhere or before".
+- The Koija Starbeds partnership, designed to resolve a grazing conflict,
+  "formed a basis for the development of further conflict" (Results).
+- It quotes Luhmann's Social Systems (LIT-tmp5li7t) on conflicts as
+  "autopoietic, self-reproducing unities" whose end comes "only from the
+  system's environment" (p. 394 of the English edition, as quoted).
 
 ## Standing in the record
 
-Deferred, at the owner's instruction that every work the exchange names be
-filed Deferred, to be prioritized for reading later; unread, it grounds
-nothing. Named in A11 of the exchange "Wars of the Roses": said to apply
-Luhmann's approach to persistent resource conflicts at a Kenyan conservancy
-and to study relations between conflicts as well as between parties: how
-distinct conflict systems become coupled by resistance, resonance and
-overpowering. It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system)
-and [QUESTION-218](../questions.d/QUESTION-218.md) (whether a dynamically closed collective mode is one
-system); and on the filing of this exchange, whose entries on feuds as
-self-maintaining conflict systems are filed alongside.
+Read for LEAD-tmpleugl, on whether a conflict persists apart from its
+parties (CLAIM-tmpga8oe). It does not show that: its nearest case, a
+grazing conflict set aside and recoupled while the parties continued,
+has no test of sameness (ARG-tmpoz92l, Rejected). It is the record's one
+second-hand source for Luhmann's passage on how a conflict ends. Its
+"resonance" runs together transmission and resemblance (a dated note on
+CLAIM-329).

@@ -1,14 +1,21 @@
 ---
-status: Deferred
+status: Unfetched
 status_note: >-
-  Registered 2026-12-14 from the exchange "Wars of the Roses" (A11); not
-  read, at the owner's instruction that every work the exchange names be
-  filed Deferred, to be prioritized for reading later. OpenAlex has no
-  record of the English translation (a title search returned none); the
-  German original appears in it only as an entry in a reference list,
-  with no location. No open copy.
+  A lawful copy was located and could not be fetched (ADR-053): a course
+  copy of the whole English translation in a TU Eindhoven lecturer's
+  lecture-notes folder for course DDM110 (ADR-113),
+  https://rauterberg.employee.id.tue.nl/lecturenotes/DDM110%20CAS/Luhmann-1984%20Social_Systems.pdf,
+  returned HTTP 403, "Off-site access blocked ... you must be at TU/e (or
+  use its VPN ...)", on 2026-12-14; not retried. A second copy, an upload
+  of the Stanford 1995 edition to the WordPress media of Ragged University,
+  https://raggeduniversity.co.uk/wp-content/uploads/2025/03/1_x_NiklasLuhmannSocialSystems1995-StanfordUniversityPress_compressed.pdf,
+  is of a kind ADR-074 does not settle and awaits the owner's ruling; it
+  was not fetched. A Scribd upload (doc 138352177) is not a kind that
+  counts. Stand-in: Gonnet 2018 (LIT-tmpofps6, read), which quotes chapter
+  9 from the Spanish translation with pages and stands in for what a
+  conflict is on Luhmann's account, not for how one ends or revives.
 title: 'Social Systems'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-14'
@@ -26,6 +33,27 @@ history:
     day, the record dating a translated work by its first publication.
     No DOI for either. The exchange's attribution is correct. No email
     address was sent to any service.
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    Sought for LEAD-tmpleugl; Deferred → Unfetched under ADR-053, the
+    lead's ruling. The TU Eindhoven course copy was located and refused
+    off-site access (status note); the Ragged University upload was
+    located and not fetched, pending the owner's ruling under ADR-074.
+    Chapter 9's title and start (p. 357 of the English edition) are
+    confirmed only by a table of contents in search snippets. Read
+    instead, as a neighbour (ADR-114), Gonnet 2018 (LIT-tmpofps6;
+    NOTE-tmpb2434), which quotes the Spanish translation (Anthropos 1998)
+    at pp. 326–362. Pellis, Pas and Duineveld 2018 (LIT-tmp2k3pw;
+    NOTE-tmpcwmqy) quote the English edition at pp. 388, 392 and 394.
+    What the record holds of Luhmann's chapter is these quotations,
+    second-hand. A's description (A11) is borne out by them on four
+    points: conflicts as autopoietic, self-reproducing social systems
+    (p. 394, through Pellis), organized around opposition (Spanish
+    p. 351, through Gonnet), parasitic (same page), and individuated by
+    communication (p. 388); the parasite, as quoted, tends to absorb its
+    host, not only to appropriate its resources. No email address was
+    sent to any service (ADR-008).
 tags:
 - social-ontology
 - complex-systems
@@ -70,16 +98,19 @@ Chapter 9, "Contradiction and Conflict".
 
 ## Standing in the record
 
-Deferred, at the owner's instruction that every work the exchange names be
-filed Deferred, to be prioritized for reading later; unread, it grounds
-nothing. Named in A11 of the exchange "Wars of the Roses": chapter 9,
-"Contradiction and Conflict", is called the single most important source:
-Luhmann is said to characterize conflicts as autopoietic, self-reproducing
-social systems whose communications become organized around opposition, and
-as potentially parasitic, appropriating the resources of their host system;
-A11 notes that Luhmann individuates social systems by communication alone.
-It bears on [QUESTION-035](../questions.d/QUESTION-035.md) (when a combined form is one system), [QUESTION-218](../questions.d/QUESTION-218.md)
-(whether a dynamically closed collective mode is one system) and [CLAIM-445](../claims.d/CLAIM-445.md)
-(protective regimes become self-maintaining), beside the held critique by
-Mingers ([LIT-3560](LIT-3560.md), Deferred); and on the filing of this exchange, whose
-entries on feuds as self-maintaining conflict systems are filed alongside.
+Unfetched (ADR-053): a course copy was located and refused off-site
+access; see the status note. Unread, it grounds nothing first-hand. Its
+chapter 9 reaches the record second-hand, through two read works that
+quote it with pages: Gonnet 2018 (LIT-tmpofps6, the Spanish translation,
+pp. 326–362), a neighbour standing in for what a conflict is on Luhmann's
+account (THEORY-tmpdsq94), and Pellis, Pas and Duineveld 2018
+(LIT-tmp2k3pw, the English edition, pp. 388, 392, 394), the only source
+for the passage on how a conflict ends (THEORY-tmpxi468). Neither stands
+in for what the chapter may say on a conflict ending while its parties
+continue, or on its dormancy and revival, which is what LEAD-tmpleugl
+wanted it for.
+
+Named in A11 of the exchange "Wars of the Roses": chapter 9,
+"Contradiction and Conflict", is called the single most important source.
+It bears on QUESTION-035, QUESTION-218 and CLAIM-445, beside the held
+critique by Mingers (LIT-3560, Deferred).
