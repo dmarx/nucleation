@@ -34,14 +34,17 @@ def main(ds: str, out: str) -> None:
     ax = axes[1]
     y = np.arange(len(CHANNELS))
     for i, ch in enumerate(CHANNELS):
-        nv = [n[ch] for n in r["nulls"]]
-        ax.plot([min(nv), max(nv)], [i, i], color=OTHER, lw=6, solid_capstyle="round")
+        for off, key, colr in ((-0.18, "nulls", OTHER), (0.18, "relabelled", SERIES[1])):
+            nv = [n[ch] for n in r.get(key, [])]
+            if nv:
+                ax.plot([min(nv), max(nv) + 1e-3], [i + off, i + off], color=colr, lw=5, solid_capstyle="round")
         ax.plot(r["alpha"][ch], i, "o", color=SERIES[0], ms=8)
-        ax.text(r["alpha"][ch], i + 0.28, f"{r['alpha'][ch]:.3f}", color=INK2, fontsize=8, ha="center")
+        ax.text(r["alpha"][ch] + 0.006, i - 0.05, f"{r['alpha'][ch]:.3f}", color=INK2, fontsize=8, va="center")
     ax.set_yticks(y, CHANNELS)
     ax.invert_yaxis()
     ax.set_xlabel(f"excitation weight α at β = {r['beta']:g}")
-    ax.set_title("Real fit (blue) and shifted nulls (grey)", fontsize=10, loc="left")
+    ax.set_title("Real fit (blue dot); nulls: time-shifted (grey),\nsame-day same-cohort relabel (orange)",
+                 fontsize=10, loc="left")
     ax = axes[2]
     sh = {int(c): v for c, v in r["share_by_comm"].items()}
     n = r["n_by_comm"]
@@ -60,7 +63,8 @@ def main(ds: str, out: str) -> None:
     ax.set_xlabel("share of the community's events attributed")
     ax.set_title("Where each community's activity comes from", fontsize=10, loc="left")
     ax.legend(ncol=5, frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.45, -0.13), labelcolor=INK2)
-    fig.suptitle("Is attention contagious? A pooled Hawkes model of entry activity", color=INK, fontsize=11)
+    base = "baseline follows the record's daily volume" if r.get("rhythm") else "constant baseline"
+    fig.suptitle(f"Is attention contagious? A pooled Hawkes model of entry activity ({base})", color=INK, fontsize=11)
     fig.tight_layout(rect=(0, 0, 1, 0.95))
     fig.savefig(Path(out) / "2-hawkes.png", dpi=200)
 

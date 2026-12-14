@@ -109,3 +109,37 @@ and a heading), 597 of which touch several entries. Grouping by date and
 heading alone is 94 % pure against git, and merges separate pull requests
 only where a heading is generic ("done"). The code cited in a note's body is
 a noisy source key. Details in `scratch/studies/lead-tmpyndan/README.md`.
+
+## Note of 2026-12-14: how attention moves
+
+At the owner's go-ahead ("just do them all"), six studies of activity over
+the record's history, beyond the notes: every substantive event, with
+commits less than 30 minutes apart treated as one batch. Scripts and full
+numbers are in `scratch/studies/lead-tmpyndan/viz/README.md`.
+
+New incoming relations follow Price's linear preference by in-degree
+(log-log slope 0.99 ± 0.15). Activity is sublinear and curved: steep at
+middling degree, flat at the top.
+
+A pooled Hawkes model with self, neighbour, community and global
+channels seems, with a constant baseline, to show attention spreading
+along links and through communities. That is mostly the record's daily
+rhythm. Once the baseline follows the day's volume, the community and
+global channels vanish. Self-excitation survives against both nulls: an
+entry touched is likelier to be touched again within hours (half-life
+about 8 hours; about 28 % of events). The neighbour channel beats a
+time-shift null but not a same-day relabelling. That null itself fits
+the model better than the real data, which is not understood yet, so
+there is no finding of contagion along links.
+
+Bursts, measured against the day's total, come community by community.
+Communities re-detected at four dates keep their large members and churn
+in the middle, and the entries that move most are cases, which are
+applied across lines. An animated map of the record (AlignedUMAP on weekly
+snapshots, glowing by the fitted intensity) shows it.
+
+For this lead: the dated notes are part of a wider pattern. Attention
+returns to an entry within hours and is otherwise set by the day's
+volume, so a note is better read as the trace of a session than as a
+signal passed between entries. Still owed: why the relabel null fits
+better, an age term, and the hand-checked sample of note kinds.
