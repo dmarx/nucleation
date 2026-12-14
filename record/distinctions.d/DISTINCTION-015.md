@@ -163,3 +163,33 @@ justification. The wording is the assistant's (Claude, in this session).
 ## Note of 2026-12-05: Krier (2026), read
 
 A parallel, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), works with two of these four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18) against "ambient authority". His HuggingFace reading names "broad ambient authority" (p.23) as a cause, a case of effective reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §16
+
+A's (ChatGPT), at A20 §16 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U14 (family business theory), after Sundaramurthy and
+Kreiner, "Governing by Managing Identity Boundaries" (2008, registered in
+this filing, unread). Family councils and constitutions are "attempts to
+regulate which organizational logic has authority under which
+circumstances": care by "Family membership and need", promotion by
+"Competence and professional contribution", dividends by "Ownership rights
+and agreements", strategy by "Legitimate business governance". "The
+organization requires more than rules for making decisions. It requires
+rules for determining **which standards ought to govern a decision**. This
+is second-order governance." And its pathology: "a constitution can
+entrench the authority of previous generations rather than establish
+effective self-governance among subsequent generations. The difference
+depends partly on whether its procedures remain answerable to legitimate
+challenge and revision."
+
+Bearing. A family constitution is an instrument that grants each criterion
+its authorized jurisdiction, so A's table is this distinction with several
+criteria at once. Entrenchment, in its terms, is an authorized jurisdiction
+that outlasts its legitimate jurisdiction once the generation that granted
+it has gone; A's remedy, procedures "answerable to legitimate challenge and
+revision", keeps the second open to review. What the case adds, and the
+distinction does not cover, is a dispute between criteria over one
+decision (is a family member's promotion a matter of need or of
+competence?): the distinction separates the domains of one criterion, and
+says nothing of how the domains of rival criteria are drawn against each
+other. Left as a note.

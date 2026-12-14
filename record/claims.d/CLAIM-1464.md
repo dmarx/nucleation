@@ -95,3 +95,24 @@ altering the conditions under which another process operates."
 That the two cases are the same mechanism; the corporate one is A's
 analogue. Nor that such regimes are pathological; a sustained,
 cross-level readiness can be what a demanding situation needs.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A22 §2
+
+A's (ChatGPT), at A22 §2 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U16 (schools descended from Bowen), reporting Edwin
+Friedman (whose books are registered in this filing, unread). Friedman
+"treats organizations as emotional systems in which anxiety, triangulation,
+reactive behavior and dependence influence governance", and his
+"**differentiated leader**" is "someone capable of remaining engaged with an
+organization without allowing its prevailing emotional dynamics to
+determine every decision". A: "This offers a theory of institutional
+pathology in which leaders can become progressively organized by the
+anxiety they are supposed to regulate."
+
+That is this claim's corporate case with the leader as the node between the
+levels: the organization's anxiety sets the leader's response, and the
+leader's governance reproduces the anxiety. Friedman's remedy, the
+differentiated leader, is the claim's test made into practice: cut one
+direction of the loop (the organization's state no longer sets the
+leader's decisions) and see whether the regime fails. Nothing here
+measures it; Friedman's account is clinical and consultative.

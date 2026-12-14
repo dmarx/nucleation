@@ -319,3 +319,31 @@ inside it.
   disuse costs nothing. Neither tests the claim.
 
 No status changes.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §5
+
+A's (ChatGPT), at A20 §5 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U14 (family business theory), after Lansberg's "The
+Succession Conspiracy" (1988, registered in this filing, unread). A: "The
+founder's involvement may initially enable capacities that the
+organization would otherwise lack. But continuing to supply those
+capacities can inhibit the development of alternative processes capable of
+realizing them." Its table sets founder-supplied work against
+organizationally reproduced capacity ("Founder resolves disputes" against
+"Institutionally maintained conflict resolution", and four more), and: "It
+concerns whether the organization can reproduce the capacities necessary
+for its own continuity." This is the claim applied to a founder: supply
+that does the work lowers the capacity kept. A cited CASE-365 for it; this
+claim, with CLAIM-605 and CLAIM-673, states the point.
+
+What A adds, from Lansberg as A reports it: "The resistance is not confined
+to the founder. Other stakeholders can participate in maintaining an
+arrangement centered on the founder, even when its continuation threatens
+the firm's future", and "This suggests that founder dependence can be a
+distributed organizational achievement." The claim says the order in which
+supply and capacity are used decides dependence; A adds that the order can
+be held in place by those who would have to exercise the capacity, not
+only by the supplier. CLAIM-673 is the nearest statement (an arrangement
+that does the work erodes the capacity to govern it); neither says that the
+dependent party maintains the supply. Left as a note; a claim would need
+Lansberg read.

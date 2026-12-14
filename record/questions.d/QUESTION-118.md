@@ -336,3 +336,27 @@ registered Deferred. No relation. The question stays Open.
 "form out of the interactions of individuals over time" (p. 7), but the
 paper gives no criterion of a practice's or a collective's persistence.
 No relation. The question stays Open.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §14
+
+A's (ChatGPT), at A20 §14 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U14 (family business theory), from Suddaby and Jaskiewicz,
+"Managing Traditions" (2020, registered in this filing, unread). Two
+paradoxes. The Theseus paradox: "How can a family business transform its
+practices, products and structure while remaining recognizably the same
+organization?" The Oedipus paradox: "How can successors acquire genuine
+authority and renew the organization without undermining the legacy and
+identity of their predecessors?" A reports the authors' proposal that
+"managing the interpretation and transmission of tradition is itself an
+important organizational capability", and adds: "Perhaps preserving an
+organization sometimes requires abandoning some of the very structures
+through which its previous identity was realized."
+
+Bearing: a candidate for what must stay causally continuous is not any
+structure but a capacity, the capacity to reinterpret what is inherited,
+which fits CLAIM-329 (transmission of what produces the organization, not
+resemblance) and A20 §6's fourth achievement (noted on CLAIM-420). The
+Oedipus paradox adds what this question does not ask: that the successor's
+authority, not only the organization's structure, has to pass, and can be
+withheld by the predecessor's legacy. It answers nothing; it names a
+domain, family firms, where succession is frequent and recorded.
