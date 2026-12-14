@@ -586,3 +586,50 @@ need to be tested, and one comes close.
   and the final decay is not plotted.
 
 No status changes.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §3 and A15
+
+A's (ChatGPT), in two turns of the exchange "Wars of the Roses" (2026-12-14).
+
+**A founder as support nobody named.** A20 §3, at the owner's U14 (family
+business theory), after Nagel, Roth and Kleve's "Theory of the Third"
+(2024, registered in this filing as [LIT-tmpbwhd9](../literature.d/LIT-tmpbwhd9.md), unread): "Consider a founder who has
+always mediated between two children. Following the founder's death, the
+children enter a destructive conflict. The founder may have been
+maintaining an apparent organizational capacity for cooperation that the
+children never acquired themselves." And: "succession failure can be
+understood as a failed withdrawal experiment: remove the founder and
+discover which capacities actually belonged to the organization." That is
+this claim's last clause ("support can carry a function nobody names
+before withdrawal") in a family firm, with mediation as the unnamed
+function.
+
+The assistant adds a caution (Claude, in this session). A founder's death
+is a poor withdrawal experiment: the support ends at once, and the stakes
+change at the same moment (inheritance, grief, the end of the authority
+that settled disputes), so escalation after it does not by itself show the
+heirs lacked the capacity. A handover while the founder is alive, the
+mutual role adjustment A20 §7 reports from Handler (1990, registered in
+this filing as [LIT-tmpegb6n](../literature.d/LIT-tmpegb6n.md)), separates the two, and is the version this claim's
+"persistence after withdrawal is needed to tell which" asks for.
+
+**Dissolution needs a successor in place.** A15, closing its section on
+intractable conflict: "Successful transformation may therefore require
+establishing alternative realizers of those capacities before withdrawing
+the relationships that currently maintain them", and its "candidate
+principle": "The dissolution of a pathological organization may require
+the prior nucleation of an alternative organization capable of sustaining
+the legitimate constituent demands that have become dependent on it." A
+hedges it: "That is a hypothesis rather than a universal requirement: some
+harmful organizations must be restrained or dismantled immediately, and not
+every relationship warrants reconstruction." And: "The obstacle to ending
+the conflict may not simply be the strength of the conflict. It may be the
+absence of a viable organization to succeed it."
+
+This is the claim's first condition (withdrawal is safe only if the support
+started a self-sustaining process) read for the withdrawal of a harmful
+organization rather than of help: what has to be running first is whatever
+will carry the demands the harmful one met. A's addition is that those
+demands can be its members' "legitimate" ones, which in a feud include
+identity and standing, not only a function. Whether that is a further
+condition is open; no change to the statement is proposed.

@@ -56,6 +56,8 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: THEORY-1202 — Proposed; the reading of ontological security in securitized publics, cited in the note of 2026-12-14 -->
+
 
 # CLAIM-1378: A collective can want a transition and lack the readiness for it
 
@@ -113,3 +115,24 @@ social organization." A also calls it "a collective version of the
 wanting–liking problem"; that link is loose. It supports the owner's
 community appropriation ([CLAIM-1931](CLAIM-1931.md)) through this claim. A's voice; no
 change proposed.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A15 §2
+
+A15 §2, on Rumelili's *Conflict Resolution and Ontological Security:
+Peace Anxieties* ([LIT-tmpou5bw](../literature.d/LIT-tmpou5bw.md), not read): prolonged
+conflicts "can provide **ontological security** — a stable sense of
+identity, continuity and meaning. Their termination can consequently
+generate anxiety." It continues: "In *Nucleation's* terminology, an
+organization can possess **conflict readiness without possessing peace
+readiness**." Neither "conflict readiness" nor "peace readiness" occurs on
+the record. They are A's coinage, told as the record's. The nearest held
+sense is this claim's: a collective can want a transition and lack the
+readiness for it.
+
+What A15 adds is a different missing component. This claim lists
+coordination, memory, reserves, trust and the ability to survive
+retaliation. Rumelili's is continuity of identity: peace is a transition
+whose cost includes losing who one is. [NOTE-1133](../notes.d/NOTE-1133.md) (Ku and Finch) and
+[THEORY-1202](../theory.d/THEORY-1202.md) hold the record's reading of ontological security in
+securitized publics. The assistant's reading (Claude, in this session);
+no change proposed.

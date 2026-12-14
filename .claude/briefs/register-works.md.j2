@@ -2,7 +2,7 @@
 {#- .claude/briefs/register-works.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/register-works.md (ADR-189) -#}
 ---
 name: register-works
-version: 6
+version: 7
 status: current
 purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
@@ -38,6 +38,13 @@ used:
     registered, 18 held, one (an FTC report) not confirmed because its hosts
     refused the lookups. Crossref rate-limited one registrar after about a
     dozen calls.
+- date: '2026-12-14'
+  pr: https://github.com/dmarx/nucleation/pull/1113
+  outcome: >-
+    Five registrars over 141 works named in "Wars of the Roses", all
+    registered Deferred at the owner's request; v7 added the rule for
+    citations that give only a name. Crossref returned 429 again, so some
+    dates rest on OpenAlex; one supplied URL named a different, later work.
 ---
 
 # Brief: register the works a source names, Deferred
@@ -135,6 +142,15 @@ Other workers write in the same tree at the same time.
      OpenLibrary or WorldCat page).
    - A work that cannot be identified (no title, or no match): register
      nothing and report it.
+   - **A name-only citation** (marked `[NAME ONLY]` or `[UNNAMED]` in
+     `{WORKS}`: the source names a person, a school or an unnamed study,
+     not a work): find the work that states the idea the source attributes
+     to them, usually their own first or canonical statement of it, and
+     register that. The lead may suggest one; confirm it rather than take
+     it on trust. Say in the history that the work was chosen as a
+     representative of a name-only citation, and why this work. If no work
+     states the idea, or an unnamed study cannot be identified from what
+     the source says of it, register nothing and report it.
 4. **Register it.** Fill in, modelled on a recent Deferred LIT of the record, such as
    `record/literature.d/LIT-3354.md` (find it by `formerly:` if staging
    still holds it under a temporary code); never cite a model by a
@@ -202,6 +218,11 @@ any service that refused you, then `FILES`.
   host may go unconfirmed; report it rather than registering from memory.
 
 ## Changes
+
+- v7 (2026-12-14): name-only citations. The owner asked, for the
+  exchange "Wars of the Roses", that where the source gives only a name,
+  a representative work be found and registered; v6 registered nothing
+  for a citation without a title.
 
 - v6 (2026-12-08): OpenAlex comes before Crossref in the lookup order,
   since Crossref refused both registrars of the v5 run within six calls;

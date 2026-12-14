@@ -1,0 +1,40 @@
+---
+status: Open
+title: 'Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection'
+stage: specified
+delegation: agent
+method:
+- reading
+urgency: high
+priority: 25
+tags:
+- social-science
+- social-identity
+- individuation
+date: '2026-12-14'
+line:
+- distributed-agency
+advances:
+- CLAIM-tmpfchq0
+- CLAIM-tmp68202
+- CLAIM-tmpi6kh5
+summary: >-
+  A reading lead from the filing of the exchange "Wars of the Roses"
+  (ChatGPT, 2026-12-14). It reads Gould 1999, "Collective Violence and Group Solidarity" and what is named with it. The ranking is the assistant's (Claude, in this session), made at the owner's request of 2026-12-14 to "prioritize the work you think (and/or chatgpt thought) would be most important for us"; the wording is the assistant's.
+---
+
+# LEAD-tmpel4ju: Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection
+
+## Works
+
+Gould 1999, "Collective Violence and Group Solidarity" ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)); Gould 2000, "Revenge as Sanction and Solidarity Display" ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)); Gould 2003, *Collision of Wills* ([LIT-tmpa67zk](../literature.d/LIT-tmpa67zk.md)).
+
+All are registered Deferred in this filing, unread.
+
+## Why
+
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md) says intergroup antagonism integrates each group and the relation between them at once; [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md), from A17's report of Gould, objects that hostility does not of itself make a group cohesive, and that collective retaliation follows where cohesion is in doubt. Both are Proposed and rest on A's reports. Gould's quantitative work on a feuding society is the evidence that decides between them, and bears on the owner's U3 claim that feud opposition comes to be pursued for its own sake.
+
+## What would count
+
+For the objection: collective violence is more likely where earlier collective action failed. For the claim: cohesion rises after conflict regardless of its prior level.

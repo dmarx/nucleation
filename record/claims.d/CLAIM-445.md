@@ -111,6 +111,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: CLAIM-tmpga8oe CLAIM-tmpbn91j DISTINCTION-019 — Proposed or new; named in the note of 2026-12-14 -->
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 <!-- inactive-ok-file: CLAIM-1974 TERM-261 — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
@@ -364,3 +365,63 @@ regimes. The term it is stated in, [TERM-261](../terms.d/TERM-261.md), is being 
 (`record/workbench.d/2026/12/09/020421.md`); one option there would make
 this claim its protective-regime case. No status change. The wording of
 this note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A13 §5, A18 §5, A30 §1 and §5
+
+Four passages of the exchange (ChatGPT, 2026-12-14) bear on this claim;
+all are A's.
+
+- **The enemy as maintainer (A13 §5, at the owner's U9 on bonding through
+  shared stress).** Of "adversity-induced integration" A13 draws two
+  trajectories: in one, "adversity helps a group acquire capacities that
+  survive its removal"; in the other, "the group's integration remains
+  dependent on the conditions of adversity. It may consequently develop
+  processes that preserve, seek out or inadvertently regenerate those
+  conditions. The enemy comes to perform an organizational function for
+  the group." That is this claim's lock-in with the threat as the thing
+  maintained, and A13 ties it here ("the connection returns to protective
+  lock-in"). It adds a route the claim's three do not name: the regime's
+  constituents' integration, not only its evidence, authority or
+  capacities, comes to depend on the threat.
+- **A regulator that makes itself look necessary (A18 §5, at the owner's
+  U13 on policing that turns a demonstration into a riot).** Of the
+  Elaborated Social Identity Model: "Its regulatory activity changes the
+  organization of the system being regulated. A policy can therefore
+  appear increasingly necessary precisely because of the consequences of
+  its implementation." This is the threat-producing route with the
+  regulator's own target as the threat: an undifferentiated intervention
+  helps make the unified hostile crowd it was aimed at. A18 keeps the
+  limit: "This does not imply that police cause every riot, that
+  protesters lack agency, or that responsibility is necessarily
+  symmetrical."
+- **The security dilemma as an organization (A30 §1, at the owner's
+  U24).** A30 cites this claim as "already recognized" (it titles it
+  "Protective regimes can become self-maintaining"; the title is
+  "Protective regimes become self-maintaining") and goes further: "the
+  security dilemma might sometimes nucleate a relatively autonomous
+  organization of insecurity. The relationship becomes a source of the
+  very threats that its participants are attempting to regulate." The
+  claim holds the security dilemma as its third route; that the loop
+  spanning the two states is an organization of its own is
+  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s question about the feud, and [CLAIM-tmpbn91j](CLAIM-tmpbn91j.md) pairs it
+  with its cooperative counterpart. A30 gives no criterion for
+  "relatively autonomous".
+- **Securitization as a grant of precedence (A30 §5).** A30 maps
+  securitization theory onto the record's terms: "Audience acceptance" to
+  "Conferral of practical authority", "Exceptional measures" to "Increased
+  regulatory precedence", "Institutionalized security" to "Persistent
+  protective regime", and says "recognizing a threat and authorizing a
+  particular response to it are different achievements ... That is almost
+  exactly [CLAIM-349](CLAIM-349.md)". The nearer codes are this claim's own paragraph on
+  securitization ("calling an issue an existential threat, where an
+  audience accepts it, changes the permissible decision procedure and who
+  decides") and [DISTINCTION-019](../distinctions.d/DISTINCTION-019.md) (claimed precedence, a grant of authority,
+  practical authority and legitimate jurisdiction come apart). [CLAIM-349](CLAIM-349.md)
+  is about an organization's access to a signal, the signal's authority
+  over action and action on it, an analogue; "almost exactly" overstates
+  it. A30 calls its own table "interpretive".
+
+None of the four changes the claim. The first two would be instances of
+[CLAIM-1974](CLAIM-1974.md)'s wider process as much as of this claim's protective one;
+whether to add the integration route to the body waits on the owner. The
+wording of this note is the assistant's (Claude, in this session).

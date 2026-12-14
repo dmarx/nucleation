@@ -395,3 +395,28 @@ the platform does. A30 §III.4 makes it a point about reform: transparency intro
 "improves legibility without necessarily improving autonomy", filed as [CLAIM-1900](CLAIM-1900.md). Supports,
 at the collective scale; no change proposed. This note is the assistant's (Claude, in this
 session), relaying A's text.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A23 §5
+
+A23 §5 (ChatGPT), after the owner's U17, reads Bowen's differentiation of
+self through this claim: differentiation "may concern the capacity to
+regulate the relationship between affective significance and practical
+authority", and "A differentiated individual can fully acknowledge
+another person's distress without automatically subordinating their own
+concerns to it. That is different from suppressing empathy or
+withdrawing from the relationship." A's organizational generalization:
+"A well-governed organization need not silence the concerns of its
+constituents. It must retain the capacity to determine under what
+circumstances those concerns ought to acquire precedence."
+
+A calls the reading "almost exactly" this claim. That overstates the fit.
+This claim is organizational: an organization's access to a signal, its
+authority and action on it. Bowen's construct is a clinical one about a
+person in a family, and A gives no showing that it measures the
+separation of access from authority rather than, say, lower reactivity.
+What the exchange supports is a candidate individual-scale instance of
+the claim's adaptive regime (access kept, authority conditional), with
+fusion as its overcontrolled or undercontrolled counterpart. It would bear
+on [QUESTION-045](../questions.d/QUESTION-045.md), the individual-scale side, once a reading of Bowen's
+differentiation and its measures is filed. The assessment is the
+assistant's (Claude, in this session); the quotations are A's.

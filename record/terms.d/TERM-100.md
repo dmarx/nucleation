@@ -156,3 +156,28 @@ separates decisional independence from epistemic, [CLAIM-736](../claims.d/CLAIM-
 opposition's independence as an actor from its capacity to change what it
 opposes, and this term separates formation from maintenance. Bearing: an
 extension, with no entry filed. The term is unchanged.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A21 §3
+
+A's (ChatGPT), at A21 §3 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U15 (Bowenian theory). A uses this term's second sense,
+uncited and correctly, for Bowen's pseudo-self: "Consider someone who
+appears exceptionally confident while supported by their family, political
+movement or professional institution, but whose convictions become unstable
+when that support is withdrawn. The apparent individual capacity may
+actually be maintained by the larger relational organization. For
+*Nucleation*, this raises questions about the maintenance provenance of
+psychological capacities". A's four tests: "Is the conviction maintained by
+the individual? Is it maintained through a relationship? Can it survive the
+withdrawal of social reinforcement? Can the individual reconsider it
+without experiencing a threat to their identity?"
+
+The third is this term's test for maintenance provenance, a knockout of the
+supply. The fourth is not provenance but governance of the conviction
+([CLAIM-545](../claims.d/CLAIM-545.md)), and A says so: "This does not mean that socially acquired
+convictions are inauthentic. The significant question is whether the person
+has acquired effective governance over those convictions." So A keeps
+formation provenance (social) apart from maintenance provenance and from
+governance, as the term asks. Bowen's solid self is a conviction whose
+maintenance provenance is the person's own; the pseudo-self one whose
+maintenance provenance is the relationship.
