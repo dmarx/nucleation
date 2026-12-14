@@ -6,7 +6,7 @@ delegation: agent
 method:
 - reading
 urgency: high
-priority: 20
+priority: 22
 tags:
 - individuation
 - philosophy-of-biology
@@ -38,3 +38,7 @@ The owner's U20 to U21 claim says precariousness is definitionally true of any i
 ## What would count
 
 For the owner's claim: each sense is stated as a condition every autonomous system meets by definition. Against: one sense is measurable and varies among systems that all meet the definition, predicting their persistence.
+
+## Note of 2026-12-14: re-ranked
+
+Re-ranked to urgency high, priority 22, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: it stays high, behind the readings on persistence profiles and the feud's record. The ranking is the assistant's (Claude, in this session).

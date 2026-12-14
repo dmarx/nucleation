@@ -6,7 +6,7 @@ delegation: agent
 method:
 - reading
 urgency: high
-priority: 25
+priority: 12
 tags:
 - social-science
 - social-identity
@@ -38,3 +38,7 @@ All are registered Deferred in this filing, unread.
 ## What would count
 
 For the objection: collective violence is more likely where earlier collective action failed. For the claim: cohesion rises after conflict regardless of its prior level.
+
+## Note of 2026-12-14: re-ranked
+
+Re-ranked to urgency high, priority 12, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: readings that give a feud's record, and so its profile, move ahead of those grounding the owner's other claims. The ranking is the assistant's (Claude, in this session).

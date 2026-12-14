@@ -6,7 +6,7 @@ delegation: agent
 method:
 - reading
 urgency: high
-priority: 15
+priority: 20
 tags:
 - social-identity
 - individuation
@@ -38,3 +38,7 @@ The owner's U9 claim has a laboratory and a field literature behind it as A13 re
 ## What would count
 
 For: bonds formed under shared hardship measured after it ended, at strength above controls. Against: the replication failed and the field studies measure bonding only during or just after the hardship.
+
+## Note of 2026-12-14: re-ranked
+
+Re-ranked to urgency high, priority 20, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: it stays high, behind the readings on persistence profiles and the feud's record. The ranking is the assistant's (Claude, in this session).

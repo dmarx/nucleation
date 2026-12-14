@@ -6,7 +6,7 @@ delegation: agent
 method:
 - reading
 urgency: high
-priority: 15
+priority: 20
 tags:
 - social-identity
 - society-and-governance
@@ -37,3 +37,7 @@ The owner's U13 claim rests entirely on A18's report of this programme. It is th
 ## What would count
 
 For: field or archival evidence that indiscriminate policing preceded and predicted a shift to a shared oppositional identity in a crowd that had not held it. Against: the shared identity was present before the policing, or the evidence is retrospective self-report only.
+
+## Note of 2026-12-14: re-ranked
+
+Re-ranked to urgency high, priority 20, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: it stays high, behind the readings on persistence profiles and the feud's record. The ranking is the assistant's (Claude, in this session).
