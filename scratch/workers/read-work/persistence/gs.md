@@ -619,3 +619,147 @@ points; Work 4, 7. Recheck finds: 5 held entries.
 - Open question for the brief: curl was refused by mod_security (406)
   while WebFetch was served; the brief's "stop at any bot check" does not
   say whether a refusal of one client binds another. Worth a ruling.
+
+---
+
+## Filing (file-reading v2, 2026-12-14)
+
+Filed in /home/user/nucleation on branch claude/persistence-readings-1797268290,
+uncommitted, for the lead to commit. The lead's rulings (CHANGES 1-5) are
+applied. Nothing was staged or committed in the shared tree. No email
+address was sent to any service (ADR-008); the Crossref lookups for the
+three DOIs carried no mailto.
+
+FILES CREATED
+record/literature.d/LIT-tmp30tuz.md
+record/literature.d/LIT-tmpbpyjo.md
+record/literature.d/LIT-tmpdnh23.md
+record/notes.d/NOTE-tmpk4s38.md
+record/notes.d/NOTE-tmpdke7p.md
+record/notes.d/NOTE-tmpb59sn.md
+record/notes.d/NOTE-tmpsh9ly.md
+record/theory.d/THEORY-tmp7usgm.md
+record/theory.d/THEORY-tmpcr54e.md
+record/theory.d/THEORY-tmpvkbe9.md
+record/claims.d/CLAIM-tmpieood.md
+record/arguments.d/ARG-tmpihelz.md
+
+FILES EDITED
+record/literature.d/LIT-4025.md
+record/claims.d/CLAIM-tmptxj4f.md
+record/questions.d/QUESTION-tmpkifhm.md
+record/claims.d/CLAIM-tmpga8oe.md
+record/terms.d/TERM-071.md
+record/claims.d/CLAIM-329.md
+record/questions.d/QUESTION-035.md
+record/theory.d/THEORY-443.md
+record/questions.d/QUESTION-277.md
+record/leads.d/LEAD-tmpyhrr2.md
+
+### What each is
+- LIT-4025: Deferred to Active, version 2, status_note, summary and body
+  rewritten; Chapter 4 only read; Chapter 3 second-hand.
+- NOTE-tmpk4s38 (Skimmed) on LIT-4025: Chapter 4 from the 2008 sample,
+  sample pages; THEORY-tmp7usgm (Proposed) on Chapter 4's account only. No
+  THEORY on the Darwinian space.
+- LIT-tmp30tuz, Godfrey-Smith 2013 "Darwinian Individuals"
+  (doi:10.7551/mitpress/8921.003.0005), Active; NOTE-tmpdke7p (Read);
+  THEORY-tmpcr54e (Proposed), bears_on QUESTION-tmpkifhm, QUESTION-277,
+  QUESTION-035.
+- LIT-tmpbpyjo, Godfrey-Smith 2011 "Agents and acacias"
+  (doi:10.1007/s10539-011-9246-6), Active; NOTE-tmpb59sn (Read: the
+  replies in full). The reviews are not used, and the history says why.
+  No THEORY, as ruled.
+- LIT-tmpdnh23, Santelices 1999 (doi:10.1016/S0169-5347(98)01519-5),
+  Active; NOTE-tmpsh9ly (Read); THEORY-tmpvkbe9 (Proposed, warrant
+  empirical), bears_on QUESTION-tmpkifhm.
+- CLAIM-tmpieood (counter, interpretive, Proposed), in Godfrey-Smith's
+  voice, objects_to CLAIM-tmptxj4f, grounds THEORY-tmp7usgm, bears_on
+  QUESTION-tmpkifhm. Its application to TERM-071's senses is marked as
+  the assistant's.
+- ARG-tmpihelz (analogy, Proposed): grounds THEORY-tmpvkbe9, concludes
+  CLAIM-tmptxj4f. It supports the form, not the content. No corroborates
+  edge was written, because the bearing is an analogy.
+- Each NOTE that read from petergodfreysmith.com says in its history that
+  curl got a 406 from mod_security, that WebFetch was then served with no
+  challenge, and that the filing is reverted if the owner rules this a
+  workaround (CHANGES 1).
+- Dated notes, each headed "Note of 2026-12-14: ..., read", were appended
+  below any others' notes:
+  - CLAIM-tmptxj4f and QUESTION-tmpkifhm: Santelices as prior art; the
+    p. 21 objection.
+  - CLAIM-tmpga8oe: squid-Vibrio and ant-acacia as a parallel, no edge.
+  - TERM-071: "persisters".
+  - CLAIM-329: a parallel.
+  - QUESTION-035 and QUESTION-277: bears.
+  - THEORY-443: supports.
+  - LEAD-tmpyhrr2: corrections. The body is not rewritten and the lead
+    stays Open, with Chapter 3 left to read.
+- No status changed on any held entry except LIT-4025.
+
+### Quotes the filing leans on
+- LIT-4025 Ch. 4 (2008 sample): p. 21 "From my point of view, these
+  criteria have very different roles"; p. 21 "can be treated as three
+  dimensions, each assessable at least for presence-versus-absence,
+  yielding eight main categories"; p. 21 "the right sense of
+  'individual' to use here is a relaxed one"; p. 21 "Reproduction is a
+  matter of tokens, of instances or particular things"; p. 16 "Just as
+  reproduction shades into growth, in the aspen, reproduction can shade
+  into transformation as well"; p. 17 "cannot require genetic novelty";
+  p. 19 "too narrow to work well in a foundational description of
+  Darwinian processes"; p. 20 "goes beyond mere replacement, or
+  turnover"; p. 3 "the gradient and multi-dimensional character seen in
+  the analyses in Chapter 3".
+- LIT-tmp30tuz (author's version): p. 12 "Organisms are essentially
+  persisters, systems that use energy to resist the forces of decay, and
+  only contingently things that reproduce"; p. 18 "They are a metabolic
+  knotting of reproductive lineages that remain distinct"; p. 15 "It
+  would be more accurate to say that some things have high scores with
+  respect to one feature while having low scores on the other"; p. 6 "All
+  come in degrees"; p. 7 "Clear cases of collective reproduction are
+  associated with 'high scores' on all these features"; p. 16 "nothing
+  like organisms"; p. 18 "is a collective reproducer"; p. 21 "fusion of
+  reproductive lineages seems to go with tightness of metabolic
+  integration"; p. 14 "high degrees of integration at one level imply
+  lower degrees at other levels".
+- LIT-tmpbpyjo (compilation pp.): p. 54 "We have an adapted unit that was
+  not produced by a Darwinian process acting on those units"; p. 62 "The
+  question should just be how well genes fit the Darwinian criteria in
+  each case"; p. 58 "is not a matter of making a continuation of the
+  parent, but making something new".
+- LIT-tmpdnh23: p. 153 "Combining the respective presence or absence of
+  these attributes yields a 2 × 2 × 2 matrix, which results in eight
+  units, each of which can potentially accommodate a major kind of
+  individual" (the × glyph extracts as "3" in pdftotext; check against
+  the PDF); Box 1 "might be potentially viable, but has not been
+  reported for any kind of organism"; p. 153 "Although in such a case the
+  number of combinations would be reduced"; p. 154 "additional attributes
+  beyond the three classic dimensions of individuality".
+
+### promote_when met
+None outright. THEORY-443's promote_when is partly met by Godfrey-Smith
+2013: his own criteria are applied and the gene case is found, but no
+stated physiological criterion and no heart-like case. A note says so;
+the lead decides.
+
+### Bearings left out, and why
+- CLAIM-tmpakhuh, CASE-tmpeo1iz, CASE-098, CLAIM-445, CLAIM-428,
+  CLAIM-172, CLAIM-173, CLAIM-175, QUESTION-218: no bearing found, or one
+  too loose to say anything. The feud parallel is on CLAIM-tmpga8oe.
+- NOTE-114, NOTE-100 and NOTE-094: the corrections are in the LEAD note,
+  not on these readings.
+- NOTE-148 (Baedke, "persisters"): too loose.
+- No changelog fragment and no curation entry were written. Both are the
+  lead's for the batch.
+
+### Works quoted but not registered
+None. In the NOTEs, the following are mentions only, not quoted: Cook
+1980, Harper 1977, Janzen 1977, Queller & Strassmann 2009, and the
+Dennett, Sterelny and Queller reviews. Griesemer 2000 is LIT-1937, cited.
+
+### For the retro (filing)
+- Went right: the reader's report already held page-checked quotes, so
+  filing was transcription and judgement, not re-reading. One page
+  slipped (p. 7 for "All come in degrees", which is p. 6) and was caught
+  by checking the page markers.
+- Went wrong: nothing to note beyond the open route ruling.
