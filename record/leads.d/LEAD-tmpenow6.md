@@ -5,8 +5,8 @@ stage: idea
 delegation: human
 method:
 - reading
-urgency: medium
-priority: 35
+urgency: high
+priority: 14
 tags:
 - social-science
 - individuation
@@ -34,3 +34,7 @@ All are registered Deferred in this filing, unread.
 ## Why
 
 [LEAD-tmp4nl98](LEAD-tmp4nl98.md) and [LEAD-tmpo4i56](LEAD-tmpo4i56.md) need feud records that date events by party across generations, and the owner's U3 claim (opposition pursued for its own sake) needs a case read, not reported. Most of these are books that may need a copy from the owner, hence delegation human. Gluckman is the counterweight A11 names: a self-maintaining conflict that is not pathological.
+
+## Note of 2026-12-14: re-ranked
+
+Re-ranked to urgency high, priority 14, after the owner's persistence-profile hypothesis (CLAIM-tmptxj4f) reframed the feud claim (CLAIM-tmpga8oe) by kinds of persistence: readings that give a feud's record, and so its profile, move ahead of those grounding the owner's other claims. The ranking is the assistant's (Claude, in this session).
