@@ -95,3 +95,24 @@ The works A4 names for the Cretan and Corsican vendettas are registered,
 unread, in this filing: Tsantiropoulos, "Collective Memory and Blood Feud:
 The Case of Mountainous Crete" ([LIT-tmpuukcs](../literature.d/LIT-tmpuukcs.md)), and Wilson, "Feuding,
 Conflict and Banditry in Nineteenth-Century Corsica" ([LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md)).
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+Qualifies the case's Corsican example. This note rests on the published
+abstracts of Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)) and 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and on
+passages Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes from them, not on the articles,
+which are Unavailable.
+
+The case gives Corsica from A4's report of Wilson ([LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md), unread):
+"Continuing the conflict becomes a socially enforced condition of belonging
+to one's group." Gould's analysis of Corsican court records, 1850-1890 by
+his NSF award abstract, found that "violent incidents typically did not
+involve groups" (1999), that "Vengeance was rare", "rarely extended beyond
+the nuclear family", and was aimed at "specific acts of solidarity, not ...
+abstract collective responsibility" (2000), and that avengers spared kin
+who distanced themselves from the offender (2000, p. 692, as Mascini
+quotes it). This does not contradict Wilson, who is unread, and a few
+long vendettas could hide in Gould's rates. But Corsica as Gould reads it
+is mostly retaliation for specific collective aggression, not the
+self-perpetuating feud the case is the specimen of; its Corsican entry
+should not be read as the typical course of Corsican violence.

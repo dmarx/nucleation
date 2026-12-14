@@ -95,3 +95,19 @@ all.
 - **[THEORY-1114](THEORY-1114.md).** That fans' regard for their group differs by which
   out-group judges it is what SCT's context-dependence predicts; the
   study does not test SCT.
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+A bound on carrying this reading to feud. This note rests on the published
+abstract of Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)) and a passage Mascini 2006
+([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes from it, not on the article, which is Unavailable.
+
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md) cites this reading for the within-group side of feud:
+rivalry raises in-group cohesion. Gould's Corsican kin groups faced what
+fans do not, a collective-action problem with lethal costs: "group action
+will not occur because behavior is dominated by individualistic motives"
+is always possible (Gould 1999, p. 375, as Mascini quotes it), and in
+Corsica "violent incidents typically did not involve groups" (abstract).
+Perceived reciprocity raising felt cohesion, this reading's route, is not
+the same as a group acting as one under threat, which is what the feud
+claims need. The reading is not affected; its transfer to feud is bounded.

@@ -425,3 +425,27 @@ None of the four changes the claim. The first two would be instances of
 [CLAIM-1974](CLAIM-1974.md)'s wider process as much as of this claim's protective one;
 whether to add the integration route to the body waits on the owner. The
 wording of this note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
+An arrangement made to contain a conflict can keep the opposition it
+contains: the Northern Ireland Assembly "risks freezing the conﬂict
+(Wilson 2010)", its designations cementing "opposing identities in a
+theater of opposition", the DUP and Sinn Féin performing "the role of
+opposition while at the same time supporting each other" (p. 154). Not a
+protective regime, and nothing on evidence of necessity.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
+
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md). **Parallels.** Loisaba: conflicts
+"may paradoxically become persistent due to these attempts" to manage
+them (Conclusion and discussion), and a resolution fed the conflict
+(Results). Luhmann, second-hand through Gonnet: conflict serves as an
+immune system that "no protege la estructura, sino la autopoiesis"
+(Luhmann 1998: 335), and is parasitic, tending to "la absorción del
+sistema anfitrión por parte del conflicto" (Luhmann 1998: 351). The twist
+against this claim: for Luhmann the self-maintaining process protects its
+host's reproduction while threatening to absorb it. Neither shows the
+claim's mechanism (interventions shifting the evidence for their
+necessity). No change.

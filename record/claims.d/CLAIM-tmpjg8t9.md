@@ -101,3 +101,20 @@ How it differs from its neighbours:
 
 That every refusal of a settlement is displacement (the offer may be
 inadequate or untrusted), or that both parties are displaced alike.
+
+## Note of 2026-12-14: Bramsen and Wæver (2025), abstract only
+
+Resting on the abstract only ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md) Unfetched; abstract from the
+Lund University record). Its second process, "displacing the focus toward
+“winning” the conflict", matches A's "displacement" as this claim takes it
+from the paper. Messmer's stages (episode, issue, relationship, power) and
+"resistance as an end" are not in the abstract and stay unverified.
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
+"It is the opposing positioning of the parties – not the actual
+deprivation – that is the key factor in the phenomenology of conﬂict" (p.
+135), and the drift of Northern Ireland's issue while the conflict went on
+(p. 135). Neither chapter states Messmer's stages or displacement toward
+winning, nor anything that tests the claim's mark, the refused offer.

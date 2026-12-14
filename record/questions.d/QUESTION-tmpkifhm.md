@@ -48,3 +48,51 @@ or come in degrees. Cases already on the record give a start: [CASE-116](../case
 archived rule (historical and reinstatable only), and a sustained feud
 ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)), likeliest historical and reinstatable if what persists
 is the relation.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md); [THEORY-tmpxi468](../theory.d/THEORY-tmpxi468.md) bears on this question. **Bears on
+it as a difficulty of method.** The study observes conflicts that
+"persist", decouple and recouple (Results), but has no criterion of a
+conflict's identity over time, so it cannot say which kinds of
+persistence a conflict has: whether the recoupled Koija grazing conflict
+reinstated something or was a new one. An answer to this question for
+conflicts needs that criterion first, which is [CLAIM-329](../claims.d/CLAIM-329.md)'s line between
+transmission and recurrence. The question is unchanged.
+
+## Note of 2026-12-14: Operti, Lampronti and Sgourev (2019), read
+
+A datum for the profile of a relation. [THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md), from Operti,
+Lampronti and Sgourev 2019 ([LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md), read in [NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md)): in the
+Palio di Siena a rivalry between two contrade is "formally declared,
+requiring a vote by the members of each contrada to be both initiated and
+terminated" (p. 10), some have run since the seventeenth century, and
+newcomers are taught them. It has historical persistence as the
+relation's, transmitted between the parties as a declared relation rather
+than as each side's grievance, and it can be ended by the parties while
+both persist. Whether it has the other senses is not reported. It is a
+ritual rivalry, not a feud, so it bears on the question as one more
+profile, not on the feud's ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)).
+
+## Note of 2026-12-14: Godfrey-Smith (2009, 2013) and Santelices (1999), read
+
+Three answers to the question's form in other currencies, none in kinds
+of persistence.
+
+- **Santelices (1999)** ([THEORY-tmpvkbe9](../theory.d/THEORY-tmpvkbe9.md)): kinds of individual are the
+  combinations of genetic uniqueness, genetic homogeneity and autonomy,
+  each present or absent, eight in all, with some cells constrained or
+  empty and more attributes giving more kinds; grading, he says, reduces
+  the count (p. 153). The form of [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)'s answer, in genetic and
+  ecological attributes ([ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md)).
+- **Godfrey-Smith (2009), Chapter 4** ([THEORY-tmp7usgm](../theory.d/THEORY-tmp7usgm.md)): declines that
+  form because the criteria "have very different roles" (p. 21); which
+  criteria classify depends on the role the classification serves. Filed
+  as [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md), which bears on this question.
+- **Godfrey-Smith (2013)** ([THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)): kinds as the combinations of
+  two graded roles, reproducing in a Darwinian population and persisting
+  as a metabolic system, with the regions a summary of scores (p. 15).
+
+What none of them settles is whether [TERM-071](../terms.d/TERM-071.md)'s senses dissociate and
+serve one role, which is what an answer in this question's currency
+needs. No change. The note is the assistant's (Claude, in this session).

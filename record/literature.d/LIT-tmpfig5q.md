@@ -1,19 +1,23 @@
 ---
-status: Deferred
+status: Unfetched
 status_note: >-
-  Registered 2026-12-14 from the exchange "Wars of the Roses" (A11 and
-  A12 (and again in A15, A20 and A24)); not read, at the owner's
-  instruction that every work the exchange names be filed Deferred, to
-  be prioritized for reading later. Open: the publisher's PDF on SAGE,
-  https://journals.sagepub.com/history/a6818b56-960e-4ca2-aa7e-001a9f1d91a8/00108367251382794.29324823.pdf
-  (publisher, CC BY), and the University of Copenhagen repository
-  record,
-  https://researchprofiles.ku.dk/da/publications/0de9140b-fce6-4671-ae60-87b20bca9a6a
-  (repository, published version, CC BY), as OpenAlex lists them; a Lund
-  University record is listed, not open. Crossref gives the publisher's
-  licence as CC BY 4.0 from 2025-11-27.
+  Two lawful copies located and stopped, 2026-12-14: the publisher's PDF
+  on SAGE (CC BY 4.0),
+  https://journals.sagepub.com/history/a6818b56-960e-4ca2-aa7e-001a9f1d91a8/00108367251382794.29324823.pdf,
+  and the University of Copenhagen repository record (Pure, published
+  version, CC BY),
+  https://researchprofiles.ku.dk/da/publications/0de9140b-fce6-4671-ae60-87b20bca9a6a,
+  both a Cloudflare challenge (HTTP 403); the Lund research portal (Pure)
+  likewise. The Lund University Publications record,
+  https://lup.lub.lu.se/search/publication/37ebab44-cbde-4014-891d-887b3a550cb8,
+  holds the abstract and no file. CORE's API (work 313663956) answered
+  "Not available for public API users." for the full text. Only the
+  abstract is read. Bramsen 2023 (LIT-tmppg24p, chapters 1 and 5 read)
+  cannot stand in for it: neither chapter uses the word
+  "conflictualization", and both cite Wæver and Bramsen 2019 for the
+  ideas.
 title: 'Conflictualization: Theorizing how relations, societies, and issues come to be formed by the logic of conflict'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-14'
@@ -30,6 +34,23 @@ history:
     (Crossref) was used to identify the Messmer, Stetter, Galtung and
     Clausewitz works registered beside it. No email address was sent to
     any service.
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    Deferred to Unfetched (ADR-053) for LEAD-tmp5wc3y: the copies located
+    and what stopped each are in the status note. Abstract only read, from
+    the Lund record. It describes "a Luhmann-inspired theory of
+    conflictualization" (repeated in the record as "Galtung- and
+    Luhmann-inspired") and "a threefold process of (1) forming social
+    relationships, (2) displacing the focus toward “winning” the conflict,
+    and (3) making an increasing number of issues into objects of
+    contestation", with examples of "a society, a relationship, and an
+    issue". The exchange's description beyond that ("the conflict as an
+    independent unity", polarization as a state, Messmer, Clausewitz,
+    Galtung's triangle) stays unverified. No NOTE or THEORY is filed. No
+    email address was sent to any service: Unpaywall was queried
+    without one and refused ("Email address required"), and was not
+    retried.
 tags:
 - social-science
 - society-and-governance
@@ -72,11 +93,14 @@ conflict", Cooperation and Conflict 60(4), 978-1004.
 
 ## Key takeaways
 
-- Not read.
+- Not read; only the abstract, from the Lund record (see the history).
 
 ## Standing in the record
 
-Deferred, at the owner's instruction that every work the exchange names be
+Unfetched since 2026-12-14 ([ADR-053](../decisions.d/ADR-053.md)): both open copies are behind a
+Cloudflare challenge, so the question [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md) asks of it stays open.
+Bramsen 2023 ([LIT-tmppg24p](LIT-tmppg24p.md)) was read beside it and does not stand in for
+it. Registered Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A11 and A12 (and again in A15, A20 and A24) of the
 exchange "Wars of the Roses": the exchange's highest-priority find: the

@@ -102,3 +102,14 @@ assistant's (Claude, in this session).
 That transformed interests are inauthentic, or that the original parties'
 interests are the right baseline. A25 itself says the normative standard
 "still needs the independent justification that [QUESTION-468](../questions.d/QUESTION-468.md) seeks".
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
+
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md). **Parallels.** Gonnet, on
+Luhmann: conflicts make the parties "altamente interdependientes, debido
+a que las motivaciones para la acción se encuentran atadas a los
+comportamientos del contrincante" ("El conflicto como sistema social").
+Loisaba: "Actors in this regard are likewise constituted in discourses;
+one does not pre-exist the other" (Theorising). Both state, of an
+antagonistic relation, that it changes what its participants are; neither
+evaluates a relationship. No change.

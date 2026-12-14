@@ -201,3 +201,15 @@ cooperative organizations with the feud's antagonistic one;
 [DISTINCTION-tmpwg7ge](../distinctions.d/DISTINCTION-tmpwg7ge.md) separates mutual captivity from just
 interdependence at equal integration. No change to the claim. The wording
 of this note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **A parallel case.** The same
+dependence of Koija's herds on Loisaba's grasslands was organized first
+as a partnership meant to resolve the grazing conflict (Koija Starbeds,
+1999) and then, as the partnership's income went into cattle "paired
+with more frequent incursions into Loisaba's pastures", as conflict:
+"its resolution formed a basis for the development of further conflict"
+(Results, "Grazing Conflict in Loisaba and Koija"). Read as this claim's
+point, payoff coupling did not settle the organization; the paper does
+not frame it so, and gives no measure. No change.

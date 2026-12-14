@@ -87,3 +87,29 @@ or every domain. A12 §2C's colonization, the conflict recruiting
 activities into its reproduction, is a further step; this claim is about
 how members evaluate, not about where the conflict's boundary lies
 ([QUESTION-284](../questions.d/QUESTION-284.md)).
+
+## Note of 2026-12-14: Bramsen and Wæver (2025), abstract only
+
+Resting on the abstract only: [LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md) is Unfetched, both open copies
+behind a Cloudflare challenge, and its abstract was read from the Lund
+University record. The abstract's three processes are "(1) forming social
+relationships, (2) displacing the focus toward “winning” the conflict, and
+(3) making an increasing number of issues into objects of contestation".
+A's "binary reorganization", which this claim takes from the paper, does
+not obviously match any of them: (1) is about relationships being formed,
+not about members' evaluations being reordered, and (3) is about issues
+drawn into contestation, nearer A's colonization (A12 §2C). Whether the
+text states the reorganization of evaluation is unverified until the paper
+is read.
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
+Quoting Messmer (2007, 97; [LIT-tmpeni45](../literature.d/LIT-tmpeni45.md), unread), conflict styles "step
+by step, capture more time, more issues, more energy and thus, more and
+more features of the social relationship (. . .) thereby transforming
+agreement into opposition up to the point that no agreement is left" (pp.
+136-137); and "Objects that may have been of less importance to the
+parties prior to a conﬂict may suddenly become immensely important once
+they become part of the conﬂict" (p. 46). Neither tells reorganization
+from an added concern, which is this claim's test.
