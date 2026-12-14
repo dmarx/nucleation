@@ -684,3 +684,21 @@ For the lead:
   sufficiency. A `corroborates` edge to CLAIM-172 was drafted and then
   removed, and the judgement was filed instead as a Rejected application
   to the feud.
+
+### Filing, addendum (the lead's ruling on the counter claim)
+
+FILES CREATED
+record/claims.d/CLAIM-tmpmgt6z.md
+
+FILES EDITED
+record/arguments.d/ARG-tmpeh5vv.md (summary only)
+
+CLAIM-tmpmgt6z, "A conflictual interaction ritual is a combined form of
+peers while it lasts". Proposed, thesis, interpretive, with a defeated_if;
+rests_on CLAIM-172; grounds THEORY-tmpkpljh. In the assistant's voice. It
+is the scale-limited form of what ARG-tmpeh5vv rejects for a feud. ARG-tmpeh5vv's summary
+now names it as holding the conclusion's standing. CLAIM-172 was not touched
+beyond the earlier note. Quotes added: "“freedom!”—“Bashar!”" (p. 39),
+"resisting each other’s respective attempts at domination" (p. 37),
+"in a simultaneously conﬂictual or dominant and yet disengaged manner" (p.
+34), and the p. 38 and p. 44 lines already listed.
