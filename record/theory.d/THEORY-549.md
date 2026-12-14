@@ -187,7 +187,7 @@ which leaves room for Coincidence without arguing it. No change.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmp662d9 (LIT-tmph1bqh). **A closer parallel than the
+From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md) ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md)). **A closer parallel than the
 Guizzardi note's Beatles.** The Beatles case of the note of 2026-12-14 on
 Guizzardi (2005) is a change of members. OntoClean's is this reading's
 synchronic case: "a bridge club and a poker club. These are clearly two

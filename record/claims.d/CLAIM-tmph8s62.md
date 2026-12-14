@@ -85,7 +85,7 @@ group.
 
 ## Note of 2026-12-14: OntoClean, read
 
-A fourth alternative, from OntoClean, is CLAIM-tmp7h2wc. It keeps a
+A fourth alternative, from OntoClean, is [CLAIM-tmp7h2wc](CLAIM-tmp7h2wc.md). It keeps a
 whole, as this reading does, but its constituents are the people who
 carry the feud and the families stand outside it, as what it depends on,
 not as members. The note is the assistant's (Claude, in this session).

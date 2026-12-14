@@ -84,13 +84,13 @@ would weaken it.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmpl08oi; THEORY-tmpw4iqv. **Bears on the analogy's
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md); [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md). **Bears on the analogy's
 independence.** Guizzardi's split between a principle of identity and one
 of application is OntoClean's between sortals (+I) and non-sortals (-I)
-(LIT-tmpomwny, Definition 9 and Table 1), which he extends. So this ARG
-and ARG-tmpevun2, filed from OntoClean, are one tradition's support for
-CLAIM-tmpieood, not two independent ones. OntoClean also bears on the
+([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), Definition 9 and Table 1), which he extends. So this ARG
+and [ARG-tmpevun2](ARG-tmpevun2.md), filed from OntoClean, are one tradition's support for
+[CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md), not two independent ones. OntoClean also bears on the
 critical question "What does not transfer?": its own combinatorial
-classification (THEORY-tmpw4iqv) is a further case of classifiers of
-different roles combining, filed as ARG-tmp22krr. No change to the
+classification ([THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md)) is a further case of classifiers of
+different roles combining, filed as [ARG-tmp22krr](ARG-tmp22krr.md). No change to the
 verdict. The note is the assistant's (Claude, in this session).

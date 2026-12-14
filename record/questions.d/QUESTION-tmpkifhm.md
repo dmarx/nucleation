@@ -114,15 +114,15 @@ profiles are kinds. The question is unchanged.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmp662d9, NOTE-tmpl08oi and NOTE-tmp85hhg; THEORY-tmpjkc97
-and THEORY-tmpw4iqv bear on this question. **The frame of the note of
+From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md), [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md)
+and [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md) bear on this question. **The frame of the note of
 2026-12-14 on Guizzardi (2005), at its source, with two additions.**
 First, a worked count of a combinatorial classification cut by stated
-entailments (THEORY-tmpw4iqv), the form the question's "which profiles
+entailments ([THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md)), the form the question's "which profiles
 occur, which are excluded by entailments" asks about, in another currency.
 Second, unity as an axis apart: OntoClean separates being one whole from
-being the same one (LIT-tmph1bqh, p. 154), uses unity to constrain
+being the same one ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 154), uses unity to constrain
 subsumption, and leaves it out of its kinds. So a fourth answer's form is
 open: the profile bears on what makes an organization one whole (sense 2,
-see the note on TERM-071) rather than on what kind it is. The question is
+see the note on [TERM-071](../terms.d/TERM-071.md)) rather than on what kind it is. The question is
 unchanged.

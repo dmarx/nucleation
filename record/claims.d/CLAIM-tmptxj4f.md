@@ -211,20 +211,20 @@ session).
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmpl08oi and NOTE-tmp662d9; THEORY-tmpw4iqv and THEORY-tmpjkc97.
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md); [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md) and [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).
 **A parallel in form, and a condition on one reading; no edge.**
 
 - **The count.** Guarino and Welty's map of kinds of property has this
   claim's section "The count" in another currency: "24 potential
   categories ... Since +O→+I and +O→+R we reduce the number to 14 ... that
-  collapse into the 8 relevant classes" (LIT-tmpomwny, §5.1), incoherent
+  collapse into the 8 relevant classes" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §5.1), incoherent
   cells shown. It realizes "Fewer, if some profiles cannot occur: if a
   sense entails another", with the entailments stated, where Santelices's
-  gaps (ARG-tmpihelz) are cells unreported. Its cells are kinds of
+  gaps ([ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md)) are cells unreported. Its cells are kinds of
   property, not of individual, so it is prior art for the form and no
   evidence for the content; a note, not an ARG.
 - **The readings.** OntoClean is the source of the typology behind
-  Reading A (CLAIM-tmpuuwxk) and Reading B (CLAIM-tmpfehmw), and adds two
+  Reading A ([CLAIM-tmpuuwxk](CLAIM-tmpuuwxk.md)) and Reading B ([CLAIM-tmpfehmw](CLAIM-tmpfehmw.md)), and adds two
   things, filed as notes on them: a profile is identity-giving only where
   it is rigid *and* supplies an identity criterion (on B), and a profile
   spanning kinds is a mixin, an attribution or a category by its

@@ -99,16 +99,16 @@ this session).
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmpl08oi, NOTE-tmp662d9 and NOTE-tmp85hhg. **Supports in
-part, qualifies in part; two ARGs.** ARG-tmpevun2 (Proposed): OntoClean's
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md), [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md). **Supports in
+part, qualifies in part; two ARGs.** [ARG-tmpevun2](../arguments.d/ARG-tmpevun2.md) (Proposed): OntoClean's
 meta-properties do different work, and unity, though it constrains
 subsumption, is no axis of its kinds, which corroborates the premise that
-criteria of being one thing can differ in role (THEORY-tmpjkc97
-corroborates this claim). It is not independent of ARG-tmphsiui,
-since Guizzardi builds on OntoClean. ARG-tmp22krr
+criteria of being one thing can differ in role ([THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md)
+corroborates this claim). It is not independent of [ARG-tmphsiui](../arguments.d/ARG-tmphsiui.md),
+since Guizzardi builds on OntoClean. [ARG-tmp22krr](../arguments.d/ARG-tmp22krr.md)
 (Rejected): OntoClean does not support the stronger clause, that
 combinations of criteria with different roles are not thereby a
 classification; its 24 combinations make eight coherent kinds of property
-(THEORY-tmpw4iqv). That is no defeater, since its cells predict which
+([THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md)). That is no defeater, since its cells predict which
 subsumptions are allowed, not how things behave, evolve or persist. No
 change. The note is the assistant's (Claude, in this session).

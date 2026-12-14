@@ -76,7 +76,7 @@ If a feud is like a war, [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud is a perdura
 
 ## Note of 2026-12-14: OntoClean, read
 
-A fourth alternative, from OntoClean, is CLAIM-tmp7h2wc. Against this
+A fourth alternative, from OntoClean, is [CLAIM-tmp7h2wc](CLAIM-tmp7h2wc.md). Against this
 reading it makes the feud an enduring whole that changes phase, active
 and dormant, rather than a process of temporal parts; the two part where
 a lull is a phase of one thing or a gap between acts. The note is the

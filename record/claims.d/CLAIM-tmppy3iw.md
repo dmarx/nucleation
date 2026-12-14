@@ -89,7 +89,7 @@ Placed there, [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud is:
 
 ## Note of 2026-12-14: OntoClean, read
 
-A fourth alternative, from OntoClean, is CLAIM-tmp7h2wc. It shares this
+A fourth alternative, from OntoClean, is [CLAIM-tmp7h2wc](CLAIM-tmp7h2wc.md). It shares this
 reading's distinctness, end while both families continue, and survival of
 members; it differs in making the feud a substantial whole constituted by
 its carriers rather than a moment of the pair, and its dependence on the

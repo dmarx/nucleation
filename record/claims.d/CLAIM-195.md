@@ -128,7 +128,7 @@ untouched. No change.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmpl08oi (LIT-tmpomwny). **A parallel.** OntoClean holds that
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md)). **A parallel.** OntoClean holds that
 "our identity judgements ultimately depend on our conceptualization of the
 world" (§2.2), and its method makes such choices "explicit" and checks
 their "logical consequences" without claiming them non-arbitrary, as this

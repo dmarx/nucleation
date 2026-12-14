@@ -87,10 +87,10 @@ left to cases.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From NOTE-tmpl08oi; THEORY-tmpw4iqv. **A refinement of this reading,
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md); [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md). **A refinement of this reading,
 the assistant's.** OntoClean, the source of Guizzardi's mixins, sorts a
 classifier spanning kinds by its rigidity: semi-rigid, a mixin ("all the
-properties that carry identity and are semi-rigid", LIT-tmpomwny,
+properties that carry identity and are semi-rigid", [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md),
 §5.1.9); anti-rigid and independent with no identity criterion, an
 attribution (Table 1); rigid with none, a category (§5.1.1). A profile
 such as "dormant" spans a feud and a coalition; it is a mixin only if it
