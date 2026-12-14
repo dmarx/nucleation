@@ -1,0 +1,163 @@
+---
+status: Proposed
+status_note: >-
+  No case yet shows that the cycle maintaining a feud's hostility passes
+  through both parties rather than running inside each; A6 concedes that
+  closure in TERM-070's sense is not established, and CASE-tmpeo1iz's
+  standing cannot settle it.
+title: 'A transient injury can nucleate an antagonistic organization spread across two opposed collectives, whose opposition maintains it'
+statement: >-
+  A transient injury can nucleate an antagonistic organization distributed
+  across two opposed collectives: once each side's grievances, hostile
+  dispositions, justifying narratives and loyalty constraints are produced
+  by the other side's conduct, the organization's maintenance provenance
+  can become independent of the injury, and the parties' opposition to one
+  another is the process by which the organization they jointly
+  instantiate persists, though neither party wants it to
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  Feuds in which cutting every channel between the parties, with each
+  party's internal transmission intact, leaves each party's hostility
+  persisting at its level, so that each side is a self-maintaining
+  organization of its own and the cross-party coupling only modulates two;
+  or long feuds whose hostility in every documented case decays once the
+  originating injury stops being recalled, so that nothing was maintained
+  after the stimulus was withdrawn.
+tags:
+- social-science
+- complex-systems
+- individuation
+date: '2026-12-14'
+line:
+- transient-support
+- distributed-agency
+rests_on:
+- CLAIM-280
+- CLAIM-1310
+grounds:
+- CASE-189
+- CASE-098
+- CASE-tmpeo1iz
+complements:
+- CLAIM-tmpga8oe
+bears_on:
+- QUESTION-tmpphwqs
+uses:
+- TERM-100
+summary: >-
+  A6 §8 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), after the
+  owner asked at U4 to relate feuds to the record's "account of
+  self-perpetuation after the removal of an initiating stimulus". A6 §3 had
+  already proposed "the feud itself as a candidate organization,
+  distributed across both families", before the owner's U6 made the feud
+  the entity the account is about (CLAIM-tmpga8oe). A8's "adversarial
+  co-individuation" is folded in as this claim's developmental side. The
+  A12 §6's Collins dynamics, parties and conflict remaking each other, are
+  folded in too. The criterion for one organization rather than two
+  coupled ones, below, is the assistant's. The wording is A's (ChatGPT, at
+  A6, A8 and A12 of the exchange "Wars of the Roses").
+---
+<!-- inactive-ok-file: CLAIM-1339 QUESTION-011 CLAIM-403 — Proposed or Deferred; the hyperstition claim A cites, and the record's other sense of co-individuation -->
+
+# CLAIM-tmpakhuh: A transient injury can nucleate an antagonistic organization spread across two opposed collectives, whose opposition maintains it
+
+## The claim
+
+A6 §8's candidate: "A transient injury can nucleate a distributed
+antagonistic organization across opposing collectives. Where the resulting
+organization generates the grievances, dispositions, justificatory
+narratives and social constraints that sustain its reproduction, its
+maintenance provenance can become independent of its initiating injury.
+The participants' opposition to one another can thereby constitute a
+mechanism of persistence of the organization they jointly instantiate."
+
+The argument, from A6 §§1-4:
+
+- **Formation and maintenance come apart** (TERM-100). "What caused these
+  people to become enemies?" and "What causes these people to remain
+  enemies?" "Initially, the answers may be identical. As the conflict
+  develops, however, they diverge."
+- **A seed persists only past a threshold** (CLAIM-1310). A6 reads its fold
+  with b the intensity of organized antagonism and m(t) the injury: "If it
+  crosses the unstable threshold, the conflict continues even after the
+  initiating stimulus is withdrawn."
+- **The maintained organization spans both parties.** "Ordinarily, we
+  conceive of the Hatfields and McCoys as two organizations in conflict.
+  But we could additionally consider the feud itself as a candidate
+  organization, distributed across both families." CASE-189's transient
+  encounter that forms a connector, after which "the connector is
+  maintained by what it enables" (CASE-189's words), is the architecture: "Each family's antagonistic dispositions help produce the
+  other family's antagonistic dispositions." Hence: "The groups are
+  antagonistic at one level of description but organizationally
+  complementary at another." CLAIM-280 holds that a pattern can persist
+  while "some constituents work against it".
+- **It is an entity of its own.** The owner's U6 took this further than
+  A6 had: the dynamics describe "the emergence of the "feud" as an
+  identifiable thing with its own dynamics distinct from either member of
+  the feud individually" (CLAIM-tmpga8oe). This claim is A's account of
+  how such an entity forms and is kept; CLAIM-tmpga8oe is the owner's
+  claim that it is one.
+- **No one need want it.** "Neither family needs to want the feud to
+  exist. ... The participants do not have to cooperate intentionally to
+  sustain a common organization. They can sustain it through mutual
+  opposition."
+
+A8 extended this to the participants: "Co-individuation would describe how
+the participants and their relationship progressively constitute one
+another", along five dimensions, causal, epistemic, normative,
+developmental and transformative ("It reproduces participants disposed
+toward its continuation"). The record's "co-individuation" is Bencherki's
+sense, individuation of a person's and an organization's action
+(CLAIM-403, CLAIM-418, QUESTION-011), so A8's word is not used as this
+claim's name; its five dimensions map to CLAIM-445 (causal), CASE-142
+(epistemic), CLAIM-tmpng92l (normative), QUESTION-622 (developmental) and
+CLAIM-1561 (transformative).
+
+A12 §6, later in the same exchange, gives the same point from Collins's
+time-dynamics of conflict (Collins 2012, "C-Escalation and D-Escalation",
+registered in this filing): conflict generates solidarity, polarization
+and mobilization, and "prolonged stalemate can generate new divisions
+within the original adversaries, including factions favoring victory
+versus negotiation". So "the conflict can participate in producing its own
+constituent subdivisions", and the picture is not A + B → F but
+(A_t, B_t, F_t) → (A_t+1, B_t+1, F_t+1): "The conflict's development
+transforms the internal organization of its participants, which
+transforms the conflict's subsequent dynamics." The parties are not fixed
+inputs to the organization but are remade by it, which is what the
+criterion below has to allow for: the cycle can run through factions the
+conflict produced.
+
+## One organization or two coupled ones
+
+A6 left this open: "Whether this meets the stricter definition of
+organizational closure in TERM-070 remains a separate question. Reciprocal
+reinforcement alone does not establish closure, agency or selfhood." The
+claim needs a criterion it did not give. The assistant's: by CLAIM-516 a
+persistent capacity needs a productive cycle among its producers. The
+antagonism is one organization spread across both parties when the cycle
+that maintains each party's hostile dispositions passes through the other
+party's conduct, so that no intra-party cycle suffices; it is two
+organizations coupled when each party's hostility is maintained by a
+cycle inside it (its own transmission, honour norms, protective lock-in in
+TERM-020's sense) and the other party's conduct only raises or lowers it.
+The observation that tells them apart: cut the cross-party channel (no
+contact, no retaliation, no news of the other) with each party's internal
+transmission intact. Under one organization the hostility of both sides
+decays; under two, each persists. A feud can be one, the other, or move
+from the first to the second as each side's internal transmission takes
+over, which is what A2's descendants who "feel a profound obligation to
+continue the struggle" would look like.
+
+## What it does not say
+
+That the feud is an agent or has interests of its own. A8 holds the line
+with CLAIM-418: "The feud might possess considerable organizational
+coherence without possessing a coherent will." Nor that any historical
+feud has been shown to be so maintained: A6, "These historical
+applications are interpretive extensions of the repository's models, not
+established empirical demonstrations." Nor that its persistence is good
+for anyone (CLAIM-075): "The feud might be organizationally successful
+precisely in virtue of processes that are devastating to its
+constituents."

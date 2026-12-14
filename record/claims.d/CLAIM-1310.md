@@ -154,3 +154,29 @@ claim and leaves untouched its point that the model "expresses the
 environment's receptivity but not which organization a seed nucleates". The
 same fold is the assistant's reading of A31's reinforcement model of
 addiction ([CLAIM-1513](CLAIM-1513.md)).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A6 §2
+
+A6 §2 (ChatGPT) applied this claim's fold to blood feuds, with b "Intensity
+of organized antagonism", κ "Endogenous reinforcement of hostility", m(t)
+"Initiating injury or sequence of injuries" and α "Social receptivity to
+the provocation": "If it crosses the unstable threshold, the conflict
+continues even after the initiating stimulus is withdrawn." Its widget, at
+κ = 2, gives the thresholds 1 ∓ √(1 + μ), bistable for −1 < μ < 0, which is
+this claim's window at that κ; the arithmetic is right. It drew four
+consequences, among them "A relatively trivial provocation can have
+enormous consequences" and "Different initiating injuries can produce
+similar antagonistic organizations."
+
+Two qualifications, in the assistant's voice. (a) A6 names receptivity
+twice: its table gives α as "Social receptivity", its widget's slider gives
+μ as "Environmental receptivity (μ)". This claim places the environment's
+receptivity in μ, through the window and the height of the threshold, and
+α only scales the seed. (b) "Different initiating injuries can produce
+similar antagonistic organizations" is true of the model trivially, since
+the meme enters only as a scalar forcing and the model cannot say "which
+organization a seed nucleates"; it is not evidence that feuds of different
+origin converge. The application is filed as CLAIM-tmpakhuh, which rests on
+this claim, and A8's two-variable extension was run as CLAIM-tmpgj3yx. No
+change to this claim is proposed. This note is the assistant's (Claude, in
+this session), relaying A's text.

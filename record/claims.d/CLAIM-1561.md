@@ -153,3 +153,26 @@ removes the resources of practice and never touches speech. The mechanism A need
 outcome, a capability that lifting the cause does not restore, is shared. Supports the outcome,
 not the route; no change proposed. This note is the assistant's (Claude, in this session),
 relaying A's text.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A8 §6
+
+A8 §6 (ChatGPT) applied this claim to feuds: under sustained antagonism
+cross-party relationships "become difficult to maintain. Over time, the
+capacities they supported can disappear", and "Ending the prohibition on
+friendly interaction would not automatically restore trust, shared
+practices, friendship networks or the competence to negotiate
+disagreements constructively." It split "Active reproduction" from
+"Destruction of alternatives" and said "The second can outlast the first."
+That is this claim's split between losing access and losing the capacity,
+moved from an organization's suppression of its members' speech to a
+conflict's suppression of relations across it. The route differs, as the
+note above found for another case: the loss is by disuse, not by
+selection.
+
+A8 §7's model of it does not show it. CLAIM-tmpgj3yx ran the model: as A8
+wrote it, capacity returns once hostility stops; only with capacity
+sustained by use (CLAIM-605's dynamics, as CASE-364 runs them) does the
+loss outlast hostility, and then only past a recoverability deadline. That
+supports this claim's outcome for feuds under that condition. No change
+proposed. This note is the assistant's (Claude, in this session), relaying
+A's text.

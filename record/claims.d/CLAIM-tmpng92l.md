@@ -1,0 +1,90 @@
+---
+status: Proposed
+status_note: >-
+  The specimen is stipulated (CASE-tmpeo1iz), and the analogy from
+  CLAIM-1231 holds only with its asymmetry moved inside each party
+  (ARG-tmpswb5x).
+title: 'A conflict can supply, inside each party, the norms by which its own continuation is judged'
+statement: >-
+  A sustained conflict can transform each party's norms of loyalty,
+  justice and care into norms of the conflict, so that within each party
+  a member who objects to continuing it, or who seeks reconciliation, is
+  judged by those norms and counted as the one violating them; the
+  conflict then supplies the standard by which its own continuation is
+  judged, and an objection to it is heard only in the terms it contests,
+  though no party authored those norms
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  Feuds in which members who seek reconciliation are judged by norms that
+  predate the conflict and are unchanged by it, and are sanctioned no more
+  than members who break those norms in other ways; or a showing that
+  in-group sanctions on peacemakers in feuds are always imposed by a
+  faction that gains from continuing it, so that the case is CLAIM-1231's
+  asymmetric capture and nothing new.
+tags:
+- social-science
+- moral-psychology
+- society-and-governance
+date: '2026-12-14'
+line:
+- organizational-normativity
+- self-correction
+rests_on:
+- CLAIM-1279
+grounds:
+- CASE-tmpeo1iz
+complements:
+- CLAIM-1231
+- CLAIM-tmpakhuh
+summary: >-
+  A8 §5 of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14), which
+  read a feud through CLAIM-1231: "The arrangement acquires normative
+  authority over the interpretation of objections to itself." CLAIM-1231 is
+  stated for an asymmetric arrangement whose stronger party interprets it;
+  A8 dropped the asymmetry. This claim states the in-party form, with A4's
+  "in-group policing" and A2's "reconciliation feel like a betrayal" as its
+  other sources; ARG-tmpswb5x says how far CLAIM-1231 carries it. The
+  wording is A's (ChatGPT, at A8 of the exchange "Wars of the Roses").
+---
+
+# CLAIM-tmpng92l: A conflict can supply, inside each party, the norms by which its own continuation is judged
+
+## The claim
+
+A8 §5: "A sufficiently developed feud may transform the participants'
+standards of moral evaluation." Its table sets "Protect your family from
+harm" beside "Demonstrate hostility toward the enemy", "Be loyal to your
+relatives" beside "Do not question their conduct toward the enemy", and
+"Protect the next generation" beside "Teach the next generation its
+obligations in the feud". Then: "The arrangement acquires normative
+authority over the interpretation of objections to itself. A person who
+attempts reconciliation may therefore be treated as violating family
+loyalty, even if reconciliation would better protect the family's
+members." And: "The conflict colonizes the standards by which its own
+continuation is evaluated."
+
+The same exchange said it twice before, without the record's codes: A2,
+"Family loyalty, collective memory, inherited privilege and historical
+resentment can make reconciliation feel like a betrayal of one's own
+ancestors"; A4's table, "In-group policing: Moderates and peacemakers are
+perceived as traitors", and its Corsican vendetta, where "Continuing the
+conflict becomes a socially enforced condition of belonging to one's
+group."
+
+## Why it seals
+
+CLAIM-1279: a discrepancy with an operative norm recruits correction of
+the behaviour, not revision of the norm. Once the conflict's norms are the
+party's operative norms, a peacemaker's discrepancy recruits correction of
+the peacemaker. This is CLAIM-1231's self-sealing, reached without the
+asymmetry CLAIM-1231 starts from (ARG-tmpswb5x).
+
+## What it does not say
+
+That the norms are imposed by anyone who gains from the conflict; A4's
+"conflict entrepreneurship" is a separate mechanism that can add to it.
+Nor that the original norms are gone: they are reinterpreted, and the
+peacemaker who appeals to "protect your family" can still be heard where
+the reinterpretation is incomplete.
