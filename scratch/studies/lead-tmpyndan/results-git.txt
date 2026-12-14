@@ -1,0 +1,15 @@
+== coverage: 6524 notes; first heading found in history 6524 (100%); in a pull request 6488 (99%)
+  commits without a PR, top subjects: Apply the wave-2 readings' corrections to exi (12); Apply the wave-1 readings' corrections to exi (8); File the exchange "Analyze nucleation concept (6); Correct THEORY-001/005/007/009/011/015/016 an (3); Read the five stochastic-thermodynamics works (2)
+  not found, by heading month: 
+== commit date minus heading date (days): <0: 371, 0: 5921, 1: 172, 2-7: 55, >7: 5
+  lag >7 days, top commits: Synthesis review 2: CLAIM-600 moved as a Current synthesis,  (5)
+== events by git: 456 PRs or commits wrote notes; notes each median 4.0, p90 36, max 292
+== agreement with git (pull request, else commit) as the reference
+  date and heading: 6524 notes; pairs grouped 18590, reference 296133; precision 94%, recall 6%
+    its groups of 2+ that mix reference events: 59 of 619; reference events of 2+ it splits: 329 of 372
+  cited reading code: 3840 notes; pairs grouped 8220, reference 135376; precision 96%, recall 6%
+    its groups of 2+ that mix reference events: 130 of 728; reference events of 2+ it splits: 186 of 208
+  (3840 notes cite a THEORY, NOTE or LIT code in their first 600 characters)
+== date and heading against the cited reading, where both exist
+  date and heading vs reading: 3840 notes; pairs grouped 13948, reference 8220; precision 46%, recall 78%
+    its groups of 2+ that mix reference events: 170 of 435; reference events of 2+ it splits: 401 of 728
