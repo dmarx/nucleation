@@ -106,3 +106,31 @@ was not would establish it; the defeater asks for the general failure.
 
 [LEAD-293](../leads.d/LEAD-293.md) condenses one mature cluster and tests the four operations;
 [LEAD-294](../leads.d/LEAD-294.md) replays policies over the record's history.
+
+## Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read
+
+A parallel ([LIT-tmpft3pf](../literature.d/LIT-tmpft3pf.md), [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md)); no relation. Forgetting under a
+cap improved an agent's behaviour only when its kept representation
+preserved relational structure, a weak analogue of condensation that keeps
+operational capability. The authors' own caveat, that "systems with a
+“meta” process on the storage and recall of memories ... but without
+forgetting, could perform, as well as our model with partial forgetting",
+has the shape of this claim's defeater. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Tran et al. (2022), read
+
+A weak parallel ([LIT-tmp0ozha](../literature.d/LIT-tmp0ozha.md), [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md)); no relation. Turnover that
+discards learned detail buys generalization, but it is random noise, not
+condensation that preserves capability, and no new capability forms. The
+note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Background ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)). A different generative role for
+forgetting: lowered access makes later study more effective, since gains in
+retrieval strength are larger for items low in it (pp. 43-44), and in
+Estes's reading of the spacing effect forgetting before a repetition "is
+exactly what is necessary to maximize the effectiveness of the second
+presentation" (p. 54). Not condensation. The note is the assistant's
+(Claude, in this session).

@@ -376,3 +376,22 @@ memory needed to recover the corrected answers rose while the present
 answers stayed exact. Whether the claim's "later acquisitions" should
 include later corrections of what was condensed is left for the owner; no
 change to the statement is proposed here, and the claim is unchanged.
+
+## Note of 2026-12-13: Tran et al. (2022), read
+
+A contrast ([LIT-tmp0ozha](../literature.d/LIT-tmp0ozha.md), [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md)); no relation. Forgetting by unit
+turnover protects a network against overfitting inside its training
+distribution, with an optimum: "low levels of neurogenesis may promote
+overfitting (i.e., memorization or no forgetting), high levels of
+neurogenesis may promote underfitting (i.e., forgetting)" (Discussion).
+That is the regularization picture this claim is kept apart from, not
+overconsolidation. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Background ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)). In the theory "high retrieval
+strength is assumed to retard the accumulation of additional storage strength" (p. 43),
+and entrenched old habits return under stress (p. 39): cases where strong
+prior learning raises the cost of updating. Not this claim's signature,
+which needs the cost of a declared later acquisition rising with continued
+stabilization. The note is the assistant's (Claude, in this session).

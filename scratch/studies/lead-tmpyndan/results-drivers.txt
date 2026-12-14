@@ -1,0 +1,11 @@
+== in-degree vs notes over 6071 CLAIM/QUESTION/TERM/CASE/THEORY entries: Spearman 0.50
+  cited by 0-4 files: 1647 entries, mean notes 0.06, share with >=5: 0%
+  cited by 5-19 files: 3139 entries, mean notes 0.46, share with >=5: 0%
+  cited by 20-49 files: 970 entries, mean notes 2.15, share with >=5: 12%
+  cited by 50-99 files: 243 entries, mean notes 5.19, share with >=5: 53%
+  cited by 100-+ files: 72 entries, mean notes 9.60, share with >=5: 83%
+  entries with 1-4 notes: 51% of their notes belong to a multi-entry event
+  entries with 5-9 notes: 51% of their notes belong to a multi-entry event
+  entries with 10-99 notes: 54% of their notes belong to a multi-entry event
+== streaks, entries with >=5 notes (n=293): burstiness median 0.13 observed vs -0.08 if their notes fell on random note-days of the record; observed > null for 87%
+== record-wide: 58 note-days, notes per day median 71.5, p90 210, max 1083

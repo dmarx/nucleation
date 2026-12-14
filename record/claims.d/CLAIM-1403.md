@@ -54,6 +54,7 @@ summary: >-
   accordingly. The wording is A's (ChatGPT, in the exchange of 2026-11-26);
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ARG-tmpx66c2 THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-314 ARG-262 CLAIM-1368 — Proposed; the held claim it rests on, the argument filed beside it, and entries cited from the same exchange -->
 
 # CLAIM-1403: A tier is priced by retrieval noise and recovery
@@ -146,3 +147,72 @@ hot.
 
 
 [THEORY-2316](../theory.d/THEORY-2316.md) corroborates this claim's term for "the attention it consumes in contexts that do not need it" and gives it a magnitude. On contract question answering, adding distractor documents from K=1 to K=50 lowers F1 from 74.3 to 47.5, averaged over four models including two frontier ones ([NOTE-2425](../notes.d/NOTE-2425.md)). For a record read into a model's context, entries the task does not need are this cost.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+A parallel. Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), §7) price
+a collector by its collection cost κ, frequency φ, mutation overhead µ and
+metadata space σ, with total time τ = φκ + µ (eq. 6): the cost of a review
+pass, how often it runs, the cost added to every filing, and the
+bookkeeping kept. This claim prices a tier per entry; Bacon prices the
+policy that maintains tiers, which this claim's transition term only
+touches.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+A parallel. Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §2.7, p. 16): "All garbage
+collection strategies involve similar space-time tradeoffs—garbage
+collections are postponed so that garbage detection work is done less
+often, and that means that space is not reclaimed as quickly", and the cost
+of holding garbage is locality, not space alone. Deferring review trades
+detection work against carrying cost, which here is attention in contexts
+that do not need the entry.
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. Kildall displaces
+"the register containing the live expression with the largest distance
+to its occurrence" (§6, p. 201): a rule by when an item is next needed,
+not how often, with every reload costing the same, the case of this claim
+with constant recovery cost. The record's paging readings ([THEORY-338](../theory.d/THEORY-338.md))
+hold the bound such rules are measured against.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. Weiser weighs
+reusing earlier slicing work "at the expense of remembering the value of
+R for all slices" (p. 355): retention against reconstruction, named but
+not priced.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Supports and narrows ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which
+corroborates this claim). Chaitin's demotion cost is frequency-weighted
+recovery work, lowered when a value "can be redone" (§5, p. 100), which
+supports pricing by recovery. But the value spilled is the one whose cost
+"divided by its current degree is as small as possible": a price relative
+to the contention it relieves, not the entry's own sum. It also never
+demotes what "cannot help" and allows "negative cost". Argued in
+[ARG-tmpx66c2](../arguments.d/ARG-tmpx66c2.md); [THEORY-375](../theory.d/THEORY-375.md)'s finding that no compared replacement value
+"weighs what a region would cost to fetch again" marks the gap this
+claim's reactivation term fills.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. Their stopping rule,
+"stop when C > pG" (p. 400), is a one-term version of this claim's cost: C
+the attention an item takes where it is not needed, pG the expected value
+of having it at hand. With G the same for every item, what is most likely
+to be needed earns easy reach, the use-based choice this claim denies once
+the loss of missing an entry varies by entry. The two agree when G varies;
+the paper does not let it. The note is the assistant's (Claude, in this
+session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to two terms ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation.
+Retrieval noise is interference within the set of items a cue designates
+(p. 43), so an item's noise depends on its competitors, the
+non-independence this claim's own caveat names. Recovery is cheap for what
+is high in storage strength, "relearnable at an accelerated rate" (p. 49).
+The note is the assistant's (Claude, in this session).

@@ -53,3 +53,14 @@ constraint. Not every judgment admits mechanical implementation.
   ([LEAD-353](../leads.d/LEAD-353.md)).
 - This is a candidate design principle. Adopting it as a DP is the owner's
   call.
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) splits the work in
+the same place. Its resolver pass "can" settle what "doesn’t rely on state
+that’s only available at runtime" (a `return` outside a function, a
+`super` without a superclass); what depends on runtime values is checked
+when it runs. And its compiled shortcuts settle nothing by running: clox
+compiles `a <= b` as `!(a > b)`, which runs correctly in ordinary use and
+is wrong for NaN, a case the author names and sets aside. A parallel by
+analogy, not evidence for a claim about records.

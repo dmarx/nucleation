@@ -1,0 +1,53 @@
+{#- .claude/briefs/parts/routes.md.j2: known routes to copies, and traps, gathered from past reading runs (read-and-file step 5)
+    Included by every brief whose worker looks for copies. Add a route or a
+    trap here, with the run that found it, in that run's pull request. -#}
+Gathered from past runs: the "Susan Hurley Themes" batches of 2026-12-08,
+and *Crafting Interpreters* and the forgetting lead of 2026-12-13.
+
+**Routes.**
+
+- Try the repositories' machine interfaces first (ADR-101):
+  - Europe PMC REST,
+    `https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`
+    (check `isOpenAccess`);
+  - NCBI efetch;
+  - the Figshare API, for university repositories;
+  - DSpace 7 REST, when an item page is a script-only shell:
+    `server/api/pid/find?id=hdl:<handle>`, then the item's bundles, then
+    the bitstream's `content` (Calhoun for Kildall 1973, MIT for A.I. Memo
+    569A).
+- Look early for the author's or a co-author's own copy: their site,
+  often linked from their ORCID record, or a faculty page. A thesis in
+  the author's university repository often carries a draft of the work.
+- Course reading folders hold many classic papers: one web search for the
+  title with "pdf" and a course word usually finds one.
+- A whole book is often hosted by a course: search for a phrase from the
+  book, not only its title.
+- A lab site built on WordPress may hold files its pages do not link:
+  `/wp-json/wp/v2/media?search=<author or year>`.
+
+**Traps.**
+
+- A mirror or second address of a challenged service is the same host:
+  PhilArchive and PhilPapers, Edinburgh's research portal and its Pure
+  host.
+- Expect challenges at dl.acm.org, cell.com and sciencedirect.com,
+  link.springer.com, tandfonline, Wiley, SAGE, PhilPapers and
+  PhilArchive, ResearchGate, academia.edu, CORE, PMC's web pages, UK Pure
+  and EPrints repositories, and Ergo's host. CiteSeerX's PDF links
+  redirect to web.archive.org, which this session cannot reach.
+- A "captcha" string in a page's HTML may be a form setting, not a
+  challenge; a challenge is a refused or interstitial response.
+- Check that the copy is the registered text and not another version: a
+  survey's long draft circulates more widely than the paper (Wilson
+  1992), and a memo or preprint differs from the journal text. A footnote,
+  venue line or page range usually tells them apart.
+- Scans: an image-only PDF needs OCR (tesseract; rotate first, run pages
+  in parallel with `xargs -P` and `OMP_THREAD_LIMIT=1`). A scan of journal
+  pages carries the neighbouring articles: trim them. Underlining and
+  marginalia defeat OCR at the passages that matter most: read those
+  pages as images.
+- A converted text (HTML or PDF to text) can drop or cut what follows a
+  markup character: check the conversion before reading from it, for
+  instance that code-block markers balance, or prefer the author's own
+  sources where they exist.

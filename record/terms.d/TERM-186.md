@@ -37,6 +37,7 @@ summary: >-
   [LIT-3310](../literature.d/LIT-3310.md)). The wording is A's (ChatGPT, in the exchange of
   2026-11-26); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1365 CLAIM-1395 CLAIM-1068 CLAIM-1403 — Proposed or Deferred; filed from the same exchange on 2026-11-26, and a held claim cited -->
 
 # TERM-186: availability
@@ -110,3 +111,57 @@ indiscriminately would bypass the policy"; luria "would need to provide
 suitable retrieval surfaces, not merely conventions about how agents ought
 to search." MemGPT ([LIT-3269](../literature.d/LIT-3269.md), unread) is prior work on tiers an agent
 manages for itself.
+
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+A qualification, by analogy. In Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md),
+[NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) tiers are partitions, and "any algorithm that collects some
+subset of objects independently is fundamentally making use of reference
+counting" (§6.1). Reviewing one tier alone therefore counts references at
+its boundary, at a cost on every change ([CLAIM-1395](../claims.d/CLAIM-1395.md)), and a cluster of
+obsolete entries that spans two tiers is never found by single-tier review:
+the older-first collector is incomplete because "cyclic garbage can
+permanently span multiple macro-nodes" (§6.4). A tiered record needs either
+a periodic review of the whole, or a rule that moves an entry referenced
+from another tier into that tier, as the train algorithm does (§6.3.2).
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Two tiers, register
+and storage, and a third option this term's grades lack: a value that
+"can be redone instead of spilling and reloading" (§5, p. 100),
+regenerated rather than retrieved, priced as cheaper than storing.
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Qualifies the term ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md), [THEORY-tmp2msrw](../theory.d/THEORY-tmp2msrw.md)); no
+relation, being an analogy from human memory. It supports the cold tier as
+in storage and out of retrieval, and reactivation by trigger: reinstated
+cues restore access (p. 50). It qualifies the tiers in three respects.
+(1) Availability is relative: retrieval capacity is limited overall and
+within the set a cue designates, so "as the retrieval strengths of certain
+items are increased, other items become less recallable" (p. 43), and one
+entry's tier cannot be set alone. (2) It is per cue, not per entry: an
+item inaccessible to one cue is reached by another. (3) The purged tier
+gives up what the chapter argues should be kept: items that lose retrieval
+strength but not storage strength "are relearnable at an accelerated rate
+should they become pertinent again" (p. 49). The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. Availability graded
+continuously by estimated need, with one threshold set by the ratio of the
+cost of considering an item to the gain of retrieving it (p. 400), and
+resources allocated "according to their need probability" (p. 400): closer
+to a ranking than to discrete tiers. The note is the assistant's (Claude,
+in this session).
+
+## Note of 2026-12-13: Lieberman and Hewitt (1981) and Hayes (1997), read
+
+Parallels. Lieberman and Hewitt ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), §10, p. 20) describe
+"storage hierarchies which make older data progressively harder to access,
+but never impossible", a source statement of availability without erasure.
+Hayes ([NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md), p. 180) tombstones the pointers to what a collector
+releases, as this term's tombstones do. The note is the assistant's
+(Claude, in this session).

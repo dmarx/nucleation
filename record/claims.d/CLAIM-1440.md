@@ -54,6 +54,7 @@ summary: >-
   versions though not for entries. Adopting the assistant's sections is
   the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-314 CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1394 — Proposed or Deferred; held claims the owner's point extends and the entries filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1440: Keeping an entry costs its retrieval, not only its storage
@@ -153,3 +154,61 @@ tier ([CLAIM-1403](CLAIM-1403.md)) and the condition that cooling leave dependen
 visible ([CLAIM-1395](CLAIM-1395.md)). Luria's name already states the danger: it is
 named for a mnemonist whose total recall worked against abstraction
 ([LU-ADR-011](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-011.md), [LIT-3272](../literature.d/LIT-3272.md), unread).
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
+([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel for a mind: the third of the costs his principle
+of clutter avoidance presupposes is "that there are limits on "information
+retrieval," so the more one believes the more difficult it is to recall
+relevant beliefs when one needs them" (p. 12), this claim's first clause
+stated for a reasoner, beside time to derive and storage. It is an argument
+about human memory, not evidence about the record's retrieval; no edge. The
+note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Wilson (1992), read
+
+A parallel. Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §2.7, p. 16) puts the cost
+of unreclaimed garbage in locality rather than space: "The problem is an
+indirect result of the use of garbage collection—by the time space is
+reclaimed and reused, it's likely to have been paged out". The owner's
+point that retired and idle content "still impacts retrieval cost and
+discoverability" is the record's counterpart: what is kept crowds the
+working set.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Supports the idle and redundant clauses, by analogy ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md),
+[NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. Slicing 19 compilers on every output found a
+median of six statements per program in no slice, "usually either
+subroutine stubs which immediately returned or loops which computed
+statistics never written out", and clusters overlapping about half (Table
+I, p. 356).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. The same premise for
+a mind: "It is just too expensive to maintain access to an unbounded number
+of items", and "In any system responsible for managing a vast data base
+there must be failures of retrieval" (p. 396). The cost is per item
+considered, not per item stored. The note is the assistant's (Claude, in
+this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel with a mechanism ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation.
+"As items are added to memory, or as the retrieval strengths of certain
+items are increased, other items become less recallable" (p. 43): the cost
+of keeping is interference with retrieval, falling on items under the same
+cue. In the theory lowered access alone meets it; nothing is removed. The
+note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read
+
+A parallel in a model ([LIT-tmpft3pf](../literature.d/LIT-tmpft3pf.md), [NOTE-tmpgsg2o](../notes.d/NOTE-tmpgsg2o.md)); no relation. An agent
+with unbounded episodic memory did worse than one whose memory was capped
+and forgot its least recently accessed entries, when states were stored
+with structure; the authors put it down to "the influence of outdated
+information and states which are not frequently visited". The note is the
+assistant's (Claude, in this session).

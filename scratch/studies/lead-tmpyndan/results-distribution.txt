@@ -1,0 +1,70 @@
+== notes per entry (entries with >=1 note)
+  1-1: 1625 entries, 1625 notes
+  2-2: 586 entries, 1172 notes
+  3-4: 388 entries, 1303 notes
+  5-9: 244 entries, 1542 notes
+  10-19: 67 entries, 810 notes
+  20-99: 3 entries, 71 notes
+== by scheme: entries with notes, notes, mean, max
+  CLAIM: 972 entries, 2942 notes, mean 3.0, max 31
+  QUESTION: 295 entries, 1021 notes, mean 3.5, max 19
+  THEORY: 642 entries, 938 notes, mean 1.5, max 8
+  CASE: 185 entries, 376 notes, mean 2.0, max 10
+  LEAD: 209 entries, 334 notes, mean 1.6, max 7
+  TERM: 116 entries, 296 notes, mean 2.6, max 12
+  NOTE: 210 entries, 235 notes, mean 1.1, max 5
+  LIT: 181 entries, 221 notes, mean 1.2, max 4
+  SYNTHESIS: 39 entries, 78 notes, mean 2.0, max 8
+  ARG: 47 entries, 60 notes, mean 1.3, max 4
+== kinds (from headings)
+  reading: 2937 (45%), median words 96
+  other: 1519 (23%), median words 112
+  exchange: 1026 (16%), median words 149
+  lead-or-run: 377 (6%), median words 173
+  status: 162 (2%), median words 88
+  reframe: 154 (2%), median words 96
+  held-now: 89 (1%), median words 101
+  recheck: 74 (1%), median words 182
+  correction: 65 (1%), median words 143
+  ruling: 63 (1%), median words 133
+  manuscript: 55 (1%), median words 216
+  unlabelled: 2 (0%), median words 80
+== notes per calendar month
+  2026-10: 1388, 2026-11: 3906, 2026-12: 1229
+== filing events (same date and heading)
+  3769 events; 619 touch >1 entry, holding 3369 of 6521 headed notes
+  fan-out: 1: 3150, 2: 234, 3: 96, 4: 63, 5: 41, 6: 31, 7: 18, 8: 22, 9: 13, 10: 24, 11: 8, 12: 18, 13: 12, 14: 9, 15: 4, 16: 4, 17: 4, 18: 2, 19: 1, 20+: 15
+     70 entries  2026-11-11  reading filed
+     55 entries  2026-12-05  Krier (2026), read
+     49 entries  2026-11-19  readings for the exchange "Topological protection explained"
+     37 entries  2026-12-09  done
+     34 entries  2026-11-19  Carnap, read
+     30 entries  2026-11-19  the exchange "Topological protection explained"
+     27 entries  2026-11-05  the resource-bounded realizability readings
+     24 entries  2026-11-19  Chen, Kunin, Yamamura and Ganguli, read
+== timing within an entry (entries with >=2 notes)
+  1288 entries; all notes on one day: 255 (20%)
+  span days: median 12.0, p90 39, max 59
+  gaps: 3610; zero-day 1540 (43%); median nonzero 6 days
+  burstiness B over entries with >=5 notes (n=293): median 0.13 (0 = Poisson, 1 = maximally bursty, -1 = periodic); share B>0: 76%
+  entries with >=10 notes: 70; median distinct note-days 7.0
+== notes vs entry age (days from created to newest note date in record)
+  age 0-13d: 213 entries, mean notes 1.4
+  age 14-27d: 814 entries, mean notes 1.9
+  age 28-41d: 422 entries, mean notes 2.6
+  age 42-55d: 596 entries, mean notes 2.4
+  age 56-69d: 718 entries, mean notes 2.5
+  age 70-83d: 142 entries, mean notes 2.1
+== top entries
+  CLAIM-478 (Active): 31 notes on 13 days 2026-10-27..2026-12-08; reading 14, other 8, exchange 8, ruling 1
+  CLAIM-404 (Active): 20 notes on 9 days 2026-11-12..2026-12-11; reading 12, exchange 4, other 3, correction 1
+  CLAIM-523 (Active): 20 notes on 14 days 2026-10-31..2026-12-06; exchange 9, reading 5, other 4, reframe 1
+  CLAIM-347 (Active): 19 notes on 7 days 2026-10-29..2026-11-24; reading 11, exchange 5, other 2, status 1
+  QUESTION-281 (Open): 19 notes on 12 days 2026-10-27..2026-11-25; reading 10, other 6, exchange 2, manuscript 1
+  CLAIM-342 (Active): 16 notes on 10 days 2026-10-18..2026-12-08; reading 7, lead-or-run 4, exchange 3, recheck 1
+  CLAIM-656 (Active): 16 notes on 4 days 2026-11-12..2026-12-06; reading 14, exchange 2
+  CLAIM-758 (Active): 16 notes on 7 days 2026-11-19..2026-12-13; reading 11, exchange 3, manuscript 1, other 1
+  CLAIM-025 (Active): 15 notes on 9 days 2026-10-12..2026-12-08; other 7, reading 3, exchange 3, status 1
+  CLAIM-184 (Active): 15 notes on 8 days 2026-10-11..2026-11-26; reading 7, other 5, exchange 2, status 1
+  CLAIM-708 (Proposed): 15 notes on 3 days 2026-11-16..2026-12-02; reading 14, exchange 1
+  QUESTION-118 (Open): 15 notes on 9 days 2026-10-23..2026-12-08; other 6, reading 6, exchange 2, reframe 1
