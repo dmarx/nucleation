@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-14 at the owner's request to cover OntoClean, which the record did not hold (searched by "OntoClean", "Guarino" and "Welty" over the tree and every open pull request's head: no hit), after the persistence-profile hypothesis (CLAIM-tmptxj4f) and Godfrey-Smith's objection that classifying criteria "have very different roles" (CLAIM-tmpieood). Not yet read.
+  Registered 2026-12-14 at the owner's request to cover OntoClean, which the record did not hold (searched by "OntoClean", "Guarino" and "Welty" over the tree and every open pull request's head: no hit), after the persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) and Godfrey-Smith's objection that classifying criteria "have very different roles" ([CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md)). Not yet read.
 title: 'Evaluating ontological decisions with OntoClean'
 version: 1
 history:
@@ -29,5 +29,5 @@ summary: >-
 
 ## Standing in the record
 
-Registered to cover OntoClean; it bears on CLAIM-tmptxj4f,
-QUESTION-tmpkifhm and CLAIM-tmpieood. Unread.
+Registered to cover OntoClean; it bears on [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md),
+[QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md) and [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md). Unread.
