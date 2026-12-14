@@ -127,3 +127,61 @@ which readings to prioritize.
 - **Unread: Godfrey-Smith's Darwinian space** ([LIT-4025](../literature.d/LIT-4025.md)), reported to
   place individuals in a space of graded dimensions. Whether it already
   states the hypothesis is the first reading lead on it.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
+
+From NOTE-tmpcwmqy and NOTE-tmpb2434. **Parallel; neither reading uses
+the senses.** Luhmann (second-hand, through Gonnet) individuates a
+conflict by communication alone, so its profile is fixed by what its
+communications can carry: senses 1 and 2 plausibly, sense 5 bounded (a
+lapse of communication ends the system; see the note on TERM-071). That
+is one kind of individual, a communication system, with a profile the
+hypothesis could test, but neither work classifies by persistence. The
+Loisaba study shows the profile is hard to read from fieldwork: it
+cannot say whether a conflict set aside and recoupled kept anything. No
+change.
+
+## Note of 2026-12-14: Godfrey-Smith (2009, 2011, 2013) and Santelices (1999), read
+
+Read for LEAD-tmpyhrr2. Godfrey-Smith's Chapter 3, the Darwinian space,
+was not reached; Chapter 4 was read from his 2008 sample (NOTE-tmpk4s38),
+the space only through his own later texts (NOTE-tmpdke7p, NOTE-tmpb59sn).
+
+- **Prior art for the form: Santelices (1999)** (LIT-tmpdnh23,
+  NOTE-tmpsh9ly, THEORY-tmpvkbe9). Genetic uniqueness, genetic
+  homogeneity and autonomy are each present or absent independently, and
+  "Combining the respective presence or absence of these attributes yields
+  a 2 × 2 × 2 matrix, which results in eight units, each of which can
+  potentially accommodate a major kind of individual" (p. 153). Some cells
+  are excluded or empty (Box 1: units C and D "might" be constrained, unit
+  F "has not been reported for any kind of organism"); more attributes
+  would add kinds (p. 154); and grading changes the count (p. 153), though
+  he says it reduces it, where this claim says degrees give more or no
+  count. That is this claim's form, and its section "The count", almost
+  point for point. His attributes are genetic and ecological, not kinds of
+  persistence; autonomy is nearest to viable persistence. The support
+  judgement, precedent for the form and not evidence for the content, is
+  ARG-tmpihelz (analogy, Proposed).
+- **The objection: Godfrey-Smith (2009), Chapter 4, p. 21.** He cites
+  Santelices's eight categories and declines them: "From my point of view,
+  these criteria have very different roles", some about tokens and
+  counting, some about "how a particular thing lives". Filed in his voice
+  as CLAIM-tmpieood, which objects_to this claim and asks whether
+  TERM-071's senses serve one role.
+- **Not prior art: the Darwinian space.** As Godfrey-Smith uses his
+  parameters, they are graded tests of how well a candidate fits one role,
+  "how well genes fit the Darwinian criteria in each case" (NOTE-tmpb59sn,
+  p. 62), and for collectives "Clear cases ... high scores on all these
+  features. Marginal cases ... low scores" (NOTE-tmpdke7p, p. 7): a grading
+  toward one corner, not regions named as kinds. Second-hand for Chapter 3
+  itself.
+- **Nearest in his own work: two graded roles (2013).** Darwinian
+  individual and organism, the latter "essentially persisters" (p. 12),
+  crossed into both, one or neither (THEORY-tmpcr54e); but "It would be
+  more accurate to say that some things have high scores with respect to
+  one feature while having low scores on the other" (p. 15): the regions
+  summarize graded scores. That bears on the bullet "More, or no count".
+  Analogy; no edge.
+
+No change of status. The note is the assistant's (Claude, in this
+session).

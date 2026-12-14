@@ -161,3 +161,44 @@ established empirical demonstrations." Nor that its persistence is good
 for anyone ([CLAIM-075](CLAIM-075.md)): "The feud might be organizationally successful
 precisely in virtue of processes that are devastating to its
 constituents."
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp, THEORY-tmpkpljh).
+**Bearing: qualifies the criterion in "One organization or two coupled
+ones".** Bramsen, p. 49: "the conﬂict is sustained through mechanisms of
+friendly interaction within each party, energizing them to continue the
+engagement in conﬂict activities", the energy "generated in intense
+interaction, where outrage over actions by the component [sic; opponent]
+(socioemotional discredit) is transformed into in-group social bonding".
+That is a cycle inside each party that takes the other party's acts as its
+input: between the claim's two cases, since the other party's conduct is
+needed to feed the cycle, yet the cycle that keeps hostility up runs
+inside each side. The criterion as written does not say where such a case
+falls; whether the in-group cycle would keep hostility up without fresh
+input from the other side is what would place it.
+
+The claim's test has a counterpart in the book: "Keeping parties separate
+(e.g., through a buffer zone) is a well-known tension-reduction strategy"
+(p. 41). It favours one organization only for tension, which Bramsen
+defines as intersubjective (p. 40) and so falls with separation whatever
+each side feels; she says nothing of each party's own hostility, and
+gives no source or data. The reading does not show the antagonism is one
+organization (ARG-tmpmujv1). It supports the claim's account of
+maintenance independent of the injury: "the main elements and structures
+of conﬂict development are self-referentially ‘produced’ by conﬂicts
+themselves" (Messmer 2007, 90, quoted p. 135; LIT-tmpeni45 unread). No
+status change.
+
+## Note of 2026-12-14: Gonnet (2018), read
+
+From NOTE-tmpb2434 (LIT-tmpofps6). **A parallel, and a gap it shares.**
+On Luhmann's account as Gonnet reconstructs it, a conflict's structure is
+each side's expectation that harm to the other is its advantage (Luhmann
+1998: 351, second-hand), and the parties' motives are "atadas a los
+comportamientos del contrincante": opposition as the process by which the
+joint organization persists, this claim's point. Gonnet's critique is
+that Luhmann does not explain why a conflict arises ("su origen resulta
+incierto", Introducción); this claim's transient injury is offered as
+such an account, which Luhmann's theory leaves open rather than
+supplies. No change.

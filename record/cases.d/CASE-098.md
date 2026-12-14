@@ -205,3 +205,35 @@ the channel between them with each side's transmission intact. In
 [DISTINCTION-tmpymxt7](../distinctions.d/DISTINCTION-tmpymxt7.md)'s terms this case is a rivalry while its stakes are
 fixed. No change proposed. This note is the assistant's (Claude, in this
 session), relaying A's text.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From NOTE-tmpcwmqy (LIT-tmp2k3pw). **A parallel.** Claims to Laikipia
+grounded in the Anglo-Maasai treaties of 1904 and 1911 were carried into
+the 2015–2017 invasions, an MP arguing "the Anglo-Maasai treaties had
+expired" (Results, "Conflicts that 'Resonate'"): an antagonism outliving
+every party to its founding, carried by terms between the sides. The
+paper does not trace the carrying. No change.
+
+## Note of 2026-12-14: Operti, Lampronti and Sgourev (2019), read
+
+An actual instance of the case's "institutionalized rivalry", from Operti,
+Lampronti and Sgourev 2019 (LIT-tmpe1wif, read in NOTE-tmpihaqd;
+THEORY-tmppou9f). In the Palio di Siena, rivalries between contrade "are
+formally declared, requiring a vote by the members of each contrada to be
+both initiated and terminated" (p. 10). Some are centuries old: the
+Torre-Oca rivalry "dates back to July 26th, 1671" (fn. 3, after Dundes and
+Falassi, LIT-tmp30y56, unread). And a newcomer is told: "this is our rival,
+this is the first thing you should know" (p. 10, a retired jockey), the
+case's "A young fan might learn that a particular opponent matters *before*
+understanding why", in a jockey who carries the rivalry only while
+employed.
+
+So the case's "it cannot show that any actual rivalry survived in this
+way" now has a documented rivalry that outlived every carrier, kept as a
+declared relation between two organizations. A5's discriminating variation,
+interrupting transmission, is not tested. The paper's own finding, that a
+contrada's rivals raise its odds of race violence by 2.75 each (p. 23),
+bears on the rivalry's effects, not its persistence. THEORY-tmppou9f could
+be added to the case's `reported_in`; this note leaves the frontmatter to
+the lead.

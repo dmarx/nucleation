@@ -32,7 +32,7 @@ summary: >-
   through CLAIM-172, that reaches a conflict episode, not a feud, so the
   route to CLAIM-tmpga8oe is rejected. The narrower conclusion, that a
   conflictual interaction ritual is a combined form of peers while it
-  lasts, is held by no entry; it is recorded in CLAIM-172's dated note.
+  lasts, is held by CLAIM-tmpmgt6z, which holds its standing.
   CLAIM-tmpga8oe's standing lives on the claim. The wording is the
   assistant's (Claude, in this session).
 ---

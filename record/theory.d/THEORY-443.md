@@ -143,3 +143,20 @@ From the reading in [NOTE-1753](../notes.d/NOTE-1753.md) ([LIT-2358](../literatu
 checked by the filer: Finn cites "organism-centered views" on which
 biological individuals have parts that are biological individuals, the
 premise that makes Maximality contestable.
+
+## Note of 2026-12-14: Godfrey-Smith (2013), read
+
+Supports the account from one of the sources its promote_when names, read
+first-hand (LIT-tmp30tuz, NOTE-tmpdke7p, THEORY-tmpcr54e). Godfrey-Smith
+applies his own criteria, reproduction in a Darwinian population and
+metabolic self-maintenance, and finds them dissociating: genes,
+chromosomes and viruses are Darwinian individuals that are "nothing like
+organisms" (p. 16); the squid-Vibrio combination is perhaps an organism
+that is not a Darwinian individual (p. 18); and earlier discussions "have
+been pulled to and fro by criteria associated with two different roles"
+(p. 15). This partly meets the promote_when: the criteria of the
+Darwinian kind are stated and applied independently, and the gene case is
+found; but the physiological side is Godfrey-Smith's metabolic view, which
+he leaves unsharpened (p. 12), not Pradeu's or another stated criterion,
+and no heart-like case (a living agent and not Darwinian) is placed. For
+the owner to judge; no change of status.

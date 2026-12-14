@@ -88,3 +88,13 @@ directional, and it would answer this case. Whether it over-excludes is
 untested. A notebook, a tool and a leader-follower pair are all asymmetric,
 and the owner's dancing couple has a lead and a follow. Until a directional
 version is stated and tried on those cases, the objection stands.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From NOTE-tmpcwmqy (LIT-tmp2k3pw). The paper's "structural couplings"
+between conflicts, tight when the likelihood of one making a difference to
+another is "high and frequent" (Theorising, "Conflicts and Coupling"), are
+coupling in this claim's sense, not constitution: it does not hold that
+coupled conflicts form one system. An entry citing it for
+QUESTION-035's one-system question should not read "tight coupling" as
+unity. A parallel; no change.

@@ -156,3 +156,49 @@ individuality" above: no one sense is made a criterion; the combination
 is proposed as what classifies. The first application is [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md),
 a sustained feud judged by its profile across the five senses. No
 change to the definition.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
+
+From NOTE-tmpcwmqy and NOTE-tmpb2434, for the persistence profile of
+CLAIM-tmpga8oe. Luhmann's words here are second-hand (LIT-tmp5li7t is
+Unfetched).
+
+**Bounds sense 5 for a conflict on Luhmann's account.** Through Gonnet:
+"las contradicciones siempre presuponen una relación entre estructura y
+elemento (acontecimiento)" [contradictions always presuppose a relation
+between structure and element (event)] (Luhmann 1998: 336, "El sistema
+social y el conflicto"); Luhmann denies standing "structural
+contradictions" apart from the events that actualize them. A conflict
+system is its communications, so on this reading a lapse in them ends it,
+and what returns is a new conflict unless something carries its
+expectations across the lapse. Sense 5 for a conflict then needs a
+carrier outside the conflict system (memories, records, institutions in
+its environment), which is TERM-071's "capacity to reinstate", not the
+conflict's continuous running. Through Pellis and colleagues, the end
+comes "only from the system's environment" (Luhmann 1995: 394). Neither
+quoting work reaches what chapter 9 may say of revival.
+
+**Parallels for the other senses.** Loisaba's "operational closure"
+(external events taken up only "according to the internal logics of the
+on-going interactions in that conflict", Theorising) is sense 2 asserted,
+not observed. Its "structural openness" (conflicts "would seize to exist
+when related bodies, materialities and other discourses in their
+environment disappear") has sense 4's form, a constraint set on the
+environment, with no trajectories worked out. Its decoupled and
+recoupled grazing conflict (Results) is the nearest observed candidate
+for sense 5, with no test of sameness.
+
+A note, not a change: the definition is unchanged.
+
+## Note of 2026-12-14: Godfrey-Smith (2013), read
+
+Godfrey-Smith: "Organisms are essentially persisters, systems that use
+energy to resist the forces of decay, and only contingently things that
+reproduce" (LIT-tmp30tuz, NOTE-tmpdke7p, p. 12). His organism is defined
+by a kind of persistence, self-maintenance "despite turnover of material",
+nearest to this term's viable persistence, and set beside a second role,
+the Darwinian individual, defined by reproduction, which is not among the
+term's senses (THEORY-tmpcr54e). Bearing on the term's use as a
+classifier (CLAIM-tmptxj4f): in his scheme persistence is one role among
+two, not the whole classifier. A parallel; no relation, and no change to
+the definition.

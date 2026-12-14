@@ -53,3 +53,37 @@ For: the book classifies kinds of individual by regions of a space of
 dimensions, and says which regions are kinds. Against: the space grades
 how Darwinian a population is along one ordering, and kinds are not
 regions of it.
+
+## Note of 2026-12-14: the reading made, and corrections
+
+A delegated reader worked the lead on 2026-12-14. Chapter 3, the
+Darwinian space, was not reached: the book is paywalled and the author
+offers only Chapter 4 as a sample. Read and filed: Chapter 4 from the
+author's 2008 sample (NOTE-tmpk4s38, THEORY-tmp7usgm); Godfrey-Smith
+2013, "Darwinian Individuals" (LIT-tmp30tuz, NOTE-tmpdke7p,
+THEORY-tmpcr54e); his 2011 replies to Dennett, Sterelny and Queller
+(LIT-tmpbpyjo, NOTE-tmpb59sn); and Santelices 1999, which Chapter 4 cites
+(LIT-tmpdnh23, NOTE-tmpsh9ly, THEORY-tmpvkbe9). The findings against
+"What would count": the space, as Godfrey-Smith's own later texts use it,
+grades fit to one role toward a high corner, the "Against" outcome, but
+second-hand; the form "For" is stated by Santelices (ARG-tmpihelz), and
+Godfrey-Smith's p. 21 objection to it is CLAIM-tmpieood. See the dated
+note on CLAIM-tmptxj4f.
+
+Corrections to the body above, which is left as filed:
+
+- "The record already reads Godfrey-Smith on reproducers (LIT-157,
+  NOTE-094, NOTE-100)": none of these is Godfrey-Smith. LIT-157 and
+  NOTE-100 are Bourrat (2025), "Reproducees, reproducers, and Darwinian
+  individuals", whose Fig. 3 adapts the Darwinian space to two axes;
+  NOTE-094 is Nahas and Sachs, "What's at stake in naturalizing
+  teleology" (LIT-192), which bears on nothing here.
+- "not the space": NOTE-114 (Wilson and Barker, LIT-168) already holds
+  the B/G/I space of collective reproduction, with its placements. What
+  the record lacks is Chapter 3's space of Darwinian populations.
+
+What remains, and why the lead stays Open: Chapter 3 itself, for whether
+the book names any region of its space a kind of individual. The route
+to the author's copies is before the owner (curl was refused with a 406
+by mod_security, WebFetch was served; see the NOTEs' histories). The
+note is the assistant's (Claude, in this session).

@@ -444,3 +444,19 @@ not supplied. The domestication case filed from the same exchange
 whose reproduction one partner controls, without a shared individual. No
 change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text.
+
+## Note of 2026-12-14: Godfrey-Smith (2013), read
+
+Bears on the question's "reproductive cohesion" and its last clause
+(LIT-tmp30tuz, NOTE-tmpdke7p, THEORY-tmpcr54e). Godfrey-Smith contrasts
+two dependent partnerships: aphid-Buchnera, whose symbionts pass from
+mother to offspring, "is a collective reproducer" (p. 18), a new Darwinian
+individual; squid-Vibrio, whose symbionts are taken from the sea each
+generation, is not, though "maybe they are organisms" (p. 18). So in his
+account the route of transmission, vertical or horizontal, decides
+whether dependence makes an evolutionary individual, whatever the
+metabolic integration; and "fusion of reproductive lineages seems to go
+with tightness of metabolic integration" (p. 21), with the aphid partners
+unable to survive apart. In the terms of the note of 2026-11-25, this
+makes reproductive cohesion, not mutual dependence, the dimension the
+last clause turns on. THEORY-tmpcr54e bears_on this question. No change.
