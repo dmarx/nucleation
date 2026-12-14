@@ -124,3 +124,10 @@ Godfrey-Smith 2013 ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdk
 
 Whether a co-evolved unit that persists without reproducing (ant-acacia,
 squid-Vibrio) has a kind of individuality the framework can place at all.
+
+## Note of 2026-12-14: the owner's ruling on the copy
+
+The owner, 2026-12-14: "keep the Godfrey-Smith notes, that's not a
+workaround." The 406 that mod_security gave curl, with WebFetch then
+served the same files without a challenge, is not a refusal worked
+around; this reading stands.

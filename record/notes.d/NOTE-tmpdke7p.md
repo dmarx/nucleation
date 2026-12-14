@@ -160,3 +160,10 @@ figures second-hand, through Wilson and Barker ([LIT-168](../literature.d/LIT-16
 
 Whether the organism role, if split into several dimensions as p. 12
 suggests, would itself yield kinds as profiles.
+
+## Note of 2026-12-14: the owner's ruling on the copy
+
+The owner, 2026-12-14: "keep the Godfrey-Smith notes, that's not a
+workaround." The 406 that mod_security gave curl, with WebFetch then
+served the same files without a challenge, is not a refusal worked
+around; this reading stands.

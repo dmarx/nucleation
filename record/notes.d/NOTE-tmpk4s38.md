@@ -156,3 +156,10 @@ is restated in Godfrey-Smith 2013 ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.m
 Chapter 3 itself: whether the book names any region of its Darwinian space
 a kind of individual, or only grades populations toward its paradigm
 corner.
+
+## Note of 2026-12-14: the owner's ruling on the copy
+
+The owner, 2026-12-14: "keep the Godfrey-Smith notes, that's not a
+workaround." The 406 that mod_security gave curl, with WebFetch then
+served the same files without a challenge, is not a refusal worked
+around; this reading stands.
