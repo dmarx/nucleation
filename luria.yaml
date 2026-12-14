@@ -1432,6 +1432,9 @@ vocabularies:
       provenance-repair:
         label: Repair missing provenance edges
         blurb: adding missing `grounds` and `corroborates` edges so claims credit their prior literature
+      read-work:
+        label: Read a work and report the reading
+        blurb: finding a lawful copy of a registered work, or of one part of a long work, reading it and reporting a reading the filer can file from (read-and-file steps 5 and 6)
       register-works:
         label: Register the works a source names, Deferred
         blurb: registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers

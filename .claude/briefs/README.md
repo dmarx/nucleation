@@ -90,5 +90,9 @@ The list is generated from the `briefs` vocabulary: `docs/briefs/README.md`.
 The retired `summary-polish.md` is the one brief kept here as a plain file;
 it was replaced by `summary-from-view`.
 
-The reader's brief for a single work stays in the read-and-file skill,
-under "The reader's brief". It is part of that skill's steps.
+Text that several briefs share lives once in `parts/` and is included,
+not copied: `parts/copies.md.j2` holds the rules for finding and reading a
+lawful copy (read-and-file step 5), and `parts/routes.md.j2` the known
+routes and traps. The read-and-file and run-lead skills point to them
+rather than restating them. Add a route or a trap there, in the pull
+request of the run that found it.
