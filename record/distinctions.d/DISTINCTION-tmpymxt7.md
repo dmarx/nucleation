@@ -80,3 +80,21 @@ A conflict can pass from one side to the next: A2's anatomy runs from
 "Original competition" through "Personal grievance" and "Retaliation" to
 "Inherited hostility" and "Collective identity". The distinction says what
 maintains a conflict at a time, not what began it.
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+An instance of retaliatory conflict, and a caution on Corsica. This note
+rests on the published abstract of Gould 2000 (LIT-tmp790dm) and passages
+Mascini 2006 (LIT-tmp226nw) quotes from it, not on the article, which is
+Unavailable.
+
+Gould reads nineteenth-century Corsican vengeance as "a purposeful sanction
+against collective aggression", which "typically occurred when the
+original incident involved collaboration or violence against
+nondisputants" and was "calibrated" to the offender's side's display of
+solidarity. What maintains it is an injury to be answered, with deterrence
+as its point: the retaliatory conflict of the distinction, not the
+self-perpetuating feud. The Corsican vendetta the exchange gave as a feud
+(CASE-tmpeo1iz) is, on Gould's records, mostly of the second kind. Gould
+does not run the distinction's interventions, so this classifies his cases
+by his account of them, not by the tells_apart test.

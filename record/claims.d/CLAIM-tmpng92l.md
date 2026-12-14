@@ -88,3 +88,30 @@ That the norms are imposed by anyone who gains from the conflict; A4's
 Nor that the original norms are gone: they are reinterpreted, and the
 peacemaker who appeals to "protect your family" can still be heard where
 the reinterpretation is incomplete.
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+Qualifies the Corsican example, not the mechanism. This note rests on the
+published abstract of Gould 2000 (LIT-tmp790dm) and on passages Mascini
+2006 (LIT-tmp226nw) quotes from it and from Gould 1999 (LIT-tmppngrd), not
+on the articles, which are Unavailable.
+
+The claim's sources include A4's Corsican vendetta, where "Continuing the
+conflict becomes a socially enforced condition of belonging to one's
+group". Gould's court records point the other way for Corsica. Avengers
+"targeted kin who declined to distance themselves from the offender or his
+action. Far from treating the solidarity of the rival groups as given,
+then, vendettas of this sort were sanctions against solidarity" (Gould
+2000, p. 692, as Mascini quotes it); "an aggressor's allies know ex post
+that they are not potential targets for retaliation as long as they have
+refrained from helping the others" (p. 701). Distancing oneself from a
+kinsman's act was an option, and a protective one, and the other side's
+sanctions rewarded it. Gould 1999, p. 375: "group action will not occur
+because behavior is dominated by individualistic motives" is always
+possible.
+
+What this does not reach: how a member who distanced himself was judged
+inside his own family, which is the claim's point. Gould's sanctions come
+from the other side. So the Corsican example, as A4 gives it, is in doubt;
+the claim, which rests on CLAIM-1279 and is grounded in a stipulated case,
+is not defeated.

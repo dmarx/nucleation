@@ -1,8 +1,8 @@
 ---
-status: Deferred
-status_note: 'Registered 2026-12-14 from the exchange "Wars of the Roses" (A17); not read, at the owner''s instruction that every work the exchange names be filed Deferred, to be prioritized for reading later. OpenAlex lists no open copy.'
+status: Unavailable
+status_note: 'Searched 2026-12-14 for a lawful full text; none was reached. OpenAlex: no open copy; the University of Chicago Press Scholarship Online edition (doi 10.7208/chicago/9780226305516.001.0001) was not tried; searches for the title with chapter, excerpt and course words found no course, author or publisher excerpt. Awaiting the owner''s ruling under ADR-074: an Internet Archive lending scan, archive.org/details/collisionofwills0000goul (access-restricted; collections internetarchivebooks and printdisabled), fits none of ADR-074''s kinds of copy and was not fetched.'
 title: 'Collision of Wills: How Ambiguity about Social Rank Breeds Conflict'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-14'
@@ -16,6 +16,15 @@ history:
     lists the edition of October 15, 2003, taken as `published`. The
     exchange's citation is correct. No email address was sent to any
     service.
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    Looked for and not reached: Unavailable (ADR-041). Nothing of it was
+    read. Its only content seen is at second hand, in Operti, Lampronti and
+    Sgourev 2019 (LIT-tmpe1wif), which cites it (2003: 86) for "a strong
+    association between symmetry in a dyad and the likelihood of a dispute".
+    Whether it has chapters on Corsican feud, as LEAD-tmpel4ju says, was not
+    checked. No email address was sent to any service.
 tags:
 - social-science
 - social-identity
@@ -26,13 +35,13 @@ first_author: 'Gould'
 keywords: ['social rank', 'status ambiguity', 'conflict', 'honor', 'violence']
 implementations: []
 summary: >-
-  Roger V. Gould (2003), Collision of Wills: How Ambiguity about Social Rank
-  Breeds Conflict, University of Chicago Press. In the exchange "Wars of the
-  Roses" (2026-12-14), A17 (line 2901), named as Gould's broader treatment
-  of the relation between violence, status, honor and social structure,
-  named in passing after his two Corsican papers; unverified until read. It
-  bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers), alongside
-  Gould's two Corsican papers registered in the filing of this exchange.
+  Roger V. Gould (2003), Collision of Wills: How Ambiguity about Social
+  Rank Breeds Conflict, University of Chicago Press. In the exchange "Wars
+  of the Roses" (2026-12-14), A17 named it as Gould's broader treatment of
+  violence, status, honor and social structure; unverified. Operti,
+  Lampronti and Sgourev 2019 cite it for an association between symmetry
+  in a dyad and the likelihood of a dispute (2003: 86). Unavailable: not
+  read.
 ---
 
 # LIT-tmpa67zk: Collision of Wills: How Ambiguity about Social Rank Breeds Conflict
@@ -41,15 +50,13 @@ Roger V. Gould (2003), Collision of Wills: How Ambiguity about Social Rank Breed
 
 ## Key takeaways
 
-- Not read.
+- Not read. At second hand only: Operti, Lampronti and Sgourev 2019
+  (LIT-tmpe1wif) write that "Gould (2003: 86) documents a strong
+  association between symmetry in a dyad and the likelihood of a dispute".
 
 ## Standing in the record
 
-Deferred, at the owner's instruction that every work the exchange names be
-filed Deferred, to be prioritized for reading later. Unread, it grounds
-nothing. In the exchange "Wars of the Roses" (2026-12-14), A17 (line 2901),
-it is named as Gould's broader treatment of the relation between violence,
-status, honor and social structure, named in passing after his two Corsican
-papers. It bears on [CASE-098](../cases.d/CASE-098.md) (a rivalry that outlives its carriers),
-alongside Gould's two Corsican papers registered in the filing of this
-exchange.
+Unavailable (see the status note). Unread, it grounds nothing.
+LEAD-tmpel4ju names it for the chapters on feud; a copy of the book is the
+likeliest route to Gould's Corsican tables, which the two articles'
+abstracts summarize.

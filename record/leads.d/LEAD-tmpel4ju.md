@@ -42,3 +42,27 @@ For the objection: collective violence is more likely where earlier collective a
 ## Note of 2026-12-14: re-ranked
 
 Re-ranked to urgency high, priority 12, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: readings that give a feud's record, and so its profile, move ahead of those grounding the owner's other claims. The ranking is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+Attempted, not discharged; the lead stays Open. None of the three works was
+reached: Gould 1999 (LIT-tmppngrd), Gould 2000 (LIT-tmp790dm) and *Collision
+of Wills* (LIT-tmpa67zk) are Unavailable, each with where it was looked for
+in its status note. Two copies wait on the owner's ruling under ADR-074: a
+course resource on the University of Sao Paulo's Moodle behind a login,
+possibly the 1999 article, and an Internet Archive lending scan of the
+book.
+
+Read instead: both articles' published abstracts, Gould's NSF award
+abstract for the project, and passages of both articles quoted with page
+numbers in Mascini 2006 (LIT-tmp226nw, NOTE-tmp4pmcy); and, as a neighbour,
+Operti, Lampronti and Sgourev 2019 on the Palio di Siena (LIT-tmpe1wif,
+NOTE-tmpihaqd, THEORY-tmppou9f).
+
+Against "What would count": the 1999 abstract reports the objection's side,
+that collective violence follows failed collective action, at abstract
+depth (ARG-tmpm75ko, the dated notes on CLAIM-tmp68202 and
+CLAIM-tmpfchq0). Whether cohesion rises after conflict whatever its prior
+level, the claim's side, needs the articles' tables. Still open for
+CLAIM-tmpga8oe: what passes between generations in a Corsican vendetta,
+and whether vendettas lapse and revive, and a revival is the same feud.

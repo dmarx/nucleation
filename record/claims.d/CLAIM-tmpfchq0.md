@@ -130,3 +130,43 @@ cohesion is in question. On that account the first path holds only under
 conditions, and the arrow can run the other way: doubt about cohesion
 produces the hostility, which then displays cohesion. Where that is the
 usual case, the first path is reversed, not merely conditional.
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+Objects to the first path, bounds the second. This note rests on the
+published abstracts of Gould 1999 (LIT-tmppngrd) and 2000 (LIT-tmp790dm)
+and on the passages Mascini 2006 (LIT-tmp226nw) quotes from them, not on
+the articles, which are Unavailable.
+
+**The first path** (hostility received integrates each group) is the
+premise Gould's 1999 paper sets out to test, stated generally: "the various
+factors that breed hostility between collectivities also generate internal
+solidarity", so that "Intergroup struggle is implicitly regarded as a
+sufficient condition for group participation in violent conflict". In
+Corsican court records "violent incidents typically did not involve
+groups", and group violence was "conditional on collective contention
+having occurred before violence began". That is CLAIM-tmp68202's objection,
+now on the abstract's authority rather than A17's report (ARG-tmpm75ko).
+
+**The second path** (each group's cohesion reproduces the hostility) gets a
+weaker hearing than it seems. Revenge was "calibrated to demonstrate that
+the aggrieved family's cohesiveness equalled that displayed by the
+offender's group" (2000, abstract), so displayed cohesion drew matched
+retaliation. But Gould 2000, p. 701, as Mascini quotes it, makes that
+retaliation a discipline on aggressors: "a potential aggressor is
+disciplined ex ante by the knowledge that drawing on allies will provoke
+retaliation by the victim's allies". In that regime the coupling between
+the levels damps collective hostility, and "Vengeance was rare".
+ARG-tmp61dli rejects Gould's calibration as evidence for the second path.
+
+**A parallel from the Palio**, Operti, Lampronti and Sgourev 2019
+(LIT-tmpe1wif, read in NOTE-tmpihaqd): each additional ally raised a
+contrada's odds of a race incident by a factor of 1.26, each rival by 2.75
+(p. 23), which the authors read as "the reinforcement of group solidarity
+by activating strong ties provokes one's rivals into mobilizing support on
+their end, thereby escalating, rather than mitigating, conflict". Their
+measure is a count of declared ties, not cohesion, so it is a parallel for
+the second path, not evidence; no relation is written.
+
+The defeat condition is pressed, not met: nothing read gives the
+cross-lagged paths "What reinforcement requires" asks for.

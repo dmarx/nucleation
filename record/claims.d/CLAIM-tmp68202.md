@@ -80,3 +80,48 @@ right, measured cohesion before an episode is lower ahead of collective
 retaliation than ahead of non-response, and it rises after the
 retaliation. If A13 is right, received hostility raises cohesion whatever
 the cohesion was before.
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+Supports, with a correction. This note rests on the published abstracts of
+Gould 1999 (LIT-tmppngrd) and Gould 2000 (LIT-tmp790dm) and on the passages
+Mascini 2006 (LIT-tmp226nw, read in NOTE-tmp4pmcy) quotes from them with
+page numbers, not on the articles, which are Unavailable. ARG-tmpm75ko holds
+the judgement.
+
+**What it supports.** The 1999 abstract names this claim's target as a
+presupposition of the literature: "Sociological explanations of group
+conflict usually presuppose that the various factors that breed hostility
+between collectivities also generate internal solidarity." Its finding is
+the claim's middle clause: "The group character of violence ... was
+conditional on collective contention having occurred before violence
+began", and "collective violence occurs when group action fails to convince
+an adversary to back down. The failure to prevent escalation calls the
+group's solidarity into question". The 2000 abstract gives the display:
+revenge was "calibrated to demonstrate that the aggrieved family's
+cohesiveness equalled that displayed by the offender's group".
+
+**A correction of attribution.** "Rather than to repair the injury", in the
+statement, is A17's ("rather than around restitution for the injury"), not
+Gould's. The 2000 abstract makes vengeance "a purposeful sanction against
+collective aggression", and Gould 2000, p. 701, as Mascini quotes it, says
+what the sanction does: "a potential aggressor is disciplined ex ante by
+the knowledge that drawing on allies will provoke retaliation by the
+victim's allies". On what was read, retaliation is a sanction and a display
+at once; nothing sets the display against redress. The statement is left
+as filed; this note corrects what it attributes to Gould.
+
+**Two narrowings.** The 1999 finding is about the group character of
+violent incidents, who takes part in them, not about retaliation as such;
+retaliation is the 2000 paper's subject. And Gould's arrow runs from a
+failed show of collective action to collective violence, not from low
+cohesion as such.
+
+**What A17 left out**, and the claim with it: the 1999 headline, that in
+Corsica "violent incidents typically did not involve groups"; and the 2000
+findings that "Vengeance was rare", "rarely extended beyond the nuclear
+family", and was aimed at "specific acts of solidarity, not ... abstract
+collective responsibility".
+
+The test in "What would settle it" (cohesion measured before and after an
+episode) is not in the abstracts; the articles' tables may come closer.
