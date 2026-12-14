@@ -150,36 +150,13 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 ## 5. Seek a lawful copy
 
-- **Where to look**, roughly in this order: arXiv; PubMed Central and
-  Europe PMC; the author's, lab's or institution's page; course and
-  scholarly third-party pages (ADR-074); the locations OpenAlex lists.
-- **Which copies count** (ADR-074). A copy of a published article, or of
-  an author's manuscript, on a course or reading-list page, a faculty or
-  research-group page, a scholarly third-party site (SciSpace or
-  typeset.io, Semantic Scholar's PDF) or an author's own upload
-  (academia.edu, ResearchGate) is lawful to read. Shadow libraries and
-  ebook-piracy sites (Sci-Hub, LibGen, Anna's Archive, Z-Library,
-  epdf.pub) and uploads of whole in-copyright books are not. Two more
-  kinds count (ADR-102): a copy whose host states it is published
-  with the rights holders' permission (the publisher, author or estate,
-  named), with the statement quoted in the NOTE; and a reply posted by the
-  scholar it answers, on that scholar's site beside their own paper. And
-  anything a course hosts counts, on its page or its site, a whole
-  in-copyright book included (ADR-113); a course's link to an excluded host does
-  not. A brief may narrow this only with a reason stated in the curation
-  entry.
-- **Stop at any bot check**: captcha, Cloudflare or WAF challenge,
-  "Access Denied", rate limit, paywall. Never try to get around one.
-  Retrying the same host doesn't help either.
-- **A repository's documented machine interface is a route in its own
-  right** (ADR-101). Open-access full text served by the repository's
-  own documented API may be read even when its website shows a challenge.
-  If the interface itself shows a check, stop there. Known routes:
-  - Europe PMC:
-    `https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`.
-
-  Say in the NOTE's history that the interface was the route, and name the
-  decision.
+- **The rules are one shared text**, `.claude/briefs/parts/copies.md.j2`:
+  where to look, which copies count (ADR-074, ADR-102, ADR-113), stopping
+  at any bot check or refusal, repositories' machine interfaces (ADR-101),
+  what to record of each copy, and reading neighbours. Read it there; the
+  brief `read-work` includes it, so readers get it whole. The known routes
+  and traps are `.claude/briefs/parts/routes.md.j2`. Change a rule or add
+  a route there, not here or in a brief.
 - **The outcome sets the status:**
   - read: the work goes on to step 6;
   - **Unfetched** (ADR-053): a lawful copy was located at an exact address
@@ -192,16 +169,8 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
     paywalled one. The status note says where you looked. A located lawful
     copy never makes a work Unavailable.
 - **A copy the owner supplies** returns any of these to reading.
-- **When the work itself can't be read, read its neighbours.** Find
-  accessible literature that carries the same ideas, and read the best one
-  or two. That might be:
-  - a later open-access paper or survey that restates the model;
-  - the authors' own working paper or thesis;
-  - lecture notes or a textbook chapter its author posts openly;
-  - an arXiv paper that re-derives the result.
-
-  The same rules apply: lawful copies only, and stop at any bot check.
-  Check the record doesn't already hold the neighbour.
+- **When the work itself can't be read, read its neighbours**, as the
+  shared rules say, and file each as below.
 - **Filing a neighbour.** It is a work in its own right, with a LIT, a NOTE
   and a THEORY. Its history says it was registered as a stand-in. Never
   file it under the original's code or present it as the original
@@ -220,7 +189,9 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 ## 6. Read
 
-- **Delegate one reader per work**, in parallel, using the brief below.
+- **Delegate one reader per work**, or per part of a long work, in
+  parallel, using the brief `read-work`, rendered with
+  `scratch/tools/render_brief.py` (ADR-163, ADR-189).
   For an exchange too long to read alone, use the persisted briefs
   (ADR-163): the brief `exchange-ledger` for one reader per segment, then
   `exchange-filing` for the same worker to file its segment, each
@@ -551,62 +522,11 @@ across the filing, and moves the record's own argument.
 
 ## The reader's brief
 
-Send each reader:
-
-- **The work**: its identifier, and the lawful copies already known.
-- **The rules**: lawful copies only, and "lawful" is step 5's list of
-  copies that count, sent in full, not restated from memory (ADR-074);
-  stop at any bot check or paywall without retrying, and stop at any
-  refusal by the session's permission system without working around it; no email address to any service; downloads in their own
-  directory, with Python run under `-I`; downloads stay in the
-  scratchpad; in the repository, write only the running-notes file, in
-  the reader's own worktree, committing and pushing after each step
-  (step 6).
-- **Why it is being read**: what the source claims about the work, and the
-  record codes it bears on, with paths, to be read.
-- **What to return**, in a file of under about 250 lines:
-  - Provenance: the URL, the format, what was read and what skipped;
-  - every copy located, read or not, with its exact address, its kind
-    (step 5) and what stopped the fetch, with the date, so the filer can
-    tell Unfetched from Unavailable;
-  - Summary;
-  - Contribution;
-  - Key results, each with a section or page and a short quote;
-  - Assumptions;
-  - Concepts;
-  - a verdict on the source's characterization of the work;
-  - its bearing on each named code;
-  - Limitations, including gaps in the work's own argument: a step it
-    asserts without showing, a condition it leaves unstated (step 9a);
-  - a candidate THEORY sentence and its `promote_when`.
-- **A recheck.** After reading, search the record again with what the
-  reading surfaced: the constructions, examples, rival readings and terms
-  of art it turned out to involve, not only the words the source used.
-  Report each held entry the first search missed, and correct any "not
-  held" verdict it overturns.
-- **Neighbours.** If no lawful full text of the work is reached, find and
-  read accessible neighbouring literature that carries the same ideas
-  (step 5), and write a report for each in the same format. Report
-  every other work you read and quote, even for one passage, with its own
-  provenance, so the filer can give it an entry (ADR-114). In the work's
-  own report, say which neighbour stands in for it and how far.
-- **Known routes and traps** (from the "Susan Hurley Themes" batches of
-  2026-12-08; send them with the brief):
-  - Try the repositories' machine interfaces first (ADR-101): Europe PMC
-    REST `fullTextXML` (check `isOpenAccess`), NCBI efetch, the Figshare
-    API for university repositories, DSpace REST when a web page fails.
-  - Look early for the author's or a co-author's own copy: their site,
-    often linked from their ORCID record, or a faculty page. A thesis in
-    the author's university repository often carries a draft of the work.
-  - A mirror or second address of a challenged service is the same host:
-    PhilArchive and PhilPapers, Edinburgh's research portal and its Pure
-    host.
-  - Expect challenges at link.springer.com, tandfonline, Wiley, SAGE,
-    PhilPapers and PhilArchive, ResearchGate, academia.edu, CORE, PMC's
-    web pages, UK Pure and EPrints repositories, and Ergo's host.
-    CiteSeerX's PDF links now redirect to web.archive.org, which this
-    session cannot reach.
-  - A "captcha" string in a page's HTML may be a form setting, not a
-    challenge; a challenge is a refused or interstitial response.
-- **And**: if neither the work nor a neighbour is reached, say so and
-  stop. Write nothing from memory.
+The reader's brief is the persisted brief `read-work`
+(`.claude/briefs/read-work.md.j2`, ADR-163), rendered with its standing
+instructions and with the shared rules for copies and the known routes
+included. Render it with `scratch/tools/render_brief.py read-work <path>`
+and give each reader only its parameters: `{FINDINGS}`, `{SCRATCH}`, its
+`{WORKS}` with the copies already known, and `{WHY}`, which carries what
+the step-2 idea search found, by code. Fix a flaw it shows in the pull
+request of the run that showed it.
