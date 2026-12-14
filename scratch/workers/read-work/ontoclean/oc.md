@@ -142,7 +142,7 @@ roles, attributions).
   are wholes with a functional notion of unity, so we assign +O+U+R"
   (p. 162).
 - Country, at first: "some countries, like Prussia, still exist but are no
-  longer countries, so we must assign ~R" (p. 162).
+  longer countries, so we must assign ~R" (p. 163).
 - The backbone: "the rigid properties in the ontology ... the invariant
   aspects of the domain". Every element "must instantiate at least one of
   the backbone properties, that supplies an identity criterion for it"
@@ -763,3 +763,97 @@ mereolog, "same members", "persistence condition", "Ship of Theseus",
   correcting. "Unverified until read" was warranted.
 - Near-name files in the listing (`dke.pdf`, `ekaw00.pdf`) were other
   papers. Check the title page of every download.
+
+## Filing (phase 1 of 2, 2026-12-14)
+
+Filed in /home/user/nucleation on claude/ontoclean-reading-1797284134 under
+the file-reading brief v2. Nothing staged or committed; the lead commits.
+Phase 1 touched only the four LITs and new files; no dated notes, claims or
+ARGs yet (phase 2).
+
+FILES CREATED
+record/notes.d/NOTE-tmp662d9.md
+record/notes.d/NOTE-tmp14pkf.md
+record/notes.d/NOTE-tmpl08oi.md
+record/notes.d/NOTE-tmp85hhg.md
+record/theory.d/THEORY-tmpjkc97.md
+record/theory.d/THEORY-tmpw4iqv.md
+
+FILES EDITED
+record/literature.d/LIT-tmph1bqh.md
+record/literature.d/LIT-tmpn20zk.md
+record/literature.d/LIT-tmpomwny.md
+record/literature.d/LIT-tmp87u4s.md
+
+What each is:
+- NOTE-tmp662d9 (Read) on LIT-tmph1bqh, the Overview, 2004 text; includes
+  the table of which text gives which meta-property mark (Entity,
+  Location, Country, Red apple).
+- NOTE-tmp14pkf (Read) on LIT-tmpn20zk, CACM; records that dependence is
+  absent.
+- NOTE-tmpl08oi (Read) on LIT-tmpomwny, EKAW; records that unity is not
+  formalized.
+- NOTE-tmp85hhg (Read) on LIT-tmp87u4s, DKE.
+- THEORY-tmpjkc97 (Proposed, interpretive), "Meta-properties of rigidity,
+  identity, unity and dependence constrain what may subsume what, and every
+  entity instantiates a unique most general property carrying its identity
+  criterion"; source LIT-tmph1bqh, LIT-tmp87u4s, LIT-tmpomwny; bears_on
+  QUESTION-tmpkifhm. The lead's wording "an individual's kind is fixed by"
+  is not the authors'; the title keeps their words (p. 157) and the
+  summary gives the gloss.
+- THEORY-tmpw4iqv (Proposed, demonstrated), "Combining rigidity, identity,
+  own identity and dependence gives 24 combinations, cut to 14 by two
+  entailments, that fall into 8 kinds of property"; source LIT-tmpomwny,
+  LIT-tmp87u4s; bears_on QUESTION-tmpkifhm; the summary names it prior
+  art for CLAIM-tmptxj4f's count. The 14 checked by hand: 2 coherent +O
+  cells and 12 -O cells; Table 1 has 14 rows.
+- The four LITs: status Deferred -> Active, history version 2 naming the
+  copy, status_note and summary rewritten, body "Standing in the record"
+  rewritten. Corrections: LIT-tmpomwny (unity not formalized),
+  LIT-tmpn20zk (no dependence), LIT-tmph1bqh (2009 revision not read).
+
+Quotes the filing leans on (titles, THEORYs, status changes):
+- "Together, the two assumptions imply that every entity must instantiate
+  a unique most general property carrying a criterion for its identity"
+  (LIT-tmph1bqh, p. 157).
+- The four constraints, "If q is anti-rigid, then p must be anti-rigid
+  ..." (LIT-tmph1bqh, p. 156); "φ+D must subsume ψ+D", "Properties with
+  incompatible ICs/UCs are disjoint" (LIT-tmp87u4s, p. 61, page image).
+- "gives us 24 potential categories (I, O, D are boolean, R partitions into
+  three cases, +R, ~R, ¬R). Since +O→+I and +O→+R we reduce the number to
+  14, shown in Table 1, that collapse into the 8 relevant classes of
+  properties" (LIT-tmpomwny, §5.1, PDF p. 9).
+- "From the above definitions, it is obvious that +O implies +I and +R"
+  (LIT-tmpomwny, PDF p. 7).
+- "Rigidity is also intuitively tied to existence, however we leave this
+  philosophical discussion for future work" (LIT-tmp87u4s, p. 58).
+- "the point of OntoClean is not to help people decide about the
+  ontological nature of a certain property ..." (LIT-tmph1bqh, p. 153).
+
+promote_when met: none.
+
+Checks run: luria.lint.check_title on all ten files (ok); YAML of each
+frontmatter parses. Page numbers of the Overview were rechecked against
+the published scan; four were corrected in the NOTE before filing (Country
+"~R" p. 163, Red apple p. 162, covering p. 168, roles p. 167), and the
+Country page is corrected above in this report.
+
+Inactive-ok directives: NOTE-tmp662d9 (THEORY-549), NOTE-tmp85hhg
+(THEORY-589). Temporary codes of this run need none.
+
+Bearings left for phase 2: all dated notes (SHARED entries and the
+recheck's entries), the narrower hypothesis and the feud reading, the ARGs
+for CLAIM-tmpieood.
+
+Works quoted that need their own LIT: none. Lowe 1989 and Wiggins 1980
+are mentions through the authors (the sortal principles "adapted from
+Lowe" are quoted as the authors' own assumptions); the ECAI-2000, ER-2000
+and "Identity and subsumption" papers are mentions.
+
+### For the retro (filing)
+
+- Went right: rechecking every Overview page against the published scan
+  before filing caught four wrong page numbers in the reader's report.
+- Went wrong: the lead's requested THEORY wording ("an individual's kind
+  is fixed by") overstated the text; it was kept to the authors' words, and
+  that is flagged above for the lead.
