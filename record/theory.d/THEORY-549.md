@@ -184,3 +184,18 @@ not its members. His remedy differs: two individuals of two kinds, not
 two groups of one kind, which is what Ritchie's Coincidence needs. His
 collectives may have "non-extensional principles of identity" (p. 183),
 which leaves room for Coincidence without arguing it. No change.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmp662d9 (LIT-tmph1bqh). **A closer parallel than the
+Guizzardi note's Beatles.** The Beatles case of the note of 2026-12-14 on
+Guizzardi (2005) is a change of members. OntoClean's is this reading's
+synchronic case: "a bridge club and a poker club. These are clearly two
+separate entities, even though precisely the same people may participate
+in both" (p. 164); its remedy is constitution, "a club is constituted of
+a group of people", so, as with Guizzardi, two entities of two kinds, not
+two groups of one kind. The two clubs, though, are two of one kind,
+Social Entity, with the same constituting group, which is Ritchie's case
+of two groups with the same members, asserted from intuition: OntoClean
+gives no identity criterion for social entities ("-I", p. 162). No
+change. The note is the assistant's (Claude, in this session).

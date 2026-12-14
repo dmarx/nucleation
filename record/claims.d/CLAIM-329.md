@@ -422,3 +422,18 @@ resemblance and continuation in another setting. On the relator reading
 of a feud (CLAIM-tmppy3iw) the line would fall at the foundation: a
 revived feud is the same if it shares the founding event (p. 240), which
 is the assistant's inference. No change.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmpl08oi and NOTE-tmp85hhg; THEORY-tmpjkc97. **Parallel in
+form, and a qualification.** This claim's transmission is a necessary
+diachronic identity criterion in OntoClean's form: a "sameness formula"
+entailed by identity across two times (LIT-tmp87u4s, Definition 4, clause
+(3), p. 58), necessary only, as OntoClean allows ("they can be only
+sufficient or only necessary", LIT-tmpomwny, §3.2). The qualification:
+on OntoClean an identity criterion "can only be supplied by rigid
+properties" (§3.2), so transmission is the identity criterion of some
+rigid kind, a collective, an organization, a feud, and says nothing of
+whatever merely persists. The claim's "a collective" names one;
+CLAIM-tmp7h2wc applies it to a feud. No change. The note is the
+assistant's (Claude, in this session).

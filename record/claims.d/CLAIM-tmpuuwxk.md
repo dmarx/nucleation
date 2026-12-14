@@ -84,3 +84,19 @@ left to cases.
   (p. 108).
 - That Reading B (CLAIM-tmpfehmw) is false. The two disagree on whether
   the profile identifies; the owner chooses.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmpl08oi; THEORY-tmpw4iqv. **A refinement of this reading,
+the assistant's.** OntoClean, the source of Guizzardi's mixins, sorts a
+classifier spanning kinds by its rigidity: semi-rigid, a mixin ("all the
+properties that carry identity and are semi-rigid", LIT-tmpomwny,
+§5.1.9); anti-rigid and independent with no identity criterion, an
+attribution (Table 1); rigid with none, a category (§5.1.1). A profile
+such as "dormant" spans a feud and a coalition; it is a mixin only if it
+is essential to some of them, and otherwise an attribution. Restricted to
+one kind it becomes a phase of that kind, as "RED APPLE is ~R +I -D, being
+therefore a phased sortal" (§5.1.7): Dormant Feud is a phase of Feud. So
+the reading's "as a mixin does" is one of three cases, and within a kind
+the profile classifies phases. No change. The note is the assistant's
+(Claude, in this session).

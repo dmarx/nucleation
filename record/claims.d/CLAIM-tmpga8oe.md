@@ -376,3 +376,20 @@ statement's "distinct from either party" and "can end while both parties
 survive", and adds that the feud depends on its parties. No change to the
 claim or its status. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmp662d9, NOTE-tmpl08oi and NOTE-tmp85hhg; THEORY-tmpjkc97.
+**A fourth alternative placement, filed as a claim.** Beside the three of
+the note of 2026-12-14 on Guizzardi (2005): CLAIM-tmp7h2wc, the feud as
+OntoClean would label it, a rigid social whole like the authors'
+Organization ("+O+U+R", LIT-tmph1bqh, p. 162), with active and dormant
+phases, constituted by its carriers and not identical to them ("a club is
+constituted of a group of people", p. 164), its identity carried by
+transmission as a necessary condition only, its unity the answering of act
+by act, and generically dependent on there being families at feud. It
+agrees with this claim's "distinct from either party", "outlast the
+deaths of some of its carriers" and "end while both parties survive", and
+differs from the relator chiefly in making the feud a substantial whole,
+not a moment of the pair. No change to the claim or its status. The note
+is the assistant's (Claude, in this session).

@@ -188,3 +188,17 @@ Applied to a feud, that is CLAIM-tmppy3iw, one of three alternatives
 with CLAIM-tmph8s62 and CLAIM-tmpwz4gm. Guizzardi gives no target
 relativity, so it bears on the question's "where its boundary lies" and
 "how long it lasts" and not on "relative to a stated target".
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmp662d9 and NOTE-tmp85hhg; THEORY-tmpjkc97 bears on this
+question. **The general form of the boundary half.** OntoClean names
+"where its boundary lies" a unity criterion: "the problem of describing
+the parts and boundaries of objects, such that we know in general what is
+part of the object, what is not, and under what conditions the object is
+whole" (LIT-tmph1bqh, p. 155), formalized as being "a whole under ω",
+where all the members of a division "are linked by ω, and nothing else is
+linked by ω" (LIT-tmp87u4s, Definition 8, p. 59). That is the form of an
+answer, one relation linking all and only the parts, not a test for
+finding the relation; and like Guizzardi it gives no target relativity.
+Applied to a feud, CLAIM-tmp7h2wc. The question is unchanged.

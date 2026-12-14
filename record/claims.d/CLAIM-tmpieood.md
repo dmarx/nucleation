@@ -96,3 +96,19 @@ one kind (Figure 4-4, p. 110), so what the analogy carries is that such
 criteria do not combine into identity-giving kinds, not that their
 combinations classify nothing. The note is the assistant's (Claude, in
 this session).
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmpl08oi, NOTE-tmp662d9 and NOTE-tmp85hhg. **Supports in
+part, qualifies in part; two ARGs.** ARG-tmpevun2 (Proposed): OntoClean's
+meta-properties do different work, and unity, though it constrains
+subsumption, is no axis of its kinds, which corroborates the premise that
+criteria of being one thing can differ in role (THEORY-tmpjkc97
+corroborates this claim). It is not independent of ARG-tmphsiui,
+since Guizzardi builds on OntoClean. ARG-tmp22krr
+(Rejected): OntoClean does not support the stronger clause, that
+combinations of criteria with different roles are not thereby a
+classification; its 24 combinations make eight coherent kinds of property
+(THEORY-tmpw4iqv). That is no defeater, since its cells predict which
+subsumptions are allowed, not how things behave, evolve or persist. No
+change. The note is the assistant's (Claude, in this session).

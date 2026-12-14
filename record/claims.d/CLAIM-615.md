@@ -338,3 +338,18 @@ represented counterpart of this claim's transmission, for norms rather than
 for the organization that sustains a repertoire. Nothing on structure
 changing, which is this claim's step beyond [CLAIM-329](CLAIM-329.md). No relation. The
 claim is unchanged.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmp662d9, NOTE-tmpl08oi and NOTE-tmp85hhg; THEORY-tmpjkc97.
+**Parallel, and the same qualification as on CLAIM-329.** "Two
+structurally identical copies can be two individuals" is OntoClean's
+bridge club and poker club, "two separate entities, even though precisely
+the same people may participate in both" (LIT-tmph1bqh, p. 164), and its
+point that a membership criterion is not an identity criterion
+(LIT-tmpomwny, §2.3.1). OntoClean asks of this claim's "organized
+individual" which rigid property supplies the criterion, since only a
+rigid property supplies one (LIT-tmpomwny, Definition 8); "organized
+individual" may be a category, carrying no criterion of its own, with the
+transmission criterion supplied by each kind beneath it. No change. The
+note is the assistant's (Claude, in this session).

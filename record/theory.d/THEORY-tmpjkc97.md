@@ -28,8 +28,11 @@ source:
 - LIT-tmph1bqh
 - LIT-tmp87u4s
 - LIT-tmpomwny
+corroborates:
+- CLAIM-tmpieood
 bears_on:
 - QUESTION-tmpkifhm
+- QUESTION-035
 summary: >-
   Guarino and Welty's OntoClean (2004 chapter, NOTE-tmp662d9; formal
   definitions in DKE 2001, NOTE-tmp85hhg, and EKAW 2000, NOTE-tmpl08oi).

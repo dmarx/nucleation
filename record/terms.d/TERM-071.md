@@ -235,3 +235,46 @@ lose. Sense by sense:
 Which way the term's senses classify, across kinds or as kinds, is filed
 as two alternatives, CLAIM-tmpuuwxk and CLAIM-tmpfehmw. A note, not a
 change: the definition is unchanged.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmp662d9, NOTE-tmpl08oi and NOTE-tmp85hhg (Guarino and Welty,
+LIT-tmph1bqh, LIT-tmpomwny, LIT-tmp87u4s); THEORY-tmpjkc97. **Which
+senses bear on identity and which on unity; the mapping is the
+assistant's.** The note of 2026-12-14 on Guizzardi (2005) sorts the senses
+by phase, role and kind. OntoClean adds a second division, which that
+note does not draw: identity, "the problem of being able to recognize
+individual entities in the world as being the same (or different)", is
+not unity, "being able to recognize all the parts that form an individual
+entity" (LIT-tmph1bqh, p. 154). On it:
+
+- **Historical (3): identity.** It is a diachronic identity criterion in
+  OntoClean's form, a condition entailed by sameness across two times
+  (LIT-tmp87u4s, Definition 4, clause (3), p. 58), and necessary only,
+  which OntoClean allows: criteria "can be only sufficient or only
+  necessary" (LIT-tmpomwny, §3.2). The record already uses it so
+  (CLAIM-329, CLAIM-615).
+- **Reinstatable (5): cannot be an identity criterion.** "Since identity
+  is an equivalence relation, it follows that ρ restricted to φ must also
+  be an equivalence relation" (LIT-tmpomwny, §3.2), and a relation that
+  branches is not transitive. This agrees with "It can branch, and so is
+  not identity" above, by the route the Guizzardi note gives from the
+  other side.
+- **Dynamical (2): nearest to unity.** A unity criterion is "a suitable
+  unifying relation" (LIT-tmph1bqh, p. 155) linking a whole's parts "and
+  nothing else" (LIT-tmp87u4s, Definition 8, p. 59). Characteristic
+  responses answering one another are the nearest of the five to such a
+  relation; but OntoClean's unity is synchronic, so the sense bears on
+  unity only where the responses are what bind the parts at each time.
+- **State (1) and viable (4): neither.** State persistence is a property
+  an organization has, a slow variable, not a criterion of sameness or of
+  parthood. Viable persistence concerns the conditions of going on
+  existing, which OntoClean sets aside: "Rigidity is also intuitively tied
+  to existence, however we leave this philosophical discussion for future
+  work" (LIT-tmp87u4s, p. 58).
+
+A sense some organizations have and others lack, restricted to one kind,
+makes a phase: OntoClean's own case is Red Apple, "RED APPLE is ~R +I -D,
+being therefore a phased sortal" (LIT-tmpomwny, §5.1.7). A note, not a
+change: the definition is unchanged. The note is the assistant's (Claude,
+in this session).

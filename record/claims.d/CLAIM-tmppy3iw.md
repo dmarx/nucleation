@@ -86,3 +86,12 @@ Placed there, CLAIM-tmpga8oe's feud is:
   statement, with dynamics of its own; a relator is a dependent individual,
   a moment, and the reading leaves open whether a moment can have dynamics.
 - That the alternatives are false. The owner chooses.
+
+## Note of 2026-12-14: OntoClean, read
+
+A fourth alternative, from OntoClean, is CLAIM-tmp7h2wc. It shares this
+reading's distinctness, end while both families continue, and survival of
+members; it differs in making the feud a substantial whole constituted by
+its carriers rather than a moment of the pair, and its dependence on the
+families generic rather than specific. The note is the assistant's
+(Claude, in this session).

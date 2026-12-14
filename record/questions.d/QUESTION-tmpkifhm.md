@@ -111,3 +111,18 @@ kinds fixed otherwise, which is Guizzardi's own picture, phases and
 subkinds crossing under one kind (p. 110). His kinds are "left to the
 model designer" (p. 108), so he gives no test for which organizations'
 profiles are kinds. The question is unchanged.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmp662d9, NOTE-tmpl08oi and NOTE-tmp85hhg; THEORY-tmpjkc97
+and THEORY-tmpw4iqv bear on this question. **The frame of the note of
+2026-12-14 on Guizzardi (2005), at its source, with two additions.**
+First, a worked count of a combinatorial classification cut by stated
+entailments (THEORY-tmpw4iqv), the form the question's "which profiles
+occur, which are excluded by entailments" asks about, in another currency.
+Second, unity as an axis apart: OntoClean separates being one whole from
+being the same one (LIT-tmph1bqh, p. 154), uses unity to constrain
+subsumption, and leaves it out of its kinds. So a fourth answer's form is
+open: the profile bears on what makes an organization one whole (sense 2,
+see the note on TERM-071) rather than on what kind it is. The question is
+unchanged.

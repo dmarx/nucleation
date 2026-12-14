@@ -82,3 +82,10 @@ group.
 ## What it does not say
 
 - That the alternatives are false. The owner chooses.
+
+## Note of 2026-12-14: OntoClean, read
+
+A fourth alternative, from OntoClean, is CLAIM-tmp7h2wc. It keeps a
+whole, as this reading does, but its constituents are the people who
+carry the feud and the families stand outside it, as what it depends on,
+not as members. The note is the assistant's (Claude, in this session).

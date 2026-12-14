@@ -81,3 +81,24 @@ typology, which is Reading A (CLAIM-tmpuuwxk).
 - That Guizzardi's typology is right for organizations; only what follows
   if it is used.
 - That Reading A is false. The owner chooses.
+
+## Note of 2026-12-14: OntoClean, read
+
+From NOTE-tmpl08oi and NOTE-tmp662d9; THEORY-tmpjkc97 and
+THEORY-tmpw4iqv. **A condition on this reading, the assistant's.** The
+narrower form of the hypothesis the OntoClean reader proposed, "the
+profile classifies kinds only where its senses are essential to their
+bearers", is this reading restricted to the profiles it can hold of: it
+accepts the cost stated above by confining the reading to profiles an
+organization cannot gain or lose.
+
+OntoClean adds that rigidity is not enough. A rigid property that carries
+no identity criterion is a category, "rigid but do not carry identity"
+(LIT-tmpomwny, §5.1.1); a property is identity-giving, a type, only if it
+also supplies one: "A property φ supplies an IC Γ iff i) it is rigid; ii)
+it carries Γ; and iii) Γ is not carried by all the properties subsuming
+φ" (Definition 8, PDF p. 7). So a rigid profile shared by organizations
+of different kinds, a feud and an archived rule, is a category at most.
+This reading holds of a profile only where the profile is rigid for its
+bearers and says how to tell one of them from another. No change. The
+note is the assistant's (Claude, in this session).

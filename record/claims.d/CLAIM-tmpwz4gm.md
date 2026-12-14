@@ -73,3 +73,11 @@ If a feud is like a war, CLAIM-tmpga8oe's feud is a perdurant:
 - What a perdurant's identity is. Guizzardi leaves perdurants to UFO-B,
   "still in a preliminary stage of development" (p. 383).
 - That the alternatives are false. The owner chooses.
+
+## Note of 2026-12-14: OntoClean, read
+
+A fourth alternative, from OntoClean, is CLAIM-tmp7h2wc. Against this
+reading it makes the feud an enduring whole that changes phase, active
+and dormant, rather than a process of temporal parts; the two part where
+a lull is a phase of one thing or a gap between acts. The note is the
+assistant's (Claude, in this session).
