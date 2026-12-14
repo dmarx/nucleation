@@ -97,3 +97,15 @@ above a null drawn from the record's own calendar for 87 % of entries with
 five or more notes. Still owed: the hand-checked sample of kinds, the
 reading of the high-count entries (step 2), the event model (step 3), and
 hour-level arrival from git.
+
+## Note of 2026-12-14: the git pass
+
+At the owner's go-ahead ("yes, run the git pass"). A single pass over the
+record's full history attributes every note to the commit that first wrote
+its heading, 99 % of them to a pull request; the heading's date is the
+filing date for 91 % (the rest mostly a day off, by time zone). Events nest:
+456 pull requests wrote notes, and within them 3,868 occasions (a pull request
+and a heading), 597 of which touch several entries. Grouping by date and
+heading alone is 94 % pure against git, and merges separate pull requests
+only where a heading is generic ("done"). The code cited in a note's body is
+a noisy source key. Details in `scratch/studies/lead-tmpyndan/README.md`.

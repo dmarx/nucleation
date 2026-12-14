@@ -1,6 +1,6 @@
 # scratch/studies/lead-tmpyndan/README.md: first measurements of the record's dated notes
 
-For LEAD-tmpyndan, plan step 1, over staging on 2026-12-14. Rerun:
+For LEAD-502, plan step 1, over staging on 2026-12-14. Rerun:
 
     python3 -I scratch/studies/lead-tmpyndan/parse_notes.py record /tmp/notes.csv
     python3 -I scratch/studies/lead-tmpyndan/analyse.py /tmp/notes.csv
