@@ -13,7 +13,7 @@ python3 -I scratch/studies/lead-tmpyndan/viz/run_attach.py $DS $OUT             
 python3 -I scratch/studies/lead-tmpyndan/viz/run_hawkes.py $DS $OUT                 # 2 (--rhythm=False: flat baseline)
 python3 -I scratch/studies/lead-tmpyndan/viz/fig_hawkes.py $DS $OUT
 python3 -I scratch/studies/lead-tmpyndan/viz/figs.py $DS $OUT                       # 4, 5, 6
-python3 -I scratch/studies/lead-tmpyndan/viz/embed.py $DS $OUT/embed.npz            # 1, about 20 minutes
+python3 -I scratch/studies/lead-tmpyndan/viz/embed.py $DS $OUT/embed.npz --step_days=10 --n_epochs=60  # 1, about 8 minutes
 python3 -I scratch/studies/lead-tmpyndan/viz/page.py $DS $OUT
 python3 -m pytest scratch/studies/lead-tmpyndan/viz
 ```
@@ -129,9 +129,11 @@ that change community most are CASEs, which are applied across lines.
 
 A self-contained page:
 
-- **Layout.** Positions come from AlignedUMAP on weekly snapshots (SVD of
-  the normalized adjacency, cosine metric), anchored on persisting entries
-  and interpolated between weeks.
+- **Layout.** Positions come from AlignedUMAP on snapshots every 10 days (8
+  layouts; SVD of the normalized adjacency, cosine metric; 60 epochs, since
+  weekly snapshots at 200 epochs ran past half an hour), anchored on
+  persisting entries and interpolated between snapshots. Communities
+  interleave in small clumps rather than forming separate regions.
 - **Colour.** The tip community.
 - **Glow.** The fitted intensity of the rhythm model, on a 12-hour grid.
 - **Controls.** Play, seek on the total-intensity strip, scroll to zoom,

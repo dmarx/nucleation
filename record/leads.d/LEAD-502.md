@@ -135,8 +135,8 @@ there is no finding of contagion along links.
 Bursts, measured against the day's total, come community by community.
 Communities re-detected at four dates keep their large members and churn
 in the middle, and the entries that move most are cases, which are
-applied across lines. An animated map of the record (AlignedUMAP on weekly
-snapshots, glowing by the fitted intensity) shows it.
+applied across lines. An animated map of the record (AlignedUMAP on snapshots
+every ten days, glowing by the fitted intensity) shows it.
 
 For this lead: the dated notes are part of a wider pattern. Attention
 returns to an entry within hours and is otherwise set by the day's
