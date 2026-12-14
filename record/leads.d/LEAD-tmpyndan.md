@@ -29,7 +29,7 @@ summary: >-
   spread? does the inter-arrival rate tell us anything? maybe instead of
   "cleaning" this, we could treat it as useful signal and move it to its
   own object(s) on the record. addressing these events would probably also
-  make it easier to characterize patterns among them". CLAIM-1440 measured
+  make it easier to characterize patterns among them". [CLAIM-1440](../claims.d/CLAIM-1440.md) measured
   the notes at 23 % of CLAIMs' bytes and 30 % of QUESTIONs'. The plan's
   wording is the assistant's (Claude, in this session).
 ---
@@ -39,7 +39,7 @@ summary: >-
 ## Why
 
 Of about 14,800 entries, 2,913 carry 6,523 dated notes, with a long tail:
-2,599 entries have fewer than five, and about 70 have ten or more (CLAIM-478
+2,599 entries have fewer than five, and about 70 have ten or more ([CLAIM-478](../claims.d/CLAIM-478.md)
 has 31). An entry's current standing is then spread across its body and
 every note after it. The first proposal was a digest (a "Standing" section
 over the notes) piloted on four entries. The owner asked to measure first,
@@ -78,10 +78,10 @@ rather than clutter to condense.
 ## Done when
 
 The measurements and the hand-checked sample are in a report on the record
-(the script under `scratch/studies/`), with a dated note on QUESTION-552 and
-CLAIM-1440 saying what they show, and a recommendation put to the owner.
+(the script under `scratch/studies/`), with a dated note on [QUESTION-552](../questions.d/QUESTION-552.md) and
+[CLAIM-1440](../claims.d/CLAIM-1440.md) saying what they show, and a recommendation put to the owner.
 Changing any entry's notes waits on the owner's choice. A digest must meet
-CLAIM-1427's condition: no later correction may separate what it merges.
+[CLAIM-1427](../claims.d/CLAIM-1427.md)'s condition: no later correction may separate what it merges.
 
 ## Note of 2026-12-14: first measurements
 
