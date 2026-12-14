@@ -1,9 +1,12 @@
 ---
-status: Deferred
+status: Active
 status_note: >-
-  Registered 2026-12-14 at the owner's request to cover OntoClean, which the record did not hold (searched by "OntoClean", "Guarino" and "Welty" over the tree and every open pull request's head: no hit), after the persistence-profile hypothesis (CLAIM-tmptxj4f) and Godfrey-Smith's objection that classifying criteria "have very different roles" (CLAIM-tmpieood). Not yet read.
+  Read in full 2026-12-14 (NOTE-tmp85hhg) from the publisher's PDF on
+  the authors' lab's site; worth reading as the fullest formal statement
+  of OntoClean, with unity, the constraints for all four meta-properties
+  and stratification.
 title: 'Supporting ontological analysis of taxonomic relationships'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-14'
@@ -11,6 +14,16 @@ history:
     Filed, not read. The record and the heads of every remote branch were
     searched by DOI, exact title and first author and hold no entry.
     OpenAlex gives 2001-10-01 (month only), so the first of the month. No email address was sent to any service.
+- version: 2
+  date: '2026-12-14'
+  note: >-
+    Read in full by a delegated reader (NOTE-tmp85hhg). Copy: the
+    publisher's PDF, http://www.loa.istc.cnr.it/old/Papers/dke2001.pdf,
+    on the site of the authors' lab, the Laboratory for Applied Ontology
+    (ISTC-CNR) (a research group's page, ADR-074). The registration's
+    summary is borne out; the constraint it gives as "an anti-rigid
+    property cannot subsume a rigid one" is stated in the paper as "φ~R
+    must subsume ψ~R" (6). Summary rewritten from the reading.
 tags:
 - metaphysics
 - individuation
@@ -22,12 +35,23 @@ first_author: 'Welty'
 keywords: []
 implementations: []
 summary: >-
-  Christopher Welty and Nicola Guarino (2001), Data & Knowledge Engineering 39(1), 51-74. The meta-properties applied to taxonomies, with the constraints (an anti-rigid property cannot subsume a rigid one; properties with incompatible identity or unity criteria are disjoint) and worked cleanups. Unverified until read.
+  Christopher Welty and Nicola Guarino (2001), Data & Knowledge
+  Engineering 39(1), 51-74. The fullest formal statement of OntoClean:
+  rigidity in a temporal modal logic, identity criteria as sameness
+  formulas, unity (being a whole under a single relation) and
+  anti-unity, and external dependence; constraints for all four (an
+  anti-rigid property subsumes only anti-rigid ones; identity, unity,
+  anti-unity and dependence pass downward) and the disjointness of
+  properties with incompatible identity or unity criteria; a stratified
+  ontology of entities constituted by and co-located with one another;
+  and a CLASSIC-based checker, shown cleaning an example taxonomy. Read
+  in NOTE-tmp85hhg; with LIT-tmph1bqh, a source of THEORY-tmpjkc97.
 ---
 
 # LIT-tmp87u4s: Supporting ontological analysis of taxonomic relationships
 
 ## Standing in the record
 
-Registered to cover OntoClean; it bears on CLAIM-tmptxj4f,
-QUESTION-tmpkifhm and CLAIM-tmpieood. Unread.
+Read in full (NOTE-tmp85hhg). With LIT-tmph1bqh and LIT-tmpomwny, a
+source of THEORY-tmpjkc97; its Table 2 reproduces the kinds of property
+of THEORY-tmpw4iqv.
