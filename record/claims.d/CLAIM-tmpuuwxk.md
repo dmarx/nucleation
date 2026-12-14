@@ -3,7 +3,7 @@ status: Proposed
 status_note: >-
   One of two alternative readings of the owner's hypothesis on
   Guizzardi's typology, for the owner to choose between; the other is
-  CLAIM-tmpfehmw. It rests on a reading (THEORY-tmptzjwd) that is
+  [CLAIM-tmpfehmw](CLAIM-tmpfehmw.md). It rests on a reading ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md)) that is
   Proposed.
 title: 'A persistence profile classifies organizations across kinds of individual, as a mixin does, without identifying any of them'
 statement: >-
@@ -38,11 +38,11 @@ bears_on:
 - QUESTION-tmpkifhm
 - QUESTION-086
 summary: >-
-  Reading A of two alternatives (the other is Reading B, CLAIM-tmpfehmw):
-  CLAIM-tmptxj4f's "kinds of individual" read, on Guizzardi's typology
-  (THEORY-tmptzjwd), as classifiers that span kinds. On this reading the
+  Reading A of two alternatives (the other is Reading B, [CLAIM-tmpfehmw](CLAIM-tmpfehmw.md)):
+  [CLAIM-tmptxj4f](CLAIM-tmptxj4f.md)'s "kinds of individual" read, on Guizzardi's typology
+  ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md)), as classifiers that span kinds. On this reading the
   hypothesis survives as a classification and gives up individuation.
-  From the reader's report on Guizzardi (2005), NOTE-tmp5vbar. The wording
+  From the reader's report on Guizzardi (2005), [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md). The wording
   is the assistant's (Claude, in this session).
 ---
 
@@ -50,9 +50,9 @@ summary: >-
 
 ## The claim
 
-CLAIM-tmptxj4f, the owner's hypothesis, says that "each relevant
+[CLAIM-tmptxj4f](CLAIM-tmptxj4f.md), the owner's hypothesis, says that "each relevant
 classification of an individual organization corresponds to a
-combination" of TERM-071's five senses. Guizzardi (THEORY-tmptzjwd)
+combination" of [TERM-071](../terms.d/TERM-071.md)'s five senses. Guizzardi ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md))
 separates two jobs a classifier can do: sortals "supply both a principle
 of application and a principle of identity", characterizing universals
 "only a principle of application" (p. 98), and each individual has exactly
@@ -82,7 +82,7 @@ left to cases.
 - That Guizzardi's typology fits organizations. He writes of persons,
   students and clubs, and leaves the choice of kind "to the model designer"
   (p. 108).
-- That Reading B (CLAIM-tmpfehmw) is false. The two disagree on whether
+- That Reading B ([CLAIM-tmpfehmw](CLAIM-tmpfehmw.md)) is false. The two disagree on whether
   the profile identifies; the owner chooses.
 
 ## Note of 2026-12-14: OntoClean, read

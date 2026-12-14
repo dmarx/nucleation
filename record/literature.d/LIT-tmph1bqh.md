@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-14 (NOTE-tmp662d9) from the authors' manuscript
+  Read in full 2026-12-14 ([NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md)) from the authors' manuscript
   of the 2004 chapter on their lab's site, paged from a scan of the
   published chapter on the same site; worth reading as the worked
-  statement of OntoClean, the source of THEORY-tmpjkc97. The 2009
+  statement of OntoClean, the source of [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md). The 2009
   revision was not read.
 title: 'An Overview of OntoClean'
 version: 2
@@ -52,14 +52,14 @@ summary: >-
   criterion; phased sortals, roles and attributions; and the cleaning of
   an example taxonomy, in which a club is constituted of a group of
   people rather than subsumed by it. Dependence appears only informally.
-  Read in NOTE-tmp662d9; THEORY-tmpjkc97.
+  Read in [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).
 ---
 
 # LIT-tmph1bqh: An Overview of OntoClean
 
 ## Standing in the record
 
-Read in full (NOTE-tmp662d9), the 2004 text; the 2009 revision is not
-read. The source of THEORY-tmpjkc97. Its assignments of meta-properties
-differ in places from LIT-tmp87u4s and LIT-tmpomwny; NOTE-tmp662d9
+Read in full ([NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md)), the 2004 text; the 2009 revision is not
+read. The source of [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md). Its assignments of meta-properties
+differ in places from [LIT-tmp87u4s](LIT-tmp87u4s.md) and [LIT-tmpomwny](LIT-tmpomwny.md); [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md)
 tabulates which text gives which.

@@ -34,8 +34,8 @@ bears_on:
 - QUESTION-tmpkifhm
 - QUESTION-035
 summary: >-
-  Guarino and Welty's OntoClean (2004 chapter, NOTE-tmp662d9; formal
-  definitions in DKE 2001, NOTE-tmp85hhg, and EKAW 2000, NOTE-tmpl08oi).
+  Guarino and Welty's OntoClean (2004 chapter, [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md); formal
+  definitions in DKE 2001, [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md), and EKAW 2000, [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md)).
   The meta-properties belong to properties, not to individuals, and the
   constraints are on taxonomies. With Lowe's sortal principles, what an
   entity basically is falls to one property: the most general one carrying
@@ -49,9 +49,9 @@ summary: >-
 
 ## Source
 
-Guarino and Welty (2004), LIT-tmph1bqh, with the formal statements of
-Welty and Guarino (2001), LIT-tmp87u4s, and Guarino and Welty (2000),
-LIT-tmpomwny.
+Guarino and Welty (2004), [LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), with the formal statements of
+Welty and Guarino (2001), [LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), and Guarino and Welty (2000),
+[LIT-tmpomwny](../literature.d/LIT-tmpomwny.md).
 
 ## What was actually shown
 
@@ -64,12 +64,12 @@ constituent), and the constraints follow from the definitions: "If q is
 anti-rigid, then p must be anti-rigid", "If q carries an identity
 criterion, then p must carry the same criterion", "If q carries a unity
 criterion, then p must carry the same criterion", "If q has anti-unity,
-then p must also have anti-unity" (LIT-tmph1bqh, p. 156), with "φ+D must
+then p must also have anti-unity" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 156), with "φ+D must
 subsume ψ+D" and "Properties with incompatible ICs/UCs are disjoint"
-(LIT-tmp87u4s, p. 61). The second clause rests on two assumptions adapted
+([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), p. 61). The second clause rests on two assumptions adapted
 from Lowe: "Together, the two assumptions imply that every entity must
 instantiate a unique most general property carrying a criterion for its
-identity" (LIT-tmph1bqh, p. 157); the backbone's rigid properties supply
+identity" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 157); the backbone's rigid properties supply
 "an identity criterion for it" to every element (p. 162).
 
 What could have come out otherwise is the example: the constraints flag
@@ -83,13 +83,13 @@ the identity criteria, not the constraints, expose the error (p. 164).
 - That any property has the meta-properties the authors assign: "the
   point of OntoClean is not to help people decide about the ontological
   nature of a certain property, but rather to help them explore the
-  logical consequences of making certain choices" (LIT-tmph1bqh, p. 153).
+  logical consequences of making certain choices" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 153).
 - That a combination of non-rigid properties an entity has makes it a
   kind of entity: such properties are roles, phased sortals, mixins or
-  attributions, and none supplies identity (see THEORY-tmpw4iqv).
+  attributions, and none supplies identity (see [THEORY-tmpw4iqv](THEORY-tmpw4iqv.md)).
 - That unity enters the kinds of property: it constrains subsumption and
   stratifies entities, but the classification uses rigidity, identity and
   dependence only.
 - Anything about how an entity's existence ends: "Rigidity is also
   intuitively tied to existence, however we leave this philosophical
-  discussion for future work" (LIT-tmp87u4s, p. 58).
+  discussion for future work" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), p. 58).

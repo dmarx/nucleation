@@ -84,8 +84,8 @@ wrote of Santelices's criteria, not of these.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar; THEORY-tmptzjwd corroborates this claim, argued in
-ARG-tmphsiui. **Supports, by analogy, from another tradition.** Guizzardi
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md) corroborates this claim, argued in
+[ARG-tmphsiui](../arguments.d/ARG-tmphsiui.md). **Supports, by analogy, from another tradition.** Guizzardi
 separates universals that "supply both a principle of application and a
 principle of identity" from those that supply "only a principle of
 application" (p. 98), with a reason: a principle of identity must be

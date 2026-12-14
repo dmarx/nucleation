@@ -205,8 +205,8 @@ supplies. No change.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar; THEORY-tmpy0ael. **A parallel that gives the
-injury a place.** On the relator reading of the feud (CLAIM-tmppy3iw),
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md). **A parallel that gives the
+injury a place.** On the relator reading of the feud ([CLAIM-tmppy3iw](CLAIM-tmppy3iw.md)),
 the founding injury is the relator's foundation. Guizzardi: a material
 relation's foundation "can be seen as a type of historical dependence",
 and "founding individuals are typically perdurants" (p. 239); the relator

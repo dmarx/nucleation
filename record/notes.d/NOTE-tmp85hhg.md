@@ -93,7 +93,7 @@ identity or unity criteria, where usually only one entity is conceived"
   (9); "φ+D must subsume ψ+D" (10); "Properties with incompatible ICs/UCs
   are disjoint" (11).
 - **Kinds of property** (p. 62): Table 2 reproduces the eight kinds of
-  LIT-tmpomwny, on rigidity, identity, own identity and dependence, with no
+  [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), on rigidity, identity, own identity and dependence, with no
   unity column.
 - **Stratification** (pp. 64-65): levels marked +ME (mereologically
   extensional identity), +UT, +UM and +UF (topological, morphological,
@@ -124,20 +124,20 @@ identity or unity criteria, where usually only one entity is conceived"
 
 ## Connections
 
-Extends the ER-2000 paper; takes the kinds of property from LIT-tmpomwny
-and unity from the ECAI-2000 paper (mentions). LIT-tmph1bqh later restates
+Extends the ER-2000 paper; takes the kinds of property from [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md)
+and unity from the ECAI-2000 paper (mentions). [LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md) later restates
 its example.
 
 ## Bearing on the record
 
-Its constraints and stratification are the formal core of THEORY-tmpjkc97.
+Its constraints and stratification are the formal core of [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).
 Its unity formalization assumes classical part axioms (Table 1), which
-THEORY-589 holds are contested; the bearing is filed separately.
+[THEORY-589](../theory.d/THEORY-589.md) holds are contested; the bearing is filed separately.
 
-**Disagreements with the other texts** (see NOTE-tmp662d9 for the table):
-Entity is "-I+U-D+R" here and "-I-U+R" in LIT-tmph1bqh (p. 158); Country
+**Disagreements with the other texts** (see [NOTE-tmp662d9](NOTE-tmp662d9.md) for the table):
+Entity is "-I+U-D+R" here and "-I-U+R" in [LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md) (p. 158); Country
 is "+I+U-D~R", a phased sortal, before cleaning; Red apple is a Mixin here
-and a phased sortal in LIT-tmpomwny (§5.1.7).
+and a phased sortal in [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md) (§5.1.7).
 
 ## Limitations
 

@@ -2,9 +2,9 @@
 status: Proposed
 status_note: >-
   One of three alternative placements of a feud in Guizzardi's ontology,
-  for the owner to choose between; the others are CLAIM-tmph8s62
-  (collective) and CLAIM-tmpwz4gm (perdurant). It rests on a reading
-  (THEORY-tmpy0ael) that is Proposed and says nothing of feuds.
+  for the owner to choose between; the others are [CLAIM-tmph8s62](CLAIM-tmph8s62.md)
+  (collective) and [CLAIM-tmpwz4gm](CLAIM-tmpwz4gm.md) (perdurant). It rests on a reading
+  ([THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md)) that is Proposed and says nothing of feuds.
 title: 'A sustained feud is a relator between the two families, dependent on both and ended by the end of either or by its own dissolution'
 statement: >-
   A sustained feud is a relator in Guizzardi's sense: an individual
@@ -38,10 +38,10 @@ bears_on:
 - QUESTION-218
 summary: >-
   The relator reading, one of three alternatives (the others are
-  CLAIM-tmph8s62, the collective, and CLAIM-tmpwz4gm, the perdurant): where
-  CLAIM-tmpga8oe's feud would sit in Guizzardi's ontology if it is a
-  relator (THEORY-tmpy0ael). The reader's report ranks it the best fit
-  (NOTE-tmp5vbar). The wording is the assistant's (Claude, in this
+  [CLAIM-tmph8s62](CLAIM-tmph8s62.md), the collective, and [CLAIM-tmpwz4gm](CLAIM-tmpwz4gm.md), the perdurant): where
+  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud would sit in Guizzardi's ontology if it is a
+  relator ([THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md)). The reader's report ranks it the best fit
+  ([NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md)). The wording is the assistant's (Claude, in this
   session).
 ---
 
@@ -59,7 +59,7 @@ dependence", and "founding individuals are typically perdurants" (p. 239).
 The material relations are those that, in Bunge's terms, "alter the
 history of the involved relata" (p. 237), as a feud alters each family's.
 
-Placed there, CLAIM-tmpga8oe's feud is:
+Placed there, [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud is:
 
 - **Distinct from either party**, as the claim says: a relator is not a
   relatum.
@@ -73,7 +73,7 @@ Placed there, CLAIM-tmpga8oe's feud is:
 - **Outliving members**, as the claim says, only because its relata are
   the families. Guizzardi's social beings keep their identity through a
   change of members (p. 108); a feud between persons would end with them.
-- **Individuated by its foundation**, the founding harm of CLAIM-tmpakhuh:
+- **Individuated by its foundation**, the founding harm of [CLAIM-tmpakhuh](CLAIM-tmpakhuh.md):
   the relator is "an aggregate of all qua individuals that share the same
   foundation" (p. 240). So a revived feud is the same one if it shares that foundation,
   which is the assistant's inference, and Guizzardi says nothing of revival.
@@ -81,8 +81,8 @@ Placed there, CLAIM-tmpga8oe's feud is:
 ## What it does not say
 
 - That a feud persists through change, or through a lapse, as a relator.
-  The sections read do not say how a relator persists (THEORY-tmpy0ael).
-- That the feud is an organization in the sense of CLAIM-tmpga8oe's
+  The sections read do not say how a relator persists ([THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md)).
+- That the feud is an organization in the sense of [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s
   statement, with dynamics of its own; a relator is a dependent individual,
   a moment, and the reading leaves open whether a moment can have dynamics.
 - That the alternatives are false. The owner chooses.

@@ -353,20 +353,20 @@ an analogy and no relation is written. The note is the assistant's
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar (LIT-tmpwgdsm). **Three alternative placements of
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **Three alternative placements of
 the feud, filed as claims, for the owner to choose between.** The
 thesis's ontology has three places a feud could go, and each says
 something different about what the feud depends on and what ends it:
 
-- **A relator**, CLAIM-tmppy3iw, from THEORY-tmpy0ael (the reader's best
+- **A relator**, [CLAIM-tmppy3iw](CLAIM-tmppy3iw.md), from [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md) (the reader's best
   fit): an individual relational property, "relational moments depend on a
   plurality of individuals" (p. 213), founded on an event (p. 239).
   Dependent on both families; ends with either, or dissolves while both
   survive; outlasts members because its relata are families.
-- **A collective**, CLAIM-tmph8s62: a whole whose members "play the same
+- **A collective**, [CLAIM-tmph8s62](CLAIM-tmph8s62.md): a whole whose members "play the same
   role type" (p. 183). A poor fit, since each act casts the parties in
   opposite roles.
-- **A perdurant**, CLAIM-tmpwz4gm: like "the Second World War", composed
+- **A perdurant**, [CLAIM-tmpwz4gm](CLAIM-tmpwz4gm.md): like "the Second World War", composed
   of temporal parts, which "cannot exhibit change in time in a genuine
   sense" (pp. 210-211). Then the claim's persistence conditions apply only
   loosely.

@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-14 (NOTE-tmp85hhg) from the publisher's PDF on
+  Read in full 2026-12-14 ([NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md)) from the publisher's PDF on
   the authors' lab's site; worth reading as the fullest formal statement
   of OntoClean, with unity, the constraints for all four meta-properties
   and stratification.
@@ -45,13 +45,13 @@ summary: >-
   properties with incompatible identity or unity criteria; a stratified
   ontology of entities constituted by and co-located with one another;
   and a CLASSIC-based checker, shown cleaning an example taxonomy. Read
-  in NOTE-tmp85hhg; with LIT-tmph1bqh, a source of THEORY-tmpjkc97.
+  in [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md); with [LIT-tmph1bqh](LIT-tmph1bqh.md), a source of [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).
 ---
 
 # LIT-tmp87u4s: Supporting ontological analysis of taxonomic relationships
 
 ## Standing in the record
 
-Read in full (NOTE-tmp85hhg). With LIT-tmph1bqh and LIT-tmpomwny, a
-source of THEORY-tmpjkc97; its Table 2 reproduces the kinds of property
-of THEORY-tmpw4iqv.
+Read in full ([NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md)). With [LIT-tmph1bqh](LIT-tmph1bqh.md) and [LIT-tmpomwny](LIT-tmpomwny.md), a
+source of [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md); its Table 2 reproduces the kinds of property
+of [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md).

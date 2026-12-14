@@ -15,13 +15,13 @@ line:
 - distributed-agency
 - organization-of-perspective
 summary: >-
-  Guizzardi (THEORY-tmptzjwd, p. 98) separates universals that supply a
+  Guizzardi ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md), p. 98) separates universals that supply a
   principle of identity, and with it counting, from those that supply only
-  a principle of application; Godfrey-Smith's objection (CLAIM-tmpieood)
+  a principle of application; Godfrey-Smith's objection ([CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md))
   separates criteria about tokens and counting from criteria of how a
   thing lives. The analogy carries the distinction of roles and a reason
   for it, and corroborates the objection from an independent tradition. It
-  does not carry the objection's application to TERM-071's senses, and
+  does not carry the objection's application to [TERM-071](../terms.d/TERM-071.md)'s senses, and
   Guizzardi does let classifiers of different roles combine, under one
   kind. The wording is the assistant's (Claude, in this session).
 ---
@@ -30,13 +30,13 @@ summary: >-
 
 ## The inference
 
-Guizzardi (LIT-tmpwgdsm, read in NOTE-tmp5vbar): sortals "supply both a
+Guizzardi ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md), read in [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md)): sortals "supply both a
 principle of application and a principle of identity", characterizing
 universals "only a principle of application" (p. 98); counting needs the
 first, since "a request to 'count the red in this room' cannot receive a
 definite answer" (p. 97). Each individual has exactly one identity-giving
 classifier, its kind, which applies necessarily (pp. 100-101).
-Godfrey-Smith, as CLAIM-tmpieood puts him: "Reproduction is a matter of
+Godfrey-Smith, as [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md) puts him: "Reproduction is a matter of
 tokens", while "'Autonomy and physiological unity' have to do with how a
 particular thing lives", so Santelices's criteria "have very different
 roles" and their combinations are not thereby kinds. Guizzardi's
@@ -68,8 +68,8 @@ corroborated from outside philosophy of biology.
 - **What transfers, and what does not?** Transfers: that a criterion of
   identity and a criterion of application differ in role, with a reason,
   that identity must be unique and apply in every world (pp. 99-101).
-  Does not: that any particular TERM-071 sense is of the one role or the
-  other, which CLAIM-tmpieood says is what would have to be shown; and
+  Does not: that any particular [TERM-071](../terms.d/TERM-071.md) sense is of the one role or the
+  other, which [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md) says is what would have to be shown; and
   that combinations never classify, which Guizzardi's phases and mixins
   deny.
 
@@ -77,8 +77,8 @@ corroborated from outside philosophy of biology.
 
 Proposed: the analogy corroborates the objection's premise, that criteria
 can differ in role, and narrows its conclusion to "do not combine into
-identity-giving kinds", which is the line between CLAIM-tmpuuwxk and
-CLAIM-tmpfehmw. A reading that showed Guizzardi's identity and application
+identity-giving kinds", which is the line between [CLAIM-tmpuuwxk](../claims.d/CLAIM-tmpuuwxk.md) and
+[CLAIM-tmpfehmw](../claims.d/CLAIM-tmpfehmw.md). A reading that showed Guizzardi's identity and application
 principles to be the same distinction as Godfrey-Smith's only in name
 would weaken it.
 

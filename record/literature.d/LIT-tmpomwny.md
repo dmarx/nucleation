@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-14 (NOTE-tmpl08oi) from the authors' camera-ready
+  Read in full 2026-12-14 ([NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md)) from the authors' camera-ready
   on their lab's site; worth reading for the formal definitions of
   rigidity, identity and dependence and the combinatorial map of kinds
-  of property, the source of THEORY-tmpw4iqv. It does not formalize
+  of property, the source of [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md). It does not formalize
   unity.
 title: 'A Formal Ontology of Properties'
 version: 2
@@ -51,12 +51,12 @@ summary: >-
   entailments, falling into 8 kinds of property (types, quasi-types,
   categories, material and formal roles, phased sortals, mixins,
   attributions). Unity is named but not formalized. Read in
-  NOTE-tmpl08oi; THEORY-tmpw4iqv.
+  [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md); [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md).
 ---
 
 # LIT-tmpomwny: A Formal Ontology of Properties
 
 ## Standing in the record
 
-Read in full (NOTE-tmpl08oi). The source of THEORY-tmpw4iqv and, with
-LIT-tmp87u4s, the formal basis of THEORY-tmpjkc97.
+Read in full ([NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md)). The source of [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md) and, with
+[LIT-tmp87u4s](LIT-tmp87u4s.md), the formal basis of [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).

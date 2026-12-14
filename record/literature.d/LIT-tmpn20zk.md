@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-14 (NOTE-tmp14pkf) from the published layout on
+  Read in full 2026-12-14 ([NOTE-tmp14pkf](../notes.d/NOTE-tmp14pkf.md)) from the published layout on
   the authors' lab's site; worth reading as the shortest statement of
   OntoClean, organized by misuses of subsumption. It treats rigidity,
   identity and unity, not dependence.
@@ -43,12 +43,12 @@ summary: >-
   instantiation, meta-level relations, part-whole, disjunction or type
   restriction, polysemy and constitution ("subsumption is not
   constitution", as between company and group-of-people). Dependence is
-  not among its meta-properties. Read in NOTE-tmp14pkf.
+  not among its meta-properties. Read in [NOTE-tmp14pkf](../notes.d/NOTE-tmp14pkf.md).
 ---
 
 # LIT-tmpn20zk: Evaluating ontological decisions with OntoClean
 
 ## Standing in the record
 
-Read in full (NOTE-tmp14pkf). A digest of LIT-tmpomwny and LIT-tmph1bqh;
+Read in full ([NOTE-tmp14pkf](../notes.d/NOTE-tmp14pkf.md)). A digest of [LIT-tmpomwny](LIT-tmpomwny.md) and [LIT-tmph1bqh](LIT-tmph1bqh.md);
 no THEORY is drawn from it alone.
