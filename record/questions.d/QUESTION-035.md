@@ -175,3 +175,30 @@ degrees of physical integration and mutual dependence (p. 20), and
 squid-Vibrio is "a metabolic knotting of reproductive lineages that remain
 distinct" (p. 18). [THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md) bears_on this question. The question
 is unchanged.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md) bears on this question. **One
+answer's shape, for one kind of combined form.** If a combined form of
+two parties is a relator in Guizzardi's sense, its boundary is the pair it
+mediates (its bearer is "the mereological sum of the individuals that r
+mediates", p. 240), and it lasts no longer than either party
+("relational moments depend on a plurality of individuals", p. 213).
+Applied to a feud, that is [CLAIM-tmppy3iw](../claims.d/CLAIM-tmppy3iw.md), one of three alternatives
+with [CLAIM-tmph8s62](../claims.d/CLAIM-tmph8s62.md) and [CLAIM-tmpwz4gm](../claims.d/CLAIM-tmpwz4gm.md). Guizzardi gives no target
+relativity, so it bears on the question's "where its boundary lies" and
+"how long it lasts" and not on "relative to a stated target".
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md) bears on this
+question. **The general form of the boundary half.** OntoClean names
+"where its boundary lies" a unity criterion: "the problem of describing
+the parts and boundaries of objects, such that we know in general what is
+part of the object, what is not, and under what conditions the object is
+whole" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 155), formalized as being "a whole under ω",
+where all the members of a division "are linked by ω, and nothing else is
+linked by ω" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 8, p. 59). That is the form of an
+answer, one relation linking all and only the parts, not a test for
+finding the relation; and like Guizzardi it gives no target relativity.
+Applied to a feud, [CLAIM-tmp7h2wc](../claims.d/CLAIM-tmp7h2wc.md). The question is unchanged.

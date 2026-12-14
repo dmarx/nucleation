@@ -118,3 +118,12 @@ dissent. The survey finds none.
 - **Mutual dependence.** The non-wellfounded mereologies of §2.1 parallel
   Morganti's symmetric ontological dependence ([LIT-173](../literature.d/LIT-173.md)), which is about
   dependence, not parthood.
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md) ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)). **An instance of what this reading
+warns against.** Welty and Guarino formalize unity on Simons's part
+relation, taking anti-symmetry, transitivity and weak supplementation as
+given ("Axiomatization of the part relation, adapted from Simons", Table
+1, p. 59). On this reading those are a substantive theory, so OntoClean's
+unity criteria hold relative to it, not as definitions. No change.

@@ -185,3 +185,50 @@ the space only through his own later texts ([NOTE-tmpdke7p](../notes.d/NOTE-tmpd
 
 No change of status. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md). **Qualifies, by forcing a choice
+of what "kind" means; two alternatives filed.** In Guizzardi's typology a
+classifier either supplies a principle of identity or only "a principle
+of application" (p. 98); each individual has exactly one identity-giving
+kind (p. 100), which is rigid (p. 101); a classifier that spans things of
+different kinds is a mixin and "cannot have direct instances" (p. 105).
+This claim's examples, "a feud, a firm, a dormant coalition, an archived
+rule", are things of different kinds. So:
+
+- **Reading A, [CLAIM-tmpuuwxk](CLAIM-tmpuuwxk.md)**: profiles classify across kinds, as
+  mixins do, and identify nothing. The claim survives as a classification.
+- **Reading B, [CLAIM-tmpfehmw](CLAIM-tmpfehmw.md)**: profiles are identity-giving kinds; then
+  each is rigid, and an organization that changes profile, as a feud going
+  dormant does, ceases and is succeeded.
+
+Neither objects_to this claim: each is a reading of it. The objection
+[CLAIM-tmpieood](CLAIM-tmpieood.md) gains independent support from the same typology
+([ARG-tmphsiui](../arguments.d/ARG-tmphsiui.md)), narrowed to "do not combine into identity-giving kinds".
+No change of status. The note is the assistant's (Claude, in this
+session).
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md); [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md) and [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).
+**A parallel in form, and a condition on one reading; no edge.**
+
+- **The count.** Guarino and Welty's map of kinds of property has this
+  claim's section "The count" in another currency: "24 potential
+  categories ... Since +O→+I and +O→+R we reduce the number to 14 ... that
+  collapse into the 8 relevant classes" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §5.1), incoherent
+  cells shown. It realizes "Fewer, if some profiles cannot occur: if a
+  sense entails another", with the entailments stated, where Santelices's
+  gaps ([ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md)) are cells unreported. Its cells are kinds of
+  property, not of individual, so it is prior art for the form and no
+  evidence for the content; a note, not an ARG.
+- **The readings.** OntoClean is the source of the typology behind
+  Reading A ([CLAIM-tmpuuwxk](CLAIM-tmpuuwxk.md)) and Reading B ([CLAIM-tmpfehmw](CLAIM-tmpfehmw.md)), and adds two
+  things, filed as notes on them: a profile is identity-giving only where
+  it is rigid *and* supplies an identity criterion (on B), and a profile
+  spanning kinds is a mixin, an attribution or a category by its
+  rigidity, while its restriction to one kind is a phase (on A).
+
+No change of status. The note is the assistant's (Claude, in this
+session).

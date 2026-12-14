@@ -360,3 +360,15 @@ Oedipus paradox adds what this question does not ask: that the successor's
 authority, not only the organization's structure, has to pass, and can be
 withheld by the predecessor's legacy. It answers nothing; it names a
 domain, family firms, where succession is frequent and recorded.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md) bears on this question. **Bounds
+one answer.** Guizzardi's separation requirement "prevents unlawful
+conceptualizations in which a substantial individual splits or in which
+two individuals can become one while maintaining the same identity"
+(p. 124). On that view, when several later collectives each continue an
+earlier one in a different respect, no successor relation that holds of
+more than one of them is the earlier one's identity; at most one, or
+none, continues it. Whether persistence must be identity is what the
+question's last clause leaves open, and Guizzardi assumes it.

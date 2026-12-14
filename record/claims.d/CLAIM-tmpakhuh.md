@@ -202,3 +202,20 @@ that Luhmann does not explain why a conflict arises ("su origen resulta
 incierto", Introducción); this claim's transient injury is offered as
 such an account, which Luhmann's theory leaves open rather than
 supplies. No change.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md). **A parallel that gives the
+injury a place.** On the relator reading of the feud ([CLAIM-tmppy3iw](CLAIM-tmppy3iw.md)),
+the founding injury is the relator's foundation. Guizzardi: a material
+relation's foundation "can be seen as a type of historical dependence",
+and "founding individuals are typically perdurants" (p. 239); the relator
+is "an aggregate of all qua individuals that share the same foundation"
+(p. 240). So the injury individuates the organization it nucleates: what
+belongs to the feud is what shares that foundation. That fits this claim's
+"maintenance provenance can become independent of the injury" only in
+part: on Guizzardi's account the foundation stays the relator's
+individuator even when the relator's maintenance no longer needs it.
+Guizzardi does not discuss conflicts, and declines to elaborate
+foundation (p. 239). An analogy; no relation. The note is the
+assistant's (Claude, in this session).
