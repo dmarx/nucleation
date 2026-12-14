@@ -1,9 +1,9 @@
 ---
 status: Proposed
 status_note: >-
-  The owner's working hypothesis, not yet argued on the record. TERM-071
+  The owner's working hypothesis, not yet argued on the record. [TERM-071](../terms.d/TERM-071.md)
   says its senses are "Not a criterion of individuality", and
-  QUESTION-086 asks whether systems matching in persistence can still
+  [QUESTION-086](../questions.d/QUESTION-086.md) asks whether systems matching in persistence can still
   differ in kind; either may tell against it.
 title: 'Kinds of individual organization correspond to combinations of the kinds of persistence an organization has'
 statement: >-
@@ -64,15 +64,15 @@ right that there are 5 types of persistence at play, I think that would
 make it something like as many as 25 different cognizable meanings of an
 "individual" organization?"
 
-The five are TERM-071's: state, dynamical, historical, viable and
-reinstatable persistence. They dissociate (CASE-116: slowness without
+The five are [TERM-071](../terms.d/TERM-071.md)'s: state, dynamical, historical, viable and
+reinstatable persistence. They dissociate ([CASE-116](../cases.d/CASE-116.md): slowness without
 transmission, an archived rule with historical and reinstatable
 persistence and neither of the others), so a profile across them is
 informative. The claim is that the profile is what classifies: what
 kind of individual a thing is, a feud, a firm, a dormant coalition, an
 archived rule, is a matter of which senses it has.
 
-The first application is CLAIM-tmpga8oe, a sustained feud as an
+The first application is [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md), a sustained feud as an
 organization in its own right, judged by its profile rather than by one
 test.
 
@@ -83,10 +83,10 @@ with at least one sense; 25 is 5 × 5, a count of pairs. The count is an
 upper bound and may fall or rise:
 
 - **Fewer**, if some profiles cannot occur: if a sense entails another,
-  or excludes it. TERM-071 records that stability does not entail
-  viability (CLAIM-079), and no entailment among the senses is held.
+  or excludes it. [TERM-071](../terms.d/TERM-071.md) records that stability does not entail
+  viability ([CLAIM-079](CLAIM-079.md)), and no entailment among the senses is held.
 - **More, or no count**, if the senses come in degrees, or if the list
-  grows: a note on TERM-071 of 2026-11-07 records conditional persistence
+  grows: a note on [TERM-071](../terms.d/TERM-071.md) of 2026-11-07 records conditional persistence
   (the statistics of the survivors) as a sense the term lacks.
 - **Not all profiles need be kinds.** "Relevant classifications"
   suggests that only some profiles mark a difference anyone needs.
@@ -94,14 +94,14 @@ upper bound and may fall or rise:
 ## Where it may fail (the assistant's)
 
 - **Other axes.** The record separates organizations by how their
-  constraints are produced (DISTINCTION-020: supplied, self-maintaining,
-  closed) and by kinds of autonomy (QUESTION-093). QUESTION-086 asks
+  constraints are produced ([DISTINCTION-020](../distinctions.d/DISTINCTION-020.md): supplied, self-maintaining,
+  closed) and by kinds of autonomy ([QUESTION-093](../questions.d/QUESTION-093.md)). [QUESTION-086](../questions.d/QUESTION-086.md) asks
   whether two systems matching in behaviour and persistence differ by
   whether their own processes produce their constraints. If they can, the
   profile is one axis of a classification, not the whole of it; the
   narrower claim, that the profile is a necessary part of any
   classification, would survive.
-- **TERM-071's own scope note**: "Not a criterion of individuality". The
+- **[TERM-071](../terms.d/TERM-071.md)'s own scope note**: "Not a criterion of individuality". The
   claim does not make any one sense a criterion; it makes the
   combination a classifier, which the note leaves open.
 

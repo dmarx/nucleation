@@ -5,7 +5,7 @@ status_note: >-
   systems, Simmel's conflict as a form of association, Bramsen and Wæver's
   conflictualization), but every report of those works here is ChatGPT's
   and none is read. The record has no single test of individuation; no
-  feud's profile across the kinds of persistence (TERM-071) has been
+  feud's profile across the kinds of persistence ([TERM-071](../terms.d/TERM-071.md)) has been
   worked out from a feud's record.
 title: 'A sustained feud can be an organization in its own right, distinct from either party to it'
 statement: >-
@@ -112,7 +112,7 @@ individuated organization maintains itself".
 U6 says "identifiable thing" and gives no criterion. The record has no
 single test of individuation. It has several criteria, each separating a
 different sense of being one thing, and the claim is judged by the feud's
-profile across them: chiefly the kinds of persistence of TERM-071, worked
+profile across them: chiefly the kinds of persistence of [TERM-071](../terms.d/TERM-071.md), worked
 through in the note of 2026-12-14 below, and the combined-form criteria:
 
 - **[QUESTION-035](../questions.d/QUESTION-035.md)**, relative to a stated target: when a combined form is
@@ -170,9 +170,9 @@ we're currently characterizing this relative to something like 5
 different kinds of persistence, and our current hypothesis is that
 relevant classifications of individual correspond to different
 combinations of these persistence classes." That hypothesis is
-CLAIM-tmptxj4f, and its open form QUESTION-tmpkifhm.
+[CLAIM-tmptxj4f](CLAIM-tmptxj4f.md), and its open form [QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md).
 
-The claim then asks, for each sense of TERM-071, whether a feud has it,
+The claim then asks, for each sense of [TERM-071](../terms.d/TERM-071.md), whether a feud has it,
 and whether it is the feud's, persistence of the relation, or only each
 family's. The reading below is the assistant's (Claude, in this session),
 from the exchange and the record, not from a feud's record:
@@ -183,10 +183,10 @@ from the exchange and the record, not from a feud's record:
    variable of the pair or the sum of each family's.
 2. **Dynamical.** Characteristic responses continue: retaliation in kind,
    and A9's "One participant moderates | Other processes restore the
-   antagonistic regime". Likely present; this is the sense CLAIM-1999's
+   antagonistic regime". Likely present; this is the sense [CLAIM-1999](CLAIM-1999.md)'s
    compensation under load tests.
 3. **Historical.** Carried by members born after the founding harm
-   (CASE-tmpeo1iz; CASE-098 for a rivalry outliving its carriers). The
+   ([CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md); [CASE-098](../cases.d/CASE-098.md) for a rivalry outliving its carriers). The
    clearest of the five. It is the relation's only where what is
    transmitted is between the families (debts of blood, truce terms,
    accounts kept on both sides), not each family's own told grievance.
@@ -194,10 +194,10 @@ from the exchange and the record, not from a feud's record:
    surviving and staying in contact; nothing in the exchange says which
    trajectories keep it satisfied apart from the dynamics.
 5. **Reinstatable.** Dormant feuds revive, and the corrected A8 model
-   (CLAIM-tmpgj3yx) gives a reignition threshold that falls as capacity is
+   ([CLAIM-tmpgj3yx](CLAIM-tmpgj3yx.md)) gives a reignition threshold that falls as capacity is
    lost. Whether the revived feud is the same one or a new one between the
-   same families is CLAIM-329's line between transmission and recurrence.
+   same families is [CLAIM-329](CLAIM-329.md)'s line between transmission and recurrence.
 
 So the claim is likeliest in senses 3 and 5, provided what is transmitted
-or reinstated is relational. The readings ranked first (LEAD-tmp5wc3y,
-LEAD-tmpel4ju, LEAD-tmpenow6) are where a feud's record would show it.
+or reinstated is relational. The readings ranked first ([LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md),
+[LEAD-tmpel4ju](../leads.d/LEAD-tmpel4ju.md), [LEAD-tmpenow6](../leads.d/LEAD-tmpenow6.md)) are where a feud's record would show it.

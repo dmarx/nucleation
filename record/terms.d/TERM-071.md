@@ -150,9 +150,9 @@ is identity by type or by goal. The definition is unchanged.
 
 The owner, 2026-12-14: "our current hypothesis is that relevant
 classifications of individual correspond to different combinations of
-these persistence classes." It is filed as CLAIM-tmptxj4f, with its open
-form, QUESTION-tmpkifhm. It does not contradict "Not a criterion of
+these persistence classes." It is filed as [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md), with its open
+form, [QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md). It does not contradict "Not a criterion of
 individuality" above: no one sense is made a criterion; the combination
-is proposed as what classifies. The first application is CLAIM-tmpga8oe,
+is proposed as what classifies. The first application is [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md),
 a sustained feud judged by its profile across the five senses. No
 change to the definition.
