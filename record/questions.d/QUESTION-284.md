@@ -239,3 +239,28 @@ removal test of [THEORY-2269](../theory.d/THEORY-2269.md) and [THEORY-2270](../t
 a maintained one, and nothing yet tells a detected boundary from a
 maintained one. Constitution by an apparatus beyond [CASE-321](../cases.d/CASE-321.md)'s model also
 stays here. The question stays Open.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A12 §2C
+
+A12 §2C, reporting Bramsen and Wæver's "Conflictualization" (2025,
+registered in this filing, unread): a conflict "progressively recruits
+matters that were previously unrelated to it. A marriage, a business
+transaction, a political appointment or a religious ceremony becomes
+another site through which the antagonistic relationship is enacted." A
+then asks this question's question of it: "does the conflict merely expand
+its causal influence, or does it actually incorporate these processes into
+its own organization? Those are different claims about organizational
+boundaries."
+
+The assistant's reading (Claude, in this session): the conflict is a kind
+of entity the question can be put to, with the boundary at issue being
+where the conflict ends and the social life it draws on begins. The
+removal test of THEORY-2270, which asks whether a collective's
+properties survive the removal of the scaffold that imposed them, can be
+turned the other way here, asking what survives the conflict's removal:
+an activity the conflict only influences goes on, in its own form, when
+the conflict ends; one it has incorporated loses its point or form with it (a marriage
+contracted as an alliance in the feud, a post held as a feud position).
+CLAIM-tmpga8oe and CLAIM-tmpf5obj, filed from the exchange, hold the
+conflict as an organization and its reorganization of members'
+evaluation. The question is unchanged.

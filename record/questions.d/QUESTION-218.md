@@ -155,3 +155,26 @@ computed level makes definite is a function of the whole state, a
 subspace, and it is definite only where the kept spectrum stands well above
 the residual. The bound says nothing about a basis of members inside the
 level, so it leaves the block side where [NOTE-984](../notes.d/NOTE-984.md) left it.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A9 §4
+
+A9 §4 puts a social candidate for the question's "function of the whole
+state" branch. The feud "might not be best individuated as the union of the
+two families" (F ≠ A ∪ B), but as "an organization realized through
+particular processes and dispositions of both families", F = Φ(A, B, R, M),
+with R "their maintained relationships" and M "distributed historical
+memory": "Only some aspects of each family's organization participate in
+constituting the feud. The same individuals simultaneously participate in
+other organizations with quite different dynamics." And: "its
+organizational boundaries potentially **cross-cut the boundaries of its
+constituent individuals**." A cites this question and CLAIM-388 for it.
+
+The assistant's reading (Claude, in this session): the bearing is an
+analogy. Φ is not specified, and nothing shows that a feud is a mode of
+the joint state rather than a block of its active members (the men of
+fighting age of both families, say), which the block test could find.
+Which it is would show in a feud's record where the same persons act
+inside and outside it: a block predicts that their other dealings follow
+the feud's line, a mode predicts that only some of each person's
+activity does. CLAIM-tmpga8oe, filed from the exchange, takes the feud as
+an organization and leaves its boundary here. The question is unchanged.
