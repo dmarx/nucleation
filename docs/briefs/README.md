@@ -25,6 +25,7 @@ brief's parameters. To change a brief, edit its template; how is in
 | [Where the owner stands on a set of alternatives](owner-choice-lean.md) | inferring from the record's neighbourhood which of a set of alternatives the owner's views favour |
 | [A promotion review, one shard](promotion-look.md) | reading one shard of a promotion review ([ADR-187](../../record/decisions.d/ADR-187.md)): a verdict, promote or leave, on each Proposed entry a manuscript cites |
 | [Repair missing provenance edges](provenance-repair.md) | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
+| [Read a work and report the reading](read-work.md) | finding a lawful copy of a registered work, or of one part of a long work, reading it and reporting a reading the filer can file from (read-and-file steps 5 and 6) |
 | [Register the works a source names, Deferred](register-works.md) | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
 | [Restatement proposals](restatement-proposals.md) | drafting rewordings, for the owner to choose, of entries a note found overstated |
 | [Write an executive summary from its line's view](summary-from-view.md) | writing a line's executive summary from its line view |

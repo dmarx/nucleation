@@ -379,7 +379,7 @@ change to the statement is proposed here, and the claim is unchanged.
 
 ## Note of 2026-12-13: Tran et al. (2022), read
 
-A contrast ([LIT-tmp0ozha](../literature.d/LIT-tmp0ozha.md), [NOTE-tmp4gulr](../notes.d/NOTE-tmp4gulr.md)); no relation. Forgetting by unit
+A contrast ([LIT-4173](../literature.d/LIT-4173.md), [NOTE-2569](../notes.d/NOTE-2569.md)); no relation. Forgetting by unit
 turnover protects a network against overfitting inside its training
 distribution, with an optimum: "low levels of neurogenesis may promote
 overfitting (i.e., memorization or no forgetting), high levels of
@@ -389,7 +389,7 @@ overconsolidation. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-Background ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)). In the theory "high retrieval
+Background ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md)). In the theory "high retrieval
 strength is assumed to retard the accumulation of additional storage strength" (p. 43),
 and entrenched old habits return under stress (p. 39): cases where strong
 prior learning raises the cost of updating. Not this claim's signature,

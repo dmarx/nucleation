@@ -48,7 +48,7 @@ summary: >-
   the checks and the corrected design are the assistant's (Claude, in this
   session), and adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-tmpy5jte — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: ARG-339 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # LEAD-289: Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive
 
@@ -129,7 +129,7 @@ blind reading.
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
 Supports the design. The trace from declared roots is the least fixed point
-of Bacon, Cheng and Rajan's equation ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), §3.2),
+of Bacon, Cheng and Rajan's equation ([LIT-4176](../literature.d/LIT-4176.md), [NOTE-2574](../notes.d/NOTE-2574.md), §3.2),
 and strongly connected clusters outside the closure are what reference
 counting would keep (§3.4). Their remark that counting the roots pays "if
 the cost of writing a root pointer was already fairly high, and finding the
@@ -141,21 +141,21 @@ as patterns rather than recomputing them.
 Supports. Mark-and-review is a stop-the-world trace, priced by Wilson's
 three components, "the initial work required at each collection, such as
 root set scanning", the work per unit of allocation, and "the work done
-during garbage detection" ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §2.6, p. 15). And
+during garbage detection" ([LIT-4178](../literature.d/LIT-4178.md), [NOTE-2570](../notes.d/NOTE-2570.md), §2.6, p. 15). And
 the lead's "Review, not reclaim" has the reason Wilson's guarantee names:
 reclaiming is safe only where garbage cannot be reached again (§1.2;
-[ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
+[ARG-339](../arguments.d/ARG-339.md)).
 
 ## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
 
 Background. The prototype traces a fixed tree and changes nothing, so the
-problem Dijkstra et al. solve ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md)), collecting
+problem Dijkstra et al. solve ([LIT-4187](../literature.d/LIT-4187.md), [NOTE-2578](../notes.d/NOTE-2578.md)), collecting
 while the graph changes, does not arise; it would once a worklist is acted
 on while filing continues ([LEAD-315](LEAD-315.md)).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Supports ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)). Weiser's "Useless" count (Table
+Supports ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)). Weiser's "Useless" count (Table
 I, p. 356), statements in no slice of any output, is the list this lead
 would build, and his account of them (stubs, unreported statistics) is
 what it would compare with history.

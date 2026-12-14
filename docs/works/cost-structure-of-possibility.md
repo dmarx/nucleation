@@ -157,6 +157,7 @@ through it.
 - [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2545](../../record/theory.d/THEORY-2545.md) — The best tokenizer differs between tasks that must be robust to language variation and tasks that must be sensitive to it *(Proposed)* ← [CLAIM-455](../../record/claims.d/CLAIM-455.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-905](../../record/literature.d/LIT-905.md) — The Architecture of Complexity *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-920](../../record/literature.d/LIT-920.md) — Studien über die Bildung und Umwandlung fester Körper. 1. Abhandlung: Übersättigung und Überkaltung *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)

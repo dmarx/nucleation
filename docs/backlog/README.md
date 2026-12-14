@@ -10,7 +10,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## Delegable to an agent
 
-265 Open leads an agent could carry out alone. The most pressing:
+266 Open leads an agent could carry out alone. The most pressing:
 
 | priority | urgency | method | lead |
 |---|---|---|---|
@@ -83,7 +83,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Empirical](empirical.md)
 
-230 Open leads. The most pressing:
+231 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -95,8 +95,8 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 25 | medium | [LEAD-312](../../record/leads.d/LEAD-312.md): Measure the owner's own noticing of misfits over time against the share noticed by procedures |
 | 30 | high | [LEAD-077](../../record/leads.d/LEAD-077.md): Run audited governance against a contextual router, given the same audit delay and cost, after expertise reverses and in the arms where a router could lose |
 | 30 | medium | [LEAD-350](../../record/leads.d/LEAD-350.md): Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria |
+| 30 | medium | [LEAD-502](../../record/leads.d/LEAD-502.md): Measure the record's dated notes as events, then decide whether to digest them or move them to objects of their own |
 | 50 | high | [LEAD-014](../../record/leads.d/LEAD-014.md): Run the curation-completeness study: an agent given a source and the record as it stood produces the filing's accounting, scored against the filing and its later corrections |
-| 50 | high | [LEAD-016](../../record/leads.d/LEAD-016.md): Run emergent specialization in a population of identical adaptive operators, holding the final diversity fixed while changing the mechanism that produced it |
 
 ## [Historical](historical.md)
 
@@ -117,11 +117,12 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Operationalization](operationalization.md)
 
-54 Open leads. The most pressing:
+55 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
 | 20 | medium | [LEAD-377](../../record/leads.d/LEAD-377.md): Adapt the matched-cause design of CausalTrustBench to the governed schema adaptation study |
+| 30 | medium | [LEAD-502](../../record/leads.d/LEAD-502.md): Measure the record's dated notes as events, then decide whether to digest them or move them to objects of their own |
 | 50 | high | [LEAD-146](../../record/leads.d/LEAD-146.md): Fix what the discriminating fidelity study must fix before data: a strong contextual baseline, named receiver populations and sampling frames, an equivalence margin with power, and an interlingual arm |
 | 50 | high | [LEAD-162](../../record/leads.d/LEAD-162.md): Construct and validate a measure of footing and stance: a definition given to judges, reliability between and within judges at a target fixed in advance, and known-groups validity on reattributed sentences |
 | 50 | high | [LEAD-235](../../record/leads.d/LEAD-235.md): Review for promotion the Proposed entries the record functionally treats as held, found from executed studies that reproduce, demonstrated claims whose premises are held, terms in settled use and entries that Active entries and manuscripts rely on, with reliance as a reason to review and never as warrant |
@@ -130,7 +131,6 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 50 | medium | [LEAD-136](../../record/leads.d/LEAD-136.md): Specify measures that separate aggregate, shared orientation, norm and corporate judgment in a real fanbase, with a test of a visible minority holding a stance the private majority rejects |
 | 50 | medium | [LEAD-174](../../record/leads.d/LEAD-174.md): Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift |
 | 50 | medium | [LEAD-201](../../record/leads.d/LEAD-201.md): Measure how much of the owner's originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record's conventions |
-| 50 | medium | [LEAD-204](../../record/leads.d/LEAD-204.md): From the record's exchange history, trace ideas restated across sessions before they were coded, to tell which kind of drift they show (saturating at the collaborators' framings, linear, or undirected), whether ideas further from those framings are lost sooner, and whether drift accrues per restatement or per unit of time |
 
 ## [Publication](publication.md)
 

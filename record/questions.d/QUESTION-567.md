@@ -70,7 +70,7 @@ answer to this one has to be checked against it.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md), §20.4.5) gives the
+Crafting Interpreters ([LIT-4172](../literature.d/LIT-4172.md), [NOTE-2566](../notes.d/NOTE-2566.md), §20.4.5) gives the
 data-structure answer to "what must removal leave behind": in an
 open-addressed table, deleting an entry outright breaks the probe chains
 that pass through it, so deletion leaves a tombstone with "some of the

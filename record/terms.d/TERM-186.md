@@ -37,7 +37,7 @@ summary: >-
   [LIT-3310](../literature.d/LIT-3310.md)). The wording is A's (ChatGPT, in the exchange of
   2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp2msrw — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2665 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1365 CLAIM-1395 CLAIM-1068 CLAIM-1403 — Proposed or Deferred; filed from the same exchange on 2026-11-26, and a held claim cited -->
 
 # TERM-186: availability
@@ -114,8 +114,8 @@ manages for itself.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-A qualification, by analogy. In Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md),
-[NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md)) tiers are partitions, and "any algorithm that collects some
+A qualification, by analogy. In Bacon, Cheng and Rajan ([LIT-4176](../literature.d/LIT-4176.md),
+[NOTE-2574](../notes.d/NOTE-2574.md)) tiers are partitions, and "any algorithm that collects some
 subset of objects independently is fundamentally making use of reference
 counting" (§6.1). Reviewing one tier alone therefore counts references at
 its boundary, at a cost on every change ([CLAIM-1395](../claims.d/CLAIM-1395.md)), and a cluster of
@@ -127,14 +127,14 @@ from another tier into that tier, as the train algorithm does (§6.3.2).
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Two tiers, register
+Parallel ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md)); no relation. Two tiers, register
 and storage, and a third option this term's grades lack: a value that
 "can be redone instead of spilling and reloading" (§5, p. 100),
 regenerated rather than retrieved, priced as cheaper than storing.
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-Qualifies the term ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md), [NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md), [THEORY-tmp2msrw](../theory.d/THEORY-tmp2msrw.md)); no
+Qualifies the term ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md), [THEORY-2665](../theory.d/THEORY-2665.md)); no
 relation, being an analogy from human memory. It supports the cold tier as
 in storage and out of retrieval, and reactivation by trigger: reinstated
 cues restore access (p. 50). It qualifies the tiers in three respects.
@@ -150,7 +150,7 @@ should they become pertinent again" (p. 49). The note is the assistant's
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no relation. Availability graded
+A parallel ([LIT-4191](../literature.d/LIT-4191.md), [NOTE-2580](../notes.d/NOTE-2580.md)); no relation. Availability graded
 continuously by estimated need, with one threshold set by the ratio of the
 cost of considering an item to the gain of retrieving it (p. 400), and
 resources allocated "according to their need probability" (p. 400): closer
@@ -159,9 +159,9 @@ in this session).
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Hayes (1997), read
 
-Parallels. Lieberman and Hewitt ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), §10, p. 20) describe
+Parallels. Lieberman and Hewitt ([NOTE-2568](../notes.d/NOTE-2568.md), §10, p. 20) describe
 "storage hierarchies which make older data progressively harder to access,
 but never impossible", a source statement of availability without erasure.
-Hayes ([NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md), p. 180) tombstones the pointers to what a collector
+Hayes ([NOTE-2575](../notes.d/NOTE-2575.md), p. 180) tombstones the pointers to what a collector
 releases, as this term's tombstones do. The note is the assistant's
 (Claude, in this session).

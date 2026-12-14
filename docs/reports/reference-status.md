@@ -9,7 +9,7 @@ Every reference in the record is a claim — "this is why things are the way the
 
 Only an `Active` document is in force. `Proposed` and `Deferred` mean *not in force yet* — an open question, being cited as if it were settled — while `Superseded` and `Rejected` mean *no longer in force*, which is often a perfectly good thing to cite: history, or a rejection worth pointing at. Either way the citation should be deliberate, and this section lists the ones nobody has vouched for yet.
 
-**1190 documents cited without acknowledgement.** Not listed: 36422 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
+**1192 documents cited without acknowledgement.** Not listed: 36853 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
 
 To vouch for one, put the reason where the citation is — `inactive-ok:` covers its own line and the line below it, `inactive-ok-block:` its paragraph, `inactive-ok-file:` the whole page:
 
@@ -1019,7 +1019,7 @@ Service responsibility includes keeping the grounds others will need
 - [`record/claims.d/CLAIM-1694.md:107`](../../record/claims.d/CLAIM-1694.md)
 - [`record/claims.d/CLAIM-1696.md:82`](../../record/claims.d/CLAIM-1696.md)
 - [`record/claims.d/CLAIM-182.md:132`](../../record/claims.d/CLAIM-182.md)
-- [`record/claims.d/CLAIM-294.md:166`](../../record/claims.d/CLAIM-294.md)
+- [`record/claims.d/CLAIM-294.md:167`](../../record/claims.d/CLAIM-294.md)
 - [`record/decisions.d/ADR-167.md:77`](../../record/decisions.d/ADR-167.md)
 - [`record/decisions.d/ADR-171.md:86`](../../record/decisions.d/ADR-171.md)
 - [`record/terms.d/TERM-127.md:193`](../../record/terms.d/TERM-127.md)
@@ -7157,7 +7157,7 @@ K-Tokeniser: clinical ontologies built into a tokenizer
 3 citations in 3 files await a look.
 
 - [`record/claims.d/CLAIM-1839.md:80`](../../record/claims.d/CLAIM-1839.md)
-- [`record/claims.d/CLAIM-761.md:290`](../../record/claims.d/CLAIM-761.md)
+- [`record/claims.d/CLAIM-761.md:291`](../../record/claims.d/CLAIM-761.md)
 - [`record/theory.d/THEORY-2530.md:58`](../../record/theory.d/THEORY-2530.md)
 
 ### [CASE-461](../../record/cases.d/CASE-461.md) — Proposed
@@ -8416,9 +8416,9 @@ High inference volume shifts compute up front
 
 3 citations in 3 files await a look; 6 other citations of it are acknowledged.
 
-- [`record/questions.d/QUESTION-095.md:241`](../../record/questions.d/QUESTION-095.md)
+- [`record/questions.d/QUESTION-095.md:242`](../../record/questions.d/QUESTION-095.md)
 - [`record/theory.d/THEORY-351.md:161`](../../record/theory.d/THEORY-351.md)
-- [`record/theory.d/THEORY-359.md:136`](../../record/theory.d/THEORY-359.md)
+- [`record/theory.d/THEORY-359.md:137`](../../record/theory.d/THEORY-359.md)
 
 ### [THEORY-464](../../record/theory.d/THEORY-464.md) — Proposed
 
@@ -10508,7 +10508,7 @@ Offloading tracks felt demand, not benefit
 2 citations in 2 files await a look; 7 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1360.md:45`](../../record/claims.d/CLAIM-1360.md)
-- [`record/theory.d/THEORY-359.md:132`](../../record/theory.d/THEORY-359.md)
+- [`record/theory.d/THEORY-359.md:133`](../../record/theory.d/THEORY-359.md)
 
 ### [THEORY-406](../../record/theory.d/THEORY-406.md) — Proposed
 
@@ -11331,11 +11331,19 @@ A ranking legible enough to be fair is legible enough to game
 
 - [`record/claims.d/CLAIM-1381.md:90`](../../record/claims.d/CLAIM-1381.md)
 
+### [CLAIM-1395](../../record/claims.d/CLAIM-1395.md) — Proposed
+
+Cooling must leave dependencies visible
+
+1 citation in 1 file awaits a look; 31 other citations of it are acknowledged.
+
+- [`.claude/briefs/read-work.md.j2:118`](../../.claude/briefs/read-work.md.j2)
+
 ### [CLAIM-1403](../../record/claims.d/CLAIM-1403.md) — Proposed
 
 A tier is priced by retrieval noise and recovery
 
-1 citation in 1 file awaits a look; 26 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 51 other citations of it are acknowledged.
 
 - [`record/literature.d/LIT-3312.md:42`](../../record/literature.d/LIT-3312.md)
 
@@ -11506,6 +11514,14 @@ Making the governing configuration a state with its own input channels separates
 1 citation in 1 file awaits a look; 4 other citations of it are acknowledged.
 
 - [`docs/leads/priority/medium.md:202`](../leads/priority/medium.md)
+
+### [CLAIM-1832](../../record/claims.d/CLAIM-1832.md) — Proposed
+
+Developmental guidance can be compiled into an organization's dispositions, which then serve without the model that produced them, so intelligence can make itself obsolete unless the organization stays susceptible to evidence that its compiled guidance has failed
+
+1 citation in 1 file awaits a look; 3 other citations of it are acknowledged.
+
+- [`.claude/briefs/read-work.md.j2:117`](../../.claude/briefs/read-work.md.j2)
 
 ### [CLAIM-1842](../../record/claims.d/CLAIM-1842.md) — Proposed
 

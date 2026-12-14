@@ -59,7 +59,7 @@ wrote the software".
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is background. It
+Crafting Interpreters ([LIT-4172](../literature.d/LIT-4172.md), [NOTE-2566](../notes.d/NOTE-2566.md)) is background. It
 defines bootstrapping, after which "you can discard the original one
 compiled from the other compiler", which is what leaves a binary descended
 only from earlier binaries of itself. And clox's VM runs bytecode

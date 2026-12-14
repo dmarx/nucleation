@@ -6,6 +6,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [13 Dec 21:40 — Five filers in one tree: work-in-progress commits caught stubs, and CI's repair collided with a filer's edit](2026-12.md#five-filers-in-one-tree-work-in-progress-commits-caught-stubs-and-cis-repair-collided-with-a-filers-edit)
+- [13 Dec 21:40 — Copies for the forgetting lead came through course folders and repositories' machine interfaces, not publishers](2026-12.md#copies-for-the-forgetting-lead-came-through-course-folders-and-repositories-machine-interfaces-not-publishers)
+- [13 Dec 19:53 — Converting the book's pages to text cut code blocks at the first '<', and readers who skipped code lost prose](2026-12.md#converting-the-books-pages-to-text-cut-code-blocks-at-the-first--and-readers-who-skipped-code-lost-prose)
 - [11 Dec 22:34 — Staging with git add -A swept running workers' worktrees into a commit](2026-12.md#staging-with-git-add--a-swept-running-workers-worktrees-into-a-commit)
 - [9 Dec 21:21 — Running simulation leads, pre-registering them, and closing met leads: what went right and wrong](2026-12.md#running-simulation-leads-pre-registering-them-and-closing-met-leads-what-went-right-and-wrong)
 - [9 Dec 03:15 — Filing the exchange "Parasitic life strategies": what the readers, filers and registrars found going right and wrong](2026-12.md#filing-the-exchange-parasitic-life-strategies-what-the-readers-filers-and-registrars-found-going-right-and-wrong)
@@ -44,9 +47,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-78 entries across 2 books, newest first.
+81 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 35 | 2026-12-02 | 2026-12-11 |
+| [2026-12](2026-12.md) | 38 | 2026-12-02 | 2026-12-13 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

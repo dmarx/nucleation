@@ -48,7 +48,7 @@ summary: >-
   truth"); no principle is filed. The wording is A's (ChatGPT, in the
   exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmprh1iu — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2672 THEORY-2675 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: TERM-186 CLAIM-1361 CLAIM-1403 CLAIM-1208 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1365: Standing, availability and fidelity are separate
@@ -107,8 +107,8 @@ must be kept only where a later step uses it.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
-([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel that supports part of the claim, for one mind.
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)). A parallel that supports part of the claim, for one mind.
 Harman keeps forgetting apart from revision: "not to count forgetting (that
 is, giving up something in which one is no longer interested) as inference
 that is subject to the principle of minimizing change in view" (p. 61). And
@@ -123,18 +123,18 @@ edge. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. A displaced
+Parallel ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)); no relation. A displaced
 register's value stays live and correct in memory: availability changed,
 standing not.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. A slice is a view
+Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. A slice is a view
 for one purpose; the original program keeps its standing.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Supports ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md), [THEORY-tmprh1iu](../theory.d/THEORY-tmprh1iu.md), which corroborates
+Supports ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md), [THEORY-2675](../theory.d/THEORY-2675.md), which corroborates
 this claim). A spilled computation is "kept in storage rather than in a
 register" (§2, p. 99), and "Spilling a computation is not the same as
 eliminating its node from the graph" (§5, p. 100): availability governed
@@ -142,8 +142,8 @@ apart from standing, by a rule of its own.
 
 ## Note of 2026-12-13: Bjork and Bjork (1992), read
 
-A parallel for separating availability from what is kept ([LIT-tmpi6yze](../literature.d/LIT-tmpi6yze.md),
-[NOTE-tmpx4xos](../notes.d/NOTE-tmpx4xos.md)); no relation, being an analogy from human memory. Storage
+A parallel for separating availability from what is kept ([LIT-4181](../literature.d/LIT-4181.md),
+[NOTE-2581](../notes.d/NOTE-2581.md)); no relation, being an analogy from human memory. Storage
 strength, which "once accumulated is never lost" (p. 42), and retrieval
 strength, which alone fixes recall and is lost to the use of competitors
 (pp. 42-44), are separate variables with separate dynamics, and the
@@ -154,7 +154,7 @@ nothing of standing. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Anderson and Schooler (1991), read
 
-A parallel on availability alone ([LIT-tmpxnb1l](../literature.d/LIT-tmpxnb1l.md), [NOTE-tmplypih](../notes.d/NOTE-tmplypih.md)); no
+A parallel on availability alone ([LIT-4191](../literature.d/LIT-4191.md), [NOTE-2580](../notes.d/NOTE-2580.md)); no
 relation. Availability is graded by estimated need, independent of any
 truth-value; nothing on standing or fidelity. The note is the assistant's
 (Claude, in this session).

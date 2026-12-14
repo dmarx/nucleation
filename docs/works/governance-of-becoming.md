@@ -697,6 +697,7 @@ through it.
 - [THEORY-2627](../../record/theory.d/THEORY-2627.md) — Legitimate expectations rest on the expected party's responsibility for creating them *(Proposed)* ← [CLAIM-1212](../../record/claims.d/CLAIM-1212.md)
 - [THEORY-2631](../../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)* ← [CLAIM-516](../../record/claims.d/CLAIM-516.md)
 - [THEORY-2639](../../record/theory.d/THEORY-2639.md) — Alerting on the share of an error budget spent per window, at several burn rates, beats alerting on the present error rate *(Proposed)* ← [ARG-315](../../record/arguments.d/ARG-315.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [LIT-045](../../record/literature.d/LIT-045.md) — Structural Realism *(Active)* ← [CLAIM-137](../../record/claims.d/CLAIM-137.md)
 - [LIT-329](../../record/literature.d/LIT-329.md) — Die Vollständigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe *(Active)* ← [CLAIM-132](../../record/claims.d/CLAIM-132.md)
 - [LIT-398](../../record/literature.d/LIT-398.md) — True Believers: The Intentional Strategy and Why It Works *(Active)* ← [CLAIM-174](../../record/claims.d/CLAIM-174.md)

@@ -105,7 +105,7 @@ their meet (0, 0) is not among them.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-A weak parallel. In Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md),
+A weak parallel. In Bacon, Cheng and Rajan ([LIT-4176](../literature.d/LIT-4176.md), [NOTE-2574](../notes.d/NOTE-2574.md),
 §5.2, eq. 3) cyclic garbage is a condition on a set S, "a set which contains
 no roots and only internal references", which no per-object count
 expresses, as alternative support is a requirement on a set of grounds that
@@ -115,7 +115,7 @@ untouched.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. "statement-minimal
+Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. "statement-minimal
 slices are not unique" (p. 353): two minimal ways of meeting one
 observation and no least, the shape of this claim. Dataflow slicing
 resolves it by this claim's first horn, keeping every definition that may
@@ -124,11 +124,11 @@ reach.
 ## Note of 2026-12-13: Hayes (1997), read
 
 Supports, by contrast; an analogy, so no edge. The one conditional
-reference in the collector readings, Hayes's ephemeron ([NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md)), is
+reference in the collector readings, Hayes's ephemeron ([NOTE-2575](../notes.d/NOTE-2575.md)), is
 conjunctive: the value is kept if the ephemeron and its key are, which is
 monotone and has a least solution. Collectors never meet alternative
 support: a live object keeps every object it refers to, the over-retaining
-"keep both" this claim names. The literature read for [LEAD-tmp7hpp8](../leads.d/LEAD-tmp7hpp8.md) gives
+"keep both" this claim names. The literature read for [LEAD-501](../leads.d/LEAD-501.md) gives
 no precedent for a disjunctive retention requirement, which agrees with
 this claim's turn to requirements on sets of entries. The note is the
 assistant's (Claude, in this session).

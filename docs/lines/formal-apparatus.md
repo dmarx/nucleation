@@ -797,6 +797,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1032](../../record/claims.d/CLAIM-1032.md): 1 relation(s) inside, 3 outside; also on readiness: Interrogation is a game only with shared state
 - [CLAIM-1238](../../record/claims.d/CLAIM-1238.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus: Pairwise views can fail around a cycle
 - [CLAIM-1305](../../record/claims.d/CLAIM-1305.md): 1 relation(s) inside, 3 outside; also on transient-support: Coupling alone cannot outlast representation
+- [CLAIM-1448](../../record/claims.d/CLAIM-1448.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, records-of-inquiry: Alternative support has no least retention requirement
 - [CLAIM-1633](../../record/claims.d/CLAIM-1633.md): 1 relation(s) inside, 3 outside; also on realizability: Fast relaxation keeps a moving relation within M/a; bifurcation makes slow modes
 - [CLAIM-1758](../../record/claims.d/CLAIM-1758.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Where developmental returns are diminishing given what has been observed, one-step valuation loses at most a factor 1−1/e against full foresight, and where they increase the loss is unbounded
 - [QUESTION-599](../../record/questions.d/QUESTION-599.md): 1 relation(s) inside, 3 outside; also on distributed-agency: On a four-unit linear model coupled to a beam-like apparatus, does any evidence tell a partition the apparatus constitutes from the partition recovered from the dynamics the apparatus produces?
@@ -813,7 +814,6 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1170](../../record/claims.d/CLAIM-1170.md): 1 relation(s) inside, 2 outside: Physics is the observable subset of mathematics
 - [CLAIM-1203](../../record/claims.d/CLAIM-1203.md): 0 relation(s) inside, 2 outside; also on readiness, learning-and-inquiry: A longer deadline can favour shallower inquiry
 - [CLAIM-1281](../../record/claims.d/CLAIM-1281.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Responses split under attribution reversal
-- [CLAIM-1448](../../record/claims.d/CLAIM-1448.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus, records-of-inquiry: Alternative support has no least retention requirement
 - [CLAIM-1517](../../record/claims.d/CLAIM-1517.md): 1 relation(s) inside, 2 outside; also on organizational-affect: A feed's coverage is its sampling rate over its arrival rate, so a better-connected position can see less of what reaches it
 - [CLAIM-1830](../../record/claims.d/CLAIM-1830.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry: A formal result should be held apart from its mechanism interpretation, its empirical hypothesis and its normative implication
 - [CASE-237](../../record/cases.d/CASE-237.md): 1 relation(s) inside, 2 outside; also on readiness: Complementary capacities that decorrelate

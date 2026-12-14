@@ -96,6 +96,7 @@ through it.
 - [THEORY-2393](../../record/theory.d/THEORY-2393.md) — Volkswagen's diesel software ran emissions controls only under test *(Proposed)* ← [CASE-431](../../record/cases.d/CASE-431.md)
 - [THEORY-2445](../../record/theory.d/THEORY-2445.md) — Training a model to rank instructions by source privilege makes it more robust to prompt injection while keeping its capabilities *(Proposed)* ← [CLAIM-1805](../../record/claims.d/CLAIM-1805.md)
 - [THEORY-2470](../../record/theory.d/THEORY-2470.md) — A leaderboard that reports a new score only for a significant improvement keeps its error small under adaptive submissions *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [QUESTION-572](../../record/questions.d/QUESTION-572.md)
 - [LIT-1823](../../record/literature.d/LIT-1823.md) — Learning from Mistakes is Easier Said Than Done: Group and Organizational Influences on the Detection and Correction of Human Error *(Unfetched)* ← [CLAIM-1544](../../record/claims.d/CLAIM-1544.md)
 - [LIT-3331](../../record/literature.d/LIT-3331.md) — The Risks and Rewards of Speaking Up: Managerial Responses to Employee Voice *(Deferred)* ← [CLAIM-1559](../../record/claims.d/CLAIM-1559.md)
 - [LIT-3333](../../record/literature.d/LIT-3333.md) — Leadership Behavior and Employee Voice: Is the Door Really Open? *(Deferred)* ← [CLAIM-1553](../../record/claims.d/CLAIM-1553.md)
@@ -147,7 +148,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1812](../../record/claims.d/CLAIM-1812.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: Context construction should aim to keep a learner appropriately responsive to future evidence, not only to maximize immediate task performance
 - [CLAIM-1815](../../record/claims.d/CLAIM-1815.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: Recursive developmental improvement needs no weight update, since an organization can retain its contextual achievements and build later contexts from them, so the safety question is whether improving its learning preserves its capacity to govern the conditions of that improvement
 - [LEAD-413](../../record/leads.d/LEAD-413.md): 0 relation(s) inside, 1 outside; also on rightful-power: Compare the donor disclosure available before and after consequential political decisions, measuring reconstructible provenance and capacity for scrutiny
-- No relation at all: [CLAIM-1723](../../record/claims.d/CLAIM-1723.md), [CLAIM-1756](../../record/claims.d/CLAIM-1756.md), [QUESTION-562](../../record/questions.d/QUESTION-562.md), [QUESTION-572](../../record/questions.d/QUESTION-572.md), [QUESTION-574](../../record/questions.d/QUESTION-574.md), [QUESTION-585](../../record/questions.d/QUESTION-585.md)
+- No relation at all: [CLAIM-1723](../../record/claims.d/CLAIM-1723.md), [CLAIM-1756](../../record/claims.d/CLAIM-1756.md), [QUESTION-562](../../record/questions.d/QUESTION-562.md), [QUESTION-574](../../record/questions.d/QUESTION-574.md), [QUESTION-585](../../record/questions.d/QUESTION-585.md)
 
 ## All members
 

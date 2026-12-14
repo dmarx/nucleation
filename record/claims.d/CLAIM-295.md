@@ -74,7 +74,7 @@ bears_on:
 - QUESTION-108
 - QUESTION-112
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # CLAIM-295: Records of justification widen sufficiency
 
@@ -133,8 +133,8 @@ add, not how to revise with it.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
-([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), bears on the computational clause for minds, by argument,
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)), bears on the computational clause for minds, by argument,
 not test. A record of justifications would widen the revisions a reasoner
 could make (the foundations theory's answer in Karen's case), but for fully
 accepted beliefs, "It is more efficient not to try to retain these

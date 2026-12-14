@@ -21,7 +21,7 @@ summary: >-
   losing the capacity that would revise them. The wording is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpnar6x — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2663 — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1036 CLAIM-1423 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-572: When does a compiled procedure embody earlier intellectual work without preserving the developmental intelligence that produced it, and how would one tell?
@@ -30,9 +30,9 @@ The other tensions A lists map to held entries. Prediction against discovery is 
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Nystrom's *Crafting Interpreters* ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is the
+Nystrom's *Crafting Interpreters* ([LIT-4172](../literature.d/LIT-4172.md), [NOTE-2566](../notes.d/NOTE-2566.md)) is the
 literal case the question's metaphor borrows, and it bears on both halves.
-It is evidence on the question, so [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md) `bears_on` it.
+It is evidence on the question, so [THEORY-2663](../theory.d/THEORY-2663.md) `bears_on` it.
 
 What compiling keeps and discards. A compiled chunk keeps behaviour and
 what the runtime needs: code, constants, late-bound names (globals keep

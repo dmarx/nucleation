@@ -525,6 +525,8 @@ through it.
 - [THEORY-2601](../../record/theory.d/THEORY-2601.md) — Sycophancy grows with scale and with instruction tuning, and finetuning on opinion-independent claims reduces it *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [THEORY-2628](../../record/theory.d/THEORY-2628.md) — Larger pretrained language models repeat back a user's stated view, and RLHF does not train it away *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [THEORY-2638](../../record/theory.d/THEORY-2638.md) — Human preference judgments reward sycophancy in part, and optimizing against them does not train it out *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2672](../../record/theory.d/THEORY-2672.md) — A bounded reasoner should keep no record of the justifications of what it fully accepts, and drop a belief only when it positively believes its reasons were no good *(Proposed)* ← [QUESTION-105](../../record/questions.d/QUESTION-105.md)
+- [THEORY-2676](../../record/theory.d/THEORY-2676.md) — What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable *(Proposed)* ← [QUESTION-105](../../record/questions.d/QUESTION-105.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)
 - [LIT-196](../../record/literature.d/LIT-196.md) — Ontological Priority: The Conceptual Basis of Non-eliminative, Ontic Structural Realism *(Active)* ← [CLAIM-134](../../record/claims.d/CLAIM-134.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-142](../../record/claims.d/CLAIM-142.md)

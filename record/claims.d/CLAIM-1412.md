@@ -45,7 +45,7 @@ summary: >-
   corrective, developmental and normative. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-tmpj40tn ARG-tmpr4cl2 ARG-tmpu0zl4 ARG-tmpy5jte THEORY-tmp0lsym THEORY-tmp9m3cy THEORY-tmpdwqgx THEORY-tmps0cc6 THEORY-tmpvprs2 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: ARG-331 ARG-333 ARG-335 ARG-339 THEORY-2664 THEORY-2668 THEORY-2669 THEORY-2676 THEORY-2677 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 CLAIM-1361 — Proposed; held and filed claims cited -->
 
 # CLAIM-1412: Liveness is relative to roots, and partly developmental
@@ -107,7 +107,7 @@ hypothesis on how long entries stay live.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Chapter 26 of Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is the
+Chapter 26 of Crafting Interpreters ([LIT-4172](../literature.d/LIT-4172.md), [NOTE-2566](../notes.d/NOTE-2566.md)) is the
 original of this claim's borrowing: memory is in use "if it could possibly
 be read in the future", approximated conservatively by tracing from roots.
 It adds a point the claim lacks and that strengthens its "review
@@ -123,13 +123,13 @@ analogy.
 
 ## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
 
-Bacon, Cheng and Rajan ([LIT-tmp94ci9](../literature.d/LIT-tmp94ci9.md), [NOTE-tmpc8jq2](../notes.d/NOTE-tmpc8jq2.md), [THEORY-tmpdwqgx](../theory.d/THEORY-tmpdwqgx.md)) are
+Bacon, Cheng and Rajan ([LIT-4176](../literature.d/LIT-4176.md), [NOTE-2574](../notes.d/NOTE-2574.md), [THEORY-2669](../theory.d/THEORY-2669.md)) are
 the source of this claim's contrast, and they split it. **Supported, by
 analogy:** reference counting computes the greatest and tracing from roots
 the least solution of one fix-point equation, "The set difference between
 these two solutions comprises the cyclic garbage" (§3.4); a cluster of
 obsolete entries citing one another is exactly what counting keeps and
-tracing frees ([ARG-tmpu0zl4](../arguments.d/ARG-tmpu0zl4.md)). **Qualified:** the collectors' counting is not
+tracing frees ([ARG-335](../arguments.d/ARG-335.md)). **Qualified:** the collectors' counting is not
 "how often entries are cited". It asks only whether something itself
 counted refers to an object, both methods count the roots, and "in the
 absence of cycles, reference counting computes the graph complement of
@@ -138,26 +138,26 @@ popularity score that neither method is.
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-Wilson ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), [THEORY-tmp0lsym](../theory.d/THEORY-tmp0lsym.md)) states the premise of
+Wilson ([LIT-4178](../literature.d/LIT-4178.md), [NOTE-2570](../notes.d/NOTE-2570.md), [THEORY-2664](../theory.d/THEORY-2664.md)) states the premise of
 a collector's guarantee: an unreachable object is garbage "because there is
 no legal sequence of program actions that would allow the program to reach
 that object" (§1.2, p. 3). The developmental liveness of this claim is that
 premise failing in a record, where any filing may cite any entry. Supports
-"a candidate for review and not for disposal", by contrast ([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
+"a candidate for review and not for disposal", by contrast ([ARG-339](../arguments.d/ARG-339.md)).
 Wilson also confirms that counting is a conservative approximation of
 reachability (§2.1).
 
 ## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
 
-Dijkstra et al. ([LIT-tmpq9pph](../literature.d/LIT-tmpq9pph.md), [NOTE-tmpha6tx](../notes.d/NOTE-tmpha6tx.md), [THEORY-tmp9m3cy](../theory.d/THEORY-tmp9m3cy.md)) prove their
+Dijkstra et al. ([LIT-4187](../literature.d/LIT-4187.md), [NOTE-2578](../notes.d/NOTE-2578.md), [THEORY-2668](../theory.d/THEORY-2668.md)) prove their
 concurrent collector correct using that the mutator "leaves garbage
 garbage" (§4, p. 971). A record's filers can revive any entry, so no such
 proof applies to it. Supports the claim's limit, by contrast, with Wilson
-([ARG-tmpy5jte](../arguments.d/ARG-tmpy5jte.md)).
+([ARG-339](../arguments.d/ARG-339.md)).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Background ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)). Kildall's liveness is relative to
+Background ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)). Kildall's liveness is relative to
 declared entries and exits and conservative by construction: "A variable
 v is live at a node N if v could possibly be referenced in an expression
 subsequent to node N" (§6, p. 200). The only deletion the paper licenses
@@ -165,7 +165,7 @@ is a node no entry reaches. The self-feeding case is the next note's.
 
 ## Note of 2026-12-13: Pfenning and Platzer (2013), read
 
-Supports and narrows ([LIT-tmpqzqcl](../literature.d/LIT-tmpqzqcl.md), [NOTE-tmp2lth6](../notes.d/NOTE-tmp2lth6.md), [THEORY-tmpvprs2](../theory.d/THEORY-tmpvprs2.md), which
+Supports and narrows ([LIT-4188](../literature.d/LIT-4188.md), [NOTE-2567](../notes.d/NOTE-2567.md), [THEORY-2677](../theory.d/THEORY-2677.md), which
 corroborates this claim). Liveness keeps a variable whose value only
 feeds itself: "z is live in the loop (and before it) even though the
 value of z does not influence the final value returned" (L5 §3). Only
@@ -173,12 +173,12 @@ neededness, seeded where "an instruction they are involved in may have an
 effect" (L5 §4) and passed back through needed users, finds it dead. The
 analogy supports this claim's contrast with counting and narrows its
 tracing: reachability from roots over any relation still keeps what a
-root merely uses. Argued in [ARG-tmpj40tn](../arguments.d/ARG-tmpj40tn.md).
+root merely uses. Argued in [ARG-331](../arguments.d/ARG-331.md).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Supports, with a qualification ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md),
-[THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md), which corroborates this claim). What may be dropped is
+Supports, with a qualification ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md),
+[THEORY-2676](../theory.d/THEORY-2676.md), which corroborates this claim). What may be dropped is
 relative to a declared criterion; slicing deletes nothing from the
 original; the guarantee covers only the declared projection, on halting
 runs. But the dataflow slice can keep a statement that "can have no
@@ -188,14 +188,14 @@ not for disposal".
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981), Ungar (1984) and Hayes (1997), read
 
-Lieberman and Hewitt ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md)) qualify the contrast with counting:
+Lieberman and Hewitt ([NOTE-2568](../notes.d/NOTE-2568.md)) qualify the contrast with counting:
 their entry tables "are analogous to reference counts" and "would inherit
 the same inability to deal with circular structures", cured only by
 condemning a region with all younger ones "from time to time" (§5, p. 12).
 A record reviewed tier by tier, taking references from other tiers as
 roots, keeps a self-citing cluster that spans tiers until a whole review
-([ARG-tmpr4cl2](../arguments.d/ARG-tmpr4cl2.md)). Ungar ([NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md), §6.1), a parallel: counting "cannot
-reclaim cycles of unreachable objects". Hayes ([NOTE-tmpech7c](../notes.d/NOTE-tmpech7c.md)) supports
+([ARG-333](../arguments.d/ARG-333.md)). Ungar ([NOTE-2577](../notes.d/NOTE-2577.md), §6.1), a parallel: counting "cannot
+reclaim cycles of unreachable objects". Hayes ([NOTE-2575](../notes.d/NOTE-2575.md)) supports
 "review candidate, not disposal": the collector reports objects as "almost
 collectable" and the application acts. He also makes liveness relative to
 operations as well as roots: a pair should go when "no series of "get

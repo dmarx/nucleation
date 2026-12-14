@@ -2,7 +2,7 @@
 
 # Lines of argument
 
-86 lines, walked from `rests_on:` and `argued_from` (`(c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM) WHERE NOT (g {status: 'Rejected'})`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+87 lines, walked from `rests_on:` and `argued_from` (`(c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM) WHERE NOT (g {status: 'Rejected'})`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `line`, which every line holds in common — a line about two things is listed under both.
 
@@ -471,6 +471,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1300](../record/claims.d/CLAIM-1300.md) — Nucleation is a transfer test of luria *(Active)*
     - [CLAIM-1234](../record/claims.d/CLAIM-1234.md) — Nucleation's misfits were answered by generalizing *(Active)* — also rests on CLAIM-1247
 
+### From Liveness is relative to roots, and partly developmental
+
+- [CLAIM-1412](../record/claims.d/CLAIM-1412.md) — Liveness is relative to roots, and partly developmental *(Proposed)*
+  - [CLAIM-2003](../record/claims.d/CLAIM-2003.md) — A collector fixes what may go by a test and leaves only the timing to policy; a record has no such test, so its timing policy decides what goes *(Proposed)*
+
 ### From A grammar revision can make an inert distinction consequential
 
 - [CLAIM-1451](../record/claims.d/CLAIM-1451.md) — A grammar revision can make an inert distinction consequential *(Active)*
@@ -506,6 +511,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-1344](../record/claims.d/CLAIM-1344.md) — A journal can be a feed over editors *(Proposed)*
   - [CLAIM-1346](../record/claims.d/CLAIM-1346.md) — Hosting supplies only access *(Proposed)*
+
+### From Liveness is relative to roots, and partly developmental
+
+- [CLAIM-1412](../record/claims.d/CLAIM-1412.md) — Liveness is relative to roots, and partly developmental *(Proposed)*
+  - [CLAIM-2003](../record/claims.d/CLAIM-2003.md) — A collector fixes what may go by a test and leaves only the timing to policy; a record has no such test, so its timing policy decides what goes *(Proposed)*
 
 ### From A condensation is correction-safe only if no correction separates what it merges
 

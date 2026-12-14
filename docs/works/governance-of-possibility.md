@@ -401,6 +401,7 @@ through it.
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [CLAIM-566](../../record/claims.d/CLAIM-566.md)
 - [THEORY-2643](../../record/theory.d/THEORY-2643.md) — A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms *(Proposed)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [LIT-501](../../record/literature.d/LIT-501.md) — Five Rules for the Evolution of Cooperation *(Active)* ← [CLAIM-547](../../record/claims.d/CLAIM-547.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-1181](../../record/literature.d/LIT-1181.md) — Action and behavior: a free-energy formulation *(Active)* ← [CLAIM-342](../../record/claims.d/CLAIM-342.md)

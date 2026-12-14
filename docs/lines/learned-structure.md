@@ -575,6 +575,7 @@ through it.
 - [THEORY-2545](../../record/theory.d/THEORY-2545.md) — The best tokenizer differs between tasks that must be robust to language variation and tasks that must be sensitive to it *(Proposed)* ← [CLAIM-1846](../../record/claims.d/CLAIM-1846.md)
 - [THEORY-2561](../../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md)
 - [THEORY-2575](../../record/theory.d/THEORY-2575.md) — Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [LIT-230](../../record/literature.d/LIT-230.md) — Riesz representation theorem (Wikipedia) *(Active)* ← [CLAIM-291](../../record/claims.d/CLAIM-291.md)
 - [LIT-249](../../record/literature.d/LIT-249.md) — Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss *(Active)* ← [CLAIM-641](../../record/claims.d/CLAIM-641.md)
 - [LIT-250](../../record/literature.d/LIT-250.md) — Duality of Bures and Shape Distances with Implications for Comparing Neural Representations *(Active)* ← [CLAIM-290](../../record/claims.d/CLAIM-290.md)

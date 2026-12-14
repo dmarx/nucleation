@@ -95,7 +95,7 @@ summary: >-
   graph cannot tell apart. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: THEORY-1778 THEORY-1753 THEORY-1810 — LIT-2291 Unfetched, Doyle's IJCAI-79 summary read in its place; the readings are Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1737 THEORY-1741 THEORY-1763 THEORY-1780 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
@@ -212,8 +212,8 @@ A25 §12 proposes "a hypothetical `luria impact` operation" and shows fictional 
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
-([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel. Harman's foundations theory computes
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)). A parallel. Harman's foundations theory computes
 withdrawals by "a chain reaction when one loses justification for a belief on
 which other beliefs depend" (p. 31), citing Doyle ([LIT-2291](../literature.d/LIT-2291.md)); his coherence
 theory keeps no justifications and so has nothing to compute from, and drops

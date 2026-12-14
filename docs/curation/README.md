@@ -6,6 +6,8 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [13 Dec 21:45 — The forgetting lead read and filed: garbage collection, compiler analyses, belief revision and adaptive forgetting](2026-12.md#the-forgetting-lead-read-and-filed-garbage-collection-compiler-analyses-belief-revision-and-adaptive-forgetting)
+- [13 Dec 19:53 — Crafting Interpreters read and filed](2026-12.md#crafting-interpreters-read-and-filed)
 - [9 Dec 16:49 — The natural-evil lead: Darwin, Nagasawa, Schopenhauer, Leopold, Rolston and Birch read; Gould, Rolston 1988 and Wille unavailable](2026-12.md#the-natural-evil-lead-darwin-nagasawa-schopenhauer-leopold-rolston-and-birch-read-gould-rolston-1988-and-wille-unavailable)
 - [9 Dec 15:43 — Smith 2016 and Sandler 2012, sought and read in part](2026-12.md#smith-2016-and-sandler-2012-sought-and-read-in-part)
 - [9 Dec 08:28 — Reading leads for the line harmful-species](2026-12.md#reading-leads-for-the-line-harmful-species)
@@ -55,11 +57,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-412 entries across 4 books, newest first.
+414 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 46 | 2026-12-02 | 2026-12-09 |
+| [2026-12](2026-12.md) | 48 | 2026-12-02 | 2026-12-13 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

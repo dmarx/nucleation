@@ -68,7 +68,7 @@ summary: >-
   information-theoretic form open. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
 <!-- inactive-ok-file: THEORY-2660 CLAIM-2002 CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
 
@@ -186,8 +186,8 @@ relation is written from the reading.
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
-([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)). A parallel in a human reasoner; the derivation is
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)). A parallel in a human reasoner; the derivation is
 untouched. Harman's coherence theory keeps no justifications for what one
 fully accepts (pp. 41-42), which merges Karen who believes her history course
 was easy because of a test report with a Karen who holds the same beliefs
@@ -235,7 +235,7 @@ written. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Kildall (1973), read
 
-Parallel ([LIT-tmpr8yno](../literature.d/LIT-tmpr8yno.md), [NOTE-tmpa3yrd](../notes.d/NOTE-tmpa3yrd.md)); no relation. Kildall's common
+Parallel ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)); no relation. Kildall's common
 subexpression pools are partitions into classes "known to have
 equivalent values" (§4, p. 198); the meet intersects classes, so two
 expressions stay merged only if they agree on every path. No minimality
@@ -243,7 +243,7 @@ result is stated.
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Parallel ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md)); no relation. A slice is a
+Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. A slice is a
 condensation exact for one declared family of observations and no other:
 "there is no way to guarantee that a slice will fail to halt whenever
 the original program fails to halt" (footnote 1, p. 353). Safety relative
@@ -252,6 +252,6 @@ statements (p. 356) is a lossy condensation with no such condition.
 
 ## Note of 2026-12-13: Chaitin (1982), read
 
-Parallel ([LIT-tmpf5bts](../literature.d/LIT-tmpf5bts.md), [NOTE-tmp7jf4l](../notes.d/NOTE-tmp7jf4l.md)); no relation. Coalescing merges a
+Parallel ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md)); no relation. Coalescing merges a
 copy's source and target "only if these nodes do not interfere with each
 other" (§2, p. 99): a merge safe because no use tells the two apart.

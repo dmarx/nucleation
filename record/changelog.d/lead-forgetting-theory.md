@@ -1,6 +1,6 @@
 ### Added
 
-- A reading lead on productive forgetting ([LEAD-tmp7hpp8](record/leads.d/LEAD-tmp7hpp8.md)), done: thirteen
+- A reading lead on productive forgetting ([LEAD-501](record/leads.d/LEAD-501.md)), done: thirteen
   works in garbage collection, compiler analysis, belief revision and
   adaptive forgetting registered, eleven read and two through stand-ins,
   with four supplements; fifteen NOTEs and Proposed THEORYs; ten ARGs on

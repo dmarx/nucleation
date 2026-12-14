@@ -43,7 +43,7 @@ summary: >-
   test it. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-tmptwqrc — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: ARG-334 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-176 CLAIM-1365 — Proposed; held and filed claims cited -->
 
 # CLAIM-1361: Most new entries are short-lived, by hypothesis
@@ -93,15 +93,15 @@ illustrating the empirical question, not repository data".
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Chapter 26's Design Note of Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md),
-[NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) states the software original, the generational hypothesis
+Chapter 26's Design Note of Crafting Interpreters ([LIT-4172](../literature.d/LIT-4172.md),
+[NOTE-2566](../notes.d/NOTE-2566.md)) states the software original, the generational hypothesis
 that "most objects are very short-lived", as empirical, as this claim
 does, and describes promotion after "often just a single collection".
 Background: it says nothing about records.
 
 ## Note of 2026-12-13: Wilson (1992), read
 
-Wilson's survey ([LIT-tmpel7o9](../literature.d/LIT-tmpel7o9.md), [NOTE-tmp4uqhb](../notes.d/NOTE-tmp4uqhb.md), §4, pp. 24-25) states the
+Wilson's survey ([LIT-4178](../literature.d/LIT-4178.md), [NOTE-2570](../notes.d/NOTE-2570.md), §4, pp. 24-25) states the
 software original of this claim's analogy: "usually between 80 and 98
 percent of all newly-allocated objects die within a few million
 instructions", and "Of the ones that do survive to be copied once, however,
@@ -111,7 +111,7 @@ Background: it says nothing about records.
 
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
 
-The originals of this claim's analogy ([NOTE-tmp388wa](../notes.d/NOTE-tmp388wa.md), [NOTE-tmph2o1v](../notes.d/NOTE-tmph2o1v.md)).
+The originals of this claim's analogy ([NOTE-2568](../notes.d/NOTE-2568.md), [NOTE-2577](../notes.d/NOTE-2577.md)).
 Supports the claim's caution: Lieberman and Hewitt held the premise as this
 claim does, as "the plausible assumption that the proportion of garbage is
 higher in younger generations" (§8, p. 17), whose test "must await actual
@@ -123,7 +123,7 @@ Qualifies the transfer: the collectors' saving comes from a scavenge whose
 "time cost is proportional to the number of live new objects" (Ungar
 §8.1), and from a schedule that changes only when the unreachable is found.
 A review of young entries reads every one, and changes what is in view.
-[ARG-tmptwqrc](../arguments.d/ARG-tmptwqrc.md), Rejected, files the judgement: the analogy carries the
+[ARG-334](../arguments.d/ARG-334.md), Rejected, files the judgement: the analogy carries the
 hypothesis, not the saving. Ungar's tenuring problem, "a promoted object
 soon becomes unreachable and wastes old space" (§8.4), is the matching
 risk for promotion "by corroboration, downstream use": an entry promoted

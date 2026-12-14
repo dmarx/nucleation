@@ -104,7 +104,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
-<!-- inactive-ok-file: THEORY-tmpnar6x — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2663 — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -351,8 +351,8 @@ this session), reporting A's (ChatGPT's) text.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 
-Crafting Interpreters ([LIT-tmpa4ids](../literature.d/LIT-tmpa4ids.md), [NOTE-tmp4rk7n](../notes.d/NOTE-tmp4rk7n.md)) is a working
-instance, so [THEORY-tmpnar6x](../theory.d/THEORY-tmpnar6x.md) `corroborates` this claim. jlox's resolver
+Crafting Interpreters ([LIT-4172](../literature.d/LIT-4172.md), [NOTE-2566](../notes.d/NOTE-2566.md)) is a working
+instance, so [THEORY-2663](../theory.d/THEORY-2663.md) `corroborates` this claim. jlox's resolver
 computes each local's scope distance once instead of re-resolving it on
 every evaluation; clox assigns slots at compile time ("One of the biggest
 hammers in the optimizer's toolbox is pulling work forward into the

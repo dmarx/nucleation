@@ -1495,6 +1495,8 @@ through it.
 - [THEORY-2636](../../record/theory.d/THEORY-2636.md) — Concern for future generations precedes future-self continuity, not the reverse *(Proposed)* ← [QUESTION-301](../../record/questions.d/QUESTION-301.md)
 - [THEORY-2637](../../record/theory.d/THEORY-2637.md) — A brief longtermist reflection extends how many future generations people hold in moral concern *(Proposed)* ← [QUESTION-299](../../record/questions.d/QUESTION-299.md)
 - [THEORY-2654](../../record/theory.d/THEORY-2654.md) — An approximately differentially private algorithm cannot output a predicate that overfits its sample, except with probability of order δ/ε up to a log factor *(Proposed)* ← [QUESTION-196](../../record/questions.d/QUESTION-196.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2671](../../record/theory.d/THEORY-2671.md) — Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing *(Proposed)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
 - [LIT-016](../../record/literature.d/LIT-016.md) — The sheaf-theoretic structure of non-locality and contextuality *(Active)* ← [CLAIM-471](../../record/claims.d/CLAIM-471.md)
 - [LIT-025](../../record/literature.d/LIT-025.md) — Greater than the parts: a review of the information decomposition approach to causal emergence *(Active)* ← [CLAIM-158](../../record/claims.d/CLAIM-158.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)

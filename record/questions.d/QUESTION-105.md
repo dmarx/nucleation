@@ -34,7 +34,7 @@ summary: >-
   and a fixed family of communicative decisions. This asks it of an inquiry whose
   decisions are revisions.
 ---
-<!-- inactive-ok-file: THEORY-tmpmbuf0 THEORY-tmps0cc6 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2672 THEORY-2676 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # QUESTION-105: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else?
 
@@ -114,8 +114,8 @@ What it adds and leaves open. The question's retained state is indexed to a fami
 
 ## Note of 2026-12-13: Harman (1986), read
 
-Harman, Change in View ([LIT-tmprudn6](../literature.d/LIT-tmprudn6.md)), read in [NOTE-tmpkk6ug](../notes.d/NOTE-tmpkk6ug.md)
-([THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md)), qualifies the question for a bounded agent by giving two
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)), qualifies the question for a bounded agent by giving two
 regimes. While an inquiry is open, "one needs to keep a record of reasons for
 various conclusions, possible counters to these reasons, counters to those
 counters, and so on" (p. 50): near enough the question's provenance,
@@ -126,12 +126,12 @@ believes one's reasons for believing P are no good" (p. 39). Harman does not
 claim the closed state supports the same revisions; Karen's case (pp. 33-35)
 shows it does not. He changes which revisions are owed instead, on the
 ground that the record costs memory. No minimality result, and the setting is
-one mind, not a record. [THEORY-tmpmbuf0](../theory.d/THEORY-tmpmbuf0.md) carries `bears_on` here. The note is
+one mind, not a record. [THEORY-2672](../theory.d/THEORY-2672.md) carries `bears_on` here. The note is
 the assistant's (Claude, in this session).
 
 ## Note of 2026-12-13: Weiser (1984), read
 
-Bears on it, by analogy ([LIT-tmpq1jm6](../literature.d/LIT-tmpq1jm6.md), [NOTE-tmp6egnq](../notes.d/NOTE-tmp6egnq.md), [THEORY-tmps0cc6](../theory.d/THEORY-tmps0cc6.md)).
+Bears on it, by analogy ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md), [THEORY-2676](../theory.d/THEORY-2676.md)).
 Weiser's slice is the least program kept for a declared family of
 observations, and for programs that least is uncomputable and not unique
 (p. 353). If a record's revisions are as expressive as programs, the

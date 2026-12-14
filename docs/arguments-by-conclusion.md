@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 348 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 358 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -160,13 +160,20 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-251](../record/arguments.d/ARG-251.md) — Chubby and two-term norm → reliance on restraint *(Proposed, analogy)*
 - [CLAIM-1352](../record/claims.d/CLAIM-1352.md) — Competence and valuation can sustain an interest *(Proposed, thesis)*
   - [ARG-261](../record/arguments.d/ARG-261.md) — Coupled interest model → support seeds lasting interest *(Rejected, formal-application)*
+- [CLAIM-1361](../record/claims.d/CLAIM-1361.md) — Most new entries are short-lived, by hypothesis *(Proposed, thesis)*
+  - [ARG-334](../record/arguments.d/ARG-334.md) — Generational collectors' savings, by analogy, show that a record would save review work by reviewing young entries often and old ones rarely *(Rejected, analogy)*
 - [CLAIM-1362](../record/claims.d/CLAIM-1362.md) — Reliance and revision arrive together here *(Proposed, thesis)*
   - [ARG-267](../record/arguments.d/ARG-267.md) — Matched-age revision rates, as evidence, show reliance and revision coupled *(Proposed, evidence)*
 - [CLAIM-1363](../record/claims.d/CLAIM-1363.md) — What generalizes to reward tampering is specification gaming, not influence over the evaluator *(Active, counter)*
   - [ARG-269](../record/arguments.d/ARG-269.md) — Denison et al.'s curriculum results, as evidence, favour specification gaming over influence on the evaluator only through the model's stated reasoning, and do not discriminate between them *(Active, evidence)*
+- [CLAIM-1368](../record/claims.d/CLAIM-1368.md) — Retention by observed use confirms itself *(Proposed, thesis)*
+  - [ARG-330](../record/arguments.d/ARG-330.md) — Anderson and Schooler's need-probability analysis, by its scope, shows that retention by observed use is warranted only where retrieval does not shape later demand *(Proposed, analogy)*
 - [CLAIM-1387](../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(Proposed, thesis)*
   - [ARG-299](../record/arguments.d/ARG-299.md) — Perez et al.'s RLHF-step results, as evidence, do not show that preference training makes models more sycophantic *(Rejected, evidence)*
   - [ARG-309](../record/arguments.d/ARG-309.md) — Perez et al.'s and Wei et al.'s base-model scaling, as evidence, supports imitation as a source of sycophancy *(Proposed, evidence)*
+- [CLAIM-1389](../record/claims.d/CLAIM-1389.md) — Retention requirements join over an entry's uses *(Proposed, thesis)*
+  - [ARG-336](../record/arguments.d/ARG-336.md) — Hayes's ephemerons, by analogy, show that a relation can impose a retention requirement conditional on another entry, still computed as a least fixed point *(Proposed, analogy)*
+  - [ARG-338](../record/arguments.d/ARG-338.md) — Kildall's dataflow theorems, applied to retention requirements, show that their join over uses reaches one fixed point in any order, and equals what each chain of uses requires only when every relation's rule distributes over the join *(Proposed, formal-application)*
 - [CLAIM-139](../record/claims.d/CLAIM-139.md) — Identity in relations; fidelity as what persists *(Superseded, thesis)*
   - [ARG-026](../record/arguments.d/ARG-026.md) — Central defeat test → the central theses *(Rejected, evidence)*
     - [CLAIM-232](../record/claims.d/CLAIM-232.md) — Human stance and fidelity ratings share construal *(Active, counter)*
@@ -174,10 +181,18 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-029](../record/arguments.d/ARG-029.md) — Operational account → identity in relations *(Proposed, abduction)*
 - [CLAIM-1393](../record/claims.d/CLAIM-1393.md) — A bounded evaluator reads cheap signals, and what is optimized against them learns the signals *(Proposed, thesis)*
   - [ARG-279](../record/arguments.d/ARG-279.md) — The signal-only construction, by existence, shows that raising detection can make substantive work pay, the first remedy for a gamed bounded evaluator, and not that detection is affordable *(Active, existence)*
+- [CLAIM-1395](../record/claims.d/CLAIM-1395.md) — Cooling must leave dependencies visible *(Proposed, thesis)*
+  - [ARG-332](../record/arguments.d/ARG-332.md) — Generational collectors' remembered sets, by analogy, show that a record can keep dependencies on cold entries visible by a cross-tier index instead of a rescan *(Rejected, analogy)*
 - [CLAIM-1398](../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(Proposed, thesis)*
   - [ARG-264](../record/arguments.d/ARG-264.md) — The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization *(Active, analogy)*
 - [CLAIM-1403](../record/claims.d/CLAIM-1403.md) — A tier is priced by retrieval noise and recovery *(Proposed, thesis)*
   - [ARG-262](../record/arguments.d/ARG-262.md) — The filing rule, generalized from admission to availability, prices an entry's tier *(Proposed, generalization)*
+  - [ARG-337](../record/arguments.d/ARG-337.md) — Chaitin's spill rule, by analogy, shows that the tier an entry is kept in is priced by what recovering it costs, but per unit of contention relieved, not by the entry's own sum *(Proposed, analogy)*
+- [CLAIM-1412](../record/claims.d/CLAIM-1412.md) — Liveness is relative to roots, and partly developmental *(Proposed, thesis)*
+  - [ARG-331](../record/arguments.d/ARG-331.md) — Pfenning and Platzer's neededness, by analogy, shows that which entries are live is relative to roots, provided the roots are what has effects and a use counts only when its user is needed *(Proposed, analogy)*
+  - [ARG-333](../record/arguments.d/ARG-333.md) — Lieberman and Hewitt's entry tables, by analogy, show that tracing from roots frees self-citing clusters across tiers only when a review traces every tier at once *(Proposed, analogy)*
+  - [ARG-335](../record/arguments.d/ARG-335.md) — Bacon, Cheng and Rajan's fix-point duality, by analogy, shows that counting references keeps self-citing clusters that tracing from roots frees *(Proposed, analogy)*
+  - [ARG-339](../record/arguments.d/ARG-339.md) — The collectors' premise that garbage stays unreachable, failing in a record, shows by contrast that reachability yields review candidates, not disposals *(Proposed, contrast)*
 - [CLAIM-1437](../record/claims.d/CLAIM-1437.md) — Emotion communicates affect to the grantor *(Proposed, thesis)*
   - [ARG-314](../record/arguments.d/ARG-314.md) — Scarantino's affective pragmatics, as a source, supports the claim reading's split of state from communicative act and its thin sense of communicating, but not its naming of the act as the emotion *(Proposed, source)*
 - [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Active, thesis)*

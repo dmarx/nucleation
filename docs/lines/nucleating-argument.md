@@ -173,6 +173,8 @@ through it.
 - [THEORY-2146](../../record/theory.d/THEORY-2146.md) — 1/√L ResNets have a width-depth feature limit *(Proposed)* ← [CLAIM-767](../../record/claims.d/CLAIM-767.md)
 - [THEORY-2394](../../record/theory.d/THEORY-2394.md) — A language model can page its own context like virtual memory *(Proposed)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
 - [THEORY-2468](../../record/theory.d/THEORY-2468.md) — A teacher sampling a continuous environment space by absolute learning progress outperforms random sampling and resists unfeasible tasks, valuing regions only by present progress *(Proposed)* ← [QUESTION-397](../../record/questions.d/QUESTION-397.md)
+- [THEORY-2671](../../record/theory.d/THEORY-2671.md) — Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing *(Proposed)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [THEORY-2675](../../record/theory.d/THEORY-2675.md) — A register allocator demotes the value whose recovery costs least per conflict relieved, keeping every value correct *(Proposed)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
 - [LIT-269](../../record/literature.d/LIT-269.md) — Attention Approximates Sparse Distributed Memory *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 - [LIT-918](../../record/literature.d/LIT-918.md) — Neural networks and physical systems with emergent collective computational abilities *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
@@ -200,7 +202,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [TERM-117](../../record/terms.d/TERM-117.md): 1 relation(s) inside, 8 outside; also on realizability: productive nucleus
 - [CASE-094](../../record/cases.d/CASE-094.md): 1 relation(s) inside, 7 outside; also on distributed-agency: The LEGO bin
 - [CLAIM-190](../../record/claims.d/CLAIM-190.md): 1 relation(s) inside, 4 outside: Anchoring measures cannot certify drift fell
-- [CLAIM-1361](../../record/claims.d/CLAIM-1361.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry: Most new entries are short-lived, by hypothesis
+- [CLAIM-1361](../../record/claims.d/CLAIM-1361.md): 0 relation(s) inside, 4 outside; also on records-of-inquiry: Most new entries are short-lived, by hypothesis
 - [CLAIM-1724](../../record/claims.d/CLAIM-1724.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry: Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls
 - [TERM-056](../../record/terms.d/TERM-056.md): 1 relation(s) inside, 2 outside: question drift
 - [LEAD-293](../../record/leads.d/LEAD-293.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn

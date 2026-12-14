@@ -352,6 +352,7 @@ through it.
 - [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [CLAIM-566](../../record/claims.d/CLAIM-566.md)
 - [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [ARG-295](../../record/arguments.d/ARG-295.md)
 - [THEORY-2660](../../record/theory.d/THEORY-2660.md) — Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal *(Proposed)* ← [ARG-329](../../record/arguments.d/ARG-329.md)
+- [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-905](../../record/literature.d/LIT-905.md) — The Architecture of Complexity *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 
