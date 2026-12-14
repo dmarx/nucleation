@@ -123,15 +123,15 @@ into classes, each with an intended place in a taxonomy.
 
 ## Connections
 
-The formal basis cited by LIT-tmph1bqh and LIT-tmp87u4s; the latter
+The formal basis cited by [LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md) and [LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md); the latter
 reproduces Table 1 as its Table 2 and adds unity and temporally indexed
 definitions. Unity is deferred to the authors' ECAI-2000 paper and a
 workshop paper (mentions).
 
 ## Bearing on the record
 
-Filed with THEORY-tmpw4iqv (the combinatorics). The count is prior art for
-the form of the count in CLAIM-tmptxj4f, with entailments cutting the
+Filed with [THEORY-tmpw4iqv](../theory.d/THEORY-tmpw4iqv.md) (the combinatorics). The count is prior art for
+the form of the count in [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md), with entailments cutting the
 product; the bearing is filed separately.
 
 **Correction to the registration.** The LIT was registered as giving "the
@@ -144,13 +144,13 @@ property do not use unity.
 
 **Disagreement with the other texts.** Red apple is a phased sortal here
 ("RED APPLE is ~R +I -D, being therefore a phased sortal", §5.1.7), a Mixin
-in LIT-tmp87u4s (Table 3, p. 69), and "+I+U~R" in LIT-tmph1bqh (p. 162);
-see NOTE-tmp662d9.
+in [LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md) (Table 3, p. 69), and "+I+U~R" in [LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md) (p. 162);
+see [NOTE-tmp662d9](NOTE-tmp662d9.md).
 
 ## Limitations
 
 - Definition 1 as printed in this copy lacks the outer necessity operator
-  that LIT-tmp87u4s restores.
+  that [LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md) restores.
 - The classes are kinds of *property*, not of individual, and several are
   "prototypical" labels pending "further investigation" (§5.1).
 - Dependence is admitted to need more: "a more rigorous definition must

@@ -205,10 +205,10 @@ the definition.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar (LIT-tmpwgdsm; pages are the thesis's printed
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md); pages are the thesis's printed
 pages). **Consistent with "Not a criterion of individuality", and a
 mapping of the senses; the mapping is the assistant's.** In Guizzardi's
-typology (THEORY-tmptzjwd) a principle of identity comes only from a kind,
+typology ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md)) a principle of identity comes only from a kind,
 a classifier that applies to its instances "necessarily, i.e., in every
 possible world" (p. 101), never from a property an individual can gain or
 lose. Sense by sense:
@@ -233,5 +233,5 @@ lose. Sense by sense:
    (p. 124). Whatever can branch cannot be identity on his view.
 
 Which way the term's senses classify, across kinds or as kinds, is filed
-as two alternatives, CLAIM-tmpuuwxk and CLAIM-tmpfehmw. A note, not a
+as two alternatives, [CLAIM-tmpuuwxk](../claims.d/CLAIM-tmpuuwxk.md) and [CLAIM-tmpfehmw](../claims.d/CLAIM-tmpfehmw.md). A note, not a
 change: the definition is unchanged.

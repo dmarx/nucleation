@@ -2,8 +2,8 @@
 status: Proposed
 status_note: >-
   One of three alternative placements of a feud in Guizzardi's ontology,
-  for the owner to choose between; the others are CLAIM-tmppy3iw (relator)
-  and CLAIM-tmph8s62 (collective). The thesis gives no ontology of
+  for the owner to choose between; the others are [CLAIM-tmppy3iw](CLAIM-tmppy3iw.md) (relator)
+  and [CLAIM-tmph8s62](CLAIM-tmph8s62.md) (collective). The thesis gives no ontology of
   perdurants, so this placement rests on its one-line contrast between
   endurants and perdurants.
 title: 'A sustained feud is a long process, not an enduring individual, so it accumulates temporal parts and does not persist through change'
@@ -37,9 +37,9 @@ bears_on:
 - QUESTION-035
 summary: >-
   The perdurant reading, one of three alternatives (the others are
-  CLAIM-tmppy3iw, the relator, and CLAIM-tmph8s62, the collective): where
-  CLAIM-tmpga8oe's feud would sit in Guizzardi's ontology if it is a
-  process, from section 6.2.2 (NOTE-tmp5vbar), cited without a THEORY of
+  [CLAIM-tmppy3iw](CLAIM-tmppy3iw.md), the relator, and [CLAIM-tmph8s62](CLAIM-tmph8s62.md), the collective): where
+  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud would sit in Guizzardi's ontology if it is a
+  process, from section 6.2.2 ([NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md)), cited without a THEORY of
   its own. The wording is the assistant's (Claude, in this session).
 ---
 
@@ -54,17 +54,17 @@ birthday party, the Second World War and a business process"; perdurants
 "cannot exhibit change in time in a genuine sense since none of its
 temporal parts retain their identity through time" (pp. 210-211).
 
-If a feud is like a war, CLAIM-tmpga8oe's feud is a perdurant:
+If a feud is like a war, [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud is a perdurant:
 
 - **Distinct from either party**, as a war is from its belligerents.
 - **Dependent on its participants** only as an event is on what takes
   part in it; the thesis does not define that dependence for perdurants.
 - **Ended** when no further act continues it. Whether a lull is a part of
   the feud or a gap between two feuds is then a question about which acts
-  belong to one process, which is CLAIM-329's line between transmission
+  belong to one process, which is [CLAIM-329](CLAIM-329.md)'s line between transmission
   and recurrence put in terms of temporal parts.
 - **Not persisting through change.** On this reading the claim's
-  "persistence conditions" and the TERM-071 senses that assume a thing
+  "persistence conditions" and the [TERM-071](../terms.d/TERM-071.md) senses that assume a thing
   present throughout (state, dynamical) apply only by loose talk: a feud
   does not keep a level of hostility, its parts have different levels.
 

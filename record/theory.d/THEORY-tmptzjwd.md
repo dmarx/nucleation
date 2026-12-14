@@ -39,7 +39,7 @@ bears_on:
 - QUESTION-086
 - QUESTION-118
 summary: >-
-  Guizzardi (2005), chapter 4, read in NOTE-tmp5vbar; pages are the
+  Guizzardi (2005), chapter 4, read in [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); pages are the
   thesis's printed pages. The account of universals behind UFO-A, built on
   OntoClean's rigidity and identity and Wiggins's phased sortals. It types
   classifiers, not individuals, and it does not say which universal is a
@@ -50,8 +50,8 @@ summary: >-
 
 ## Source
 
-Guizzardi (2005), LIT-tmpwgdsm, chapter 4, "Universals and Taxonomic
-Structures", pp. 95-140, read in NOTE-tmp5vbar.
+Guizzardi (2005), [LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md), chapter 4, "Universals and Taxonomic
+Structures", pp. 95-140, read in [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md).
 
 ## What was actually shown
 

@@ -164,15 +164,15 @@ classifiers, and only one kind may fix the first.
 
 ## Bearing on the record
 
-- THEORY-tmptzjwd (chapter 4's typology) and THEORY-tmpy0ael (relators)
+- [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md) (chapter 4's typology) and [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md) (relators)
   are filed from this reading.
-- CLAIM-tmpieood: corroborated, by analogy, ARG-tmphsiui.
-- CLAIM-tmptxj4f and QUESTION-tmpkifhm: two alternative readings of the
-  hypothesis's "kind", CLAIM-tmpuuwxk and CLAIM-tmpfehmw.
-- CLAIM-tmpga8oe: three alternative placements of a feud, CLAIM-tmppy3iw
-  (relator), CLAIM-tmph8s62 (collective), CLAIM-tmpwz4gm (perdurant).
-- TERM-071, CLAIM-tmpakhuh, THEORY-549, QUESTION-035, QUESTION-118,
-  QUESTION-086, CLAIM-287, CLAIM-329, THEORY-575, CLAIM-136: dated notes.
+- [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md): corroborated, by analogy, [ARG-tmphsiui](../arguments.d/ARG-tmphsiui.md).
+- [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md) and [QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md): two alternative readings of the
+  hypothesis's "kind", [CLAIM-tmpuuwxk](../claims.d/CLAIM-tmpuuwxk.md) and [CLAIM-tmpfehmw](../claims.d/CLAIM-tmpfehmw.md).
+- [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md): three alternative placements of a feud, [CLAIM-tmppy3iw](../claims.d/CLAIM-tmppy3iw.md)
+  (relator), [CLAIM-tmph8s62](../claims.d/CLAIM-tmph8s62.md) (collective), [CLAIM-tmpwz4gm](../claims.d/CLAIM-tmpwz4gm.md) (perdurant).
+- [TERM-071](../terms.d/TERM-071.md), [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md), [THEORY-549](../theory.d/THEORY-549.md), [QUESTION-035](../questions.d/QUESTION-035.md), [QUESTION-118](../questions.d/QUESTION-118.md),
+  [QUESTION-086](../questions.d/QUESTION-086.md), [CLAIM-287](../claims.d/CLAIM-287.md), [CLAIM-329](../claims.d/CLAIM-329.md), [THEORY-575](../theory.d/THEORY-575.md), [CLAIM-136](../claims.d/CLAIM-136.md): dated notes.
 
 ## Limitations
 

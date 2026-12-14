@@ -2,8 +2,8 @@
 status: Proposed
 status_note: >-
   One of three alternative placements of a feud in Guizzardi's ontology,
-  for the owner to choose between; the others are CLAIM-tmppy3iw (relator)
-  and CLAIM-tmpwz4gm (perdurant). The reader's report ranks it a poor fit:
+  for the owner to choose between; the others are [CLAIM-tmppy3iw](CLAIM-tmppy3iw.md) (relator)
+  and [CLAIM-tmpwz4gm](CLAIM-tmpwz4gm.md) (perdurant). The reader's report ranks it a poor fit:
   the parties take opposite roles, which makes a functional complex, not a
   collective.
 title: 'A sustained feud is a collective whose members are the two families, a whole unified by the feuding relation in which each plays one role'
@@ -37,9 +37,9 @@ bears_on:
 - QUESTION-218
 summary: >-
   The collective reading, one of three alternatives (the others are
-  CLAIM-tmppy3iw, the relator, and CLAIM-tmpwz4gm, the perdurant): where
-  CLAIM-tmpga8oe's feud would sit in Guizzardi's ontology if it is a
-  collective, from his chapter 5 (NOTE-tmp5vbar), which is cited without a
+  [CLAIM-tmppy3iw](CLAIM-tmppy3iw.md), the relator, and [CLAIM-tmpwz4gm](CLAIM-tmpwz4gm.md), the perdurant): where
+  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud would sit in Guizzardi's ontology if it is a
+  collective, from his chapter 5 ([NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md)), which is cited without a
   THEORY of its own. The wording is the assistant's (Claude, in this
   session).
 ---
@@ -56,7 +56,7 @@ type", "limit cases of ... functional complex, in which parts play one
 single role forming a uniform structure" (p. 183), and collectives "do
 not necessarily obey an extensional principle of identity" (p. 183).
 
-Placed there, CLAIM-tmpga8oe's feud is a whole of two members, the
+Placed there, [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s feud is a whole of two members, the
 families, unified by feuding, each playing "party to the feud":
 
 - **Distinct from either party**, as a club is from a member.
@@ -75,7 +75,7 @@ casts one party as offender and the other as avenger, and if those are
 standing positions the whole is "a functional complex", in which "a
 variety of roles can be played by different components" (p. 183). And a
 collective is a substantial whole of its members, so this reading makes
-the feud a two-family group. CLAIM-tmpga8oe's sources describe something
+the feud a two-family group. [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s sources describe something
 else: A9's "emergent relational organization", a relation more than a
 group.
 

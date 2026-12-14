@@ -178,13 +178,13 @@ is unchanged.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar; THEORY-tmpy0ael bears on this question. **One
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md) bears on this question. **One
 answer's shape, for one kind of combined form.** If a combined form of
 two parties is a relator in Guizzardi's sense, its boundary is the pair it
 mediates (its bearer is "the mereological sum of the individuals that r
 mediates", p. 240), and it lasts no longer than either party
 ("relational moments depend on a plurality of individuals", p. 213).
-Applied to a feud, that is CLAIM-tmppy3iw, one of three alternatives
-with CLAIM-tmph8s62 and CLAIM-tmpwz4gm. Guizzardi gives no target
+Applied to a feud, that is [CLAIM-tmppy3iw](../claims.d/CLAIM-tmppy3iw.md), one of three alternatives
+with [CLAIM-tmph8s62](../claims.d/CLAIM-tmph8s62.md) and [CLAIM-tmpwz4gm](../claims.d/CLAIM-tmpwz4gm.md). Guizzardi gives no target
 relativity, so it bears on the question's "where its boundary lies" and
 "how long it lasts" and not on "relative to a stated target".

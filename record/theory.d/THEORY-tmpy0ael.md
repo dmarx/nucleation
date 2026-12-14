@@ -34,9 +34,9 @@ bears_on:
 - QUESTION-035
 summary: >-
   Guizzardi (2005), section 6.2.7, with 6.2.3 on moments, read in
-  NOTE-tmp5vbar; pages are the thesis's printed pages. The account of
+  [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); pages are the thesis's printed pages. The account of
   relators in UFO-A. Read for whether a sustained feud is one
-  (CLAIM-tmppy3iw); the thesis says nothing of feuds, and how a relator
+  ([CLAIM-tmppy3iw](../claims.d/CLAIM-tmppy3iw.md)); the thesis says nothing of feuds, and how a relator
   persists through change is not treated in the sections read.
 ---
 
@@ -44,8 +44,8 @@ summary: >-
 
 ## Source
 
-Guizzardi (2005), LIT-tmpwgdsm, section 6.2.7, "Relations and Relators",
-pp. 236-243, with 6.2.3, "Moments", pp. 212-215; read in NOTE-tmp5vbar.
+Guizzardi (2005), [LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md), section 6.2.7, "Relations and Relators",
+pp. 236-243, with 6.2.3, "Moments", pp. 212-215; read in [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md).
 
 ## What was actually shown
 

@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  Read 2026-12-14 (NOTE-tmp5vbar): chapter 4 in full and parts of chapters
+  Read 2026-12-14 ([NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md)): chapter 4 in full and parts of chapters
   5 and 6. Registered at the owner's request to cover OntoClean, after the
-  persistence-profile hypothesis (CLAIM-tmptxj4f) and Godfrey-Smith's
-  objection (CLAIM-tmpieood). Its typology of universals is
-  THEORY-tmptzjwd and its relators THEORY-tmpy0ael.
+  persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) and Godfrey-Smith's
+  objection ([CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md)). Its typology of universals is
+  [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md) and its relators [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md).
 title: 'Ontological Foundations for Structural Conceptual Models'
 version: 2
 history:
@@ -49,14 +49,14 @@ summary: >-
   condition, and mixins span kinds and identify nothing. It takes rigidity
   and the sortal line from OntoClean and departs from it in four places.
   Chapters 5 and 6 add integral wholes, collectives and relators. Read in
-  NOTE-tmp5vbar.
+  [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md).
 ---
 
 # LIT-tmpwgdsm: Ontological Foundations for Structural Conceptual Models
 
 ## Standing in the record
 
-Registered to cover OntoClean; it bears on CLAIM-tmptxj4f,
-QUESTION-tmpkifhm and CLAIM-tmpieood. Read on 2026-12-14 (NOTE-tmp5vbar):
+Registered to cover OntoClean; it bears on [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md),
+[QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md) and [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md). Read on 2026-12-14 ([NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md)):
 chapter 4 in full, sections of chapters 5 and 6. Its typology is
-THEORY-tmptzjwd, its relators THEORY-tmpy0ael.
+[THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md), its relators [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md).

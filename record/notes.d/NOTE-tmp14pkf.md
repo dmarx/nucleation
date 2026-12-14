@@ -85,14 +85,14 @@ restrictions, unity separates constitution.
 
 ## Connections
 
-A popular digest of LIT-tmpomwny and the authors' ECAI-2000 and "Identity
-and subsumption" papers (mentions), later expanded in LIT-tmph1bqh, which
+A popular digest of [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md) and the authors' ECAI-2000 and "Identity
+and subsumption" papers (mentions), later expanded in [LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), which
 reuses its time-interval and ocean examples.
 
 ## Bearing on the record
 
 Its "company and group-of-people" (p. 65) is the constitution diagnosis
-LIT-tmph1bqh works out for clubs. Its claims are all in the fuller texts;
+[LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md) works out for clubs. Its claims are all in the fuller texts;
 it adds no account of its own, so no THEORY is drawn from it.
 
 **Correction to the registration.** The LIT was registered as stating

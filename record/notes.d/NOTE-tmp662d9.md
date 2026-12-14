@@ -168,24 +168,24 @@ pp. 165-166), not subsumption.
 
 ## Connections
 
-Builds on the authors' 2000 papers (LIT-tmpomwny for the formal
+Builds on the authors' 2000 papers ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md) for the formal
 definitions and property kinds) and on Welty and Guarino 2001
-(LIT-tmp87u4s), cited for the taxonomy of property kinds (p. 165). Draws
+([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)), cited for the taxonomy of property kinds (p. 165). Draws
 the sortal principles from Lowe, *Kinds of Being* (1989), phased sortals
 from Wiggins, *Sameness and Substance* (1980), both mentions.
 
 ## Bearing on the record
 
-Filed with THEORY-tmpjkc97. The bridge-club passage is a parallel to
-THEORY-549 (groups with the same members can be two). The bearings on the
-persistence-profile hypothesis (CLAIM-tmptxj4f), Godfrey-Smith's objection
-(CLAIM-tmpieood) and the feud (CLAIM-tmpga8oe) are in the reader's report
+Filed with [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md). The bridge-club passage is a parallel to
+[THEORY-549](../theory.d/THEORY-549.md) (groups with the same members can be two). The bearings on the
+persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)), Godfrey-Smith's objection
+([CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md)) and the feud ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) are in the reader's report
 and are filed separately.
 
 **Which text each mark comes from.** The four texts disagree on some
 assignments to the same example properties; cite the text with the mark:
 
-| Property | This chapter (2004) | DKE 2001, Table 3, p. 69 (LIT-tmp87u4s) | EKAW 2000 (LIT-tmpomwny) |
+| Property | This chapter (2004) | DKE 2001, Table 3, p. 69 ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)) | EKAW 2000 ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md)) |
 |---|---|---|---|
 | Entity | "-I-U+R" (p. 158); "-I-U-D+R" (Figures 3, 6) | "-I+U-D+R" | — |
 | Location | "+O~U+R" (p. 158); "+O-U-D+R" (Figures 3, 6) | "+O~U-D+R" | — |
@@ -210,5 +210,5 @@ assignments to the same example properties; cite the text with the mark:
 
 What the identity criterion of a social entity or an organization is,
 which the chapter assumes exists (+O for Organization) without stating;
-how dependence is to be formalized (deferred to LIT-tmpomwny and
-LIT-tmp87u4s); what changed in the 2009 revision, not read.
+how dependence is to be formalized (deferred to [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md) and
+[LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)); what changed in the 2009 revision, not read.

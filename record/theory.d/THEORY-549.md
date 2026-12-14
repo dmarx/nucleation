@@ -173,7 +173,7 @@ The status is unchanged; the lead and the owner decide.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar (LIT-tmpwgdsm). **A parallel that agrees in part.**
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **A parallel that agrees in part.**
 Guizzardi's Beatles case: a Group with "an extensional principle of
 identity, i.e. two groups are the same iff they have the same members" is
 "generally incompatible with a principle supplied by Social Being: we can

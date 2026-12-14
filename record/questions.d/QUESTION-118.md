@@ -363,7 +363,7 @@ domain, family firms, where succession is frequent and recorded.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From NOTE-tmp5vbar; THEORY-tmptzjwd bears on this question. **Bounds
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md) bears on this question. **Bounds
 one answer.** Guizzardi's separation requirement "prevents unlawful
 conceptualizations in which a substantial individual splits or in which
 two individuals can become one while maintaining the same identity"
