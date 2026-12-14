@@ -380,7 +380,7 @@ unchanged.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From NOTE-tmpcwmqy (LIT-tmp2k3pw). **Qualifies; a case of the line this
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **Qualifies; a case of the line this
 claim draws, run together.** The paper's "resonating" coupling is "when a
 notion of conflict resonates, and possibly becomes intensified, with
 other notions of conflict that are observed elsewhere or before"
@@ -398,14 +398,14 @@ say which of its resonances it means. No change to the claim.
 
 A parallel, no change. Godfrey-Smith's formal reproduction, in which a
 parent determines the offspring's form without contributing its matter
-(retroviruses, prions, LINE transposons; LIT-4025, NOTE-tmpk4s38, pp.
+(retroviruses, prions, LINE transposons; [LIT-4025](../literature.d/LIT-4025.md), [NOTE-tmpk4s38](../notes.d/NOTE-tmpk4s38.md), pp.
 14-15), is causal transmission without material continuity, as this
 claim's persistence by transmission is. He also sets reproduction apart
 from the turnover by which this claim's collective persists:
 multiplication implies "a sense of reproduction that goes beyond mere
 replacement, or turnover" (p. 20), and "reproduction, in the sense used
 here, is not a matter of making a continuation of the parent, but making
-something new" (LIT-tmpbpyjo, NOTE-tmpb59sn, p. 58). His two modes,
+something new" ([LIT-tmpbpyjo](../literature.d/LIT-tmpbpyjo.md), [NOTE-tmpb59sn](../notes.d/NOTE-tmpb59sn.md), p. 58). His two modes,
 persisting through turnover and reproducing something new, divide
 continuation from reproduction; this claim's divide, transmission
 against resemblance, falls within continuation.

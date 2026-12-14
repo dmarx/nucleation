@@ -69,7 +69,7 @@ while and can loosen by having served the other side.
   involving mostly adjacent contrade. They are fundamental to the identity
   of each contrada." A retired jockey: "they took me to Pantera and told me
   – this is our rival, this is the first thing you should know".
-- p. 10, fn. 3, after Dundes and Falassi 1975 (LIT-tmp30y56): "the rivalry
+- p. 10, fn. 3, after Dundes and Falassi 1975 ([LIT-tmp30y56](../literature.d/LIT-tmp30y56.md)): "the rivalry
   between Torre and Oca dates back to July 26th, 1671; while the antagonism
   between Chiocciola and Tartuca can be traced to a dispute that occurred
   on July 27th 1686".
@@ -104,20 +104,20 @@ likelihood of a dispute" (p. 13).
 
 ## Bearing on the record
 
-- THEORY-tmppou9f holds its account of the rivalries as declared
+- [THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md) holds its account of the rivalries as declared
   relations.
-- CASE-098 (a rivalry outliving its carriers): an actual instance of the
+- [CASE-098](../cases.d/CASE-098.md) (a rivalry outliving its carriers): an actual instance of the
   case's "institutionalized rivalry", with the relation kept by vote and
   record; dated note of 2026-12-14.
-- CLAIM-tmpga8oe, QUESTION-tmpkifhm: what passes on is a standing
-  relation between the parties, the historical sense of TERM-071 as the
+- [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), [QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md): what passes on is a standing
+  relation between the parties, the historical sense of [TERM-071](../terms.d/TERM-071.md) as the
   relation's; a parallel, in a contest, not a feud. Dated notes.
-- CLAIM-tmpfchq0: the finding that allies raise incidents bears on the
+- [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md): the finding that allies raise incidents bears on the
   second path, cohesion reproducing hostility; dated note.
 
 ## Limitations
 
-- A rivalry here is competitive and ritual (TERM-tmpu48aw's sense), not a
+- A rivalry here is competitive and ritual ([TERM-tmpu48aw](../terms.d/TERM-tmpu48aw.md)'s sense), not a
   blood feud; the transfer to feud is by analogy.
 - Rivalries enter the models as counts per contrada; how a rivalry is
   founded, lapses, revives or is ended by vote is described, not analysed.

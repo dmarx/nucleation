@@ -92,8 +92,8 @@ the reinterpretation is incomplete.
 ## Note of 2026-12-14: Gould, abstracts and quoted passages
 
 Qualifies the Corsican example, not the mechanism. This note rests on the
-published abstract of Gould 2000 (LIT-tmp790dm) and on passages Mascini
-2006 (LIT-tmp226nw) quotes from it and from Gould 1999 (LIT-tmppngrd), not
+published abstract of Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and on passages Mascini
+2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes from it and from Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)), not
 on the articles, which are Unavailable.
 
 The claim's sources include A4's Corsican vendetta, where "Continuing the
@@ -113,5 +113,5 @@ possible.
 What this does not reach: how a member who distanced himself was judged
 inside his own family, which is the claim's point. Gould's sanctions come
 from the other side. So the Corsican example, as A4 gives it, is in doubt;
-the claim, which rests on CLAIM-1279 and is grounded in a stipulated case,
+the claim, which rests on [CLAIM-1279](CLAIM-1279.md) and is grounded in a stipulated case,
 is not defeated.

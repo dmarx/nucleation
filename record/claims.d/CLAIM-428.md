@@ -204,7 +204,7 @@ of this note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From NOTE-tmpcwmqy (LIT-tmp2k3pw). **A parallel case.** The same
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **A parallel case.** The same
 dependence of Koija's herds on Loisaba's grasslands was organized first
 as a partnership meant to resolve the grazing conflict (Koija Starbeds,
 1999) and then, as the partnership's income went into cattle "paired

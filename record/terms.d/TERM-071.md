@@ -159,8 +159,8 @@ change to the definition.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
 
-From NOTE-tmpcwmqy and NOTE-tmpb2434, for the persistence profile of
-CLAIM-tmpga8oe. Luhmann's words here are second-hand (LIT-tmp5li7t is
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md), for the persistence profile of
+[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md). Luhmann's words here are second-hand ([LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md) is
 Unfetched).
 
 **Bounds sense 5 for a conflict on Luhmann's account.** Through Gonnet:
@@ -194,11 +194,11 @@ A note, not a change: the definition is unchanged.
 
 Godfrey-Smith: "Organisms are essentially persisters, systems that use
 energy to resist the forces of decay, and only contingently things that
-reproduce" (LIT-tmp30tuz, NOTE-tmpdke7p, p. 12). His organism is defined
+reproduce" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md), p. 12). His organism is defined
 by a kind of persistence, self-maintenance "despite turnover of material",
 nearest to this term's viable persistence, and set beside a second role,
 the Darwinian individual, defined by reproduction, which is not among the
-term's senses (THEORY-tmpcr54e). Bearing on the term's use as a
-classifier (CLAIM-tmptxj4f): in his scheme persistence is one role among
+term's senses ([THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)). Bearing on the term's use as a
+classifier ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)): in his scheme persistence is one role among
 two, not the whole classifier. A parallel; no relation, and no change to
 the definition.

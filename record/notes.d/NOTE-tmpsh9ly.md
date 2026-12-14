@@ -90,23 +90,23 @@ exception, each is a cell of the matrix.
 
 ## Connections
 
-Godfrey-Smith cites it and declines its scheme (LIT-4025, NOTE-tmpk4s38,
+Godfrey-Smith cites it and declines its scheme ([LIT-4025](../literature.d/LIT-4025.md), [NOTE-tmpk4s38](NOTE-tmpk4s38.md),
 p. 21: the criteria "have very different roles"), and names it among
 discussions "pulled to and fro by criteria associated with two different
-roles" (LIT-tmp30tuz, fn. 13).
+roles" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), fn. 13).
 
 ## Bearing on the record
 
-- **CLAIM-tmptxj4f** — prior art for the claim's form, in another
+- **[CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)** — prior art for the claim's form, in another
   currency: kinds as combinations of independently present-or-absent
   attributes, a 2^n count, cells that may be constrained or empty, more
   attributes giving more kinds, and a remark on grading, matching the
   claim's section "The count" almost point for point. Its attributes are
   genetic and ecological, not kinds of persistence; autonomy is nearest to
-  viable persistence. The support judgement is ARG-tmpihelz (analogy).
-- **QUESTION-tmpkifhm** — a parallel answer in another currency.
-  THEORY-tmpvkbe9 bears_on it.
-- **CLAIM-tmpieood** — Santelices's own remark that the axes relate to
+  viable persistence. The support judgement is [ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md) (analogy).
+- **[QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md)** — a parallel answer in another currency.
+  [THEORY-tmpvkbe9](../theory.d/THEORY-tmpvkbe9.md) bears_on it.
+- **[CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md)** — Santelices's own remark that the axes relate to
   different processes (p. 154) concedes part of Godfrey-Smith's point
   without drawing his conclusion.
 

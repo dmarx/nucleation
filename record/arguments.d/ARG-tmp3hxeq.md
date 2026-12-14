@@ -28,9 +28,9 @@ date: '2026-12-14'
 line:
 - distributed-agency
 summary: >-
-  Bramsen 2023 (NOTE-tmpt53bp, pp. 134-135) read for CLAIM-tmpi6kh5:
+  Bramsen 2023 ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), pp. 134-135) read for [CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md):
   independent support for its route through the opposition's own
-  organization, recorded as `corroborates` on THEORY-tmpkpljh. It says
+  organization, recorded as `corroborates` on [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md). It says
   nothing on participants coming to hold defeating the other as an end.
   The wording is the assistant's (Claude, in this session).
 ---
@@ -39,7 +39,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmpi6kh5: opposition comes to be pursued "for the sake of opposing",
+[CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md): opposition comes to be pursued "for the sake of opposing",
 no longer explained by the harm or by any object it would win, "either
 because the participants come to hold defeating or resisting the other as
 an end, or because the opposition is maintained by its own organization
@@ -64,6 +64,6 @@ much a product of its previous conﬂict history" (p. 135).
   routes, it favours the second (the opposition's own organization) and
   is silent on the first (participants valuing defeat of the other).
 - **Does the measure measure what it is said to?** There is no measure;
-  the general statements are Messmer's (LIT-tmpeni45) and Wæver and
+  the general statements are Messmer's ([LIT-tmpeni45](../literature.d/LIT-tmpeni45.md)) and Wæver and
   Bramsen 2019's, which Bramsen cites and this filing has not read. Hence
   Proposed.

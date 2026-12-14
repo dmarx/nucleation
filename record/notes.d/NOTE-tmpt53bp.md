@@ -102,7 +102,7 @@ but "larger patterns composed of micro-interactions in a complex system"
    other’s attacks; in this sense, the difﬁculty is to avoid responding to
    an attack with another attack" (p. 43); "in conﬂictual interaction,
    opponents are expected to retaliate" (p. 43).
-7. **Momentum, and its decay.** Quoting Collins (2004, 71; LIT-tmpjtadf,
+7. **Momentum, and its decay.** Quoting Collins (2004, 71; [LIT-tmpjtadf](../literature.d/LIT-tmpjtadf.md),
    unread), "once a conversation takes
    off, it builds a self-sustaining momentum"; "there is inertia in all
    interaction ritual chains"; "(2) the momentum is lost at some point, and
@@ -142,8 +142,8 @@ but "larger patterns composed of micro-interactions in a complex system"
     themselves” (Messmer 2007, 90)"; "It is the opposing positioning of the
     parties – not the actual deprivation – that is the key factor in the
     phenomenology of conﬂict (Wæver and Bramsen 2019)" (p. 135); Wæver and
-    Bramsen 2019 is LIT-tmpphvfq, cited, not read. Messmer
-    2007 is LIT-tmpeni45, quoted here at second hand.
+    Bramsen 2019 is [LIT-tmpphvfq](../literature.d/LIT-tmpphvfq.md), cited, not read. Messmer
+    2007 is [LIT-tmpeni45](../literature.d/LIT-tmpeni45.md), quoted here at second hand.
 13. **History drives.** Northern Ireland: "Originally a religious issue, the
     conﬂict became a question of nations or ethnicity, then social and
     cultural matters, and today, in a strange manner, the conﬂict is very
@@ -151,7 +151,7 @@ but "larger patterns composed of micro-interactions in a complex system"
 14. **Self-reinforcing, and spreading.** The no-no mode "develops its own
     momentum and tends to become a self-reinforcing process where the
     interaction itself produces further conﬂict (Wæver and Bramsen 2019)";
-    Messmer (2007, 97, LIT-tmpeni45 at second hand): "different
+    Messmer (2007, 97, [LIT-tmpeni45](../literature.d/LIT-tmpeni45.md) at second hand): "different
     communicative styles (contradiction, blaming, threat) which, step by
     step, capture more time, more issues, more energy and thus, more and
     more features of the social relationship (. . .) thereby transforming
@@ -178,7 +178,7 @@ but "larger patterns composed of micro-interactions in a complex system"
     power-sharing "risk cementing opposing identities in a theater of
     opposition" (p. 154).
 18. **Tense bonds bias judgement.** Quoting Holmes and Wheeler (2020,
-    LIT-tmpmohty, unread), tense bonds
+    [LIT-tmpmohty](../literature.d/LIT-tmpmohty.md), unread), tense bonds
     produce "rigid opposition, and the actions of the opponent are
     considered “untrustworthy and threatening.”"; "parties tend to
     misunderstand each other or even disregard each other’s intentions
@@ -213,19 +213,19 @@ but "larger patterns composed of micro-interactions in a complex system"
 
 ## Connections
 
-Built on Collins (Interaction Ritual Chains, LIT-tmpjtadf; Collins 2012 on
-the time-dynamics of conflict, LIT-tmpayyvn), Luhmann's and Stetter's no-no
-(Stetter 2014, LIT-tmpu5mk3), Messmer 2007 (LIT-tmpeni45) and Lederach
-(LIT-tmp7dpok), all cited here and none read. Its self-reference and
+Built on Collins (Interaction Ritual Chains, [LIT-tmpjtadf](../literature.d/LIT-tmpjtadf.md); Collins 2012 on
+the time-dynamics of conflict, [LIT-tmpayyvn](../literature.d/LIT-tmpayyvn.md)), Luhmann's and Stetter's no-no
+(Stetter 2014, [LIT-tmpu5mk3](../literature.d/LIT-tmpu5mk3.md)), Messmer 2007 ([LIT-tmpeni45](../literature.d/LIT-tmpeni45.md)) and Lederach
+([LIT-tmp7dpok](../literature.d/LIT-tmp7dpok.md)), all cited here and none read. Its self-reference and
 no-no passages cite Wæver and Bramsen 2019, "Introduction: Revitalizing
-Conflict Studies" (LIT-tmpphvfq), for the ideas, not the later "Conflictualization"
-(LIT-tmpfig5q), which neither chapter mentions: the word
+Conflict Studies" ([LIT-tmpphvfq](../literature.d/LIT-tmpphvfq.md)), for the ideas, not the later "Conflictualization"
+([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md)), which neither chapter mentions: the word
 "conflictualization" does not occur in either. The book therefore cannot
 stand in for that paper.
 
 ## Bearing on the record
 
-Filed as THEORY-tmpkpljh. Read for LEAD-tmp5wc3y, whose test is whether
+Filed as [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md). Read for [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md), whose test is whether
 the conflictualization literature states a conflict as a unity that
 persists apart from its parties' grievances, with conditions under which it
 ends while they survive. On these chapters, half: conditions under which
@@ -235,20 +235,20 @@ and a conflict maintained by its own dynamic rather than its origin (12,
 persistence conditions of its own, and Bramsen resists reifying it (results
 11, 15). The lead's "against" branch fits the book better.
 
-- **CLAIM-tmpga8oe**: qualifies; supplies mechanisms for four of TERM-071's
-  senses but no unit; the source route is rejected in ARG-tmpcsbbc, and the
-  entrainment route in ARG-tmpeh5vv.
-- **CLAIM-tmpakhuh**: qualifies its "one organization or two coupled"
+- **[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)**: qualifies; supplies mechanisms for four of [TERM-071](../terms.d/TERM-071.md)'s
+  senses but no unit; the source route is rejected in [ARG-tmpcsbbc](../arguments.d/ARG-tmpcsbbc.md), and the
+  entrainment route in [ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md).
+- **[CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)**: qualifies its "one organization or two coupled"
   criterion (result 10 is an intra-party cycle fed by cross-party input;
-  ARG-tmpmujv1).
-- **CLAIM-172**: supports its mark for a conflict episode; bounded at feud
+  [ARG-tmpmujv1](../arguments.d/ARG-tmpmujv1.md)).
+- **[CLAIM-172](../claims.d/CLAIM-172.md)**: supports its mark for a conflict episode; bounded at feud
   scale by result 7.
-- **CLAIM-tmpi6kh5**: supports its second route (results 12, 13;
-  ARG-tmp3hxeq).
-- **CLAIM-165**, **CLAIM-175**, **CLAIM-tmpxkw8m**,
-  **CLAIM-331**, **QUESTION-218**, **CLAIM-445** and **TERM-020**: bounds,
+- **[CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md)**: supports its second route (results 12, 13;
+  [ARG-tmp3hxeq](../arguments.d/ARG-tmp3hxeq.md)).
+- **[CLAIM-165](../claims.d/CLAIM-165.md)**, **[CLAIM-175](../claims.d/CLAIM-175.md)**, **[CLAIM-tmpxkw8m](../claims.d/CLAIM-tmpxkw8m.md)**,
+  **[CLAIM-331](../claims.d/CLAIM-331.md)**, **[QUESTION-218](../questions.d/QUESTION-218.md)**, **[CLAIM-445](../claims.d/CLAIM-445.md)** and **[TERM-020](../terms.d/TERM-020.md)**: bounds,
   parallels or analogies, each in a dated note on the entry.
-- **CLAIM-tmpf5obj**, **CLAIM-tmpjg8t9**, **CLAIM-tmppgbkm**: parallels
+- **[CLAIM-tmpf5obj](../claims.d/CLAIM-tmpf5obj.md)**, **[CLAIM-tmpjg8t9](../claims.d/CLAIM-tmpjg8t9.md)**, **[CLAIM-tmppgbkm](../claims.d/CLAIM-tmppgbkm.md)**: parallels
   (results 14, 12-13, 18); none of them is about this book.
 
 ## Limitations
@@ -270,4 +270,4 @@ persistence conditions of its own, and Bramsen resists reifying it (results
 Whether a conflict, so conceived, has any persistence of its own across
 the turnover of its participants, or only the momentum of its current
 rituals and the symbols each side keeps. The 2025 "Conflictualization"
-paper (LIT-tmpfig5q, Unfetched) may answer it.
+paper ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md), Unfetched) may answer it.

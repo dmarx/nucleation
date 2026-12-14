@@ -73,7 +73,7 @@ From the published abstract only, not a reading of the article:
 - "vendettas are highly strategic yet altruistic acts—calling into
   question the conventional notion that rational action is selfish."
 
-At second hand, Mascini 2006 (LIT-tmp226nw) quotes p. 692 (italics in the
+At second hand, Mascini 2006 ([LIT-tmp226nw](LIT-tmp226nw.md)) quotes p. 692 (italics in the
 original, by Mascini's report): "avengers did not randomly choose from the
 offender's kin group, but rather targeted kin who declined to distance
 themselves from the offender or his action. Far from treating the
@@ -88,6 +88,6 @@ refrained from helping the others."
 ## Standing in the record
 
 Unavailable (see the status note). With the 1999 article it grounds
-CLAIM-tmp68202; the dated notes of 2026-12-14 on that claim, on
-CLAIM-tmpfchq0, CLAIM-tmpng92l, CLAIM-tmpi6kh5 and CASE-tmpeo1iz say what
+[CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md); the dated notes of 2026-12-14 on that claim, on
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md), [CLAIM-tmpng92l](../claims.d/CLAIM-tmpng92l.md), [CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md) and [CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md) say what
 the abstract and the quoted passages bear.

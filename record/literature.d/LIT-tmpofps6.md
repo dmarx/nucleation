@@ -1,9 +1,9 @@
 ---
 status: Active
 status_note: >-
-  Read in full on 2026-12-14 (NOTE-tmpb2434) from the journal's own open
+  Read in full on 2026-12-14 ([NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md)) from the journal's own open
   full-text HTML, as a neighbour standing in for the unread chapter 9 of
-  Luhmann's Social Systems (LIT-tmp5li7t, Unfetched) under ADR-114.
+  Luhmann's Social Systems ([LIT-tmp5li7t](LIT-tmp5li7t.md), Unfetched) under [ADR-114](../decisions.d/ADR-114.md).
 title: 'Orden social y conflicto en la teoría de los sistemas de Niklas Luhmann'
 version: 1
 history:
@@ -44,7 +44,7 @@ summary: >-
   advantage; it is parasitic on its host and serves society as an immune
   system. Gonnet argues that Luhmann explains how conflicts are handled,
   not why they arise. Read as a stand-in for Social Systems chapter 9
-  (LIT-tmp5li7t); it does not reach that chapter's passage on how a
+  ([LIT-tmp5li7t](LIT-tmp5li7t.md)); it does not reach that chapter's passage on how a
   conflict ends, nor say anything on dormancy or revival.
 ---
 
@@ -68,8 +68,8 @@ doi:10.4067/S0717-554X2018000100110.
 
 ## Standing in the record
 
-A neighbour (ADR-114), registered and read because Luhmann's Social
-Systems (LIT-tmp5li7t) is Unfetched. It is a work in its own right, not
+A neighbour ([ADR-114](../decisions.d/ADR-114.md)), registered and read because Luhmann's Social
+Systems ([LIT-tmp5li7t](LIT-tmp5li7t.md)) is Unfetched. It is a work in its own right, not
 Luhmann under another name. What the record knows of Luhmann's chapter 9
 from it is second-hand, through Gonnet's quotations of the Spanish
-translation, and is filed as such in NOTE-tmpb2434 and THEORY-tmpdsq94.
+translation, and is filed as such in [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md) and [THEORY-tmpdsq94](../theory.d/THEORY-tmpdsq94.md).

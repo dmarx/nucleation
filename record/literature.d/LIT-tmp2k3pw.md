@@ -1,8 +1,8 @@
 ---
 status: Active
 status_note: >-
-  Read in full on 2026-12-14 (NOTE-tmpcwmqy; THEORY-tmpxi468) from the
-  publisher's open full-text HTML on Ovid, for LEAD-tmpleugl.
+  Read in full on 2026-12-14 ([NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md); [THEORY-tmpxi468](../theory.d/THEORY-tmpxi468.md)) from the
+  publisher's open full-text HTML on Ovid, for [LEAD-tmpleugl](../leads.d/LEAD-tmpleugl.md).
 title: 'The Persistence of Tightly Coupled Conflicts. The Case of Loisaba, Kenya'
 version: 2
 history:
@@ -57,7 +57,7 @@ summary: >-
   another; a 1999 partnership meant to resolve a grazing conflict fed it.
   Its object is the couplings among several conflicts, not one persisting
   conflict, and it gives no criterion of a conflict's identity over time.
-  Read in NOTE-tmpcwmqy.
+  Read in [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md).
 ---
 
 # LIT-tmp2k3pw: The Persistence of Tightly Coupled Conflicts. The Case of Loisaba, Kenya
@@ -77,16 +77,16 @@ Society 16(4): 387–396, doi:10.4103/cs.cs_17_38.
   with conflicts "observed elsewhere or before".
 - The Koija Starbeds partnership, designed to resolve a grazing conflict,
   "formed a basis for the development of further conflict" (Results).
-- It quotes Luhmann's Social Systems (LIT-tmp5li7t) on conflicts as
+- It quotes Luhmann's Social Systems ([LIT-tmp5li7t](LIT-tmp5li7t.md)) on conflicts as
   "autopoietic, self-reproducing unities" whose end comes "only from the
   system's environment" (p. 394 of the English edition, as quoted).
 
 ## Standing in the record
 
-Read for LEAD-tmpleugl, on whether a conflict persists apart from its
-parties (CLAIM-tmpga8oe). It does not show that: its nearest case, a
+Read for [LEAD-tmpleugl](../leads.d/LEAD-tmpleugl.md), on whether a conflict persists apart from its
+parties ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)). It does not show that: its nearest case, a
 grazing conflict set aside and recoupled while the parties continued,
-has no test of sameness (ARG-tmpoz92l, Rejected). It is the record's one
+has no test of sameness ([ARG-tmpoz92l](../arguments.d/ARG-tmpoz92l.md), Rejected). It is the record's one
 second-hand source for Luhmann's passage on how a conflict ends. Its
 "resonance" runs together transmission and resemblance (a dated note on
-CLAIM-329).
+[CLAIM-329](../claims.d/CLAIM-329.md)).

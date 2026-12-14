@@ -125,7 +125,7 @@ check.
 
 ## Note of 2026-12-14: Bramsen and Wæver (2025), abstract only
 
-Resting on the abstract only (LIT-tmpfig5q Unfetched; abstract from the
+Resting on the abstract only ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md) Unfetched; abstract from the
 Lund University record). None of its three processes ("(1) forming social
 relationships, (2) displacing the focus toward “winning” the conflict, and
 (3) making an increasing number of issues into objects of contestation")
@@ -135,7 +135,7 @@ conflictualization theory" stays unverified.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel,
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel,
 for the phenomenon, not the mechanism or the test.** Tense bonds produce
 "rigid opposition, and the actions of the opponent are considered
 “untrustworthy and threatening.”" (Holmes and Wheeler, quoted p. 45);

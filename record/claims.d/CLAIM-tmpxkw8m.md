@@ -120,7 +120,7 @@ justified."
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel,
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel,
 supplying a mechanism.** The opponent's acts are this claim's hardship on
 each side of a conflict: emotional energy "is often generated in intense
 interaction, where outrage over actions by the component [sic; opponent]

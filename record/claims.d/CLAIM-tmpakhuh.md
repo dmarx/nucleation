@@ -164,7 +164,7 @@ constituents."
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp, THEORY-tmpkpljh).
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)).
 **Bearing: qualifies the criterion in "One organization or two coupled
 ones".** Bramsen, p. 49: "the conﬂict is sustained through mechanisms of
 friendly interaction within each party, energizing them to continue the
@@ -184,15 +184,15 @@ The claim's test has a counterpart in the book: "Keeping parties separate
 defines as intersubjective (p. 40) and so falls with separation whatever
 each side feels; she says nothing of each party's own hostility, and
 gives no source or data. The reading does not show the antagonism is one
-organization (ARG-tmpmujv1). It supports the claim's account of
+organization ([ARG-tmpmujv1](../arguments.d/ARG-tmpmujv1.md)). It supports the claim's account of
 maintenance independent of the injury: "the main elements and structures
 of conﬂict development are self-referentially ‘produced’ by conﬂicts
-themselves" (Messmer 2007, 90, quoted p. 135; LIT-tmpeni45 unread). No
+themselves" (Messmer 2007, 90, quoted p. 135; [LIT-tmpeni45](../literature.d/LIT-tmpeni45.md) unread). No
 status change.
 
 ## Note of 2026-12-14: Gonnet (2018), read
 
-From NOTE-tmpb2434 (LIT-tmpofps6). **A parallel, and a gap it shares.**
+From [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md) ([LIT-tmpofps6](../literature.d/LIT-tmpofps6.md)). **A parallel, and a gap it shares.**
 On Luhmann's account as Gonnet reconstructs it, a conflict's structure is
 each side's expectation that harm to the other is its advantage (Luhmann
 1998: 351, second-hand), and the parties' motives are "atadas a los

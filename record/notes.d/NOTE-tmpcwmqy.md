@@ -78,7 +78,7 @@ feed it.
 ## Key results
 
 - **Luhmann, as the paper quotes him** (Theorising; second-hand, from
-  Social Systems, LIT-tmp5li7t, English edition of 1995): "A conflict
+  Social Systems, [LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md), English edition of 1995): "A conflict
   [then becomes] the operative autonomisation of a contradiction through
   communication" (p. 388); "... as social systems, conflicts are
   autopoietic, self-reproducing unities. Once they are established, one
@@ -152,27 +152,27 @@ feed it.
 
 ## Bearing on the record
 
-- CLAIM-tmpga8oe, **parallel, and does not show it**: the paper's
+- [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), **parallel, and does not show it**: the paper's
   conflicts are not feuds (a few years of events, between a corporation,
   group ranches and pastoral populations), and it never compares a model
   of the relation with the parties' separate dispositions, as the claim's
-  defeated_if asks. ARG-tmpoz92l (Rejected) holds that the Koija
+  defeated_if asks. [ARG-tmpoz92l](../arguments.d/ARG-tmpoz92l.md) (Rejected) holds that the Koija
   decoupling and recoupling does not show a conflict persisting apart from
   its parties.
-- TERM-071, sense by sense (the reader's mapping): dynamical, parallel
+- [TERM-071](../terms.d/TERM-071.md), sense by sense (the reader's mapping): dynamical, parallel
   (closure asserted, not observed); historical, the treaties of 1904 and
   1911 invoked a century on are terms *between* the parties, but the paper
   calls this resonance between distinct conflicts; viable, structural
   openness has the form of a constraint set on the environment, parallel;
   reinstatable, the decoupling and recoupling is the nearest observation,
   weak.
-- CLAIM-329, **qualifies**: "resonance" covers both the treaties' claims,
+- [CLAIM-329](../claims.d/CLAIM-329.md), **qualifies**: "resonance" covers both the treaties' claims,
   carried by transmission, and the Zimbabwe parallel, by resemblance.
-- CLAIM-173 (Rejected), the paper's couplings are coupling, not
+- [CLAIM-173](../claims.d/CLAIM-173.md) (Rejected), the paper's couplings are coupling, not
   constitution: coupled conflicts are not claimed to be one system.
-- CLAIM-428, CLAIM-445, CLAIM-1976, CLAIM-tmpgj3yx, CASE-098, QUESTION-284:
+- [CLAIM-428](../claims.d/CLAIM-428.md), [CLAIM-445](../claims.d/CLAIM-445.md), [CLAIM-1976](../claims.d/CLAIM-1976.md), [CLAIM-tmpgj3yx](../claims.d/CLAIM-tmpgj3yx.md), [CASE-098](../cases.d/CASE-098.md), [QUESTION-284](../questions.d/QUESTION-284.md):
   parallels, in dated notes on each.
-- THEORY-2483 (the anticipated Mingers reading): the paper takes Luhmann's
+- [THEORY-2483](../theory.d/THEORY-2483.md) (the anticipated Mingers reading): the paper takes Luhmann's
   "autopoietic, self-reproducing unities" at face value and does not cite
   Mingers.
 

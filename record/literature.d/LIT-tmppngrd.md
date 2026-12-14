@@ -1,6 +1,6 @@
 ---
 status: Unavailable
-status_note: 'Searched 2026-12-14 for a lawful full text; none was reached. OpenAlex: closed, no repository full text; Semantic Scholar: no open PDF; SAGE (doi 10.1177/000312249906400303) and JSTOR (10.2307/2657491): restricted access; ResearchGate: no full text listed; the syllabi that assign it (Rochester IR551, Graduate Institute Geneva SP071, TCD PO3720) link no copy. Awaiting the owner''s ruling under ADR-074: a course resource on the University of Sao Paulo''s Moodle, edisciplinas.usp.br/mod/resource/view.php?id=2265609, surfaced by a search for this title, redirects to a login page and its content was not seen; if it is ruled a lawful copy stopped at a login, the status becomes Unfetched (ADR-053).'
+status_note: 'Searched 2026-12-14 for a lawful full text; none was reached. OpenAlex: closed, no repository full text; Semantic Scholar: no open PDF; SAGE (doi 10.1177/000312249906400303) and JSTOR (10.2307/2657491): restricted access; ResearchGate: no full text listed; the syllabi that assign it (Rochester IR551, Graduate Institute Geneva SP071, TCD PO3720) link no copy. Awaiting the owner''s ruling under [ADR-074](../decisions.d/ADR-074.md): a course resource on the University of Sao Paulo''s Moodle, edisciplinas.usp.br/mod/resource/view.php?id=2265609, surfaced by a search for this title, redirects to a login page and its content was not seen; if it is ruled a lawful copy stopped at a login, the status becomes Unfetched ([ADR-053](../decisions.d/ADR-053.md)).'
 title: 'Collective Violence and Group Solidarity: Evidence from a Feuding Society'
 version: 2
 history:
@@ -73,7 +73,7 @@ From the published abstract only, not a reading of the article:
   group's solidarity into question, compelling members to demonstrate that
   they are able to overcome their collective-action problem."
 
-At second hand, Mascini 2006 (LIT-tmp226nw) quotes p. 375: "Any
+At second hand, Mascini 2006 ([LIT-tmp226nw](LIT-tmp226nw.md)) quotes p. 375: "Any
 confrontation between collections of people – whether the boundary
 dividing them is one of class, ethnicity, neighborhood, clan, race, gender,
 or religion – involves the possibility that group action will not occur
@@ -81,7 +81,7 @@ because behavior is dominated by individualistic motives."
 
 ## Standing in the record
 
-Unavailable (see the status note). It is the main ground of CLAIM-tmp68202,
-the objection to CLAIM-tmpfchq0, and the dated notes of 2026-12-14 on
+Unavailable (see the status note). It is the main ground of [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md),
+the objection to [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md), and the dated notes of 2026-12-14 on
 those claims say how far the abstract carries them. The ARGs are named in those notes.
-The reading LEAD-tmpel4ju asks for still waits on a copy.
+The reading [LEAD-tmpel4ju](../leads.d/LEAD-tmpel4ju.md) asks for still waits on a copy.

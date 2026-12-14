@@ -34,10 +34,10 @@ source:
 bears_on:
 - QUESTION-tmpkifhm
 summary: >-
-  Santelices (1999), TREE (NOTE-tmpsh9ly). The plainest statement of kinds
+  Santelices (1999), TREE ([NOTE-tmpsh9ly](../notes.d/NOTE-tmpsh9ly.md)). The plainest statement of kinds
   of individual as combinations of dissociable attributes, with a 2^n
-  count and its caveats. Prior art for the form of CLAIM-tmptxj4f in a
-  genetic and ecological currency (ARG-tmpihelz); it says nothing about
+  count and its caveats. Prior art for the form of [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md) in a
+  genetic and ecological currency ([ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md)); it says nothing about
   kinds of persistence.
 ---
 
@@ -45,7 +45,7 @@ summary: >-
 
 ## Source
 
-Santelices (1999), LIT-tmpdnh23.
+Santelices (1999), [LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md).
 
 ## What was actually shown
 

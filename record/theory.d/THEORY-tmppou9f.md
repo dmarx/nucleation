@@ -33,13 +33,13 @@ defeated_if: >-
   feel the rivalry does not count against it: the claim is about the
   relation, not the members' attitudes.
 summary: >-
-  Operti, Lampronti and Sgourev (2019), LIT-tmpe1wif, read in
-  NOTE-tmpihaqd, from fieldwork, informants and an archival series of
+  Operti, Lampronti and Sgourev (2019), [LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md), read in
+  [NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md), from fieldwork, informants and an archival series of
   declared rivalries and alliances, 1743-2010. Their main result, that
   such ties raise a contrada's involvement in race violence and jockeys'
   moves along them lower it, is a separate finding. The sharp edge: the
   vote is the authors' statement, with no statute cited; the founding
-  dates come from Dundes and Falassi (LIT-tmp30y56, unread); and a Palio
+  dates come from Dundes and Falassi ([LIT-tmp30y56](../literature.d/LIT-tmp30y56.md), unread); and a Palio
   rivalry is a ritual contest, not a blood feud.
 ---
 
@@ -48,7 +48,7 @@ summary: >-
 ## Source
 
 Elisa Operti, Shemuel Y. Lampronti and Stoyan V. Sgourev (2019),
-LIT-tmpe1wif, read in NOTE-tmpihaqd. Page numbers are those of the
+[LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md), read in [NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md). Page numbers are those of the
 authors' accepted manuscript.
 
 ## What was actually shown
@@ -74,8 +74,8 @@ them as members' feelings. Neither is reported.
 ## What this does not say
 
 That a Palio rivalry is a feud, or an organization in its own right
-(CLAIM-tmpga8oe's claim for feuds): it shows a relation that both parties
+([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s claim for feuds): it shows a relation that both parties
 keep as an institution, which is the kind of thing that claim's note asks
-for in the historical sense of persistence (TERM-071), and no more. Nor
+for in the historical sense of persistence ([TERM-071](../terms.d/TERM-071.md)), and no more. Nor
 that rivalries cause the violence the paper models: that is its separate
 finding, about contrade, not about the relation's persistence.

@@ -147,7 +147,7 @@ premise that makes Maximality contestable.
 ## Note of 2026-12-14: Godfrey-Smith (2013), read
 
 Supports the account from one of the sources its promote_when names, read
-first-hand (LIT-tmp30tuz, NOTE-tmpdke7p, THEORY-tmpcr54e). Godfrey-Smith
+first-hand ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md), [THEORY-tmpcr54e](THEORY-tmpcr54e.md)). Godfrey-Smith
 applies his own criteria, reproduction in a Darwinian population and
 metabolic self-maintenance, and finds them dissociating: genes,
 chromosomes and viruses are Darwinian individuals that are "nothing like

@@ -267,7 +267,7 @@ evaluation. The question is unchanged.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From NOTE-tmpcwmqy (LIT-tmp2k3pw). **A parallel.** The paper holds
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **A parallel.** The paper holds
 that in conflict discourses "Actors in this regard are likewise
 constituted in discourses; one does not pre-exist the other"
 (Theorising): relations constituting the entities they relate. Asserted

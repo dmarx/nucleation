@@ -46,23 +46,23 @@ Re-ranked to urgency high, priority 12, after the owner's persistence-profile hy
 ## Note of 2026-12-14: Gould, abstracts and quoted passages
 
 Attempted, not discharged; the lead stays Open. None of the three works was
-reached: Gould 1999 (LIT-tmppngrd), Gould 2000 (LIT-tmp790dm) and *Collision
-of Wills* (LIT-tmpa67zk) are Unavailable, each with where it was looked for
-in its status note. Two copies wait on the owner's ruling under ADR-074: a
+reached: Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)), Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and *Collision
+of Wills* ([LIT-tmpa67zk](../literature.d/LIT-tmpa67zk.md)) are Unavailable, each with where it was looked for
+in its status note. Two copies wait on the owner's ruling under [ADR-074](../decisions.d/ADR-074.md): a
 course resource on the University of Sao Paulo's Moodle behind a login,
 possibly the 1999 article, and an Internet Archive lending scan of the
 book.
 
 Read instead: both articles' published abstracts, Gould's NSF award
 abstract for the project, and passages of both articles quoted with page
-numbers in Mascini 2006 (LIT-tmp226nw, NOTE-tmp4pmcy); and, as a neighbour,
-Operti, Lampronti and Sgourev 2019 on the Palio di Siena (LIT-tmpe1wif,
-NOTE-tmpihaqd, THEORY-tmppou9f).
+numbers in Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md), [NOTE-tmp4pmcy](../notes.d/NOTE-tmp4pmcy.md)); and, as a neighbour,
+Operti, Lampronti and Sgourev 2019 on the Palio di Siena ([LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md),
+[NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md), [THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md)).
 
 Against "What would count": the 1999 abstract reports the objection's side,
 that collective violence follows failed collective action, at abstract
-depth (ARG-tmpm75ko, the dated notes on CLAIM-tmp68202 and
-CLAIM-tmpfchq0). Whether cohesion rises after conflict whatever its prior
+depth ([ARG-tmpm75ko](../arguments.d/ARG-tmpm75ko.md), the dated notes on [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md) and
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md)). Whether cohesion rises after conflict whatever its prior
 level, the claim's side, needs the articles' tables. Still open for
-CLAIM-tmpga8oe: what passes between generations in a Corsican vendetta,
+[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md): what passes between generations in a Corsican vendetta,
 and whether vendettas lapse and revive, and a revival is the same feud.

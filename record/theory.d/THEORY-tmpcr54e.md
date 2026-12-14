@@ -39,7 +39,7 @@ bears_on:
 - QUESTION-277
 - QUESTION-035
 summary: >-
-  Godfrey-Smith (2013), "Darwinian Individuals" (NOTE-tmpdke7p; pages are
+  Godfrey-Smith (2013), "Darwinian Individuals" ([NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md); pages are
   the author's version's). Kinds of evolved individual as combinations of
   two graded roles, one of them persistence by self-maintenance. It does
   not say that the regions are kinds in their own right: the author calls
@@ -50,7 +50,7 @@ summary: >-
 
 ## Source
 
-Godfrey-Smith (2013), LIT-tmp30tuz.
+Godfrey-Smith (2013), [LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md).
 
 ## What was actually shown
 

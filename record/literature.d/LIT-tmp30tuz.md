@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-14 (NOTE-tmpdke7p), from the author''s own copy on petergodfreysmith.com; worth reading as Godfrey-Smith''s own restatement of the B/G/I space of collective reproduction and his crossing of two graded roles, Darwinian individual and organism. The standing of the route is with the owner (see the NOTE''s history).'
+status_note: 'Read in full 2026-12-14 ([NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md)), from the author''s own copy on petergodfreysmith.com; worth reading as Godfrey-Smith''s own restatement of the B/G/I space of collective reproduction and his crossing of two graded roles, Darwinian individual and organism. The standing of the route is with the owner (see the NOTE''s history).'
 title: 'Darwinian Individuals'
 version: 1
 history:
@@ -34,8 +34,8 @@ summary: >-
   germ line (G) and integration (I), clear cases scoring high on all three;
   the two roles crossed give things that are both, only one, or neither,
   with the squid-Vibrio symbiosis a candidate organism that is not a
-  Darwinian individual. Read for LEAD-tmpyhrr2 (NOTE-tmpdke7p,
-  THEORY-tmpcr54e).
+  Darwinian individual. Read for [LEAD-tmpyhrr2](../leads.d/LEAD-tmpyhrr2.md) ([NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md),
+  [THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)).
 ---
 
 # LIT-tmp30tuz: Darwinian Individuals

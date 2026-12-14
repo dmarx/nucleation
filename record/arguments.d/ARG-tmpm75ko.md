@@ -20,7 +20,7 @@ date: '2026-12-14'
 line:
 - distributed-agency
 summary: >-
-  CLAIM-tmp68202 rests on Gould 1999 and 2000 as A17 of the exchange "Wars
+  [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md) rests on Gould 1999 and 2000 as A17 of the exchange "Wars
   of the Roses" reported them. Their abstracts, and the passages Mascini
   2006 quotes, bear out its core: Gould names as an unexamined premise that
   what breeds hostility between groups also breeds solidarity within them,
@@ -36,13 +36,13 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmp68202: "Intergroup hostility does not of itself produce a group's
+[CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md): "Intergroup hostility does not of itself produce a group's
 internal solidarity: collective retaliation is more likely where a group's
 earlier collective action failed and its cohesion is in question, and it
 then serves to display the group's unity rather than to repair the
-injury". Its grounds are Gould 1999 (LIT-tmppngrd) and Gould 2000
-(LIT-tmp790dm). Neither article was reached; what was read is their
-published abstracts and the passages Mascini 2006 (LIT-tmp226nw) quotes
+injury". Its grounds are Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)) and Gould 2000
+([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)). Neither article was reached; what was read is their
+published abstracts and the passages Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes
 with page numbers.
 
 ## The critical questions

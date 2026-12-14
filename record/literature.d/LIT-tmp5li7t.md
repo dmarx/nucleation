@@ -98,19 +98,19 @@ Chapter 9, "Contradiction and Conflict".
 
 ## Standing in the record
 
-Unfetched (ADR-053): a course copy was located and refused off-site
+Unfetched ([ADR-053](../decisions.d/ADR-053.md)): a course copy was located and refused off-site
 access; see the status note. Unread, it grounds nothing first-hand. Its
 chapter 9 reaches the record second-hand, through two read works that
-quote it with pages: Gonnet 2018 (LIT-tmpofps6, the Spanish translation,
+quote it with pages: Gonnet 2018 ([LIT-tmpofps6](LIT-tmpofps6.md), the Spanish translation,
 pp. 326–362), a neighbour standing in for what a conflict is on Luhmann's
-account (THEORY-tmpdsq94), and Pellis, Pas and Duineveld 2018
-(LIT-tmp2k3pw, the English edition, pp. 388, 392, 394), the only source
-for the passage on how a conflict ends (THEORY-tmpxi468). Neither stands
+account ([THEORY-tmpdsq94](../theory.d/THEORY-tmpdsq94.md)), and Pellis, Pas and Duineveld 2018
+([LIT-tmp2k3pw](LIT-tmp2k3pw.md), the English edition, pp. 388, 392, 394), the only source
+for the passage on how a conflict ends ([THEORY-tmpxi468](../theory.d/THEORY-tmpxi468.md)). Neither stands
 in for what the chapter may say on a conflict ending while its parties
-continue, or on its dormancy and revival, which is what LEAD-tmpleugl
+continue, or on its dormancy and revival, which is what [LEAD-tmpleugl](../leads.d/LEAD-tmpleugl.md)
 wanted it for.
 
 Named in A11 of the exchange "Wars of the Roses": chapter 9,
 "Contradiction and Conflict", is called the single most important source.
-It bears on QUESTION-035, QUESTION-218 and CLAIM-445, beside the held
-critique by Mingers (LIT-3560, Deferred).
+It bears on [QUESTION-035](../questions.d/QUESTION-035.md), [QUESTION-218](../questions.d/QUESTION-218.md) and [CLAIM-445](../claims.d/CLAIM-445.md), beside the held
+critique by Mingers ([LIT-3560](LIT-3560.md), Deferred).

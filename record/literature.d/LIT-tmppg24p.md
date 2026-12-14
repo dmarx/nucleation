@@ -1,9 +1,9 @@
 ---
 status: Active
 status_note: >-
-  Chapters 1 and 5 read 2026-12-14 (NOTE-tmpt53bp, THEORY-tmpkpljh), from
+  Chapters 1 and 5 read 2026-12-14 ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)), from
   Cambridge Core's open-access chapter PDFs (publisher, CC BY-NC 4.0), for
-  LEAD-tmp5wc3y; the other chapters are unread. The DOAB record,
+  [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md); the other chapters are unread. The DOAB record,
   https://directory.doabooks.org/handle/20.500.12854/142980, showed a bot
   check, and the DOAB and OAPEN APIs refused this session; the whole book
   is open on Cambridge Core,
@@ -50,17 +50,17 @@ summary: >-
   Cambridge: Cambridge University Press; open access, CC BY-NC 4.0.
   Chapters 1, "The Theory of Micro-sociology" (pp. 18-52), and 5, "The
   Micro-sociology of Conflict Transformation" (pp. 132-158), read
-  (NOTE-tmpt53bp). Conflict is a mode of interaction, a "no" that follows
+  ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). Conflict is a mode of interaction, a "no" that follows
   another "no", with the ritual structure of friendly interaction
   (rhythmic entrainment, mutual focus, a barrier to outsiders); it
   energizes the parties and produces an intersubjective tension that "can
   characterize a relationship over time", is stored in symbols, gathers a
   self-reinforcing momentum and is fed by solidarity rituals within each
   party. So a conflict is "a web of interactions", transformed by changing
-  its interaction patterns rather than its root causes (THEORY-tmpkpljh).
+  its interaction patterns rather than its root causes ([THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)).
   The conflict is never named an individual or given persistence
-  conditions of its own. It bears on CLAIM-tmpga8oe, CLAIM-tmpakhuh,
-  CLAIM-172, CLAIM-tmpi6kh5, QUESTION-035 and QUESTION-218.
+  conditions of its own. It bears on [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md),
+  [CLAIM-172](../claims.d/CLAIM-172.md), [CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md), [QUESTION-035](../questions.d/QUESTION-035.md) and [QUESTION-218](../questions.d/QUESTION-218.md).
 ---
 
 # LIT-tmppg24p: The Micro-Sociology of Peace and Conflict
@@ -84,11 +84,11 @@ Cambridge University Press. Chapter 1, "The Theory of Micro-sociology",
 
 ## Standing in the record
 
-Active: chapters 1 and 5 read for LEAD-tmp5wc3y (NOTE-tmpt53bp), the
-account filed as THEORY-tmpkpljh; the other chapters are unread. Named in
+Active: chapters 1 and 5 read for [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)), the
+account filed as [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md); the other chapters are unread. Named in
 A12 of the exchange "Wars of the Roses", whose description of the two
 chapters the reading confirms. It is the record's footing for conflict as
 an interaction ritual, and the nearest read work to Bramsen and Wæver's
-"Conflictualization" (LIT-tmpfig5q), for which it cannot stand in: neither
+"Conflictualization" ([LIT-tmpfig5q](LIT-tmpfig5q.md)), for which it cannot stand in: neither
 chapter uses the word, and both cite Wæver and Bramsen 2019 for the ideas
 the paper is said to develop.

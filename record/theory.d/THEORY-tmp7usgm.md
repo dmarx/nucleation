@@ -35,10 +35,10 @@ bears_on:
 - QUESTION-tmpkifhm
 summary: >-
   Godfrey-Smith, Darwinian Populations and Natural Selection (2009),
-  Chapter 4, read from the author's 2008 sample (NOTE-tmpk4s38; pages are
+  Chapter 4, read from the author's 2008 sample ([NOTE-tmpk4s38](../notes.d/NOTE-tmpk4s38.md); pages are
   the sample's). The account of reproduction and of the individual it
   needs, and the ground of his refusal to combine Santelices's criteria
-  (LIT-tmpdnh23) into kinds. It does not say anything about the Darwinian
+  ([LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md)) into kinds. It does not say anything about the Darwinian
   space of Chapter 3, which was not read.
 ---
 
@@ -46,8 +46,8 @@ summary: >-
 
 ## Source
 
-Godfrey-Smith (2009), LIT-4025, Chapter 4, "Reproduction and
-Individuality", from the 2008 sample chapter (NOTE-tmpk4s38).
+Godfrey-Smith (2009), [LIT-4025](../literature.d/LIT-4025.md), Chapter 4, "Reproduction and
+Individuality", from the 2008 sample chapter ([NOTE-tmpk4s38](../notes.d/NOTE-tmpk4s38.md)).
 
 ## What was actually shown
 

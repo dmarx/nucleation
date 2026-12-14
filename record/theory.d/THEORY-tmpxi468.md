@@ -37,8 +37,8 @@ defeated_if: >-
   distinct conflicts. Disagreement with the account's truth does not
   defeat it as a reading.
 summary: >-
-  Pellis, Pas and Duineveld (2018), LIT-tmp2k3pw, read in full in
-  NOTE-tmpcwmqy from the publisher's open HTML (no page breaks, so located
+  Pellis, Pas and Duineveld (2018), [LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md), read in full in
+  [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) from the publisher's open HTML (no page breaks, so located
   by section). The sharp edge: it studies couplings among several
   conflicts, not one persisting conflict, and does not say what makes a
   conflict the same over time; its Luhmann is quoted second-hand and
@@ -52,12 +52,12 @@ summary: >-
 
 Pellis, A., Pas, A. and Duineveld, M. (2018), "The Persistence of Tightly
 Coupled Conflicts. The Case of Loisaba, Kenya", Conservation and Society
-16(4): 387–396, LIT-tmp2k3pw, read in full in NOTE-tmpcwmqy.
+16(4): 387–396, [LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md), read in full in [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md).
 
 ## What was actually shown
 
 The argument is theoretical, after Luhmann (quoted second-hand from Social
-Systems, LIT-tmp5li7t) and Foucault: conflicts "emerge, develop and
+Systems, [LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md)) and Foucault: conflicts "emerge, develop and
 persist semi-independently of their 'sources' or 'subjects'" (Conclusion
 and discussion), are operationally closed and structurally open, and
 endure as "related discourses become available as fuel" (Theorising). The
@@ -77,6 +77,6 @@ researchers identified the conflicts and their links by interpretation.
   the one set aside or a new one between the same parties.
 - That "resonance" is transmission: the paper uses it alike for claims
   carried from the treaties a century earlier and for a parallel drawn
-  with Zimbabwe, which is resemblance (CLAIM-329's line, not drawn).
+  with Zimbabwe, which is resemblance ([CLAIM-329](../claims.d/CLAIM-329.md)'s line, not drawn).
 - That coupled conflicts form one system: coupling here is coupling, not
   constitution.

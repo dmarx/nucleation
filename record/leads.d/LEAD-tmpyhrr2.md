@@ -59,26 +59,26 @@ regions of it.
 A delegated reader worked the lead on 2026-12-14. Chapter 3, the
 Darwinian space, was not reached: the book is paywalled and the author
 offers only Chapter 4 as a sample. Read and filed: Chapter 4 from the
-author's 2008 sample (NOTE-tmpk4s38, THEORY-tmp7usgm); Godfrey-Smith
-2013, "Darwinian Individuals" (LIT-tmp30tuz, NOTE-tmpdke7p,
-THEORY-tmpcr54e); his 2011 replies to Dennett, Sterelny and Queller
-(LIT-tmpbpyjo, NOTE-tmpb59sn); and Santelices 1999, which Chapter 4 cites
-(LIT-tmpdnh23, NOTE-tmpsh9ly, THEORY-tmpvkbe9). The findings against
+author's 2008 sample ([NOTE-tmpk4s38](../notes.d/NOTE-tmpk4s38.md), [THEORY-tmp7usgm](../theory.d/THEORY-tmp7usgm.md)); Godfrey-Smith
+2013, "Darwinian Individuals" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md),
+[THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)); his 2011 replies to Dennett, Sterelny and Queller
+([LIT-tmpbpyjo](../literature.d/LIT-tmpbpyjo.md), [NOTE-tmpb59sn](../notes.d/NOTE-tmpb59sn.md)); and Santelices 1999, which Chapter 4 cites
+([LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md), [NOTE-tmpsh9ly](../notes.d/NOTE-tmpsh9ly.md), [THEORY-tmpvkbe9](../theory.d/THEORY-tmpvkbe9.md)). The findings against
 "What would count": the space, as Godfrey-Smith's own later texts use it,
 grades fit to one role toward a high corner, the "Against" outcome, but
-second-hand; the form "For" is stated by Santelices (ARG-tmpihelz), and
-Godfrey-Smith's p. 21 objection to it is CLAIM-tmpieood. See the dated
-note on CLAIM-tmptxj4f.
+second-hand; the form "For" is stated by Santelices ([ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md)), and
+Godfrey-Smith's p. 21 objection to it is [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md). See the dated
+note on [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md).
 
 Corrections to the body above, which is left as filed:
 
-- "The record already reads Godfrey-Smith on reproducers (LIT-157,
-  NOTE-094, NOTE-100)": none of these is Godfrey-Smith. LIT-157 and
-  NOTE-100 are Bourrat (2025), "Reproducees, reproducers, and Darwinian
+- "The record already reads Godfrey-Smith on reproducers ([LIT-157](../literature.d/LIT-157.md),
+  [NOTE-094](../notes.d/NOTE-094.md), [NOTE-100](../notes.d/NOTE-100.md))": none of these is Godfrey-Smith. [LIT-157](../literature.d/LIT-157.md) and
+  [NOTE-100](../notes.d/NOTE-100.md) are Bourrat (2025), "Reproducees, reproducers, and Darwinian
   individuals", whose Fig. 3 adapts the Darwinian space to two axes;
-  NOTE-094 is Nahas and Sachs, "What's at stake in naturalizing
-  teleology" (LIT-192), which bears on nothing here.
-- "not the space": NOTE-114 (Wilson and Barker, LIT-168) already holds
+  [NOTE-094](../notes.d/NOTE-094.md) is Nahas and Sachs, "What's at stake in naturalizing
+  teleology" ([LIT-192](../literature.d/LIT-192.md)), which bears on nothing here.
+- "not the space": [NOTE-114](../notes.d/NOTE-114.md) (Wilson and Barker, [LIT-168](../literature.d/LIT-168.md)) already holds
   the B/G/I space of collective reproduction, with its placements. What
   the record lacks is Chapter 3's space of Darwinian populations.
 

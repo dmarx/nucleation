@@ -41,7 +41,7 @@ summary: >-
 
 ## Contribution
 
-Extends the book's framework (LIT-4025) with a distinction between direct
+Extends the book's framework ([LIT-4025](../literature.d/LIT-4025.md)) with a distinction between direct
 and co-evolutionary origin explanations, for combined units that do not
 reproduce as units, and shows the book's five parameters at work as tests
 of a candidate Darwinian individual.
@@ -98,20 +98,20 @@ split into replicators and vehicles.
 
 Answers Dennett, Sterelny and Queller (Biology & Philosophy 26, 2011),
 not filed as works here (see history). The squid-Vibrio case returns in
-Godfrey-Smith 2013 (LIT-tmp30tuz, NOTE-tmpdke7p).
+Godfrey-Smith 2013 ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](NOTE-tmpdke7p.md)).
 
 ## Bearing on the record
 
-- **CLAIM-tmptxj4f** — bounds the reading of the book as prior art: in the
+- **[CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)** — bounds the reading of the book as prior art: in the
   author's own use, the five parameters are graded tests of how well a
   candidate fits one role, scored case by case, not axes whose regions are
   kinds. Second-hand for Chapter 3 itself.
-- **CLAIM-tmpga8oe** — a parallel: a combined unit of two lineages, with
+- **[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)** — a parallel: a combined unit of two lineages, with
   no lineage of its own, adapted all the same, and with an origin
   explanation that is co-evolutionary. Analogy; no edge.
-- **CLAIM-329** — a parallel: p. 58 separates reproduction ("making
+- **[CLAIM-329](../claims.d/CLAIM-329.md)** — a parallel: p. 58 separates reproduction ("making
   something new") from continuation of the parent, the mode of
-  persistence CLAIM-329 is about.
+  persistence [CLAIM-329](../claims.d/CLAIM-329.md) is about.
 
 ## Limitations
 

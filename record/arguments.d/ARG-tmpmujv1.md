@@ -24,9 +24,9 @@ date: '2026-12-14'
 line:
 - distributed-agency
 summary: >-
-  The bearing of Bramsen 2023 (NOTE-tmpt53bp) on CLAIM-tmpakhuh's test of
+  The bearing of Bramsen 2023 ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)) on [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)'s test of
   one organization against two coupled ones: it neither shows the first
-  nor the second. The claim's standing lives on CLAIM-tmpakhuh; its
+  nor the second. The claim's standing lives on [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md); its
   status note already says no case yet shows the cycle passes through
   both parties, and this reading leaves that so. The wording is the
   assistant's (Claude, in this session).
@@ -36,7 +36,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmpakhuh's criterion: the antagonism is one organization "when the
+[CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)'s criterion: the antagonism is one organization "when the
 cycle that maintains each party's hostile dispositions passes through the
 other party's conduct, so that no intra-party cycle suffices"; two coupled
 ones "when each party's hostility is maintained by a cycle inside it ...

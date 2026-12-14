@@ -39,7 +39,7 @@ summary: >-
 
 ## Contribution
 
-Godfrey-Smith's own restatement, after the book (LIT-4025, whose figures it
+Godfrey-Smith's own restatement, after the book ([LIT-4025](../literature.d/LIT-4025.md), whose figures it
 reuses, fn. 9), of the simple, scaffolded and collective
 reproducers and the B/G/I space, and a second graded category beside the
 Darwinian individual: the organism, understood metabolically. Crossing the
@@ -116,34 +116,34 @@ of degree. Placing a thing means scoring it on each; the regions "both",
 ## Connections
 
 Reports Queller and Strassmann's "degree of organismality"
-(p. 12), on two related dimensions (p. 13) and names Santelices (LIT-tmpdnh23) among
-discussions "pulled to and fro" (fn. 13). NOTE-114 reports this chapter's
-figures second-hand, through Wilson and Barker (LIT-168).
+(p. 12), on two related dimensions (p. 13) and names Santelices ([LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md)) among
+discussions "pulled to and fro" (fn. 13). [NOTE-114](NOTE-114.md) reports this chapter's
+figures second-hand, through Wilson and Barker ([LIT-168](../literature.d/LIT-168.md)).
 
 ## Bearing on the record
 
-- **CLAIM-tmptxj4f** — partial prior art in form, in another currency;
+- **[CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)** — partial prior art in form, in another currency;
   supports the form while bounding the count. Kinds (both, Darwinian only,
   organism only, neither) are combinations of high and low scores on two
   graded roles, one of which is a kind of persistence. But Godfrey-Smith
   keeps the graded scores primary and calls the regions a summary (p. 15),
   which bears on the claim's "More, or no count" bullet. Analogy; no edge.
-- **QUESTION-tmpkifhm** — bears on it: kinds here come from crossing roles,
-  not from a profile over one family of senses. THEORY-tmpcr54e bears_on
+- **[QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md)** — bears on it: kinds here come from crossing roles,
+  not from a profile over one family of senses. [THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md) bears_on
   it.
-- **TERM-071** — "Organisms are essentially persisters" (p. 12): the
+- **[TERM-071](../terms.d/TERM-071.md)** — "Organisms are essentially persisters" (p. 12): the
   organism role is persistence by self-maintenance, nearest to viable
   persistence; reproduction is not among the term's senses.
-- **CLAIM-tmpga8oe** — a parallel: squid-Vibrio as a persister that is not
+- **[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)** — a parallel: squid-Vibrio as a persister that is not
   a reproducer, built from lineages that stay distinct. Analogy; no edge.
-- **THEORY-443** — supports it with the source's own criteria applied:
+- **[THEORY-443](../theory.d/THEORY-443.md)** — supports it with the source's own criteria applied:
   genes and viruses are Darwinian individuals and not organisms;
   squid-Vibrio perhaps the converse.
-- **QUESTION-277** — bears on it: horizontal (squid-Vibrio) vs vertical
+- **[QUESTION-277](../questions.d/QUESTION-277.md)** — bears on it: horizontal (squid-Vibrio) vs vertical
   (aphid-Buchnera) transmission decides whether a dependent partnership is
   a collective reproducer, and fusion of lineages tracks metabolic
-  integration (p. 21). THEORY-tmpcr54e bears_on it.
-- **QUESTION-035** — bears on it: the graded exclusion principle (pp.
+  integration (p. 21). [THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md) bears_on it.
+- **[QUESTION-035](../questions.d/QUESTION-035.md)** — bears on it: the graded exclusion principle (pp.
   13-14), that high organismality at one level lowers it at the levels
   below.
 

@@ -77,7 +77,7 @@ order as control.
 
 Luhmann's words below are second-hand: Gonnet's quotations of Sistemas
 sociales (Anthropos 1998), the Spanish translation of Social Systems
-(LIT-tmp5li7t), by its pages.
+([LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md)), by its pages.
 
 - **Conflict as the use of "no"** ("El sistema social y el conflicto"):
   "Los conflictos, por tanto, sirven, precisamente, para la continuación
@@ -136,20 +136,20 @@ sociales (Anthropos 1998), the Spanish translation of Social Systems
 
 ## Bearing on the record
 
-- CLAIM-tmpga8oe, **supports, as theory and second-hand**: Luhmann holds a
+- [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), **supports, as theory and second-hand**: Luhmann holds a
   conflict to be a social system whose structure is relational (each
-  side's harm the other's advantage); ARG-tmp2u3pt (Proposed). What
+  side's harm the other's advantage); [ARG-tmp2u3pt](../arguments.d/ARG-tmp2u3pt.md) (Proposed). What
   Gonnet does not reach is the chapter's passage on how a conflict ends
-  (quoted only by Pellis and colleagues, NOTE-tmpcwmqy) and anything on
+  (quoted only by Pellis and colleagues, [NOTE-tmpcwmqy](NOTE-tmpcwmqy.md)) and anything on
   revival.
-- CLAIM-tmpakhuh and CLAIM-1976, **parallel**: the parties' motives tied
+- [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md) and [CLAIM-1976](../claims.d/CLAIM-1976.md), **parallel**: the parties' motives tied
   to the opponent's conduct.
-- TERM-071 sense 5, **bounds, second-hand**: "las contradicciones siempre
+- [TERM-071](../terms.d/TERM-071.md) sense 5, **bounds, second-hand**: "las contradicciones siempre
   presuponen una relación entre estructura y elemento (acontecimiento)"
   leaves no latent conflict between episodes on Luhmann's account.
-- CLAIM-445 and CLAIM-621, **parallel**: the immune function and the
+- [CLAIM-445](../claims.d/CLAIM-445.md) and [CLAIM-621](../claims.d/CLAIM-621.md), **parallel**: the immune function and the
   persistence of what is contested by its contest.
-- QUESTION-218, **bears on**: a conflict individuated by communication has
+- [QUESTION-218](../questions.d/QUESTION-218.md), **bears on**: a conflict individuated by communication has
   a boundary running through its host's communications, not around a set
   of persons.
 

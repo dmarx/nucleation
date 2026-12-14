@@ -26,14 +26,14 @@ date: '2026-12-14'
 line:
 - distributed-agency
 summary: >-
-  A9 §1 offered the dancing couple (CLAIM-175) as the feud's "antagonistic
-  counterpart"; Bramsen 2023 (NOTE-tmpt53bp) supplies the premise that
+  A9 §1 offered the dancing couple ([CLAIM-175](../claims.d/CLAIM-175.md)) as the feud's "antagonistic
+  counterpart"; Bramsen 2023 ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)) supplies the premise that
   fighting opponents entrain ("a dancelike sequence", p. 43). Applied
-  through CLAIM-172, that reaches a conflict episode, not a feud, so the
-  route to CLAIM-tmpga8oe is rejected. The narrower conclusion, that a
+  through [CLAIM-172](../claims.d/CLAIM-172.md), that reaches a conflict episode, not a feud, so the
+  route to [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) is rejected. The narrower conclusion, that a
   conflictual interaction ritual is a combined form of peers while it
-  lasts, is held by CLAIM-tmpmgt6z, which holds its standing.
-  CLAIM-tmpga8oe's standing lives on the claim. The wording is the
+  lasts, is held by [CLAIM-tmpmgt6z](../claims.d/CLAIM-tmpmgt6z.md), which holds its standing.
+  [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s standing lives on the claim. The wording is the
   assistant's (Claude, in this session).
 ---
 <!-- inactive-ok-file: CLAIM-165 — Proposed; the claim that entrained dancers stay two subjects, cited as a limit -->
@@ -42,7 +42,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-172: "Mutual entrainment is a sufficient mark of a combined form, and
+[CLAIM-172](../claims.d/CLAIM-172.md): "Mutual entrainment is a sufficient mark of a combined form, and
 marks it as one of peers". Bramsen: conflictual interaction "shares the
 same characteristics of rhythmic entrainment, barriers to outsiders, and
 mutual focus of attention" as friendly interaction (p. 38); "once a ﬁght
@@ -62,5 +62,5 @@ is a combined form of peers; extended to the feud, the feud would be one.
   of interaction if it is not continuously cultivated" (p. 44). A feud is
   mostly intervals between encounters, and what she says carries over
   them is tension and stored symbols (pp. 41, 46), not entrainment. And
-  CLAIM-165 holds that an entrained pair is still two subjects, so even
+  [CLAIM-165](../claims.d/CLAIM-165.md) holds that an entrained pair is still two subjects, so even
   the episode would be one coordination, not one agent.

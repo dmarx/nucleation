@@ -35,7 +35,7 @@ summary: >-
   mosaics, alternation of generations, formal reproduction) breaks the
   intuitive concept of reproduction, and the chapter ends with a
   permissive, graded one whose individual is "a relaxed one". It cites
-  Santelices's eight kinds of individual (LIT-tmpdnh23) and declines them:
+  Santelices's eight kinds of individual ([LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md)) and declines them:
   the criteria "have very different roles" (p. 21). The Darwinian space of
   Chapter 3 was not read.
 ---
@@ -48,9 +48,9 @@ A treatment of reproduction for evolutionary purposes that is "'permissive'
 in what it includes and has the gradient and multi-dimensional character
 seen in the analyses in Chapter 3" (p. 3). It rejects genetic criteria of
 evolutionary individuality and Griesemer's requirement of material overlap
-(LIT-1937), and it separates criteria of individuality by the work they do,
+([LIT-1937](../literature.d/LIT-1937.md)), and it separates criteria of individuality by the work they do,
 which is its ground for declining Santelices's combinatorial scheme
-(LIT-tmpdnh23).
+([LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md)).
 
 ## Key insight
 
@@ -118,29 +118,29 @@ where one begins and another ends" (p. 21).
 
 ## Connections
 
-The material-overlap dispute with Griesemer (LIT-1937) is the one Bourrat
-scopes (LIT-157, NOTE-100). The B/G/I space the chapter points forward to
-is restated in Godfrey-Smith 2013 (LIT-tmp30tuz, NOTE-tmpdke7p).
+The material-overlap dispute with Griesemer ([LIT-1937](../literature.d/LIT-1937.md)) is the one Bourrat
+scopes ([LIT-157](../literature.d/LIT-157.md), [NOTE-100](NOTE-100.md)). The B/G/I space the chapter points forward to
+is restated in Godfrey-Smith 2013 ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](NOTE-tmpdke7p.md)).
 
 ## Bearing on the record
 
-- **CLAIM-tmptxj4f** — an objection, filed as CLAIM-tmpieood in
+- **[CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)** — an objection, filed as [CLAIM-tmpieood](../claims.d/CLAIM-tmpieood.md) in
   Godfrey-Smith's voice: p. 21 refuses to treat several criteria of
   individuality as symmetric axes of one combinatorial classification,
   because they do different jobs. The chapter does not state the
-  hypothesis; it cites the work that states its form (LIT-tmpdnh23,
-  ARG-tmpihelz) and declines it.
-- **QUESTION-tmpkifhm** — qualifies: which criteria classify depends on
+  hypothesis; it cites the work that states its form ([LIT-tmpdnh23](../literature.d/LIT-tmpdnh23.md),
+  [ARG-tmpihelz](../arguments.d/ARG-tmpihelz.md)) and declines it.
+- **[QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md)** — qualifies: which criteria classify depends on
   the role the classification serves.
-- **CLAIM-329** — a parallel: formal reproduction (form determined
+- **[CLAIM-329](../claims.d/CLAIM-329.md)** — a parallel: formal reproduction (form determined
   causally without matter, pp. 14-15) is causal transmission without
-  material continuity, as CLAIM-329's persistence by transmission is; and
+  material continuity, as [CLAIM-329](../claims.d/CLAIM-329.md)'s persistence by transmission is; and
   p. 20 sets reproduction apart from "replacement, or turnover", the mode
-  by which CLAIM-329's collective persists.
-- **CLAIM-tmpga8oe** — the goby-shrimp pair, where "it seems a stretch to
+  by which [CLAIM-329](../claims.d/CLAIM-329.md)'s collective persists.
+- **[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)** — the goby-shrimp pair, where "it seems a stretch to
   talk of reproduction of the collective" (p. 8), is an analogy only; the
-  stronger parallel is Godfrey-Smith 2013's squid-Vibrio (NOTE-tmpdke7p).
-- **LEAD-tmpyhrr2** — the reading the lead asks for, of Chapter 3, was not
+  stronger parallel is Godfrey-Smith 2013's squid-Vibrio ([NOTE-tmpdke7p](NOTE-tmpdke7p.md)).
+- **[LEAD-tmpyhrr2](../leads.d/LEAD-tmpyhrr2.md)** — the reading the lead asks for, of Chapter 3, was not
   reached; see its dated note.
 
 ## Limitations

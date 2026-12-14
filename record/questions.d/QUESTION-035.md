@@ -144,7 +144,7 @@ held entries it bears on (found on recheck):
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp, THEORY-tmpkpljh, which
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md), which
 `bears_on` this question). **Bearing: for a conflict, a target and two
 timescales, without a test.** With the course of an antagonism as the
 target, Bramsen gives the situation (one interaction ritual, entrained,
@@ -157,10 +157,10 @@ interactions" (p. 132) with no criterion.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From NOTE-tmpcwmqy (LIT-tmp2k3pw). **No answer; a caution.** The
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **No answer; a caution.** The
 record registered the paper as bearing on this question. Read, its
 "tight couplings" between conflicts are coupling, not unity (see the
-note on CLAIM-173): it does not say when coupled conflicts are one
+note on [CLAIM-173](../claims.d/CLAIM-173.md)): it does not say when coupled conflicts are one
 system, or where one conflict's boundary lies. The question is
 unchanged.
 
@@ -170,8 +170,8 @@ Bears on when a combined form is one system. Godfrey-Smith rejects a
 categorical exclusion principle (no organisms made of organisms) and keeps
 a graded one: "high degrees of integration at one level imply lower
 degrees at other levels", while bottleneck and germ line show "no inverse
-relationship" (LIT-tmp30tuz, NOTE-tmpdke7p, p. 14). Combined forms come in
+relationship" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md), p. 14). Combined forms come in
 degrees of physical integration and mutual dependence (p. 20), and
 squid-Vibrio is "a metabolic knotting of reproductive lineages that remain
-distinct" (p. 18). THEORY-tmpcr54e bears_on this question. The question
+distinct" (p. 18). [THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md) bears_on this question. The question
 is unchanged.

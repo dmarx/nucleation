@@ -104,11 +104,11 @@ manipulation."
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp, THEORY-tmpkpljh).
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)).
 **Bearing: supports the second route** (the opposition "maintained by its
 own organization whatever ends the participants hold"), as independent
-evidence, recorded as `corroborates` on THEORY-tmpkpljh and argued in
-ARG-tmp3hxeq: "the rationalities of engaging in conﬂict emerge in and with
+evidence, recorded as `corroborates` on [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md) and argued in
+[ARG-tmp3hxeq](../arguments.d/ARG-tmp3hxeq.md): "the rationalities of engaging in conﬂict emerge in and with
 the process of conﬂict" (p. 134); "It is the opposing positioning of the
 parties – not the actual deprivation – that is the key factor in the
 phenomenology of conﬂict (Wæver and Bramsen 2019)"; Northern Ireland,
@@ -121,10 +121,10 @@ No status change.
 ## Note of 2026-12-14: Gould, abstracts and quoted passages
 
 Bounds the claim, for Corsica. This note rests on the published abstract of
-Gould 2000 (LIT-tmp790dm) and on passages Mascini 2006 (LIT-tmp226nw)
+Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and on passages Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md))
 quotes from it, not on the article, which is Unavailable.
 
-Corsica is among the feuds the claim's specimen draws on (CASE-tmpeo1iz).
+Corsica is among the feuds the claim's specimen draws on ([CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)).
 On Gould's court records, nineteenth-century Corsican vengeance was not
 opposition for its own sake. It was "a purposeful sanction against
 collective aggression, rather than ... a culturally prescribed response to
@@ -132,7 +132,7 @@ aggression in general"; "Vengeance was rare and typically occurred when the
 original incident involved collaboration or violence against
 nondisputants"; and it was "calibrated" to the offender's side's display.
 That is opposition with an object, deterrence and parity, the retaliatory
-conflict of TERM-tmpee1tv, not the self-perpetuating feud of TERM-tmprxg15.
+conflict of [TERM-tmpee1tv](../terms.d/TERM-tmpee1tv.md), not the self-perpetuating feud of [TERM-tmprxg15](../terms.d/TERM-tmprxg15.md).
 
 It is not a test of the claim: nothing read follows a long feud, and Gould's
 findings are rates over all violent incidents, in which the rare

@@ -1,13 +1,13 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-14, unread, as the work Bramsen 2023 (LIT-tmppg24p)
+  Registered 2026-12-14, unread, as the work Bramsen 2023 ([LIT-tmppg24p](LIT-tmppg24p.md))
   cites for conflict as a no that follows a no, its self-reinforcing
   momentum and "opposing positioning" (pp. 38, 41, 46, 135-136), recorded
-  in NOTE-tmpt53bp (ADR-114). The Lund University record,
+  in [NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md) ([ADR-114](../decisions.d/ADR-114.md)). The Lund University record,
   https://lup.lub.lu.se/record/80163857-9644-4b4e-8ab2-8c4fb29ae353, was
   found by search and not fetched; no open copy was found. It is the
-  nearest neighbour of Bramsen and Wæver 2025 (LIT-tmpfig5q).
+  nearest neighbour of Bramsen and Wæver 2025 ([LIT-tmpfig5q](LIT-tmpfig5q.md)).
 title: 'Introduction: Revitalizing Conflict Studies'
 version: 1
 history:
@@ -58,7 +58,7 @@ Transformation*, London: Routledge, 1-37.
 
 ## Standing in the record
 
-Deferred: registered as a work NOTE-tmpt53bp relies on at second hand,
-from Bramsen 2023 (LIT-tmppg24p). Bramsen and Wæver's earlier statement of
-the ideas their "Conflictualization" (LIT-tmpfig5q, Unfetched) is said to
+Deferred: registered as a work [NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md) relies on at second hand,
+from Bramsen 2023 ([LIT-tmppg24p](LIT-tmppg24p.md)). Bramsen and Wæver's earlier statement of
+the ideas their "Conflictualization" ([LIT-tmpfig5q](LIT-tmpfig5q.md), Unfetched) is said to
 develop, and so the reading to try next if that paper stays out of reach.

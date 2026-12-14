@@ -90,7 +90,7 @@ how members evaluate, not about where the conflict's boundary lies
 
 ## Note of 2026-12-14: Bramsen and Wæver (2025), abstract only
 
-Resting on the abstract only: LIT-tmpfig5q is Unfetched, both open copies
+Resting on the abstract only: [LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md) is Unfetched, both open copies
 behind a Cloudflare challenge, and its abstract was read from the Lund
 University record. The abstract's three processes are "(1) forming social
 relationships, (2) displacing the focus toward “winning” the conflict, and
@@ -104,8 +104,8 @@ is read.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel.**
-Quoting Messmer (2007, 97; LIT-tmpeni45, unread), conflict styles "step
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
+Quoting Messmer (2007, 97; [LIT-tmpeni45](../literature.d/LIT-tmpeni45.md), unread), conflict styles "step
 by step, capture more time, more issues, more energy and thus, more and
 more features of the social relationship (. . .) thereby transforming
 agreement into opposition up to the point that no agreement is left" (pp.

@@ -27,11 +27,11 @@ date: '2026-12-14'
 line:
 - distributed-agency
 summary: >-
-  LEAD-tmpleugl named the Loisaba study (LIT-tmp2k3pw) as the case where a
+  [LEAD-tmpleugl](../leads.d/LEAD-tmpleugl.md) named the Loisaba study ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)) as the case where a
   conflict's persistence apart from its parties might be observed. Read in
-  NOTE-tmpcwmqy, it does not show it. The conclusion's standing lives on
-  CLAIM-tmpga8oe, which this leaves where it was; Luhmann's account of
-  conflict as a social system bears on it separately (ARG-tmp2u3pt). The
+  [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md), it does not show it. The conclusion's standing lives on
+  [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), which this leaves where it was; Luhmann's account of
+  conflict as a social system bears on it separately ([ARG-tmp2u3pt](ARG-tmp2u3pt.md)). The
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
@@ -40,7 +40,7 @@ summary: >-
 
 ## The inference
 
-The study (THEORY-tmpxi468, read in NOTE-tmpcwmqy) holds that conflicts
+The study ([THEORY-tmpxi468](../theory.d/THEORY-tmpxi468.md), read in [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md)) holds that conflicts
 "emerge, develop and persist semi-independently of their 'sources' or
 'subjects'" (Conclusion and discussion). Its case: as upland invasions
 mounted, "Previously institutionalised conflicts related to Koija GR were,
@@ -49,8 +49,8 @@ and "the resistance against the past coupling and decoupling of grazing
 conflicts in Koija led to interesting recoupling of this conflict over
 time" (Results, "Conflicts that 'Resist'"). Loisaba and Koija continued
 throughout. Read as evidence, a conflict that lapses and returns while its
-parties continue would be TERM-071's reinstatable sense, held by the
-relation, which is what CLAIM-tmpga8oe's note of 2026-12-14 asks of a
+parties continue would be [TERM-071](../terms.d/TERM-071.md)'s reinstatable sense, held by the
+relation, which is what [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s note of 2026-12-14 asks of a
 feud.
 
 ## Critical questions
@@ -63,10 +63,10 @@ feud.
   shift in Loisaba management's priority, not a lapse of the conflict's
   communications; the paper does not say the grazing dispute stopped.
 - **Does it tell the hypothesis apart from its rivals?** No. The rival in
-  CLAIM-tmpga8oe's defeated_if, each party's separate dispositions taking
+  [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s defeated_if, each party's separate dispositions taking
   the other's acts as outside input, is not compared, and the paper gives
   no criterion making the recoupled conflict the same as the one set
-  aside rather than a new one between the same parties (CLAIM-329's line
+  aside rather than a new one between the same parties ([CLAIM-329](../claims.d/CLAIM-329.md)'s line
   between transmission and recurrence).
 - **Does the measure measure what it is said to?** Partly. The recoupling
   rests on two interview quotations: "With Koija... we have seen... that

@@ -15,7 +15,7 @@ date: '2026-12-14'
 line:
 - distributed-agency
 summary: >-
-  CLAIM-tmpfchq0's second path is that each group's cohesion supplies
+  [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md)'s second path is that each group's cohesion supplies
   capacities that reproduce the hostility between the groups. Gould's
   finding that Corsican revenge was calibrated to the solidarity the
   offender's side had displayed looks like evidence for it, and is not
@@ -23,9 +23,9 @@ summary: >-
   sanction that disciplines aggressors from drawing on allies, so in
   equilibrium the coupling damps collective hostility; and revenge was
   rare. Rejected as a route, on the abstract and quoted passages.
-  Standing of the conclusion apart from this route: CLAIM-tmpfchq0,
+  Standing of the conclusion apart from this route: [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md),
   Proposed, holds it, and this argument does not say it is false;
-  CLAIM-tmp68202 objects to its other path. The wording is the
+  [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md) objects to its other path. The wording is the
   assistant's (Claude, in this session).
 ---
 
@@ -33,18 +33,18 @@ summary: >-
 
 ## The inference
 
-Gould 2000 (LIT-tmp790dm), abstract: "acts of revenge were calibrated to
+Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)), abstract: "acts of revenge were calibrated to
 demonstrate that the aggrieved family's cohesiveness equalled that
 displayed by the offender's group", and "selection of vengeance targets was
 based on specific acts of solidarity". So one side's displayed cohesion
-drew matching hostile action from the other, which is CLAIM-tmpfchq0's
+drew matching hostile action from the other, which is [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md)'s
 second path: "each group's cohesion supplies capacities that reproduce the
 hostility".
 
 ## The critical questions
 
 - **Would the evidence be expected if the hypothesis were false?** Yes.
-  Gould 2000, p. 701, as Mascini 2006 (LIT-tmp226nw) quotes it: "When
+  Gould 2000, p. 701, as Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes it: "When
   retaliation is conditional on demonstrations of solidarity, a potential
   aggressor is disciplined ex ante by the knowledge that drawing on allies
   will provoke retaliation by the victim's allies, and an aggressor's

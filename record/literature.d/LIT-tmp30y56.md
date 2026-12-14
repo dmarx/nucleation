@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-14 as a work Operti, Lampronti and Sgourev 2019 (LIT-tmpe1wif) rely on for the founding dates of two Palio rivalries; not looked for.'
+status_note: 'Registered 2026-12-14 as a work Operti, Lampronti and Sgourev 2019 ([LIT-tmpe1wif](LIT-tmpe1wif.md)) rely on for the founding dates of two Palio rivalries; not looked for.'
 title: 'La Terra in Piazza: An Interpretation of the Palio of Siena'
 version: 1
 history:
@@ -39,7 +39,7 @@ Alan Dundes and Alessandro Falassi (1975), University of California Press.
 ## Key takeaways
 
 - Not read. At second hand, the founding dates of two contrade rivalries
-  (1671, 1686), as Operti, Lampronti and Sgourev 2019 (LIT-tmpe1wif)
+  (1671, 1686), as Operti, Lampronti and Sgourev 2019 ([LIT-tmpe1wif](LIT-tmpe1wif.md))
   report them.
 
 ## Standing in the record

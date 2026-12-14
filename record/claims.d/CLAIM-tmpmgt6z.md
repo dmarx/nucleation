@@ -35,9 +35,9 @@ rests_on:
 grounds:
 - THEORY-tmpkpljh
 summary: >-
-  The scale-limited form of what ARG-tmpeh5vv rejects for a feud: applied
-  through CLAIM-172's mark to Bramsen's account of conflict as rhythmic
-  entrainment of opponents (THEORY-tmpkpljh, from Bramsen 2023, chapters 1
+  The scale-limited form of what [ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md) rejects for a feud: applied
+  through [CLAIM-172](CLAIM-172.md)'s mark to Bramsen's account of conflict as rhythmic
+  entrainment of opponents ([THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md), from Bramsen 2023, chapters 1
   and 5), the route reaches a single conflictual exchange, not a sustained
   feud. Filed at the lead's ruling under read-and-file step 9, as the
   conclusion that rejection leaves untouched. The wording is the
@@ -48,8 +48,8 @@ summary: >-
 
 ## The claim
 
-CLAIM-172 holds that "Mutual entrainment is a sufficient mark of a combined
-form, and marks it as one of peers". Bramsen (NOTE-tmpt53bp) holds that
+[CLAIM-172](CLAIM-172.md) holds that "Mutual entrainment is a sufficient mark of a combined
+form, and marks it as one of peers". Bramsen ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)) holds that
 opponents entrain as friends do: conflictual interaction "shares the same
 characteristics of rhythmic entrainment, barriers to outsiders, and mutual
 focus of attention" (p. 38), and a fight "resembles a dancelike sequence
@@ -66,16 +66,16 @@ fall apart" (p. 38), conflict rituals "tend to de-escalate when the tempo
 of interaction decreases" (p. 38), and momentum "is lost at some point"
 unless "continuously cultivated" (p. 44).
 
-This is the scale-limited form of what ARG-tmpeh5vv rejects for a feud.
+This is the scale-limited form of what [ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md) rejects for a feud.
 That argument applied the same mark to a sustained feud
-(CLAIM-tmpga8oe) and failed, because what Bramsen says carries a conflict
+([CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)) and failed, because what Bramsen says carries a conflict
 across its intervals is tension and stored symbols (pp. 41, 46), not
 entrainment. The rejection leaves this narrower conclusion untouched.
 
 ## What it does not say
 
 - That the feud, or any conflict across its pauses, is a combined form:
-  that is the step ARG-tmpeh5vv rejects.
+  that is the step [ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md) rejects.
 - That the entrained pair is one agent or subject. It is one
   coordination of two parties "resisting each other’s respective attempts
   at domination", in Bramsen's words (p. 37).

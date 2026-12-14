@@ -49,14 +49,14 @@ bears_on:
 - QUESTION-218
 - QUESTION-035
 summary: >-
-  Bramsen (2023), chapters 1 and 5, read (NOTE-tmpt53bp). A micro-sociology
+  Bramsen (2023), chapters 1 and 5, read ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). A micro-sociology
   of conflict built on Collins's interaction rituals, Luhmann's and
   Stetter's no-no, and Messmer's self-referential conflict, the last two
   quoted, not read. It does not say that a conflict is an individual or an
   organization with persistence conditions of its own: Bramsen places it
   in the web of interactions and declines to make it "a vertical layer
   above the micro". Nor does it stand in for Bramsen and Wæver's
-  "Conflictualization" (LIT-tmpfig5q, Unfetched), which neither chapter
+  "Conflictualization" ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md), Unfetched), which neither chapter
   mentions.
 ---
 
@@ -65,9 +65,9 @@ summary: >-
 ## Source
 
 Isabel Bramsen (2023), *The Micro-Sociology of Peace and Conflict*,
-Cambridge University Press, LIT-tmppg24p: chapter 1, "The Theory of
+Cambridge University Press, [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md): chapter 1, "The Theory of
 Micro-sociology" (pp. 18-52), and chapter 5, "The Micro-sociology of
-Conflict Transformation" (pp. 132-158), read as NOTE-tmpt53bp.
+Conflict Transformation" (pp. 132-158), read as [NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md).
 
 ## The account
 
@@ -114,4 +114,4 @@ in 188 meetings in 1998-2002 against 227 times in 66 meetings in 2020
   momentum of any given mode of interaction if it is not continuously
   cultivated" (p. 44).
 - Anything about Bramsen and Wæver's later "conflictualization"
-  (LIT-tmpfig5q); the word does not occur in either chapter.
+  ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md)); the word does not occur in either chapter.

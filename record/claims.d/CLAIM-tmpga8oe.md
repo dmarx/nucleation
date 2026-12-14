@@ -205,21 +205,21 @@ or reinstated is relational. The readings ranked first ([LEAD-tmp5wc3y](../leads
 ## Note of 2026-12-14: Bramsen (2023), read
 
 Chapters 1 and 5 of Bramsen's *The Micro-Sociology of Peace and Conflict*
-(LIT-tmppg24p; NOTE-tmpt53bp, THEORY-tmpkpljh), read for LEAD-tmp5wc3y.
-Bramsen and Wæver's "Conflictualization" (LIT-tmpfig5q), the work the
+([LIT-tmppg24p](../literature.d/LIT-tmppg24p.md); [NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)), read for [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md).
+Bramsen and Wæver's "Conflictualization" ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md)), the work the
 status note leans on most, is Unfetched; only its abstract is read, so the
 lead's question is open.
 
-**Bearing: qualifies.** The book fits LEAD-tmp5wc3y's "against" branch for
+**Bearing: qualifies.** The book fits [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md)'s "against" branch for
 a unit with persistence conditions of its own: a conflict is a mode of
 interaction, "a “no” that follows another “no”" (p. 37), and "a web of
 interactions" (p. 132), and macro phenomena are not "an abstract,
 “vertical layer above the micro”" (p. 19). It never names the conflict an
 individual. The source route from it to this claim is rejected
-(ARG-tmpcsbbc), and so is the route through mutual entrainment, which
-reaches a conflict episode and not a feud (ARG-tmpeh5vv).
+([ARG-tmpcsbbc](../arguments.d/ARG-tmpcsbbc.md)), and so is the route through mutual entrainment, which
+reaches a conflict episode and not a feud ([ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md)).
 
-It does supply the mechanisms the claim uses, by the senses of TERM-071 in
+It does supply the mechanisms the claim uses, by the senses of [TERM-071](../terms.d/TERM-071.md) in
 the note above:
 
 1. **State.** Tension is the relation's by Bramsen's definition:
@@ -239,7 +239,7 @@ the note above:
 4. **Viable.** Nothing.
 5. **Reinstatable.** "when a conﬂict is initiated, past grievances are
    reactivated" (pp. 44-45); nothing on whether the revived conflict is
-   the same one (CLAIM-329).
+   the same one ([CLAIM-329](CLAIM-329.md)).
 
 And it supplies the claim's last clause in substance, an end while both
 parties survive: the conflict ritual "will fall apart" when the parties
@@ -252,10 +252,10 @@ Outlasting carriers is not addressed. No status change.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
 
-For LEAD-tmpleugl: the Loisaba study (LIT-tmp2k3pw; NOTE-tmpcwmqy;
-THEORY-tmpxi468) and, for the unfetched chapter 9 of Luhmann's Social
-Systems (LIT-tmp5li7t), Gonnet's reconstruction of it (LIT-tmpofps6;
-NOTE-tmpb2434; THEORY-tmpdsq94). Luhmann reaches the record here only
+For [LEAD-tmpleugl](../leads.d/LEAD-tmpleugl.md): the Loisaba study ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md); [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md);
+[THEORY-tmpxi468](../theory.d/THEORY-tmpxi468.md)) and, for the unfetched chapter 9 of Luhmann's Social
+Systems ([LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md)), Gonnet's reconstruction of it ([LIT-tmpofps6](../literature.d/LIT-tmpofps6.md);
+[NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md); [THEORY-tmpdsq94](../theory.d/THEORY-tmpdsq94.md)). Luhmann reaches the record here only
 second-hand, through the two works' quotations, by page.
 
 - **Luhmann, second-hand: supports, as theory, the claim's first half.**
@@ -267,42 +267,42 @@ second-hand, through the two works' quotations, by page.
   of this claim's defeated_if. And "as social systems, conflicts are
   autopoietic, self-reproducing unities. Once they are established, one
   can expect them to continue rather than to end" (Luhmann 1995: 394,
-  through Pellis and colleagues, Theorising). ARG-tmp2u3pt (Proposed);
-  THEORY-tmpdsq94 corroborates.
+  through Pellis and colleagues, Theorising). [ARG-tmp2u3pt](../arguments.d/ARG-tmp2u3pt.md) (Proposed);
+  [THEORY-tmpdsq94](../theory.d/THEORY-tmpdsq94.md) corroborates.
 - **Luhmann, second-hand: silent or against on the second half.** The
   quoted end condition is "only from the system's environment as when one
   party in the conflict kills the other" (p. 394): an end by a party's
   removal, the case the claim's defeated_if counts against it, and nothing
   quoted gives an end while both parties continue. Nothing quoted covers
-  dormancy or revival (see the note on TERM-071).
+  dormancy or revival (see the note on [TERM-071](../terms.d/TERM-071.md)).
 - **Loisaba: does not show it; parallel only.** The study is of
   couplings among several conflicts, between a conservancy, group ranches
   and pastoral populations over a few years, not of one feud. Its nearest
   case, a grazing conflict "temporarily set aside" and later "recoupled"
   while the parties continued (Results), has no test that the recoupled
   conflict is the same one and rests on two interview quotations:
-  ARG-tmpoz92l (Rejected). It never compares a model of the relation with
+  [ARG-tmpoz92l](../arguments.d/ARG-tmpoz92l.md) (Rejected). It never compares a model of the relation with
   the parties' separate dispositions, so it meets the defeat condition
   neither way.
 - Its one relational transmission is the claim's kind: the Anglo-Maasai
   treaties of 1904 and 1911, terms *between* the parties, invoked in
   2015–2017 by an MP who "argued the Anglo-Maasai treaties had expired"
   (Results, "Conflicts that 'Resonate'"). The paper calls it resonance
-  between distinct conflicts (see the note on CLAIM-329).
+  between distinct conflicts (see the note on [CLAIM-329](CLAIM-329.md)).
 
 No change to the claim or its status.
 
 ## Note of 2026-12-14: Gould, abstracts and quoted passages; Operti, Lampronti and Sgourev (2019), read
 
 For the note of 2026-12-14 above, on the feud's persistence profile. The
-Gould part rests on the published abstracts of Gould 1999 (LIT-tmppngrd)
-and 2000 (LIT-tmp790dm) and on passages Mascini 2006 (LIT-tmp226nw) quotes
+Gould part rests on the published abstracts of Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md))
+and 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and on passages Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes
 from them, not on the articles, which are Unavailable; Gould's *Collision of
-Wills* (LIT-tmpa67zk) was not reached either.
+Wills* ([LIT-tmpa67zk](../literature.d/LIT-tmpa67zk.md)) was not reached either.
 
 **Unanswered.** What passes between generations in a Corsican vendetta, and
 whether vendettas lapse and revive and a revival is the same feud: nothing
-read says. LEAD-tmpel4ju stays open for them.
+read says. [LEAD-tmpel4ju](../leads.d/LEAD-tmpel4ju.md) stays open for them.
 
 **Sense 2 (dynamical), a parallel.** Corsican revenge was "calibrated to
 demonstrate that the aggrieved family's cohesiveness equalled that
@@ -321,8 +321,8 @@ account between families. That bears against diffuse inherited collective
 liability as the medium of a Corsican vendetta, not against inherited
 obligations to answer specific acts.
 
-**The Palio, a parallel in a contest** (THEORY-tmppou9f, from Operti,
-Lampronti and Sgourev 2019, LIT-tmpe1wif, read in NOTE-tmpihaqd). There a
+**The Palio, a parallel in a contest** ([THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md), from Operti,
+Lampronti and Sgourev 2019, [LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md), read in [NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md)). There a
 rivalry between contrade is "formally declared, requiring a vote by the
 members of each contrada to be both initiated and terminated" (p. 10), some
 rivalries date from 1671 and 1686, and newcomers are told "this is our
@@ -332,7 +332,7 @@ relation's, the opposite of what this claim's defeat condition describes
 ("each family's own grievance, not obligations, accounts or terms between
 the families"); and such a rivalry can be ended, by vote, while both parties
 survive, as the claim's statement says a feud can. But a Palio rivalry is a
-ritual rivalry (TERM-tmpu48aw), not a feud, so this is an analogy and no
+ritual rivalry ([TERM-tmpu48aw](../terms.d/TERM-tmpu48aw.md)), not a feud, so this is an analogy and no
 relation is written.
 
 ## Note of 2026-12-14: Godfrey-Smith (2011, 2013), read
@@ -341,10 +341,10 @@ A parallel from biology. Godfrey-Smith places the squid-Vibrio symbiosis
 as perhaps an organism that is not a Darwinian individual: the
 combinations do not form parent-offspring lineages, "The parent-offspring
 lines connect only the parts", and "They are a metabolic knotting of
-reproductive lineages that remain distinct" (LIT-tmp30tuz, NOTE-tmpdke7p,
+reproductive lineages that remain distinct" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md),
 pp. 17-18). His ant-acacia combination is "an adapted unit that was not
-produced by a Darwinian process acting on those units" (LIT-tmpbpyjo,
-NOTE-tmpb59sn, p. 54). A feud has the same shape: a unit made of two
+produced by a Darwinian process acting on those units" ([LIT-tmpbpyjo](../literature.d/LIT-tmpbpyjo.md),
+[NOTE-tmpb59sn](../notes.d/NOTE-tmpb59sn.md), p. 54). A feud has the same shape: a unit made of two
 lineages that stay distinct, with a persistence of its own and no
 lineage of its own, ending "while both parties survive". The difference
 is the bond, metabolic and mutualist there, antagonistic here, so this is

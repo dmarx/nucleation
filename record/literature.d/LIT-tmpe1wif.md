@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read 2026-12-14 as a neighbour on long-lived rivalry, and for its paraphrases of Gould, from the authors'' accepted manuscript in Warwick''s repository; the models were skimmed. See NOTE-tmpihaqd.'
+status_note: 'Read 2026-12-14 as a neighbour on long-lived rivalry, and for its paraphrases of Gould, from the authors'' accepted manuscript in Warwick''s repository; the models were skimmed. See [NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md).'
 title: 'Hold Your Horses: Temporal Multiplexity and Conflict Moderation in the Palio di Siena (1743–2010)'
 version: 1
 history:
@@ -51,5 +51,5 @@ Elisa Operti, Shemuel Y. Lampronti and Stoyan V. Sgourev (2019), Organization Sc
 
 ## Standing in the record
 
-A neighbour (ADR-114) of Gould's Corsican studies, read when they could
-not be: THEORY-tmppou9f holds its account of the Palio's rivalries.
+A neighbour ([ADR-114](../decisions.d/ADR-114.md)) of Gould's Corsican studies, read when they could
+not be: [THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md) holds its account of the Palio's rivalries.

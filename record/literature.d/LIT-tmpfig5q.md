@@ -97,9 +97,9 @@ conflict", Cooperation and Conflict 60(4), 978-1004.
 
 ## Standing in the record
 
-Unfetched since 2026-12-14 (ADR-053): both open copies are behind a
-Cloudflare challenge, so the question LEAD-tmp5wc3y asks of it stays open.
-Bramsen 2023 (LIT-tmppg24p) was read beside it and does not stand in for
+Unfetched since 2026-12-14 ([ADR-053](../decisions.d/ADR-053.md)): both open copies are behind a
+Cloudflare challenge, so the question [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md) asks of it stays open.
+Bramsen 2023 ([LIT-tmppg24p](LIT-tmppg24p.md)) was read beside it and does not stand in for
 it. Registered Deferred, at the owner's instruction that every work the exchange names be
 filed Deferred, to be prioritized for reading later; unread, it grounds
 nothing. Named in A11 and A12 (and again in A15, A20 and A24) of the

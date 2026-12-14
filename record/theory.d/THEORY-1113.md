@@ -99,10 +99,10 @@ all.
 ## Note of 2026-12-14: Gould, abstracts and quoted passages
 
 A bound on carrying this reading to feud. This note rests on the published
-abstract of Gould 1999 (LIT-tmppngrd) and a passage Mascini 2006
-(LIT-tmp226nw) quotes from it, not on the article, which is Unavailable.
+abstract of Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)) and a passage Mascini 2006
+([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes from it, not on the article, which is Unavailable.
 
-CLAIM-tmpfchq0 cites this reading for the within-group side of feud:
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md) cites this reading for the within-group side of feud:
 rivalry raises in-group cohesion. Gould's Corsican kin groups faced what
 fans do not, a collective-action problem with lethal costs: "group action
 will not occur because behavior is dominated by individualistic motives"

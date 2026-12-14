@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-14 (NOTE-tmpsh9ly), from a research group''s reprint folder at UNAM; worth reading as the plainest statement that kinds of individual are combinations of attributes each present or absent, with a 2x2x2 count, empty and constrained cells, and more attributes giving more kinds.'
+status_note: 'Read in full 2026-12-14 ([NOTE-tmpsh9ly](../notes.d/NOTE-tmpsh9ly.md)), from a research group''s reprint folder at UNAM; worth reading as the plainest statement that kinds of individual are combinations of attributes each present or absent, with a 2x2x2 count, empty and constrained cells, and more attributes giving more kinds.'
 title: 'How many kinds of individual are there?'
 version: 1
 history:
@@ -33,8 +33,8 @@ summary: >-
   three are axes whose 2x2x2 combinations give eight candidate kinds of
   individual (unitary, stable and unstable clones, chimeric aggregates and
   others), one unreported and two perhaps constrained. Prior art for the
-  form of CLAIM-tmptxj4f in another currency. Read for LEAD-tmpyhrr2
-  (NOTE-tmpsh9ly, THEORY-tmpvkbe9).
+  form of [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md) in another currency. Read for [LEAD-tmpyhrr2](../leads.d/LEAD-tmpyhrr2.md)
+  ([NOTE-tmpsh9ly](../notes.d/NOTE-tmpsh9ly.md), [THEORY-tmpvkbe9](../theory.d/THEORY-tmpvkbe9.md)).
 ---
 
 # LIT-tmpdnh23: How many kinds of individual are there?

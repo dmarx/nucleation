@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read 2026-12-14 as a supplement (ADR-114), for its quotations of Gould 1999 and 2000, which the record could not reach; its own argument, on the jihad, was skimmed. See NOTE-tmp4pmcy.'
+status_note: 'Read 2026-12-14 as a supplement ([ADR-114](../decisions.d/ADR-114.md)), for its quotations of Gould 1999 and 2000, which the record could not reach; its own argument, on the jihad, was skimmed. See [NOTE-tmp4pmcy](../notes.d/NOTE-tmp4pmcy.md).'
 title: 'Can the Violent Jihad Do without Sympathizers?'
 version: 1
 history:
@@ -48,9 +48,9 @@ Peter Mascini (2006), Studies in Conflict & Terrorism 29(4), 343-357.
   retaliation is one reason among several that they do not take part.
 - It carries, at second hand, Gould's Corsican findings on the limits of
   group solidarity in feud: the record's only access to the bodies of
-  LIT-tmppngrd and LIT-tmp790dm.
+  [LIT-tmppngrd](LIT-tmppngrd.md) and [LIT-tmp790dm](LIT-tmp790dm.md).
 
 ## Standing in the record
 
-A supplement (ADR-114): read for its quotations of Gould. Its own thesis on
+A supplement ([ADR-114](../decisions.d/ADR-114.md)): read for its quotations of Gould. Its own thesis on
 the jihad bears on no entry.

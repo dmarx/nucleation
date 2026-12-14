@@ -1,9 +1,9 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-14, unread, as a work Bramsen 2023 (LIT-tmppg24p)
+  Registered 2026-12-14, unread, as a work Bramsen 2023 ([LIT-tmppg24p](LIT-tmppg24p.md))
   quotes on tense social bonds (p. 45), the quotation recorded in
-  NOTE-tmpt53bp (ADR-114). No copy was sought.
+  [NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md) ([ADR-114](../decisions.d/ADR-114.md)). No copy was sought.
 title: 'Social bonding in diplomacy'
 version: 1
 history:
@@ -44,5 +44,5 @@ Diplomacy", International Theory 12(1), 133-161.
 
 ## Standing in the record
 
-Deferred: registered as a work NOTE-tmpt53bp quotes at second hand, from
-Bramsen 2023 (LIT-tmppg24p).
+Deferred: registered as a work [NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md) quotes at second hand, from
+Bramsen 2023 ([LIT-tmppg24p](LIT-tmppg24p.md)).

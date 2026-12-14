@@ -181,7 +181,7 @@ an organization and leaves its boundary here. The question is unchanged.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp, THEORY-tmpkpljh, which
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md), which
 `bears_on` this question). **Bearing: evidence that a conflict's extent is
 not a subset of members.** Bramsen's conflict is "a web of interactions"
 (p. 132) that includes "friendly interaction within each party" (p. 49),
@@ -192,7 +192,7 @@ boundary of her own: the rhizome (p. 136) has none.
 
 ## Note of 2026-12-14: Gonnet (2018), read
 
-From NOTE-tmpb2434; THEORY-tmpdsq94 bears on this question. **Bears on
+From [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md); [THEORY-tmpdsq94](../theory.d/THEORY-tmpdsq94.md) bears on this question. **Bears on
 it.** On Luhmann's account, second-hand through Gonnet, a conflict is a
 social system of communications with persons in its environment, and it
 is "expansivo", tending to appropriate "todo tipo de elementos y recursos

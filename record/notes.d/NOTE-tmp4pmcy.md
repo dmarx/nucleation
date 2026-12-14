@@ -58,7 +58,7 @@ offender, which made solidarity costly to show.
 
 At second hand, Gould's words with the pages Mascini gives:
 
-- Gould 1999 (LIT-tmppngrd), p. 375, quoted on p. 5: "Any confrontation
+- Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)), p. 375, quoted on p. 5: "Any confrontation
   between collections of people – whether the boundary dividing them is
   one of class, ethnicity, neighborhood, clan, race, gender, or religion –
   involves the possibility that group action will not occur because
@@ -69,7 +69,7 @@ At second hand, Gould's words with the pages Mascini gives:
   the antagonists took into account the possibility that the violence
   would escalate", the opponents being "part of a group that could be
   mobilized to strike back".
-- Gould 2000 (LIT-tmp790dm), p. 692, italics in the original by
+- Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)), p. 692, italics in the original by
   Mascini's report, quoted on p. 6: "avengers did not randomly choose from
   the offender's kin group, but rather targeted kin who declined to
   distance themselves from the offender or his action. Far from treating
@@ -94,8 +94,8 @@ collective violence? No, but this might be true anyway."
 ## Bearing on the record
 
 Through the Gould passages it carries, dated notes of 2026-12-14 on
-CLAIM-tmp68202, CLAIM-tmpfchq0, CLAIM-tmpng92l, CLAIM-tmpi6kh5 and
-CASE-tmpeo1iz, and ARG-tmpm75ko and ARG-tmp61dli. Its own thesis bears on
+[CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md), [CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md), [CLAIM-tmpng92l](../claims.d/CLAIM-tmpng92l.md), [CLAIM-tmpi6kh5](../claims.d/CLAIM-tmpi6kh5.md) and
+[CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md), and [ARG-tmpm75ko](../arguments.d/ARG-tmpm75ko.md) and [ARG-tmp61dli](../arguments.d/ARG-tmp61dli.md). Its own thesis bears on
 no entry.
 
 ## Limitations

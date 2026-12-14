@@ -25,12 +25,12 @@ line:
 - distributed-agency
 summary: >-
   A12 called the conflictualization literature "substantial prior art"
-  for CLAIM-tmpga8oe, and its status note says the position is held in
-  that literature. Bramsen 2023, chapters 1 and 5 (NOTE-tmpt53bp), the one
+  for [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), and its status note says the position is held in
+  that literature. Bramsen 2023, chapters 1 and 5 ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)), the one
   work of it read, does not hold it: the source route is rejected for this
-  book. The claim's own standing lives on CLAIM-tmpga8oe; whether Bramsen
+  book. The claim's own standing lives on [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md); whether Bramsen
   and Wæver 2025 holds it is open, since that paper is Unfetched
-  (LIT-tmpfig5q) and LEAD-tmp5wc3y stays open. The wording is the
+  ([LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md)) and [LEAD-tmp5wc3y](../leads.d/LEAD-tmp5wc3y.md) stays open. The wording is the
   assistant's (Claude, in this session).
 ---
 
@@ -38,7 +38,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmpga8oe holds that a feud "can be an organization in its own right,
+[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) holds that a feud "can be an organization in its own right,
 with dynamics, persistence conditions and a history of its own that are not
 those of either party". Its status note places the position in the
 conflictualization literature, from A's report. Read as a source, Bramsen
@@ -54,7 +54,7 @@ conflictualization literature, from A's report. Read as a source, Bramsen
   unit whose persistence it states.
 - **Is it said within the scope the claim needs?** Partly. The book gives
   what the claim's persistence profile (its note of 2026-12-14) needs in
-  four of TERM-071's senses: a state of the relation, tension, "which,
+  four of [TERM-071](../terms.d/TERM-071.md)'s senses: a state of the relation, tension, "which,
   unlike emotional energy, is intersubjective" (p. 40) and "can
   characterize a relationship over time" (p. 41); dynamical continuation,
   "opponents are expected to retaliate" (p. 43) and momentum (p. 44);

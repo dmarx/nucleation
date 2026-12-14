@@ -1,6 +1,6 @@
 ---
 status: Unavailable
-status_note: 'Searched 2026-12-14 for a lawful full text; none was reached. OpenAlex: no open copy; the University of Chicago Press Scholarship Online edition (doi 10.7208/chicago/9780226305516.001.0001) was not tried; searches for the title with chapter, excerpt and course words found no course, author or publisher excerpt. Awaiting the owner''s ruling under ADR-074: an Internet Archive lending scan, archive.org/details/collisionofwills0000goul (access-restricted; collections internetarchivebooks and printdisabled), fits none of ADR-074''s kinds of copy and was not fetched.'
+status_note: 'Searched 2026-12-14 for a lawful full text; none was reached. OpenAlex: no open copy; the University of Chicago Press Scholarship Online edition (doi 10.7208/chicago/9780226305516.001.0001) was not tried; searches for the title with chapter, excerpt and course words found no course, author or publisher excerpt. Awaiting the owner''s ruling under [ADR-074](../decisions.d/ADR-074.md): an Internet Archive lending scan, archive.org/details/collisionofwills0000goul (access-restricted; collections internetarchivebooks and printdisabled), fits none of [ADR-074](../decisions.d/ADR-074.md)''s kinds of copy and was not fetched.'
 title: 'Collision of Wills: How Ambiguity about Social Rank Breeds Conflict'
 version: 2
 history:
@@ -51,12 +51,12 @@ Roger V. Gould (2003), Collision of Wills: How Ambiguity about Social Rank Breed
 ## Key takeaways
 
 - Not read. At second hand only: Operti, Lampronti and Sgourev 2019
-  (LIT-tmpe1wif) write that "Gould (2003: 86) documents a strong
+  ([LIT-tmpe1wif](LIT-tmpe1wif.md)) write that "Gould (2003: 86) documents a strong
   association between symmetry in a dyad and the likelihood of a dispute".
 
 ## Standing in the record
 
 Unavailable (see the status note). Unread, it grounds nothing.
-LEAD-tmpel4ju names it for the chapters on feud; a copy of the book is the
+[LEAD-tmpel4ju](../leads.d/LEAD-tmpel4ju.md) names it for the chapters on feud; a copy of the book is the
 likeliest route to Gould's Corsican tables, which the two articles'
 abstracts summarize.

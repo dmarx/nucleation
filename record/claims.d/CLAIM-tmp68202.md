@@ -84,9 +84,9 @@ the cohesion was before.
 ## Note of 2026-12-14: Gould, abstracts and quoted passages
 
 Supports, with a correction. This note rests on the published abstracts of
-Gould 1999 (LIT-tmppngrd) and Gould 2000 (LIT-tmp790dm) and on the passages
-Mascini 2006 (LIT-tmp226nw, read in NOTE-tmp4pmcy) quotes from them with
-page numbers, not on the articles, which are Unavailable. ARG-tmpm75ko holds
+Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)) and Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and on the passages
+Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md), read in [NOTE-tmp4pmcy](../notes.d/NOTE-tmp4pmcy.md)) quotes from them with
+page numbers, not on the articles, which are Unavailable. [ARG-tmpm75ko](../arguments.d/ARG-tmpm75ko.md) holds
 the judgement.
 
 **What it supports.** The 1999 abstract names this claim's target as a

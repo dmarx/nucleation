@@ -270,7 +270,7 @@ form. No relation written. The wording is the reader's (Claude, in this session)
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp, THEORY-tmpkpljh).
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)).
 **Bearing: an instance of the mark, supporting its application to a
 conflict episode, and bounded at a feud's scale.** Bramsen holds that
 opponents entrain as friends do: conflictual interaction "shares the same
@@ -284,5 +284,5 @@ no entry. It does not reach a feud: "it can therefore be very difﬁcult to
 sustain momentum of any given mode of interaction if it is not
 continuously cultivated" (p. 44), and what Bramsen says carries a conflict
 across its intervals is tension and stored symbols (pp. 41, 46), not
-entrainment (ARG-tmpeh5vv). The description is illustrated, not
+entrainment ([ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md)). The description is illustrated, not
 measured. Nothing in it tests the claim's sufficiency. No status change.

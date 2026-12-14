@@ -104,7 +104,7 @@ filer should not conflate.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of LIT-tmppg24p (NOTE-tmpt53bp). **Bearing: parallel.**
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
 Bramsen's opponents in conflict entrain (p. 38) and "develop a certain
 social bond, albeit a tense, hostile one" (p. 41), while remaining two
 parties "resisting each other’s respective attempts at domination" (p.

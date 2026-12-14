@@ -99,11 +99,11 @@ Conflict and Banditry in Nineteenth-Century Corsica" ([LIT-tmpeed1n](../literatu
 ## Note of 2026-12-14: Gould, abstracts and quoted passages
 
 Qualifies the case's Corsican example. This note rests on the published
-abstracts of Gould 1999 (LIT-tmppngrd) and 2000 (LIT-tmp790dm) and on
-passages Mascini 2006 (LIT-tmp226nw) quotes from them, not on the articles,
+abstracts of Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)) and 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and on
+passages Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md)) quotes from them, not on the articles,
 which are Unavailable.
 
-The case gives Corsica from A4's report of Wilson (LIT-tmpeed1n, unread):
+The case gives Corsica from A4's report of Wilson ([LIT-tmpeed1n](../literature.d/LIT-tmpeed1n.md), unread):
 "Continuing the conflict becomes a socially enforced condition of belonging
 to one's group." Gould's analysis of Corsican court records, 1850-1890 by
 his NSF award abstract, found that "violent incidents typically did not
