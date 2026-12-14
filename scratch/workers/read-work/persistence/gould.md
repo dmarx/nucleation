@@ -371,6 +371,131 @@ The 2003 book and Wilson 1988 remain the routes to them.
 tables bear out the three findings as stated, including what counts as
 "collective" and as prior "collective contention".
 
+## Filing
+
+Filed 2026-12-14 in /home/user/nucleation, branch
+claude/persistence-readings-1797268290, uncommitted for the lead, under
+file-reading v2 and the lead's rulings.
+
+FILES CREATED
+record/literature.d/LIT-tmp226nw.md
+record/literature.d/LIT-tmpe1wif.md
+record/literature.d/LIT-tmp30y56.md
+record/notes.d/NOTE-tmp4pmcy.md
+record/notes.d/NOTE-tmpihaqd.md
+record/theory.d/THEORY-tmppou9f.md
+record/arguments.d/ARG-tmpm75ko.md
+record/arguments.d/ARG-tmp61dli.md
+
+FILES EDITED
+record/literature.d/LIT-tmppngrd.md
+record/literature.d/LIT-tmp790dm.md
+record/literature.d/LIT-tmpa67zk.md
+record/claims.d/CLAIM-tmp68202.md
+record/claims.d/CLAIM-tmpfchq0.md
+record/claims.d/CLAIM-tmpng92l.md
+record/claims.d/CLAIM-tmpi6kh5.md
+record/claims.d/CLAIM-tmpga8oe.md
+record/cases.d/CASE-tmpeo1iz.md
+record/cases.d/CASE-098.md
+record/questions.d/QUESTION-tmpkifhm.md
+record/distinctions.d/DISTINCTION-tmpymxt7.md
+record/theory.d/THEORY-1113.md
+record/leads.d/LEAD-tmpel4ju.md
+
+Counts: 8 created (3 LIT, 2 NOTE, 1 THEORY, 2 ARG), 14 edited (3 LIT
+status changes, 11 dated notes appended, each below the other filers'
+notes already there in CLAIM-tmpi6kh5, CLAIM-tmpga8oe, CASE-098 and
+QUESTION-tmpkifhm).
+
+**What was filed.**
+- The three Gould LITs: Deferred to Unavailable, each with a status note
+  of where it was looked for, a history version 2 saying what was read
+  instead, and the summary and body rewritten from the abstract. The USP
+  Moodle link (on LIT-tmppngrd) and the Internet Archive lending scan (on
+  LIT-tmpa67zk) are named in the status notes as awaiting the owner's
+  ruling under ADR-074. No NOTE or THEORY for them. Their earlier
+  summaries' pointers to CASE-098, CLAIM-1503 and CLAIM-445 (A17's
+  framing, at registration) were dropped: nothing read bears on them.
+- Mascini 2006: LIT-tmp226nw (Active), NOTE-tmp4pmcy (Skimmed: the Gould
+  pages read in full, the jihad material skimmed). No THEORY: no note
+  relies on its own account.
+- Operti, Lampronti and Sgourev 2019: LIT-tmpe1wif (Active), NOTE-tmpihaqd
+  (Read), THEORY-tmppou9f "Palio rivalries are declared relations between
+  contrade" (Proposed, empirical, bears_on QUESTION-tmpkifhm).
+- Dundes and Falassi 1975: LIT-tmp30y56 (Deferred), registered because
+  NOTE-tmpihaqd and THEORY-tmppou9f quote the rivalry dates Operti et al.
+  take from it (ADR-114, point 5). Source `url:` is its LCCN record
+  (lccn.loc.gov/73091675); it has no DOI.
+- ARG-tmpm75ko (form source, Proposed): the Gould abstracts and quoted
+  passages support CLAIM-tmp68202's first three clauses and not "rather
+  than to repair the injury".
+- ARG-tmp61dli (form evidence, Rejected): Gould's calibrated revenge does
+  not show CLAIM-tmpfchq0's second path (cohesion reproducing hostility).
+- Dated notes: "Gould, abstracts and quoted passages" on CLAIM-tmp68202
+  (supports, and corrects the attribution of "rather than to repair the
+  injury"; the statement is not rewritten), CLAIM-tmpfchq0 (objects to the
+  first path, bounds the second; the Palio as a parallel), CLAIM-tmpng92l
+  (qualifies the Corsican example), CLAIM-tmpi6kh5 (bounds, for Corsica),
+  CLAIM-tmpga8oe (with the Palio: senses 2 and 3, parallel and weak bound;
+  the generational and lapse/revival questions unanswered), CASE-tmpeo1iz
+  (qualifies its Corsican example), DISTINCTION-tmpymxt7 (Corsica as
+  retaliatory conflict), THEORY-1113 (bounds the transfer to feud),
+  LEAD-tmpel4ju (left Open; what remains). "Operti, Lampronti and
+  Sgourev (2019), read" on CASE-098 (an actual instance) and
+  QUESTION-tmpkifhm (a profile datum). Every Gould note says it rests on
+  abstracts and quoted passages, not the articles.
+- No status change on any claim, case, question, theory or lead.
+
+**Quotes the filing leans on** (check against the sources):
+- Gould 1999 abstract (Semantic Scholar Graph API, DOI
+  10.1177/000312249906400303): "the various factors that breed hostility
+  between collectivities also generate internal solidarity"; "violent
+  incidents typically did not involve groups"; "The group character of
+  violence ... was conditional on collective contention having occurred
+  before violence began"; "collective violence occurs when group action
+  fails to convince an adversary to back down. The failure to prevent
+  escalation calls the group's solidarity into question".
+- Gould 2000 abstract (same API, DOI 10.1177/000312240006500504): "a
+  purposeful sanction against collective aggression"; "Vengeance was rare
+  and typically occurred when the original incident involved
+  collaboration or violence against nondisputants"; "rarely extended
+  beyond the nuclear family"; "based on specific acts of solidarity, not
+  on abstract collective responsibility"; "calibrated to demonstrate that
+  the aggrieved family's cohesiveness equalled that displayed by the
+  offender's group".
+- Mascini, repub.eur.nl/pub/7225/SOC-2006-004.pdf: p. 5 (Gould 1999 p.
+  375, "Any confrontation ... dominated by individualistic motives"); p. 6
+  (Gould 2000 p. 692, "avengers did not randomly choose ... sanctions
+  against solidarity"; p. 701, "When retaliation is conditional ...
+  refrained from helping the others"); p. 19 ("Do the findings support
+  Gould's thesis ...? No, but this might be true anyway.").
+- Operti et al., WRAP manuscript: p. 10 ("formally declared, requiring a
+  vote by the members of each contrada to be both initiated and
+  terminated"; "this is our rival, this is the first thing you should
+  know"; fn. 3, the 1671 and 1686 dates); p. 23 (odds 2.75 per rival,
+  1.26 per ally; "the reinforcement of group solidarity ... thereby
+  escalating, rather than mitigating, conflict"); p. 29 ("Some alliances
+  were dissolved, but others survived"); p. 20 (1743-2010 series); p. 5
+  (the "deterministically" quotation of Gould 1999 p. 358, flagged as
+  possibly inverting him).
+
+**promote_when met:** none.
+
+**Bearings left out, and why:** TERM-tmpee1tv, TERM-tmprxg15 and
+TERM-tmpu48aw (covered by the note on DISTINCTION-tmpymxt7, which binds
+them); DISTINCTION-tmp4dum8 (Gould's finding that most violence was
+individual says too little about which affect persists); THEORY-466 (an
+analogy only, too loose); CLAIM-445 and CLAIM-1503 (named at
+registration from A17; nothing read bears on them); CLAIM-tmpakhuh,
+CLAIM-tmptxj4f and TERM-071 (shared entries; nothing read adds to what
+the notes on CLAIM-tmpga8oe and QUESTION-tmpkifhm say).
+
+**For the lead:** CASE-098's `reported_in` could take THEORY-tmppou9f; I
+left the frontmatter of shared entries untouched. Works quoted that I
+could not identify: none. Collins 2012, cited inside one Operti quote, is
+a mention and is not registered.
+
 ## For the retro
 
 - **Went right:** the Semantic Scholar API's `abstract` field gave the
@@ -388,3 +513,14 @@ tables bear out the three findings as stated, including what counts as
 - **Second-hand quotes can invert:** Operti et al.'s quotation of Gould
   1999 p. 358 reads as Gould's thesis but likely states the view he
   rejects. A reader leaning on secondary quotes needs to flag direction.
+- **Filing, went right:** the reader's report had page-mapped every quote,
+  so the filing needed no second pass over the sources except to pin
+  manuscript pages for the Palio paper.
+- **Filing, went wrong:** a wrapping helper split codes at their hyphen
+  ("LIT-" / "tmp226nw") in YAML history notes; caught on inspection and
+  rewritten from the committed versions. Wrap with
+  `break_on_hyphens=False`.
+- **Filing, a rule unclear:** the brief exempts "temporary codes of
+  entries filed in this run" from inactive-ok directives; held entries
+  cite other Proposed temporary codes without directives, so I took the
+  exemption to cover all temporary codes on staging. Worth stating.
