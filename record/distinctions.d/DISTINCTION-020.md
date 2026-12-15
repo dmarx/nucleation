@@ -73,6 +73,7 @@ summary: >-
   literature around it"); adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-tmpga8oe — new, Proposed; named in the note of 2026-12-14 -->
 <!-- inactive-ok-file: THEORY-514 — Proposed readings, cited for the limits of this distinction -->
 
 # DISTINCTION-020: Supplied, self-maintaining and organizationally closed structures differ by the architecture of constraint production
@@ -124,3 +125,37 @@ outside appointer, or whose upkeep is underwritten from outside, is
 supplied, not closed. Membership robustness does not tell the two apart.
 The gap is the reader's finding; the paper does not consider outside
 supply. No change.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A27 §1
+
+A27 (ChatGPT, 2026-12-14), at the owner's U21 calling precariousness
+"definitionally true", set four persisting things side by side: "Consider
+a crystal, a whirlpool, a living cell and a feud. Each can persist as an
+identifiable individual, but the mechanisms responsible for their
+persistence differ considerably. The crystal need not actively repair
+itself. The whirlpool depends on an externally maintained flow. The cell
+actively regenerates many of its enabling conditions. The feud may
+reproduce the motivations responsible for its continuation." Its lesson:
+"if the conditions of an individual's existence were not realized, we
+would not observe its continued existence. But this does not establish
+who or what realizes those conditions." The claim filed from that turn
+is [CLAIM-tmpjvznc](../claims.d/CLAIM-tmpjvznc.md); this distinction is the record's answer to "who or
+what".
+
+Placed on it: the whirlpool is this distinction's supplied kind, like the
+convection cell, and the cell its organizationally closed kind. The
+crystal is in none of the three: it persists without turnover, so there
+is no constraint production to classify, and the distinction's scope
+(structures kept in being against decay) leaves it out; a fourth case,
+persistence without maintenance, would have to be named if the record
+needed it. The feud is unplaced. If each side's grievance moves it to acts that
+renew the other side's grievance, two constraints each take part in
+producing the other, and the feud is closed; if what renews the
+grievances comes from outside the pair (an instigator, a wider rivalry
+the feud is a front of), it is supplied. Whether the pair is the right
+unit to read it at, rather than two parties each taking the other's acts
+as outside input, is what [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s defeater asks of a feud's
+record; [CLAIM-tmpnshue](../claims.d/CLAIM-tmpnshue.md)'s two-process model is the closed case in
+miniature. No
+change to the distinction; the placement is the assistant's (Claude, in
+this session).

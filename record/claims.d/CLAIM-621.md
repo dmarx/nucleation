@@ -132,3 +132,13 @@ Not filed apart; the prediction is recorded here as what would test the
 stronger reading. Bearing: an extension, no status change. The wording of
 this note is the assistant's (Claude, in this session), reporting A's
 (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-14: Gonnet (2018), read
+
+From [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md) ([LIT-tmpofps6](../literature.d/LIT-tmpofps6.md)). **A parallel.** Luhmann, second-hand
+through Gonnet: conflicts "sirven, precisamente, para la continuación de
+la comunicación por medio de una de las posibilidades que mantiene
+abiertas: la utilización del no" (Luhmann 1998: 350). Communication
+reproduced by its contest is this claim's expression kept in circulation
+by communities using it against one another, generalized from a term to
+any communication. No change.

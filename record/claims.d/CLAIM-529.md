@@ -212,3 +212,32 @@ the scaffolding group's 2024 statement ([LIT-3137](../literature.d/LIT-3137.md),
   separating them. An illustration of the claim's contrast, not a test.
 
 Nothing here meets the claim's defeated_if. No status change.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §1 and A21 §9
+
+A's (ChatGPT), in the exchange "Wars of the Roses" (2026-12-14).
+
+**Candidates not assumed.** A20 §1, on the Tagiuri-Davis three-circle model
+of family, business and ownership, at the owner's U14: "Rather than
+treating the three circles as predefined categories, it could ask whether
+the family, firm, ownership collective and their various combinations
+actually constitute causally integrated individuals. Their boundaries would
+become **objects of investigation rather than assumptions of the
+analysis**." That is this claim's method applied to a family firm: the
+circles are declared candidates, and the criteria on interactions decide
+which of them is a unit. A20 §2 adds a fourth candidate, the "business
+family", from Kleve, Arnold and Caspary (2026, registered in this filing as [LIT-tmpamkxp](../literature.d/LIT-tmpamkxp.md),
+unread).
+
+**A member's change as a removal.** A21 §9, at the owner's U15 (Bowenian
+theory): "The member's previous behavior performed an organizational
+function. Changing it can temporarily destabilize the system. From
+*Nucleation's* perspective, differentiation may constitute a perturbation
+of the larger organization's maintenance processes. The family's response
+can potentially reveal which aspects of its stability depended on that
+member's previous dispositions." That is the claim's third criterion, what
+removing an interaction type does, occurring without an experimenter. The
+assistant adds (Claude, in this session) that it is not a clean removal: a
+member who becomes differentiated changes several interactions at once and
+is still present, so the family's response shows which stability rested on
+that member's old pattern, not on any one interaction.

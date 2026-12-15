@@ -170,3 +170,32 @@ account's `promote_when`? No.** The `promote_when` asks for three things.
   cited (fn 16) but not engaged.
 
 The status is unchanged; the lead and the owner decide.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **A parallel that agrees in part.**
+Guizzardi's Beatles case: a Group with "an extensional principle of
+identity, i.e. two groups are the same iff they have the same members" is
+"generally incompatible with a principle supplied by Social Being: we can
+change the members of a company, football team or music band and still
+have the same social being"; band and member group are modeled as
+"distinct individuals" (p. 108). That is Ritchie's point that a group is
+not its members. His remedy differs: two individuals of two kinds, not
+two groups of one kind, which is what Ritchie's Coincidence needs. His
+collectives may have "non-extensional principles of identity" (p. 183),
+which leaves room for Coincidence without arguing it. No change.
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md) ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md)). **A closer parallel than the
+Guizzardi note's Beatles.** The Beatles case of the note of 2026-12-14 on
+Guizzardi (2005) is a change of members. OntoClean's is this reading's
+synchronic case: "a bridge club and a poker club. These are clearly two
+separate entities, even though precisely the same people may participate
+in both" (p. 164); its remedy is constitution, "a club is constituted of
+a group of people", so, as with Guizzardi, two entities of two kinds, not
+two groups of one kind. The two clubs, though, are two of one kind,
+Social Entity, with the same constituting group, which is Ritchie's case
+of two groups with the same members, asserted from intuition: OntoClean
+gives no identity criterion for social entities ("-I", p. 162). No
+change. The note is the assistant's (Claude, in this session).

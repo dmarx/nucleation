@@ -175,3 +175,28 @@ coupling between at least two autonomous agents" whose co-regulation and
 coupling "mutually affect each other, constituting an autonomous
 self-sustaining organization in the domain of relational dynamics"
 (pp. 442-443). The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A25 §5
+
+A25 §5 (ChatGPT), answering the owner's U19, reads the corridor example of
+this account as "essentially a miniature version of the feud": "Neither
+person intends to obstruct the other. Both actively attempt to resolve
+the problem. Yet their adjustments can perpetuate the interactional
+pattern." "The difference is that the corridor encounter typically
+dissolves quickly, whereas a feud may acquire the historical and
+reproductive capacities necessary to persist across generations." And:
+"The interaction is not merely coordinating two already established
+perspectives. It is participating in the formation of those
+perspectives."
+
+The account's condition bears on the analogy: an interaction is social,
+and autonomous in this sense, only while both interactors stay
+autonomous, and coercion that destroys one's autonomy ends it "at that
+point". A feud's violence aims at the other party's capacity to act, so
+whether a feud stays inside the account, or becomes something the
+account does not cover, is open. A names, and does not specify, the
+"historical and reproductive capacities" that turn a dissolving encounter
+into a persisting one; [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) and [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md), filed from the
+same exchange, are the record's claims for that persistence. In A's
+voice; the bearing of the condition is the assistant's (Claude, in this
+session).

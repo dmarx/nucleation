@@ -141,3 +141,64 @@ held entries it bears on (found on recheck):
 ## Note of 2026-11-22: which tests see a shared drive, from [LEAD-098](../leads.d/LEAD-098.md)
 
 [CASE-333](../cases.d/CASE-333.md) put this question's candidate tests to a shared drive and to coupling in a simulated oscillator network. Mutual entrainment read from timing and gluing pass both alike; mutual entrainment by intervention and conserved coherence after the drive is withdrawn tell them apart. Near-decomposability by a coupling strength fitted from fluctuations sees it only in degree, with a spurious gain, unless the drive is recorded. Reciprocal compensation was not operationalized separately. [CLAIM-903](../claims.d/CLAIM-903.md). Leaves the question open.
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md), which
+`bears_on` this question). **Bearing: for a conflict, a target and two
+timescales, without a test.** With the course of an antagonism as the
+target, Bramsen gives the situation (one interaction ritual, entrained,
+with "barriers to outsiders" and mutual focus, p. 38) and the relationship
+(tension that "can characterize a relationship over time", p. 41) as two
+candidate forms, with how long each lasts: a ritual's momentum "is lost at
+some point" unless "continuously cultivated" (p. 44), tension is stored in
+symbols (p. 46). Where the boundary lies she leaves to a "web of
+interactions" (p. 132) with no criterion.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **No answer; a caution.** The
+record registered the paper as bearing on this question. Read, its
+"tight couplings" between conflicts are coupling, not unity (see the
+note on [CLAIM-173](../claims.d/CLAIM-173.md)): it does not say when coupled conflicts are one
+system, or where one conflict's boundary lies. The question is
+unchanged.
+
+## Note of 2026-12-14: Godfrey-Smith (2013), read
+
+Bears on when a combined form is one system. Godfrey-Smith rejects a
+categorical exclusion principle (no organisms made of organisms) and keeps
+a graded one: "high degrees of integration at one level imply lower
+degrees at other levels", while bottleneck and germ line show "no inverse
+relationship" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md), p. 14). Combined forms come in
+degrees of physical integration and mutual dependence (p. 20), and
+squid-Vibrio is "a metabolic knotting of reproductive lineages that remain
+distinct" (p. 18). [THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md) bears_on this question. The question
+is unchanged.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmpy0ael](../theory.d/THEORY-tmpy0ael.md) bears on this question. **One
+answer's shape, for one kind of combined form.** If a combined form of
+two parties is a relator in Guizzardi's sense, its boundary is the pair it
+mediates (its bearer is "the mereological sum of the individuals that r
+mediates", p. 240), and it lasts no longer than either party
+("relational moments depend on a plurality of individuals", p. 213).
+Applied to a feud, that is [CLAIM-tmppy3iw](../claims.d/CLAIM-tmppy3iw.md), one of three alternatives
+with [CLAIM-tmph8s62](../claims.d/CLAIM-tmph8s62.md) and [CLAIM-tmpwz4gm](../claims.d/CLAIM-tmpwz4gm.md). Guizzardi gives no target
+relativity, so it bears on the question's "where its boundary lies" and
+"how long it lasts" and not on "relative to a stated target".
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md) bears on this
+question. **The general form of the boundary half.** OntoClean names
+"where its boundary lies" a unity criterion: "the problem of describing
+the parts and boundaries of objects, such that we know in general what is
+part of the object, what is not, and under what conditions the object is
+whole" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 155), formalized as being "a whole under ω",
+where all the members of a division "are linked by ω, and nothing else is
+linked by ω" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 8, p. 59). That is the form of an
+answer, one relation linking all and only the parts, not a test for
+finding the relation; and like Guizzardi it gives no target relativity.
+Applied to a feud, [CLAIM-tmp7h2wc](../claims.d/CLAIM-tmp7h2wc.md). The question is unchanged.

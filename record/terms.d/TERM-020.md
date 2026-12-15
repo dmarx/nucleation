@@ -80,3 +80,28 @@ say what data would show this term's "reduces the capacity to leave it"
 at the individual scale: a measured driver that falls back past the
 level that brought the regime on, with the regime holding. Found by
 [LEAD-032](../leads.d/LEAD-032.md) for [QUESTION-045](../questions.d/QUESTION-045.md).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A8 §1
+
+A8 §1 (ChatGPT) quoted this term's five steps accurately and applied them
+to a blood feud, "except that the protective regime is distributed across
+two mutually threatening populations": "Each protective regime supplies
+the other's disturbance." It kept this term's point that the first
+response need not be a mistake: "The initial harm can be genuine, and the
+initial defense entirely justified." And it proposed the feud as "a
+distributed realization of the same organizational pathology", a
+collective counterpart to [QUESTION-045](../questions.d/QUESTION-045.md). The owner quoted the first of these
+sentences at U6 when proposing the feud as an entity of its own
+([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)).
+
+What the two-party form adds, in the assistant's voice: with one regime,
+step 5's reduced capacity to leave is that regime's; with two coupled
+regimes, each one's exit also depends on the other standing down, since
+each supplies the other's step 3. The test of a single lock-in, cutting the
+maintaining link with the regime's content held fixed ([QUESTION-045](../questions.d/QUESTION-045.md)),
+becomes cutting the cross-party channel, the test [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md) states.
+[CLAIM-445](../claims.d/CLAIM-445.md)'s security dilemma already holds the two-party mechanism; this
+term's definition needs no change. Filed with it: [CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md), the
+specimen, and [DISTINCTION-tmpgh0lh](../distinctions.d/DISTINCTION-tmpgh0lh.md), which says why the present environment
+always tells a reflexive protective regime that it is needed. This note is
+the assistant's (Claude, in this session), relaying A's text.

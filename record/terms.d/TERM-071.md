@@ -145,3 +145,136 @@ realization of it—including before and after any such realizations"
 (p. 99), which resembles sense 5 but is offered as identity, which this
 term says sense 5 is not. An entry citing Pham should say that her sense
 is identity by type or by goal. The definition is unchanged.
+
+## Note of 2026-12-14: the senses as a classifier, the owner's hypothesis
+
+The owner, 2026-12-14: "our current hypothesis is that relevant
+classifications of individual correspond to different combinations of
+these persistence classes." It is filed as [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md), with its open
+form, [QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md). It does not contradict "Not a criterion of
+individuality" above: no one sense is made a criterion; the combination
+is proposed as what classifies. The first application is [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md),
+a sustained feud judged by its profile across the five senses. No
+change to the definition.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
+
+From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md), for the persistence profile of
+[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md). Luhmann's words here are second-hand ([LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md) is
+Unfetched).
+
+**Bounds sense 5 for a conflict on Luhmann's account.** Through Gonnet:
+"las contradicciones siempre presuponen una relación entre estructura y
+elemento (acontecimiento)" [contradictions always presuppose a relation
+between structure and element (event)] (Luhmann 1998: 336, "El sistema
+social y el conflicto"); Luhmann denies standing "structural
+contradictions" apart from the events that actualize them. A conflict
+system is its communications, so on this reading a lapse in them ends it,
+and what returns is a new conflict unless something carries its
+expectations across the lapse. Sense 5 for a conflict then needs a
+carrier outside the conflict system (memories, records, institutions in
+its environment), which is TERM-071's "capacity to reinstate", not the
+conflict's continuous running. Through Pellis and colleagues, the end
+comes "only from the system's environment" (Luhmann 1995: 394). Neither
+quoting work reaches what chapter 9 may say of revival.
+
+**Parallels for the other senses.** Loisaba's "operational closure"
+(external events taken up only "according to the internal logics of the
+on-going interactions in that conflict", Theorising) is sense 2 asserted,
+not observed. Its "structural openness" (conflicts "would seize to exist
+when related bodies, materialities and other discourses in their
+environment disappear") has sense 4's form, a constraint set on the
+environment, with no trajectories worked out. Its decoupled and
+recoupled grazing conflict (Results) is the nearest observed candidate
+for sense 5, with no test of sameness.
+
+A note, not a change: the definition is unchanged.
+
+## Note of 2026-12-14: Godfrey-Smith (2013), read
+
+Godfrey-Smith: "Organisms are essentially persisters, systems that use
+energy to resist the forces of decay, and only contingently things that
+reproduce" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md), p. 12). His organism is defined
+by a kind of persistence, self-maintenance "despite turnover of material",
+nearest to this term's viable persistence, and set beside a second role,
+the Darwinian individual, defined by reproduction, which is not among the
+term's senses ([THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)). Bearing on the term's use as a
+classifier ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)): in his scheme persistence is one role among
+two, not the whole classifier. A parallel; no relation, and no change to
+the definition.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md); pages are the thesis's printed
+pages). **Consistent with "Not a criterion of individuality", and a
+mapping of the senses; the mapping is the assistant's.** In Guizzardi's
+typology ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md)) a principle of identity comes only from a kind,
+a classifier that applies to its instances "necessarily, i.e., in every
+possible world" (p. 101), never from a property an individual can gain or
+lose. Sense by sense:
+
+1. **State** and 2. **dynamical**: where an organization has them at some
+   times and not others, they are phase-like, conditions on intrinsic
+   properties that an individual passes in and out of (pp. 102-104).
+   Active and dormant would be a phase partition of one organization.
+3. **Historical**: the only sense about which later thing is the same one,
+   so the only candidate for a kind's principle of identity, and then only
+   where transmission does not branch (next point).
+4. **Viable**: relational, to a constraint set on an environment; but a
+   role in Guizzardi's sense needs a material relation to specific others
+   (pp. 104, 135), which an environment's constraint set is not obviously.
+   A mismatch, not a fit.
+5. **Reinstatable**: a disposition, which Guizzardi counts as an intrinsic
+   moment (p. 213), kept across the phases. It "can branch, and so is not
+   identity", as this term says; Guizzardi's rule agrees from the other
+   side: the separation requirement he takes from Gupta "prevents unlawful
+   conceptualizations in which a substantial individual splits or in which
+   two individuals can become one while maintaining the same identity"
+   (p. 124). Whatever can branch cannot be identity on his view.
+
+Which way the term's senses classify, across kinds or as kinds, is filed
+as two alternatives, [CLAIM-tmpuuwxk](../claims.d/CLAIM-tmpuuwxk.md) and [CLAIM-tmpfehmw](../claims.d/CLAIM-tmpfehmw.md). A note, not a
+change: the definition is unchanged.
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md), [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md) (Guarino and Welty,
+[LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), [LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md). **Which
+senses bear on identity and which on unity; the mapping is the
+assistant's.** The note of 2026-12-14 on Guizzardi (2005) sorts the senses
+by phase, role and kind. OntoClean adds a second division, which that
+note does not draw: identity, "the problem of being able to recognize
+individual entities in the world as being the same (or different)", is
+not unity, "being able to recognize all the parts that form an individual
+entity" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 154). On it:
+
+- **Historical (3): identity.** It is a diachronic identity criterion in
+  OntoClean's form, a condition entailed by sameness across two times
+  ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 4, clause (3), p. 58), and necessary only,
+  which OntoClean allows: criteria "can be only sufficient or only
+  necessary" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §3.2). The record already uses it so
+  ([CLAIM-329](../claims.d/CLAIM-329.md), [CLAIM-615](../claims.d/CLAIM-615.md)).
+- **Reinstatable (5): cannot be an identity criterion.** "Since identity
+  is an equivalence relation, it follows that ρ restricted to φ must also
+  be an equivalence relation" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §3.2), and a relation that
+  branches is not transitive. This agrees with "It can branch, and so is
+  not identity" above, by the route the Guizzardi note gives from the
+  other side.
+- **Dynamical (2): nearest to unity.** A unity criterion is "a suitable
+  unifying relation" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 155) linking a whole's parts "and
+  nothing else" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 8, p. 59). Characteristic
+  responses answering one another are the nearest of the five to such a
+  relation; but OntoClean's unity is synchronic, so the sense bears on
+  unity only where the responses are what bind the parts at each time.
+- **State (1) and viable (4): neither.** State persistence is a property
+  an organization has, a slow variable, not a criterion of sameness or of
+  parthood. Viable persistence concerns the conditions of going on
+  existing, which OntoClean sets aside: "Rigidity is also intuitively tied
+  to existence, however we leave this philosophical discussion for future
+  work" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), p. 58).
+
+A sense some organizations have and others lack, restricted to one kind,
+makes a phase: OntoClean's own case is Red Apple, "RED APPLE is ~R +I -D,
+being therefore a phased sortal" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §5.1.7). A note, not a
+change: the definition is unchanged. The note is the assistant's (Claude,
+in this session).

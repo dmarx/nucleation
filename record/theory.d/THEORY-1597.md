@@ -86,3 +86,28 @@ entitlement rather than grief. And because it is deposited by parents and
 grandparents, the question's test of distress following identification
 "apart from ... family transmission" is one this account would expect to
 be hard to pass. Recent, mourned trauma is the case it sets apart.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A14 §1
+
+After the owner's U10 ("this sounds related to victim identity"), A14
+reads this account through [TERM-100](../terms.d/TERM-100.md)'s provenance: "victimization can be a
+nucleating event, while victim identity can become part of the resulting
+organization's maintenance infrastructure." A14 §1 cites [NOTE-1250](../notes.d/NOTE-1250.md)
+correctly: participants who "perceived a threat to their present
+collective identity" "sometimes responded by emotionally invoking
+injuries suffered by their ancestors centuries earlier". It adds a
+two-step sequence that goes beyond the note: "Initially, the trauma helps
+produce the identity. Subsequently, maintaining the identity helps
+reproduce the significance of the trauma." Volkan's observation, as
+[NOTE-1250](../notes.d/NOTE-1250.md) has it, is only the second step: the recall follows the threat.
+The first step is A's. A14 also says Volkan's evidence is "primarily
+clinical and anecdotal rather than experimental", which agrees with this
+account's "clinical work and facilitated dialogues".
+
+A14's opening split ("having been victimized, recognizing that
+victimization, and developing an identity whose continued organization
+depends on the significance of having been victimized") is the frame
+within which a chosen trauma is the third. [CLAIM-tmpw80nr](../claims.d/CLAIM-tmpw80nr.md) (competitive
+victimhood) takes this account as grounds for one side of its loop. A's
+voice, with the assistant's comparison to [NOTE-1250](../notes.d/NOTE-1250.md) (Claude, in this
+session); no change proposed.

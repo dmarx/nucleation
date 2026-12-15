@@ -93,3 +93,30 @@ intergenerational loss: there, perspectives cease to be reproduced; here,
 a different one is reproduced in their place. The defeater turns on the
 measure the regimes need, the member's concerns read apart from what the
 organization rewards.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A23 §7 and A26 §4
+
+A23 §7 (ChatGPT), after the owner's U17, offers Bowen's multigenerational
+transmission and projection processes as "clinical counterparts" of this
+claim, with a child in a family where "expressions of independent
+judgment repeatedly produce relational tension". Its table is this
+claim's five regimes in order, compliance, self-censorship, motivational
+adaptation, perspectival transformation and reproductive transformation,
+the last read as "Child later transmits the same evaluative framework to
+others". A does not say the sequence is this claim's: the table reuses it
+and names it a set of "developmental trajectories". Bowen's processes are
+not shown to pass through these stages; the exchange supplies a candidate
+domain, not evidence.
+
+A26 §4, answering the owner's U20 (precariousness likened to the anthropic
+principle), restates the claim's selection-and-transformation split for a
+feud: "**Selection:** Individuals and practices incompatible with the
+feud's maintenance cease to participate in it. **Formation:**
+Participation in the feud transforms individuals and practices into ones
+more compatible with its maintenance." "This resembles an anthropic
+selection effect made endogenous through organizational activity." The
+claim's defeater already names how to tell the two apart (concerns
+measured outside the organization, or after leaving). [CLAIM-tmp5mirj](CLAIM-tmp5mirj.md) and
+[DISTINCTION-tmpyu9qh](../distinctions.d/DISTINCTION-tmpyu9qh.md), filed from the same exchange, give the
+survivorship side its form. In A's voice; the assessment of fit is the
+assistant's (Claude, in this session).

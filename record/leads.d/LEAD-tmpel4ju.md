@@ -1,0 +1,68 @@
+---
+status: Open
+title: 'Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection'
+stage: specified
+delegation: agent
+method:
+- reading
+urgency: high
+priority: 12
+tags:
+- social-science
+- social-identity
+- individuation
+date: '2026-12-14'
+line:
+- distributed-agency
+advances:
+- CLAIM-tmpfchq0
+- CLAIM-tmp68202
+- CLAIM-tmpi6kh5
+summary: >-
+  A reading lead from the filing of the exchange "Wars of the Roses"
+  (ChatGPT, 2026-12-14). It reads Gould 1999, "Collective Violence and Group Solidarity" and what is named with it. The ranking is the assistant's (Claude, in this session), made at the owner's request of 2026-12-14 to "prioritize the work you think (and/or chatgpt thought) would be most important for us"; the wording is the assistant's.
+---
+
+# LEAD-tmpel4ju: Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection
+
+## Works
+
+Gould 1999, "Collective Violence and Group Solidarity" ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)); Gould 2000, "Revenge as Sanction and Solidarity Display" ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)); Gould 2003, *Collision of Wills* ([LIT-tmpa67zk](../literature.d/LIT-tmpa67zk.md)).
+
+All are registered Deferred in this filing, unread.
+
+## Why
+
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md) says intergroup antagonism integrates each group and the relation between them at once; [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md), from A17's report of Gould, objects that hostility does not of itself make a group cohesive, and that collective retaliation follows where cohesion is in doubt. Both are Proposed and rest on A's reports. Gould's quantitative work on a feuding society is the evidence that decides between them, and bears on the owner's U3 claim that feud opposition comes to be pursued for its own sake.
+
+## What would count
+
+For the objection: collective violence is more likely where earlier collective action failed. For the claim: cohesion rises after conflict regardless of its prior level.
+
+## Note of 2026-12-14: re-ranked
+
+Re-ranked to urgency high, priority 12, after the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)) reframed the feud claim ([CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)) by kinds of persistence: readings that give a feud's record, and so its profile, move ahead of those grounding the owner's other claims. The ranking is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: Gould, abstracts and quoted passages
+
+Attempted, not discharged; the lead stays Open. None of the three works was
+reached: Gould 1999 ([LIT-tmppngrd](../literature.d/LIT-tmppngrd.md)), Gould 2000 ([LIT-tmp790dm](../literature.d/LIT-tmp790dm.md)) and *Collision
+of Wills* ([LIT-tmpa67zk](../literature.d/LIT-tmpa67zk.md)) are Unavailable, each with where it was looked for
+in its status note. Two copies wait on the owner's ruling under [ADR-074](../decisions.d/ADR-074.md): a
+course resource on the University of Sao Paulo's Moodle behind a login,
+possibly the 1999 article, and an Internet Archive lending scan of the
+book.
+
+Read instead: both articles' published abstracts, Gould's NSF award
+abstract for the project, and passages of both articles quoted with page
+numbers in Mascini 2006 ([LIT-tmp226nw](../literature.d/LIT-tmp226nw.md), [NOTE-tmp4pmcy](../notes.d/NOTE-tmp4pmcy.md)); and, as a neighbour,
+Operti, Lampronti and Sgourev 2019 on the Palio di Siena ([LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md),
+[NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md), [THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md)).
+
+Against "What would count": the 1999 abstract reports the objection's side,
+that collective violence follows failed collective action, at abstract
+depth ([ARG-tmpm75ko](../arguments.d/ARG-tmpm75ko.md), the dated notes on [CLAIM-tmp68202](../claims.d/CLAIM-tmp68202.md) and
+[CLAIM-tmpfchq0](../claims.d/CLAIM-tmpfchq0.md)). Whether cohesion rises after conflict whatever its prior
+level, the claim's side, needs the articles' tables. Still open for
+[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md): what passes between generations in a Corsican vendetta,
+and whether vendettas lapse and revive, and a revival is the same feud.

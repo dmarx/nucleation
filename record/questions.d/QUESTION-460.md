@@ -67,6 +67,7 @@ summary: >-
   corresponding obligation". The owner's discriminating test is
   CASE-256.
 ---
+<!-- inactive-ok-file: CLAIM-tmpga8oe — new, Proposed; named in the note of 2026-12-14 -->
 <!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: THEORY-1822 THEORY-1821 — Proposed, filed 2026-11-12; the readings this note places -->
 <!-- inactive-ok-file: ARG-099 — filed 2026-11-12, Rejected -->
@@ -421,3 +422,45 @@ a good that only exists at the level of the whole. [CLAIM-624](../claims.d/CLAIM
 second-order duty to keep violations knowable is the nearest held answer
 of the same shape. The wording quoted is A's (ChatGPT, at A7); the
 mapping is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A28 §3 and A30 §8
+
+Two passages of the exchange (ChatGPT, 2026-12-14), both A's, bear on the
+question.
+
+- **The feud as a ground that is not a bearer (A28 §3, at the owner's
+  U22).** A28 reads the question accurately, "whether the organization
+  grounds a normative consideration", "whether the organization itself
+  can bear the corresponding obligation", and "whether the obligation
+  instead falls upon the agents who constitute, maintain, govern or
+  benefit from it", and applies it: "a whole need not be an agent to be
+  normatively significant. The feud may constitute circumstances that
+  give rise to obligations among its participants without itself being a
+  moral agent." The feud is a whole of the kind [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) (filed
+  from U6 of the same exchange) holds may be an organization of its own;
+  if it is, it is a whole that grounds norms concerning its parties and
+  cannot bear them, so the question's ground-and-bearer section applies
+  with the bearer side wholly on the participants. A28 gives no example of
+  such an obligation; one candidate is a participant's duty not to pass
+  the feud's grievance to a child who did not take part, grounded in what
+  the feud does to its carriers, borne by the participant.
+- **A whole secure at its parts' expense (A30 §8, at the owner's U24 on
+  security theory).** "A larger organization may acquire security by
+  making some of its constituents insecure": a feuding family's solidarity
+  against an enemy at the cost of "Individual exposure to violence", a
+  mafia's "Fear of defection" at the cost of "Members' freedom to leave",
+  a fused family, a founder-led firm, a security alliance, a protective
+  bureaucracy. A30 cites Laurie Nathan's "Domestic Instability and
+  Security Communities" (2006, [LIT-tmpjpi5o](../literature.d/LIT-tmpjpi5o.md)), on dependable peaceful change "within
+  states as well as between them", and asks: "Security of what, against
+  what, through what organization, and at whose expense?" That is the
+  question's ground side for one good, security: the whole's viability
+  can be bought by its constituents' exposure, and that a constituent's
+  activity makes the whole secure (constitutive integration) does not
+  settle what it is owed (normative integration), [CLAIM-1548](../claims.d/CLAIM-1548.md)'s
+  separation. The table's rows are
+  illustrations, not findings.
+
+The question stays Open. The wording of this note is the assistant's
+(Claude, in this session), and the candidate obligation in the first item
+is the assistant's fill of A28's missing example.

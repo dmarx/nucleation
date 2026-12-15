@@ -125,3 +125,11 @@ the transfer fails, and the rule proposed instead fixes K by production
 dependence ([CLAIM-916](CLAIM-916.md)). For an argument, where the record's grammar is
 maintained from outside and nothing is locked in by it, this claim is
 untouched. No change.
+
+## Note of 2026-12-14: OntoClean, read
+
+From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md)). **A parallel.** OntoClean holds that
+"our identity judgements ultimately depend on our conceptualization of the
+world" (§2.2), and its method makes such choices "explicit" and checks
+their "logical consequences" without claiming them non-arbitrary, as this
+claim says of the sameness of a claim. No change.

@@ -104,3 +104,24 @@ coupling (a = 1.05, k = 0) agree to within 1e-15 at every step and settle
 at 0.372. Withdrawal of the drive cannot tell coupling from a retained
 individual disposition; only interventions on the couplings can
 ([CASE-333](../cases.d/CASE-333.md)).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A13 §§1 and 5
+
+The owner's U9, "reminds me of how people can bond through shared stress,
+like military training", is filed as [CLAIM-tmpxkw8m](CLAIM-tmpxkw8m.md). A13 reads it as this
+claim's pattern with hardship as the common drive: "the stressful
+conditions are temporary, yet the relationships, dispositions and
+collective identity they help establish can persist for decades", so that
+"the hardship may belong to the group's formation provenance without
+necessarily belonging to its maintenance provenance" ([TERM-100](../terms.d/TERM-100.md)). A13 §4
+adds that a collective capacity comes where members "must regulate
+adversity together", and [DISTINCTION-tmpgsurp](../distinctions.d/DISTINCTION-tmpgsurp.md) files that as the
+difference between a common driver and mutual regulation.
+
+This claim's caveat applies unchanged. Veterans' bonds that persist after
+the hardship are equally produced by "learned individual dispositions";
+A13 does not separate them. [CLAIM-tmpxkw8m](CLAIM-tmpxkw8m.md)'s section on what would tell
+the routes apart uses this claim's intervention on the couplings. Military
+training is a candidate specimen in which a common drive is withdrawn on a
+known date. The assistant's reading (Claude, in this session); no change
+to this claim proposed.

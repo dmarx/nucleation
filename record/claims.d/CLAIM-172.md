@@ -267,3 +267,22 @@ which "truly has no non-interactive equivalent" (p. 18), it explains by
 each speaker's covert imitation and priming mechanisms. It neither
 supports nor tells against mutual entrainment as a mark of a combined
 form. No relation written. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-14: Bramsen (2023), read
+
+Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md)).
+**Bearing: an instance of the mark, supporting its application to a
+conflict episode, and bounded at a feud's scale.** Bramsen holds that
+opponents entrain as friends do: conflictual interaction "shares the same
+characteristics of rhythmic entrainment, barriers to outsiders, and mutual
+focus of attention" (p. 38), and a fight "resembles a dancelike sequence
+whereby the parties respond rhythmically to each other’s attacks" (p. 43),
+with each side's timing answering the other's ("freedom!"—"Bashar!", p.
+39). By this claim's mark, a conflictual interaction ritual is then a
+combined form of peers while it lasts. That narrower conclusion is held by
+no entry. It does not reach a feud: "it can therefore be very difﬁcult to
+sustain momentum of any given mode of interaction if it is not
+continuously cultivated" (p. 44), and what Bramsen says carries a conflict
+across its intervals is tension and stored symbols (pp. 41, 46), not
+entrainment ([ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md)). The description is illustrated, not
+measured. Nothing in it tests the claim's sufficiency. No status change.

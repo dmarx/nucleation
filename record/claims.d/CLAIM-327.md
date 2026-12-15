@@ -231,3 +231,29 @@ parameters, dynamical and structural, constrain the interacting
 individuals. On this claim's condition they do so only where members read
 and act on them; the paper does not separate those cases from
 coordination that is only measured.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A9 §2
+
+A9 §2 offers a feud's own variables, which neither family holds:
+"Reciprocal hostility", "Escalation propensity", "Relational memory",
+"Antagonistic differentiation", "Regenerative capacity" and "Reconciliation
+barrier", and says they "are not necessarily reducible to the psychological
+states of individual family members." It separates the feud's "state from
+its disposition": "a period during which neither family is actively
+expressing hostility need not mean that the feud has ceased to exist. The
+relational organization may retain the disposition to regenerate conflict
+when disturbed."
+
+The feud is this claim's rivalry case carried across generations
+([CASE-098](../cases.d/CASE-098.md)'s rivalry outliving its carriers, [CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)'s feud outliving
+its harm), and [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md), filed from the same exchange, holds that it
+can be an organization of its own. Two points in the assistant's voice
+(Claude, in this session). First, A's variables meet the claim's condition
+only where members read them: relational memory does, since avenging a
+killing done before one's birth conditions an act on the feud's history;
+"regenerative capacity" and "reconciliation barrier" are dispositions an
+observer ascribes, and A gives no member-accessible form of them. Second,
+the state/disposition split is [CLAIM-287](CLAIM-287.md)'s, persistence as the capacity to
+reinstate, applied to a relation; a dormant feud persists, on this claim,
+only if something members read (a told grievance, an owed vengeance) keeps
+the capacity. The claim is unchanged.

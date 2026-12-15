@@ -78,3 +78,28 @@ problem alike. [QUESTION-071](../questions.d/QUESTION-071.md) asks what in a his
 examined. [TERM-100](../terms.d/TERM-100.md) separates formation from maintenance provenance. The
 expected reading of Dworkin, [THEORY-2438](../theory.d/THEORY-2438.md), carries procedural
 independence, the tradition's own answer. The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §9
+
+A's (ChatGPT), at A20 §9 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U14 (family business theory). From Sharma and Irving's four
+bases of successor commitment (2005, registered in this filing as [LIT-tmpx0p8k](../literature.d/LIT-tmpx0p8k.md), unread):
+"Affective: I want to. Normative: I ought to. Calculative: Leaving would
+cost me too much. Imperative: I have no viable alternative." A: "These may
+generate indistinguishable outward behavior while reflecting very different
+forms of agency." Then this claim's case: "what if the successor genuinely
+wants to inherit the business because the family's organizational
+processes have shaped the development of their desires?"
+
+A's answer: "Developmental influence does not automatically invalidate
+autonomy. The issue is whether the successor retains the capacity to
+examine, revise and reject those commitments, and whether viable
+alternatives remain available." This agrees with the claim (endorsement
+alone does not settle it) and names two conditions beyond endorsement. The
+first is the claim's own "effective authority over the mechanisms producing
+it". The second lies outside the person: it is [CLAIM-682](CLAIM-682.md)'s condition that
+the dependent has means of "justified withdrawal", and the "Imperative"
+basis is that condition failed. The organization-level question A draws
+from it is filed as [QUESTION-tmp13nmy](../questions.d/QUESTION-tmp13nmy.md), with [DISTINCTION-tmpptlor](../distinctions.d/DISTINCTION-tmpptlor.md)
+(reproduction by recruitment or by development), on which only the
+development side raises this claim's problem.

@@ -58,6 +58,8 @@ summary: >-
   adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: DISTINCTION-tmpwg7ge — new, named in the note of 2026-12-14 -->
+
 # CLAIM-1607: Justice includes developing an organization that relieves conflicts among justified demands
 
 ## The claim
@@ -161,3 +163,50 @@ mechanism of such development. The example is A's and unexamined: whether pooled
 incompatibility or relocates it to the pool's governance is [CLAIM-1875](CLAIM-1875.md)'s cartel worry. A55 offers itself as the
 spine of political-economy-of-alignment, so under [ADR-178](../decisions.d/ADR-178.md) the citation makes this claim a member of that work;
 the works list gains it. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A28 §4, A29 §8 and A30 §7
+
+The exchange (ChatGPT, 2026-12-14) used this claim three times; all three
+passages are A's.
+
+- **Conflict resolution as reorganization (A28 §4, at the owner's U22).**
+  A28 states the claim accurately, with the compatibility complex
+  ("\mathcal C(O;D)\subsetneq\mathcal C(O';D)") and the condition "The
+  ethical significance is conditional on the transformation being
+  feasible, permissible and proportionate", and applies it: "The parties
+  need not abandon their legitimate concerns. They may instead develop an
+  organization within which those concerns cease to be incompatible.
+  Justice thereby becomes partly a problem of organizational
+  development." It drops the claim's other two limits: "an enlarged
+  complex is not itself a gain in justice and there is no unconditional
+  duty to enlarge it". "Partly" keeps it from contradicting them.
+- **Gains against vulnerability (A29 §8, at the owner's U23 on trade).**
+  Specialization and exchange can enlarge what two communities' demands
+  can jointly get, "directly related to [CLAIM-554](CLAIM-554.md) ... and CLAIM-1607", but
+  "The organization can become more productive while making its
+  constituents more vulnerable to one another. This means that
+  developmental justice cannot be reduced to maximizing the gains from
+  cooperation. It also concerns the distribution of authority over the
+  conditions necessary to realize those gains." The claim's own limits
+  allow this (an enlarged complex is not itself a gain in justice); what
+  A29 adds is a cost the enlargement itself can bring, relationship-
+  specific dependence, which [DISTINCTION-tmpwg7ge](../distinctions.d/DISTINCTION-tmpwg7ge.md), filed from A29 §7,
+  separates into integration and recourse. A29's widget for it is
+  stipulated ("Illustrative model, not an empirical estimate").
+- **Common security (A30 §7, at the owner's U24).** For "two individuals
+  whose security demands cannot both be satisfied under their current
+  organization", A30 lists "Prioritizing one individual's security.
+  Allocating insecurity between them. Deterring each from undermining the
+  other. Transforming their relationship so that their security demands
+  become jointly realizable", and says "The fourth possibility corresponds
+  to developmental justice", reading the Palme Commission's common
+  security (1982, [LIT-tmpmomrd](../literature.d/LIT-tmpmomrd.md)) that way. That is this claim's allocation-versus-
+  development contrast applied to security demands, with deterrence as a
+  third option the claim does not name. A30 keeps a limit: "Common
+  security is a proposed organizational and political response to
+  interdependence, not a universal description of it."
+
+No change to the claim; if the owner wants the claim's two dropped
+limits guarded, a sentence in "What it does not say" naming A28's
+"partly" reading would do it. The wording of this note is the
+assistant's (Claude, in this session).

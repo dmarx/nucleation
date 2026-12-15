@@ -166,3 +166,26 @@ be told from transmission.
   individualistic way of organizing action can be directed to many
   values" (p. 276). That is a perspective transmitted without its content,
   a finer cut than the claim's perspectival persistence.
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §6
+
+A's (ChatGPT), at A20 §6 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U14 (family business theory), after Davis and Harveston's
+"In the Founder's Shadow" (1999, registered in this filing as [LIT-tmpmxjvm](../literature.d/LIT-tmpmxjvm.md), unread). A
+lists "four different achievements": "The founder's intentions persist.
+The practices instituted by the founder persist. The organization created
+by the founder persists. The organization reproduces the founder's
+capacity for independent judgment." And: "the first two may sometimes
+obstruct the fourth. A successful successor may need to depart from the
+founder's decisions in order to preserve the founder's entrepreneurial
+capacity."
+
+Against this claim's three ways: A's first two are the perspectival way
+split into its content (intentions) and its practice; the third is descent;
+the fourth is a way the claim does not separate, the transmission of the
+capacity that produced the founder's decisions rather than of the
+decisions, [CLAIM-280](CLAIM-280.md)'s producer and product applied to one life. A's
+obstruction clause says the perspectival way, kept faithfully, can work
+against the fourth. That is a tension inside "perspectival" the claim does
+not state. Whether to split the perspectival way into content and capacity
+is for the owner; no change is proposed here.

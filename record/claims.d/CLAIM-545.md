@@ -404,3 +404,23 @@ us." The autonomy claim filed in the pull request filing the synthesis on the go
 without relinquishment, and the failure mode of an apparatus that governs
 its user's susceptibility, are [CLAIM-1712](CLAIM-1712.md). Governing how one learns is
 [CLAIM-1794](CLAIM-1794.md).
+
+## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §13
+
+A's (ChatGPT), at A20 §13 of the exchange "Wars of the Roses" (2026-12-14),
+on the owner's U14 (family business theory), from the family-business
+"ability-willingness paradox" (Rondi, De Massis and Kotlar 2019,
+registered in this filing as [LIT-tmpiqonb](../literature.d/LIT-tmpiqonb.md), unread): "A family firm might have the necessary
+capital, expertise and market access to undertake a transformation. Yet its
+governing organization may prevent those capacities from becoming
+effective. Conversely, its members may desire transformation while lacking
+the relational and institutional infrastructure necessary to coordinate
+it. Both situations are possible without any individual being technically
+incompetent."
+
+Both halves are failures of this claim's governance of governability at the
+level of a firm, not of capacity: in the first, the organization does not
+give the demand for transformation practical efficacy; in the second, the
+demand is legible to the members but no relation exists through which it
+could direct the firm's transitions. A offers no case beyond the
+description.
