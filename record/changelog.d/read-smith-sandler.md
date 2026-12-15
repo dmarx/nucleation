@@ -1,8 +1,0 @@
-### Added
-
-- Smith, *The Intrinsic Value of Endangered Species* (2016) and Sandler, *The Ethics of Species* (2012) registered ([LIT-4166](record/literature.d/LIT-4166.md), [LIT-4167](record/literature.d/LIT-4167.md)); neither was reached whole, so both are Unavailable. Read in their place: Donhauser's review of Smith ([LIT-4168](record/literature.d/LIT-4168.md), [NOTE-2547](record/notes.d/NOTE-2547.md), [THEORY-2646](record/theory.d/THEORY-2646.md)), Sandler's book from the publisher's previews ([NOTE-2548](record/notes.d/NOTE-2548.md), [THEORY-2647](record/theory.d/THEORY-2647.md)) and his 2012 article on intrinsic value ([LIT-4169](record/literature.d/LIT-4169.md), [NOTE-2549](record/notes.d/NOTE-2549.md), [THEORY-2645](record/theory.d/THEORY-2645.md)).
-- Two arguments on the alternative answers to part 1 of [QUESTION-626](record/questions.d/QUESTION-626.md): Smith's support for the thesis that extinction is a distinct but defeasible wrong ([ARG-322](record/arguments.d/ARG-322.md)), and Sandler's for the counter that it differs from killing every member only in its consequences ([ARG-321](record/arguments.d/ARG-321.md)).
-
-### Changed
-
-- Dated notes on [CLAIM-1992](record/claims.d/CLAIM-1992.md), [CLAIM-1993](record/claims.d/CLAIM-1993.md), [QUESTION-626](record/questions.d/QUESTION-626.md), [QUESTION-627](record/questions.d/QUESTION-627.md), [THEORY-2643](record/theory.d/THEORY-2643.md), [THEORY-2642](record/theory.d/THEORY-2642.md), [CLAIM-1991](record/claims.d/CLAIM-1991.md) and [LEAD-497](record/leads.d/LEAD-497.md): the step from a lineage's identity to its value now has an argument for it (Smith) and against it (Sandler), meeting at whether a species has a good of its own beyond its members' aggregate.

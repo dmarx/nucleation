@@ -12584,4 +12584,658 @@ At the owner's "adopt" of 2026-11-21:
   Obstruction to Reorganization are works the record already holds.
   Fourteen held claims join the new works as their first members.
 
+### Changed
+
+- Citing an answered question, a finished lead, a skimmed reading, or a
+  work registered and not yet read no longer counts as citing a retired
+  entry ([ADR-192](record/decisions.d/ADR-192.md)). The record declares these statuses citable, so such
+  citations need no `inactive-ok`, and the directives already written for
+  them are removed.
+
+### Changed
+
+- History items that recorded only a status change, the addition of a
+  dated note, or a change of tags, lines, works or flags are cleared:
+  1,180 removed, and 2,004 that were an entry's latest reduced to one word
+  (`status`, `note` or `metadata`) with their version and date kept, across
+  2,338 entries. Items that also record a revision of the text are kept.
+- 137 dated notes headed "what holds it back", on entries since promoted
+  or superseded, are removed.
+
+### Changed
+
+- The 404 dated notes headed "what holds it back", on 311 Proposed
+  entries, now form those entries' `status_note`, where a reason for
+  staying Proposed belongs ([ADR-188](record/decisions.d/ADR-188.md)). Each keeps its date ("On DATE:"),
+  and the body sections are gone.
+
+### Fixed
+
+- 79 codes that a line wrap had split at the hyphen ("CLAIM-" ending one
+  line, "tmpdpnid" starting the next) are rejoined, in 76 entries. Each
+  temporary one is replaced by the code it became, so all 79 now resolve
+  and are linked.
+
+### Added
+
+- The reader's brief is persisted as the brief `read-work`. The rules for
+  finding a lawful copy and the known routes and traps are now shared parts
+  of the briefs. The read-and-file and run-lead skills point to them instead
+  of restating them. The routes gain the forgetting lead's finds: DSpace 7
+  REST, course reading folders, phrase searches for course-hosted books, a
+  lab's WordPress media API, and checks for versions, scans and converted
+  texts.
+
+### Added
+
+- A Proposed claim, in the assistant's voice and at the owner's request, drawn
+  across the forgetting lead's readings: collectors and compilers fix what may
+  go by a criterion and leave only the timing to policy; a record lacks the
+  criterion, so its review policy decides what goes ([CLAIM-2003](record/claims.d/CLAIM-2003.md)).
+
+### Changed
+
+- Twenty-three decisions are adopted, on the second adoption review ([ADR-124](record/decisions.d/ADR-124.md)): [ADR-108](record/decisions.d/ADR-108.md), 110, 112, 115, 116, 120, 124, 141, 143, 144, 145, 146, 147, 149, 150, 151, 152, 153, 167, 169, 175, 176 and 177 are Active, and [ADR-142](record/decisions.d/ADR-142.md) is Rejected for its alternative [ADR-141](record/decisions.d/ADR-141.md). The acknowledgements that cited them only because they were Proposed are pruned.
+
+### Added
+
+- The exchange "Susan Hurley Themes" is filed. Forty-one works by Susan Hurley, her successors and the enactive social-ontology neighbourhood are registered Deferred, with the open copies OpenAlex lists. ChatGPT's constructions are filed in its voice with the gaps the filing found: seven questions (rational participation in a collective unit, mechanisms changing role across organizations, modelling another's perspective, meaning and correctness, diachronic constitution, perspective adoption, transfer of biological self-constitution), two Proposed claims (four kinds of possibility that need not coincide; integration without autonomy) and two leads. Dated notes on [CLAIM-528](record/claims.d/CLAIM-528.md), [CLAIM-341](record/claims.d/CLAIM-341.md), [QUESTION-562](record/questions.d/QUESTION-562.md) and [DISTINCTION-014](record/distinctions.d/DISTINCTION-014.md).
+
+### Changed
+
+- The `register-works` brief is at v5: the reason for deferring and an availability check are parameters, and its search of open branches collects the changed literature files once instead of grepping every branch.
+
+### Changed
+
+- History items no longer cite the superseded decisions [ADR-047](record/decisions.d/ADR-047.md), [ADR-104](record/decisions.d/ADR-104.md), [ADR-077](record/decisions.d/ADR-077.md) and [ADR-076](record/decisions.d/ADR-076.md) as provenance: the citation is dropped from 610 notes, and 46 notes where the decision is the ground of a promotion keep it, acknowledged. 212 more frivolous history items are flushed (membership in a work, lines carried, relations retargeted when what they named changed scheme): 112 removed, and 100 last items reduced to one word.
+
+**A new LEAD searches for a replication of the coverage-over-volume result for compositional generalization.** The replication must choose checkpoints without the unseen pairs. That test is what both [THEORY-794](record/theory.d/THEORY-794.md) and [QUESTION-207](record/questions.d/QUESTION-207.md) wait on.
+
+**[CLAIM-1406](record/claims.d/CLAIM-1406.md) is narrowed.** The claim defines a shortcut as the earliest-learnable correlate that is reliable over the training family. Correct training answers remove the pressure toward the truthmaker only where the objective is satisfied by the correlate. Under cross-entropy loss some pressure remains, but it need not be directed toward the truthmaker.
+
+**Ten new LEADs carry the tests and waits that the promotion review of 2026-12-08 found had no lead.** They are [LEAD-461](record/leads.d/LEAD-461.md) ([THEORY-1548](record/theory.d/THEORY-1548.md)), [LEAD-455](record/leads.d/LEAD-455.md) ([THEORY-1507](record/theory.d/THEORY-1507.md)), [LEAD-454](record/leads.d/LEAD-454.md) ([CLAIM-608](record/claims.d/CLAIM-608.md)), [LEAD-457](record/leads.d/LEAD-457.md) ([CLAIM-1062](record/claims.d/CLAIM-1062.md)), [LEAD-456](record/leads.d/LEAD-456.md) ([THEORY-072](record/theory.d/THEORY-072.md)), [LEAD-452](record/leads.d/LEAD-452.md) ([THEORY-1534](record/theory.d/THEORY-1534.md)), [LEAD-458](record/leads.d/LEAD-458.md) ([CLAIM-327](record/claims.d/CLAIM-327.md)), [LEAD-453](record/leads.d/LEAD-453.md) ([CLAIM-465](record/claims.d/CLAIM-465.md)), [LEAD-459](record/leads.d/LEAD-459.md) ([CLAIM-755](record/claims.d/CLAIM-755.md), for [ARG-121](record/arguments.d/ARG-121.md)'s arm C) and [LEAD-460](record/leads.d/LEAD-460.md) ([THEORY-1483](record/theory.d/THEORY-1483.md)). Each states the exact test its entry's `promote_when`, `defeated_if` or `status_note` names.
+
+**Eight entries the promotion review of 2026-12-08 found stale or wrong are corrected.**
+
+- [THEORY-2311](record/theory.d/THEORY-2311.md) and [THEORY-2498](record/theory.d/THEORY-2498.md): their "Bearing on the record" sections now follow their readings.
+- [CLAIM-430](record/claims.d/CLAIM-430.md): "perspectival invitation" is credited to the owner.
+- [THEORY-2463](record/theory.d/THEORY-2463.md): now cites the flaw in the transfer proofs ([CLAIM-1970](record/claims.d/CLAIM-1970.md)).
+- [THEORY-2507](record/theory.d/THEORY-2507.md): now gives the conditions Prop. 5.4 needs.
+- [CLAIM-483](record/claims.d/CLAIM-483.md) and [CLAIM-1184](record/claims.d/CLAIM-1184.md): their status notes are brought up to date.
+- [THEORY-076](record/theory.d/THEORY-076.md): a stale sentence is removed.
+
+**The promotion review of 2026-12-08 promoted 102 entries.** These are entries the manuscripts cite, the premises that blocked them, and THEORYs whose `promote_when` the day's LEAD readings met.
+
+- **Statements corrected:** ten, each to fit what its reading or dated note found.
+- **Still Proposed:** 57 entries that rest on premises the review leaves.
+- **Leave list:** 194 entries, 51 of them syntheses that need a synthesis review.
+
+The lists and the reasons are in the review's curation entry.
+
+**[QUESTION-545](record/questions.d/QUESTION-545.md) is Answered.** The question asked what a platform for governing an institution's alignment and development would need, on the record's account. [CLAIM-1453](record/claims.d/CLAIM-1453.md) states those requirements and is now Active.
+
+### Added
+
+- The fifteen works the owner named from "Susan Hurley Themes" are read and filed. Nine were read in full, each with a NOTE and a THEORY: Pham on group persistence, Jurgens and Kirchhoff on diachronic constitution, Slaby on mind invasion, Rust on precedent-bound minimal agents, Petracca and Gallagher on norms in practice, Slaby, Mühlhoff and Wüschner on affective arrangements, Schönherr and Westra on social interaction, Gallagher and Petracca on trust in cognitive institutions, and Gillett et al. on mutual manipulability. Four were reached only through a stand-in, each filed under its own entry: Rietveld and Kiverstein in an authorized translation, Lewis-Martin in her thesis chapter, Kaplan through Baumgartner and Wilutzky's reply, and Sani through Sani, Herrera and Bowe 2009. Werner and Sepúlveda-Pedro and Mojica were not reached. Dated notes record each reading's bearing on the record's claims and questions. Two arguments record support judgements, and the works the readings quote at second hand are registered Deferred.
+
+### Changed
+
+- [CLAIM-1962](record/claims.d/CLAIM-1962.md) no longer attributes its integration-and-autonomy sentence to Slaby: it is ChatGPT's, and Slaby's paper supports only its shape.
+- The filer's brief is persisted as `file-reading` v1, and the read-and-file skill names it.
+- The `register-works` brief is at v6: OpenAlex comes before Crossref, and a set of NOTEs can be its source, for the works a reading quotes at second hand.
+
+### Added
+
+- The twenty works still Deferred from "Susan Hurley Themes" that are not whole books have been read and filed. The six books stay Deferred.
+  - Eleven were read in full, each with a NOTE and a THEORY: Werner and Hardt on institutions and opportunities, Petersson on team reasoning and the subject of intention, Kirchhoff and Kiverstein on diachronic constitution, Segundo-Ortin on the education of intention, De Jaegher, Di Paolo and Gallagher on social interaction, García-Godínez on institutional agency, Browne on team membership, Hurley and Noë on neural plasticity, Hurley's Shared Circuits Model, Gallagher's socially extended mind, and Hurley's BBS commentary on team reasoning.
+  - Five were reached only through a stand-in, each filed under its own entry. Hurley's unity chapter was read through her 1994 "Unity and Objectivity", Godfrey-Smith through his review of Schechter, Nave and Downey through their theses, and Hurley 2004 through a thesis that cites her later chapter.
+  - Four were not reached: Nissan-Rozen, Ward, Hurley 2005 and van Eck and Looren de Jong.
+  - Dated notes record each reading's bearings. Arguments record the support judgements, among them three rejections of what the exchange said a work shows. The works the readings quote at second hand are registered Deferred.
+
+### Changed
+
+- The summaries of several works now correct what the exchange said of them before they were read: Browne, Hurley's commentary, Petersson, De Jaegher et al., Werner and Hardt, Hurley and Noë, and Hurley 2008.
+
+### Added
+
+- [RETRO-019](record/retrospectives.d/RETRO-019.md), a retrospective of the session of 2026-12-08. It covers the "Susan Hurley Themes" exchange, its two reading batches, and fourteen LEAD runs by delegated workers. It answers the session's devlog notes and makes seven recommendations.
+
+**[QUESTION-119](record/questions.d/QUESTION-119.md) is split.** [QUESTION-119](record/questions.d/QUESTION-119.md) asks when a stance credited to a diffuse population is the population's own. Its answered part is now a child question, Answered by [CLAIM-493](record/claims.d/CLAIM-493.md), which is now Active: under outside conflict, a vocal minority can fix a fanbase's public stance through a group process. The general criterion stays Open. A new LEAD carries the fanbase test of [CLAIM-493](record/claims.d/CLAIM-493.md).
+
+**[CLAIM-1184](record/claims.d/CLAIM-1184.md) is superseded by its negation, a new claim held at the owner's word.** [CLAIM-1184](record/claims.d/CLAIM-1184.md) was the objection that standing to contest a harm matters only through the harm. The new claim says standing to contest a harm is not only a means against the harm: defeating it wrongs those affected even where actual and expected harm are matched. It rests on [CLAIM-1155](record/claims.d/CLAIM-1155.md) and [CLAIM-723](record/claims.d/CLAIM-723.md).
+
+**New, Proposed: being harmed is not the only source of standing to contest an activity.** This is the owner's reading of the negation, filed as a separate claim beside the held one.
+
+### Changed
+
+- Summaries and bodies no longer cite the superseded decisions [ADR-047](record/decisions.d/ADR-047.md), [ADR-104](record/decisions.d/ADR-104.md), [ADR-077](record/decisions.d/ADR-077.md) and [ADR-076](record/decisions.d/ADR-076.md) as provenance: the citation is dropped from 229 frontmatter fields and 162 body paragraphs in 358 entries, and from the summaries of [SYNTHESIS-001](record/syntheses.d/SYNTHESIS-001.md) to 006, which the generated synthesis pages copy. The docs README cites [ADR-083](record/decisions.d/ADR-083.md) for the current-account view, in place of the superseded [ADR-076](record/decisions.d/ADR-076.md). Where the decision is the ground or the subject (11 sites), and in decisions and retrospectives, which are about them, the citation stays and is acknowledged.
+
+### Changed
+
+- Twenty leads are Done, at the owner's word of 2026-12-09: each met its
+  own "What would count" by a derivation, a construction or a reading,
+  as the lead triage of that date found. Eleven are formal ([LEAD-015](record/leads.d/LEAD-015.md),
+  [LEAD-053](record/leads.d/LEAD-053.md), [LEAD-063](record/leads.d/LEAD-063.md), [LEAD-075](record/leads.d/LEAD-075.md), [LEAD-084](record/leads.d/LEAD-084.md), [LEAD-093](record/leads.d/LEAD-093.md), [LEAD-100](record/leads.d/LEAD-100.md), [LEAD-103](record/leads.d/LEAD-103.md),
+  [LEAD-109](record/leads.d/LEAD-109.md), [LEAD-168](record/leads.d/LEAD-168.md), [LEAD-173](record/leads.d/LEAD-173.md)) and nine are readings ([LEAD-018](record/leads.d/LEAD-018.md), [LEAD-061](record/leads.d/LEAD-061.md),
+  [LEAD-094](record/leads.d/LEAD-094.md), [LEAD-118](record/leads.d/LEAD-118.md), [LEAD-156](record/leads.d/LEAD-156.md), [LEAD-158](record/leads.d/LEAD-158.md), [LEAD-196](record/leads.d/LEAD-196.md), [LEAD-288](record/leads.d/LEAD-288.md),
+  [LEAD-497](record/leads.d/LEAD-497.md)).
+
+Twelve leads whose own "What would count" was met, nine of them in a simulation run before [ADR-195](record/decisions.d/ADR-195.md) required a pre-registration, are marked Done: [LEAD-036](record/leads.d/LEAD-036.md), [LEAD-052](record/leads.d/LEAD-052.md), [LEAD-066](record/leads.d/LEAD-066.md), [LEAD-090](record/leads.d/LEAD-090.md), [LEAD-105](record/leads.d/LEAD-105.md), [LEAD-114](record/leads.d/LEAD-114.md), [LEAD-135](record/leads.d/LEAD-135.md), [LEAD-137](record/leads.d/LEAD-137.md), [LEAD-147](record/leads.d/LEAD-147.md), [LEAD-175](record/leads.d/LEAD-175.md), [LEAD-180](record/leads.d/LEAD-180.md) and [LEAD-199](record/leads.d/LEAD-199.md). Closing records that the work was done and promotes nothing; each carries a dated note naming its evidence and what remains. [LEAD-066](record/leads.d/LEAD-066.md) rests on a derivation, [LEAD-147](record/leads.d/LEAD-147.md) on a derivation and a corpus measurement, and [LEAD-199](record/leads.d/LEAD-199.md) on a count over the record's git history.
+
+### Changed
+
+- [LEAD-080](record/leads.d/LEAD-080.md), [LEAD-065](record/leads.d/LEAD-065.md), [LEAD-095](record/leads.d/LEAD-095.md) and [LEAD-049](record/leads.d/LEAD-049.md) are Done, at the owner's word:
+  each met its own "what would count" in the runs of 2026-11-22. What
+  remains of each is extension work.
+
+### Added
+
+- Robert Nystrom's *Crafting Interpreters* (2021), read in full: its LIT,
+  NOTE and a Proposed THEORY on what a language implementation settles
+  ahead of time and how it keeps such shortcuts safe. Dated notes on
+  twelve entries that borrow from compiling and garbage collection,
+  [QUESTION-572](record/questions.d/QUESTION-572.md) among them.
+
+### Added
+
+- The exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08), filed
+  with 63 works registered Deferred and none read. A new term, "recursive
+  misalignment" ([TERM-261](record/terms.d/TERM-261.md)), names the process by which authority
+  warranted by a contribution becomes authority over its own evaluation and
+  renewal while the capacity to govern it lags. A's thesis is filed as
+  [CLAIM-1974](record/claims.d/CLAIM-1974.md): this can befall any such authority, not only protective
+  regimes. Whether it should instead widen [CLAIM-445](record/claims.d/CLAIM-445.md), which already held
+  most of it, is left to the owner.
+- Ten cases of recursive institutional misalignment: Mississippi's per-diem
+  prisons, captive-market prison services, credit ratings, Ferguson,
+  for-profit colleges, academic publishing, F-35 sustainment, Medicare
+  Advantage coding, and Social Security as a healthy contrast, together
+  with a stipulated boundary case on compelled contribution.
+- The owner's question on how institutions pass between healthy and
+  unhealthy regimes, and how that can be prevented or reversed
+  ([QUESTION-623](record/questions.d/QUESTION-623.md)). It comes with claims that preventing, detecting and
+  reversing capture are distinct problems, that prevention is cheaper only
+  where the regimes are bistable, and that remedies must target what keeps
+  a pathology going.
+- Three ARGs on the filing's support judgements. One rejects A's reading of
+  incarceration as alienated conferral ([ARG-317](record/arguments.d/ARG-317.md)).
+
+- Filed the exchange "Paper Neighborhood Overview" (bounded-memory active learning and its neighbourhood, against the record's resource-boundedness argument): a demonstrated correction-budget hierarchy, a claim that present correction need not reconstruct history, questions on inference-preserving memory and on resource advantages among organizations of distinctions, three leads, thirteen dated notes, and 93 works registered Deferred.
+
+- Filed the exchange "Parasitic life strategies" (philosophical examinations of parasitism, social parasitism, domestication, pet keeping and cordyceps, and their contact with the record): nine questions, ten cases, four claims and a distinction on exploitation, dependence and agency, eighteen dated notes, and 136 works registered Deferred.
+
+- The regime of [ADR-127](record/decisions.d/ADR-127.md), in which the assistant files an exchange's argument as it goes, is renamed the handsfree regime ("handsfree on", "handsfree off"), at the owner's request ([ADR-196](record/decisions.d/ADR-196.md), Proposed). The old switch words still work; entries written before the rename keep the old name.
+
+### Added
+
+- Three readings for the transient-support lead ([LEAD-025](record/leads.d/LEAD-025.md)): the
+  oscillation-quenching review of Koseska, Volkov and Kurths ([NOTE-2490](record/notes.d/NOTE-2490.md),
+  [THEORY-2630](record/theory.d/THEORY-2630.md)), the adaptive frequency oscillators of Righetti,
+  Buchli and Ijspeert ([NOTE-2538](record/notes.d/NOTE-2538.md), [THEORY-2580](record/theory.d/THEORY-2580.md)), and the
+  gene-driven microtubule active matter of Silverman and colleagues
+  ([NOTE-2499](record/notes.d/NOTE-2499.md), [THEORY-2618](record/theory.d/THEORY-2618.md)).
+
+### Changed
+
+- [LIT-2234](record/literature.d/LIT-2234.md), [LIT-2237](record/literature.d/LIT-2237.md) and [LIT-2233](record/literature.d/LIT-2233.md) move from Deferred to
+  Active, read, with summaries rewritten from the reading. The DOI
+  [LIT-2234](record/literature.d/LIT-2234.md) carries is confirmed to Koseska, Volkov and Kurths, not
+  Saxena, Prasad and Ramaswamy.
+- Dated notes record how the three works bear on the line's argument:
+  [CASE-225](record/cases.d/CASE-225.md), [CLAIM-600](record/claims.d/CLAIM-600.md), [CLAIM-602](record/claims.d/CLAIM-602.md), [CLAIM-597](record/claims.d/CLAIM-597.md), [CLAIM-566](record/claims.d/CLAIM-566.md),
+  [CLAIM-478](record/claims.d/CLAIM-478.md), [CLAIM-603](record/claims.d/CLAIM-603.md), [CLAIM-616](record/claims.d/CLAIM-616.md), [CLAIM-606](record/claims.d/CLAIM-606.md),
+  [CLAIM-522](record/claims.d/CLAIM-522.md), [QUESTION-398](record/questions.d/QUESTION-398.md) and [QUESTION-399](record/questions.d/QUESTION-399.md). None of the three
+  holds a withdrawal episode meeting [CLAIM-600](record/claims.d/CLAIM-600.md)'s conditions; Silverman
+  and colleagues give the nearest case, an unplanned one, which
+  [THEORY-2618](record/theory.d/THEORY-2618.md) corroborates [CLAIM-566](record/claims.d/CLAIM-566.md) with.
+
+### Added
+
+- Readings for [LEAD-047](record/leads.d/LEAD-047.md) of Korn et al. 2017 ([NOTE-2478](record/notes.d/NOTE-2478.md),
+  [THEORY-2607](record/theory.d/THEORY-2607.md)), Pittig & Wong 2021 ([NOTE-2518](record/notes.d/NOTE-2518.md), [THEORY-2622](record/theory.d/THEORY-2622.md))
+  and Vervliet & Indekeu 2015 ([NOTE-2529](record/notes.d/NOTE-2529.md), [THEORY-2583](record/theory.d/THEORY-2583.md)), each read
+  for whether it measures or manipulates a defensive process's authority
+  apart from the threat represented.
+- Support judgements [ARG-303](record/arguments.d/ARG-303.md) (Proposed), [ARG-311](record/arguments.d/ARG-311.md) (Proposed)
+  and [ARG-301](record/arguments.d/ARG-301.md) (Rejected) on what these readings carry for [CLAIM-446](record/claims.d/CLAIM-446.md).
+
+### Changed
+
+- [LIT-3078](record/literature.d/LIT-3078.md), [LIT-3075](record/literature.d/LIT-3075.md) and [LIT-3074](record/literature.d/LIT-3074.md) move from Deferred to Active, read.
+- [LIT-3073](record/literature.d/LIT-3073.md) and [LIT-3077](record/literature.d/LIT-3077.md) move from Deferred to Unfetched: CC BY copies at
+  the publishers were located and not fetched.
+- Dated notes of 2026-12-08 on [CLAIM-446](record/claims.d/CLAIM-446.md), [CLAIM-445](record/claims.d/CLAIM-445.md), [QUESTION-325](record/questions.d/QUESTION-325.md) and
+  [LEAD-047](record/leads.d/LEAD-047.md).
+
+<!-- inactive-ok-file: THEORY-2605 ARG-313 THEORY-2590 CLAIM-441 CLAIM-872 CLAIM-440 CLAIM-162 — not in force; the entries filed or noted by the lead's run of 2026-12-08 -->
+
+### Added
+
+- A reading of Vargas et al. (2025) on self-leadership, flow and happiness,
+  a third experience-sampling study with flow and affect at the same
+  moment: [NOTE-2527](record/notes.d/NOTE-2527.md), [THEORY-2605](record/theory.d/THEORY-2605.md), and [ARG-313](record/arguments.d/ARG-313.md) on how little its
+  association carries.
+- Ilies et al. (2016) on flow at work and basic needs, registered and read
+  as the stand-in for Fullagar and Kelloway: [LIT-3857](record/literature.d/LIT-3857.md), [NOTE-2526](record/notes.d/NOTE-2526.md),
+  [THEORY-2590](record/theory.d/THEORY-2590.md).
+
+### Changed
+
+- [LIT-3067](record/literature.d/LIT-3067.md) is Active, read. [LIT-3072](record/literature.d/LIT-3072.md), [LIT-3064](record/literature.d/LIT-3064.md), [LIT-3066](record/literature.d/LIT-3066.md) and [LIT-3069](record/literature.d/LIT-3069.md) are
+  Unavailable, and [LIT-3063](record/literature.d/LIT-3063.md) and [LIT-3065](record/literature.d/LIT-3065.md) Unfetched, each with where it was
+  sought; [LIT-3072](record/literature.d/LIT-3072.md) and [LIT-3069](record/literature.d/LIT-3069.md) are corrected from their abstracts.
+- [CLAIM-441](record/claims.d/CLAIM-441.md), [CLAIM-872](record/claims.d/CLAIM-872.md), [CLAIM-440](record/claims.d/CLAIM-440.md), [CLAIM-162](record/claims.d/CLAIM-162.md) and [LEAD-054](record/leads.d/LEAD-054.md) carry dated notes:
+  the flow objection's third exit stays unsupported, its first open with
+  signs both ways.
+
+### Added
+
+- Two works by Law, Syropoulos and colleagues, registered by the search for a study that measures the self's extent apart from caring, have been read and filed, each with a NOTE and a THEORY.
+  - The 2025 *Scientific Reports* paper on seventh generation stewardship: lay concern for future generations fades after about seven generations, and a short longtermist reflection extends it. It measures no extent of the self, so it is not the test the search sought.
+  - The 2026 one-year panel: within persons, concern for future generations predicted later continuity with one's own future self, and not the reverse. It is the nearest datum, but measures continuity with one's own future, not with future people or a legacy.
+  - Dated notes record their bearing on the questions of legacy and of what is owed to future people, on the claim that self-interest by definition rules nothing out, and on the proposed study design.
+
+### Changed
+
+- The seventh generation paper's entry no longer says it may manipulate felt connection with future people; its intervention is an argument about harm and duty. Both works are now Active, with their abstracts' reports checked against the text.
+
+### Added
+
+- Four studies near the question of whether people with PTSD sample the context of a trauma reminder less than trauma-exposed controls have been read and filed, each with a reading and an account: Blekic and colleagues on visual search, Kimble and colleagues on instructed threat search, Andrews and colleagues on gaze after moral-injury recall, and Tyson, Ehlers and Wild on stimulus discrimination training.
+  - None measures context sampling after cued trauma recall against trauma-exposed controls; the question stays open in both halves.
+  - An argument records that Blekic and colleagues' scanpath result does not add to the claim of weak support it was cited for.
+
+### Changed
+
+- Three registered studies could not be read: one is marked Unfetched (its preprint host showed a challenge) and two Unavailable (no open copy).
+- The summaries of the four read studies now correct what was said of them from their abstracts, notably that Blekic and colleagues' differences hold against unexposed controls only.
+
+### Added
+
+- [LEAD-112](record/leads.d/LEAD-112.md)'s second readings run: readings of Phillips 2021 ([NOTE-2488](record/notes.d/NOTE-2488.md),
+  [THEORY-2594](record/theory.d/THEORY-2594.md)), Overgaard et al. 2008 ([NOTE-2483](record/notes.d/NOTE-2483.md), [THEORY-2610](record/theory.d/THEORY-2610.md)),
+  Canales-Johnson et al. 2023 ([NOTE-2531](record/notes.d/NOTE-2531.md), [THEORY-2602](record/theory.d/THEORY-2602.md)) and Bayne et
+  al. 2024 ([NOTE-2509](record/notes.d/NOTE-2509.md), [THEORY-2599](record/theory.d/THEORY-2599.md)). None shows access and
+  experience coming apart.
+- [ARG-296](record/arguments.d/ARG-296.md): the four readings, kind by kind, support [CLAIM-643](record/claims.d/CLAIM-643.md).
+- Three works Phillips quotes, registered Deferred: [LIT-3833](record/literature.d/LIT-3833.md),
+  [LIT-3832](record/literature.d/LIT-3832.md), [LIT-3835](record/literature.d/LIT-3835.md).
+
+### Changed
+
+- [LIT-3097](record/literature.d/LIT-3097.md), [LIT-3093](record/literature.d/LIT-3093.md), [LIT-3092](record/literature.d/LIT-3092.md) and [LIT-3096](record/literature.d/LIT-3096.md) from Deferred to Active, read;
+  [LIT-3088](record/literature.d/LIT-3088.md) and [LIT-3090](record/literature.d/LIT-3090.md) from Deferred to Unfetched, with the routes tried.
+- Dated notes of 2026-12-08 on [QUESTION-048](record/questions.d/QUESTION-048.md), [QUESTION-061](record/questions.d/QUESTION-061.md), [CLAIM-003](record/claims.d/CLAIM-003.md),
+  [CLAIM-039](record/claims.d/CLAIM-039.md), [CLAIM-643](record/claims.d/CLAIM-643.md), [CLAIM-411](record/claims.d/CLAIM-411.md), [CLAIM-1418](record/claims.d/CLAIM-1418.md), [THEORY-091](record/theory.d/THEORY-091.md), [THEORY-094](record/theory.d/THEORY-094.md),
+  [THEORY-298](record/theory.d/THEORY-298.md) and [LEAD-112](record/leads.d/LEAD-112.md).
+
+### Added
+
+- The works on epistemic oppression and exploitation that [LEAD-130](record/leads.d/LEAD-130.md) names, other than Medina's book, were sought. None of the four articles could be read lawfully from this client. Applebaum's "Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance" (2021), which restates Berenstain's epistemic exploitation and Dotson's contributory injustice, was read in their place and filed with a NOTE and a Proposed THEORY.
+- Dated notes on the reflexive wrong, organized ignorance, the five stages of epistemic inclusion, the pre-emptive testimonial injustice loop and the question of how exploitation is identified say what the neighbour shows: parallels at the level of knowers and groups, no statement of the organizational duty of answerability, and no test separating exploitation from dependence or domination.
+
+### Changed
+
+- Berenstain's "Epistemic Exploitation" and MacLean and Behnam's "The Dangers of Decoupling" are now Unfetched, with the copies located and the challenges that stopped them. Berenstain's entry records Ergo's 2024 correction notice.
+- Dotson's "A Cautionary Tale" is now Unavailable. One copy of uncertain standing was found and left for the owner to rule on.
+- Harding's "Rethinking Standpoint Epistemology" and Rubel, Castro and Pham's "Agency Laundering and Information Technologies" stay Unfetched, with a note that no new route was found.
+
+### Added
+
+- Readings for [LEAD-182](record/leads.d/LEAD-182.md) of the three works its literature check found:
+  Cervantes and Dzhafarov's Snow Queen study ([NOTE-2504](record/notes.d/NOTE-2504.md),
+  [THEORY-2615](record/theory.d/THEORY-2615.md)), Wang and Sadrzadeh on garden-path sentences
+  ([NOTE-2522](record/notes.d/NOTE-2522.md), [THEORY-2614](record/theory.d/THEORY-2614.md)) and Bruza, Lee and Hoyte on real and
+  fake faces ([NOTE-2533](record/notes.d/NOTE-2533.md), [THEORY-2586](record/theory.d/THEORY-2586.md), Rejected on recheck).
+- [CLAIM-1964](record/claims.d/CLAIM-1964.md): a forced one-of-two choice on a four-context cycle
+  cannot be contextual, whatever its signalling; checked in
+  scratch/studies/lead-182/recheck_readings.py.
+
+### Changed
+
+- [LIT-3099](record/literature.d/LIT-3099.md), [LIT-3100](record/literature.d/LIT-3100.md) and [LIT-3101](record/literature.d/LIT-3101.md) are read and Active. [LIT-3100](record/literature.d/LIT-3100.md)'s nine
+  "contextual" face sets do not survive recomputation, and [LIT-3101](record/literature.d/LIT-3101.md)'s
+  bearing on [CLAIM-037](record/claims.d/CLAIM-037.md) is corrected to a parallel.
+- Dated notes on [LEAD-182](record/leads.d/LEAD-182.md), [CASE-053](record/cases.d/CASE-053.md) (its Snow Queen quotations checked),
+  [CASE-329](record/cases.d/CASE-329.md), [CLAIM-009](record/claims.d/CLAIM-009.md), [CLAIM-037](record/claims.d/CLAIM-037.md), [CLAIM-105](record/claims.d/CLAIM-105.md) and [CLAIM-325](record/claims.d/CLAIM-325.md).
+
+<!-- inactive-ok-file: CLAIM-1966 ARG-299 ARG-309 ARG-304 CLAIM-1382 CLAIM-1387 CLAIM-1419 CLAIM-1446 THEORY-1334 — not in force; the entries filed or weighed by the lead's run of 2026-12-08 -->
+
+### Added
+
+- [LEAD-288](record/leads.d/LEAD-288.md)'s readings on what drives LLM sycophancy: Perez et al. (2022),
+  Wei et al. (2023), Sharma et al. (2023), Malmqvist (2024), Vennemeyer et
+  al. (2025), Cheng et al.'s ELEPHANT (2025), Ibrahim, Hafner and Rocher
+  (2025), and OpenAI's two GPT-4o posts (2025). Each has a NOTE and a
+  Proposed THEORY, and its LIT is now Active.
+- A counter-claim, [CLAIM-1966](record/claims.d/CLAIM-1966.md): post-training stages with no rater in
+  them (instruction tuning, warmth finetuning) also raise sycophancy.
+- Three support judgements: [ARG-299](record/arguments.d/ARG-299.md) (Rejected: Perez et al. do not
+  show that RLHF raises sycophancy), [ARG-309](record/arguments.d/ARG-309.md) (base-model scaling
+  supports imitation) and [ARG-304](record/arguments.d/ARG-304.md) (Rejected: the separable kinds do not
+  show the mapping of kinds to raters' feelings).
+- Cheng et al. (2026), Science, registered Deferred ([LIT-3843](record/literature.d/LIT-3843.md)).
+
+### Changed
+
+- Dated notes of 2026-12-08 on [LEAD-288](record/leads.d/LEAD-288.md), [QUESTION-550](record/questions.d/QUESTION-550.md), [QUESTION-548](record/questions.d/QUESTION-548.md),
+  [CLAIM-1387](record/claims.d/CLAIM-1387.md), [CLAIM-1446](record/claims.d/CLAIM-1446.md), [CLAIM-1382](record/claims.d/CLAIM-1382.md), [CLAIM-1419](record/claims.d/CLAIM-1419.md), [CLAIM-266](record/claims.d/CLAIM-266.md), [THEORY-258](record/theory.d/THEORY-258.md),
+  [THEORY-1240](record/theory.d/THEORY-1240.md), [THEORY-1313](record/theory.d/THEORY-1313.md) and [THEORY-1334](record/theory.d/THEORY-1334.md) record what the readings show
+  for each. [CLAIM-1387](record/claims.d/CLAIM-1387.md)'s report that Perez et al. found RLHF made models
+  more sycophantic is noted as wrong; its text is unchanged.
+
+### Added
+
+- Readings of three communicative accounts of emotion, each with a NOTE: Scarantino's theory of affective pragmatics, Van Kleef's emotions-as-social-information model, and Keltner and Haidt's social functions of emotion at four levels.
+- Three readings drawn from them: Scarantino's notion of communication as information transfer designed, by intention or selection, to influence; his account of why an emotional expression commits the expresser, through the emotion's control precedence; and Keltner and Haidt's thesis that functional explanation of emotion weakens as the level of analysis rises.
+- An alternative to the claim reading of emotion, in the assistant's wording, that keeps Scarantino's names: the emotion is the state of readiness and its expression is the claim to precedence.
+- Two support judgements: affective pragmatics supports the claim reading's split of state from act, its thin sense of communicating and its misreport, but not its naming of the act as the emotion; and Van Kleef's two paths are evidence that an expression's uptake need not be a grant.
+- Dated notes record the readings' bearings on the claim reading, on claimed precedence and granted authority, on valence read on claims, on corporate remorse, on level-conditional affect, on Frijda's action readiness and Trivers's sham emotions, and on the question of what affect is.
+
+### Changed
+
+- The three works are now Active, read; the expected readings of each are confirmed, with corrections noted.
+
+### Added
+
+- Seven works of the alignment literature that the record's map of it names have been read in full, each with a NOTE, to ask what each takes the object of alignment to be: Bostrom's "The Superintelligent Will", Cooperative Inverse Reinforcement Learning, Corrigibility, AI Control, Gabriel's "Artificial Intelligence, Values, and Alignment", Hadfield-Menell and Hadfield's "Incomplete Contracting and AI Alignment", and Hadfield, Trivedi and Hadfield-Menell's "Building AI for the Democratic Matrix".
+  - Six confirm the accounts the record expected of them; dated notes say so. The seventh is filed as a new reading: AI agents aligned by taking part in a dynamic normative order, not by encoding its values.
+  - A finding and its argument: none of the seven takes as its object the organization in which a model's capabilities are exercised. They take an agent, its principal, AI's principles in general, or a society's normative order.
+  - Dated notes on the thesis that the alignment discourse is myopic, on the objection that an institutional turn is under way, on the question of risks new in kind, and on the survey's lead.
+
+### Changed
+
+- Gabriel and Keeling's "A matter of principle?" is now marked Unfetched: its open copy answered a bot challenge.
+
+### Added
+
+- Readings for [LEAD-361](record/leads.d/LEAD-361.md) of the five works it names, each asked what it
+  shows about separating capability gains from adaptive overfitting:
+  Ott et al. on benchmark saturation dynamics ([NOTE-2495](record/notes.d/NOTE-2495.md),
+  [THEORY-2579](record/theory.d/THEORY-2579.md)), Martínez-Plumed et al. on research communities
+  ([NOTE-2521](record/notes.d/NOTE-2521.md), [THEORY-2608](record/theory.d/THEORY-2608.md)), Akhtar et al. on benchmark saturation
+  ([NOTE-2503](record/notes.d/NOTE-2503.md), [THEORY-2634](record/theory.d/THEORY-2634.md)), Recht et al. on ImageNetV2
+  ([NOTE-2532](record/notes.d/NOTE-2532.md)) and Roelofs et al. on Kaggle ([NOTE-2482](record/notes.d/NOTE-2482.md),
+  [THEORY-2619](record/theory.d/THEORY-2619.md)).
+- [CASE-475](record/cases.d/CASE-475.md): checks on the papers' published tables, in
+  scratch/studies/lead-361/tables.py.
+- [ARG-306](record/arguments.d/ARG-306.md): the two fresh-evaluation designs support [CLAIM-1801](record/claims.d/CLAIM-1801.md), an
+  i.i.d. hidden split anchoring the level of adaptive depreciation and a
+  re-collected set only its growth. [ARG-292](record/arguments.d/ARG-292.md) (Rejected): Akhtar et
+  al.'s age association does not bear on [CLAIM-1749](record/claims.d/CLAIM-1749.md).
+
+### Changed
+
+- [LIT-3443](record/literature.d/LIT-3443.md), [LIT-3521](record/literature.d/LIT-3521.md), [LIT-3453](record/literature.d/LIT-3453.md), [LIT-3447](record/literature.d/LIT-3447.md) and [LIT-3494](record/literature.d/LIT-3494.md) are read and Active.
+  [LIT-3453](record/literature.d/LIT-3453.md)'s age effect is corrected to directional and not significant
+  alone.
+- [THEORY-2420](record/theory.d/THEORY-2420.md)'s expected reading is confirmed; [THEORY-2449](record/theory.d/THEORY-2449.md)'s overstates
+  the Kaggle agreement, and [THEORY-2619](record/theory.d/THEORY-2619.md) states it as read.
+- Dated notes on [LEAD-361](record/leads.d/LEAD-361.md), [THEORY-2420](record/theory.d/THEORY-2420.md), [THEORY-2449](record/theory.d/THEORY-2449.md), [CLAIM-1711](record/claims.d/CLAIM-1711.md),
+  [CLAIM-1749](record/claims.d/CLAIM-1749.md), [CLAIM-1781](record/claims.d/CLAIM-1781.md), [CLAIM-1801](record/claims.d/CLAIM-1801.md) and [CLAIM-1851](record/claims.d/CLAIM-1851.md).
+
+### Added
+
+- Nissim and Stemmer's paper on the generalization properties of differential privacy has been read, with a NOTE and an account of its transfer theorem. Thresholdout's guarantee relies on that theorem for its bound in the square root of the budget.
+- A claim records that the theorem holds as Thresholdout's analysis uses it, so both branches of Thresholdout's guarantee are now checked. One explicit constant in the analysis is short by up to 8.5% for budgets of 10⁵ or more; 87 in place of 80 covers it, and the order of the bound is unchanged.
+- A numeric check of the theorem's proof budget and of its use in Thresholdout is filed as a case.
+- The paper that merged and replaced Nissim and Stemmer's after its withdrawal from arXiv is registered, unread.
+
+### Changed
+
+- Nissim and Stemmer's paper is now Active, read from the version Thresholdout's analysis cites.
+- Dated notes on the reusable-holdout question, its answering claim, the claim on the STOC paper's moment lemma, and the lead say what the reading settles.
+- The lead to read the reusable holdout's companion papers is Done.
+
+### Added
+
+- The two companion papers of the reusable holdout, Dwork and colleagues' STOC 2015 and NeurIPS 2015 papers, have been read, each with a NOTE. Their expected readings are confirmed.
+- A claim answers whether Thresholdout keeps adaptively chosen queries valid on a holdout logarithmic in their number. It does, as proved, on conditions the record had left out: the guarantee covers only answers given before the overfitting budget is spent, and the number of queries must be fixed in advance.
+- A claim records that a moment lemma in the STOC paper is false as stated. This leaves a gap in the written proof of one transfer theorem, which Thresholdout's guarantee does not use.
+- A numeric check of the bounds is filed as a case. The proven guarantee beats a fresh holdout for every query only once the number of queries reaches a few thousand times the budget.
+- An argument from the papers supports, for statistical estimation, the claim that an unchanged evaluation channel can be depleted by repeated disclosure.
+- Nissim and Stemmer's paper on the generalization properties of differential privacy is registered, unread. Thresholdout's guarantee relies on its theorem.
+
+### Changed
+
+- The record's statement of Thresholdout's sample-size bound had τ outside the square root. Dated notes correct it where it appears.
+- Dated notes say what the readings imply for the claims on independent evidence, coupling, beacons and miscalibrated references.
+
+### Added
+
+- Three readings for the closure-comparison lead ([LEAD-393](record/leads.d/LEAD-393.md)): Brown and
+  Vittadello's process-enablement graphs ([NOTE-2465](record/notes.d/NOTE-2465.md), [THEORY-2600](record/theory.d/THEORY-2600.md)),
+  Bich's regulated closure ([NOTE-2489](record/notes.d/NOTE-2489.md)), and Montévil and Mossio's
+  hybrid identity of organisms ([NOTE-2473](record/notes.d/NOTE-2473.md), [THEORY-2603](record/theory.d/THEORY-2603.md)).
+
+### Changed
+
+- [LIT-3538](record/literature.d/LIT-3538.md), [LIT-3531](record/literature.d/LIT-3531.md) and [LIT-3545](record/literature.d/LIT-3545.md) move from Deferred to Active, read, with
+  summaries rewritten from the reading. [LIT-3532](record/literature.d/LIT-3532.md) moves to Unfetched (its one
+  open copy is behind a Cloudflare challenge) and [LIT-3540](record/literature.d/LIT-3540.md) to Unavailable
+  (no open copy), each with what its abstract says.
+- Dated notes record how the works bear on the record's formal results:
+  [CLAIM-516](record/claims.d/CLAIM-516.md) and [CLAIM-395](record/claims.d/CLAIM-395.md) (consistent; Brown and Vittadello hold the graph
+  lemma both proofs use and a weaker closure in which [CLAIM-395](record/claims.d/CLAIM-395.md) fails by
+  definition), [QUESTION-580](record/questions.d/QUESTION-580.md), [QUESTION-086](record/questions.d/QUESTION-086.md) (Segura's condition on assay sets
+  is confirmed from the abstract of [LIT-1030](record/literature.d/LIT-1030.md)), [THEORY-2443](record/theory.d/THEORY-2443.md), [THEORY-2221](record/theory.d/THEORY-2221.md),
+  and [THEORY-2475](record/theory.d/THEORY-2475.md), whose `promote_when` the reading of Bich meets.
+
+### Added
+
+- Four open works on reasonable reliance, assurance, legitimate expectations and vulnerability have been registered, read and filed, each with a NOTE and a THEORY, for the question of when another's reliance makes conduct owed: Brown's responsibility-based account of legitimate expectations, Colla's framework for protecting expectations of legal stability, Faggion's assurance account of promissory obligation, and Adobor's application of Goodin's vulnerability principle, read as a stand-in for Goodin.
+- A claim, in the assistant's wording, sorts the grounds of an owed reliance by what they make owed: inducing a reasonable expectation makes notice and loss prevention owed; the conduct itself is owed only with an accepted undertaking, or where the relied-upon party holds the decision and created the expectation.
+- Dated notes record the readings' bearings on the question of owed reliance and on the claims about reliance, imposed vulnerability, control of terms and exploitable commitment.
+
+### Changed
+
+- Faulkner's chapter on fiduciary grounds is now Unavailable: no lawful copy was found. Its abstract and the editors' summary were read, and correct the record's earlier description of its subject.
+- Goodin's article and book were sought again and are still Unavailable; their entries name the stand-in read.
+
+### Added
+
+- Readings of the reaction-network persistence and autocatalysis works for
+  [LEAD-399](record/leads.d/LEAD-399.md): Angeli, De Leenheer and Sontag ([NOTE-2536](record/notes.d/NOTE-2536.md),
+  [THEORY-2587](record/theory.d/THEORY-2587.md)), Deshpande and Gopalkrishnan ([NOTE-2468](record/notes.d/NOTE-2468.md),
+  [THEORY-2617](record/theory.d/THEORY-2617.md)), Blokhuis, Lacoste and Nghe ([NOTE-2480](record/notes.d/NOTE-2480.md),
+  [THEORY-2631](record/theory.d/THEORY-2631.md)), and Hordijk's 2023 restatement of the RAF algorithm
+  ([LIT-3862](record/literature.d/LIT-3862.md), [NOTE-2520](record/notes.d/NOTE-2520.md), [THEORY-2612](record/theory.d/THEORY-2612.md)), read as the stand-in for
+  Hordijk and Steel (2004).
+- [CLAIM-1969](record/claims.d/CLAIM-1969.md): written as a reaction network, the production-cycle
+  result's necessary condition is the self-replicable siphon and the RAF
+  condition, and neither persistence theorem applies; checked numerically
+  in [CASE-476](record/cases.d/CASE-476.md).
+- [CLAIM-1972](record/claims.d/CLAIM-1972.md): a reaction catalysed only by its own product is a RAF,
+  so catalytic closure does not bring organizational closure without a
+  second constraint.
+- [ARG-305](record/arguments.d/ARG-305.md) (Rejected): the literature does not prove [CLAIM-516](record/claims.d/CLAIM-516.md);
+  [ARG-298](record/arguments.d/ARG-298.md): Blokhuis, Lacoste and Nghe corroborate its "necessary, not
+  sufficient".
+
+### Changed
+
+- [LIT-3567](record/literature.d/LIT-3567.md), [LIT-3575](record/literature.d/LIT-3575.md) and [LIT-3570](record/literature.d/LIT-3570.md) move from Deferred to Active, read, with
+  summaries rewritten from the reading. [LIT-3552](record/literature.d/LIT-3552.md) moves from Deferred to
+  Unfetched: its one located copy is behind a Cloudflare challenge.
+- [THEORY-2617](record/theory.d/THEORY-2617.md) and [THEORY-2631](record/theory.d/THEORY-2631.md) correct the expected readings
+  [THEORY-2504](record/theory.d/THEORY-2504.md) (extinction sets are drainable, autocatalytic only in
+  consistent networks) and [THEORY-2498](record/theory.d/THEORY-2498.md) (no core is a single
+  self-catalysing reaction); [THEORY-2507](record/theory.d/THEORY-2507.md)'s `promote_when` is met.
+- Dated notes on [CLAIM-516](record/claims.d/CLAIM-516.md), [CLAIM-604](record/claims.d/CLAIM-604.md), [QUESTION-580](record/questions.d/QUESTION-580.md), [THEORY-2480](record/theory.d/THEORY-2480.md),
+  [THEORY-2498](record/theory.d/THEORY-2498.md), [THEORY-2504](record/theory.d/THEORY-2504.md), [THEORY-2507](record/theory.d/THEORY-2507.md), [LEAD-393](record/leads.d/LEAD-393.md) and [LEAD-399](record/leads.d/LEAD-399.md).
+
+### Added
+
+- Five works on learning with bounded memory have been read and filed, each with a reading note: Hopkins, Kane, Lovett and Moshkovitz's paper on bounded-memory active learning (COLT 2021) and its first author's exposition, Kane, Lovett, Moran and Zhang on inference dimension (FOCS 2017), the noise-tolerant companion by Hopkins, Kane, Lovett and Mahajan (COLT 2020), and Bhattacharjee and Mahajan's *Learning What to Remember* (ALT 2022). The four papers each have an account.
+  - A memory that keeps a small subset inferring what its sample infers learns in constant memory with as few queries as without a memory bound. It assumes a realizable target and correct answers, and nothing it keeps lets an answer be withdrawn.
+  - Inference dimension is defined relative to the queries a learner may ask.
+  - Under noise, reliability comes from admitting only answers aggregation has made reliable, never from withdrawing wrong ones.
+  - The regret-based memory model keeps facts that are never false and imply nothing of one another. It does not cite the bounded-memory paper.
+- A claim of the assistant's: with label queries alone, such a compressed memory stays exact after any insertions, and with comparisons the definition alone does not ensure it. A counterexample was found by search, and the script is in the study directory.
+- An argument, rejected, that the bounded-memory theorem shows a trade between queries and memory: for that pair it is a corner point.
+
+### Changed
+
+- The five works are now Active. Dated notes record the readings' bearing on the question of what a memory that keeps its inferences must keep besides, on the claim about correction-safe condensation, on the question of recovery cost and its lead, on the claim that resource-bounded learning is a frontier, and on the claim about budgets of deletion.
+
+### Added
+
+- Read Fredericksen et al. (2017) on the zombie-ant fungus inside the manipulated ant: [NOTE-2557](record/notes.d/NOTE-2557.md) and [THEORY-2656](record/theory.d/THEORY-2656.md). The brain is shown uninvaded by fungal cells, in three ants, not shown undamaged.
+- Read Andersen et al. (2009) on where zombie ants die: [NOTE-2558](record/notes.d/NOTE-2558.md) and [THEORY-2655](record/theory.d/THEORY-2655.md). Dead hosts moved from the death site lost the fungus its reproduction.
+- [ARG-327](record/arguments.d/ARG-327.md): the relocation result as moderate evidence that the zombie ant's death site serves the fungus, for the first half of [CLAIM-660](record/claims.d/CLAIM-660.md).
+
+### Changed
+
+- [LIT-3980](record/literature.d/LIT-3980.md) and [LIT-4031](record/literature.d/LIT-4031.md) are Active, read.
+- Dated notes on [THEORY-1716](record/theory.d/THEORY-1716.md) (its promote_when still unmet: the study is one the review cites), [CASE-244](record/cases.d/CASE-244.md) ("physically uninvaded" narrowed to no fungal cells in the brain), [CLAIM-660](record/claims.d/CLAIM-660.md), [QUESTION-455](record/questions.d/QUESTION-455.md), [CASE-485](record/cases.d/CASE-485.md) and [LEAD-478](record/leads.d/LEAD-478.md).
+
+<!-- inactive-ok-file: THEORY-2658 THEORY-2657 ARG-328 CASE-496 ARG-316 — Proposed, Rejected or new; filed or noted by the lead's run of 2026-12-11 -->
+
+### Added
+
+- A reading of Mukherjee (2021) on private prisons in Mississippi, from
+  the author's working-paper version: [NOTE-2559](record/notes.d/NOTE-2559.md) and [THEORY-2658](record/theory.d/THEORY-2658.md)
+  (about 90 more days held, no lower recidivism, more conduct violations
+  given by the private prison).
+- A reading of the Justice Department Inspector General's 2016 review of
+  federal contract prisons: [NOTE-2560](record/notes.d/NOTE-2560.md) and [THEORY-2657](record/theory.d/THEORY-2657.md).
+- [ARG-328](record/arguments.d/ARG-328.md), Rejected: the review does not carry the per-diem step
+  beyond Mississippi, since federal contracts are fixed price.
+- [LEAD-500](record/leads.d/LEAD-500.md): compare contract forms within one jurisdiction, for
+  whether how a contractor is paid steers which way it distorts the
+  conduct record it writes.
+
+### Changed
+
+- [LIT-3972](record/literature.d/LIT-3972.md) and [LIT-4107](record/literature.d/LIT-4107.md) are read and Active.
+- [CASE-496](record/cases.d/CASE-496.md), [ARG-316](record/arguments.d/ARG-316.md), [CLAIM-1334](record/claims.d/CLAIM-1334.md), [CLAIM-1692](record/claims.d/CLAIM-1692.md), [QUESTION-617](record/questions.d/QUESTION-617.md), [CLAIM-404](record/claims.d/CLAIM-404.md) and
+  [LEAD-485](record/leads.d/LEAD-485.md) carry dated notes: the operator writes the conduct record the
+  state weighs, while whether that authorship lengthens stays stays open.
+
+### Added
+
+- A lead to measure the record's dated notes before tidying them, and to
+  weigh making them objects of their own ([LEAD-502](record/leads.d/LEAD-502.md)), with first
+  measurements: notes gather on hub entries, about half are fan-out of
+  filing events, and an entry's notes arrive in episodes.
+
+### Added
+
+- A reading lead on productive forgetting ([LEAD-501](record/leads.d/LEAD-501.md)), done: thirteen
+  works in garbage collection, compiler analysis, belief revision and
+  adaptive forgetting registered, eleven read and two through stand-ins,
+  with four supplements; fifteen NOTEs and Proposed THEORYs; ten ARGs on
+  the forgetting line's claims, two of them Rejected; and a closing note on
+  [QUESTION-552](record/questions.d/QUESTION-552.md) saying, claim by claim, which borrowings the sources carry.
+
+### Added
+
+- Readings of five works on whether a species has value beyond its members, for the line harmful-species: Wienhues, Baard, Donoso and Oksanen's survey of extinction ethics ([NOTE-2546](record/notes.d/NOTE-2546.md), [THEORY-2642](record/theory.d/THEORY-2642.md)), Rolston's "Duties to Endangered Species" ([NOTE-2545](record/notes.d/NOTE-2545.md), [THEORY-2643](record/theory.d/THEORY-2643.md)), Pugh on gene-drive eradication of mosquitoes ([NOTE-2544](record/notes.d/NOTE-2544.md), [THEORY-2641](record/theory.d/THEORY-2641.md)), Wienhues's "The innocent mosquito?" ([NOTE-2543](record/notes.d/NOTE-2543.md), [THEORY-2640](record/theory.d/THEORY-2640.md)) and Brown et al. on parasite conservation ([NOTE-2542](record/notes.d/NOTE-2542.md), [THEORY-2644](record/theory.d/THEORY-2644.md)).
+- Two alternative answers to part 1 of [QUESTION-626](record/questions.d/QUESTION-626.md), for the owner's choice: deliberate extinction is a distinct but defeasible wrong ([CLAIM-1992](record/claims.d/CLAIM-1992.md), argued by [ARG-320](record/arguments.d/ARG-320.md)), or it differs from killing every member only in its consequences ([CLAIM-1993](record/claims.d/CLAIM-1993.md), argued by [ARG-319](record/arguments.d/ARG-319.md)).
+
+### Changed
+
+- [LIT-3981](record/literature.d/LIT-3981.md), [LIT-4016](record/literature.d/LIT-4016.md), [LIT-4162](record/literature.d/LIT-4162.md), [LIT-3918](record/literature.d/LIT-3918.md) and [LIT-4030](record/literature.d/LIT-4030.md) are read and Active; [LIT-4030](record/literature.d/LIT-4030.md)'s first author is corrected to Timothy M. Brown.
+- Dated notes on [QUESTION-626](record/questions.d/QUESTION-626.md), [QUESTION-627](record/questions.d/QUESTION-627.md), [CLAIM-1991](record/claims.d/CLAIM-1991.md) (its premise from Rolston, now read), [CLAIM-1984](record/claims.d/CLAIM-1984.md), [CLAIM-075](record/claims.d/CLAIM-075.md), [QUESTION-616](record/questions.d/QUESTION-616.md) and the lead.
+
+### Added
+
+- Six of the eight works on whether harm built into a way of life, as in parasitoidism, is an evil have been read and filed, each with a NOTE and a THEORY: Darwin's letter to Gray, Nagasawa's systemic evil, Schopenhauer on the ichneumon, Leopold's "The Land Ethic", Rolston's 1991 chapter on values in and duties to the natural world (standing in for his 1988 book, and registered), and Birch on sentience candidates.
+- Claims on the question's three parts. On whether such harm is an evil, two alternatives: an evil in the sense of the badness of pain, but no one's wrong; or a harm and not an evil. On the level at which harm and value are reckoned, two alternatives: the readings rank system and species above individual pain in the wild; or no level is privileged. On whose suffering counts, an application of Birch: the parasitized caterpillar and the parasitoid larva are investigation priorities, not sentience candidates. Arguments record the support for four of them.
+- Dated notes on the two questions on harmful species and on the lead.
+
+### Changed
+
+- Gould's "Nonmoral Nature", Rolston's Environmental Ethics (1988) and Wille's history of the ichneumon fly are now marked unavailable: no lawful copy was found.
+- The entries for the six works read now summarize what they say rather than what the exchange said of them.
+
+- A new line, harmful-species ("Harmful species, natural evil and eradication"). It is opened by two questions from the owner's prompts in the exchange "Parasitic life strategies": when deliberately driving a harmful species extinct is permissible, and whether harm built into a way of life, as in parasitoidism, is an evil. It comes with reading leads for the works that exchange registered on both, and a note on [QUESTION-616](record/questions.d/QUESTION-616.md).
+
+### Changed
+
+- The per-value pages (a topic's, a line's or a status's page in a scheme's index) are no longer generated, so the site builds again. A scheme's index names each value with its count, without a link. luria 2.0.0 renders a value page only for a view that declares one, and this record declares none ([ADR-193](record/decisions.d/ADR-193.md)).
+
+### Added
+
+- A reading of the SRE workbook's Alerting on SLOs ([LIT-3216](record/literature.d/LIT-3216.md), now Active;
+  [NOTE-2541](record/notes.d/NOTE-2541.md), [THEORY-2639](record/theory.d/THEORY-2639.md)), for [CLAIM-1262](record/claims.d/CLAIM-1262.md), which rests on it alone.
+  [ARG-315](record/arguments.d/ARG-315.md) and a dated note on the claim say the chapter supports it in
+  a narrower form: response is scaled by tolerance and horizon, but ranked
+  by how fast the budget is spent, not by what it costs.
+
+**[CLAIM-1262](record/claims.d/CLAIM-1262.md) is narrowed on the reading and is Active.** Burn-rate alerting admits a discrepancy for response once it has spent a set share of the error budget within a window, and it ranks urgency by how soon the budget would run out.
+
+### Added
+
+- Smith, *The Intrinsic Value of Endangered Species* (2016) and Sandler, *The Ethics of Species* (2012) registered ([LIT-4166](record/literature.d/LIT-4166.md), [LIT-4167](record/literature.d/LIT-4167.md)); neither was reached whole, so both are Unavailable. Read in their place: Donhauser's review of Smith ([LIT-4168](record/literature.d/LIT-4168.md), [NOTE-2547](record/notes.d/NOTE-2547.md), [THEORY-2646](record/theory.d/THEORY-2646.md)), Sandler's book from the publisher's previews ([NOTE-2548](record/notes.d/NOTE-2548.md), [THEORY-2647](record/theory.d/THEORY-2647.md)) and his 2012 article on intrinsic value ([LIT-4169](record/literature.d/LIT-4169.md), [NOTE-2549](record/notes.d/NOTE-2549.md), [THEORY-2645](record/theory.d/THEORY-2645.md)).
+- Two arguments on the alternative answers to part 1 of [QUESTION-626](record/questions.d/QUESTION-626.md): Smith's support for the thesis that extinction is a distinct but defeasible wrong ([ARG-322](record/arguments.d/ARG-322.md)), and Sandler's for the counter that it differs from killing every member only in its consequences ([ARG-321](record/arguments.d/ARG-321.md)).
+
+### Changed
+
+- Dated notes on [CLAIM-1992](record/claims.d/CLAIM-1992.md), [CLAIM-1993](record/claims.d/CLAIM-1993.md), [QUESTION-626](record/questions.d/QUESTION-626.md), [QUESTION-627](record/questions.d/QUESTION-627.md), [THEORY-2643](record/theory.d/THEORY-2643.md), [THEORY-2642](record/theory.d/THEORY-2642.md), [CLAIM-1991](record/claims.d/CLAIM-1991.md) and [LEAD-497](record/leads.d/LEAD-497.md): the step from a lineage's identity to its value now has an argument for it (Smith) and against it (Sandler), meeting at whether a species has a good of its own beyond its members' aggregate.
+
+- Ranked the reading of the 292 works registered by the exchanges "Academic Research on Prisons", "Paper Neighborhood Overview" and "Parasitic life strategies". There are 26 new reading leads, each with a reading order, what to look for, what each outcome would move, an urgency and a priority. [LEAD-464](record/leads.d/LEAD-464.md) now cites its works by code and is ranked high. [LEAD-259](record/leads.d/LEAD-259.md) adds Nozick and Rawls. The curation entry gives a reason for each work left without a lead.
+
+[LEAD-053](record/leads.d/LEAD-053.md), [LEAD-094](record/leads.d/LEAD-094.md) and [LEAD-100](record/leads.d/LEAD-100.md) are reopened. Each was closed on 2026-12-09 with the leads the triage found met, but its own criterion is met only once the owner rules: on the boundary choice for [CLAIM-916](record/claims.d/CLAIM-916.md)'s rule, on [CLAIM-1058](record/claims.d/CLAIM-1058.md) against [CLAIM-1088](record/claims.d/CLAIM-1088.md), and on whether [TERM-150](record/terms.d/TERM-150.md)'s order settles [ARG-019](record/arguments.d/ARG-019.md). Each carries a dated note saying what it waits on.
+
+<!-- inactive-ok-file: ADR-195 CASE-500 CASE-498 CASE-499 CLAIM-2000 CLAIM-1999 CLAIM-157 — new, or Proposed and split here -->
+
+### Added
+
+- [ADR-195](record/decisions.d/ADR-195.md): a lead run by simulation is pre-registered first, as a
+  proposed-study CASE stating the claim tested, the rival, the prediction
+  under each, the decision rule and the controls. The owner reviews it
+  before the main run.
+- [CASE-500](record/cases.d/CASE-500.md): the pre-registration of [LEAD-083](record/leads.d/LEAD-083.md)'s next run, in three
+  arms with noise, so that the threshold τ is defined. It tests whether an
+  absolute gap is necessary for a combined form, whether relative separation
+  is necessary, and whether a gap is sufficient.
+- [CLAIM-1999](record/claims.d/CLAIM-1999.md) and [CLAIM-2000](record/claims.d/CLAIM-2000.md): the owner's split of [CLAIM-157](record/claims.d/CLAIM-157.md). A
+  gap-isolated block is not sufficient for a combined form, since a passive
+  criterion cannot certify interventional marks of unity. Relative
+  separation on realized interaction is proposed as necessary.
+- [CASE-498](record/cases.d/CASE-498.md): the pre-registration of [LEAD-144](record/leads.d/LEAD-144.md)'s next run, adding a world
+  with perspectives the members realize, against a shared driver.
+- [CASE-499](record/cases.d/CASE-499.md): the pre-registration of the next run for [LEAD-077](record/leads.d/LEAD-077.md) and
+  [LEAD-350](record/leads.d/LEAD-350.md), crossing the allocation mechanism with governing procedures and
+  a placebo, in an easy world and a world with hidden competence.
+
+### Changed
+
+- [LEAD-083](record/leads.d/LEAD-083.md), [LEAD-144](record/leads.d/LEAD-144.md), [LEAD-077](record/leads.d/LEAD-077.md) and [LEAD-350](record/leads.d/LEAD-350.md) name their pre-registrations in
+  `operationalized_in`, each with a dated note. [LEAD-083](record/leads.d/LEAD-083.md) also
+  advances the two split claims, and [CLAIM-157](record/claims.d/CLAIM-157.md) has a dated note on the split.
+- The run-lead skill stops a worker at a simulation lead that has no
+  reviewed pre-registration.
+
+- Filed a claim that sorts the nine mechanisms of recursive misalignment from the exchange "Academic Research on Prisons" by which test of continued delegation each acts on, with a prediction that blocked conversion shifts within a test first, and noted it on the taxonomy workbench.
+
+### Changed
+
+- At the owner's ruling, [CLAIM-1974](record/claims.d/CLAIM-1974.md) stays a claim of its own and
+  [CLAIM-445](record/claims.d/CLAIM-445.md) is not widened to hold it. A dated note on [CLAIM-445](record/claims.d/CLAIM-445.md) records
+  the ruling.
+- "Recursive misalignment" ([TERM-261](record/terms.d/TERM-261.md)) was workshopped
+  (`record/workbench.d/2026/12/09/020421.md`) and redefined as the owner
+  chose. It is now the process in which authority delegated for any
+  independently justified purpose (a contribution to make or a threat to
+  avert) comes to bear on its own continuation, while the agent's
+  effective answerability to those whose purposes warrant it fails to keep
+  pace. Its direction is effective sovereignty over its own renewal.
+  Protective regimes ([CLAIM-445](record/claims.d/CLAIM-445.md)) are one case of it. It refines "endorsement
+  cycle" ([TERM-260](record/terms.d/TERM-260.md)): it is that cycle's unhealthy regime in delegated
+  authority. What separates the two regimes is whether answerability grows
+  with the authority ([CLAIM-1943](record/claims.d/CLAIM-1943.md)), not accumulation, feedback or
+  dependency, as the exchange draws it.
+
+### Added
+
+- "Warrant conversion" ([TERM-262](record/terms.d/TERM-262.md)), the conversion half of recursive
+  misalignment, which that term refines.
+- [QUESTION-614](record/questions.d/QUESTION-614.md): does warrant conversion bring the lag in
+  answerability, or only coincide with it?
+- [DISTINCTION-026](record/distinctions.d/DISTINCTION-026.md): recursive misalignment against interpretive
+  capture ([TERM-066](record/terms.d/TERM-066.md)). The first is a trajectory of authority, the second a
+  condition of an evaluation. The F-35 case is a witness.
+
 <!-- luria-insert-here -->

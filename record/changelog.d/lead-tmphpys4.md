@@ -1,9 +1,0 @@
-### Added
-
-- Readings of five works on whether a species has value beyond its members, for the line harmful-species: Wienhues, Baard, Donoso and Oksanen's survey of extinction ethics ([NOTE-2546](record/notes.d/NOTE-2546.md), [THEORY-2642](record/theory.d/THEORY-2642.md)), Rolston's "Duties to Endangered Species" ([NOTE-2545](record/notes.d/NOTE-2545.md), [THEORY-2643](record/theory.d/THEORY-2643.md)), Pugh on gene-drive eradication of mosquitoes ([NOTE-2544](record/notes.d/NOTE-2544.md), [THEORY-2641](record/theory.d/THEORY-2641.md)), Wienhues's "The innocent mosquito?" ([NOTE-2543](record/notes.d/NOTE-2543.md), [THEORY-2640](record/theory.d/THEORY-2640.md)) and Brown et al. on parasite conservation ([NOTE-2542](record/notes.d/NOTE-2542.md), [THEORY-2644](record/theory.d/THEORY-2644.md)).
-- Two alternative answers to part 1 of [QUESTION-626](record/questions.d/QUESTION-626.md), for the owner's choice: deliberate extinction is a distinct but defeasible wrong ([CLAIM-1992](record/claims.d/CLAIM-1992.md), argued by [ARG-320](record/arguments.d/ARG-320.md)), or it differs from killing every member only in its consequences ([CLAIM-1993](record/claims.d/CLAIM-1993.md), argued by [ARG-319](record/arguments.d/ARG-319.md)).
-
-### Changed
-
-- [LIT-3981](record/literature.d/LIT-3981.md), [LIT-4016](record/literature.d/LIT-4016.md), [LIT-4162](record/literature.d/LIT-4162.md), [LIT-3918](record/literature.d/LIT-3918.md) and [LIT-4030](record/literature.d/LIT-4030.md) are read and Active; [LIT-4030](record/literature.d/LIT-4030.md)'s first author is corrected to Timothy M. Brown.
-- Dated notes on [QUESTION-626](record/questions.d/QUESTION-626.md), [QUESTION-627](record/questions.d/QUESTION-627.md), [CLAIM-1991](record/claims.d/CLAIM-1991.md) (its premise from Rolston, now read), [CLAIM-1984](record/claims.d/CLAIM-1984.md), [CLAIM-075](record/claims.d/CLAIM-075.md), [QUESTION-616](record/questions.d/QUESTION-616.md) and the lead.
