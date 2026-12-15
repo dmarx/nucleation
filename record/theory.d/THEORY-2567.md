@@ -179,7 +179,7 @@ life."
 This is the account's own move: group individuality rests on operational
 closure and precariousness among the group's processes, not on producing
 its members. The exchange makes a feud a candidate for it, as
-[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) proposes a feud is an organization in its own right. On
+[CLAIM-2017](../claims.d/CLAIM-2017.md) proposes a feud is an organization in its own right. On
 this account the test is whether the feud's processes (retaliation,
 the transmission of grievance, each family's mobilization) produce and
 sustain one another and would run down without one another; what

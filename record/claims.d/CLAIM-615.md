@@ -341,15 +341,15 @@ claim is unchanged.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md), [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md).
+From [NOTE-2593](../notes.d/NOTE-2593.md), [NOTE-2595](../notes.d/NOTE-2595.md) and [NOTE-2594](../notes.d/NOTE-2594.md); [THEORY-2686](../theory.d/THEORY-2686.md).
 **Parallel, and the same qualification as on [CLAIM-329](CLAIM-329.md).** "Two
 structurally identical copies can be two individuals" is OntoClean's
 bridge club and poker club, "two separate entities, even though precisely
-the same people may participate in both" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 164), and its
+the same people may participate in both" ([LIT-4343](../literature.d/LIT-4343.md), p. 164), and its
 point that a membership criterion is not an identity criterion
-([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §2.3.1). OntoClean asks of this claim's "organized
+([LIT-4345](../literature.d/LIT-4345.md), §2.3.1). OntoClean asks of this claim's "organized
 individual" which rigid property supplies the criterion, since only a
-rigid property supplies one ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), Definition 8); "organized
+rigid property supplies one ([LIT-4345](../literature.d/LIT-4345.md), Definition 8); "organized
 individual" may be a category, carrying no criterion of its own, with the
 transmission criterion supplied by each kind beneath it. No change. The
 note is the assistant's (Claude, in this session).

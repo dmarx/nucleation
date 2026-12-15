@@ -116,7 +116,7 @@ Participation in the feud transforms individuals and practices into ones
 more compatible with its maintenance." "This resembles an anthropic
 selection effect made endogenous through organizational activity." The
 claim's defeater already names how to tell the two apart (concerns
-measured outside the organization, or after leaving). [CLAIM-tmp5mirj](CLAIM-tmp5mirj.md) and
-[DISTINCTION-tmpyu9qh](../distinctions.d/DISTINCTION-tmpyu9qh.md), filed from the same exchange, give the
+measured outside the organization, or after leaving). [CLAIM-2008](CLAIM-2008.md) and
+[DISTINCTION-037](../distinctions.d/DISTINCTION-037.md), filed from the same exchange, give the
 survivorship side its form. In A's voice; the assessment of fit is the
 assistant's (Claude, in this session).

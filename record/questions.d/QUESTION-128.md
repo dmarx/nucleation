@@ -339,7 +339,7 @@ certify their own authority"); [DISTINCTION-014](../distinctions.d/DISTINCTION-0
 and realization are separate questions), which A28's table of "apparent
 obligations" restates without citing; and [CLAIM-1940](../claims.d/CLAIM-1940.md) (conferral as a
 mechanism of individuation, justice a constraint on it), which A28 cites
-with its standing. [CASE-tmp5vp94](../cases.d/CASE-tmp5vp94.md), filed from A28 §2, is A's founder
+with its standing. [CASE-502](../cases.d/CASE-502.md), filed from A28 §2, is A's founder
 example. So U22 asserts nothing the record does not hold, and no claim is
 filed for it.
 

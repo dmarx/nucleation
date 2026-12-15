@@ -107,7 +107,7 @@ account's "clinical work and facilitated dialogues".
 A14's opening split ("having been victimized, recognizing that
 victimization, and developing an identity whose continued organization
 depends on the significance of having been victimized") is the frame
-within which a chosen trauma is the third. [CLAIM-tmpw80nr](../claims.d/CLAIM-tmpw80nr.md) (competitive
+within which a chosen trauma is the third. [CLAIM-2027](../claims.d/CLAIM-2027.md) (competitive
 victimhood) takes this account as grounds for one side of its loop. A's
 voice, with the assistant's comparison to [NOTE-1250](../notes.d/NOTE-1250.md) (Claude, in this
 session); no change proposed.

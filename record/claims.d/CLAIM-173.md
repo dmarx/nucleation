@@ -91,7 +91,7 @@ version is stated and tried on those cases, the objection stands.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). The paper's "structural couplings"
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). The paper's "structural couplings"
 between conflicts, tight when the likelihood of one making a difference to
 another is "high and frequent" (Theorising, "Conflicts and Coupling"), are
 coupling in this claim's sense, not constitution: it does not hold that

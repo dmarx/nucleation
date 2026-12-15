@@ -380,7 +380,7 @@ unchanged.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **Qualifies; a case of the line this
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **Qualifies; a case of the line this
 claim draws, run together.** The paper's "resonating" coupling is "when a
 notion of conflict resonates, and possibly becomes intensified, with
 other notions of conflict that are observed elsewhere or before"
@@ -398,42 +398,42 @@ say which of its resonances it means. No change to the claim.
 
 A parallel, no change. Godfrey-Smith's formal reproduction, in which a
 parent determines the offspring's form without contributing its matter
-(retroviruses, prions, LINE transposons; [LIT-4025](../literature.d/LIT-4025.md), [NOTE-tmpk4s38](../notes.d/NOTE-tmpk4s38.md), pp.
+(retroviruses, prions, LINE transposons; [LIT-4025](../literature.d/LIT-4025.md), [NOTE-2588](../notes.d/NOTE-2588.md), pp.
 14-15), is causal transmission without material continuity, as this
 claim's persistence by transmission is. He also sets reproduction apart
 from the turnover by which this claim's collective persists:
 multiplication implies "a sense of reproduction that goes beyond mere
 replacement, or turnover" (p. 20), and "reproduction, in the sense used
 here, is not a matter of making a continuation of the parent, but making
-something new" ([LIT-tmpbpyjo](../literature.d/LIT-tmpbpyjo.md), [NOTE-tmpb59sn](../notes.d/NOTE-tmpb59sn.md), p. 58). His two modes,
+something new" ([LIT-4336](../literature.d/LIT-4336.md), [NOTE-2584](../notes.d/NOTE-2584.md), p. 58). His two modes,
 persisting through turnover and reproducing something new, divide
 continuation from reproduction; this claim's divide, transmission
 against resemblance, falls within continuation.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **Parallels.** Guizzardi separates
+From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **Parallels.** Guizzardi separates
 numerical from qualitative sameness: a quantity with the same volume or
 weight is the same "in a very loose sense ... In other words, in this
 case, the relation between A and B is one of equivalence, not one of
 numerical identity" (p. 176), and two qualitatively indistinguishable
 moments are two (pp. 214-215). That is this claim's line between
 resemblance and continuation in another setting. On the relator reading
-of a feud ([CLAIM-tmppy3iw](CLAIM-tmppy3iw.md)) the line would fall at the foundation: a
+of a feud ([CLAIM-2037](CLAIM-2037.md)) the line would fall at the foundation: a
 revived feud is the same if it shares the founding event (p. 240), which
 is the assistant's inference. No change.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md). **Parallel in
+From [NOTE-2595](../notes.d/NOTE-2595.md) and [NOTE-2594](../notes.d/NOTE-2594.md); [THEORY-2686](../theory.d/THEORY-2686.md). **Parallel in
 form, and a qualification.** This claim's transmission is a necessary
 diachronic identity criterion in OntoClean's form: a "sameness formula"
-entailed by identity across two times ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 4, clause
+entailed by identity across two times ([LIT-4342](../literature.d/LIT-4342.md), Definition 4, clause
 (3), p. 58), necessary only, as OntoClean allows ("they can be only
-sufficient or only necessary", [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §3.2). The qualification:
+sufficient or only necessary", [LIT-4345](../literature.d/LIT-4345.md), §3.2). The qualification:
 on OntoClean an identity criterion "can only be supplied by rigid
 properties" (§3.2), so transmission is the identity criterion of some
 rigid kind, a collective, an organization, a feud, and says nothing of
 whatever merely persists. The claim's "a collective" names one;
-[CLAIM-tmp7h2wc](CLAIM-tmp7h2wc.md) applies it to a feud. No change. The note is the
+[CLAIM-2034](CLAIM-2034.md) applies it to a feud. No change. The note is the
 assistant's (Claude, in this session).

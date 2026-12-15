@@ -324,7 +324,7 @@ No status changes.
 
 A's (ChatGPT), at A20 §5 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), after Lansberg's "The
-Succession Conspiracy" (1988, registered in this filing as [LIT-tmp65m44](../literature.d/LIT-tmp65m44.md), unread). A: "The
+Succession Conspiracy" (1988, registered in this filing as [LIT-4215](../literature.d/LIT-4215.md), unread). A: "The
 founder's involvement may initially enable capacities that the
 organization would otherwise lack. But continuing to supply those
 capacities can inhibit the development of alternative processes capable of

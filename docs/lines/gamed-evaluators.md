@@ -46,12 +46,12 @@ luria's pending report counts.
 - [CASE-151](../../record/cases.d/CASE-151.md) — Wells Fargo's Community Bank, 2002–2016 *(Active)*: 22 rest on it
 - [CLAIM-404](../../record/claims.d/CLAIM-404.md) — Governing an organization through its evidence *(Active)*: 19 rest on it, interpretive
 - [CLAIM-1374](../../record/claims.d/CLAIM-1374.md) — The felt quality of insight is a rise in inferred precision credited to the content *(Active)*: 18 rest on it, interpretive
+- [TERM-261](../../record/terms.d/TERM-261.md) — recursive misalignment *(Proposed)*: 17 rest on it
 - [CASE-041](../../record/cases.d/CASE-041.md) — FID and Projected GANs *(Active)*: 17 rest on it
 - [CLAIM-266](../../record/claims.d/CLAIM-266.md) — Optimization games the probes that train it *(Active)*: 16 rest on it, interpretive
 - [CLAIM-1334](../../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Active)*: 16 rest on it, interpretive
 - [CLAIM-1381](../../record/claims.d/CLAIM-1381.md) — Search engine optimization is a population breaking the correlates a ranking reads *(Proposed)*: 16 rest on it, interpretive
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 15 rest on it, interpretive
-- [TERM-261](../../record/terms.d/TERM-261.md) — recursive misalignment *(Proposed)*: 15 rest on it
 - [CLAIM-1387](../../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(Proposed)*: 13 rest on it, empirical
 - [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Active)*: 13 rest on it, interpretive
 - [CLAIM-1358](../../record/claims.d/CLAIM-1358.md) — Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart *(Proposed)*: 12 rest on it, interpretive
@@ -370,7 +370,7 @@ lines.
 - [TERM-183](../../record/terms.d/TERM-183.md), Active, 3 rest on it: Goodhart effect (also: organizational-normativity)
 - [TERM-173](../../record/terms.d/TERM-173.md), Active, 2 rest on it: measurement naivety (also: organizational-normativity)
 - [TERM-190](../../record/terms.d/TERM-190.md), Active, 2 rest on it: Campbell effect (also: organizational-normativity)
-- [TERM-261](../../record/terms.d/TERM-261.md), Proposed, 15 rest on it: recursive misalignment (also: organizational-normativity, dependence-and-domination)
+- [TERM-261](../../record/terms.d/TERM-261.md), Proposed, 17 rest on it: recursive misalignment (also: organizational-normativity, dependence-and-domination)
 - [TERM-184](../../record/terms.d/TERM-184.md), Proposed, 0 rest on it: shortcut (in a learning system) [draws_on [THEORY-279](../../record/theory.d/THEORY-279.md)] (also: learned-structure)
 - [TERM-187](../../record/terms.d/TERM-187.md), Proposed, 0 rest on it: delusion co-created with a chatbot [draws_on [THEORY-2324](../../record/theory.d/THEORY-2324.md)] (also: pragmatic-transport)
 - [TERM-191](../../record/terms.d/TERM-191.md), Proposed, 0 rest on it: delusion about a chatbot [draws_on [THEORY-2325](../../record/theory.d/THEORY-2325.md)] (also: pragmatic-transport)

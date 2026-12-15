@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-104 Open leads.
+106 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -80,6 +80,7 @@ leads, not this page.*
 | 50 | low | idea | agent | [LEAD-459](../../record/leads.d/LEAD-459.md): Build a version of the slow-register case's arm C with a stated cost of forming the rule, so that the archived rule's saving is computed, not implied | [CLAIM-755](../../record/claims.d/CLAIM-755.md) |
 | 50 | low | idea | agent | [LEAD-460](../../record/leads.d/LEAD-460.md): Read Azam, Devarajan and O'Connell's own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction | [THEORY-1483](../../record/theory.d/THEORY-1483.md) |
 | 50 | low | idea | agent | [LEAD-461](../../record/leads.d/LEAD-461.md): Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names | [THEORY-1548](../../record/theory.d/THEORY-1548.md) |
+| 50 | low | idea | agent | [LEAD-517](../../record/leads.d/LEAD-517.md): Analyse the coupled hostility-capacity model across its parameters, and fit it to a feud with a documented truce | [CLAIM-2018](../../record/claims.d/CLAIM-2018.md), [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), [QUESTION-635](../../record/questions.d/QUESTION-635.md) |
 | 50 |  | idea | agent | [LEAD-005](../../record/leads.d/LEAD-005.md): Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps | [QUESTION-494](../../record/questions.d/QUESTION-494.md) |
 | 50 |  | idea | agent | [LEAD-011](../../record/leads.d/LEAD-011.md): Show which assumptions are needed for a scalar optimum of learning to exist when what is learned changes what can later be learned | [QUESTION-495](../../record/questions.d/QUESTION-495.md) |
 | 50 |  | idea | agent | [LEAD-209](../../record/leads.d/LEAD-209.md): Write and try a protocol that reads which mechanism maintains an observed power law from how its cutoff, its rescaled distributions, its dynamics and its response to a symmetry-breaking field behave | [CLAIM-841](../../record/claims.d/CLAIM-841.md), [CLAIM-829](../../record/claims.d/CLAIM-829.md), [QUESTION-508](../../record/questions.d/QUESTION-508.md) |
@@ -116,3 +117,4 @@ leads, not this page.*
 | 50 |  | idea | agent | [LEAD-465](../../record/leads.d/LEAD-465.md): Model a public-interest third party in the two-institution evaluator model, as tripartism proposes | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1202](../../record/claims.d/CLAIM-1202.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md) |
 | 50 |  | idea | agent | [LEAD-466](../../record/leads.d/LEAD-466.md): Define the cost of recovering a distinction as an upward-closed region of resource budgets, and show that it recovers the rule-class and the computational case | [QUESTION-110](../../record/questions.d/QUESTION-110.md), [CLAIM-585](../../record/claims.d/CLAIM-585.md) |
 | 50 |  | idea | agent | [LEAD-468](../../record/leads.d/LEAD-468.md): Characterize the memory a correction-safe condensation needs as a function of its declared correction family and correction budget, beyond the threshold class | [QUESTION-105](../../record/questions.d/QUESTION-105.md), [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) |
+| 50 |  | idea |  | [LEAD-503](../../record/leads.d/LEAD-503.md): Specify and test a conflictualization diagnostic on panel data of members' evaluations | [CLAIM-2015](../../record/claims.d/CLAIM-2015.md), [CLAIM-2017](../../record/claims.d/CLAIM-2017.md) |

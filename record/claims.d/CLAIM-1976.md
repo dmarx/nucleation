@@ -105,7 +105,7 @@ interests are the right baseline. A25 itself says the normative standard
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md). **Parallels.** Gonnet, on
+From [NOTE-2585](../notes.d/NOTE-2585.md) and [NOTE-2583](../notes.d/NOTE-2583.md). **Parallels.** Gonnet, on
 Luhmann: conflicts make the parties "altamente interdependientes, debido
 a que las motivaciones para la acción se encuentran atadas a los
 comportamientos del contrincante" ("El conflicto como sistema social").

@@ -14,18 +14,19 @@ how a perspective is organized, held and changed by an individual or a collectiv
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 4 | 6 | 0 | 0 | 10 |
-| QUESTION | 10 | 0 | 0 | 0 | 10 |
+| CLAIM | 4 | 11 | 0 | 0 | 15 |
+| QUESTION | 11 | 0 | 0 | 0 | 11 |
 | TERM | 2 | 2 | 0 | 0 | 4 |
 | CASE | 5 | 1 | 0 | 0 | 6 |
-| ARG | 0 | 5 | 2 | 0 | 7 |
-| LEAD | 8 | 0 | 0 | 0 | 8 |
+| ARG | 0 | 8 | 3 | 0 | 11 |
+| LEAD | 9 | 0 | 0 | 0 | 9 |
 
 ## Open questions
 
 Most relied on first; the roots are usually at the top.
 
-- [QUESTION-118](../../record/questions.d/QUESTION-118.md) — When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? *(Open)*: bearing on it: [CLAIM-1041](../../record/claims.d/CLAIM-1041.md), [CLAIM-1047](../../record/claims.d/CLAIM-1047.md), [CLAIM-1067](../../record/claims.d/CLAIM-1067.md), [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), [CLAIM-1129](../../record/claims.d/CLAIM-1129.md), [CLAIM-1154](../../record/claims.d/CLAIM-1154.md), [CLAIM-1158](../../record/claims.d/CLAIM-1158.md), [CLAIM-1159](../../record/claims.d/CLAIM-1159.md), [CLAIM-1206](../../record/claims.d/CLAIM-1206.md), [CLAIM-1647](../../record/claims.d/CLAIM-1647.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-615](../../record/claims.d/CLAIM-615.md), [CLAIM-617](../../record/claims.d/CLAIM-617.md), [CLAIM-983](../../record/claims.d/CLAIM-983.md), [CLAIM-986](../../record/claims.d/CLAIM-986.md)
+- [QUESTION-639](../../record/questions.d/QUESTION-639.md) — What do the kinds of persistence an organization has, and lacks, tell us about what kind of organization it is? *(Open)*: answers offered: [CLAIM-2031](../../record/claims.d/CLAIM-2031.md); bearing on it: [CLAIM-2017](../../record/claims.d/CLAIM-2017.md), [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [CLAIM-2034](../../record/claims.d/CLAIM-2034.md), [CLAIM-2035](../../record/claims.d/CLAIM-2035.md), [CLAIM-2038](../../record/claims.d/CLAIM-2038.md)
+- [QUESTION-118](../../record/questions.d/QUESTION-118.md) — When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? *(Open)*: bearing on it: [CLAIM-1041](../../record/claims.d/CLAIM-1041.md), [CLAIM-1047](../../record/claims.d/CLAIM-1047.md), [CLAIM-1067](../../record/claims.d/CLAIM-1067.md), [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), [CLAIM-1129](../../record/claims.d/CLAIM-1129.md), [CLAIM-1154](../../record/claims.d/CLAIM-1154.md), [CLAIM-1158](../../record/claims.d/CLAIM-1158.md), [CLAIM-1159](../../record/claims.d/CLAIM-1159.md), [CLAIM-1206](../../record/claims.d/CLAIM-1206.md), [CLAIM-1647](../../record/claims.d/CLAIM-1647.md), [CLAIM-2035](../../record/claims.d/CLAIM-2035.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-615](../../record/claims.d/CLAIM-615.md), [CLAIM-617](../../record/claims.d/CLAIM-617.md), [CLAIM-983](../../record/claims.d/CLAIM-983.md), [CLAIM-986](../../record/claims.d/CLAIM-986.md)
 - [QUESTION-257](../../record/questions.d/QUESTION-257.md) — When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not? *(Open)*: bearing on it: [CLAIM-421](../../record/claims.d/CLAIM-421.md)
 - [QUESTION-259](../../record/questions.d/QUESTION-259.md) — How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance? *(Open)*: bearing on it: [CLAIM-1044](../../record/claims.d/CLAIM-1044.md), [CLAIM-1175](../../record/claims.d/CLAIM-1175.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)
 - [QUESTION-264](../../record/questions.d/QUESTION-264.md) — Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? *(Open)*: bearing on it: [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)
@@ -41,9 +42,9 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 53 rest on it
+- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 54 rest on it
+- [TERM-071](../../record/terms.d/TERM-071.md) — persistence *(Active)*: 23 rest on it
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
-- [TERM-071](../../record/terms.d/TERM-071.md) — persistence *(Active)*: 16 rest on it
 - [CASE-138](../../record/cases.d/CASE-138.md) — Challenger to Columbia *(Active)*: 14 rest on it
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
 - [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
@@ -64,13 +65,18 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [THEORY-2687](../../record/theory.d/THEORY-2687.md) — Only a kind, a rigid sortal, supplies identity: phases and roles restrict a kind, and mixins span kinds without supplying it *(Proposed)* ← [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [CLAIM-2035](../../record/claims.d/CLAIM-2035.md), [CLAIM-2038](../../record/claims.d/CLAIM-2038.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-352](../../record/arguments.d/ARG-352.md)
 - [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [ARG-289](../../record/arguments.d/ARG-289.md)
 - [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-604](../../record/questions.d/QUESTION-604.md), [ARG-300](../../record/arguments.d/ARG-300.md)
+- [THEORY-2686](../../record/theory.d/THEORY-2686.md) — Meta-properties of rigidity, identity, unity and dependence constrain what may subsume what, and every entity instantiates a unique most general property carrying its identity criterion *(Proposed)* ← [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-351](../../record/arguments.d/ARG-351.md)
+- [THEORY-2688](../../record/theory.d/THEORY-2688.md) — Combining rigidity, identity, own identity and dependence gives 24 combinations, cut to 14 by two entailments, that fall into 8 kinds of property *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-350](../../record/arguments.d/ARG-350.md), [ARG-351](../../record/arguments.d/ARG-351.md)
 - [THEORY-1279](../../record/theory.d/THEORY-1279.md) — Radial categories change as they are applied *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-1284](../../record/theory.d/THEORY-1284.md) — Organization is a secondary effect of change *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-2584](../../record/theory.d/THEORY-2584.md) — Individual rationality can require acting as part of a collective agent *(Proposed)* ← [QUESTION-604](../../record/questions.d/QUESTION-604.md), [ARG-293](../../record/arguments.d/ARG-293.md)
 - [THEORY-2585](../../record/theory.d/THEORY-2585.md) — Phenomenal attunement is constituted diachronically by coupling to cultural practice *(Proposed)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md), [ARG-291](../../record/arguments.d/ARG-291.md)
 - [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-294](../../record/arguments.d/ARG-294.md)
+- [THEORY-2679](../../record/theory.d/THEORY-2679.md) — For Darwinian purposes reproduction is graded and permissive, and needs only a countable individual *(Proposed)* ← [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md)
+- [THEORY-2684](../../record/theory.d/THEORY-2684.md) — Kinds of individual are the combinations of three individuality attributes, each present or absent *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-346](../../record/arguments.d/ARG-346.md)
 - [THEORY-060](../../record/theory.d/THEORY-060.md) — Life story is the form of diachronic identity *(Proposed)* ← [CASE-137](../../record/cases.d/CASE-137.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [TERM-071](../../record/terms.d/TERM-071.md)
 - [THEORY-418](../../record/theory.d/THEORY-418.md) — New individuality needs collaboration and closure *(Proposed)* ← [TERM-071](../../record/terms.d/TERM-071.md)
@@ -88,6 +94,9 @@ through it.
 - [THEORY-2576](../../record/theory.d/THEORY-2576.md) — Browne argues that the assurance making team reasoning rational makes it unnecessary *(Proposed)* ← [QUESTION-604](../../record/questions.d/QUESTION-604.md)
 - [THEORY-2581](../../record/theory.d/THEORY-2581.md) — Social interaction can be constitutive of social cognition, not only its context or enabling condition *(Proposed)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md)
 - [THEORY-2598](../../record/theory.d/THEORY-2598.md) — Layered control, mirroring and simulation could enable imitation, deliberation and mindreading *(Proposed)* ← [QUESTION-605](../../record/questions.d/QUESTION-605.md)
+- [THEORY-2680](../../record/theory.d/THEORY-2680.md) — Darwinian individuality and organismality are two graded roles, each had by some things without the other *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md)
+- [THEORY-2683](../../record/theory.d/THEORY-2683.md) — Palio rivalries are declared relations between contrade *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md)
+- [THEORY-2685](../../record/theory.d/THEORY-2685.md) — Conflicts persist as semi-independent discourses through their couplings with other conflicts *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md)
 - [LIT-1902](../../record/literature.d/LIT-1902.md) — Agency Without Agents: Affective Forces, Communicative Events, and Organizational Becomings *(Active)* ← [ARG-044](../../record/arguments.d/ARG-044.md)
 - [LIT-3729](../../record/literature.d/LIT-3729.md) — Attuning to the World: The Diachronic Constitution of the Extended Conscious Mind *(Active)* ← [CLAIM-1971](../../record/claims.d/CLAIM-1971.md)
 
@@ -115,6 +124,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-257](../../record/questions.d/QUESTION-257.md): 1 relation(s) inside, 4 outside; also on distributed-agency: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?
 - [CASE-138](../../record/cases.d/CASE-138.md): 1 relation(s) inside, 4 outside; also on will-organization, distributed-agency, self-correction: Challenger to Columbia
 - [LEAD-236](../../record/leads.d/LEAD-236.md): 0 relation(s) inside, 3 outside; also on distributed-agency: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds
+- [CLAIM-2015](../../record/claims.d/CLAIM-2015.md): 1 relation(s) inside, 2 outside; also on distributed-agency: A sustained conflict can reorganize which distinctions carry significance for its members
 - [CASE-143](../../record/cases.d/CASE-143.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
 - [LEAD-120](../../record/leads.d/LEAD-120.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
 - [LEAD-326](../../record/leads.d/LEAD-326.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network
@@ -140,6 +150,11 @@ lines.
 - [CLAIM-1864](../../record/claims.d/CLAIM-1864.md), Proposed (interpretive, thesis), 0 rest on it: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it (also: dependence-and-domination)
 - [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), Proposed (interpretive, thesis), 0 rest on it: Available, salient and practically effective possibilities need not coincide [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md)] (also: governing-possibility)
 - [CLAIM-1971](../../record/claims.d/CLAIM-1971.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A history of coupling can constitute present experience, not only produce it [grounds [LIT-3729](../../record/literature.d/LIT-3729.md); bears_on [QUESTION-607](../../record/questions.d/QUESTION-607.md)] (also: distributed-agency)
+- [CLAIM-2015](../../record/claims.d/CLAIM-2015.md), Proposed (interpretive, thesis), 0 rest on it: A sustained conflict can reorganize which distinctions carry significance for its members [uses [TERM-072](../../record/terms.d/TERM-072.md)] (also: distributed-agency)
+- [CLAIM-2031](../../record/claims.d/CLAIM-2031.md), Proposed (interpretive, thesis), 0 rest on it: Kinds of individual organization correspond to combinations of the kinds of persistence an organization has [uses [TERM-071](../../record/terms.d/TERM-071.md); answers [QUESTION-639](../../record/questions.d/QUESTION-639.md)] (also: distributed-agency)
+- [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), Proposed (interpretive, counter), 0 rest on it: Criteria of individuality that play different roles do not combine into one classification of kinds [grounds [THEORY-2679](../../record/theory.d/THEORY-2679.md); bears_on [QUESTION-639](../../record/questions.d/QUESTION-639.md); objects_to [CLAIM-2031](../../record/claims.d/CLAIM-2031.md)] (also: distributed-agency)
+- [CLAIM-2035](../../record/claims.d/CLAIM-2035.md), Proposed (interpretive, thesis), 0 rest on it: Each persistence profile is a kind of individual with its own principle of identity, so an organization cannot change its profile and remain itself [grounds [THEORY-2687](../../record/theory.d/THEORY-2687.md); uses [TERM-071](../../record/terms.d/TERM-071.md); bears_on [QUESTION-118](../../record/questions.d/QUESTION-118.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md)] (also: distributed-agency)
+- [CLAIM-2038](../../record/claims.d/CLAIM-2038.md), Proposed (interpretive, thesis), 0 rest on it: A persistence profile classifies organizations across kinds of individual, as a mixin does, without identifying any of them [grounds [THEORY-2687](../../record/theory.d/THEORY-2687.md); uses [TERM-071](../../record/terms.d/TERM-071.md); bears_on [QUESTION-639](../../record/questions.d/QUESTION-639.md)] (also: distributed-agency)
 
 ### QUESTION
 
@@ -153,11 +168,12 @@ lines.
 - [QUESTION-606](../../record/questions.d/QUESTION-606.md), Open, 0 rest on it: Does interpretation need a condition of correctness, beyond its organization, to constitute meaning? (also: organizational-normativity)
 - [QUESTION-607](../../record/questions.d/QUESTION-607.md), Open, 0 rest on it: Can a history constitute a present perspective rather than only produce it, and what observation would tell the two apart? [refines [QUESTION-264](../../record/questions.d/QUESTION-264.md)] (also: distributed-agency)
 - [QUESTION-608](../../record/questions.d/QUESTION-608.md), Open, 0 rest on it: Can one mechanism serve as interpretation in one organization of perspective and as action in another? [refines [QUESTION-259](../../record/questions.d/QUESTION-259.md)]
+- [QUESTION-639](../../record/questions.d/QUESTION-639.md), Open, 0 rest on it: What do the kinds of persistence an organization has, and lacks, tell us about what kind of organization it is? (also: distributed-agency)
 
 ### TERM
 
-- [TERM-072](../../record/terms.d/TERM-072.md), Active, 53 rest on it: perspective (also: evidence-for-experience)
-- [TERM-071](../../record/terms.d/TERM-071.md), Active, 16 rest on it: persistence [draws_on [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-418](../../record/theory.d/THEORY-418.md), [THEORY-465](../../record/theory.d/THEORY-465.md)] (also: distributed-agency)
+- [TERM-072](../../record/terms.d/TERM-072.md), Active, 54 rest on it: perspective (also: evidence-for-experience)
+- [TERM-071](../../record/terms.d/TERM-071.md), Active, 23 rest on it: persistence [draws_on [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-418](../../record/theory.d/THEORY-418.md), [THEORY-465](../../record/theory.d/THEORY-465.md)] (also: distributed-agency)
 - [TERM-121](../../record/terms.d/TERM-121.md), Proposed, 0 rest on it: cultural reflexivity (also: distributed-agency)
 - [TERM-256](../../record/terms.d/TERM-256.md), Proposed, 0 rest on it: Dark curation (also: distributed-agency)
 
@@ -179,6 +195,10 @@ lines.
 - [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, 0 rest on it: Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent [grounds [THEORY-2584](../../record/theory.d/THEORY-2584.md); concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
 - [ARG-294](../../record/arguments.d/ARG-294.md), Proposed, 0 rest on it: Werner and Hardt's split of afforded opportunities from allocated realizations, as evidence, shows that what is afforded to a collective and what its members may realize need not coincide [grounds [THEORY-2635](../../record/theory.d/THEORY-2635.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: governing-possibility)
 - [ARG-300](../../record/arguments.d/ARG-300.md), Proposed, 0 rest on it: Petersson's group-held intention in one head, as an existence case, shows a perspectival boundary apart from the agential bearer [grounds [THEORY-2624](../../record/theory.d/THEORY-2624.md); concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
+- [ARG-346](../../record/arguments.d/ARG-346.md), Proposed, 0 rest on it: Santelices's eight kinds, by analogy, show that kinds of individual can be read off combinations of dissociable attributes, though not that persistence supplies them [grounds [THEORY-2684](../../record/theory.d/THEORY-2684.md); concludes [CLAIM-2031](../../record/claims.d/CLAIM-2031.md)] (also: distributed-agency)
+- [ARG-350](../../record/arguments.d/ARG-350.md), Rejected, 0 rest on it: OntoClean's eight kinds of property, by analogy, show that combinations of criteria with different roles do not classify [grounds [THEORY-2688](../../record/theory.d/THEORY-2688.md); concludes [CLAIM-2032](../../record/claims.d/CLAIM-2032.md)] (also: distributed-agency)
+- [ARG-351](../../record/arguments.d/ARG-351.md), Proposed, 0 rest on it: OntoClean's meta-properties, which do different work and of which unity sorts no kind, by analogy, show that criteria of individuality can play different roles [grounds [THEORY-2686](../../record/theory.d/THEORY-2686.md), [THEORY-2688](../../record/theory.d/THEORY-2688.md); concludes [CLAIM-2032](../../record/claims.d/CLAIM-2032.md)] (also: distributed-agency)
+- [ARG-352](../../record/arguments.d/ARG-352.md), Proposed, 0 rest on it: Guizzardi's split between a principle of identity and a principle of application, by analogy, shows that criteria of counting and of how a thing lives play different roles [grounds [THEORY-2687](../../record/theory.d/THEORY-2687.md); concludes [CLAIM-2032](../../record/claims.d/CLAIM-2032.md)] (also: distributed-agency)
 
 ### LEAD
 
@@ -190,6 +210,7 @@ lines.
 - [LEAD-236](../../record/leads.d/LEAD-236.md), Open, 0 rest on it: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds (also: distributed-agency)
 - [LEAD-326](../../record/leads.d/LEAD-326.md), Open, 0 rest on it: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network (also: distributed-agency)
 - [LEAD-449](../../record/leads.d/LEAD-449.md), Open, 0 rest on it: Design interventions that tell influencing, enabling, reproducing and governing a perspective apart [advances [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md)] (also: distributed-agency)
+- [LEAD-523](../../record/leads.d/LEAD-523.md), Open, 0 rest on it: Read Godfrey-Smith on Darwinian space, for whether classifying individuals by their profile across several dimensions already states the persistence-profile hypothesis [advances [CLAIM-2031](../../record/claims.d/CLAIM-2031.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md)] (also: distributed-agency)
 
 ## Existing accounts
 

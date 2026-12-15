@@ -341,7 +341,7 @@ No relation. The question stays Open.
 
 A's (ChatGPT), at A20 §14 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), from Suddaby and Jaskiewicz,
-"Managing Traditions" (2020, registered in this filing as [LIT-tmp5k8km](../literature.d/LIT-tmp5k8km.md), unread). Two
+"Managing Traditions" (2020, registered in this filing as [LIT-4212](../literature.d/LIT-4212.md), unread). Two
 paradoxes. The Theseus paradox: "How can a family business transform its
 practices, products and structure while remaining recognizably the same
 organization?" The Oedipus paradox: "How can successors acquire genuine
@@ -363,7 +363,7 @@ domain, family firms, where succession is frequent and recorded.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md); [THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md) bears on this question. **Bounds
+From [NOTE-2592](../notes.d/NOTE-2592.md); [THEORY-2687](../theory.d/THEORY-2687.md) bears on this question. **Bounds
 one answer.** Guizzardi's separation requirement "prevents unlawful
 conceptualizations in which a substantial individual splits or in which
 two individuals can become one while maintaining the same identity"

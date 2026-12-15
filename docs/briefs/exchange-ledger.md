@@ -18,6 +18,13 @@ used:
   pr: https://github.com/dmarx/nucleation/pull/912
   outcome: >-
     Eight segments of about 156,000 words; ledgers were accurate and caught misattributions, with one false "not held".
+- date: '2026-12-14'
+  pr: https://github.com/dmarx/nucleation/pull/1113
+  outcome: >-
+    Six segments of the exchange "Wars of the Roses" (24 owner turns, 30
+    assistant turns); 231 idea rows. The ledgers caught about fifteen
+    misuses of the record by A, a naming clash with a held sense of
+    "co-individuation", and an owner gloss that was A's.
 ---
 
 # Brief: idea ledger for one segment of a long exchange

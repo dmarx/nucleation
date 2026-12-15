@@ -27,6 +27,20 @@ used:
     which has no such status, and an ARG for a judgement whose target is
     a QUESTION or THEORY, or whose rejected conclusion no entry holds.
     v2 states both.
+- date: '2026-12-14'
+  pr: https://github.com/dmarx/nucleation/pull/1118
+  outcome: >-
+    Four filers in one tree; the lead committed each filer's own files as
+    it reported and held the shared entries until all four had. Nine ARGs,
+    one counter claim, one narrower claim at the lead's request. Unclear:
+    whether the inactive-ok exemption covers all temporary codes on
+    staging, and a wrap helper split codes at their hyphen.
+- date: '2026-12-14'
+  pr: https://github.com/dmarx/nucleation/pull/1120
+  outcome: >-
+    Two filers in two phases: Guizzardi's filer filed the alternatives,
+    then OntoClean's filer noted or extended them, so no alternative was
+    filed twice. Six alternative claims for the owner to choose among.
 ---
 
 # Brief: file the reading you just made, in the shared tree

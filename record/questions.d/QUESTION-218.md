@@ -176,12 +176,12 @@ fighting age of both families, say), which the block test could find.
 Which it is would show in a feud's record where the same persons act
 inside and outside it: a block predicts that their other dealings follow
 the feud's line, a mode predicts that only some of each person's
-activity does. [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md), filed from the exchange, takes the feud as
+activity does. [CLAIM-2017](../claims.d/CLAIM-2017.md), filed from the exchange, takes the feud as
 an organization and leaves its boundary here. The question is unchanged.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md), [THEORY-tmpkpljh](../theory.d/THEORY-tmpkpljh.md), which
+Chapters 1 and 5 of [LIT-4292](../literature.d/LIT-4292.md) ([NOTE-2590](../notes.d/NOTE-2590.md), [THEORY-2682](../theory.d/THEORY-2682.md), which
 `bears_on` this question). **Bearing: evidence that a conflict's extent is
 not a subset of members.** Bramsen's conflict is "a web of interactions"
 (p. 132) that includes "friendly interaction within each party" (p. 49),
@@ -192,7 +192,7 @@ boundary of her own: the rhizome (p. 136) has none.
 
 ## Note of 2026-12-14: Gonnet (2018), read
 
-From [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md); [THEORY-tmpdsq94](../theory.d/THEORY-tmpdsq94.md) bears on this question. **Bears on
+From [NOTE-2583](../notes.d/NOTE-2583.md); [THEORY-2681](../theory.d/THEORY-2681.md) bears on this question. **Bears on
 it.** On Luhmann's account, second-hand through Gonnet, a conflict is a
 social system of communications with persons in its environment, and it
 is "expansivo", tending to appropriate "todo tipo de elementos y recursos

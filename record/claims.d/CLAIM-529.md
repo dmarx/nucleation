@@ -226,7 +226,7 @@ become **objects of investigation rather than assumptions of the
 analysis**." That is this claim's method applied to a family firm: the
 circles are declared candidates, and the criteria on interactions decide
 which of them is a unit. A20 §2 adds a fourth candidate, the "business
-family", from Kleve, Arnold and Caspary (2026, registered in this filing as [LIT-tmpamkxp](../literature.d/LIT-tmpamkxp.md),
+family", from Kleve, Arnold and Caspary (2026, registered in this filing as [LIT-4232](../literature.d/LIT-4232.md),
 unread).
 
 **A member's change as a removal.** A21 §9, at the owner's U15 (Bowenian

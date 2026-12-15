@@ -10,42 +10,42 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## Delegable to an agent
 
-266 Open leads an agent could carry out alone. The most pressing:
+281 Open leads an agent could carry out alone. The most pressing:
 
 | priority | urgency | method | lead |
 |---|---|---|---|
+| 5 | high | reading | [LEAD-523](../../record/leads.d/LEAD-523.md): Read Godfrey-Smith on Darwinian space, for whether classifying individuals by their profile across several dimensions already states the persistence-profile hypothesis |
+| 8 | high | reading | [LEAD-522](../../record/leads.d/LEAD-522.md): Read Luhmann on conflict as a social system, with the Loisaba study, for which kinds of persistence a conflict has apart from its parties |
 | 10 | high | reading | [LEAD-472](../../record/leads.d/LEAD-472.md): Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable |
 | 10 | high | reading | [LEAD-478](../../record/leads.d/LEAD-478.md): Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant's nervous tissue is intact and its last climb an adaptation of the fungus |
 | 10 | high | reading | [LEAD-485](../../record/leads.d/LEAD-485.md): Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay |
+| 10 | high | reading | [LEAD-505](../../record/leads.d/LEAD-505.md): Read Bramsen and Wæver on conflictualization, for whether the owner's feud-as-organization claim restates theirs |
 | 10 |  | formal | [LEAD-252](../../record/leads.d/LEAD-252.md): Recompute, in a session other than the filer's, the demonstrated claims and executed studies the manuscript governance-of-becoming leans on that only their filers have checked, from their kept scripts where there are scripts and from their stated derivations where there are none, recording each result on its entry |
 | 10 |  | conceptual | [LEAD-382](../../record/leads.d/LEAD-382.md): Construct cases that tell apart the grounds on which reliance could make conduct owed: knowing inducement, reasonableness, control of what the reliance needs, and vulnerability |
 | 10 |  | conceptual | [LEAD-385](../../record/leads.d/LEAD-385.md): Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation |
 | 10 |  | reading | [LEAD-395](../../record/leads.d/LEAD-395.md): Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance |
 | 12 | high | reading | [LEAD-464](../../record/leads.d/LEAD-464.md): Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion |
+| 12 | high | reading | [LEAD-512](../../record/leads.d/LEAD-512.md): Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection |
 | 15 | high | empirical | [LEAD-140](../../record/leads.d/LEAD-140.md): Compare an earlier and a later improver of a record-keeping collective from the same fresh state at the same budget, then damage its diagnostic machinery |
 | 15 | medium | empirical | [LEAD-193](../../record/leads.d/LEAD-193.md): Run the study of investigators starting from an equilibrium-only schema on a synthetic oscillatory system, with three regimes on the same benchmarks |
-| 20 | medium | empirical, operationalization | [LEAD-377](../../record/leads.d/LEAD-377.md): Adapt the matched-cause design of CausalTrustBench to the governed schema adaptation study |
-| 20 | medium | reading | [LEAD-489](../../record/leads.d/LEAD-489.md): Read Demaine, Iacono and Langerman on retroactive data structures, with Chen et al., Chung et al., Kaplan et al. and Naor and Teague, for what revising a past costs beyond correcting the present |
-| 25 | high | empirical | [LEAD-085](../../record/leads.d/LEAD-085.md): Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks |
-| 25 | medium | historical, empirical | [LEAD-312](../../record/leads.d/LEAD-312.md): Measure the owner's own noticing of misfits over time against the share noticed by procedures |
-| 25 | medium | reading | [LEAD-482](../../record/leads.d/LEAD-482.md): Read Hart, Shleifer and Vishny with Dorfman and Harel, Crewe, Cordelli and Burkhardt for whether privatization's harm lies beyond what its measured performance shows |
+| 20 | high | reading | [LEAD-509](../../record/leads.d/LEAD-509.md): Read the shared-dysphoria studies and their replication, for the owner's claim that shared hardship nucleates a collective whose bonds outlast it |
 
 ## [Reading](reading.md)
 
-158 Open leads. The most pressing:
+173 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
+| 5 | high | [LEAD-523](../../record/leads.d/LEAD-523.md): Read Godfrey-Smith on Darwinian space, for whether classifying individuals by their profile across several dimensions already states the persistence-profile hypothesis |
+| 8 | high | [LEAD-522](../../record/leads.d/LEAD-522.md): Read Luhmann on conflict as a social system, with the Loisaba study, for which kinds of persistence a conflict has apart from its parties |
 | 10 | high | [LEAD-472](../../record/leads.d/LEAD-472.md): Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable |
 | 10 | high | [LEAD-478](../../record/leads.d/LEAD-478.md): Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant's nervous tissue is intact and its last climb an adaptation of the fungus |
 | 10 | high | [LEAD-485](../../record/leads.d/LEAD-485.md): Read Mukherjee and the Inspector General's review of contract prisons for who records the conduct that lengthens a per-diem stay |
+| 10 | high | [LEAD-505](../../record/leads.d/LEAD-505.md): Read Bramsen and Wæver on conflictualization, for whether the owner's feud-as-organization claim restates theirs |
 | 10 |  | [LEAD-395](../../record/leads.d/LEAD-395.md): Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance |
 | 12 | high | [LEAD-464](../../record/leads.d/LEAD-464.md): Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion |
-| 15 | high | [LEAD-477](../../record/leads.d/LEAD-477.md): Read Vrousalis, van Donselaar, Wertheimer and Sample on exploitation, for the standard the record's term must declare and whether exploitation persists within mutual benefit |
-| 15 | high | [LEAD-488](../../record/leads.d/LEAD-488.md): Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead |
-| 15 | high | [LEAD-498](../../record/leads.d/LEAD-498.md): Read Darwin's letter to Gray, Nagasawa, Schopenhauer and Gould for whether parasitoidism is an evil or nature is nonmoral, and Leopold, Rolston, Wille and Birch for the level at which its harm is reckoned and whose suffering counts |
-| 20 | high | [LEAD-475](../../record/leads.d/LEAD-475.md): Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on |
-| 20 | medium | [LEAD-473](../../record/leads.d/LEAD-473.md): Read Serres's The Parasite, with Watkin, Burton and Tam, Thomson and Mill, for whether exploitation that is a condition of the exploiter's existence changes the verdict on it |
+| 12 | high | [LEAD-512](../../record/leads.d/LEAD-512.md): Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection |
+| 14 | high | [LEAD-513](../../record/leads.d/LEAD-513.md): Read the feud ethnographies, for feud records detailed enough to tell the sources of a feud's persistence apart |
 
 ## [Conceptual](conceptual.md)
 
@@ -66,7 +66,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Formal](formal.md)
 
-104 Open leads. The most pressing:
+106 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -83,7 +83,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Empirical](empirical.md)
 
-231 Open leads. The most pressing:
+236 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -100,7 +100,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Historical](historical.md)
 
-40 Open leads. The most pressing:
+43 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -117,7 +117,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Operationalization](operationalization.md)
 
-55 Open leads. The most pressing:
+57 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|

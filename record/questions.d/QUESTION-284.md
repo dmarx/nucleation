@@ -243,7 +243,7 @@ stays here. The question stays Open.
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A12 §2C
 
 A12 §2C, reporting Bramsen and Wæver's "Conflictualization" (2025,
-registered in this filing as [LIT-tmpfig5q](../literature.d/LIT-tmpfig5q.md), unread): a conflict "progressively recruits
+registered in this filing as [LIT-4253](../literature.d/LIT-4253.md), unread): a conflict "progressively recruits
 matters that were previously unrelated to it. A marriage, a business
 transaction, a political appointment or a religious ceremony becomes
 another site through which the antagonistic relationship is enacted." A
@@ -261,13 +261,13 @@ turned the other way here, asking what survives the conflict's removal:
 an activity the conflict only influences goes on, in its own form, when
 the conflict ends; one it has incorporated loses its point or form with it (a marriage
 contracted as an alliance in the feud, a post held as a feud position).
-[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md) and [CLAIM-tmpf5obj](../claims.d/CLAIM-tmpf5obj.md), filed from the exchange, hold the
+[CLAIM-2017](../claims.d/CLAIM-2017.md) and [CLAIM-2015](../claims.d/CLAIM-2015.md), filed from the exchange, hold the
 conflict as an organization and its reorganization of members'
 evaluation. The question is unchanged.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **A parallel.** The paper holds
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **A parallel.** The paper holds
 that in conflict discourses "Actors in this regard are likewise
 constituted in discourses; one does not pre-exist the other"
 (Theorising): relations constituting the entities they relate. Asserted

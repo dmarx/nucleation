@@ -15,15 +15,16 @@ whether the effects of trauma reach descendants who did not live through it, and
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 0 | 4 | 0 | 0 | 4 |
-| QUESTION | 1 | 0 | 0 | 0 | 1 |
+| QUESTION | 2 | 0 | 0 | 0 | 2 |
 | ARG | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 0 | 0 | 0 | 1 | 1 |
+| LEAD | 1 | 0 | 0 | 1 | 2 |
 
 ## Open questions
 
 Most relied on first; the roots are usually at the top.
 
 - [QUESTION-297](../../record/questions.d/QUESTION-297.md) — When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self? *(Open)*: bearing on it: [CLAIM-1017](../../record/claims.d/CLAIM-1017.md), [CLAIM-1103](../../record/claims.d/CLAIM-1103.md), [CLAIM-1182](../../record/claims.d/CLAIM-1182.md), [CLAIM-644](../../record/claims.d/CLAIM-644.md)
+- [QUESTION-633](../../record/questions.d/QUESTION-633.md) — When does an inherited narrative of injury regenerate adversity, and when does it build capacity? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -100,6 +101,7 @@ lines.
 ### QUESTION
 
 - [QUESTION-297](../../record/questions.d/QUESTION-297.md), Open, 0 rest on it: When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self? (also: distributed-agency)
+- [QUESTION-633](../../record/questions.d/QUESTION-633.md), Open, 0 rest on it: When does an inherited narrative of injury regenerate adversity, and when does it build capacity? (also: distributed-agency)
 
 ### ARG
 
@@ -107,6 +109,7 @@ lines.
 
 ### LEAD
 
+- [LEAD-507](../../record/leads.d/LEAD-507.md), Open, 0 rest on it: Read Invisible Loyalties, for destructive entitlement as a mechanism by which inherited injury regenerates harm [advances [QUESTION-633](../../record/questions.d/QUESTION-633.md)] (also: distributed-agency)
 - [LEAD-156](../../record/leads.d/LEAD-156.md), Done, 0 rest on it: Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants' distress against group identification [advances [QUESTION-297](../../record/questions.d/QUESTION-297.md)] (also: distributed-agency)
 
 ## Existing accounts

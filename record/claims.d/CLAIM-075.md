@@ -184,7 +184,7 @@ anthropic principle.
   "Prospective", and says the last question "cannot be answered solely by
   reference to the persistence of the existing organization". A26 §5
   cites this claim for normative survivorship bias, filed as
-  [CLAIM-tmp2tkhi](CLAIM-tmp2tkhi.md), which rests on it.
+  [CLAIM-2007](CLAIM-2007.md), which rests on it.
 - **A27 §4**, after the owner's U21 called precariousness "definitionally
   true": "Existence being conditional on certain processes does not
   establish that the organization evaluates those processes, grants them

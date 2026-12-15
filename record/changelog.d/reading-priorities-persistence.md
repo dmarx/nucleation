@@ -1,9 +1,9 @@
 ### Added
 
-- [LEAD-tmpyhrr2](record/leads.d/LEAD-tmpyhrr2.md): read Godfrey-Smith's Darwinian space, for whether it already
-  states the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](record/claims.d/CLAIM-tmptxj4f.md)).
-- [LEAD-tmpleugl](record/leads.d/LEAD-tmpleugl.md): read Luhmann on conflict as a social system with the Loisaba
-  study, for the feud's persistence profile ([CLAIM-tmpga8oe](record/claims.d/CLAIM-tmpga8oe.md)).
+- [LEAD-523](record/leads.d/LEAD-523.md): read Godfrey-Smith's Darwinian space, for whether it already
+  states the owner's persistence-profile hypothesis ([CLAIM-2031](record/claims.d/CLAIM-2031.md)).
+- [LEAD-522](record/leads.d/LEAD-522.md): read Luhmann on conflict as a social system with the Loisaba
+  study, for the feud's persistence profile ([CLAIM-2017](record/claims.d/CLAIM-2017.md)).
 
 ### Changed
 

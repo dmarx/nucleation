@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 358 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 371 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -298,9 +298,30 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-324](../record/arguments.d/ARG-324.md) — Rolston's Yellowstone cases, generalized with Leopold's land community, rank the system and species above individual pain in the wild, though the cases are one author's and the ranking his premise *(Proposed, generalization)*
 - [CLAIM-1998](../record/claims.d/CLAIM-1998.md) — Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong *(Proposed, thesis)*
   - [ARG-325](../record/arguments.d/ARG-325.md) — Nagasawa's two senses of evil, Schopenhauer's and Rolston's agentless nature, as sources, support calling built-in harm an evil without a wrong, short of showing pain bad apart from any will *(Proposed, source)*
+- [CLAIM-2010](../record/claims.d/CLAIM-2010.md) — Intergroup hostility does not of itself make a group cohesive; retaliation follows where cohesion is in doubt, and displays it *(Proposed, counter)*
+  - [ARG-347](../record/arguments.d/ARG-347.md) — Gould's Corsican abstracts and quoted passages, as a source, show that collective violence follows failed collective action and displays solidarity, though not that the display replaces redress *(Proposed, source)*
+- [CLAIM-2012](../record/claims.d/CLAIM-2012.md) — A transient injury can nucleate an antagonistic organization spread across two opposed collectives, whose opposition maintains it *(Proposed, thesis)*
+  - [ARG-348](../record/arguments.d/ARG-348.md) — Bramsen's in-group solidarity rituals fed by the opponent's acts, as evidence, show that a feud's antagonism is one organization spread across both parties *(Rejected, evidence)*
+- [CLAIM-2016](../record/claims.d/CLAIM-2016.md) — Intergroup antagonism can integrate each group within and the relation between them at once, each level sustaining the other *(Proposed, thesis)*
+  - [ARG-343](../record/arguments.d/ARG-343.md) — Gould's calibrated Corsican revenge, as evidence, shows that each group's cohesion reproduces the hostility between them *(Rejected, evidence)*
+- [CLAIM-2017](../record/claims.d/CLAIM-2017.md) — A sustained feud can be an organization in its own right, distinct from either party to it *(Proposed, thesis)*
+  - [ARG-341](../record/arguments.d/ARG-341.md) — Luhmann's account of conflict as a social system, reported second-hand by Gonnet and by Pellis and colleagues, as a source, shows that a sustained conflict can be an organization of its own *(Proposed, source)*
+  - [ARG-344](../record/arguments.d/ARG-344.md) — Bramsen's account of conflict as a mode of interaction, read as a source, shows that a sustained feud is an organization in its own right *(Rejected, source)*
+  - [ARG-345](../record/arguments.d/ARG-345.md) — Bramsen's account of conflict as rhythmic entrainment of opponents, by the mark of mutual entrainment, shows that a sustained feud is a combined form of its two parties *(Rejected, formal-application)*
+  - [ARG-349](../record/arguments.d/ARG-349.md) — The Loisaba study's decoupled and recoupled grazing conflict, as evidence, shows that a sustained conflict can persist as an organization apart from its parties *(Rejected, evidence)*
+- [CLAIM-2019](../record/claims.d/CLAIM-2019.md) — In a self-perpetuating feud, opposition comes to be pursued for its own sake *(Proposed, thesis)*
+  - [ARG-342](../record/arguments.d/ARG-342.md) — Bramsen's account of conflict as self-referentially produced by its own positioning, as evidence, supports that a self-perpetuating opposition is maintained by its own organization whatever its participants' ends *(Proposed, evidence)*
 - [CLAIM-202](../record/claims.d/CLAIM-202.md) — Context-indexed profile beats static pragmatics *(Proposed, thesis)*
   - [ARG-031](../record/arguments.d/ARG-031.md) — Discriminating study → indexed profile wins *(Rejected, evidence)*
     - [CLAIM-205](../record/claims.d/CLAIM-205.md) — Nida, Nord and Gutt need not fix one context *(Active, counter)*
+- [CLAIM-2022](../record/claims.d/CLAIM-2022.md) — A conflict can supply, inside each party, the norms by which its own continuation is judged *(Proposed, thesis)*
+  - [ARG-340](../record/arguments.d/ARG-340.md) — Normative capture, by analogy, shows that a feud's loyalty norms seal it against its peacemakers, though the asymmetry it requires is replaced by in-group enforcement *(Proposed, analogy)*
+- [CLAIM-2031](../record/claims.d/CLAIM-2031.md) — Kinds of individual organization correspond to combinations of the kinds of persistence an organization has *(Proposed, thesis)*
+  - [ARG-346](../record/arguments.d/ARG-346.md) — Santelices's eight kinds, by analogy, show that kinds of individual can be read off combinations of dissociable attributes, though not that persistence supplies them *(Proposed, analogy)*
+- [CLAIM-2032](../record/claims.d/CLAIM-2032.md) — Criteria of individuality that play different roles do not combine into one classification of kinds *(Proposed, counter)*
+  - [ARG-350](../record/arguments.d/ARG-350.md) — OntoClean's eight kinds of property, by analogy, show that combinations of criteria with different roles do not classify *(Rejected, analogy)*
+  - [ARG-351](../record/arguments.d/ARG-351.md) — OntoClean's meta-properties, which do different work and of which unity sorts no kind, by analogy, show that criteria of individuality can play different roles *(Proposed, analogy)*
+  - [ARG-352](../record/arguments.d/ARG-352.md) — Guizzardi's split between a principle of identity and a principle of application, by analogy, shows that criteria of counting and of how a thing lives play different roles *(Proposed, analogy)*
 - [CLAIM-220](../record/claims.d/CLAIM-220.md) — What survives is what receivers recover *(Proposed, thesis)*
   - [ARG-019](../record/arguments.d/ARG-019.md) — Blackwell order → what receivers recover *(Proposed, formal-application)*
     - [CLAIM-225](../record/claims.d/CLAIM-225.md) — Blackwell measures ideal, not real, receivers *(Active, counter)*

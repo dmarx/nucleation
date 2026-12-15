@@ -119,9 +119,9 @@ Two differences from this claim. First, this claim is about an institution
 able to end its own purpose. A feud has no governing body that could reach
 that finding, so A15's dissolution is done to the conflict by its
 participants and third parties (Kelman's settlement, resolution and
-reconciliation, as A15 §1 reports them from [LIT-tmp7edfu](../literature.d/LIT-tmp7edfu.md)). Second, A15 names identity as
+reconciliation, as A15 §1 reports them from [LIT-4221](../literature.d/LIT-4221.md)). Second, A15 names identity as
 among the demands the successor must carry. This claim's "obligations to
 those who depend on it" does not mention identity, and Rumelili's peace
-anxieties (A15 §2, [LIT-tmpou5bw](../literature.d/LIT-tmpou5bw.md)) are what it costs to leave it out. [CLAIM-tmp8255a](CLAIM-tmp8255a.md) files
+anxieties (A15 §2, [LIT-4291](../literature.d/LIT-4291.md)) are what it costs to leave it out. [CLAIM-2011](CLAIM-2011.md) files
 the related claim that a collective organized around a harm can lack the
 capacity to survive its repair. A's voice; no change proposed.

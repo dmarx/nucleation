@@ -58,7 +58,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-tmpwg7ge — new, named in the note of 2026-12-14 -->
+<!-- inactive-ok-file: DISTINCTION-035 — new, named in the note of 2026-12-14 -->
 
 # CLAIM-1607: Justice includes developing an organization that relieves conflicts among justified demands
 
@@ -190,7 +190,7 @@ passages are A's.
   conditions necessary to realize those gains." The claim's own limits
   allow this (an enlarged complex is not itself a gain in justice); what
   A29 adds is a cost the enlargement itself can bring, relationship-
-  specific dependence, which [DISTINCTION-tmpwg7ge](../distinctions.d/DISTINCTION-tmpwg7ge.md), filed from A29 §7,
+  specific dependence, which [DISTINCTION-035](../distinctions.d/DISTINCTION-035.md), filed from A29 §7,
   separates into integration and recourse. A29's widget for it is
   stipulated ("Illustrative model, not an empirical estimate").
 - **Common security (A30 §7, at the owner's U24).** For "two individuals
@@ -200,7 +200,7 @@ passages are A's.
   other. Transforming their relationship so that their security demands
   become jointly realizable", and says "The fourth possibility corresponds
   to developmental justice", reading the Palme Commission's common
-  security (1982, [LIT-tmpmomrd](../literature.d/LIT-tmpmomrd.md)) that way. That is this claim's allocation-versus-
+  security (1982, [LIT-4282](../literature.d/LIT-4282.md)) that way. That is this claim's allocation-versus-
   development contrast applied to security demands, with deterrence as a
   third option the claim does not name. A30 keeps a limit: "Common
   security is a proposed organizational and political response to

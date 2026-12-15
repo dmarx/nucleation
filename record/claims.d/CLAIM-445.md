@@ -111,7 +111,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-tmpga8oe CLAIM-tmpbn91j DISTINCTION-019 — Proposed or new; named in the note of 2026-12-14 -->
+<!-- inactive-ok-file: CLAIM-2017 CLAIM-2013 DISTINCTION-019 — Proposed or new; named in the note of 2026-12-14 -->
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 <!-- inactive-ok-file: CLAIM-1974 TERM-261 — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
@@ -403,7 +403,7 @@ all are A's.
   very threats that its participants are attempting to regulate." The
   claim holds the security dilemma as its third route; that the loop
   spanning the two states is an organization of its own is
-  [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)'s question about the feud, and [CLAIM-tmpbn91j](CLAIM-tmpbn91j.md) pairs it
+  [CLAIM-2017](CLAIM-2017.md)'s question about the feud, and [CLAIM-2013](CLAIM-2013.md) pairs it
   with its cooperative counterpart. A30 gives no criterion for
   "relatively autonomous".
 - **Securitization as a grant of precedence (A30 §5).** A30 maps
@@ -428,7 +428,7 @@ wording of this note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
+Chapters 1 and 5 of [LIT-4292](../literature.d/LIT-4292.md) ([NOTE-2590](../notes.d/NOTE-2590.md)). **Bearing: parallel.**
 An arrangement made to contain a conflict can keep the opposition it
 contains: the Northern Ireland Assembly "risks freezing the conﬂict
 (Wilson 2010)", its designations cementing "opposing identities in a
@@ -438,7 +438,7 @@ protective regime, and nothing on evidence of necessity.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md). **Parallels.** Loisaba: conflicts
+From [NOTE-2585](../notes.d/NOTE-2585.md) and [NOTE-2583](../notes.d/NOTE-2583.md). **Parallels.** Loisaba: conflicts
 "may paradoxically become persistent due to these attempts" to manage
 them (Conclusion and discussion), and a resolution fed the conflict
 (Results). Luhmann, second-hand through Gonnet: conflict serves as an

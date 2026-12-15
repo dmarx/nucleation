@@ -83,7 +83,7 @@ independence, the tradition's own answer. The wording is A's; adopting it is the
 
 A's (ChatGPT), at A20 §9 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory). From Sharma and Irving's four
-bases of successor commitment (2005, registered in this filing as [LIT-tmpx0p8k](../literature.d/LIT-tmpx0p8k.md), unread):
+bases of successor commitment (2005, registered in this filing as [LIT-4321](../literature.d/LIT-4321.md), unread):
 "Affective: I want to. Normative: I ought to. Calculative: Leaving would
 cost me too much. Imperative: I have no viable alternative." A: "These may
 generate indistinguishable outward behavior while reflecting very different
@@ -100,6 +100,6 @@ first is the claim's own "effective authority over the mechanisms producing
 it". The second lies outside the person: it is [CLAIM-682](CLAIM-682.md)'s condition that
 the dependent has means of "justified withdrawal", and the "Imperative"
 basis is that condition failed. The organization-level question A draws
-from it is filed as [QUESTION-tmp13nmy](../questions.d/QUESTION-tmp13nmy.md), with [DISTINCTION-tmpptlor](../distinctions.d/DISTINCTION-tmpptlor.md)
+from it is filed as [QUESTION-628](../questions.d/QUESTION-628.md), with [DISTINCTION-034](../distinctions.d/DISTINCTION-034.md)
 (reproduction by recruitment or by development), on which only the
 development side raises this claim's problem.

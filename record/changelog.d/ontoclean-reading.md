@@ -1,11 +1,11 @@
 ### Added
 
 - OntoClean read: Guarino and Welty's Overview, CACM 2002, EKAW 2000 and
-  DKE 2001 ([THEORY-tmpjkc97](record/theory.d/THEORY-tmpjkc97.md), [THEORY-tmpw4iqv](record/theory.d/THEORY-tmpw4iqv.md)), and Guizzardi 2005
-  ([THEORY-tmptzjwd](record/theory.d/THEORY-tmptzjwd.md), [THEORY-tmpy0ael](record/theory.d/THEORY-tmpy0ael.md)).
+  DKE 2001 ([THEORY-2686](record/theory.d/THEORY-2686.md), [THEORY-2688](record/theory.d/THEORY-2688.md)), and Guizzardi 2005
+  ([THEORY-2687](record/theory.d/THEORY-2687.md), [THEORY-2689](record/theory.d/THEORY-2689.md)).
 - Alternatives for the owner: two readings of the persistence-profile
-  hypothesis ([CLAIM-tmpuuwxk](record/claims.d/CLAIM-tmpuuwxk.md), [CLAIM-tmpfehmw](record/claims.d/CLAIM-tmpfehmw.md)) and four of what a feud is
-  ([CLAIM-tmppy3iw](record/claims.d/CLAIM-tmppy3iw.md), [CLAIM-tmph8s62](record/claims.d/CLAIM-tmph8s62.md), [CLAIM-tmpwz4gm](record/claims.d/CLAIM-tmpwz4gm.md), [CLAIM-tmp7h2wc](record/claims.d/CLAIM-tmp7h2wc.md)); three
+  hypothesis ([CLAIM-2038](record/claims.d/CLAIM-2038.md), [CLAIM-2035](record/claims.d/CLAIM-2035.md)) and four of what a feud is
+  ([CLAIM-2037](record/claims.d/CLAIM-2037.md), [CLAIM-2036](record/claims.d/CLAIM-2036.md), [CLAIM-2039](record/claims.d/CLAIM-2039.md), [CLAIM-2034](record/claims.d/CLAIM-2034.md)); three
   ARGs on Godfrey-Smith's objection.
 
 ### Changed

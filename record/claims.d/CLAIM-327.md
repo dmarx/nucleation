@@ -245,8 +245,8 @@ relational organization may retain the disposition to regenerate conflict
 when disturbed."
 
 The feud is this claim's rivalry case carried across generations
-([CASE-098](../cases.d/CASE-098.md)'s rivalry outliving its carriers, [CASE-tmpeo1iz](../cases.d/CASE-tmpeo1iz.md)'s feud outliving
-its harm), and [CLAIM-tmpga8oe](CLAIM-tmpga8oe.md), filed from the same exchange, holds that it
+([CASE-098](../cases.d/CASE-098.md)'s rivalry outliving its carriers, [CASE-503](../cases.d/CASE-503.md)'s feud outliving
+its harm), and [CLAIM-2017](CLAIM-2017.md), filed from the same exchange, holds that it
 can be an organization of its own. Two points in the assistant's voice
 (Claude, in this session). First, A's variables meet the claim's condition
 only where members read them: relational memory does, since avenging a

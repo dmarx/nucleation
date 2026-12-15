@@ -111,7 +111,7 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-131](../../record/terms.d/TERM-131.md) — learning *(Active)*: 30 rest on it
+- [TERM-131](../../record/terms.d/TERM-131.md) — learning *(Active)*: 31 rest on it
 - [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 28 rest on it, interpretive
 - [CASE-416](../../record/cases.d/CASE-416.md) — The watermark-reading classifier *(Active)*: 28 rest on it
 - [CLAIM-1406](../../record/claims.d/CLAIM-1406.md) — A shortcut is the earliest-learnable correlate that is reliable over the training family *(Proposed)*: 23 rest on it, interpretive
@@ -910,7 +910,7 @@ lines.
 
 ### TERM
 
-- [TERM-131](../../record/terms.d/TERM-131.md), Active, 30 rest on it: learning (also: realizability)
+- [TERM-131](../../record/terms.d/TERM-131.md), Active, 31 rest on it: learning (also: realizability)
 - [TERM-135](../../record/terms.d/TERM-135.md), Active, 15 rest on it: hyperribbon [draws_on [THEORY-2154](../../record/theory.d/THEORY-2154.md), [THEORY-2155](../../record/theory.d/THEORY-2155.md), [THEORY-2156](../../record/theory.d/THEORY-2156.md), [THEORY-2166](../../record/theory.d/THEORY-2166.md), [THEORY-2167](../../record/theory.d/THEORY-2167.md), [THEORY-742](../../record/theory.d/THEORY-742.md), [THEORY-774](../../record/theory.d/THEORY-774.md), [THEORY-777](../../record/theory.d/THEORY-777.md)] (also: formal-apparatus)
 - [TERM-136](../../record/terms.d/TERM-136.md), Active, 12 rest on it: dimension (of a representation) [draws_on [THEORY-1272](../../record/theory.d/THEORY-1272.md), [THEORY-2189](../../record/theory.d/THEORY-2189.md), [THEORY-2194](../../record/theory.d/THEORY-2194.md), [THEORY-301](../../record/theory.d/THEORY-301.md)] (also: formal-apparatus)
 - [TERM-185](../../record/terms.d/TERM-185.md), Active, 11 rest on it: potential consequentiality (also: realizability, governing-possibility)

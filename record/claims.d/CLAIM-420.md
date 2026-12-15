@@ -171,7 +171,7 @@ be told from transmission.
 
 A's (ChatGPT), at A20 §6 of the exchange "Wars of the Roses" (2026-12-14),
 on the owner's U14 (family business theory), after Davis and Harveston's
-"In the Founder's Shadow" (1999, registered in this filing as [LIT-tmpmxjvm](../literature.d/LIT-tmpmxjvm.md), unread). A
+"In the Founder's Shadow" (1999, registered in this filing as [LIT-4285](../literature.d/LIT-4285.md), unread). A
 lists "four different achievements": "The founder's intentions persist.
 The practices instituted by the founder persist. The organization created
 by the founder persists. The organization reproduces the founder's

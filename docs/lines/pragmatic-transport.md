@@ -142,6 +142,7 @@ luria's pending report counts.
 - [CLAIM-1218](../../record/claims.d/CLAIM-1218.md) — A meme can be a nucleation site *(Active)*: 13 rest on it, interpretive
 - [CASE-056](../../record/cases.d/CASE-056.md) — Phillips's "hearty handshake" for "holy kiss" *(Active)*: 13 rest on it
 - [CASE-068](../../record/cases.d/CASE-068.md) — Risk messages passed down diffusion chains *(Active)*: 13 rest on it
+- [TERM-038](../../record/terms.d/TERM-038.md) — relations of a communicative act *(Active)*: 12 rest on it
 - [CLAIM-056](../../record/claims.d/CLAIM-056.md) — Sensitivity-weighted bound on chain drift *(Active)*: 11 rest on it, interpretive
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md) — Keeping the proposition is not sufficient *(Active)*: 11 rest on it, interpretive
 - [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Transmission stabilizes pragmatic stances *(Active)*: 11 rest on it, interpretive
@@ -149,7 +150,6 @@ luria's pending report counts.
 - [CLAIM-1227](../../record/claims.d/CLAIM-1227.md) — Memes are characteristic values of perspectives *(Active)*: 11 rest on it, interpretive
 - [TERM-004](../../record/terms.d/TERM-004.md) — equivariance *(Active)*: 11 rest on it
 - [TERM-037](../../record/terms.d/TERM-037.md) — observable *(Active)*: 11 rest on it
-- [TERM-038](../../record/terms.d/TERM-038.md) — relations of a communicative act *(Active)*: 11 rest on it
 - [TERM-042](../../record/terms.d/TERM-042.md) — communicative object (constraint system) *(Active)*: 11 rest on it
 - [CASE-042](../../record/cases.d/CASE-042.md) — Latent structure in collaborative filtering *(Active)*: 11 rest on it
 - [CLAIM-046](../../record/claims.d/CLAIM-046.md) — Define fidelity on observable responses *(Active)*: 10 rest on it, interpretive
@@ -201,6 +201,7 @@ luria's pending report counts.
 - [CLAIM-082](../../record/claims.d/CLAIM-082.md) — Value is fixed by contrasts within the system *(Proposed)*: 3 rest on it, interpretive
 - [CLAIM-085](../../record/claims.d/CLAIM-085.md) — Model framing effects cannot settle the norm *(Active)*: 3 rest on it, interpretive
 - [CLAIM-148](../../record/claims.d/CLAIM-148.md) — Factorizations identified only up to gauge *(Active)*: 3 rest on it, demonstrated
+- [CLAIM-150](../../record/claims.d/CLAIM-150.md) — Identification underdetermines constitution *(Active)*: 3 rest on it, interpretive
 - [CLAIM-199](../../record/claims.d/CLAIM-199.md) — Blackwell bounds what any receiver can use *(Active)*: 3 rest on it, interpretive
 - [CLAIM-380](../../record/claims.d/CLAIM-380.md) — Bayes-risk increase on finite states and outcomes *(Active)*: 3 rest on it, demonstrated
 - [CLAIM-1176](../../record/claims.d/CLAIM-1176.md) — Sheaf contextual implies CbD contextual *(Proposed)*: 3 rest on it, demonstrated
@@ -645,11 +646,11 @@ lines.
 - [CLAIM-035](../../record/claims.d/CLAIM-035.md), Active (interpretive, granted), 3 rest on it: Non-invertible translation, negotiated invariants [uses [TERM-004](../../record/terms.d/TERM-004.md); complements [CLAIM-144](../../record/claims.d/CLAIM-144.md); undercuts [ARG-004](../../record/arguments.d/ARG-004.md)]
 - [CLAIM-085](../../record/claims.d/CLAIM-085.md), Active (interpretive, granted), 3 rest on it: Model framing effects cannot settle the norm [complements [CLAIM-1269](../../record/claims.d/CLAIM-1269.md); undercuts [ARG-008](../../record/arguments.d/ARG-008.md)]
 - [CLAIM-148](../../record/claims.d/CLAIM-148.md), Active (demonstrated, granted), 3 rest on it: Factorizations identified only up to gauge [grounds [LIT-304](../../record/literature.d/LIT-304.md), [THEORY-004](../../record/theory.d/THEORY-004.md), [THEORY-721](../../record/theory.d/THEORY-721.md), [THEORY-726](../../record/theory.d/THEORY-726.md); uses [TERM-040](../../record/terms.d/TERM-040.md); complements [CLAIM-113](../../record/claims.d/CLAIM-113.md), [CLAIM-132](../../record/claims.d/CLAIM-132.md), [CLAIM-209](../../record/claims.d/CLAIM-209.md), [CLAIM-907](../../record/claims.d/CLAIM-907.md)] (also: formal-apparatus)
+- [CLAIM-150](../../record/claims.d/CLAIM-150.md), Active (interpretive, disclaimed), 3 rest on it: Identification underdetermines constitution [grounds [LIT-222](../../record/literature.d/LIT-222.md), [THEORY-032](../../record/theory.d/THEORY-032.md); uses [TERM-038](../../record/terms.d/TERM-038.md); complements [CLAIM-135](../../record/claims.d/CLAIM-135.md), [CLAIM-137](../../record/claims.d/CLAIM-137.md), [CLAIM-151](../../record/claims.d/CLAIM-151.md), [CLAIM-450](../../record/claims.d/CLAIM-450.md), [CLAIM-593](../../record/claims.d/CLAIM-593.md); undercuts [ARG-023](../../record/arguments.d/ARG-023.md), [ARG-038](../../record/arguments.d/ARG-038.md)]
 - [CLAIM-199](../../record/claims.d/CLAIM-199.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Blackwell bounds what any receiver can use [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md), [THEORY-176](../../record/theory.d/THEORY-176.md), [THEORY-846](../../record/theory.d/THEORY-846.md); uses [TERM-034](../../record/terms.d/TERM-034.md); bears_on [QUESTION-016](../../record/questions.d/QUESTION-016.md), [QUESTION-020](../../record/questions.d/QUESTION-020.md); complements [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-087](../../record/claims.d/CLAIM-087.md), [CLAIM-298](../../record/claims.d/CLAIM-298.md), [CLAIM-304](../../record/claims.d/CLAIM-304.md), [CLAIM-944](../../record/claims.d/CLAIM-944.md)] (also: formal-apparatus)
 - [CLAIM-380](../../record/claims.d/CLAIM-380.md), Active (demonstrated, thesis), 3 rest on it: Bayes-risk increase on finite states and outcomes [grounds [THEORY-717](../../record/theory.d/THEORY-717.md)] (also: formal-apparatus)
 - [CLAIM-1243](../../record/claims.d/CLAIM-1243.md), Active (interpretive, thesis), 3 rest on it: Three kinds of relational uncertainty [bears_on [QUESTION-531](../../record/questions.d/QUESTION-531.md); complements [CLAIM-044](../../record/claims.d/CLAIM-044.md), [CLAIM-1329](../../record/claims.d/CLAIM-1329.md), [CLAIM-151](../../record/claims.d/CLAIM-151.md)] (also: dependence-and-domination, realizability)
 - [CLAIM-112](../../record/claims.d/CLAIM-112.md), Active (interpretive, disclaimed), 2 rest on it: Operational account is not behaviourism
-- [CLAIM-150](../../record/claims.d/CLAIM-150.md), Active (interpretive, disclaimed), 2 rest on it: Identification underdetermines constitution [grounds [LIT-222](../../record/literature.d/LIT-222.md), [THEORY-032](../../record/theory.d/THEORY-032.md); uses [TERM-038](../../record/terms.d/TERM-038.md); complements [CLAIM-135](../../record/claims.d/CLAIM-135.md), [CLAIM-137](../../record/claims.d/CLAIM-137.md), [CLAIM-151](../../record/claims.d/CLAIM-151.md), [CLAIM-450](../../record/claims.d/CLAIM-450.md), [CLAIM-593](../../record/claims.d/CLAIM-593.md); undercuts [ARG-023](../../record/arguments.d/ARG-023.md), [ARG-038](../../record/arguments.d/ARG-038.md)]
 - [CLAIM-207](../../record/claims.d/CLAIM-207.md), Active (demonstrated, granted, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Transports constrain only with one kernel family [rests_on [CLAIM-070](../../record/claims.d/CLAIM-070.md), [CLAIM-121](../../record/claims.d/CLAIM-121.md); uses [TERM-008](../../record/terms.d/TERM-008.md), [TERM-021](../../record/terms.d/TERM-021.md); complements [CLAIM-077](../../record/claims.d/CLAIM-077.md); objects_to [CLAIM-005](../../record/claims.d/CLAIM-005.md), [CLAIM-125](../../record/claims.d/CLAIM-125.md)]
 - [CLAIM-223](../../record/claims.d/CLAIM-223.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Survival is recovery; showing it is probing [rests_on [CLAIM-140](../../record/claims.d/CLAIM-140.md); complements [CLAIM-115](../../record/claims.d/CLAIM-115.md), [CLAIM-139](../../record/claims.d/CLAIM-139.md); objects_to [CLAIM-211](../../record/claims.d/CLAIM-211.md)]
 - [CLAIM-315](../../record/claims.d/CLAIM-315.md), Active (empirical, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Anchoring shifts estimates without evidence [grounds [THEORY-335](../../record/theory.d/THEORY-335.md), [THEORY-337](../../record/theory.d/THEORY-337.md); bears_on [QUESTION-323](../../record/questions.d/QUESTION-323.md); complements [CLAIM-1272](../../record/claims.d/CLAIM-1272.md)] (also: nucleating-argument)
@@ -1027,9 +1028,9 @@ lines.
 - [TERM-014](../../record/terms.d/TERM-014.md), Active, 15 rest on it: communicative object (equivalence class)
 - [TERM-033](../../record/terms.d/TERM-033.md), Active, 15 rest on it: fidelity (observational equivalence)
 - [TERM-034](../../record/terms.d/TERM-034.md), Active, 14 rest on it: fidelity (decision-relevant information)
+- [TERM-038](../../record/terms.d/TERM-038.md), Active, 12 rest on it: relations of a communicative act
 - [TERM-004](../../record/terms.d/TERM-004.md), Active, 11 rest on it: equivariance
 - [TERM-037](../../record/terms.d/TERM-037.md), Active, 11 rest on it: observable
-- [TERM-038](../../record/terms.d/TERM-038.md), Active, 11 rest on it: relations of a communicative act
 - [TERM-042](../../record/terms.d/TERM-042.md), Active, 11 rest on it: communicative object (constraint system) [complements [TERM-155](../../record/terms.d/TERM-155.md); draws_on [THEORY-012](../../record/theory.d/THEORY-012.md), [THEORY-168](../../record/theory.d/THEORY-168.md)]
 - [TERM-026](../../record/terms.d/TERM-026.md), Active, 9 rest on it: frame (operation on a state)
 - [TERM-024](../../record/terms.d/TERM-024.md), Active, 8 rest on it: noncommutativity
@@ -1186,9 +1187,9 @@ lines.
 ### DISTINCTION
 
 - [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md), Active, 8 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside [between [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: gamed-evaluators, learned-structure, dependence-and-domination)
+- [DISTINCTION-013](../../record/distinctions.d/DISTINCTION-013.md), Proposed, 1 rest on it: Classifying, constituting and producing an entity are different relations of a specification to it [rests_on [CLAIM-150](../../record/claims.d/CLAIM-150.md); between [CLAIM-477](../../record/claims.d/CLAIM-477.md)] (also: distributed-agency)
 - [DISTINCTION-005](../../record/distinctions.d/DISTINCTION-005.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Three sources of a co-created delusion's themes [bears_on [QUESTION-548](../../record/questions.d/QUESTION-548.md); between [CLAIM-1383](../../record/claims.d/CLAIM-1383.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [CLAIM-1444](../../record/claims.d/CLAIM-1444.md)] (also: distributed-agency, gamed-evaluators)
 - [DISTINCTION-006](../../record/distinctions.d/DISTINCTION-006.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A delusion about a chatbot is not one co-created with it [bears_on [QUESTION-548](../../record/questions.d/QUESTION-548.md); between [TERM-187](../../record/terms.d/TERM-187.md), [TERM-191](../../record/terms.d/TERM-191.md)] (also: gamed-evaluators)
-- [DISTINCTION-013](../../record/distinctions.d/DISTINCTION-013.md), Proposed, 0 rest on it: Classifying, constituting and producing an entity are different relations of a specification to it [rests_on [CLAIM-150](../../record/claims.d/CLAIM-150.md); between [CLAIM-477](../../record/claims.d/CLAIM-477.md)] (also: distributed-agency)
 
 ### LEAD
 

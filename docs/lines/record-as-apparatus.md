@@ -59,8 +59,8 @@ luria's pending report counts.
 - [TERM-134](../../record/terms.d/TERM-134.md) — predicate *(Active)*: 19 rest on it
 - [CLAIM-419](../../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(Active)*: 18 rest on it, empirical
 - [CLAIM-1440](../../record/claims.d/CLAIM-1440.md) — Keeping an entry costs its retrieval, not only its storage *(Active)*: 18 rest on it, empirical
+- [TERM-151](../../record/terms.d/TERM-151.md) — direction of fit *(Active)*: 18 rest on it
 - [CLAIM-479](../../record/claims.d/CLAIM-479.md) — Typed relations are more constrained than relata *(Active)*: 16 rest on it, demonstrated
-- [TERM-151](../../record/terms.d/TERM-151.md) — direction of fit *(Active)*: 16 rest on it
 - [CASE-178](../../record/cases.d/CASE-178.md) — How the record's grammar grows *(Active)*: 16 rest on it
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
 - [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Active)*: 11 rest on it, interpretive
@@ -489,7 +489,7 @@ lines.
 - [TERM-089](../../record/terms.d/TERM-089.md), Active, 22 rest on it: apparatus [complements [TERM-087](../../record/terms.d/TERM-087.md); draws_on [THEORY-1074](../../record/theory.d/THEORY-1074.md)]
 - [TERM-132](../../record/terms.d/TERM-132.md), Active, 22 rest on it: local degrees of freedom [complements [TERM-133](../../record/terms.d/TERM-133.md), [TERM-134](../../record/terms.d/TERM-134.md); draws_on [THEORY-2044](../../record/theory.d/THEORY-2044.md), [THEORY-2142](../../record/theory.d/THEORY-2142.md), [THEORY-2143](../../record/theory.d/THEORY-2143.md), [THEORY-960](../../record/theory.d/THEORY-960.md)] (also: nucleating-argument)
 - [TERM-134](../../record/terms.d/TERM-134.md), Active, 19 rest on it: predicate [complements [TERM-132](../../record/terms.d/TERM-132.md), [TERM-133](../../record/terms.d/TERM-133.md), [TERM-151](../../record/terms.d/TERM-151.md), [TERM-152](../../record/terms.d/TERM-152.md), [TERM-154](../../record/terms.d/TERM-154.md)] (also: nucleating-argument)
-- [TERM-151](../../record/terms.d/TERM-151.md), Active, 16 rest on it: direction of fit [complements [TERM-134](../../record/terms.d/TERM-134.md), [TERM-152](../../record/terms.d/TERM-152.md); draws_on [THEORY-162](../../record/theory.d/THEORY-162.md)] (also: formal-apparatus)
+- [TERM-151](../../record/terms.d/TERM-151.md), Active, 18 rest on it: direction of fit [complements [TERM-134](../../record/terms.d/TERM-134.md), [TERM-152](../../record/terms.d/TERM-152.md); draws_on [THEORY-162](../../record/theory.d/THEORY-162.md)] (also: formal-apparatus)
 - [TERM-091](../../record/terms.d/TERM-091.md), Active, 8 rest on it: relational vocabulary [draws_on [THEORY-1090](../../record/theory.d/THEORY-1090.md)]
 - [TERM-119](../../record/terms.d/TERM-119.md), Active, 8 rest on it: shared epistemic state [draws_on [THEORY-1739](../../record/theory.d/THEORY-1739.md), [THEORY-1749](../../record/theory.d/THEORY-1749.md), [THEORY-1779](../../record/theory.d/THEORY-1779.md), [THEORY-1800](../../record/theory.d/THEORY-1800.md)]
 - [TERM-133](../../record/terms.d/TERM-133.md), Active, 7 rest on it: stabilization [complements [TERM-132](../../record/terms.d/TERM-132.md), [TERM-134](../../record/terms.d/TERM-134.md); draws_on [THEORY-2043](../../record/theory.d/THEORY-2043.md)] (also: nucleating-argument, formal-apparatus)

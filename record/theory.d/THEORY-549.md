@@ -173,7 +173,7 @@ The status is unchanged; the lead and the owner decide.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **A parallel that agrees in part.**
+From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **A parallel that agrees in part.**
 Guizzardi's Beatles case: a Group with "an extensional principle of
 identity, i.e. two groups are the same iff they have the same members" is
 "generally incompatible with a principle supplied by Social Being: we can
@@ -187,7 +187,7 @@ which leaves room for Coincidence without arguing it. No change.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md) ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md)). **A closer parallel than the
+From [NOTE-2593](../notes.d/NOTE-2593.md) ([LIT-4343](../literature.d/LIT-4343.md)). **A closer parallel than the
 Guizzardi note's Beatles.** The Beatles case of the note of 2026-12-14 on
 Guizzardi (2005) is a change of members. OntoClean's is this reading's
 synchronic case: "a bridge club and a poker club. These are clearly two

@@ -14,11 +14,12 @@ what a constrained system can realize, reach, tell apart and become under comput
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 114 | 41 | 0 | 0 | 155 |
+| CLAIM | 115 | 41 | 0 | 0 | 156 |
 | QUESTION | 48 | 0 | 0 | 0 | 48 |
 | TERM | 9 | 2 | 0 | 0 | 11 |
 | CASE | 24 | 20 | 0 | 0 | 44 |
 | ARG | 4 | 16 | 1 | 0 | 21 |
+| DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 25 | 0 | 0 | 4 | 29 |
 
 ## Open questions
@@ -79,22 +80,22 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 116 rest on it, interpretive
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 121 rest on it, interpretive
 - [CASE-233](../../record/cases.d/CASE-233.md) — A transition with a capacity barrier *(Active)*: 94 rest on it
 - [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 92 rest on it, demonstrated
 - [TERM-105](../../record/terms.d/TERM-105.md) — resource constraint *(Active)*: 40 rest on it
 - [TERM-114](../../record/terms.d/TERM-114.md) — resource-bounded constraint system *(Active)*: 40 rest on it
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
 - [CLAIM-1042](../../record/claims.d/CLAIM-1042.md) — Duplicate perspectives add no coverage *(Active)*: 34 rest on it, demonstrated
+- [TERM-131](../../record/terms.d/TERM-131.md) — learning *(Active)*: 31 rest on it
 - [CLAIM-567](../../record/claims.d/CLAIM-567.md) — Feasible, reachable and reliable are three *(Active)*: 30 rest on it, demonstrated
-- [TERM-131](../../record/terms.d/TERM-131.md) — learning *(Active)*: 30 rest on it
 - [CLAIM-478](../../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Active)*: 29 rest on it, interpretive
 - [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 28 rest on it, interpretive
 - [CLAIM-569](../../record/claims.d/CLAIM-569.md) — Cheap to keep is not cheap to acquire *(Active)*: 20 rest on it, demonstrated
 - [CLAIM-574](../../record/claims.d/CLAIM-574.md) — Yoneda distinctions grow with the probes *(Active)*: 19 rest on it, demonstrated
 - [CLAIM-563](../../record/claims.d/CLAIM-563.md) — Budget b closes under composition iff b∘b ≤ b *(Active)*: 17 rest on it, demonstrated
 - [CLAIM-581](../../record/claims.d/CLAIM-581.md) — Transition threshold is a pseudo-ultrametric *(Active)*: 15 rest on it, demonstrated
-- [CLAIM-566](../../record/claims.d/CLAIM-566.md) — Assembly, persistence, regeneration differ *(Active)*: 13 rest on it, interpretive
+- [CLAIM-566](../../record/claims.d/CLAIM-566.md) — Assembly, persistence, regeneration differ *(Active)*: 14 rest on it, interpretive
 - [CLAIM-1218](../../record/claims.d/CLAIM-1218.md) — A meme can be a nucleation site *(Active)*: 13 rest on it, interpretive
 - [CASE-199](../../record/cases.d/CASE-199.md) — Three configurations with one-way costs *(Active)*: 13 rest on it
 - [CASE-357](../../record/cases.d/CASE-357.md) — Trigger residue after suppressive fine-tuning *(Active)*: 12 rest on it
@@ -403,7 +404,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 116 rest on it: Regime, governance and capacity fail separately [bears_on [QUESTION-388](../../record/questions.d/QUESTION-388.md); complements [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-566](../../record/claims.d/CLAIM-566.md)] (also: will-organization)
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 121 rest on it: Regime, governance and capacity fail separately [bears_on [QUESTION-388](../../record/questions.d/QUESTION-388.md); complements [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-566](../../record/claims.d/CLAIM-566.md)] (also: will-organization)
 - [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 92 rest on it: Reaching a target can cost more than holding it [grounds [CASE-233](../../record/cases.d/CASE-233.md); complements [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-575](../../record/claims.d/CLAIM-575.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md)] (also: readiness, formal-apparatus)
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 36 rest on it: Hard constraints cannot enlarge reach [bears_on [QUESTION-378](../../record/questions.d/QUESTION-378.md); complements [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-589](../../record/claims.d/CLAIM-589.md)] (also: formal-apparatus, governing-possibility)
 - [CLAIM-1042](../../record/claims.d/CLAIM-1042.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 34 rest on it: Duplicate perspectives add no coverage [bears_on [QUESTION-529](../../record/questions.d/QUESTION-529.md); complements [CLAIM-1118](../../record/claims.d/CLAIM-1118.md)] (also: readiness, formal-apparatus)
@@ -414,7 +415,7 @@ lines.
 - [CLAIM-574](../../record/claims.d/CLAIM-574.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 19 rest on it: Yoneda distinctions grow with the probes [grounds [THEORY-032](../../record/theory.d/THEORY-032.md); bears_on [QUESTION-384](../../record/questions.d/QUESTION-384.md), [QUESTION-393](../../record/questions.d/QUESTION-393.md); complements [CLAIM-1046](../../record/claims.d/CLAIM-1046.md), [CLAIM-564](../../record/claims.d/CLAIM-564.md), [CLAIM-590](../../record/claims.d/CLAIM-590.md)] (also: formal-apparatus, pragmatic-transport, distributed-agency)
 - [CLAIM-563](../../record/claims.d/CLAIM-563.md), Active (demonstrated, thesis), 17 rest on it: Budget b closes under composition iff b∘b ≤ b [uses [TERM-105](../../record/terms.d/TERM-105.md), [TERM-114](../../record/terms.d/TERM-114.md); complements [CLAIM-571](../../record/claims.d/CLAIM-571.md)] (also: formal-apparatus)
 - [CLAIM-581](../../record/claims.d/CLAIM-581.md), Active (demonstrated, thesis), 15 rest on it: Transition threshold is a pseudo-ultrametric [rests_on [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-571](../../record/claims.d/CLAIM-571.md); complements [CLAIM-590](../../record/claims.d/CLAIM-590.md), [CLAIM-594](../../record/claims.d/CLAIM-594.md)] (also: formal-apparatus)
-- [CLAIM-566](../../record/claims.d/CLAIM-566.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 13 rest on it: Assembly, persistence, regeneration differ [bears_on [QUESTION-396](../../record/questions.d/QUESTION-396.md); complements [CLAIM-025](../../record/claims.d/CLAIM-025.md)] (also: distributed-agency)
+- [CLAIM-566](../../record/claims.d/CLAIM-566.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 14 rest on it: Assembly, persistence, regeneration differ [bears_on [QUESTION-396](../../record/questions.d/QUESTION-396.md); complements [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-2008](../../record/claims.d/CLAIM-2008.md)] (also: distributed-agency)
 - [CLAIM-1218](../../record/claims.d/CLAIM-1218.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 13 rest on it: A meme can be a nucleation site [bears_on [QUESTION-380](../../record/questions.d/QUESTION-380.md)] (also: distributed-agency, pragmatic-transport)
 - [CLAIM-586](../../record/claims.d/CLAIM-586.md), Active (demonstrated, thesis), 11 rest on it: Unbudgeted frustration persists at every budget [complements [CLAIM-564](../../record/claims.d/CLAIM-564.md), [CLAIM-568](../../record/claims.d/CLAIM-568.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-922](../../record/claims.d/CLAIM-922.md)] (also: formal-apparatus, distributed-agency)
 - [CLAIM-583](../../record/claims.d/CLAIM-583.md), Active (demonstrated, thesis), 10 rest on it: Compatibility equivalence isn't reach equivalence [uses [TERM-114](../../record/terms.d/TERM-114.md); complements [CLAIM-560](../../record/claims.d/CLAIM-560.md), [CLAIM-565](../../record/claims.d/CLAIM-565.md), [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-590](../../record/claims.d/CLAIM-590.md), [CLAIM-607](../../record/claims.d/CLAIM-607.md)] (also: formal-apparatus)
@@ -465,6 +466,7 @@ lines.
 - [CLAIM-1439](../../record/claims.d/CLAIM-1439.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Resource composition fixes the modal logic of reach [rests_on [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-571](../../record/claims.d/CLAIM-571.md), [CLAIM-581](../../record/claims.d/CLAIM-581.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md); bears_on [QUESTION-546](../../record/questions.d/QUESTION-546.md)] (also: formal-apparatus)
 - [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Active (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands [rests_on [CLAIM-1121](../../record/claims.d/CLAIM-1121.md); bears_on [QUESTION-565](../../record/questions.d/QUESTION-565.md)] (also: rightful-power)
 - [CLAIM-1637](../../record/claims.d/CLAIM-1637.md), Active (demonstrated, thesis), 1 rest on it: The apparatus can move the joint frontier with the model fixed [rests_on [CLAIM-1115](../../record/claims.d/CLAIM-1115.md), [CLAIM-1190](../../record/claims.d/CLAIM-1190.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)] (also: learning-and-inquiry)
+- [CLAIM-2008](../../record/claims.d/CLAIM-2008.md), Active (demonstrated, thesis), 1 rest on it: Sampling organizations conditional on survival over-represents persistence-compatible configurations, so compatibility is no evidence of self-maintenance [complements [CLAIM-566](../../record/claims.d/CLAIM-566.md)] (also: transient-support)
 - [CLAIM-565](../../record/claims.d/CLAIM-565.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Reconfiguration complexity cuts across clones [grounds [THEORY-1407](../../record/theory.d/THEORY-1407.md), [THEORY-1413](../../record/theory.d/THEORY-1413.md); bears_on [QUESTION-376](../../record/questions.d/QUESTION-376.md); complements [CLAIM-578](../../record/claims.d/CLAIM-578.md), [CLAIM-583](../../record/claims.d/CLAIM-583.md)] (also: formal-apparatus)
 - [CLAIM-572](../../record/claims.d/CLAIM-572.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Shared budgets give disconnected splits [rests_on [CLAIM-570](../../record/claims.d/CLAIM-570.md), [CLAIM-574](../../record/claims.d/CLAIM-574.md); bears_on [QUESTION-374](../../record/questions.d/QUESTION-374.md); complements [CLAIM-592](../../record/claims.d/CLAIM-592.md)] (also: readiness, formal-apparatus)
 - [CLAIM-575](../../record/claims.d/CLAIM-575.md), Active (demonstrated, thesis), 0 rest on it: Diagnosing an obstruction can be PSPACE-hard [rests_on [CLAIM-578](../../record/claims.d/CLAIM-578.md); grounds [THEORY-1372](../../record/theory.d/THEORY-1372.md), [THEORY-1375](../../record/theory.d/THEORY-1375.md); complements [CLAIM-556](../../record/claims.d/CLAIM-556.md), [CLAIM-568](../../record/claims.d/CLAIM-568.md), [CLAIM-571](../../record/claims.d/CLAIM-571.md)] (also: formal-apparatus)
@@ -614,7 +616,7 @@ lines.
 
 - [TERM-105](../../record/terms.d/TERM-105.md), Active, 40 rest on it: resource constraint [complements [TERM-114](../../record/terms.d/TERM-114.md)] (also: readiness)
 - [TERM-114](../../record/terms.d/TERM-114.md), Active, 40 rest on it: resource-bounded constraint system [complements [TERM-105](../../record/terms.d/TERM-105.md), [TERM-116](../../record/terms.d/TERM-116.md), [TERM-185](../../record/terms.d/TERM-185.md); draws_on [THEORY-1435](../../record/theory.d/THEORY-1435.md)]
-- [TERM-131](../../record/terms.d/TERM-131.md), Active, 30 rest on it: learning (also: learned-structure)
+- [TERM-131](../../record/terms.d/TERM-131.md), Active, 31 rest on it: learning (also: learned-structure)
 - [TERM-117](../../record/terms.d/TERM-117.md), Active, 11 rest on it: productive nucleus (also: nucleating-argument)
 - [TERM-185](../../record/terms.d/TERM-185.md), Active, 11 rest on it: potential consequentiality [complements [TERM-114](../../record/terms.d/TERM-114.md)] (also: governing-possibility, learned-structure)
 - [TERM-158](../../record/terms.d/TERM-158.md), Active, 7 rest on it: richness (also: distributed-agency)
@@ -694,6 +696,10 @@ lines.
 - [ARG-227](../../record/arguments.d/ARG-227.md), Proposed, 0 rest on it: Three learners → no scalar learning optimum [rests_on [CLAIM-1197](../../record/claims.d/CLAIM-1197.md); concludes [CLAIM-1036](../../record/claims.d/CLAIM-1036.md), [CLAIM-1130](../../record/claims.d/CLAIM-1130.md)] (also: learned-structure, learning-and-inquiry)
 - [ARG-295](../../record/arguments.d/ARG-295.md), Proposed, 0 rest on it: Werner and Hardt's account of opportunities as a commons, as evidence, shows that untried possibility is governed indirectly, through who may specify it, not left ungoverned [grounds [THEORY-2635](../../record/theory.d/THEORY-2635.md); concludes [CLAIM-1173](../../record/claims.d/CLAIM-1173.md)] (also: governing-possibility)
 - [ARG-329](../../record/arguments.d/ARG-329.md), Rejected, 0 rest on it: The bounded-memory theorem of Hopkins and colleagues, read as a point on a frontier, shows that queries, memory and samples trade against one another in active learning [grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md); concludes [CLAIM-1977](../../record/claims.d/CLAIM-1977.md)] (also: learning-and-inquiry)
+
+### DISTINCTION
+
+- [DISTINCTION-037](../../record/distinctions.d/DISTINCTION-037.md), Proposed, 1 rest on it: Persistence explained by selection differs from persistence explained by self-maintenance [between [CLAIM-2008](../../record/claims.d/CLAIM-2008.md), [CLAIM-566](../../record/claims.d/CLAIM-566.md)] (also: transient-support)
 
 ### LEAD
 

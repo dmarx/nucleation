@@ -187,7 +187,7 @@ A6 §1 (ChatGPT) cited this case for feuds: "The Hatfield–McCoy phenomenon
 extends this example in an important direction: the rivalry can
 potentially outlive not only its participants, but also the substantive
 dispute that established it." That is a variation of this case, filed as
-[CASE-tmpeo1iz](CASE-tmpeo1iz.md): here the competitive stakes are held fixed, there the
+[CASE-503](CASE-503.md): here the competitive stakes are held fixed, there the
 originating dispute is gone. A2 of the same exchange gave this case's
 point for family rivalries: "eventually, the descendants may have no
 personal connection to the original injustice, yet feel a profound
@@ -197,18 +197,18 @@ injury. It is a capacity to participate in, reproduce and teach an
 antagonistic relationship."
 
 A6 §3 went further, to "the feud itself as a candidate organization,
-distributed across both families" ([CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md)). This case's reservation
+distributed across both families" ([CLAIM-2012](../claims.d/CLAIM-2012.md)). This case's reservation
 stands against that step as it stands against the rivalry: it "cannot
-show ... that it is a system". [CLAIM-tmpakhuh](../claims.d/CLAIM-tmpakhuh.md) states the observation that
+show ... that it is a system". [CLAIM-2012](../claims.d/CLAIM-2012.md) states the observation that
 would, which is this case's A5 variation applied across the parties: cut
 the channel between them with each side's transmission intact. In
-[DISTINCTION-tmpymxt7](../distinctions.d/DISTINCTION-tmpymxt7.md)'s terms this case is a rivalry while its stakes are
+[DISTINCTION-036](../distinctions.d/DISTINCTION-036.md)'s terms this case is a rivalry while its stakes are
 fixed. No change proposed. This note is the assistant's (Claude, in this
 session), relaying A's text.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **A parallel.** Claims to Laikipia
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **A parallel.** Claims to Laikipia
 grounded in the Anglo-Maasai treaties of 1904 and 1911 were carried into
 the 2015–2017 invasions, an MP arguing "the Anglo-Maasai treaties had
 expired" (Results, "Conflicts that 'Resonate'"): an antagonism outliving
@@ -218,12 +218,12 @@ paper does not trace the carrying. No change.
 ## Note of 2026-12-14: Operti, Lampronti and Sgourev (2019), read
 
 An actual instance of the case's "institutionalized rivalry", from Operti,
-Lampronti and Sgourev 2019 ([LIT-tmpe1wif](../literature.d/LIT-tmpe1wif.md), read in [NOTE-tmpihaqd](../notes.d/NOTE-tmpihaqd.md);
-[THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md)). In the Palio di Siena, rivalries between contrade "are
+Lampronti and Sgourev 2019 ([LIT-4338](../literature.d/LIT-4338.md), read in [NOTE-2587](../notes.d/NOTE-2587.md);
+[THEORY-2683](../theory.d/THEORY-2683.md)). In the Palio di Siena, rivalries between contrade "are
 formally declared, requiring a vote by the members of each contrada to be
 both initiated and terminated" (p. 10). Some are centuries old: the
 Torre-Oca rivalry "dates back to July 26th, 1671" (fn. 3, after Dundes and
-Falassi, [LIT-tmp30y56](../literature.d/LIT-tmp30y56.md), unread). And a newcomer is told: "this is our rival,
+Falassi, [LIT-4335](../literature.d/LIT-4335.md), unread). And a newcomer is told: "this is our rival,
 this is the first thing you should know" (p. 10, a retired jockey), the
 case's "A young fan might learn that a particular opponent matters *before*
 understanding why", in a jockey who carries the rivalry only while
@@ -234,6 +234,6 @@ way" now has a documented rivalry that outlived every carrier, kept as a
 declared relation between two organizations. A5's discriminating variation,
 interrupting transmission, is not tested. The paper's own finding, that a
 contrada's rivals raise its odds of race violence by 2.75 each (p. 23),
-bears on the rivalry's effects, not its persistence. [THEORY-tmppou9f](../theory.d/THEORY-tmppou9f.md) could
+bears on the rivalry's effects, not its persistence. [THEORY-2683](../theory.d/THEORY-2683.md) could
 be added to the case's `reported_in`; this note leaves the frontmatter to
 the lead.

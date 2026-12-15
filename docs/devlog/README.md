@@ -6,6 +6,10 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [14 Dec 21:55 — Covering OntoClean in two phases: one filer files the alternatives, the other notes or extends them](2026-12.md#covering-ontoclean-in-two-phases-one-filer-files-the-alternatives-the-other-notes-or-extends-them)
+- [14 Dec 17:30 — Four readings where no primary work could be read: neighbours and citing works carried the run](2026-12.md#four-readings-where-no-primary-work-could-be-read-neighbours-and-citing-works-carried-the-run)
+- [14 Dec 08:01 — There is no single test of individuation on the record: the lead named one, and the owner corrected it](2026-12.md#there-is-no-single-test-of-individuation-on-the-record-the-lead-named-one-and-the-owner-corrected-it)
+- [14 Dec 04:57 — Eleven workers in one tree for one exchange: registrars beside filers, and where the briefs misled](2026-12.md#eleven-workers-in-one-tree-for-one-exchange-registrars-beside-filers-and-where-the-briefs-misled)
 - [13 Dec 21:40 — Five filers in one tree: work-in-progress commits caught stubs, and CI's repair collided with a filer's edit](2026-12.md#five-filers-in-one-tree-work-in-progress-commits-caught-stubs-and-cis-repair-collided-with-a-filers-edit)
 - [13 Dec 21:40 — Copies for the forgetting lead came through course folders and repositories' machine interfaces, not publishers](2026-12.md#copies-for-the-forgetting-lead-came-through-course-folders-and-repositories-machine-interfaces-not-publishers)
 - [13 Dec 19:53 — Converting the book's pages to text cut code blocks at the first '<', and readers who skipped code lost prose](2026-12.md#converting-the-books-pages-to-text-cut-code-blocks-at-the-first--and-readers-who-skipped-code-lost-prose)
@@ -47,9 +51,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-81 entries across 2 books, newest first.
+85 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 38 | 2026-12-02 | 2026-12-13 |
+| [2026-12](2026-12.md) | 42 | 2026-12-02 | 2026-12-14 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

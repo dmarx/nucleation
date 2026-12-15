@@ -1,15 +1,15 @@
 ### Added
 
-- Readings for the owner's persistence-profile hypothesis ([CLAIM-tmptxj4f](record/claims.d/CLAIM-tmptxj4f.md)):
-  Santelices 1999 ([THEORY-tmpvkbe9](record/theory.d/THEORY-tmpvkbe9.md)), prior art for its form, with
-  [ARG-tmpihelz](record/arguments.d/ARG-tmpihelz.md); Godfrey-Smith 2013 ([THEORY-tmpcr54e](record/theory.d/THEORY-tmpcr54e.md)) and his objection to
-  Santelices's scheme as [CLAIM-tmpieood](record/claims.d/CLAIM-tmpieood.md); chapter 4 of Godfrey-Smith 2009
+- Readings for the owner's persistence-profile hypothesis ([CLAIM-2031](record/claims.d/CLAIM-2031.md)):
+  Santelices 1999 ([THEORY-2684](record/theory.d/THEORY-2684.md)), prior art for its form, with
+  [ARG-346](record/arguments.d/ARG-346.md); Godfrey-Smith 2013 ([THEORY-2680](record/theory.d/THEORY-2680.md)) and his objection to
+  Santelices's scheme as [CLAIM-2032](record/claims.d/CLAIM-2032.md); chapter 4 of Godfrey-Smith 2009
   from the author's sample.
-- Readings for the feud claim ([CLAIM-tmpga8oe](record/claims.d/CLAIM-tmpga8oe.md)): Pellis et al. 2018 on
-  Loisaba ([THEORY-tmpxi468](record/theory.d/THEORY-tmpxi468.md)), Gonnet 2018 as a stand-in for Luhmann's
-  chapter on conflict ([THEORY-tmpdsq94](record/theory.d/THEORY-tmpdsq94.md)), Bramsen 2023 ([THEORY-tmpkpljh](record/theory.d/THEORY-tmpkpljh.md)),
-  the Palio rivalries ([THEORY-tmppou9f](record/theory.d/THEORY-tmppou9f.md)), and Gould's findings at the depth
-  of abstracts; nine ARGs, and [CLAIM-tmpmgt6z](record/claims.d/CLAIM-tmpmgt6z.md), that a conflictual
+- Readings for the feud claim ([CLAIM-2017](record/claims.d/CLAIM-2017.md)): Pellis et al. 2018 on
+  Loisaba ([THEORY-2685](record/theory.d/THEORY-2685.md)), Gonnet 2018 as a stand-in for Luhmann's
+  chapter on conflict ([THEORY-2681](record/theory.d/THEORY-2681.md)), Bramsen 2023 ([THEORY-2682](record/theory.d/THEORY-2682.md)),
+  the Palio rivalries ([THEORY-2683](record/theory.d/THEORY-2683.md)), and Gould's findings at the depth
+  of abstracts; nine ARGs, and [CLAIM-2033](record/claims.d/CLAIM-2033.md), that a conflictual
   interaction is a combined form while it lasts.
 
 ### Changed

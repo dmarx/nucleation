@@ -46,19 +46,19 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 99 rest on it, demonstrated
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 100 rest on it, demonstrated
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
 - [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 55 rest on it, interpretive
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
 - [CLAIM-567](../../record/claims.d/CLAIM-567.md) — Feasible, reachable and reliable are three *(Active)*: 30 rest on it, demonstrated
 - [CLAIM-478](../../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Active)*: 29 rest on it, interpretive
 - [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 28 rest on it, interpretive
+- [CLAIM-463](../../record/claims.d/CLAIM-463.md) — Restoring conditions need not restore capacity *(Active)*: 22 rest on it, demonstrated
 - [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 20 rest on it, interpretive
 - [CLAIM-569](../../record/claims.d/CLAIM-569.md) — Cheap to keep is not cheap to acquire *(Active)*: 20 rest on it, demonstrated
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 18 rest on it, demonstrated
 - [CLAIM-673](../../record/claims.d/CLAIM-673.md) — An arrangement can erode the capacity to govern it *(Active)*: 17 rest on it, interpretive
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md) — Free will and autonomy come in degrees *(Active)*: 16 rest on it, interpretive
-- [CLAIM-463](../../record/claims.d/CLAIM-463.md) — Restoring conditions need not restore capacity *(Active)*: 16 rest on it, demonstrated
 - [CLAIM-455](../../record/claims.d/CLAIM-455.md) — Legibility regimes ordered only per task *(Active)*: 11 rest on it, demonstrated
 - [CLAIM-576](../../record/claims.d/CLAIM-576.md) — A system is its process repertoire *(Active)*: 9 rest on it, interpretive
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md) — Informational closure need not keep interventions *(Active)*: 3 rest on it, demonstrated
@@ -184,19 +184,19 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 99 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 100 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [complements [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
 - [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 55 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 36 rest on it: Hard constraints cannot enlarge reach [complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)]
 - [CLAIM-567](../../record/claims.d/CLAIM-567.md), Active (demonstrated, thesis), 30 rest on it: Feasible, reachable and reliable are three [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
 - [CLAIM-478](../../record/claims.d/CLAIM-478.md), Active (interpretive, thesis), 29 rest on it: Rate differences make structure [grounds [LIT-1292](../../record/literature.d/LIT-1292.md), [LIT-582](../../record/literature.d/LIT-582.md), [LIT-905](../../record/literature.d/LIT-905.md), [THEORY-2408](../../record/theory.d/THEORY-2408.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-761](../../record/claims.d/CLAIM-761.md), Active (interpretive, thesis), 28 rest on it: Stabilized constraints as stored work [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md); complements [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-478](../../record/claims.d/CLAIM-478.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md), [CLAIM-760](../../record/claims.d/CLAIM-760.md)]
+- [CLAIM-463](../../record/claims.d/CLAIM-463.md), Active (demonstrated, thesis), 22 rest on it: Restoring conditions need not restore capacity
 - [CLAIM-352](../../record/claims.d/CLAIM-352.md), Active (interpretive, thesis), 20 rest on it: Sen's two freedoms map reach and organization [complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-569](../../record/claims.d/CLAIM-569.md), Active (demonstrated, thesis), 20 rest on it: Cheap to keep is not cheap to acquire
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 18 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-673](../../record/claims.d/CLAIM-673.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-673](../../record/claims.d/CLAIM-673.md), Active (interpretive, thesis), 17 rest on it: An arrangement can erode the capacity to govern it [complements [CLAIM-675](../../record/claims.d/CLAIM-675.md)]
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md), Active (interpretive, thesis), 16 rest on it: Free will and autonomy come in degrees [grounds [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-654](../../record/theory.d/THEORY-654.md); complements [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
-- [CLAIM-463](../../record/claims.d/CLAIM-463.md), Active (demonstrated, thesis), 16 rest on it: Restoring conditions need not restore capacity
 - [CLAIM-455](../../record/claims.d/CLAIM-455.md), Active (demonstrated, thesis), 11 rest on it: Legibility regimes ordered only per task
 - [CLAIM-576](../../record/claims.d/CLAIM-576.md), Active (interpretive, thesis), 9 rest on it: A system is its process repertoire [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md), Active (demonstrated, thesis), 3 rest on it: Informational closure need not keep interventions [grounds [THEORY-424](../../record/theory.d/THEORY-424.md), [THEORY-820](../../record/theory.d/THEORY-820.md), [THEORY-848](../../record/theory.d/THEORY-848.md)]

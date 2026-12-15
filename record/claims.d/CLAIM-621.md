@@ -135,7 +135,7 @@ this note is the assistant's (Claude, in this session), reporting A's
 
 ## Note of 2026-12-14: Gonnet (2018), read
 
-From [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md) ([LIT-tmpofps6](../literature.d/LIT-tmpofps6.md)). **A parallel.** Luhmann, second-hand
+From [NOTE-2583](../notes.d/NOTE-2583.md) ([LIT-4340](../literature.d/LIT-4340.md)). **A parallel.** Luhmann, second-hand
 through Gonnet: conflicts "sirven, precisamente, para la continuación de
 la comunicación por medio de una de las posibilidades que mantiene
 abiertas: la utilización del no" (Luhmann 1998: 350). Communication

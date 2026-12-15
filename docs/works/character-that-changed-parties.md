@@ -24,7 +24,7 @@ None yet. A work's summary is an EXEC that carries `works: [character-that-chang
 
 Most relied on first; the roots are usually at the top. A work has no questions of its own: these are the open questions its members answer or bear on.
 
-- [QUESTION-118](../../record/questions.d/QUESTION-118.md) — When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? *(Open)* (not a member): bearing on it: [CLAIM-1041](../../record/claims.d/CLAIM-1041.md), [CLAIM-1047](../../record/claims.d/CLAIM-1047.md), [CLAIM-1067](../../record/claims.d/CLAIM-1067.md), [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), [CLAIM-1129](../../record/claims.d/CLAIM-1129.md), [CLAIM-1154](../../record/claims.d/CLAIM-1154.md), [CLAIM-1158](../../record/claims.d/CLAIM-1158.md), [CLAIM-1159](../../record/claims.d/CLAIM-1159.md), [CLAIM-1206](../../record/claims.d/CLAIM-1206.md), [CLAIM-1647](../../record/claims.d/CLAIM-1647.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-615](../../record/claims.d/CLAIM-615.md), [CLAIM-617](../../record/claims.d/CLAIM-617.md), [CLAIM-983](../../record/claims.d/CLAIM-983.md), [CLAIM-986](../../record/claims.d/CLAIM-986.md)
+- [QUESTION-118](../../record/questions.d/QUESTION-118.md) — When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? *(Open)* (not a member): bearing on it: [CLAIM-1041](../../record/claims.d/CLAIM-1041.md), [CLAIM-1047](../../record/claims.d/CLAIM-1047.md), [CLAIM-1067](../../record/claims.d/CLAIM-1067.md), [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), [CLAIM-1129](../../record/claims.d/CLAIM-1129.md), [CLAIM-1154](../../record/claims.d/CLAIM-1154.md), [CLAIM-1158](../../record/claims.d/CLAIM-1158.md), [CLAIM-1159](../../record/claims.d/CLAIM-1159.md), [CLAIM-1206](../../record/claims.d/CLAIM-1206.md), [CLAIM-1647](../../record/claims.d/CLAIM-1647.md), [CLAIM-2035](../../record/claims.d/CLAIM-2035.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-615](../../record/claims.d/CLAIM-615.md), [CLAIM-617](../../record/claims.d/CLAIM-617.md), [CLAIM-983](../../record/claims.d/CLAIM-983.md), [CLAIM-986](../../record/claims.d/CLAIM-986.md)
 
 ## Load-bearing members
 
@@ -32,6 +32,7 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
+- [CLAIM-420](../../record/claims.d/CLAIM-420.md) — Influence persists in three separable ways *(Active)*: 3 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -66,7 +67,7 @@ lines.
 ### CLAIM
 
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-420](../../record/claims.d/CLAIM-420.md)]
-- [CLAIM-420](../../record/claims.d/CLAIM-420.md), Active (interpretive, thesis), 2 rest on it: Influence persists in three separable ways [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
+- [CLAIM-420](../../record/claims.d/CLAIM-420.md), Active (interpretive, thesis), 3 rest on it: Influence persists in three separable ways [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
 
 ## Retired, bearing on members
 

@@ -121,7 +121,7 @@ dissent. The survey finds none.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md) ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)). **An instance of what this reading
+From [NOTE-2594](../notes.d/NOTE-2594.md) ([LIT-4342](../literature.d/LIT-4342.md)). **An instance of what this reading
 warns against.** Welty and Guarino formalize unity on Simons's part
 relation, taking anti-symmetry, transitivity and weak supplementation as
 given ("Axiomatization of the part relation, adapted from Simons", Table

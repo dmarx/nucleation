@@ -6,6 +6,9 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [14 Dec 21:54 — OntoClean covered: four papers and Guizzardi's thesis read; the persistence-profile hypothesis and the feud given alternative readings](2026-12.md#ontoclean-covered-four-papers-and-guizzardis-thesis-read-the-persistence-profile-hypothesis-and-the-feud-given-alternative-readings)
+- [14 Dec 17:29 — Four readings for the persistence-profile hypothesis: Santelices found as prior art, the feud claim read against Luhmann, Bramsen and Gould](2026-12.md#four-readings-for-the-persistence-profile-hypothesis-santelices-found-as-prior-art-the-feud-claim-read-against-luhmann-bramsen-and-gould)
+- [14 Dec 04:54 — The exchange "Wars of the Roses" filed: feuds as self-maintaining organizations, 141 works registered and ranked](2026-12.md#the-exchange-wars-of-the-roses-filed-feuds-as-self-maintaining-organizations-141-works-registered-and-ranked)
 - [13 Dec 21:45 — The forgetting lead read and filed: garbage collection, compiler analyses, belief revision and adaptive forgetting](2026-12.md#the-forgetting-lead-read-and-filed-garbage-collection-compiler-analyses-belief-revision-and-adaptive-forgetting)
 - [13 Dec 19:53 — Crafting Interpreters read and filed](2026-12.md#crafting-interpreters-read-and-filed)
 - [9 Dec 16:49 — The natural-evil lead: Darwin, Nagasawa, Schopenhauer, Leopold, Rolston and Birch read; Gould, Rolston 1988 and Wille unavailable](2026-12.md#the-natural-evil-lead-darwin-nagasawa-schopenhauer-leopold-rolston-and-birch-read-gould-rolston-1988-and-wille-unavailable)
@@ -57,11 +60,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-414 entries across 4 books, newest first.
+417 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 48 | 2026-12-02 | 2026-12-13 |
+| [2026-12](2026-12.md) | 51 | 2026-12-02 | 2026-12-14 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

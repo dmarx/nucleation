@@ -14,13 +14,13 @@ regulation as the governance of which organizations a system can attain, sustain
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 28 | 13 | 0 | 0 | 41 |
-| QUESTION | 3 | 0 | 0 | 1 | 4 |
+| CLAIM | 29 | 13 | 0 | 0 | 42 |
+| QUESTION | 4 | 0 | 0 | 1 | 5 |
 | TERM | 6 | 5 | 0 | 0 | 11 |
 | CASE | 3 | 1 | 0 | 0 | 4 |
 | ARG | 2 | 3 | 0 | 0 | 5 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 8 | 0 | 0 | 0 | 8 |
+| LEAD | 9 | 0 | 0 | 0 | 9 |
 
 ## Open questions
 
@@ -29,6 +29,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-528](../../record/questions.d/QUESTION-528.md) — What object secures readiness again after each retuning, a family of demand specifications closed under the move from D to each alternative with readiness for the family required again from there, or a viability kernel defined recursively over sequences of changes, and do the two coincide? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md) — How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? *(Open)*: bearing on it: [CLAIM-1439](../../record/claims.d/CLAIM-1439.md)
 - [QUESTION-622](../../record/questions.d/QUESTION-622.md) — Do the objectives organizing a relationship become increasingly represented in the constitution of its participants? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-630](../../record/questions.d/QUESTION-630.md) — Can an organization sustain itself through increasingly autonomous constituents, including ones able to leave or supersede it? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -47,6 +48,7 @@ luria's pending report counts.
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-1066](../../record/claims.d/CLAIM-1066.md) — Slow modes carry identity, must stay controllable *(Active)*: 4 rest on it, interpretive
 - [TERM-164](../../record/terms.d/TERM-164.md) — destructive lock-in *(Active)*: 3 rest on it
+- [TERM-230](../../record/terms.d/TERM-230.md) — engineering of susceptibility *(Proposed)*: 3 rest on it
 - [TERM-231](../../record/terms.d/TERM-231.md) — susceptibility *(Proposed)*: 3 rest on it
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
@@ -71,6 +73,11 @@ through it.
 - [THEORY-2424](../../record/theory.d/THEORY-2424.md) — Self-control strategies that act early, by selecting or modifying situations, can work better than willpower exercised against an impulse already under way *(Proposed)* ← [CLAIM-1737](../../record/claims.d/CLAIM-1737.md)
 - [THEORY-2450](../../record/theory.d/THEORY-2450.md) — When people freely choose among learning activities of varying difficulty, their choices track both their competence and their recent learning progress *(Proposed)* ← [CLAIM-1814](../../record/claims.d/CLAIM-1814.md)
 - [THEORY-2643](../../record/theory.d/THEORY-2643.md) — A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms *(Proposed)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
+- [LIT-4228](../../record/literature.d/LIT-4228.md) — The evolving normative dimensions of 'riot': Towards an elaborated social identity explanation *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
+- [LIT-4245](../../record/literature.d/LIT-4245.md) — Collective action and psychological change: The emergence of new social identities *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
+- [LIT-4302](../../record/literature.d/LIT-4302.md) — 'The Battle of Westminster': developing the social identity model of crowd behaviour in order to explain the initiation and development of collective conflict *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
+- [LIT-4306](../../record/literature.d/LIT-4306.md) — Crowd action as intergroup process: introducing the police perspective *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
+- [LIT-4322](../../record/literature.d/LIT-4322.md) — The Intergroup Dynamics of Collective Empowerment: Substantiating the Social Identity Model of Crowd Behavior *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -116,6 +123,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [TERM-230](../../record/terms.d/TERM-230.md): 1 relation(s) inside, 2 outside; also on will-organization: engineering of susceptibility
 - [ARG-238](../../record/arguments.d/ARG-238.md): 1 relation(s) inside, 2 outside; also on readiness, realizability: Stored work → governance across time
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md): 0 relation(s) inside, 1 outside; also on realizability, formal-apparatus: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself?
+- [QUESTION-630](../../record/questions.d/QUESTION-630.md): 0 relation(s) inside, 1 outside; also on organizational-normativity: Can an organization sustain itself through increasingly autonomous constituents, including ones able to leave or supersede it?
 - [TERM-164](../../record/terms.d/TERM-164.md): 0 relation(s) inside, 1 outside; also on readiness, realizability: destructive lock-in
 - No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-240](../../record/terms.d/TERM-240.md)
 
@@ -156,6 +164,7 @@ lines.
 - [CLAIM-1628](../../record/claims.d/CLAIM-1628.md), Active (interpretive, thesis), 0 rest on it: The capacities support must preserve are the governing ones [uses [TERM-180](../../record/terms.d/TERM-180.md)] (also: dependence-and-domination)
 - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md), Active (interpretive, thesis), 0 rest on it: Misalignment can be the uneven development of an organization's functions, none of them defective [complements [CLAIM-1355](../../record/claims.d/CLAIM-1355.md)] (also: self-correction, gamed-evaluators)
 - [CLAIM-1666](../../record/claims.d/CLAIM-1666.md), Active (interpretive, thesis), 0 rest on it: Abstraction is not enclosure (also: dependence-and-domination)
+- [CLAIM-2014](../../record/claims.d/CLAIM-2014.md), Active (interpretive, thesis), 0 rest on it: An authority's undifferentiated response to a crowd can produce the collective it responds to [grounds [LIT-4228](../../record/literature.d/LIT-4228.md), [LIT-4245](../../record/literature.d/LIT-4245.md), [LIT-4302](../../record/literature.d/LIT-4302.md), [LIT-4306](../../record/literature.d/LIT-4306.md), [LIT-4322](../../record/literature.d/LIT-4322.md)] (also: distributed-agency)
 - [CLAIM-1144](../../record/claims.d/CLAIM-1144.md), Proposed (interpretive, thesis), 0 rest on it: Identity stability and adaptability are in tension [complements [CLAIM-1104](../../record/claims.d/CLAIM-1104.md)] (also: will-organization, realizability)
 - [CLAIM-1414](../../record/claims.d/CLAIM-1414.md), Proposed (demonstrated, thesis), 0 rest on it: Entrenchment needs one-way moves or a lower budget [uses [TERM-185](../../record/terms.d/TERM-185.md)] (also: realizability, formal-apparatus)
 - [CLAIM-1722](../../record/claims.d/CLAIM-1722.md), Proposed (interpretive, thesis), 0 rest on it: Where another party can generate demands on a person's regulation more cheaply than the person can meet them, the person can keep the ability to resist each one and still lose effective autonomy, so an opportunity to decline is not a guarantee (also: dependence-and-domination)
@@ -175,6 +184,7 @@ lines.
 - [QUESTION-528](../../record/questions.d/QUESTION-528.md), Open, 0 rest on it: What object secures readiness again after each retuning, a family of demand specifications closed under the move from D to each alternative with readiness for the family required again from there, or a viability kernel defined recursively over sequences of changes, and do the two coincide? (also: realizability, readiness)
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md), Open, 0 rest on it: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? (also: realizability, formal-apparatus)
 - [QUESTION-622](../../record/questions.d/QUESTION-622.md), Open, 0 rest on it: Do the objectives organizing a relationship become increasingly represented in the constitution of its participants? (also: dependence-and-domination)
+- [QUESTION-630](../../record/questions.d/QUESTION-630.md), Open, 0 rest on it: Can an organization sustain itself through increasingly autonomous constituents, including ones able to leave or supersede it? (also: organizational-normativity)
 - [QUESTION-545](../../record/questions.d/QUESTION-545.md), Answered, 0 rest on it: What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model? (also: record-as-apparatus, organizational-normativity)
 
 ### TERM
@@ -185,8 +195,8 @@ lines.
 - [TERM-180](../../record/terms.d/TERM-180.md), Active, 6 rest on it: constitutional capability (also: dependence-and-domination, rightful-power)
 - [TERM-164](../../record/terms.d/TERM-164.md), Active, 3 rest on it: destructive lock-in (also: readiness, realizability)
 - [TERM-189](../../record/terms.d/TERM-189.md), Active, 2 rest on it: institutional developmental freedom (also: organizational-normativity)
+- [TERM-230](../../record/terms.d/TERM-230.md), Proposed, 3 rest on it: engineering of susceptibility (also: will-organization)
 - [TERM-231](../../record/terms.d/TERM-231.md), Proposed, 3 rest on it: susceptibility (also: will-organization)
-- [TERM-230](../../record/terms.d/TERM-230.md), Proposed, 2 rest on it: engineering of susceptibility (also: will-organization)
 - [TERM-223](../../record/terms.d/TERM-223.md), Proposed, 0 rest on it: governance (also: rightful-power)
 - [TERM-240](../../record/terms.d/TERM-240.md), Proposed, 0 rest on it: temporality (also: readiness)
 - [TERM-244](../../record/terms.d/TERM-244.md), Proposed, 0 rest on it: developmental dual control [draws_on [THEORY-2261](../../record/theory.d/THEORY-2261.md)] (also: learning-and-inquiry)
@@ -220,6 +230,7 @@ lines.
 - [LEAD-304](../../record/leads.d/LEAD-304.md), Open, 0 rest on it: Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances [advances [CLAIM-1453](../../record/claims.d/CLAIM-1453.md), [QUESTION-545](../../record/questions.d/QUESTION-545.md)] (also: organizational-normativity)
 - [LEAD-352](../../record/leads.d/LEAD-352.md), Open, 0 rest on it: Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts [advances [CLAIM-1777](../../record/claims.d/CLAIM-1777.md), [TERM-167](../../record/terms.d/TERM-167.md)] (also: formal-apparatus)
 - [LEAD-492](../../record/leads.d/LEAD-492.md), Open, 0 rest on it: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it [advances [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: dependence-and-domination, flourishing-and-meaning)
+- [LEAD-514](../../record/leads.d/LEAD-514.md), Open, 0 rest on it: Read the elaborated social identity model of crowds, for the owner's claim that an undifferentiated police response produces the crowd it responds to [advances [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)] (also: distributed-agency)
 
 ## Existing accounts
 

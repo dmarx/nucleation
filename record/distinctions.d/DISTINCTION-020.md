@@ -73,7 +73,7 @@ summary: >-
   literature around it"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpga8oe — new, Proposed; named in the note of 2026-12-14 -->
+<!-- inactive-ok-file: CLAIM-2017 — new, Proposed; named in the note of 2026-12-14 -->
 <!-- inactive-ok-file: THEORY-514 — Proposed readings, cited for the limits of this distinction -->
 
 # DISTINCTION-020: Supplied, self-maintaining and organizationally closed structures differ by the architecture of constraint production
@@ -139,7 +139,7 @@ reproduce the motivations responsible for its continuation." Its lesson:
 "if the conditions of an individual's existence were not realized, we
 would not observe its continued existence. But this does not establish
 who or what realizes those conditions." The claim filed from that turn
-is [CLAIM-tmpjvznc](../claims.d/CLAIM-tmpjvznc.md); this distinction is the record's answer to "who or
+is [CLAIM-2021](../claims.d/CLAIM-2021.md); this distinction is the record's answer to "who or
 what".
 
 Placed on it: the whirlpool is this distinction's supplied kind, like the
@@ -154,8 +154,8 @@ producing the other, and the feud is closed; if what renews the
 grievances comes from outside the pair (an instigator, a wider rivalry
 the feud is a front of), it is supplied. Whether the pair is the right
 unit to read it at, rather than two parties each taking the other's acts
-as outside input, is what [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md)'s defeater asks of a feud's
-record; [CLAIM-tmpnshue](../claims.d/CLAIM-tmpnshue.md)'s two-process model is the closed case in
+as outside input, is what [CLAIM-2017](../claims.d/CLAIM-2017.md)'s defeater asks of a feud's
+record; [CLAIM-2024](../claims.d/CLAIM-2024.md)'s two-process model is the closed case in
 miniature. No
 change to the distinction; the placement is the assistant's (Claude, in
 this session).

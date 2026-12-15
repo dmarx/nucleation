@@ -53,7 +53,7 @@ summary: >-
   coupling.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpbn91j DISTINCTION-tmpwg7ge — new, named in the note of 2026-12-14 -->
+<!-- inactive-ok-file: CLAIM-2013 DISTINCTION-035 — new, named in the note of 2026-12-14 -->
 
 # CLAIM-428: Interdependence does not fix its organization
 
@@ -184,7 +184,7 @@ claim's summary confirms. Three passages, all A's, bear on it.
   new and is A's.
 - **Superordinate goals (A15 §4, at the owner's U11 on resolving
   intractable conflict).** Sherif's Robbers Cave experiment (registered in
-  this filing as [LIT-tmps82f9](../literature.d/LIT-tmps82f9.md)): goals "that both groups value but neither can achieve
+  this filing as [LIT-4305](../literature.d/LIT-4305.md)): goals "that both groups value but neither can achieve
   independently" reportedly reduced hostility; "The intervention changes
   the relation through which the participants become mutually
   consequential. Rather than merely persuading the participants to adopt
@@ -196,15 +196,15 @@ claim's summary confirms. Three passages, all A's, bear on it.
   to methodological criticism. It should be treated as a research lead,
   not definitive evidence for a universal mechanism."
 
-[CLAIM-tmpbn91j](CLAIM-tmpbn91j.md), filed from A29, rests on this claim and pairs its
+[CLAIM-2013](CLAIM-2013.md), filed from A29, rests on this claim and pairs its
 cooperative organizations with the feud's antagonistic one;
-[DISTINCTION-tmpwg7ge](../distinctions.d/DISTINCTION-tmpwg7ge.md) separates mutual captivity from just
+[DISTINCTION-035](../distinctions.d/DISTINCTION-035.md) separates mutual captivity from just
 interdependence at equal integration. No change to the claim. The wording
 of this note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) ([LIT-tmp2k3pw](../literature.d/LIT-tmp2k3pw.md)). **A parallel case.** The same
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **A parallel case.** The same
 dependence of Koija's herds on Loisaba's grasslands was organized first
 as a partnership meant to resolve the grazing conflict (Koija Starbeds,
 1999) and then, as the partnership's income went into cattle "paired

@@ -154,7 +154,7 @@ the feature-group half. No relation.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **A parallel.** Guizzardi's "Social
+From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **A parallel.** Guizzardi's "Social
 Being", whose identity survives a change of members, set against a Group
 of members with extensional identity (p. 108), is a version of this
 account's organized social group. His «collective», a whole whose members

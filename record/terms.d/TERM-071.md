@@ -150,17 +150,17 @@ is identity by type or by goal. The definition is unchanged.
 
 The owner, 2026-12-14: "our current hypothesis is that relevant
 classifications of individual correspond to different combinations of
-these persistence classes." It is filed as [CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md), with its open
-form, [QUESTION-tmpkifhm](../questions.d/QUESTION-tmpkifhm.md). It does not contradict "Not a criterion of
+these persistence classes." It is filed as [CLAIM-2031](../claims.d/CLAIM-2031.md), with its open
+form, [QUESTION-639](../questions.d/QUESTION-639.md). It does not contradict "Not a criterion of
 individuality" above: no one sense is made a criterion; the combination
-is proposed as what classifies. The first application is [CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md),
+is proposed as what classifies. The first application is [CLAIM-2017](../claims.d/CLAIM-2017.md),
 a sustained feud judged by its profile across the five senses. No
 change to the definition.
 
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018) and Gonnet (2018), read
 
-From [NOTE-tmpcwmqy](../notes.d/NOTE-tmpcwmqy.md) and [NOTE-tmpb2434](../notes.d/NOTE-tmpb2434.md), for the persistence profile of
-[CLAIM-tmpga8oe](../claims.d/CLAIM-tmpga8oe.md). Luhmann's words here are second-hand ([LIT-tmp5li7t](../literature.d/LIT-tmp5li7t.md) is
+From [NOTE-2585](../notes.d/NOTE-2585.md) and [NOTE-2583](../notes.d/NOTE-2583.md), for the persistence profile of
+[CLAIM-2017](../claims.d/CLAIM-2017.md). Luhmann's words here are second-hand ([LIT-4213](../literature.d/LIT-4213.md) is
 Unfetched).
 
 **Bounds sense 5 for a conflict on Luhmann's account.** Through Gonnet:
@@ -194,21 +194,21 @@ A note, not a change: the definition is unchanged.
 
 Godfrey-Smith: "Organisms are essentially persisters, systems that use
 energy to resist the forces of decay, and only contingently things that
-reproduce" ([LIT-tmp30tuz](../literature.d/LIT-tmp30tuz.md), [NOTE-tmpdke7p](../notes.d/NOTE-tmpdke7p.md), p. 12). His organism is defined
+reproduce" ([LIT-4334](../literature.d/LIT-4334.md), [NOTE-2586](../notes.d/NOTE-2586.md), p. 12). His organism is defined
 by a kind of persistence, self-maintenance "despite turnover of material",
 nearest to this term's viable persistence, and set beside a second role,
 the Darwinian individual, defined by reproduction, which is not among the
-term's senses ([THEORY-tmpcr54e](../theory.d/THEORY-tmpcr54e.md)). Bearing on the term's use as a
-classifier ([CLAIM-tmptxj4f](../claims.d/CLAIM-tmptxj4f.md)): in his scheme persistence is one role among
+term's senses ([THEORY-2680](../theory.d/THEORY-2680.md)). Bearing on the term's use as a
+classifier ([CLAIM-2031](../claims.d/CLAIM-2031.md)): in his scheme persistence is one role among
 two, not the whole classifier. A parallel; no relation, and no change to
 the definition.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md); pages are the thesis's printed
+From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md); pages are the thesis's printed
 pages). **Consistent with "Not a criterion of individuality", and a
 mapping of the senses; the mapping is the assistant's.** In Guizzardi's
-typology ([THEORY-tmptzjwd](../theory.d/THEORY-tmptzjwd.md)) a principle of identity comes only from a kind,
+typology ([THEORY-2687](../theory.d/THEORY-2687.md)) a principle of identity comes only from a kind,
 a classifier that applies to its instances "necessarily, i.e., in every
 possible world" (p. 101), never from a property an individual can gain or
 lose. Sense by sense:
@@ -233,36 +233,36 @@ lose. Sense by sense:
    (p. 124). Whatever can branch cannot be identity on his view.
 
 Which way the term's senses classify, across kinds or as kinds, is filed
-as two alternatives, [CLAIM-tmpuuwxk](../claims.d/CLAIM-tmpuuwxk.md) and [CLAIM-tmpfehmw](../claims.d/CLAIM-tmpfehmw.md). A note, not a
+as two alternatives, [CLAIM-2038](../claims.d/CLAIM-2038.md) and [CLAIM-2035](../claims.d/CLAIM-2035.md). A note, not a
 change: the definition is unchanged.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From [NOTE-tmp662d9](../notes.d/NOTE-tmp662d9.md), [NOTE-tmpl08oi](../notes.d/NOTE-tmpl08oi.md) and [NOTE-tmp85hhg](../notes.d/NOTE-tmp85hhg.md) (Guarino and Welty,
-[LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), [LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), [LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md)); [THEORY-tmpjkc97](../theory.d/THEORY-tmpjkc97.md). **Which
+From [NOTE-2593](../notes.d/NOTE-2593.md), [NOTE-2595](../notes.d/NOTE-2595.md) and [NOTE-2594](../notes.d/NOTE-2594.md) (Guarino and Welty,
+[LIT-4343](../literature.d/LIT-4343.md), [LIT-4345](../literature.d/LIT-4345.md), [LIT-4342](../literature.d/LIT-4342.md)); [THEORY-2686](../theory.d/THEORY-2686.md). **Which
 senses bear on identity and which on unity; the mapping is the
 assistant's.** The note of 2026-12-14 on Guizzardi (2005) sorts the senses
 by phase, role and kind. OntoClean adds a second division, which that
 note does not draw: identity, "the problem of being able to recognize
 individual entities in the world as being the same (or different)", is
 not unity, "being able to recognize all the parts that form an individual
-entity" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 154). On it:
+entity" ([LIT-4343](../literature.d/LIT-4343.md), p. 154). On it:
 
 - **Historical (3): identity.** It is a diachronic identity criterion in
   OntoClean's form, a condition entailed by sameness across two times
-  ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 4, clause (3), p. 58), and necessary only,
+  ([LIT-4342](../literature.d/LIT-4342.md), Definition 4, clause (3), p. 58), and necessary only,
   which OntoClean allows: criteria "can be only sufficient or only
-  necessary" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §3.2). The record already uses it so
+  necessary" ([LIT-4345](../literature.d/LIT-4345.md), §3.2). The record already uses it so
   ([CLAIM-329](../claims.d/CLAIM-329.md), [CLAIM-615](../claims.d/CLAIM-615.md)).
 - **Reinstatable (5): cannot be an identity criterion.** "Since identity
   is an equivalence relation, it follows that ρ restricted to φ must also
-  be an equivalence relation" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §3.2), and a relation that
+  be an equivalence relation" ([LIT-4345](../literature.d/LIT-4345.md), §3.2), and a relation that
   branches is not transitive. This agrees with "It can branch, and so is
   not identity" above, by the route the Guizzardi note gives from the
   other side.
 - **Dynamical (2): nearest to unity.** A unity criterion is "a suitable
-  unifying relation" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 155) linking a whole's parts "and
-  nothing else" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), Definition 8, p. 59). Characteristic
+  unifying relation" ([LIT-4343](../literature.d/LIT-4343.md), p. 155) linking a whole's parts "and
+  nothing else" ([LIT-4342](../literature.d/LIT-4342.md), Definition 8, p. 59). Characteristic
   responses answering one another are the nearest of the five to such a
   relation; but OntoClean's unity is synchronic, so the sense bears on
   unity only where the responses are what bind the parts at each time.
@@ -271,10 +271,10 @@ entity" ([LIT-tmph1bqh](../literature.d/LIT-tmph1bqh.md), p. 154). On it:
   parthood. Viable persistence concerns the conditions of going on
   existing, which OntoClean sets aside: "Rigidity is also intuitively tied
   to existence, however we leave this philosophical discussion for future
-  work" ([LIT-tmp87u4s](../literature.d/LIT-tmp87u4s.md), p. 58).
+  work" ([LIT-4342](../literature.d/LIT-4342.md), p. 58).
 
 A sense some organizations have and others lack, restricted to one kind,
 makes a phase: OntoClean's own case is Red Apple, "RED APPLE is ~R +I -D,
-being therefore a phased sortal" ([LIT-tmpomwny](../literature.d/LIT-tmpomwny.md), §5.1.7). A note, not a
+being therefore a phased sortal" ([LIT-4345](../literature.d/LIT-4345.md), §5.1.7). A note, not a
 change: the definition is unchanged. The note is the assistant's (Claude,
 in this session).

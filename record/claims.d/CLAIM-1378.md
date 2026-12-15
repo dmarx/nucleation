@@ -119,7 +119,7 @@ change proposed.
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A15 §2
 
 A15 §2, on Rumelili's *Conflict Resolution and Ontological Security:
-Peace Anxieties* ([LIT-tmpou5bw](../literature.d/LIT-tmpou5bw.md), not read): prolonged
+Peace Anxieties* ([LIT-4291](../literature.d/LIT-4291.md), not read): prolonged
 conflicts "can provide **ontological security** — a stable sense of
 identity, continuity and meaning. Their termination can consequently
 generate anxiety." It continues: "In *Nucleation's* terminology, an

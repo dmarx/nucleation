@@ -213,7 +213,7 @@ whose relational properties are properties of real relata
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 
-From [NOTE-tmp5vbar](../notes.d/NOTE-tmp5vbar.md) ([LIT-tmpwgdsm](../literature.d/LIT-tmpwgdsm.md)). **A rival view, not an objection
+From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **A rival view, not an objection
 filed.** Guizzardi's relators are moments that "can only exist in other
 individuals" (p. 213), and the chain of inherence ends in substantials
 that inhere in nothing (pp. 213-214): relata come first and relations

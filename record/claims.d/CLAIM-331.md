@@ -281,7 +281,7 @@ slow rates is wide, a single-resolution analysis misses the slow level.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: parallel.**
+Chapters 1 and 5 of [LIT-4292](../literature.d/LIT-4292.md) ([NOTE-2590](../notes.d/NOTE-2590.md)). **Bearing: parallel.**
 Bramsen's tension is a slow relational variable produced by faster
 interactions: it "emerges from conﬂictual interaction (...) but it also
 reinforces and generates conﬂictual interaction", and "can characterize a

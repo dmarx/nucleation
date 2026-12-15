@@ -920,6 +920,16 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 - [CLAIM-1998](../record/claims.d/CLAIM-1998.md) — Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong *(thesis, Proposed)*
   - [CLAIM-1994](../record/claims.d/CLAIM-1994.md) — Harm no one chose and no one could have chosen otherwise is a harm, not an evil *(counter, Proposed)*
 
+## From Intergroup antagonism can integrate each group within and the relation between them at once, each level sustaining the other
+
+- [CLAIM-2016](../record/claims.d/CLAIM-2016.md) — Intergroup antagonism can integrate each group within and the relation between them at once, each level sustaining the other *(thesis, Proposed)*
+  - [CLAIM-2010](../record/claims.d/CLAIM-2010.md) — Intergroup hostility does not of itself make a group cohesive; retaliation follows where cohesion is in doubt, and displays it *(counter, Proposed)*
+
+## From Kinds of individual organization correspond to combinations of the kinds of persistence an organization has
+
+- [CLAIM-2031](../record/claims.d/CLAIM-2031.md) — Kinds of individual organization correspond to combinations of the kinds of persistence an organization has *(thesis, Proposed)*
+  - [CLAIM-2032](../record/claims.d/CLAIM-2032.md) — Criteria of individuality that play different roles do not combine into one classification of kinds *(counter, Proposed)*
+
 ## Threads that close on themselves
 
 Claims that reply to one another in a circle, so no claim in the circle is

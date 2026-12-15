@@ -116,11 +116,11 @@ which fits treating the couple as one combined form. No relation.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 
-Chapters 1 and 5 of [LIT-tmppg24p](../literature.d/LIT-tmppg24p.md) ([NOTE-tmpt53bp](../notes.d/NOTE-tmpt53bp.md)). **Bearing: analogy
+Chapters 1 and 5 of [LIT-4292](../literature.d/LIT-4292.md) ([NOTE-2590](../notes.d/NOTE-2590.md)). **Bearing: analogy
 only.** Bramsen describes a fight as the antagonistic counterpart of a
 dance: "once a ﬁght has broken out, it resembles a dancelike sequence
 whereby the parties respond rhythmically to each other’s attacks; in this
 sense, the difﬁculty is to avoid responding to an attack with another
 attack" (p. 43). It is the comparison A9 §1 drew for the feud
-([CLAIM-tmpga8oe](CLAIM-tmpga8oe.md)), here made by a sociologist of conflict; it is said of
-an episode, not of a feud ([ARG-tmpeh5vv](../arguments.d/ARG-tmpeh5vv.md)).
+([CLAIM-2017](CLAIM-2017.md)), here made by a sociologist of conflict; it is said of
+an episode, not of a feud ([ARG-345](../arguments.d/ARG-345.md)).

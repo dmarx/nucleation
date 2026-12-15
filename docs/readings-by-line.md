@@ -424,7 +424,7 @@ serve none.
 - [THEORY-1591](../record/theory.d/THEORY-1591.md): Burden framing raises legacy concern *(used by 1)*
 - [THEORY-1592](../record/theory.d/THEORY-1592.md): Group identification yields group-based emotion *(used by 1)*
 - [THEORY-1595](../record/theory.d/THEORY-1595.md): Low self-esteem doesn't drive discrimination *(used by 1)*
-- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 2; also inherited-trauma)*
+- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 3; also inherited-trauma)*
 - [THEORY-1598](../record/theory.d/THEORY-1598.md): Identity processes alone don't explain prejudice *(used by 1)*
 - [THEORY-1599](../record/theory.d/THEORY-1599.md): Legacy writing nudges pro-environmental intent *(used by 2)*
 - [THEORY-1600](../record/theory.d/THEORY-1600.md): Generative legacy stands apart as its own factor *(used by 1)*
@@ -1407,7 +1407,7 @@ serve none.
 - [THEORY-1593](../record/theory.d/THEORY-1593.md): Hunger Winter conception lowers IGF2 methylation *(used by 1)*
 - [THEORY-1594](../record/theory.d/THEORY-1594.md): POW fathers' sons died earlier in old age *(used by 3)*
 - [THEORY-1596](../record/theory.d/THEORY-1596.md): Grandparental diet tracks grandchild mortality *(used by 1)*
-- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 2; also distributed-agency)*
+- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 3; also distributed-agency)*
 - [THEORY-1602](../record/theory.d/THEORY-1602.md): Paternal odour fear passes as odour sensitivity *(used by 2)*
 - [THEORY-1606](../record/theory.d/THEORY-1606.md): Slavery became cultural trauma in retrospect *(used by 2; also distributed-agency)*
 - [THEORY-1612](../record/theory.d/THEORY-1612.md): Evidence accumulates for inherited trauma marks *(used by 2)*
