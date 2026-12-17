@@ -367,11 +367,11 @@ the opcode space.
 
 ## Note of 2026-12-17: the ladder's direction of travel, relayed from simple-substrate
 
-The note of DP-3's ladder above found its order asserted, not derived.
-CLAIM-tmpfcpq9 takes the order as given and argues the direction: a norm
+The note of [DP-3](../../docs/design-principles.md#dp-3)'s ladder above found its order asserted, not derived.
+[CLAIM-tmpfcpq9](CLAIM-tmpfcpq9.md) takes the order as given and argues the direction: a norm
 can sit too high as well as too low, repeated workaround is the signal to
 come down as repeated correction is the signal to climb, and coming down
 needs grounds because weakening a constraint is what an optimizer has
-reason to want (CLAIM-1598). CASE-tmpysroz is one record's descent. No
+reason to want ([CLAIM-1598](CLAIM-1598.md)). [CASE-tmpysroz](../cases.d/CASE-tmpysroz.md) is one record's descent. No
 change to this entry is proposed. The note is the assistant's (Claude, in
 this session).

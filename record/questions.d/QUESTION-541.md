@@ -55,15 +55,15 @@ arguments, [CLAIM-177](../claims.d/CLAIM-177.md) records how identity is lost ac
 
 ## Note of 2026-12-17: a sibling record that identifies by token, relayed from simple-substrate
 
-simple-substrate's project record (CASE-tmpjv8f5) identifies entries by
+simple-substrate's project record ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)) identifies entries by
 UUID and treats labels as presentation. Two partial answers follow from
 it. For reference, the invariant is the token, and a stale label is an
 error of presentation there and of identity here, where the code is the
-identity (CLAIM-tmpx1kxu, against SYNTHESIS-013's stipulation by code).
+identity ([CLAIM-tmpx1kxu](../claims.d/CLAIM-tmpx1kxu.md), against [SYNTHESIS-013](../syntheses.d/SYNTHESIS-013.md)'s stipulation by code).
 For checks, an object whose identity is a behaviour, the invariant is the
 set of states rejected; that is undecidable for SPARQL, so the record
 admits a revision only when query and expectation are identical, a
-stronger decidable stand-in (CLAIM-tmpyg5sf). Neither says what a claim
+stronger decidable stand-in ([CLAIM-tmpyg5sf](../claims.d/CLAIM-tmpyg5sf.md)). Neither says what a claim
 or a manuscript must keep. The record's byte-identical replay is a third,
 whole-state criterion whose bearing on single objects is open. Relayed
 from simple-substrate's OBS-026. The question stays Open. The note is the

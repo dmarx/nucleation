@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  Stated generally from one documented instance (CASE-tmpjv8f5). Whether
+  Stated generally from one documented instance ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)). Whether
   records in practice choose the stronger stand-in, rather than a weaker
   and cheaper one, is not checked beyond it.
 title: 'Where an invariant of identity is undecidable, a stronger decidable condition stands in for it'
@@ -32,10 +32,10 @@ summary: >-
   A check written as a SPARQL query is the same check across a change of
   representation if it rejects the same states, but whether two queries do
   is undecidable in general. simple-substrate's migration of its checks
-  requires the identical query and expectation instead (CASE-tmpjv8f5): a
+  requires the identical query and expectation instead ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)): a
   condition that can be checked, and that refuses some faithful rewrites.
-  The proxy errs toward refusing, the safe side of DP-4's counterfeit
-  warning. A partial answer to QUESTION-541 for one kind of object.
+  The proxy errs toward refusing, the safe side of [DP-4](../../docs/design-principles.md#dp-4)'s counterfeit
+  warning. A partial answer to [QUESTION-541](../questions.d/QUESTION-541.md) for one kind of object.
   Relayed from simple-substrate's OBS-026. The wording is the assistant's
   (Claude, in this session).
 ---
@@ -51,7 +51,7 @@ since SPARQL can express the relational algebra, whose query equivalence
 is undecidable. simple-substrate needed to decide, for each check it moved
 from a profile file onto an entry, that the entry is the same check. Its
 migration code admits a move only when query and expectation are
-identical (CASE-tmpjv8f5). Identical text implies identical rejection;
+identical ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)). Identical text implies identical rejection;
 the converse fails.
 
 ## The general form
@@ -65,8 +65,8 @@ that supersedes the old.
 
 ## Bearing
 
-On QUESTION-541: for objects whose identity is a behaviour (what a check
+On [QUESTION-541](../questions.d/QUESTION-541.md): for objects whose identity is a behaviour (what a check
 rejects, what a query returns), the invariant is the behaviour, and the
-record's working criterion is a stronger syntactic proxy. On DP-4: the
-proxy is the reverse of the counterfeit DP-4 warns of, a check that the
+record's working criterion is a stronger syntactic proxy. On [DP-4](../../docs/design-principles.md#dp-4): the
+proxy is the reverse of the counterfeit [DP-4](../../docs/design-principles.md#dp-4) warns of, a check that the
 shape alone passes; here the check is stricter than the purpose.

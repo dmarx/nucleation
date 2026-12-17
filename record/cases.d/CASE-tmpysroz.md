@@ -37,7 +37,7 @@ an advisory check, a blocking check. In the same stretch of work:
 - **Climbs.** The handoff document's map of modules went from prose to a
   test that fails when a module is missing from it. The record's checks
   went from a list in a profile file to entries with status, adoption
-  basis and grounds for standing down (CASE-tmpjv8f5).
+  basis and grounds for standing down ([CASE-tmpjv8f5](CASE-tmpjv8f5.md)).
 - **A descent.** A check that every entry carry a display label blocked
   contributions. Labels in that record are optional data, and an entry
   without one is displayed by a configured fallback. The check was
@@ -54,5 +54,5 @@ That a record working the ladder deliberately meets both directions within
 one day: a norm can sit too high as well as too low. It does not show
 what evidence should prompt a descent in general; the ground here was a
 mismatch between the check and the grammar, found by reasoning, not a
-count of workarounds. One record, one day: it illustrates CLAIM-tmpfcpq9
+count of workarounds. One record, one day: it illustrates [CLAIM-tmpfcpq9](../claims.d/CLAIM-tmpfcpq9.md)
 and bears none of its weight.

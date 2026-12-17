@@ -71,11 +71,11 @@ byte for byte.
 ## What it can show
 
 That a record which carries identity in an opaque token can treat a stale
-label as an error of presentation (CLAIM-tmpx1kxu); and that, for one kind
+label as an error of presentation ([CLAIM-tmpx1kxu](../claims.d/CLAIM-tmpx1kxu.md)); and that, for one kind
 of object, it fixes identity across a grammar revision by a condition
 stronger than the invariant it wants, because the invariant, the set of
 states a check rejects, is undecidable for its query language
-(CLAIM-tmpyg5sf). It is one record and one revision, documented by its own
+([CLAIM-tmpyg5sf](../claims.d/CLAIM-tmpyg5sf.md)). It is one record and one revision, documented by its own
 source and code; it does not show what other records do, and the
 byte-identical replay is a criterion for the whole state, which says
 nothing yet about individual objects.

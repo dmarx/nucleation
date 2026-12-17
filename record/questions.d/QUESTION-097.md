@@ -39,7 +39,7 @@ a class of agents for which one refines the other.
 
 ## Note of 2026-12-17: an observing record kept apart from intervention by design, relayed from simple-substrate
 
-In CASE-tmpnkam0 the telemetry record only observes, and every
+In [CASE-tmpnkam0](../cases.d/CASE-tmpnkam0.md) the telemetry record only observes, and every
 intervention is a separate code change judged against what it observed.
 The separation the question asks about is there imposed by the
 organization's rules rather than found, so it is a parallel, not

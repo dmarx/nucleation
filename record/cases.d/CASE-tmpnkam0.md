@@ -22,7 +22,7 @@ summary: >-
   its project record, and the provider's run record measures how long each
   step took; nothing kept those measurements past the logs' expiry, and a
   decision of December 2026 adds a telemetry record to keep them, with
-  admission keyed to the provider's identifiers. The rungs of QUESTION-285
+  admission keyed to the provider's identifiers. The rungs of [QUESTION-285](../questions.d/QUESTION-285.md)
   are present or missing separately in it, the stable record being the one
   missing. Relayed from that record's OBS-031; the wording is the
   assistant's (Claude, in this session).
@@ -35,7 +35,7 @@ summary: >-
 simple-substrate (github.com/dmarx/simple-substrate, main at commit
 99ebeda85d4d828a86d3a702e94bb3a8c580b5e6) publishes its project record
 only through a CI job that replays each contribution and checks the
-result. QUESTION-285's achievements are each present or missing
+result. [QUESTION-285](../questions.d/QUESTION-285.md)'s achievements are each present or missing
 separately:
 
 | achievement | in the case |
@@ -70,5 +70,5 @@ be seen: before it, the scaling finding needed measurements gathered by
 hand from a record that expires. It is engineered and small, and the
 collector is not yet built, so it shows the rungs' separability and a
 design for answerability, not a result. Its admission rule is an instance
-of CLAIM-342's condition: evidence whose arrival does not pass through the
+of [CLAIM-342](../claims.d/CLAIM-342.md)'s condition: evidence whose arrival does not pass through the
 interpretation it tests.

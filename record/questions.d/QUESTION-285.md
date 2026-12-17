@@ -389,7 +389,7 @@ proposes a test. The question stays Open.
 ## Note of 2026-12-17: an engineered system with the stable-record rung missing, relayed from simple-substrate
 
 The question's table names no source for the stable-record rung.
-CASE-tmpnkam0 is a small engineered system in which the rungs are present
+[CASE-tmpnkam0](../cases.d/CASE-tmpnkam0.md) is a small engineered system in which the rungs are present
 or absent separately: CI runs are the events, the provider's per-step
 durations the measurement, use a bound on verification time, and inquiry a
 decision under which the project record changes what is collected; the
@@ -398,8 +398,8 @@ yet built. So the rung's effect on use can be watched when it lands:
 before it, a finding about scaling needed durations gathered by hand from
 logs that expire. For the second part, its admission rule keys every
 measurement to identifiers the provider assigns and refuses conflicting
-payloads, an instance of CLAIM-342; and its replay of every contribution
-before publication is a self-test of the kind the note on LEAD-048 found
+payloads, an instance of [CLAIM-342](../claims.d/CLAIM-342.md); and its replay of every contribution
+before publication is a self-test of the kind the note on [LEAD-048](../leads.d/LEAD-048.md) found
 recovery needed. It is a design, not a result. Relayed from
 simple-substrate's OBS-031. The question stays Open. The note is the
 assistant's (Claude, in this session).

@@ -29,11 +29,11 @@ bears_on:
 summary: >-
   Where an object's identity lives decides what kind of error a stale label
   is. Nucleation identifies by code, carried through renames by
-  `formerly:` (SYNTHESIS-013), so a lingering temporary code is an error
+  `formerly:` ([SYNTHESIS-013](../syntheses.d/SYNTHESIS-013.md)), so a lingering temporary code is an error
   of identity and fails the build. A record identifying by UUID can treat
   the same slip as presentation, an advisory finding, and cite by token
-  rendered as the current label (CASE-tmpjv8f5). It answers part of
-  QUESTION-541: for reference, the invariant is the token, and labels are
+  rendered as the current label ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)). It answers part of
+  [QUESTION-541](../questions.d/QUESTION-541.md): for reference, the invariant is the token, and labels are
   a view. Relayed from simple-substrate's OBS-026. The wording is the
   assistant's (Claude, in this session).
 ---
@@ -59,7 +59,7 @@ because the distinction is one of where R looks.
 - Severity follows. A check for stale labels guards identity in the
   second kind of record and is properly blocking (nucleation's
   `workflow-temp-codes`); in the first it guards presentation and can be
-  advisory (CASE-tmpjv8f5).
+  advisory ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)).
 - Citations across records are the hard case for the first kind too.
   One of simple-substrate's design principles cites "GL-008@2" from its predecessor journal
   as text, and the record now has an unrelated GL-008: text written as a
@@ -70,5 +70,5 @@ because the distinction is one of where R looks.
 
 Which properties, beyond reference, an object must keep across a revision
 of grammar to be the same object: its proposition, its standing, its
-relations. QUESTION-541 asks that, and CLAIM-tmpyg5sf takes one kind of
+relations. [QUESTION-541](../questions.d/QUESTION-541.md) asks that, and [CLAIM-tmpyg5sf](CLAIM-tmpyg5sf.md) takes one kind of
 object further.
