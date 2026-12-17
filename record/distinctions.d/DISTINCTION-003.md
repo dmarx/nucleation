@@ -93,3 +93,18 @@ Goodhart effect and leaves the Campbell effect where it was.
 
 That the effects occur apart in practice. In SEO they usually come together.
 The distinction says which remedy reaches which.
+
+## Note of 2026-12-17: verification governed by its duration, relayed from simple-substrate
+
+[CASE-tmpnkam0](../cases.d/CASE-tmpnkam0.md)'s project bounds how long its verification may take. Both
+effects are open to it. Goodhart: duration can stop tracking the cost
+that matters, as when cancelled or retried runs are averaged in. Campbell:
+verification can reorganize around the timer, checks dropped or skipped
+to look faster. The project's own guard against the second is a rule
+that no check be weakened, a promise. This distinction's `tells_apart`
+would make it observable: compare duration with an independent measure
+of what verification protects, such as how many known counterfeits it
+still rejects, before and under the bound. Nothing has run that
+comparison, so the case does not witness the distinction. Relayed from
+simple-substrate's OBS-031. The note is the assistant's (Claude, in this
+session).
