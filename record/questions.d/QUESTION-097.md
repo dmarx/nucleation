@@ -36,3 +36,13 @@ inferring agency directly from informational access."
 
 An answer states conditions under which the two equivalences coincide, or
 a class of agents for which one refines the other.
+
+## Note of 2026-12-17: an observing record kept apart from intervention by design, relayed from simple-substrate
+
+In CASE-tmpnkam0 the telemetry record only observes, and every
+intervention is a separate code change judged against what it observed.
+The separation the question asks about is there imposed by the
+organization's rules rather than found, so it is a parallel, not
+evidence about when the two come apart in an agent. Relayed from
+simple-substrate's OBS-031. The question stays Open. The note is the
+assistant's (Claude, in this session).

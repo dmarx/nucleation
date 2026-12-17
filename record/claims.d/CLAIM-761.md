@@ -184,6 +184,8 @@ unchanged. No status change.
 
 ## Note of 2026-11-22: learned scroll parameters as amortized coordination, from the exchange "Explain First Contact RL"
 <!-- inactive-ok-file: CASE-419 CLAIM-1122 ARG-240 — Proposed or Rejected; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
+<!-- inactive-ok-file: CLAIM-tmpfcpq9 — Proposed; named in the note of 2026-12-17 -->
+<!-- inactive-ok-file: CASE-459 — Proposed; K-Tokeniser, named in the note of 2026-12-05 -->
 
 A8 §4 of that exchange reads the parameters an adaptive scroll interface
 learns ([CASE-419](../cases.d/CASE-419.md)) through this claim: repeated interaction exposes a
@@ -362,3 +364,14 @@ claim's guards name: the resolver and interpreter must be kept in step (a
 verifying cost the author paid in bugs), copy-down is valid only while
 classes stay closed (a revising cost), and superinstructions are limited by
 the opcode space.
+
+## Note of 2026-12-17: the ladder's direction of travel, relayed from simple-substrate
+
+The note of DP-3's ladder above found its order asserted, not derived.
+CLAIM-tmpfcpq9 takes the order as given and argues the direction: a norm
+can sit too high as well as too low, repeated workaround is the signal to
+come down as repeated correction is the signal to climb, and coming down
+needs grounds because weakening a constraint is what an optimizer has
+reason to want (CLAIM-1598). CASE-tmpysroz is one record's descent. No
+change to this entry is proposed. The note is the assistant's (Claude, in
+this session).
