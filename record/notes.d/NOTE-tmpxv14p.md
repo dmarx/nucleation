@@ -2,7 +2,7 @@
 status: Read
 paper: LIT-tmpt10hg
 title: "Peng, Kleinberg and Garg, A Testable Theory of Atomic Features, read for what SAEs of different widths and data share, and what the recovery principle explains of feature splitting"
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-18'
@@ -39,6 +39,13 @@ history:
     alone violated Hall's condition. Also checked: the size of the
     constants in Lemma 5 and Theorem 2. Key results, Limitations and
     Bearing revised; the earlier text kept where it still holds.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    An Assessment section added at the owner's request, after the owner
+    read the filing as negative on the paper: the paper's strengths and
+    the filer's net verdict, which the Limitations alone did not state. No
+    finding changed.
 date: '2026-12-18'
 summary: >-
   If a representation is exactly a K-sparse non-negative code over M
@@ -291,6 +298,50 @@ answers Engels et al. ([LIT-322](../literature.d/LIT-322.md)); the platonic appe
 - **[THEORY-965](../theory.d/THEORY-965.md), [THEORY-991](../theory.d/THEORY-991.md)** (background). Persistence and sharing are
   measured on decoder directions and activation correlations. The paper
   tests no causal role and no comparison with neurons.
+
+## Assessment
+
+The filer's verdict, added on 2026-12-18 because the sections above list
+mostly qualifications. The paper is solid and worth having. Its thesis is
+plausible and not established.
+
+**Strengths.**
+
+- **A real theorem.** Theorem 1 proves uniqueness of an exact sparse code
+  across dictionary size and sparsity together, not only at a fixed size.
+  That goes beyond the classical identifiability results the paper cites.
+  The local-to-global Hall lemma that carries it appears to be new, and it
+  held under the filer's check. Lemma 7's step from geometric to
+  activation recovery, with no assumption that the encoder is optimal, is
+  clean.
+- **A testable form of a vague debate.** Whether SAE features are unstable
+  artefacts or real units had been argued mostly from examples, the
+  record's own THEORY-1016 among them. The paper derives predictions that
+  could have failed and measures them with stated matching criteria. It
+  releases its code and reports a Lean check of its theorems.
+- **Candour.** The authors name the sparsity confound, call the molecular
+  model "intended to be illustrative", and say the prevalence curves
+  "partly reflect" the budget's arithmetic. Several of the Limitations
+  below are theirs first.
+- **The fixed-sparsity result supports the core.** At k = 128, parent and
+  child features are recovered together at every width (Fig. 20). That
+  is P3 holding cleanly, as the theorems expect when the dictionary's
+  sparsity matches the atoms'. What fails is the add-on prediction of
+  mesoscale splitting, a dip and return driven by width. It is not the
+  central claim.
+
+**Reservations.** The empirical support is moderate:
+
+- persistence on real embeddings is far below what planted atoms give;
+- the headline share is the best width;
+- the theorems are qualitative, so the experiments test their shape and
+  not their numbers;
+- the setting is two embedding models.
+
+These are reasons the atomic reading (THEORY-tmpe96o0) stays Proposed, not
+reasons to discount the paper. Its measurements are filed Active
+(THEORY-tmpbzopm), and the record now holds a serious rival to its own
+reading of SAE features.
 
 ## Limitations
 

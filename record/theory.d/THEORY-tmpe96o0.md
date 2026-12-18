@@ -22,7 +22,7 @@ statement: >-
   atoms, so that feature splitting, polysemanticity and correlated
   clusters of directions are artefacts of the budget and vanish at
   sufficient width
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-18'
@@ -46,6 +46,13 @@ history:
     sparsity. Also added: the gap between planted and real persistence,
     Nemotron's weak P3, and the manifold appendix. The status stays
     Proposed.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    Reframed on the owner's request: the fixed-sparsity result is support
+    for the core prediction P3, and counts against only the mesoscale-
+    splitting add-on. The summary and What this does not say now say so.
+    The status and promote_when are unchanged.
 warrant: interpretive
 defeated_if: >-
   The refutation clause of promote_when, or a demonstration that the
@@ -68,11 +75,14 @@ summary: >-
   2, 5 and 6: the "atomic theory" and its "molecular model". It denies
   [THEORY-1016](THEORY-1016.md)'s reading that the feature set is a resolution with no
   unique answer. The two agree on what is observed and differ on whether a
-  finite set exists that dictionaries converge to. The sharp edges: the
-  paper's own fixed-sparsity control removes the return of split parents,
-  which then points to sparsity, not width; the proxy atoms are the
-  widest SAE's directions, so a molecule's decomposition presupposes the
-  atoms it is offered to show.
+  finite set exists that dictionaries converge to. The paper's
+  fixed-sparsity control supports the core prediction: at k = 128,
+  parents and children are recovered together at every width. It
+  removes only the add-on prediction of a width-driven dip and return
+  (mesoscale splitting). The sharp edges: real persistence is far below
+  planted persistence, and the proxy atoms are the widest SAE's
+  directions, so a molecule's decomposition presupposes the atoms it is
+  offered to show.
 ---
 <!-- inactive-ok-file: THEORY-1016 THEORY-tmpks2o4 — Proposed; the rival reading and the theorems this account presupposes -->
 
@@ -126,8 +136,11 @@ concepts", and to platonic atoms shared across models.
 - That the account holds for both models alike. Nemotron recovers
   parent and child together for few geography and taxonomy pairs (Fig.
   18).
-- That width causes splitting. The paper's own control attributes the
-  splitting it observes to over-tight sparsity.
+- That width causes splitting, the mesoscale prediction. The paper's own
+  control attributes the splitting it observes to over-tight sparsity.
+  The same control is the cleanest evidence for P3, the core claim
+  that sufficiently wide dictionaries recover parents and children
+  together.
 - That the proxy atoms are atoms. They are the 131K SAE's directions,
   chosen because the theory says the widest dictionary is nearest the
   atoms.
