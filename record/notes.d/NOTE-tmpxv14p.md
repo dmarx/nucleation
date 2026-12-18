@@ -2,7 +2,7 @@
 status: Read
 paper: LIT-tmpt10hg
 title: "Peng, Kleinberg and Garg, A Testable Theory of Atomic Features, read for what SAEs of different widths and data share, and what the recovery principle explains of feature splitting"
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-12-18'
@@ -46,6 +46,13 @@ history:
     read the filing as negative on the paper: the paper's strengths and
     the filer's net verdict, which the Limitations alone did not state. No
     finding changed.
+- version: 4
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng read the same day (LIT-tmp7ojyl,
+    NOTE-tmp85pqj): the statement that Postulate 1 is their COLT formalization
+    is corrected. Postulate 1 shares its linear representation, not its
+    linear readout.
 date: '2026-12-18'
 summary: >-
   If a representation is exactly a K-sparse non-negative code over M
@@ -236,8 +243,12 @@ feature absorption (Chanin et al.), the Swadesh list.
 
 ## Connections
 
-Postulate 1 is the authors' COLT formalization ([14], registered as
-[LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), unread). The instability it answers is Paulo and Belrose's
+Postulate 1 builds on the authors' COLT paper ([14], LIT-tmp7ojyl,
+read in NOTE-tmp85pqj), but is not its formalization. The COLT paper's
+features are signed and its subject is reading them with linear probes,
+at a cost of about k² log m dimensions. Postulate 1 keeps that paper's
+f = Az and its nonlinear, compressed-sensing readout, and adds
+nonnegativity and a lower restricted isometry property. The instability it answers is Paulo and Belrose's
 seed result and Fel et al.'s, both cited, neither held. Feature splitting
 is cited to Chanin et al., Bussmann et al. (Matryoshka SAEs) and
 Templeton et al. ([LIT-1533](../literature.d/LIT-1533.md), read in [NOTE-1178](NOTE-1178.md)); the record's reading of

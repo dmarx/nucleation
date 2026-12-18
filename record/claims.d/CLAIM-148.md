@@ -11,7 +11,7 @@ statement: >-
   remainder; such a gauge is not a symmetry of the relational system, and
   automorphisms of the data act on the factors only when the factorization
   is identifiable
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-19'
@@ -37,6 +37,13 @@ history:
     factorization's data-dependent remainder vanishes, and their Eq. 12 is
     that remainder under hierarchy. THEORY-tmpks2o4 corroborates this
     claim (ADR-058). The claim is unchanged.
+- version: 6
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng (the COLT paper) read (NOTE-tmp85pqj): a
+    second note of the day, on the gauge of a sparse code’s writers and
+    probes and a norm bound that narrows it. THEORY-tmp4xfbc corroborates
+    this claim.
 role: granted
 warrant: demonstrated
 tags:
@@ -66,6 +73,7 @@ summary: >-
   It does not say latent axes are meaningless, or that observed data have
   non-trivial automorphisms.
 ---
+<!-- inactive-ok-file: THEORY-tmp4xfbc — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng (COLT), Proposed and new -->
 <!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
 
 # CLAIM-148: Factorizations identified only up to gauge
@@ -311,3 +319,26 @@ statements, which this claim's own analysis makes plausible. Eq. 12 was checked 
 A⁻¹H ≥ 0 in both cases. The support is unchanged when the child is
 active only with its parent (nonzeros per input 2, 1, 0 before and
 after), and grows when it is active alone (1, 1 becomes 1, 2).
+
+## Note of 2026-12-18: Garg, Kleinberg and Peng's COLT paper, read
+
+Garg, Kleinberg and Peng (2026, LIT-tmp7ojyl, NOTE-tmp85pqj) read a
+sparse linear code f = Az back with linear probes, ẑ = BᵀAz. The
+readout depends only on BᵀA, a factorization of a near-identity matrix.
+It is therefore identified only up to A ↦ GA, B ↦ G⁻ᵀB with G
+invertible, the gauge of this claim.
+
+**Their two geometry results, in this claim's terms.**
+
+- **Proposition 9.** It exhibits how far the gauge's orbit reaches.
+  Writers can be nearly parallel to each other, and nearly orthogonal
+  to their own probes, at no cost in readout error.
+- **Proposition 11.** Bounding every Euclidean norm near 1 forces
+  each writer onto its probe and different features apart. That is the
+  analogue of weight decay narrowing the gauge to rotations: a norm
+  constraint, not the data, picks the representative.
+
+The paper states neither result as a gauge, and the reading is the
+filer's (THEORY-tmp4xfbc, Proposed, `corroborates` this claim). It gives
+independent support for the claim's second clause in a setting the claim
+did not name: a sparse code with separate writers and probes.

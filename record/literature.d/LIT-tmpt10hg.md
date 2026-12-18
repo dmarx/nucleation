@@ -1,7 +1,7 @@
 ---
 status: Active
 title: 'A Testable Theory of Atomic Features'
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-12-18'
@@ -27,6 +27,13 @@ history:
     The remaining appendices read on 2026-12-18, at the owner's "read the
     appendices": the proofs (A, B), the experiment appendices, the
     molecules (H), manifolds (I) and cross-model matching (J). NOTE-tmpxv14p revised to its version 2. The status is unchanged.
+- version: 4
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng read the same day (LIT-tmp7ojyl,
+    NOTE-tmp85pqj): the statement that Postulate 1 is their COLT formalization
+    is corrected. Postulate 1 shares its linear representation, not its
+    linear readout.
 tags:
 - representation-learning
 - learning-theory
@@ -90,5 +97,6 @@ matching criterion, which is what [THEORY-1016](../theory.d/THEORY-1016.md)'s `p
 and it argues the opposite of that reading: there is a unique set, and
 small dictionaries see a prefix of it, mixed. It bears on [QUESTION-274](../questions.d/QUESTION-274.md),
 which asks whether circuits survive a change of dictionary. It builds on
-the authors' formalization of the linear representation hypothesis,
-registered as [LIT-tmp7ojyl](LIT-tmp7ojyl.md) and unread.
+the authors' COLT paper on the linear representation hypothesis,
+LIT-tmp7ojyl, read in NOTE-tmp85pqj: it takes that paper's f = Az, not
+its linear readout.

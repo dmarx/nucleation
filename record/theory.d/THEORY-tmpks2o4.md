@@ -19,7 +19,7 @@ statement: >-
   whose prevalence exceeds a constant times the total prevalence of the
   atoms beyond the m-th, and under hierarchical correlation recovers
   parent and children together
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-18'
@@ -39,6 +39,13 @@ history:
     filing (ADR-068 step 8), so the status stays Proposed. Promotion is
     for the owner, or for a second reader. The Lean files were not
     checked.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng read the same day (LIT-tmp7ojyl,
+    NOTE-tmp85pqj): the statement that Postulate 1 is their COLT formalization
+    is corrected. Postulate 1 shares its linear representation, not its
+    linear readout.
 warrant: demonstrated
 defeated_if: >-
   A counterexample satisfying the stated hypotheses: two distinct exact
@@ -70,8 +77,10 @@ summary: >-
 ## Source
 
 Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
-arXiv 2610.05794, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md). The postulate's
-formalization is the authors' COLT paper, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), unread.
+arXiv 2610.05794, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md). The postulate
+builds on the authors' COLT paper, LIT-tmp7ojyl (NOTE-tmp85pqj). It takes
+that paper's f = Az and its compressed-sensing readout, not the linear
+readout whose capacity that paper bounds (THEORY-tmpm2y48).
 
 ## What was actually shown
 

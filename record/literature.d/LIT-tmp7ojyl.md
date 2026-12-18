@@ -1,11 +1,7 @@
 ---
-status: Deferred
-status_note: >-
-  Registered 2026-12-18, unread, from [LIT-tmpt10hg](LIT-tmpt10hg.md), whose Postulate 1 is
-  this paper's formalization. Open access in PMLR volume 336 at the URL
-  below; not yet fetched.
+status: Active
 title: 'How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -19,23 +15,40 @@ history:
     publication date 29 June 2026. No arXiv id found: the arXiv API title
     search returned nothing. Not held: no hit for the title in
     record/literature.d on staging.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Read in full the same day, at the owner's "read and file
+    LIT-tmp7ojyl", in NOTE-tmp85pqj, from the PDF the PMLR page links
+    (its GitHub asset; the proceedings.mlr.press PDF address returned
+    404). Status Deferred to Active. Version 1's "Postulate 1 adopts"
+    this paper's formalization is corrected in the summary: the
+    atomic-features paper takes this paper's linear representation and
+    its nonlinear-accessibility question, adds nonnegativity and a lower
+    restricted isometry property, and does not use linear accessibility,
+    which is this paper's main subject.
 tags:
-- representation-learning
 - learning-theory
+- representation-learning
 - anthology-candidate
 date: '2026-12-18'
 published: '2026-06-29'
 url: 'https://proceedings.mlr.press/v336/garg26a.html'
 first_author: 'Garg'
-keywords: []
+keywords: ['linear representation hypothesis', 'linear accessibility', 'superposition', 'linear compressed sensing', 'linear probes']
 implementations: []
 summary: >-
-  Garg, Kleinberg and Peng (2026), How Many Features Can a Language Model
-  Store Under the Linear Representation Hypothesis?, COLT 2026, PMLR
-  336. Unread. Cited by [LIT-tmpt10hg](LIT-tmpt10hg.md) for the formalization of the linear
-  representation hypothesis as an exact sparse linear code whose features
-  are accessible from the representation, via compressed sensing; what it
-  proves about how many features fit is unverified until read.
+  Garg, Kleinberg and Peng (2026), COLT 2026, PMLR 336. The paper splits
+  the linear representation hypothesis into linear representation (f =
+  Az, with k-sparse z ∈ [−1, 1]^m) and linear accessibility (each feature
+  read to within ε by a linear probe). Under both, d = O_ε(k² log m)
+  dimensions suffice and Ω_ε((k²/log k) log(m/k)) are needed, against
+  O(k log(m/k)) with a nonlinear decoder (THEORY-tmpm2y48). The lower
+  bound comes from Alon's rank bound for near-identity matrices and
+  Turán's theorem, and also covers a bias and a monotone activation. A
+  feature's representation and probe vectors can be nearly orthogonal
+  unless norms are bounded (THEORY-tmp4xfbc). The bounds are worst case
+  over every k-sparse input.
 ---
 
 # LIT-tmp7ojyl: How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?
@@ -44,6 +57,12 @@ Garg, Kleinberg and Peng (2026). COLT 2026, PMLR 336:5358–5376.
 
 ## Standing in the record
 
-Registered on 2026-12-18 from the reading of [LIT-tmpt10hg](LIT-tmpt10hg.md), whose
-foundational postulate is this paper's formalization. Read it when the
-record needs the postulate's own justification, or its capacity bounds.
+Read on 2026-12-18 in NOTE-tmp85pqj. It is the record's bound on
+superposition under a linear readout, and it reaches the open
+superposition thread of QUESTION-120.
+
+The atomic-features paper, LIT-tmpt10hg, which registered it, builds on
+its linear representation but not on its linear accessibility.
+
+Its upper bound may already be in the sketching literature. LIT-tmpji07t,
+registered from this reading, is where to check.

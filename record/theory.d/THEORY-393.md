@@ -12,7 +12,14 @@ statement: >-
   Johnson–Lindenstrauss lemma; only cross products are kept, the new
   vectors' norms are not bounded, and whether one set can be embedded that
   small is open
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng read (NOTE-tmp85pqj): a dated note on the
+    write and read vectors this theorem gives, which are the
+    representation and probe vectors of their capacity bound.
 tags:
 - mathematics
 date: '2026-10-16'
@@ -30,6 +37,8 @@ summary: >-
 bears_on:
 - QUESTION-120
 ---
+
+<!-- inactive-ok-file: THEORY-tmpm2y48 THEORY-tmp4xfbc — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
 
 # THEORY-393: Cross inner products embed below JL dimension
 
@@ -100,3 +109,26 @@ geometry, read in outline in [NOTE-929](../notes.d/NOTE-929.md).
 - [QUESTION-120](../questions.d/QUESTION-120.md): on the distances thread it suggests that for small ε
   the right threshold is log(2 + ε²n)/ε², not the union bound's log n/ε².
   On superposition, see above.
+
+## Note of 2026-12-18: Garg, Kleinberg and Peng, read
+
+Garg, Kleinberg and Peng (2026, LIT-tmp7ojyl, NOTE-tmp85pqj) bound how
+many k-sparse features d dimensions can carry when each is written by a
+vector aᵢ and read back by a probe bᵢ. Those are this theorem's two
+families.
+
+**The reduction (the filer's).** A readout good to ε on every k-sparse
+input in [−1, 1]^m exists if BᵀA is within ε/k of the identity in every
+entry. Theorem 1.2 applied to the identity at tolerance ε/k therefore
+gives d = O((k/ε)² log(2 + ε²m/k²)). That matches or slightly improves
+their own O(k² log m). Their lower bound, by Alon's rank lemma on
+submatrices and Turán, shows the order cannot fall much further
+(THEORY-tmpm2y48).
+
+**Norms.** Their Proposition 11 answers part of the bounded-norm question
+in their setting. With every norm at most γ near 1, a feature's write and
+read vectors must nearly coincide and different features' must be nearly
+orthogonal (THEORY-tmp4xfbc). Their Proposition 9 shows that without the
+bound the two families can each be nearly parallel within themselves. So
+the unbounded norms noted under "What this does not say" are what allow
+write and read vectors to come apart. Conjecture 2.4 is not touched.
