@@ -11,7 +11,7 @@ statement: >-
   words, at a trade-off parameter just above 1 and nearer than hue-rotated
   variants of themselves, with the need distribution over meanings estimated
   from the naming data
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-20'
@@ -45,6 +45,13 @@ history:
     categories cannot nest. Annealed category systems ... may well nest".
     First application of the bounds relation (ADR-094). No other
     change.
+- version: 6
+  date: '2026-12-18'
+  note: >-
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: a
+    parallel, an efficient-dictionary argument for shared concepts that
+    does not cite this line, and colour features in an SAE. No edge. The
+    status is unchanged.
 tags:
 - linguistics
 - information-theory
@@ -67,6 +74,7 @@ bears_on:
 bounds:
 - CLAIM-387
 ---
+<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; the theorems of the paper noted on 2026-12-18 -->
 <!-- inactive-ok-file: THEORY-791 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
 
 # THEORY-163: Colour naming lies near the bottleneck bound
@@ -129,3 +137,22 @@ it had stated was left with nowhere to go but this body and a QUESTION.
 It is now its own Proposed THEORY, [THEORY-791](THEORY-791.md), which extends
 this one: the general claim about the world's languages. This entry is that THEORY's evidence and is not
 changed by it.
+
+## Note of 2026-12-18: Peng, Kleinberg and Garg, read
+
+A parallel, not evidence. LIT-tmpt10hg (NOTE-tmpxv14p) argues for shared
+concepts from efficiency, as this reading does for colour terms: a
+dictionary budgeted in size and in words per description should keep
+the "atoms" most prevalent in its situations. The paper's "vocabulary
+construction game" cites the Swadesh list, not the information-bottleneck
+work. Its budget is a hard count of entries and of active words, not a
+rate–distortion trade-off, and its result is a theorem for an exact
+sparse code (THEORY-tmpks2o4), not a fit to naming data.
+
+Its Appendix I has eight colour features in a text-embedding SAE whose
+activations trace a hue circle over 374 saturated hex colours. They fire
+on colour words in several languages and on paintings outside the
+training corpus. Those features are where the two accounts could meet.
+Whether SAEs of increasing width partition hue as naming systems of
+increasing complexity do is untested. The paper chose its eight features
+by inspection, at one width.

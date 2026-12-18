@@ -2,7 +2,7 @@
 status: Read
 paper: LIT-tmpt10hg
 title: "Peng, Kleinberg and Garg, A Testable Theory of Atomic Features, read for what SAEs of different widths and data share, and what the recovery principle explains of feature splitting"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -24,6 +24,21 @@ history:
     over m^(1−1/α) is flat in m at α = 1.5, 2 and 3). Every quotation
     below rechecked by script against the text. No email address sent
     to any service.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    The remaining appendices read the same day, at the owner's "read the
+    appendices". Read in full: A and B, the proofs of Theorems 1–4,
+    followed step by step; C.3 to C.5; D.6 and D.7; E; F.2 and F.4; G.2;
+    H; I; and J, the prose and the matching. The example tables of F.4,
+    H, I and J (Tables 8, 9 and 11 to 24) were skimmed. Figures 16 to 20
+    were read from the rendered PDF pages, not their captions alone.
+    Checked by script: Lemma 4, the local-to-global Hall lemma, on 279
+    random bipartite graphs meeting both its conditions, with no
+    counterexample. Without condition (ii), 20,008 graphs meeting (i)
+    alone violated Hall's condition. Also checked: the size of the
+    constants in Lemma 5 and Theorem 2. Key results, Limitations and
+    Bearing revised; the earlier text kept where it still holds.
 date: '2026-12-18'
 summary: >-
   If a representation is exactly a K-sparse non-negative code over M
@@ -115,8 +130,71 @@ molecular account of real representations).
   molecules at 2,048, to separate atoms at 131K. The median cosine among
   a-prefix probe directions falls from 0.144 at 32K to 0.008 at 131K. The
   section is offered as "intended to be illustrative".
-- **Across models** (§6; App. J, not read). The 131K Gemini and Nemotron
-  SAEs share 11K features at Pearson 0.7 and 27K at 0.5.
+- **Across models** (§6; App. J). The 131K Gemini and Nemotron SAEs share
+  11K features at Pearson 0.7 and 27K at 0.5. Across all nine widths,
+  "the number of matched pairs increases with SAE width, while the
+  fraction of each dictionary that is matched generally decreases" (Fig.
+  28). The twelve example pairs have Pearson 0.3 to 0.9.
+- **The proofs** (App. A, B). Theorem 1 rests on Lemma 3: richness puts
+  every K-atom span inside some K′-span of the rival dictionary. The case
+  M′ < M is closed by Lemma 4, a local-to-global Hall's condition. It
+  says that if Hall's condition holds for sets of at most 2K and sets of
+  at most K have at most 2K − 1 neighbours, it holds globally; its proof
+  builds a spanning tree on a minimal violator. Theorem 4 (generic
+  rigidity, after Sitharam et al.) counts dimensions with Sard's theorem:
+  for almost every A, any other exact dictionary with the lower isometry
+  property has M′ > M/2, whatever its sparsity. Theorem 2 chains three
+  lemmas. Lemma 5: a support span reconstructed to error δ is matched by a
+  single learned support span. Lemma 6: intersections of matched spans
+  are matched. Lemma 7: geometric matching gives activation recovery,
+  using only the non-negativity of ẑ and the upper density bound, "It
+  does not assume that ẑ(x) minimizes the reconstruction error for each
+  x". The sign of a recovered direction is fixed by the lower density
+  bound. Theorem 3 recovers activations only.
+- **The constants.** Lemma 5's radii shrink as rⱼ₊₁ = γrⱼ/(16K), and δ
+  scales as α^(K+2) with α ≤ r_K/8. Computed here: with γ = 0.5 and c− =
+  0.5, δ is about 10^−217 at K = 8 and 10^−3377 at K = 32, so the
+  theorem's C exceeds 10^217 and 10^3377. Theorem 2 is qualitative.
+- **Simulations with planted atoms** (App. G.2). At α = 1.6 and k = K =
+  8, "mean activation persistence across source widths ranges from
+  93.6–96.1% for flat data and 91.9–99.1% for hierarchical data".
+  "persistent decoder directions need not imply persistent activation
+  patterns" when sparsity is badly misspecified.
+- **Prevalence and persistence** (App. D.6, D.7). Prevalence predicts
+  persistence with AUC 0.80 to 0.92 at widths 16K to 65K, "weaker at the
+  smallest widths". The prevalence curves of Fig. 10 "partly reflect"
+  the budget's arithmetic and are "descriptive evidence consistent with
+  the recovery principle, rather than identifying atoms on their own".
+- **Hierarchy at fixed sparsity** (App. F, Figs. 16–20, read from the
+  rendered pages). At k = 128 the a-prefix parent's F1 is about 0.9 at
+  every width from 512 to 131K, and so are most letters' (Fig. 20). The
+  U-shape of Fig. 19 occurs only under the width-coupled schedule. The
+  s-prefix parent is never recovered under either schedule (F1 about
+  0.4). Simultaneous parent–child recovery (Fig. 18) is strongly
+  model-dependent: for Gemini it reaches about 0.95 of continent–country
+  pairs and 0.45 of taxonomy pairs, for Nemotron about 0.28 and 0.1.
+  Continent was elicited by a question prompt: "without this elicitation,
+  SAEs at no widths reliably could detect the continent".
+- **Extracted hierarchies** (App. F.4). Edges come from activation
+  containment with a lift threshold of five: 154,316 ancestor pairs, and
+  114,762 after removing shortcuts. Figure 3b's Food and Music trees are 66
+  features "selected" by inspection, labelled by Codex, and "not an
+  exhaustive taxonomy".
+- **Molecules** (App. H). The prefix molecules are unconstrained
+  least-squares fits on 23 proxy-atom directions, with negative and small
+  coefficients omitted from the display. The "transform" molecule is a
+  17-term orthogonal matching pursuit fit, of which the five largest
+  terms are shown; its activating examples are hand-selected to
+  "illustrate semantic selectivity rather than estimating its corpus
+  frequency".
+- **Manifolds from atoms** (App. I). PCA of 12 month features' activations
+  on the 366 "[Month] [Day]" strings, and of 8 colour features' on 374
+  saturated hex colours, gives a circle. It uses activations only, so
+  the geometry arises "purely from correlation in activations, not
+  correlation in feature directions" (Fig. 27). The features were chosen
+  by inspection, from prevalence ranks for colour. The colour features
+  fire on colour words in several languages and on WikiArt images,
+  outside the training corpus.
 
 ## Assumptions
 
@@ -221,7 +299,11 @@ answers Engels et al. ([LIT-322](../literature.d/LIT-322.md)); the platonic appe
   evidence "disappears" at fixed k. By the authors' own account that
   makes over-tight sparsity, not width, the main cause of the splitting
   they observe. Their molecular model has both causes, budget in size and
-  in description length; the data support the second.
+  in description length; the data support the second. The rendered
+  figures confirm it: at fixed k = 128 the parent is recovered at about
+  0.9 from width 512 up (Fig. 20), so the size-budget splitting the model
+  predicts for a family given too few features is not seen even at the
+  smallest width.
 - **P1's headline is the peak.** "About 70%" is the 4K source. From 512
   it is 51–59%, from 32K 39–49%, though a 32K source has only two larger
   SAEs to match. Persistence is not shown to grow as a prefix would
@@ -236,11 +318,27 @@ answers Engels et al. ([LIT-322](../literature.d/LIT-322.md)); the platonic appe
   would show on data without a sparse atomic structure. The resolution
   picture also expects coarse features to persist where they do not
   split.
-- **The theorems are for an exact postulate.** Theorem 2's constant C is
-  unspecified and its guarantee a vanishing fraction of m, so the
-  measured percentages are not predictions of it. The authors say AI
-  proved "the ultimate theorem statements" and the proofs are checked in
-  Lean; the filer read neither.
+- **The theorems are for an exact postulate, and are qualitative.**
+  Theorem 2's constant is astronomically large (above 10^217 at K = 8)
+  and its guarantee a vanishing fraction of m. The measured percentages
+  are not predictions of it, and it cannot say at what width a given
+  atom appears. The authors say AI proved "the ultimate theorem
+  statements" and the proofs are checked in Lean. The filer followed the
+  proofs step by step (above) and found no gap. The filer did not check
+  the Lean files, and is not an independent reader under ADR-068 step 8.
+  Blemishes only: Lemmas 3 and 4 are cited in the proofs as
+  "Proposition 3" and "Proposition 4".
+- **Real persistence falls far short of planted persistence.** With
+  planted atoms and matched sparsity, persistence is 92–99% (App. G.2).
+  The embeddings give 39–73% by direction and 60–66% by activation from
+  4K. Either the embeddings depart from Postulate 1, or the SAEs are far
+  from its regime (M much larger than 131K, or k far from K). The paper
+  does not say which.
+- **P3 rests mostly on one model and curated examples.** Nemotron
+  recovers few parent–child pairs in geography and taxonomy (Fig. 18).
+  The continent labels needed an elicitation prompt. The hierarchies and
+  molecules shown are selected by inspection, by the authors' own
+  account.
 - **Embeddings, not residual streams**, and two models: the setting of
   every SAE result the record holds (Claude 3 Sonnet, one-layer models,
   Gemma) is untested here.

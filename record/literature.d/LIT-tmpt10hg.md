@@ -1,7 +1,7 @@
 ---
 status: Active
 title: 'A Testable Theory of Atomic Features'
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-18'
@@ -21,6 +21,13 @@ history:
     confirmed from the text: Kenny Peng, Jon Kleinberg and Nikhil Garg,
     Cornell University; arXiv 2610.05794 [cs.AI]. Summary rewritten from
     the reading.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    The remaining appendices read on 2026-12-18, at the owner's "read the
+    appendices": the proofs (A, B), the experiment appendices, the
+    molecules (H), manifolds (I) and cross-model matching (J). NOTE-
+    tmpxv14p revised to its version 2. The status is unchanged.
 tags:
 - representation-learning
 - learning-theory

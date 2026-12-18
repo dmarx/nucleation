@@ -19,7 +19,7 @@ statement: >-
   whose prevalence exceeds a constant times the total prevalence of the
   atoms beyond the m-th, and under hierarchical correlation recovers
   parent and children together
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -29,6 +29,16 @@ history:
     not the proofs, and the authors report that AI proved the final
     statements and that the results are checked in Lean. The power-law
     corollary was checked numerically by the filer.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    The proofs (Appendices A and B) read by the filer on the owner's "read
+    the appendices" and followed step by step, with no gap found; Lemma 4
+    checked by script, and the constants computed. The promote_when asks
+    for an independent check, and the filer is not independent of this
+    filing (ADR-068 step 8), so the status stays Proposed. Promotion is
+    for the owner, or for a second reader. The Lean files were not
+    checked.
 warrant: demonstrated
 defeated_if: >-
   A counterexample satisfying the stated hypotheses: two distinct exact
@@ -65,18 +75,22 @@ formalization is the authors' COLT paper, [LIT-tmp7ojyl](../literature.d/LIT-tmp
 
 ## What was actually shown
 
-- **Proved, as stated (proof not read here):** Theorem 1, rigidity. The
+- **Proved, read here step by step:** Theorem 1, rigidity. The
   hard step is k < 2K ⟹ m ≥ M, by a bipartite graph between the two
   dictionaries' directions and a local-to-global Hall's condition the
-  authors call new.
-- **Proved, as stated:** Theorem 2. For a (ρ, c−, c+)-regular D and an
+  authors call new. Lemma 4 checked by script on 279 small graphs.
+- **Proved, read here:** Theorem 4, generic rigidity: for almost every
+  A, any other well-conditioned exact dictionary has M′ > M/2.
+- **Proved, read here:** Theorem 2. For a (ρ, c−, c+)-regular D and an
   (m, K)-dictionary with loss at most C0 times optimal, atom i is
   recovered whenever pi ≥ C·T(m). Corollaries: persistent sets across
   widths (P1) and shared sets across distributions (P2).
-- **Proved, as stated:** Theorem 3, the same with T(⌊m/3⌋), for families
+- **Proved, read here:** Theorem 3, the same with T(⌊m/3⌋), for families
   of one parent and two children.
 - **Checked here:** under pi ∝ i^(−α), α > 1, the guaranteed count grows
-  as m^(1−1/α).
+  as m^(1−1/α). The constant is not unspecified so much as enormous:
+  Lemma 5's δ is about 10^−217 at K = 8 (γ = c− = 0.5), so C exceeds
+  10^217.
 - **Simulated (App. G.1):** on synthetic atoms in R^512, TopK SAEs
   recover far more than the bound, and less when k is far from K.
 
@@ -86,7 +100,7 @@ formalization is the authors' COLT paper, [LIT-tmp7ojyl](../literature.d/LIT-tmp
   theorems are implications; [THEORY-tmpe96o0](THEORY-tmpe96o0.md) is the claim that the
   premise holds.
 - That training finds a near-optimal dictionary.
-- Anything quantitative about real SAEs: C is unspecified, and the
-  measured shares are not predictions of the bound.
+- Anything quantitative about real SAEs: C is astronomically large, and
+  the measured shares are not predictions of the bound.
 - That directions are unique under hierarchy: Eq. 12 mixes a parent
   into a child's direction freely while preserving when each is active.

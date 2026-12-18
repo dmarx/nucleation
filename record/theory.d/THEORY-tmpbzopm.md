@@ -8,7 +8,7 @@ statement: >-
   width 4,096 and 39–59% from 512 or 32,768, and SAEs of width 16,384
   trained on different data splits share 26–59% of their directions,
   where PCA bases fitted to the same splits share at most 15%
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -19,6 +19,12 @@ history:
     record contradicts it, and the counts were checked against their
     percentages. What the measurements are evidence for is
     THEORY-tmpe96o0's question, not this one's.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Appendices read: the planted-atom persistence of App. G.2 added under
+    What this does not say, as the benchmark the measured shares fall
+    short of. The status is unchanged.
 warrant: empirical
 defeated_if: >-
   A reproduction on the released code or on fresh SAEs of the same
@@ -79,6 +85,9 @@ from every width would have been the strong form of feature splitting.
 - That a growing prefix of a fixed set is recovered. Persistence from
   wider sources is lower, not higher, and no width shows the set
   closing.
+- That the shares are high in the theory's own terms. On planted atoms
+  with matched sparsity the same metric gives 92–99% by activation (App.
+  G.2).
 - That the persistent directions are the model's own units, or carry a
   causal role ([THEORY-965](THEORY-965.md)). Only directions and activation correlations
   were compared.

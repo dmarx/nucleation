@@ -304,9 +304,9 @@ fixed by the norm.
   symmetry of the data acts on the atoms, as a permutation. Where the
   remainder returns, it need not.
 
-[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) is Proposed: the theorems are as stated, and their proofs
-were not read. The corroboration rests on the statements, which this
-claim's own analysis makes plausible. Eq. 12 was checked by script
+[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) is Proposed: the filer read the proofs and found no gap, but is not
+an independent reader of them. The corroboration rests on the
+statements, which this claim's own analysis makes plausible. Eq. 12 was checked by script
 (python3 -I, random directions in ℝ⁵, λ = 0.7): WH = (WA)(A⁻¹H), and
 A⁻¹H ≥ 0 in both cases. The support is unchanged when the child is
 active only with its parent (nonzeros per input 2, 1, 0 before and

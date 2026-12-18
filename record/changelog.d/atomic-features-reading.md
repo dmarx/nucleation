@@ -11,3 +11,6 @@
 ### Changed
 
 - Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md), [THEORY-002](record/theory.d/THEORY-002.md), [CLAIM-148](record/claims.d/CLAIM-148.md) and [CLAIM-385](record/claims.d/CLAIM-385.md); the theorems' reading corroborates [CLAIM-148](record/claims.d/CLAIM-148.md), on gauge in nonnegative factorizations.
+- The paper's appendices read: the proofs (no gap found by the filer), the
+  fixed-sparsity figures (parents are not lost at fixed k), and the
+  manifold and cross-model appendices; a parallel note on THEORY-163.

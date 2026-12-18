@@ -6,11 +6,11 @@ promote_when: >-
   stated matching criterion, a set that grows by addition and keeps what
   it has, so that persistence from a source rises toward one as the
   wider dictionaries grow, beyond what seed-to-seed agreement at equal
-  width explains, and in which features lost to splitting return at
-  larger width at fixed sparsity. It is refuted if, at the best fixed
-  sparsity, persistence from every source stays well below one at every
-  width tried, or if parents lost to splitting do not return at fixed
-  sparsity. More decompositions of small-SAE features into wide-SAE
+  width explains, and in which, at fixed sparsity, parent and child
+  features are recovered together at every width at which the children
+  are. It is refuted if, at the best fixed sparsity, persistence from
+  every source stays well below one at every width tried, or if parents
+  are lost as width grows with sparsity fixed. More decompositions of small-SAE features into wide-SAE
   features cannot settle it: that is the evidence it rests on now.
 title: 'SAE feature splitting is a budget mixing fixed atoms'
 statement: >-
@@ -22,7 +22,7 @@ statement: >-
   atoms, so that feature splitting, polysemanticity and correlated
   clusters of directions are artefacts of the budget and vanish at
   sufficient width
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -34,6 +34,18 @@ history:
     the return of split parents disappears at fixed sparsity. The
     molecular model is offered by the authors as illustrative. A rival of
     THEORY-1016.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Appendices read on the owner's "read the appendices". The fixed-
+    sparsity figures show parents never lost at k = 128, which supports
+    parent–child coexistence and the sparsity mechanism, and leaves the
+    size-budget mechanism unobserved. The promote_when's clause on parents
+    that return at fixed sparsity presupposed a loss that does not occur;
+    it now asks that parents and children be recovered together at fixed
+    sparsity. Also added: the gap between planted and real persistence,
+    Nemotron's weak P3, and the manifold appendix. The status stays
+    Proposed.
 warrant: interpretive
 defeated_if: >-
   The refutation clause of promote_when, or a demonstration that the
@@ -89,8 +101,17 @@ concepts", and to platonic atoms shared across models.
 
 - P1, P2 and P3 hold in the sense [THEORY-tmpbzopm](THEORY-tmpbzopm.md) states.
 - The a-prefix parent feature's F1 falls and returns as width grows from
-  512 to 131K, with k rising from 32 to 128; at fixed k = 128 the dip
-  disappears.
+  512 to 131K, with k rising from 32 to 128. At fixed k = 128 there is no
+  dip: the parent is recovered at about 0.9 from width 512 up, and so are
+  most letters' parents (Fig. 20, read from the rendered page), while the
+  children improve with width. That supports parent and child
+  coexisting, P3, and it attributes the splitting to the sparsity
+  schedule, not to the size budget the molecular model also invokes.
+- Continuous variables are reconstructed from a few atoms (App. I). The
+  activations of 12 month features trace a circle over the 366 dates,
+  and those of 8 colour features a hue circle, with no use of the
+  directions. The features were chosen by inspection, and whether these
+  tilings persist or refine across widths is not tested.
 - Small-SAE directions decompose into the 131K SAE's directions, and the
   cosine between related a-prefix probe directions falls from 0.144 at
   32K to 0.008 at 131K.
@@ -99,6 +120,12 @@ concepts", and to platonic atoms shared across models.
 
 - That the persistent set closes. No width tried shows it, and the share
   persisting from wider sources falls.
+- That real persistence approaches what the theory gives on planted
+  atoms. Simulations with matched sparsity give 92–99% activation
+  persistence (App. G.2); the embeddings give 39–73%.
+- That the account holds for both models alike. Nemotron recovers
+  parent and child together for few geography and taxonomy pairs (Fig.
+  18).
 - That width causes splitting. The paper's own control attributes the
   splitting it observes to over-tight sparsity.
 - That the proxy atoms are atoms. They are the 131K SAE's directions,
