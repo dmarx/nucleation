@@ -26,8 +26,7 @@ history:
   note: >-
     The remaining appendices read on 2026-12-18, at the owner's "read the
     appendices": the proofs (A, B), the experiment appendices, the
-    molecules (H), manifolds (I) and cross-model matching (J). NOTE-
-    tmpxv14p revised to its version 2. The status is unchanged.
+    molecules (H), manifolds (I) and cross-model matching (J). NOTE-tmpxv14p revised to its version 2. The status is unchanged.
 tags:
 - representation-learning
 - learning-theory

@@ -140,14 +140,14 @@ changed by it.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-A parallel, not evidence. LIT-tmpt10hg (NOTE-tmpxv14p) argues for shared
+A parallel, not evidence. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)) argues for shared
 concepts from efficiency, as this reading does for colour terms: a
 dictionary budgeted in size and in words per description should keep
 the "atoms" most prevalent in its situations. The paper's "vocabulary
 construction game" cites the Swadesh list, not the information-bottleneck
 work. Its budget is a hard count of entries and of active words, not a
 rate–distortion trade-off, and its result is a theorem for an exact
-sparse code (THEORY-tmpks2o4), not a fit to naming data.
+sparse code ([THEORY-tmpks2o4](THEORY-tmpks2o4.md)), not a fit to naming data.
 
 Its Appendix I has eight colour features in a text-embedding SAE whose
 activations trace a hue circle over 374 saturated hex colours. They fire

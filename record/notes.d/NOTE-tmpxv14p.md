@@ -325,7 +325,7 @@ answers Engels et al. ([LIT-322](../literature.d/LIT-322.md)); the platonic appe
   atom appears. The authors say AI proved "the ultimate theorem
   statements" and the proofs are checked in Lean. The filer followed the
   proofs step by step (above) and found no gap. The filer did not check
-  the Lean files, and is not an independent reader under ADR-068 step 8.
+  the Lean files, and is not an independent reader under [ADR-068](../decisions.d/ADR-068.md) step 8.
   Blemishes only: Lemmas 3 and 4 are cited in the proofs as
   "Proposition 3" and "Proposition 4".
 - **Real persistence falls far short of planted persistence.** With
