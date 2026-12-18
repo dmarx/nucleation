@@ -33,7 +33,7 @@ statement: >-
   convergence of kernels, which fixes representations only up to the
   symmetry group of what is observed; whether closeness in distribution
   implies closeness of representation depends on the distance used
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-05'
@@ -92,6 +92,12 @@ history:
     hold, Active, and now ground on those instead; neither invokes the
     Platonic-hypothesis reading that is this account's own step. The claim
     is unchanged, and the status stays Proposed.
+- version: 8
+  date: '2026-12-18'
+  note: >-
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: a
+    contrast, sparsity as what fixes a basis beyond the kernel's symmetry.
+    The status is unchanged.
 tags:
 - representation-learning
 - philosophy-of-science
@@ -110,6 +116,7 @@ presupposes:
 extends:
 - THEORY-723
 ---
+<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 
 # THEORY-002: Kernel convergence fixes features up to symmetry
 
@@ -151,3 +158,19 @@ THEORY Proposed is its own step: that convergence in the Platonic
 hypothesis's sense is convergence of kernels, reaching the hypothesis's
 pooled hidden-state kernels by analogy. The promote_when says what would
 settle it.
+
+## Note of 2026-12-18: Peng, Kleinberg and Garg, read
+
+A contrast. This account holds that convergence of kernels fixes a
+representation only up to the symmetry of what is observed.
+[LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)'s Theorem 1 ([THEORY-tmpks2o4](THEORY-tmpks2o4.md), Proposed; [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md))
+names a further condition that removes the rotations: if the
+representation is an exact K-sparse code over well-conditioned
+directions that explores every support, the efficient sparse
+decomposition is unique up to permutation. Under hierarchical
+correlation a residual freedom stays: a parent's direction can be mixed
+into its children's without changing when any feature is active. The
+paper extends this to "platonic atoms" shared across models (its
+Appendix J, not read here). Sparsity is a nonlinear criterion, so the
+result does not conflict with the record's claims about what linear
+readouts distinguish.

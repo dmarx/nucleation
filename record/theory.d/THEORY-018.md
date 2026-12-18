@@ -9,7 +9,7 @@ statement: >-
   only up to an invertible linear map, so no inner product on it is
   intrinsic, and Park, Choe and Veitch's causal inner product is fixed by a
   stipulation
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-14'
@@ -31,6 +31,12 @@ history:
 - version: 4
   date: '2026-10-27'
   note: note
+- version: 5
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng read (NOTE-tmp85pqj): a dated note on the
+    same duality in a capacity bound for sparse features, and on the inner
+    product their geometry result presupposes. No relation written here.
 tags:
 - representation-learning
 - mathematics
@@ -50,6 +56,7 @@ summary: >-
   ruled out holds only once the true concept directions are known. Under
   superposition ([LIT-323](../literature.d/LIT-323.md)) no inner product can make all features orthogonal.
 ---
+<!-- inactive-ok-file: THEORY-tmp4xfbc — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
 <!-- inactive-ok-file: THEORY-1016 — Proposed; the sparse-autoencoder resolution account, cited as open -->
 <!-- inactive-ok-file: CLAIM-852 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
@@ -190,3 +197,29 @@ intrinsic. Their sign flip between activation-side and vocabulary-side
 concept vectors is what Park et al.'s Riesz map predicts under that
 stipulation ([CLAIM-852](../claims.d/CLAIM-852.md)). No relation written here; the claim grounds
 on this account.
+
+## Note of 2026-12-18: Garg, Kleinberg and Peng, read
+
+Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) bound the
+capacity of a sparse linear code read back by linear probes.
+
+**The same duality.** Their condition is that each probe bᵢ pairs to
+about 1 with its feature's writer aᵢ and to about 0 with every other
+writer. That depends only on BᵀA, so it is invariant under A ↦ GA,
+B ↦ G⁻ᵀB for any invertible G. This is this account's γ ↦ Aγ,
+λ ↦ A⁻ᵀλ, with writers in the embedding's role and probes in the
+unembedding's. The paper does not name the invariance.
+
+**What their geometry results then show:**
+
+- **Proposition 9.** A feature's writer and probe can be nearly
+  orthogonal while all writers, and all probes, are nearly parallel. In
+  this account's terms, that is what the freedom allows.
+- **Proposition 11.** It restores one direction per feature and
+  orthogonality across features once every Euclidean norm is bounded
+  near 1. That bound is a stipulation of the kind this account says
+  Park et al. make with D = I. It is stated in the coordinates given, so
+  the orthogonality it yields is orthogonality in their inner product.
+
+Filed as [THEORY-tmp4xfbc](THEORY-tmp4xfbc.md) (Proposed), whose last clause is this point, and
+the filer's.
