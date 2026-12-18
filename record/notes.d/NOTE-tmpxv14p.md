@@ -316,7 +316,7 @@ plausible and not established.
   clean.
 - **A testable form of a vague debate.** Whether SAE features are unstable
   artefacts or real units had been argued mostly from examples, the
-  record's own THEORY-1016 among them. The paper derives predictions that
+  record's own [THEORY-1016](../theory.d/THEORY-1016.md) among them. The paper derives predictions that
   could have failed and measures them with stated matching criteria. It
   releases its code and reports a Lean check of its theorems.
 - **Candour.** The authors name the sparsity confound, call the molecular
@@ -338,9 +338,9 @@ plausible and not established.
   not their numbers;
 - the setting is two embedding models.
 
-These are reasons the atomic reading (THEORY-tmpe96o0) stays Proposed, not
+These are reasons the atomic reading ([THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md)) stays Proposed, not
 reasons to discount the paper. Its measurements are filed Active
-(THEORY-tmpbzopm), and the record now holds a serious rival to its own
+([THEORY-tmpbzopm](../theory.d/THEORY-tmpbzopm.md)), and the record now holds a serious rival to its own
 reading of SAE features.
 
 ## Limitations
