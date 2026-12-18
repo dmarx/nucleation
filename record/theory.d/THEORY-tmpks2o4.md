@@ -44,7 +44,7 @@ date: '2026-12-18'
 source:
 - LIT-tmpt10hg
 summary: >-
-  Peng, Kleinberg and Garg (2026), LIT-tmpt10hg, read in NOTE-tmpxv14p, §3.
+  Peng, Kleinberg and Garg (2026), [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), §3.
   Theorem 1 is rigidity of an exact sparse code; Theorem 2, the "recovery
   principle"; Theorem 3, its hierarchical form. The sharp edges: the
   postulate is exact, not approximate; the learned dictionary's sparsity
@@ -58,8 +58,8 @@ summary: >-
 ## Source
 
 Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
-arXiv 2610.05794, LIT-tmpt10hg, read in NOTE-tmpxv14p. The postulate's
-formalization is the authors' COLT paper, LIT-tmp7ojyl, unread.
+arXiv 2610.05794, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md). The postulate's
+formalization is the authors' COLT paper, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), unread.
 
 ## What was actually shown
 
@@ -81,7 +81,7 @@ formalization is the authors' COLT paper, LIT-tmp7ojyl, unread.
 ## What this does not say
 
 - That language model representations satisfy Postulate 1. The
-  theorems are implications; THEORY-tmpe96o0 is the claim that the
+  theorems are implications; [THEORY-tmpe96o0](THEORY-tmpe96o0.md) is the claim that the
   premise holds.
 - That training finds a near-optimal dictionary.
 - Anything quantitative about real SAEs: C is unspecified, and the

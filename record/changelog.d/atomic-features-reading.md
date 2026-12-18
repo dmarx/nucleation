@@ -1,13 +1,13 @@
 ### Added
 
 - Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
-  read (LIT-tmpt10hg, NOTE-tmpxv14p): SAE directions persist across
-  width and data (THEORY-tmpbzopm); the recovery theorems for exact sparse
-  codes (THEORY-tmpks2o4); and the atomic and molecular account of
-  feature splitting (THEORY-tmpe96o0), filed as a rival of THEORY-1016.
+  read ([LIT-tmpt10hg](record/literature.d/LIT-tmpt10hg.md), [NOTE-tmpxv14p](record/notes.d/NOTE-tmpxv14p.md)): SAE directions persist across
+  width and data ([THEORY-tmpbzopm](record/theory.d/THEORY-tmpbzopm.md)); the recovery theorems for exact sparse
+  codes ([THEORY-tmpks2o4](record/theory.d/THEORY-tmpks2o4.md)); and the atomic and molecular account of
+  feature splitting ([THEORY-tmpe96o0](record/theory.d/THEORY-tmpe96o0.md)), filed as a rival of [THEORY-1016](record/theory.d/THEORY-1016.md).
 - Garg, Kleinberg and Peng (2026, COLT), the source of the paper's
-  postulate, registered Deferred (LIT-tmp7ojyl).
+  postulate, registered Deferred ([LIT-tmp7ojyl](record/literature.d/LIT-tmp7ojyl.md)).
 
 ### Changed
 
-- Dated notes on THEORY-1016, QUESTION-274, THEORY-992 and THEORY-002.
+- Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md) and [THEORY-002](record/theory.d/THEORY-002.md).

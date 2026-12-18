@@ -116,10 +116,10 @@ or grown with size along curves that do not coincide.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-A parallel, not evidence for this reading's measurement. In LIT-tmpt10hg
-(NOTE-tmpxv14p), on SAEs over two text embedding models, "more prevalent
+A parallel, not evidence for this reading's measurement. In [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)
+([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)), on SAEs over two text embedding models, "more prevalent
 features are more likely to be persistent", and more likely to be shared
-across data. Their Theorem 2 (THEORY-tmpks2o4) gives a threshold of this
+across data. Their Theorem 2 ([THEORY-tmpks2o4](THEORY-tmpks2o4.md)) gives a threshold of this
 reading's kind for an exact sparse code: an atom is recovered once its
 prevalence exceeds a constant times the prevalence mass of the atoms
 beyond the m-th. For prevalences falling as a power law of exponent α,

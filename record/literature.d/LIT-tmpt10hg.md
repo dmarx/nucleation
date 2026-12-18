@@ -40,7 +40,7 @@ implementations:
 - https://github.com/kennylpeng/atomic_theory
 summary: >-
   Peng, Kleinberg and Garg (2026), A Testable Theory of Atomic Features,
-  arXiv 2610.05794. Read in NOTE-tmpxv14p. If a representation is exactly
+  arXiv 2610.05794. Read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md). If a representation is exactly
   a K-sparse non-negative combination of M well-conditioned directions,
   that decomposition is the unique efficient dictionary, and a sparse
   dictionary of size m < M trained near-optimally on a regular
@@ -52,7 +52,7 @@ summary: >-
   larger SAE, 26–59% are shared across disjoint data splits against at
   most 15% for PCA, and parent recovery on a-prefixes falls and returns
   with width. Here against the record's reading that SAE features are a
-  resolution with no unique set (THEORY-1016).
+  resolution with no unique set ([THEORY-1016](../theory.d/THEORY-1016.md)).
 extends:
 - LIT-tmp7ojyl
 ---
@@ -80,9 +80,9 @@ Peng, Kleinberg and Garg (2026). arXiv 2610.05794.
 
 Filed at the owner's request on 2026-12-18. It is the record's first
 reading that measures what SAEs of different widths share with a stated
-matching criterion, which is what THEORY-1016's `promote_when` asks for,
+matching criterion, which is what [THEORY-1016](../theory.d/THEORY-1016.md)'s `promote_when` asks for,
 and it argues the opposite of that reading: there is a unique set, and
-small dictionaries see a prefix of it, mixed. It bears on QUESTION-274,
+small dictionaries see a prefix of it, mixed. It bears on [QUESTION-274](../questions.d/QUESTION-274.md),
 which asks whether circuits survive a change of dictionary. It builds on
 the authors' formalization of the linear representation hypothesis,
-registered as LIT-tmp7ojyl and unread.
+registered as [LIT-tmp7ojyl](LIT-tmp7ojyl.md) and unread.

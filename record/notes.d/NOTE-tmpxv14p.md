@@ -38,7 +38,7 @@ summary: >-
   letter prefixes falls and returns with width, though not at fixed
   sparsity.
 ---
-<!-- inactive-ok-file: THEORY-1016 THEORY-965 THEORY-002 THEORY-tmpks2o4 THEORY-tmpe96o0 LIT-tmp7ojyl — Proposed, Deferred or new; the readings of this work and the entries it bears on -->
+<!-- inactive-ok-file: THEORY-1016 THEORY-965 THEORY-002 THEORY-tmpks2o4 THEORY-tmpe96o0 — Proposed, Deferred or new; the readings of this work and the entries it bears on -->
 
 # NOTE-tmpxv14p: Peng, Kleinberg and Garg, A Testable Theory of Atomic Features, read for what SAEs of different widths and data share, and what the recovery principle explains of feature splitting
 
@@ -52,8 +52,8 @@ feature splitting) from evidence against a unique set of features into a
 prediction of it: a dictionary sees a prefix of the atoms ordered by
 prevalence, with the rest mixed into "molecules". It then measures what
 SAEs of nine widths and five data splits share, with stated matching
-criteria. The readings are THEORY-tmpbzopm (the measurements),
-THEORY-tmpks2o4 (the theorems) and THEORY-tmpe96o0 (the atomic and
+criteria. The readings are [THEORY-tmpbzopm](../theory.d/THEORY-tmpbzopm.md) (the measurements),
+[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) (the theorems) and [THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md) (the atomic and
 molecular account of real representations).
 
 ## Key results
@@ -152,18 +152,18 @@ feature absorption (Chanin et al.), the Swadesh list.
 ## Connections
 
 Postulate 1 is the authors' COLT formalization ([14], registered as
-LIT-tmp7ojyl, unread). The instability it answers is Paulo and Belrose's
+[LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), unread). The instability it answers is Paulo and Belrose's
 seed result and Fel et al.'s, both cited, neither held. Feature splitting
 is cited to Chanin et al., Bussmann et al. (Matryoshka SAEs) and
-Templeton et al. (LIT-1533, read in NOTE-1178); the record's reading of
-splitting is THEORY-1016. The sparsity argument follows Chanin and
+Templeton et al. ([LIT-1533](../literature.d/LIT-1533.md), read in [NOTE-1178](NOTE-1178.md)); the record's reading of
+splitting is [THEORY-1016](../theory.d/THEORY-1016.md). The sparsity argument follows Chanin and
 Garriga-Alonso's "Sparse but wrong", not held. The manifold appendix
-answers Engels et al. (LIT-322); the platonic appendix extends Huh et al.
-(LIT-302). Neither appendix was read.
+answers Engels et al. ([LIT-322](../literature.d/LIT-322.md)); the platonic appendix extends Huh et al.
+([LIT-302](../literature.d/LIT-302.md)). Neither appendix was read.
 
 ## Bearing on the record
 
-- **THEORY-1016** (rival; meets half of its `promote_when`'s test, in
+- **[THEORY-1016](../theory.d/THEORY-1016.md)** (rival; meets half of its `promote_when`'s test, in
   letter). It is the measurement that reading asks for: dictionaries of
   increasing width on a real model, across seeds and with a stated
   matching criterion. It meets neither of its clauses cleanly. The
@@ -176,29 +176,29 @@ answers Engels et al. (LIT-322); the platonic appendix extends Huh et al.
   the opposite of a resolution: a unique set seen through a budget. The
   disagreement is over whether a finite set exists that every wider
   dictionary converges to, which this paper asserts from Postulate 1 and
-  THEORY-1016 denies. Neither dataset reaches a width where the set
-  stops growing. Filed as rival accounts (THEORY-tmpe96o0 `rivals`
-  THEORY-1016); a dated note on THEORY-1016.
-- **QUESTION-274** (bears on it; leaves it open). It measures whether the
+  [THEORY-1016](../theory.d/THEORY-1016.md) denies. Neither dataset reaches a width where the set
+  stops growing. Filed as rival accounts ([THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md) `rivals`
+  [THEORY-1016](../theory.d/THEORY-1016.md)); a dated note on [THEORY-1016](../theory.d/THEORY-1016.md).
+- **[QUESTION-274](../questions.d/QUESTION-274.md)** (bears on it; leaves it open). It measures whether the
   units survive a change of width, seed and data, the premise the
   question's doubt rests on, and finds a large persistent core and a
   remainder that does not persist. It builds no circuits.
-- **THEORY-992** (parallel, from another model family). Prevalence
+- **[THEORY-992](../theory.d/THEORY-992.md)** (parallel, from another model family). Prevalence
   predicts persistence (Fig. 12, App. D.7, not read beyond the main
   text's sentence), and Theorem 2 gives a threshold of the same kind: an
   atom is recovered once its prevalence exceeds a multiple of the tail
   mass, which for a power law of exponent α scales as m^(1−α).
   Templeton et al.'s 1/m rescaling is that form at α = 2, but the bound is
   not tight, so the agreement tests nothing. A dated note.
-- **THEORY-002 and CLAIM-193** (contrast). The record holds that kernel
+- **[THEORY-002](../theory.d/THEORY-002.md) and [CLAIM-193](../claims.d/CLAIM-193.md)** (contrast). The record holds that kernel
   convergence fixes a representation only up to the symmetry of what is
   observed, and that a distinction beyond it is the analyst's. Theorem 1
   says sparsity, with richness, fixes the basis up to permutation, except
   under hierarchy (Eq. 12). Sparsity is a nonlinear criterion, so this
-  does not contradict CLAIM-269's statement about linear readouts. Whether
+  does not contradict [CLAIM-269](../claims.d/CLAIM-269.md)'s statement about linear readouts. Whether
   choosing sparsity is itself the analyst's distinction is offered to the
-  owner, not filed. A dated note on THEORY-002 only.
-- **THEORY-965, THEORY-991** (background). Persistence and sharing are
+  owner, not filed. A dated note on [THEORY-002](../theory.d/THEORY-002.md) only.
+- **[THEORY-965](../theory.d/THEORY-965.md), [THEORY-991](../theory.d/THEORY-991.md)** (background). Persistence and sharing are
   measured on decoder directions and activation correlations. The paper
   tests no causal role and no comparison with neurons.
 

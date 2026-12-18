@@ -21,8 +21,7 @@ history:
 - version: 3
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read; THEORY-
-    tmpbzopm and THEORY-tmpe96o0 bear on it. The question stays open.
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read; THEORY-tmpbzopm and THEORY-tmpe96o0 bear on it. The question stays open.
 tags:
 - representation-learning
 - causality
@@ -119,16 +118,16 @@ circuit compared across the two dictionaries.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-LIT-tmpt10hg (NOTE-tmpxv14p) bears on the premise of this question, not
+[LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)) bears on the premise of this question, not
 on the question. It measures whether a dictionary's units survive a
 change of width, seed and training data, in SAEs on two text embedding
-models (THEORY-tmpbzopm). It finds a persistent core and a remainder that
+models ([THEORY-tmpbzopm](../theory.d/THEORY-tmpbzopm.md)). It finds a persistent core and a remainder that
 does not persist: about 70% of 4K directions are matched in every wider
 SAE, 87% of 4K and 54.5% of 32K directions across seeds, and 26–59%
 across data splits. So "the units are a resolution" is true of part of a
 dictionary and not of the rest. The paper also argues that the part
 which persists is a set of atoms the model is built from
-(THEORY-tmpe96o0), a rival of THEORY-1016.
+([THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md)), a rival of [THEORY-1016](../theory.d/THEORY-1016.md).
 
 It builds no circuits and runs no interventions, so whether a circuit
 found over one dictionary survives the change is still unmeasured. If

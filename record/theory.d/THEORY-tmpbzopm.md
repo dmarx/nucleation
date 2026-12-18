@@ -36,7 +36,7 @@ source:
 bears_on:
 - QUESTION-274
 summary: >-
-  Peng, Kleinberg and Garg (2026), LIT-tmpt10hg, read in NOTE-tmpxv14p,
+  Peng, Kleinberg and Garg (2026), [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md),
   §4 and Appendices D and E. The sharp edges: persistence is not monotone
   in width, and the headline 70% is the 4K peak; cross-seed agreement at
   equal width is 87% at 4K and 55% at 32K, so part of what does not
@@ -51,7 +51,7 @@ summary: >-
 ## Source
 
 Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
-arXiv 2610.05794, LIT-tmpt10hg, read in NOTE-tmpxv14p.
+arXiv 2610.05794, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md).
 
 ## What was actually shown
 
@@ -80,9 +80,9 @@ from every width would have been the strong form of feature splitting.
   wider sources is lower, not higher, and no width shows the set
   closing.
 - That the persistent directions are the model's own units, or carry a
-  causal role (THEORY-965). Only directions and activation correlations
+  causal role ([THEORY-965](THEORY-965.md)). Only directions and activation correlations
   were compared.
 - That circuits built over these dictionaries would agree
-  (QUESTION-274).
+  ([QUESTION-274](../questions.d/QUESTION-274.md)).
 - That the residual streams of language models behave alike: the
   setting is two pooled embedding models.

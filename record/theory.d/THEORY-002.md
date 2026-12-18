@@ -163,7 +163,7 @@ settle it.
 
 A contrast. This account holds that convergence of kernels fixes a
 representation only up to the symmetry of what is observed.
-LIT-tmpt10hg's Theorem 1 (THEORY-tmpks2o4, Proposed; NOTE-tmpxv14p)
+[LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)'s Theorem 1 ([THEORY-tmpks2o4](THEORY-tmpks2o4.md), Proposed; [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md))
 names a further condition that removes the rotations: if the
 representation is an exact K-sparse code over well-conditioned
 directions that explores every support, the efficient sparse

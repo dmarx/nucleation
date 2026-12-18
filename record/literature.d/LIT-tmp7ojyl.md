@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-18, unread, from LIT-tmpt10hg, whose Postulate 1 is
+  Registered 2026-12-18, unread, from [LIT-tmpt10hg](LIT-tmpt10hg.md), whose Postulate 1 is
   this paper's formalization. Open access in PMLR volume 336 at the URL
   below; not yet fetched.
 title: 'How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?'
@@ -32,7 +32,7 @@ implementations: []
 summary: >-
   Garg, Kleinberg and Peng (2026), How Many Features Can a Language Model
   Store Under the Linear Representation Hypothesis?, COLT 2026, PMLR
-  336. Unread. Cited by LIT-tmpt10hg for the formalization of the linear
+  336. Unread. Cited by [LIT-tmpt10hg](LIT-tmpt10hg.md) for the formalization of the linear
   representation hypothesis as an exact sparse linear code whose features
   are accessible from the representation, via compressed sensing; what it
   proves about how many features fit is unverified until read.
@@ -44,6 +44,6 @@ Garg, Kleinberg and Peng (2026). COLT 2026, PMLR 336:5358–5376.
 
 ## Standing in the record
 
-Registered on 2026-12-18 from the reading of LIT-tmpt10hg, whose
+Registered on 2026-12-18 from the reading of [LIT-tmpt10hg](LIT-tmpt10hg.md), whose
 foundational postulate is this paper's formalization. Read it when the
 record needs the postulate's own justification, or its capacity bounds.

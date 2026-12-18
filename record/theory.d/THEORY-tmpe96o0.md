@@ -52,9 +52,9 @@ rivals:
 bears_on:
 - QUESTION-274
 summary: >-
-  Peng, Kleinberg and Garg (2026), LIT-tmpt10hg, read in NOTE-tmpxv14p, §§1,
+  Peng, Kleinberg and Garg (2026), [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), §§1,
   2, 5 and 6: the "atomic theory" and its "molecular model". It denies
-  THEORY-1016's reading that the feature set is a resolution with no
+  [THEORY-1016](THEORY-1016.md)'s reading that the feature set is a resolution with no
   unique answer. The two agree on what is observed and differ on whether a
   finite set exists that dictionaries converge to. The sharp edges: the
   paper's own fixed-sparsity control removes the return of split parents,
@@ -69,12 +69,12 @@ summary: >-
 ## Source
 
 Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
-arXiv 2610.05794, LIT-tmpt10hg, read in NOTE-tmpxv14p.
+arXiv 2610.05794, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md).
 
 ## What is asserted
 
 That the linear representation hypothesis holds of real representations
-in Postulate 1's exact form, so that the theorems of THEORY-tmpks2o4
+in Postulate 1's exact form, so that the theorems of [THEORY-tmpks2o4](THEORY-tmpks2o4.md)
 apply; that the variability of SAEs across seeds, widths and data is the
 recovery of different prefixes of one set; and that a dictionary short
 of budget mixes correlated atoms into molecules. In the pet example: one
@@ -87,7 +87,7 @@ concepts", and to platonic atoms shared across models.
 
 ## What was shown for it
 
-- P1, P2 and P3 hold in the sense THEORY-tmpbzopm states.
+- P1, P2 and P3 hold in the sense [THEORY-tmpbzopm](THEORY-tmpbzopm.md) states.
 - The a-prefix parent feature's F1 falls and returns as width grows from
   512 to 131K, with k rising from 32 to 128; at fixed k = 128 the dip
   disappears.
@@ -105,4 +105,4 @@ concepts", and to platonic atoms shared across models.
   chosen because the theory says the widest dictionary is nearest the
   atoms.
 - That residual streams, where the record's splitting evidence comes
-  from (LIT-1545, LIT-1533), behave alike.
+  from ([LIT-1545](../literature.d/LIT-1545.md), [LIT-1533](../literature.d/LIT-1533.md)), behave alike.
