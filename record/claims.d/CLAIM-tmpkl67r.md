@@ -44,13 +44,13 @@ complements:
 - CLAIM-tmpn07if
 summary: >-
   An application of Garg, Kleinberg and Peng's Corollary 13
-  (THEORY-tmpm2y48) to the model of Toy Models of Superposition (LIT-323,
-  read in NOTE-278). That model's readout is linear, then a bias, then a
+  ([THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md)) to the model of Toy Models of Superposition ([LIT-323](../literature.d/LIT-323.md),
+  read in [NOTE-278](../notes.d/NOTE-278.md)). That model's readout is linear, then a bias, then a
   monotone activation, which is the corollary's class. Its uniform
   recovery of real inputs implies the binary classification the
   corollary bounds. The sharp edge: it covers the regime in which every
   k-sparse input is recovered, the hypothesis of the authors' own bound.
-  Trained toy models minimize an expected loss, and by CLAIM-tmpn07if the
+  Trained toy models minimize an expected loss, and by [CLAIM-tmpn07if](CLAIM-tmpn07if.md) the
   typical case is much cheaper.
 ---
 
@@ -60,7 +60,7 @@ summary: >-
 
 ## The claim
 
-Toy Models of Superposition (LIT-323, NOTE-278) proves in its appendix a
+Toy Models of Superposition ([LIT-323](../literature.d/LIT-323.md), [NOTE-278](../notes.d/NOTE-278.md)) proves in its appendix a
 lower bound of the compressed-sensing kind. If the model recovers every
 k-sparse x to within ε, and its encoder has the (δ, k) restricted
 isometry property, then m = Ω(k log(n/k)). This claim is that the same
@@ -85,7 +85,7 @@ The model is x′ = ReLU(WᵀWx + b) with W ∈ R^(m×n), b ∈ R^n.
 3. **The bound.** Corollary 13, through Theorem 12, gives m =
    Ω((k²/log k) log(n/k)).
 
-Two conditions come from Theorem 12, as read in NOTE-tmp85pqj:
+Two conditions come from Theorem 12, as read in [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md):
 
 - **Size.** Its proof applies Alon's lemma at tolerance 1/k to
   submatrices of size about n/(4k + 1), which needs n above about 4k³.
@@ -98,15 +98,15 @@ Two conditions come from Theorem 12, as read in NOTE-tmp85pqj:
 
 - **That trained toy models need k² dimensions.** The authors train
   on an expected loss, not on uniform recovery, and their models drop or
-  degrade rare features rather than recover every input. CLAIM-tmpn07if
+  degrade rare features rather than recover every input. [CLAIM-tmpn07if](CLAIM-tmpn07if.md)
   shows that a linear readout of random-sign inputs costs about k log m.
   The toy model's inputs are nonnegative, so that claim does not
   transfer directly. The bias can remove a mean interference, and that
-  case is LEAD-tmppd6yi.
+  case is [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md).
 - **That the RIP bound is wrong.** Both are lower bounds, and this
   one is larger for k above a log factor. The toy model's own bound
   stays valid. It is weaker than what its hypothesis already gives.
 - **Anything about the phase changes.** The superposition thread of
-  QUESTION-120 also asks whether the toy model's phase changes are the
+  [QUESTION-120](../questions.d/QUESTION-120.md) also asks whether the toy model's phase changes are the
   Donoho–Tanner transition. A worst-case capacity bound does not reach
   that.

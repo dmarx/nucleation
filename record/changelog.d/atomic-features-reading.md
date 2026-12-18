@@ -14,12 +14,12 @@
   ([LIT-tmpji07t](record/literature.d/LIT-tmpji07t.md)).
 
 - Two claims of the record's own from that reading:
-  - CLAIM-tmpn07if: the k² is a worst-case cost, and random-sign inputs
+  - [CLAIM-tmpn07if](record/claims.d/CLAIM-tmpn07if.md): the k² is a worst-case cost, and random-sign inputs
     need about k log m;
-  - CLAIM-tmpkl67r: uniform recovery in the toy model of superposition
+  - [CLAIM-tmpkl67r](record/claims.d/CLAIM-tmpkl67r.md): uniform recovery in the toy model of superposition
     needs about k².
 
-  A lead on the typical case (LEAD-tmppd6yi).
+  A lead on the typical case ([LEAD-tmppd6yi](record/leads.d/LEAD-tmppd6yi.md)).
 
 ### Changed
 

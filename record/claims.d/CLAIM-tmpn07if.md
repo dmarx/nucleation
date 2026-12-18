@@ -39,7 +39,7 @@ grounds:
 bears_on:
 - QUESTION-120
 summary: >-
-  A qualification of THEORY-tmpm2y48 (Garg, Kleinberg and Peng, COLT
+  A qualification of [THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md) (Garg, Kleinberg and Peng, COLT
   2026). Their lower bound is over every k-sparse input in the box, and
   its hard input aligns k interferences of one sign. With random signs,
   the interference on a feature is a sum of k independent terms, each at
@@ -51,14 +51,14 @@ summary: >-
   and gives no average-case lower bound.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpm2y48 LEAD-tmppd6yi — Proposed or new; the reading this qualifies and the lead it leaves -->
+<!-- inactive-ok-file: THEORY-tmpm2y48 — Proposed or new; the reading this qualifies and the lead it leaves -->
 
 # CLAIM-tmpn07if: The quadratic cost of a linear readout is a worst-case cost
 
 ## The claim
 
-Garg, Kleinberg and Peng (LIT-tmp7ojyl, read in NOTE-tmp85pqj;
-THEORY-tmpm2y48) show that a linear readout of every k-sparse input in
+Garg, Kleinberg and Peng ([LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), read in [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md);
+[THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md)) show that a linear readout of every k-sparse input in
 [−1, 1]^m needs d of order k² log m, against k log(m/k) for a nonlinear
 decoder. They present this as a gap between linear representation and
 linear accessibility. This claim is that the gap is a property of the
@@ -105,14 +105,14 @@ these matrices only. The paper's lower bound is over all A, B.
   the signs come from the interference terms ⟨bᵢ, aⱼ⟩, not from the
   input. For a random A they are mixed, and a similar √k argument goes
   through over random supports. For a learned A they need not be mixed.
-  The atomic-features paper's codes are nonnegative (LIT-tmpt10hg), as
+  The atomic-features paper's codes are nonnegative ([LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)), as
   are the toy model's. A bias can remove a mean interference, as the toy
-  model's does. That case is LEAD-tmppd6yi.
+  model's does. That case is [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md).
 - **An average-case lower bound.** That a linear readout of random-sign
   inputs cannot do with fewer than about k log(m/k) dimensions is not
   shown here. With exact real measurements and an unrestricted decoder,
   there is no such lower bound at all, since one real number can encode
-  anything. For a linear readout the question is open (LEAD-tmppd6yi).
+  anything. For a linear readout the question is open ([LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md)).
 - **That trained models are in either regime.** Which inputs a model
   must read correctly, all of them or most, is an empirical question.
   The toy model's training loss is an expectation, which favours the

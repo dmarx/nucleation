@@ -20,10 +20,10 @@ advances:
 - CLAIM-tmpkl67r
 - QUESTION-120
 summary: >-
-  Filed at the owner's "File offers 1 and 2" with CLAIM-tmpn07if, which
+  Filed at the owner's "File offers 1 and 2" with [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md), which
   shows that a linear readout of k-sparse inputs with random signs costs
   about k log m dimensions, not Garg, Kleinberg and Peng's worst-case k²
-  (THEORY-tmpm2y48). Two things are left. First, a lower bound for a
+  ([THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md)). Two things are left. First, a lower bound for a
   linear readout in the typical case. Second, the nonnegative case that
   the toy model of superposition and the atomic-features paper use,
   where signs are not random and a bias can remove a mean interference.
@@ -48,7 +48,7 @@ summary: >-
    Read with B and a bias t, as in the toy model, and ask what d is
    needed for every feature to be within ε with probability 1 − η.
    - Formally: the bias absorbs the mean of Σ zⱼ⟨bᵢ, aⱼ⟩, and the
-     fluctuation is the √k term of CLAIM-tmpn07if, if A can be chosen
+     fluctuation is the √k term of [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md), if A can be chosen
      with mixed-sign interference.
    - By simulation: extend the filer's script (random ±1 matrices,
      m = 4000) to nonnegative inputs, with and without the bias.
@@ -58,10 +58,10 @@ summary: >-
 
 ## What it would settle
 
-- Whether CLAIM-tmpn07if's linear-in-k upper bound is the order, and so
+- Whether [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md)'s linear-in-k upper bound is the order, and so
   whether the linear/nonlinear gap is only log factors in the typical
   case.
-- Whether CLAIM-tmpkl67r's k² regime is the one trained toy models are
+- Whether [CLAIM-tmpkl67r](../claims.d/CLAIM-tmpkl67r.md)'s k² regime is the one trained toy models are
   in.
-- For QUESTION-120's superposition thread, which capacity counts:
+- For [QUESTION-120](../questions.d/QUESTION-120.md)'s superposition thread, which capacity counts:
   incoherence at ε/k or at ε/√k.
