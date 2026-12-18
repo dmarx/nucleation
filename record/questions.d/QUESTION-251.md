@@ -86,9 +86,9 @@ as [THEORY-393](../theory.d/THEORY-393.md) shows for two, is also open.
 
 ## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
 
-Nelson, Nguyễn and Woodruff (2012; LIT-tmpji07t, NOTE-tmp2jypd) give a
+Nelson, Nguyễn and Woodruff (2012; [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md)) give a
 further threshold of the form this question's answer found for distances
-(THEORY-tmpxpx27, Proposed). A fixed linear sketch that estimates ‖x‖₂
+([THEORY-tmpxpx27](../theory.d/THEORY-tmpxpx27.md), Proposed). A fixed linear sketch that estimates ‖x‖₂
 to within ε‖x‖₁ for every x needs, and can have, Θ(ε⁻² log(ε²n)) rows.
 
 **Both directions from one quantity.** Their Theorem 13 makes the
@@ -105,4 +105,4 @@ random-subspace concentration argument, the split the answer describes
 reappears one level down. Either way the answer stands. This problem is
 neither of the two the question asked about. It is near both: its
 threshold has the JL lower bounds' form, and its tool is the one
-THEORY-390 records for recovery's necessity.
+[THEORY-390](../theory.d/THEORY-390.md) records for recovery's necessity.

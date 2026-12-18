@@ -27,8 +27,8 @@
   earlier.
 
 - Deterministic ℓ2-norm sketches need Θ(ε⁻² log(ε²n)) rows, from Nelson,
-  Nguyễn and Woodruff (THEORY-tmpxpx27). CountMin (LIT-tmpojmvx) and
-  CountSketch (LIT-tmp9sjo3) registered Deferred for LEAD-tmppd6yi.
+  Nguyễn and Woodruff ([THEORY-tmpxpx27](record/theory.d/THEORY-tmpxpx27.md)). CountMin ([LIT-tmpojmvx](record/literature.d/LIT-tmpojmvx.md)) and
+  CountSketch ([LIT-tmp9sjo3](record/literature.d/LIT-tmp9sjo3.md)) registered Deferred for [LEAD-tmppd6yi](record/leads.d/LEAD-tmppd6yi.md).
 
 ### Changed
 
@@ -41,4 +41,4 @@
   is corrected.
 - The COLT paper's upper bound is attributed to Nelson, Nguyễn and Woodruff
   ([THEORY-tmpm2y48](record/theory.d/THEORY-tmpm2y48.md), [NOTE-tmp85pqj](record/notes.d/NOTE-tmp85pqj.md), [LIT-tmp7ojyl](record/literature.d/LIT-tmp7ojyl.md)).
-- A dated note on QUESTION-251: a further threshold of its log(ε²n)/ε² form.
+- A dated note on [QUESTION-251](record/questions.d/QUESTION-251.md): a further threshold of its log(ε²n)/ε² form.

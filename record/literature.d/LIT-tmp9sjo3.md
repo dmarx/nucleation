@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-18, unread, for the reading step of LEAD-tmppd6yi.
+  Registered 2026-12-18, unread, for the reading step of [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md).
   CountSketch's signed hashing is the sketching analogue of random signs
   on the input. Copy not checked; the journal is Elsevier.
 title: 'Finding frequent items in data streams'
@@ -31,11 +31,11 @@ implementations: []
 summary: >-
   Charikar, Chen and Farach-Colton (2004), Theoretical Computer Science
   312(1); ICALP 2002. Unread. CountSketch, cited by Nelson, Nguyễn and
-  Woodruff (LIT-tmpji07t) among the randomized sketches that succeed for
+  Woodruff ([LIT-tmpji07t](LIT-tmpji07t.md)) among the randomized sketches that succeed for
   each fixed input. Registered because its random signs multiply each
-  item's contribution, so its interference cancels in the way CLAIM-tmpn07if
+  item's contribution, so its interference cancels in the way [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md)
   has the input's random signs cancel. Whether its bound is the
-  typical-case linear-readout bound LEAD-tmppd6yi asks for is what a
+  typical-case linear-readout bound [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md) asks for is what a
   reading would settle.
 ---
 
@@ -46,7 +46,7 @@ Charikar, Chen and Farach-Colton (2004). Theoretical Computer Science
 
 ## Standing in the record
 
-Registered on 2026-12-18 for LEAD-tmppd6yi. Read it for its point-query
+Registered on 2026-12-18 for [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md). Read it for its point-query
 guarantee in terms of the input's ℓ2 tail, and for whether its estimator
 (a median over signed hash rows) can be read as a linear readout plus a
 robust combination.

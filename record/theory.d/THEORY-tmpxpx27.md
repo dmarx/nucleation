@@ -39,28 +39,27 @@ source:
 bears_on:
 - QUESTION-251
 summary: >-
-  Nelson, Nguyễn and Woodruff (2012), LIT-tmpji07t, §5, read in
-  NOTE-tmp2jypd. Theorem 13 is the equivalence. The kernel must not
+  Nelson, Nguyễn and Woodruff (2012), [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), §5, read in
+  [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md). Theorem 13 is the equivalence. The kernel must not
   contain a vector whose q-norm exceeds ε times its p-norm, since 0 and
   that vector have the same sketch. Conversely, the decoder returns
   min{‖x‖_q + ε‖x‖_p : Ax = z}, a convex program. Corollary 16 plugs in
   the two-sided width bound of Garnaev–Gluskin and Foucart et al. The
   threshold has the log(ε²n)/ε² form of the record's JL lower bounds
-  (THEORY-395, THEORY-399). Here one geometric quantity gives both
+  ([THEORY-395](THEORY-395.md), [THEORY-399](THEORY-399.md)). Here one geometric quantity gives both
   directions. The sharp edges:
   - the error is additive in ‖x‖₁, not multiplicative, and one norm is
     estimated rather than all pairwise distances kept;
   - how the width's upper estimate is proved is not in this paper.
 ---
 
-<!-- inactive-ok-file: QUESTION-251 — Answered, the question this bears on -->
 
 # THEORY-tmpxpx27: Deterministic ℓ2-norm sketches need ε⁻² log(ε²n) rows
 
 ## Source
 
-Nelson, Nguyễn and Woodruff (2012), LIT-tmpji07t, §5 (Theorem 13,
-Corollary 16), read in NOTE-tmp2jypd.
+Nelson, Nguyễn and Woodruff (2012), [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), §5 (Theorem 13,
+Corollary 16), read in [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md).
 
 ## What was actually shown
 
@@ -87,8 +86,8 @@ Corollary 16), read in NOTE-tmp2jypd.
 - **A Johnson–Lindenstrauss lemma.** It estimates one norm per
   sketch, with error ε‖x‖₁. It does not keep pairwise distances, and the
   error is not relative. Its threshold has the same form as Larsen and
-  Nelson's Ω(ε⁻² lg(ε²n)) (THEORY-395) and Alon and Klartag's
-  log(2 + ε²n)/ε² (THEORY-399), but no reduction between the problems is
+  Nelson's Ω(ε⁻² lg(ε²n)) ([THEORY-395](THEORY-395.md)) and Alon and Klartag's
+  log(2 + ε²n)/ε² ([THEORY-399](THEORY-399.md)), but no reduction between the problems is
   given here.
 - **That the threshold is not concentration.** Both directions go
   through the Gelfand width here. How the width's upper estimate is

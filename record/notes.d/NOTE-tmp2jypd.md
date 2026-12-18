@@ -161,9 +161,9 @@ almost-pairwise-independent spaces, error-correcting codes.
 - **[LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md).** The randomized point-query literature (CountMin,
   CountSketch) is where a typical-case readout bound may already be.
   Added to the lead's plan.
-- **QUESTION-251.** Corollary 16 is a further threshold of the
+- **[QUESTION-251](../questions.d/QUESTION-251.md).** Corollary 16 is a further threshold of the
   log(ε²n)/ε² form, with both directions from Gelfand widths. Filed at the
-  owner's go-ahead as THEORY-tmpxpx27, bears_on QUESTION-251, with a
+  owner's go-ahead as [THEORY-tmpxpx27](../theory.d/THEORY-tmpxpx27.md), bears_on [QUESTION-251](../questions.d/QUESTION-251.md), with a
   dated note there.
 
 No instruction for machine-learning practice.

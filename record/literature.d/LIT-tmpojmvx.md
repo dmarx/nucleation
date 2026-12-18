@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-18, unread, for the reading step of LEAD-tmppd6yi:
-  the randomized point-query bound that NOTE-tmp2jypd contrasts with
+  Registered 2026-12-18, unread, for the reading step of [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md):
+  the randomized point-query bound that [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md) contrasts with
   deterministic sketches. Copy not checked; the journal is Elsevier.
 title: 'An improved data stream summary: the count-min sketch and its applications'
 version: 1
@@ -30,10 +30,10 @@ keywords: ['count-min sketch', 'point query', 'streaming', 'heavy hitters']
 implementations: []
 summary: >-
   Cormode and Muthukrishnan (2005), Journal of Algorithms 55(1). Unread.
-  Nelson, Nguyễn and Woodruff (LIT-tmpji07t) cite it for point query with
+  Nelson, Nguyễn and Woodruff ([LIT-tmpji07t](LIT-tmpji07t.md)) cite it for point query with
   error ε‖x‖₁ in O(ε⁻¹ log n) rows, with high probability for each fixed
   input, which they call optimal. Against the deterministic ε⁻² order, at
-  ε/k that is the k against k² gap of CLAIM-tmpn07if, with the randomness
+  ε/k that is the k against k² gap of [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md), with the randomness
   in the sketch. Its decoder is a minimum over hash rows, not linear.
 ---
 
@@ -43,6 +43,6 @@ Cormode and Muthukrishnan (2005). Journal of Algorithms 55(1):58–75.
 
 ## Standing in the record
 
-Registered on 2026-12-18 for LEAD-tmppd6yi. Read it for what its
+Registered on 2026-12-18 for [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md). Read it for what its
 per-input guarantee costs and where the randomness sits, against the
-typical-input readout of CLAIM-tmpn07if.
+typical-input readout of [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md).
