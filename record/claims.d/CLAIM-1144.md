@@ -79,3 +79,20 @@ Restatement, on the weak reading. The opening puzzle and §15 of the owner's
 manuscript ([ADR-144](../decisions.d/ADR-144.md), A48) state this tension and its dependence on the
 demands' timescales while denying a single-scale trade-off, without naming
 it as the owner's.
+
+## Note of 2026-12-18: the two readings split out, relayed from simple-substrate
+
+<!-- inactive-ok-file: CLAIM-tmppeear CLAIM-tmphpd93 DISTINCTION-tmpn5ugk — Proposed; the two readings of this claim and the distinction binding them, filed with this note -->
+
+The two readings above are now entries of their own: the strong one,
+supposed, as [CLAIM-tmppeear](CLAIM-tmppeear.md), and the weak one, a thesis, as
+[CLAIM-tmphpd93](CLAIM-tmphpd93.md), bound by [DISTINCTION-tmpn5ugk](../distinctions.d/DISTINCTION-tmpn5ugk.md). This claim is
+unchanged and stays Proposed. The owner's ruling on which reading U20
+meant, already among the owner's open choices, can now be a status change
+on one side rather than a rewording here. The split came from
+simple-substrate's experiment that rebuilt the manuscript
+governance-of-possibility's argument as a native record
+(dmarx/simple-substrate#189), where a blocking check refused to let the
+second thesis rest on a claim that a distinction splits until it was
+repointed to the weak reading. The note is the assistant's (Claude, in
+this session).
