@@ -21,9 +21,9 @@
 
   A lead on the typical case ([LEAD-tmppd6yi](record/leads.d/LEAD-tmppd6yi.md)).
 
-- Nelson, Nguyễn and Woodruff (2012) read (LIT-tmpji07t, NOTE-tmp2jypd).
+- Nelson, Nguyễn and Woodruff (2012) read ([LIT-tmpji07t](record/literature.d/LIT-tmpji07t.md), [NOTE-tmp2jypd](record/notes.d/NOTE-tmp2jypd.md)).
   Incoherent matrices give a linear point-query readout
-  (THEORY-tmpn5vn5), which is the COLT paper's upper bound, six years
+  ([THEORY-tmpn5vn5](record/theory.d/THEORY-tmpn5vn5.md)), which is the COLT paper's upper bound, six years
   earlier.
 
 ### Changed
@@ -36,4 +36,4 @@
   the COLT paper. The atomic-features reading's attribution of Postulate 1
   is corrected.
 - The COLT paper's upper bound is attributed to Nelson, Nguyễn and Woodruff
-  (THEORY-tmpm2y48, NOTE-tmp85pqj, LIT-tmp7ojyl).
+  ([THEORY-tmpm2y48](record/theory.d/THEORY-tmpm2y48.md), [NOTE-tmp85pqj](record/notes.d/NOTE-tmp85pqj.md), [LIT-tmp7ojyl](record/literature.d/LIT-tmp7ojyl.md)).

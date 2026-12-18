@@ -82,8 +82,8 @@ least d for which such A and B exist.
   the error on feature i is then at most k·ε/k. A random ±1/√d matrix is
   that incoherent at d = O(k² log m/ε²) (Lemma 5, Hoeffding and a union
   bound over pairs). This bound and construction were published in 2012.
-  They are Nelson, Nguyễn and Woodruff's Lemma 2 (LIT-tmpji07t,
-  THEORY-tmpn5vn5), point query by AᵀAx at incoherence ε/k, uncited
+  They are Nelson, Nguyễn and Woodruff's Lemma 2 ([LIT-tmpji07t](../literature.d/LIT-tmpji07t.md),
+  [THEORY-tmpn5vn5](THEORY-tmpn5vn5.md)), point query by AᵀAx at incoherence ε/k, uncited
   here. Their explicit Reed–Solomon matrices give
   O((k/ε)²(log m/(log log m + log(k/ε)))²), smaller when log(k/ε)
   exceeds about √(log m).
@@ -136,7 +136,7 @@ least d for which such A and B exist.
 ## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
 
 The upper bound is not new. Nelson, Nguyễn and Woodruff (2012;
-LIT-tmpji07t, NOTE-tmp2jypd, THEORY-tmpn5vn5) show that any matrix with
+[LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md), [THEORY-tmpn5vn5](THEORY-tmpn5vn5.md)) show that any matrix with
 unit columns and pairwise inner products at most ε solves point query
 with the linear readout AᵀAx. The error on coordinate i is at most
 ε‖x₋ᵢ‖₁, for every x at once. For k-sparse inputs in the box,

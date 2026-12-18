@@ -71,6 +71,6 @@ The atomic-features paper, [LIT-tmpt10hg](LIT-tmpt10hg.md), which registered it,
 its linear representation but not on its linear accessibility.
 
 Its upper bound is in the sketching literature. Nelson, Nguyễn and
-Woodruff (2012), LIT-tmpji07t, read in NOTE-tmp2jypd, give it as point
-query with an incoherent matrix and the readout AᵀAx (THEORY-tmpn5vn5).
+Woodruff (2012), [LIT-tmpji07t](LIT-tmpji07t.md), read in [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md), give it as point
+query with an incoherent matrix and the readout AᵀAx ([THEORY-tmpn5vn5](../theory.d/THEORY-tmpn5vn5.md)).
 Its lower bound is new.

@@ -42,10 +42,10 @@ summary: >-
   input at once. Point query (ℓ∞/ℓ1 recovery) and inner-product estimation
   are equivalent. Any incoherent matrix solves point query with the linear
   readout AᵀAx, so m = O(ε⁻² min{log n, (log n/log(1/ε))²}) with explicit
-  constructions (THEORY-tmpn5vn5). Also a lower bound for point query with
+  constructions ([THEORY-tmpn5vn5](../theory.d/THEORY-tmpn5vn5.md)). Also a lower bound for point query with
   any decoder, lower bounds for ℓ1/ℓ1 recovery, and a tight
   Θ(ε⁻² log(ε²n)) for ℓ2-norm estimation via Gelfand widths. With ε/k for
-  ε, Lemma 2 is the upper bound and construction of LIT-tmp7ojyl, which
+  ε, Lemma 2 is the upper bound and construction of [LIT-tmp7ojyl](LIT-tmp7ojyl.md), which
   does not cite it.
 
 ---
@@ -56,8 +56,8 @@ Nelson, Nguyễn and Woodruff (2012). arXiv 1206.5725.
 
 ## Standing in the record
 
-Read on 2026-12-18 in NOTE-tmp2jypd, as prior art for the upper bound of
-Garg, Kleinberg and Peng (LIT-tmp7ojyl, THEORY-tmpm2y48). It holds that
+Read on 2026-12-18 in [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md), as prior art for the upper bound of
+Garg, Kleinberg and Peng ([LIT-tmp7ojyl](LIT-tmp7ojyl.md), [THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md)). It holds that
 bound and more, and not that paper's lower bound. Its ℓ2-norm estimation
 bound has the log(ε²n)/ε² form of the Johnson–Lindenstrauss lower bounds
-the record holds (THEORY-395, THEORY-399), reached through Gelfand widths.
+the record holds ([THEORY-395](../theory.d/THEORY-395.md), [THEORY-399](../theory.d/THEORY-399.md)), reached through Gelfand widths.

@@ -160,11 +160,11 @@ counting.
 ## Connections
 
 - **The sketching literature.** It holds the upper bound. Nelson,
-  Nguyễn and Woodruff (2012), LIT-tmpji07t, read in NOTE-tmp2jypd,
+  Nguyễn and Woodruff (2012), [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), read in [NOTE-tmp2jypd](NOTE-tmp2jypd.md),
   decode point query by the linear readout AᵀAx from any incoherent
   matrix. With incoherence ε/k that is Theorem 2, including B = A, and
   their Reed–Solomon matrices are explicit and smaller when log(k/ε) is
-  large (THEORY-tmpn5vn5). The paper does not cite this line, and Lemma 5
+  large ([THEORY-tmpn5vn5](../theory.d/THEORY-tmpn5vn5.md)). The paper does not cite this line, and Lemma 5
   is presented as a standard result, for completeness. The lower bound
   is not in that paper.
 - **Where the lower-bound tool comes from.** Alon's rank lemma is
@@ -250,7 +250,7 @@ Three things keep it from being as large as its framing:
   quantitative gap between linear and nonlinear accessibility is a gap
   in the worst case only.
 - **The upper bound is not new.** It is Nelson, Nguyễn and
-  Woodruff's Lemma 2 (2012), specialized (NOTE-tmp2jypd). The lower
+  Woodruff's Lemma 2 (2012), specialized ([NOTE-tmp2jypd](NOTE-tmp2jypd.md)). The lower
   bound is new.
 - **The constructions are not models.** Proposition 9 shows what the
   hypothesis permits. Whether SAEs' differing encoder and decoder
@@ -287,7 +287,7 @@ Three things keep it from being as large as its framing:
   rather than the adversary's choice, but a bias can cancel its mean, as
   the toy model's does.
 - **The k² log m form and prior bounds.** It is in the sketching
-  literature (NOTE-tmp2jypd). Whether log m can be brought down to the
+  literature ([NOTE-tmp2jypd](NOTE-tmp2jypd.md)). Whether log m can be brought down to the
   lower bound's log(m/k)/log(k/ε) is open. The Reed–Solomon form and
   Alon and Klartag's log(2 + ε²m/k²) each improve it in some regimes.
 - **Richer readouts and nonlinear representations.** The authors

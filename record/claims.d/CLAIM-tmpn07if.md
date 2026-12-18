@@ -129,11 +129,11 @@ these matrices only. The paper's lower bound is over all A, B.
 ## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
 
 The sketching literature has the same split, as Nelson, Nguyễn and
-Woodruff (2012; LIT-tmpji07t, NOTE-tmp2jypd) record it:
+Woodruff (2012; [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md)) record it:
 
 - **For every input at once.** Point query, every coordinate within
   ε‖x‖₁, takes on the order of ε⁻² rows up to a log, with the linear
-  readout AᵀAx (THEORY-tmpn5vn5).
+  readout AᵀAx ([THEORY-tmpn5vn5](../theory.d/THEORY-tmpn5vn5.md)).
 - **For each fixed input.** With high probability over a random
   sketch, it takes O(ε⁻¹ log n) rows (CountMin), and that is optimal.
 
@@ -144,5 +144,5 @@ the randomness differs:
 - **Here:** the matrix is fixed and the input's signs are random.
 
 So it is an analogue, not independent evidence, and no relation is
-written. It does suggest that the typical-case bound of LEAD-tmppd6yi may
+written. It does suggest that the typical-case bound of [LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md) may
 already be in that literature.

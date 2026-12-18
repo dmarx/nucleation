@@ -28,7 +28,7 @@ summary: >-
   lower bounds for point query and ℓ1/ℓ1 recovery, and a tight Θ(ε⁻²
   log(ε²n)) for ℓ2-norm estimation from Gelfand widths.
 ---
-<!-- inactive-ok-file: THEORY-tmpn5vn5 THEORY-tmpm2y48 CLAIM-tmpn07if LEAD-tmppd6yi — Proposed and new; this reading's filing and the entries of the same pull request it bears on -->
+<!-- inactive-ok-file: THEORY-tmpn5vn5 THEORY-tmpm2y48 CLAIM-tmpn07if — Proposed and new; this reading's filing and the entries of the same pull request it bears on -->
 
 # NOTE-tmp2jypd: Nelson, Nguyễn and Woodruff, On Deterministic Sketching and Streaming for Sparse Recovery and Norm Estimation, read for whether the linear-readout capacity bound of Garg, Kleinberg and Peng was already known
 
@@ -118,8 +118,8 @@ almost-pairwise-independent spaces, error-correcting codes.
 
 ## Connections
 
-- **Garg, Kleinberg and Peng (LIT-tmp7ojyl, NOTE-tmp85pqj,
-  THEORY-tmpm2y48).** Restricting to k-sparse z ∈ [−1, 1]^n gives
+- **Garg, Kleinberg and Peng ([LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](NOTE-tmp85pqj.md),
+  [THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md)).** Restricting to k-sparse z ∈ [−1, 1]^n gives
   ‖z₋ᵢ‖₁ ≤ k − 1. Lemma 2 at incoherence ε/k is then their Theorem 2,
   including the choice B = A, and the Reed–Solomon row of Figure 1 is a
   better explicit bound when log(k/ε) is large. They do not cite this
@@ -131,31 +131,31 @@ almost-pairwise-independent spaces, error-correcting codes.
 - **Alon.** This paper cites Alon (2009), "Perturbed identity
   matrices have high rank". Garg, Kleinberg and Peng cite Alon (2003),
   Theorem 9.3, for what is used as the same rank bound.
-- **The record's JL and sparse-recovery line (QUESTION-120,
-  QUESTION-251).** Corollary 16's Θ(ε⁻² log(ε²n)) for norm estimation
-  has the form of Larsen and Nelson's JL lower bound (THEORY-395) and of
-  Alon and Klartag's log(2 + ε²n)/ε² (THEORY-399, THEORY-393). Here both
-  directions come from Gelfand widths, the tool THEORY-390 records for
+- **The record's JL and sparse-recovery line ([QUESTION-120](../questions.d/QUESTION-120.md),
+  [QUESTION-251](../questions.d/QUESTION-251.md)).** Corollary 16's Θ(ε⁻² log(ε²n)) for norm estimation
+  has the form of Larsen and Nelson's JL lower bound ([THEORY-395](../theory.d/THEORY-395.md)) and of
+  Alon and Klartag's log(2 + ε²n)/ε² ([THEORY-399](../theory.d/THEORY-399.md), [THEORY-393](../theory.d/THEORY-393.md)). Here both
+  directions come from Gelfand widths, the tool [THEORY-390](../theory.d/THEORY-390.md) records for
   the necessity of k log(N/k). Nelson is a coauthor of both this paper
   and Larsen and Nelson.
 
 ## Bearing on the record
 
-- **THEORY-tmpm2y48.** Its upper bound and construction are this
+- **[THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md).** Its upper bound and construction are this
   paper's Lemma 2, specialized. Dated note there, and filed as
-  THEORY-tmpn5vn5.
-- **NOTE-tmp85pqj.** Its Assessment called the upper bound "probably
+  [THEORY-tmpn5vn5](../theory.d/THEORY-tmpn5vn5.md).
+- **[NOTE-tmp85pqj](NOTE-tmp85pqj.md).** Its Assessment called the upper bound "probably
   not new". It is not new. Updated there.
-- **CLAIM-tmpn07if.** Sketching already holds the analogous split.
+- **[CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md).** Sketching already holds the analogous split.
   For each fixed input, a random sketch does point query in O(ε⁻¹ log n)
   rows (CountMin, optimal). For every input at once, the order is ε⁻²
   up to logs. At ε/k that is k against k², the gap the claim describes.
   The randomness differs: in the sketch, not in the input's signs. So
   this is an analogue, not evidence. Dated note on the claim.
-- **LEAD-tmppd6yi.** The randomized point-query literature (CountMin,
+- **[LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md).** The randomized point-query literature (CountMin,
   CountSketch) is where a typical-case readout bound may already be.
   Added to the lead's plan.
-- **QUESTION-251, offered, not filed.** Corollary 16 is a fourth
+- **[QUESTION-251](../questions.d/QUESTION-251.md), offered, not filed.** Corollary 16 is a fourth
   threshold of the log(ε²n)/ε² form, with both directions from Gelfand
   widths.
 

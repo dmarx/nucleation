@@ -38,10 +38,10 @@ source:
 - LIT-tmpji07t
 summary: >-
   Nelson, Nguyễn and Woodruff (2012; APPROX 2012, Linear Algebra and its
-  Applications 2014), LIT-tmpji07t, read in NOTE-tmp2jypd, §2. The
+  Applications 2014), [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), read in [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md), §2. The
   guarantee holds for every input at once with one fixed matrix. Their
   readout is linear, which the abstract does not say. Specialized by the
-  filer, it is THEORY-tmpm2y48's upper bound and construction, six years
+  filer, it is [THEORY-tmpm2y48](THEORY-tmpm2y48.md)'s upper bound and construction, six years
   earlier. The Reed–Solomon form beats k² log m when log(k/ε) exceeds
   about √(log m). Up to constants, at m = 2^20, k = 16, ε = 0.1, it sits
   within a factor of about 1.5 of that theory's lower bound, where
@@ -58,7 +58,7 @@ summary: >-
 Nelson, Nguyễn and Woodruff (2012), "On Deterministic Sketching and
 Streaming for Sparse Recovery and Norm Estimation", arXiv 1206.5725;
 APPROX 2012 and Linear Algebra and its Applications 441 (2014).
-LIT-tmpji07t, read in NOTE-tmp2jypd.
+[LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), read in [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md).
 
 ## What was actually shown
 
@@ -93,8 +93,8 @@ LIT-tmpji07t, read in NOTE-tmp2jypd.
 - **The specialization (the filer's).** For z ∈ [−1, 1]^n with at
   most k nonzeros, ‖z₋ᵢ‖₁ ≤ k − 1. Incoherence ε/k therefore gives
   ‖AᵀAz − z‖∞ < ε, at m = O(k² log n/ε²) or the Reed–Solomon size with
-  ε/k. That is Theorem 2 of Garg, Kleinberg and Peng (LIT-tmp7ojyl,
-  THEORY-tmpm2y48), including its construction, B = A incoherent.
+  ε/k. That is Theorem 2 of Garg, Kleinberg and Peng ([LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md),
+  [THEORY-tmpm2y48](THEORY-tmpm2y48.md)), including its construction, B = A incoherent.
 
 ## What this does not say
 
@@ -108,7 +108,7 @@ LIT-tmpji07t, read in NOTE-tmp2jypd.
   for each fixed input with high probability, which need O(ε⁻¹ log n)
   rows for point query (CountMin, optimal). That is a factor of ε, or k
   at ε/k, against the deterministic order. It is the same gap as
-  CLAIM-tmpn07if's, but the randomness there is in the input's signs,
+  [CLAIM-tmpn07if](../claims.d/CLAIM-tmpn07if.md)'s, but the randomness there is in the input's signs,
   with A fixed.
 - **That bounded k matters to the sketch.** Point query is stated for
   every x ∈ R^n with error proportional to ‖x‖₁. Sparsity enters only

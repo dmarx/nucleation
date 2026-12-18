@@ -45,7 +45,7 @@ summary: >-
    lemma gives Ω(log m/(μ² log(1/μ))) for any off-diagonal bound μ, and
    the question is how large μ may be when signs are random.
    Read the randomized point-query literature first: CountMin and
-   CountSketch, which Nelson, Nguyễn and Woodruff (NOTE-tmp2jypd) cite
+   CountSketch, which Nelson, Nguyễn and Woodruff ([NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md)) cite
    with O(ε⁻¹ log n) rows for each fixed input. The typical-case bound
    may be known there in the sketch's randomness rather than the
    input's.
