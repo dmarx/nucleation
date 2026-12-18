@@ -13,6 +13,14 @@
   A possible prior statement of the upper bound registered Deferred
   ([LIT-tmpji07t](record/literature.d/LIT-tmpji07t.md)).
 
+- Two claims of the record's own from that reading:
+  - CLAIM-tmpn07if: the k² is a worst-case cost, and random-sign inputs
+    need about k log m;
+  - CLAIM-tmpkl67r: uniform recovery in the toy model of superposition
+    needs about k².
+
+  A lead on the typical case (LEAD-tmppd6yi).
+
 ### Changed
 
 - Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md), [THEORY-002](record/theory.d/THEORY-002.md), [CLAIM-148](record/claims.d/CLAIM-148.md) and [CLAIM-385](record/claims.d/CLAIM-385.md); the theorems' reading corroborates [CLAIM-148](record/claims.d/CLAIM-148.md), on gauge in nonnegative factorizations.
