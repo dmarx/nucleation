@@ -43,14 +43,14 @@ source:
 corroborates:
 - CLAIM-148
 summary: >-
-  Garg, Kleinberg and Peng (2026), LIT-tmp7ojyl, §4, read in
-  NOTE-tmp85pqj. Proposition 9 builds aᵢ = cᵢ + λa*, bᵢ = cᵢ + λb* from an
+  Garg, Kleinberg and Peng (2026), [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), §4, read in
+  [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md). Proposition 9 builds aᵢ = cᵢ + λa*, bᵢ = cᵢ + λb* from an
   incoherent matrix with λ = √(1/δ − 1). Proposition 11 bounds the
   freedom by the norms. The authors read it as answering which of an
   SAE's encoder and decoder weights give a feature's "true" direction:
   both, as two vectors. The sharp edge is the filer's: the readout
   condition depends only on BᵀA, so it is unchanged by A ↦ GA, B ↦ G⁻ᵀB
-  for any invertible G, the gauge of CLAIM-148 and of THEORY-018.
+  for any invertible G, the gauge of [CLAIM-148](../claims.d/CLAIM-148.md) and of [THEORY-018](THEORY-018.md).
   Proposition 11's tidy geometry holds only after a norm, and so an
   inner product, has been chosen.
 ---
@@ -59,8 +59,8 @@ summary: >-
 
 ## Source
 
-Garg, Kleinberg and Peng (2026), LIT-tmp7ojyl, §4 and Appendix A, read in
-NOTE-tmp85pqj.
+Garg, Kleinberg and Peng (2026), [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), §4 and Appendix A, read in
+[NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md).
 
 ## What was actually shown
 
@@ -100,10 +100,10 @@ NOTE-tmp85pqj.
   write vectors are not invariant under that map. Proposition 11 bounds
   Euclidean norms in the given coordinates, so the alignment and
   orthogonality it yields are relative to that inner product.
-  THEORY-018 holds that no inner product on such a space is intrinsic.
+  [THEORY-018](THEORY-018.md) holds that no inner product on such a space is intrinsic.
   This point is the filer's; the paper does not discuss the
   reparametrization.
 - **That norms are bounded in practice.** The propositions are
   conditional on γ. SAE training, weight decay or a unit-norm decoder
-  supply such a bound by design, which is how CLAIM-148 has weight decay
+  supply such a bound by design, which is how [CLAIM-148](../claims.d/CLAIM-148.md) has weight decay
   narrow a gauge to rotations.

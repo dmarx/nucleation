@@ -32,7 +32,7 @@ summary: >-
   same-sign interference, which the paper does not separate from typical
   inputs.
 ---
-<!-- inactive-ok-file: LIT-tmpji07t THEORY-tmpm2y48 THEORY-tmp4xfbc THEORY-tmpks2o4 — this reading's own filings and its sibling, filed Proposed or Deferred in the same pull request -->
+<!-- inactive-ok-file: THEORY-tmpm2y48 THEORY-tmp4xfbc THEORY-tmpks2o4 — this reading's own filings and its sibling, filed Proposed or Deferred in the same pull request -->
 
 # NOTE-tmp85pqj: Garg, Kleinberg and Peng, How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?, read for what a linear readout costs in superposition and what it fixes of a feature's direction
 
@@ -46,7 +46,7 @@ gap in the answer to (*) depending on if the LRH states that features are
 represented linearly or are also accessible linearly". With a linear
 readout, k active features out of m need about k² log m dimensions. With
 a nonlinear decoder, compressed sensing needs k log(m/k). Before it,
-Toy Models of Superposition (NOTE-278) had a lower bound of the second
+Toy Models of Superposition ([NOTE-278](NOTE-278.md)) had a lower bound of the second
 kind, under a restricted isometry hypothesis, and no bound tied to the
 readout.
 
@@ -154,17 +154,17 @@ counting.
 ## Connections
 
 - **The sketching literature.** It may already hold the upper
-  bound. Nelson, Nguyễn and Woodruff (2012; LIT-tmpji07t, abstract only)
+  bound. Nelson, Nguyễn and Woodruff (2012; [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), abstract only)
   solve ℓ∞/ℓ1 recovery with incoherent matrices in
   O(ε⁻² min{log n, (log n/log(1/ε))²}) measurements. With ε/k for ε,
   that is near Theorem 2. The paper does not cite this line, and Lemma 5
   is presented as a standard result, for completeness.
 - **Where the lower-bound tool comes from.** Alon's rank lemma is
   the one behind the Johnson–Lindenstrauss lower bound, as the paper
-  says. In the record it sits behind Larsen and Nelson (NOTE-925,
-  THEORY-395) and Alon and Klartag (NOTE-929, THEORY-393, THEORY-399).
+  says. In the record it sits behind Larsen and Nelson ([NOTE-925](NOTE-925.md),
+  [THEORY-395](../theory.d/THEORY-395.md)) and Alon and Klartag ([NOTE-929](NOTE-929.md), [THEORY-393](../theory.d/THEORY-393.md), [THEORY-399](../theory.d/THEORY-399.md)).
 - **The atomic-features paper.** It builds on this one.
-  LIT-tmpt10hg cites it as [14] for f = Az and where it writes "We should
+  [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) cites it as [14] for f = Az and where it writes "We should
   also expect features to be accessible from a representation". Its
   Postulate 1 keeps
   the nonlinear (compressed-sensing) readout, adds nonnegativity and a
@@ -173,20 +173,20 @@ counting.
 
 ## Bearing on the record
 
-- **QUESTION-120, the superposition thread.** It asks whether the
+- **[QUESTION-120](../questions.d/QUESTION-120.md), the superposition thread.** It asks whether the
   toy model is limited by recovery or by incoherence. This paper's answer
   depends on the readout:
   - With a nonlinear decoder, recovery: k log(m/k).
   - With a linear readout, incoherence between probes and writers:
     about k² log m.
-  - The proofs repeat the pattern QUESTION-251 found for distances and
+  - The proofs repeat the pattern [QUESTION-251](../questions.d/QUESTION-251.md) found for distances and
     sparse recovery. Sufficiency is concentration with a union bound over
     pairs (Lemma 5). Necessity is a different argument, rank and an
     extremal graph count.
 
-  Filed as THEORY-tmpm2y48, bears_on QUESTION-120, with a dated note on
+  Filed as [THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md), bears_on [QUESTION-120](../questions.d/QUESTION-120.md), with a dated note on
   the question.
-- **The toy model's own bound (NOTE-278).** The filer's inference,
+- **The toy model's own bound ([NOTE-278](NOTE-278.md)).** The filer's inference,
   not the paper's. Toy Models of Superposition proves Ω(k log(n/k)) for
   its ReLU(WᵀWx + b) readout, assuming the restricted isometry property.
   Its readout is linear, then a bias, then a monotone activation. If
@@ -196,7 +196,7 @@ counting.
   with no RIP hypothesis, where m is above about 4k³. The bound covers
   the toy model's uniform-recovery regime only. Its trained models are
   judged by expected loss, which is the typical case.
-- **THEORY-393, Alon and Klartag's bipartite embedding.** The
+- **[THEORY-393](../theory.d/THEORY-393.md), Alon and Klartag's bipartite embedding.** The
   filer's observation. d(m, k, ε) is at most the least rank of a matrix
   within ε/k of the m × m identity in every entry. Theorem 3's proof shows
   it is at least that rank's lower bound for the identity of size about
@@ -206,19 +206,19 @@ counting.
   matches Theorem 2, with log m replaced by the smaller
   log(2 + ε²m/k²). Their write and read vectors are this paper's aᵢ and
   bᵢ. Their open Conjecture 2.4, bounded norms, is the regime where
-  Proposition 11 forces the two together. Dated note on THEORY-393.
-- **THEORY-018 and CLAIM-148, the gauge.** The readout condition
+  Proposition 11 forces the two together. Dated note on [THEORY-393](../theory.d/THEORY-393.md).
+- **[THEORY-018](../theory.d/THEORY-018.md) and [CLAIM-148](../claims.d/CLAIM-148.md), the gauge.** The readout condition
   depends only on BᵀA, so A ↦ GA, B ↦ G⁻ᵀB for invertible G leaves the
-  readout and its error unchanged. That is THEORY-018's γ ↦ Aγ,
+  readout and its error unchanged. That is [THEORY-018](../theory.d/THEORY-018.md)'s γ ↦ Aγ,
   λ ↦ A⁻ᵀλ, read here with writers for embeddings and probes for
-  unembeddings, and CLAIM-148's gauge of a factorization. Proposition
+  unembeddings, and [CLAIM-148](../claims.d/CLAIM-148.md)'s gauge of a factorization. Proposition
   9's odd geometry is what that freedom permits. Proposition 11's
   alignment comes from a Euclidean norm bound. Like weight decay in
-  CLAIM-148, the bound narrows the freedom, and it picks the inner
+  [CLAIM-148](../claims.d/CLAIM-148.md), the bound narrows the freedom, and it picks the inner
   product in which the features count as orthogonal. Filed as
-  THEORY-tmp4xfbc, corroborates CLAIM-148, with dated notes on THEORY-018
-  and CLAIM-148.
-- **THEORY-tmpks2o4 and NOTE-tmpxv14p.** They called Postulate 1
+  [THEORY-tmp4xfbc](../theory.d/THEORY-tmp4xfbc.md), corroborates [CLAIM-148](../claims.d/CLAIM-148.md), with dated notes on [THEORY-018](../theory.d/THEORY-018.md)
+  and [CLAIM-148](../claims.d/CLAIM-148.md).
+- **[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) and [NOTE-tmpxv14p](NOTE-tmpxv14p.md).** They called Postulate 1
   this paper's formalization. That is corrected there: Postulate 1 shares
   this paper's linear representation but not its linear readout.
 
@@ -278,7 +278,7 @@ Three things keep it from being as large as its framing:
   rather than the adversary's choice, but a bias can cancel its mean, as
   the toy model's does.
 - **The k² log m form and prior bounds.** Whether it is already in
-  the sketching literature (LIT-tmpji07t), and whether log m can be
+  the sketching literature ([LIT-tmpji07t](../literature.d/LIT-tmpji07t.md)), and whether log m can be
   log(2 + ε²m/k²) as Alon and Klartag's theorem suggests.
 - **Richer readouts and nonlinear representations.** The authors
   name nonlinear representation with linear access, and two-layer

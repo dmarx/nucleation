@@ -43,11 +43,11 @@ summary: >-
   Az, with k-sparse z ∈ [−1, 1]^m) and linear accessibility (each feature
   read to within ε by a linear probe). Under both, d = O_ε(k² log m)
   dimensions suffice and Ω_ε((k²/log k) log(m/k)) are needed, against
-  O(k log(m/k)) with a nonlinear decoder (THEORY-tmpm2y48). The lower
+  O(k log(m/k)) with a nonlinear decoder ([THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md)). The lower
   bound comes from Alon's rank bound for near-identity matrices and
   Turán's theorem, and also covers a bias and a monotone activation. A
   feature's representation and probe vectors can be nearly orthogonal
-  unless norms are bounded (THEORY-tmp4xfbc). The bounds are worst case
+  unless norms are bounded ([THEORY-tmp4xfbc](../theory.d/THEORY-tmp4xfbc.md)). The bounds are worst case
   over every k-sparse input.
 ---
 
@@ -57,12 +57,12 @@ Garg, Kleinberg and Peng (2026). COLT 2026, PMLR 336:5358–5376.
 
 ## Standing in the record
 
-Read on 2026-12-18 in NOTE-tmp85pqj. It is the record's bound on
+Read on 2026-12-18 in [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md). It is the record's bound on
 superposition under a linear readout, and it reaches the open
-superposition thread of QUESTION-120.
+superposition thread of [QUESTION-120](../questions.d/QUESTION-120.md).
 
-The atomic-features paper, LIT-tmpt10hg, which registered it, builds on
+The atomic-features paper, [LIT-tmpt10hg](LIT-tmpt10hg.md), which registered it, builds on
 its linear representation but not on its linear accessibility.
 
-Its upper bound may already be in the sketching literature. LIT-tmpji07t,
+Its upper bound may already be in the sketching literature. [LIT-tmpji07t](LIT-tmpji07t.md),
 registered from this reading, is where to check.

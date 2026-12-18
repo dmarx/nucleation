@@ -243,8 +243,8 @@ feature absorption (Chanin et al.), the Swadesh list.
 
 ## Connections
 
-Postulate 1 builds on the authors' COLT paper ([14], LIT-tmp7ojyl,
-read in NOTE-tmp85pqj), but is not its formalization. The COLT paper's
+Postulate 1 builds on the authors' COLT paper ([14], [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md),
+read in [NOTE-tmp85pqj](NOTE-tmp85pqj.md)), but is not its formalization. The COLT paper's
 features are signed and its subject is reading them with linear probes,
 at a cost of about k² log m dimensions. Postulate 1 keeps that paper's
 f = Az and its nonlinear, compressed-sensing readout, and adds

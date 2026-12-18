@@ -200,7 +200,7 @@ on this account.
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng, read
 
-Garg, Kleinberg and Peng (2026, LIT-tmp7ojyl, NOTE-tmp85pqj) bound the
+Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) bound the
 capacity of a sparse linear code read back by linear probes.
 
 **The same duality.** Their condition is that each probe bᵢ pairs to
@@ -221,5 +221,5 @@ unembedding's. The paper does not name the invariance.
   Park et al. make with D = I. It is stated in the coordinates given, so
   the orthogonality it yields is orthogonality in their inner product.
 
-Filed as THEORY-tmp4xfbc (Proposed), whose last clause is this point, and
+Filed as [THEORY-tmp4xfbc](THEORY-tmp4xfbc.md) (Proposed), whose last clause is this point, and
 the filer's.

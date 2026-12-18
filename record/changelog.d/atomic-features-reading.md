@@ -6,12 +6,12 @@
   codes ([THEORY-tmpks2o4](record/theory.d/THEORY-tmpks2o4.md)); and the atomic and molecular account of
   feature splitting ([THEORY-tmpe96o0](record/theory.d/THEORY-tmpe96o0.md)), filed as a rival of [THEORY-1016](record/theory.d/THEORY-1016.md).
 - Garg, Kleinberg and Peng (2026, COLT), the source of the paper's
-  postulate, read (LIT-tmp7ojyl, NOTE-tmp85pqj): a linear readout of
+  postulate, read ([LIT-tmp7ojyl](record/literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](record/notes.d/NOTE-tmp85pqj.md)): a linear readout of
   k-sparse features needs about k² log m dimensions, against k log(m/k)
-  for a nonlinear decoder (THEORY-tmpm2y48), and a feature's write and
-  read vectors need not align unless norms are bounded (THEORY-tmp4xfbc).
+  for a nonlinear decoder ([THEORY-tmpm2y48](record/theory.d/THEORY-tmpm2y48.md)), and a feature's write and
+  read vectors need not align unless norms are bounded ([THEORY-tmp4xfbc](record/theory.d/THEORY-tmp4xfbc.md)).
   A possible prior statement of the upper bound registered Deferred
-  (LIT-tmpji07t).
+  ([LIT-tmpji07t](record/literature.d/LIT-tmpji07t.md)).
 
 ### Changed
 
@@ -19,6 +19,6 @@
 - The paper's appendices read: the proofs (no gap found by the filer), the
   fixed-sparsity figures (parents are not lost at fixed k), and the
   manifold and cross-model appendices; a parallel note on [THEORY-163](record/theory.d/THEORY-163.md).
-- Dated notes on QUESTION-120, THEORY-393, THEORY-018 and CLAIM-148 from
+- Dated notes on [QUESTION-120](record/questions.d/QUESTION-120.md), [THEORY-393](record/theory.d/THEORY-393.md), [THEORY-018](record/theory.d/THEORY-018.md) and [CLAIM-148](record/claims.d/CLAIM-148.md) from
   the COLT paper. The atomic-features reading's attribution of Postulate 1
   is corrected.

@@ -112,7 +112,7 @@ geometry, read in outline in [NOTE-929](../notes.d/NOTE-929.md).
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng, read
 
-Garg, Kleinberg and Peng (2026, LIT-tmp7ojyl, NOTE-tmp85pqj) bound how
+Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) bound how
 many k-sparse features d dimensions can carry when each is written by a
 vector aᵢ and read back by a probe bᵢ. Those are this theorem's two
 families.
@@ -123,12 +123,12 @@ entry. Theorem 1.2 applied to the identity at tolerance ε/k therefore
 gives d = O((k/ε)² log(2 + ε²m/k²)). That matches or slightly improves
 their own O(k² log m). Their lower bound, by Alon's rank lemma on
 submatrices and Turán, shows the order cannot fall much further
-(THEORY-tmpm2y48).
+([THEORY-tmpm2y48](THEORY-tmpm2y48.md)).
 
 **Norms.** Their Proposition 11 answers part of the bounded-norm question
 in their setting. With every norm at most γ near 1, a feature's write and
 read vectors must nearly coincide and different features' must be nearly
-orthogonal (THEORY-tmp4xfbc). Their Proposition 9 shows that without the
+orthogonal ([THEORY-tmp4xfbc](THEORY-tmp4xfbc.md)). Their Proposition 9 shows that without the
 bound the two families can each be nearly parallel within themselves. So
 the unbounded norms noted under "What this does not say" are what allow
 write and read vectors to come apart. Conjecture 2.4 is not touched.

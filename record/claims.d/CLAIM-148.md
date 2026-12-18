@@ -322,7 +322,7 @@ after), and grows when it is active alone (1, 1 becomes 1, 2).
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng's COLT paper, read
 
-Garg, Kleinberg and Peng (2026, LIT-tmp7ojyl, NOTE-tmp85pqj) read a
+Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) read a
 sparse linear code f = Az back with linear probes, ẑ = BᵀAz. The
 readout depends only on BᵀA, a factorization of a near-identity matrix.
 It is therefore identified only up to A ↦ GA, B ↦ G⁻ᵀB with G
@@ -339,6 +339,6 @@ invertible, the gauge of this claim.
   constraint, not the data, picks the representative.
 
 The paper states neither result as a gauge, and the reading is the
-filer's (THEORY-tmp4xfbc, Proposed, `corroborates` this claim). It gives
+filer's ([THEORY-tmp4xfbc](../theory.d/THEORY-tmp4xfbc.md), Proposed, `corroborates` this claim). It gives
 independent support for the claim's second clause in a setting the claim
 did not name: a sparse code with separate writers and probes.

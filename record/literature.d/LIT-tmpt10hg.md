@@ -98,5 +98,5 @@ and it argues the opposite of that reading: there is a unique set, and
 small dictionaries see a prefix of it, mixed. It bears on [QUESTION-274](../questions.d/QUESTION-274.md),
 which asks whether circuits survive a change of dictionary. It builds on
 the authors' COLT paper on the linear representation hypothesis,
-LIT-tmp7ojyl, read in NOTE-tmp85pqj: it takes that paper's f = Az, not
+[LIT-tmp7ojyl](LIT-tmp7ojyl.md), read in [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md): it takes that paper's f = Az, not
 its linear readout.

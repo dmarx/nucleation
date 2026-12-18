@@ -243,10 +243,10 @@ its link here, for the nearly orthogonal pairs it gives.
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng, read
 
-Garg, Kleinberg and Peng (2026, LIT-tmp7ojyl, NOTE-tmp85pqj) bear on the
+Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) bear on the
 superposition thread, which asks whether the toy model is limited by
 recovery or by incoherence. Their answer depends on the readout
-(THEORY-tmpm2y48, Proposed):
+([THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md), Proposed):
 
 - **Nonlinear decoder.** Recovery, at k log(m/k).
 - **Linear probe for each feature.** The relevant quantity is
@@ -254,7 +254,7 @@ recovery or by incoherence. Their answer depends on the readout
   the writers. Then d = O_ε(k² log m) suffices and
   Ω_ε((k²/log k) log(m/k)) is needed.
 
-**The same split.** The proofs repeat what QUESTION-251 found for
+**The same split.** The proofs repeat what [QUESTION-251](QUESTION-251.md) found for
 distances and sparse recovery:
 
 - Sufficiency is a per-pair tail and a union bound: a random ±1 matrix
@@ -270,7 +270,7 @@ of a family's size over a squared tolerance, the tolerance here being
 **The toy model's ReLU-and-bias readout.** It falls under the paper's
 Corollary 13 when every k-sparse input must be recovered to within
 ε < 1/2. That gives a lower bound about k times the toy model's own
-Ω(k log(n/k)), with no RIP hypothesis (the filer's inference, NOTE-tmp85pqj).
+Ω(k log(n/k)), with no RIP hypothesis (the filer's inference, [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)).
 
 **What it leaves open.** Both bounds are worst case over inputs. The
 paper does not say whether typical sparse inputs need the k², and the

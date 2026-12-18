@@ -44,8 +44,8 @@ source:
 bears_on:
 - QUESTION-120
 summary: >-
-  Garg, Kleinberg and Peng (2026), LIT-tmp7ojyl, COLT 2026, read in
-  NOTE-tmp85pqj. The upper bound uses one incoherent matrix as both
+  Garg, Kleinberg and Peng (2026), [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), COLT 2026, read in
+  [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md). The upper bound uses one incoherent matrix as both
   writer and reader. The lower bound applies Alon's rank bound for
   near-identity matrices to every principal submatrix of BᵀA of size
   about m/4k, then uses Turán's theorem to find a probe that k features
@@ -62,7 +62,7 @@ summary: >-
 
 Garg, Kleinberg and Peng (2026), "How Many Features Can a Language Model
 Store Under the Linear Representation Hypothesis?", COLT 2026, PMLR 336,
-LIT-tmp7ojyl, read in NOTE-tmp85pqj from the PMLR PDF.
+[LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), read in [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md) from the PMLR PDF.
 
 ## What was actually shown
 
@@ -117,7 +117,7 @@ least d for which such A and B exist.
   Nothing in it says trained models use d near k² log m, or that their
   features are exactly linear or exactly sparse.
 - **Anything about nonnegative features.** The values range over
-  [−1, 1]. The atomic-features paper, LIT-tmpt10hg, takes them
+  [−1, 1]. The atomic-features paper, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), takes them
   nonnegative and its readout nonlinear, so its Postulate 1 is not this
-  paper's setting (NOTE-tmp85pqj).
+  paper's setting ([NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)).
 - **A bound for a two-layer readout.** The authors name it as open.

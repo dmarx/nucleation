@@ -78,9 +78,9 @@ summary: >-
 
 Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
 arXiv 2610.05794, [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md). The postulate
-builds on the authors' COLT paper, LIT-tmp7ojyl (NOTE-tmp85pqj). It takes
+builds on the authors' COLT paper, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md) ([NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)). It takes
 that paper's f = Az and its compressed-sensing readout, not the linear
-readout whose capacity that paper bounds (THEORY-tmpm2y48).
+readout whose capacity that paper bounds ([THEORY-tmpm2y48](THEORY-tmpm2y48.md)).
 
 ## What was actually shown
 
