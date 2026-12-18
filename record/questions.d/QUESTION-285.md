@@ -389,7 +389,7 @@ proposes a test. The question stays Open.
 ## Note of 2026-12-17: an engineered system with the stable-record rung missing, relayed from simple-substrate
 
 The question's table names no source for the stable-record rung.
-[CASE-tmpnkam0](../cases.d/CASE-tmpnkam0.md) is a small engineered system in which the rungs are present
+[CASE-507](../cases.d/CASE-507.md) is a small engineered system in which the rungs are present
 or absent separately: CI runs are the events, the provider's per-step
 durations the measurement, use a bound on verification time, and inquiry a
 decision under which the project record changes what is collected; the

@@ -14,13 +14,13 @@ regulation as the governance of which organizations a system can attain, sustain
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 29 | 13 | 0 | 0 | 42 |
+| CLAIM | 29 | 16 | 0 | 0 | 45 |
 | QUESTION | 4 | 0 | 0 | 1 | 5 |
-| TERM | 6 | 5 | 0 | 0 | 11 |
+| TERM | 6 | 7 | 0 | 0 | 13 |
 | CASE | 3 | 1 | 0 | 0 | 4 |
 | ARG | 2 | 3 | 0 | 0 | 5 |
-| DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 9 | 0 | 0 | 0 | 9 |
+| DISTINCTION | 0 | 3 | 0 | 0 | 3 |
+| LEAD | 10 | 0 | 0 | 0 | 10 |
 
 ## Open questions
 
@@ -36,20 +36,21 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CASE-233](../../record/cases.d/CASE-233.md) — A transition with a capacity barrier *(Active)*: 94 rest on it
+- [CASE-233](../../record/cases.d/CASE-233.md) — A transition with a capacity barrier *(Active)*: 96 rest on it
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)*: 22 rest on it, interpretive
 - [TERM-185](../../record/terms.d/TERM-185.md) — potential consequentiality *(Active)*: 11 rest on it
 - [TERM-115](../../record/terms.d/TERM-115.md) — scenario-conditioned readiness *(Active)*: 10 rest on it
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 7 rest on it, demonstrated
 - [CLAIM-1104](../../record/claims.d/CLAIM-1104.md) — Revisable constraints matched to demand timescales *(Active)*: 7 rest on it, interpretive
 - [CLAIM-1132](../../record/claims.d/CLAIM-1132.md) — Possibility is shaped by affordable legibility *(Active)*: 6 rest on it, interpretive
 - [TERM-167](../../record/terms.d/TERM-167.md) — reorganization viability kernel *(Active)*: 6 rest on it
 - [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Active)*: 6 rest on it
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-1066](../../record/claims.d/CLAIM-1066.md) — Slow modes carry identity, must stay controllable *(Active)*: 4 rest on it, interpretive
 - [TERM-164](../../record/terms.d/TERM-164.md) — destructive lock-in *(Active)*: 3 rest on it
 - [TERM-230](../../record/terms.d/TERM-230.md) — engineering of susceptibility *(Proposed)*: 3 rest on it
 - [TERM-231](../../record/terms.d/TERM-231.md) — susceptibility *(Proposed)*: 3 rest on it
+- [CASE-315](../../record/cases.d/CASE-315.md) — Readiness simulator: spend-matching, carry-over *(Active)*: 3 rest on it
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -58,6 +59,7 @@ Promotion candidates (Proposed, 5 or more rest on it): none.
 Proposed members whose warrant is demonstrated.
 
 - [CLAIM-1414](../../record/claims.d/CLAIM-1414.md) — Entrenchment needs one-way moves or a lower budget *(Proposed)*: 0 rest on it
+- [CLAIM-2045](../../record/claims.d/CLAIM-2045.md) — What a change of governance can save is the kernel under admissible revisions less the kernel under the policy followed *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -138,9 +140,9 @@ lines.
 
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 36 rest on it: Hard constraints cannot enlarge reach (also: realizability, formal-apparatus)
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md), Active (interpretive, thesis), 22 rest on it: Acting and governing among regimes differ (also: will-organization)
-- [CLAIM-1104](../../record/claims.d/CLAIM-1104.md), Active (interpretive, thesis), 7 rest on it: Revisable constraints matched to demand timescales [complements [CLAIM-1144](../../record/claims.d/CLAIM-1144.md), [CLAIM-1152](../../record/claims.d/CLAIM-1152.md)] (also: will-organization, realizability)
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 7 rest on it: Last-peak budgeting shrinks what is reachable (also: readiness, formal-apparatus, realizability)
+- [CLAIM-1104](../../record/claims.d/CLAIM-1104.md), Active (interpretive, thesis), 7 rest on it: Revisable constraints matched to demand timescales [complements [CLAIM-1144](../../record/claims.d/CLAIM-1144.md), [CLAIM-1152](../../record/claims.d/CLAIM-1152.md), [CLAIM-2046](../../record/claims.d/CLAIM-2046.md)] (also: will-organization, realizability)
 - [CLAIM-1132](../../record/claims.d/CLAIM-1132.md), Active (interpretive, thesis), 6 rest on it: Possibility is shaped by affordable legibility (also: distributed-agency, realizability)
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 5 rest on it: Last-peak budgeting shrinks what is reachable (also: readiness, formal-apparatus, realizability)
 - [CLAIM-1066](../../record/claims.d/CLAIM-1066.md), Active (interpretive, thesis), 4 rest on it: Slow modes carry identity, must stay controllable [rests_on [CLAIM-1104](../../record/claims.d/CLAIM-1104.md)] (also: will-organization, realizability)
 - [CLAIM-1051](../../record/claims.d/CLAIM-1051.md), Active (demonstrated, thesis), 1 rest on it: Governance change rate bounds tracking error [complements [CLAIM-1010](../../record/claims.d/CLAIM-1010.md)] (also: realizability, will-organization)
 - [CLAIM-1135](../../record/claims.d/CLAIM-1135.md), Active (interpretive, thesis), 1 rest on it: Identity and adaptability are two achievements [rests_on [CLAIM-099](../../record/claims.d/CLAIM-099.md), [CLAIM-1104](../../record/claims.d/CLAIM-1104.md); complements [CLAIM-1070](../../record/claims.d/CLAIM-1070.md)] (also: will-organization, realizability)
@@ -178,6 +180,9 @@ lines.
 - [CLAIM-1904](../../record/claims.d/CLAIM-1904.md), Proposed (interpretive, thesis), 0 rest on it: A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline [uses [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness, realizability)
 - [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), Proposed (interpretive, thesis), 0 rest on it: Available, salient and practically effective possibilities need not coincide (also: organization-of-perspective)
 - [CLAIM-1991](../../record/claims.d/CLAIM-1991.md), Proposed (interpretive, counter), 0 rest on it: Conserving a capability need not conserve what is valuable in a lineage (also: organizational-normativity)
+- [CLAIM-2045](../../record/claims.d/CLAIM-2045.md), Proposed (demonstrated, thesis), 0 rest on it: What a change of governance can save is the kernel under admissible revisions less the kernel under the policy followed [rests_on [CLAIM-577](../../record/claims.d/CLAIM-577.md); uses [DISTINCTION-039](../../record/distinctions.d/DISTINCTION-039.md), [TERM-271](../../record/terms.d/TERM-271.md), [TERM-272](../../record/terms.d/TERM-272.md)] (also: readiness)
+- [CLAIM-2046](../../record/claims.d/CLAIM-2046.md), Proposed (interpretive, thesis), 0 rest on it: Identity stabilization and adaptability always bear on each other [complements [CLAIM-1104](../../record/claims.d/CLAIM-1104.md)] (also: will-organization, realizability)
+- [CLAIM-2047](../../record/claims.d/CLAIM-2047.md), Proposed (interpretive, supposed), 0 rest on it: Stabilizing identity always costs adaptability (also: will-organization, realizability)
 
 ### QUESTION
 
@@ -197,14 +202,16 @@ lines.
 - [TERM-189](../../record/terms.d/TERM-189.md), Active, 2 rest on it: institutional developmental freedom (also: organizational-normativity)
 - [TERM-230](../../record/terms.d/TERM-230.md), Proposed, 3 rest on it: engineering of susceptibility (also: will-organization)
 - [TERM-231](../../record/terms.d/TERM-231.md), Proposed, 3 rest on it: susceptibility (also: will-organization)
+- [TERM-271](../../record/terms.d/TERM-271.md), Proposed, 1 rest on it: reorganization viability kernel under admissible revisions of policy [refines [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness, realizability)
+- [TERM-272](../../record/terms.d/TERM-272.md), Proposed, 1 rest on it: reorganization viability kernel under the policy followed [refines [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness, realizability)
 - [TERM-223](../../record/terms.d/TERM-223.md), Proposed, 0 rest on it: governance (also: rightful-power)
 - [TERM-240](../../record/terms.d/TERM-240.md), Proposed, 0 rest on it: temporality (also: readiness)
 - [TERM-244](../../record/terms.d/TERM-244.md), Proposed, 0 rest on it: developmental dual control [draws_on [THEORY-2261](../../record/theory.d/THEORY-2261.md)] (also: learning-and-inquiry)
 
 ### CASE
 
-- [CASE-233](../../record/cases.d/CASE-233.md), Active, 94 rest on it: A transition with a capacity barrier (also: realizability, readiness)
-- [CASE-315](../../record/cases.d/CASE-315.md), Active, 1 rest on it: Readiness simulator: spend-matching, carry-over [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, formal-apparatus, realizability)
+- [CASE-233](../../record/cases.d/CASE-233.md), Active, 96 rest on it: A transition with a capacity barrier (also: realizability, readiness)
+- [CASE-315](../../record/cases.d/CASE-315.md), Active, 3 rest on it: Readiness simulator: spend-matching, carry-over [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, formal-apparatus, realizability)
 - [CASE-412](../../record/cases.d/CASE-412.md), Active, 0 rest on it: Regulation model under six budget regimes [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, formal-apparatus, realizability)
 - [CASE-486](../../record/cases.d/CASE-486.md), Proposed, 0 rest on it: Domestication transforms which capacities the domesticated have [bears_on [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: dependence-and-domination)
 
@@ -218,7 +225,9 @@ lines.
 
 ### DISTINCTION
 
+- [DISTINCTION-039](../../record/distinctions.d/DISTINCTION-039.md), Proposed, 1 rest on it: The kernel under the policy followed is not the kernel under admissible revisions [rests_on [CLAIM-577](../../record/claims.d/CLAIM-577.md); between [TERM-271](../../record/terms.d/TERM-271.md), [TERM-272](../../record/terms.d/TERM-272.md)] (also: readiness)
 - [DISTINCTION-017](../../record/distinctions.d/DISTINCTION-017.md), Proposed, 0 rest on it: Changing the mechanisms through which influences transform an organization is distinct from holding authority over who may change them [between [TERM-230](../../record/terms.d/TERM-230.md)] (also: will-organization)
+- [DISTINCTION-038](../../record/distinctions.d/DISTINCTION-038.md), Proposed, 0 rest on it: The strong reading of the identity–adaptability tension is not the weak [between [CLAIM-2046](../../record/claims.d/CLAIM-2046.md), [CLAIM-2047](../../record/claims.d/CLAIM-2047.md)] (also: will-organization)
 
 ### LEAD
 
@@ -231,6 +240,7 @@ lines.
 - [LEAD-352](../../record/leads.d/LEAD-352.md), Open, 0 rest on it: Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts [advances [CLAIM-1777](../../record/claims.d/CLAIM-1777.md), [TERM-167](../../record/terms.d/TERM-167.md)] (also: formal-apparatus)
 - [LEAD-492](../../record/leads.d/LEAD-492.md), Open, 0 rest on it: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it [advances [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: dependence-and-domination, flourishing-and-meaning)
 - [LEAD-514](../../record/leads.d/LEAD-514.md), Open, 0 rest on it: Read the elaborated social identity model of crowds, for the owner's claim that an undifferentiated police response produces the crowd it responds to [advances [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)] (also: distributed-agency)
+- [LEAD-525](../../record/leads.d/LEAD-525.md), Open, 0 rest on it: Find a documented case in which a rule, right, standard or institution made a history attainable that was not [advances [CLAIM-1173](../../record/claims.d/CLAIM-1173.md)] (also: realizability)
 
 ## Existing accounts
 

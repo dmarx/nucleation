@@ -9,7 +9,7 @@ history:
 - version: 2
   date: '2026-12-18'
   note: >-
-    Nelson, Nguyễn and Woodruff read (NOTE-tmp2jypd): a dated note on a
+    Nelson, Nguyễn and Woodruff read (NOTE-2598): a dated note on a
     further threshold of the log(ε²n)/ε² form, deterministic ℓ2-norm
     estimation, whose two directions both come from Gelfand widths. The
     answer stands.
@@ -33,7 +33,7 @@ summary: >-
   [QUESTION-120](QUESTION-120.md).
 ---
 
-<!-- inactive-ok-file: THEORY-tmpxpx27 — Proposed and new; filed 2026-12-18 from the reading of Nelson, Nguyễn and Woodruff -->
+<!-- inactive-ok-file: THEORY-2696 — Proposed and new; filed 2026-12-18 from the reading of Nelson, Nguyễn and Woodruff -->
 
 # QUESTION-251: Do the Johnson–Lindenstrauss threshold for distances and the k log(N/k) threshold for sparse recovery rest on one concentration-of-measure argument, a tail bound for each fixed vector's norm with a union bound over a family, both for sufficiency and for necessity?
 
@@ -86,9 +86,9 @@ as [THEORY-393](../theory.d/THEORY-393.md) shows for two, is also open.
 
 ## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
 
-Nelson, Nguyễn and Woodruff (2012; [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), [NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md)) give a
+Nelson, Nguyễn and Woodruff (2012; [LIT-4349](../literature.d/LIT-4349.md), [NOTE-2598](../notes.d/NOTE-2598.md)) give a
 further threshold of the form this question's answer found for distances
-([THEORY-tmpxpx27](../theory.d/THEORY-tmpxpx27.md), Proposed). A fixed linear sketch that estimates ‖x‖₂
+([THEORY-2696](../theory.d/THEORY-2696.md), Proposed). A fixed linear sketch that estimates ‖x‖₂
 to within ε‖x‖₁ for every x needs, and can have, Θ(ε⁻² log(ε²n)) rows.
 
 **Both directions from one quantity.** Their Theorem 13 makes the

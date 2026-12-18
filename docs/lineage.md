@@ -2,7 +2,7 @@
 
 # Lines of work
 
-95 lines, walked from `extends:` and `corrects:` on LIT documents. Each step explains itself; this page is the order they came in.
+96 lines, walked from `extends:` and `corrects:` on LIT documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -177,6 +177,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-363](../record/literature.d/LIT-363.md) — Understanding image representations by measuring their equivariance and equivalence *(Active)*
   - [LIT-850](../record/literature.d/LIT-850.md) — Revisiting Model Stitching to Compare Neural Representations *(Active)*
+
+### From How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?
+
+- [LIT-4347](../record/literature.d/LIT-4347.md) — How Many Features Can a Language Model Store Under the Linear Representation Hypothesis? *(Active)*
+  - [LIT-4348](../record/literature.d/LIT-4348.md) — A Testable Theory of Atomic Features *(Active)*
 
 ### From Natural Gradient Works Efficiently in Learning
 
@@ -765,6 +770,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [LIT-354](../record/literature.d/LIT-354.md) — Algebraic Geometry and Statistical Learning Theory *(Unavailable)*
   - [LIT-616](../record/literature.d/LIT-616.md) — A Widely Applicable Bayesian Information Criterion *(Active)*
 
+### From How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?
+
+- [LIT-4347](../record/literature.d/LIT-4347.md) — How Many Features Can a Language Model Store Under the Linear Representation Hypothesis? *(Active)*
+  - [LIT-4348](../record/literature.d/LIT-4348.md) — A Testable Theory of Atomic Features *(Active)*
+
 ### From The Convergence Rate of Neural Networks for Learned Functions of Different Frequencies
 
 - [LIT-612](../record/literature.d/LIT-612.md) — The Convergence Rate of Neural Networks for Learned Functions of Different Frequencies *(Active)*
@@ -1249,6 +1259,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-363](../record/literature.d/LIT-363.md) — Understanding image representations by measuring their equivariance and equivalence *(Active)*
   - [LIT-850](../record/literature.d/LIT-850.md) — Revisiting Model Stitching to Compare Neural Representations *(Active)*
+
+### From How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?
+
+- [LIT-4347](../record/literature.d/LIT-4347.md) — How Many Features Can a Language Model Store Under the Linear Representation Hypothesis? *(Active)*
+  - [LIT-4348](../record/literature.d/LIT-4348.md) — A Testable Theory of Atomic Features *(Active)*
 
 ### From The Convergence Rate of Neural Networks for Learned Functions of Different Frequencies
 

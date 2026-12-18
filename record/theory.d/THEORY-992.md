@@ -33,7 +33,7 @@ history:
 - version: 3
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: a
+    Dated note on Peng, Kleinberg and Garg (LIT-4348), read: a
     parallel from another model family, and a theorem of the same form. No
     other change.
 tags:
@@ -53,7 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-274
 ---
-<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
+<!-- inactive-ok-file: THEORY-2692 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 <!-- inactive-ok-file: THEORY-1016 — Proposed; the accounts and claim this one bears on, cited as open -->
 # THEORY-992: Feature existence tracks concept frequency
 
@@ -116,10 +116,10 @@ or grown with size along curves that do not coincide.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-A parallel, not evidence for this reading's measurement. In [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)
-([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)), on SAEs over two text embedding models, "more prevalent
+A parallel, not evidence for this reading's measurement. In [LIT-4348](../literature.d/LIT-4348.md)
+([NOTE-2596](../notes.d/NOTE-2596.md)), on SAEs over two text embedding models, "more prevalent
 features are more likely to be persistent", and more likely to be shared
-across data. Their Theorem 2 ([THEORY-tmpks2o4](THEORY-tmpks2o4.md)) gives a threshold of this
+across data. Their Theorem 2 ([THEORY-2692](THEORY-2692.md)) gives a threshold of this
 reading's kind for an exact sparse code: an atom is recovered once its
 prevalence exceeds a constant times the prevalence mass of the atoms
 beyond the m-th. For prevalences falling as a power law of exponent α,

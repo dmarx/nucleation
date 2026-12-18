@@ -46,7 +46,7 @@ history:
 - version: 6
   date: '2026-12-18'
   note: >-
-    Garg, Kleinberg and Peng read (NOTE-tmp85pqj): a dated note on the
+    Garg, Kleinberg and Peng read (NOTE-2597): a dated note on the
     superposition thread. Under a linear readout the threshold is about k²
     log m, and its proofs repeat the split QUESTION-251 found. The
     question itself stands.
@@ -69,7 +69,7 @@ summary: >-
   For SDM and the fly, the record's SDM recall account and its LSH
   account offer candidate thresholds of a different shape.
 ---
-<!-- inactive-ok-file: THEORY-tmpm2y48 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
+<!-- inactive-ok-file: THEORY-2694 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
 <!-- inactive-ok-file: THEORY-106 — Proposed; the accounts the random-features and SDM threads are set against -->
 
 # QUESTION-120: Beyond distances and sparse recovery, whose thresholds share a sufficiency proof and not a necessity proof, when the record meets a random linear map that keeps what a later stage needs, in random features for kernels, the superposition toy model's bound and phase changes, and the expand-and-threshold codes of sparse distributed memory and the fly, is it one concentration-of-measure fact applied to different families, and does each threshold count the same thing?
@@ -243,10 +243,10 @@ its link here, for the nearly orthogonal pairs it gives.
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng, read
 
-Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) bear on the
+Garg, Kleinberg and Peng (2026, [LIT-4347](../literature.d/LIT-4347.md), [NOTE-2597](../notes.d/NOTE-2597.md)) bear on the
 superposition thread, which asks whether the toy model is limited by
 recovery or by incoherence. Their answer depends on the readout
-([THEORY-tmpm2y48](../theory.d/THEORY-tmpm2y48.md), Proposed):
+([THEORY-2694](../theory.d/THEORY-2694.md), Proposed):
 
 - **Nonlinear decoder.** Recovery, at k log(m/k).
 - **Linear probe for each feature.** The relevant quantity is
@@ -270,7 +270,7 @@ of a family's size over a squared tolerance, the tolerance here being
 **The toy model's ReLU-and-bias readout.** It falls under the paper's
 Corollary 13 when every k-sparse input must be recovered to within
 ε < 1/2. That gives a lower bound about k times the toy model's own
-Ω(k log(n/k)), with no RIP hypothesis (the filer's inference, [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)).
+Ω(k log(n/k)), with no RIP hypothesis (the filer's inference, [NOTE-2597](../notes.d/NOTE-2597.md)).
 
 **What it leaves open.** Both bounds are worst case over inputs. The
 paper does not say whether typical sparse inputs need the k², and the

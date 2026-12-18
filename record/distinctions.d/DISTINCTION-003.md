@@ -96,7 +96,7 @@ The distinction says which remedy reaches which.
 
 ## Note of 2026-12-17: verification governed by its duration, relayed from simple-substrate
 
-[CASE-tmpnkam0](../cases.d/CASE-tmpnkam0.md)'s project bounds how long its verification may take. Both
+[CASE-507](../cases.d/CASE-507.md)'s project bounds how long its verification may take. Both
 effects are open to it. Goodhart: duration can stop tracking the cost
 that matters, as when cancelled or retried runs are averaged in. Campbell:
 verification can reorganize around the timer, checks dropped or skipped

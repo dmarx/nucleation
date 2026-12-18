@@ -14,13 +14,13 @@ results that hold whatever any substantive line concludes — gluing and context
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 239 | 146 | 1 | 0 | 386 |
+| CLAIM | 239 | 148 | 1 | 0 | 388 |
 | QUESTION | 54 | 0 | 0 | 5 | 59 |
 | TERM | 18 | 10 | 0 | 0 | 28 |
 | CASE | 27 | 26 | 0 | 0 | 53 |
 | ARG | 6 | 53 | 19 | 0 | 78 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 33 | 0 | 0 | 6 | 39 |
+| LEAD | 34 | 0 | 0 | 6 | 40 |
 
 ## Open questions
 
@@ -36,7 +36,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-252](../../record/questions.d/QUESTION-252.md) — For the conditions an effective description is asked to meet (predictive sufficiency for a declared target, dynamical independence of the omitted variables, memory closure under a declared projection, approximation fidelity in a declared metric and horizon, and tractability within a declared budget), which can fail while all the others hold, and which such configurations are impossible in which model classes? *(Open)*: answers offered: [CLAIM-893](../../record/claims.d/CLAIM-893.md); bearing on it: [CLAIM-1145](../../record/claims.d/CLAIM-1145.md), [CLAIM-401](../../record/claims.d/CLAIM-401.md), [CLAIM-894](../../record/claims.d/CLAIM-894.md)
 - [QUESTION-516](../../record/questions.d/QUESTION-516.md) — Is the scale-free behaviour found at transitions related to chaos, and is it self-similarity? *(Open)*: answers offered: [CLAIM-850](../../record/claims.d/CLAIM-850.md)
 - [QUESTION-113](../../record/questions.d/QUESTION-113.md) — When a system names a category, which criterion is it meeting: that the data supports the distinction, that a deadline forces it, or that it survives refinement and compression, and do the three ever pick the same categories? *(Open)*: bearing on it: [CLAIM-307](../../record/claims.d/CLAIM-307.md), [CLAIM-955](../../record/claims.d/CLAIM-955.md)
-- [QUESTION-120](../../record/questions.d/QUESTION-120.md) — Beyond distances and sparse recovery, whose thresholds share a sufficiency proof and not a necessity proof, when the record meets a random linear map that keeps what a later stage needs, in random features for kernels, the superposition toy model's bound and phase changes, and the expand-and-threshold codes of sparse distributed memory and the fly, is it one concentration-of-measure fact applied to different families, and does each threshold count the same thing? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-120](../../record/questions.d/QUESTION-120.md) — Beyond distances and sparse recovery, whose thresholds share a sufficiency proof and not a necessity proof, when the record meets a random linear map that keeps what a later stage needs, in random features for kernels, the superposition toy model's bound and phase changes, and the expand-and-threshold codes of sparse distributed memory and the fly, is it one concentration-of-measure fact applied to different families, and does each threshold count the same thing? *(Open)*: bearing on it: [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [CLAIM-2044](../../record/claims.d/CLAIM-2044.md)
 - [QUESTION-136](../../record/questions.d/QUESTION-136.md) — As the number of stimuli grows, do the task-averaged readout identities with white-noise tasks have a non-degenerate population form, with (1/M²)Tr(K̂_X K̂_Y) converging to the Hilbert–Schmidt inner product of the kernel operators, and at what rate when the regularizer is estimated? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-138](../../record/questions.d/QUESTION-138.md) — When does the truncated n × n matrix of a functional map stay nearly orthogonal and nearly block-diagonal by eigenspace under a near-isometry, and how does the bound depend on the spectral gap at n? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-139](../../record/questions.d/QUESTION-139.md) — Does the one-hidden-layer lower bound of ∏(rᵢ+1) neurons for the monomial x₁^r₁⋯xₙ^rₙ hold for uniform approximation on a box, and not only for Taylor matching at the origin, and what replaces it when hidden units have biases? *(Open)*: no answer offered, no claim bearing on it
@@ -88,7 +88,7 @@ luria's pending report counts.
 
 - [TERM-065](../../record/terms.d/TERM-065.md) — effective-description regime *(Active)*: 125 rest on it
 - [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 100 rest on it, demonstrated
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 92 rest on it, demonstrated
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 94 rest on it, demonstrated
 - [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 88 rest on it, demonstrated
 - [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 80 rest on it, demonstrated
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md) — Stability does not entail viability *(Active)*: 60 rest on it, demonstrated
@@ -145,6 +145,7 @@ luria's pending report counts.
 - [CLAIM-1285](../../record/claims.d/CLAIM-1285.md) — Memetic fidelity as preserved relations *(Active)*: 8 rest on it, interpretive
 - [CLAIM-322](../../record/claims.d/CLAIM-322.md) — Probe agreement counts only if probes independent *(Active)*: 7 rest on it, interpretive
 - [CLAIM-480](../../record/claims.d/CLAIM-480.md) — Composition turns an interior into a constraint *(Active)*: 7 rest on it, demonstrated
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 7 rest on it, demonstrated
 - [CLAIM-593](../../record/claims.d/CLAIM-593.md) — Isomorphism is not persistence *(Active)*: 7 rest on it, demonstrated
 - [CLAIM-1192](../../record/claims.d/CLAIM-1192.md) — Slowness is persistence, not hardness to redirect *(Active)*: 7 rest on it, demonstrated
 - [TERM-133](../../record/terms.d/TERM-133.md) — stabilization *(Active)*: 7 rest on it
@@ -161,7 +162,6 @@ luria's pending report counts.
 - [CLAIM-305](../../record/claims.d/CLAIM-305.md) — Blow-up adds no observation, only a normal form *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-381](../../record/claims.d/CLAIM-381.md) — Constant outcome kernels need item-blind readers *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-560](../../record/claims.d/CLAIM-560.md) — Budget filtrations: neither fixes the other *(Active)*: 5 rest on it, demonstrated
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-1125](../../record/claims.d/CLAIM-1125.md) — Beacon miscalibration unidentifiable from inside *(Active)*: 5 rest on it, demonstrated
 - [TERM-139](../../record/terms.d/TERM-139.md) — relevant, irrelevant and marginal *(Active)*: 5 rest on it
 - [TERM-153](../../record/terms.d/TERM-153.md) — certificate *(Proposed)*: 5 rest on it
@@ -197,6 +197,7 @@ luria's pending report counts.
 - [TERM-143](../../record/terms.d/TERM-143.md) — bulk *(Proposed)*: 3 rest on it
 - [CASE-083](../../record/cases.d/CASE-083.md) — Pseudorandom output against uniform strings *(Active)*: 3 rest on it
 - [CASE-305](../../record/cases.d/CASE-305.md) — Site percolation and Reed–Frost cluster sizes *(Active)*: 3 rest on it
+- [CASE-315](../../record/cases.d/CASE-315.md) — Readiness simulator: spend-matching, carry-over *(Active)*: 3 rest on it
 - [CASE-343](../../record/cases.d/CASE-343.md) — Maintenance-funding loop with decoupling *(Active)*: 3 rest on it
 
 Promotion candidates (Proposed, 5 or more rest on it): [TERM-153](../../record/terms.d/TERM-153.md), [TERM-154](../../record/terms.d/TERM-154.md), [TERM-194](../../record/terms.d/TERM-194.md), [CASE-240](../../record/cases.d/CASE-240.md).
@@ -296,6 +297,8 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*: 0 rest on it
 - [CLAIM-2001](../../record/claims.d/CLAIM-2001.md) — Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short *(Proposed)*: 0 rest on it
 - [CLAIM-2002](../../record/claims.d/CLAIM-2002.md) — A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost *(Proposed)*: 0 rest on it
+- [CLAIM-2043](../../record/claims.d/CLAIM-2043.md) — Uniform recovery in the superposition toy model needs about k² dimensions *(Proposed)*: 0 rest on it
+- [CLAIM-2044](../../record/claims.d/CLAIM-2044.md) — The quadratic cost of a linear readout is a worst-case cost *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -391,6 +394,7 @@ through it.
 - [THEORY-2566](../../record/theory.d/THEORY-2566.md) — The extension of cognition cannot be settled experimentally *(Proposed)* ← [CLAIM-528](../../record/claims.d/CLAIM-528.md), [CLAIM-530](../../record/claims.d/CLAIM-530.md), [QUESTION-598](../../record/questions.d/QUESTION-598.md)
 - [THEORY-2587](../../record/theory.d/THEORY-2587.md) — The species that vanish together at a limit of a reaction network form a siphon, which once emptied stays empty *(Proposed)* ← [CLAIM-1969](../../record/claims.d/CLAIM-1969.md), [CASE-476](../../record/cases.d/CASE-476.md), [ARG-305](../../record/arguments.d/ARG-305.md)
 - [THEORY-2617](../../record/theory.d/THEORY-2617.md) — Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists *(Proposed)* ← [CLAIM-1969](../../record/claims.d/CLAIM-1969.md), [CASE-476](../../record/cases.d/CASE-476.md), [ARG-305](../../record/arguments.d/ARG-305.md)
+- [THEORY-2694](../../record/theory.d/THEORY-2694.md) — Linear readout of k-sparse features needs about k² dimensions *(Proposed)* ← [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), [QUESTION-120](../../record/questions.d/QUESTION-120.md)
 - [LIT-2992](../../record/literature.d/LIT-2992.md) — Self-Organized Criticality: An Explanation of 1/f Noise *(Active)* ← [CLAIM-795](../../record/claims.d/CLAIM-795.md), [CLAIM-803](../../record/claims.d/CLAIM-803.md), [CLAIM-858](../../record/claims.d/CLAIM-858.md)
 - [THEORY-014](../../record/theory.d/THEORY-014.md) — Only unavoidable negativity is nonclassical *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [QUESTION-146](../../record/questions.d/QUESTION-146.md)
 - [THEORY-084](../../record/theory.d/THEORY-084.md) — Lazy Fisher inherits NTK harmonic blocks *(Active)* ← [CLAIM-164](../../record/claims.d/CLAIM-164.md), [LEAD-444](../../record/leads.d/LEAD-444.md)
@@ -680,6 +684,9 @@ through it.
 - [THEORY-2615](../../record/theory.d/THEORY-2615.md) — Instructed matching is CbD-contextual despite large signalling *(Proposed)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
 - [THEORY-2659](../../record/theory.d/THEORY-2659.md) — Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible *(Proposed)* ← [QUESTION-110](../../record/questions.d/QUESTION-110.md)
 - [THEORY-2660](../../record/theory.d/THEORY-2660.md) — Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal *(Proposed)* ← [CLAIM-2002](../../record/claims.d/CLAIM-2002.md)
+- [THEORY-2692](../../record/theory.d/THEORY-2692.md) — Sparse dictionaries recover the most prevalent atoms *(Proposed)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
+- [THEORY-2693](../../record/theory.d/THEORY-2693.md) — A feature's write and read vectors need not align *(Proposed)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
+- [THEORY-2696](../../record/theory.d/THEORY-2696.md) — Deterministic ℓ2-norm sketches need ε⁻² log(ε²n) rows *(Proposed)* ← [QUESTION-251](../../record/questions.d/QUESTION-251.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-264](../../record/claims.d/CLAIM-264.md)
 - [LIT-230](../../record/literature.d/LIT-230.md) — Riesz representation theorem (Wikipedia) *(Active)* ← [CLAIM-291](../../record/claims.d/CLAIM-291.md)
 - [LIT-239](../../record/literature.d/LIT-239.md) — Kolmogorov's Structure Functions and Model Selection *(Active)* ← [CLAIM-289](../../record/claims.d/CLAIM-289.md)
@@ -691,6 +698,7 @@ through it.
 - [LIT-304](../../record/literature.d/LIT-304.md) — The Linear Representation Hypothesis and the Geometry of Large Language Models *(Active)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
 - [LIT-305](../../record/literature.d/LIT-305.md) — On the Generalization of Equivariance and Convolution in Neural Networks to the Action of Compact Groups *(Active)* ← [CLAIM-385](../../record/claims.d/CLAIM-385.md)
 - [LIT-312](../../record/literature.d/LIT-312.md) — A theory of concepts and their combinations II: A Hilbert space representation *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
+- [LIT-323](../../record/literature.d/LIT-323.md) — Toy Models of Superposition *(Active)* ← [CLAIM-2043](../../record/claims.d/CLAIM-2043.md)
 - [LIT-346](../../record/literature.d/LIT-346.md) — Analysis of Boolean Functions *(Active)* ← [CLAIM-385](../../record/claims.d/CLAIM-385.md)
 - [LIT-362](../../record/literature.d/LIT-362.md) — Learning the Irreducible Representations of Commutative Lie Groups *(Active)* ← [CLAIM-385](../../record/claims.d/CLAIM-385.md)
 - [LIT-363](../../record/literature.d/LIT-363.md) — Understanding image representations by measuring their equivariance and equivalence *(Active)* ← [CLAIM-268](../../record/claims.d/CLAIM-268.md)
@@ -841,7 +849,7 @@ lines.
 ### CLAIM
 
 - [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 100 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md); complements [CLAIM-300](../../record/claims.d/CLAIM-300.md), [CLAIM-350](../../record/claims.d/CLAIM-350.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)] (also: distributed-agency)
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 92 rest on it: Reaching a target can cost more than holding it [complements [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-575](../../record/claims.d/CLAIM-575.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md)] (also: readiness, realizability)
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 94 rest on it: Reaching a target can cost more than holding it [complements [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-575](../../record/claims.d/CLAIM-575.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md)] (also: readiness, realizability)
 - [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 88 rest on it: Judgment preserved iff constant on fibres [complements [CLAIM-152](../../record/claims.d/CLAIM-152.md)] (also: pragmatic-transport)
 - [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 80 rest on it: Self-grant bans do not stop self-amplification (also: distributed-agency)
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md), Active (demonstrated, thesis), 60 rest on it: Stability does not entail viability [grounds [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-134](../../record/theory.d/THEORY-134.md); complements [CLAIM-521](../../record/claims.d/CLAIM-521.md), [CLAIM-577](../../record/claims.d/CLAIM-577.md), [CLAIM-612](../../record/claims.d/CLAIM-612.md), [CLAIM-625](../../record/claims.d/CLAIM-625.md)] (also: will-organization)
@@ -889,6 +897,7 @@ lines.
 - [CLAIM-1285](../../record/claims.d/CLAIM-1285.md), Active (interpretive, thesis), 8 rest on it: Memetic fidelity as preserved relations [rests_on [CLAIM-1227](../../record/claims.d/CLAIM-1227.md), [CLAIM-132](../../record/claims.d/CLAIM-132.md)] (also: pragmatic-transport, distributed-agency)
 - [CLAIM-322](../../record/claims.d/CLAIM-322.md), Active (interpretive, thesis), 7 rest on it: Probe agreement counts only if probes independent [rests_on [CLAIM-264](../../record/claims.d/CLAIM-264.md)]
 - [CLAIM-480](../../record/claims.d/CLAIM-480.md), Active (demonstrated, thesis), 7 rest on it: Composition turns an interior into a constraint [grounds [LIT-1245](../../record/literature.d/LIT-1245.md), [LIT-1644](../../record/literature.d/LIT-1644.md), [THEORY-1089](../../record/theory.d/THEORY-1089.md), [THEORY-1090](../../record/theory.d/THEORY-1090.md)] (also: distributed-agency)
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 7 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md); complements [CLAIM-079](../../record/claims.d/CLAIM-079.md), [CLAIM-557](../../record/claims.d/CLAIM-557.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: readiness, realizability, governing-possibility)
 - [CLAIM-593](../../record/claims.d/CLAIM-593.md), Active (demonstrated, thesis), 7 rest on it: Isomorphism is not persistence [grounds [THEORY-032](../../record/theory.d/THEORY-032.md)] (also: realizability, distributed-agency, pragmatic-transport)
 - [CLAIM-1192](../../record/claims.d/CLAIM-1192.md), Active (demonstrated, thesis), 7 rest on it: Slowness is persistence, not hardness to redirect [rests_on [CLAIM-345](../../record/claims.d/CLAIM-345.md); complements [CLAIM-589](../../record/claims.d/CLAIM-589.md), [CLAIM-626](../../record/claims.d/CLAIM-626.md)] (also: realizability)
 - [CLAIM-365](../../record/claims.d/CLAIM-365.md), Active (demonstrated, thesis), 6 rest on it: Frustration residual has a simplex dual [complements [CLAIM-538](../../record/claims.d/CLAIM-538.md), [CLAIM-634](../../record/claims.d/CLAIM-634.md)] (also: distributed-agency)
@@ -901,7 +910,6 @@ lines.
 - [CLAIM-305](../../record/claims.d/CLAIM-305.md), Active (demonstrated, thesis), 5 rest on it: Blow-up adds no observation, only a normal form [complements [CLAIM-366](../../record/claims.d/CLAIM-366.md)]
 - [CLAIM-381](../../record/claims.d/CLAIM-381.md), Active (demonstrated, thesis), 5 rest on it: Constant outcome kernels need item-blind readers [rests_on [CLAIM-011](../../record/claims.d/CLAIM-011.md); grounds [THEORY-717](../../record/theory.d/THEORY-717.md)] (also: pragmatic-transport)
 - [CLAIM-560](../../record/claims.d/CLAIM-560.md), Active (demonstrated, thesis), 5 rest on it: Budget filtrations: neither fixes the other [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md), [CLAIM-586](../../record/claims.d/CLAIM-586.md); complements [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-583](../../record/claims.d/CLAIM-583.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md), [CLAIM-654](../../record/claims.d/CLAIM-654.md), [CLAIM-663](../../record/claims.d/CLAIM-663.md)] (also: realizability)
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 5 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md); complements [CLAIM-079](../../record/claims.d/CLAIM-079.md), [CLAIM-557](../../record/claims.d/CLAIM-557.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: readiness, realizability, governing-possibility)
 - [CLAIM-1125](../../record/claims.d/CLAIM-1125.md), Active (demonstrated, thesis), 5 rest on it: Beacon miscalibration unidentifiable from inside [complements [CLAIM-148](../../record/claims.d/CLAIM-148.md)] (also: distributed-agency)
 - [CLAIM-481](../../record/claims.d/CLAIM-481.md), Active (demonstrated, counter), 4 rest on it: Coupling alone does not separate time scales [complements [CLAIM-521](../../record/claims.d/CLAIM-521.md), [CLAIM-626](../../record/claims.d/CLAIM-626.md), [CLAIM-762](../../record/claims.d/CLAIM-762.md)] (also: distributed-agency)
 - [CLAIM-549](../../record/claims.d/CLAIM-549.md), Active (demonstrated, thesis), 4 rest on it: Quiescence is not compatibility [complements [CLAIM-459](../../record/claims.d/CLAIM-459.md), [CLAIM-550](../../record/claims.d/CLAIM-550.md)] (also: will-organization, distributed-agency)
@@ -935,6 +943,7 @@ lines.
 - [CLAIM-813](../../record/claims.d/CLAIM-813.md), Active (demonstrated, thesis), 2 rest on it: Sloppiness is not singularity [rests_on [CLAIM-305](../../record/claims.d/CLAIM-305.md); grounds [CASE-302](../../record/cases.d/CASE-302.md), [THEORY-082](../../record/theory.d/THEORY-082.md), [THEORY-087](../../record/theory.d/THEORY-087.md), [THEORY-2155](../../record/theory.d/THEORY-2155.md), [THEORY-2156](../../record/theory.d/THEORY-2156.md), [THEORY-774](../../record/theory.d/THEORY-774.md); uses [TERM-135](../../record/terms.d/TERM-135.md); complements [CLAIM-188](../../record/claims.d/CLAIM-188.md)] (also: learned-structure)
 - [CLAIM-814](../../record/claims.d/CLAIM-814.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Reservoir gain does not trade memory for noise [grounds [THEORY-2158](../../record/theory.d/THEORY-2158.md); bears_on [QUESTION-507](../../record/questions.d/QUESTION-507.md)]
 - [CLAIM-838](../../record/claims.d/CLAIM-838.md), Active (demonstrated, thesis), 2 rest on it: Directional bias acts at three scales [grounds [THEORY-189](../../record/theory.d/THEORY-189.md); uses [TERM-136](../../record/terms.d/TERM-136.md)] (also: learned-structure)
+- [CLAIM-878](../../record/claims.d/CLAIM-878.md), Active (demonstrated, thesis), 2 rest on it: Peak budgets favour provisional dispatch [rests_on [CLAIM-577](../../record/claims.d/CLAIM-577.md); grounds [CASE-315](../../record/cases.d/CASE-315.md); complements [CLAIM-561](../../record/claims.d/CLAIM-561.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: readiness)
 - [CLAIM-921](../../record/claims.d/CLAIM-921.md), Active (demonstrated, thesis), 2 rest on it: Use-following budgets can lose a capability [grounds [CASE-343](../../record/cases.d/CASE-343.md); complements [CLAIM-577](../../record/claims.d/CLAIM-577.md), [CLAIM-878](../../record/claims.d/CLAIM-878.md)] (also: readiness)
 - [CLAIM-1026](../../record/claims.d/CLAIM-1026.md), Active (demonstrated, thesis), 2 rest on it: One adopted line cannot settle the defeater (also: distributed-agency)
 - [CLAIM-1096](../../record/claims.d/CLAIM-1096.md), Active (demonstrated, thesis), 2 rest on it: Graded predicates against concept lattices [rests_on [CLAIM-1167](../../record/claims.d/CLAIM-1167.md)] (also: learned-structure)
@@ -1051,7 +1060,6 @@ lines.
 - [CLAIM-819](../../record/claims.d/CLAIM-819.md), Active (demonstrated, thesis), 0 rest on it: Short correlation is not near-decomposability [grounds [THEORY-661](../../record/theory.d/THEORY-661.md); complements [CLAIM-626](../../record/claims.d/CLAIM-626.md)]
 - [CLAIM-826](../../record/claims.d/CLAIM-826.md), Active (interpretive, thesis), 0 rest on it: Criticality: no level separation, few classes [grounds [THEORY-777](../../record/theory.d/THEORY-777.md); uses [TERM-139](../../record/terms.d/TERM-139.md)]
 - [CLAIM-849](../../record/claims.d/CLAIM-849.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Fisher spectrum sets predictive information [rests_on [CLAIM-825](../../record/claims.d/CLAIM-825.md); grounds [THEORY-087](../../record/theory.d/THEORY-087.md), [THEORY-2151](../../record/theory.d/THEORY-2151.md); uses [TERM-135](../../record/terms.d/TERM-135.md), [TERM-141](../../record/terms.d/TERM-141.md); bears_on [QUESTION-517](../../record/questions.d/QUESTION-517.md)] (also: learned-structure)
-- [CLAIM-878](../../record/claims.d/CLAIM-878.md), Active (demonstrated, thesis), 0 rest on it: Peak budgets favour provisional dispatch [rests_on [CLAIM-577](../../record/claims.d/CLAIM-577.md); grounds [CASE-315](../../record/cases.d/CASE-315.md); complements [CLAIM-561](../../record/claims.d/CLAIM-561.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: readiness)
 - [CLAIM-892](../../record/claims.d/CLAIM-892.md), Active (demonstrated, thesis), 0 rest on it: Erosion costs most when reuse is unforecastable (also: distributed-agency)
 - [CLAIM-899](../../record/claims.d/CLAIM-899.md), Active (interpretive, thesis), 0 rest on it: Six verdicts from a record of conduct [rests_on [CLAIM-434](../../record/claims.d/CLAIM-434.md); grounds [LIT-1438](../../record/literature.d/LIT-1438.md); uses [TERM-077](../../record/terms.d/TERM-077.md)] (also: organizational-affect)
 - [CLAIM-923](../../record/claims.d/CLAIM-923.md), Active (demonstrated, thesis), 0 rest on it: Frustration and thwarting are independent [rests_on [CLAIM-549](../../record/claims.d/CLAIM-549.md); complements [CLAIM-631](../../record/claims.d/CLAIM-631.md)] (also: distributed-agency, will-organization)
@@ -1226,6 +1234,8 @@ lines.
 - [CLAIM-1978](../../record/claims.d/CLAIM-1978.md), Proposed (demonstrated, thesis), 0 rest on it: Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded [rests_on [CLAIM-1427](../../record/claims.d/CLAIM-1427.md)] (also: records-of-inquiry)
 - [CLAIM-2001](../../record/claims.d/CLAIM-2001.md), Proposed (demonstrated, thesis), 0 rest on it: Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short [grounds [CASE-501](../../record/cases.d/CASE-501.md), [THEORY-2654](../../record/theory.d/THEORY-2654.md); complements [CLAIM-1968](../../record/claims.d/CLAIM-1968.md)] (also: gamed-evaluators)
 - [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), Proposed (demonstrated, thesis), 0 rest on it: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost [rests_on [CLAIM-1427](../../record/claims.d/CLAIM-1427.md); grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md)] (also: records-of-inquiry, learning-and-inquiry)
+- [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), Proposed (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Uniform recovery in the superposition toy model needs about k² dimensions [grounds [LIT-323](../../record/literature.d/LIT-323.md), [THEORY-2694](../../record/theory.d/THEORY-2694.md); bears_on [QUESTION-120](../../record/questions.d/QUESTION-120.md); complements [CLAIM-2044](../../record/claims.d/CLAIM-2044.md)] (also: learned-structure)
+- [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), Proposed (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: The quadratic cost of a linear readout is a worst-case cost [grounds [THEORY-2694](../../record/theory.d/THEORY-2694.md); bears_on [QUESTION-120](../../record/questions.d/QUESTION-120.md); complements [CLAIM-2043](../../record/claims.d/CLAIM-2043.md)] (also: learned-structure)
 
 ### QUESTION
 
@@ -1329,6 +1339,7 @@ lines.
 - [CASE-389](../../record/cases.d/CASE-389.md), Active, 4 rest on it: Seed sets in kinetic constraint growth [illustrates [CLAIM-599](../../record/claims.d/CLAIM-599.md); draws_on [THEORY-1418](../../record/theory.d/THEORY-1418.md), [THEORY-1451](../../record/theory.d/THEORY-1451.md)] (also: realizability)
 - [CASE-083](../../record/cases.d/CASE-083.md), Active, 3 rest on it: Pseudorandom output against uniform strings
 - [CASE-305](../../record/cases.d/CASE-305.md), Active, 3 rest on it: Site percolation and Reed–Frost cluster sizes
+- [CASE-315](../../record/cases.d/CASE-315.md), Active, 3 rest on it: Readiness simulator: spend-matching, carry-over [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, realizability, governing-possibility)
 - [CASE-343](../../record/cases.d/CASE-343.md), Active, 3 rest on it: Maintenance-funding loop with decoupling [illustrates [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: readiness)
 - [CASE-087](../../record/cases.d/CASE-087.md), Active, 2 rest on it: Discredited instrument, same mean
 - [CASE-236](../../record/cases.d/CASE-236.md), Active, 2 rest on it: Chain and complete graph on n + 1 configurations [illustrates [CLAIM-581](../../record/claims.d/CLAIM-581.md)] (also: realizability)
@@ -1337,7 +1348,6 @@ lines.
 - [CASE-474](../../record/cases.d/CASE-474.md), Active, 2 rest on it: Numeric check of the reusable-holdout bounds (also: gamed-evaluators)
 - [CASE-095](../../record/cases.d/CASE-095.md), Active, 1 rest on it: Two builders sorting one LEGO collection [illustrates [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-131](../../record/claims.d/CLAIM-131.md)]
 - [CASE-096](../../record/cases.d/CASE-096.md), Active, 1 rest on it: The smoothie [illustrates [CLAIM-309](../../record/claims.d/CLAIM-309.md)]
-- [CASE-315](../../record/cases.d/CASE-315.md), Active, 1 rest on it: Readiness simulator: spend-matching, carry-over [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, realizability, governing-possibility)
 - [CASE-374](../../record/cases.d/CASE-374.md), Active, 1 rest on it: Assembly chain with two alternative seams [illustrates [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-599](../../record/claims.d/CLAIM-599.md); draws_on [THEORY-1398](../../record/theory.d/THEORY-1398.md)] (also: realizability)
 - [CASE-476](../../record/cases.d/CASE-476.md), Active, 1 rest on it: Numeric check of siphons, self-replicable siphons and RAF sets on the production-cycle model [illustrates [CLAIM-516](../../record/claims.d/CLAIM-516.md); draws_on [THEORY-2587](../../record/theory.d/THEORY-2587.md), [THEORY-2612](../../record/theory.d/THEORY-2612.md), [THEORY-2617](../../record/theory.d/THEORY-2617.md)] (also: distributed-agency)
 - [CASE-501](../../record/cases.d/CASE-501.md), Active, 1 rest on it: Numeric check of Nissim and Stemmer's transfer theorem and of its use in Thresholdout's guarantee (also: gamed-evaluators)
@@ -1496,6 +1506,7 @@ lines.
 - [LEAD-479](../../record/leads.d/LEAD-479.md), Open, 0 rest on it: Read Floyd and Warmuth, Moran and Yehudayoff, Hanneke and Kontorovich, and Attias, Hanneke and Ramaswami on sample compression, for which kinds of compression survive the removal of what they did not keep [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-300](../../record/claims.d/CLAIM-300.md)] (also: records-of-inquiry)
 - [LEAD-484](../../record/leads.d/LEAD-484.md), Open, 0 rest on it: Read Kontonis, Ma and Tzamos on simple questions, with Hopkins, Kane and Lovett, Ben-Eliezer et al., Diakonikolas, Kane and Ma, and Hanneke's star number, for how the query family fixes the cost of recovering a distinction [advances [QUESTION-110](../../record/questions.d/QUESTION-110.md)] (also: learning-and-inquiry)
 - [LEAD-503](../../record/leads.d/LEAD-503.md), Open, 0 rest on it: Specify and test a conflictualization diagnostic on panel data of members' evaluations (also: distributed-agency)
+- [LEAD-524](../../record/leads.d/LEAD-524.md), Open, 0 rest on it: Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias [advances [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), [QUESTION-120](../../record/questions.d/QUESTION-120.md)] (also: learned-structure)
 - [LEAD-030](../../record/leads.d/LEAD-030.md), Done, 0 rest on it: Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences [advances [CLAIM-762](../../record/claims.d/CLAIM-762.md), [QUESTION-113](../../record/questions.d/QUESTION-113.md)] (also: distributed-agency)
 - [LEAD-080](../../record/leads.d/LEAD-080.md), Done, 0 rest on it: Run the readiness simulator twice, with each period's budget set to the last period's peak spending and with carry-over [advances [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, realizability)
 - [LEAD-135](../../record/leads.d/LEAD-135.md), Done, 0 rest on it: Run individuation by probing at rising budgets [advances [CLAIM-322](../../record/claims.d/CLAIM-322.md), [CLAIM-583](../../record/claims.d/CLAIM-583.md)] (also: realizability)

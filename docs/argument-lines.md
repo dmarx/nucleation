@@ -1627,6 +1627,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1099](../record/claims.d/CLAIM-1099.md) — Redesign lowers the reserve, rarely replaces it *(Active)* — also rests on CLAIM-571, CLAIM-679
       - [CLAIM-1180](../record/claims.d/CLAIM-1180.md) — Shrunk reserve loses transitions in (θ′, θ] *(Active)* — also rests on CLAIM-571, CLAIM-577
     - [CLAIM-878](../record/claims.d/CLAIM-878.md) — Peak budgets favour provisional dispatch *(Active)*
+      - [CLAIM-2045](../record/claims.d/CLAIM-2045.md) — What a change of governance can save is the kernel under admissible revisions less the kernel under the policy followed *(Proposed)* — also rests on CLAIM-577
   - [CLAIM-580](../record/claims.d/CLAIM-580.md) — Transition threshold is stable under error *(Active)*
   - [CLAIM-585](../record/claims.d/CLAIM-585.md) — Sufficient budgets form a nonconvex up-set *(Active)*
   - [CLAIM-679](../record/claims.d/CLAIM-679.md) — Cutting slack to need freezes the configuration *(Active)*

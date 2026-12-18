@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-236 Open leads.
+238 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -157,6 +157,7 @@ leads, not this page.*
 | 50 | medium | idea | human | [LEAD-458](../../record/leads.d/LEAD-458.md): Find or run an intervention on members' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation | [CLAIM-327](../../record/claims.d/CLAIM-327.md) |
 | 50 | medium | idea | agent | [LEAD-504](../../record/leads.d/LEAD-504.md): Find long feuds whose record lets the four sources of persistence be told apart | [CLAIM-2012](../../record/claims.d/CLAIM-2012.md), [CLAIM-2019](../../record/claims.d/CLAIM-2019.md), [CLAIM-1339](../../record/claims.d/CLAIM-1339.md) |
 | 50 | medium | idea | human | [LEAD-521](../../record/leads.d/LEAD-521.md): Fit relational event models to gang conflict to test whether a rivalry is individuated as a generating relation | [CLAIM-1600](../../record/claims.d/CLAIM-1600.md), [CLAIM-2017](../../record/claims.d/CLAIM-2017.md), [CLAIM-2016](../../record/claims.d/CLAIM-2016.md) |
+| 50 | medium | specified | agent | [LEAD-524](../../record/leads.d/LEAD-524.md): Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias | [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [QUESTION-120](../../record/questions.d/QUESTION-120.md) |
 | 50 | low | idea | agent | [LEAD-208](../../record/leads.d/LEAD-208.md): Compute the effective dimensions of the two-dimensional Ising model at and away from its critical point on one set of finite lattices, the stiff Fisher count at several sample sizes, the growth of predictive information, the relevant directions and the cluster dimension, to see which agree | [QUESTION-517](../../record/questions.d/QUESTION-517.md) |
 | 50 | low | idea | human | [LEAD-240](../../record/leads.d/LEAD-240.md): Test in a repeated-judgement task whether an anchor's or a frame's influence persists after it is withdrawn and challenged, depends on the path by which later evidence arrives and transfers to judgements it never touched, to tell anchoring by nucleation from insufficient adjustment and selective accessibility | [CLAIM-1272](../../record/claims.d/CLAIM-1272.md), [CLAIM-315](../../record/claims.d/CLAIM-315.md) |
 | 50 | low | idea | human | [LEAD-242](../../record/leads.d/LEAD-242.md): Test whether an institution's answerability to those it affects survives perturbations that make it unprofitable or unobserved, such as credible alternatives appearing, scrutiny ending, a hidden harm coming to light, costly internal objection and leadership turnover | [CLAIM-1322](../../record/claims.d/CLAIM-1322.md), [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) |
@@ -248,3 +249,4 @@ leads, not this page.*
 | 50 |  | idea |  | [LEAD-462](../../record/leads.d/LEAD-462.md): Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment | [CLAIM-1982](../../record/claims.d/CLAIM-1982.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) |
 | 50 |  | idea |  | [LEAD-463](../../record/leads.d/LEAD-463.md): Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1988](../../record/claims.d/CLAIM-1988.md) |
 | 50 |  | idea |  | [LEAD-518](../../record/leads.d/LEAD-518.md): Test five perturbations of a feud on historical feud records | [CLAIM-2017](../../record/claims.d/CLAIM-2017.md), [QUESTION-035](../../record/questions.d/QUESTION-035.md) |
+| 50 |  | idea |  | [LEAD-525](../../record/leads.d/LEAD-525.md): Find a documented case in which a rule, right, standard or institution made a history attainable that was not | [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [QUESTION-392](../../record/questions.d/QUESTION-392.md) |

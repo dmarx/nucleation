@@ -70,7 +70,7 @@ optimizes it.
 
 ## Note of 2026-12-17: a bound on verification time, relayed from simple-substrate
 
-[CASE-tmpnkam0](../cases.d/CASE-tmpnkam0.md) governs verification by its duration, a use this term's
+[CASE-507](../cases.d/CASE-507.md) governs verification by its duration, a use this term's
 warning covers; [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md)'s note of the same date says which of the
 two effects each failure would be and how to tell. Relayed from
 simple-substrate's OBS-031. The note is the assistant's (Claude, in this

@@ -14,10 +14,10 @@ how an argument developed across stateless sessions settles into stable, address
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 30 | 28 | 1 | 0 | 59 |
+| CLAIM | 31 | 28 | 1 | 0 | 60 |
 | QUESTION | 18 | 0 | 0 | 3 | 21 |
 | TERM | 6 | 0 | 0 | 0 | 6 |
-| CASE | 6 | 1 | 0 | 0 | 7 |
+| CASE | 7 | 1 | 0 | 0 | 8 |
 | ARG | 1 | 4 | 1 | 0 | 6 |
 | LEAD | 19 | 0 | 0 | 3 | 22 |
 
@@ -42,7 +42,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-347](../../record/questions.d/QUESTION-347.md) — On another database and web stack with native materialized views and queries of graded cost, does a stored query result kept current on every update lose to recomputation exactly when reading it costs about as much as recomputing it and its refresh runs on the resource that serves requests, and win otherwise? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-352](../../record/questions.d/QUESTION-352.md) — Once Qualified Competitors have used the index snapshot, the Glue and RankEmbed data and the syndication licence ordered in United States v. Google, do their results close the gap on long-tail queries, and does their search share move, compared with rivals or periods without the data? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-397](../../record/questions.d/QUESTION-397.md) — Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state? *(Open)*: bearing on it: [CLAIM-596](../../record/claims.d/CLAIM-596.md)
-- [QUESTION-541](../../record/questions.d/QUESTION-541.md) — What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-541](../../record/questions.d/QUESTION-541.md) — What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? *(Open)*: bearing on it: [CLAIM-2041](../../record/claims.d/CLAIM-2041.md), [CLAIM-2042](../../record/claims.d/CLAIM-2042.md)
 
 ## Load-bearing members
 
@@ -189,7 +189,7 @@ through it.
 to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
-- Entries the rule puts on this line that do not carry it: 0.
+- Entries the rule puts on this line that do not carry it: 1: [CLAIM-2042](../../record/claims.d/CLAIM-2042.md)
 - Members missing a line the rule implies: 0.
 
 ## Possible black sheep
@@ -206,7 +206,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1724](../../record/claims.d/CLAIM-1724.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry: Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls
 - [TERM-056](../../record/terms.d/TERM-056.md): 1 relation(s) inside, 2 outside: question drift
 - [LEAD-293](../../record/leads.d/LEAD-293.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn
-- No relation at all: [CLAIM-1772](../../record/claims.d/CLAIM-1772.md), [QUESTION-541](../../record/questions.d/QUESTION-541.md), [CASE-306](../../record/cases.d/CASE-306.md)
+- No relation at all: [CLAIM-1772](../../record/claims.d/CLAIM-1772.md), [CASE-306](../../record/cases.d/CASE-306.md)
 
 ## All members
 
@@ -247,6 +247,7 @@ lines.
 - [CLAIM-1056](../../record/claims.d/CLAIM-1056.md), Active (empirical, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Reconstructions cannot test code protection [grounds [CASE-393](../../record/cases.d/CASE-393.md); bears_on [QUESTION-038](../../record/questions.d/QUESTION-038.md)]
 - [CLAIM-1269](../../record/claims.d/CLAIM-1269.md), Active (interpretive, thesis), 0 rest on it: Biases as spurious sensitivity or invariance (also: pragmatic-transport)
 - [CLAIM-1455](../../record/claims.d/CLAIM-1455.md), Active (empirical, thesis), 0 rest on it: Capability-preserving condensation can widen the frontier [bears_on [QUESTION-095](../../record/questions.d/QUESTION-095.md)] (also: record-as-apparatus, distributed-agency)
+- [CLAIM-2041](../../record/claims.d/CLAIM-2041.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Where identity is carried by an opaque token, a stale label is an error of presentation, not of identity [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md)] (also: record-as-apparatus)
 - [CLAIM-314](../../record/claims.d/CLAIM-314.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 20 rest on it: Reusing a filed argument has a recognition cost [grounds [THEORY-371](../../record/theory.d/THEORY-371.md), [THEORY-374](../../record/theory.d/THEORY-374.md), [THEORY-389](../../record/theory.d/THEORY-389.md); bears_on [QUESTION-098](../../record/questions.d/QUESTION-098.md); objects_to [CLAIM-308](../../record/claims.d/CLAIM-308.md)]
 - [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), Proposed (interpretive, thesis), 18 rest on it: A tier is priced by retrieval noise and recovery [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md), [CLAIM-314](../../record/claims.d/CLAIM-314.md)] (also: records-of-inquiry)
 - [CLAIM-191](../../record/claims.d/CLAIM-191.md), Proposed (interpretive, thesis), 12 rest on it: Restatements drift toward collaborators' framings [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-182](../../record/claims.d/CLAIM-182.md); grounds [THEORY-155](../../record/theory.d/THEORY-155.md); complements [CLAIM-301](../../record/claims.d/CLAIM-301.md)]
@@ -318,6 +319,7 @@ lines.
 - [CASE-393](../../record/cases.d/CASE-393.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Coding restatements in workbench reconstructions [bears_on [QUESTION-038](../../record/questions.d/QUESTION-038.md)]
 - [CASE-088](../../record/cases.d/CASE-088.md), Active, 1 rest on it: The repeated objection and the unreused argument [illustrates [CLAIM-303](../../record/claims.d/CLAIM-303.md)]
 - [CASE-183](../../record/cases.d/CASE-183.md), Active, 1 rest on it: The anchoring measures
+- [CASE-506](../../record/cases.d/CASE-506.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: simple-substrate converts its checks into native entries [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md); illustrates [CLAIM-2041](../../record/claims.d/CLAIM-2041.md)] (also: record-as-apparatus)
 - [CASE-306](../../record/cases.d/CASE-306.md), Proposed, 0 rest on it: Coding "Rich Get Richer Power Laws" moves
 
 ### ARG

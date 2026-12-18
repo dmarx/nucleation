@@ -48,7 +48,7 @@ history:
 - version: 6
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: a
+    Dated note on Peng, Kleinberg and Garg (LIT-4348), read: a
     parallel, an efficient-dictionary argument for shared concepts that
     does not cite this line, and colour features in an SAE. No edge. The
     status is unchanged.
@@ -74,7 +74,7 @@ bears_on:
 bounds:
 - CLAIM-387
 ---
-<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; the theorems of the paper noted on 2026-12-18 -->
+<!-- inactive-ok-file: THEORY-2692 — Proposed; the theorems of the paper noted on 2026-12-18 -->
 <!-- inactive-ok-file: THEORY-791 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
 
 # THEORY-163: Colour naming lies near the bottleneck bound
@@ -140,14 +140,14 @@ changed by it.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-A parallel, not evidence. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)) argues for shared
+A parallel, not evidence. [LIT-4348](../literature.d/LIT-4348.md) ([NOTE-2596](../notes.d/NOTE-2596.md)) argues for shared
 concepts from efficiency, as this reading does for colour terms: a
 dictionary budgeted in size and in words per description should keep
 the "atoms" most prevalent in its situations. The paper's "vocabulary
 construction game" cites the Swadesh list, not the information-bottleneck
 work. Its budget is a hard count of entries and of active words, not a
 rate–distortion trade-off, and its result is a theorem for an exact
-sparse code ([THEORY-tmpks2o4](THEORY-tmpks2o4.md)), not a fit to naming data.
+sparse code ([THEORY-2692](THEORY-2692.md)), not a fit to naming data.
 
 Its Appendix I has eight colour features in a text-embedding SAE whose
 activations trace a hue circle over 374 saturated hex colours. They fire

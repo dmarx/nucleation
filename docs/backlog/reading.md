@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-173 Open leads.
+174 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -135,6 +135,7 @@ leads, not this page.*
 | 50 | medium | idea | agent | [LEAD-456](../../record/leads.d/LEAD-456.md): Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint | [THEORY-072](../../record/theory.d/THEORY-072.md), [THEORY-2479](../../record/theory.d/THEORY-2479.md) |
 | 50 | medium | idea | agent | [LEAD-457](../../record/leads.d/LEAD-457.md): Find what Google's reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams | [CLAIM-1062](../../record/claims.d/CLAIM-1062.md) |
 | 50 | medium | idea | human | [LEAD-458](../../record/leads.d/LEAD-458.md): Find or run an intervention on members' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation | [CLAIM-327](../../record/claims.d/CLAIM-327.md) |
+| 50 | medium | specified | agent | [LEAD-524](../../record/leads.d/LEAD-524.md): Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias | [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [QUESTION-120](../../record/questions.d/QUESTION-120.md) |
 | 50 | low | idea | agent | [LEAD-229](../../record/leads.d/LEAD-229.md): Design a test of counterfactual epistemic richness that holds current task performance fixed, perturbs the environment and introduces unencountered questions, and measures the breadth, cost, speed and reliability of the paths to renewed understanding; and read the definitions of intelligence it would compete with | [CLAIM-1106](../../record/claims.d/CLAIM-1106.md), [CLAIM-1102](../../record/claims.d/CLAIM-1102.md), [CLAIM-1156](../../record/claims.d/CLAIM-1156.md) |
 | 50 | low | idea | agent | [LEAD-231](../../record/leads.d/LEAD-231.md): Read Slingerland's openly available work on wu-wei, as a neighbour for his unavailable book, to check whether the name wu-wei fits the record's dynamical account of effortless action: whether the paradox concerns acquiring and keeping effortless action, and whether the cultivation and unlearning routes differ in what they conserve | [CLAIM-1061](../../record/claims.d/CLAIM-1061.md), [CLAIM-541](../../record/claims.d/CLAIM-541.md), [CLAIM-998](../../record/claims.d/CLAIM-998.md) |
 | 50 | low | idea | agent | [LEAD-232](../../record/leads.d/LEAD-232.md): Read the work on biodiversity and ecosystem functioning, similarity-sensitive diversity measures and diverse problem-solving groups, and set what it found against the thesis that diversity generally measures an ecosystem's richness | [QUESTION-529](../../record/questions.d/QUESTION-529.md), [CLAIM-1034](../../record/claims.d/CLAIM-1034.md), [CLAIM-1038](../../record/claims.d/CLAIM-1038.md) |

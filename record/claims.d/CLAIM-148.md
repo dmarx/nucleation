@@ -32,17 +32,17 @@ history:
 - version: 5
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: their
+    Dated note on Peng, Kleinberg and Garg (LIT-4348), read: their
     Theorem 1 states conditions under which a nonnegative sparse
     factorization's data-dependent remainder vanishes, and their Eq. 12 is
-    that remainder under hierarchy. THEORY-tmpks2o4 corroborates this
+    that remainder under hierarchy. THEORY-2692 corroborates this
     claim (ADR-058). The claim is unchanged.
 - version: 6
   date: '2026-12-18'
   note: >-
-    Garg, Kleinberg and Peng (the COLT paper) read (NOTE-tmp85pqj): a
+    Garg, Kleinberg and Peng (the COLT paper) read (NOTE-2597): a
     second note of the day, on the gauge of a sparse code’s writers and
-    probes and a norm bound that narrows it. THEORY-tmp4xfbc corroborates
+    probes and a norm bound that narrows it. THEORY-2693 corroborates
     this claim.
 role: granted
 warrant: demonstrated
@@ -73,8 +73,8 @@ summary: >-
   It does not say latent axes are meaningless, or that observed data have
   non-trivial automorphisms.
 ---
-<!-- inactive-ok-file: THEORY-tmp4xfbc — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng (COLT), Proposed and new -->
-<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
+<!-- inactive-ok-file: THEORY-2693 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng (COLT), Proposed and new -->
+<!-- inactive-ok-file: THEORY-2692 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
 
 # CLAIM-148: Factorizations identified only up to gauge
 
@@ -276,7 +276,7 @@ conclusions and not constructed. The claim is unchanged.
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
 Independent evidence for this claim's nonnegative case, with conditions
-that remove the remainder. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), [THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md))
+that remove the remainder. [LIT-4348](../literature.d/LIT-4348.md) ([NOTE-2596](../notes.d/NOTE-2596.md), [THEORY-2692](../theory.d/THEORY-2692.md))
 studies f(x) = Az(x), with z non-negative and K-sparse and A's columns of
 unit norm. That is a nonnegative factorization whose rescaling freedom is
 fixed by the norm.
@@ -312,7 +312,7 @@ fixed by the norm.
   symmetry of the data acts on the atoms, as a permutation. Where the
   remainder returns, it need not.
 
-[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) is Proposed: the filer read the proofs and found no gap, but is not
+[THEORY-2692](../theory.d/THEORY-2692.md) is Proposed: the filer read the proofs and found no gap, but is not
 an independent reader of them. The corroboration rests on the
 statements, which this claim's own analysis makes plausible. Eq. 12 was checked by script
 (python3 -I, random directions in ℝ⁵, λ = 0.7): WH = (WA)(A⁻¹H), and
@@ -322,7 +322,7 @@ after), and grows when it is active alone (1, 1 becomes 1, 2).
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng's COLT paper, read
 
-Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) read a
+Garg, Kleinberg and Peng (2026, [LIT-4347](../literature.d/LIT-4347.md), [NOTE-2597](../notes.d/NOTE-2597.md)) read a
 sparse linear code f = Az back with linear probes, ẑ = BᵀAz. The
 readout depends only on BᵀA, a factorization of a near-identity matrix.
 It is therefore identified only up to A ↦ GA, B ↦ G⁻ᵀB with G
@@ -339,6 +339,6 @@ invertible, the gauge of this claim.
   constraint, not the data, picks the representative.
 
 The paper states neither result as a gauge, and the reading is the
-filer's ([THEORY-tmp4xfbc](../theory.d/THEORY-tmp4xfbc.md), Proposed, `corroborates` this claim). It gives
+filer's ([THEORY-2693](../theory.d/THEORY-2693.md), Proposed, `corroborates` this claim). It gives
 independent support for the claim's second clause in a setting the claim
 did not name: a sparse code with separate writers and probes.

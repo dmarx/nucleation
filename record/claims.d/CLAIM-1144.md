@@ -82,11 +82,11 @@ it as the owner's.
 
 ## Note of 2026-12-18: the two readings split out, relayed from simple-substrate
 
-<!-- inactive-ok-file: CLAIM-tmppeear CLAIM-tmphpd93 DISTINCTION-tmpn5ugk — Proposed; the two readings of this claim and the distinction binding them, filed with this note -->
+<!-- inactive-ok-file: CLAIM-2047 CLAIM-2046 DISTINCTION-038 — Proposed; the two readings of this claim and the distinction binding them, filed with this note -->
 
 The two readings above are now entries of their own: the strong one,
-supposed, as [CLAIM-tmppeear](CLAIM-tmppeear.md), and the weak one, a thesis, as
-[CLAIM-tmphpd93](CLAIM-tmphpd93.md), bound by [DISTINCTION-tmpn5ugk](../distinctions.d/DISTINCTION-tmpn5ugk.md). This claim is
+supposed, as [CLAIM-2047](CLAIM-2047.md), and the weak one, a thesis, as
+[CLAIM-2046](CLAIM-2046.md), bound by [DISTINCTION-038](../distinctions.d/DISTINCTION-038.md). This claim is
 unchanged and stays Proposed. The owner's ruling on which reading U20
 meant, already among the owner's open choices, can now be a status change
 on one side rather than a rewording here. The split came from

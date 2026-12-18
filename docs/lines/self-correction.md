@@ -14,10 +14,10 @@ the separable achievements of recognizing, making legible, acting on and correct
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 26 | 31 | 0 | 0 | 57 |
+| CLAIM | 26 | 32 | 0 | 0 | 58 |
 | QUESTION | 8 | 0 | 0 | 0 | 8 |
 | TERM | 1 | 3 | 0 | 0 | 4 |
-| CASE | 4 | 1 | 0 | 0 | 5 |
+| CASE | 5 | 1 | 0 | 0 | 6 |
 | ARG | 0 | 4 | 1 | 0 | 5 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 13 | 0 | 0 | 0 | 13 |
@@ -221,6 +221,7 @@ lines.
 - [CLAIM-1985](../../record/claims.d/CLAIM-1985.md), Proposed (interpretive, thesis), 0 rest on it: The resources that make a system correctable need not be held by the system [grounds [LIT-3894](../../record/literature.d/LIT-3894.md)] (also: distributed-agency)
 - [CLAIM-1986](../../record/claims.d/CLAIM-1986.md), Proposed (interpretive, thesis), 0 rest on it: Defending against known mechanisms of capture is not the capacity to detect unrecognized ones (also: rightful-power)
 - [CLAIM-2022](../../record/claims.d/CLAIM-2022.md), Proposed (interpretive, thesis), 0 rest on it: A conflict can supply, inside each party, the norms by which its own continuation is judged (also: organizational-normativity)
+- [CLAIM-2040](../../record/claims.d/CLAIM-2040.md), Proposed (interpretive, thesis), 0 rest on it: The ladder of compilation runs both ways, and friction says which way (also: records-of-inquiry)
 
 ### QUESTION
 
@@ -246,6 +247,7 @@ lines.
 - [CASE-431](../../record/cases.d/CASE-431.md), Active, 2 rest on it: Volkswagen's emissions defeat device [illustrates [CLAIM-1645](../../record/claims.d/CLAIM-1645.md); draws_on [THEORY-2393](../../record/theory.d/THEORY-2393.md)] (also: organizational-normativity, gamed-evaluators)
 - [CASE-132](../../record/cases.d/CASE-132.md), Active, 0 rest on it: One complaint, two taxonomies [illustrates [CLAIM-403](../../record/claims.d/CLAIM-403.md)] (also: distributed-agency)
 - [CASE-377](../../record/cases.d/CASE-377.md), Active, 0 rest on it: Standards bodies with and without revision [illustrates [CLAIM-685](../../record/claims.d/CLAIM-685.md)] (also: dependence-and-domination, organizational-normativity)
+- [CASE-508](../../record/cases.d/CASE-508.md), Active, 0 rest on it: simple-substrate steps a blocking check down to advisory [illustrates [CLAIM-2040](../../record/claims.d/CLAIM-2040.md)] (also: records-of-inquiry)
 - [CASE-437](../../record/cases.d/CASE-437.md), Proposed, 1 rest on it: A recursive voice model with learned risk and impact [illustrates [CLAIM-1549](../../record/claims.d/CLAIM-1549.md)] (also: formal-apparatus)
 
 ### ARG

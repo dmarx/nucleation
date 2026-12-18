@@ -216,15 +216,15 @@ session's scratchpad and is not committed. The wording is the assistant's (Claud
 
 ## Note of 2026-12-18: the two kernels filed as terms, relayed from simple-substrate
 
-<!-- inactive-ok-file: TERM-tmp3x6d4 TERM-tmp16i7x DISTINCTION-tmpnmx2i CLAIM-tmpgn1g7 — Proposed; the two kernels of the note of 2026-11-23, their distinction and the claim on their difference, filed with this note -->
+<!-- inactive-ok-file: TERM-272 TERM-271 DISTINCTION-039 CLAIM-2045 — Proposed; the two kernels of the note of 2026-11-23, their distinction and the claim on their difference, filed with this note -->
 
 The note of 2026-11-23, "a gap of the manuscript governance-of-possibility",
 said that this term should say which kernel it means, or carry both. It
 was promoted Active on 2026-12-08 (dmarx/nucleation#1063) with that
 unanswered. The two kernels are now terms refining this one, V_π as
-[TERM-tmp3x6d4](TERM-tmp3x6d4.md) and V_adm as [TERM-tmp16i7x](TERM-tmp16i7x.md), bound by
-[DISTINCTION-tmpnmx2i](../distinctions.d/DISTINCTION-tmpnmx2i.md); the note's "what a change of governance can save"
-is [CLAIM-tmpgn1g7](../claims.d/CLAIM-tmpgn1g7.md). The definition is unchanged. Whether it should
+[TERM-272](TERM-272.md) and V_adm as [TERM-271](TERM-271.md), bound by
+[DISTINCTION-039](../distinctions.d/DISTINCTION-039.md); the note's "what a change of governance can save"
+is [CLAIM-2045](../claims.d/CLAIM-2045.md). The definition is unchanged. Whether it should
 mean V_π, V_adm or carry both is still the owner's ruling. Relayed from
 simple-substrate's manuscript-record experiment
 (dmarx/simple-substrate#189). The note is the assistant's (Claude, in this

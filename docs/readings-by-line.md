@@ -17,8 +17,8 @@ that are Superseded or Rejected do not count. They are read off the
 relations when this page is built, so a reading gains or loses a line as
 the argument around it changes.
 
-Of 1110 readings in force,
-971 serve at least one line and 139
+Of 1111 readings in force,
+972 serve at least one line and 139
 serve none.
 
 | line | readings it uses |
@@ -36,7 +36,7 @@ serve none.
 | The record as its own apparatus | 21 |
 | Learning and inquiry | 4 |
 | Evidence for experience | 15 |
-| How training finds structure | 149 |
+| How training finds structure | 150 |
 | Formal apparatus | 141 |
 | Readiness and slack | 17 |
 | Withdrawing transient support | 69 |
@@ -1072,6 +1072,7 @@ serve none.
 - [THEORY-2190](../record/theory.d/THEORY-2190.md): Hyperbolic cones make embeddings compatible *(used by 4)*
 - [THEORY-2316](../record/theory.d/THEORY-2316.md): Presentation alone costs language models accuracy, and activations tell which presentation it was *(used by 6; also learning-and-inquiry, pragmatic-transport, records-of-inquiry)*
 - [THEORY-2322](../record/theory.d/THEORY-2322.md): Trained specification gaming generalizes, rarely, to reward tampering *(used by 3; also formal-apparatus, distributed-agency)*
+- [THEORY-2690](../record/theory.d/THEORY-2690.md): Many SAE directions persist across width and data *(used by 1)*
 
 ## Formal apparatus
 

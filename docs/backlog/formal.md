@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-106 Open leads.
+107 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@ leads, not this page.*
 | 50 | medium | idea | human | [LEAD-399](../../record/leads.d/LEAD-399.md): Set the persistence results of chemical reaction network theory against the production-cycle result | [CLAIM-516](../../record/claims.d/CLAIM-516.md), [QUESTION-580](../../record/questions.d/QUESTION-580.md) |
 | 50 | medium | idea | agent | [LEAD-406](../../record/leads.d/LEAD-406.md): Price representational amendments by the experimental and developmental opportunities they open | [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [TERM-232](../../record/terms.d/TERM-232.md) |
 | 50 | medium | idea | agent | [LEAD-440](../../record/leads.d/LEAD-440.md): Find a comparison of constrained systems that a process repertoire makes and a costed configuration space with its moves does not | [CLAIM-576](../../record/claims.d/CLAIM-576.md) |
+| 50 | medium | specified | agent | [LEAD-524](../../record/leads.d/LEAD-524.md): Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias | [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [QUESTION-120](../../record/questions.d/QUESTION-120.md) |
 | 50 | low | idea | agent | [LEAD-208](../../record/leads.d/LEAD-208.md): Compute the effective dimensions of the two-dimensional Ising model at and away from its critical point on one set of finite lattices, the stiff Fisher count at several sample sizes, the growth of predictive information, the relevant directions and the cluster dimension, to see which agree | [QUESTION-517](../../record/questions.d/QUESTION-517.md) |
 | 50 | low | idea | agent | [LEAD-405](../../record/leads.d/LEAD-405.md): Construct cases in which density-adaptive, error-adaptive and utility-adaptive allocation of resolution put resources in different places | [CLAIM-1859](../../record/claims.d/CLAIM-1859.md), [CLAIM-1858](../../record/claims.d/CLAIM-1858.md) |
 | 50 | low | idea | human | [LEAD-423](../../record/leads.d/LEAD-423.md): Find observable indicators that an arrangement is approaching a threshold past which gradual reform loses its option value | [QUESTION-597](../../record/questions.d/QUESTION-597.md), [CLAIM-1895](../../record/claims.d/CLAIM-1895.md), [CLAIM-1246](../../record/claims.d/CLAIM-1246.md) |

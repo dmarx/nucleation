@@ -528,6 +528,8 @@ through it.
 - [THEORY-2638](../../record/theory.d/THEORY-2638.md) — Human preference judgments reward sycophancy in part, and optimizing against them does not train it out *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [THEORY-2672](../../record/theory.d/THEORY-2672.md) — A bounded reasoner should keep no record of the justifications of what it fully accepts, and drop a belief only when it positively believes its reasons were no good *(Proposed)* ← [QUESTION-105](../../record/questions.d/QUESTION-105.md)
 - [THEORY-2676](../../record/theory.d/THEORY-2676.md) — What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable *(Proposed)* ← [QUESTION-105](../../record/questions.d/QUESTION-105.md)
+- [THEORY-2692](../../record/theory.d/THEORY-2692.md) — Sparse dictionaries recover the most prevalent atoms *(Proposed)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
+- [THEORY-2693](../../record/theory.d/THEORY-2693.md) — A feature's write and read vectors need not align *(Proposed)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)
 - [LIT-196](../../record/literature.d/LIT-196.md) — Ontological Priority: The Conceptual Basis of Non-eliminative, Ontic Structural Realism *(Active)* ← [CLAIM-134](../../record/claims.d/CLAIM-134.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-142](../../record/claims.d/CLAIM-142.md)

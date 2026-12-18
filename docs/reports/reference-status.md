@@ -9,7 +9,7 @@ Every reference in the record is a claim — "this is why things are the way the
 
 Only an `Active` document is in force. `Proposed` and `Deferred` mean *not in force yet* — an open question, being cited as if it were settled — while `Superseded` and `Rejected` mean *no longer in force*, which is often a perfectly good thing to cite: history, or a rejection worth pointing at. Either way the citation should be deliberate, and this section lists the ones nobody has vouched for yet.
 
-**1254 documents cited without acknowledgement.** Not listed: 37002 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
+**1261 documents cited without acknowledgement.** Not listed: 37106 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
 
 To vouch for one, put the reason where the citation is — `inactive-ok:` covers its own line and the line below it, `inactive-ok-block:` its paragraph, `inactive-ok-file:` the whole page:
 
@@ -1287,7 +1287,7 @@ Luria constitutes its record's objects
 
 Kernel convergence fixes features up to symmetry
 
-23 citations in 6 files await a look; 40 other citations of it are acknowledged.
+23 citations in 6 files await a look; 42 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-193.md:35`](../../record/claims.d/CLAIM-193.md)
 - [`record/claims.d/CLAIM-193.md:38`](../../record/claims.d/CLAIM-193.md)
@@ -3414,6 +3414,23 @@ Memory schemas and tokenizers are two instances of one principle: no fixed subst
 - [`record/theory.d/THEORY-2521.md:64`](../../record/theory.d/THEORY-2521.md)
 - [`record/theory.d/THEORY-2545.md:67`](../../record/theory.d/THEORY-2545.md)
 
+### [CLAIM-193](../../record/claims.d/CLAIM-193.md) — Proposed
+
+Beyond kernel symmetry, the analyst decides
+
+10 citations in 8 files await a look; 37 other citations of it are acknowledged.
+
+- [`record/claims.d/CLAIM-142.md:42`](../../record/claims.d/CLAIM-142.md)
+- [`record/claims.d/CLAIM-142.md:43`](../../record/claims.d/CLAIM-142.md)
+- [`record/claims.d/CLAIM-187.md:116`](../../record/claims.d/CLAIM-187.md)
+- [`record/decisions.d/ADR-039.md:41`](../../record/decisions.d/ADR-039.md)
+- [`record/decisions.d/ADR-040.md:174`](../../record/decisions.d/ADR-040.md)
+- [`record/decisions.d/ADR-040.md:220`](../../record/decisions.d/ADR-040.md)
+- [`record/decisions.d/ADR-043.md:268`](../../record/decisions.d/ADR-043.md)
+- [`record/notes.d/NOTE-2596.md:304`](../../record/notes.d/NOTE-2596.md)
+- [`record/questions.d/QUESTION-058.md:17`](../../record/questions.d/QUESTION-058.md)
+- [`record/theory.d/THEORY-002.md:89`](../../record/theory.d/THEORY-002.md)
+
 ### [CLAIM-2036](../../record/claims.d/CLAIM-2036.md) — Proposed
 
 A sustained feud is a collective whose members are the two families, a whole unified by the feuding relation in which each plays one role
@@ -3858,22 +3875,6 @@ Restatements drift toward collaborators' framings
 - [`record/decisions.d/ADR-082.md:114`](../../record/decisions.d/ADR-082.md)
 - [`record/terms.d/TERM-084.md:17`](../../record/terms.d/TERM-084.md)
 - [`record/terms.d/TERM-084.md:63`](../../record/terms.d/TERM-084.md)
-
-### [CLAIM-193](../../record/claims.d/CLAIM-193.md) — Proposed
-
-Beyond kernel symmetry, the analyst decides
-
-9 citations in 7 files await a look; 37 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-142.md:42`](../../record/claims.d/CLAIM-142.md)
-- [`record/claims.d/CLAIM-142.md:43`](../../record/claims.d/CLAIM-142.md)
-- [`record/claims.d/CLAIM-187.md:116`](../../record/claims.d/CLAIM-187.md)
-- [`record/decisions.d/ADR-039.md:41`](../../record/decisions.d/ADR-039.md)
-- [`record/decisions.d/ADR-040.md:174`](../../record/decisions.d/ADR-040.md)
-- [`record/decisions.d/ADR-040.md:220`](../../record/decisions.d/ADR-040.md)
-- [`record/decisions.d/ADR-043.md:268`](../../record/decisions.d/ADR-043.md)
-- [`record/questions.d/QUESTION-058.md:17`](../../record/questions.d/QUESTION-058.md)
-- [`record/theory.d/THEORY-002.md:89`](../../record/theory.d/THEORY-002.md)
 
 ### [CLAIM-196](../../record/claims.d/CLAIM-196.md) — Proposed
 
@@ -4498,7 +4499,7 @@ Capacity records bound reserve readiness
 
 Addressability, not storage, nucleates argument
 
-8 citations in 7 files await a look; 6 other citations of it are acknowledged.
+8 citations in 7 files await a look; 8 other citations of it are acknowledged.
 
 - [`docs/syntheses/admission/admitted.md:24`](../syntheses/admission/admitted.md)
 - [`docs/syntheses/admission/unadmitted.md:14`](../syntheses/admission/unadmitted.md)
@@ -5747,6 +5748,19 @@ Kinds of individual are the combinations of three individuality attributes, each
 - [`record/notes.d/NOTE-2589.md:111`](../../record/notes.d/NOTE-2589.md)
 - [`record/questions.d/QUESTION-639.md:85`](../../record/questions.d/QUESTION-639.md)
 
+### [THEORY-2695](../../record/theory.d/THEORY-2695.md) — Proposed
+
+Incoherent matrices give a linear point-query readout
+
+6 citations in 5 files await a look; 1 other citation of it is acknowledged.
+
+- [`record/claims.d/CLAIM-2044.md:139`](../../record/claims.d/CLAIM-2044.md)
+- [`record/literature.d/LIT-4347.md:78`](../../record/literature.d/LIT-4347.md)
+- [`record/literature.d/LIT-4349.md:48`](../../record/literature.d/LIT-4349.md)
+- [`record/notes.d/NOTE-2597.md:170`](../../record/notes.d/NOTE-2597.md)
+- [`record/theory.d/THEORY-2694.md:89`](../../record/theory.d/THEORY-2694.md)
+- [`record/theory.d/THEORY-2694.md:142`](../../record/theory.d/THEORY-2694.md)
+
 ### [THEORY-457](../../record/theory.d/THEORY-457.md) — Proposed
 
 Partner choice selects proportional fairness
@@ -6469,6 +6483,18 @@ Advanced AI is better understood as a resource harnessed into ecosystems of task
 - [`record/theory.d/THEORY-2559.md:70`](../../record/theory.d/THEORY-2559.md)
 - [`record/theory.d/THEORY-2559.md:73`](../../record/theory.d/THEORY-2559.md)
 
+### [THEORY-2694](../../record/theory.d/THEORY-2694.md) — Proposed
+
+Linear readout of k-sparse features needs about k² dimensions
+
+5 citations in 4 files await a look; 10 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-4347.md:55`](../../record/literature.d/LIT-4347.md)
+- [`record/literature.d/LIT-4349.md:63`](../../record/literature.d/LIT-4349.md)
+- [`record/theory.d/THEORY-2692.md:86`](../../record/theory.d/THEORY-2692.md)
+- [`record/theory.d/THEORY-2695.md:47`](../../record/theory.d/THEORY-2695.md)
+- [`record/theory.d/THEORY-2695.md:100`](../../record/theory.d/THEORY-2695.md)
+
 ### [THEORY-411](../../record/theory.d/THEORY-411.md) — Proposed
 
 Capability weights need only a partial ordering
@@ -7040,6 +7066,17 @@ October design builds its outcome in
 - [`record/questions.d/QUESTION-276.md:167`](../../record/questions.d/QUESTION-276.md)
 - [`record/theory.d/THEORY-1010.md:103`](../../record/theory.d/THEORY-1010.md)
 
+### [CLAIM-2044](../../record/claims.d/CLAIM-2044.md) — Proposed
+
+The quadratic cost of a linear readout is a worst-case cost
+
+4 citations in 3 files await a look; 6 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-4350.md:39`](../../record/literature.d/LIT-4350.md)
+- [`record/literature.d/LIT-4351.md:39`](../../record/literature.d/LIT-4351.md)
+- [`record/literature.d/LIT-4351.md:51`](../../record/literature.d/LIT-4351.md)
+- [`record/theory.d/THEORY-2695.md:114`](../../record/theory.d/THEORY-2695.md)
+
 ### [CLAIM-209](../../record/claims.d/CLAIM-209.md) — Proposed
 
 Signature identifiable when factors are not
@@ -7237,6 +7274,17 @@ Adaptation to a given environment is judged by that environment; adaptation to a
 - [`record/terms.d/TERM-263.md:21`](../../record/terms.d/TERM-263.md)
 - [`record/terms.d/TERM-263.md:33`](../../record/terms.d/TERM-263.md)
 - [`record/terms.d/TERM-266.md:53`](../../record/terms.d/TERM-266.md)
+
+### [DISTINCTION-039](../../record/distinctions.d/DISTINCTION-039.md) — Proposed
+
+The kernel under the policy followed is not the kernel under admissible revisions
+
+4 citations in 4 files await a look.
+
+- [`record/claims.d/CLAIM-2045.md:61`](../../record/claims.d/CLAIM-2045.md)
+- [`record/terms.d/TERM-167.md:226`](../../record/terms.d/TERM-167.md)
+- [`record/terms.d/TERM-271.md:43`](../../record/terms.d/TERM-271.md)
+- [`record/terms.d/TERM-272.md:43`](../../record/terms.d/TERM-272.md)
 
 ### [LIT-038](../../record/literature.d/LIT-038.md) — Rejected
 
@@ -7914,16 +7962,6 @@ MEDVOC: a vocabulary adapted to the task for medical summarization
 - [`record/claims.d/CLAIM-1839.md:82`](../../record/claims.d/CLAIM-1839.md)
 - [`record/theory.d/THEORY-2537.md:75`](../../record/theory.d/THEORY-2537.md)
 - [`record/theory.d/THEORY-2539.md:58`](../../record/theory.d/THEORY-2539.md)
-
-### [CASE-459](../../record/cases.d/CASE-459.md) — Proposed
-
-K-Tokeniser: clinical ontologies built into a tokenizer
-
-3 citations in 3 files await a look.
-
-- [`record/claims.d/CLAIM-1839.md:80`](../../record/claims.d/CLAIM-1839.md)
-- [`record/claims.d/CLAIM-761.md:291`](../../record/claims.d/CLAIM-761.md)
-- [`record/theory.d/THEORY-2530.md:58`](../../record/theory.d/THEORY-2530.md)
 
 ### [CASE-461](../../record/cases.d/CASE-461.md) — Proposed
 
@@ -8664,6 +8702,16 @@ Persistence explained by selection differs from persistence explained by self-ma
 - [`record/claims.d/CLAIM-1564.md:120`](../../record/claims.d/CLAIM-1564.md)
 - [`record/claims.d/CLAIM-2008.md:116`](../../record/claims.d/CLAIM-2008.md)
 - [`record/claims.d/CLAIM-2021.md:104`](../../record/claims.d/CLAIM-2021.md)
+
+### [DISTINCTION-038](../../record/distinctions.d/DISTINCTION-038.md) — Proposed
+
+The strong reading of the identity–adaptability tension is not the weak
+
+3 citations in 3 files await a look.
+
+- [`record/claims.d/CLAIM-1144.md:89`](../../record/claims.d/CLAIM-1144.md)
+- [`record/claims.d/CLAIM-2046.md:34`](../../record/claims.d/CLAIM-2046.md)
+- [`record/claims.d/CLAIM-2047.md:27`](../../record/claims.d/CLAIM-2047.md)
 
 ### [LIT-079](../../record/literature.d/LIT-079.md) — Proposed
 
@@ -9596,6 +9644,15 @@ Adaptive tokenization recovers most of the gain of domain-adaptive pretraining
 
 - [`record/claims.d/CLAIM-1839.md:76`](../../record/claims.d/CLAIM-1839.md)
 - [`record/theory.d/THEORY-2524.md:59`](../../record/theory.d/THEORY-2524.md)
+
+### [CASE-459](../../record/cases.d/CASE-459.md) — Proposed
+
+K-Tokeniser: clinical ontologies built into a tokenizer
+
+2 citations in 2 files await a look; 1 other citation of it is acknowledged.
+
+- [`record/claims.d/CLAIM-1839.md:80`](../../record/claims.d/CLAIM-1839.md)
+- [`record/theory.d/THEORY-2530.md:58`](../../record/theory.d/THEORY-2530.md)
 
 ### [CASE-465](../../record/cases.d/CASE-465.md) — Proposed
 
@@ -11531,6 +11588,15 @@ Factored private utilities align agents
 
 - [`record/claims.d/CLAIM-444.md:155`](../../record/claims.d/CLAIM-444.md)
 - [`record/questions.d/QUESTION-271.md:99`](../../record/questions.d/QUESTION-271.md)
+
+### [THEORY-965](../../record/theory.d/THEORY-965.md) — Proposed
+
+SAE features are units the model computes with
+
+2 citations in 2 files await a look; 9 other citations of it are acknowledged.
+
+- [`record/questions.d/QUESTION-360.md:56`](../../record/questions.d/QUESTION-360.md)
+- [`record/theory.d/THEORY-2690.md:95`](../../record/theory.d/THEORY-2690.md)
 
 ### [ADR-133](../../record/decisions.d/ADR-133.md) — Rejected
 
@@ -14436,6 +14502,22 @@ Amplitude death and oscillation death are distinct quenchings, both held by coup
 
 - [`record/leads.d/LEAD-025.md:93`](../../record/leads.d/LEAD-025.md)
 
+### [THEORY-2691](../../record/theory.d/THEORY-2691.md) — Proposed
+
+SAE feature splitting is a budget mixing fixed atoms
+
+1 citation in 1 file awaits a look; 10 other citations of it are acknowledged.
+
+- [`record/theory.d/THEORY-2692.md:112`](../../record/theory.d/THEORY-2692.md)
+
+### [THEORY-2693](../../record/theory.d/THEORY-2693.md) — Proposed
+
+A feature's write and read vectors need not align
+
+1 citation in 1 file awaits a look; 5 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-4347.md:59`](../../record/literature.d/LIT-4347.md)
+
 ### [THEORY-298](../../record/theory.d/THEORY-298.md) — Proposed
 
 Report can't test posterior sufficiency
@@ -14627,14 +14709,6 @@ Constancies are invariants within experience
 1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-1163.md:231`](../../record/notes.d/NOTE-1163.md)
-
-### [THEORY-965](../../record/theory.d/THEORY-965.md) — Proposed
-
-SAE features are units the model computes with
-
-1 citation in 1 file awaits a look; 8 other citations of it are acknowledged.
-
-- [`record/questions.d/QUESTION-360.md:56`](../../record/questions.d/QUESTION-360.md)
 
 ## Codes that resolve to no document
 

@@ -61,7 +61,7 @@ luria's pending report counts.
 - [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 202 rest on it, interpretive
 - [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 200 rest on it, interpretive
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 92 rest on it, demonstrated
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 94 rest on it, demonstrated
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
 - [CLAIM-405](../../record/claims.d/CLAIM-405.md) — Fixed criteria make individuation non-arbitrary *(Active)*: 40 rest on it, interpretive
@@ -90,8 +90,8 @@ luria's pending report counts.
 - [CLAIM-328](../../record/claims.d/CLAIM-328.md) — Unbundled continuities allow many successors *(Active)*: 8 rest on it, interpretive
 - [CLAIM-690](../../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Active)*: 8 rest on it, interpretive
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 7 rest on it, interpretive
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 7 rest on it, demonstrated
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md) — Preserve accountability, not propositions *(Active)*: 5 rest on it, interpretive
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-624](../../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Active)*: 4 rest on it, interpretive
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md) — The contribution: a testable fidelity account *(Active)*: 3 rest on it, interpretive
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md) — Support topology does not fix revision *(Active)*: 3 rest on it, demonstrated
@@ -200,11 +200,11 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md): 1 relation(s) inside, 23 outside; also on pragmatic-transport: Keeping the proposition is not sufficient
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md): 1 relation(s) inside, 21 outside; also on readiness, formal-apparatus, realizability, governing-possibility: Last-peak budgeting shrinks what is reachable
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md): 1 relation(s) inside, 23 outside; also on readiness, formal-apparatus, realizability, governing-possibility: Last-peak budgeting shrinks what is reachable
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md): 1 relation(s) inside, 15 outside; also on will-organization, governing-possibility: Acting and governing among regimes differ
 - [CLAIM-182](../../record/claims.d/CLAIM-182.md): 1 relation(s) inside, 15 outside; also on nucleating-argument: Addressability, not storage, anchors
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
-- [CLAIM-1173](../../record/claims.d/CLAIM-1173.md): 0 relation(s) inside, 10 outside; also on realizability, distributed-agency, governing-possibility: Regulation governs possibility
+- [CLAIM-1173](../../record/claims.d/CLAIM-1173.md): 0 relation(s) inside, 11 outside; also on realizability, distributed-agency, governing-possibility: Regulation governs possibility
 - [CLAIM-466](../../record/claims.d/CLAIM-466.md): 0 relation(s) inside, 9 outside; also on distributed-agency, self-correction: Selection and self-scoring lock-in need two cures
 - [CLAIM-1152](../../record/claims.d/CLAIM-1152.md): 0 relation(s) inside, 7 outside; also on realizability, will-organization, governing-possibility: Identity stabilization as temporal filtering
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md): 1 relation(s) inside, 6 outside; also on pragmatic-transport: The contribution: a testable fidelity account
@@ -236,7 +236,7 @@ lines.
 - [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 202 rest on it: Possessing a regime is not its being effective
 - [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 200 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md)]
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); complements [CLAIM-469](../../record/claims.d/CLAIM-469.md)]
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 92 rest on it: Reaching a target can cost more than holding it
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 94 rest on it: Reaching a target can cost more than holding it
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md)]
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 56 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-075](../../record/claims.d/CLAIM-075.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
 - [CLAIM-405](../../record/claims.d/CLAIM-405.md), Active (interpretive, thesis), 40 rest on it: Fixed criteria make individuation non-arbitrary [grounds [THEORY-820](../../record/theory.d/THEORY-820.md); complements [CLAIM-363](../../record/claims.d/CLAIM-363.md)]
@@ -265,8 +265,8 @@ lines.
 - [CLAIM-328](../../record/claims.d/CLAIM-328.md), Active (interpretive, thesis), 8 rest on it: Unbundled continuities allow many successors [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
 - [CLAIM-690](../../record/claims.d/CLAIM-690.md), Active (interpretive, thesis), 8 rest on it: Control of terms sorts dependence, not magnitude
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 7 rest on it: Five separable stages of epistemic inclusion [rests_on [CLAIM-349](../../record/claims.d/CLAIM-349.md); grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 7 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md)]
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md), Active (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 5 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md)]
 - [CLAIM-624](../../record/claims.d/CLAIM-624.md), Active (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md), Active (interpretive, disclaimed), 3 rest on it: The contribution: a testable fidelity account [grounds [LIT-835](../../record/literature.d/LIT-835.md)]
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md), Active (demonstrated, granted), 3 rest on it: Support topology does not fix revision

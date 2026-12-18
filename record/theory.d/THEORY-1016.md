@@ -42,8 +42,8 @@ history:
 - version: 3
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read, the first
-    measurement of the kind the promote_when asks for; THEORY-tmpe96o0,
+    Dated note on Peng, Kleinberg and Garg (LIT-4348), read, the first
+    measurement of the kind the promote_when asks for; THEORY-2691,
     the paper's rival account, added to rivals. The promote_when is
     unchanged and met by neither clause. The status is unchanged.
 tags:
@@ -66,9 +66,9 @@ summary: >-
 bears_on:
 - QUESTION-274
 rivals:
-- THEORY-tmpe96o0
+- THEORY-2691
 ---
-<!-- inactive-ok-file: THEORY-tmpe96o0 THEORY-tmpks2o4 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
+<!-- inactive-ok-file: THEORY-2691 THEORY-2692 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 # THEORY-1016: SAE feature count is not well-posed
 
 ## Source
@@ -127,11 +127,11 @@ features split, merge or persist across widths.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-[LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), is the measurement this reading's
+[LIT-4348](../literature.d/LIT-4348.md), read in [NOTE-2596](../notes.d/NOTE-2596.md), is the measurement this reading's
 `promote_when` asks for, made on two text embedding models rather than a
 language model's residual stream: TopK SAEs at nine widths from 512 to
 131,072, a second seed at three widths, and matching by decoder cosine and
-by activation correlation at stated thresholds ([THEORY-tmpbzopm](THEORY-tmpbzopm.md)).
+by activation correlation at stated thresholds ([THEORY-2690](THEORY-2690.md)).
 
 - **Neither clause is met.** The refutation clause asks that dictionaries
   "converge on one set as width grows, the same across seeds and
@@ -144,8 +144,8 @@ by activation correlation at stated thresholds ([THEORY-tmpbzopm](THEORY-tmpbzop
 - **What the two readings dispute.** Both accept the splitting and the
   merging. They differ on whether a finite set exists that wider
   dictionaries converge to. The paper derives one from an exact sparse
-  postulate ([THEORY-tmpks2o4](THEORY-tmpks2o4.md)) and holds that real representations satisfy
-  it ([THEORY-tmpe96o0](THEORY-tmpe96o0.md), filed as this reading's rival). No width either
+  postulate ([THEORY-2692](THEORY-2692.md)) and holds that real representations satisfy
+  it ([THEORY-2691](THEORY-2691.md), filed as this reading's rival). No width either
   paper reaches shows the set closing, so the data so far do not decide.
 - **A qualification from the paper's own control.** The split parent's
   return at large width disappears when sparsity is fixed, so the

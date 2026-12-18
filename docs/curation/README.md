@@ -6,6 +6,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [18 Dec 07:32 — Reading of 2026-12-18: Nelson, Nguyễn and Woodruff, On Deterministic Sketching and Streaming; the linear-readout upper bound of Garg, Kleinberg and Peng was published in 2012](2026-12.md#reading-of-2026-12-18-nelson-nguyễn-and-woodruff-on-deterministic-sketching-and-streaming-the-linear-readout-upper-bound-of-garg-kleinberg-and-peng-was-published-in-2012)
+- [18 Dec 07:24 — The manuscript-record experiment relayed from simple-substrate](2026-12.md#the-manuscript-record-experiment-relayed-from-simple-substrate)
+- [18 Dec 05:31 — Reading of 2026-12-18: Garg, Kleinberg and Peng, How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?; the cost of a linear readout, filed against the record's JL and sparse-recovery line](2026-12.md#reading-of-2026-12-18-garg-kleinberg-and-peng-how-many-features-can-a-language-model-store-under-the-linear-representation-hypothesis-the-cost-of-a-linear-readout-filed-against-the-records-jl-and-sparse-recovery-line)
+- [18 Dec 03:57 — Reading of 2026-12-18: Peng, Kleinberg and Garg, A Testable Theory of Atomic Features; SAE features persist across width and data, filed against the reading that SAE features are a resolution](2026-12.md#reading-of-2026-12-18-peng-kleinberg-and-garg-a-testable-theory-of-atomic-features-sae-features-persist-across-width-and-data-filed-against-the-reading-that-sae-features-are-a-resolution)
+- [17 Dec 17:25 — Three observations relayed from the simple-substrate record](2026-12.md#three-observations-relayed-from-the-simple-substrate-record)
 - [14 Dec 21:54 — OntoClean covered: four papers and Guizzardi's thesis read; the persistence-profile hypothesis and the feud given alternative readings](2026-12.md#ontoclean-covered-four-papers-and-guizzardis-thesis-read-the-persistence-profile-hypothesis-and-the-feud-given-alternative-readings)
 - [14 Dec 17:29 — Four readings for the persistence-profile hypothesis: Santelices found as prior art, the feud claim read against Luhmann, Bramsen and Gould](2026-12.md#four-readings-for-the-persistence-profile-hypothesis-santelices-found-as-prior-art-the-feud-claim-read-against-luhmann-bramsen-and-gould)
 - [14 Dec 04:54 — The exchange "Wars of the Roses" filed: feuds as self-maintaining organizations, 141 works registered and ranked](2026-12.md#the-exchange-wars-of-the-roses-filed-feuds-as-self-maintaining-organizations-141-works-registered-and-ranked)
@@ -60,11 +65,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-417 entries across 4 books, newest first.
+422 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 51 | 2026-12-02 | 2026-12-14 |
+| [2026-12](2026-12.md) | 56 | 2026-12-02 | 2026-12-18 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

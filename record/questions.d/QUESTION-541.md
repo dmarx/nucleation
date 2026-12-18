@@ -24,7 +24,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: SYNTHESIS-013 CLAIM-1297 CLAIM-1238 CLAIM-137 — Proposed or new; the account of identity criteria, the atlas thesis and its gap fill, and held entries a partial answer uses -->
-<!-- inactive-ok-file: CLAIM-tmpyg5sf — Proposed; the partial answer for checks, named in the note of 2026-12-17 -->
+<!-- inactive-ok-file: CLAIM-2042 — Proposed; the partial answer for checks, named in the note of 2026-12-17 -->
 
 # QUESTION-541: What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity?
 
@@ -55,15 +55,15 @@ arguments, [CLAIM-177](../claims.d/CLAIM-177.md) records how identity is lost ac
 
 ## Note of 2026-12-17: a sibling record that identifies by token, relayed from simple-substrate
 
-simple-substrate's project record ([CASE-tmpjv8f5](../cases.d/CASE-tmpjv8f5.md)) identifies entries by
+simple-substrate's project record ([CASE-506](../cases.d/CASE-506.md)) identifies entries by
 UUID and treats labels as presentation. Two partial answers follow from
 it. For reference, the invariant is the token, and a stale label is an
 error of presentation there and of identity here, where the code is the
-identity ([CLAIM-tmpx1kxu](../claims.d/CLAIM-tmpx1kxu.md), against [SYNTHESIS-013](../syntheses.d/SYNTHESIS-013.md)'s stipulation by code).
+identity ([CLAIM-2041](../claims.d/CLAIM-2041.md), against [SYNTHESIS-013](../syntheses.d/SYNTHESIS-013.md)'s stipulation by code).
 For checks, an object whose identity is a behaviour, the invariant is the
 set of states rejected; that is undecidable for SPARQL, so the record
 admits a revision only when query and expectation are identical, a
-stronger decidable stand-in ([CLAIM-tmpyg5sf](../claims.d/CLAIM-tmpyg5sf.md)). Neither says what a claim
+stronger decidable stand-in ([CLAIM-2042](../claims.d/CLAIM-2042.md)). Neither says what a claim
 or a manuscript must keep. The record's byte-identical replay is a third,
 whole-state criterion whose bearing on single objects is open. Relayed
 from simple-substrate's OBS-026. The question stays Open. The note is the

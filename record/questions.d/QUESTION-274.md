@@ -21,7 +21,7 @@ history:
 - version: 3
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read; THEORY-tmpbzopm and THEORY-tmpe96o0 bear on it. The question stays open.
+    Dated note on Peng, Kleinberg and Garg (LIT-4348), read; THEORY-2690 and THEORY-2691 bear on it. The question stays open.
 tags:
 - representation-learning
 - causality
@@ -38,7 +38,7 @@ summary: >-
   question [THEORY-802](../theory.d/THEORY-802.md) asks of alignments, asked of dictionaries. No work
   the record holds has run the comparison.
 ---
-<!-- inactive-ok-file: THEORY-tmpe96o0 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
+<!-- inactive-ok-file: THEORY-2691 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 <!-- inactive-ok-file: THEORY-802 THEORY-1016 THEORY-1014 — Proposed; the thesis this is the dictionary-level form of, and the circuits readings' accounts it is raised by, cited as open -->
 
 # QUESTION-274: Do two dictionaries of equal fidelity, trained on the same model with different seeds or widths, give the same validated circuit for the same prompt and behaviour, or is a feature circuit fixed only relative to the dictionary that supplies its units?
@@ -118,16 +118,16 @@ circuit compared across the two dictionaries.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-[LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)) bears on the premise of this question, not
+[LIT-4348](../literature.d/LIT-4348.md) ([NOTE-2596](../notes.d/NOTE-2596.md)) bears on the premise of this question, not
 on the question. It measures whether a dictionary's units survive a
 change of width, seed and training data, in SAEs on two text embedding
-models ([THEORY-tmpbzopm](../theory.d/THEORY-tmpbzopm.md)). It finds a persistent core and a remainder that
+models ([THEORY-2690](../theory.d/THEORY-2690.md)). It finds a persistent core and a remainder that
 does not persist: about 70% of 4K directions are matched in every wider
 SAE, 87% of 4K and 54.5% of 32K directions across seeds, and 26–59%
 across data splits. So "the units are a resolution" is true of part of a
 dictionary and not of the rest. The paper also argues that the part
 which persists is a set of atoms the model is built from
-([THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md)), a rival of [THEORY-1016](../theory.d/THEORY-1016.md).
+([THEORY-2691](../theory.d/THEORY-2691.md)), a rival of [THEORY-1016](../theory.d/THEORY-1016.md).
 
 It builds no circuits and runs no interventions, so whether a circuit
 found over one dictionary survives the change is still unmeasured. If

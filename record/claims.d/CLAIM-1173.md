@@ -133,7 +133,7 @@ actual regimes. The claim's warrant is interpretive, and nothing it
 manuscript governance-of-possibility's argument as a native record
 (dmarx/simple-substrate#189) made the premise explicit as a claim with an
 empirical warrant and found nothing grounding it. Here it is part of this
-claim, so it is not filed separately; [LEAD-tmporxa9](../leads.d/LEAD-tmporxa9.md) looks for a
+claim, so it is not filed separately; [LEAD-525](../leads.d/LEAD-525.md) looks for a
 documented case, the kind [QUESTION-392](../questions.d/QUESTION-392.md) asks for. The claim's status
 and warrant are unchanged. The note is the assistant's (Claude, in this
 session).

@@ -113,7 +113,7 @@ luria's pending report counts.
 - [CLAIM-347](../../record/claims.d/CLAIM-347.md) — Frustration is ordinal before quantitative *(Active)*: 119 rest on it, interpretive
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
 - [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 100 rest on it, demonstrated
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 92 rest on it, demonstrated
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 94 rest on it, demonstrated
 - [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 88 rest on it, demonstrated
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md) — Stability does not entail viability *(Active)*: 60 rest on it, demonstrated
@@ -178,11 +178,11 @@ luria's pending report counts.
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 7 rest on it, interpretive
 - [CLAIM-462](../../record/claims.d/CLAIM-462.md) — Effectiveness can grow as correctability decays *(Active)*: 7 rest on it, interpretive
 - [CLAIM-480](../../record/claims.d/CLAIM-480.md) — Composition turns an interior into a constraint *(Active)*: 7 rest on it, demonstrated
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 7 rest on it, demonstrated
 - [CLAIM-448](../../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(Active)*: 6 rest on it, interpretive
 - [CLAIM-778](../../record/claims.d/CLAIM-778.md) — An entry's local freedoms narrow like a prior *(Proposed)*: 6 rest on it, interpretive
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md) — Preserve accountability, not propositions *(Active)*: 5 rest on it, interpretive
 - [CLAIM-305](../../record/claims.d/CLAIM-305.md) — Blow-up adds no observation, only a normal form *(Active)*: 5 rest on it, demonstrated
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-615](../../record/claims.d/CLAIM-615.md) — Identity is carried by causal transmission *(Active)*: 5 rest on it, interpretive
 - [CLAIM-668](../../record/claims.d/CLAIM-668.md) — A shared record shows standing, not belief *(Active)*: 5 rest on it, interpretive
 - [CLAIM-754](../../record/claims.d/CLAIM-754.md) — Three separately moving learner frontiers *(Active)*: 5 rest on it, interpretive
@@ -527,7 +527,7 @@ lines.
 - [CLAIM-347](../../record/claims.d/CLAIM-347.md), Active (interpretive, thesis), 119 rest on it: Frustration is ordinal before quantitative [rests_on [CLAIM-368](../../record/claims.d/CLAIM-368.md); complements [CLAIM-567](../../record/claims.d/CLAIM-567.md)]
 - [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); complements [CLAIM-469](../../record/claims.d/CLAIM-469.md)]
 - [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 100 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md); complements [CLAIM-300](../../record/claims.d/CLAIM-300.md), [CLAIM-350](../../record/claims.d/CLAIM-350.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 92 rest on it: Reaching a target can cost more than holding it
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 94 rest on it: Reaching a target can cost more than holding it
 - [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 88 rest on it: Judgment preserved iff constant on fibres [complements [CLAIM-152](../../record/claims.d/CLAIM-152.md)]
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); complements [CLAIM-532](../../record/claims.d/CLAIM-532.md)]
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md), Active (demonstrated, thesis), 60 rest on it: Stability does not entail viability [grounds [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-134](../../record/theory.d/THEORY-134.md); complements [CLAIM-566](../../record/claims.d/CLAIM-566.md), [CLAIM-577](../../record/claims.d/CLAIM-577.md)]
@@ -590,10 +590,10 @@ lines.
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 7 rest on it: Five separable stages of epistemic inclusion [rests_on [CLAIM-349](../../record/claims.d/CLAIM-349.md); grounds [THEORY-327](../../record/theory.d/THEORY-327.md); complements [CLAIM-448](../../record/claims.d/CLAIM-448.md), [CLAIM-732](../../record/claims.d/CLAIM-732.md)]
 - [CLAIM-462](../../record/claims.d/CLAIM-462.md), Active (interpretive, thesis), 7 rest on it: Effectiveness can grow as correctability decays [rests_on [CLAIM-099](../../record/claims.d/CLAIM-099.md), [CLAIM-422](../../record/claims.d/CLAIM-422.md); complements [CLAIM-464](../../record/claims.d/CLAIM-464.md), [CLAIM-673](../../record/claims.d/CLAIM-673.md)]
 - [CLAIM-480](../../record/claims.d/CLAIM-480.md), Active (demonstrated, thesis), 7 rest on it: Composition turns an interior into a constraint [grounds [LIT-1245](../../record/literature.d/LIT-1245.md), [LIT-1644](../../record/literature.d/LIT-1644.md), [THEORY-1089](../../record/theory.d/THEORY-1089.md), [THEORY-1090](../../record/theory.d/THEORY-1090.md)]
+- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 7 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md); complements [CLAIM-079](../../record/claims.d/CLAIM-079.md), [CLAIM-557](../../record/claims.d/CLAIM-557.md)]
 - [CLAIM-448](../../record/claims.d/CLAIM-448.md), Active (interpretive, counter), 6 rest on it: An acyclic record can be legibility's artifact [grounds [LIT-1482](../../record/literature.d/LIT-1482.md), [THEORY-902](../../record/theory.d/THEORY-902.md); complements [CLAIM-403](../../record/claims.d/CLAIM-403.md)]
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md), Active (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-189](../../record/claims.d/CLAIM-189.md), [CLAIM-295](../../record/claims.d/CLAIM-295.md), [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
 - [CLAIM-305](../../record/claims.d/CLAIM-305.md), Active (demonstrated, thesis), 5 rest on it: Blow-up adds no observation, only a normal form
-- [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 5 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md); complements [CLAIM-079](../../record/claims.d/CLAIM-079.md), [CLAIM-557](../../record/claims.d/CLAIM-557.md)]
 - [CLAIM-615](../../record/claims.d/CLAIM-615.md), Active (interpretive, thesis), 5 rest on it: Identity is carried by causal transmission [rests_on [CLAIM-328](../../record/claims.d/CLAIM-328.md), [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
 - [CLAIM-668](../../record/claims.d/CLAIM-668.md), Active (interpretive, thesis), 5 rest on it: A shared record shows standing, not belief [grounds [THEORY-1732](../../record/theory.d/THEORY-1732.md)]
 - [CLAIM-754](../../record/claims.d/CLAIM-754.md), Active (interpretive, thesis), 5 rest on it: Three separately moving learner frontiers [rests_on [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-569](../../record/claims.d/CLAIM-569.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md); complements [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-758](../../record/claims.d/CLAIM-758.md)]

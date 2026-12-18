@@ -14,12 +14,12 @@ what organizes practical efficacy in an agent, and how that organization becomes
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 121 | 135 | 5 | 0 | 261 |
+| CLAIM | 121 | 137 | 5 | 0 | 263 |
 | QUESTION | 54 | 0 | 0 | 3 | 57 |
 | TERM | 15 | 16 | 1 | 0 | 32 |
 | CASE | 36 | 14 | 0 | 1 | 51 |
 | ARG | 5 | 13 | 10 | 0 | 28 |
-| DISTINCTION | 0 | 7 | 1 | 0 | 8 |
+| DISTINCTION | 0 | 8 | 1 | 0 | 9 |
 | LEAD | 61 | 0 | 0 | 2 | 63 |
 
 ## Open questions
@@ -594,7 +594,7 @@ lines.
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md), Active (interpretive, thesis), 12 rest on it: Rights, demands and commitments are distinct [complements [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: organizational-normativity)
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 10 rest on it: Manipulation can create a genuine obligation [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-1307](../../record/claims.d/CLAIM-1307.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: organizational-normativity, dependence-and-domination, rightful-power, gamed-evaluators)
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md), Active (interpretive, thesis), 8 rest on it: A recorded correction is not a maintained one [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md); grounds [CASE-135](../../record/cases.d/CASE-135.md), [CASE-138](../../record/cases.d/CASE-138.md); complements [CLAIM-465](../../record/claims.d/CLAIM-465.md)]
-- [CLAIM-1104](../../record/claims.d/CLAIM-1104.md), Active (interpretive, thesis), 7 rest on it: Revisable constraints matched to demand timescales [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md); complements [CLAIM-1144](../../record/claims.d/CLAIM-1144.md), [CLAIM-1152](../../record/claims.d/CLAIM-1152.md)] (also: realizability, governing-possibility)
+- [CLAIM-1104](../../record/claims.d/CLAIM-1104.md), Active (interpretive, thesis), 7 rest on it: Revisable constraints matched to demand timescales [rests_on [CLAIM-025](../../record/claims.d/CLAIM-025.md); complements [CLAIM-1144](../../record/claims.d/CLAIM-1144.md), [CLAIM-1152](../../record/claims.d/CLAIM-1152.md), [CLAIM-2046](../../record/claims.d/CLAIM-2046.md)] (also: realizability, governing-possibility)
 - [CLAIM-1293](../../record/claims.d/CLAIM-1293.md), Active (interpretive, thesis), 7 rest on it: Contracts can form between processes [uses [TERM-017](../../record/terms.d/TERM-017.md); complements [CLAIM-1631](../../record/claims.d/CLAIM-1631.md)] (also: organizational-normativity, distributed-agency)
 - [CLAIM-261](../../record/claims.d/CLAIM-261.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 6 rest on it: Acting as one needs no synchronization [uses [TERM-050](../../record/terms.d/TERM-050.md); answers [QUESTION-304](../../record/questions.d/QUESTION-304.md); bears_on [QUESTION-078](../../record/questions.d/QUESTION-078.md); complements [CLAIM-162](../../record/claims.d/CLAIM-162.md), [CLAIM-198](../../record/claims.d/CLAIM-198.md)]
 - [CLAIM-344](../../record/claims.d/CLAIM-344.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 6 rest on it: Resolve is maintained organization, not slowness [rests_on [CLAIM-099](../../record/claims.d/CLAIM-099.md); grounds [THEORY-688](../../record/theory.d/THEORY-688.md); bears_on [QUESTION-440](../../record/questions.d/QUESTION-440.md); complements [CLAIM-1704](../../record/claims.d/CLAIM-1704.md), [CLAIM-443](../../record/claims.d/CLAIM-443.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)] (also: distributed-agency)
@@ -824,6 +824,8 @@ lines.
 - [CLAIM-2006](../../record/claims.d/CLAIM-2006.md), Proposed (interpretive, thesis), 0 rest on it: A group that organizes its conduct around opposing another takes its ends from the other [complements [CLAIM-099](../../record/claims.d/CLAIM-099.md)] (also: dependence-and-domination)
 - [CLAIM-2019](../../record/claims.d/CLAIM-2019.md), Proposed (interpretive, thesis), 0 rest on it: In a self-perpetuating feud, opposition comes to be pursued for its own sake [complements [CLAIM-2020](../../record/claims.d/CLAIM-2020.md)] (also: transient-support)
 - [CLAIM-2020](../../record/claims.d/CLAIM-2020.md), Proposed (interpretive, thesis), 0 rest on it: A conflict's instrumental goals can gain regulatory precedence over the aim that recruited them [complements [CLAIM-2019](../../record/claims.d/CLAIM-2019.md)] (also: distributed-agency)
+- [CLAIM-2046](../../record/claims.d/CLAIM-2046.md), Proposed (interpretive, thesis), 0 rest on it: Identity stabilization and adaptability always bear on each other [complements [CLAIM-1104](../../record/claims.d/CLAIM-1104.md)] (also: realizability, governing-possibility)
+- [CLAIM-2047](../../record/claims.d/CLAIM-2047.md), Proposed (interpretive, supposed), 0 rest on it: Stabilizing identity always costs adaptability (also: realizability, governing-possibility)
 
 ### QUESTION
 
@@ -1015,6 +1017,7 @@ lines.
 - [DISTINCTION-022](../../record/distinctions.d/DISTINCTION-022.md), Superseded, 0 rest on it: Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first [between [CLAIM-1896](../../record/claims.d/CLAIM-1896.md), [CLAIM-447](../../record/claims.d/CLAIM-447.md)] (also: organizational-affect)
 - [DISTINCTION-030](../../record/distinctions.d/DISTINCTION-030.md), Proposed, 0 rest on it: Fusion and differentiation are both close connection, told apart by whether the relationship sets the terms of response [between [TERM-264](../../record/terms.d/TERM-264.md)] (also: organizational-affect)
 - [DISTINCTION-031](../../record/distinctions.d/DISTINCTION-031.md), Proposed, 0 rest on it: Physical separation, functional independence and emotional differentiation are three ways of leaving a relationship, and the first two can be had without the third [between [TERM-270](../../record/terms.d/TERM-270.md)] (also: dependence-and-domination)
+- [DISTINCTION-038](../../record/distinctions.d/DISTINCTION-038.md), Proposed, 0 rest on it: The strong reading of the identity–adaptability tension is not the weak [between [CLAIM-2046](../../record/claims.d/CLAIM-2046.md), [CLAIM-2047](../../record/claims.d/CLAIM-2047.md)] (also: governing-possibility)
 
 ### LEAD
 

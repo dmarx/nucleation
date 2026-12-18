@@ -17,7 +17,7 @@ what an organized whole is, and how its operative direction relates to its membe
 | CLAIM | 353 | 293 | 9 | 0 | 655 |
 | QUESTION | 193 | 0 | 0 | 19 | 212 |
 | TERM | 31 | 32 | 1 | 0 | 64 |
-| CASE | 158 | 51 | 2 | 0 | 211 |
+| CASE | 159 | 51 | 2 | 0 | 212 |
 | ARG | 9 | 52 | 20 | 0 | 81 |
 | DISTINCTION | 1 | 9 | 0 | 0 | 10 |
 | LEAD | 157 | 0 | 0 | 20 | 177 |
@@ -2806,6 +2806,7 @@ lines.
 - [CASE-388](../../record/cases.d/CASE-388.md), Active, 0 rest on it: Proposal review regimes compared [illustrates [CLAIM-1117](../../record/claims.d/CLAIM-1117.md), [CLAIM-1132](../../record/claims.d/CLAIM-1132.md), [CLAIM-1140](../../record/claims.d/CLAIM-1140.md)] (also: learning-and-inquiry)
 - [CASE-395](../../record/cases.d/CASE-395.md), Active, 0 rest on it: Research organizations facing novel inquiries [illustrates [CLAIM-1132](../../record/claims.d/CLAIM-1132.md)] (also: learning-and-inquiry)
 - [CASE-442](../../record/cases.d/CASE-442.md), Active, 0 rest on it: A faithful component raises an unjustified burden [illustrates [CLAIM-1357](../../record/claims.d/CLAIM-1357.md)] (also: rightful-power)
+- [CASE-507](../../record/cases.d/CASE-507.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: simple-substrate's verification CI, with its run record still missing [bears_on [QUESTION-097](../../record/questions.d/QUESTION-097.md), [QUESTION-285](../../record/questions.d/QUESTION-285.md); illustrates [CLAIM-342](../../record/claims.d/CLAIM-342.md)] (also: record-as-apparatus)
 - [CASE-240](../../record/cases.d/CASE-240.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 9 rest on it: The debugger's test with test smoke [bears_on [QUESTION-285](../../record/questions.d/QUESTION-285.md); illustrates [CLAIM-414](../../record/claims.d/CLAIM-414.md)] (also: record-as-apparatus, formal-apparatus)
 - [CASE-404](../../record/cases.d/CASE-404.md), Proposed, 5 rest on it: Crossed intervention on a small network [bears_on [QUESTION-122](../../record/questions.d/QUESTION-122.md); illustrates [CLAIM-1030](../../record/claims.d/CLAIM-1030.md); draws_on [THEORY-253](../../record/theory.d/THEORY-253.md)] (also: learned-structure)
 - [CASE-244](../../record/cases.d/CASE-244.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Toxoplasma gondii and ant-manipulating fungi [bears_on [QUESTION-033](../../record/questions.d/QUESTION-033.md), [QUESTION-455](../../record/questions.d/QUESTION-455.md); illustrates [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: will-organization)

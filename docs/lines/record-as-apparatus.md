@@ -14,10 +14,10 @@ what an apparatus of record-keeping makes determinate and how its grammar is fix
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 54 | 95 | 3 | 0 | 152 |
+| CLAIM | 55 | 96 | 3 | 0 | 154 |
 | QUESTION | 16 | 0 | 0 | 2 | 18 |
 | TERM | 12 | 10 | 0 | 1 | 23 |
-| CASE | 17 | 10 | 0 | 0 | 27 |
+| CASE | 19 | 10 | 0 | 0 | 29 |
 | ARG | 0 | 27 | 7 | 0 | 34 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 57 | 0 | 0 | 2 | 59 |
@@ -34,7 +34,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-459](../../record/questions.d/QUESTION-459.md) — Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake? *(Open)*: bearing on it: [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [QUESTION-503](../../record/questions.d/QUESTION-503.md) — Is knowledge of a made thing a different kind from knowledge of a given one, or the same inquiry with its answer space among realizations: does making an object give access to it, such as knowing which degrees of freedom were set and which left free, that observing it cannot? *(Open)*: bearing on it: [CLAIM-786](../../record/claims.d/CLAIM-786.md)
 - [QUESTION-534](../../record/questions.d/QUESTION-534.md) — Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research? *(Open)*: bearing on it: [CLAIM-1215](../../record/claims.d/CLAIM-1215.md), [CLAIM-1228](../../record/claims.d/CLAIM-1228.md)
-- [QUESTION-541](../../record/questions.d/QUESTION-541.md) — What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-541](../../record/questions.d/QUESTION-541.md) — What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? *(Open)*: bearing on it: [CLAIM-2041](../../record/claims.d/CLAIM-2041.md), [CLAIM-2042](../../record/claims.d/CLAIM-2042.md)
 - [QUESTION-542](../../record/questions.d/QUESTION-542.md) — What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? *(Open)*: bearing on it: [CLAIM-1223](../../record/claims.d/CLAIM-1223.md), [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1229](../../record/claims.d/CLAIM-1229.md), [CLAIM-1323](../../record/claims.d/CLAIM-1323.md)
 - [QUESTION-552](../../record/questions.d/QUESTION-552.md) — What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? *(Open)*: bearing on it: [CLAIM-1361](../../record/claims.d/CLAIM-1361.md), [CLAIM-1365](../../record/claims.d/CLAIM-1365.md), [CLAIM-1368](../../record/claims.d/CLAIM-1368.md), [CLAIM-1380](../../record/claims.d/CLAIM-1380.md), [CLAIM-1389](../../record/claims.d/CLAIM-1389.md), [CLAIM-1395](../../record/claims.d/CLAIM-1395.md), [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1412](../../record/claims.d/CLAIM-1412.md), [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1440](../../record/claims.d/CLAIM-1440.md), [CLAIM-1448](../../record/claims.d/CLAIM-1448.md), [CLAIM-1594](../../record/claims.d/CLAIM-1594.md), [CLAIM-2003](../../record/claims.d/CLAIM-2003.md)
 - [QUESTION-564](../../record/questions.d/QUESTION-564.md) — Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations? *(Open)*: no answer offered, no claim bearing on it
@@ -262,7 +262,8 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 3: [CLAIM-1621](../../record/claims.d/CLAIM-1621.md), [CLAIM-1764](../../record/claims.d/CLAIM-1764.md), [CLAIM-1676](../../record/claims.d/CLAIM-1676.md)
-- Members missing a line the rule implies: 0.
+- Members missing a line the rule implies: 1:
+  - [CLAIM-2042](../../record/claims.d/CLAIM-2042.md) lacks nucleating-argument
 
 ## Possible black sheep
 
@@ -283,6 +284,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [TERM-091](../../record/terms.d/TERM-091.md): 1 relation(s) inside, 3 outside: relational vocabulary
 - [TERM-196](../../record/terms.d/TERM-196.md): 1 relation(s) inside, 3 outside; also on records-of-inquiry: record (structured memory)
 - [CASE-242](../../record/cases.d/CASE-242.md): 1 relation(s) inside, 3 outside; also on formal-apparatus, distributed-agency: Fire-alarm chain probed at four points
+- [CASE-507](../../record/cases.d/CASE-507.md): 0 relation(s) inside, 3 outside; also on distributed-agency: simple-substrate's verification CI, with its run record still missing
 - [LEAD-221](../../record/leads.d/LEAD-221.md): 1 relation(s) inside, 3 outside; also on distributed-agency: Intervene on a record-keeping team's members and record one at a time, replacing a member while keeping the record, withdrawing the record while keeping the members, and giving one member justified dissent, to see whether team-level dispositions persist and how the team answers the dissent
 - [LEAD-363](../../record/leads.d/LEAD-363.md): 1 relation(s) inside, 3 outside; also on will-organization: Hold the model fixed and vary the governing apparatus, and hold the apparatus fixed and vary the model, in a crossed design, to separate where a collaboration's capability and its will reside
 - [CLAIM-1720](../../record/claims.d/CLAIM-1720.md): 1 relation(s) inside, 2 outside; also on learning-and-inquiry: Luria can be investigated as an apparatus for governing developmental preconditioning, a persistent counterpart to thinking tokens through which a collaboration's intelligence may develop without any model changing its weights
@@ -297,7 +299,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-569](../../record/questions.d/QUESTION-569.md): 0 relation(s) inside, 1 outside; also on distributed-agency: When is accommodation owed across collaborators with different epistemic capacities, and how should its labour be divided?
 - [CASE-238](../../record/cases.d/CASE-238.md): 0 relation(s) inside, 1 outside; also on distributed-agency: The fail-safe relay
 - [CASE-251](../../record/cases.d/CASE-251.md): 0 relation(s) inside, 1 outside; also on records-of-inquiry: Curation completeness study
-- No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [QUESTION-541](../../record/questions.d/QUESTION-541.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md), [TERM-211](../../record/terms.d/TERM-211.md), [TERM-250](../../record/terms.d/TERM-250.md)
+- No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md), [TERM-211](../../record/terms.d/TERM-211.md), [TERM-250](../../record/terms.d/TERM-250.md)
 
 ## All members
 
@@ -362,6 +364,7 @@ lines.
 - [CLAIM-1662](../../record/claims.d/CLAIM-1662.md), Active (interpretive, thesis), 0 rest on it: A memory is judged by the capability trajectory it leaves its user, governing capability included [complements [CLAIM-1611](../../record/claims.d/CLAIM-1611.md), [CLAIM-1649](../../record/claims.d/CLAIM-1649.md)] (also: transient-support)
 - [CLAIM-1675](../../record/claims.d/CLAIM-1675.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Good stewardship reduces a newcomer's epistemic discontinuity and keeps its perspectival discontinuity [bears_on [QUESTION-519](../../record/questions.d/QUESTION-519.md); complements [CLAIM-1001](../../record/claims.d/CLAIM-1001.md), [CLAIM-1049](../../record/claims.d/CLAIM-1049.md)] (also: distributed-agency)
 - [CLAIM-1956](../../record/claims.d/CLAIM-1956.md), Active (interpretive, thesis), 0 rest on it: A performance gate on schema change is governance's rival, not governance [grounds [THEORY-1733](../../record/theory.d/THEORY-1733.md); complements [CLAIM-667](../../record/claims.d/CLAIM-667.md); undercuts [ARG-098](../../record/arguments.d/ARG-098.md)]
+- [CLAIM-2041](../../record/claims.d/CLAIM-2041.md), Active (demonstrated, thesis), 0 rest on it: Where identity is carried by an opaque token, a stale label is an error of presentation, not of identity [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md)] (also: nucleating-argument)
 - [CLAIM-772](../../record/claims.d/CLAIM-772.md), Proposed (interpretive, thesis), 9 rest on it: Forgetting and anchoring are one contraction [rests_on [CLAIM-181](../../record/claims.d/CLAIM-181.md); grounds [THEORY-2044](../../record/theory.d/THEORY-2044.md), [THEORY-2142](../../record/theory.d/THEORY-2142.md), [THEORY-2143](../../record/theory.d/THEORY-2143.md), [THEORY-960](../../record/theory.d/THEORY-960.md); uses [TERM-132](../../record/terms.d/TERM-132.md)] (also: nucleating-argument, pragmatic-transport)
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), Proposed (interpretive, thesis), 8 rest on it: One tangle need not be a flood of papers [complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), [CLAIM-1325](../../record/claims.d/CLAIM-1325.md)] (also: records-of-inquiry, scholarly-publishing)
 - [CLAIM-778](../../record/claims.d/CLAIM-778.md), Proposed (interpretive, thesis), 6 rest on it: An entry's local freedoms narrow like a prior [rests_on [CLAIM-772](../../record/claims.d/CLAIM-772.md); grounds [THEORY-1335](../../record/theory.d/THEORY-1335.md); uses [TERM-132](../../record/terms.d/TERM-132.md); complements [CLAIM-863](../../record/claims.d/CLAIM-863.md)] (also: nucleating-argument)
@@ -460,6 +463,7 @@ lines.
 - [CLAIM-1861](../../record/claims.d/CLAIM-1861.md), Proposed (interpretive, thesis), 0 rest on it: The one-scheme rule kept what a chain checks
 - [CLAIM-1862](../../record/claims.d/CLAIM-1862.md), Proposed (interpretive, thesis), 0 rest on it: A constraint that refuses the narrow fix can force a general one [uses [TERM-251](../../record/terms.d/TERM-251.md); complements [CLAIM-419](../../record/claims.d/CLAIM-419.md)]
 - [CLAIM-2003](../../record/claims.d/CLAIM-2003.md), Proposed (interpretive, thesis), 0 rest on it: A collector fixes what may go by a test and leaves only the timing to policy; a record has no such test, so its timing policy decides what goes [rests_on [CLAIM-1412](../../record/claims.d/CLAIM-1412.md); grounds [THEORY-2664](../../record/theory.d/THEORY-2664.md), [THEORY-2666](../../record/theory.d/THEORY-2666.md), [THEORY-2667](../../record/theory.d/THEORY-2667.md), [THEORY-2669](../../record/theory.d/THEORY-2669.md), [THEORY-2670](../../record/theory.d/THEORY-2670.md), [THEORY-2676](../../record/theory.d/THEORY-2676.md), [THEORY-2677](../../record/theory.d/THEORY-2677.md); bears_on [QUESTION-552](../../record/questions.d/QUESTION-552.md)] (also: records-of-inquiry)
+- [CLAIM-2042](../../record/claims.d/CLAIM-2042.md), Proposed (interpretive, thesis), 0 rest on it: Where an invariant of identity is undecidable, a stronger decidable condition stands in for it [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md)]
 
 ### QUESTION
 
@@ -527,6 +531,8 @@ lines.
 - [CASE-254](../../record/cases.d/CASE-254.md), Active, 0 rest on it: One surface failure, several hidden causes [bears_on [QUESTION-459](../../record/questions.d/QUESTION-459.md); draws_on [THEORY-1724](../../record/theory.d/THEORY-1724.md), [THEORY-1741](../../record/theory.d/THEORY-1741.md), [THEORY-1761](../../record/theory.d/THEORY-1761.md), [THEORY-1778](../../record/theory.d/THEORY-1778.md)] (also: distributed-agency)
 - [CASE-255](../../record/cases.d/CASE-255.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Procedure improvement across generations [bears_on [QUESTION-457](../../record/questions.d/QUESTION-457.md); draws_on [THEORY-1731](../../record/theory.d/THEORY-1731.md), [THEORY-1738](../../record/theory.d/THEORY-1738.md), [THEORY-1743](../../record/theory.d/THEORY-1743.md), [THEORY-1776](../../record/theory.d/THEORY-1776.md), [THEORY-1784](../../record/theory.d/THEORY-1784.md), [THEORY-1793](../../record/theory.d/THEORY-1793.md), [THEORY-1799](../../record/theory.d/THEORY-1799.md), [THEORY-1801](../../record/theory.d/THEORY-1801.md), [THEORY-1802](../../record/theory.d/THEORY-1802.md), [THEORY-1803](../../record/theory.d/THEORY-1803.md)] (also: distributed-agency)
 - [CASE-441](../../record/cases.d/CASE-441.md), Active, 0 rest on it: Two users whose coarsest adequate schemas are incomparable [illustrates [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: learning-and-inquiry)
+- [CASE-506](../../record/cases.d/CASE-506.md), Active, 0 rest on it: simple-substrate converts its checks into native entries [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md); illustrates [CLAIM-2041](../../record/claims.d/CLAIM-2041.md), [CLAIM-2042](../../record/claims.d/CLAIM-2042.md)] (also: nucleating-argument)
+- [CASE-507](../../record/cases.d/CASE-507.md), Active, 0 rest on it: simple-substrate's verification CI, with its run record still missing (also: distributed-agency)
 - [CASE-240](../../record/cases.d/CASE-240.md), Proposed, 9 rest on it: The debugger's test with test smoke (also: formal-apparatus, distributed-agency)
 - [CASE-241](../../record/cases.d/CASE-241.md), Proposed, 2 rest on it: Upkeep-set forager against stored-yield forager [draws_on [THEORY-220](../../record/theory.d/THEORY-220.md)] (also: organizational-normativity)
 - [CASE-242](../../record/cases.d/CASE-242.md), Proposed, 1 rest on it: Fire-alarm chain probed at four points (also: formal-apparatus, distributed-agency)

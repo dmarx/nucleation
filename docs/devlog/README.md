@@ -6,6 +6,8 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [18 Dec 05:31 — Searching a capacity paper by its proof tools as well as its subject found the record's JL line and the write-and-read-vector match](2026-12.md#searching-a-capacity-paper-by-its-proof-tools-as-well-as-its-subject-found-the-records-jl-line-and-the-write-and-read-vector-match)
+- [18 Dec 04:49 — A reading of an SAE paper searched the record in the paper's own vocabulary and missed the identifiability results it bears on most](2026-12.md#a-reading-of-an-sae-paper-searched-the-record-in-the-papers-own-vocabulary-and-missed-the-identifiability-results-it-bears-on-most)
 - [14 Dec 21:55 — Covering OntoClean in two phases: one filer files the alternatives, the other notes or extends them](2026-12.md#covering-ontoclean-in-two-phases-one-filer-files-the-alternatives-the-other-notes-or-extends-them)
 - [14 Dec 17:30 — Four readings where no primary work could be read: neighbours and citing works carried the run](2026-12.md#four-readings-where-no-primary-work-could-be-read-neighbours-and-citing-works-carried-the-run)
 - [14 Dec 08:01 — There is no single test of individuation on the record: the lead named one, and the owner corrected it](2026-12.md#there-is-no-single-test-of-individuation-on-the-record-the-lead-named-one-and-the-owner-corrected-it)
@@ -51,9 +53,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-85 entries across 2 books, newest first.
+87 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 42 | 2026-12-02 | 2026-12-14 |
+| [2026-12](2026-12.md) | 44 | 2026-12-02 | 2026-12-18 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

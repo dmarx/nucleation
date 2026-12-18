@@ -95,7 +95,7 @@ history:
 - version: 8
   date: '2026-12-18'
   note: >-
-    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: a
+    Dated note on Peng, Kleinberg and Garg (LIT-4348), read: a
     contrast, sparsity as what fixes a basis beyond the kernel's symmetry.
     The status is unchanged.
 tags:
@@ -116,7 +116,7 @@ presupposes:
 extends:
 - THEORY-723
 ---
-<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
+<!-- inactive-ok-file: THEORY-2692 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 
 # THEORY-002: Kernel convergence fixes features up to symmetry
 
@@ -163,7 +163,7 @@ settle it.
 
 A contrast. This account holds that convergence of kernels fixes a
 representation only up to the symmetry of what is observed.
-[LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)'s Theorem 1 ([THEORY-tmpks2o4](THEORY-tmpks2o4.md), Proposed; [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md))
+[LIT-4348](../literature.d/LIT-4348.md)'s Theorem 1 ([THEORY-2692](THEORY-2692.md), Proposed; [NOTE-2596](../notes.d/NOTE-2596.md))
 names a further condition that removes the rotations: if the
 representation is an exact K-sparse code over well-conditioned
 directions that explores every support, the efficient sparse

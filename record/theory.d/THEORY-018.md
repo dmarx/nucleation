@@ -34,7 +34,7 @@ history:
 - version: 5
   date: '2026-12-18'
   note: >-
-    Garg, Kleinberg and Peng read (NOTE-tmp85pqj): a dated note on the
+    Garg, Kleinberg and Peng read (NOTE-2597): a dated note on the
     same duality in a capacity bound for sparse features, and on the inner
     product their geometry result presupposes. No relation written here.
 tags:
@@ -56,7 +56,7 @@ summary: >-
   ruled out holds only once the true concept directions are known. Under
   superposition ([LIT-323](../literature.d/LIT-323.md)) no inner product can make all features orthogonal.
 ---
-<!-- inactive-ok-file: THEORY-tmp4xfbc — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
+<!-- inactive-ok-file: THEORY-2693 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
 <!-- inactive-ok-file: THEORY-1016 — Proposed; the sparse-autoencoder resolution account, cited as open -->
 <!-- inactive-ok-file: CLAIM-852 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
@@ -200,7 +200,7 @@ on this account.
 
 ## Note of 2026-12-18: Garg, Kleinberg and Peng, read
 
-Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) bound the
+Garg, Kleinberg and Peng (2026, [LIT-4347](../literature.d/LIT-4347.md), [NOTE-2597](../notes.d/NOTE-2597.md)) bound the
 capacity of a sparse linear code read back by linear probes.
 
 **The same duality.** Their condition is that each probe bᵢ pairs to
@@ -221,5 +221,5 @@ unembedding's. The paper does not name the invariance.
   Park et al. make with D = I. It is stated in the coordinates given, so
   the orthogonality it yields is orthogonality in their inner product.
 
-Filed as [THEORY-tmp4xfbc](THEORY-tmp4xfbc.md) (Proposed), whose last clause is this point, and
+Filed as [THEORY-2693](THEORY-2693.md) (Proposed), whose last clause is this point, and
 the filer's.

@@ -14,13 +14,13 @@ why trained networks come to have the structure they have, which features, symme
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 58 | 125 | 0 | 0 | 183 |
+| CLAIM | 58 | 127 | 0 | 0 | 185 |
 | QUESTION | 79 | 0 | 0 | 8 | 87 |
 | TERM | 8 | 5 | 0 | 0 | 13 |
 | CASE | 9 | 38 | 0 | 0 | 47 |
 | ARG | 4 | 40 | 9 | 0 | 53 |
 | DISTINCTION | 3 | 0 | 0 | 0 | 3 |
-| LEAD | 38 | 0 | 0 | 11 | 49 |
+| LEAD | 39 | 0 | 0 | 11 | 50 |
 
 ## Open questions
 
@@ -196,6 +196,8 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-1850](../../record/claims.d/CLAIM-1850.md) — The optimal histogram bin width moves with the sample size even when the target density and the loss are fixed *(Proposed)*: 0 rest on it
 - [CLAIM-1854](../../record/claims.d/CLAIM-1854.md) — With the data and the estimator fixed, changing the estimand changes the order of the optimal kernel bandwidth *(Proposed)*: 0 rest on it
 - [CLAIM-1859](../../record/claims.d/CLAIM-1859.md) — Minimizing a resolution-weighted residual cost under a fixed budget allocates resolution in proportion to a power of the weight *(Proposed)*: 0 rest on it
+- [CLAIM-2043](../../record/claims.d/CLAIM-2043.md) — Uniform recovery in the superposition toy model needs about k² dimensions *(Proposed)*: 0 rest on it
+- [CLAIM-2044](../../record/claims.d/CLAIM-2044.md) — The quadratic cost of a linear readout is a worst-case cost *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -359,6 +361,7 @@ through it.
 - [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [THEORY-2597](../../record/theory.d/THEORY-2597.md) — Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md), [ARG-304](../../record/arguments.d/ARG-304.md)
 - [THEORY-2638](../../record/theory.d/THEORY-2638.md) — Human preference judgments reward sycophancy in part, and optimizing against them does not train it out *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2694](../../record/theory.d/THEORY-2694.md) — Linear readout of k-sparse features needs about k² dimensions *(Proposed)* ← [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [CLAIM-2044](../../record/claims.d/CLAIM-2044.md)
 - [LIT-304](../../record/literature.d/LIT-304.md) — The Linear Representation Hypothesis and the Geometry of Large Language Models *(Active)* ← [CLAIM-852](../../record/claims.d/CLAIM-852.md), [ARG-155](../../record/arguments.d/ARG-155.md)
 - [LIT-3056](../../record/literature.d/LIT-3056.md) — The connectivity degree controls the difficulty of RBN reservoir design *(Active)* ← [CLAIM-809](../../record/claims.d/CLAIM-809.md), [ARG-199](../../record/arguments.d/ARG-199.md)
 - [THEORY-039](../../record/theory.d/THEORY-039.md) — Later training phases are not I(X;T) compression *(Proposed)* ← [QUESTION-039](../../record/questions.d/QUESTION-039.md)
@@ -576,10 +579,13 @@ through it.
 - [THEORY-2561](../../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md)
 - [THEORY-2575](../../record/theory.d/THEORY-2575.md) — Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [THEORY-2663](../../record/theory.d/THEORY-2663.md) — An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2690](../../record/theory.d/THEORY-2690.md) — Many SAE directions persist across width and data *(Active)* ← [QUESTION-274](../../record/questions.d/QUESTION-274.md)
+- [THEORY-2691](../../record/theory.d/THEORY-2691.md) — SAE feature splitting is a budget mixing fixed atoms *(Proposed)* ← [QUESTION-274](../../record/questions.d/QUESTION-274.md)
 - [LIT-230](../../record/literature.d/LIT-230.md) — Riesz representation theorem (Wikipedia) *(Active)* ← [CLAIM-291](../../record/claims.d/CLAIM-291.md)
 - [LIT-249](../../record/literature.d/LIT-249.md) — Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss *(Active)* ← [CLAIM-641](../../record/claims.d/CLAIM-641.md)
 - [LIT-250](../../record/literature.d/LIT-250.md) — Duality of Bures and Shape Distances with Implications for Comparing Neural Representations *(Active)* ← [CLAIM-290](../../record/claims.d/CLAIM-290.md)
 - [LIT-259](../../record/literature.d/LIT-259.md) — Noncommutative analysis, Multivariable spectral theory for operators in Hilbert space, Probability, and Unitary Representations *(Active)* ← [CLAIM-290](../../record/claims.d/CLAIM-290.md)
+- [LIT-323](../../record/literature.d/LIT-323.md) — Toy Models of Superposition *(Active)* ← [CLAIM-2043](../../record/claims.d/CLAIM-2043.md)
 - [LIT-1238](../../record/literature.d/LIT-1238.md) — Successive refinement of information *(Active)* ← [CLAIM-387](../../record/claims.d/CLAIM-387.md)
 - [LIT-1258](../../record/literature.d/LIT-1258.md) — Exact and Soft Successive Refinement of the Information Bottleneck *(Active)* ← [CLAIM-392](../../record/claims.d/CLAIM-392.md)
 - [LIT-1296](../../record/literature.d/LIT-1296.md) — Slow Feature Analysis as Variational Inference Objective *(Active)* ← [CLAIM-394](../../record/claims.d/CLAIM-394.md)
@@ -817,6 +823,8 @@ lines.
 - [CLAIM-1858](../../record/claims.d/CLAIM-1858.md), Proposed (interpretive, thesis), 0 rest on it: No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it [complements [CLAIM-1847](../../record/claims.d/CLAIM-1847.md)] (also: learning-and-inquiry)
 - [CLAIM-1859](../../record/claims.d/CLAIM-1859.md), Proposed (demonstrated, thesis), 0 rest on it: Minimizing a resolution-weighted residual cost under a fixed budget allocates resolution in proportion to a power of the weight [grounds [LIT-3598](../../record/literature.d/LIT-3598.md), [THEORY-2542](../../record/theory.d/THEORY-2542.md)] (also: formal-apparatus)
 - [CLAIM-1966](../../record/claims.d/CLAIM-1966.md), Proposed (empirical, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Post-training stages with no rater in them also raise sycophancy [grounds [THEORY-2601](../../record/theory.d/THEORY-2601.md), [THEORY-2625](../../record/theory.d/THEORY-2625.md); bears_on [QUESTION-550](../../record/questions.d/QUESTION-550.md); objects_to [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: gamed-evaluators)
+- [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), Proposed (demonstrated, thesis), 0 rest on it: Uniform recovery in the superposition toy model needs about k² dimensions [grounds [LIT-323](../../record/literature.d/LIT-323.md), [THEORY-2694](../../record/theory.d/THEORY-2694.md); complements [CLAIM-2044](../../record/claims.d/CLAIM-2044.md)] (also: formal-apparatus)
+- [CLAIM-2044](../../record/claims.d/CLAIM-2044.md), Proposed (demonstrated, thesis), 0 rest on it: The quadratic cost of a linear readout is a worst-case cost [grounds [THEORY-2694](../../record/theory.d/THEORY-2694.md); complements [CLAIM-2043](../../record/claims.d/CLAIM-2043.md)] (also: formal-apparatus)
 
 ### QUESTION
 
@@ -1076,6 +1084,7 @@ lines.
 - [LEAD-442](../../record/leads.d/LEAD-442.md), Open, 0 rest on it: Look for a frame-independent truth variable in chat models, by reading the truth-probe literature and testing a probe across frames [advances [THEORY-1240](../../record/theory.d/THEORY-1240.md)]
 - [LEAD-451](../../record/leads.d/LEAD-451.md), Open, 0 rest on it: Search for a replication of the coverage-over-volume result for compositional generalization with checkpoints chosen without the unseen pairs [advances [QUESTION-207](../../record/questions.d/QUESTION-207.md), [THEORY-794](../../record/theory.d/THEORY-794.md)]
 - [LEAD-483](../../record/leads.d/LEAD-483.md), Open, 0 rest on it: Read Chen, Papadimitriou and Peng on memory for continual learning, with Van Waerebeke et al., Friedman and Meir, and Palmarini et al., for the scope of stored work and when revising a learned structure beats rebuilding it [advances [CLAIM-758](../../record/claims.d/CLAIM-758.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md), [QUESTION-495](../../record/questions.d/QUESTION-495.md)] (also: realizability)
+- [LEAD-524](../../record/leads.d/LEAD-524.md), Open, 0 rest on it: Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias [advances [CLAIM-2043](../../record/claims.d/CLAIM-2043.md), [CLAIM-2044](../../record/claims.d/CLAIM-2044.md)] (also: formal-apparatus)
 - [LEAD-002](../../record/leads.d/LEAD-002.md), Done, 0 rest on it: Read the data-scheduling and curriculum literature for experiments that order acquisitions, so that the cost of a later acquisition can be measured with and without an earlier one [advances [CLAIM-754](../../record/claims.d/CLAIM-754.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md)]
 - [LEAD-008](../../record/leads.d/LEAD-008.md), Done, 0 rest on it: Find and read work on what data early in pretraining does to the cost of learning other data later: the owner's recollection of social-media or forum text first easing domain text later, code first easing natural language, and the neighbours the first search found [advances [CLAIM-756](../../record/claims.d/CLAIM-756.md), [QUESTION-039](../../record/questions.d/QUESTION-039.md)]
 - [LEAD-009](../../record/leads.d/LEAD-009.md), Done, 0 rest on it: Read the pretraining works that measure what the owner said the literature ought to show: Brown and colleagues on few-shot in-context learning (GPT-3) and Howard and Ruder on sample-efficient fine-tuning (ULMFiT) [advances [CLAIM-756](../../record/claims.d/CLAIM-756.md), [QUESTION-493](../../record/questions.d/QUESTION-493.md)]

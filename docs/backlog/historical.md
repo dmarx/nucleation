@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-43 Open leads.
+44 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -55,3 +55,4 @@ leads, not this page.*
 | 50 |  | idea |  | [LEAD-462](../../record/leads.d/LEAD-462.md): Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment | [CLAIM-1982](../../record/claims.d/CLAIM-1982.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) |
 | 50 |  | idea |  | [LEAD-469](../../record/leads.d/LEAD-469.md): Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) |
 | 50 |  | idea |  | [LEAD-518](../../record/leads.d/LEAD-518.md): Test five perturbations of a feud on historical feud records | [CLAIM-2017](../../record/claims.d/CLAIM-2017.md), [QUESTION-035](../../record/questions.d/QUESTION-035.md) |
+| 50 |  | idea |  | [LEAD-525](../../record/leads.d/LEAD-525.md): Find a documented case in which a rule, right, standard or institution made a history attainable that was not | [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [QUESTION-392](../../record/questions.d/QUESTION-392.md) |

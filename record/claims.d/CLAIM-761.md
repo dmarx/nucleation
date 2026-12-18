@@ -184,7 +184,7 @@ unchanged. No status change.
 
 ## Note of 2026-11-22: learned scroll parameters as amortized coordination, from the exchange "Explain First Contact RL"
 <!-- inactive-ok-file: CASE-419 CLAIM-1122 ARG-240 — Proposed or Rejected; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
-<!-- inactive-ok-file: CLAIM-tmpfcpq9 — Proposed; named in the note of 2026-12-17 -->
+<!-- inactive-ok-file: CLAIM-2040 — Proposed; named in the note of 2026-12-17 -->
 <!-- inactive-ok-file: CASE-459 — Proposed; K-Tokeniser, named in the note of 2026-12-05 -->
 
 A8 §4 of that exchange reads the parameters an adaptive scroll interface
@@ -368,10 +368,10 @@ the opcode space.
 ## Note of 2026-12-17: the ladder's direction of travel, relayed from simple-substrate
 
 The note of [DP-3](../../docs/design-principles.md#dp-3)'s ladder above found its order asserted, not derived.
-[CLAIM-tmpfcpq9](CLAIM-tmpfcpq9.md) takes the order as given and argues the direction: a norm
+[CLAIM-2040](CLAIM-2040.md) takes the order as given and argues the direction: a norm
 can sit too high as well as too low, repeated workaround is the signal to
 come down as repeated correction is the signal to climb, and coming down
 needs grounds because weakening a constraint is what an optimizer has
-reason to want ([CLAIM-1598](CLAIM-1598.md)). [CASE-tmpysroz](../cases.d/CASE-tmpysroz.md) is one record's descent. No
+reason to want ([CLAIM-1598](CLAIM-1598.md)). [CASE-508](../cases.d/CASE-508.md) is one record's descent. No
 change to this entry is proposed. The note is the assistant's (Claude, in
 this session).
