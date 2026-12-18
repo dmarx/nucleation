@@ -31,7 +31,7 @@ summary: >-
   The plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpn07if CLAIM-tmpkl67r THEORY-tmpm2y48 — Proposed and new; the claims this lead advances and the reading they rest on -->
+<!-- inactive-ok-file: LIT-tmpojmvx LIT-tmp9sjo3 CLAIM-tmpn07if CLAIM-tmpkl67r THEORY-tmpm2y48 — Proposed and new; the claims this lead advances and the reading they rest on -->
 
 # LEAD-tmppd6yi: Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias
 
@@ -44,8 +44,9 @@ summary: >-
    typical case. Since BᵀA must still be near 1 on the diagonal, Alon's
    lemma gives Ω(log m/(μ² log(1/μ))) for any off-diagonal bound μ, and
    the question is how large μ may be when signs are random.
-   Read the randomized point-query literature first: CountMin and
-   CountSketch, which Nelson, Nguyễn and Woodruff ([NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md)) cite
+   Read the randomized point-query literature first: CountMin
+   (LIT-tmpojmvx) and CountSketch (LIT-tmp9sjo3), registered Deferred
+   for this step, which Nelson, Nguyễn and Woodruff ([NOTE-tmp2jypd](../notes.d/NOTE-tmp2jypd.md)) cite
    with O(ε⁻¹ log n) rows for each fixed input. The typical-case bound
    may be known there in the sketch's randomness rather than the
    input's.

@@ -2,7 +2,7 @@
 status: Read
 paper: LIT-tmpji07t
 title: "Nelson, Nguyễn and Woodruff, On Deterministic Sketching and Streaming for Sparse Recovery and Norm Estimation, read for whether the linear-readout capacity bound of Garg, Kleinberg and Peng was already known"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -17,6 +17,12 @@ history:
     bounds at four (m, k, ε), constants ignored. Venue from Crossref
     (title query, no email address sent). Every quotation below
     rechecked by script against the text.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    The owner’s "File both offers": the QUESTION-251 bullet updated from
+    offered to filed (THEORY-tmpxpx27); CountMin and CountSketch
+    registered Deferred (LIT-tmpojmvx, LIT-tmp9sjo3).
 date: '2026-12-18'
 summary: >-
   Deterministic linear sketches that work for every input at once. Any
@@ -28,7 +34,7 @@ summary: >-
   lower bounds for point query and ℓ1/ℓ1 recovery, and a tight Θ(ε⁻²
   log(ε²n)) for ℓ2-norm estimation from Gelfand widths.
 ---
-<!-- inactive-ok-file: THEORY-tmpn5vn5 THEORY-tmpm2y48 CLAIM-tmpn07if — Proposed and new; this reading's filing and the entries of the same pull request it bears on -->
+<!-- inactive-ok-file: THEORY-tmpxpx27 THEORY-tmpn5vn5 THEORY-tmpm2y48 CLAIM-tmpn07if — Proposed and new; this reading's filing and the entries of the same pull request it bears on -->
 
 # NOTE-tmp2jypd: Nelson, Nguyễn and Woodruff, On Deterministic Sketching and Streaming for Sparse Recovery and Norm Estimation, read for whether the linear-readout capacity bound of Garg, Kleinberg and Peng was already known
 
@@ -155,9 +161,10 @@ almost-pairwise-independent spaces, error-correcting codes.
 - **[LEAD-tmppd6yi](../leads.d/LEAD-tmppd6yi.md).** The randomized point-query literature (CountMin,
   CountSketch) is where a typical-case readout bound may already be.
   Added to the lead's plan.
-- **[QUESTION-251](../questions.d/QUESTION-251.md), offered, not filed.** Corollary 16 is a fourth
-  threshold of the log(ε²n)/ε² form, with both directions from Gelfand
-  widths.
+- **QUESTION-251.** Corollary 16 is a further threshold of the
+  log(ε²n)/ε² form, with both directions from Gelfand widths. Filed at the
+  owner's go-ahead as THEORY-tmpxpx27, bears_on QUESTION-251, with a
+  dated note there.
 
 No instruction for machine-learning practice.
 

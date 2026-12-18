@@ -4,7 +4,15 @@ status: Answered
 formerly:
 - QUESTION-tmpqzznf
 title: 'Do the Johnson–Lindenstrauss threshold for distances and the k log(N/k) threshold for sparse recovery rest on one concentration-of-measure argument, a tail bound for each fixed vector''s norm with a union bound over a family, both for sufficiency and for necessity?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Nelson, Nguyễn and Woodruff read (NOTE-tmp2jypd): a dated note on a
+    further threshold of the log(ε²n)/ε² form, deterministic ℓ2-norm
+    estimation, whose two directions both come from Gelfand widths. The
+    answer stands.
 tags:
 - mathematics
 - learning-theory
@@ -24,6 +32,8 @@ summary: >-
   Random features, superposition and expand-and-threshold stay with
   [QUESTION-120](QUESTION-120.md).
 ---
+
+<!-- inactive-ok-file: THEORY-tmpxpx27 — Proposed and new; filed 2026-12-18 from the reading of Nelson, Nguyễn and Woodruff -->
 
 # QUESTION-251: Do the Johnson–Lindenstrauss threshold for distances and the k log(N/k) threshold for sparse recovery rest on one concentration-of-measure argument, a tail bound for each fixed vector's norm with a union bound over a family, both for sufficiency and for necessity?
 
@@ -73,3 +83,26 @@ transition, stay with the parent. So do random features, whose threshold
 counts features against samples, and expand-and-threshold maps, which go
 up in dimension. Whether log(2 + ε²n)/ε² dimensions suffice for one set,
 as [THEORY-393](../theory.d/THEORY-393.md) shows for two, is also open.
+
+## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
+
+Nelson, Nguyễn and Woodruff (2012; LIT-tmpji07t, NOTE-tmp2jypd) give a
+further threshold of the form this question's answer found for distances
+(THEORY-tmpxpx27, Proposed). A fixed linear sketch that estimates ‖x‖₂
+to within ε‖x‖₁ for every x needs, and can have, Θ(ε⁻² log(ε²n)) rows.
+
+**Both directions from one quantity.** Their Theorem 13 makes the
+threshold exactly the least codimension of a subspace on which
+‖v‖₂ ≤ ε‖v‖₁, a Gelfand width of the ℓ1 ball. The two-sided width bound
+of Garnaev–Gluskin and Foucart et al. then gives both directions at
+once. The answer above found that sufficiency and necessity come apart
+for distances and for sparse recovery. Here, at the level of this paper,
+they do not: one geometric fact gives both.
+
+**What this does not settle.** The width's upper estimate is cited, not
+proved, and the record has not read how it is proved. If it is a
+random-subspace concentration argument, the split the answer describes
+reappears one level down. Either way the answer stands. This problem is
+neither of the two the question asked about. It is near both: its
+threshold has the JL lower bounds' form, and its tool is the one
+THEORY-390 records for recovery's necessity.

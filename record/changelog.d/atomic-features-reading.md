@@ -26,6 +26,10 @@
   ([THEORY-tmpn5vn5](record/theory.d/THEORY-tmpn5vn5.md)), which is the COLT paper's upper bound, six years
   earlier.
 
+- Deterministic ℓ2-norm sketches need Θ(ε⁻² log(ε²n)) rows, from Nelson,
+  Nguyễn and Woodruff (THEORY-tmpxpx27). CountMin (LIT-tmpojmvx) and
+  CountSketch (LIT-tmp9sjo3) registered Deferred for LEAD-tmppd6yi.
+
 ### Changed
 
 - Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md), [THEORY-002](record/theory.d/THEORY-002.md), [CLAIM-148](record/claims.d/CLAIM-148.md) and [CLAIM-385](record/claims.d/CLAIM-385.md); the theorems' reading corroborates [CLAIM-148](record/claims.d/CLAIM-148.md), on gauge in nonnegative factorizations.
@@ -37,3 +41,4 @@
   is corrected.
 - The COLT paper's upper bound is attributed to Nelson, Nguyễn and Woodruff
   ([THEORY-tmpm2y48](record/theory.d/THEORY-tmpm2y48.md), [NOTE-tmp85pqj](record/notes.d/NOTE-tmp85pqj.md), [LIT-tmp7ojyl](record/literature.d/LIT-tmp7ojyl.md)).
+- A dated note on QUESTION-251: a further threshold of its log(ε²n)/ε² form.
