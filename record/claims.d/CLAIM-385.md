@@ -149,7 +149,7 @@ rotation planes but not their frequencies.
 
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
-An application, not new evidence. LIT-tmpt10hg (NOTE-tmpxv14p) contrasts
+An application, not new evidence. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)) contrasts
 SAE dictionaries, 26–59% of whose directions match across data splits,
 with PCA bases fitted to the same splits, which match at most 15%. By
 this claim, a spectrum fixes no basis inside a degenerate or
@@ -157,6 +157,6 @@ near-degenerate eigenspace. Where a symmetry pairs eigenvalues, or a
 spectrum is merely flat, the principal directions inside the block are
 arbitrary and move with any change of data. So a low PCA match rate is
 expected whatever structure the data carry, and it does not tell the
-paper's atomic reading (THEORY-tmpe96o0) from its rival (THEORY-1016). The
+paper's atomic reading ([THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md)) from its rival ([THEORY-1016](../theory.d/THEORY-1016.md)). The
 paper's sparse dictionaries are where its Theorem 1 claims a basis is
 fixed beyond the spectrum: by sparsity, up to permutation.

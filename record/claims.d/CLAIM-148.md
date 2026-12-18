@@ -268,7 +268,7 @@ conclusions and not constructed. The claim is unchanged.
 ## Note of 2026-12-18: Peng, Kleinberg and Garg, read
 
 Independent evidence for this claim's nonnegative case, with conditions
-that remove the remainder. LIT-tmpt10hg (NOTE-tmpxv14p, THEORY-tmpks2o4)
+that remove the remainder. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), [THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md))
 studies f(x) = Az(x), with z non-negative and K-sparse and A's columns of
 unit norm. That is a nonnegative factorization whose rescaling freedom is
 fixed by the norm.
@@ -304,7 +304,7 @@ fixed by the norm.
   symmetry of the data acts on the atoms, as a permutation. Where the
   remainder returns, it need not.
 
-THEORY-tmpks2o4 is Proposed: the theorems are as stated, and their proofs
+[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) is Proposed: the theorems are as stated, and their proofs
 were not read. The corroboration rests on the statements, which this
 claim's own analysis makes plausible. Eq. 12 was checked by script
 (python3 -I, random directions in ℝ⁵, λ = 0.7): WH = (WA)(A⁻¹H), and
