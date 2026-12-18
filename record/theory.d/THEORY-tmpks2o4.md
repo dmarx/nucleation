@@ -1,0 +1,90 @@
+---
+status: Proposed
+promote_when: >-
+  An independent check of the proofs of Theorems 1–3 (Appendices A and B
+  of the paper): a reading of them that finds each step valid, or a check
+  that the authors' Lean formalization states the theorems as the paper
+  does and compiles. Not met by experiments, which test the postulate and
+  not the implication from it; not defeated by a real model that violates
+  Postulate 1, which the title does not deny.
+title: 'Sparse dictionaries recover the most prevalent atoms'
+statement: >-
+  If a representation is exactly a K-sparse non-negative combination of M
+  unit directions with a lower restricted isometry property, and the code
+  explores every support richly, then that decomposition is the only
+  exact dictionary that is no larger and less than twice as dense, up to
+  permutation; and a dictionary of width m < M and sparsity K whose
+  reconstruction loss on a regular distribution is within a constant
+  factor of optimal recovers, by direction and by activation, every atom
+  whose prevalence exceeds a constant times the total prevalence of the
+  atoms beyond the m-th, and under hierarchical correlation recovers
+  parent and children together
+version: 1
+history:
+- version: 1
+  date: '2026-12-18'
+  note: >-
+    Filed Proposed from NOTE-tmpxv14p. The theorems are conditional and
+    stated precisely; the filer read their statements and proof sketches,
+    not the proofs, and the authors report that AI proved the final
+    statements and that the results are checked in Lean. The power-law
+    corollary was checked numerically by the filer.
+warrant: demonstrated
+defeated_if: >-
+  A counterexample satisfying the stated hypotheses: two distinct exact
+  dictionaries of the efficient kind for one K-rich code, or a regular
+  distribution on which a near-optimal (m, K)-dictionary fails to recover
+  an atom above the threshold; or a gap in the proof that the stated
+  hypotheses do not close.
+tags:
+- representation-learning
+- learning-theory
+- mathematics
+date: '2026-12-18'
+source:
+- LIT-tmpt10hg
+summary: >-
+  Peng, Kleinberg and Garg (2026), LIT-tmpt10hg, read in NOTE-tmpxv14p, §3.
+  Theorem 1 is rigidity of an exact sparse code; Theorem 2, the "recovery
+  principle"; Theorem 3, its hierarchical form. The sharp edges: the
+  postulate is exact, not approximate; the learned dictionary's sparsity
+  must equal K; the constant C is unspecified, and the guarantee covers a
+  vanishing fraction of m (Ω(m^(1−1/α)) atoms under a power law with
+  α > 1); under hierarchy only activations, not directions, are unique.
+---
+
+# THEORY-tmpks2o4: Sparse dictionaries recover the most prevalent atoms
+
+## Source
+
+Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
+arXiv 2610.05794, LIT-tmpt10hg, read in NOTE-tmpxv14p. The postulate's
+formalization is the authors' COLT paper, LIT-tmp7ojyl, unread.
+
+## What was actually shown
+
+- **Proved, as stated (proof not read here):** Theorem 1, rigidity. The
+  hard step is k < 2K ⟹ m ≥ M, by a bipartite graph between the two
+  dictionaries' directions and a local-to-global Hall's condition the
+  authors call new.
+- **Proved, as stated:** Theorem 2. For a (ρ, c−, c+)-regular D and an
+  (m, K)-dictionary with loss at most C0 times optimal, atom i is
+  recovered whenever pi ≥ C·T(m). Corollaries: persistent sets across
+  widths (P1) and shared sets across distributions (P2).
+- **Proved, as stated:** Theorem 3, the same with T(⌊m/3⌋), for families
+  of one parent and two children.
+- **Checked here:** under pi ∝ i^(−α), α > 1, the guaranteed count grows
+  as m^(1−1/α).
+- **Simulated (App. G.1):** on synthetic atoms in R^512, TopK SAEs
+  recover far more than the bound, and less when k is far from K.
+
+## What this does not say
+
+- That language model representations satisfy Postulate 1. The
+  theorems are implications; THEORY-tmpe96o0 is the claim that the
+  premise holds.
+- That training finds a near-optimal dictionary.
+- Anything quantitative about real SAEs: C is unspecified, and the
+  measured shares are not predictions of the bound.
+- That directions are unique under hierarchy: Eq. 12 mixes a parent
+  into a child's direction freely while preserving when each is active.

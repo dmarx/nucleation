@@ -22,7 +22,7 @@ statement: >-
   unique set of the model's units: as the dictionary widens, features split
   into families of finer features, and splits also merge, so that the number
   of features is not well-posed
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-10-26'
@@ -39,6 +39,13 @@ history:
     question, ADR-091). The question names it among its reasons to doubt
     invariance: features split and merge as the dictionary widens, so "the
     number of features is not well-posed". No other change.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read, the first
+    measurement of the kind the promote_when asks for; THEORY-tmpe96o0,
+    the paper's rival account, added to rivals. The promote_when is
+    unchanged and met by neither clause. The status is unchanged.
 tags:
 - representation-learning
 date: '2026-10-26'
@@ -58,7 +65,10 @@ summary: >-
   that one width is the right one.
 bears_on:
 - QUESTION-274
+rivals:
+- THEORY-tmpe96o0
 ---
+<!-- inactive-ok-file: THEORY-tmpe96o0 THEORY-tmpks2o4 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 # THEORY-1016: SAE feature count is not well-posed
 
 ## Source
@@ -114,3 +124,39 @@ features split, merge or persist across widths.
 - **[QUESTION-275](../questions.d/QUESTION-275.md).** A feature model fitted across checkpoints
   inherits this: a feature that appears to split during training may be
   the dictionary's resolution moving, not the network's.
+
+## Note of 2026-12-18: Peng, Kleinberg and Garg, read
+
+LIT-tmpt10hg, read in NOTE-tmpxv14p, is the measurement this reading's
+`promote_when` asks for, made on two text embedding models rather than a
+language model's residual stream: TopK SAEs at nine widths from 512 to
+131,072, a second seed at three widths, and matching by decoder cosine and
+by activation correlation at stated thresholds (THEORY-tmpbzopm).
+
+- **Neither clause is met.** The refutation clause asks that dictionaries
+  "converge on one set as width grows, the same across seeds and
+  penalties". They do not: from 4K, about 70% of directions are matched in
+  every wider SAE, from 32K under half, and only 54.5% of 32K directions
+  match across seeds. The bearing-out clause asks that features at one
+  width be "sums or refinements of features at another". The paper's
+  molecules are exactly that, sums of the 131K SAE's directions, but they
+  are offered as evidence of a fixed set seen through a budget.
+- **What the two readings dispute.** Both accept the splitting and the
+  merging. They differ on whether a finite set exists that wider
+  dictionaries converge to. The paper derives one from an exact sparse
+  postulate (THEORY-tmpks2o4) and holds that real representations satisfy
+  it (THEORY-tmpe96o0, filed as this reading's rival). No width either
+  paper reaches shows the set closing, so the data so far do not decide.
+- **A qualification from the paper's own control.** The split parent's
+  return at large width disappears when sparsity is fixed, so the
+  splitting observed there is attributed to over-tight sparsity rather
+  than to width. This bears on the clause "a resolution set by the
+  dictionary's width and sparsity penalty": the penalty may do more of
+  the work than the width.
+- **The `promote_when` does not separate the two.** A set that grows by
+  addition and keeps what it has would show "no width at which the set
+  stops changing", and so meet the bearing-out clause in letter while
+  agreeing with the rival. A sharper test asks whether persistence from a
+  fixed source rises toward one as the wider dictionaries grow, at fixed
+  sparsity and above the cross-seed rate. That is the rival's
+  `promote_when`. This reading's is left as written, for the owner.
