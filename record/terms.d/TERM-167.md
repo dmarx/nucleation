@@ -213,3 +213,19 @@ is the sense in which the kernel is authority-sensitive; letting it set
 its own thresholds can make it as large as it likes. The script, a
 backward fixed-point computation over the 36 states, was run in this
 session's scratchpad and is not committed. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-18: the two kernels filed as terms, relayed from simple-substrate
+
+<!-- inactive-ok-file: TERM-tmp3x6d4 TERM-tmp16i7x DISTINCTION-tmpnmx2i CLAIM-tmpgn1g7 — Proposed; the two kernels of the note of 2026-11-23, their distinction and the claim on their difference, filed with this note -->
+
+The note of 2026-11-23, "a gap of the manuscript governance-of-possibility",
+said that this term should say which kernel it means, or carry both. It
+was promoted Active on 2026-12-08 (dmarx/nucleation#1063) with that
+unanswered. The two kernels are now terms refining this one, V_π as
+TERM-tmp3x6d4 and V_adm as TERM-tmp16i7x, bound by
+DISTINCTION-tmpnmx2i; the note's "what a change of governance can save"
+is CLAIM-tmpgn1g7. The definition is unchanged. Whether it should
+mean V_π, V_adm or carry both is still the owner's ruling. Relayed from
+simple-substrate's manuscript-record experiment
+(dmarx/simple-substrate#189). The note is the assistant's (Claude, in this
+session).
