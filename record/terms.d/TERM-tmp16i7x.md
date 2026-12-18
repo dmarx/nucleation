@@ -20,9 +20,9 @@ line:
 refines:
 - TERM-167
 summary: >-
-  The other of the two kernels TERM-167's note of 2026-11-23 separates:
+  The other of the two kernels [TERM-167](TERM-167.md)'s note of 2026-11-23 separates:
   the kernel under admissible revisions of policy. It contains
-  TERM-tmp3x6d4. Relayed from simple-substrate's manuscript-record
+  [TERM-tmp3x6d4](TERM-tmp3x6d4.md). Relayed from simple-substrate's manuscript-record
   experiment; the wording is the assistant's (Claude, in this session).
 ---
 
@@ -30,12 +30,12 @@ summary: >-
 
 # TERM-tmp16i7x: reorganization viability kernel under admissible revisions of policy
 
-V_adm is TERM-167's kernel with the set of evolutions widened to
+V_adm is [TERM-167](TERM-167.md)'s kernel with the set of evolutions widened to
 every evolution an admissible revision of policy produces. What counts as
 admissible must be fixed independently of the current arrangement, for
-the reason TERM-167's limits give: thresholds the governed state can
+the reason [TERM-167](TERM-167.md)'s limits give: thresholds the governed state can
 revise make every state viable (its note of 2026-11-26, U8–A15).
 
-It must not be confused with TERM-tmp3x6d4, the kernel under the
-policy followed; DISTINCTION-tmpnmx2i binds the two, and
-CLAIM-tmpgn1g7 reads their difference.
+It must not be confused with [TERM-tmp3x6d4](TERM-tmp3x6d4.md), the kernel under the
+policy followed; [DISTINCTION-tmpnmx2i](../distinctions.d/DISTINCTION-tmpnmx2i.md) binds the two, and
+[CLAIM-tmpgn1g7](../claims.d/CLAIM-tmpgn1g7.md) reads their difference.

@@ -85,8 +85,8 @@ it as the owner's.
 <!-- inactive-ok-file: CLAIM-tmppeear CLAIM-tmphpd93 DISTINCTION-tmpn5ugk — Proposed; the two readings of this claim and the distinction binding them, filed with this note -->
 
 The two readings above are now entries of their own: the strong one,
-supposed, as CLAIM-tmppeear, and the weak one, a thesis, as
-CLAIM-tmphpd93, bound by DISTINCTION-tmpn5ugk. This claim is
+supposed, as [CLAIM-tmppeear](CLAIM-tmppeear.md), and the weak one, a thesis, as
+[CLAIM-tmphpd93](CLAIM-tmphpd93.md), bound by [DISTINCTION-tmpn5ugk](../distinctions.d/DISTINCTION-tmpn5ugk.md). This claim is
 unchanged and stays Proposed. The owner's ruling on which reading U20
 meant, already among the owner's open choices, can now be a status change
 on one side rather than a rewording here. The split came from

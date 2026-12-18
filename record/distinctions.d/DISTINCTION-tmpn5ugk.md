@@ -30,10 +30,10 @@ line:
 - will-organization
 - governing-possibility
 summary: >-
-  CLAIM-1144 holds two readings of "inherent" and the owner has not
+  [CLAIM-1144](../claims.d/CLAIM-1144.md) holds two readings of "inherent" and the owner has not
   ruled between them. They make different predictions, so they are
   separate entries, and this distinction binds them. The owner's ruling on
-  CLAIM-1144 becomes a status change on one side. Relayed from
+  [CLAIM-1144](../claims.d/CLAIM-1144.md) becomes a status change on one side. Relayed from
   simple-substrate's manuscript-record experiment; the wording is the
   assistant's (Claude, in this session).
 ---
@@ -44,20 +44,20 @@ summary: >-
 
 ## The sides
 
-CLAIM-tmppeear, supposed: stabilization always costs adaptability.
-CLAIM-tmphpd93, a thesis: the two always bear on each other.
-Both are drawn from CLAIM-1144, which keeps both in its prose and in a
+[CLAIM-tmppeear](../claims.d/CLAIM-tmppeear.md), supposed: stabilization always costs adaptability.
+[CLAIM-tmphpd93](../claims.d/CLAIM-tmphpd93.md), a thesis: the two always bear on each other.
+Both are drawn from [CLAIM-1144](../claims.d/CLAIM-1144.md), which keeps both in its prose and in a
 `defeated_if` with two halves.
 
 ## Why a distinction
 
 The two readings are not two wordings of one thesis. A38 §5's cases,
 where stabilization makes fast response possible, refute the first and
-instantiate the second. An argument that answers CLAIM-1144 without
+instantiate the second. An argument that answers [CLAIM-1144](../claims.d/CLAIM-1144.md) without
 saying which it answers can be refuted by those cases or confirmed by
 them, depending on the reader.
 
 ## What it does not settle
 
 Which reading the owner meant in U20. That stays the owner's ruling on
-CLAIM-1144, already among the owner's open choices.
+[CLAIM-1144](../claims.d/CLAIM-1144.md), already among the owner's open choices.

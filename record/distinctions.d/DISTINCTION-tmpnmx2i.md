@@ -36,7 +36,7 @@ line:
 - readiness
 - governing-possibility
 summary: >-
-  TERM-167's note of 2026-11-23 separates two kernels and says the
+  [TERM-167](../terms.d/TERM-167.md)'s note of 2026-11-23 separates two kernels and says the
   term should say which it means, or carry both. This distinction binds
   them as terms so that a claim can use one; the manuscript
   governance-of-possibility's separating case holds for V_π only. Relayed
@@ -50,21 +50,21 @@ summary: >-
 
 ## The sides
 
-TERM-tmp3x6d4, V_π, and TERM-tmp16i7x, V_adm. A viability kernel
-can only grow when more evolutions are admitted (THEORY-134), so
+[TERM-tmp3x6d4](../terms.d/TERM-tmp3x6d4.md), V_π, and [TERM-tmp16i7x](../terms.d/TERM-tmp16i7x.md), V_adm. A viability kernel
+can only grow when more evolutions are admitted ([THEORY-134](../theory.d/THEORY-134.md)), so
 V_π ⊆ V_adm.
 
 ## What tells them apart
 
-The computation in TERM-167's note of 2026-11-23, restated in
+The computation in [TERM-167](../terms.d/TERM-167.md)'s note of 2026-11-23, restated in
 `tells_apart`. It is a construction, not an observation of an actual
 organization; no CASE is written for it here, since the note holds it and
-CLAIM-577 and CLAIM-878 carry its two steps.
+[CLAIM-577](../claims.d/CLAIM-577.md) and [CLAIM-878](../claims.d/CLAIM-878.md) carry its two steps.
 
 ## What it settles and what it does not
 
-It settles that an argument using TERM-167 has to say which kernel
+It settles that an argument using [TERM-167](../terms.d/TERM-167.md) has to say which kernel
 it means: the manuscript governance-of-possibility's §8 separating case
 passes for V_π, and for V_adm only if drills and floors are left out of
-the admitted evolutions. It does not settle which kernel TERM-167
+the admitted evolutions. It does not settle which kernel [TERM-167](../terms.d/TERM-167.md)
 should mean. That is the owner's ruling.

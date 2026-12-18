@@ -19,7 +19,7 @@ line:
 refines:
 - TERM-167
 summary: >-
-  One of the two kernels TERM-167's note of 2026-11-23 ("a gap of the
+  One of the two kernels [TERM-167](TERM-167.md)'s note of 2026-11-23 ("a gap of the
   manuscript governance-of-possibility") separates and says the term should
   name: the kernel under the policy followed. The manuscript's separating
   case holds for it. Relayed from simple-substrate's manuscript-record
@@ -30,13 +30,13 @@ summary: >-
 
 # TERM-tmp3x6d4: reorganization viability kernel under the policy followed
 
-V_π is TERM-167's kernel, first- or second-order, with the set of
+V_π is [TERM-167](TERM-167.md)'s kernel, first- or second-order, with the set of
 evolutions fixed to those of the closed loop under the policy the
 arrangement follows. A state is in it when keeping that policy keeps the
 organization ready. Since it admits fewer evolutions than
-TERM-tmp16i7x, it is contained in it: V_π ⊆ V_adm ⊆ M.
+[TERM-tmp16i7x](TERM-tmp16i7x.md), it is contained in it: V_π ⊆ V_adm ⊆ M.
 
-It must not be confused with TERM-tmp16i7x, the kernel under
-admissible revisions of policy; DISTINCTION-tmpnmx2i binds the two.
-Whether TERM-167 should mean this one, the other, or carry both is the
+It must not be confused with [TERM-tmp16i7x](TERM-tmp16i7x.md), the kernel under
+admissible revisions of policy; [DISTINCTION-tmpnmx2i](../distinctions.d/DISTINCTION-tmpnmx2i.md) binds the two.
+Whether [TERM-167](TERM-167.md) should mean this one, the other, or carry both is the
 owner's ruling, and refining it here does not make it.
