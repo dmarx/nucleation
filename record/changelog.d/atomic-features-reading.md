@@ -21,6 +21,11 @@
 
   A lead on the typical case ([LEAD-tmppd6yi](record/leads.d/LEAD-tmppd6yi.md)).
 
+- Nelson, Nguyễn and Woodruff (2012) read (LIT-tmpji07t, NOTE-tmp2jypd).
+  Incoherent matrices give a linear point-query readout
+  (THEORY-tmpn5vn5), which is the COLT paper's upper bound, six years
+  earlier.
+
 ### Changed
 
 - Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md), [THEORY-002](record/theory.d/THEORY-002.md), [CLAIM-148](record/claims.d/CLAIM-148.md) and [CLAIM-385](record/claims.d/CLAIM-385.md); the theorems' reading corroborates [CLAIM-148](record/claims.d/CLAIM-148.md), on gauge in nonnegative factorizations.
@@ -30,3 +35,5 @@
 - Dated notes on [QUESTION-120](record/questions.d/QUESTION-120.md), [THEORY-393](record/theory.d/THEORY-393.md), [THEORY-018](record/theory.d/THEORY-018.md) and [CLAIM-148](record/claims.d/CLAIM-148.md) from
   the COLT paper. The atomic-features reading's attribution of Postulate 1
   is corrected.
+- The COLT paper's upper bound is attributed to Nelson, Nguyễn and Woodruff
+  (THEORY-tmpm2y48, NOTE-tmp85pqj, LIT-tmp7ojyl).

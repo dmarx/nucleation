@@ -9,7 +9,7 @@ statement: >-
   writer and reader gets every feature within ε with probability 1 − η
   in d = O(k log m · log(m/η)/ε²) dimensions. That is linear in k, within
   log factors of the k log(m/k) of compressed sensing.
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -20,6 +20,11 @@ history:
     simulation, so it is filed as demonstrated and the lead is narrowed to
     what the proof leaves open (LEAD-tmppd6yi). Proposed: the proof is the
     filer's and unchecked by a second reader.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Nelson, Nguyễn and Woodruff read (NOTE-tmp2jypd): a dated note on the
+    same split in the sketching literature, an analogue and not evidence.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -120,3 +125,24 @@ these matrices only. The paper's lower bound is over all A, B.
 - **That the paper is wrong.** Its theorems are about uniform recovery
   and are stated as such. The claim is against reading their gap as a
   cost of linearity alone.
+
+## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
+
+The sketching literature has the same split, as Nelson, Nguyễn and
+Woodruff (2012; LIT-tmpji07t, NOTE-tmp2jypd) record it:
+
+- **For every input at once.** Point query, every coordinate within
+  ε‖x‖₁, takes on the order of ε⁻² rows up to a log, with the linear
+  readout AᵀAx (THEORY-tmpn5vn5).
+- **For each fixed input.** With high probability over a random
+  sketch, it takes O(ε⁻¹ log n) rows (CountMin), and that is optimal.
+
+At ε/k that is k² against k, the gap this claim describes. The source of
+the randomness differs:
+
+- **There:** the sketch is drawn at random and the input is fixed.
+- **Here:** the matrix is fixed and the input's signs are random.
+
+So it is an analogue, not independent evidence, and no relation is
+written. It does suggest that the typical-case bound of LEAD-tmppd6yi may
+already be in that literature.

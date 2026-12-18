@@ -1,7 +1,7 @@
 ---
 status: Active
 title: 'How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?'
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-18'
@@ -27,6 +27,12 @@ history:
     its nonlinear-accessibility question, adds nonnegativity and a lower
     restricted isometry property, and does not use linear accessibility,
     which is this paper's main subject.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    Nelson, Nguyễn and Woodruff read the same day (LIT-tmpji07t,
+    NOTE-tmp2jypd): the upper bound is theirs, from 2012, as their Lemma 2
+    at incoherence ε/k; the lower bound is not in their paper.
 tags:
 - learning-theory
 - representation-learning
@@ -64,5 +70,7 @@ superposition thread of [QUESTION-120](../questions.d/QUESTION-120.md).
 The atomic-features paper, [LIT-tmpt10hg](LIT-tmpt10hg.md), which registered it, builds on
 its linear representation but not on its linear accessibility.
 
-Its upper bound may already be in the sketching literature. [LIT-tmpji07t](LIT-tmpji07t.md),
-registered from this reading, is where to check.
+Its upper bound is in the sketching literature. Nelson, Nguyễn and
+Woodruff (2012), LIT-tmpji07t, read in NOTE-tmp2jypd, give it as point
+query with an incoherent matrix and the readout AᵀAx (THEORY-tmpn5vn5).
+Its lower bound is new.

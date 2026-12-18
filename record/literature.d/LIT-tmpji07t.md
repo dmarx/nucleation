@@ -1,12 +1,7 @@
 ---
-status: Deferred
-status_note: >-
-  Registered 2026-12-18, unread past its abstract, from the reading of
-  [LIT-tmp7ojyl](LIT-tmp7ojyl.md), which does not cite it. Its abstract poses ℓ∞/ℓ1 sparse
-  recovery with incoherent matrices, and that problem contains that paper's
-  linear-readout question as a case. Open on arXiv.
+status: Active
 title: 'On Deterministic Sketching and Streaming for Sparse Recovery and Norm Estimation'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -21,6 +16,17 @@ history:
     or the title in record/ on staging. Other works of Woodruff's are
     held (LIT-4005, LIT-4044, LIT-4070, LIT-4159), on streaming
     algorithms and their robustness, not this one.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Read in full the same day, at the owner's "read and file
+    LIT-tmpji07t", in NOTE-tmp2jypd, from the arXiv PDF (v1 of 25 June
+    2012, the only version; 16 pp.). Status Deferred to Active. Venue
+    checked on Crossref, title query with no email address sent:
+    APPROX-RANDOM 2012 (LNCS, doi 10.1007/978-3-642-32512-0_53), and
+    Linear Algebra and its Applications 441, January 2014 (doi
+    10.1016/j.laa.2012.12.025). The recovery the abstract left
+    unspecified is linear: Out(Ax) = AᵀAx (Lemma 2).
 tags:
 - mathematics
 - learning-theory
@@ -31,17 +37,17 @@ first_author: 'Nelson'
 keywords: ['sparse recovery', 'incoherent matrices', 'l-infinity/l1 recovery', 'deterministic sketching']
 implementations: []
 summary: >-
-  Nelson, Nguyễn and Woodruff (2012), arXiv 1206.5725. Unread past the
-  abstract. The abstract claims three results:
-  - ℓ∞/ℓ1 sparse recovery and approximate inner products are
-    equivalent, and incoherent matrices solve both with m =
-    O(ε⁻² min{log n, (log n/log(1/ε))²}) measurements;
-  - a lower bound for ℓ1/ℓ1 recovery;
-  - a tight bound for deterministic norm estimation.
+  Nelson, Nguyễn and Woodruff (2012), APPROX 2012 and Linear Algebra and
+  its Applications 2014. Deterministic linear sketches that work for every
+  input at once. Point query (ℓ∞/ℓ1 recovery) and inner-product estimation
+  are equivalent. Any incoherent matrix solves point query with the linear
+  readout AᵀAx, so m = O(ε⁻² min{log n, (log n/log(1/ε))²}) with explicit
+  constructions (THEORY-tmpn5vn5). Also a lower bound for point query with
+  any decoder, lower bounds for ℓ1/ℓ1 recovery, and a tight
+  Θ(ε⁻² log(ε²n)) for ℓ2-norm estimation via Gelfand widths. With ε/k for
+  ε, Lemma 2 is the upper bound and construction of LIT-tmp7ojyl, which
+  does not cite it.
 
-  With ε replaced by ε/k, the first is near [LIT-tmp7ojyl](LIT-tmp7ojyl.md)'s
-  linear-readout upper bound. Whether its recovery is linear is not
-  stated in the abstract.
 ---
 
 # LIT-tmpji07t: On Deterministic Sketching and Streaming for Sparse Recovery and Norm Estimation
@@ -50,10 +56,8 @@ Nelson, Nguyễn and Woodruff (2012). arXiv 1206.5725.
 
 ## Standing in the record
 
-Registered on 2026-12-18 from the reading of [LIT-tmp7ojyl](LIT-tmp7ojyl.md) ([NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)).
-Read it to settle two things:
-
-- how far that paper's upper bound, and possibly its incoherence lower
-  bound, were already known in the sketching literature;
-- whether the min{log n, (log n/log(1/ε))²} form improves k² log m when ε
-  is replaced by ε/k.
+Read on 2026-12-18 in NOTE-tmp2jypd, as prior art for the upper bound of
+Garg, Kleinberg and Peng (LIT-tmp7ojyl, THEORY-tmpm2y48). It holds that
+bound and more, and not that paper's lower bound. Its ℓ2-norm estimation
+bound has the log(ε²n)/ε² form of the Johnson–Lindenstrauss lower bounds
+the record holds (THEORY-395, THEORY-399), reached through Gelfand widths.

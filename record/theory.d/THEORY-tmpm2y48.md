@@ -18,7 +18,7 @@ statement: >-
   minimization); the lower bound also holds for binary features read by a
   threshold, a bias and any monotone activation, so a ReLU readout does
   not escape it
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -28,6 +28,12 @@ history:
     two gaps that a change of constants repairs. The filer filed this
     reading, so is not an independent check of the proofs (ADR-068 step
     8). The ε-dependence the Ω_ε hides was worked out by the filer.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Nelson, Nguyễn and Woodruff read the same day (LIT-tmpji07t,
+    NOTE-tmp2jypd): the upper bound is theirs, from 2012, as their Lemma 2
+    at incoherence ε/k; the lower bound is not in their paper.
 warrant: demonstrated
 defeated_if: >-
   A pair A, B ∈ R^(d×m) with ‖BᵀAz − z‖∞ < ε for every k-sparse z ∈
@@ -75,7 +81,12 @@ least d for which such A and B exist.
   O_ε(k² log m). Take B = A with unit columns and every |⟨aᵢ, aⱼ⟩| < ε/k;
   the error on feature i is then at most k·ε/k. A random ±1/√d matrix is
   that incoherent at d = O(k² log m/ε²) (Lemma 5, Hoeffding and a union
-  bound over pairs).
+  bound over pairs). This bound and construction were published in 2012.
+  They are Nelson, Nguyễn and Woodruff's Lemma 2 (LIT-tmpji07t,
+  THEORY-tmpn5vn5), point query by AᵀAx at incoherence ε/k, uncited
+  here. Their explicit Reed–Solomon matrices give
+  O((k/ε)²(log m/(log log m + log(k/ε)))²), smaller when log(k/ε)
+  exceeds about √(log m).
 - **Lower bound (Theorem 3), proved, read here step by step.** For
   ε > √5·k^(3/2)/√m, d(m, k, ε) = Ω_ε((k²/log k) log(m/k)). From z = eᵢ
   each ⟨bᵢ, aᵢ⟩ is within ε of 1. Alon's lemma (2003, Theorem 9.3) says a
@@ -121,3 +132,23 @@ least d for which such A and B exist.
   nonnegative and its readout nonlinear, so its Postulate 1 is not this
   paper's setting ([NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)).
 - **A bound for a two-layer readout.** The authors name it as open.
+
+## Note of 2026-12-18: Nelson, Nguyễn and Woodruff, read
+
+The upper bound is not new. Nelson, Nguyễn and Woodruff (2012;
+LIT-tmpji07t, NOTE-tmp2jypd, THEORY-tmpn5vn5) show that any matrix with
+unit columns and pairwise inner products at most ε solves point query
+with the linear readout AᵀAx. The error on coordinate i is at most
+ε‖x₋ᵢ‖₁, for every x at once. For k-sparse inputs in the box,
+‖x₋ᵢ‖₁ < k, so incoherence ε/k gives Theorem 2, construction included.
+
+**A better explicit bound.** Their Reed–Solomon construction gives
+O((k/ε)²(log m/(log log m + log(k/ε)))²). Up to constants, at m = 2^20,
+k = 16, ε = 0.1, the factor beside (k/ε)² is about 3.2. The lower
+bound's is about 2.2 and k² log m's is about 13.9 (filer's arithmetic).
+
+**The lower bound is new relative to that paper.** That paper cites
+Alon's lower bound for incoherent matrices, Ω(ε⁻² log n/log(1/ε)). That
+covers B = A with every entry small. Theorem 3 needs only that sums of k
+entries be small, with A and B separate. The submatrix-and-Turán argument
+is what that weaker hypothesis requires.

@@ -2,7 +2,7 @@
 status: Read
 paper: LIT-tmp7ojyl
 title: "Garg, Kleinberg and Peng, How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?, read for what a linear readout costs in superposition and what it fixes of a feature's direction"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-18'
@@ -20,6 +20,12 @@ history:
     abstract fetched from arXiv (1206.5725, registered as LIT-tmpji07t).
     Every quotation below rechecked by script against the text. No email
     address sent to any service.
+- version: 2
+  date: '2026-12-18'
+  note: >-
+    Nelson, Nguyễn and Woodruff read the same day (LIT-tmpji07t,
+    NOTE-tmp2jypd): the upper bound is theirs, from 2012, as their Lemma 2
+    at incoherence ε/k; the lower bound is not in their paper.
 date: '2026-12-18'
 summary: >-
   Under both linear representation and linear readout, m features with
@@ -153,12 +159,14 @@ counting.
 
 ## Connections
 
-- **The sketching literature.** It may already hold the upper
-  bound. Nelson, Nguyễn and Woodruff (2012; [LIT-tmpji07t](../literature.d/LIT-tmpji07t.md), abstract only)
-  solve ℓ∞/ℓ1 recovery with incoherent matrices in
-  O(ε⁻² min{log n, (log n/log(1/ε))²}) measurements. With ε/k for ε,
-  that is near Theorem 2. The paper does not cite this line, and Lemma 5
-  is presented as a standard result, for completeness.
+- **The sketching literature.** It holds the upper bound. Nelson,
+  Nguyễn and Woodruff (2012), LIT-tmpji07t, read in NOTE-tmp2jypd,
+  decode point query by the linear readout AᵀAx from any incoherent
+  matrix. With incoherence ε/k that is Theorem 2, including B = A, and
+  their Reed–Solomon matrices are explicit and smaller when log(k/ε) is
+  large (THEORY-tmpn5vn5). The paper does not cite this line, and Lemma 5
+  is presented as a standard result, for completeness. The lower bound
+  is not in that paper.
 - **Where the lower-bound tool comes from.** Alon's rank lemma is
   the one behind the Johnson–Lindenstrauss lower bound, as the paper
   says. In the record it sits behind Larsen and Nelson ([NOTE-925](NOTE-925.md),
@@ -241,8 +249,9 @@ Three things keep it from being as large as its framing:
   sensing up to log(m/k) against log m. The paper does not say that its
   quantitative gap between linear and nonlinear accessibility is a gap
   in the worst case only.
-- **The upper bound is probably not new.** See the sketching line
-  under Connections.
+- **The upper bound is not new.** It is Nelson, Nguyễn and
+  Woodruff's Lemma 2 (2012), specialized (NOTE-tmp2jypd). The lower
+  bound is new.
 - **The constructions are not models.** Proposition 9 shows what the
   hypothesis permits. Whether SAEs' differing encoder and decoder
   directions arise this way is not addressed.
@@ -277,9 +286,10 @@ Three things keep it from being as large as its framing:
 - **Nonnegative features.** Same-sign interference is then the rule
   rather than the adversary's choice, but a bias can cancel its mean, as
   the toy model's does.
-- **The k² log m form and prior bounds.** Whether it is already in
-  the sketching literature ([LIT-tmpji07t](../literature.d/LIT-tmpji07t.md)), and whether log m can be
-  log(2 + ε²m/k²) as Alon and Klartag's theorem suggests.
+- **The k² log m form and prior bounds.** It is in the sketching
+  literature (NOTE-tmp2jypd). Whether log m can be brought down to the
+  lower bound's log(m/k)/log(k/ε) is open. The Reed–Solomon form and
+  Alon and Klartag's log(2 + ε²m/k²) each improve it in some regimes.
 - **Richer readouts and nonlinear representations.** The authors
   name nonlinear representation with linear access, and two-layer
   readouts.

@@ -6,6 +6,7 @@ delegation: agent
 method:
 - formal
 - empirical
+- reading
 urgency: medium
 tags:
 - learning-theory
@@ -43,6 +44,11 @@ summary: >-
    typical case. Since BᵀA must still be near 1 on the diagonal, Alon's
    lemma gives Ω(log m/(μ² log(1/μ))) for any off-diagonal bound μ, and
    the question is how large μ may be when signs are random.
+   Read the randomized point-query literature first: CountMin and
+   CountSketch, which Nelson, Nguyễn and Woodruff (NOTE-tmp2jypd) cite
+   with O(ε⁻¹ log n) rows for each fixed input. The typical-case bound
+   may be known there in the sketch's randomness rather than the
+   input's.
 2. **Nonnegative features with a bias.** Take values in [0, 1] and a
    random support of size k drawn from given feature probabilities.
    Read with B and a bias t, as in the toy model, and ask what d is
