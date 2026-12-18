@@ -10,4 +10,4 @@
 
 ### Changed
 
-- Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md) and [THEORY-002](record/theory.d/THEORY-002.md).
+- Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md), [THEORY-002](record/theory.d/THEORY-002.md), CLAIM-148 and CLAIM-385; the theorems' reading corroborates CLAIM-148, on gauge in nonnegative factorizations.

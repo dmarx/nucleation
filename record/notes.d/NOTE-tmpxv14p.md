@@ -190,6 +190,18 @@ answers Engels et al. ([LIT-322](../literature.d/LIT-322.md)); the platonic appe
   mass, which for a power law of exponent α scales as m^(1−α).
   Templeton et al.'s 1/m rescaling is that form at α = 2, but the bound is
   not tight, so the agreement tests nothing. A dated note.
+- **CLAIM-148** (corroborates its nonnegative case; added on the owner's
+  question the same day). Theorem 1 gives conditions under which a
+  nonnegative sparse factorization's data-dependent gauge reduces to
+  permutations: richness of the realized supports, and sparsity, not
+  nonnegativity. Eq. 12 is that gauge returning under hierarchy, as the
+  change of factors A = [[1, −λ], [0, 1]]. It survives because it leaves
+  every support unchanged when the child implies the parent; checked by
+  script. THEORY-tmpks2o4 `corroborates` CLAIM-148; a dated note there.
+- **CLAIM-385 and THEORY-019** (application). A spectrum fixes no basis
+  inside a near-degenerate eigenspace, so the PCA baseline's low
+  cross-data match rate is expected of any data, which is the Limitation
+  below. A dated note on CLAIM-385.
 - **[THEORY-002](../theory.d/THEORY-002.md) and [CLAIM-193](../claims.d/CLAIM-193.md)** (contrast). The record holds that kernel
   convergence fixes a representation only up to the symmetry of what is
   observed, and that a distinction beyond it is the analyst's. Theorem 1

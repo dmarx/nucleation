@@ -43,6 +43,8 @@ tags:
 date: '2026-12-18'
 source:
 - LIT-tmpt10hg
+corroborates:
+- CLAIM-148
 summary: >-
   Peng, Kleinberg and Garg (2026), [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md), read in [NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), §3.
   Theorem 1 is rigidity of an exact sparse code; Theorem 2, the "recovery
