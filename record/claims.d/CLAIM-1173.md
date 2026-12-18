@@ -123,3 +123,17 @@ institutionally allocated, p. 10), and the paper does not reconcile the
 two. [ARG-295](../arguments.d/ARG-295.md) holds the judgement; no `corroborates` edge is written,
 since the support turns on which statement holds. The claim's status is
 unchanged. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-18: the Admission's premise is empirical and ungrounded, relayed from simple-substrate
+
+The Admission says what this claim adds over [CLAIM-1121](CLAIM-1121.md), [CLAIM-1193](CLAIM-1193.md)
+and [CLAIM-410](CLAIM-410.md) is "that real regimes are not of this kind": a claim about
+actual regimes. The claim's warrant is interpretive, and nothing it
+`grounds` on is a case. simple-substrate's experiment that rebuilt the
+manuscript governance-of-possibility's argument as a native record
+(dmarx/simple-substrate#189) made the premise explicit as a claim with an
+empirical warrant and found nothing grounding it. Here it is part of this
+claim, so it is not filed separately; [LEAD-tmporxa9](../leads.d/LEAD-tmporxa9.md) looks for a
+documented case, the kind [QUESTION-392](../questions.d/QUESTION-392.md) asks for. The claim's status
+and warrant are unchanged. The note is the assistant's (Claude, in this
+session).

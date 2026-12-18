@@ -12,7 +12,7 @@ statement: >-
   became more than 50% likely to have one was slightly below one over the
   number of live features, and the three dictionaries' curves roughly
   coincided when frequency was rescaled by that number
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-10-26'
@@ -30,6 +30,12 @@ history:
     invariance: whether a concept gets a dedicated feature "depends on its
     training frequency relative to the dictionary's size". No other
     change.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: a
+    parallel from another model family, and a theorem of the same form. No
+    other change.
 tags:
 - representation-learning
 date: '2026-10-26'
@@ -47,6 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-274
 ---
+<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
 <!-- inactive-ok-file: THEORY-1016 — Proposed; the accounts and claim this one bears on, cited as open -->
 # THEORY-992: Feature existence tracks concept frequency
 
@@ -106,3 +113,16 @@ or grown with size along curves that do not coincide.
 - **[CLAIM-454](../claims.d/CLAIM-454.md).** A concept the model uses with no feature of its own
   is held by a combination of features, the claim's case of something
   carried by an arrangement and not by a single recovered unit.
+
+## Note of 2026-12-18: Peng, Kleinberg and Garg, read
+
+A parallel, not evidence for this reading's measurement. In [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md)
+([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)), on SAEs over two text embedding models, "more prevalent
+features are more likely to be persistent", and more likely to be shared
+across data. Their Theorem 2 ([THEORY-tmpks2o4](THEORY-tmpks2o4.md)) gives a threshold of this
+reading's kind for an exact sparse code: an atom is recovered once its
+prevalence exceeds a constant times the prevalence mass of the atoms
+beyond the m-th. For prevalences falling as a power law of exponent α,
+that mass scales as m^(1−α). Templeton et al.'s rescaling by one over the
+number of live features is that form at α = 2. The theorem's bound is not
+tight and its constant is unspecified, so the agreement tests nothing.

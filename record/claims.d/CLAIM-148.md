@@ -11,7 +11,7 @@ statement: >-
   remainder; such a gauge is not a symmetry of the relational system, and
   automorphisms of the data act on the factors only when the factorization
   is identifiable
-version: 4
+version: 6
 history:
 - version: 2
   date: '2026-10-19'
@@ -29,6 +29,21 @@ history:
 - version: 4
   date: '2026-10-29'
   note: note
+- version: 5
+  date: '2026-12-18'
+  note: >-
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: their
+    Theorem 1 states conditions under which a nonnegative sparse
+    factorization's data-dependent remainder vanishes, and their Eq. 12 is
+    that remainder under hierarchy. THEORY-tmpks2o4 corroborates this
+    claim (ADR-058). The claim is unchanged.
+- version: 6
+  date: '2026-12-18'
+  note: >-
+    Garg, Kleinberg and Peng (the COLT paper) read (NOTE-tmp85pqj): a
+    second note of the day, on the gauge of a sparse code’s writers and
+    probes and a norm bound that narrows it. THEORY-tmp4xfbc corroborates
+    this claim.
 role: granted
 warrant: demonstrated
 tags:
@@ -58,6 +73,8 @@ summary: >-
   It does not say latent axes are meaningless, or that observed data have
   non-trivial automorphisms.
 ---
+<!-- inactive-ok-file: THEORY-tmp4xfbc — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng (COLT), Proposed and new -->
+<!-- inactive-ok-file: THEORY-tmpks2o4 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
 
 # CLAIM-148: Factorizations identified only up to gauge
 
@@ -255,3 +272,73 @@ same distributions, the representational kind this claim separates from
 a symmetry of what is modelled. The one symmetry that might be more,
 between models with equal evidence, is proposed in the paper's
 conclusions and not constructed. The claim is unchanged.
+
+## Note of 2026-12-18: Peng, Kleinberg and Garg, read
+
+Independent evidence for this claim's nonnegative case, with conditions
+that remove the remainder. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md), [THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md))
+studies f(x) = Az(x), with z non-negative and K-sparse and A's columns of
+unit norm. That is a nonnegative factorization whose rescaling freedom is
+fixed by the norm.
+
+- **Where the remainder vanishes.** Theorem 1 says that if every K-subset
+  of atoms is realized richly by the data, and A has a lower restricted
+  isometry property on 2K-sparse vectors, then any other exact
+  factorization that is no larger and less than twice as dense equals A, z
+  "up to a permutation of indices". The data-dependent set
+  {A : WA ≥ 0, A⁻¹H ≥ 0} this claim describes is then the permutations
+  alone. What removes it is sparsity together with the richness of the
+  data, not nonnegativity, which is this claim's point that nonnegativity
+  "reduces the freedom" without fixing it. The theorem also reaches across
+  dimensions: uniqueness holds against smaller dictionaries, not only at
+  the same rank.
+- **Where it returns.** When a child's activation implies its parent's,
+  the paper's Eq. 12 rewrites zᵢaᵢ + zⱼaⱼ with ẑᵢ = zᵢ + λzⱼ and
+  âⱼ = aⱼ − λaᵢ, for any λ ≥ 0. In this claim's notation, with W the
+  directions and H the codes, that is A = [[1, −λ], [0, 1]]: WA replaces
+  aⱼ by aⱼ − λaᵢ, and A⁻¹H adds λzⱼ to zᵢ. A is not nonnegative, and A⁻¹H
+  stays nonnegative for every λ ≥ 0, with or without hierarchy. What the
+  hierarchy secures is sparsity. Where zⱼ > 0 implies zᵢ > 0, ẑᵢ is
+  nonzero exactly where zᵢ is, so the new code is no denser and the
+  change survives every constraint the theorem imposes. Where the child
+  can be active alone, the same change makes ẑᵢ fire on those inputs, a
+  denser code. So under sparsity the data-dependent remainder is set by
+  which supports the data realize, not by nonnegativity. The paper notes
+  that "alternative parameterizations are still equivalent in terms of
+  when each feature is active", so under hierarchy only the activation
+  supports are identified, not the directions.
+- **The last clause applies.** Where the theorem's conditions hold, the
+  factorization is identifiable, so by this claim's last clause a
+  symmetry of the data acts on the atoms, as a permutation. Where the
+  remainder returns, it need not.
+
+[THEORY-tmpks2o4](../theory.d/THEORY-tmpks2o4.md) is Proposed: the filer read the proofs and found no gap, but is not
+an independent reader of them. The corroboration rests on the
+statements, which this claim's own analysis makes plausible. Eq. 12 was checked by script
+(python3 -I, random directions in ℝ⁵, λ = 0.7): WH = (WA)(A⁻¹H), and
+A⁻¹H ≥ 0 in both cases. The support is unchanged when the child is
+active only with its parent (nonzeros per input 2, 1, 0 before and
+after), and grows when it is active alone (1, 1 becomes 1, 2).
+
+## Note of 2026-12-18: Garg, Kleinberg and Peng's COLT paper, read
+
+Garg, Kleinberg and Peng (2026, [LIT-tmp7ojyl](../literature.d/LIT-tmp7ojyl.md), [NOTE-tmp85pqj](../notes.d/NOTE-tmp85pqj.md)) read a
+sparse linear code f = Az back with linear probes, ẑ = BᵀAz. The
+readout depends only on BᵀA, a factorization of a near-identity matrix.
+It is therefore identified only up to A ↦ GA, B ↦ G⁻ᵀB with G
+invertible, the gauge of this claim.
+
+**Their two geometry results, in this claim's terms.**
+
+- **Proposition 9.** It exhibits how far the gauge's orbit reaches.
+  Writers can be nearly parallel to each other, and nearly orthogonal
+  to their own probes, at no cost in readout error.
+- **Proposition 11.** Bounding every Euclidean norm near 1 forces
+  each writer onto its probe and different features apart. That is the
+  analogue of weight decay narrowing the gauge to rotations: a norm
+  constraint, not the data, picks the representative.
+
+The paper states neither result as a gauge, and the reading is the
+filer's ([THEORY-tmp4xfbc](../theory.d/THEORY-tmp4xfbc.md), Proposed, `corroborates` this claim). It gives
+independent support for the claim's second clause in a setting the claim
+did not name: a sparse code with separate writers and probes.

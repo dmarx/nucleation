@@ -10,7 +10,7 @@ statement: >-
   multiplicity a sum of multiples of their dimensions, so SO(2) and ℤ/n for
   n ≥ 3 force paired eigenvalues; conversely the spectrum fixes neither the
   group nor a basis inside an eigenspace
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-10-20'
@@ -32,6 +32,12 @@ history:
     on what the sources state no longer calls it Proposed, and it leaves
     this entry's inactive-ok acknowledgement, with THEORY-017, which is
     Active. The claim is unchanged.
+- version: 3
+  date: '2026-12-18'
+  note: >-
+    Dated note on Peng, Kleinberg and Garg (LIT-tmpt10hg), read: an
+    application of the claim to the paper's PCA baseline. The claim is
+    unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -53,6 +59,7 @@ grounds:
 - LIT-346
 - LIT-362
 ---
+<!-- inactive-ok-file: THEORY-tmpe96o0 THEORY-1016 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
 <!-- inactive-ok-file: THEORY-005 — Proposed; the precedent named in the history, not leaned on -->
 
 # CLAIM-385: Symmetry forces eigenvalue multiplicities
@@ -139,3 +146,17 @@ rotation planes but not their frequencies.
 - **That multiplicities are intrinsic in a further sense.** They are
   unitarily invariant, which is [THEORY-017](../theory.d/THEORY-017.md)'s sense of intrinsic; the
   basis inside a multiplet is extra data.
+
+## Note of 2026-12-18: Peng, Kleinberg and Garg, read
+
+An application, not new evidence. [LIT-tmpt10hg](../literature.d/LIT-tmpt10hg.md) ([NOTE-tmpxv14p](../notes.d/NOTE-tmpxv14p.md)) contrasts
+SAE dictionaries, 26–59% of whose directions match across data splits,
+with PCA bases fitted to the same splits, which match at most 15%. By
+this claim, a spectrum fixes no basis inside a degenerate or
+near-degenerate eigenspace. Where a symmetry pairs eigenvalues, or a
+spectrum is merely flat, the principal directions inside the block are
+arbitrary and move with any change of data. So a low PCA match rate is
+expected whatever structure the data carry, and it does not tell the
+paper's atomic reading ([THEORY-tmpe96o0](../theory.d/THEORY-tmpe96o0.md)) from its rival ([THEORY-1016](../theory.d/THEORY-1016.md)). The
+paper's sparse dictionaries are where its Theorem 1 claims a basis is
+fixed beyond the spectrum: by sparsity, up to permutation.
