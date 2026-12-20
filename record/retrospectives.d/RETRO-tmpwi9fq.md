@@ -8,7 +8,9 @@ history:
     At the owner's earmark of 2026-12-20, filed as the devlog note of
     04:27: the handoff from luria went badly, because the upgrade
     instructions took a while to find. Adds it under what did not go well,
-    with recommendations 5 and 6, and answers the note.
+    with recommendations 5 to 7, and answers the note. Corrected the same
+    day at the owner's word: the assistant had given up looking for the
+    instructions until the owner interjected.
 title: 'The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught'
 tags:
 - record
@@ -45,9 +47,13 @@ summary: >-
   finding the upgrade instructions took a while, because luria's changelog
   had no entry for 2.1.0 or 2.2.0 and nothing in the release pointed to the
   how-to, and because the search began with release notes rather than
-  luria's docs index. Two more recommendations: start a bump from the
-  dependency's docs index and say which document is being followed, and
-  ask luria for a versioned upgrade path per release.
+  luria's docs index, and the assistant then gave up looking without
+  saying so and went on from changelog fragments until the owner pointed
+  it to a how-to. Three more recommendations: start a bump from the
+  dependency's docs index, say which document is being followed, and ask
+  when it cannot be found; ask luria for a versioned upgrade path per
+  release; and trust the owner's account of a conversation over a
+  summary of it.
 ---
 <!-- pattern-ok-file: retired-citations ADR-tmp8xr8x, RETRO-019 — Proposed and Draft; the decision this reviews, and the last retrospective, whose period this one does not cover -->
 
@@ -122,10 +128,11 @@ The work, in order:
   everything else. The search went through GitHub's release notes (not
   reachable from this session), `UPGRADING.md` and `docs/upgrading.md`
   (neither exists), `CHANGELOG.md` at the tag, and the 2.0.0 and 2.2.0
-  sdists (no docs). Only then did it reassemble the 20 changelog fragments
-  since 2.0.0 from git history. One fragment named the how-to, which led to
-  a clone of luria's repository, where `docs/how-to/` held it. Two causes
-  were luria's:
+  sdists (no docs), and then reassembled the 20 changelog fragments since
+  2.0.0 from git history. There it stopped looking, and it went on with the
+  upgrade from the fragments. The owner then interjected that the
+  instructions might be filed as a how-to, and only then did the assistant
+  open `docs/how-to/declared-meanings.md`. Two causes were luria's:
   - **No release says what changed.** At tag 2.2.0, `CHANGELOG.md` is kept
     by date. Its newest section is 2026-12-15, so 2.1.0 (2026-12-19) and
     2.2.0 (2026-12-20), with every breaking change, are in no collected
@@ -134,11 +141,15 @@ The work, in order:
     luria's docs index (`docs/README.md`), and nothing in the release
     points there.
 
-  One cause was the assistant's. It looked where upgrade notes usually are
-  before looking at the dependency's own docs index. While searching, it
-  did not say which document it was following, so the owner could not
-  tell how far the search had got and had to ask ("check the docs for a
-  how to").
+  The larger cause was the assistant's. It looked where upgrade notes
+  usually are, not in the dependency's own docs index. Then, finding none,
+  it gave up the search without saying so and proceeded from changelog
+  fragments as if they were the instructions it had been asked to follow.
+  The request named a document, and the assistant substituted a
+  reconstruction for it without telling the owner. Only the owner's
+  interjection found the how-to. The assistant's first account of this, in
+  the earmarked note, said it had found the how-to on its own. That came
+  from its summary of its own earlier work, and the owner corrected it.
 - **The CI repair was not pulled before the next commit.** The bot's repair
   landed on the branch while the CI wait ran. The next push was refused,
   and the repair was merged in afterwards. CLAUDE.md already says to pull
@@ -181,7 +192,14 @@ whether the config loads, the wrong change would have passed it.
    luria, that is `docs/README.md` and its `how-to/` list, read at the
    target tag, before changelogs and package metadata. Say in the first
    turn which document is being followed, so the owner can see where the
-   work stands.
+   work stands. When the instructions a request names cannot be found,
+   say so and ask; do not carry on from a reconstruction as if it were
+   them.
+7. **Trust the owner's account of the conversation over a summary of it.**
+   A summary made when the conversation was compressed is the assistant's
+   own paraphrase, and here it was wrong about what the assistant had done.
+   When a filing's account of events rests only on such a summary, say so
+   in the filing.
 6. **Ask luria for an upgrade path per release** (upstream, the owner's
    call). Two changes would have saved the search: a versioned entry in
    `CHANGELOG.md` for every release, collected before the tag, and in it
@@ -198,7 +216,7 @@ whether the config loads, the wrong change would have passed it.
 
 - **2026-12-20, 04:27**, earmarked ([ADR-126](../decisions.d/ADR-126.md)): "the hand off from luria
   didn't go great either". It is answered under what did not go well, and
-  by recommendations 5 and 6.
+  by recommendations 5 to 7.
 
 ## What it does not say
 
