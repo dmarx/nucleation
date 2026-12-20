@@ -1,5 +1,14 @@
 ---
 status: Draft
+version: 2
+history:
+- version: 2
+  date: '2026-12-20'
+  note: >-
+    At the owner's earmark of 2026-12-20, filed as the devlog note of
+    04:27: the handoff from luria went badly, because the upgrade
+    instructions took a while to find. Adds it under what did not go well,
+    with recommendations 5 and 6, and answers the note.
 title: 'The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught'
 tags:
 - record
@@ -32,6 +41,13 @@ summary: >-
   recommendations: after a bump, grep the record's own tooling for every
   removed name; derive lists from the schemes rather than copying them;
   and test that a config keeps its meaning, not only that it loads.
+  Revised at the owner's earmark that the handoff from luria went badly:
+  finding the upgrade instructions took a while, because luria's changelog
+  had no entry for 2.1.0 or 2.2.0 and nothing in the release pointed to the
+  how-to, and because the search began with release notes rather than
+  luria's docs index. Two more recommendations: start a bump from the
+  dependency's docs index and say which document is being followed, and
+  ask luria for a versioned upgrade path per release.
 ---
 <!-- pattern-ok-file: retired-citations ADR-tmp8xr8x, RETRO-019 — Proposed and Draft; the decision this reviews, and the last retrospective, whose period this one does not cover -->
 
@@ -100,6 +116,29 @@ The work, in order:
   built-in check did", "what the built-in citation check read") were
   kept. They say what luria used to do, not what each thing is, against
   [LU-DP-017](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-17). Review caught these too.
+- **The handoff from luria was slow** (the owner's earmark, 2026-12-20:
+  "it took us awhile to find the instructions we needed"). The request
+  said "follow the upgrade instructions", and finding them came before
+  everything else. The search went through GitHub's release notes (not
+  reachable from this session), `UPGRADING.md` and `docs/upgrading.md`
+  (neither exists), `CHANGELOG.md` at the tag, and the 2.0.0 and 2.2.0
+  sdists (no docs). Only then did it reassemble the 20 changelog fragments
+  since 2.0.0 from git history. One fragment named the how-to, which led to
+  a clone of luria's repository, where `docs/how-to/` held it. Two causes
+  were luria's:
+  - **No release says what changed.** At tag 2.2.0, `CHANGELOG.md` is kept
+    by date. Its newest section is 2026-12-15, so 2.1.0 (2026-12-19) and
+    2.2.0 (2026-12-20), with every breaking change, are in no collected
+    entry.
+  - **No path from a version to its upgrade.** The how-to is listed in
+    luria's docs index (`docs/README.md`), and nothing in the release
+    points there.
+
+  One cause was the assistant's. It looked where upgrade notes usually are
+  before looking at the dependency's own docs index. While searching, it
+  did not say which document it was following, so the owner could not
+  tell how far the search had got and had to ask ("check the docs for a
+  how to").
 - **The CI repair was not pulled before the next commit.** The bot's repair
   landed on the branch while the CI wait ran. The next push was refused,
   and the repair was merged in afterwards. CLAUDE.md already says to pull
@@ -138,6 +177,17 @@ whether the config loads, the wrong change would have passed it.
    reads the `retired` groups. Those groups hold statuses [ADR-192](../decisions.d/ADR-192.md) calls
    soundly citable: Answered, Done, Unavailable, Unfetched. Which words
    `retired` holds is the owner's choice, and it decides both checks.
+5. **Start a dependency bump from the dependency's own docs index.** For
+   luria, that is `docs/README.md` and its `how-to/` list, read at the
+   target tag, before changelogs and package metadata. Say in the first
+   turn which document is being followed, so the owner can see where the
+   work stands.
+6. **Ask luria for an upgrade path per release** (upstream, the owner's
+   call). Two changes would have saved the search: a versioned entry in
+   `CHANGELOG.md` for every release, collected before the tag, and in it
+   a pointer to the how-to that a breaking change needs. This record is
+   luria's largest user and its how-to's worked example, so an issue
+   filed from here would carry the case.
 
 ## The devlog notes it answers
 
@@ -146,7 +196,9 @@ whether the config loads, the wrong change would have passed it.
   section on review is the first item under what did not go well, and the
   section on what was declined.
 
-No note is tagged `earmarked` ([ADR-126](../decisions.d/ADR-126.md)).
+- **2026-12-20, 04:27**, earmarked ([ADR-126](../decisions.d/ADR-126.md)): "the hand off from luria
+  didn't go great either". It is answered under what did not go well, and
+  by recommendations 5 and 6.
 
 ## What it does not say
 
