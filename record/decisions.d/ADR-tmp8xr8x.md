@@ -6,7 +6,7 @@ tags:
 - record
 date: '2026-12-20'
 summary: >-
-  On luria 2.2.0 no status word has a built-in meaning (LU-ADR-167). The
+  On luria 2.2.0 no status word has a built-in meaning ([LU-ADR-167](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-167.md)). The
   record now declares the two checks luria used to build in as patterns of
   its own: `retired-citations` (a citation of a document not `citable`) and
   `retired-premises` (a dependence on a retired premise, which takes only a
@@ -28,13 +28,13 @@ summary: >-
 ## Context
 
 luria 2.1 and 2.2 took the meaning of status words out of core
-(LU-ADR-167). Two checks the record leaned on were built in and are gone:
+([LU-ADR-167](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-167.md)). Two checks the record leaned on were built in and are gone:
 
 - `retired-citations`, a warning on any citation of a document whose status
   is neither the scheme's `active` word nor one of its `also_citable`. The
   record answered each site with `inactive-ok`, 11,589 directives in 7,945
   files.
-- `unbounded-acknowledgements`, in `lint.fail_on` since ADR-057's
+- `unbounded-acknowledgements`, in `lint.fail_on` since [ADR-057](ADR-057.md)'s
   mechanism 5 reached zero: an acknowledgement of a retired premise without
   `until <date>`.
 
@@ -42,10 +42,10 @@ luria 2.1 and 2.2 took the meaning of status words out of core
 (`ref_status.flagged()`, also gone) to fail on a Superseded, Rejected,
 Retracted or Dissolved entry cited from a brief, a skill or a view
 template. That gate was the retrospective of 2026-12-07's recommendation
-5, under ADR-183.
+5, under [ADR-183](ADR-183.md).
 
 The identifier check (`source-mismatch`, in `fail_on`) left core for the
-`luria-sources` extension (LU-ADR-164), and luria 2.2 refuses to load
+`luria-sources` extension ([LU-ADR-164](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-164.md)), and luria 2.2 refuses to load
 `remotes.ARXIV.title_re`. luria's how-to, *How to move a record onto
 declared status meanings*, gives the order: declare the citation check,
 then the reliance check, then decide what the checks should mean, prune,
@@ -90,7 +90,7 @@ and declare the remaining built-in meanings.
   extension from luria's 2.2.0 tag, since it is not on PyPI and a lint
   without it fails.
 - **The promotion's pre-merge lint also verifies the views.** The lint
-  renders nothing on 2.2 (LU-ADR-166). The generate action verifies by
+  renders nothing on 2.2 ([LU-ADR-166](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-166.md)). The generate action verifies by
   default, but the promotion workflow lints the merged tree before
   generating, so it now also runs `luria index --verify` there.
 

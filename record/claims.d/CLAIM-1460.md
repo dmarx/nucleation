@@ -79,7 +79,7 @@ summary: >-
   assistant leans to this reading. The wording is the assistant's (Claude,
   in this session); choosing among the three is the owner's call.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2332, CLAIM-1393, CLAIM-1441, DISTINCTION-001, CLAIM-1444 — Proposed, Open or new; the claims it stands between, the distinction it uses, the leads that would test it, and the delusion claim it touches -->
+<!-- pattern-ok-file: retired-citations THEORY-2332, CLAIM-1393, CLAIM-1441, CLAIM-1444 — Proposed, Open or new; the claims it stands between, the distinction it uses, the leads that would test it, and the delusion claim it touches -->
 
 # CLAIM-1460: False insight is a gamed evaluator where a motive selects it, and a miscalibrated cue where none does
 

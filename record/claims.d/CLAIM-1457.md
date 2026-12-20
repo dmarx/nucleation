@@ -55,7 +55,7 @@ summary: >-
   cited once that filing merges. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-1406, DISTINCTION-002 — Proposed, Open or new; the account of shortcuts, the question, the distinction, and the case -->
+<!-- pattern-ok-file: retired-citations CLAIM-1406 — Proposed, Open or new; the account of shortcuts, the question, the distinction, and the case -->
 
 # CLAIM-1457: A shortcut is harmless within its training family and pathological in the jurisdiction it is granted
 
