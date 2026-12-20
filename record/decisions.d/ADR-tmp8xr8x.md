@@ -127,7 +127,7 @@ and declare the remaining built-in meanings.
   version of this change: `['Superseded', 'Rejected', 'Retracted',
   'Dissolved']`. `Retracted` is in no vocabulary here, and LEAD's `Dropped`
   was missing, so a brief citing a dropped lead passed. A list in the
-  pattern drifts from the schemes (LU-DP-003). The owner caught both in
+  pattern drifts from the schemes ([LU-DP-003](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-3)). The owner caught both in
   review on 2026-12-20.
 - **Port the script to luria's new API.** luria 2.2 returns a reported
   pattern's rows only as formatted strings. The port would parse them, and
@@ -153,7 +153,7 @@ and declare the remaining built-in meanings.
   `retired_in_working_document`.
 - **The gate inherits what `retired` holds.** The reliance upgrade's groups
   count an Answered QUESTION, a Done LEAD, and an Unavailable or Unfetched
-  LIT as retired. ADR-192 holds that each of these is settled without
+  LIT as retired. [ADR-192](ADR-192.md) holds that each of these is settled without
   being replaced, so a citation of one is sound. No brief, skill or view
   cites one today; the gate's matches are the same four. One that did would
   fail the gate. Which words `retired` holds is the third of the choices

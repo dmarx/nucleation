@@ -20,7 +20,7 @@ discussions:
 summary: >-
   At the owner's word of 2026-12-20 ("add a retrospective to this PR as
   well"). It reviews one change: the bump of luria from 2.0.0 to 2.2.0, done
-  by luria's how-to on declared status meanings (ADR-tmp8xr8x). The upgrades
+  by luria's how-to on declared status meanings ([ADR-tmp8xr8x](../decisions.d/ADR-tmp8xr8x.md)). The upgrades
   ran as documented, and their dry runs reproduced the how-to's numbers,
   which made them a check as well as a scope. What the how-to could not
   cover was found by reading around it: the comments the upgrades drop, a
@@ -42,9 +42,9 @@ summary: >-
 One pull request, https://github.com/dmarx/nucleation/pull/1125, from the
 owner's request of 2026-12-20, "bump luria to 2.2.0 and follow the upgrade
 instructions", through the owner's review on the pull request and the
-revision it prompted. The decision is ADR-tmp8xr8x. The devlog note it
+revision it prompted. The decision is [ADR-tmp8xr8x](../decisions.d/ADR-tmp8xr8x.md). The devlog note it
 answers is the one filed in the same pull request (below). The devlog notes
-filed since RETRO-019 by other work are left to a session retrospective.
+filed since [RETRO-019](RETRO-019.md) by other work are left to a session retrospective.
 
 The work, in order:
 
@@ -64,7 +64,7 @@ The work, in order:
 - **The how-to's numbers were a test.** luria's how-to took this record as
   its worked example, and each dry run printed the same counts: 11,589
   directives, 7,945 files, 3,840 pairs and 36 premises. A dry run scoped
-  the change, as ADR-184 asks, and it also showed that the tree was the one
+  the change, as [ADR-184](../decisions.d/ADR-184.md) asks, and it also showed that the tree was the one
   the instructions were written for. Where a migration guide gives
   numbers, compare them.
 - **Comparing the config as parsed data made a whole-file rewrite
@@ -76,13 +76,13 @@ The work, in order:
 - **The gate was checked for passing vacuously.** A gate that reports zero
   findings may simply match nothing. The new pattern's raw matches were
   read before its zero was accepted: four citations, all acknowledged.
-- **CI was left to run the full lint (ADR-054).** Locally, only narrow calls
+- **CI was left to run the full lint ([ADR-054](../decisions.d/ADR-054.md)).** Locally, only narrow calls
   were made (config load, pattern findings, tests of the touched tools). The
   pull request's docs-check ran the first full lint and verify on 2.2.0.
   Its counts were compared, class by class, with the last 2.0.0 run.
   Identifiers went from 612 to 611; every other class was unchanged, except
   the directives that apply to nothing, which the repair pruned from 22 to 12.
-- **The merge was held, not taken.** ADR-121 lets the assistant merge its
+- **The merge was held, not taken.** [ADR-121](../decisions.d/ADR-121.md) lets the assistant merge its
   own green pull request into staging. Four older pull requests into
   staging would meet a lint on which `inactive-ok` excuses nothing. That
   blast radius was put to the owner, who reviewed before the merge.
@@ -95,11 +95,11 @@ The work, in order:
   `Dropped` was missing, so a brief citing a dropped lead would have passed.
   The check run, that the pattern's rows matched the script's, could not
   find this, because the same list gives the same rows. The owner's review
-  found it, citing LU-DP-003.
+  found it, citing [LU-DP-003](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-3).
 - **Some blurbs described history.** The upgrades' blurbs ("as the
   built-in check did", "what the built-in citation check read") were
   kept. They say what luria used to do, not what each thing is, against
-  LU-DP-017. Review caught these too.
+  [LU-DP-017](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-17). Review caught these too.
 - **The CI repair was not pulled before the next commit.** The bot's repair
   landed on the branch while the CI wait ran. The next push was refused,
   and the repair was merged in afterwards. CLAUDE.md already says to pull
@@ -129,13 +129,13 @@ whether the config loads, the wrong change would have passed it.
    excuses nothing.
 2. **Read a status list off the schemes; don't copy it.** Where a pattern,
    script or brief needs the statuses of a kind, declare the group on each
-   scheme and name the group (LU-DP-003). A comparison with the thing being
+   scheme and name the group ([LU-DP-003](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-3)). A comparison with the thing being
    replaced checks the port, not the list.
 3. **Test that a configuration means the same, not only that it loads.**
    For a key with a default, compare the values it resolves to before and
    after removal, per scheme. Here that was one line of Python.
 4. **Settle step 3 before the next bump.** The working-documents gate now
-   reads the `retired` groups. Those groups hold statuses ADR-192 calls
+   reads the `retired` groups. Those groups hold statuses [ADR-192](../decisions.d/ADR-192.md) calls
    soundly citable: Answered, Done, Unavailable, Unfetched. Which words
    `retired` holds is the owner's choice, and it decides both checks.
 
@@ -146,7 +146,7 @@ whether the config loads, the wrong change would have passed it.
   section on review is the first item under what did not go well, and the
   section on what was declined.
 
-No note is tagged `earmarked` (ADR-126).
+No note is tagged `earmarked` ([ADR-126](../decisions.d/ADR-126.md)).
 
 ## What it does not say
 
