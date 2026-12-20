@@ -1,7 +1,14 @@
 ---
 status: Draft
-version: 2
+version: 3
 history:
+- version: 3
+  date: '2026-12-20'
+  note: >-
+    Recommendation 6 carried out at the owner's word ("File the luria
+    issue"): https://github.com/dmarx/luria/issues/464. Adds what luria's
+    release notes for 2.1.0 and 2.2.0 say, read once the session had API
+    access to luria.
 - version: 2
   date: '2026-12-20'
   note: >-
@@ -136,7 +143,9 @@ The work, in order:
   - **No release says what changed.** At tag 2.2.0, `CHANGELOG.md` is kept
     by date. Its newest section is 2026-12-15, so 2.1.0 (2026-12-19) and
     2.2.0 (2026-12-20), with every breaking change, are in no collected
-    entry.
+    entry. The GitHub release notes, read once the session was given
+    access to luria, are the auto-generated lists of pull requests. They
+    mark no change as breaking and link no how-to.
   - **No path from a version to its upgrade.** The how-to is listed in
     luria's docs index (`docs/README.md`), and nothing in the release
     points there.
@@ -205,7 +214,10 @@ whether the config loads, the wrong change would have passed it.
    `CHANGELOG.md` for every release, collected before the tag, and in it
    a pointer to the how-to that a breaking change needs. This record is
    luria's largest user and its how-to's worked example, so an issue
-   filed from here would carry the case.
+   filed from here would carry the case. Filed at the owner's word as
+   https://github.com/dmarx/luria/issues/464. It proposes any one of three
+   fixes: release notes that name what breaks and link its how-to, a
+   changelog collection at each release, or one upgrade page.
 
 ## The devlog notes it answers
 
