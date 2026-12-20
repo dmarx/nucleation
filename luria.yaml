@@ -1370,14 +1370,14 @@ schemes:
             - Deferred
             - Unavailable
             - Unfetched
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`) — the word in force, and those settled without being replaced (ADR-192)
           retired:
             tags:
             - Unavailable
             - Unfetched
             - Superseded
             - Rejected
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1442,7 +1442,11 @@ schemes:
             tags:
             - Read
             - Skimmed
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`) — the word in force, and those settled without being replaced (ADR-192)
+          retired:
+            tags:
+            - Superseded
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
       published:
         derive: '{published}'
         from: paper
@@ -1540,12 +1544,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
           retired:
             tags:
             - Rejected
             - Superseded
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1578,7 +1582,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            - Rejected
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1620,7 +1629,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            - Rejected
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1680,13 +1694,13 @@ schemes:
             tags:
             - Open
             - Answered
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`) — the word in force, and those settled without being replaced (ADR-192)
           retired:
             tags:
             - Answered
             - Dissolved
             - Superseded
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Deferred
@@ -1763,12 +1777,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
           retired:
             tags:
             - Rejected
             - Superseded
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1813,12 +1827,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
           retired:
             tags:
             - Superseded
             - Rejected
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1882,12 +1896,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
           retired:
             tags:
             - Superseded
             - Rejected
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1948,7 +1962,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Rejected
+            - Superseded
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -1993,13 +2012,13 @@ schemes:
             tags:
             - Open
             - Done
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`) — the word in force, and those settled without being replaced (ADR-192)
           retired:
             tags:
             - Done
             - Dropped
             - Superseded
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
       stage:
         vocabulary: lead-stages
         required: true
@@ -2087,12 +2106,12 @@ schemes:
           citable:
             tags:
             - Active
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
           retired:
             tags:
             - Rejected
             - Superseded
-            blurb: 'out of force and decided — what the built-in reliance check read as retired: not `active`, not Proposed or Deferred'
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -2137,7 +2156,11 @@ schemes:
           citable:
             tags:
             - Accepted
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
       tags:
         vocabulary: adr-tags
         many: true
@@ -2193,7 +2216,11 @@ schemes:
           citable:
             tags:
             - Accepted
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
       tags:
         vocabulary: adr-tags
         many: true
@@ -2236,7 +2263,11 @@ schemes:
           citable:
             tags:
             - Current
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -2286,7 +2317,11 @@ schemes:
           citable:
             tags:
             - Current
-            blurb: the statuses a citation may lean on — what the built-in citation check read from `active` and `also_citable`
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
           undecided:
             tags:
             - Proposed
@@ -2542,16 +2577,17 @@ patterns:
   retired-citations:
     match: (w:scanned)-[:CITES]->(r:LIT|NOTE|THEORY|ADR|DP|QUESTION|CLAIM|CASE|TERM|ARG|LEAD|DISTINCTION|POSTMORTEM|RETRO|SYNTHESIS|EXEC WHERE NOT r.status IN citable)
     report: true
-    blurb: a citation of a document whose status is not `citable`, from any scanned file — the built-in check, as it was
+    blurb: a citation of a document whose status is not `citable`, from any file the reference scan reads
   # The working documents' gate, which `.github/scripts/retired_citations.py`
   # held until luria 2.2 removed the check it read (LU-ADR-167). It fails
-  # only on what a worker would act on wrongly: an entry Superseded,
-  # Rejected, Retracted or Dissolved, cited from a brief, a skill or a view
-  # without an acknowledgement. A citation that is history, naming the rule
+  # only on what a worker would act on wrongly: an entry in its scheme's
+  # `retired` group, cited from a brief, a skill or a view without an
+  # acknowledgement. Each scheme declares the group, so a status added to
+  # one is gated where it is declared (DP-003). A citation that is history, naming the rule
   # a decision replaced, is acknowledged at the site with
   # `<!-- pattern-ok-file: retired_in_working_document, retired-citations CODE — reason -->`.
   retired_in_working_document:
-    match: (w:working)-[:CITES]->(r:LIT|NOTE|THEORY|ADR|DP|QUESTION|CLAIM|CASE|TERM|ARG|LEAD|DISTINCTION|POSTMORTEM|RETRO|SYNTHESIS|EXEC WHERE r.status IN ['Superseded', 'Rejected', 'Retracted', 'Dissolved'])
+    match: (w:working)-[:CITES]->(r:LIT|NOTE|THEORY|ADR|DP|QUESTION|CLAIM|CASE|TERM|ARG|LEAD|DISTINCTION|POSTMORTEM|RETRO|SYNTHESIS|EXEC WHERE r.status IN retired)
     report: true
     blurb: A retired entry cited from a brief, a skill or a view template; cite the rule in force, or
       acknowledge a historical mention.
@@ -2666,7 +2702,7 @@ site:
 roles:
   scanned:
     scanned: true
-    blurb: every file the reference scan reads, as the built-in citation check did
+    blurb: every file the reference scan reads
   # The files a delegated worker acts on: briefs, skills and view
   # templates. A retired rule cited there is one a worker would follow
   # (ADR-183; the retrospective of 2026-12-07, recommendation 5).

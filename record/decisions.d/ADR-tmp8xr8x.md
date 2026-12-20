@@ -15,12 +15,15 @@ summary: >-
   retired-citations`, and the briefs and skills now tell workers to write
   that. The gate on retired rules cited from briefs, skills and view
   templates, which a script held, is the `retired_in_working_document`
-  pattern in `lint.fail_on`. The `unbounded-acknowledgements` failure becomes a
+  pattern in `lint.fail_on`, which reads each scheme's `retired` group. The `unbounded-acknowledgements` failure becomes a
   baseline of 36 on `retired-premises`. The identifier check moves to the
-  `luria-sources` extension. Narrowing `retired-citations` to retired
+  `luria-sources` extension. The old keys `active`, `also_citable` and
+  `retires_on` stay until the bump past 2.2.0, since 2.2.0 still reads
+  them. Narrowing `retired-citations` to retired
   statuses, the successor exception and the contents of the `retired`
   groups are left to the owner. Rejected: deciding those three here,
-  porting the script to luria's new API, and staying on 2.0.0.
+  porting the script to luria's new API, listing the gated statuses by
+  hand, deleting the old keys on 2.2.0, and staying on 2.0.0.
 ---
 
 # ADR-tmp8xr8x: The record declares what its statuses mean, as luria 2.2 carried them
@@ -75,9 +78,11 @@ and declare the remaining built-in meanings.
 - **The working documents' gate is a declared pattern.** A `working` role
   names the briefs, skills and view templates, and
   `retired_in_working_document`, in `lint.fail_on`, reports a citation
-  from one of them of an entry that is Superseded, Rejected, Retracted or
-  Dissolved. It matches the four citations the script knew of. All four are
-  acknowledged, so it reports none. The script and its test go, and so do
+  from one of them of an entry in its scheme's `retired` group. ADR, DP and
+  ARG declare `retired` as Superseded and Rejected; NOTE, POSTMORTEM, RETRO,
+  SYNTHESIS and EXEC as Superseded. The other schemes keep the groups the
+  reliance upgrade wrote. It matches the four citations the script knew of.
+  All four are acknowledged, so it reports none. The script and its test go, and so do
   their workflow steps.
 - **Workers write the new directive.** Each brief and skill that said
   `<!-- inactive-ok-file: CODES — reason -->` now says
@@ -94,6 +99,17 @@ and declare the remaining built-in meanings.
   default, but the promotion workflow lints the merged tree before
   generating, so it now also runs `luria index --verify` there.
 
+- **The old keys stay until the next bump.** luria's current how-to says
+  to delete `active`, `also_citable` and `retires_on` once the upgrades
+  have run, because the release after 2.2.0 refuses them. But 2.2.0 still
+  reads them, and `active` has a default, `Active`. Deleting it here would
+  set the in-force word of NOTE (`Read`), QUESTION and LEAD (`Open`),
+  POSTMORTEM and RETRO (`Accepted`), and SYNTHESIS and EXEC (`Current`) to a
+  word none of their vocabularies holds. The in-force facts the invariants
+  read, `luria new`'s default status and the in-force flag of each document
+  would all change. The keys are deleted in the same change as the pin past
+  2.2.0, where nothing reads them.
+
 ## Alternatives considered
 
 - **Decide what the checks should mean in the same change.** The how-to's
@@ -107,6 +123,12 @@ and declare the remaining built-in meanings.
   mean, which is the owner's call. Each is a short edit to `luria.yaml`,
   followed by the prune that CI's repair already runs. They are put to the
   owner instead.
+- **List the gated statuses by hand in the pattern.** That was the first
+  version of this change: `['Superseded', 'Rejected', 'Retracted',
+  'Dissolved']`. `Retracted` is in no vocabulary here, and LEAD's `Dropped`
+  was missing, so a brief citing a dropped lead passed. A list in the
+  pattern drifts from the schemes (DP-003). The owner caught both in
+  review on 2026-12-20.
 - **Port the script to luria's new API.** luria 2.2 returns a reported
   pattern's rows only as formatted strings. The port would parse them, and
   the code would still repeat in Python what the record can declare.
@@ -129,3 +151,10 @@ and declare the remaining built-in meanings.
 - A brief or skill that cites a retired rule unacknowledged fails the lint
   itself, not a separate script, and its acknowledgement names
   `retired_in_working_document`.
+- **The gate inherits what `retired` holds.** The reliance upgrade's groups
+  count an Answered QUESTION, a Done LEAD, and an Unavailable or Unfetched
+  LIT as retired. ADR-192 holds that each of these is settled without
+  being replaced, so a citation of one is sound. No brief, skill or view
+  cites one today; the gate's matches are the same four. One that did would
+  fail the gate. Which words `retired` holds is the third of the choices
+  above, and settling it settles the gate too.
