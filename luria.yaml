@@ -2583,7 +2583,7 @@ patterns:
   # only on what a worker would act on wrongly: an entry in its scheme's
   # `retired` group, cited from a brief, a skill or a view without an
   # acknowledgement. Each scheme declares the group, so a status added to
-  # one is gated where it is declared (DP-003). A citation that is history, naming the rule
+  # one is gated where it is declared (LU-DP-003). A citation that is history, naming the rule
   # a decision replaced, is acknowledged at the site with
   # `<!-- pattern-ok-file: retired_in_working_document, retired-citations CODE — reason -->`.
   retired_in_working_document:

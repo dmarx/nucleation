@@ -127,7 +127,7 @@ and declare the remaining built-in meanings.
   version of this change: `['Superseded', 'Rejected', 'Retracted',
   'Dissolved']`. `Retracted` is in no vocabulary here, and LEAD's `Dropped`
   was missing, so a brief citing a dropped lead passed. A list in the
-  pattern drifts from the schemes (DP-003). The owner caught both in
+  pattern drifts from the schemes (LU-DP-003). The owner caught both in
   review on 2026-12-20.
 - **Port the script to luria's new API.** luria 2.2 returns a reported
   pattern's rows only as formatted strings. The port would parse them, and
