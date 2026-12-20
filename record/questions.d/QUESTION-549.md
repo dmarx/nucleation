@@ -54,7 +54,7 @@ At the owner's request, three more answers. [CLAIM-1458](../claims.d/CLAIM-1458.
 
 ## Note of 2026-11-27: Goodhart and Campbell
 
-<!-- pattern-ok-block: retired-citations DISTINCTION-003, CLAIM-1397 — new; filed at the owner's request to relate SEO to the two laws -->
+<!-- pattern-ok-block: retired-citations, CLAIM-1397 — new; filed at the owner's request to relate SEO to the two laws -->
 
 At the owner's request, [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md) separates the Goodhart effect, the indicator losing information (bought links), from the Campbell effect, the measured process reorganizing (the web written for the ranker). A better ranking cures the first and not the second. [CLAIM-1397](../claims.d/CLAIM-1397.md) reads SEO as adversarial and causal Goodhart, with regressional and extremal Goodhart following from any noisy ranking. It sharpens the arms race's escape condition to effects of quality that cost at least as much to forge as to earn.
 

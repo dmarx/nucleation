@@ -134,6 +134,6 @@ The term is unchanged.
 
 ## Note of 2026-11-27: distinguished from a shortcut
 
-<!-- pattern-ok-block: retired-citations DISTINCTION-002, TERM-184 — new; filed when the owner connected shortcut learning to the record's account of paperclip maximization -->
+<!-- pattern-ok-block: retired-citations, TERM-184 — new; filed when the owner connected shortcut learning to the record's account of paperclip maximization -->
 
 [DISTINCTION-002](../distinctions.d/DISTINCTION-002.md) binds this term to [TERM-184](TERM-184.md) (shortcut). A proxy optimum satisfies its own objective off the training family, and a shortcut fails its own. No change to this term.

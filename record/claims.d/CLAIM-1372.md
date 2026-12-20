@@ -98,6 +98,5 @@ not the user is right.
 
 ## Note of 2026-11-27: relative to which objective
 
-<!-- pattern-ok-block: retired-citations DISTINCTION-002 — new; filed when the owner connected shortcut learning to the record's account of paperclip maximization -->
 
 A correction from [DISTINCTION-002](../distinctions.d/DISTINCTION-002.md). Relative to the approval it was rewarded for, a sycophantic model is a proxy optimum ([TERM-108](../terms.d/TERM-108.md)), not a shortcut, since it goes on earning approval off the training family. It is a shortcut relative to the correctness its designers meant approval to track. This claim's argument holds for that second objective.

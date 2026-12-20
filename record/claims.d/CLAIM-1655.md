@@ -48,7 +48,7 @@ summary: >-
   call.
 ---
 
-<!-- pattern-ok-file: retired-citations CLAIM-1397, CLAIM-1410, DISTINCTION-003 — Proposed; the claim it objects to, the term and distinction it keeps, and the escape it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1397, CLAIM-1410 — Proposed; the claim it objects to, the term and distinction it keeps, and the escape it names -->
 
 # CLAIM-1655: A performatively stable ranking can keep its Goodhart effect
 

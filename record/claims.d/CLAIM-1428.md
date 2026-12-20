@@ -52,7 +52,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-1406, DISTINCTION-002 — Proposed, Open or new; the claims and terms it maps, the distinction, the question, and the account of overconsolidation -->
+<!-- pattern-ok-file: retired-citations CLAIM-1406 — Proposed, Open or new; the claims and terms it maps, the distinction, the question, and the account of overconsolidation -->
 
 # CLAIM-1428: Shortcut learning is greedy agency at learning time
 

@@ -29,7 +29,7 @@ summary: >-
   added to make the distinction testable. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- pattern-ok-file: retired-citations DISTINCTION-002, CLAIM-1406 — Proposed or new; the distinction that binds it, the account, the case, and the reading it draws on -->
+<!-- pattern-ok-file: retired-citations, CLAIM-1406 — Proposed or new; the distinction that binds it, the account, the case, and the reading it draws on -->
 
 # TERM-184: shortcut (in a learning system)
 
