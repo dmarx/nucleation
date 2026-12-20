@@ -90,8 +90,8 @@ summary: >-
   no entry on inalienability. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1719 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1719 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-720: Inalienability limits powers, not exercise
 
@@ -177,7 +177,7 @@ delegations, one limited and one purporting to be unlimited.
   the underlying rights of a minority" ([QUESTION-481](../questions.d/QUESTION-481.md)).
 
 ## Note of 2026-11-17: Calabresi and Melamed, read
-<!-- inactive-ok-file: THEORY-1962 — new reading and theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1962 — new reading and theory of 2026-11-18, Proposed -->
 
 Calabresi & Melamed 1972, read ([NOTE-2070](../notes.d/NOTE-2070.md), [THEORY-1962](../theory.d/THEORY-1962.md)), the source of the exchange's "inalienability rules": it qualifies the claim and does not support its grounding. The paper's inalienability is a limit on the holder's power to transfer, "An entitlement is inalienable to the extent that its transfer is not permitted between a willing buyer and a willing seller" (p. 1092), rules that "may also be viewed as limiting or regulating the grant of the entitlement itself" (p. 1093). That is close to the claim's "the holder lacks the power to confer it". But the paper justifies inalienability instrumentally, by externalities ("moralisms"), self-paternalism ("Ulysses tying himself to the mast", p. 1113), paternalism and distribution, not by the holder's standing; it allows partial inalienability, "prescribing preconditions for a valid sale or forbidding a sale altogether" (p. 1111); and it leaves compensation in place when the entitlement is taken: inalienability does not mean "there will be no compensation to the holder of the entitlement if it is taken from him" (n. 44). So a reader who takes the claim's "inalienability" from this paper gets a rule about transfer chosen for policy reasons, not a limit grounded in standing. The THEORY carries no relation to the claim, since this is neither independent support nor a limit the claim's text cites. No status changes.
 

@@ -57,9 +57,9 @@ rivals:
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account, declared this one's rival on JoJo -->
-<!-- inactive-ok-file: THEORY-118 — Proposed; the asymmetry and Fischer and Ravizza's account, filed in the same batch -->
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-054 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed; the hierarchical account, declared this one's rival on JoJo -->
+<!-- pattern-ok-file: retired-citations THEORY-118 — Proposed; the asymmetry and Fischer and Ravizza's account, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-054 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-122: Responsibility needs normative competence
 

@@ -24,7 +24,7 @@ promote_when: >-
 summary: >-
   Seamster and Charron-Chénier (2017), read in [NOTE-1902](../notes.d/NOTE-1902.md) (Read). Predatory inclusion, defined and shown in education debt, 2001–2013; the mechanism conjectured.
 ---
-<!-- inactive-ok-file: ARG-100 — filed with this reading, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-100 — filed with this reading, Proposed -->
 
 # THEORY-1817: Black education debt shows predatory inclusion
 

@@ -29,7 +29,7 @@ summary: >-
   "a receiving system can still reconstruct and act upon". No turn
   announces or argues the change.
 ---
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-017: Communicative invariants survive translation
 

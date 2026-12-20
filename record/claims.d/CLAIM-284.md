@@ -103,9 +103,9 @@ complements:
 - CLAIM-424
 - CLAIM-544
 ---
-<!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-165 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-1044 — new; A's conjecture and its revision, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-165 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1044 — new; A's conjecture and its revision, cited in the note of 2026-11-22 -->
 
 # CLAIM-284: A self governs the conditions of its persistence
 
@@ -182,7 +182,7 @@ stronger organizational-autonomy criterion." That is this claim's
 again without citing it, and A31's "Unity of self-governance" is its name for
 it. [CLAIM-367](CLAIM-367.md) holds the application.
 
-<!-- inactive-ok-file: CLAIM-367 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
 
 ## Note of 2026-10-22: a special case of reflexive governance
 

@@ -47,7 +47,7 @@ summary: >-
   say why some patients cannot be weaned, nor that ventilation itself
   causes the failure.
 ---
-<!-- inactive-ok-file: THEORY-1536 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1536 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1515: Breathing trials test readiness to wean
 

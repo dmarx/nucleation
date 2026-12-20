@@ -36,10 +36,10 @@ summary: >-
   self-specific. The authors grant there is little direct evidence and
   that the account is hard to falsify with standard fMRI.
 ---
-<!-- inactive-ok-file: THEORY-769 — Proposed; filed from this reading, named -->
+<!-- pattern-ok-file: retired-citations THEORY-769 — Proposed; filed from this reading, named -->
 
-<!-- inactive-ok-file: THEORY-322 THEORY-045 — Proposed; accounts of agency and felt affect this reading is compared with, not leaned on -->
-<!-- inactive-ok-file: THEORY-060 — Proposed; named as the only grep hit for self-recognition, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-322, THEORY-045 — Proposed; accounts of agency and felt affect this reading is compared with, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-060 — Proposed; named as the only grep hit for self-recognition, not leaned on -->
 
 # NOTE-991: Apps & Tsakiris — The free-energy self
 

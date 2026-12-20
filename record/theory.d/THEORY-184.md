@@ -32,7 +32,7 @@ bears_on:
 - QUESTION-058
 ---
 
-<!-- inactive-ok-file: THEORY-039 — Proposed; the record's account of later training phases, named for what this does not settle -->
+<!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the record's account of later training phases, named for what this does not settle -->
 
 # THEORY-184: Equivariant updates keep coincident neurons
 

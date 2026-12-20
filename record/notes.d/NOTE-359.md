@@ -33,7 +33,7 @@ summary: >-
   Copycat is described as an architecture that builds representations and
   mappings together. Argued well; nothing is measured in the paper.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account a behavioural criterion for thought runs into, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account a behavioural criterion for thought runs into, not leaned on -->
 
 # NOTE-359: High-level perception, representation, and analogy: A critique of artificial intelligence methodology
 

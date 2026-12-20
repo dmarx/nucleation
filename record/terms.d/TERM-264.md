@@ -29,7 +29,7 @@ summary: >-
   isolation". The wording is A's (ChatGPT, at A21 of the exchange "Wars of
   the Roses"), reporting Bowen.
 ---
-<!-- inactive-ok-file: CLAIM-425 CLAIM-415 — Proposed; the record's self-governance claims this term is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-425, CLAIM-415 — Proposed; the record's self-governance claims this term is set beside -->
 
 # TERM-264: differentiation of self
 

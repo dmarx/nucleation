@@ -52,7 +52,7 @@ summary: >-
   [CASE-231](../cases.d/CASE-231.md), whose numbers the reader reran. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-056 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-056 — filed from the same exchange, Proposed -->
 
 # CLAIM-612: Survivor statistics settle while failure is sure
 

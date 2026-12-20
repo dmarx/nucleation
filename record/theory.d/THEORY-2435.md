@@ -34,7 +34,7 @@ summary: >-
   side of the predictive-state construction; minimality is the
   causal-state results' ([THEORY-756](THEORY-756.md), [THEORY-2433](THEORY-2433.md)).
 ---
-<!-- inactive-ok-file: THEORY-2433 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2433 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # THEORY-2435: A finite-POMDP environment has a linear predictive state of at most as many tests as states
 

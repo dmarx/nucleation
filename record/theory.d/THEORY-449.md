@@ -49,8 +49,8 @@ summary: >-
 bears_on:
 - QUESTION-368
 ---
-<!-- inactive-ok-file: THEORY-699 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-193 — Proposed; the work this account comes from, filed Proposed because its premises are unproven -->
+<!-- pattern-ok-file: retired-citations THEORY-699 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations LIT-193 — Proposed; the work this account comes from, filed Proposed because its premises are unproven -->
 
 # THEORY-449: Plants may have very low moral status
 

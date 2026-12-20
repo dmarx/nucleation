@@ -41,7 +41,7 @@ summary: >-
   and its "tout court" conclusion outruns §4.
 ---
 
-<!-- inactive-ok-file: THEORY-459 THEORY-586 THEORY-621 THEORY-687 THEORY-690 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-459, THEORY-586, THEORY-621, THEORY-687, THEORY-690 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-631: Unitary and open QT can't be ranked neutrally
 

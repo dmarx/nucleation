@@ -2,7 +2,7 @@
 number: 1512
 status: Proposed
 status_note: >-
-  On 2026-11-29: <!-- inactive-ok-file: TERM-177 — Proposed, Open or
+  On 2026-11-29: <!-- pattern-ok-file: retired-citations TERM-177 — Proposed, Open or
   new; cited in the note of 2026-11-29 -->
 
   It uses TERM-197, whose rivalry with TERM-177 is unruled. Its last
@@ -58,7 +58,7 @@ complements:
 - CLAIM-1532
 ---
 
-<!-- inactive-ok-file: CLAIM-1497 CLAIM-1517 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1497, CLAIM-1517, CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1512: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met
 

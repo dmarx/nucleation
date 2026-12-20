@@ -60,7 +60,7 @@ summary: >-
   "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-2017 — Proposed; the feud as an organization of its own, which this pairs with -->
+<!-- pattern-ok-file: retired-citations CLAIM-2017 — Proposed; the feud as an organization of its own, which this pairs with -->
 
 # CLAIM-2013: A feud and a peaceful trading community are alternative organizations of interdependence, each able to reproduce its enabling conditions and neither able to establish its own legitimacy
 

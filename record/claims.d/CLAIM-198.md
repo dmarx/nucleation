@@ -60,8 +60,8 @@ uses:
 bears_on:
 - QUESTION-034
 ---
-<!-- inactive-ok-file: CLAIM-169 THEORY-067 — Proposed; the account of interests this claim builds on, with its standing as it is -->
-<!-- inactive-ok-file: CLAIM-163 — Proposed; the open objection this claim answers in part -->
+<!-- pattern-ok-file: retired-citations CLAIM-169, THEORY-067 — Proposed; the account of interests this claim builds on, with its standing as it is -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Proposed; the open objection this claim answers in part -->
 
 # CLAIM-198: Preference reversal is not yet disunity
 

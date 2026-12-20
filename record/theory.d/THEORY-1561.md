@@ -29,7 +29,7 @@ summary: >-
   a mechanism installed by someone gone, reproduced by the host's own
   routine and hidden from it, which no one counts as the host's doing.
 ---
-<!-- inactive-ok-file: THEORY-1560 — Proposed; the readings filed with this entry, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1560 — Proposed; the readings filed with this entry, cited with their standing -->
 
 # THEORY-1561: Self-restoring compiler Trojan met in practice
 

@@ -48,7 +48,7 @@ summary: >-
   ([CLAIM-1376](CLAIM-1376.md)) and [QUESTION-053](../questions.d/QUESTION-053.md)'s choice between a group subject and
   convergence; not complementarity as a third option. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1376 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1376 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1511: Collective affect can be constituted by complementary local affects, so alignment and integration come apart
 

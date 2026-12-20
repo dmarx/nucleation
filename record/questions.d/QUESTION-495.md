@@ -27,8 +27,8 @@ summary: >-
   makes askable ([CLAIM-475](../claims.d/CLAIM-475.md)). The question's wording is the filer's,
   joining the owner's U21 to A's open problems.
 ---
-<!-- inactive-ok-file: CLAIM-1758 CLAIM-1775 THEORY-2059 THEORY-2318 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2034 THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1758, CLAIM-1775, THEORY-2059, THEORY-2318, THEORY-2444, THEORY-2447, THEORY-2452, THEORY-2455, THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2034, THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-495: What would make a learning process optimal, when some of the most valuable consequences of learning are changes in what the learner can later learn, ask and afford, which cannot be specified in advance; and when is investing in future learnability better than improving present competence?
 
@@ -91,7 +91,7 @@ Hospedales, Antoniou, Micaelli and Storkey ([THEORY-2034](../theory.d/THEORY-203
 No status change.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CLAIM-763 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-763 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 ChatGPT (A84) ranks this question foundational in its triage ([CLAIM-763](../claims.d/CLAIM-763.md)), as philosophical and decision-theoretic analysis of the evaluative standard. The questions it adds: "Should a learner preserve future adaptability even when its expected instrumental value is currently low?"; "Is the ability to acquire further capabilities intrinsically valuable or merely instrumentally useful?"; and which future possibilities must remain open for learning to count as "flourishing, autonomous, or well-governed". A next advance without an experiment: "Show which assumptions are necessary for a scalar optimum to exist". It also applies the question to the record itself: research triage faces the same problem ([CLAIM-763](../claims.d/CLAIM-763.md)).
 
@@ -99,7 +99,7 @@ ChatGPT (A84) ranks this question foundational in its triage ([CLAIM-763](../cla
 Two readings bear on the worry that the value of learning cannot be specified in advance. McDermott and colleagues ([NOTE-2138](../notes.d/NOTE-2138.md)) give a partial criterion: a later task benefits from pre-training as far as it is smooth over the structure pre-training induced, so given that structure, which unknown tasks will benefit is partly predictable. Anguita and colleagues ([NOTE-2159](../notes.d/NOTE-2159.md)) show a pretraining-time choice, the initialization's scales, whose value appears only at fine-tuning and depends on which task comes. Analogies to the question's object; no answer.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2081 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2081 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Stern and colleagues ([THEORY-2081](../theory.d/THEORY-2081.md)) give a narrow empirical case where
 investing in later learnability does not pay at matched compute except in
@@ -109,7 +109,7 @@ collecting more fine-tuning data and growing the model, and list the ideal
 pretraining ratio for a data-limited target as open.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 A partial historical answer from Kuhn ([THEORY-2094](../theory.d/THEORY-2094.md), and through a
 stand-in [THEORY-2096](../theory.d/THEORY-2096.md)): invest in the paradigm while its tools keep
@@ -120,7 +120,7 @@ revolutionary learning, which cuts against reading the question as a
 choice between the two.
 
 ## Note of 2026-11-23: the conditions for a scalar optimum
-<!-- inactive-ok-file: CLAIM-1197 CLAIM-1036 CLAIM-1130 ARG-227 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1197, CLAIM-1036, CLAIM-1130, ARG-227 — new; filed by the lead run of 2026-11-23 -->
 
 The lead run for ChatGPT's "Show which assumptions are necessary for a
 scalar optimum to exist" filed three claims and an argument. An optimal

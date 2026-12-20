@@ -37,9 +37,9 @@ summary: >-
   record. The catalogue is documented; the experiments on it are
   proposals.
 ---
-<!-- inactive-ok-file: CLAIM-147 CLAIM-034 — Proposed; open, and cited as open: the claim is under test, not settled -->
-<!-- inactive-ok-file: ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
-<!-- inactive-ok-file: THEORY-167 — Proposed; cited as the reading of Propp this case's analysis repeats, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-147, CLAIM-034 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; cited as the reading of Propp this case's analysis repeats, not as settled -->
 
 # CASE-038: TV Tropes
 

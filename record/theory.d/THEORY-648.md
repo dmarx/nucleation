@@ -40,9 +40,9 @@ summary: >-
   one feels it. It is a claim about the object of sociology, not a
   group-mind thesis.
 ---
-<!-- inactive-ok-file: THEORY-414 THEORY-575 THEORY-667 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; named to say this chapter neither supports nor moves it -->
-<!-- inactive-ok-file: LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour for consolidation of practice into structure, a pairing this record draws, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-414, THEORY-575, THEORY-667 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this chapter neither supports nor moves it -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour for consolidation of practice into structure, a pairing this record draws, not leaned on -->
 
 # THEORY-648: Social facts constrain from outside
 

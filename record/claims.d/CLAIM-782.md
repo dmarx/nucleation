@@ -44,7 +44,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-191 — Proposed; the claims this rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-191 — Proposed; the claims this rests on -->
 
 # CLAIM-782: Slowing vs anchoring turns on drift's clock
 

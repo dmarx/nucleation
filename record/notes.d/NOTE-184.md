@@ -36,9 +36,9 @@ summary: >-
   citation of Wade, Goodnight and others. The entry reports no new results
   of its own.
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-184: SEP — Units and levels of selection
 

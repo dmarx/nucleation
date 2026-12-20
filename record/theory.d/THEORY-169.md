@@ -57,7 +57,7 @@ summary: >-
 bears_on:
 - QUESTION-159
 ---
-<!-- inactive-ok-file: THEORY-2050 THEORY-2052 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2050, THEORY-2052 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-169: In-context conditioning is training, in kind
 
@@ -169,7 +169,7 @@ Background for [TERM-131](../terms.d/TERM-131.md) ([NOTE-2160](../notes.d/NOTE-2
 
 ## Note of 2026-11-26: von Oswald et al. (2023), read
 
-<!-- inactive-ok-block: THEORY-2313 — new; the reading this note reports -->
+<!-- pattern-ok-block: retired-citations THEORY-2313 — new; the reading this note reports -->
 
 Supports and extends this account. In the sequel to [LIT-792](../literature.d/LIT-792.md) ([LIT-3313](../literature.d/LIT-3313.md),
 [NOTE-2426](../notes.d/NOTE-2426.md)), Proposition 1 makes one causally masked linear

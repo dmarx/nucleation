@@ -64,8 +64,8 @@ bears_on:
 - QUESTION-025
 - QUESTION-207
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: THEORY-794 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations THEORY-794 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
 
 # THEORY-117: Pair coverage, not data volume, drives composition
 

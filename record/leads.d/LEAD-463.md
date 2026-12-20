@@ -31,7 +31,7 @@ summary: >-
   in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1933 CLAIM-1195 CLAIM-465 — Proposed; named as the record's nearest entries for three indicators -->
+<!-- pattern-ok-file: retired-citations CLAIM-1933, CLAIM-1195, CLAIM-465 — Proposed; named as the record's nearest entries for three indicators -->
 
 # LEAD-463: Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes
 

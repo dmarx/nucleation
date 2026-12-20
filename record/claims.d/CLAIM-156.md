@@ -93,9 +93,9 @@ corroborates:
 - CLAIM-349
 ---
 <!-- ref::uses-file: TERM-050 — stated in "intrapersonal synchronization"; the body applies the term without naming it -->
-<!-- inactive-ok-file: ARG-005 CLAIM-162 CLAIM-169 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: THEORY-044 THEORY-051 THEORY-067 — Proposed; the readings this conjecture sets its mechanism beside, with their weak standing stated -->
-<!-- inactive-ok-file: THEORY-2241 ARG-206 — new on 2026-11-22; the LEAD-078 reading of Ge et al. and the judgement that it does not show this claim's route -->
+<!-- pattern-ok-file: retired-citations ARG-005, CLAIM-162, CLAIM-169 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-044, THEORY-051, THEORY-067 — Proposed; the readings this conjecture sets its mechanism beside, with their weak standing stated -->
+<!-- pattern-ok-file: retired-citations THEORY-2241, ARG-206 — new on 2026-11-22; the LEAD-078 reading of Ge et al. and the judgement that it does not show this claim's route -->
 
 # CLAIM-156: Mindfulness changes which interests may act
 

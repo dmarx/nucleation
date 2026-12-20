@@ -368,7 +368,7 @@ reading supports nothing beyond it.
 
 ## Note of 2026-10-31: Simondon's method as a second constitutive template
 
-<!-- inactive-ok-file: TERM-087 — Unavailable, Open or Proposed; Simondon's book unread, the question filed from this note, and the term's senses -->
+<!-- pattern-ok-file: retired-citations TERM-087 — Unavailable, Open or Proposed; Simondon's book unread, the question filed from this note, and the term's senses -->
 
 The parent paper ([LIT-1902](../literature.d/LIT-1902.md), p. 1366) quotes Simondon's English
 translation ([LIT-1648](../literature.d/LIT-1648.md), unread here, p. 14). Research "consists in

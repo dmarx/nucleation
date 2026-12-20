@@ -74,12 +74,12 @@ complements:
 - CLAIM-350
 - CLAIM-535
 ---
-<!-- inactive-ok-file: THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: THEORY-277 — Proposed; the reading behind the qualification of 2026-10-14, not leaned on -->
-<!-- inactive-ok-file: THEORY-320 — Proposed; cited in a note of 2026-10-14 as a formal instance, not leaned on -->
-<!-- inactive-ok-file: CLAIM-213 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
-<!-- inactive-ok-file: CLAIM-161 — Proposed; the boundary claims this caution disciplines, open -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-204 CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-277 — Proposed; the reading behind the qualification of 2026-10-14, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-320 — Proposed; cited in a note of 2026-10-14 as a formal instance, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-213 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-161 — Proposed; the boundary claims this caution disciplines, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-204, CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-152: Sufficiency-based boundaries are target-relative
 
@@ -221,8 +221,8 @@ The claim is unchanged.
 A second source of relativity, from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md)). His Q-predicates are the finest partition a monadic language can express ("the strongest factual properties expressible in the system", §31), and the width of a property is defined only relative to the language's primitives (§32). That partition is relative to the vocabulary chosen, not to a target outcome as this claim's is. The two compose: what can be individuated at all is fixed by the language, and which partition wins by the target. The claim is unchanged.
 
 ## Note of 2026-11-19: McDermott and colleagues, read
-<!-- inactive-ok-file: THEORY-2072 — Proposed; cited from the readings of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2072 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md), corroborates; [NOTE-2138](../notes.d/NOTE-2138.md)): a partition sufficient for the pre-training labels serves a later task only as far as that task's labels are constant on its classes (Corollary 1), an instance of sufficiency being relative to the target.
 

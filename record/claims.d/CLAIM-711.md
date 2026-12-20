@@ -73,7 +73,7 @@ summary: >-
   opportunities lie, and leaves the "exposes" reading standing. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
 
 # CLAIM-711: Frictionless processes can be interruptible
 

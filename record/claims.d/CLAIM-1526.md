@@ -52,7 +52,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1541 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1541 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1526: The toy model of mutual production–consumption decay has no trap: its long-run capacity is set by independent maintenance alone
 

@@ -34,7 +34,7 @@ summary: >-
   not reproduced by the null it describes.
 ---
 
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the accounts this reading is placed against, not as support -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the accounts this reading is placed against, not as support -->
 
 
 # NOTE-421: Life as we know it

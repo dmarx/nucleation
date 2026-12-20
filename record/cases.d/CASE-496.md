@@ -50,7 +50,7 @@ summary: >-
   A's (ChatGPT, at A1 and A2 of the exchange "Academic Research on
   Prisons"), with the assistant's (Claude, in this session) where marked.
 ---
-<!-- inactive-ok-file: ARG-328 THEORY-2658 THEORY-2657 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations ARG-328, THEORY-2658, THEORY-2657 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 # CASE-496: Mississippi's per-diem private prisons and the conduct violations that lengthen stays
 

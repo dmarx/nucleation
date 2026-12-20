@@ -28,8 +28,8 @@ summary: >-
   second-hand facts from these works. Named in [NOTE-1213](../notes.d/NOTE-1213.md). Filed by the
   backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2230 THEORY-2231 THEORY-2232 THEORY-2233 CLAIM-661 — new or Proposed; the readings and the claim the note of 2026-11-22 reports -->
-<!-- inactive-ok-file: CASE-171 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2230, THEORY-2231, THEORY-2232, THEORY-2233, CLAIM-661 — new or Proposed; the readings and the claim the note of 2026-11-22 reports -->
+<!-- pattern-ok-file: retired-citations CASE-171 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-138: Read the endosymbiosis primaries behind the integration question and its cases
 

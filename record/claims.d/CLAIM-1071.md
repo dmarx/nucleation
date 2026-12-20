@@ -68,7 +68,7 @@ summary: 'The assistant''s, after the owner''s ruling ([CLAIM-1187](CLAIM-1187.m
   assistant''s (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CASE-391 CLAIM-1123 CLAIM-1189 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-391, CLAIM-1123, CLAIM-1189 — filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1071: Effortlessness as predictive economy
 

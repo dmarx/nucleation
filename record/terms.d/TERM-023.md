@@ -26,8 +26,8 @@ summary: >-
 complements:
 - TERM-100
 ---
-<!-- inactive-ok-file: ARG-051 CLAIM-1827 THEORY-1300 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-003 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations ARG-051, CLAIM-1827, THEORY-1300 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-003 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-023: will-organization
 

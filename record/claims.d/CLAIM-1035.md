@@ -65,7 +65,7 @@ summary: >-
   is A's (ChatGPT, in the exchange of 2026-11-22); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1055 CASE-344 LIT-267 — Proposed; the claims this rests on, filed with it on 2026-11-22, the PMI result it cites, its corpus test and the paper it reads -->
+<!-- pattern-ok-file: retired-citations CLAIM-1055, CASE-344, LIT-267 — Proposed; the claims this rests on, filed with it on 2026-11-22, the PMI result it cites, its corpus test and the paper it reads -->
 
 # CLAIM-1035: Discrete perspectives are not primitive
 

@@ -32,7 +32,7 @@ summary: >-
   The construction is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-840 — Proposed or new; the owner's conjecture and the reading this case checks -->
+<!-- pattern-ok-file: retired-citations CLAIM-840 — Proposed or new; the owner's conjecture and the reading this case checks -->
 
 # CASE-305: Site percolation and Reed–Frost cluster sizes
 

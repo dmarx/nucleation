@@ -36,7 +36,7 @@ summary: >-
   model is not recovered from the data.
 ---
 
-<!-- inactive-ok-file: THEORY-196 THEORY-188 — Proposed; cited as the THEORY this reading sources, as sibling findings in the batch, and as the account QUESTION-025 builds on -->
+<!-- pattern-ok-file: retired-citations THEORY-196, THEORY-188 — Proposed; cited as the THEORY this reading sources, as sibling findings in the batch, and as the account QUESTION-025 builds on -->
 
 # NOTE-672: Hyperbolic geometry of the olfactory space
 

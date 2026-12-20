@@ -84,7 +84,7 @@ reactions they constrain ([CLAIM-395](../claims.d/CLAIM-395.md)), and a Petri ne
 catalysts from reactants unless the net is written to.
 
 ## Note of 2026-12-08: what the run did
-<!-- inactive-ok-block: THEORY-2587 THEORY-2617 THEORY-2631 THEORY-2612 — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
+<!-- pattern-ok-block: retired-citations THEORY-2587, THEORY-2617, THEORY-2631, THEORY-2612 — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
 
 Run on branch claude/lead-399-readings. Read: [LIT-3567](../literature.d/LIT-3567.md) (arXiv preprint, in
 full; [NOTE-2536](../notes.d/NOTE-2536.md), [THEORY-2587](../theory.d/THEORY-2587.md)), [LIT-3575](../literature.d/LIT-3575.md) (arXiv v4; [NOTE-2468](../notes.d/NOTE-2468.md),

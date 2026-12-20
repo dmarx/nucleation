@@ -71,7 +71,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CLAIM-983 ARG-216 — new; the alternative reading and the argument both share -->
+<!-- pattern-ok-file: retired-citations CLAIM-983, ARG-216 — new; the alternative reading and the argument both share -->
 
 # CLAIM-986: Outside maintainer counts only if irreplaceable
 

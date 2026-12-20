@@ -47,8 +47,8 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1527 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CASE-437 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1527 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CASE-437 — Proposed; filed from the same exchange -->
 
 # LEAD-331: Remove a biased selection regime after varying periods and measure whether the organization's epistemic capacities recover at once or must be rebuilt
 

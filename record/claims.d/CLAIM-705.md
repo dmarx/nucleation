@@ -77,7 +77,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-711 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — filed from the same exchange, Proposed -->
 
 # CLAIM-705: Overload caps timely challenges at μ/λ
 

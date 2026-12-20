@@ -23,7 +23,7 @@ summary: >-
   and suppression system, with proliferative units as a possible
   intermediate level of selection.
 ---
-<!-- inactive-ok-file: THEORY-135 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-135 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # NOTE-562: Cancer across the tree of life: cooperation and cheating in multicellularity
 

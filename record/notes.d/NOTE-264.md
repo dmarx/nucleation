@@ -41,8 +41,8 @@ summary: >-
   (p. 201). The 1971 wanton/person taxonomy is gestured at in a single
   phrase and its apparatus is not restated.
 ---
-<!-- inactive-ok-file: THEORY-054 — Proposed; the SDT account named in Connections, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-029 THEORY-120 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-054 — Proposed; the SDT account named in Connections, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-120 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on them -->
 
 # NOTE-264: I. Taking Ourselves Seriously; II. Getting It Right
 

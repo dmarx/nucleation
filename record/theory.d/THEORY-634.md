@@ -39,7 +39,7 @@ summary: >-
 bounds:
 - CLAIM-369
 ---
-<!-- inactive-ok-file: THEORY-412 THEORY-492 — Proposed; accounts that name this paper, or a parallel, cited for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-412, THEORY-492 — Proposed; accounts that name this paper, or a parallel, cited for context, nothing here rests on their being settled -->
 
 # THEORY-634: Catalyst ring parity decides pattern mode
 

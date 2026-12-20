@@ -59,7 +59,7 @@ summary: >-
   is A's (ChatGPT, in the exchange "Explain Questions Answer Game");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1499 CLAIM-1512 TERM-177 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1302, CLAIM-1321, CLAIM-1499, CLAIM-1512, TERM-177 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # DISTINCTION-007: A feed manages availability; a record keeps persistence and provenance
 

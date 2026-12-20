@@ -59,8 +59,8 @@ bears_on:
 - QUESTION-039
 - QUESTION-193
 ---
-<!-- inactive-ok-file: THEORY-783 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
-<!-- inactive-ok-file: THEORY-186 THEORY-212 THEORY-039 — Proposed; accounts this one is set beside, none of them rested on -->
+<!-- pattern-ok-file: retired-citations THEORY-783 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-212, THEORY-039 — Proposed; accounts this one is set beside, none of them rested on -->
 
 # THEORY-253: Sign descent learns skills in sequence
 
@@ -214,7 +214,7 @@ Status and title are unchanged.
 
 ## Note of 2026-11-22: a derivation of the Domino effect ([LEAD-045](../leads.d/LEAD-045.md))
 
-<!-- inactive-ok-file: CASE-319 CLAIM-883 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-319, CLAIM-883 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
 
 Under "Not proved": [CLAIM-883](../claims.d/CLAIM-883.md) (Proposed) derives, for task vectors
 generic to the coordinates and many dimensions, du_i/dt = −c p_i u_i/‖p∘u‖₂

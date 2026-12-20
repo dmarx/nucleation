@@ -88,10 +88,10 @@ summary: >-
   It is not a structural realism that eliminates relata, and satisfying a
   specification is not being produced by it.
 ---
-<!-- inactive-ok-file: CLAIM-137 — claims the note connects (Proposed) and works unread here (Unavailable or Deferred) -->
-<!-- inactive-ok-file: THEORY-1086 — Proposed; Jaksland's conditional, cited as open -->
-<!-- inactive-ok-file: CLAIM-136 CLAIM-151 — Proposed; the domain cases, neighbours and objection this frame sits beside, cited as open -->
-<!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-137 — claims the note connects (Proposed) and works unread here (Unavailable or Deferred) -->
+<!-- pattern-ok-file: retired-citations THEORY-1086 — Proposed; Jaksland's conditional, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-136, CLAIM-151 — Proposed; the domain cases, neighbours and objection this frame sits beside, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1094, CLAIM-1105, CLAIM-1161, CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
 
 # CLAIM-477: Relata are to relations as realizations to specs
 
@@ -383,7 +383,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-01: being a constituent is fixed by the configuration a part enters
 
-<!-- inactive-ok-block: THEORY-1294 — Proposed; filed 2026-11-01, cited as context -->
+<!-- pattern-ok-block: retired-citations THEORY-1294 — Proposed; filed 2026-11-01, cited as context -->
 Baumgartner and Casini ([NOTE-1490](../notes.d/NOTE-1490.md), p. 16; [THEORY-1294](../theory.d/THEORY-1294.md)) define a
 part's constitutive relevance to a phenomenon as "an extrinsic property of
 that pair, which depends on whether Φi is contained in a constituting

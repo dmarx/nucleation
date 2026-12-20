@@ -27,9 +27,9 @@ summary: >-
   safely merge ([CLAIM-1427](../claims.d/CLAIM-1427.md)) and what a per-entry requirement can
   express ([CLAIM-1448](../claims.d/CLAIM-1448.md)). Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1368 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
-<!-- inactive-ok-file: ARG-339 — Proposed; cited in the note of 2026-12-13 on the collector readings -->
-<!-- inactive-ok-file: CLAIM-2003 ARG-335 ARG-331 ARG-333 ARG-338 ARG-336 ARG-337 ARG-330 ARG-334 ARG-332 CLAIM-1361 THEORY-2672 THEORY-2664 THEORY-2665 THEORY-2666 THEORY-2667 THEORY-2668 THEORY-2669 THEORY-2670 THEORY-2671 THEORY-2673 THEORY-2674 THEORY-2675 THEORY-2676 THEORY-2678 — Proposed; the readings and arguments of the forgetting lead, cited in its notes of 2026-12-13 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1365, TERM-186, TERM-182, CLAIM-1403, CLAIM-1395, CLAIM-1412, CLAIM-1389, CLAIM-1448, CLAIM-1368, CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
+<!-- pattern-ok-file: retired-citations ARG-339 — Proposed; cited in the note of 2026-12-13 on the collector readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-2003, ARG-335, ARG-331, ARG-333, ARG-338, ARG-336, ARG-337, ARG-330, ARG-334, ARG-332, CLAIM-1361, THEORY-2672, THEORY-2664, THEORY-2665, THEORY-2666, THEORY-2667, THEORY-2668, THEORY-2669, THEORY-2670, THEORY-2671, THEORY-2673, THEORY-2674, THEORY-2675, THEORY-2676, THEORY-2678 — Proposed; the readings and arguments of the forgetting lead, cited in its notes of 2026-12-13 -->
 
 # QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses?
 

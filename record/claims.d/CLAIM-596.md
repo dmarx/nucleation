@@ -123,7 +123,7 @@ sparing the time it would take to form.
 A qualification ([NOTE-2156](../notes.d/NOTE-2156.md)): the founding curriculum paper reports mostly end yields, the measure this claim says cannot tell a generative nucleus from a head start; only its language-model curve, where the curriculum model gets "better on the new words" quickly, speaks to the rate of the later step.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2063 THEORY-2067 THEORY-2074 THEORY-2076 THEORY-2082 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2063, THEORY-2067, THEORY-2074, THEORY-2076, THEORY-2082 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Most of the follow-up readings report yields, and so cannot tell a
 foundation that speeds later learning from a head start: Papadimitriou and
@@ -138,7 +138,7 @@ a figure, one run, no rate quantity. Supports the claim's diagnosis; no
 status change.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2088 THEORY-2089 THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2088, THEORY-2089, THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Two task-composition readings measure the rate of a later step against a
 component, which this claim asks for: Goudar and colleagues

@@ -35,7 +35,7 @@ variant_of:
 bears_on:
 - QUESTION-269
 ---
-<!-- inactive-ok-file: CLAIM-440 — Proposed; the valence claim whose part 3 this study bears on, cited in prose -->
+<!-- pattern-ok-file: retired-citations CLAIM-440 — Proposed; the valence claim whose part 3 this study bears on, cited in prose -->
 
 # CASE-366: Three-perspective agenda model
 

@@ -35,7 +35,7 @@ draws_on:
 - THEORY-091
 - THEORY-103
 ---
-<!-- inactive-ok-file: THEORY-091 THEORY-103 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
+<!-- pattern-ok-file: retired-citations THEORY-091, THEORY-103 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
 
 # TERM-082: consciousness
 

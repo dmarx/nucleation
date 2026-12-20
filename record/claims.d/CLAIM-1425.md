@@ -51,7 +51,7 @@ summary: >-
   itself." A16 cites [SYNTHESIS-091](../syntheses.d/SYNTHESIS-091.md) for the separation of what can persist
   from what ought to. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-091 SYNTHESIS-093 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-091, SYNTHESIS-093 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1425: Governing a purpose includes being able to end it
 

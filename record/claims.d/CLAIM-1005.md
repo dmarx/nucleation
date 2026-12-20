@@ -63,8 +63,8 @@ summary: >-
   its absence. [ARG-232](../arguments.d/ARG-232.md) sets out the inference. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-232 — new; the reading, the objection and the argument filed with this claim -->
-<!-- inactive-ok-file: CLAIM-707 — Proposed; the claims it complements and corroborates and the case it draws on -->
+<!-- pattern-ok-file: retired-citations ARG-232 — new; the reading, the objection and the argument filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed; the claims it complements and corroborates and the case it draws on -->
 
 # CLAIM-1005: Tempe: criminal law convicted only the operator
 

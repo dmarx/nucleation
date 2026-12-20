@@ -23,7 +23,7 @@ summary: >-
   CECOT case, where two governments coordinated without one intention.
   Proposed.
 ---
-<!-- inactive-ok-file: CLAIM-1351 CLAIM-332 CLAIM-415 TERM-063 THEORY-076 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1351, CLAIM-332, CLAIM-415, TERM-063, THEORY-076 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-080: collective intention
 

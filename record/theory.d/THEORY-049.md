@@ -68,7 +68,7 @@ summary: >-
 bears_on:
 - QUESTION-066
 ---
-<!-- inactive-ok-file: THEORY-054 THEORY-154 — Proposed; a neighbour named in Connections, and the rival account -->
+<!-- pattern-ok-file: retired-citations THEORY-054, THEORY-154 — Proposed; a neighbour named in Connections, and the rival account -->
 
 # THEORY-049: Control lowers motivation; competence info raises
 
@@ -166,6 +166,6 @@ The status is unchanged.
 
 ## Note of 2026-11-27: applied to a chatbot's praise
 
-<!-- inactive-ok-block: CLAIM-1379 — new; the claim that applies this account -->
+<!-- pattern-ok-block: retired-citations CLAIM-1379 — new; the claim that applies this account -->
 
 [CLAIM-1379](../claims.d/CLAIM-1379.md) applies this account: a sycophantic chatbot's praise is informational, so it raises intrinsic motivation to continue, which helps explain the length of the conversations that co-create delusions. A use of this account; no change to its status.

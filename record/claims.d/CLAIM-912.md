@@ -65,7 +65,7 @@ summary: >-
   [QUESTION-481](../questions.d/QUESTION-481.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-913 CLAIM-911 — new, filed for LEAD-033 -->
+<!-- pattern-ok-file: retired-citations CLAIM-913, CLAIM-911 — new, filed for LEAD-033 -->
 
 # CLAIM-912: Rejection needs an imported standing principle
 

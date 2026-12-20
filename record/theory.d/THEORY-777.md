@@ -54,7 +54,7 @@ bears_on:
 - QUESTION-517
 ---
 
-<!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # THEORY-777: Decimation keeps only relevant Fisher directions
 

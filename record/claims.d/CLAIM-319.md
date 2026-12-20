@@ -58,7 +58,7 @@ summary: >-
   says nothing about whether any data are contextual.
 ---
 <!-- ref::uses-file: TERM-043 — applied unnamed: the weighted observational distortion D_obs computed in the example is the observational component of the profile this term defines -->
-<!-- inactive-ok-file: CLAIM-201 CLAIM-105 — Proposed; the narrowing that rests on this and the headline it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-201, CLAIM-105 — Proposed; the narrowing that rests on this and the headline it bears on, cited as open -->
 
 # CLAIM-319: One context flips an odd cycle's contextuality
 

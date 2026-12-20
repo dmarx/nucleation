@@ -32,7 +32,7 @@ summary: >-
   creative transposition.
 ---
 
-<!-- inactive-ok-file: THEORY-170 — Proposed; filed from this reading, under test -->
+<!-- pattern-ok-file: retired-citations THEORY-170 — Proposed; filed from this reading, under test -->
 
 # NOTE-614: On Linguistic Aspects of Translation
 

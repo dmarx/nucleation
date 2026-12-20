@@ -117,8 +117,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-060 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; the entries on which provenance matters -->
+<!-- pattern-ok-file: retired-citations ARG-060 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; the entries on which provenance matters -->
 <!-- ref::uses-file: TERM-064 — "a new distinction it can make legible", one of the three things self-formation produces, is legibility in TERM-064's sense -->
 <!-- ref::uses-file: TERM-099 — the self-formation the claim defines, production by the agent's own activity on a discrepancy it cannot yet resolve, is TERM-099's, which states this claim's definition -->
 <!-- ref::uses-file: TERM-100 — telling self-formation apart from "a capacity installed or upheld from outside" by interventions on what produces and maintains it is TERM-100's formation and maintenance provenance -->

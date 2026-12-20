@@ -84,10 +84,10 @@ bears_on:
 - QUESTION-029
 - QUESTION-075
 ---
-<!-- inactive-ok-file: CLAIM-255 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-151 — Superseded (by CLAIM-220) or Proposed; the line's receiver-side claims this one was placed beside, cited as they stood -->
-<!-- inactive-ok-file: CLAIM-171 — Proposed; the open objection to this claim -->
-<!-- inactive-ok-file: CLAIM-204 CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-255 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-151 — Superseded (by CLAIM-220) or Proposed; the line's receiver-side claims this one was placed beside, cited as they stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-171 — Proposed; the open objection to this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-204, CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-160: Intended meaning is fixed at the write
 

@@ -27,9 +27,9 @@ summary: >-
   with prosocial intentions. The seven are strongly intercorrelated.
 ---
 
-<!-- inactive-ok-file: LIT-496 — Proposed: the MAC-Q this paper validates, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-496 — Proposed: the MAC-Q this paper validates, filed in the same batch -->
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test, whose verdict this reading bears on -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test, whose verdict this reading bears on -->
 
 # NOTE-397: Yilmaz, Harma & Doğruyol 2021, the MAC-Q in Turkey
 

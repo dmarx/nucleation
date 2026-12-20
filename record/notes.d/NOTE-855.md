@@ -27,7 +27,7 @@ summary: >-
   article is a reference with internal inconsistencies, including an
   unsourced edit of 2026-09-30 to the date of the notation's origin.
 ---
-<!-- inactive-ok-file: NOTE-215 — Superseded; the seeded skim this reading replaces -->
+<!-- pattern-ok-file: retired-citations NOTE-215 — Superseded; the seeded skim this reading replaces -->
 
 # NOTE-855: Bra–ket notation (Wikipedia)
 

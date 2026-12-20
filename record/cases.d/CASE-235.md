@@ -50,10 +50,10 @@ summary: >-
   [QUESTION-095](../questions.d/QUESTION-095.md), whether storing a result and amortizing a computation are
   one trade, as a domain the question does not yet hold.
 ---
-<!-- inactive-ok-file: THEORY-1639 THEORY-1643 THEORY-1645 THEORY-1642 THEORY-1641 — Proposed; the readings of 2026-11-12, cited in its note -->
-<!-- inactive-ok-file: CLAIM-647 — Proposed; filed from the same exchange, cited in its note -->
-<!-- inactive-ok-file: THEORY-331 — Proposed; the reading of inference-aware scaling the case is set against -->
-<!-- inactive-ok-file: CASE-234 — Proposed; the study proposed with this case -->
+<!-- pattern-ok-file: retired-citations THEORY-1639, THEORY-1643, THEORY-1645, THEORY-1642, THEORY-1641 — Proposed; the readings of 2026-11-12, cited in its note -->
+<!-- pattern-ok-file: retired-citations CLAIM-647 — Proposed; filed from the same exchange, cited in its note -->
+<!-- pattern-ok-file: retired-citations THEORY-331 — Proposed; the reading of inference-aware scaling the case is set against -->
+<!-- pattern-ok-file: retired-citations CASE-234 — Proposed; the study proposed with this case -->
 
 # CASE-235: Character consistency: LoRA or references
 

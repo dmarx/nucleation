@@ -55,7 +55,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Explain Questions Answer
   Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-162 THEORY-494 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-162, THEORY-494 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1490: Gluttony is reproductive pursuit that outruns countervailing concerns
 
@@ -119,7 +119,7 @@ the model as stated.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A14 §7
 
-<!-- inactive-ok-file: CLAIM-1487 CLAIM-1491 CLAIM-1496 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1487, CLAIM-1491, CLAIM-1496 — Proposed; the entries this note of 2026-12-06 names -->
 
 A14 §7 (A's voice, after the owner's U11, [CLAIM-1896](CLAIM-1896.md)) reads this
 claim's organizational clause onto the economy as "**collective

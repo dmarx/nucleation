@@ -50,8 +50,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-311 CLAIM-871 CLAIM-870 — new; the study this claim reports and the two readings filed with it -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion tested and the constructions it is tested on -->
+<!-- pattern-ok-file: retired-citations CASE-311, CLAIM-871, CLAIM-870 — new; the study this claim reports and the two readings filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the criterion tested and the constructions it is tested on -->
 
 # CLAIM-869: Block test misses the Life block
 

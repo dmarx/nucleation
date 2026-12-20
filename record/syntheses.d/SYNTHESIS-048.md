@@ -124,10 +124,10 @@ integrates:
 - QUESTION-469
 - QUESTION-490
 ---
-<!-- inactive-ok-file: ARG-056 ARG-072 CASE-163 CASE-227 CLAIM-157 CLAIM-167 CLAIM-170 CLAIM-174 CLAIM-274 CLAIM-327 CLAIM-367 CLAIM-417 CLAIM-510 CLAIM-511 CLAIM-514 CLAIM-519 CLAIM-544 CLAIM-603 CLAIM-610 CLAIM-616 CLAIM-618 SYNTHESIS-029 SYNTHESIS-032 SYNTHESIS-037 SYNTHESIS-041 SYNTHESIS-042 SYNTHESIS-043 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-047 ARG-068 CLAIM-473 THEORY-787 — Rejected; components and citations, with their standing -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question QUESTION-093 refines, cited in the links to other parts -->
-<!-- inactive-ok-file: SYNTHESIS-006 — Superseded; cited as the entry its claim returned from, not integrated -->
+<!-- pattern-ok-file: retired-citations ARG-056, ARG-072, CASE-163, CASE-227, CLAIM-157, CLAIM-167, CLAIM-170, CLAIM-174, CLAIM-274, CLAIM-327, CLAIM-367, CLAIM-417, CLAIM-510, CLAIM-511, CLAIM-514, CLAIM-519, CLAIM-544, CLAIM-603, CLAIM-610, CLAIM-616, CLAIM-618, SYNTHESIS-029, SYNTHESIS-032, SYNTHESIS-037, SYNTHESIS-041, SYNTHESIS-042, SYNTHESIS-043 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-047, ARG-068, CLAIM-473, THEORY-787 — Rejected; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question QUESTION-093 refines, cited in the links to other parts -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-006 — Superseded; cited as the entry its claim returned from, not integrated -->
 
 # SYNTHESIS-048: Interconnection to individuation: a partial order
 

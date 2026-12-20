@@ -27,7 +27,7 @@ summary: >-
   use with "eager acceptance". It says nothing about what keeping one
   costs.
 ---
-<!-- inactive-ok-file: CLAIM-179 CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 
 # NOTE-811: Kunz & Rittel — Issues as Elements of Information Systems
 

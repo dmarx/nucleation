@@ -81,8 +81,8 @@ summary: >-
   not say that the agent picture is right, or that organizations are
   aggregates of members.
 ---
-<!-- inactive-ok-file: THEORY-2292 THEORY-2288 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1278 — Proposed; the reading whose refutation condition part 2 meets, and the synthesis it sits beside -->
+<!-- pattern-ok-file: retired-citations THEORY-2292, THEORY-2288 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1278 — Proposed; the reading whose refutation condition part 2 meets, and the synthesis it sits beside -->
 
 # CLAIM-526: Coexisting levels keep the question of levels
 

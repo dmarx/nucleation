@@ -59,7 +59,7 @@ summary: >-
   It does not say that determinism rules out responsibility; that is
   argued in Chapter 4, which was not read.
 ---
-<!-- inactive-ok-file: THEORY-119 THEORY-040 — Proposed; the accounts this one stands beside, open -->
+<!-- pattern-ok-file: retired-citations THEORY-119, THEORY-040 — Proposed; the accounts this one stands beside, open -->
 
 # THEORY-316: Frankfurt cases spare causal-history conditions
 

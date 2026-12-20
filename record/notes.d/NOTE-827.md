@@ -32,9 +32,9 @@ summary: >-
   comparator site, is proposed as its correlate. Coercive instruction
   reduces it.
 ---
-<!-- inactive-ok-file: THEORY-322 THEORY-300 — Proposed; the accounts filed from this reading -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; manipulation accounts this reading is compared with, not leaned on -->
-<!-- inactive-ok-file: CLAIM-062 — Superseded; the owner's reply that kept agency apart from phenomenal experience, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-322, THEORY-300 — Proposed; the accounts filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; manipulation accounts this reading is compared with, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-062 — Superseded; the owner's reply that kept agency apart from phenomenal experience, named and not leaned on -->
 
 # NOTE-827: Haggard — Sense of agency in the human brain
 

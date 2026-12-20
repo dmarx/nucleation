@@ -58,7 +58,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-035 — new, named in the note of 2026-12-14 -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-035 — new, named in the note of 2026-12-14 -->
 
 # CLAIM-1607: Justice includes developing an organization that relieves conflicts among justified demands
 

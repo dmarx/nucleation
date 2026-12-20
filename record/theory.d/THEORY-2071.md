@@ -55,7 +55,7 @@ Pythia-architecture models at 160M and 1B; one 1B run; a restarted
 warmup in all two-phase arms; post-hoc ablation for mechanism.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: ARG-122 THEORY-2067 THEORY-2075 THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-122, THEORY-2067, THEORY-2075, THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Three readings bear on this account. Stern and colleagues
 ([THEORY-2081](THEORY-2081.md); [NOTE-2152](../notes.d/NOTE-2152.md)) qualify its generality: with a tuned
@@ -78,7 +78,7 @@ that a first phase can run too long, the pair suggests a short, bounded
 dose (the filer's inference). Argued in [ARG-122](../arguments.d/ARG-122.md).
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2086 THEORY-2087 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2086, THEORY-2087 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Zhang, Lepori and Pavlick ([THEORY-2087](THEORY-2087.md)) go further on mechanism than
 this account's post hoc pruning: the located component alone, transplanted

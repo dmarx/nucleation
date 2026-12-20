@@ -34,7 +34,7 @@ summary: >-
   bound is strict and asymptotic in rank. It grounds [CLAIM-848](../claims.d/CLAIM-848.md)'s premise
   in that corrected form ([ARG-169](../arguments.d/ARG-169.md)).
 ---
-<!-- inactive-ok-file: CLAIM-848 ARG-169 — Proposed or new; the claims this reading bears on and the argument for its support -->
+<!-- pattern-ok-file: retired-citations CLAIM-848, ARG-169 — Proposed or new; the claims this reading bears on and the argument for its support -->
 
 # THEORY-2174: V1 eigenspectrum follows a 1/n power law
 

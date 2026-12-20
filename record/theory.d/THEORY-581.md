@@ -37,7 +37,7 @@ summary: >-
   "unifying theory" of the title is a framing: the EI section re-describes
   a known decomposition and adds no result.
 ---
-<!-- inactive-ok-file: THEORY-268 THEORY-497 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-268, THEORY-497 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
 
 # THEORY-581: Coarser scale can be more synergy-biased
 

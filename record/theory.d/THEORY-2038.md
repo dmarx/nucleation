@@ -43,7 +43,7 @@ summary: >-
   also shows that kink locations are set by history, not by the charge
   ([CLAIM-694](../claims.d/CLAIM-694.md)). Read in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2038: Kink counts predictable before freeze-out
 

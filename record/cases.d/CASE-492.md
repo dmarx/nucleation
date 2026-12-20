@@ -39,7 +39,7 @@ summary: >-
   boundary question, conferral or extraction, is the assistant's (Claude,
   in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1869 — Proposed; the claim this case bounds, cited as such -->
+<!-- pattern-ok-file: retired-citations CLAIM-1869 — Proposed; the claim this case bounds, cited as such -->
 
 # CASE-492: A confined person's compelled contribution to the operator's revenue
 

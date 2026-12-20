@@ -123,7 +123,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-01: two senses of "realized"
 
-<!-- inactive-ok-block: THEORY-1294 — Proposed or newly filed; the readings and claims that split this question, cited as context -->
+<!-- pattern-ok-block: retired-citations THEORY-1294 — Proposed or newly filed; the readings and claims that split this question, cited as context -->
 The mechanistic-constitution readings of this date split this claim's
 third question, "what mechanisms realize those capabilities, shown by
 interventions that discriminate implementations".

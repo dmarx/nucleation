@@ -63,7 +63,7 @@ presupposes:
 bears_on:
 - QUESTION-036
 ---
-<!-- inactive-ok-file: CLAIM-193 — Proposed; cited in the history note of 2026-11-11 for what it says of QUESTION-036 -->
+<!-- pattern-ok-file: retired-citations CLAIM-193 — Proposed; cited in the history note of 2026-11-11 for what it says of QUESTION-036 -->
 
 # THEORY-019: Spectral degeneracy doesn't identify a symmetry
 

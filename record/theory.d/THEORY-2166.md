@@ -37,7 +37,7 @@ summary: >-
   hypercorner, and the method requires nested edges and corners, which an
   ellipsoid with a hierarchy of widths lacks.
 ---
-<!-- inactive-ok-file: CLAIM-833 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
+<!-- pattern-ok-file: retired-citations CLAIM-833 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
 
 # THEORY-2166: Geodesics to manifold edges reduce sloppy models
 

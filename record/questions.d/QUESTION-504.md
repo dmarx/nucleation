@@ -50,7 +50,7 @@ the score. A design that keeps the user's capacity, for instance assistance
 withdrawn as skill grows, would be the repair to test beside it.
 
 ## Note of 2026-11-22: a removal arm in a scroll study, from the exchange "Explain First Contact RL"
-<!-- inactive-ok-file: CASE-419 — Proposed or Open; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
+<!-- pattern-ok-file: retired-citations CASE-419 — Proposed or Open; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
 
 A8 §3B of that exchange applies this question to an adaptive scroll
 interface: a high score "measures the human-machine system *with the

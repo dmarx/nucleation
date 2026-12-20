@@ -49,8 +49,8 @@ summary: >-
   progressively less effective at consummatory curation." The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1531 TERM-199 TERM-201 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1531, TERM-199, TERM-201 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # DISTINCTION-008: Appetitive curation changes what is pursued; consummatory curation changes what consuming it accomplishes
 
@@ -73,7 +73,7 @@ later use, an independently rated usefulness). The test is [LEAD-328](../leads.d
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A14 §5
 
-<!-- inactive-ok-file: CLAIM-1525 — Proposed; the entry this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1525 — Proposed; the entry this note of 2026-12-06 names -->
 
 A14 §5 (A's voice, after the owner's U11, [CLAIM-1896](../claims.d/CLAIM-1896.md)) draws a further
 axis of curation:

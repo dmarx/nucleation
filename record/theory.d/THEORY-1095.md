@@ -39,7 +39,7 @@ summary: >-
   with z < 2, which is expected "on physical grounds". The change-of-
   neighbours mechanism is a heuristic. Proposed for those two steps.
 ---
-<!-- inactive-ok-file: THEORY-2199 — Proposed or Skimmed; the reading of the long paper, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2199 — Proposed or Skimmed; the reading of the long paper, 2026-11-22 -->
 
 # THEORY-1095: Flocks keep long-range order in 2D
 

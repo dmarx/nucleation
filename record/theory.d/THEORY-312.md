@@ -29,7 +29,7 @@ summary: >-
   remainder's sign reversed). It does not say InfoNCE is HSIC, and it says
   nothing of the finite-batch estimator.
 ---
-<!-- inactive-ok-file: THEORY-001 — Proposed; the MMD reading of the same HSIC term, and the accounts of InfoNCE's optimum and of mutual information it is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; the MMD reading of the same HSIC term, and the accounts of InfoNCE's optimum and of mutual information it is set beside -->
 
 # THEORY-312: InfoNCE upper-bounds a kernel dependence loss
 

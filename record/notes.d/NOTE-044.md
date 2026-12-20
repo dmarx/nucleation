@@ -36,8 +36,8 @@ summary: >-
   non-contextual by definition, not from an argument against decoherence.
 ---
 
-<!-- inactive-ok-file: LIT-001 — Rejected; named in Connections only to say no specific link holds -->
-<!-- inactive-ok-file: THEORY-010 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-001 — Rejected; named in Connections only to say no specific link holds -->
+<!-- pattern-ok-file: retired-citations THEORY-010 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-044: Grangier & Auffèves, What is quantum in quantum randomness?
 

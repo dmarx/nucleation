@@ -33,7 +33,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-236 — Proposed, filed by the lead run of 2026-11-22 and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations ARG-236 — Proposed, filed by the lead run of 2026-11-22 and cited in the note of that date -->
 
 # LEAD-196: Read the consumer-resource competition works
 

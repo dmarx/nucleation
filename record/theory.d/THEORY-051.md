@@ -79,7 +79,7 @@ corroborates:
 - CLAIM-156
 - CLAIM-349
 ---
-<!-- inactive-ok-file: THEORY-050 THEORY-044 — Proposed; the model this presupposes and the conceptual account of the self -->
+<!-- pattern-ok-file: retired-citations THEORY-050, THEORY-044 — Proposed; the model this presupposes and the conceptual account of the self -->
 
 # THEORY-051: Self as context is how ACT reduces suffering
 

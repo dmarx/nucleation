@@ -23,7 +23,7 @@ summary: >-
   many locally reasonable decisions. The remedy is making boundaries
   visible, not suppressing errors.
 ---
-<!-- inactive-ok-file: THEORY-144 — Proposed; filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; filed in this batch -->
 
 # NOTE-584: Risk management in a dynamic society: a modelling problem
 

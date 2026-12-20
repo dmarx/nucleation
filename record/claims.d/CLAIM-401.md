@@ -155,7 +155,7 @@ by moving the goalposts", applied to the axes.
 
 ## Note of 2026-10-26: one kernel, several verdicts
 
-<!-- inactive-ok-file: CASE-164 CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as witnesses, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-164, CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as witnesses, nothing here rests on them -->
 
 [CASE-164](../cases.d/CASE-164.md) computes on one exactly known 192-state kernel conditions
 this claim says are of different kinds, and they come apart as it says.
@@ -180,8 +180,8 @@ budget allows. These are witnesses of the distinctions in one stipulated
 model, not an argument for the classification. The claim is unchanged.
 
 ## Note of 2026-11-19: Carnap, read
-<!-- inactive-ok-file: THEORY-2004 — newly filed; the reading of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2004 — newly filed; the reading of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 Carnap's two requirements on a language for inductive logic (§18B) are of
 the two kinds the claim separates ([THEORY-2004](../theory.d/THEORY-2004.md), corroborates).

@@ -98,7 +98,7 @@ already says ("What it cannot show").
 
 ## Note of 2026-11-12: the silent alarm, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-240 CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-240, CASE-242 — filed from the same exchange, Proposed -->
 In the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07), A8 §3 maps this case onto a
 silent alarm under test: "Did the test smoke reach the sensor? Did the
 sensor detect it? Did its relay fail?" A5 §1 had drawn the same limit on

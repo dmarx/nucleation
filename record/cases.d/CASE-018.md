@@ -24,9 +24,9 @@ illustrates:
 - CLAIM-091
 - CLAIM-151
 ---
-<!-- inactive-ok-file: ARG-002 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: CLAIM-091 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; a claim this case illustrates, open -->
+<!-- pattern-ok-file: retired-citations ARG-002 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-091 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; a claim this case illustrates, open -->
 
 # CASE-018: "You blow it all on sex and booze", four speakers
 

@@ -21,8 +21,8 @@ summary: >-
   and the owner's next turn (U19) adds concentration of measure as the
   baseline any such model has to beat ([CLAIM-822](../claims.d/CLAIM-822.md)).
 ---
-<!-- inactive-ok-file: CLAIM-798 CLAIM-842 THEORY-1095 THEORY-2051 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
-<!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations CLAIM-798, CLAIM-842, THEORY-1095, THEORY-2051 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
+<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # QUESTION-515: What follows if the representational manifold a deep network learns, a high-dimensional system, is modelled as an active-matter system?
 

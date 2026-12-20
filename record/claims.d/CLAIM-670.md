@@ -64,8 +64,8 @@ summary: >-
   Unavailable. Interpretive. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1844 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the claims this one sets beside, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1844 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the claims this one sets beside, cited with their standing -->
 
 # CLAIM-670: An arrangement can produce exploitable dependence
 
@@ -123,7 +123,7 @@ added an encumbrance.
 No relation written.
 
 ## Note of 2026-11-17: hold-up as a second route to produced dependence, and a misattributed source, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-728 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-728 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A53 §2 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), at the owner's U24 ("labor theory, contract theory, and auction theory are feeling relevant"), relays the hold-up problem of incomplete-contract theory: a worker invests years in skills "useful primarily to one employer"; once the investment is made "the employee's outside options may be limited", and "The employer can attempt to renegotiate compensation, knowing the employee would lose much of their investment by leaving." A ties it to this claim ("It fits our discussion of dependency-producing exploitation"): "**The original exchange can be advantageous and apparently voluntary while progressively changing the power each participant possesses over later exchanges.**"
 

@@ -68,7 +68,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CLAIM-986 ARG-216 — new; the alternative reading and the argument both share -->
+<!-- pattern-ok-file: retired-citations CLAIM-986, ARG-216 — new; the alternative reading and the argument both share -->
 
 # CLAIM-983: Maintainer is channel, not content transmitted
 

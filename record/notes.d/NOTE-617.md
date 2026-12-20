@@ -31,7 +31,7 @@ summary: >-
   applicability conditions, with predictions that differ from Reiter's,
   Delgrande's, Asher and Morreau's and inheritance-net theories.
 ---
-<!-- inactive-ok-file: THEORY-162 — Proposed; filed from this reading with two others -->
+<!-- pattern-ok-file: retired-citations THEORY-162 — Proposed; filed from this reading with two others -->
 
 # NOTE-617: Defaults in Update Semantics
 

@@ -70,7 +70,7 @@ bounds:
 - CLAIM-521
 - CLAIM-626
 ---
-<!-- inactive-ok-file: THEORY-128 — Proposed; the reef-recovery account, named for the Hughes case -->
+<!-- pattern-ok-file: retired-citations THEORY-128 — Proposed; the reef-recovery account, named for the Hughes case -->
 
 # THEORY-136: Abrupt change doesn't show alternative states
 

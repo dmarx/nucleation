@@ -54,7 +54,7 @@ summary: >-
 uses:
 - TERM-077
 ---
-<!-- inactive-ok-file: TERM-076 — Proposed; the second-hand reading of Monderer and Shapley and the term this claim underwrites, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed; the second-hand reading of Monderer and Shapley and the term this claim underwrites, cited as open -->
 
 # CLAIM-434: A potential exists iff winning moves are acyclic
 

@@ -41,8 +41,8 @@ summary: >-
 draws_on:
 - THEORY-646
 ---
-<!-- inactive-ok-file: THEORY-646 — Proposed or Deferred; the claim this design would test and the objections to it, cited as open -->
-<!-- inactive-ok-file: CASE-376 CLAIM-971 — the executed study built from this design and its finding, filed from LEAD-134 on 2026-11-22 (new; CLAIM-971 Proposed) -->
+<!-- pattern-ok-file: retired-citations THEORY-646 — Proposed or Deferred; the claim this design would test and the objections to it, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-376, CLAIM-971 — the executed study built from this design and its finding, filed from LEAD-134 on 2026-11-22 (new; CLAIM-971 Proposed) -->
 
 # CASE-114: The imagined owner
 

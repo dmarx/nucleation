@@ -59,9 +59,9 @@ summary: >-
   legibility adds a third state or renames the weight. It is the place
   where the record's mathematics can test the owner's new concept.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-838 — Proposed; readings of 2026-10-21 named as static candidates, not answers -->
-<!-- inactive-ok-file: CLAIM-338 — Proposed; the claims and the candidate term the question works from, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-838 — Proposed; readings of 2026-10-21 named as static candidates, not answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-338 — Proposed; the claims and the candidate term the question works from, cited as open -->
 
 # QUESTION-253: In the coupled meaning–authority model, is authority's effect on what becomes legible as evidence a third channel beside β and γ, a slower variable with an instability condition of its own, or is it already the commitment regime's κ′, how far the prevailing interpretation bends the reading of the evidence?
 

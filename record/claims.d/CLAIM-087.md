@@ -75,7 +75,7 @@ rests_on:
 bears_on:
 - QUESTION-012
 ---
-<!-- inactive-ok-file: CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-087: Cross-modal renderings can improve access
 

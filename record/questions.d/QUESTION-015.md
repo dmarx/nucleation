@@ -24,7 +24,7 @@ summary: >-
   The intervention test that would show it across realizers is
   [CLAIM-027](../claims.d/CLAIM-027.md)'s defeated_if, not yet run.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # QUESTION-015: Given an independently warranted agent with several available action-generating regimes, what maintained relations govern which of them becomes practically effective?
 

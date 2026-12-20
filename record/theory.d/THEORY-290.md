@@ -52,7 +52,7 @@ summary: >-
 bears_on:
 - QUESTION-173
 ---
-<!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; the transient-diversity account this one is set beside -->
 
 # THEORY-290: Debate equilibria can fall short of truth
 

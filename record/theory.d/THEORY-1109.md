@@ -85,7 +85,7 @@ summary: >-
   as support for syntrophy; it does not discriminate syntrophy from other
   symbiogenetic models.
 ---
-<!-- inactive-ok-file: THEORY-1205 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1205 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 # THEORY-1109: LECA central carbon metabolism was chimeric
 
 ## Source

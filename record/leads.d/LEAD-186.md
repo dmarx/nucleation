@@ -31,7 +31,7 @@ summary: >-
   Named in [ARG-079](../arguments.d/ARG-079.md) and the curation entry of 2026-11-12 (015626). Filed by
   the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-079 CLAIM-647 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-079, CLAIM-647 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-186: Read the owed IP-Adapter work and test whether a LoRA learned on one base model is reusable on its successor
 

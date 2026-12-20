@@ -54,8 +54,8 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
-<!-- inactive-ok-file: THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
+<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 # THEORY-754: Energy transfer is local in scale
 
 ## Source

@@ -64,9 +64,9 @@ summary: >-
   distinction content is the assistant's, in the body. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1493 TERM-195 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-169 CLAIM-680 CLAIM-1352 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1493, TERM-195 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1036, CLAIM-169, CLAIM-680, CLAIM-1352 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1423: A new value is a newly consequential distinction
 

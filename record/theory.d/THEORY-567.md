@@ -30,9 +30,9 @@ summary: >-
   or rare group splitting. Every mechanism is modelled with the donation
   game, so mutualism, coordination and conflict are outside it.
 ---
-<!-- inactive-ok-file: THEORY-655 — Proposed; Hamilton's generalization, named beside the threshold this account restates -->
+<!-- pattern-ok-file: retired-citations THEORY-655 — Proposed; Hamilton's generalization, named beside the threshold this account restates -->
 
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for listing this review as incomplete -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for listing this review as incomplete -->
 
 # THEORY-567: Five mechanisms each stabilise cooperation
 

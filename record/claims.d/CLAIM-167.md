@@ -54,9 +54,9 @@ summary: >-
   Third, whether a one-way driver is inside the block or an input is a
   choice relative to the target. Direction tells peers from hierarchy.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the agency question this reply keeps apart from system-hood -->
-<!-- inactive-ok-file: CLAIM-173 — Rejected by this reply; cited as the objection answered -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion this defends, the entrainment claim it revises and the owner's couple claim, open -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the agency question this reply keeps apart from system-hood -->
+<!-- pattern-ok-file: retired-citations CLAIM-173 — Rejected by this reply; cited as the objection answered -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the criterion this defends, the entrainment claim it revises and the owner's couple claim, open -->
 
 # CLAIM-167: One-way drive still makes one system
 
@@ -113,6 +113,6 @@ and where, there is an agent ([TERM-044](../terms.d/TERM-044.md)<!-- ref::uses: 
   asks.
 
 ## Note of 2026-11-22: Ocampo-Espindola, Singhal, Li and Kiss, read
-<!-- inactive-ok-file: THEORY-2246 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2246 — Proposed; filed by LEAD-023 -->
 
 An experimental instance of this claim's one-way drive ([THEORY-2246](../theory.d/THEORY-2246.md); [NOTE-2336](../notes.d/NOTE-2336.md); [LIT-2230](../literature.d/LIT-2230.md)). A common periodic input, open-loop and fixed in advance from each unit's measured frequency and phase response curve, holds electrochemical oscillators that are not coupled to one another in a designed pattern, up to three clusters among four units: "our technique does not require real-time feedback" (§IV). Relative to a target that needs the pattern, input and units form one system with the input at the top, the hierarchy this claim says direction gives. It is evidence of what one-way drive can do, not of how the record should individuate; the claim's interpretive part is untouched. No status change.

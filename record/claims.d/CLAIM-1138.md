@@ -52,8 +52,8 @@ summary: >-
   network can hold some of it. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-367 — Proposed; the claim this reading corroborates -->
-<!-- inactive-ok-file: CLAIM-1030 CLAIM-1199 — new; the result and the alternative reading filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; the claim this reading corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1030, CLAIM-1199 — new; the result and the alternative reading filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1138: Crossed intervention corroborates, not defeats
 

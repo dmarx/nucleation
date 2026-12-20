@@ -70,7 +70,7 @@ draws_on:
 - THEORY-321
 - THEORY-960
 ---
-<!-- inactive-ok-file: THEORY-916 — Proposed; the reflected-appraisal reading named as where endogenous influence enters, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-916 — Proposed; the reflected-appraisal reading named as where endogenous influence enters, nothing here rests on it -->
 
 # CASE-160: Interacting accumulators on an influence network
 

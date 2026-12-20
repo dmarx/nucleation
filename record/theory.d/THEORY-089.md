@@ -56,7 +56,7 @@ summary: >-
 bears_on:
 - QUESTION-050
 ---
-<!-- inactive-ok-file: THEORY-095 — Proposed; the Inverted Earth account filed alongside, named in prose, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-095 — Proposed; the Inverted Earth account filed alongside, named in prose, nothing here rests on it -->
 
 # THEORY-089: Content has narrow-role and referential factors
 

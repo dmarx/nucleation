@@ -19,7 +19,7 @@ summary: >-
   what position, in what social context, with what attitude, split into
   interpretive, enunciative and performative frames.
 ---
-<!-- inactive-ok-file: TERM-016 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations TERM-016 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-035: frame (delivery frame)
 

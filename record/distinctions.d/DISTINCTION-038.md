@@ -41,7 +41,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1144 CLAIM-2046 CLAIM-2047 — Proposed; entries filed together in the relay from simple-substrate's manuscript-record experiment, or the claim they split -->
+<!-- pattern-ok-file: retired-citations CLAIM-1144, CLAIM-2046, CLAIM-2047 — Proposed; entries filed together in the relay from simple-substrate's manuscript-record experiment, or the claim they split -->
 
 # DISTINCTION-038: The strong reading of the identity–adaptability tension is not the weak
 

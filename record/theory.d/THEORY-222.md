@@ -85,9 +85,9 @@ bounds:
 - CLAIM-497
 ---
 
-<!-- inactive-ok-file: THEORY-787 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
-<!-- inactive-ok-file: THEORY-497 — Proposed; the ΦID account named for comparison, nothing here rests on its being settled -->
-<!-- inactive-ok-file: THEORY-071 — Proposed; compared, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-787 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-497 — Proposed; the ΦID account named for comparison, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; compared, nothing here rests on them -->
 
 # THEORY-222: Macro can beat micro in effective information
 

@@ -35,7 +35,7 @@ extends:
 answers:
 - QUESTION-192
 ---
-<!-- inactive-ok-file: CLAIM-775 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
+<!-- pattern-ok-file: retired-citations CLAIM-775 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
 
 # THEORY-813: Lazy training doesn't produce neural collapse
 

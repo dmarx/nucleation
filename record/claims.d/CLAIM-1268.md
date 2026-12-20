@@ -108,7 +108,7 @@ closing pass.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U4–A6)
 
-<!-- inactive-ok-file: CLAIM-1398 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
 
 A6 §2 gives this claim's mechanism for the attention economy, at the
 owner's U4 ([CLAIM-1398](CLAIM-1398.md)): "The attention economy goes beyond ordinary

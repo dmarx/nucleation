@@ -28,9 +28,9 @@ summary: >-
   generativity. Culture supplies master narratives. Claims are cited, not
   shown.
 ---
-<!-- inactive-ok-file: THEORY-060 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-044 — Proposed; named in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-051 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-060 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed; named in Bearing on the record -->
 
 # NOTE-470: “First we invented stories, then they changed us”: The Evolution of Narrative Identity
 

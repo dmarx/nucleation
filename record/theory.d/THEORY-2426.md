@@ -36,7 +36,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2426: People's information seeking builds knowledge networks of different shapes: hunters build tight networks, busybodies loose ones, and deprivation curiosity goes with the former
 

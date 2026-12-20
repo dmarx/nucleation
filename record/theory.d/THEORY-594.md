@@ -40,7 +40,7 @@ summary: >-
   developed, and the combined third option "obviously requires further
   elaboration".
 ---
-<!-- inactive-ok-file: THEORY-690 — Proposed; named as related accounts, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-690 — Proposed; named as related accounts, nothing here rests on their being settled -->
 
 # THEORY-594: Inequivalent representations needn't sink OSR
 

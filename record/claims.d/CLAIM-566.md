@@ -65,8 +65,8 @@ summary: >-
   cycle, so over horizons longer than turnover the two converge. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-2008 THEORY-2024 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2008, THEORY-2024 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-566: Assembly, persistence, regeneration differ
 

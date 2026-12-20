@@ -50,7 +50,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1997 THEORY-2648 THEORY-2650 THEORY-2652 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1997, THEORY-2648, THEORY-2650, THEORY-2652 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-1995: No level of reckoning is privileged, and no general rule settles conflicts between levels
 

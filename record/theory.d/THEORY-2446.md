@@ -34,7 +34,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-248 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-248 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2446: Sovereignty is supreme authority within a territory, a modern institution whose holders, limits and absoluteness have varied
 

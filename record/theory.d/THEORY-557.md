@@ -44,10 +44,10 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: LIT-660 LIT-676 — Proposed; the two readings this account rests on, which is why it is Proposed -->
-<!-- inactive-ok-file: LIT-677 — Proposed; named as a claim without reported results, not leaned on -->
-<!-- inactive-ok-file: THEORY-109 — Proposed; the account this one extends, and no firmer than it -->
-<!-- inactive-ok-file: THEORY-210 THEORY-675 — Proposed; neighbouring accounts named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-660, LIT-676 — Proposed; the two readings this account rests on, which is why it is Proposed -->
+<!-- pattern-ok-file: retired-citations LIT-677 — Proposed; named as a claim without reported results, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-109 — Proposed; the account this one extends, and no firmer than it -->
+<!-- pattern-ok-file: retired-citations THEORY-210, THEORY-675 — Proposed; neighbouring accounts named in Connections, not leaned on -->
 
 # THEORY-557: Mode connectivity holds beyond image classifiers
 

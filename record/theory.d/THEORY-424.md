@@ -35,9 +35,9 @@ summary: >-
   paper leaves open, and neither it nor the paper's two ETI criteria is
   computed on any system.
 ---
-<!-- inactive-ok-file: CASE-320 — new, filed 2026-11-22 from LEAD-167's computation -->
-<!-- inactive-ok-file: LIT-005 LIT-049 — Proposed; LIT-005 is the source this account was read from, and its NOTE places it; LIT-049 is named as its ancestor -->
-<!-- inactive-ok-file: THEORY-497 THEORY-607 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-320 — new, filed 2026-11-22 from LEAD-167's computation -->
+<!-- pattern-ok-file: retired-citations LIT-005, LIT-049 — Proposed; LIT-005 is the source this account was read from, and its NOTE places it; LIT-049 is named as its ancestor -->
+<!-- pattern-ok-file: retired-citations THEORY-497, THEORY-607 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
 
 # THEORY-424: Mutual-information individuality is association
 

@@ -41,7 +41,7 @@ summary: >-
 draws_on:
 - THEORY-253
 ---
-<!-- inactive-ok-file: CLAIM-367 CLAIM-157 — Proposed; the claim this case grounds and the claims and reading it uses, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-367, CLAIM-157 — Proposed; the claim this case grounds and the claims and reading it uses, cited as open -->
 
 # CASE-113: A deep network under conventional training
 

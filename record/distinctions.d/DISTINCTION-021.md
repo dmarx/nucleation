@@ -48,7 +48,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: TERM-251 TERM-234 CASE-464 CLAIM-1861 — Proposed; the sides, the case and the claim it bears on -->
+<!-- pattern-ok-file: retired-citations TERM-251, TERM-234, CASE-464, CLAIM-1861 — Proposed; the sides, the case and the claim it bears on -->
 
 # DISTINCTION-021: A productive constraint redirects the answer to a misfit; an enabling one stores work for later activity
 

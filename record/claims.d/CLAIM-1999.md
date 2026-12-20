@@ -47,7 +47,7 @@ defeated_if: >-
   variable. A block that fails because it is driven one way does not count,
   since CLAIM-157 lets one-way drive pass.
 ---
-<!-- inactive-ok-file: CLAIM-157 CASE-334 CASE-500 — Proposed or new; the claim this splits, the study whose measures it cites, and the pre-registration that tests it -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CASE-334, CASE-500 — Proposed or new; the claim this splits, the study whose measures it cites, and the pre-registration that tests it -->
 
 # CLAIM-1999: A gap-isolated block is not sufficient for a combined form
 

@@ -117,10 +117,10 @@ summary: >-
   (2026-11-30) integrates, in a section of its own, the line's in-force
   entries filed since and the Proposed entries argued with them.
 ---
-<!-- inactive-ok-file: CLAIM-1404 CLAIM-1408 CLAIM-1424 CLAIM-1417 CLAIM-1337 CLAIM-1277 CLAIM-1297 CLAIM-831 CLAIM-851 CLAIM-1543 CLAIM-1541 CLAIM-1523 CLAIM-1102 CLAIM-1134 TERM-157 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-1106 CLAIM-1574 CLAIM-1592 SYNTHESIS-125 SYNTHESIS-128 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 — Proposed; part accounts and a component of this account, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-189 CLAIM-191 CLAIM-772 CLAIM-790 CLAIM-793 ARG-035 — Proposed or Open; the part accounts and components cited, with their standing -->
-<!-- inactive-ok-file: CLAIM-823 CLAIM-802 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-1404, CLAIM-1408, CLAIM-1424, CLAIM-1417, CLAIM-1337, CLAIM-1277, CLAIM-1297, CLAIM-831, CLAIM-851, CLAIM-1543, CLAIM-1541, CLAIM-1523, CLAIM-1102, CLAIM-1134, TERM-157, CLAIM-1576, CLAIM-1577, CLAIM-1578, CLAIM-1579, CLAIM-1106, CLAIM-1574, CLAIM-1592, SYNTHESIS-125, SYNTHESIS-128 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-109, SYNTHESIS-110, SYNTHESIS-111, SYNTHESIS-112, SYNTHESIS-113, SYNTHESIS-114, SYNTHESIS-115, SYNTHESIS-116 — Proposed; part accounts and a component of this account, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-189, CLAIM-191, CLAIM-772, CLAIM-790, CLAIM-793, ARG-035 — Proposed or Open; the part accounts and components cited, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-823, CLAIM-802 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
 
 # SYNTHESIS-118: Learning-and-inquiry: eight parts, no sequence
 
@@ -574,5 +574,4 @@ No component, status or link of this account is changed. The note is the assista
 
 ## Note of 2026-11-25: an ordering proposed from outside
 
-<!-- inactive-ok-block: CLAIM-1228 — new and Proposed; A's ordering of the line's parts -->
 This account says the line's parts meet through stored relations "which no entry orders as a sequence". ChatGPT, at A24 of the exchange "Hyper article interpretation" (2026-11-22), proposes one ordering: inquiry, representation, legibility, governance and learning, with learning feeding back into inquiry. A added: "This is my synthesis of the relationships, not a claim that Nucleation has established the whole loop as a single theorem." It is filed as [CLAIM-1228](../claims.d/CLAIM-1228.md), Proposed, resting on [CLAIM-470](../claims.d/CLAIM-470.md), [CLAIM-469](../claims.d/CLAIM-469.md), [CLAIM-535](../claims.d/CLAIM-535.md), [CLAIM-523](../claims.d/CLAIM-523.md) and [CLAIM-532](../claims.d/CLAIM-532.md). This account's statement stays true: no entry the line holds orders its parts. The ordering is a claim about them and not a component. No component, status or link of this account is changed. The note is the assistant's (Claude, in this session).

@@ -24,7 +24,7 @@ summary: >-
   as condemning. The concrete mechanism behind dynamical fidelity;
   dropped at outline v4.
 ---
-<!-- inactive-ok-file: CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-022: Renderings that keep or settle an ambiguity
 

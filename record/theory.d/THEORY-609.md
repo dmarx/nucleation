@@ -51,7 +51,7 @@ summary: >-
 corroborates:
 - CLAIM-519
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-092 THEORY-252 THEORY-436 THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-092, THEORY-252, THEORY-436, THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-609: Finite-state automata can't ground computation
 

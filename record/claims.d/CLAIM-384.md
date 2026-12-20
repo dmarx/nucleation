@@ -55,7 +55,7 @@ grounds:
 - LIT-623
 - THEORY-718
 ---
-<!-- inactive-ok-file: THEORY-080 THEORY-005 — Proposed; the account this was filed from, which keeps the spherical half, the singular-model account named in what this does not say, and the precedent named in the history; none is leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-080, THEORY-005 — Proposed; the account this was filed from, which keeps the spherical half, the singular-model account named in what this does not say, and the precedent named in the history; none is leaned on -->
 
 # CLAIM-384: Linearised evidence log-det from the NTK
 

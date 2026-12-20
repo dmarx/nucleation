@@ -54,7 +54,7 @@ bears_on:
 grounds:
 - THEORY-2158
 ---
-<!-- inactive-ok-file: ARG-146 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations ARG-146 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
 
 
 # CLAIM-814: Reservoir gain does not trade memory for noise

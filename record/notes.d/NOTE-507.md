@@ -34,8 +34,8 @@ summary: >-
   at membrane-level sensing below feeling.
 ---
 
-<!-- inactive-ok-file: THEORY-045 THEORY-090 THEORY-101 — Proposed; named as the theories this reading bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-093 — Proposed; the theory filed from this reading, named as filed -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-090, THEORY-101 — Proposed; named as the theories this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-093 — Proposed; the theory filed from this reading, named as filed -->
 
 # NOTE-507: Damasio & Damasio — Homeostatic feelings and the biology of consciousness
 

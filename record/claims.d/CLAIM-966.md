@@ -73,7 +73,7 @@ summary: >-
   templates that do not generalize. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-371 CASE-274 — new or Proposed; the run this rests on, the design it reduces, and the claim whose realization cost it uses -->
+<!-- pattern-ok-file: retired-citations CASE-371, CASE-274 — new or Proposed; the run this rests on, the design it reduces, and the claim whose realization cost it uses -->
 
 # CLAIM-966: Fine-tuned forgetting is mostly readdressing
 

@@ -72,7 +72,7 @@ summary: >-
   exact Bayes factor keeps. CLAIM-154 is narrowed to models that stay
   regular at the switch-off.
 ---
-<!-- inactive-ok-file: CLAIM-174 THEORY-079 — Proposed; open, and cited as open: under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-174, THEORY-079 — Proposed; open, and cited as open: under test, not settled -->
 
 # CLAIM-188: Reification rule overcharges singular models
 

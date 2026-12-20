@@ -50,7 +50,7 @@ Where the record names it:
 Conditions with a bound answer [QUESTION-222](../questions.d/QUESTION-222.md) for the class.
 
 ## Note of 2026-11-22: carried out for the linear Gaussian VAR(1)
-<!-- inactive-ok-file: CASE-349 CLAIM-925 — new; the claim and study filed from this lead -->
+<!-- pattern-ok-file: retired-citations CASE-349, CLAIM-925 — new; the claim and study filed from this lead -->
 
 Done on the branch claude/lead-084-markov-augmentation
 (scratch/studies/lead-084/, 308 pytest checks). The class chosen is the

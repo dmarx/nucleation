@@ -54,7 +54,7 @@ bears_on:
 - QUESTION-039
 - QUESTION-158
 ---
-<!-- inactive-ok-file: THEORY-201 — Proposed; accounts this one is set beside, none of them rested on -->
+<!-- pattern-ok-file: retired-citations THEORY-201 — Proposed; accounts this one is set beside, none of them rested on -->
 
 # THEORY-283: Hierarchical features emerge one at a time
 

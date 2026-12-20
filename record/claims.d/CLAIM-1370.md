@@ -49,7 +49,7 @@ summary: >-
   organizational capacities sufficient to make a distinction
   consequential". The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1771 TERM-236 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1771, TERM-236, THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1370: Consequentiality can need jointly acquired capacities
 

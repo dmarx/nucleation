@@ -38,7 +38,7 @@ summary: >-
   and that sagely authority is uptake by others, are asserted, and the
   paper gives no criterion separating sagely uptake from virality.
 ---
-<!-- inactive-ok-file: THEORY-525 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-525 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-428: Ritual protest can be harmonizing incivility
 

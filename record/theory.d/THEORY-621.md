@@ -40,7 +40,7 @@ summary: >-
   is expository, and several of its headline claims outrun its support.
 ---
 
-<!-- inactive-ok-file: THEORY-586 THEORY-630 THEORY-631 THEORY-656 — Proposed; the rival and related accounts, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-586, THEORY-630, THEORY-631, THEORY-656 — Proposed; the rival and related accounts, named, not leaned on -->
 
 # THEORY-621: Relative facts resolve Wigner's friend
 

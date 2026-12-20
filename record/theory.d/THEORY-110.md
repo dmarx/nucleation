@@ -57,7 +57,7 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-109 — Proposed; the accounts this one extends, filed with it -->
+<!-- pattern-ok-file: retired-citations THEORY-109 — Proposed; the accounts this one extends, filed with it -->
 
 # THEORY-110: Solution sets are star domains
 

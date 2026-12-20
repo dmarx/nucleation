@@ -89,7 +89,7 @@ summary: >-
 bears_on:
 - QUESTION-423
 ---
-<!-- inactive-ok-file: CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-609: Bond stiffness never redirects zero-mode force
 

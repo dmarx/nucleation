@@ -58,7 +58,7 @@ summary: >-
 bears_on:
 - QUESTION-013
 ---
-<!-- inactive-ok-file: CLAIM-008 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-008 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-114: Drift marked by a pragmatic phase change
 

@@ -18,7 +18,7 @@ summary: >-
   reports the share only on the figures Metzinger uses, 52% of conscious
   time, not the true share.
 ---
-<!-- inactive-ok-file: THEORY-1297 — Proposed; the reading this condition came from, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1297 — Proposed; the reading this condition came from, cited as open -->
 
 # QUESTION-407: What share of conscious time is unintentional mind-wandering, once sampling across the waking day and sleep separates it from deliberate task-unrelated thought?
 

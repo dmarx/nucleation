@@ -24,7 +24,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2217 — Proposed; the reading of Dorsch, Coeckelbergh and Vierkant, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2217 — Proposed; the reading of Dorsch, Coeckelbergh and Vierkant, 2026-11-22 -->
 
 # LEAD-050: Read the works on epistemic governance
 

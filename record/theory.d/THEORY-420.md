@@ -29,7 +29,7 @@ summary: >-
   bulk, and overlap with the input's principal directions and ablation
   importance disagree for several matrix types.
 ---
-<!-- inactive-ok-file: LIT-369 THEORY-078 — Proposed; a neighbour in the random-matrix reading of trained weights, and the bulk-edge convention this account qualifies, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-369, THEORY-078 — Proposed; a neighbour in the random-matrix reading of trained weights, and the bulk-edge convention this account qualifies, named and not leaned on -->
 
 # THEORY-420: Rectangular weights' small singular values matter
 

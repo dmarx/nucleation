@@ -38,7 +38,7 @@ bears_on:
 - QUESTION-120
 ---
 
-<!-- inactive-ok-file: THEORY-2694 THEORY-2693 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
+<!-- pattern-ok-file: retired-citations THEORY-2694, THEORY-2693 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
 
 # THEORY-393: Cross inner products embed below JL dimension
 

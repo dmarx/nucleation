@@ -29,9 +29,9 @@ summary: >-
   replaced by a hypothesis held open for test.
 ---
 <!-- ref::uses-file: TERM-016 — stated in "frame, as a pragmatic frame of reference", the definition current when this claim was written; it has since been superseded -->
-<!-- inactive-ok-file: ARG-002 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: CLAIM-009 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: TERM-016 until 2027-02-10 — Superseded; a premise this entry depends on (`uses`): replaced; this entry is stated in its earlier sense, so ask again whether it holds in the successor's -->
+<!-- pattern-ok-file: retired-citations ARG-002 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-009 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-premises, retired-citations TERM-016 until 2027-02-10 — Superseded; a premise this entry depends on (`uses`): replaced; this entry is stated in its earlier sense, so ask again whether it holds in the successor's -->
 
 # CLAIM-109: Pragmatic frame helps determine actual meaning
 

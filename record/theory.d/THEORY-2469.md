@@ -46,7 +46,7 @@ summary: >-
   not cover mediated decisions, which include a learner's acquiring a
   capability ([ARG-284](../arguments.d/ARG-284.md)).
 ---
-<!-- inactive-ok-file: ARG-284 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-284 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # THEORY-2469: Robustness to every local intervention fixes a causal model of the utility's ancestors, at the level of the policy
 

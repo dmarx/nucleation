@@ -33,8 +33,8 @@ summary: >-
   one-step form for one categorical concept is [QUESTION-249](QUESTION-249.md),
   Answered by [THEORY-281](../theory.d/THEORY-281.md). Chains, and relations, are open.
 ---
-<!-- inactive-ok-file: CLAIM-128 CLAIM-129 — listed as material that may bear on this question, not as settled -->
-<!-- inactive-ok-file: CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-128, CLAIM-129 — listed as material that may bear on this question, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # QUESTION-010: Can a reconstruction chain preserve information sufficient for one family of pragmatic tasks while progressively destroying the relations needed to support another?
 
@@ -88,7 +88,7 @@ a categorical label. [THEORY-199](../theory.d/THEORY-199.md) (Proposed) still po
 
 ## Note of 2026-11-15: erasure along a network, Elazar §7.1 and Goodfire §6
 
-<!-- inactive-ok-file: THEORY-1888 THEORY-1870 THEORY-1886 THEORY-199 — Proposed or Skimmed; the erasure readings of 2026-11-15 and the earlier partial answer, cited as bearing on the chain form, none answers it -->
+<!-- pattern-ok-file: retired-citations THEORY-1888, THEORY-1870, THEORY-1886, THEORY-199 — Proposed or Skimmed; the erasure readings of 2026-11-15 and the earlier partial answer, cited as bearing on the chain form, none answers it -->
 
 Two readings of 2026-11-15 bear on the chain form of this question. Neither answers it.
 
@@ -98,13 +98,13 @@ Two readings of 2026-11-15 bear on the chain form of this question. Neither answ
 Kumar, Tan & Sharma ([LIT-2653](../literature.d/LIT-2653.md), [THEORY-1886](../theory.d/THEORY-1886.md)) give a third one-step case, beside [THEORY-281](../theory.d/THEORY-281.md) and [THEORY-199](../theory.d/THEORY-199.md). Removal aimed at a concept destroys a main task that shares its directions. All three readings use learned, mostly linear operators. None poses two task families with relations, as the question asks. No status change.
 
 ## Note of 2026-11-15: telling survival from rebuilding after an erasure
-<!-- inactive-ok-file: CASE-274 — Proposed or new; the study and the readings this note is about -->
+<!-- pattern-ok-file: retired-citations CASE-274 — Proposed or new; the study and the readings this note is about -->
 
 The readings noted above share one ambiguity. Elazar et al. find a property erased at one layer and decodable again downstream ([THEORY-1888](../theory.d/THEORY-1888.md)). Fel, Kowal et al. find a concept re-encoded under shaping ([THEORY-1870](../theory.d/THEORY-1870.md)). Neither can say whether the information survived the erasure or was rebuilt from other retained information. That difference is exactly what this question needs.
 
 The assistant's suggestion: use matched training worlds, as [CASE-274](../cases.d/CASE-274.md) does. Train twins that differ only in the target association. If a downstream reader, fitted after the erasure, recovers the world-specific value, the twin trained on the other value supplying the contrast, then the target survived. If it recovers only what the rest of the input implies, it was rebuilt. This is cheap to add to the study. Not run. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 
 ## Note of 2026-11-22: the matched worlds, run in a toy
-<!-- inactive-ok-file: CASE-371 CLAIM-966 CLAIM-967 — new; the run of LEAD-043 and the claims filed from it -->
+<!-- pattern-ok-file: retired-citations CASE-371, CLAIM-966, CLAIM-967 — new; the run of LEAD-043 and the claims filed from it -->
 
 [LEAD-043](../leads.d/LEAD-043.md)'s toy-scale run ([CASE-371](../cases.d/CASE-371.md)) used the twins this question's note of 2026-11-15 proposed: each model has a twin trained on a world that differs only in the target facts' values. Two things came of it. With random facts nothing else implies a target value, so recovery above the twin's rate is survival, not rebuilding; by that test, facts fine-tuned away by unlearning, overwriting or an unrelated task mostly survived ([CLAIM-966](../claims.d/CLAIM-966.md)). And the twin was needed: a battery of eleven readers recovered a value the twin never held in 28 to 46 percent of facts, so any-reader tests without it would have overstated survival ([CLAIM-967](../claims.d/CLAIM-967.md)). The toy has one chain step and one task family, so it does not answer the question. No status change.

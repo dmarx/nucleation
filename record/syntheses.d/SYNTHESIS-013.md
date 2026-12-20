@@ -61,8 +61,8 @@ integrates:
 - CLAIM-1362
 - ARG-267
 ---
-<!-- inactive-ok-file: ARG-028 CLAIM-176 CLAIM-778 CLAIM-768 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 ARG-267 SYNTHESIS-016 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26, the line's synthesis, and the decision on how a synthesis is written -->
+<!-- pattern-ok-file: retired-citations ARG-028, CLAIM-176, CLAIM-778, CLAIM-768 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1422, CLAIM-1362, ARG-267, SYNTHESIS-016 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26, the line's synthesis, and the decision on how a synthesis is written -->
 
 # SYNTHESIS-013: Addressability, not storage, nucleates argument
 

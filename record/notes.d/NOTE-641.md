@@ -27,8 +27,8 @@ summary: >-
   structural comparison the fairest symmetrization anthropology has.
 ---
 
-<!-- inactive-ok-file: THEORY-159 — Proposed; named for comparison, not settled here -->
-<!-- inactive-ok-file: THEORY-432 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-159 — Proposed; named for comparison, not settled here -->
+<!-- pattern-ok-file: retired-citations THEORY-432 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-641: Transformation transformed
 

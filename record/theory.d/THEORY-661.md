@@ -63,8 +63,8 @@ summary: >-
 bears_on:
 - QUESTION-218
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-257 — Proposed; claims that rest on this result and neighbouring accounts, named for context -->
-<!-- inactive-ok-file: CLAIM-173 — Rejected; the objection named for what the theorem does not settle -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; claims that rest on this result and neighbouring accounts, named for context -->
+<!-- pattern-ok-file: retired-citations CLAIM-173 — Rejected; the objection named for what the theorem does not settle -->
 
 # THEORY-661: Near-decomposability separates fast and slow
 

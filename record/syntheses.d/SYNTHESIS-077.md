@@ -43,7 +43,7 @@ summary: >-
   kinds ([SYNTHESIS-068](SYNTHESIS-068.md)) sets them out. The line's account is built over it.
   It adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-137 CLAIM-142 CLAIM-193 CLAIM-209 CLAIM-213 SYNTHESIS-068 — Proposed; a component, the claims its components relate to, and the other line's account that sets them out, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-142, CLAIM-193, CLAIM-209, CLAIM-213, SYNTHESIS-068 — Proposed; a component, the claims its components relate to, and the other line's account that sets them out, with their standing -->
 
 # SYNTHESIS-077: Invariants forget; identifiability comes first
 

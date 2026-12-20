@@ -57,7 +57,7 @@ summary: >-
 bears_on:
 - QUESTION-234
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 
 # THEORY-243: Interchange interventions don't fix direction
 

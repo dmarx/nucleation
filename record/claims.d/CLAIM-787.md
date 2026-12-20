@@ -120,7 +120,7 @@ ISQL data at several Δ would tell.
   question, [QUESTION-504](../questions.d/QUESTION-504.md).
 
 ## Note of 2026-11-22: two latencies and a horizon, from the exchange "Explain First Contact RL"
-<!-- inactive-ok-file: CASE-419 CLAIM-1122 — Proposed; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
+<!-- pattern-ok-file: retired-citations CASE-419, CLAIM-1122 — Proposed; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
 
 A8 of that exchange, applying this claim to the owner's smart-scroll
 proposal ([CASE-419](../cases.d/CASE-419.md)), separates two questions the owner's latency

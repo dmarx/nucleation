@@ -62,7 +62,7 @@ summary: >-
   Synchronization is still better when it is available: nothing has to
   be overridden, and [CLAIM-162](CLAIM-162.md) says that is why flow is effortless.
 ---
-<!-- inactive-ok-file: CLAIM-162 CLAIM-198 — Proposed; the record's open claims on synchronization and division, set beside this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-162, CLAIM-198 — Proposed; the record's open claims on synchronization and division, set beside this one -->
 
 # CLAIM-261: Acting as one needs no synchronization
 

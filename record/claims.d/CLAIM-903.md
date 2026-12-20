@@ -71,7 +71,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-616 — Proposed; the laboratory claim this result bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-616 — Proposed; the laboratory claim this result bears on -->
 
 # CLAIM-903: Passive tests cannot tell drive from coupling
 

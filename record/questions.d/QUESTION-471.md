@@ -28,7 +28,7 @@ summary: >-
   evaluation?" The owner's procedural-friction claim, applied to the record.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1765 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1765 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 
 # QUESTION-471: How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect?
 
@@ -89,6 +89,6 @@ informatization review before new rules are digitized, are the institutional ana
 concern: automation of incorporation outrunning evaluation, and checks placed before it. Relation: bears_on.
 
 ## Note of 2026-11-22: Frischmann and Benesch, read
-<!-- inactive-ok-file: THEORY-2267 — new of 2026-11-22, Proposed; the account filed from the reading for LEAD-152 -->
+<!-- pattern-ok-file: retired-citations THEORY-2267 — new of 2026-11-22, Proposed; the account filed from the reading for LEAD-152 -->
 
 Frischmann and Benesch ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../notes.d/NOTE-2359.md), [THEORY-2267](../theory.d/THEORY-2267.md)) report a distinction this question asks for: friction that only adds a cost to passage (a speed bump, a delay) against friction that blocks passage until a condition is shown (a checkpoint, a CAPTCHA), which alone creates a "governance seam" (p. 405 n. 89, quoting Frischmann and Ohm). In the question's terms, a check of the second kind is a point at which an incorporation can still be stopped; a delay is one only if someone uses the time to act. Their measures aim at one person's deliberation, so they say nothing on how a record's checks keep pace with its incorporation. Relation: [THEORY-2267](../theory.d/THEORY-2267.md) `bears_on` this question.

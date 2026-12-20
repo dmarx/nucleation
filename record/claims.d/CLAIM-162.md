@@ -88,12 +88,12 @@ summary: >-
   in flow there is nothing for will to do. It does not say flow is the
   best or the normal way to act as one.
 ---
-<!-- inactive-ok-file: CLAIM-1200 ARG-237 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-169 ARG-016 — Proposed; the premise and the open objection, cited as open -->
-<!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
-<!-- inactive-ok-file: THEORY-067 — Proposed; the readings this conjecture is set against, with their untested standing stated -->
-<!-- inactive-ok-file: THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-2605 THEORY-2590 — new on 2026-12-08; the readings filed by the lead's run of that date, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-1200, ARG-237 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-169, ARG-016 — Proposed; the premise and the open objection, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; the readings this conjecture is set against, with their untested standing stated -->
+<!-- pattern-ok-file: retired-citations THEORY-2208, THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2605, THEORY-2590 — new on 2026-12-08; the readings filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-162: Flow is effortless because valuations coincide
 

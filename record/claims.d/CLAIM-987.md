@@ -50,8 +50,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it, or
   one of the other readings, is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2268 ARG-217 CLAIM-989 CLAIM-988 — filed in the same batch, Proposed -->
-<!-- inactive-ok-file: THEORY-220 THEORY-071 THEORY-628 CLAIM-648 — Proposed; the record's route to self-generated norms, which the test is applied to -->
+<!-- pattern-ok-file: retired-citations THEORY-2268, ARG-217, CLAIM-989, CLAIM-988 — filed in the same batch, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-220, THEORY-071, THEORY-628, CLAIM-648 — Proposed; the record's route to self-generated norms, which the test is applied to -->
 
 # CLAIM-987: Choice point unpassable from dynamics alone
 

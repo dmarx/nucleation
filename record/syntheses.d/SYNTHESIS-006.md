@@ -87,7 +87,7 @@ summary: >-
   [CLAIM-475](../claims.d/CLAIM-475.md), are Active. The central experiment is [CASE-179](../cases.d/CASE-179.md). Moved into the SYNTHESIS scheme on 2026-11-07, keeping the
   standing the status review of 2026-11-06 gave it under the rulings the owner delegated.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; components and a corroborating reading, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; components and a corroborating reading, cited with their standing -->
 
 # SYNTHESIS-006: Achievements form a partial order, not a nesting
 
@@ -230,7 +230,7 @@ entrench ([CLAIM-184](../claims.d/CLAIM-184.md)). The status and warrant are unc
 
 ## Note of 2026-10-31: an account in which resolving incompatibility is individuation
 
-<!-- inactive-ok-block: THEORY-1277 — Proposed or new; the readings filed 2026-10-31 and the claim filed on them, cited as context -->
+<!-- pattern-ok-block: retired-citations THEORY-1277 — Proposed or new; the readings filed 2026-10-31 and the claim filed on them, cited as context -->
 The Simondonian readings filed today ([THEORY-1276](../theory.d/THEORY-1276.md), [THEORY-1277](../theory.d/THEORY-1277.md))
 hold a position this claim denies, and do not argue for it.
 
@@ -262,7 +262,7 @@ hold a position this claim denies, and do not argue for it.
 No status, title or warrant changes.
 
 ## Note of 2026-11-01: reproduction, individuality and inheritance in Griesemer and Shavit
-<!-- inactive-ok-block: LIT-188 — Proposed, filed 2026-11-01; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Proposed, filed 2026-11-01; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 [LIT-188](../literature.d/LIT-188.md) ([NOTE-173](../notes.d/NOTE-173.md), re-read 2026-11-01) is a source for this claim's form,
 from evolutionary transitions, though it does not say so.

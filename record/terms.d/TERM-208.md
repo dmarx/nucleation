@@ -34,7 +34,7 @@ summary: >-
   that the account can be argued about separately from it. Adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1566 — Proposed; the account stated in this term, and the term for the capture it involves -->
+<!-- pattern-ok-file: retired-citations CLAIM-1566 — Proposed; the account stated in this term, and the term for the capture it involves -->
 
 # TERM-208: behavioural addiction
 

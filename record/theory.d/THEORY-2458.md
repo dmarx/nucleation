@@ -36,7 +36,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1764 CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1764, CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2458: A scaling-law model of image-classification accuracy separates progress from algorithms, compute and data, and finds algorithms roughly halving the compute needed for a given accuracy every several months
 

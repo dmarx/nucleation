@@ -40,7 +40,7 @@ draws_on:
 - THEORY-2152
 - THEORY-2153
 ---
-<!-- inactive-ok-file: THEORY-2148 ARG-135 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2148, ARG-135, ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
 
 # CASE-301: Two-class Gaussian mixture, hidden direction
 

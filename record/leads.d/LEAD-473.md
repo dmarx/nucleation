@@ -41,9 +41,9 @@ summary: >-
   in this session).
 ---
 
-<!-- inactive-ok-file: DISTINCTION-027 — Proposed; need, entitlement and obligation, the distinction Thomson may ground -->
-<!-- inactive-ok-file: CLAIM-1984 — Proposed; the claim from A5 the readings test -->
-<!-- inactive-ok-file: CLAIM-1902 — Proposed; the claim whose note names Serres for the interceptor -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-027 — Proposed; need, entitlement and obligation, the distinction Thomson may ground -->
+<!-- pattern-ok-file: retired-citations CLAIM-1984 — Proposed; the claim from A5 the readings test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1902 — Proposed; the claim whose note names Serres for the interceptor -->
 
 # LEAD-473: Read Serres's The Parasite, with Watkin, Burton and Tam, Thomson and Mill, for whether exploitation that is a condition of the exploiter's existence changes the verdict on it
 

@@ -26,7 +26,7 @@ summary: >-
   chapter 2 ([NOTE-1948](../notes.d/NOTE-1948.md), Skimmed). The book's own statement of the
   stance its predecessor essay states ([THEORY-1858](THEORY-1858.md)).
 ---
-<!-- inactive-ok-file: THEORY-1858 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1858 — Proposed; cited with its standing -->
 
 # THEORY-1846: Cybernetic totalism erodes individuality
 

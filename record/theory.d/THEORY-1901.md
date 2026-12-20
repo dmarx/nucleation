@@ -38,7 +38,7 @@ summary: >-
   the cause of conflict; that link is argued, not tested. The wording is
   the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 — Proposed; the coordinate account whose notion of conflict this one differs from -->
+<!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account whose notion of conflict this one differs from -->
 
 # THEORY-1901: Domain fine-tunes share more singular subspace
 

@@ -47,7 +47,7 @@ summary: >-
   last clause of [CLAIM-1512](CLAIM-1512.md) only, and names the distinction A26 §9
   draws between ecological and developmental affective reorganization. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1497 CLAIM-1376 CLAIM-1512 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1497, CLAIM-1376, CLAIM-1512 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1518: A feed's prospective encounters are an affective environment, not yet affect
 

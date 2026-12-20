@@ -21,7 +21,7 @@ summary: >-
   dense networks spread an early unlucky run to everyone before diversity
   can correct it.
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; the network account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the network account filed in this batch -->
 
 # NOTE-583: The Communication Structure of Epistemic Communities
 

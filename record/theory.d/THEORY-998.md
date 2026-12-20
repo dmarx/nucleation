@@ -51,7 +51,7 @@ summary: >-
 corroborates:
 - CLAIM-454
 ---
-<!-- inactive-ok-file: THEORY-1011 — Proposed; the storage hypothesis drawn from these results, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1011 — Proposed; the storage hypothesis drawn from these results, cited as open -->
 
 # THEORY-998: Mid-layer MLPs at the subject recall facts
 

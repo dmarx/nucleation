@@ -27,7 +27,7 @@ summary: >-
   frame-relative. Each step is adapted from a cited result. It gives no
   definition of a frame, no proof and no principle for choosing one.
 ---
-<!-- inactive-ok-file: THEORY-249 CLAIM-174 THEORY-071 THEORY-232 THEORY-208 — Proposed; the theory filed from this reading and the claims and accounts it bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-249, CLAIM-174, THEORY-071, THEORY-232, THEORY-208 — Proposed; the theory filed from this reading and the claims and accounts it bears on, open -->
 
 # NOTE-793: Abel et al. — Agency Is Frame-Dependent
 

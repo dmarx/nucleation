@@ -36,7 +36,7 @@ summary: >-
   size the process is absorbed in a pure profile with probability one
   (Proposition 5). The equivalence is pointwise in time, not uniform.
 ---
-<!-- inactive-ok-file: THEORY-905 — Proposed or new; the source and the accounts this bears on, named -->
+<!-- pattern-ok-file: retired-citations THEORY-905 — Proposed or new; the source and the accounts this bears on, named -->
 
 # THEORY-938: Cross learning converges to pure profiles
 

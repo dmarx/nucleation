@@ -51,8 +51,8 @@ summary: >-
   aligning each component does not align what they compose
   ([CLAIM-1357](CLAIM-1357.md)). The gap in the note below is the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1734 CLAIM-1757 CLAIM-1782 TERM-245 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's paperclip claim, cited in the note of 2026-12-02 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1734, CLAIM-1757, CLAIM-1782, TERM-245 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — Proposed; the owner's paperclip claim, cited in the note of 2026-12-02 -->
 
 # CLAIM-1390: Alignment can be distributed across a governed organization
 

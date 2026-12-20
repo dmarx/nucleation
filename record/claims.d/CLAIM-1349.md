@@ -38,8 +38,8 @@ summary: >-
   [CLAIM-039](CLAIM-039.md) is a claim about action readiness. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1348 CLAIM-1347 — new; the question and the alternatives filed with it -->
-<!-- inactive-ok-file: CLAIM-432 CLAIM-440 CLAIM-442 TERM-076 THEORY-101 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1348, CLAIM-1347 — new; the question and the alternatives filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-432, CLAIM-440, CLAIM-442, TERM-076, THEORY-101 — Proposed; cited with their standing -->
 
 # CLAIM-1349: Affect is the claim side
 

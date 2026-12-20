@@ -57,7 +57,7 @@ summary: >-
   the owner's U16 at work; the arms and the stage trace are A's, and
   adopting them is the owner's call. Not run.
 ---
-<!-- inactive-ok-file: THEORY-1735 THEORY-1747 THEORY-1790 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1735, THEORY-1747, THEORY-1790 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-252: Evidence integration on HiddenBench
 

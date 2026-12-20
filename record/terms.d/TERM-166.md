@@ -40,7 +40,7 @@ summary: >-
   "integrated", which A left schematic. The wording is A's (ChatGPT, in
   the exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1133 CLAIM-1039 — Proposed; the term, claims and the owner's claim filed from the same turns -->
+<!-- pattern-ok-file: retired-citations CLAIM-1133, CLAIM-1039 — Proposed; the term, claims and the owner's claim filed from the same turns -->
 
 # TERM-166: pseudo-self
 
@@ -98,5 +98,5 @@ interpretation and governance [TERM-072](TERM-072.md)'s organizational sense req
 
 ## Note of 2026-11-23: five criteria, and whether the name undersells
 
-<!-- inactive-ok-block: CLAIM-1048 CLAIM-1179 — new; A64b's criteria and the owner's question they answer -->
+<!-- pattern-ok-block: retired-citations CLAIM-1048, CLAIM-1179 — new; A64b's criteria and the owner's question they answer -->
 Asked by the owner at U33b whether a collective identity is a pseudo-self ([CLAIM-1179](../claims.d/CLAIM-1179.md)), A64b (the branch of 2026-11-23 08:51) proposed five criteria for a stronger candidate: historically maintained integration, differentiated inquiry, consequential governance, reflexive revisability and adaptive viability ([CLAIM-1048](../claims.d/CLAIM-1048.md)). The first is this term's "integrated"; the other four are additions, which would make the term a graded candidacy. A64b also wondered "whether pseudo-self undersells the possibility". The definition is unchanged. The note is the assistant's (Claude, in this session); adopting it is the owner's call.

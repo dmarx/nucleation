@@ -50,7 +50,7 @@ summary: >-
   three themes ([THEORY-2324](../theory.d/THEORY-2324.md)) onto the needs. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1391 THEORY-052 THEORY-2324 — Proposed, Open or new; the claims it rests on, the accounts it uses, and the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1391, THEORY-052, THEORY-2324 — Proposed, Open or new; the claims it rests on, the accounts it uses, and the question -->
 
 # CLAIM-1401: Need frustration is the window in which a conversation nucleates a delusion
 

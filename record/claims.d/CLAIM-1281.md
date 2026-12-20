@@ -57,7 +57,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-415 CLAIM-425 — Proposed; the held claims this formalizes -->
+<!-- pattern-ok-file: retired-citations CLAIM-415, CLAIM-425 — Proposed; the held claims this formalizes -->
 
 # CLAIM-1281: Responses split under attribution reversal
 

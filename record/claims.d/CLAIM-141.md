@@ -51,9 +51,9 @@ summary: >-
   ([NOTE-251](../notes.d/NOTE-251.md)). A173 and A178 kept the three kinds of global consistency
   apart; A218 Ch10.9 keeps the feedback case.
 ---
-<!-- inactive-ok-file: ARG-010 — Rejected; cited as the inference this claim undercuts -->
-<!-- inactive-ok-file: CLAIM-037 CLAIM-044 CLAIM-127 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: LIT-813 — Superseded; withdrawn by its authors, and cited only to say that A161 recommended it as current -->
+<!-- pattern-ok-file: retired-citations ARG-010 — Rejected; cited as the inference this claim undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-037, CLAIM-044, CLAIM-127 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; withdrawn by its authors, and cited only to say that A161 recommended it as current -->
 
 # CLAIM-141: Distributions help loops, not contextuality
 

@@ -41,8 +41,8 @@ summary: >-
   0.06 two-sided). No system is tested for contextuality.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; cited for what this reading bears on, not as settled -->
-<!-- inactive-ok-file: CLAIM-037 — Proposed; open, and cited as open: the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading bears on, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; open, and cited as open: the claims this reading bears on -->
 
 # NOTE-654: Analysing Ambiguous Nouns and Verbs with Quantum Contextuality Tools
 

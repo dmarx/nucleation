@@ -51,7 +51,7 @@ bears_on:
 corroborates:
 - CLAIM-454
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the account and claim this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the account and claim this bears on, cited as open -->
 
 # THEORY-978: Causal scrubbing can't tell correlated features
 

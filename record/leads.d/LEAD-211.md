@@ -40,9 +40,9 @@ summary: >-
   assistant in the exchange "Rich Get Richer Power Laws", A7 and A8);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2179 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld and the record's sandpile reproduction, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2169 THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: CLAIM-803 CLAIM-845 — Proposed or new; the claims and case filed with this lead from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-2179, CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld and the record's sandpile reproduction, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations CLAIM-803, CLAIM-845 — Proposed or new; the claims and case filed with this lead from the same exchange -->
 
 # LEAD-211: Track the cutoff of an event-size distribution, and how it scales with system size, rather than its exponent, as a sign that a system is approaching a continuous transition, and compare it with the variance and autocorrelation warnings of critical slowing down
 

@@ -46,7 +46,7 @@ summary: >-
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1516 — Proposed; the centralities this relationship keeps apart -->
+<!-- pattern-ok-file: retired-citations CLAIM-1516 — Proposed; the centralities this relationship keeps apart -->
 
 # CLAIM-1932: Advertising judgment can be delegated by domain and revoked without ending the subscription
 

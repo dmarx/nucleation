@@ -23,7 +23,7 @@ summary: >-
   wording is A's (ChatGPT, at
   A25 of the exchange "Parasitic life strategies").
 ---
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the produced-dependence claim this question joins to CLAIM-690 -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the produced-dependence claim this question joins to CLAIM-690 -->
 
 # QUESTION-620: Can a relationship progressively transform its participants into beings for whom its continuation is necessary while weakening their capacity to govern its terms?
 

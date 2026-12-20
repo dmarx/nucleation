@@ -67,7 +67,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1999 CLAIM-2000 — Proposed; two of the record's criteria for a combined form, among those the claim is judged by -->
+<!-- pattern-ok-file: retired-citations CLAIM-1999, CLAIM-2000 — Proposed; two of the record's criteria for a combined form, among those the claim is judged by -->
 
 # CLAIM-2017: A sustained feud can be an organization in its own right, distinct from either party to it
 

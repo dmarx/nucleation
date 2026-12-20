@@ -25,8 +25,8 @@ summary: >-
   toy gridworld, with no human comparison. Agency is explicitly relative
   to the observer's prior. A clearly identified system is assumed.
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-166 CLAIM-168 CLAIM-174 THEORY-036 — Proposed; claims and the real-patterns reading this note connects to, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-166, CLAIM-168, CLAIM-174, THEORY-036 — Proposed; claims and the real-patterns reading this note connects to, open -->
 
 # NOTE-705: Orseau, McGill & Legg — Agents and Devices
 

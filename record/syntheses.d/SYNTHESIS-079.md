@@ -80,10 +80,10 @@ summary: >-
   because they barely link to these. The line's account is built over this
   one. It adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CASE-164 THEORY-085 — Proposed; a component and the entries components cite, with their standing -->
-<!-- inactive-ok-file: CASE-203 CASE-227 CLAIM-044 — Proposed; entries of other parts whose stated links to these components are listed -->
-<!-- inactive-ok-file: SYNTHESIS-019 SYNTHESIS-029 SYNTHESIS-030 SYNTHESIS-036 SYNTHESIS-041 SYNTHESIS-047 SYNTHESIS-048 SYNTHESIS-054 — Proposed; other lines' accounts that already integrate components, named and not integrated -->
-<!-- inactive-ok-file: SYNTHESIS-073 SYNTHESIS-074 SYNTHESIS-075 SYNTHESIS-076 SYNTHESIS-080 SYNTHESIS-081 SYNTHESIS-082 SYNTHESIS-088 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations CASE-164, THEORY-085 — Proposed; a component and the entries components cite, with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-203, CASE-227, CLAIM-044 — Proposed; entries of other parts whose stated links to these components are listed -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-019, SYNTHESIS-029, SYNTHESIS-030, SYNTHESIS-036, SYNTHESIS-041, SYNTHESIS-047, SYNTHESIS-048, SYNTHESIS-054 — Proposed; other lines' accounts that already integrate components, named and not integrated -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-073, SYNTHESIS-074, SYNTHESIS-075, SYNTHESIS-076, SYNTHESIS-080, SYNTHESIS-081, SYNTHESIS-082, SYNTHESIS-088 — Proposed; cited with its standing -->
 
 # SYNTHESIS-079: Operational agreement hides intervention response
 
@@ -496,7 +496,7 @@ Links across the components that no entry states, tested by
 - Anything with standing of its own.
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: CASE-163 SYNTHESIS-050 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-163, SYNTHESIS-050 — Proposed; cited with their standing -->
 
 Article 1 of the manuscript cites this account for what agreement in
 ordinary operation leaves open (§1.5), and then cites [CASE-161](../cases.d/CASE-161.md) and

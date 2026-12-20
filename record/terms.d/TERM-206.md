@@ -35,7 +35,7 @@ summary: >-
   justice." The wording is A's (ChatGPT, in the exchange "Hyper Palatable
   Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1563 CLAIM-1554 CLAIM-711 — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1563, CLAIM-1554, CLAIM-711 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # TERM-206: contestable fluency
 

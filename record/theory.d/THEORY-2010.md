@@ -44,7 +44,7 @@ summary: >-
   compression) and [THEORY-1408](THEORY-1408.md), whose index-protected modes it does not
   use. Read in its NOTE.
 ---
-<!-- inactive-ok-file: THEORY-1408 THEORY-1893 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1408, THEORY-1893 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2010: Buckled beams ratchet bits one cell per cycle
 

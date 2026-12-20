@@ -40,7 +40,7 @@ summary: >-
   the held reading of Bratman's planning theory. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-067 THEORY-076 THEORY-2431 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-067, THEORY-076, THEORY-2431 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1729: An intention is a prospective commitment whose governing of later activity is not given by forming it, and it can act by reorganizing future susceptibility as well as by directing action
 

@@ -32,7 +32,7 @@ summary: >-
   on stored work. Named in [QUESTION-095](../questions.d/QUESTION-095.md) and [CASE-234](../cases.d/CASE-234.md). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-234 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-234 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-154: Measure, for each generation of image model, the number of generations of one character at which training a character LoRA becomes cheaper than conditioning on references
 

@@ -29,8 +29,8 @@ summary: >-
   else, such as supply, task distribution or evaluation opportunities, has
   to be fixed for it to.
 ---
-<!-- inactive-ok-file: CLAIM-885 CLAIM-886 CASE-322 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
-<!-- inactive-ok-file: CLAIM-193 — Proposed or Deferred; open claims, readings and works cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-885, CLAIM-886, CASE-322 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-193 — Proposed or Deferred; open claims, readings and works cited as open, nothing here rests on their being settled -->
 
 # QUESTION-135: When does spectral differentiation among learned features correspond to stabilizing coexistence among the processes that implement them, and what besides the feature geometry decides it?
 

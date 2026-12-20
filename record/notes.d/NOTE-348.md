@@ -36,8 +36,8 @@ summary: >-
   body is a resource the brain exploits, not what an emotion is made of;
   on Elliot it proposes, without evidence, the reverse causal direction.
 ---
-<!-- inactive-ok-file: THEORY-045 THEORY-056 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-056 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
 
 # NOTE-348: The Emotion Machine
 

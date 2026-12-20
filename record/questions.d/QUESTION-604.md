@@ -22,7 +22,7 @@ summary: >-
   form; this asks it of the adoption. [DISTINCTION-016](../distinctions.d/DISTINCTION-016.md) is the record's
   template for the test. The wording is A's (ChatGPT, at A3 of the exchange "Susan Hurley Themes"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-016 THEORY-2123 — Proposed; the template and a reading named as neighbours -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-016, THEORY-2123 — Proposed; the template and a reading named as neighbours -->
 
 # QUESTION-604: When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants?
 

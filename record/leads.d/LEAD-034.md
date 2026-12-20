@@ -28,7 +28,7 @@ advances:
 summary: >-
   Named in [CLAIM-240](../claims.d/CLAIM-240.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-240 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-240 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-034: Fit a weighting of the fidelity profile's components on one set of renderings and judges and test it on another, against the best single component
 

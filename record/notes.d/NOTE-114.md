@@ -34,9 +34,9 @@ summary: >-
   groups count: the placements are the authors' tentative judgements,
   "moving from less contentious to more contentious examples" (§7).
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-114: SEP — Biological individuals
 

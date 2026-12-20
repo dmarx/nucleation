@@ -54,7 +54,7 @@ summary: >-
   formation of valuing. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-680 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1036, CLAIM-680 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1356: Closing a possibility can foreclose a valuing
 

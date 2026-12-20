@@ -75,7 +75,7 @@ summary: >-
 grounds:
 - CASE-440
 ---
-<!-- inactive-ok-file: CLAIM-1446 CLAIM-1406 CLAIM-1397 CLAIM-1358 CLAIM-1424 DISTINCTION-001 CLAIM-1441 CLAIM-1444 CLAIM-1434 CLAIM-1438 CLAIM-1405 CLAIM-1409 CLAIM-1436 CLAIM-1458 CLAIM-1410 CLAIM-1354 — Proposed or new; the claims it rests on and ties together, its distinction and its counter -->
+<!-- pattern-ok-file: retired-citations CLAIM-1446, CLAIM-1406, CLAIM-1397, CLAIM-1358, CLAIM-1424, DISTINCTION-001, CLAIM-1441, CLAIM-1444, CLAIM-1434, CLAIM-1438, CLAIM-1405, CLAIM-1409, CLAIM-1436, CLAIM-1458, CLAIM-1410, CLAIM-1354 — Proposed or new; the claims it rests on and ties together, its distinction and its counter -->
 
 # CLAIM-1393: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
 
@@ -166,7 +166,7 @@ Three readings qualify this claim; none contradicts it.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An instance, in A's voice, not cited by A. A9 §8: "Producers adapt their
 outputs to attract curatorial favor": researchers to conference

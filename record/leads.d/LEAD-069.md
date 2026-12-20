@@ -23,8 +23,8 @@ summary: >-
   central question. Named in [QUESTION-281](../questions.d/QUESTION-281.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-311 CLAIM-869 CLAIM-871 CLAIM-870 — new; the study and claims of 2026-11-22 for this lead -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion applied in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-311, CLAIM-869, CLAIM-871, CLAIM-870 — new; the study and claims of 2026-11-22 for this lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the criterion applied in the note of 2026-11-22 -->
 
 # LEAD-069: Decide whether the record individuates the Game of Life block and eater, so that the Life constructions meet both halves of the answer to the achievement question
 

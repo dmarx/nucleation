@@ -27,8 +27,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2173 THEORY-2169 — Proposed; the readings of 2026-11-22 cited in the note -->
-<!-- inactive-ok-file: ARG-127 CLAIM-817 CLAIM-830 CLAIM-803 CLAIM-824 — Rejected, Proposed or new; the argument this question comes from and the candidate mechanisms -->
+<!-- pattern-ok-file: retired-citations THEORY-2173, THEORY-2169 — Proposed; the readings of 2026-11-22 cited in the note -->
+<!-- pattern-ok-file: retired-citations ARG-127, CLAIM-817, CLAIM-830, CLAIM-803, CLAIM-824 — Rejected, Proposed or new; the argument this question comes from and the candidate mechanisms -->
 
 # QUESTION-506: Does cumulative advantage shape the upper tail of the city-size distribution even where relative city sizes return to their prior paths after a large temporary shock?
 

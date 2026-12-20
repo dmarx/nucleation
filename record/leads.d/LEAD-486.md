@@ -38,7 +38,7 @@ summary: >-
   on it yet. The plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: THEORY-561 — Proposed; moral thresholds, whose configuration note the reading tests -->
+<!-- pattern-ok-file: retired-citations THEORY-561 — Proposed; moral thresholds, whose configuration note the reading tests -->
 
 # LEAD-486: Read McMahan, Olson and Heirman on many small takings by one agent, for whether those each slightly harmed may jointly resist it
 

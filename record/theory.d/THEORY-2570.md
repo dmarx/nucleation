@@ -54,7 +54,7 @@ summary: >-
   "nearly ubiquitous", give no criterion for what is not one, and warn
   against reading purposes into them.
 ---
-<!-- inactive-ok-file: TERM-066 CLAIM-1473 — Proposed; entries this account bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations TERM-066, CLAIM-1473 — Proposed; entries this account bears on, named and not leaned on -->
 
 # THEORY-2570: Affect is patterned in local arrangements whose set-up and live dynamics are one formation
 

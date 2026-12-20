@@ -46,7 +46,7 @@ summary: The general content of [CLAIM-081](CLAIM-081.md), filed alone under [AD
   to a stationary distribution that can be far from the start. The data-processing
   inequality bounds the first and says nothing about the second.
 ---
-<!-- inactive-ok-file: CLAIM-189 CLAIM-191 — Proposed; cited for what each holds or applies, open, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-189, CLAIM-191 — Proposed; cited for what each holds or applies, open, not settled -->
 
 # CLAIM-270: Forgetting the start is not degradation
 

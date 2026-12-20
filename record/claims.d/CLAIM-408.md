@@ -61,7 +61,7 @@ summary: >-
   any reform, or about anyone's intent, and it does not show that a tipped
   allocation outlasts the constraint's return: in this model it does not.
 ---
-<!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # CLAIM-408: Shared constraint stabilizes equal authority
 

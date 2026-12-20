@@ -97,7 +97,7 @@ organization's own organization, so the question stays open. No status
 changes.
 
 ## Note of 2026-11-23: the oracle test run, in a governance study
-<!-- inactive-ok-block: CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
 
 [CASE-415](../cases.d/CASE-415.md) runs A33's test, an oracle for the same proposals and update rule,
 on [CASE-108](../cases.d/CASE-108.md)'s architectures. Against it, unrestricted aggregation lost

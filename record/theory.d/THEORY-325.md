@@ -60,7 +60,7 @@ summary: >-
 bounds:
 - CLAIM-376
 ---
-<!-- inactive-ok-file: THEORY-323 — Proposed; the autonomous account this one extends -->
+<!-- pattern-ok-file: retired-citations THEORY-323 — Proposed; the autonomous account this one extends -->
 
 # THEORY-325: Noise destabilizes operators, more if non-normal
 

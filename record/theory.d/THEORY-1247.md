@@ -31,8 +31,8 @@ summary: >-
   special case of collectivity, are in its abstract only and are not part
   of this entry.
 ---
-<!-- inactive-ok-file: THEORY-418 — Proposed; the account that extends this one and holds the question whether the proposal is right -->
-<!-- inactive-ok-file: LIT-188 — Proposed: read in full; the sketch whose proposal this entry reports -->
+<!-- pattern-ok-file: retired-citations THEORY-418 — Proposed; the account that extends this one and holds the question whether the proposal is right -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: read in full; the sketch whose proposal this entry reports -->
 
 # THEORY-1247: Collaboration marks a new level of individuality
 

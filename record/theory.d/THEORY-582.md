@@ -28,8 +28,8 @@ summary: >-
   entail parthood. It is not shown that coupling never accompanies
   parthood, nor that the extended-mind authors relied on coupling alone.
 ---
-<!-- inactive-ok-file: THEORY-591 THEORY-528 THEORY-512 — Proposed; accounts that accept or answer this point, named in Connections, not leaned on -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-167 CLAIM-173 — Proposed or Rejected; the record's claims this objection bears on, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-591, THEORY-528, THEORY-512 — Proposed; accounts that accept or answer this point, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167, CLAIM-173 — Proposed or Rejected; the record's claims this objection bears on, named in Connections, not leaned on -->
 
 # THEORY-582: Coupling alone doesn't make cognition extended
 

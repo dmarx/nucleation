@@ -47,7 +47,7 @@ summary: >-
   exercise is. The wording is A's, restated; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-519 CLAIM-1717 CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-519, CLAIM-1717, CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1715: Intelligence is evidence of acquired causal organization that can inform its own further formation
 

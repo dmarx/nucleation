@@ -45,7 +45,7 @@ summary: >-
 corroborates:
 - CLAIM-563
 ---
-<!-- inactive-ok-file: THEORY-1527 — Proposed and new; the closure result split off at the status review of 2026-11-06, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1527 — Proposed and new; the closure result split off at the status review of 2026-11-06, cited as open -->
 
 # THEORY-1435: Resource theories enrich in a quantale
 

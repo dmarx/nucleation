@@ -64,7 +64,7 @@ summary: >-
   telling apart and becoming. The construction is A's; the boundary
   formulas and checks are the assistant's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-220 — Proposed; A's committor study, cited from the note on A's second synthesis -->
+<!-- pattern-ok-file: retired-citations CASE-220 — Proposed; A's committor study, cited from the note on A's second synthesis -->
 
 # CLAIM-570: Budgets where indistinct is reachable: an up-set
 

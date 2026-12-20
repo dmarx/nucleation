@@ -26,7 +26,7 @@ summary: >-
   A14 of the exchange "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-1974 — Proposed; the recursive-misalignment claim this question sits beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1974 — Proposed; the recursive-misalignment claim this question sits beside -->
 
 # QUESTION-632: When does an organization nucleated by adversity come to depend on the adversity, so that its maintenance obstructs the conditions it was organized to achieve?
 

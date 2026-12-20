@@ -55,7 +55,7 @@ summary: >-
   exchange "Wars of the Roses"); the self-sustaining clause and the test are
   the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-425 CLAIM-415 — Proposed; the self-governance claims this one's defeater and contrast cite -->
+<!-- pattern-ok-file: retired-citations CLAIM-425, CLAIM-415 — Proposed; the self-governance claims this one's defeater and contrast cite -->
 
 # CLAIM-2025: A self-sustaining conflict can capture how proposals are judged, so that who made a proposal replaces what it proposes
 

@@ -37,7 +37,7 @@ summary: >-
   directly (39.53). One base model, the authors' own experts, no seeds.
   The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 — Proposed; the other ablation in which rescaling matters most -->
+<!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the other ablation in which rescaling matters most -->
 
 # THEORY-1903: Rescaling mean so(d) generator lifts OFT merges
 

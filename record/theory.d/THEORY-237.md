@@ -50,7 +50,7 @@ summary: >-
   cited, not derived, in the source (the record derives it, note of
   2026-10-19), and the bias–variance comparisons are on toys.
 ---
-<!-- inactive-ok-file: THEORY-001 — Proposed; cited for context -->
+<!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; cited for context -->
 
 # THEORY-237: MI lower bounds relax one Barber–Agakov bound
 

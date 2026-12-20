@@ -34,7 +34,7 @@ summary: >-
   shown: that resistance always confirms; the person can also answer the
   judgement without the answer being read as evidence for it.
 ---
-<!-- inactive-ok-file: CLAIM-415 CLAIM-425 — Proposed; claims, cases and terms cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-415, CLAIM-425 — Proposed; claims, cases and terms cited as open, nothing here rests on their being settled -->
 
 # CASE-142: The label confirmed by resistance
 

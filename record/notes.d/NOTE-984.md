@@ -43,7 +43,7 @@ summary: >-
   the near-linear complexity are argued or observed, not proved for the
   compressed algorithm.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
 
 # NOTE-984: Coifman and Maggioni — Diffusion wavelets
 

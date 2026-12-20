@@ -34,7 +34,7 @@ summary: >-
   Barbara Corpus excerpts; no counts are reported.
 ---
 
-<!-- inactive-ok-file: THEORY-693 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-693 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-590: The stance triangle
 

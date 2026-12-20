@@ -31,7 +31,7 @@ summary: >-
   distribution. Replaced in the manuscript by a deterministic parity
   example.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-008: Solidarity, condemnation, humour: probabilistic
 

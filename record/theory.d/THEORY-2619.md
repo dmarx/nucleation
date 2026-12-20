@@ -45,7 +45,7 @@ summary: >-
   the paper finds the gaps small but, at the finest level, usually larger
   than noise. Which entry the record holds is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2449 — Proposed; the expected reading this account restates -->
+<!-- pattern-ok-file: retired-citations THEORY-2449 — Proposed; the expected reading this account restates -->
 
 # THEORY-2619: In Kaggle competitions, where the private test split is i.i.d. with the reused public one, adaptive overfitting is small, often detectable but about a percentage point or less
 

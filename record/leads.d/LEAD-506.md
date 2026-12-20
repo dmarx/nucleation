@@ -37,7 +37,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-2013 — Proposed; the cooperative organization whose self-reproduction this would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-2013 — Proposed; the cooperative organization whose self-reproduction this would test -->
 
 # LEAD-506: Trace security communities formed against a common external threat past that threat's end, for whether the threat nucleated the community and then stopped being a condition of its maintenance
 

@@ -50,7 +50,7 @@ corroborates:
 - CLAIM-707
 ---
 <!-- unresolved-ok-file: THEORY-tmp7h69w — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1928: Operators absorb blame as moral crumple zones
 
 ## Source

@@ -33,7 +33,7 @@ summary: >-
   the questions. The argument that classical models fail it is informal.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->
 
 # NOTE-636: Wang & Busemeyer, the QQ model and QQ equality
 

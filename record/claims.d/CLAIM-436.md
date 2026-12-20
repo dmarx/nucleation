@@ -88,7 +88,7 @@ summary: >-
   representations need not be related, so a sequence of currencies need
   not be one currency.
 ---
-<!-- inactive-ok-file: THEORY-101 THEORY-090 — Proposed; the two accounts whose distinction the result draws formally, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-101, THEORY-090 — Proposed; the two accounts whose distinction the result draws formally, cited as open -->
 
 # CLAIM-436: Orderings need not be a common currency
 

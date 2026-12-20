@@ -31,7 +31,7 @@ summary: >-
   is a move the grammar could not hold, caught and answered by amending the
   grammar. Not shown: that such moves are always caught.
 ---
-<!-- inactive-ok-file: ARG-096 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations ARG-096 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 
 # CASE-131: The graph that asserted an unmade inference
 
@@ -87,7 +87,7 @@ contributions were misclassified or abandoned because they did not fit".
 
 ## Note of 2026-11-25: read as an atlas's failed transition, from "Hyper article interpretation"
 
-<!-- inactive-ok-block: CLAIM-1297 ARG-250 CLAIM-1337 — new; the atlas thesis, the argument from this case, the owner's class-stability thesis and the route lead -->
+<!-- pattern-ok-block: retired-citations CLAIM-1297, ARG-250, CLAIM-1337 — new; the atlas thesis, the argument from this case, the owner's class-stability thesis and the route lead -->
 ChatGPT, at A49 of the exchange "Hyper article interpretation"
 (2026-11-25), takes this case as "an unusually good persisted example" of
 its atlas thesis ([CLAIM-1297](../claims.d/CLAIM-1297.md)): two views of one argument, the

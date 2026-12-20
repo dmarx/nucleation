@@ -48,9 +48,9 @@ summary: >-
   The objection is open; it does not say descent must be part of
   fidelity, only that the kind criterion cannot state it.
 ---
-<!-- inactive-ok-file: CLAIM-204 — Proposed; the revised October thesis, cited in the history for its transfer disjunct -->
-<!-- inactive-ok-file: CLAIM-137 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
+<!-- pattern-ok-file: retired-citations CLAIM-204 — Proposed; the revised October thesis, cited in the history for its transfer disjunct -->
+<!-- pattern-ok-file: retired-citations CLAIM-137 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
 <!-- ref::uses-file: TERM-084 — the "identity through descent" of the title, the one thing that separates T from I being that "T was made from S", is TERM-084's provenance sense -->
 
 # CLAIM-246: Kind-sharing is blind to which is the source

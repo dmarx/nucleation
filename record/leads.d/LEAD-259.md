@@ -40,7 +40,7 @@ history:
   note: >-
     Added a dated note naming Nozick (LIT-4011) and Rawls's A Theory of Justice (LIT-4153), registered by the exchange "Parasitic life strategies", as works this lead should read on fair play.
 ---
-<!-- inactive-ok-file: CLAIM-959 — Proposed or Unavailable; the alternatives that need the principle, the claim resting on Goodin's, Goodin's work, and the lead whose result is conditional on the principle -->
+<!-- pattern-ok-file: retired-citations CLAIM-959 — Proposed or Unavailable; the alternatives that need the principle, the claim resting on Goodin's, Goodin's work, and the lead whose result is conditional on the principle -->
 
 # LEAD-259: Read the works on associative obligation and fair play, for whether membership in a cooperative scheme grounds obligations of its own
 

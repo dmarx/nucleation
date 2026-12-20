@@ -66,10 +66,10 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- pattern-ok-file: retired-citations THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
-<!-- inactive-ok-file: THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-772 — Proposed; the contraction claims this formalizes for predicates, and the entries filed with it on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed; the contraction claims this formalizes for predicates, and the entries filed with it on 2026-11-21 -->
 
 # CLAIM-783: Projected predicates bound drift by intersection
 
@@ -175,7 +175,7 @@ origin is feasible:
   what the run showed, not a derived rate.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259 — Proposed; filed for LEAD-215 -->
 
 A parallel in another formalism, not evidence: the result here is
 demonstrated. In Freeman and Pfenning's refinement types ([THEORY-2259](../theory.d/THEORY-2259.md);
@@ -191,7 +191,7 @@ the record's entries are versions, so the part stands as written. No
 change.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 TERM-154 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260, TERM-154 — Proposed; filed for LEAD-215 -->
 
 A parallel, not evidence. Part 6's argument, that predicates the entry
 passes when added never conflict since the entry witnesses them, is the
@@ -206,7 +206,7 @@ Predicates about an entry's future changes, rather than its present
 version, would not be witnessed by the entry. No change.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 A parallel to parts 1 and 6 (no edge). In liquid types ([THEORY-2262](../theory.d/THEORY-2262.md);
 [NOTE-2353](../notes.d/NOTE-2353.md)) inference finds "the strongest conjunction of qualifiers
@@ -239,7 +239,7 @@ tested against weaker ones it entails (§4.6), which is part 1's
 shrinking seen from the other side.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A parallel to part 6 (no edge; this claim is demonstrated and needs no
 reading). In Martin-Löf's type theory ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md))

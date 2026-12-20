@@ -36,7 +36,7 @@ summary: >-
   for IterIS, a 90.2% recovery. One LoRA pool, no seeds. The wording is
   the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 — Proposed; the coordinate account this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account this one is set beside -->
 
 # THEORY-1905: Routed LoRA concatenation keeps subject fidelity
 

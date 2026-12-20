@@ -83,7 +83,7 @@ summary: >-
   experimental success". [CLAIM-414](CLAIM-414.md) already meets the first grade for two
   constructions. Nothing in the record meets the third.
 ---
-<!-- inactive-ok-file: ARG-025 CLAIM-417 — Proposed; the argument this claim moved to and its conclusion, open -->
+<!-- pattern-ok-file: retired-citations ARG-025, CLAIM-417 — Proposed; the argument this claim moved to and its conclusion, open -->
 # CLAIM-427: Three grades of evidence for perspectives
 
 ## The claim
@@ -134,7 +134,7 @@ A4's table, which the claim adopts:
 
 ## Note of 2026-10-26: where the lab stands on the grades
 
-<!-- inactive-ok-file: CASE-164 CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as where the evidence stands, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-164, CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as where the evidence stands, nothing here rests on them -->
 
 The Perspective Population Lab's later versions meet the first two
 grades within synthetic constructions and do not reach the third.
@@ -185,7 +185,7 @@ the same predictions in every episode. So what helps is ordinary
 robust model checking, not anything specific to the organizational
 description, and the third grade is still unmet.
 
-<!-- inactive-ok-file: CLAIM-437 — Proposed; the claim the lab's v2.6 operationalizes, cited as open, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed; the claim the lab's v2.6 operationalizes, cited as open, nothing here rests on it -->
 
 The lab's v2.6 (dmarx/PerspectiveLab@74621fb
 experiments/affective_dissociation/) carries the grades into affect,

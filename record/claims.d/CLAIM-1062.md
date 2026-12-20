@@ -49,8 +49,8 @@ summary: >-
   practice as a whole does not. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-418 — new; the reading the objection draws on and the specimen beside it -->
-<!-- inactive-ok-file: CLAIM-750 CASE-293 — Proposed; the claim objected to and the studies whose unit it questions -->
+<!-- pattern-ok-file: retired-citations CASE-418 — new; the reading the objection draws on and the specimen beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-750, CASE-293 — Proposed; the claim objected to and the studies whose unit it questions -->
 
 # CLAIM-1062: One postmortem is the wrong unit
 

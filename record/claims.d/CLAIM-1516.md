@@ -2,7 +2,7 @@
 number: 1516
 status: Proposed
 status_note: >-
-  On 2026-11-29: <!-- inactive-ok-file: CLAIM-1512 — Proposed, Open or
+  On 2026-11-29: <!-- pattern-ok-file: retired-citations CLAIM-1512 — Proposed, Open or
   new; cited in the note of 2026-11-29 -->
 
   No entry argues from it, and the owner's U13 ("I'm not confident I
@@ -60,7 +60,7 @@ summary: >-
   from action budget ([CLAIM-272](CLAIM-272.md)), and conferral and grant ([TERM-103](../terms.d/TERM-103.md),
   [TERM-101](../terms.d/TERM-101.md)); not this division of an influential node's reach. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1505 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1505 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1516: An influential node has several centralities that can come apart
 
@@ -116,7 +116,7 @@ space and is left in the curation entry.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §3
 
-<!-- inactive-ok-file: CLAIM-1643 — Proposed; the entry this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1643 — Proposed; the entry this note of 2026-12-06 names -->
 
 A11 §3 (A's voice, on the owner's U9) applies the claim's centralities to
 advertising intermediaries, accurately: they "may acquire enormous

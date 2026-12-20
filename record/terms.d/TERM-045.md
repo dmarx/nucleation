@@ -56,10 +56,10 @@ draws_on:
 - THEORY-691
 - THEORY-1299
 ---
-<!-- inactive-ok-file: THEORY-1299 — Proposed; Metzinger's account, cited in the note of 2026-11-01, nothing here rests on it -->
-<!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-169 — Proposed; the claim whose sense of self prompted sense 6, open -->
-<!-- inactive-ok-file: CLAIM-165 CLAIM-161 CLAIM-155 CLAIM-196 — Proposed; claims named as using particular senses, open -->
+<!-- pattern-ok-file: retired-citations THEORY-1299 — Proposed; Metzinger's account, cited in the note of 2026-11-01, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-169 — Proposed; the claim whose sense of self prompted sense 6, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-165, CLAIM-161, CLAIM-155, CLAIM-196 — Proposed; claims named as using particular senses, open -->
 
 # TERM-045: self
 

@@ -55,7 +55,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1088 THEORY-2276 ARG-220 THEORY-2291 — Proposed or new; filed with this claim for LEAD-094 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1088, THEORY-2276, ARG-220, THEORY-2291 — Proposed or new; filed with this claim for LEAD-094 -->
 
 # CLAIM-1058: Ott–Antonsen does not meet the first defeater
 

@@ -50,7 +50,7 @@ summary: >-
   argued review, not a measurement, and Grudin himself says that removing
   the disparity does not guarantee use.
 ---
-<!-- inactive-ok-file: CLAIM-179 CLAIM-176 — Proposed; the claims this account bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-176 — Proposed; the claims this account bears on, open -->
 
 # THEORY-311: Groupware fails without a benefit to its users
 

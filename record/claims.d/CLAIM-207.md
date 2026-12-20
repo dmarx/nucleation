@@ -40,9 +40,9 @@ summary: >-
 complements:
 - CLAIM-077
 ---
-<!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-117 — Proposed; cited only for the parallel with CLAIM-011 -->
-<!-- inactive-ok-file: CLAIM-258 — Proposed; companion objections from the same audit, cited for their neighbouring points -->
+<!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; cited only for the parallel with CLAIM-011 -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; companion objections from the same audit, cited for their neighbouring points -->
 
 # CLAIM-207: Transports constrain only with one kernel family
 

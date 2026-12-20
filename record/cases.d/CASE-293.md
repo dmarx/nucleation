@@ -42,7 +42,7 @@ summary: >-
   describes. Not run. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-750 — new; the claim the study would test and the reading whose format it uses -->
+<!-- pattern-ok-file: retired-citations CLAIM-750 — new; the claim the study would test and the reading whose format it uses -->
 
 # CASE-293: Postmortems coded for organizational level
 
@@ -101,6 +101,6 @@ A pilot of this design is [CASE-335](CASE-335.md) ([LEAD-119](../leads.d/LEAD-11
 No status changes.
 
 ## Note of 2026-11-22: an objection to the study's unit
-<!-- inactive-ok-file: CASE-418 — new or Proposed; filed by the lead run on 2026-11-22, and the claim the study would test -->
+<!-- pattern-ok-file: retired-citations CASE-418 — new or Proposed; filed by the lead run on 2026-11-22, and the claim the study would test -->
 
 [CLAIM-1062](../claims.d/CLAIM-1062.md), filed from Google's SRE workbook ([THEORY-2294](../theory.d/THEORY-2294.md)), objects that a single postmortem is the wrong unit for [CLAIM-750](../claims.d/CLAIM-750.md)'s prediction: the workbook routes questions about priorities set above the team to reviews of repeated incidents and to a process review with "organizational leaders". A design that codes postmortems one by one would miss upstream provenance kept there. A variant that samples cross-incident reviews, or follows a postmortem's named but unactioned conditions (as in [CASE-418](CASE-418.md)) into later reviews, would meet it. No status changes.

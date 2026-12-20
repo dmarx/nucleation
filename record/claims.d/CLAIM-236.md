@@ -46,8 +46,8 @@ summary: >-
   posterior. Granted, because it follows from the model as the record
   states it. It does not say the model is wrong or [CLAIM-111](CLAIM-111.md) false.
 ---
-<!-- inactive-ok-file: CLAIM-111 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-111 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
 
 # CLAIM-236: Matching posteriors needs matched alternatives
 

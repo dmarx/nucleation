@@ -32,7 +32,7 @@ summary: >-
   advance. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-334 CLAIM-157 CLAIM-904 CLAIM-167 CLAIM-2000 CLAIM-1999 ADR-195 — Proposed or new; the study this revises, the claims it tests or uses as a control, and the decision it applies -->
+<!-- pattern-ok-file: retired-citations CASE-334, CLAIM-157, CLAIM-904, CLAIM-167, CLAIM-2000, CLAIM-1999, ADR-195 — Proposed or new; the study this revises, the claims it tests or uses as a control, and the decision it applies -->
 
 # CASE-500: Pre-registration: necessity and sufficiency of the block test, with noise
 

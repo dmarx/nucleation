@@ -48,7 +48,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-772 — Proposed; the exact case this extends, and the claims filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed; the exact case this extends, and the claims filed with it -->
 
 # CLAIM-779: Only exact copying keeps a feature's start
 

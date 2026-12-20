@@ -58,7 +58,7 @@ bears_on:
 - QUESTION-197
 ---
 
-<!-- inactive-ok-file: LIT-310 — Proposed; read in full in NOTE-285 and cited as the source of the composite construction whose failure this account proves -->
+<!-- pattern-ok-file: retired-citations LIT-310 — Proposed; read in full in NOTE-285 and cited as the source of the composite construction whose failure this account proves -->
 
 # THEORY-585: Topos pull-backs fail for tensor composites
 

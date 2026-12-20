@@ -77,8 +77,8 @@ summary: >-
   opportunity for it sits in a process, and what automation does to it.
 ---
 <!-- unresolved-ok-file: CLAIM-tmp11xvc — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: CLAIM-715 CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CASE-250 — Proposed; a case that uses "friction" in another sense -->
+<!-- pattern-ok-file: retired-citations CLAIM-715, CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-250 — Proposed; a case that uses "friction" in another sense -->
 # CLAIM-710: Removing friction can remove interruptibility
 
 ## The claim
@@ -205,7 +205,7 @@ rule over a fast process ([CLAIM-730](CLAIM-730.md)); and the timing study
   slowly set standing constraints with fast enforcement can keep a process
   interruptible without delaying it. That is filed as an objection to the
   "characterizes" reading,
-  <!-- inactive-ok: CLAIM-711 — filed with this claim, Proposed -->
+  <!-- pattern-ok: retired-citations CLAIM-711 — filed with this claim, Proposed -->
   [CLAIM-711](CLAIM-711.md).
 - **Anything about any government.** The owner's application at U13 to
   the speed of executive action is recorded on
@@ -300,12 +300,12 @@ intervene" consists in, beside the friction question: an opportunity that exists
 yet effective. Relation: none.
 
 ## Note of 2026-11-17: Bovens and Zouridis, read
-<!-- inactive-ok-file: THEORY-1938 — new theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1938 — new theory of 2026-11-18, Proposed -->
 
 Bovens and Zouridis 2002, read from the authors' manuscript ([NOTE-2030](../notes.d/NOTE-2030.md), [THEORY-1938](../theory.d/THEORY-1938.md)): it corroborates the claim independently ([THEORY-1938](../theory.d/THEORY-1938.md) carries `corroborates`). Automating a step "demands the standardization and formalization of the preceding steps" (ms p. 9), until officers "merely pressed a button to indicate their acceptance of the computer's decisions", and "Only if the student lodged a formal objection was the application referred for assessment by a living person" (ms p. 10). The places where a case could be weighed or redirected are gone except one the affected person must open; the authors' hardship clauses are attempts to put such places back. The paper does not use the language of friction. No status changes.
 
 ## Note of 2026-11-22: [CASE-285](../cases.d/CASE-285.md) run by simulation
-<!-- inactive-ok-file: CLAIM-711 — Proposed; cited in the note of 2026-11-22 on LEAD-068's simulation -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — Proposed; cited in the note of 2026-11-22 on LEAD-068's simulation -->
 
 [CASE-316](../cases.d/CASE-316.md) carries out [CASE-285](../cases.d/CASE-285.md) in a queueing model. The model has no handoffs or approvals; its "friction" is the time before an action becomes irreversible, and taking that time away, with the overseer unchanged, removed intervention: 0.994 of objectionable actions stopped at the slow speed, 0.396 at ten times it. That is [LEAD-068](../leads.d/LEAD-068.md)'s "what would count" for the "exposes" reading, in stipulated form. Precommitted limits that hold what they catch and delay nothing else won back their coverage with little delay. Two readings of that, which the record leaves to the owner ([TERM-125](../terms.d/TERM-125.md)):
 
@@ -315,6 +315,6 @@ Bovens and Zouridis 2002, read from the authors' manuscript ([NOTE-2030](../note
 [CLAIM-879](CLAIM-879.md) states the result. No status changes.
 
 ## Note of 2026-11-22: Frischmann and Benesch, read
-<!-- inactive-ok-file: THEORY-2267 — new of 2026-11-22, Proposed; the account filed from the reading for LEAD-152 -->
+<!-- pattern-ok-file: retired-citations THEORY-2267 — new of 2026-11-22, Proposed; the account filed from the reading for LEAD-152 -->
 
 Frischmann and Benesch, "Friction-In-Design Regulation" ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../notes.d/NOTE-2359.md), [THEORY-2267](../theory.d/THEORY-2267.md)), registered and read for [LEAD-152](../leads.d/LEAD-152.md). They state the owner's "exposes" in a sentence and without evidence: "Interconnection often should be seamful, as that friction provides opportunity/space for governance" (p. 387). Their friction is mostly time for one person to "stop and think" (p. 388), the cognitive friction this claim is not about. What bears is a distinction they report from Frischmann and Ohm's "Governance Seams" (p. 405 n. 89): a speed bump makes a driver bear a cost and does "not involve a seam or enable governance"; a checkpoint or a CAPTCHA stops passage until a condition is shown, and does. That is the claim's own caveat (friction that obstructs without offering a point of intervention) with a name in the literature, and it leans against the "characterizes" reading taken of friction as such: only the gate kind ([TERM-125](../terms.d/TERM-125.md)) is a place where someone can act. It also leaves open something the claim does not settle: every gate they describe lets the party that set it check the person passing (sobriety, humanity, identity). Whether a gate exposes a decision to intervention, and whose intervention it exposes it to, are separate questions; de Boer and Raaphorst's inspectors (note of 2026-11-16) showed the same from the other side. Relation: none (no evidence). No status changes.

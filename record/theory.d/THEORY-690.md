@@ -39,7 +39,7 @@ summary: >-
   where an interpreted common core exists, which the authors say is not
   true in general.
 ---
-<!-- inactive-ok-file: THEORY-038 THEORY-459 THEORY-594 — Proposed; named as related accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-038, THEORY-459, THEORY-594 — Proposed; named as related accounts, not leaned on -->
 
 # THEORY-690: Dualities give no real underdetermination
 

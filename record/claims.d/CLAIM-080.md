@@ -21,7 +21,7 @@ summary: >-
   Everything resting on it is conditional on it; Northstar is assumed to
   be an agent "for purposes of analysis".
 ---
-<!-- inactive-ok-file: THEORY-1280 THEORY-1277 THEORY-1284 QUESTION-009 — Proposed or Open; the readings set against and beside this supposition, and the questions it leaves open -->
+<!-- pattern-ok-file: retired-citations THEORY-1280, THEORY-1277, THEORY-1284, QUESTION-009 — Proposed or Open; the readings set against and beside this supposition, and the questions it leaves open -->
 
 # CLAIM-080: The agent is independently warranted
 

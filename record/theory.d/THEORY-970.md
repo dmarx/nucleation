@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-997 — Proposed; a neighbouring account on circuits compared across fine-tuning, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-997 — Proposed; a neighbouring account on circuits compared across fine-tuning, cited as open -->
 
 # THEORY-970: ACDC recovers manual circuits on real tasks
 

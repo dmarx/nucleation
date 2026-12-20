@@ -46,7 +46,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1314 CLAIM-1299 — new; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1314, CLAIM-1299 — new; filed from the same exchange -->
 
 # CLAIM-1213: Show your work, for educators
 

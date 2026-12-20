@@ -66,9 +66,9 @@ summary: >-
   the bearing is A's. The idea is the owner's; the label and the
   development are A's.
 ---
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-733: Blame supplies provenance
 
@@ -166,7 +166,7 @@ process keeps it).
   blame in that tracing.
 
 ## Note of 2026-11-18: provenance without blame, filed beside this claim
-<!-- inactive-ok-file: THEORY-1998 — new; the claim and reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1998 — new; the claim and reading filed on 2026-11-18 -->
 
 The lead filer proposed, and the owner accepted for filing, a qualification of this claim from the case of blameless culture: that causal tracing without blame can carry upstream provenance, so that blame is one carrier of it. It is filed as [CLAIM-751](CLAIM-751.md), on the NTSB's Tempe report ([CASE-292](../cases.d/CASE-292.md)). It was proposed as narrowing this claim, but this claim already says "Not that provenance is only a matter of blame", so it is filed as a complement, not an objection. The proposed stronger form, that this claim holds only where no independent tracing institution exists, was not filed: one specimen does not show it.
 

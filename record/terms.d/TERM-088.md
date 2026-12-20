@@ -73,8 +73,8 @@ draws_on:
 - THEORY-1276
 - THEORY-1288
 ---
-<!-- inactive-ok-file: CLAIM-167 CLAIM-170 CLAIM-544 — Proposed, Open, Deferred or new; cited from U27–U33 of the exchange "Assess SDT Coverage" as open -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed, Open or new; the entries this term serves -->
+<!-- pattern-ok-file: retired-citations CLAIM-167, CLAIM-170, CLAIM-544 — Proposed, Open, Deferred or new; cited from U27–U33 of the exchange "Assess SDT Coverage" as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed, Open or new; the entries this term serves -->
 
 # TERM-088: individuation
 

@@ -47,7 +47,7 @@ summary: >-
   reading, that it gives none. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2277 THEORY-2284 ARG-224 CLAIM-1069 — new; the readings this rests on, its argument and its alternative -->
+<!-- pattern-ok-file: retired-citations THEORY-2277, THEORY-2284, ARG-224, CLAIM-1069 — new; the readings this rests on, its argument and its alternative -->
 
 # CLAIM-1076: PTSD and context sampling: weak support
 
@@ -102,7 +102,7 @@ intervention without the matched exposure.
   scanning without recall, of ambiguous rather than disambiguating scenes.
 
 ## Note of 2026-12-08: the near literature read
-<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2593 ARG-312 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2578, THEORY-2632, THEORY-2593, ARG-312 — new; filed by the lead's readings run of 2026-12-08 -->
 
 [LEAD-106](../leads.d/LEAD-106.md)'s readings run read four of the studies this claim lists as
 registered and unread. Two bear on it.

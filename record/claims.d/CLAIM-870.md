@@ -52,8 +52,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-311 CLAIM-871 CLAIM-869 — new; the study and the claims filed with this one -->
-<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
+<!-- pattern-ok-file: retired-citations CASE-311, CLAIM-871, CLAIM-869 — new; the study and the claims filed with this one -->
+<!-- pattern-ok-file: retired-premises, retired-citations CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
 
 # CLAIM-870: Life constructions fail the individuation half
 
@@ -105,7 +105,7 @@ the owner's call.
 
 ## Note of 2026-12-09: premise superseded
 
-<!-- inactive-ok-block: CLAIM-2000 CLAIM-1999 — new; the claims that superseded this one's premise -->
+<!-- pattern-ok-block: retired-citations CLAIM-2000, CLAIM-1999 — new; the claims that superseded this one's premise -->
 [CLAIM-157](CLAIM-157.md), which this claim rests on, was superseded on 2026-12-09 by
 [CLAIM-2000](CLAIM-2000.md) (relative separation on realized interaction is necessary for
 a combined form) and [CLAIM-1999](CLAIM-1999.md) (a gap-isolated block is not

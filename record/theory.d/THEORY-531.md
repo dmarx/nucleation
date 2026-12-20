@@ -50,7 +50,7 @@ summary: >-
   from cases. Williams claims no criterion of identity, calls his
   resolution "rather shaky" and "risky", and does not treat fission.
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-546 THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-447, THEORY-546, THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
 
 # THEORY-531: First vs third person: opposite identity verdicts
 

@@ -50,8 +50,8 @@ summary: >-
 bounds:
 - CLAIM-440
 ---
-<!-- inactive-ok-file: CLAIM-440 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-101 THEORY-092 THEORY-119 THEORY-043 THEORY-023 — Proposed; parallel and neighbouring accounts, named for comparison, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-440 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-101, THEORY-092, THEORY-119, THEORY-043, THEORY-023 — Proposed; parallel and neighbouring accounts, named for comparison, nothing here rests on them -->
 
 # THEORY-252: On functionalism, idle clamps alter experience
 

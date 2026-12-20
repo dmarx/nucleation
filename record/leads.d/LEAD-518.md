@@ -31,7 +31,7 @@ summary: >-
   Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-1999 — Proposed; the record's interventional test, which the lead applies -->
+<!-- pattern-ok-file: retired-citations CLAIM-1999 — Proposed; the record's interventional test, which the lead applies -->
 
 # LEAD-518: Test five perturbations of a feud on historical feud records
 

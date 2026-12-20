@@ -34,7 +34,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-337 CLAIM-910 ADR-195 — Proposed; the study this revises, the claim it tests, and the decision it applies -->
+<!-- pattern-ok-file: retired-citations CASE-337, CLAIM-910, ADR-195 — Proposed; the study this revises, the claim it tests, and the decision it applies -->
 
 # CASE-498: Pre-registration: realized perspectives against a shared driver
 

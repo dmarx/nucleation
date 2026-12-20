@@ -32,7 +32,7 @@ summary: >-
   correction that it is uniform without being redundant ([CLAIM-771](../claims.d/CLAIM-771.md)).
   Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: CLAIM-771 THEORY-2140 THEORY-2144 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations CLAIM-771, THEORY-2140, THEORY-2144 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2145: Middle layers share a space but do distinct work
 

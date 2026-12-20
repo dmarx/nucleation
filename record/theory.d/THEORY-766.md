@@ -64,9 +64,9 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-827 — Proposed; the perceptual reading this entry leaves open, named in the promotion note -->
-<!-- inactive-ok-file: THEORY-765 — Rejected; the account this one corrects, named -->
-<!-- inactive-ok-file: THEORY-769 THEORY-767 THEORY-768 THEORY-458 — Proposed; accounts this finding bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-827 — Proposed; the perceptual reading this entry leaves open, named in the promotion note -->
+<!-- pattern-ok-file: retired-citations THEORY-765 — Rejected; the account this one corrects, named -->
+<!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-768, THEORY-458 — Proposed; accounts this finding bears on, named and not leaned on -->
 
 # THEORY-766: Rubber hand reports may reflect expectation
 

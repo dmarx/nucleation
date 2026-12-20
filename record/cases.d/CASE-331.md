@@ -56,7 +56,7 @@ summary: >-
   hyperparameter. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-272 CLAIM-698 THEORY-022 CLAIM-900 — Proposed or new; the design this run reduces, the thesis it tests, the held mechanism and the claim filed from it -->
+<!-- pattern-ok-file: retired-citations CASE-272, CLAIM-698, THEORY-022, CLAIM-900 — Proposed or new; the design this run reduces, the thesis it tests, the held mechanism and the claim filed from it -->
 
 # CASE-331: Modular-addition checkpoints, Fourier triads
 

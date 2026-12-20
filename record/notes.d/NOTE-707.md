@@ -30,7 +30,7 @@ summary: >-
   sensible. The labels are frame-dependent and granularity-sensitive,
   which the paper states but does not treat as a threat.
 ---
-<!-- inactive-ok-file: CLAIM-170 CLAIM-174 — Proposed; the claims this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-174 — Proposed; the claims this reading bears on, open -->
 
 # NOTE-707: Kenton et al. — Discovering Agents
 

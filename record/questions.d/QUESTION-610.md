@@ -24,7 +24,7 @@ summary: >-
   the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1728 TERM-124 — Proposed; a held claim on engineered wills and the record's term for domination -->
+<!-- pattern-ok-file: retired-citations CLAIM-1728, TERM-124 — Proposed; a held claim on engineered wills and the record's term for domination -->
 
 # QUESTION-610: If an arrangement alters a party's constitution so that it no longer suffers under, or registers, conditions that frustrated it, has it removed the wrong of those conditions or only the party's capacity to register it?
 

@@ -33,7 +33,7 @@ summary: >-
   measures run with the metric. Its sign flip is what Park, Choe and
   Veitch's map predicts ([CLAIM-852](../claims.d/CLAIM-852.md)).
 ---
-<!-- inactive-ok-file: CLAIM-852 — Proposed or new; the reading this account comes from and the claim filed on its sign flip -->
+<!-- pattern-ok-file: retired-citations CLAIM-852 — Proposed or new; the reading this account comes from and the claim filed on its sign flip -->
 
 # THEORY-2159: Concept directions avoid top unembedding modes
 

@@ -86,9 +86,9 @@ summary: >-
   it holds. Interpretive. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: TERM-124 — filed with this claim, Proposed -->
-<!-- inactive-ok-file: THEORY-2627 THEORY-2620 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations TERM-124 — filed with this claim, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2627, THEORY-2620, CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
 
@@ -206,7 +206,7 @@ pair in a toy model. What would go against it is (a) in `defeated_if`.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4, U3–A5)
 
-<!-- inactive-ok-file: CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed, Deferred or Open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed, Deferred or Open -->
 
 A4 §10 cites this claim accurately: "what distinguishes different forms of
 dependence is not merely their magnitude, but who controls the terms

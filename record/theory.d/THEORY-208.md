@@ -48,9 +48,9 @@ summary: >-
 bears_on:
 - QUESTION-032
 ---
-<!-- inactive-ok-file: THEORY-071 THEORY-173 THEORY-043 — Proposed; rival and adjacent accounts, named as such -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection this account accepts -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited as the question this account leaves open -->
+<!-- pattern-ok-file: retired-citations THEORY-071, THEORY-173, THEORY-043 — Proposed; rival and adjacent accounts, named as such -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection this account accepts -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited as the question this account leaves open -->
 
 # THEORY-208: Agency needs no cognition; AI is a new kind
 

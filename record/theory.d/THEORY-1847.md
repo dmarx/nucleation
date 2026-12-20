@@ -37,7 +37,7 @@ summary: >-
   Mirror ([LIT-2591](../literature.d/LIT-2591.md)). Corroborates [CLAIM-675](../claims.d/CLAIM-675.md)'s premise
   first-hand, which Adewuyi's review ([THEORY-1857](THEORY-1857.md)) gave second-hand.
 ---
-<!-- inactive-ok-file: THEORY-1857 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1857 — Proposed; cited with its standing -->
 
 # THEORY-1847: Automated warfare risks moral deskilling
 

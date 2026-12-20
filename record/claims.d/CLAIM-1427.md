@@ -68,9 +68,9 @@ summary: >-
   information-theoretic form open. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
-<!-- inactive-ok-file: THEORY-2660 CLAIM-2002 CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
+<!-- pattern-ok-file: retired-citations THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations THEORY-2660, CLAIM-2002, CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
 
 # CLAIM-1427: A condensation is correction-safe only if no correction separates what it merges
 

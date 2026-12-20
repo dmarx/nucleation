@@ -38,7 +38,7 @@ summary: >-
   recovers, after a median of 460 rounds. The scored control at β = 100
   entrenches no one. Code: scratch/formal/trust_loop.py.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # CASE-182: Two operators under one grant rule
 

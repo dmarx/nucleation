@@ -50,7 +50,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: TERM-241 TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-241, TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-2475: Purposiveness rests on regulatory control, not on closure alone
 

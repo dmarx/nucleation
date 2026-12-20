@@ -48,11 +48,11 @@ summary: >-
   were filed unread; LIT-1568 and LIT-1570 are read since (NOTE-1212,
   NOTE-1211), and the others are Unfetched or Unavailable.
 ---
-<!-- inactive-ok-file: THEORY-2271 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-603 THEORY-1351 — new or Proposed; the assistant's claim on specialization and dependency and a reading it cites, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2271 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-603, THEORY-1351 — new or Proposed; the assistant's claim on specialization and dependency and a reading it cites, cited as open -->
 
-<!-- inactive-ok-file: THEORY-141 THEORY-418 THEORY-443 — Proposed; accounts the question would test, cited as open -->
-<!-- inactive-ok-file: CASE-171 — Deferred works and Proposed cases of the second pass, cited in the note of 2026-10-27 (later), nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-141, THEORY-418, THEORY-443 — Proposed; accounts the question would test, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-171 — Deferred works and Proposed cases of the second pass, cited in the note of 2026-10-27 (later), nothing here rests on them -->
 
 # QUESTION-277: When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host's regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual?
 

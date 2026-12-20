@@ -66,7 +66,7 @@ bears_on:
 corroborates:
 - CLAIM-349
 ---
-<!-- inactive-ok-file: THEORY-048 THEORY-044 — Proposed; the loop account, the implementation account and the account of the self, named as neighbours -->
+<!-- pattern-ok-file: retired-citations THEORY-048, THEORY-044 — Proposed; the loop account, the implementation account and the account of the self, named as neighbours -->
 
 # THEORY-050: Psychological inflexibility is transdiagnostic
 

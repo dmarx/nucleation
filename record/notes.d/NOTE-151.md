@@ -31,7 +31,7 @@ summary: >-
   So a BCI user's implemented software can be a body part owned by the
   user while the third-party server that runs it is not.
 ---
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
 
 # NOTE-151: Register — The Depth of the Body
 

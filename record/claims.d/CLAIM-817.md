@@ -67,9 +67,9 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A1 and A3); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2169 THEORY-2172 THEORY-2181 THEORY-2180 THEORY-2184 THEORY-2178 TERM-145 ARG-184 ARG-179 ARG-180 — Proposed or Rejected; the readings of 2026-11-22 cited in the notes, the term and the arguments filed with them -->
-<!-- inactive-ok-file: CLAIM-830 CLAIM-806 CLAIM-803 THEORY-1927 THEORY-188 — Proposed or new; claims filed from the same exchange and held entries cited as neighbours -->
-<!-- inactive-ok-file: ARG-127 ARG-149 THEORY-2150 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2172, THEORY-2181, THEORY-2180, THEORY-2184, THEORY-2178, TERM-145, ARG-184, ARG-179, ARG-180 — Proposed or Rejected; the readings of 2026-11-22 cited in the notes, the term and the arguments filed with them -->
+<!-- pattern-ok-file: retired-citations CLAIM-830, CLAIM-806, CLAIM-803, THEORY-1927, THEORY-188 — Proposed or new; claims filed from the same exchange and held entries cited as neighbours -->
+<!-- pattern-ok-file: retired-citations ARG-127, ARG-149, THEORY-2150 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 
 # CLAIM-817: Power law needs linear attachment plus entry
 

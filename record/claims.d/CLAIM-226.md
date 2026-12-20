@@ -54,11 +54,11 @@ summary: >-
 bears_on:
 - QUESTION-075
 ---
-<!-- inactive-ok-file: CLAIM-244 — Proposed; the objection that, with this claim, raised QUESTION-075, cited in the history note of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; the thesis this objection is to, as worded; the objection stays pointed at it -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; open, and cited as the line's own theses the pooled tests are inconsistent with, not as settled -->
-<!-- inactive-ok-file: CLAIM-084 — Proposed; open, cited only for its report of the manuscript's split annotators -->
+<!-- pattern-ok-file: retired-citations CLAIM-244 — Proposed; the objection that, with this claim, raised QUESTION-075, cited in the history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; the thesis this objection is to, as worded; the objection stays pointed at it -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; open, and cited as the line's own theses the pooled tests are inconsistent with, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-084 — Proposed; open, cited only for its report of the manuscript's split annotators -->
 
 # CLAIM-226: Defeat tests treat audience variance as noise
 
@@ -132,7 +132,7 @@ The status review of this date ([ADR-057](../decisions.d/ADR-057.md), [ADR-058](
 
 ## Note of 2026-10-31: outside readings that disagreement is structured, and what they leave to the record
 
-<!-- inactive-ok-file: THEORY-1278 THEORY-1286 CLAIM-240 — Proposed; readings filed on 2026-10-31, and the line's task-weighting claim, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1278, THEORY-1286, CLAIM-240 — Proposed; readings filed on 2026-10-31, and the line's task-weighting claim, cited as open -->
 
 Three readings filed on 2026-10-31 hold this objection's premise, that
 receivers' disagreement is not noise, from outside the line:

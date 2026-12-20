@@ -24,8 +24,8 @@ summary: >-
   endorsement ([TERM-102](TERM-102.md)), and not a grant ([TERM-101](TERM-101.md)), which is
   conferral through a maintained relation.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070; named as the former word for conferral -->
-<!-- inactive-ok-file: CLAIM-285 CLAIM-367 — Proposed or new; cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070; named as the former word for conferral -->
+<!-- pattern-ok-file: retired-citations CLAIM-285, CLAIM-367 — Proposed or new; cited as open -->
 
 # TERM-103: conferral
 

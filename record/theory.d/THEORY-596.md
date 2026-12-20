@@ -40,7 +40,7 @@ summary: >-
   evolution by assertion; no data. It is a claim about what ascription
   requires, not about what is in heads.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-092 — Proposed; accounts that draw on the same papers, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-092 — Proposed; accounts that draw on the same papers, named in Connections, not leaned on -->
 
 # THEORY-596: Believers are rational-system idealisations
 

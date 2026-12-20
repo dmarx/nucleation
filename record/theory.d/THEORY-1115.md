@@ -53,7 +53,7 @@ summary: >-
 corroborates:
 - CLAIM-491
 ---
-<!-- inactive-ok-file: THEORY-1112 THEORY-126 — Proposed; neighbouring accounts of group self-perception and the "we", compared, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1112, THEORY-126 — Proposed; neighbouring accounts of group self-perception and the "we", compared, not leaned on -->
 
 # THEORY-1115: We-identity needs no depersonalization
 
@@ -107,4 +107,4 @@ after all.
 - **[THEORY-126](THEORY-126.md).** A We-mode collective emotion between intimates, as in
   shared grief, would on this account be personalized rather than
   depersonalized. The record has not tested the two together.
-<!-- inactive-ok-file: CLAIM-491 — Proposed; cited in the history note of 2026-11-11, the first application of bounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Proposed; cited in the history note of 2026-11-11, the first application of bounds -->

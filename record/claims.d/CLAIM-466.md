@@ -72,7 +72,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-466: Selection and self-scoring lock-in need two cures
 

@@ -44,8 +44,8 @@ summary: >-
   ([THEORY-2594](THEORY-2594.md)). Limit: one patient, 33 trials a condition, three
   weeks after injury, lesion not mapped.
 ---
-<!-- inactive-ok-file: CLAIM-643 THEORY-2594 THEORY-091 — Proposed or new; the claim this reading corroborates, the account it supports and the account whose test case it bears on -->
-<!-- inactive-ok-file: ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-643, THEORY-2594, THEORY-091 — Proposed or new; the claim this reading corroborates, the account it supports and the account whose test case it bears on -->
+<!-- pattern-ok-file: retired-citations ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
 
 # THEORY-2610: Graded report restores the link between awareness and accuracy in blindsight
 

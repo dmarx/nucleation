@@ -35,8 +35,8 @@ summary: >-
   self-recognition in a video system rather than an illusion of
   ownership.
 ---
-<!-- inactive-ok-file: THEORY-768 — Proposed; filed from this reading, named -->
-<!-- inactive-ok-file: THEORY-458 — Proposed; accounts this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-768 — Proposed; filed from this reading, named -->
+<!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; accounts this reading bears on, not leaned on -->
 
 # NOTE-999: Lenggenhager, Tadi, Metzinger & Blanke — Video ergo sum
 

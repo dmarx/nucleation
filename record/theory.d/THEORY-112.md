@@ -73,7 +73,7 @@ bears_on:
 bounds:
 - CLAIM-366
 ---
-<!-- inactive-ok-file: THEORY-109 THEORY-110 — Proposed; the account this extends and one filed with it, named in the body -->
+<!-- pattern-ok-file: retired-citations THEORY-109, THEORY-110 — Proposed; the account this extends and one filed with it, named in the body -->
 
 # THEORY-112: Symmetry alignment removes barriers with width
 
@@ -237,7 +237,7 @@ suggested, and is [QUESTION-317](../questions.d/QUESTION-317.md)'s:
 
 ## Note of 2026-11-15: orthogonal and spectral quantities in merging that are not this symmetry
 
-<!-- inactive-ok-file: THEORY-1903 THEORY-1872 THEORY-1874 THEORY-1898 — Proposed; the merging readings of 2026-11-15, cited to keep their senses apart from this account's, not as evidence for or against it -->
+<!-- pattern-ok-file: retired-citations THEORY-1903, THEORY-1872, THEORY-1874, THEORY-1898 — Proposed; the merging readings of 2026-11-15, cited to keep their senses apart from this account's, not as evidence for or against it -->
 
 Two merging readings of 2026-11-15 use words or quantities that must not be read as this account's.
 

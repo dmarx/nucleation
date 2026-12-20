@@ -36,7 +36,7 @@ summary: >-
   is registered and Unfetched, and should be read before anything is filed
   as an answer. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1824 — Proposed; the reading of Ahmed A68 pairs with Fiss -->
+<!-- pattern-ok-file: retired-citations THEORY-1824 — Proposed; the reading of Ahmed A68 pairs with Fiss -->
 
 # QUESTION-475: Can a party's capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve?
 
@@ -104,6 +104,6 @@ is taken to be owed.
   content of a right is fixed apart from its remedies, would answer it no.
 
 ## Note of 2026-11-17: Galanter, read
-<!-- inactive-ok-file: THEORY-1981 — new reading and theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1981 — new reading and theory of 2026-11-18, Proposed -->
 
 Galanter 1974, read ([NOTE-2059](../notes.d/NOTE-2059.md), [THEORY-1981](../theory.d/THEORY-1981.md)): evidence for a yes, by a route other than the bending of a standard in a single case. Repeat players "can play for rules as well as immediate gains" (p. 100): they settle cases likely to make unfavourable precedent and litigate promising ones, so that precedent comes to be "relatively skewed toward those favorable to RP" (p. 102). Overload "shields existing rules from challenge, diminishing opportunities for rule-change" (p. 121), and repeat players gain from the lag of rules behind consensus. The capacity to make remedies costly thus shapes, over time, which rules exist to measure remedies against. Galanter is descriptive and speculative by his own account; he does not say the standard itself changes, only the stock of rules and their penetration. The THEORY carries bears_on to this question. No status changes.

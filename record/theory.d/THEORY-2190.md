@@ -42,7 +42,7 @@ summary: >-
   follows from the cone geometry ([CLAIM-860](../claims.d/CLAIM-860.md)). Proposed until
   replicated.
 ---
-<!-- inactive-ok-file: CLAIM-860 — Proposed; the assistant's derivation of the norm growth -->
+<!-- pattern-ok-file: retired-citations CLAIM-860 — Proposed; the assistant's derivation of the norm growth -->
 
 # THEORY-2190: Hyperbolic cones make embeddings compatible
 

@@ -83,9 +83,9 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-460 THEORY-577 THEORY-606 — Proposed; the accounts filed on 2026-10-16 for readings this account cites, named in Connections and not leaned on -->
-<!-- inactive-ok-file: THEORY-045 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: THEORY-298 — Proposed; the account filed from LIT-982, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-460, THEORY-577, THEORY-606 — Proposed; the accounts filed on 2026-10-16 for readings this account cites, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-298 — Proposed; the account filed from LIT-982, named in Connections and not leaned on -->
 
 # THEORY-023: Evidence cannot settle AI consciousness
 
@@ -222,7 +222,7 @@ computational version, a system that predicts and regulates a body would
 have affect. Damasio & Carvalho and Seth tie affect to living tissue.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
-<!-- inactive-ok-file: THEORY-2115 — Proposed; the reading's account -->
+<!-- pattern-ok-file: retired-citations THEORY-2115 — Proposed; the reading's account -->
 
 Block 2026 ([LIT-2925](../literature.d/LIT-2925.md), [NOTE-2204](../notes.d/NOTE-2204.md); account [THEORY-2115](THEORY-2115.md)) supports
 and extends this account: the leading theories are meat-neutral, so

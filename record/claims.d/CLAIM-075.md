@@ -39,8 +39,8 @@ complements:
 - CLAIM-523
 - CLAIM-547
 ---
-<!-- inactive-ok-file: THEORY-2268 CLAIM-988 — Proposed; Leffler's reading and reading (c) of the constitutivism test, filed for LEAD-158 -->
-<!-- inactive-ok-file: THEORY-1822 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations THEORY-2268, CLAIM-988 — Proposed; Leffler's reading and reading (c) of the constitutivism test, filed for LEAD-158 -->
+<!-- pattern-ok-file: retired-citations THEORY-1822 — Proposed, filed 2026-11-12 -->
 
 # CLAIM-075: Viability does not settle what ought to persist
 
@@ -157,7 +157,7 @@ wording of this note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.
 
-<!-- inactive-ok-file: CLAIM-1294 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1294 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever their standing -->
 
 ## Note of 2026-12-09: Rolston argues the step this claim disclaims, a contrast
 

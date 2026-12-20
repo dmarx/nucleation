@@ -42,7 +42,7 @@ summary: >-
   empirical premises about race are uncited. Not a discovery about bodies,
   and not a claim that every female is a woman in its sense.
 ---
-<!-- inactive-ok-file: THEORY-575 THEORY-648 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-575, THEORY-648 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 
 # THEORY-667: Gender and race are hierarchical positions
 

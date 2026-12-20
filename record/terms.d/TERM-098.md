@@ -60,8 +60,8 @@ draws_on:
 - THEORY-965
 - THEORY-1746
 ---
-<!-- inactive-ok-file: THEORY-965 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
-<!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-965 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
+<!-- pattern-ok-file: retired-citations THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-098: concept
 
@@ -122,7 +122,7 @@ At U19 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06
 
 ## Note of 2026-11-07: concepts as capacities, and the correction, from "Individuation, Possibility, and Disposition"
 
-<!-- inactive-ok-block: CASE-226 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-block: retired-citations CASE-226 — Proposed; filed from the same exchange -->
 A45 §IV says "we should regard concepts partly as **capacities**", which runs the concept together with the organization that realizes it, a distinction this term keeps. A47 §8 corrects it: "an abstract concept need not itself be a causal bearer of dispositions. The dispositions are realized in its interpreters and the organizations sustaining its use." A50 §7 adds a proposed study of this term's split between a concept and its corrigibility, two communities that agree on a category and differ in revising it ([CASE-226](../cases.d/CASE-226.md)). Supports the term's distinction; no status change.
 
 ## Note of 2026-11-07: corrigibility kept apart, from the second share of "Individuation, Possibility, and Disposition"

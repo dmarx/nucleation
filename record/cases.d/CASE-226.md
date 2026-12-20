@@ -62,7 +62,7 @@ summary: >-
   corrigibility. A52 drops it. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-118 — Proposed; the term the study would test, and the term filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations TERM-118 — Proposed; the term the study would test, and the term filed from the same exchange -->
 
 # CASE-226: Two communities shown a conflated category
 

@@ -26,7 +26,7 @@ summary: >-
   intelligence and intentionality and doubts it for phenomenal
   consciousness.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this bears on, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this bears on, no relation claimed -->
 
 # NOTE-490: Block — The Mind as the Software of the Brain
 

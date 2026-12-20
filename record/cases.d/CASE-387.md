@@ -41,8 +41,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-510 — Proposed; the claim this case illustrates and whose condition it is offered to meet -->
-<!-- inactive-ok-file: THEORY-2281 — new; the reading this case is taken from -->
+<!-- pattern-ok-file: retired-citations CLAIM-510 — Proposed; the claim this case illustrates and whose condition it is offered to meet -->
+<!-- pattern-ok-file: retired-citations THEORY-2281 — new; the reading this case is taken from -->
 
 # CASE-387: Satellite clock comparison checked by fibre
 

@@ -48,7 +48,7 @@ summary: >-
 complements:
 - CLAIM-1485
 ---
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1424 CLAIM-1517 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393, CLAIM-1424, CLAIM-1517, CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1498: Selecting by cheap signals reshapes the encounters evaluators develop in
 

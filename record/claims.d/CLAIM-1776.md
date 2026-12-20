@@ -64,8 +64,8 @@ summary: >-
   observables". The wording is A's, as corrected; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1716 CLAIM-1825 TERM-238 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-519 CLAIM-1732 CLAIM-1762 CLAIM-1823 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1716, CLAIM-1825, TERM-238 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-519, CLAIM-1732, CLAIM-1762, CLAIM-1823 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1776: Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions
 

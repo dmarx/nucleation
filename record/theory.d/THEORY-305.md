@@ -35,8 +35,8 @@ summary: >-
   population optimum, so it supports neither an eigenvector reading of
   InfoNCE nor the density-ratio optimum of [THEORY-001](THEORY-001.md).
 ---
-<!-- inactive-ok-file: THEORY-001 — Proposed; accounts this one is contrasted with, not leaned on -->
-<!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; accounts this one is contrasted with, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # THEORY-305: InfoNCE isn't spectral clustering proper
 

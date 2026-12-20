@@ -38,7 +38,7 @@ summary: >-
   Named in [QUESTION-004](../questions.d/QUESTION-004.md), [QUESTION-014](../questions.d/QUESTION-014.md) and [CLAIM-087](../claims.d/CLAIM-087.md). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-076 CLAIM-087 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-076, CLAIM-087 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-170: Run repeated reconstruction chains, cross-modal (text, image, caption, image) against text-only of the same length, scored with an overlapping-context design at each stage
 

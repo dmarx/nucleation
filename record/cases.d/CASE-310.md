@@ -46,8 +46,8 @@ summary: >-
   computes the same structure for a capacity. The construction is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-309 CLAIM-868 CLAIM-866 CLAIM-867 — new; filed with this case for LEAD-038 -->
-<!-- inactive-ok-file: THEORY-328 — Proposed; Pereboom's cases as filed, self-determination theory's internalization, the manipulation argument, and the domination clause, each cited for what the variants use -->
+<!-- pattern-ok-file: retired-citations CASE-309, CLAIM-868, CLAIM-866, CLAIM-867 — new; filed with this case for LEAD-038 -->
+<!-- pattern-ok-file: retired-citations THEORY-328 — Proposed; Pereboom's cases as filed, self-determination theory's internalization, the manipulation argument, and the domination clause, each cited for what the variants use -->
 
 # CASE-310: A manipulated will
 

@@ -38,7 +38,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange of 2026-11-26); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1412 CLAIM-1389 CLAIM-1395 CLAIM-1448 CLAIM-1403 — Proposed; the claims and terms this would operationalize, filed 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1412, CLAIM-1389, CLAIM-1395, CLAIM-1448, CLAIM-1403 — Proposed; the claims and terms this would operationalize, filed 2026-11-26 -->
 
 # LEAD-315: Build a dry-run retention diagnostic for luria: deterministic worklists from declared roots, reachability, cycles, revision chains, cross-tier dependencies, age and size, with an explanation of why each entry is kept
 

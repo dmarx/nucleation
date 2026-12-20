@@ -53,10 +53,10 @@ complements:
 - CLAIM-303
 - CLAIM-185
 ---
-<!-- inactive-ok-file: CLAIM-1023 CLAIM-1291 CLAIM-1405 — Proposed; cited in the note of 2026-12-02 for what they hold on discoverability, separable guarantees and legibility cost -->
-<!-- inactive-ok-file: CLAIM-004 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
-<!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis, whose change is the point -->
-<!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
+<!-- pattern-ok-file: retired-citations CLAIM-1023, CLAIM-1291, CLAIM-1405 — Proposed; cited in the note of 2026-12-02 for what they hold on discoverability, separable guarantees and legibility cost -->
+<!-- pattern-ok-file: retired-citations CLAIM-004 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-017 — Superseded; cited as the history of a thesis, whose change is the point -->
+<!-- pattern-ok-file: retired-citations ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
 
 # CLAIM-182: Addressability, not storage, anchors
 
@@ -97,7 +97,7 @@ that gives a thing an address. Persistence is necessary but not enough.
 
 ## Note of 2026-11-15: keyed retrieval from superposed storage, an analogy
 
-<!-- inactive-ok-file: THEORY-1876 THEORY-1882 CASE-271 — Proposed; the readings and the case of 2026-11-15, cited as analogies, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1876, THEORY-1882, CASE-271 — Proposed; the readings and the case of 2026-11-15, cited as analogies, nothing here rests on them -->
 
 CLAIM-182's distinction between keeping content and being able to address it has exact computational and physical models. Three readings of 2026-11-15 give them: Plate's holographic reduced representations ([LIT-2644](../literature.d/LIT-2644.md), [THEORY-1876](../theory.d/THEORY-1876.md)), holographic embeddings ([LIT-2624](../literature.d/LIT-2624.md)) and angle-multiplexed volume holography ([LIT-2618](../literature.d/LIT-2618.md), [THEORY-1882](../theory.d/THEORY-1882.md)). A phase-coded memory is another. In each, many contents are kept superposed in one medium, with nothing spatially separate, and each is still recovered part by part through a key: a cue vector, a relation vector or a reference angle, retrieving by correlation with cross-talk from the rest. The key's selectivity comes from the reader or the medium (dimension, or thickness through Bragg selectivity), not from where the content sits. An address there is a relation between a cue and the stored pattern, not a location. That would sharpen "What it does not say": an address need not be a location.
 

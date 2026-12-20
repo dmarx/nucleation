@@ -18,7 +18,7 @@ summary: >-
   measurement cover (§10), neither of which says who fixes the
   correspondence of contexts.
 ---
-<!-- inactive-ok-file: CLAIM-151 CLAIM-212 CLAIM-224 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-212, CLAIM-224 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # QUESTION-005: How can corresponding communicative environments and responses be operationalized without building the preferred notion of fidelity into the measurement procedure?
 

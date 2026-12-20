@@ -47,8 +47,8 @@ complements:
 - CLAIM-148
 ---
 
-<!-- inactive-ok-file: LIT-038 — Rejected; cited as the record's rejection that this claim's last clause makes exact -->
-<!-- inactive-ok-file: CASE-339 — Proposed; the study filed with this claim -->
+<!-- pattern-ok-file: retired-citations LIT-038 — Rejected; cited as the record's rejection that this claim's last clause makes exact -->
+<!-- pattern-ok-file: retired-citations CASE-339 — Proposed; the study filed with this claim -->
 
 # CLAIM-907: Plurality does not imply curvature
 

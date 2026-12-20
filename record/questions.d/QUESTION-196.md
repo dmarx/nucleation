@@ -18,7 +18,7 @@ summary: >-
   privacy bounds max-information. The holdout clause, and the former promote_when's request for
   the deferred proofs, are held here.
 ---
-<!-- inactive-ok-file: CLAIM-2001 THEORY-2654 — Proposed; the reading and claim filed by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations CLAIM-2001, THEORY-2654 — Proposed; the reading and claim filed by the lead's run of 2026-12-09 -->
 
 # QUESTION-196: Does Thresholdout keep every one of m adaptively chosen statistical queries within τ of its true mean, with probability 1 − β, on a holdout whose size grows only logarithmically in m, as Dwork and co-authors' Theorem 11 states?
 

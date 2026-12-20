@@ -39,7 +39,7 @@ summary: >-
 bears_on:
 - QUESTION-034
 ---
-<!-- inactive-ok-file: THEORY-044 THEORY-050 THEORY-051 — Proposed; the ACT accounts named for contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-044, THEORY-050, THEORY-051 — Proposed; the ACT accounts named for contrast, not leaned on -->
 
 # THEORY-409: Mind is protective parts led by a Self
 

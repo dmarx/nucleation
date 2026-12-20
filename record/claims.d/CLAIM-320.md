@@ -44,8 +44,8 @@ summary: >-
 complements:
 - CLAIM-319
 ---
-<!-- inactive-ok-file: CLAIM-105 — Proposed; the claim this was split from, cited as open -->
-<!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing of CLAIM-105's headline, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; the claim this was split from, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing of CLAIM-105's headline, cited as open -->
 
 # CLAIM-320: Local agreement does not fix global compatibility
 

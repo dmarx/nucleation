@@ -32,7 +32,7 @@ summary: >-
   positive causal emergence survives a common distribution, and whether
   that comparison is a fair one.
 ---
-<!-- inactive-ok-file: THEORY-787 — Rejected; the account whose remaining case this question holds -->
+<!-- pattern-ok-file: retired-citations THEORY-787 — Rejected; the account whose remaining case this question holds -->
 
 # QUESTION-335: Does causal emergence of effective information in Hoel, Albantakis and Tononi's temporal and spatio-temporal macros survive a common intervention distribution, or does it come from comparing a macro step that spans several micro steps with a single micro step?
 

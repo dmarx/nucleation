@@ -47,7 +47,7 @@ summary: >-
   A's (ChatGPT, at A9 and A12 of the exchange "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-1999 CLAIM-2000 CLAIM-1962 — Proposed; the record's interventional test, and a neighbouring claim on integration and autonomy -->
+<!-- pattern-ok-file: retired-citations CLAIM-1999, CLAIM-2000, CLAIM-1962 — Proposed; the record's interventional test, and a neighbouring claim on integration and autonomy -->
 
 # CLAIM-2028: Integration of a combined form does not require shared ends among its constituents
 

@@ -19,7 +19,7 @@ summary: >-
 illustrates:
 - CLAIM-261
 ---
-<!-- inactive-ok-file: ARG-005 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations ARG-005 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-013: The reluctant writer
 

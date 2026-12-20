@@ -48,7 +48,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1274 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1274 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1254: Three authorities that conservatism conflates
 

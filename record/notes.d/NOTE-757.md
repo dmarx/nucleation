@@ -33,7 +33,7 @@ summary: >-
   Iteration) reaches ε accuracy in O(‖c‖²∞ log(|X||Y|)/((1−γ)⁵ε²))
   iterations under exact inner projections.
 ---
-<!-- inactive-ok-file: QUESTION-008 CLAIM-034 — Deferred or Proposed; the set-aside question this work was filed for and its surviving one-way claim, cited as open -->
+<!-- pattern-ok-file: retired-citations QUESTION-008, CLAIM-034 — Deferred or Proposed; the set-aside question this work was filed for and its surviving one-way claim, cited as open -->
 
 # NOTE-757: Calo et al. — Bisimulation metrics are optimal transport distances
 

@@ -29,17 +29,17 @@ summary: >-
   ends. An answer names, for a stated system, the transition that made the
   form and the one that would unmake it.
 ---
-<!-- inactive-ok-file: THEORY-2300 THEORY-2279 THEORY-2301 THEORY-2298 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: CASE-311 CLAIM-869 CLAIM-871 CLAIM-870 — new; LEAD-069's study and claims of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
-<!-- inactive-ok-file: THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-616 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
-<!-- inactive-ok-file: THEORY-1095 — Proposed; the stabilization reading, cited as open -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed or Open; neighbours cited as open -->
-<!-- inactive-ok-file: CASE-258 — Proposed; the assistant's rerun of Sun et al.'s fairy circles, cited in the note of 2026-11-14 -->
-<!-- inactive-ok-file: THEORY-1834 — Proposed; the reading of Zelnik et al. (2015), cited in the note of 2026-11-14 as bearing, not answering -->
-<!-- inactive-ok-file: ARG-101 — Proposed; the Game of Life constructions, the claim drawn from them and its argument, cited in the notes of 2026-11-14 and 2026-11-15 -->
+<!-- pattern-ok-file: retired-citations THEORY-2300, THEORY-2279, THEORY-2301, THEORY-2298 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-311, CLAIM-869, CLAIM-871, CLAIM-870 — new; LEAD-069's study and claims of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
+<!-- pattern-ok-file: retired-citations THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-616 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1095 — Proposed; the stabilization reading, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed or Open; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-258 — Proposed; the assistant's rerun of Sun et al.'s fairy circles, cited in the note of 2026-11-14 -->
+<!-- pattern-ok-file: retired-citations THEORY-1834 — Proposed; the reading of Zelnik et al. (2015), cited in the note of 2026-11-14 as bearing, not answering -->
+<!-- pattern-ok-file: retired-citations ARG-101 — Proposed; the Game of Life constructions, the claim drawn from them and its argument, cited in the notes of 2026-11-14 and 2026-11-15 -->
 
 # QUESTION-281: By which dynamical transitions do the distinctions individuation needs come into being and pass away (instability that amplifies small differences, nucleation across a finite barrier from a locally stable state, bifurcation of the set of attractors, noise- or rate-induced tipping), and are a form's creation, its stabilization and its coming to have a constitutive role three separate achievements?
 
@@ -237,7 +237,7 @@ direct, and in these readings it is not.
 The question is unchanged and stays Open.
 
 ## Note of 2026-11-01: stabilization and entrenchment kept apart, from evolutionary transitions
-<!-- inactive-ok-block: LIT-188 — Proposed, filed 2026-11-01; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Proposed, filed 2026-11-01; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 Griesemer and Shavit ([LIT-188](../literature.d/LIT-188.md), §2; [NOTE-173](../notes.d/NOTE-173.md), re-read 2026-11-01) separate
 two of this question's three achievements for social groups, without a
@@ -316,7 +316,7 @@ Suzuki, Li and Zurek ([THEORY-2038](../theory.d/THEORY-2038.md)), read: supports
 No status change.
 
 ## Note of 2026-11-19: Poole and colleagues, read
-<!-- inactive-ok-file: THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
 
 Poole and colleagues ([THEORY-2031](../theory.d/THEORY-2031.md), bears_on; [NOTE-2099](../notes.d/NOTE-2099.md)), in wide random networks: the chaotic phase is instability that amplifies small differences, χ1 the per-layer stretch and its logarithm a Lyapunov exponent; the ordered phase is the route by which differences pass away, nearby inputs converging; and new distinctions are made as a curve gains turns at a fixed curvature. Reading the fixed curvature as the stabilization of a form would be an analogy. It adds to the reading of Schoenholz and colleagues the same transition seen as creating distinctions rather than as how far they survive.
 
@@ -385,7 +385,7 @@ Four readings bear on the question (each THEORY bears on it):
   kind of transition is not named.
 
 ## Note of 2026-11-25: equivalence classes and character, from the manuscript governance-of-becoming, Article 1
-<!-- inactive-ok-file: SYNTHESIS-068 — not in force; cited in the note of 2026-11-25 with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-068 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 The manuscript's Article 1 (G1.4) finds that this question's first clause
 has no answer for a form the record individuates by equivalence, and that

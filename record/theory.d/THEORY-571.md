@@ -44,7 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-079
 ---
-<!-- inactive-ok-file: THEORY-088 — Proposed; the continuous description weighed against this one, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-088 — Proposed; the continuous description weighed against this one, not leaned on -->
 
 # THEORY-571: Brain states are metastable landscape dynamics
 

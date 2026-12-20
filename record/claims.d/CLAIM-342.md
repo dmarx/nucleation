@@ -94,9 +94,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: TERM-066 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-066 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
 # CLAIM-342: Unselected evidence, not action, stops lock-in
 
@@ -281,7 +281,7 @@ Three readings bear on this claim directly.
 
 ## Note of 2026-11-12: a suppressing evaluator in a fire alarm, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-242 — filed from the same exchange, Proposed -->
 A8 §4 and A10 §3 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) apply this
 claim to the owner's smoke detector. In one arrangement the silent test
 is scored independently and starts a repair. In the other the evaluator
@@ -314,7 +314,7 @@ persisting through user follows; supportive in spirit, without any test of
 lock-in.
 
 ## Note of 2026-11-17: Ensign et al. read: a demonstrated lock-in through action, and independent evidence that only attenuates it
-<!-- inactive-ok-file: THEORY-1927 — new; the reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1927 — new; the reading filed on 2026-11-18 -->
 
 Ensign et al. 2017, read ([NOTE-2025](../notes.d/NOTE-2025.md), [THEORY-1927](../theory.d/THEORY-1927.md), corroborates). A demonstrated instance of the claim's last clause, a loop that selects its own evidence and locks in with action available, in which action itself, deployment, is the selector: "predictive policing algorithms only observe crime in neighborhoods they patrol" (p. 1), and with unequal rates the process "will settle on region B with probability 1. This is a classic 'go with the winner' problem" (Lemma 4).
 
@@ -326,7 +326,7 @@ No status changes.
 An analogy from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md), result 13), not evidence. Reliability computed within one confirmation function "is, so to speak, an internal affair within one system of inductive logic based upon a chosen function ¢; it cannot be used as a method for obtaining an external, objective judg- ment on the goodness of a system of inductive logic" (§103). The outside check he names is agreement with careful inductive practice. Same shape as this claim: a loop scored by the interpretation it tests cannot certify it. The claim is unchanged.
 
 ## Note of 2026-11-22: which independent scoring the claim means, two readings
-<!-- inactive-ok-block: CASE-312 — new; filed for LEAD-121 -->
+<!-- pattern-ok-block: retired-citations CASE-312 — new; filed for LEAD-121 -->
 
 For [LEAD-121](../leads.d/LEAD-121.md), on the curation entry of 2026-11-11 (030317). [TERM-147](../terms.d/TERM-147.md) separates two senses of independent scoring: scoring that does not read the interpretation (the first, [CLAIM-330](CLAIM-330.md)'s γ ≈ 0) and scoring that reads nothing of the loop's state, the share of authority the interpretation holds included (the second, [CASE-155](../cases.d/CASE-155.md)'s c = 0). Share-dependent advantage is independent in the first sense and not in the second. [CASE-312](../cases.d/CASE-312.md), checked by script, is a loop with γ = 0 and share-dependent authority that locks in, interpretation included, against the evidence. In the first sense that meets this claim's first defeater; in the second it does not.
 
@@ -334,7 +334,7 @@ Both readings are defensible and are filed as alternatives. [CLAIM-873](CLAIM-87
 
 ## Note of 2026-11-22: evidence that passes through the incumbent, in a denoiser run
 
-<!-- inactive-ok-file: CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 In [LEAD-077](../leads.d/LEAD-077.md)'s run of [CASE-158](../cases.d/CASE-158.md)'s design ([CASE-338](../cases.d/CASE-338.md)), probes curated by the
 region's incumbent, evidence whose arrival passes through the
@@ -364,7 +364,7 @@ model class. The claim is unchanged.
 
 ## Note of 2026-11-23: a two-variable instance, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1050 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1050 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
 A50 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this claim for a toy model in which a response and the standard that evaluates it adapt toward each other ([CLAIM-1087](CLAIM-1087.md)): they converge to a point fixed by their initial conditions, and only a pull of the standard toward an independent target d makes d the equilibrium. That is this claim's anchoring condition in two linear variables, with the anchor as the evidence that does not pass through the loop. The assistant's gap fill ([CLAIM-1050](CLAIM-1050.md)) measures it: after a transient the gap between response and standard is a fraction of about κ/(α + β) of the response's distance from d, so the share of the standard's movement that comes from the anchor sets how far measured agreement understates inadequacy. A50's reading for regulation is [CLAIM-1053](CLAIM-1053.md). The claim is unchanged.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5

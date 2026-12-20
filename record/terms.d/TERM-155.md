@@ -20,7 +20,7 @@ line:
 draws_on:
 - THEORY-012
 ---
-<!-- inactive-ok-file: CLAIM-201 CLAIM-251 — Proposed; the entries that use "cover" in this operational sense, and the counter that asked for a separate name -->
+<!-- pattern-ok-file: retired-citations CLAIM-201, CLAIM-251 — Proposed; the entries that use "cover" in this operational sense, and the counter that asked for a separate name -->
 
 # TERM-155: determinacy cover
 

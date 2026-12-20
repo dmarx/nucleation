@@ -20,7 +20,7 @@ summary: >-
 superseded_by:
 - TERM-042
 ---
-<!-- inactive-ok-file: TERM-022 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations TERM-022 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-002: communicative object (local sections)
 

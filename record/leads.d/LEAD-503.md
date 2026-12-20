@@ -33,7 +33,7 @@ summary: >-
   at A12 of the exchange "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-847 — Proposed; the record's statement of the participation ratio, cited for the formula -->
+<!-- pattern-ok-file: retired-citations CLAIM-847 — Proposed; the record's statement of the participation ratio, cited for the formula -->
 
 # LEAD-503: Specify and test a conflictualization diagnostic on panel data of members' evaluations
 

@@ -55,7 +55,7 @@ summary: >-
   evidence and that it is hard to falsify with standard fMRI. It does not
   say why such a model is experienced as a self.
 ---
-<!-- inactive-ok-file: THEORY-765 THEORY-767 — Proposed; filed from the same batch, named -->
+<!-- pattern-ok-file: retired-citations THEORY-765, THEORY-767 — Proposed; filed from the same batch, named -->
 
 # THEORY-769: Body ownership is causal inference
 

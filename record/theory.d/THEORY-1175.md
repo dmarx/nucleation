@@ -40,7 +40,7 @@ summary: >-
   and that revisiting a kept copy makes plans less effective; their
   evidence is between-test moderator contrasts, uncorrected for bias.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1175: If-then plans beat when-where scheduling
 

@@ -88,9 +88,9 @@ extends:
 bears_on:
 - QUESTION-152
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: THEORY-536 — Proposed; the authors' replies, named in Connections, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 THEORY-065 — Proposed; named in Connections for how this bears on group agency, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations THEORY-536 — Proposed; the authors' replies, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-065 — Proposed; named in Connections for how this bears on group agency, nothing here rests on them -->
 
 # THEORY-127: Robust group judgments can't be propositionwise
 

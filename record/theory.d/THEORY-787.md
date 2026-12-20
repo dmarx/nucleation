@@ -78,7 +78,7 @@ extends:
 answers:
 - QUESTION-204
 ---
-<!-- inactive-ok-file: ARG-041 — Proposed or Open; what replaces this account and the case it leaves, named in the status note -->
+<!-- pattern-ok-file: retired-citations ARG-041 — Proposed or Open; what replaces this account and the case it leaves, named in the status note -->
 
 
 # THEORY-787: Macro scales can beat micro causally

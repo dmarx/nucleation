@@ -57,7 +57,7 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1568 — Proposed; the held entries this claim extends or sits beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1568 — Proposed; the held entries this claim extends or sits beside -->
 
 # CLAIM-1927: Commercial, political and technological selection can converge on eroding epistemic capability without coordination
 

@@ -57,7 +57,7 @@ works:
 - organizational-origins-of-misalignment
 - from-obstruction-to-reorganization
 ---
-<!-- inactive-ok-file: CLAIM-426 — Proposed; the reflexive mechanism this claim combines -->
+<!-- pattern-ok-file: retired-citations CLAIM-426 — Proposed; the reflexive mechanism this claim combines -->
 
 # CLAIM-617: Judging succession helps make succession
 
@@ -108,7 +108,7 @@ A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): participants' acts of referen
 
 ## Note of 2026-11-23: the study run on public records
 
-<!-- inactive-ok-block: CLAIM-1067 CLAIM-1154 — new, Proposed; the run and its two readings -->
+<!-- pattern-ok-block: retired-citations CLAIM-1067, CLAIM-1154 — new, Proposed; the run and its two readings -->
 [CASE-411](../cases.d/CASE-411.md) ran the study on public records. Its result on this claim
 is neutral: the records cannot time verdicts apart from migration,
 because independent verdicts appear in them only as the stated reasons for

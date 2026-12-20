@@ -37,7 +37,7 @@ summary: >-
   realize it, not [CLAIM-106](CLAIM-106.md)'s truth, and it does not say a decision term
   is unworkable.
 ---
-<!-- inactive-ok-file: CLAIM-087 CLAIM-128 — Proposed; the improvement claim D_Q misreads and the claim that notes D_causal's correspondence, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-087, CLAIM-128 — Proposed; the improvement claim D_Q misreads and the claim that notes D_causal's correspondence, cited as open -->
 
 # CLAIM-218: Task-paired D_Q is not Blackwell's order
 

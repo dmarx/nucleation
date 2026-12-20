@@ -56,7 +56,7 @@ summary: >-
   record it means that one organization's compatibility complex carries no
   complexity. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1380 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1380 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 
 # CLAIM-578: Complexity belongs to problems, not spaces
 

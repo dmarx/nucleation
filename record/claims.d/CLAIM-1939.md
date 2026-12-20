@@ -69,7 +69,7 @@ summary: >-
   DISTINCTION-025 draws its distinction. The wording is the
   assistant's (Claude, in this session); its status is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-442 CLAIM-1797 THEORY-062 — Proposed; the will-organization and affect entries this claim joins -->
+<!-- pattern-ok-file: retired-citations CLAIM-442, CLAIM-1797, THEORY-062 — Proposed; the will-organization and affect entries this claim joins -->
 
 # CLAIM-1939: An endorsed pursuit and what one is predisposed to consume differ in the authority granted them, not in the kind of salience, and model-based against cached control is a second axis that crosses that difference
 

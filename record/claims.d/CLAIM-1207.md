@@ -41,8 +41,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; the thesis this objection is to, cited as under test -->
-<!-- inactive-ok-file: CASE-417 CLAIM-1164 CLAIM-1166 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the thesis this objection is to, cited as under test -->
+<!-- pattern-ok-file: retired-citations CASE-417, CLAIM-1164, CLAIM-1166 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1207: Sheaf's 0.148% is the more defensible figure
 

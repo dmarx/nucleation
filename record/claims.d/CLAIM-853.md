@@ -37,7 +37,7 @@ summary: >-
   variance, such as the Gini deviation of Acharya, Rimal and Dhakal,
   falls with it. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-852 — Proposed or new; the claim this serves and the decision behind the split -->
+<!-- pattern-ok-file: retired-citations CLAIM-852 — Proposed or new; the claim this serves and the decision behind the split -->
 
 # CLAIM-853: Inverse covariance moves energy to the tail
 

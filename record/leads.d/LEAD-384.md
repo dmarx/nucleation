@@ -38,7 +38,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1672 CLAIM-1700 — Proposed; entries this lead cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1672, CLAIM-1700 — Proposed; entries this lead cites as open -->
 
 # LEAD-384: Write up justificatory stewardship as a bounded paper once its literature has been tested
 

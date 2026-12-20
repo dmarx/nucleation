@@ -31,8 +31,8 @@ summary: >-
   measured by embedding position and by an LLM judge, never by the
   writers.
 ---
-<!-- inactive-ok-file: CLAIM-147 — Proposed; the trope study this reading bears on, open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; the thesis this reading bears on, cited as it stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-147 — Proposed; the trope study this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; the thesis this reading bears on, cited as it stood -->
 
 # NOTE-750: Abdulhai et al. — How LLMs Distort Our Written Language
 

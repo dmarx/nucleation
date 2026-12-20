@@ -39,7 +39,7 @@ bears_on:
 - QUESTION-452
 ---
 
-<!-- inactive-ok-file: THEORY-412 THEORY-492 — Proposed; named as accounts this bound is checked against or contrasted with, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-412, THEORY-492 — Proposed; named as accounts this bound is checked against or contrasted with, not leaned on -->
 
 # THEORY-679: Replication heat grows with durability, not info
 

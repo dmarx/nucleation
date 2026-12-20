@@ -83,7 +83,7 @@ complements:
 - CLAIM-465
 - CLAIM-587
 ---
-<!-- inactive-ok-file: CASE-314 THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-314, THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
 
 # CLAIM-422: A recorded correction is not a maintained one
 

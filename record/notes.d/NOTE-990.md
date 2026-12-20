@@ -36,8 +36,8 @@ summary: >-
   shows that the standard controls do not exclude suggestion, not that
   the illusion is suggestion.
 ---
-<!-- inactive-ok-file: THEORY-765 THEORY-769 THEORY-767 THEORY-768 — Proposed; the accounts this reading bears on, named and not leaned on -->
-<!-- inactive-ok-file: THEORY-458 — Proposed; the ownership–agency account this reading touches, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-765, THEORY-769, THEORY-767, THEORY-768 — Proposed; the accounts this reading bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; the ownership–agency account this reading touches, not leaned on -->
 
 # NOTE-990: Lush, Botan, Scott, Seth, Ward & Dienes — Trait phenomenological control and the rubber hand illusion
 

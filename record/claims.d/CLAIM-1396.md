@@ -47,7 +47,7 @@ summary: >-
   The note below, which says which interventions separate the four, is the
   assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 SYNTHESIS-052 CLAIM-1398 — Proposed or new; the claim it rests on, the account it cites and the owner's thesis it qualifies -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359, SYNTHESIS-052, CLAIM-1398 — Proposed or new; the claim it rests on, the account it cites and the owner's thesis it qualifies -->
 
 # CLAIM-1396: An apparent objective can have four different sources
 

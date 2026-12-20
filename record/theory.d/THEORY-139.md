@@ -67,7 +67,7 @@ bears_on:
 - QUESTION-049
 - QUESTION-070
 ---
-<!-- inactive-ok-file: THEORY-536 — Proposed; the authors' replies and the realization-insensitivity account, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-536 — Proposed; the authors' replies and the realization-insensitivity account, named in Connections, not leaned on -->
 
 # THEORY-139: Corporations can be responsible agents
 

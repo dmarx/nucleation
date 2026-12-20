@@ -32,7 +32,7 @@ summary: >-
   explanation is often simpler. Kammerer's is still the best
   anti-nesting principle the author has met.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the account this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the account this reading bears on, not leaned on -->
 
 # NOTE-381: Schwitzgebel — Is the United States Phenomenally Conscious? Reply to Kammerer
 

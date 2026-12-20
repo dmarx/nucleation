@@ -38,7 +38,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-076 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-076 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2340: Shared policies of rule-guidance extend the planning theory to institutions
 

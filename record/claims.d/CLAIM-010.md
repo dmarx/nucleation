@@ -23,7 +23,7 @@ summary: >-
   agent-indexing ([CLAIM-080](CLAIM-080.md), [CLAIM-116](CLAIM-116.md)); one code is what makes
   the recurrences one objection.
 ---
-<!-- inactive-ok-file: CLAIM-012 CLAIM-062 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-012, CLAIM-062 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-010: Every control system has a will
 

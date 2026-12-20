@@ -63,7 +63,7 @@ for the error, in a solvable model; qualitative experiments in ResNets
 and a one-layer Transformer. Pretraining length is never varied.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 The theory this one extends is now read ([THEORY-2305](THEORY-2305.md);
 [NOTE-2415](../notes.d/NOTE-2415.md)): infinitesimal initialization with balanced layers, the

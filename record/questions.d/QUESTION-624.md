@@ -21,7 +21,7 @@ summary: >-
   ([THEORY-561](../theory.d/THEORY-561.md)) and nothing on defence against them. The wording is A's
   (ChatGPT, at A7 of the exchange "Parasitic life strategies").
 ---
-<!-- inactive-ok-file: THEORY-561 — Proposed; the record's nearest reading on small harms -->
+<!-- pattern-ok-file: retired-citations THEORY-561 — Proposed; the record's nearest reading on small harms -->
 
 # QUESTION-624: Can parties who each suffer a negligible harm from one agent jointly hold a right of defence against it that none of them holds alone?
 

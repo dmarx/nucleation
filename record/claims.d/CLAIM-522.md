@@ -81,10 +81,10 @@ summary: >-
   in both systems; only where the mechanism sits relative to the boundary
   differs, which is [CLAIM-194](CLAIM-194.md)'s point about boundaries.
 ---
-<!-- inactive-ok-file: THEORY-2630 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2630 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- ref::uses-file: TERM-100 — "where maintenance is realized", by the system's own production or by an outside controller, is TERM-100's maintenance provenance, which recovery under interventions on state cannot show -->
-<!-- inactive-ok-file: THEORY-1560 — Proposed; Thompson's lecture, cited in the note of 2026-11-11 -->
-<!-- inactive-ok-file: CASE-163 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1560 — Proposed; Thompson's lecture, cited in the note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; cited with its standing -->
 
 # CLAIM-522: State recovery can't locate maintenance
 
@@ -121,7 +121,7 @@ or interrupting the controller (B loses it, A does not). [CASE-161](../cases.d/C
 
 ## Note of 2026-11-01: constitutive relevance needs the boundary too
 
-<!-- inactive-ok-file: THEORY-1292 — Proposed, Unfetched or Unavailable; the claim and readings filed from the mechanism literature, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1292 — Proposed, Unfetched or Unavailable; the claim and readings filed from the mechanism literature, cited as open -->
 
 Read beside Craver and Bechtel ([LIT-1928](../literature.d/LIT-1928.md), [NOTE-1491](../notes.d/NOTE-1491.md)) and Bechtel
 and Abrahamsen ([LIT-1936](../literature.d/LIT-1936.md), [NOTE-1492](../notes.d/NOTE-1492.md)). Craver's own statements of

@@ -49,7 +49,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1050 TERM-066 — Proposed; the model this reads, the account of identity it carries, and the assistant's rates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1050, TERM-066 — Proposed; the model this reads, the account of identity it carries, and the assistant's rates -->
 
 # CLAIM-1053: Equilibrium may be a stabilized query–answer pair
 

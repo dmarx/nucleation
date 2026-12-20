@@ -46,7 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-025
 ---
-<!-- inactive-ok-file: THEORY-183 — Proposed; the accounts this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-183 — Proposed; the accounts this one is set beside -->
 
 # THEORY-271: Parallelepipeds need equiprobable sentences
 

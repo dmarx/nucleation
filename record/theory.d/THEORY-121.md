@@ -86,11 +86,11 @@ bears_on:
 bounds:
 - CLAIM-354
 ---
-<!-- inactive-ok-file: THEORY-328 — Proposed; the four-case argument filed 2026-10-14 from two surveys, cited in a dated note -->
-<!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account, declared this one's rival on the designed addict -->
-<!-- inactive-ok-file: THEORY-119 — Proposed; the Frankfurt-case claim this account extends -->
-<!-- inactive-ok-file: THEORY-118 THEORY-122 — Proposed; Wolf's asymmetry (the rival) and her Reason View, filed in the same batch -->
-<!-- inactive-ok-file: THEORY-040 THEORY-029 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-328 — Proposed; the four-case argument filed 2026-10-14 from two surveys, cited in a dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed; the hierarchical account, declared this one's rival on the designed addict -->
+<!-- pattern-ok-file: retired-citations THEORY-119 — Proposed; the Frankfurt-case claim this account extends -->
+<!-- pattern-ok-file: retired-citations THEORY-118, THEORY-122 — Proposed; Wolf's asymmetry (the rival) and her Reason View, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-040, THEORY-029 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-121: Guidance control suffices for responsibility
 

@@ -28,7 +28,7 @@ summary: >-
   Kampen's (1935).
 ---
 
-<!-- inactive-ok-file: THEORY-022 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-022 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-645: Compact and discrete abelian groups are dual
 

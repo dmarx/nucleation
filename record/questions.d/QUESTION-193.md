@@ -86,7 +86,7 @@ read with it varies the optimizer. The question is unchanged.
 
 ## Note of 2026-11-22: both limbs run ([LEAD-045](../leads.d/LEAD-045.md))
 
-<!-- inactive-ok-file: CASE-319 CLAIM-883 CLAIM-882 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-319, CLAIM-883, CLAIM-882 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
 
 [LEAD-045](../leads.d/LEAD-045.md) was carried out ([CASE-319](../cases.d/CASE-319.md); scratch/studies/lead-045/).
 

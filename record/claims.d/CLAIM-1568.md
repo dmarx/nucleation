@@ -64,8 +64,8 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1927 — new; CLAIM-1371 CLAIM-1500 TERM-181 — Proposed, the entries A cites instead -->
-<!-- inactive-ok-file: CLAIM-1546 — Proposed; filed from the same exchange, and the held neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1927 — new; CLAIM-1371 CLAIM-1500 TERM-181 — Proposed, the entries A cites instead -->
+<!-- pattern-ok-file: retired-citations CLAIM-1546 — Proposed; filed from the same exchange, and the held neighbour -->
 
 # CLAIM-1568: An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance
 

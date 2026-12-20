@@ -262,7 +262,7 @@ standard example. An irreversible act removes the correction later review
 would have allowed. Relation: none.
 
 ## Note of 2026-11-17: the owner's observation restated, and Hains Point, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- pattern-ok-file: retired-citations CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 At U13 of the exchange "Assess Depp Heard Abuse" (2026-11-15) the owner
 quoted A23 §3's "**The speed at which an institution can act imposes an

@@ -93,8 +93,8 @@ bears_on:
 corroborates:
 - CLAIM-118
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed; the two-layer random-start claim, the analogue of QUESTION-305, cited not leaned on -->
-<!-- inactive-ok-file: THEORY-212 — Proposed; the claim this reading corroborates and neighbouring accounts, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; the two-layer random-start claim, the analogue of QUESTION-305, cited not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-212 — Proposed; the claim this reading corroborates and neighbouring accounts, named in Connections, not leaned on -->
 
 # THEORY-481: Linear attention learns staged by input spectrum
 
@@ -222,7 +222,7 @@ the aligned weights the derivation assumes.
 
 ## Note of 2026-10-30: the dropped clause
 
-<!-- inactive-ok-block: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the four kinds -->
+<!-- pattern-ok-block: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the four kinds -->
 The ninth status review's narrowing dropped no generalization the source
 asserts. Version 2's title said the modes "decouple exactly only when
 inputs are isotropic", that the layer "learns as a two-layer linear

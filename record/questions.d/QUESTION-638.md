@@ -19,7 +19,7 @@ summary: >-
   Buhrmann and Barandiaran's Sensorimotor Life ([LIT-3808](../literature.d/LIT-3808.md)). The wording is
   A's (ChatGPT, at A25 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: SYNTHESIS-133 — Deferred and Proposed; the book A draws on, and the record's account of capture and addiction -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-133 — Deferred and Proposed; the book A draws on, and the record's account of capture and addiction -->
 
 # QUESTION-638: Is a habit an organization nested in its bearer, and does that change what governing it takes?
 

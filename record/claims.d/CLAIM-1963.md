@@ -63,7 +63,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2627 THEORY-2620 THEORY-2613 THEORY-2582 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2627, THEORY-2620, THEORY-2613, THEORY-2582 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-1963: Induced reliance makes notice owed; continuation needs an undertaking or the decision
 

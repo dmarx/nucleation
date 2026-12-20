@@ -33,7 +33,7 @@ summary: >-
   application at the end". Revised at A102 with structuralism.
 ---
 <!-- ref::uses-file: TERM-010 — stated in "fidelity, as a weighted three-term directed distortion"; the body names the term only inside quotations of its source, which are not altered (ADR-038) -->
-<!-- inactive-ok-file: CLAIM-036 CLAIM-120 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-036, CLAIM-120 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-048: Translation, LMs and T2I are one process
 

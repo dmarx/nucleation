@@ -240,7 +240,7 @@ changes this claim's derivation.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U11–A19)
 
-<!-- inactive-ok-file: CLAIM-1414 — Proposed; filed from the exchange of 2026-11-26 and a held claim it cites -->
+<!-- pattern-ok-file: retired-citations CLAIM-1414 — Proposed; filed from the exchange of 2026-11-26 and a held claim it cites -->
 
 Answering the owner's U11 on the geometry of possibility ([QUESTION-546](../questions.d/QUESTION-546.md)), A19 §2 states this claim correctly, "under reversible transitions and normalized peak costs, these thresholds define an extended pseudo-ultrametric", and calls it "an actual geometric result, not merely a spatial metaphor". Two points:
 

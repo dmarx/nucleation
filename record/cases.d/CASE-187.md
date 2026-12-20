@@ -32,8 +32,8 @@ summary: >-
   that would sharpen the world-model distinction. Not run; its
   architectures, tasks and margins are left to a preregistration.
 ---
-<!-- inactive-ok-file: CASE-384 CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-514 CLAIM-519 — Proposed or Open; the claims it would test and the question it serves, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-384, CLAIM-991, CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-514, CLAIM-519 — Proposed or Open; the claims it would test and the question it serves, cited as open -->
 
 # CASE-187: Three world-modeling agents matched on competence
 

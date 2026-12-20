@@ -41,8 +41,8 @@ summary: >-
   assistant's (Claude, in this session); which reading to adopt is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1366 CLAIM-1421 — new; the result this rests on and the alternative it stands beside -->
-<!-- inactive-ok-file: TERM-076 — Proposed; the definition kept -->
+<!-- pattern-ok-file: retired-citations CLAIM-1366, CLAIM-1421 — new; the result this rests on and the alternative it stands beside -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed; the definition kept -->
 
 # CLAIM-1353: Indecisiveness is a disposition beside valence
 

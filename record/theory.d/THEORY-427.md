@@ -27,7 +27,7 @@ summary: >-
   projection. Nothing here is a result about non-convex training; the deep
   network curves are four runs without seeds.
 ---
-<!-- inactive-ok-file: THEORY-085 — Proposed; named to contrast a Fisher-based Kronecker structure, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-085 — Proposed; named to contrast a Fisher-based Kronecker structure, not leaned on -->
 
 # THEORY-427: Shampoo preconditions at least as full AdaGrad
 

@@ -43,7 +43,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1393 — Proposed; the held neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393 — Proposed; the held neighbour -->
 
 # CLAIM-1901: Where access to influence is allocated by measured performance, deception can gain a competitive advantage
 

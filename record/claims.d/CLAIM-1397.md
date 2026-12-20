@@ -62,7 +62,7 @@ summary: >-
   knows fire by its smoke. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1381 CLAIM-1086 CLAIM-1420 — Proposed, Open or new; the claims it rests on, the question, and the lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-1381, CLAIM-1086, CLAIM-1420 — Proposed, Open or new; the claims it rests on, the question, and the lead -->
 
 # CLAIM-1397: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge
 

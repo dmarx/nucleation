@@ -23,7 +23,7 @@ summary: >-
   the chance diagonal. Ideal-observer analysis measures how far real observers fall
   short of the ideal. This asks whether the two are one framework.
 ---
-<!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-103: Is computational indistinguishability the bounded-observer form of signal detection's chance ROC, and is ideal-observer efficiency its empirical measure, so that the record's formal results on bounded observers can be tested on real ones?
 

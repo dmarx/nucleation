@@ -67,7 +67,7 @@ extends:
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-107 — Proposed; the merging result this thesis would have to explain, named in What this does not say -->
+<!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the merging result this thesis would have to explain, named in What this does not say -->
 
 # THEORY-828: Weight averaging moves fine-tunes inward
 

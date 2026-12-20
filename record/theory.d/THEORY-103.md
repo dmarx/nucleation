@@ -81,9 +81,9 @@ rivals:
 bears_on:
 - QUESTION-061
 ---
-<!-- inactive-ok-file: THEORY-415 THEORY-563 THEORY-633 — Proposed; the Dennett and illusionist accounts named in the rival accounts section to say why none is declared a rival, not leaned on -->
-<!-- inactive-ok-file: THEORY-098 THEORY-094 — Proposed; filed in the same batch and named in Connections, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-096 — Proposed; the rival account, the relation declared on its file -->
+<!-- pattern-ok-file: retired-citations THEORY-415, THEORY-563, THEORY-633 — Proposed; the Dennett and illusionist accounts named in the rival accounts section to say why none is declared a rival, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-098, THEORY-094 — Proposed; filed in the same batch and named in Connections, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-096 — Proposed; the rival account, the relation declared on its file -->
 
 # THEORY-103: Phenomenal experience overflows access
 

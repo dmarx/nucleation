@@ -28,7 +28,7 @@ summary: >-
   which untruncated semisimplicial types need, are not known to transfer.
 ---
 
-<!-- inactive-ok-file: LIT-040 — Superseded by LIT-095; its NOTE is where LIT-095 was read, named for that -->
+<!-- pattern-ok-file: retired-citations LIT-040 — Superseded by LIT-095; its NOTE is where LIT-095 was read, named for that -->
 
 # THEORY-642: Two-level type theory is conservative over HoTT
 

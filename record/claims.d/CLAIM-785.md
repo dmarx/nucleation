@@ -62,8 +62,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1721 CLAIM-1742 CLAIM-1766 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-119 — Proposed; the claims this restates in terms of predicates, and the risks it keeps -->
+<!-- pattern-ok-file: retired-citations CLAIM-1721, CLAIM-1742, CLAIM-1766 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-778, CLAIM-772, CLAIM-119 — Proposed; the claims this restates in terms of predicates, and the risks it keeps -->
 
 # CLAIM-785: Each predicate constrains later revisions
 

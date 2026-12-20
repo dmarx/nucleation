@@ -27,7 +27,7 @@ summary: >-
   It is local neighbourhood agreement that rises with competence, not
   kernel equality and not convergence to a model of reality.
 ---
-<!-- inactive-ok-file: THEORY-002 — Proposed; the formal reading of the hypothesis and an account of readout agreement, set beside this measurement, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-002 — Proposed; the formal reading of the hypothesis and an account of readout agreement, set beside this measurement, not leaned on -->
 
 # THEORY-640: Cross-modal representation convergence is weak
 

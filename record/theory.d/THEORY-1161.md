@@ -74,8 +74,8 @@ summary: >-
 bears_on:
 - QUESTION-348
 ---
-<!-- inactive-ok-file: THEORY-1232 — Proposed; filed beside this reading by the twenty-fourth status review: the comparison of the two single-issue steps -->
-<!-- inactive-ok-file: THEORY-916 — Proposed; the companion account, cited as open and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1232 — Proposed; filed beside this reading by the twenty-fourth status review: the comparison of the two single-issue steps -->
+<!-- pattern-ok-file: retired-citations THEORY-916 — Proposed; the companion account, cited as open and not leaned on -->
 
 # THEORY-1161: Reflected appraisal yields a single leader
 

@@ -57,7 +57,7 @@ summary: >-
   answer). Filed Proposed at the owner's request of 2026-11-11; the
   wording is the assistant's.
 ---
-<!-- inactive-ok-file: THEORY-2293 CLAIM-1017 CLAIM-1182 THEORY-2299 CLAIM-1103 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2293, CLAIM-1017, CLAIM-1182, THEORY-2299, CLAIM-1103 — filed by the lead run of 2026-11-23 -->
 
 # CLAIM-644: Inherited trauma's route unsettled in humans
 

@@ -28,8 +28,8 @@ advances:
 summary: >-
   Named in [CLAIM-235](../claims.d/CLAIM-235.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-937 CASE-359 — new; what LEAD-072 filed on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-105 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-937, CASE-359 — new; what LEAD-072 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-072: Build signalling estimators with bias correction and a stated sampling error, or a signalling test with a stated null, and apply them to the published systems with their occurrence counts
 

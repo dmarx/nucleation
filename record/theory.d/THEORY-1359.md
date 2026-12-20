@@ -46,7 +46,7 @@ summary: >-
   failing at the group level. The wording is the reader's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1775 THEORY-2439 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1775, THEORY-2439 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-1359: Interventions also seek causal overhypotheses
 

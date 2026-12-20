@@ -47,7 +47,7 @@ summary: >-
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: THEORY-122 THEORY-118 — Proposed; Wolf's Reason View, her asymmetry and Fischer and Ravizza's account, named for how this account bears on them -->
+<!-- pattern-ok-file: retired-citations THEORY-122, THEORY-118 — Proposed; Wolf's Reason View, her asymmetry and Fischer and Ravizza's account, named for how this account bears on them -->
 
 # THEORY-147: Attributability and accountability are independent
 

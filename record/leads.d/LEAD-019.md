@@ -43,7 +43,7 @@ summary: >-
   [CLAIM-220](../claims.d/CLAIM-220.md), [ARG-017](../arguments.d/ARG-017.md), [QUESTION-002](../questions.d/QUESTION-002.md) and [CLAIM-637](../claims.d/CLAIM-637.md). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-017 CLAIM-202 CLAIM-220 CLAIM-228 CLAIM-637 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-017, CLAIM-202, CLAIM-220, CLAIM-228, CLAIM-637 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-019: Run the discriminating fidelity study: renderings built to dissociate wording, proposition, static stance and transport structure, judged by named receivers, against a proposition-plus-force rival and a text-similarity baseline
 

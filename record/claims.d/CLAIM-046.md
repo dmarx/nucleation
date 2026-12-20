@@ -52,7 +52,7 @@ complements:
 - CLAIM-217
 ---
 <!-- ref::uses-file: TERM-033 — stated in "fidelity, as observational equivalence over response trajectories"; the body names the term only inside quotations of its source, which are not altered (ADR-038) -->
-<!-- inactive-ok-file: CLAIM-008 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-008 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-046: Define fidelity on observable responses
 

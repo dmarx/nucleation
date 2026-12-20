@@ -28,8 +28,8 @@ summary: >-
   psychology, not tested.
 ---
 
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation filed in the same batch; cited for which sources it credits for each domain -->
-<!-- inactive-ok-file: THEORY-663 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation filed in the same batch; cited for which sources it credits for each domain -->
+<!-- pattern-ok-file: retired-citations THEORY-663 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-402: The Evolution of Reciprocal Altruism
 

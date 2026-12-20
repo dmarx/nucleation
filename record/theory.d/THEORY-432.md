@@ -49,8 +49,8 @@ summary: >-
   argument and a software paper's concession; no test of the claim exists
   in the record.
 ---
-<!-- inactive-ok-file: THEORY-167 — Proposed; the Propp account this one is set beside, cited as open -->
-<!-- inactive-ok-file: ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; the Propp account this one is set beside, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
 
 # THEORY-432: Myth transformation groups are cut by the analyst
 

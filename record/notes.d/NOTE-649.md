@@ -31,8 +31,8 @@ summary: >-
   average makes models worst where data are rare, which may homogenize
   culture) and leaves both it and its remedy untested.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as an adjacent account, not leaned on -->
-<!-- inactive-ok-file: THEORY-173 — Proposed; the account this reading files, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as an adjacent account, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-173 — Proposed; the account this reading files, not settled -->
 
 # NOTE-649: Large AI models are cultural and social technologies
 

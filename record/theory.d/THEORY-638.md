@@ -44,7 +44,7 @@ summary: >-
 rivals:
 - THEORY-538
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-092 THEORY-433 THEORY-538 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-092, THEORY-433, THEORY-538 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-638: Running a program isn't understanding
 

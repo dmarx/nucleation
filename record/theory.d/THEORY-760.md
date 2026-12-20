@@ -45,8 +45,8 @@ summary: >-
 bears_on:
 - QUESTION-222
 ---
-<!-- inactive-ok-file: THEORY-747 — Proposed; the empirical companion account from the same reading -->
-<!-- inactive-ok-file: THEORY-257 — Proposed; the record's criteria this account is set beside, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-747 — Proposed; the empirical companion account from the same reading -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the record's criteria this account is set beside, nothing here rests on their being settled -->
 
 # THEORY-760: Finite-memory MZ closure is Markovian, inexact
 

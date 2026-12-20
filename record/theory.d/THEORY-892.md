@@ -51,7 +51,7 @@ summary: >-
 bears_on:
 - QUESTION-265
 ---
-<!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the record's own claims this reading bears on, filed in this batch -->
+<!-- pattern-ok-file: retired-citations CLAIM-431, CLAIM-432 — Proposed; the record's own claims this reading bears on, filed in this batch -->
 
 # THEORY-892: Psychopathy is one dimension, not a type
 

@@ -28,7 +28,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2324 DISTINCTION-006 — Proposed or new; the reading the sense is drawn from, and the distinction that binds it -->
+<!-- pattern-ok-file: retired-citations THEORY-2324, DISTINCTION-006 — Proposed or new; the reading the sense is drawn from, and the distinction that binds it -->
 
 # TERM-187: delusion co-created with a chatbot
 

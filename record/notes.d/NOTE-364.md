@@ -35,8 +35,8 @@ summary: >-
   analogy and thought experiment. Its evolutionary account of self-talk is
   speculation, and its evidence is cited.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the open question the essay's robot bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the open question the essay's robot bears on, not leaned on -->
 
 # NOTE-364: The Self as a Center of Narrative Gravity
 

@@ -60,8 +60,8 @@ bears_on:
 - QUESTION-039
 - QUESTION-166
 ---
-<!-- inactive-ok-file: THEORY-792 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
-<!-- inactive-ok-file: THEORY-186 THEORY-182 THEORY-039 — Proposed; accounts this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-792 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-182, THEORY-039 — Proposed; accounts this one is set beside -->
 
 # THEORY-187: Depth slows learning only from small strength
 

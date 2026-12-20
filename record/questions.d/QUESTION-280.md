@@ -19,8 +19,8 @@ summary: >-
   system is decoupled, which is graded; whether that grade is a grade of
   independence, or only of operational separability, is this question.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
-<!-- inactive-ok-file: THEORY-1086 — Proposed; the reading of the paper the question is from, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1086 — Proposed; the reading of the paper the question is from, cited as open -->
 
 # QUESTION-280: Can the independence of individuals be approximately true of a world in which individuals are relationally constituted, as Newtonian mechanics is approximately true of a quantum world, or do some ontological features resist approximation however well a system is decoupled?
 

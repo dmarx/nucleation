@@ -56,7 +56,7 @@ summary: >-
   test undesigned. The wording is A's (ChatGPT, at A23 of the exchange
   "Wars of the Roses").
 ---
-<!-- inactive-ok-file: TERM-192 — Proposed; the term whose two senses give two of the sides -->
+<!-- pattern-ok-file: retired-citations TERM-192 — Proposed; the term whose two senses give two of the sides -->
 
 # DISTINCTION-029: Hostility in a conflict can be individual, collective or relational affect
 

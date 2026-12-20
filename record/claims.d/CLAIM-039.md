@@ -55,9 +55,9 @@ summary: >-
 uses:
 - TERM-094
 ---
-<!-- inactive-ok-file: CLAIM-431 CLAIM-432 — new or Proposed; the study filed by the lead run of 2026-11-23 and the claims it tests -->
-<!-- inactive-ok-file: CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
-<!-- inactive-ok-file: THEORY-2229 — Proposed; the reading of LEAD-112 cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-431, CLAIM-432 — new or Proposed; the study filed by the lead run of 2026-11-23 and the claims it tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
+<!-- pattern-ok-file: retired-citations THEORY-2229 — Proposed; the reading of LEAD-112 cited in the note of 2026-11-22 -->
 
 # CLAIM-039: Organized systems can have affective states
 
@@ -103,7 +103,7 @@ of 2026-10-12 already names as the one to answer first.
 The status stays Deferred. Whether the line leaves Deferred is the owner's
 decision, and it is not made here.
 
-<!-- inactive-ok-file: THEORY-628 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
+<!-- pattern-ok-file: retired-citations THEORY-628 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
 
 ## Note of 2026-10-23: the line reopened
 

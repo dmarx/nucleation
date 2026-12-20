@@ -59,8 +59,8 @@ summary: >-
   the analogy to [CLAIM-1003](CLAIM-1003.md), not on the model. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1526 ARG-274 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1430 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1526, ARG-274 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1430 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1541: An absence of demand can be an absence of the capacity to demand
 

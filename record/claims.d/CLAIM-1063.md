@@ -41,7 +41,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-406 THEORY-2282 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-406, THEORY-2282 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1063: No evidence larger intervention sets do worse
 

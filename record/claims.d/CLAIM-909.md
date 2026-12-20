@@ -68,7 +68,7 @@ summary: >-
   rejected. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-913 CLAIM-911 CLAIM-912 — new, filed for LEAD-033 -->
+<!-- pattern-ok-file: retired-citations CLAIM-913, CLAIM-911, CLAIM-912 — new, filed for LEAD-033 -->
 
 # CLAIM-909: Discrimination needs the holder's use fixed
 

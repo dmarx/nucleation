@@ -58,9 +58,9 @@ bears_on:
 - QUESTION-058
 - QUESTION-199
 ---
-<!-- inactive-ok-file: THEORY-782 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-782 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
 
-<!-- inactive-ok-file: THEORY-022 — Proposed; named as the neighbouring account of the modular-addition circuit -->
+<!-- pattern-ok-file: retired-citations THEORY-022 — Proposed; named as the neighbouring account of the modular-addition circuit -->
 
 # THEORY-181: Addition generalises when pairs pin translation
 

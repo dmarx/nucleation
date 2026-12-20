@@ -35,7 +35,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1314 CLAIM-1299 — new; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1314, CLAIM-1299 — new; filed from the same exchange -->
 
 # LEAD-258: Test whether instructors assess understanding better from a submission with its governed collaboration record and follow-up questions than from the submission alone
 

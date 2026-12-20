@@ -63,7 +63,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2587 THEORY-2617 THEORY-2612 — Proposed; the readings whose definitions the claim applies -->
+<!-- pattern-ok-file: retired-citations THEORY-2587, THEORY-2617, THEORY-2612 — Proposed; the readings whose definitions the claim applies -->
 
 # CLAIM-1969: Written as a reaction network, the production-cycle condition is the self-replicable siphon and the RAF condition, and neither persistence theorem applies
 

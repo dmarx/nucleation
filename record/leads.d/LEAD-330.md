@@ -41,7 +41,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1546 CLAIM-1551 CLAIM-1553 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1546, CLAIM-1551, CLAIM-1553 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # LEAD-330: Test whether psychological safety is directed, message-conditional and history-dependent, against independent measures of the conditions reported
 

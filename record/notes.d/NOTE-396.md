@@ -30,10 +30,10 @@ summary: >-
   Liberty, Efficiency, Ownership and Honesty named as candidates.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test whose comparison with MFT this reading checks -->
-<!-- inactive-ok-file: THEORY-539 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test whose comparison with MFT this reading checks -->
+<!-- pattern-ok-file: retired-citations THEORY-539 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
-<!-- inactive-ok-file: LIT-496 — Proposed: the MAC-Q, filed in the same batch, whose MFQ studies bear on the purity point -->
+<!-- pattern-ok-file: retired-citations LIT-496 — Proposed: the MAC-Q, filed in the same batch, whose MFQ studies bear on the purity point -->
 
 
 # NOTE-396: Graham et al. 2013, Moral Foundations Theory

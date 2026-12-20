@@ -40,8 +40,8 @@ summary: >-
   The target is conceded to be a picture, not a published argument, and the
   dynamical-to-causal bridge is asserted, not argued.
 ---
-<!-- inactive-ok-file: THEORY-612 — Proposed; neighbouring accounts named for comparison, not leaned on -->
-<!-- inactive-ok-file: LIT-200 — Proposed; named as a reading the paper's point applies to, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-612 — Proposed; neighbouring accounts named for comparison, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed; named as a reading the paper's point applies to, not leaned on -->
 
 # THEORY-485: Wave-function realism leaves physics closed
 

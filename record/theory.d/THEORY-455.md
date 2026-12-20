@@ -31,8 +31,8 @@ summary: >-
   basis the paper never fixes.
 ---
 
-<!-- inactive-ok-file: LIT-001 — Rejected; named as the contrasting stochastic-mechanics derivation its reading compares -->
-<!-- inactive-ok-file: THEORY-010 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-001 — Rejected; named as the contrasting stochastic-mechanics derivation its reading compares -->
+<!-- pattern-ok-file: retired-citations THEORY-010 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-455: Quantum formalism fits indivisible stochastics
 

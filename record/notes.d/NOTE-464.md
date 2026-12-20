@@ -28,9 +28,9 @@ summary: >-
   model makes some willpower and resistance to shuffling self-governed and
   excludes the toxin case. Argued by cases, not tested.
 ---
-<!-- inactive-ok-file: THEORY-076 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-029 — Proposed; named in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-076 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; named in Bearing on the record -->
 
 # NOTE-464: A Planning Agent's Self-Governance over Time
 

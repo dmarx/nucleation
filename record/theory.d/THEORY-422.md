@@ -49,7 +49,7 @@ summary: >-
 bears_on:
 - QUESTION-047
 ---
-<!-- inactive-ok-file: THEORY-143 THEORY-148 — Proposed; the bandit result this account widens and its mechanism, named as the narrower case -->
+<!-- pattern-ok-file: retired-citations THEORY-143, THEORY-148 — Proposed; the bandit result this account widens and its mechanism, named as the narrower case -->
 
 # THEORY-422: No network is best for every group-learning task
 

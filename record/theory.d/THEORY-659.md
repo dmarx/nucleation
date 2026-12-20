@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-070
 ---
-<!-- inactive-ok-file: LIT-083 — Proposed; the DISINFOX preprint, named for its schema beside the Exposure Matrix, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-083 — Proposed; the DISINFOX preprint, named for its schema beside the Exposure Matrix, not leaned on -->
 
 # THEORY-659: State-attributed FIMI channels are a small core
 

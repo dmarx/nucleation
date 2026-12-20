@@ -39,8 +39,8 @@ summary: >-
   stronger than the argument, which shows only that the model can draw one
   usefully.
 ---
-<!-- inactive-ok-file: THEORY-612 — Proposed; Hazelwood's account, named in Connections -->
-<!-- inactive-ok-file: THEORY-249 — Proposed; named for a parallel, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-612 — Proposed; Hazelwood's account, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-249 — Proposed; named for a parallel, nothing here rests on it -->
 
 # THEORY-446: Reciprocal causation unrolls into acyclic graphs
 

@@ -20,8 +20,8 @@ summary: >-
   survives only where inquiry is hard, and Kummerfeld and Zollman's
   effects behave the same way. Transient diversity is the robust lesson.
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; the network account filed in this batch -->
-<!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the network account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
 
 # NOTE-559: In Epistemic Networks, Is Less Really More?
 

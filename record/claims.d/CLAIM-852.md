@@ -55,8 +55,8 @@ summary: >-
   check the lead's and the filer's. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-853 — Proposed; the inequality this rests on -->
-<!-- inactive-ok-file: THEORY-2159 ARG-155 — Proposed or new; the reading this claim explains and the argument filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-853 — Proposed; the inequality this rests on -->
+<!-- pattern-ok-file: retired-citations THEORY-2159, ARG-155 — Proposed or new; the reading this claim explains and the argument filed with it -->
 
 # CLAIM-852: Dual geometry is inverse-covariance rescaling
 

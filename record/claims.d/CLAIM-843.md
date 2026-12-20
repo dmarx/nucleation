@@ -41,7 +41,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-844 — Proposed; filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-844 — Proposed; filed with this claim -->
 
 # CLAIM-843: Power-law relaxation of factored modes
 

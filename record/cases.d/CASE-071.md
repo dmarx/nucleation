@@ -42,8 +42,8 @@ summary: >-
   lost is accuracy, not a pragmatic one; a stipulated English-to-Russian
   ты/вы variant states the design that would make it pragmatic.
 ---
-<!-- inactive-ok-file: CLAIM-142 — Proposed; cited for what the stipulated variant would test, not as settled -->
-<!-- inactive-ok-file: THEORY-1784 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; cited for what the stipulated variant would test, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1784 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-071: Metric bias in MBR decoding
 

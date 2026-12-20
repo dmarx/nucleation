@@ -76,8 +76,8 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-1241 — Proposed; filed beside this reading by the twenty-fourth status review: the general form of the finding -->
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the claims this one bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1241 — Proposed; filed beside this reading by the twenty-fourth status review: the general form of the finding -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the claims this one bears on, named and not leaned on -->
 
 # THEORY-870: TM pure-awareness ratings unlinked to EEG
 

@@ -60,7 +60,7 @@ summary: >-
   drive. The threshold was checked by the assistant (Claude, in this
   session). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-198 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations TERM-198 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CLAIM-1503: Shared affect can outlast a withdrawn hub past a coupling threshold, and persistence does not show a collective
 

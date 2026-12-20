@@ -53,7 +53,7 @@ summary: >-
   record holds a result against it for known causal variables
   ([THEORY-968](THEORY-968.md)).
 ---
-<!-- inactive-ok-file: THEORY-1016 — Proposed; the claim and the account this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1016 — Proposed; the claim and the account this bears on, cited as open -->
 # THEORY-965: SAE features are units the model computes with
 
 ## Source

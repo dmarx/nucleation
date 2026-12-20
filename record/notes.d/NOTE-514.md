@@ -26,7 +26,7 @@ summary: >-
   an early iterate makes them so at ImageNet scale.
 ---
 
-<!-- inactive-ok-file: LIT-370 — Proposed; named as the record's reading that re-measures this paper's result, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations LIT-370 — Proposed; named as the record's reading that re-measures this paper's result, with no relation claimed -->
 
 # NOTE-514: Linear Mode Connectivity and the Lottery Ticket Hypothesis
 

@@ -53,8 +53,8 @@ summary: >-
 bears_on:
 - QUESTION-517
 ---
-<!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: ARG-147 THEORY-2154 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- pattern-ok-file: retired-citations THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations ARG-147, THEORY-2154 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-825: Effective dimension grows with the data
 

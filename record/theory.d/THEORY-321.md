@@ -59,8 +59,8 @@ bears_on:
 - QUESTION-047
 - QUESTION-184
 ---
-<!-- inactive-ok-file: CLAIM-914 CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-143 THEORY-148 — Proposed; the bandit-model accounts this one sits beside, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-914, CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-143, THEORY-148 — Proposed; the bandit-model accounts this one sits beside, open -->
 
 # THEORY-321: DeGroot crowds are wise iff no one dominates
 

@@ -38,9 +38,9 @@ summary: >-
   criterion of agency is applied to the supra-agent, and responsibility for
   DM, which Floridi & Sanders 2004 promised, is still not given.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited to say what this paper does and does not supply for it -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; the permissiveness objection, cited as history the paper's usage bears on -->
-<!-- inactive-ok-file: THEORY-208 — Proposed; open, and cited as open, not leaned on -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what this paper does and does not supply for it -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited as history the paper's usage bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-208 — Proposed; open, and cited as open, not leaned on -->
 
 # NOTE-698: Floridi — Distributed morality in an information society
 

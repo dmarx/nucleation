@@ -102,7 +102,7 @@ represent.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §5, A25 §7, A26 §9
 
-<!-- inactive-ok-file: CLAIM-1497 — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1497 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A's network model reaches the same lesson by another weighting: exposure
 skews, by curatorial reweighting across scales or by recirculation of a
@@ -113,7 +113,7 @@ in this claim the items are fixed and who is counted moves.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
 
-<!-- inactive-ok-file: CLAIM-1430 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1430 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A7 §10, "Curation curates its own evaluators":
 readers dissatisfied with a paper leave, those who remain approve, and

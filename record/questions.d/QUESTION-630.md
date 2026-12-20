@@ -21,7 +21,7 @@ summary: >-
   persistence?" The wording is A's (ChatGPT, at A24 of the exchange "Wars
   of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1694 CLAIM-1904 — Proposed; the provider's obligation and the reform criterion that answer parts of it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1694, CLAIM-1904 — Proposed; the provider's obligation and the reform criterion that answer parts of it -->
 
 # QUESTION-630: Can an organization sustain itself through increasingly autonomous constituents, including ones able to leave or supersede it?
 

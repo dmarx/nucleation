@@ -43,7 +43,7 @@ summary: >-
 complements:
 - CLAIM-463
 ---
-<!-- inactive-ok-file: CLAIM-917 CLAIM-915 — new, filed under LEAD-053 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-917, CLAIM-915 — new, filed under LEAD-053 on 2026-11-22 -->
 <!-- ref::uses-file: TERM-020 — stated in "protective lock-in"; the body applies the term without naming it -->
 
 # CLAIM-099: Acting and governing among regimes differ

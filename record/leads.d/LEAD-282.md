@@ -33,7 +33,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1346 CLAIM-1330 CLAIM-1344 — Proposed; the claims it would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1346, CLAIM-1330, CLAIM-1344 — Proposed; the claims it would test -->
 
 # LEAD-282: Read the accounts of what scholarly communication's functions are and of their decoupling, and the overlay journals that already run a journal over work hosted elsewhere, to test the owner's split of publisher, journal and editor against them
 

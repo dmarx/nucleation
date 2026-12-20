@@ -75,8 +75,8 @@ summary: >-
 bears_on:
 - QUESTION-002
 ---
-<!-- inactive-ok-file: THEORY-167 — Proposed; named in the history as the reading the ground moved from -->
-<!-- inactive-ok-file: ARG-014 — Rejected; the argument from the catalogue's labels to this claim, cited for its verdict -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; named in the history as the reading the ground moved from -->
+<!-- pattern-ok-file: retired-citations ARG-014 — Rejected; the argument from the catalogue's labels to this claim, cited for its verdict -->
 
 # CLAIM-147: Trope as transforms around a preserved core
 

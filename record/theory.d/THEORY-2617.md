@@ -53,7 +53,7 @@ summary: >-
   siphons. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2504 CLAIM-1969 — Proposed or new; the expected reading this one corrects, and the claim that applies it -->
+<!-- pattern-ok-file: retired-citations THEORY-2504, CLAIM-1969 — Proposed or new; the expected reading this one corrects, and the claim that applies it -->
 
 # THEORY-2617: Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists
 

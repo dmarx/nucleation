@@ -41,8 +41,8 @@ summary: >-
   many states. Drawn on by [TERM-141](../terms.d/TERM-141.md); corroborates [CLAIM-805](../claims.d/CLAIM-805.md)'s separation
   of entropy from memory.
 ---
-<!-- inactive-ok-file: CLAIM-805 — Proposed; the term that draws on this reading and the claim it corroborates -->
-<!-- inactive-ok-file: THEORY-784 — Proposed; readings this account parallels -->
+<!-- pattern-ok-file: retired-citations CLAIM-805 — Proposed; the term that draws on this reading and the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations THEORY-784 — Proposed; readings this account parallels -->
 
 # THEORY-2200: Excess entropy is past–future information
 

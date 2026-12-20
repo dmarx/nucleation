@@ -29,8 +29,8 @@ advances:
 summary: >-
   Named in [CLAIM-209](../claims.d/CLAIM-209.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-209 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-379 CLAIM-976 CLAIM-977 — Proposed; the study and findings of 2026-11-22, cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-209 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-379, CLAIM-976, CLAIM-977 — Proposed; the study and findings of 2026-11-22, cited in the note of that date -->
 
 # LEAD-142: Specify the decision signature and prove or refute the eigenspace candidate for the directed case
 

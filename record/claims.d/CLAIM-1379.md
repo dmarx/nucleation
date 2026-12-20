@@ -48,7 +48,7 @@ summary: >-
   ([LEAD-296](../leads.d/LEAD-296.md)), unread. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1382 THEORY-049 — Proposed, Open or new; the claim it rests on, the account it applies, the question and the lead holding the case -->
+<!-- pattern-ok-file: retired-citations CLAIM-1382, THEORY-049 — Proposed, Open or new; the claim it rests on, the account it applies, the question and the lead holding the case -->
 
 # CLAIM-1379: Sycophantic praise is informational and so sustains the engagement
 

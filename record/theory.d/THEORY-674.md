@@ -42,9 +42,9 @@ summary: >-
   regressions over different subsamples and is not part of this claim. Promoted 2026-10-20 on the measurement alone; the
   economics claim is held as THEORY-824.
 ---
-<!-- inactive-ok-file: THEORY-451 — Proposed; Cartwright's account, named as a neighbour, nothing here rests on it -->
-<!-- inactive-ok-file: LIT-079 — Proposed by its close reading for edges never validated against human labels; the only source, and the narrowed title states that limit -->
-<!-- inactive-ok-file: THEORY-824 — Proposed; the economics claim this measurement is taken to show, filed when the narrowing dropped it -->
+<!-- pattern-ok-file: retired-citations THEORY-451 — Proposed; Cartwright's account, named as a neighbour, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-079 — Proposed by its close reading for edges never validated against human labels; the only source, and the narrowed title states that limit -->
+<!-- pattern-ok-file: retired-citations THEORY-824 — Proposed; the economics claim this measurement is taken to show, filed when the narrowing dropped it -->
 
 # THEORY-674: Causal-method share in economics rose to 31.7%
 

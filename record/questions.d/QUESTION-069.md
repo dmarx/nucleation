@@ -17,7 +17,7 @@ summary: >-
   [THEORY-105](../theory.d/THEORY-105.md), [THEORY-107](../theory.d/THEORY-107.md), [THEORY-108](../theory.d/THEORY-108.md), [THEORY-109](../theory.d/THEORY-109.md), [THEORY-110](../theory.d/THEORY-110.md) and
   [THEORY-114](../theory.d/THEORY-114.md) answer it in part; the body gives each one's limit.
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-993 CLAIM-994 CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-993, CLAIM-994, CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
 
 # QUESTION-069: Is the connectedness of trained solutions a property of the solutions, or of the path family searched, the shared history that produced them and the regime they were trained in?
 

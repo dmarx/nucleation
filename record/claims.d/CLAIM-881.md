@@ -51,7 +51,7 @@ summary: >-
   independent. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-318 CASE-251 THEORY-210 — new or Proposed; the pilot this claim rests on, the study it bears on, and a reading a correction revised -->
+<!-- pattern-ok-file: retired-citations CASE-318, CASE-251, THEORY-210 — new or Proposed; the pilot this claim rests on, the study it bears on, and a reading a correction revised -->
 
 # CLAIM-881: Corrections read beyond the source
 

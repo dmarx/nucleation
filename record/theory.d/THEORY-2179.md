@@ -40,8 +40,8 @@ summary: >-
   reproduced in [CLAIM-858](../claims.d/CLAIM-858.md) ([ARG-181](../arguments.d/ARG-181.md)). Proposed until the reading
   is confirmed.
 ---
-<!-- inactive-ok-file: CLAIM-803 — Proposed; the claim that holds the shape-only inference insufficient -->
-<!-- inactive-ok-file: CLAIM-841 CLAIM-858 ARG-178 ARG-181 — Proposed or new; the claim this reading corroborates, the reproduction and the arguments filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-803 — Proposed; the claim that holds the shape-only inference insufficient -->
+<!-- pattern-ok-file: retired-citations CLAIM-841, CLAIM-858, ARG-178, ARG-181 — Proposed or new; the claim this reading corroborates, the reproduction and the arguments filed with it -->
 
 # THEORY-2179: Threshold systems self-organize to criticality
 

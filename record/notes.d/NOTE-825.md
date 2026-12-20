@@ -31,7 +31,7 @@ summary: >-
   saturates it, and the simplicial theory escapes it because its jointly
   predictable states lack the orbit.
 ---
-<!-- inactive-ok-file: THEORY-010 CLAIM-009 CLAIM-037 — Proposed; the theories and claims this reading bears on or files, open -->
+<!-- pattern-ok-file: retired-citations THEORY-010, CLAIM-009, CLAIM-037 — Proposed; the theories and claims this reading bears on or files, open -->
 
 # NOTE-825: Catani et al. — What is nonclassical about uncertainty relations?
 

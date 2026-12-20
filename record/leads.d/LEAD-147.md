@@ -35,7 +35,7 @@ summary: >-
   both halves. Named in [QUESTION-025](../questions.d/QUESTION-025.md) and [QUESTION-178](../questions.d/QUESTION-178.md). Filed by the
   backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-344 — new, filed today by this lead's run -->
+<!-- pattern-ok-file: retired-citations CASE-344 — new, filed today by this lead's run -->
 
 # LEAD-147: Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families
 
@@ -93,5 +93,5 @@ The status and stage are left to the owner.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+<!-- pattern-ok-block: retired-citations ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-902](../claims.d/CLAIM-902.md) (demonstrated), [CASE-344](../cases.d/CASE-344.md). What remains: Intervention arm of [QUESTION-178](../questions.d/QUESTION-178.md); frequency control. Further work on it would be a new lead.

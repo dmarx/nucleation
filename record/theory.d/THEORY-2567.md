@@ -56,7 +56,7 @@ summary: >-
   group's processes; it checks only individuality, not asymmetry or
   normativity; and it applies closure now to persons, now to roles.
 ---
-<!-- inactive-ok-file: THEORY-071 TERM-063 CLAIM-174 THEORY-536 — Proposed; the account this one extends and the term, claim and account it bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-071, TERM-063, CLAIM-174, THEORY-536 — Proposed; the account this one extends and the term, claim and account it bears on, named and not leaned on -->
 
 # THEORY-2567: Group agents are operationally closed, precarious systems
 

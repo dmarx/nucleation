@@ -49,7 +49,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2179 CLAIM-841 CLAIM-803 — Proposed or new; the reading this reproduction checks, the argument filed with it, and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2179, CLAIM-841, CLAIM-803 — Proposed or new; the reading this reproduction checks, the argument filed with it, and the claims it bears on -->
 
 # CLAIM-858: BTW sandpile avalanches follow a power law
 

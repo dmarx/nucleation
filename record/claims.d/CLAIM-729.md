@@ -59,7 +59,7 @@ summary: >-
   needed one. The three-way split and the reachability bound are A's. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-114 CASE-282 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-114, CASE-282 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CLAIM-729: Comply, support, establish: three duties
 

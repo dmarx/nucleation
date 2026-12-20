@@ -34,8 +34,8 @@ summary: >-
   WikiText-103 transformers match the predicted exponents up to about 10^8
   tokens and horizons of a few tens of tokens.
 ---
-<!-- inactive-ok-file: THEORY-201 THEORY-182 THEORY-183 THEORY-186 CLAIM-008 — Proposed, open or Superseded; cited as what this reading bears on or produced -->
-<!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-201, THEORY-182, THEORY-183, THEORY-186, CLAIM-008 — Proposed, open or Superseded; cited as what this reading bears on or produced -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # NOTE-689: Deriving neural scaling laws from language statistics
 

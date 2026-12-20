@@ -29,7 +29,7 @@ summary: >-
   with A's condition-number illustration from §3, both checked numerically
   by the assistant. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1011 CLAIM-1089 THEORY-2440 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1011, CLAIM-1089, THEORY-2440 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1739: Gradient descent after a linear change of representation x = Az is gradient descent in the original coordinates preconditioned by AAᵀ
 

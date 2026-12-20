@@ -57,9 +57,9 @@ summary: >-
   own proposal is two paragraphs. It does not say which minimal self,
   embodied or reflective, the analysis concerns.
 ---
-<!-- inactive-ok-file: THEORY-684 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-768 — Proposed; the rubber hand finding and minimal-selfhood account named in the addition, not leaned on -->
-<!-- inactive-ok-file: THEORY-023 THEORY-044 THEORY-300 THEORY-322 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-684 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-768 — Proposed; the rubber hand finding and minimal-selfhood account named in the addition, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-044, THEORY-300, THEORY-322 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-458: Sense of ownership and agency come apart
 

@@ -50,7 +50,7 @@ summary: >-
   responsibility. The argument says it is the determination by outside
   factors, and that the manipulator is irrelevant.
 ---
-<!-- inactive-ok-file: THEORY-040 THEORY-316 — Proposed; the manipulation account this bears on, and Pereboom's condition (3) that this argument would show true -->
+<!-- pattern-ok-file: retired-citations THEORY-040, THEORY-316 — Proposed; the manipulation account this bears on, and Pereboom's condition (3) that this argument would show true -->
 
 # THEORY-328: Manipulation shows determinism defeats desert
 

@@ -77,8 +77,8 @@ summary: >-
   not equivalent to the capacity to revise them well", which keeps
   [CLAIM-288](CLAIM-288.md)'s objection standing.
 ---
-<!-- inactive-ok-file: TERM-121 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
-<!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-121 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-424: Reflexive governance is a capacity some have
 

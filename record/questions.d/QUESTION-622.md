@@ -20,8 +20,8 @@ summary: >-
   question" behind the analogy. The wording is A's (ChatGPT, at A25 of
   the exchange "Parasitic life strategies").
 ---
-<!-- inactive-ok-file: CLAIM-1744 TERM-230 — Proposed; the claim and term this question is drawn from -->
-<!-- inactive-ok-file: CLAIM-1564 — Proposed; the claim the note of 2026-12-14 points to for selection and formation -->
+<!-- pattern-ok-file: retired-citations CLAIM-1744, TERM-230 — Proposed; the claim and term this question is drawn from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1564 — Proposed; the claim the note of 2026-12-14 points to for selection and formation -->
 
 # QUESTION-622: Do the objectives organizing a relationship become increasingly represented in the constitution of its participants?
 

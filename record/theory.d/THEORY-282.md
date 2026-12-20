@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-200
 ---
-<!-- inactive-ok-file: THEORY-287 — Proposed; filed with this account from the same dispute -->
+<!-- pattern-ok-file: retired-citations THEORY-287 — Proposed; filed with this account from the same dispute -->
 
 # THEORY-282: Subspace interventions can fake localization
 

@@ -47,8 +47,8 @@ summary: >-
   ([CLAIM-1418](CLAIM-1418.md)). The wording is A's, as corrected; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1100 CLAIM-1142 — new or Proposed; the study and held claims the second turn maps to -->
-<!-- inactive-ok-file: CLAIM-003 CLAIM-1418 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1100, CLAIM-1142 — new or Proposed; the study and held claims the second turn maps to -->
+<!-- pattern-ok-file: retired-citations CLAIM-003, CLAIM-1418 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1807: Excess log loss on developmental outcomes splits into information the representation lost and error in reading it
 

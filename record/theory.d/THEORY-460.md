@@ -41,7 +41,7 @@ summary: >-
   assumptions". Biology is set aside with a reference to earlier work.
   It adds no evidence about any model.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 THEORY-490 THEORY-606 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043, THEORY-490, THEORY-606 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-460: LLM consciousness barriers are mostly removable
 

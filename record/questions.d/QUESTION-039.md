@@ -21,7 +21,7 @@ summary: >-
   [THEORY-187](../theory.d/THEORY-187.md), [THEORY-200](../theory.d/THEORY-200.md), [THEORY-204](../theory.d/THEORY-204.md) and [THEORY-039](../theory.d/THEORY-039.md) answer it in part; the
   body gives each one's limit.
 ---
-<!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
 
 # QUESTION-039: What sets the order and the moment, in training time or in examples, at which a network acquires a structure, and is acquisition one kind of event or several?
 
@@ -54,7 +54,7 @@ One setting in which two of these mechanisms make different predictions about ti
 
 ## Note of 2026-10-26: induction heads, and several kinds of event
 
-<!-- inactive-ok-file: THEORY-967 THEORY-1004 — Proposed; readings of the same day, cited with their limits -->
+<!-- pattern-ok-file: retired-citations THEORY-967, THEORY-1004 — Proposed; readings of the same day, cited with their limits -->
 
 Three works T24 of the exchange "Experimental Infrastructure Review" drew
 on for [QUESTION-275](QUESTION-275.md), which refines this one, were read on
@@ -102,12 +102,12 @@ unreplicated, and its exponential evidence is strongest in a toy. No
 status changes.
 
 ## Note of 2026-11-19: the data-scheduling readings, read
-<!-- inactive-ok-file: THEORY-2065 THEORY-2071 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2065, THEORY-2071 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Two readings bear on order. Hu and colleagues ([THEORY-2071](../theory.d/THEORY-2071.md), bears_on): structure first, and the first phase's duration, set the later cost. Chen and colleagues ([THEORY-2065](../theory.d/THEORY-2065.md), bears_on): which skills help which is set by the data and departs from the task's dependency order, and ordering skills in sequence does no better than random. Whether acquisition is one kind of event or several stays open.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2058 THEORY-2060 THEORY-2074 THEORY-2075 THEORY-2081 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2058, THEORY-2060, THEORY-2074, THEORY-2075, THEORY-2081 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The follow-up readings bear on the order of data more than on the moment a
 structure is acquired. Zhang and colleagues ([THEORY-2074](../theory.d/THEORY-2074.md), bears_on):
@@ -121,7 +121,7 @@ procedural paper ([THEORY-2075](../theory.d/THEORY-2075.md)) finds the first pha
 non-monotonically. Background for the question's mechanisms.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2090 THEORY-2091 THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2090, THEORY-2091, THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Ito and colleagues ([THEORY-2091](../theory.d/THEORY-2091.md)): the order of pretraining stages
 decides whether compositional generalization appears at all. He and
@@ -142,7 +142,7 @@ reading.
 
 ## Note of 2026-11-22: the optimizer swap, run ([LEAD-045](../leads.d/LEAD-045.md))
 
-<!-- inactive-ok-file: CASE-319 CLAIM-883 CLAIM-882 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-319, CLAIM-883, CLAIM-882 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
 
 The test this question proposes, the same skills under gradient descent and
 under sign descent, was run ([CASE-319](../cases.d/CASE-319.md)). In the Geometry model, sign
@@ -157,7 +157,7 @@ question is unchanged.
 
 ## Note of 2026-11-22: the hierarchical task, by strength per level
 
-<!-- inactive-ok-file: CASE-351 CLAIM-929 CLAIM-930 — new; the study and claims of LEAD-052, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-351, CLAIM-929, CLAIM-930 — new; the study and claims of LEAD-052, filed 2026-11-22 -->
 
 [LEAD-052](../leads.d/LEAD-052.md) ran a hierarchical task in which each level's input and target
 strength is set separately ([CASE-351](../cases.d/CASE-351.md)), from small and order-one scale

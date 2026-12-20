@@ -24,9 +24,9 @@ summary: >-
   admits almost every non-random pattern, so the work falls on the
   question's own qualifiers. No criterion has been given.
 ---
-<!-- inactive-ok-file: THEORY-036 THEORY-057 — listed as material that may bear on this question, not as settled -->
-<!-- inactive-ok-file: CLAIM-078 — Proposed; cited because A191's four criteria restate it -->
-<!-- inactive-ok-file: THEORY-273 — Proposed; the necessary-not-sufficient reading named in the note of 2026-10-14, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-036, THEORY-057 — listed as material that may bear on this question, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-078 — Proposed; cited because A191's four criteria restate it -->
+<!-- pattern-ok-file: retired-citations THEORY-273 — Proposed; the necessary-not-sufficient reading named in the note of 2026-10-14, not as settled -->
 
 # QUESTION-028: When does independently generalizable, intervention-relevant relational structure warrant treating a communicative category as a real effective kind rather than an arbitrary taxonomy?
 

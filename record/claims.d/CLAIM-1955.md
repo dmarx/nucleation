@@ -43,7 +43,7 @@ complements:
 - CLAIM-1275
 ---
 
-<!-- inactive-ok-file: ARG-248 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- pattern-ok-file: retired-citations ARG-248 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-1955: Memetic nucleation needs no order among the properties of memetic success
 

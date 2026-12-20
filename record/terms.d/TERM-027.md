@@ -54,6 +54,6 @@ adopting what it reports is the owner's call.
 
 ## Note of 2026-11-27: Morrin et al. 2025, read
 
-<!-- inactive-ok-block: CLAIM-1383 — the readings and accounts filed on 2026-11-27, Proposed or new -->
+<!-- pattern-ok-block: retired-citations CLAIM-1383 — the readings and accounts filed on 2026-11-27, Proposed or new -->
 
 A parallel. Morrin et al.'s history of technology in delusional content ([NOTE-2430](../notes.d/NOTE-2430.md), pp. 6-8) is a cultural-attractor account without the term: content that follows each era's technology. [CLAIM-1383](../claims.d/CLAIM-1383.md) reads it so. No change to this term.

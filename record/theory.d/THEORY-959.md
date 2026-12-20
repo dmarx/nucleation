@@ -58,7 +58,7 @@ summary: >-
   from invariant extraction without one. "Group-theoretic" is used
   loosely: the paper's own examples are groupoids or toy models.
 ---
-<!-- inactive-ok-file: CLAIM-412 THEORY-880 THEORY-867 — Proposed; the record's claims and the structuralist account this one is set beside, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, THEORY-880, THEORY-867 — Proposed; the record's claims and the structuralist account this one is set beside, nothing here rests on their being settled -->
 # THEORY-959: Constancies are invariants within experience
 
 ## Source

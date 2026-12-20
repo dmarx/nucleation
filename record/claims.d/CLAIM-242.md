@@ -80,11 +80,11 @@ summary: >-
   ([THEORY-172](../theory.d/THEORY-172.md)) and Bergen, Goodman and Levy's finding ([LIT-809](../literature.d/LIT-809.md)). Saussure
   becomes precedent, not premise. A proposal, not a refutation.
 ---
-<!-- inactive-ok-file: THEORY-2239 — Proposed; a reading filed by LEAD-056, named for a contrast -->
-<!-- inactive-ok-file: CLAIM-254 — Superseded; the objection this claim answered, now ARG-033 -->
-<!-- inactive-ok-file: CLAIM-082 — Proposed; the premise restated here, cited as open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded; the thesis that rested on the premise, cited for the objection's terms -->
-<!-- inactive-ok-file: THEORY-159 — Proposed; the readings of rational speech acts and of Saussure, cited for what they say, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2239 — Proposed; a reading filed by LEAD-056, named for a contrast -->
+<!-- pattern-ok-file: retired-citations CLAIM-254 — Superseded; the objection this claim answered, now ARG-033 -->
+<!-- pattern-ok-file: retired-citations CLAIM-082 — Proposed; the premise restated here, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded; the thesis that rested on the premise, cited for the objection's terms -->
+<!-- pattern-ok-file: retired-citations THEORY-159 — Proposed; the readings of rational speech acts and of Saussure, cited for what they say, not as settled -->
 
 # CLAIM-242: Values do not cross between languages
 

@@ -27,7 +27,7 @@ summary: >-
   with the behaviour unchanged, with what each shows about regime,
   individual and function.
 ---
-<!-- inactive-ok-file: THEORY-2014 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2014, THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-125: When a candidate block gains or loses the gap that isolates it as a parameter varies, does the change in its identifiable boundary coincide with a bifurcation of its dynamics, and what does each way of their coming apart show?
 

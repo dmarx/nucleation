@@ -88,7 +88,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-440 THEORY-252 — Proposed; the claim and term whose measure this specifies, the narrowing it keeps and the dilemma it answers for this measure, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, THEORY-252 — Proposed; the claim and term whose measure this specifies, the narrowing it keeps and the dilemma it answers for this measure, cited as open -->
 
 # CLAIM-899: Six verdicts from a record of conduct
 

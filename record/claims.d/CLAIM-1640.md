@@ -100,7 +100,7 @@ problem has been made governable in parts, not solved.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `corroborates` from [THEORY-2549](../theory.d/THEORY-2549.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues independently that organizations that are not "naturally aligned" are steerable "partly as a result of their modularity and boundedness: dividing knowledge and labour across structurally contained parts makes their failure modes inspectable, and corrigible through continuous institutional design" (p.9), and that "if one abstracted humans into a unified optimizing God, designing institutions would also seem futile" (p.22). With Miller's Madisonian structure, which "pits bounded powers against one another so no single actor can fail catastrophically" (p.9), that is this claim's differentiation into separately governable relations. He does not take up the common-mode limit ([CLAIM-1241](CLAIM-1241.md)). His warrant is argument. No change to the claim.
 
@@ -108,4 +108,4 @@ Evidence, written as `corroborates` from [THEORY-2549](../theory.d/THEORY-2549.m
 
 Corroborates ([THEORY-2561](../theory.d/THEORY-2561.md), [NOTE-2451](../notes.d/NOTE-2451.md)). Drexler's Structured Agency Architecture separates planning, choice, bounded action and assessment, as organizations do, and "can achieve superhuman capability while maintaining decision points and oversight"; he claims it "supports risk reduction, not elimination", which is this claim's concession that no final mechanism is infallible. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

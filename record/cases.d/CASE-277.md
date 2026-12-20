@@ -30,7 +30,7 @@ summary: >-
   responsibility to the clinician are not. The wording is A's, of the
   review; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-712 CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse" or its reviews, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-712, CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse" or its reviews, Proposed -->
 
 # CASE-277: Two hospitals, same AI and audit trail
 

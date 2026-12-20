@@ -61,8 +61,8 @@ summary: >-
   deficit stays. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-263 CLAIM-187 THEORY-116 THEORY-108 THEORY-109 CLAIM-142 — Proposed; the claims this study tests, the readings it draws on, and the probe caution, open -->
-<!-- inactive-ok-file: CLAIM-993 CLAIM-994 CLAIM-992 — new; the finding and the two alternative readings filed with this study -->
+<!-- pattern-ok-file: retired-citations CLAIM-263, CLAIM-187, THEORY-116, THEORY-108, THEORY-109, CLAIM-142 — Proposed; the claims this study tests, the readings it draws on, and the probe caution, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-993, CLAIM-994, CLAIM-992 — new; the finding and the two alternative readings filed with this study -->
 
 # CASE-385: Permutation-aligned MLPs and loss barriers
 

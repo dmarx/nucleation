@@ -35,7 +35,7 @@ summary: >-
   owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1779 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1779 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2457: ADHD is a deficit of behavioural inhibition that impairs the executive functions through which behaviour is organized across time
 

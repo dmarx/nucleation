@@ -30,9 +30,9 @@ advances:
 summary: >-
   Named in [CLAIM-251](../claims.d/CLAIM-251.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-251 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-201 — Proposed; cited in the note of 2026-11-22 as the thesis whose "cover" a reading would rename -->
-<!-- inactive-ok-file: CASE-368 TERM-155 CLAIM-961 CLAIM-962 — new in this contribution; the construction, name and two alternative readings filed for this lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-251 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; cited in the note of 2026-11-22 as the thesis whose "cover" a reading would rename -->
+<!-- pattern-ok-file: retired-citations CASE-368, TERM-155, CLAIM-961, CLAIM-962 — new in this contribution; the construction, name and two alternative readings filed for this lead -->
 
 # LEAD-111: Construct the operational cover as a family of contexts with restriction maps, or give the operational notion its own name
 

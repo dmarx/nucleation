@@ -31,8 +31,8 @@ summary: >-
   which binding, presupposition projection and, with accommodation,
   narrow-scope definites follow.
 ---
-<!-- inactive-ok-file: THEORY-162 — Proposed; filed from this reading -->
-<!-- inactive-ok-file: CLAIM-054 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-162 — Proposed; filed from this reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-054 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # NOTE-608: The Semantics of Definite and Indefinite Noun Phrases
 

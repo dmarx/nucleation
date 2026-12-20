@@ -44,7 +44,7 @@ summary: >-
   different objects. What is protected is the hosted modes, not the
   defect's persistence. Skimmed in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2022: Defects classified by symmetry class and d − D
 

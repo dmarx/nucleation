@@ -38,7 +38,7 @@ summary: >-
   integration and presentation. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1834 — Proposed or new; entries this entry cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1834 — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-1837: Part of the record's configuration is knowledge about the record that belongs on the record
 

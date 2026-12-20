@@ -29,9 +29,9 @@ summary: >-
   it. An answer is a principled constraint on which standpoints have
   authority that does not presuppose a normative standard.
 ---
-<!-- inactive-ok-file: THEORY-2268 THEORY-2274 THEORY-2272 CLAIM-987 — Proposed; the readings and the objection filed for LEAD-158 -->
+<!-- pattern-ok-file: retired-citations THEORY-2268, THEORY-2274, THEORY-2272, CLAIM-987 — Proposed; the readings and the objection filed for LEAD-158 -->
 
-<!-- inactive-ok-file: QUESTION-007 CLAIM-104 CLAIM-096 — Deferred; set aside with the authenticity line, cited to say what this question meets there -->
+<!-- pattern-ok-file: retired-citations QUESTION-007, CLAIM-104, CLAIM-096 — Deferred; set aside with the authenticity line, cited to say what this question meets there -->
 
 # QUESTION-129: Can relationally indexed normative judgments be objective about the standards and perspectives themselves, so that some conflicts between standpoints have objectively better resolutions, without presupposing the normativity they were meant to explain?
 

@@ -22,8 +22,8 @@ summary: >-
   construct and no claim joining them. The question asks which reading of
   the thesis survives.
 ---
-<!-- inactive-ok-file: THEORY-2216 CLAIM-431 CLAIM-432 — Proposed; the reading of Mulgan, 2026-11-22, and the claims it is set beside -->
-<!-- inactive-ok-file: THEORY-147 — Proposed; open, and cited as open: nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2216, CLAIM-431, CLAIM-432 — Proposed; the reading of Mulgan, 2026-11-22, and the claims it is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-147 — Proposed; open, and cited as open: nothing here rests on its being settled -->
 
 # QUESTION-265: Is "psychopathic" a category error when said of a corporation, or can the construct, its affective features included, be assigned to a corporation functionally, and if so, what in a corporation would remorse, or its absence, be?
 
@@ -111,7 +111,7 @@ keeping the procedure no longer pays. The question stays open.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A46 §§5–7 and 13, a candidate answer and a misreading
 
-<!-- inactive-ok-file: CLAIM-1322 — Proposed or Open; filed from A46 of the exchange 'Memes, Contracts, and Systemic Normativity', and the held answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-1322 — Proposed or Open; filed from A46 of the exchange 'Memes, Contracts, and Systemic Normativity', and the held answers -->
 
 On the owner's U29, which put "institutional sociopathy" beside
 measurement naivety, greedy agency and enshittification, A46 cites this

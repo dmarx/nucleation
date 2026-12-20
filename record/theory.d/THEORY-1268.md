@@ -36,8 +36,8 @@ summary: >-
 bears_on:
 - QUESTION-452
 ---
-<!-- inactive-ok-file: THEORY-671 — Proposed; named as a principle this bound does not bear out -->
-<!-- inactive-ok-file: THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-671 — Proposed; named as a principle this bound does not bear out -->
+<!-- pattern-ok-file: retired-citations THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
 
 # THEORY-1268: Current precision costs at least 2k_B entropy
 

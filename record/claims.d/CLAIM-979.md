@@ -74,7 +74,7 @@ summary: >-
   act. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-978 — new; the executed study and the alternative reading filed with this claim for LEAD-168 -->
+<!-- pattern-ok-file: retired-citations CLAIM-978 — new; the executed study and the alternative reading filed with this claim for LEAD-168 -->
 
 # CLAIM-979: Anticipating agents part before execution
 

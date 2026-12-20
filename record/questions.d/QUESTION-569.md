@@ -23,7 +23,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1405 CLAIM-179 — Proposed; the record's claims on the allocation of legibility cost and of capture cost -->
+<!-- pattern-ok-file: retired-citations CLAIM-1405, CLAIM-179 — Proposed; the record's claims on the allocation of legibility cost and of capture cost -->
 
 # QUESTION-569: When is accommodation owed across collaborators with different epistemic capacities, and how should its labour be divided?
 

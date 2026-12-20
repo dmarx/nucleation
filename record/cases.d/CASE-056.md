@@ -46,8 +46,8 @@ reported_in:
 - LIT-791
 - LIT-1864
 ---
-<!-- inactive-ok-file: CLAIM-486 — Proposed; the necessity half split from CLAIM-061, cited for the half this case documents -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-486 — Proposed; the necessity half split from CLAIM-061, cited for the half this case documents -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CASE-056: Phillips's "hearty handshake" for "holy kiss"
 

@@ -33,7 +33,7 @@ advances:
 summary: >-
   Named in [QUESTION-284](../questions.d/QUESTION-284.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-321 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-321 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
 
 # LEAD-057: On one dynamical model, compare a fixed preexisting partition, one recovered from measured dynamics, and one produced by coupling to an apparatus, and ask whether they make different counterfactual predictions
 

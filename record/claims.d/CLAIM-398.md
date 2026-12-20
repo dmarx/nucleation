@@ -40,7 +40,7 @@ summary: >-
   own history, which is the augmentation [THEORY-257](../theory.d/THEORY-257.md)'s criterion conditions
   on. Scalar Y, VAR(1), Gaussian noise.
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the account whose conditioning set this matches, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the account whose conditioning set this matches, nothing here rests on it -->
 
 # CLAIM-398: A scalar coarse variable is ARMA(n, n − 1)
 

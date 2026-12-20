@@ -26,7 +26,7 @@ summary: >-
   undecidable. The texts are attested and the loss is visible; native
   attestation is thin and there is no evidence on English readers.
 ---
-<!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
 
 # CASE-059: Tatiana's letter: вы and ты
 

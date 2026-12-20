@@ -56,7 +56,7 @@ summary: >-
   before the capability emerged." The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-114 SYNTHESIS-116 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-114, SYNTHESIS-116 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1445: Purposes can be constituted, not aggregated
 
@@ -123,7 +123,7 @@ can also occasion development without first producing frustration."
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §13
 
-<!-- inactive-ok-file: CLAIM-440 — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-440 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A22 gives the taste instance with a construction: three communities with
 coherent orderings X ≻ Y ≻ Z, Y ≻ Z ≻ X and Z ≻ X ≻ Y, equal votes, and a

@@ -83,9 +83,9 @@ complements:
 - CLAIM-228
 - CLAIM-257
 ---
-<!-- inactive-ok-file: CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-202 CLAIM-228 — Proposed; the distinctive test and the two restatements of this measure, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-202, CLAIM-228 — Proposed; the distinctive test and the two restatements of this measure, cited as open -->
 
 # CLAIM-005: Fidelity as matched judgement distributions
 

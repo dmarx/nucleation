@@ -58,7 +58,7 @@ extends:
 - THEORY-726
 ---
 
-<!-- inactive-ok-file: THEORY-106 — Proposed; compared in scope below -->
+<!-- pattern-ok-file: retired-citations THEORY-106 — Proposed; compared in scope below -->
 
 # THEORY-180: Weight decay is nuclear-norm on query–key map
 

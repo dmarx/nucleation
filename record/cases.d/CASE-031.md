@@ -33,8 +33,8 @@ summary: >-
   others. The exchange's founding case, and the manuscript's opening one
   (§1).
 ---
-<!-- inactive-ok-file: CLAIM-220 — Proposed; the claim this case illustrates, open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-220 — Proposed; the claim this case illustrates, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CASE-031: Marot's "A une Damoyselle malade"
 

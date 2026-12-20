@@ -88,9 +88,9 @@ bounds:
 bears_on:
 - QUESTION-517
 ---
-<!-- inactive-ok-file: THEORY-079 THEORY-080 — Proposed; an account that presupposes this one and one that extends it, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-079, THEORY-080 — Proposed; an account that presupposes this one and one that extends it, named in Connections -->
 
-<!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # THEORY-087: Singular models pay λ log n, below d/2
 

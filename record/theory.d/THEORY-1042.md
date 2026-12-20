@@ -37,7 +37,7 @@ summary: >-
   claim that units are typically features ([THEORY-1013](THEORY-1013.md)), not a measure of
   how many units are understood.
 ---
-<!-- inactive-ok-file: THEORY-1040 THEORY-1013 THEORY-1022 — Proposed; the authors' wider claim, the Zoom In account this count serves and the curve account, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1040, THEORY-1013, THEORY-1022 — Proposed; the authors' wider claim, the Zoom In account this count serves and the curve account, cited as open -->
 # THEORY-1042: 37% of early-vision units sit in catch-alls
 
 ## Source

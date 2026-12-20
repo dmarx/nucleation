@@ -81,8 +81,8 @@ complements:
 - CLAIM-278
 - CLAIM-021
 ---
-<!-- inactive-ok-file: CLAIM-890 — new; LEAD-089's study, finding and reading -->
-<!-- inactive-ok-file: CLAIM-487 — Proposed; the gain claim this objects to, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-890 — new; LEAD-089's study, finding and reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-487 — Proposed; the gain claim this objects to, open -->
 
 # CLAIM-024: Nothing here is new but a question
 

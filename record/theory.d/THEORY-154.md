@@ -43,7 +43,7 @@ summary: >-
 bears_on:
 - QUESTION-066
 ---
-<!-- inactive-ok-file: THEORY-049 — Proposed; the rival account -->
+<!-- pattern-ok-file: retired-citations THEORY-049 — Proposed; the rival account -->
 
 # THEORY-154: Reward's effect hinges on its stated contingency
 

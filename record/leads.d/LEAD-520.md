@@ -26,7 +26,7 @@ summary: >-
   (ChatGPT, 2026-12-14). It reads Vallacher, Coleman, Nowak and Bui-Wrzosinska 2010 and what is named with it. The ranking is the assistant's (Claude, in this session), made at the owner's request of 2026-12-14 to "prioritize the work you think (and/or chatgpt thought) would be most important for us"; the wording is the assistant's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1999 — Proposed; the record's present test for a combined form, named as the line the question is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1999 — Proposed; the record's present test for a combined form, named as the line the question is read against -->
 
 # LEAD-520: Read the dynamical-systems account of intractable conflict, for whether an attractor makes a conflict one system
 

@@ -49,7 +49,7 @@ summary: >-
 bears_on:
 - QUESTION-466
 ---
-<!-- inactive-ok-file: THEORY-1027 — Proposed; Marks et al.'s suggestion about SAEs in audits, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1027 — Proposed; Marks et al.'s suggestion about SAEs in audits, cited as open -->
 # THEORY-976: Bias features fire on Human/Assistant format
 
 ## Source

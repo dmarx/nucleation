@@ -45,7 +45,7 @@ summary: >-
   texts and of the record's relations. It does not say which criterion is
   right.
 ---
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded; the two theses compared, as worded -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded; the two theses compared, as worded -->
 
 # CLAIM-211: Two theses that answer what survives
 

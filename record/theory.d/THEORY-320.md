@@ -56,7 +56,7 @@ extends:
 bears_on:
 - QUESTION-052
 ---
-<!-- inactive-ok-file: THEORY-005 — Proposed; an operator account this does not restate -->
+<!-- pattern-ok-file: retired-citations THEORY-005 — Proposed; an operator account this does not restate -->
 
 # THEORY-320: Known classes steer which novel classes are found
 

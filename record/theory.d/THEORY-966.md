@@ -44,7 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the wider thesis on several correct explanations, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the wider thesis on several correct explanations, cited as open -->
 
 # THEORY-966: ACDC keeps one input of a redundant OR
 

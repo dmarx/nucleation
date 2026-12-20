@@ -33,9 +33,9 @@ summary: >-
   and illustration; the elimination that yields "a new species" is
   assumed exhaustive.
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour for consolidation of practice into structure, a pairing this record draws, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; named to say this chapter neither supports nor moves it -->
-<!-- inactive-ok-file: THEORY-648 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour for consolidation of practice into structure, a pairing this record draws, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this chapter neither supports nor moves it -->
+<!-- pattern-ok-file: retired-citations THEORY-648 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-391: Durkheim — Qu'est-ce qu'un fait social ?
 

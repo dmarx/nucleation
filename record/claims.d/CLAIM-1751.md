@@ -47,7 +47,7 @@ summary: >-
   emergent tool use, and carries their Proposed standing. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2429 THEORY-2434 THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2429, THEORY-2434, THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1751: Self-play is an endogenous curriculum that makes the movement of a learner's problem distribution observable, but a curriculum that moves with the learner is not thereby developmentally informed
 

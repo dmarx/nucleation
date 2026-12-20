@@ -29,7 +29,7 @@ summary: >-
   interests that outlast death (Pitcher), and dependence on a future we
   will not see (Scheffler).
 ---
-<!-- inactive-ok-file: CLAIM-491 THEORY-464 — Proposed, Deferred or Unavailable; the thesis, claims and works the question is organised around, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-491, THEORY-464 — Proposed, Deferred or Unavailable; the thesis, claims and works the question is organised around, cited as open -->
 
 # QUESTION-301: Is acting for one's legacy, for how one is remembered or for people who will live after one's death, self-interest on a self extended in time, as collectivism on the owner's thesis is self-interest on a self extended across people?
 
@@ -169,7 +169,7 @@ with 988 adults.
   anyone will know what one did.
 
 ## Note of 2026-11-22: the test searched for, and designed
-<!-- inactive-ok-file: CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
 
 [LEAD-062](../leads.d/LEAD-062.md) searched Europe PMC and arXiv for the test this question names.
 
@@ -234,7 +234,7 @@ or of legacy was taken. [THEORY-2563](../theory.d/THEORY-2563.md) `bears_on` thi
 Open.
 
 ## Note of 2026-12-08: Law, Young and Syropoulos's panel, read
-<!-- inactive-ok-file: THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 **Evidence against the bridge from prudence to posterity, now read**
 ([LIT-3084](../literature.d/LIT-3084.md), [NOTE-2494](../notes.d/NOTE-2494.md); [THEORY-2636](../theory.d/THEORY-2636.md), which `bears_on` this

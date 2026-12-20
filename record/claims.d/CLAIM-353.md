@@ -89,8 +89,8 @@ summary: >-
 bears_on:
 - QUESTION-094
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-1283 — Proposed; Massumi's micropolitics, the ideal this result is applied to -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-1283 — Proposed; Massumi's micropolitics, the ideal this result is applied to -->
 
 # CLAIM-353: Two jurisdictions and unanimity cannot choose
 

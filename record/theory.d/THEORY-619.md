@@ -33,7 +33,7 @@ summary: >-
   Heyting operations on clopen sub-objects.
 ---
 
-<!-- inactive-ok-file: LIT-380 — Superseded by LIT-382; named as the paper that introduced the base category and asserted the isomorphism this account states as proved -->
+<!-- pattern-ok-file: retired-citations LIT-380 — Superseded by LIT-382; named as the paper that introduced the base category and asserted the isomorphism this account states as proved -->
 
 # THEORY-619: Coarse-graining is direct image of clopens
 

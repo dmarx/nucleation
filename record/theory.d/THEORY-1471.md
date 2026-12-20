@@ -55,7 +55,7 @@ corroborates:
 bears_on:
 - QUESTION-429
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed or new; cited from the reading of Banerjee, Hanna, Kreindler and Olken (2017) as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed or new; cited from the reading of Banerjee, Hanna, Kreindler and Olken (2017) as open -->
 
 # THEORY-1471: Pooled trials show no cash-transfer work effect
 

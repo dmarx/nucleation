@@ -36,9 +36,9 @@ summary: >-
   are [TERM-123](../terms.d/TERM-123.md) and [TERM-124](../terms.d/TERM-124.md). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2616 — Proposed; filed by the readings run of 2026-12-08 -->
-<!-- inactive-ok-file: TERM-124 — filed with this question, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 CLAIM-603 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-2616 — Proposed; filed by the readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations TERM-124 — filed with this question, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-670, CLAIM-603 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent?
 
@@ -157,7 +157,7 @@ masked by the exploited party's satisfaction (p. 8). [TERM-123](../terms.d/TERM-
 declared standard. Relation: **bears_on**.
 
 ## Note of 2026-11-17: a candidate standard for exploitation through commitments, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 
 A15 §8 of the exchange "Assess Depp Heard Abuse" (2026-11-15) asks what
 separates "legitimate reliance" on someone's conscientiousness from
@@ -184,7 +184,7 @@ The question stays Open.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A22
 
-<!-- inactive-ok-file: CLAIM-1219 — new; the claims filed on 2026-11-24 that bear on this question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1219 — new; the claims filed on 2026-11-24 that bear on this question -->
 
 A22 §19 (ChatGPT, 2026-11-24) answers the first part of the question, what
 separates exploitation from dependence, with three levels, keeping the

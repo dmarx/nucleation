@@ -42,7 +42,7 @@ draws_on:
 - THEORY-536
 - THEORY-538
 ---
-<!-- inactive-ok-file: THEORY-536 THEORY-538 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
+<!-- pattern-ok-file: retired-citations THEORY-536, THEORY-538 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
 
 # TERM-079: belief
 

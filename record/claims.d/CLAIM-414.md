@@ -167,7 +167,7 @@ its construction meets that claim's conditions (A) and (B).
 
 ## Note of 2026-10-26: the maintenance separation in a population
 
-<!-- inactive-ok-file: CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as illustrations, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as illustrations, nothing here rests on them -->
 
 [CASE-161](../cases.d/CASE-161.md) carries the claim's second construction to a stochastic
 population of 32 members (dmarx/PerspectiveLab@7e2edc2): external reset,
@@ -190,8 +190,8 @@ independence theorem. The claim is unchanged.
 
 ## Note of 2026-11-01: the separating intervention in the mechanism literature
 
-<!-- inactive-ok-file: THEORY-1292 — Proposed; the claim and reading filed from the mechanism literature, and a lab run, cited as open -->
-<!-- inactive-ok-file: CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1292 — Proposed; the claim and reading filed from the mechanism literature, and a lab run, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
 
 - **The intervention is the mechanists' "lesion".** The claim's second
   construction separates the pair by a perturbation of the maintained
@@ -243,7 +243,7 @@ A, at A32 §5 of the exchange "Individuation, Possibility, and Disposition" (202
 
 ## Note of 2026-11-12: the silent detector, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-240 CASE-242 CLAIM-649 ARG-085 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-240, CASE-242, CLAIM-649, ARG-085 — filed from the same exchange, Proposed -->
 The owner's debugging case ([CASE-240](../cases.d/CASE-240.md); U3 of the exchange "Meaning Transmission Explained",
 https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) is this claim's simplest instance: a healthy and a
 broken detector are both silent in clean air, and only test smoke tells

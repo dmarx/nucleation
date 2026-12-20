@@ -31,7 +31,7 @@ summary: >-
   supports mental causation only by identifying M with N, not nonreductive
   physicalism.
 ---
-<!-- inactive-ok-file: THEORY-410 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-410 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-091: Pernu — Mental causation via neuroprosthetics?
 

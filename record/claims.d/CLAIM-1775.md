@@ -44,8 +44,8 @@ summary: >-
   plus physical state. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-016 THEORY-2447 THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2261 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-016, THEORY-2447, THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2261 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # CLAIM-1775: For a Bayesian learner with a fixed hypothesis space and likelihood, the posterior is a sufficient developmental state
 

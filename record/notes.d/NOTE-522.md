@@ -24,8 +24,8 @@ summary: >-
   explains it. The only figure is a schematic.
 ---
 
-<!-- inactive-ok-file: LIT-677 — Proposed by this reading; the note is the reading that placed it -->
-<!-- inactive-ok-file: LIT-660 — Proposed: named as the other paper a degeneracy candidate would draw on -->
+<!-- pattern-ok-file: retired-citations LIT-677 — Proposed by this reading; the note is the reading that placed it -->
+<!-- pattern-ok-file: retired-citations LIT-660 — Proposed: named as the other paper a degeneracy candidate would draw on -->
 
 # NOTE-522: Unveiling mode-connectivity of the ELBO landscape
 

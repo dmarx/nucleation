@@ -36,10 +36,10 @@ summary: >-
   considered an agent" (p. 26), and promises a payoff for distributed
   morality that it does not deliver.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the open question this paper offers an answer to -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; the permissiveness objection, cited as the objection this paper's criteria meet -->
-<!-- inactive-ok-file: LIT-126 — Rejected on its close reading; cited for the sentientist premise this paper is the standard alternative to -->
-<!-- inactive-ok-file: THEORY-208 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the open question this paper offers an answer to -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited as the objection this paper's criteria meet -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected on its close reading; cited for the sentientist premise this paper is the standard alternative to -->
+<!-- pattern-ok-file: retired-citations THEORY-208 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-701: Floridi & Sanders — On the morality of artificial agents
 

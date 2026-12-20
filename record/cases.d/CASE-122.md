@@ -33,7 +33,7 @@ reported_in:
 - LIT-1302
 - NOTE-1019
 ---
-<!-- inactive-ok-file: CLAIM-034 CLAIM-220 — Proposed; claims this case illustrates or bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-034, CLAIM-220 — Proposed; claims this case illustrates or bears on, open -->
 
 # CASE-122: Warhol's Orange Prince and Goldsmith
 

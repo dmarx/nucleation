@@ -36,7 +36,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-925 — new; the claim this study checks -->
+<!-- pattern-ok-file: retired-citations CLAIM-925 — new; the claim this study checks -->
 
 # CASE-349: Finite Markovian augmentation in linear VAR
 

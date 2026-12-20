@@ -51,7 +51,7 @@ summary: >-
   exchange "Hyper article interpretation"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-118 SYNTHESIS-111 SYNTHESIS-114 — Proposed; the record's accounts it adds an ordering to -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-118, SYNTHESIS-111, SYNTHESIS-114 — Proposed; the record's accounts it adds an ordering to -->
 
 # CLAIM-1228: Inquiry, representation and governance form a loop
 

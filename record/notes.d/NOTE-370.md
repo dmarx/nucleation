@@ -27,8 +27,8 @@ summary: >-
   preserve: hardware, process or instance. The denial of a self follows from
   the framing; no argument rules out a conscious actor behind the roles.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-490 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-490 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-370: Shanahan, McDonell & Reynolds — Role play with large language models (read for the self)
 

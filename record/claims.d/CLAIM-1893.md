@@ -45,7 +45,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1722 CLAIM-1793 TERM-237 — Proposed or Open; the entries of 2026-12-04 this claim sets beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1722, CLAIM-1793, TERM-237 — Proposed or Open; the entries of 2026-12-04 this claim sets beside -->
 
 # CLAIM-1893: An interruption's resumption cost is an externality the interrupter does not bear
 

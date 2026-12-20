@@ -31,8 +31,8 @@ summary: >-
   ([CLAIM-949](../claims.d/CLAIM-949.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
-<!-- inactive-ok-file: TERM-154 TERM-152 CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- pattern-ok-file: retired-citations TERM-154, TERM-152, CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
 
 # TERM-153: certificate
 
@@ -72,7 +72,7 @@ version.
   accepting check of it. See [TERM-154](TERM-154.md).
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->
 
 A parallel. In Davies and Pfenning's checker ([THEORY-2260](../theory.d/THEORY-2260.md);
 [NOTE-2351](../notes.d/NOTE-2351.md)) types "may, but need not be carried at runtime" (p. 2), and
@@ -80,7 +80,7 @@ ascriptions are erased (p. 7): the checking derivation is found and then
 discarded, a witness kept without its certificate. No change.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 A contrast (no edge). Liquid types ([THEORY-2262](../theory.d/THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) are
 proof-irrelevant, as Freeman and Pfenning's are: the solver's validity
@@ -111,7 +111,7 @@ proof-to-realizer translation behind soundness. The proof-relevant pair
 theory, not Kleene 1945. No edge; no status changes.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
+<!-- pattern-ok-block: retired-citations THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
 
 Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)): a parallel, no edge. Logical
 and mathematical problems have "die spezielle Eigenschaft der
@@ -121,7 +121,7 @@ certificate is for, but Kolmogorov makes it a property of the domain, of "einige
 not a record kept with the solution. Unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-253 CLAIM-1208 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, ARG-253, CLAIM-1208 — Proposed or Skimmed; filed for LEAD-215 -->
 
 Borne out, with two refinements, from Martin-Löf ([THEORY-2307](../theory.d/THEORY-2307.md);
 [NOTE-2419](../notes.d/NOTE-2419.md); [ARG-253](../arguments.d/ARG-253.md)). The second component of a Σ pair is the

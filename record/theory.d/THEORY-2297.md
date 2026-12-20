@@ -36,7 +36,7 @@ summary: >-
   comparison, and the limit of that design: a gamete-borne epigenetic mark
   falls with the genes. Filed Proposed; the reading is the lead run's.
 ---
-<!-- inactive-ok-file: CLAIM-1182 CLAIM-1017 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1182, CLAIM-1017 — filed by the lead run of 2026-11-23 -->
 
 # THEORY-2297: Prenatal stress effects mostly environmental
 

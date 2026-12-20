@@ -27,7 +27,7 @@ summary: >-
   the work. It avoids the word "self". One in-text citation (Olson and Witt
   2020) has no matching bibliography entry.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
 
 # NOTE-374: Personal Identity
 

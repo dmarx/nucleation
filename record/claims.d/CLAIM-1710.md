@@ -50,8 +50,8 @@ summary: >-
   "private cultivation" is A's phrase for the owner's intuition. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-519 CLAIM-1732 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1776 CLAIM-1715 — Proposed or new; the conditional result, the earlier thesis and the term -->
+<!-- pattern-ok-file: retired-citations CLAIM-519, CLAIM-1732 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1776, CLAIM-1715 — Proposed or new; the conditional result, the earlier thesis and the term -->
 
 # CLAIM-1710: The emergence of intelligence is observable as the acquisition of increasingly fine, reliable and usable distinctions about the consequences of formative activity
 

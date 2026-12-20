@@ -23,7 +23,7 @@ summary: >-
   upper bound in H^r. No lower bound in H^r is held, so whether dimension
   helps exactly as much as the construction uses is open.
 ---
-<!-- inactive-ok-file: THEORY-196 — Proposed; the account whose condition this was, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-196 — Proposed; the account whose condition this was, cited as open -->
 
 # QUESTION-150: In the Poincaré ball H^r for r > 2, does embedding a tree with worst-case distortion 1 + ε need Ω((ℓ/(εr)) log deg_max) bits per coordinate for r up to about log deg_max, and Ω(ℓ/ε) beyond, matching the code-based upper bound?
 

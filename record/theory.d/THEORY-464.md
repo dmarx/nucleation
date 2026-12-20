@@ -54,10 +54,10 @@ summary: >-
 bears_on:
 - QUESTION-302
 ---
-<!-- inactive-ok-file: CLAIM-659 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: THEORY-447 — Proposed; the presupposed account, filed in the same batch; if it falls this one needs another premise -->
-<!-- inactive-ok-file: THEORY-448 THEORY-546 THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-147 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-659 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-447 — Proposed; the presupposed account, filed in the same batch; if it falls this one needs another premise -->
+<!-- pattern-ok-file: retired-citations THEORY-448, THEORY-546, THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-147 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-464: Ethics turns on relations other than identity
 

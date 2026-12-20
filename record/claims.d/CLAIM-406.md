@@ -95,11 +95,11 @@ summary: >-
 bears_on:
 - QUESTION-072
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-864 — Proposed; readings of 2026-10-21 cited as the loop's empirical shape and as an assertion of it, corroboration and context, not grounds -->
-<!-- inactive-ok-file: CLAIM-276 THEORY-317 THEORY-326 THEORY-151 — Proposed; claims and readings this one cites where it bears, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: CLAIM-1568 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-864 — Proposed; readings of 2026-10-21 cited as the loop's empirical shape and as an assertion of it, corroboration and context, not grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-276, THEORY-317, THEORY-326, THEORY-151 — Proposed; claims and readings this one cites where it bears, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-1568 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-406: Pre-emptive testimonial injustice is a trust loop
 
@@ -240,7 +240,7 @@ The claim is unchanged.
 The paper is a formal case of the claim's structure with places in place of persons: the deployment decides where incidents can be discovered, and only being patrolled supplies incidents, as only being sought supplies the indicators of competence. PredPol "conflates amount of crime and incident data" (§2.1 n.1). The paper also gives the claim a remedy it lacks: weighting each observation by the inverse of the chance it was sought (§3.5). It says nothing about injustice, which on the claim's own account needs a prejudice the loop does not supply.
 
 ## Note of 2026-11-17: Ensign et al. read: an unobserved region yields no evidence, so the prior or an early advantage persists
-<!-- inactive-ok-file: THEORY-1927 — new; the reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1927 — new; the reading filed on 2026-11-18 -->
 
 Ensign et al. 2017, read ([NOTE-2025](../notes.d/NOTE-2025.md), [THEORY-1927](../theory.d/THEORY-1927.md), corroborates). The claim's loop form, an early exclusion kept going because the indicators only being sought produces never arrive from those not sought, is proved in the policing model. With equal rates, "the prior belief coupled with the lack of feedback about the unobserved region prevents the system from learning that the two areas are in fact identical with respect to crime rates" (Lemma 2); with unequal rates, a small advantage takes all (Lemma 4). The model contains no prejudice term, which is consistent with the claim's second half: the dynamics alone cannot tell a frozen prior from a merited difference. The domain is policing, not testimony; the reading supports the form, not the claim's application to testimonial injustice.
 

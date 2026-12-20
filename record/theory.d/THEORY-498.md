@@ -31,7 +31,7 @@ summary: >-
   the argument that metric spaces fail is in arXiv v1 only, and was
   withdrawn.
 ---
-<!-- inactive-ok-file: THEORY-063 THEORY-523 THEORY-573 THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-063, THEORY-523, THEORY-573, THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-498: Axioms holding isn't a structure of experience
 

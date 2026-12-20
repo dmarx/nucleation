@@ -48,7 +48,7 @@ summary: >-
   this session), from the independent reader's narrowing; adopting it, and
   its membership, is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-125 — Proposed; the components, the owner's objection behind the model's corrected reading, and the account that maps the join -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-125 — Proposed; the components, the owner's objection behind the model's corrected reading, and the account that maps the join -->
 
 # CLAIM-1326: Reliance holds obligation past original reasons
 

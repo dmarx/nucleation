@@ -48,9 +48,9 @@ draws_on:
 - THEORY-820
 - THEORY-2205
 ---
-<!-- inactive-ok-file: CLAIM-1732 CLAIM-1824 THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: THEORY-2028 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1732, CLAIM-1824, THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2028 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 # TERM-062: causal state
 

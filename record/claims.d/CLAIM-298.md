@@ -54,7 +54,7 @@ summary: >-
 bears_on:
 - QUESTION-096
 ---
-<!-- inactive-ok-file: CLAIM-117 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-298: Frames change reachability, not evidence
 

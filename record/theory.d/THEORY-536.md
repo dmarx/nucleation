@@ -39,9 +39,9 @@ summary: >-
   "mostly ... for granted". A position on explanation, not a proof, and
   not a claim that groups have experiences.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question this account partly answers, named in Connections -->
-<!-- inactive-ok-file: THEORY-575 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
-<!-- inactive-ok-file: THEORY-137 — Proposed; neighbouring accounts of group judgment, corporate agency and attribution, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question this account partly answers, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-575 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-137 — Proposed; neighbouring accounts of group judgment, corporate agency and attribution, named and not leaned on -->
 
 # THEORY-536: Group attitudes are real and non-redundant
 

@@ -38,8 +38,8 @@ summary: >-
   ([CLAIM-401](../claims.d/CLAIM-401.md)); that part is QUESTION-324, Answered. The same form as [QUESTION-093](QUESTION-093.md) and [QUESTION-115](QUESTION-115.md), on a new
   list.
 ---
-<!-- inactive-ok-file: THEORY-2276 — Proposed; the readings of Ott and Antonsen, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-396 — Proposed; record precedents and partial witnesses, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2276 — Proposed; the readings of Ott and Antonsen, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-396 — Proposed; record precedents and partial witnesses, cited as open -->
 
 # QUESTION-252: For the conditions an effective description is asked to meet (predictive sufficiency for a declared target, dynamical independence of the omitted variables, memory closure under a declared projection, approximation fidelity in a declared metric and horizon, and tractability within a declared budget), which can fail while all the others hold, and which such configurations are impossible in which model classes?
 
@@ -139,7 +139,7 @@ unchanged.
 
 ## Note of 2026-10-26: pairwise separations on one kernel
 
-<!-- inactive-ok-file: CASE-164 CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as partial witnesses, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-164, CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as partial witnesses, nothing here rests on them -->
 
 [CASE-164](../cases.d/CASE-164.md) adds pairwise non-implications on one exactly known
 192-state kernel, like those the record already holds, and no
@@ -209,7 +209,7 @@ The question is unchanged and stays Open.
 ChatGPT (A84) names operative reification as one of two foundational programs: "What makes a distinction part of the world's operative organization rather than merely part of an observer's useful description?", with candidate criteria (predictive sufficiency, dynamical closure, causal effectiveness, organizational reuse, self-maintenance) that "are not equivalent". Its next advance without an experiment is this question's: "Establish which closure criteria imply which others, and identify counterexamples". The Reddit case ([CASE-297](../cases.d/CASE-297.md)) is offered as one that separates them: a subreddit may be a named category, a persistent practice, a governed institution, a cause of its members' behaviour and a source of further communities, "different achievements".
 
 ## Note of 2026-11-22: the table for linear Gaussian VAR(1) and VAR(2)
-<!-- inactive-ok-file: CASE-327 CLAIM-893 CLAIM-894 — new; filed from LEAD-173 -->
+<!-- pattern-ok-file: retired-citations CASE-327, CLAIM-893, CLAIM-894 — new; filed from LEAD-173 -->
 
 [LEAD-173](../leads.d/LEAD-173.md) worked the answer form named here for the first class, with the
 regime declared ([CASE-327](../cases.d/CASE-327.md)). [CLAIM-893](../claims.d/CLAIM-893.md) offers the table: three
@@ -231,7 +231,7 @@ Whether these answer the question for this class, and so whether it
 splits, is the owner's call. The question is unchanged and stays Open.
 
 ## Note of 2026-11-22: Widder and Schilling, read
-<!-- inactive-ok-file: THEORY-2249 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2249 — Proposed; filed by LEAD-023 -->
 
 Widder and Schilling ([THEORY-2249](../theory.d/THEORY-2249.md), bears_on; [NOTE-2340](../notes.d/NOTE-2340.md); [LIT-2250](../literature.d/LIT-2250.md)), the work A cited at A18. Two bearings on this question's list.
 

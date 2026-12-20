@@ -55,7 +55,7 @@ summary: >-
   [CLAIM-1088](../claims.d/CLAIM-1088.md)). Proposed until the invariance and eq. 10 are confirmed
   independently.
 ---
-<!-- inactive-ok-file: THEORY-2276 CLAIM-1058 CLAIM-1088 — Proposed or new; the sequel's reading and the verdict filed from this one -->
+<!-- pattern-ok-file: retired-citations THEORY-2276, CLAIM-1058, CLAIM-1088 — Proposed or new; the sequel's reading and the verdict filed from this one -->
 
 # THEORY-2295: Ott–Antonsen manifold reduces Kuramoto to ODEs
 

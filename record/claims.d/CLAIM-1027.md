@@ -57,7 +57,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1020 CLAIM-1080 CASE-398 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1020, CLAIM-1080, CASE-398 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1027: Relational linearity in GPT-2 and Pythia
 

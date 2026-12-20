@@ -16,7 +16,7 @@ summary: >-
   (ChatGPT, 2026-12-14). The wording is A's (ChatGPT, at A23 of the
   exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1502 TERM-198 CLAIM-1470 — Proposed; the claim and term holding one case of the second answer, and the conditions an answer uses -->
+<!-- pattern-ok-file: retired-citations CLAIM-1502, TERM-198, CLAIM-1470 — Proposed; the claim and term holding one case of the second answer, and the conditions an answer uses -->
 
 # QUESTION-629: Does an organization acquire affect because it has become an individual, or become an individual partly by acquiring an organization of affect?
 

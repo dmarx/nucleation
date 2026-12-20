@@ -35,7 +35,7 @@ summary: >-
   [CLAIM-446](../claims.d/CLAIM-446.md) is for its identifiability and evidence-access steps only
   ([ARG-311](../arguments.d/ARG-311.md)).
 ---
-<!-- inactive-ok-file: ARG-311 — new; this reading's note and support judgement -->
+<!-- pattern-ok-file: retired-citations ARG-311 — new; this reading's note and support judgement -->
 
 # THEORY-2622: Incentives and an instruction to test one's expectancy end avoidance before fear falls, and the approach that follows extinguishes it
 

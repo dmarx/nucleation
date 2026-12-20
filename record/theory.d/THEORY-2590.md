@@ -40,7 +40,7 @@ summary: >-
   pleasantness alone. No edge is written: it neither corroborates nor tells
   against a claim the record holds.
 ---
-<!-- inactive-ok-file: CLAIM-441 — Proposed; the claim this reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-441 — Proposed; the claim this reading bears on -->
 
 # THEORY-2590: Flow at work raises end-of-day positive affect, partly through felt competence
 

@@ -41,8 +41,8 @@ summary: >-
   the interaction is a definition, and the implications are called
   "speculative at this stage" by the authors.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question this account constrains -->
-<!-- inactive-ok-file: THEORY-069 — Proposed; the coordination-dynamics account named in Connections -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question this account constrains -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; the coordination-dynamics account named in Connections -->
 
 # THEORY-520: Interaction can gain autonomy of its own
 

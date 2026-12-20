@@ -32,8 +32,8 @@ summary: >-
   manuscript keeps transport, graded fidelity and drift. Superseded at
   U30 by the observational-structure thesis of proposal v5 (A81–A83).
 ---
-<!-- inactive-ok-file: CLAIM-026 CLAIM-124 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-026, CLAIM-124 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-101: Translation as context-conditioned transport
 

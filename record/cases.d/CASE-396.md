@@ -57,7 +57,7 @@ summary: >-
   nothing. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-249 — Proposed; the design this study carries out -->
+<!-- pattern-ok-file: retired-citations CASE-249 — Proposed; the design this study carries out -->
 
 # CASE-396: Inquiry under five governance regimes
 

@@ -39,7 +39,7 @@ summary: >-
   because A27 used it as a non-collapse mechanism ([CLAIM-481](../claims.d/CLAIM-481.md)'s note of
   2026-11-19). Read in its NOTE.
 ---
-<!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # THEORY-2012: A variance hinge prevents embedding collapse
 

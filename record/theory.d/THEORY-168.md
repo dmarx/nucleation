@@ -59,7 +59,7 @@ corroborates:
 - CLAIM-245
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; its scope is what this theory bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; its scope is what this theory bears on -->
 
 # THEORY-168: Contextuality depends on the representation
 

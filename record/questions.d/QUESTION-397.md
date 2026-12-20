@@ -27,7 +27,7 @@ summary: >-
   compatible subsystem helps; this asks by which of the two routes. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-397: Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state?
 
@@ -104,7 +104,7 @@ No status changes.
 The assistant's reading across Cumberworth, Frenkel and Reinhardt 2022 ([NOTE-1638](../notes.d/NOTE-1638.md)) and [CLAIM-596](../claims.d/CLAIM-596.md). Their free-energy profiles show that stacking among bound staples makes binding more favourable for staples that are not part of the first cluster, a generative mechanism in this question's sense. Equilibrium free energies fix only the ratio of a step's forward and backward rates, by detailed balance. So a nucleus that changes the equilibrium of later steps may do it by speeding their binding or by slowing their unbinding, and evidence of either kind leaves the forward hazard Δk undetermined. [CLAIM-596](../claims.d/CLAIM-596.md) shows that yields cannot identify the route either. The measurement this question needs is therefore kinetic and per step: binding and unbinding rates of staples outside the nucleus, with and without it, at matched progress. No status changes.
 
 ## Note of 2026-11-15: a spatial design with a mediator and a range
-<!-- inactive-ok-file: CASE-269 — Proposed; the proposed study filed from the exchange of 2026-11-15, cited in its note -->
+<!-- pattern-ok-file: retired-citations CASE-269 — Proposed; the proposed study filed from the exchange of 2026-11-15, cited in its note -->
 
 A's proposal in the exchange "Explain String Theory" (A5 §6), filed as [CASE-269](../cases.d/CASE-269.md), gives this question a field-theoretic test. A localized nucleus c produces a diffusing mediator m, with ∂ₜm = D_m∇²m − γm + βc. The mediator lowers the transition barrier of a bistable field u outside the nucleus. The measurement is the downstream hazard difference Δk at a region matched in state across arms.
 
@@ -113,7 +113,7 @@ There are three arms: nucleus with the mediator coupled, nucleus with it disable
 The design makes a prediction a head start does not: the effect falls off with distance from the nucleus over ℓ_m = √(D_m/γ), the length of the steady mediator profile e^(−|x|/ℓ_m) in one dimension. It also predicts that under weak noise the effect grows roughly exponentially with the barrier change. A also warns that "Simply deleting a topologically required defect while preserving its winding boundary conditions is not an admissible intervention", so do(c = 0) has to be a change the model allows. Not run.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2074 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2074 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Zhang and colleagues ([THEORY-2074](../theory.d/THEORY-2074.md)) give the nearest contrast on
 record: strict curricula behave like a more advanced start, an early lead
@@ -122,7 +122,7 @@ improvement after the baseline converges, suggesting changed later
 dynamics; untested as such, one run, read from a figure.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2087 THEORY-2088 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2087, THEORY-2088 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Goudar and colleagues ([THEORY-2088](../theory.d/THEORY-2088.md)) give a process-level test in an
 RNN: barring the readout from the reused decision subspace returns

@@ -33,7 +33,7 @@ summary: >-
   is unintelligible, and that it must change its ontology when it passes
   from the universal wave function to the effective one (pp. 13–15).
 ---
-<!-- inactive-ok-file: LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-105: Dorato — Events and the Ontology of Quantum Mechanics
 

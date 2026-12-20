@@ -58,7 +58,7 @@ summary: >-
   still call the theory "a good explanation", but say the earlier lexical-decision
   evidence "is not a strong part of the evidence base".
 ---
-<!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # NOTE-876: Harris et al. — Failures to replicate a key result of selective accessibility
 

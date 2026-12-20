@@ -52,7 +52,7 @@ summary: >-
   timescale; and whether social constraints can meet the criterion is left
   open (p. 316).
 ---
-<!-- inactive-ok-file: THEORY-666 THEORY-071 TERM-063 — Proposed; accounts and a term this reading bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-666, THEORY-071, TERM-063 — Proposed; accounts and a term this reading bears on, named and not leaned on -->
 
 # THEORY-2606: Control is not purpose: only self-rebuilding systems have goals of their own
 

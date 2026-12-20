@@ -55,7 +55,7 @@ summary: >-
 bears_on:
 - QUESTION-066
 ---
-<!-- inactive-ok-file: THEORY-049 THEORY-154 — Proposed; the account this result is evidence for, and its rival -->
+<!-- pattern-ok-file: retired-citations THEORY-049, THEORY-154 — Proposed; the account this result is evidence for, and its rival -->
 
 # THEORY-1324: Controlling reward feedback lowers motivation
 

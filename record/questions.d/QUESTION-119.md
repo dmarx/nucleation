@@ -32,8 +32,8 @@ summary: >-
   orientation" is weaker than [CLAIM-030](../claims.d/CLAIM-030.md)'s operative intention.
 ---
 
-<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-192 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1022, CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-192 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # QUESTION-119: When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, what in general separates credit due to the population as organized from a biased sample of what some members said or did, beyond the one route of a minority made prototypical by outside conflict?
 
 ## Why it is a question

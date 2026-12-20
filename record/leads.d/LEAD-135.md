@@ -37,8 +37,8 @@ operationalized_in:
 summary: >-
   Named in [CASE-202](../cases.d/CASE-202.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-202 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-373 CLAIM-968 — the executed study and finding filed from this lead's run of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-202 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-373, CLAIM-968 — the executed study and finding filed from this lead's run of 2026-11-22 -->
 
 # LEAD-135: Run individuation by probing at rising budgets
 
@@ -72,5 +72,4 @@ remain. Status and stage unchanged; the owner marks the lead.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-373](../cases.d/CASE-373.md), [CLAIM-968](../claims.d/CLAIM-968.md): stabilizes at budget one. What remains: Maintenance and architecture readouts. Further work on it would be a new lead.

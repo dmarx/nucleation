@@ -47,7 +47,7 @@ summary: >-
   sense, and a problem for the modest optimist, not for the pessimist.
 ---
 
-<!-- inactive-ok-file: CLAIM-1994 CLAIM-1998 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1994, CLAIM-1998 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # THEORY-2651: Systemic evil, the system of natural selection that makes pain and suffering nomologically necessary, is an axiological evil without a chooser, and a problem for anyone who holds that the world is overall not bad
 

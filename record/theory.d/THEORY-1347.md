@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-369
 ---
-<!-- inactive-ok-file: THEORY-054 — Open or Proposed; the question this bears on and a neighbour, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-054 — Open or Proposed; the question this bears on and a neighbour, cited as open -->
 
 # THEORY-1347: Partner need fulfilment predicts relation quality
 

@@ -51,8 +51,8 @@ summary: >-
   judgment, never whether the judgment is right. A21's probabilistic and
   causal versions are recorded in the body, not claimed.
 ---
-<!-- inactive-ok-file: CLAIM-1475 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-127 — Proposed; cited in the note of 2026-10-21, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1475 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; cited in the note of 2026-10-21, nothing here rests on it -->
 
 # CLAIM-350: Judgment preserved iff constant on fibres
 
@@ -166,7 +166,7 @@ Halpern's compatibility condition is this claim's shape one level up, on
 contexts ([THEORY-849](../theory.d/THEORY-849.md)).
 
 ## Note of 2026-11-19: McDermott and colleagues, read
-<!-- inactive-ok-file: THEORY-2072 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2072 — Proposed; cited from the readings of 2026-11-19 -->
 
 McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md), corroborates; [NOTE-2138](../notes.d/NOTE-2138.md)): Corollary 1 is this claim in pre-training form. A pre-training graph defined by class labels collapses each class, so nearest-neighbour accuracy on a later task is capped by how constant its label is within the pre-training classes, "once saturation is reached, it will not improve beyond this fixed upper bound relating to task correlation".
 

@@ -117,9 +117,9 @@ summary: >-
   specimen. The wording is A's; adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmpb47ul — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: CLAIM-708 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-127 CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: CASE-261 — Proposed; a stipulated neighbour, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-127, CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CASE-261 — Proposed; a stipulated neighbour, cited with its standing -->
 
 # CLAIM-707: Blame can fall where control is least
 
@@ -372,7 +372,7 @@ pedestrian's impaired crossing.
 Relation: none (cite as the case, not as grounds).
 
 ## Note of 2026-11-17: Elish read, with the NTSB, Choroszewicz, Santoni de Sio, Rubel and Tronto: the blame part grounded, the control-and-duty part corroborated, the conscience part unsupported
-<!-- inactive-ok-file: THEORY-1916 THEORY-1939 THEORY-1946 THEORY-1921 THEORY-1993 THEORY-1915 — new, Unfetched or Unavailable; the readings filed on 2026-11-18, the case filed from one, and the two Tronto books they stand in for -->
+<!-- pattern-ok-file: retired-citations THEORY-1916, THEORY-1939, THEORY-1946, THEORY-1921, THEORY-1993, THEORY-1915 — new, Unfetched or Unavailable; the readings filed on 2026-11-18, the case filed from one, and the two Tronto books they stand in for -->
 
 Elish 2019, read ([NOTE-2019](../notes.d/NOTE-2019.md), [THEORY-1928](../theory.d/THEORY-1928.md)). The claim is built on her concept, and the reading supports its blame part: responsibility "may be misattributed to a human actor who had limited control over the behavior of an automated or autonomous system", and "the moral crumple zone protects the integrity of the technological system, at the expense of the nearest human operator" (p. 40). It also supports two further parts. Credit goes to the arrangement: regulators, engineers and managers "have created contradictory dynamics in which automation is seen as safer and superior in most instances" (p. 49). Those upstream set the standards: "Because the autopilot did not malfunction in a way recognized through its certification process, the only possible malfunction, systemically, is the human pilot" (p. 50). She also supports "can contain someone who is partly responsible": "Without a doubt, actions taken by the plant operators led to the accident" (p. 44). The claim needs the reading, so [THEORY-1928](../theory.d/THEORY-1928.md) is proposed for its `grounds`. It does not support "conscience does double duty", which is A's (and rests on [CLAIM-713](CLAIM-713.md), not on Elish).
 
@@ -393,7 +393,7 @@ Zeiser 2024 ([THEORY-1915](../theory.d/THEORY-1915.md)) adds only that a user ca
 No status changes.
 
 ## Note of 2026-11-18: Cook and Dekker and Nyce, read; blamelessness as the crumple zone one level up
-<!-- inactive-ok-file: THEORY-1998 THEORY-1997 CLAIM-750 — new; the readings and claim filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1998, THEORY-1997, CLAIM-750 — new; the readings and claim filed on 2026-11-18 -->
 
 Cook 1998/2000, read ([THEORY-1998](../theory.d/THEORY-1998.md), corroborates). Point 11 states the control-and-duty part from safety science: "Organizations are ambiguous, often intentionally, about the relationship between production targets, efficient use of resources, economy and costs of operations, and acceptable risks", and "All ambiguity is resolved by actions of practitioners at the sharp end of the system." Afterwards their actions "may be regarded as 'errors' or 'violations'", evaluations that "ignore the other driving forces, especially production pressure". That is control kept upstream by leaving the trade unresolved, and the judgement passed downstream. Argued, not shown by data.
 

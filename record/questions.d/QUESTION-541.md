@@ -23,8 +23,8 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-013 CLAIM-1297 CLAIM-1238 CLAIM-137 — Proposed or new; the account of identity criteria, the atlas thesis and its gap fill, and held entries a partial answer uses -->
-<!-- inactive-ok-file: CLAIM-2042 — Proposed; the partial answer for checks, named in the note of 2026-12-17 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-013, CLAIM-1297, CLAIM-1238, CLAIM-137 — Proposed or new; the account of identity criteria, the atlas thesis and its gap fill, and held entries a partial answer uses -->
+<!-- pattern-ok-file: retired-citations CLAIM-2042 — Proposed; the partial answer for checks, named in the note of 2026-12-17 -->
 
 # QUESTION-541: What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity?
 

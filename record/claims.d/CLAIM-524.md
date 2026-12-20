@@ -40,7 +40,7 @@ summary: >-
   reader's, rechecked. "Viable mode connectivity" is A18's name and is not
   filed as a term.
 ---
-<!-- inactive-ok-file: THEORY-1172 THEORY-210 — Open or Proposed; the question this answers in part, the wide form of connectivity and the symmetry account, cited as context and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1172, THEORY-210 — Open or Proposed; the question this answers in part, the wide form of connectivity and the symmetry account, cited as context and not leaned on -->
 
 # CLAIM-524: Connectedness of realizations depends on paths
 

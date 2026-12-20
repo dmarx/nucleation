@@ -113,9 +113,9 @@ corroborates:
 bounds:
 - CLAIM-273
 ---
-<!-- inactive-ok-file: THEORY-2220 — Proposed; the readings of the two stand-ins, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-658 — Proposed; Nahas and Sachs's reply, cited in the note of 2026-12-05 -->
+<!-- pattern-ok-file: retired-citations THEORY-2220 — Proposed; the readings of the two stand-ins, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-658 — Proposed; Nahas and Sachs's reply, cited in the note of 2026-12-05 -->
 
 # THEORY-072: Organisms differ from flames by differentiation
 

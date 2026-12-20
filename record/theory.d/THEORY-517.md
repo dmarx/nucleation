@@ -41,8 +41,8 @@ summary: >-
   cell.
 ---
 
-<!-- inactive-ok-file: THEORY-532 THEORY-492 — Proposed; named as neighbouring accounts, not leaned on -->
-<!-- inactive-ok-file: THEORY-671 — Proposed; the premise this account presupposes, and the reason it is itself only Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-532, THEORY-492 — Proposed; named as neighbouring accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-671 — Proposed; the premise this account presupposes, and the reason it is itself only Proposed -->
 
 # THEORY-517: Life raises Earth's entropy production
 

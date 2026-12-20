@@ -33,7 +33,7 @@ summary: >-
   Named in [QUESTION-285](../questions.d/QUESTION-285.md) and [CASE-239](../cases.d/CASE-239.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-238 CASE-240 CASE-242 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-238, CASE-240, CASE-242 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-177: Construct systems with identical sensory correlations but different memory persistence, downstream use and adaptive capacity, starting with a forager that learns its own failure criteria
 
@@ -56,7 +56,6 @@ by rung.
 
 ## Note of 2026-11-22: built and run
 
-<!-- inactive-ok-block: CLAIM-1141 CLAIM-1110 — new; the runs and claims filed from this lead -->
 Carried out by a delegated lead worker; code, tests and results under
 scratch/studies/lead-177/. Two executed studies:
 - [CASE-421](../cases.d/CASE-421.md): the alarm-world rungs on one sensor channel (the fail-safe

@@ -144,7 +144,7 @@ coded as the project persisting ([CLAIM-1158](CLAIM-1158.md)).
 
 ## Note of 2026-11-23 (later): the Nationals' claim, read
 
-<!-- inactive-ok-block: CASE-392 CLAIM-1047 — new, Proposed; the study and verdict filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CASE-392, CLAIM-1047 — new, Proposed; the study and verdict filed by the lead run of 2026-11-23 -->
 This claim's table gives the respect of narrative and place to "the 2005
 Nationals, by claim". The claim has now been read ([CASE-392](../cases.d/CASE-392.md)): the
 club and supporters claim Washington's baseball, a history in which the

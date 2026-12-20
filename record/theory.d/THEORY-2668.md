@@ -48,8 +48,8 @@ summary: >-
   that garbage is never revived fails in a record ([CLAIM-1412](../claims.d/CLAIM-1412.md),
   [ARG-339](../arguments.d/ARG-339.md)), and its mutator duty is the barrier [CLAIM-1395](../claims.d/CLAIM-1395.md) proposes.
 ---
-<!-- inactive-ok-file: ARG-339 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 — Proposed; the claims the reading bears on -->
+<!-- pattern-ok-file: retired-citations ARG-339 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1412, CLAIM-1395 — Proposed; the claims the reading bears on -->
 
 # THEORY-2668: A collector can reclaim concurrently with a program that rewires the graph only if the program cooperates and never revives garbage
 

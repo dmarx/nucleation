@@ -83,7 +83,7 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-868 THEORY-880 CLAIM-138 — Proposed; the structuralist accounts and the claim this one is set beside, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-868, THEORY-880, CLAIM-138 — Proposed; the structuralist accounts and the claim this one is set beside, nothing here rests on their being settled -->
 # THEORY-953: Converging quality-space models target experience
 
 ## Source

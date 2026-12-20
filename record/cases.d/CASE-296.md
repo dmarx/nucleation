@@ -46,8 +46,8 @@ summary: >-
   A's (A24, A26 §11, A27 §5, A29 §9), and A24's toy matrix is
   hypothetical. It illustrates the owner's [CLAIM-762](../claims.d/CLAIM-762.md).
 ---
-<!-- inactive-ok-file: THEORY-2054 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-119 CLAIM-327 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2054 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-119, CLAIM-327 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CASE-296: Genres and audiences found by engagement
 

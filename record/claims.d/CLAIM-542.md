@@ -59,7 +59,7 @@ summary: >-
   less decisive against noise. [CLAIM-345](CLAIM-345.md) holds the cost formula and not
   the allocation across channels.
 ---
-<!-- inactive-ok-file: CLAIM-1722 CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1722, CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-542: Sensitivity does not fix control's allocation
 

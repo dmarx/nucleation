@@ -48,7 +48,7 @@ summary: >-
   its content. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-392 — new, Proposed; the coding study this verdict rests on, filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-392 — new, Proposed; the coding study this verdict rests on, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1047: Nationals are not counted as the old Senators
 

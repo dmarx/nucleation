@@ -71,8 +71,8 @@ summary: >-
   operation. Interpretive. Filed on 2026-11-13 from the items the first
   filing left. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: THEORY-1859 THEORY-1841 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1859, THEORY-1841 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CLAIM-678: Three separable dimensions of technological power
 

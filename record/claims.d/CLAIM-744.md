@@ -65,8 +65,8 @@ summary: >-
   ([TERM-110](../terms.d/TERM-110.md)); it had nothing on deferred rewards as a site of control. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-728 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-728 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-744: Delivery discretion controls others' patience
 

@@ -32,7 +32,7 @@ operationalized_in:
 summary: >-
   Named in [CASE-274](../cases.d/CASE-274.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-274 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-274 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-043: Run the forgetting study in small transformers: whether apparent forgetting is loss, readdressing, interference or suppression
 
@@ -54,7 +54,7 @@ over loss, bearing on [CLAIM-697](../claims.d/CLAIM-697.md); true loss supports 
 capability is overwritten.
 
 ## Note of 2026-11-22: a toy-scale run, done
-<!-- inactive-ok-file: CASE-371 CLAIM-966 CLAIM-967 CLAIM-698 — new or Proposed; the run of this lead, the claims filed from it, and the claim the design's untested prediction is for -->
+<!-- pattern-ok-file: retired-citations CASE-371, CLAIM-966, CLAIM-967, CLAIM-698 — new or Proposed; the run of this lead, the claims filed from it, and the claim the design's untested prediction is for -->
 
 A delegated worker ran a toy-scale stand-in for [CASE-274](../cases.d/CASE-274.md) on CPU (numpy; torch is not installed), filed as [CASE-371](../cases.d/CASE-371.md), with the findings as [CLAIM-966](../claims.d/CLAIM-966.md) (what the forgetting was) and [CLAIM-967](../claims.d/CLAIM-967.md) (why the matched world is needed). Scripts, tests, per-item results and the analysis are under scratch/studies/lead-043/.
 

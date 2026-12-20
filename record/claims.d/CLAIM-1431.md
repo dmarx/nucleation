@@ -41,7 +41,7 @@ summary: >-
   general knowledge of the field, not held on the record. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1410 — Open or new; the question and the claim on the publishers' loop -->
+<!-- pattern-ok-file: retired-citations CLAIM-1410 — Open or new; the question and the claim on the publishers' loop -->
 
 # CLAIM-1431: A ranking trained on clicks under itself locks in unless some evidence bypasses it
 

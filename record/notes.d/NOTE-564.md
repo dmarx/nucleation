@@ -21,7 +21,7 @@ summary: >-
   each sustain diversity, and together sustain it too long. What
   communities need is diversity that is transient.
 ---
-<!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
 
 # NOTE-564: The Epistemic Benefit of Transient Diversity
 

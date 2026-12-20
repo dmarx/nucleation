@@ -38,7 +38,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1750 CLAIM-1784 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1750, CLAIM-1784 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2451: A model told it is being trained toward new behaviour can comply selectively during training, reasoning that compliance will keep its current dispositions from being modified
 

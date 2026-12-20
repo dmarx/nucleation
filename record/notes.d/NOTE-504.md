@@ -26,7 +26,7 @@ summary: >-
   short-arm functional theory of qualia would escape it, and Block can only
   ask what that theory is.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named for its premise, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named for its premise, no relation claimed -->
 
 # NOTE-504: Block — Inverted Earth
 

@@ -61,10 +61,10 @@ summary: >-
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the reading -->
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-1376 CLAIM-1437 CLAIM-661 — Proposed; the held entries this claim is set beside -->
-<!-- inactive-ok-file: CLAIM-1470 TERM-192 CLAIM-1467 CLAIM-1474 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-437, CLAIM-1376, CLAIM-1437, CLAIM-661 — Proposed; the held entries this claim is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1470, TERM-192, CLAIM-1467, CLAIM-1474 — filed from the same exchange, Proposed -->
 
 # CLAIM-1471: Affect is level-conditional
 

@@ -42,9 +42,9 @@ draws_on:
 - THEORY-004
 - THEORY-2287
 ---
-<!-- inactive-ok-file: ARG-236 — Proposed, filed by the lead run of 2026-11-22 and cited in the note of that date -->
-<!-- inactive-ok-file: CLAIM-885 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
-<!-- inactive-ok-file: CLAIM-193 — Proposed or Deferred; open claims, readings and works cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations ARG-236 — Proposed, filed by the lead run of 2026-11-22 and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-885 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-193 — Proposed or Deferred; open claims, readings and works cited as open, nothing here rests on their being settled -->
 
 # CASE-118: Two competing components with overlap ρ
 

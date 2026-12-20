@@ -136,7 +136,7 @@ defeater (a) is excluded by design, not tested. User adaptation is assumed
   interface's.
 
 ## Note of 2026-11-22: a scroll interface as a second testbed, from the exchange "Explain First Contact RL"
-<!-- inactive-ok-file: CASE-419 CLAIM-1191 CLAIM-1072 — Proposed or Open; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
+<!-- pattern-ok-file: retired-citations CASE-419, CLAIM-1191, CLAIM-1072 — Proposed or Open; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
 
 The owner proposed (U2, U3) a smart touch-scroll interface that would use
 First Contact's co-adaptation to learn the user's expected gain, momentum

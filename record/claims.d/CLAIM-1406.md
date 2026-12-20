@@ -87,7 +87,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1086 CLAIM-1028 THEORY-794 — Proposed or Open; the definition, the order of acquisition, the remedy, and the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1086, CLAIM-1028, THEORY-794 — Proposed or Open; the definition, the order of acquisition, the remedy, and the question -->
 
 # CLAIM-1406: A shortcut is the earliest-learnable correlate that is reliable over the training family
 

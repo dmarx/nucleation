@@ -32,8 +32,8 @@ summary: >-
   subsumption reaches F1 57.1–77.1. No lattice law is ever tested.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed: cited as the record's current account of the behavioural data, for comparison; the directive lapses when its status changes -->
-<!-- inactive-ok-file: LIT-267 — Proposed: the paper this note reads; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed: cited as the record's current account of the behavioural data, for comparison; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-267 — Proposed: the paper this note reads; the directive lapses when its status changes -->
 # NOTE-240: The Lattice Representation Hypothesis of Large Language Models
 
 ## Contribution

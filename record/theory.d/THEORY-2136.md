@@ -30,8 +30,8 @@ summary: >-
   a linear layer is the scaled polar factor, every singular direction
   moved by the same amount. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-774 THEORY-2138 THEORY-2139 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-774, THEORY-2138, THEORY-2139 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2136: Duality map orthogonalizes linear-layer gradients
 

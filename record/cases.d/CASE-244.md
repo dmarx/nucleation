@@ -37,10 +37,10 @@ summary: >-
   the test of whether one organism can set the ends another's machinery
   pursues ([QUESTION-455](../questions.d/QUESTION-455.md)).
 ---
-<!-- inactive-ok-file: THEORY-2656 THEORY-2655 — Proposed; the readings filed by the lead's run of 2026-12-11 -->
-<!-- inactive-ok-file: ARG-094 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: THEORY-1716 — Proposed; the reading of van Roosmalen and de Bekker this note compares with -->
+<!-- pattern-ok-file: retired-citations THEORY-2656, THEORY-2655 — Proposed; the readings filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations ARG-094 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-1716 — Proposed; the reading of van Roosmalen and de Bekker this note compares with -->
 
 # CASE-244: Toxoplasma gondii and ant-manipulating fungi
 

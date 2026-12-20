@@ -27,8 +27,8 @@ summary: >-
   the tree in control. It also predicts that incentive learning should
   become unnecessary when the caching system is lesioned.
 ---
-<!-- inactive-ok-file: THEORY-062 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-056 — Proposed theories and Deferred seeds, named as accounts this reading bears on; written from the lint report -->
+<!-- pattern-ok-file: retired-citations THEORY-062 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed theories and Deferred seeds, named as accounts this reading bears on; written from the lint report -->
 
 # NOTE-459: Uncertainty-based competition between prefrontal and dorsolateral striatal systems for behavioral control
 

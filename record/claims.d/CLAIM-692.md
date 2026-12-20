@@ -62,8 +62,8 @@ summary: >-
 bears_on:
 - QUESTION-507
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed; Jennings's account, which this claim is about -->
-<!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed; Jennings's account, which this claim is about -->
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
 
 # CLAIM-692: Jennings's neural signature does not discriminate
 

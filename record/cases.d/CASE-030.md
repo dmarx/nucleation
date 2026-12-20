@@ -25,7 +25,7 @@ summary: >-
   Jaccard against the seed. The texts are authored with their intended
   trajectories; the numbers are exact properties of those texts.
 ---
-<!-- inactive-ok-file: CLAIM-084 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-084 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-030: E2: assistant-authored reconstruction chains
 

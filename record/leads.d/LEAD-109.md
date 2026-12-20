@@ -33,9 +33,9 @@ advances:
 summary: >-
   Named in [CLAIM-170](../claims.d/CLAIM-170.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-170 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the admission test's first condition, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CASE-369 CLAIM-963 — new in this contribution; the study and finding of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-170 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the admission test's first condition, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-369, CLAIM-963 — new in this contribution; the study and finding of 2026-11-22 -->
 
 # LEAD-109: Settle whether a fixed level and target can have several self-consistent factorizations into agents
 

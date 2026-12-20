@@ -39,7 +39,7 @@ summary: >-
 bears_on:
 - QUESTION-060
 ---
-<!-- inactive-ok-file: THEORY-210 — Proposed; accounts this one bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-210 — Proposed; accounts this one bears on -->
 
 # THEORY-241: Same function, different internal decomposition
 

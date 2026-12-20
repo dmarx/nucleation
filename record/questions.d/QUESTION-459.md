@@ -26,8 +26,8 @@ summary: >-
   question is the owner's; the staging and the baseline are A's, and
   adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-402 — Proposed; Pilgrim et al.'s decomposition, cited as open -->
-<!-- inactive-ok-file: THEORY-1724 THEORY-1729 THEORY-1735 THEORY-1744 THEORY-1747 THEORY-1773 THEORY-1777 THEORY-1779 THEORY-1782 THEORY-1800 THEORY-1810 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-402 — Proposed; Pilgrim et al.'s decomposition, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1724, THEORY-1729, THEORY-1735, THEORY-1744, THEORY-1747, THEORY-1773, THEORY-1777, THEORY-1779, THEORY-1782, THEORY-1800, THEORY-1810 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-459: Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake?
 

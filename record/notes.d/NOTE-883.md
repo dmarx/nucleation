@@ -54,7 +54,7 @@ summary: >-
   result, and the article argues against precomputation where the needed products
   cannot be foreseen.
 ---
-<!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # NOTE-883: Ballard, Hayhoe, Pook & Rao — Deictic codes for the embodiment of cognition
 

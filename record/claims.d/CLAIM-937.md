@@ -61,9 +61,9 @@ summary: >-
   counts [LIT-851](../literature.d/LIT-851.md) does not print. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-359 — new; the study this claim is checked by, filed with it -->
-<!-- inactive-ok-file: CLAIM-896 — Proposed; LEAD-182's finding on the plug-in's bias in a power study, which this claim complements -->
-<!-- inactive-ok-file: CLAIM-105 — Proposed; the claim whose defeat condition needs a stated sampling error -->
+<!-- pattern-ok-file: retired-citations CASE-359 — new; the study this claim is checked by, filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-896 — Proposed; LEAD-182's finding on the plug-in's bias in a power study, which this claim complements -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; the claim whose defeat condition needs a stated sampling error -->
 
 # CLAIM-937: Signalling: valid tests, no unbiased estimator
 

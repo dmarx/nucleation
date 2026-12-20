@@ -54,7 +54,7 @@ summary: >-
   the abstract's thesis is THEORY-1198, Proposed.
 ---
 
-<!-- inactive-ok-file: THEORY-1198 — Proposed; the thesis split from this entry, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1198 — Proposed; the thesis split from this entry, cited as open -->
 
 # THEORY-911: Unlawful emergencies ran ~3× longer
 

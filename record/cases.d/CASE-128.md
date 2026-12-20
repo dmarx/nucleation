@@ -62,7 +62,7 @@ draws_on:
 - THEORY-067
 - THEORY-1285
 ---
-<!-- inactive-ok-file: THEORY-067 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-128: The voluntary delegation
 

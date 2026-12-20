@@ -57,7 +57,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-795 CLAIM-803 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
+<!-- pattern-ok-file: retired-citations CLAIM-795, CLAIM-803 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # CLAIM-859: Survival exponent is one over the structured share
 

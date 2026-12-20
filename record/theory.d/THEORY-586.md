@@ -38,8 +38,8 @@ summary: >-
   overlap sense, given preparation independence".
 ---
 
-<!-- inactive-ok-file: LIT-200 — Proposed; read in full in NOTE-154 and named in Connections -->
-<!-- inactive-ok-file: THEORY-631 THEORY-669 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed; read in full in NOTE-154 and named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-631, THEORY-669 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-586: ψ-ontic states can still represent knowledge
 

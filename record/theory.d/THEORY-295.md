@@ -56,8 +56,8 @@ bears_on:
 - QUESTION-151
 ---
 
-<!-- inactive-ok-file: THEORY-814 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-148 — Proposed; accounts of community-level epistemic mechanisms this one sits beside -->
+<!-- pattern-ok-file: retired-citations THEORY-814 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; accounts of community-level epistemic mechanisms this one sits beside -->
 
 # THEORY-295: Reproducibility need not track truth
 

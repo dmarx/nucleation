@@ -38,7 +38,7 @@ summary: >-
 complements:
 - CLAIM-835
 ---
-<!-- inactive-ok-file: CLAIM-1423 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1423 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1828: Susceptibility can be engineered parametrically, by reweighting distinctions an organization already makes, or constitutively, by forming distinctions through which new considerations become consequential, and the second is not movement on a fixed landscape
 

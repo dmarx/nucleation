@@ -28,7 +28,7 @@ summary: >-
   branches, one with a conflict. What changes: read CI after each push and
   before stacking (recommended in the session's retrospective).
 ---
-<!-- inactive-ok-file: RETRO-001 — Proposed or newly filed; the decision whose procedure was in play, and the retrospective filed beside this -->
+<!-- pattern-ok-file: retired-citations RETRO-001 — Proposed or newly filed; the decision whose procedure was in play, and the retrospective filed beside this -->
 
 # POSTMORTEM-004: A code in an argument's title failed docs-check on pull request 558, and the failure went unread while five more pull requests were stacked on it
 

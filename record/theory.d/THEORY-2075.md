@@ -45,7 +45,7 @@ With all weights transferred and embeddings re-initialized, 2.1M procedural toke
 No seeds on semantic runs; no natural-language warm-up control; procedures selected by downstream grids.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2087 THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2087, THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Complementary interventions: Maennel and colleagues ([THEORY-2093](THEORY-2093.md)) keep
 a saving by resampling first-layer filters from their learned covariance,

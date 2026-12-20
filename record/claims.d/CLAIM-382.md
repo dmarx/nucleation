@@ -66,7 +66,7 @@ summary: >-
 bears_on:
 - QUESTION-058
 ---
-<!-- inactive-ok-file: THEORY-288 — Proposed; the account this argument was split from and that cites it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-288 — Proposed; the account this argument was split from and that cites it, cited as open -->
 
 # CLAIM-382: Autoencoder representations are rotation-invariant
 

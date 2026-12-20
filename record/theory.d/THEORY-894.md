@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-268
 ---
-<!-- inactive-ok-file: TERM-076 — Proposed, Open or draft; the term, claims and question this result bears on, and the ordinal result filed with it -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed, Open or draft; the term, claims and question this result bears on, and the ordinal result filed with it -->
 
 # THEORY-894: Every finite game is potential plus harmonic
 

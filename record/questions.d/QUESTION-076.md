@@ -19,8 +19,8 @@ summary: >-
   attributed speaker. Stage 0 of [CASE-055](../cases.d/CASE-055.md) is the design. Goffman's
   "Footing" (in [LIT-780](../literature.d/LIT-780.md)) is the construct's source and is unread here.
 ---
-<!-- inactive-ok-file: CLAIM-084 — Proposed; open, cited for the observables their defeat conditions and outcomes name, not as settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-084 — Proposed; open, cited for the observables their defeat conditions and outcomes name, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # QUESTION-076: Can readers judge footing and stance reliably and validly in the categories the designs use?
 

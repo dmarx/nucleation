@@ -46,7 +46,7 @@ summary: >-
   Roses").
 ---
 
-<!-- inactive-ok-file: DISTINCTION-020 — Proposed; the record's split of how a structure is kept in being, used to place the model -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-020 — Proposed; the record's split of how a structure is kept in being, used to place the model -->
 
 # CLAIM-2024: In two processes that promote each other's production, a transient seed leaves a maintained organization only when mutual promotion exceeds twice the turnover and the seed carries both past an unstable threshold
 

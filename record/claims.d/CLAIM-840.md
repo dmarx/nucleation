@@ -44,8 +44,8 @@ summary: >-
   continuous transition reading (a) fails and reading (b) holds. The
   conjecture is the owner's, at U5.
 ---
-<!-- inactive-ok-file: CLAIM-845 CLAIM-829 ARG-136 CLAIM-832 — Proposed or new; the readings, cases and claims filed with this one from the same exchange, and a held claim cited as a contrast -->
-<!-- inactive-ok-file: THEORY-2176 — Proposed; the reading of Beck and Cohen, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-845, CLAIM-829, ARG-136, CLAIM-832 — Proposed or new; the readings, cases and claims filed with this one from the same exchange, and a held claim cited as a contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-2176 — Proposed; the reading of Beck and Cohen, 2026-11-22 -->
 
 # CLAIM-840: Criticality shows a bulk separated from a tail
 

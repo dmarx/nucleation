@@ -44,7 +44,7 @@ summary: >-
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1294 — Proposed; the conservatism claim A30 cites -->
+<!-- pattern-ok-file: retired-citations CLAIM-1294 — Proposed; the conservatism claim A30 cites -->
 
 # CLAIM-1878: The components of a reform can warrant different rates of change
 

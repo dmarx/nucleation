@@ -88,10 +88,10 @@ complements:
 corroborates:
 - CLAIM-122
 ---
-<!-- inactive-ok-file: CLAIM-127 — Proposed; the earlier, unparameterized appearances of this result, cited as its history, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-336 CLAIM-174 — Proposed; named as what this result does not test, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; the earlier, unparameterized appearances of this result, cited as its history, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-336, CLAIM-174 — Proposed; named as what this result does not test, open -->
 <!-- ref::uses-file: TERM-023 — the "governance mechanism" an intervention sets, whose "governance-relevant counterfactual distinction" a closed coarse-graining loses, is governance in TERM-023's sense; the body denies that Γ measures will or shows agency -->
-<!-- inactive-ok-file: THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-407: Informational closure need not keep interventions
 
@@ -212,7 +212,7 @@ while the profile does not factor through it.
 
 ## Note of 2026-10-26: a second exact witness
 
-<!-- inactive-ok-file: CASE-164 — Proposed; the 192-state construction filed 2026-10-26, cited as a further witness, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CASE-164 — Proposed; the 192-state construction filed 2026-10-26, cited as a further witness, nothing here rests on it -->
 
 [CASE-164](../cases.d/CASE-164.md) is a second exact witness, built separately from
 [CASE-125](../cases.d/CASE-125.md) (dmarx/PerspectiveLab@7e2edc2 experiments/finite_organization/).
@@ -255,7 +255,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-15: two more witnesses, a hidden mode and cancelling pathways
 
-<!-- inactive-ok-file: CASE-271 — Proposed; the case filed from the continuation of "Explain String Theory", cited as an illustration, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CASE-271 — Proposed; the case filed from the continuation of "Explain String Theory", cited as an illustration, nothing here rests on it -->
 
 The continuation of the exchange "Explain String Theory" (A8, A22) gives two small constructions of the claim's point, both rechecked (scratch/formal/reconstruction_channel_checks.py).
 

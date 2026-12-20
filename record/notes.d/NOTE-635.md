@@ -35,7 +35,7 @@ summary: >-
   binary-input events, against 19 from definite orders.
 ---
 
-<!-- inactive-ok-file: LIT-813 — Superseded; the withdrawn predecessor, named to say what this paper replaces -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn predecessor, named to say what this paper replaces -->
 
 # NOTE-635: The Combinatorics of Causality
 

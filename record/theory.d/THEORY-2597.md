@@ -44,7 +44,7 @@ summary: >-
   directly than any other reading in [LEAD-288](../leads.d/LEAD-288.md), and gives measured premises
   for [CLAIM-1382](../claims.d/CLAIM-1382.md) (validation) and [CLAIM-1419](../claims.d/CLAIM-1419.md) (framing).
 ---
-<!-- inactive-ok-file: CLAIM-1382 CLAIM-1419 — Proposed; the claims it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1382, CLAIM-1419 — Proposed; the claims it corroborates -->
 
 # THEORY-2597: Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing
 

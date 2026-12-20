@@ -28,7 +28,7 @@ summary: >-
   number of bins, they compete, and which wins depends on the queries made and on
   what stands out within a bin. Fictional: the builders and the collection are invented.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed or new; open claims cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed or new; open claims cited as open, nothing here rests on their being settled -->
 
 # CASE-095: Two builders sorting one LEGO collection
 

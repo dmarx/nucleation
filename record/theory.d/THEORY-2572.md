@@ -48,7 +48,7 @@ summary: >-
   rationality principle in place of adaptation, is a proposal the authors
   call unresolved and is not part of this account.
 ---
-<!-- inactive-ok-file: TERM-229 THEORY-414 — Proposed; entries this account bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations TERM-229, THEORY-414 — Proposed; entries this account bears on, named and not leaned on -->
 
 # THEORY-2572: Norms lie in practices, not mental models
 

@@ -22,7 +22,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1793 CLAIM-1703 — Proposed; the ADHD claim and the retained question of 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1793, CLAIM-1703 — Proposed; the ADHD claim and the retained question of 2026-12-04 -->
 
 # QUESTION-590: How can an organization stay receptive to what becomes significant now without losing its capacity to pursue what it recognizes as significant across time?
 

@@ -45,7 +45,7 @@ summary: >-
   ("socially operative identity" and "recursive social self-modeling")
   that were first left unfiled. Adopted 2026-10-29.
 ---
-<!-- inactive-ok-file: CLAIM-278 CLAIM-415 — Proposed; claims, cases, questions and terms cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-278, CLAIM-415 — Proposed; claims, cases, questions and terms cited as open, nothing here rests on their being settled -->
 
 # TERM-075: attributed self
 

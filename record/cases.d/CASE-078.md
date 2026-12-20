@@ -40,7 +40,7 @@ draws_on:
 - THEORY-214
 - THEORY-218
 ---
-<!-- inactive-ok-file: CLAIM-274 — Proposed or Open; claims, questions and readings the study would test, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-274 — Proposed or Open; claims, questions and readings the study would test, cited as open -->
 
 # CASE-078: Who keeps placing on r/place: survival study
 

@@ -40,7 +40,7 @@ summary: >-
 complements:
 - CLAIM-1500
 ---
-<!-- inactive-ok-file: CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1706: Manipulation can act on present decisions or on the conditions of future influence, and an adaptive platform that learns a user's susceptibility while changing it couples its own learning to the user's development
 
@@ -74,7 +74,7 @@ institutional-power claim, filed in the pull request filing the synthesis on the
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A9 §5, A11 §4
 
-<!-- inactive-ok-file: CLAIM-1430 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1430, CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
 A9 §5 (A's voice, on the owner's U8 about targeted advertising, filed as
 [CLAIM-1871](CLAIM-1871.md)) reads targeted advertising as "a closed-loop system that

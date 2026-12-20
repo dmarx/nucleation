@@ -46,7 +46,7 @@ summary: >-
   and the sharpening to "new in kind" and "ordinary governance" is the
   assistant's, from [CLAIM-1601](CLAIM-1601.md)'s body; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 — Proposed; the thesis's ground this rival denies, and the material checked for a reply -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — Proposed; the thesis's ground this rival denies, and the material checked for a reply -->
 
 # CLAIM-1635: Some alignment risks are distinctively artificial, so model-level alignment is the hard part of the problem
 
@@ -93,6 +93,6 @@ problem, and this rival denies that they belong there.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: CLAIM-1701 THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1701, THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), tells against this rival, by argument and not data. He treats misgeneralization and reward hacking, two of the families listed, as "a standard statistical robustness and specification failure that can be addressed with better RL and training environments (on the model side) and better scaffolds and sandboxes (on the deployment side)" (p.18), and finds reward hacking in bureaucracies too (pp.11, 21). That denies "new in kind" for those families and puts part of the remedy outside the model. It does not meet the first defeater as written: he keeps a model-side remedy, so he does not show the failures are "remedied only through" the organization. The opposition runs through [CLAIM-1701](CLAIM-1701.md), which [THEORY-2549](../theory.d/THEORY-2549.md) corroborates and which objects to this claim; no ARG is filed, since no status rests on it. No change to the claim.

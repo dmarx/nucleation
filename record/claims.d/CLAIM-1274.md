@@ -45,7 +45,7 @@ summary: >-
   chooses. A38 and A40 develop it. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: ARG-258 ARG-259 ARG-260 CLAIM-1254 CLAIM-1294 CLAIM-1295 CLAIM-1315 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- pattern-ok-file: retired-citations ARG-258, ARG-259, ARG-260, CLAIM-1254, CLAIM-1294, CLAIM-1295, CLAIM-1315 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1274: Framework can diagnose conservative theories
 

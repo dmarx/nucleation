@@ -42,12 +42,12 @@ summary: >-
   Active since 2026-10-30; CLAIM-204 concedes it. It says what would answer it, and does not say an integrative
   statement is useless.
 ---
-<!-- inactive-ok-file: CLAIM-204 — Proposed; a thesis this objection is to, open -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
-<!-- inactive-ok-file: CLAIM-220 CLAIM-202 CLAIM-201 CLAIM-228 CLAIM-217 — Proposed; the record's replies of 2026-10-10, open, cited as the separate theses and premises in question -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-082 — Proposed; open, cited as the premises the conjoined theses rest on or drop, not as settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-215 CLAIM-209 — Proposed; the separate theses filed with this entry on 2026-10-10, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-204 — Proposed; a thesis this objection is to, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-202, CLAIM-201, CLAIM-228, CLAIM-217 — Proposed; the record's replies of 2026-10-10, open, cited as the separate theses and premises in question -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-082 — Proposed; open, cited as the premises the conjoined theses rest on or drop, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-215, CLAIM-209 — Proposed; the separate theses filed with this entry on 2026-10-10, open -->
 
 # CLAIM-216: Split the conjoined thesis
 

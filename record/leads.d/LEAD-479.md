@@ -38,7 +38,7 @@ summary: >-
   plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1978 — Proposed; the correction-budget hierarchy the reading compares against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1978 — Proposed; the correction-budget hierarchy the reading compares against -->
 
 # LEAD-479: Read Floyd and Warmuth, Moran and Yehudayoff, Hanneke and Kontorovich, and Attias, Hanneke and Ramaswami on sample compression, for which kinds of compression survive the removal of what they did not keep
 

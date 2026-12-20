@@ -36,7 +36,7 @@ summary: >-
   example. That most dualities are of this form is [THEORY-604](THEORY-604.md)'s thesis,
   still Proposed.
 ---
-<!-- inactive-ok-file: THEORY-604 — Proposed; the breadth thesis this construction was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-604 — Proposed; the breadth thesis this construction was split from and that extends it, cited as open -->
 
 # THEORY-729: Adjunctions restrict to dual equivalences
 

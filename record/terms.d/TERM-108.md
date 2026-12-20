@@ -39,8 +39,8 @@ summary: >-
 draws_on:
 - THEORY-1384
 ---
-<!-- inactive-ok-file: THEORY-1384 — Proposed; Erkut and colleagues' account and the ratchet term of the same filing, cited as filed -->
-<!-- inactive-ok-file: THEORY-1775 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1384 — Proposed; Erkut and colleagues' account and the ratchet term of the same filing, cited as filed -->
+<!-- pattern-ok-file: retired-citations THEORY-1775 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-108: proxy objective
 
@@ -134,6 +134,6 @@ The term is unchanged.
 
 ## Note of 2026-11-27: distinguished from a shortcut
 
-<!-- inactive-ok-block: DISTINCTION-002 TERM-184 — new; filed when the owner connected shortcut learning to the record's account of paperclip maximization -->
+<!-- pattern-ok-block: retired-citations DISTINCTION-002, TERM-184 — new; filed when the owner connected shortcut learning to the record's account of paperclip maximization -->
 
 [DISTINCTION-002](../distinctions.d/DISTINCTION-002.md) binds this term to [TERM-184](TERM-184.md) (shortcut). A proxy optimum satisfies its own objective off the training family, and a shortcut fails its own. No change to this term.

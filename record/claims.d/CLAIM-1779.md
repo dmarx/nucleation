@@ -39,7 +39,7 @@ summary: >-
   2026-12-04, without instruction, after the turns on autonomy, intention
   and sovereignty. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2457 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2457 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1779: Failing to act on a sound long-term commitment can come from mis-estimating time, valuation, inaccessibility, lack of authority or unrealizability, which call for different interventions
 

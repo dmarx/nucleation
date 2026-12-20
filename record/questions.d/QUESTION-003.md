@@ -17,7 +17,7 @@ summary: >-
   indexed pragmatic rate–distortion problem", and A86's target result
   (a). The manuscript §5 sets up the problem and does not state it.
 ---
-<!-- inactive-ok-file: CLAIM-092 — listed as material that may bear on this question, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-092 — listed as material that may bear on this question, not as settled -->
 
 # QUESTION-003: For a family of communicative decisions, what is the minimum information rate at which a translation preserves decision performance within a tolerance?
 

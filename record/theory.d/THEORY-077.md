@@ -65,7 +65,7 @@ bears_on:
 bounds:
 - CLAIM-358
 ---
-<!-- inactive-ok-file: THEORY-049 THEORY-052 THEORY-054 THEORY-029 THEORY-074 — Proposed; the SDT and self-governance accounts this one bears on, named in prose; only THEORY-054's graded continuum is presupposed, and this account is no firmer than it -->
+<!-- pattern-ok-file: retired-citations THEORY-049, THEORY-052, THEORY-054, THEORY-029, THEORY-074 — Proposed; the SDT and self-governance accounts this one bears on, named in prose; only THEORY-054's graded continuum is presupposed, and this account is no firmer than it -->
 
 # THEORY-077: Autonomous goals get more effort and well-being
 

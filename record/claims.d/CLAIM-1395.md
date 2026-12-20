@@ -46,7 +46,7 @@ summary: >-
   dependency, or a protected root changes. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-332 — Rejected; the argument on this claim's mechanism, cited in the note of 2026-12-13 on Lieberman and Hewitt and Ungar -->
+<!-- pattern-ok-file: retired-citations ARG-332 — Rejected; the argument on this claim's mechanism, cited in the note of 2026-12-13 on Lieberman and Hewitt and Ungar -->
 
 # CLAIM-1395: Cooling must leave dependencies visible
 

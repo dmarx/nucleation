@@ -50,7 +50,7 @@ summary: >-
   posterior moves them through the prior. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1353 — Proposed; Dong's test of a temperature, cited as the neighbouring point -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed; Dong's test of a temperature, cited as the neighbouring point -->
 
 # CLAIM-1098: Silenced features get exactly zero gradient
 

@@ -30,7 +30,7 @@ summary: >-
   negative result. It does not refute every extremum principle, only
   those that rank steady states by dissipation alone.
 ---
-<!-- inactive-ok-file: THEORY-671 — Proposed; the account this one counts against, named as open -->
+<!-- pattern-ok-file: retired-citations THEORY-671 — Proposed; the account this one counts against, named as open -->
 
 # THEORY-1270: Entropy production doesn't select stable states
 

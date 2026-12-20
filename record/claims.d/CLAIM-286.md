@@ -25,7 +25,7 @@ status_note: >-
   central-executive models with flexibility penalized, which the
   defeated_if and QUESTION-088's test still need.
 
-  On 2026-11-22: <!-- inactive-ok-block: CASE-324 CLAIM-888 CLAIM-336 —
+  On 2026-11-22: <!-- pattern-ok-block: retired-citations CASE-324, CLAIM-888, CLAIM-336 —
   new or Proposed; LEAD-029's study and its finding, and the unification
   it tests --> Rechecked after LEAD-029's run (CASE-324, CLAIM-888). In
   a simulated organization whose operators' authority is scored against
@@ -101,9 +101,9 @@ bears_on:
 - QUESTION-088
 - QUESTION-090
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-447 CLAIM-465 THEORY-050 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
-<!-- inactive-ok-file: CLAIM-278 CLAIM-198 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-447, CLAIM-465, THEORY-050 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-278, CLAIM-198 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-286: Habit to insight as regimes of one organization
 
@@ -181,9 +181,9 @@ call. No status changes.
 
 ## Note of 2026-11-22: a run in which governance adds nothing over a router
 
-<!-- inactive-ok-file: CASE-338 CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338, CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
-<!-- inactive-ok-file: ARG-036 — Proposed; cited as the argument whose failed question the run bears on -->
+<!-- pattern-ok-file: retired-citations ARG-036 — Proposed; cited as the argument whose failed question the run bears on -->
 
 [LEAD-077](../leads.d/LEAD-077.md) ran [CASE-158](../cases.d/CASE-158.md)'s design, the test [ARG-036](../arguments.d/ARG-036.md) names for telling
 this claim's model apart from routing ([CASE-338](../cases.d/CASE-338.md)). In each arm built for a

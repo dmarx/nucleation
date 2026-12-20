@@ -42,7 +42,7 @@ summary: >-
   unregistered ([LEAD-299](../leads.d/LEAD-299.md)). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1433 CLAIM-1434 — Proposed or new; the claim it rests on, its alternative, the claim on the lost outside frame, and the reading lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-1433, CLAIM-1434 — Proposed or new; the claim it rests on, its alternative, the claim on the lost outside frame, and the reading lead -->
 
 # CLAIM-1426: Psychedelic meaningfulness is apophany held at a reversible stage
 

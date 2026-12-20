@@ -60,9 +60,9 @@ summary: >-
   ([TERM-193](../terms.d/TERM-193.md)). The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1804 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1804 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: CASE-433 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-433 — filed from the same exchange, Proposed -->
 
 # CLAIM-1465: A stimulus can capture regulatory precedence without falsifying the signals it outweighs
 

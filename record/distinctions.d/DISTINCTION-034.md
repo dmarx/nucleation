@@ -66,7 +66,7 @@ summary: >-
   Roses"); the criterion and the test are the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: CLAIM-1744 CLAIM-1705 — Proposed; the development side as the record holds it for institutions, and its neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1744, CLAIM-1705 — Proposed; the development side as the record holds it for institutions, and its neighbour -->
 
 # DISTINCTION-034: An organization can reproduce itself by recruiting members who already have the dispositions it needs or by developing those dispositions in them
 

@@ -36,7 +36,7 @@ summary: >-
   before adversarial training. No CLAIM is corroborated. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1900 — Proposed; new entries filed in the same contribution -->
+<!-- pattern-ok-file: retired-citations THEORY-1900 — Proposed; new entries filed in the same contribution -->
 
 # THEORY-1902: Simple probes catch sleeper-agent defection
 

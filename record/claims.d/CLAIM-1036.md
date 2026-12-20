@@ -65,8 +65,8 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1705 CLAIM-1792 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1197 ARG-227 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1705, CLAIM-1792 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1197, ARG-227 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1036: Self-changing values fix no scalar optimum
 
@@ -153,7 +153,7 @@ that one valuation cannot be dropped from [CLAIM-1197](CLAIM-1197.md)'s conditio
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U12–A21)
 
-<!-- inactive-ok-file: CLAIM-1423 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1423 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26 -->
 
 On the owner's U12 ("double click on Emergence of new purposes and values"), A21 §1 opened with this claim as "a surprisingly strong result already in the record". Its description is accurate: the two-self construction ("Suppose the present self prefers B, whereas the self produced by A prefers A"), the three evaluators, and "The claim demonstrates the latter two problems through small constructions. It remains Proposed in the record, and its no-optimum conclusion is conditional on the absence of an additional cross-self evaluative standard."
 

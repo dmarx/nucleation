@@ -44,7 +44,7 @@ summary: >-
   Game"), the design's the assistant's (Claude, in this session); adopting
   either is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1497 CLAIM-1502 CLAIM-1505 CLAIM-1509 CLAIM-1512 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1497, CLAIM-1502, CLAIM-1505, CLAIM-1509, CLAIM-1512, CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # LEAD-325: Build the minimal feed model and probe it by intervention, holding response functions fixed before letting taste develop
 

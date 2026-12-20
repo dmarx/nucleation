@@ -66,7 +66,7 @@ summary: >-
   §3's Permitted and Authorized is the same split for any act. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-680 ARG-058 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-680, ARG-058, TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-737: Limiting rightly and who may limit are separate
 

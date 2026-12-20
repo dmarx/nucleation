@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-449
 ---
-<!-- inactive-ok-file: THEORY-1560 THEORY-1561 — Proposed; the readings filed with this entry, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1560, THEORY-1561 — Proposed; the readings filed with this entry, cited with their standing -->
 
 # CASE-232: The self-reproducing compiler Trojan horse
 

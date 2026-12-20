@@ -38,7 +38,7 @@ summary: >-
 bears_on:
 - QUESTION-222
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the closure criterion this is contrasted with, open -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the closure criterion this is contrasted with, open -->
 # THEORY-752: t-model memory acts as growing damping
 
 ## Source

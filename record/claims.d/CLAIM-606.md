@@ -107,12 +107,12 @@ summary: >-
   and by whether an outflow is measured. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2630 THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2010 THEORY-2022 THEORY-2032 THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; claims, a term and readings this one rests on or extends, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2630, THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2010, THEORY-2022, THEORY-2032, THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; claims, a term and readings this one rests on or extends, cited as open -->
 
 # CLAIM-606: Three ways a localized structure persists
 
@@ -183,7 +183,7 @@ annihilate, and whether they do is a fact about the theory, not about topology. 
 Proposed, so the topological route still holds the claim. No status changes.
 
 ## Note of 2026-11-15: the charge carries the kind, and two vortex readings
-<!-- inactive-ok-file: CLAIM-694 CASE-266 THEORY-1869 THEORY-1868 — Proposed, Skimmed, Unavailable or new; the entries filed from the exchange of 2026-11-15, cited in its note -->
+<!-- pattern-ok-file: retired-citations CLAIM-694, CASE-266, THEORY-1869, THEORY-1868 — Proposed, Skimmed, Unavailable or new; the entries filed from the exchange of 2026-11-15, cited in its note -->
 
 From the exchange "Explain String Theory" (2026-11-15, A3–A5), filed with Czubak & Jerrard ([NOTE-1950](../notes.d/NOTE-1950.md)) and Van Gorder ([NOTE-1951](../notes.d/NOTE-1951.md)), each read as a stand-in for a work not reached (Nielsen & Olesen 1973, [LIT-2613](../literature.d/LIT-2613.md); Hasimoto 1972, [LIT-2611](../literature.d/LIT-2611.md)).
 
@@ -195,7 +195,7 @@ No status changes.
 
 ## Note of 2026-11-15: Zhang et al. (2019), read: kinks that persist only under a standing compression
 
-<!-- inactive-ok-file: THEORY-1893 — Proposed; the reading of 2026-11-15, cited as a qualification of the claim's table, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-1893 — Proposed; the reading of 2026-11-15, cited as a qualification of the claim's table, nothing here rests on it -->
 
 Zhang, Li, Zheng, Genin and Chen ([LIT-2657](../literature.d/LIT-2657.md), read in [NOTE-1992](../notes.d/NOTE-1992.md)) build the topological route in a mechanical metamaterial. Compressed past a critical strain, each cell of a perforated elastomer buckles into one of two mirror rotations, and the walls between domains are the static kink–antikink lattice of the φ⁴ equation ([THEORY-1893](../theory.d/THEORY-1893.md)). Each wall is a topological defect between degenerate minima. But it persists only while the compression holds the double well: below the critical strain the cells are monostable and the walls are gone. With net charge "Q=0, which indicates each kink is followed by an antikink", no single kink is globally protected, and the walls' positions are held by lattice ("Perierls-Nabarro", sic) pinning.
 

@@ -90,8 +90,8 @@ bears_on:
 - QUESTION-043
 - QUESTION-123
 ---
-<!-- inactive-ok-file: THEORY-447 — Proposed; Parfit's account, the parallel this claim restates, cited as open -->
-<!-- inactive-ok-file: CLAIM-161 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-447 — Proposed; Parfit's account, the parallel this claim restates, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-161 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-045 — the self that "persists through inactivity" in the title is TERM-045's persisting sense -->
 <!-- ref::uses-file: TERM-084 — A10's "causal-organizational continuity", "a relation of historical descent", and the requirement of descent that excludes the independent duplicate, are TERM-084's causal descent -->
 

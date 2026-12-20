@@ -45,7 +45,7 @@ summary: >-
   automatic, which leaves open whether transport can create or destroy
   contextuality.
 ---
-<!-- inactive-ok-file: CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-070: A global kernel carries global extensions
 

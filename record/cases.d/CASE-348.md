@@ -69,7 +69,7 @@ summary: >-
   Much follows from the stated rules. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1784 THEORY-1799 THEORY-1754 — filed from the exchange "luria experiment design", Proposed; used for the design and the baseline -->
+<!-- pattern-ok-file: retired-citations THEORY-1784, THEORY-1799, THEORY-1754 — filed from the exchange "luria experiment design", Proposed; used for the design and the baseline -->
 
 # CASE-348: A collective improving its own improver
 

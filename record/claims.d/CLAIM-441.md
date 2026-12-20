@@ -86,9 +86,9 @@ summary: >-
   exactly what is unchecked. Four exits are named; the objection holds
   until one is shown.
 ---
-<!-- inactive-ok-file: CLAIM-1490 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-1490 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-872, THEORY-2208, THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2605, THEORY-2590, ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-441: Flow tells against no-contest, no-valence
 

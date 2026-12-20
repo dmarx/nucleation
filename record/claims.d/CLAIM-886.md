@@ -63,7 +63,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-885 CASE-322 — new, filed with this claim by LEAD-049 -->
+<!-- pattern-ok-file: retired-citations CLAIM-885, CASE-322 — new, filed with this claim by LEAD-049 -->
 
 # CLAIM-886: No recovery against re-adapting residents
 

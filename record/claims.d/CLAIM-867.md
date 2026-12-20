@@ -59,7 +59,7 @@ summary: >-
   the owner's call. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-868 CLAIM-866 CASE-310 — new; filed together for LEAD-038 -->
+<!-- pattern-ok-file: retired-citations CLAIM-868, CLAIM-866, CASE-310 — new; filed together for LEAD-038 -->
 
 # CLAIM-867: A manipulator's channel is situation, not will
 

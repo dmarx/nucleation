@@ -68,7 +68,7 @@ summary: >-
   in the sense of proportionality. It does not say the macro adds causal
   information.
 ---
-<!-- inactive-ok-file: THEORY-787 — Rejected; the account this claim replaces, cited as rejected -->
+<!-- pattern-ok-file: retired-citations THEORY-787 — Rejected; the account this claim replaces, cited as rejected -->
 
 # CLAIM-497: Causes sit at the coarsest unambiguous level
 

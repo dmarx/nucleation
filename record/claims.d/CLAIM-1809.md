@@ -34,7 +34,7 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1106 CLAIM-1134 SYNTHESIS-118 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1106, CLAIM-1134, SYNTHESIS-118 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1809: Epistemic richness, epistemic coordination and developmental intelligence are three properties, which may reconcile the record's three accounts of intelligence
 

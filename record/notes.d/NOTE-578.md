@@ -25,7 +25,7 @@ summary: >-
   safety organization dependent on the program sustained the pattern for
   twenty years and undid post-Challenger reforms.
 ---
-<!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for comparison -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; Rasmussen, named for comparison -->
 
 # NOTE-578: History As Cause: Columbia and Challenger
 

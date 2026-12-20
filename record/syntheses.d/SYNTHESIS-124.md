@@ -92,7 +92,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-024 SYNTHESIS-027 SYNTHESIS-031 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-024, SYNTHESIS-027, SYNTHESIS-031 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-124: Use-based budgets keep routes only if drilled
 

@@ -52,7 +52,7 @@ summary: >-
   only. ROME's storage hypothesis ([THEORY-1011](THEORY-1011.md)) borrows the name and reads
   keys and values at another level.
 ---
-<!-- inactive-ok-file: THEORY-1011 THEORY-802 — Proposed; the storage hypothesis that borrows this reading and the basis question it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1011, THEORY-802 — Proposed; the storage hypothesis that borrows this reading and the basis question it bears on, cited as open -->
 
 # THEORY-1030: Feed-forward units are key–value memories
 
@@ -99,7 +99,7 @@ The promote_when above.
 
 ## Note of 2026-11-15: Ramsauer et al., Schlag et al. and Ravfogel et al., read
 
-<!-- inactive-ok-file: THEORY-1884 — Proposed; the toy-model reading of 2026-11-15, cited as a counter-regime, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-1884 — Proposed; the toy-model reading of 2026-11-15, cited as a counter-regime, nothing here rests on it -->
 
 Three readings of 2026-11-15 bear on this entry. None meets its promote_when or its refuter: none tests units in a language model causally.
 

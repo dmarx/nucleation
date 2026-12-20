@@ -52,7 +52,7 @@ summary: 'The assistant''s qualification of the owner''s point that mechanics
   this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CASE-387 CLAIM-510 — Proposed; cited in this filing of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-387, CLAIM-510 — Proposed; cited in this filing of 2026-11-23 -->
 
 # CLAIM-1143: A witness never certifies the common mode
 

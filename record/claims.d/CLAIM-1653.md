@@ -60,7 +60,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-911 CLAIM-912 CLAIM-913 — Proposed; the record's account of normative powers and the alternatives on matched constructions, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-911, CLAIM-912, CLAIM-913 — Proposed; the record's account of normative powers and the alternatives on matched constructions, cited with their standing -->
 
 # CLAIM-1653: Exact prediction of a choice does not confer the power to make it
 

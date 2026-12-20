@@ -49,7 +49,7 @@ summary: >-
 bounds:
 - CLAIM-408
 ---
-<!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 # THEORY-863: Increasing returns lock in a random winner
 
 ## Source

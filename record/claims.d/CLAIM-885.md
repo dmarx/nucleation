@@ -73,7 +73,7 @@ summary: >-
   the frozen −i community itself meets (A). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-322 CLAIM-886 — new, filed with this claim by LEAD-049 -->
+<!-- pattern-ok-file: retired-citations CASE-322, CLAIM-886 — new, filed with this claim by LEAD-049 -->
 
 # CLAIM-885: Differentiated niche equilibria are stable
 

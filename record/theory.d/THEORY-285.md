@@ -133,7 +133,7 @@ Within the chosen parameters, neither happened.
   instance of outcome without process, and it relapses.
 
 ## Note of 2026-11-22: the human literature [LEAD-106](../leads.d/LEAD-106.md) found
-<!-- inactive-ok-block: THEORY-2277 THEORY-2284 CLAIM-1076 CLAIM-1069 — new; filed by the lead search of 2026-11-22 -->
+<!-- pattern-ok-block: retired-citations THEORY-2277, THEORY-2284, CLAIM-1076, CLAIM-1069 — new; filed by the lead search of 2026-11-22 -->
 
 No study has tested the model's prediction, peripheral against focal
 attenuation after cued recall. The nearest ([THEORY-2277](THEORY-2277.md)) is a parallel
@@ -147,7 +147,7 @@ few studies only. This reading's title asserts only what the simulations
 showed, and is unaffected.
 
 ## Note of 2026-12-08: four near studies read
-<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2593 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2578, THEORY-2632, THEORY-2593 — new; filed by the lead's readings run of 2026-12-08 -->
 
 None tests the model's prediction. Two give contrasts and a parallel.
 Under an instructed expectation of threat, people without PTSD scanned

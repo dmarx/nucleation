@@ -46,7 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-039
 ---
-<!-- inactive-ok-file: THEORY-201 THEORY-039 — Proposed; accounts this one is set beside, none of them rested on -->
+<!-- pattern-ok-file: retired-citations THEORY-201, THEORY-039 — Proposed; accounts this one is set beside, none of them rested on -->
 
 # THEORY-279: Networks learn low-order statistics first
 
@@ -139,7 +139,7 @@ maximum-entropy 1- to 4-gram models of the Pile.
 
 ## Note of 2026-10-26: the same shape inside one transformer
 
-<!-- inactive-ok-file: THEORY-967 THEORY-1004 — Proposed; readings of the same day, cited as evidence of the same shape, not as confirmation -->
+<!-- pattern-ok-file: retired-citations THEORY-967, THEORY-1004 — Proposed; readings of the same day, cited as evidence of the same shape, not as confirmation -->
 
 Two works read on 2026-10-26 for T24 of the exchange "Experimental
 Infrastructure Review" ([QUESTION-275](../questions.d/QUESTION-275.md)) show this account's shape in a

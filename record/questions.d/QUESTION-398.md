@@ -38,8 +38,8 @@ summary: >-
   establish persists". The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2580 THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2580, THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2270, THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
 
 # QUESTION-398: Under what conditions does a partial organization become independent of the intervention that originally established it?
 

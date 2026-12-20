@@ -65,7 +65,7 @@ summary: >-
   eukaryote. The order is inferred, not dated, and absence is limited by
   annotation.
 ---
-<!-- inactive-ok-file: THEORY-1223 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1223 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 
 # THEORY-1098: Mitochondrion lost only after functions moved
 

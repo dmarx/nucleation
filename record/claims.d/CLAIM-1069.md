@@ -44,7 +44,7 @@ summary: >-
   on the question either way. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2277 THEORY-2284 — new; the readings it rests on -->
+<!-- pattern-ok-file: retired-citations THEORY-2277, THEORY-2284 — new; the readings it rests on -->
 
 # CLAIM-1069: PTSD sampling account gets no support
 
@@ -82,7 +82,7 @@ So, on this reading, the record holds no evidence from people on
   instance [QUESTION-045](../questions.d/QUESTION-045.md)'s lock-in, as a separate bearing.
 
 ## Note of 2026-12-08: two of the scanning studies read
-<!-- inactive-ok-file: THEORY-2578 THEORY-2632 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2578, THEORY-2632 — new; filed by the lead's readings run of 2026-12-08 -->
 
 [LEAD-106](../leads.d/LEAD-106.md)'s readings run read two of the studies this claim cites from
 their abstracts, and both now corroborate its sentence that the scanning

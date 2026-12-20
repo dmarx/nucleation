@@ -45,8 +45,8 @@ summary: >-
   bound corrected. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1736 — Proposed; the expected readings of the two companion papers, whose promote_when this reading meets, and a claim named in prose -->
-<!-- inactive-ok-file: CLAIM-2001 THEORY-2654 — Proposed; the reading and the claim filed by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1736 — Proposed; the expected readings of the two companion papers, whose promote_when this reading meets, and a claim named in prose -->
+<!-- pattern-ok-file: retired-citations CLAIM-2001, THEORY-2654 — Proposed; the reading and the claim filed by the lead's run of 2026-12-09 -->
 
 # CLAIM-1968: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out
 

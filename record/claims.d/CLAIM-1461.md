@@ -42,7 +42,7 @@ summary: >-
   the dialectic regime, 2026-11-28, in the assistant's voice (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1420 DISTINCTION-001 — Proposed; the claims and distinction it rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393, CLAIM-1420, DISTINCTION-001 — Proposed; the claims and distinction it rests on -->
 
 # CLAIM-1461: Each position of a gamed evaluator yields to a different remedy
 

@@ -31,7 +31,7 @@ summary: >-
   Named in [QUESTION-058](../questions.d/QUESTION-058.md). Filed by the backlog audit of 2026-11-19.
 ---
 
-<!-- inactive-ok-file: CLAIM-972, CLAIM-973, CASE-378 — Proposed; the findings and the study filed under this lead on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-972, CLAIM-973, CASE-378 — Proposed; the findings and the study filed under this lead on 2026-11-22 -->
 
 # LEAD-114: Learn a non-abelian task with no matrix representation imposed, and recover its irreducibles from the weights without supplying the group, or show them unrecoverable
 
@@ -70,5 +70,4 @@ stage left for the owner.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-378](../cases.d/CASE-378.md), [CLAIM-972](../claims.d/CLAIM-972.md), [CLAIM-973](../claims.d/CLAIM-973.md). What remains: Larger groups; mechanism. Further work on it would be a new lead.

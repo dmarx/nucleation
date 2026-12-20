@@ -43,11 +43,11 @@ summary: >-
   session).
 ---
 
-<!-- inactive-ok-file: CASE-494 — Proposed; the perfect pet keeper, the case the readings bear on -->
-<!-- inactive-ok-file: THEORY-2379 — Proposed; Pettit's kindly master -->
-<!-- inactive-ok-file: CLAIM-959 — Proposed; thick membership, Zoopolis's bearing -->
-<!-- inactive-ok-file: CLAIM-660 — Proposed; the shape Archer's hypothesis has -->
-<!-- inactive-ok-file: TERM-124 — Proposed; domination as a capacity, used or not -->
+<!-- pattern-ok-file: retired-citations CASE-494 — Proposed; the perfect pet keeper, the case the readings bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2379 — Proposed; Pettit's kindly master -->
+<!-- pattern-ok-file: retired-citations CLAIM-959 — Proposed; thick membership, Zoopolis's bearing -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; the shape Archer's hypothesis has -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; domination as a capacity, used or not -->
 
 # LEAD-487: Read Healey and Pepper, du Toit, Donaldson and Kymlicka, Tuan, Archer and Serpell on pet keeping, for whether a benevolent, mutually beneficial relation can still be domination
 

@@ -23,7 +23,7 @@ summary: >-
   wording is A's (ChatGPT, at A25 of the exchange "Parasitic life
   strategies").
 ---
-<!-- inactive-ok-file: CLAIM-660 CLAIM-1962 CASE-244 — Proposed; the parasite-control claim this question presses on, and its neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-660, CLAIM-1962, CASE-244 — Proposed; the parasite-control claim this question presses on, and its neighbours -->
 
 # QUESTION-618: When does control exercised across an organizational boundary become incorporation of the controlled capacities into the controlling organization?
 

@@ -32,7 +32,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1872 CLAIM-698 — Proposed or new; the reading the construction tests and the claims it serves -->
+<!-- pattern-ok-file: retired-citations THEORY-1872, CLAIM-698 — Proposed or new; the reading the construction tests and the claims it serves -->
 
 # CASE-270: Permutation moves a weight spectrum
 

@@ -47,7 +47,7 @@ summary: >-
   and unregistered ([LEAD-299](../leads.d/LEAD-299.md)). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1385 CLAIM-1426 THEORY-571 — Proposed or new; the claim it rests on, its alternative, the reading lead, and the landscape account it uses -->
+<!-- pattern-ok-file: retired-citations CLAIM-1385, CLAIM-1426, THEORY-571 — Proposed or new; the claim it rests on, its alternative, the reading lead, and the landscape account it uses -->
 
 # CLAIM-1433: Heightened meaningfulness can come with a loosened frame or a locked one
 

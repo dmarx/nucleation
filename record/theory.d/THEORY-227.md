@@ -61,7 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-357
 ---
-<!-- inactive-ok-file: THEORY-001 CLAIM-193 — Proposed; cited for context, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-001, CLAIM-193 — Proposed; cited for context, nothing here rests on them -->
 
 # THEORY-227: Mutual information doesn't fix representation
 

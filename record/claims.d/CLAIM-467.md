@@ -99,7 +99,7 @@ vocabulary and not prediction, stands for this model class until one does.
 
 ## Note of 2026-11-22: a run of [CASE-158](../cases.d/CASE-158.md)'s design with the router matched
 
-<!-- inactive-ok-file: CASE-338 CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338, CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 [LEAD-077](../leads.d/LEAD-077.md) ran this claim's test in numpy ([CASE-338](../cases.d/CASE-338.md)). Under full,
 independent audits, with the router given the same delay and cost:

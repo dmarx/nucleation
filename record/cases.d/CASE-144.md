@@ -63,8 +63,8 @@ draws_on:
 - THEORY-1738
 - THEORY-1801
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: THEORY-1738 THEORY-1743 THEORY-1772 THEORY-1784 THEORY-1801 THEORY-1805 THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
+<!-- pattern-ok-file: retired-citations THEORY-1738, THEORY-1743, THEORY-1772, THEORY-1784, THEORY-1801, THEORY-1805, THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-144: The evaluator that stops tracking
 

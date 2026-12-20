@@ -34,7 +34,7 @@ summary: >-
   owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1761 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1761 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2467: Curiosity arises when attention is drawn to a gap between what one knows and what one wants to know, and grows as the gap seems closable
 

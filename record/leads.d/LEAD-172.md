@@ -33,8 +33,8 @@ summary: >-
   to learning, for a question cited over a hundred times. Named in
   [QUESTION-275](../questions.d/QUESTION-275.md) and [CASE-272](../cases.d/CASE-272.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-331 CLAIM-900 — new; the run of LEAD-172 and its finding, filed 2026-11-22 -->
-<!-- inactive-ok-file: CASE-272 CLAIM-698 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-331, CLAIM-900 — new; the run of LEAD-172 and its finding, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-272, CLAIM-698 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-172: Run the modular-addition checkpoint study and its prospective test: fit the coupled feature-circuit description on early checkpoints and predict later functional change under held-out training interventions
 

@@ -29,9 +29,9 @@ summary: >-
   observations breaks the no-feedback condition, so the passive result does
   not reach it. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2011 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1646 THEORY-817 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-391 CLAIM-1123 CLAIM-1189 CLAIM-1124 CLAIM-1116 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2011 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1646, THEORY-817 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-391, CLAIM-1123, CLAIM-1189, CLAIM-1124, CLAIM-1116 — filed by the lead run of 2026-11-23 -->
 
 # QUESTION-494: In a percept–action loop with feedback, does the memory that minimizes dissipation retain the interventional partition of histories (the causal information bottleneck), the predictive partition, or neither, once the costs of building, maintaining, operating and revising it are counted?
 

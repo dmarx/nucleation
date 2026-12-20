@@ -75,8 +75,8 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1543 DISTINCTION-008 CLAIM-1531 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1543, DISTINCTION-008, CLAIM-1531 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1538: The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption
 

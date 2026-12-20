@@ -37,7 +37,7 @@ summary: >-
   conditions are sufficient and not necessary, and nothing is said about
   cascade sizes or about what happens past the threshold.
 ---
-<!-- inactive-ok-file: CLAIM-163 CLAIM-286 — Proposed or open; the codes this reading was filed for, tested and not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-163, CLAIM-286 — Proposed or open; the codes this reading was filed for, tested and not settled -->
 
 # NOTE-728: Brémaud & Massoulié — Stability of nonlinear Hawkes processes
 

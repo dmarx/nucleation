@@ -44,7 +44,7 @@ summary: >-
   It argues against two motivations, assumes fictionalism coherent, and
   sketches the functionalist alternative by citation in one paragraph.
 ---
-<!-- inactive-ok-file: THEORY-089 THEORY-461 THEORY-538 THEORY-579 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-089, THEORY-461, THEORY-538, THEORY-579 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-646: Rep skepticism doesn't motivate fictionalism
 

@@ -92,7 +92,7 @@ summary: >-
   mitochondrion and "no indication of another symbiotic event". The
   composition is shown; the scenario is read off it.
 ---
-<!-- inactive-ok-file: THEORY-1197 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1197 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 # THEORY-1104: Asgard is the largest eukaryotic gene source
 
 ## Source

@@ -32,8 +32,8 @@ summary: >-
   another, drawn person is; the step to the self, and on to a
   "phenomenological sense" of where we reside, is assumed and not tested.
 ---
-<!-- inactive-ok-file: THEORY-768 — Proposed; the account whose self-location dimension this reading is set against, not leaned on -->
-<!-- inactive-ok-file: THEORY-769 THEORY-767 THEORY-458 — Proposed; named to say this reading does not bear on them -->
+<!-- pattern-ok-file: retired-citations THEORY-768 — Proposed; the account whose self-location dimension this reading is set against, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-458 — Proposed; named to say this reading does not bear on them -->
 
 # NOTE-995: Starmans & Bloom — Windows to the soul
 

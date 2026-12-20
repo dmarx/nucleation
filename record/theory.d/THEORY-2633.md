@@ -45,7 +45,7 @@ summary: >-
   constitution individuates the cognition by the institution said to
   constitute it. The wording is the reader's (Claude, in this session).
 ---
-<!-- inactive-ok-file: THEORY-591 — Proposed; the internalist account the paper answers, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-591 — Proposed; the internalist account the paper answers, named in Connections, not leaned on -->
 
 # THEORY-2633: Institutions at least enable, and may constitute, the cognition that engages them
 

@@ -2,7 +2,7 @@
 number: 1200
 status: Proposed
 status_note: >-
-  On 2026-11-23: <!-- inactive-ok-block: CLAIM-169 — Proposed; what
+  On 2026-11-23: <!-- pattern-ok-block: retired-citations CLAIM-169 — Proposed; what
   holds it --> Its premise CLAIM-162 is Proposed: CLAIM-169 and
   THEORY-070 are not held, and no choice probe within a flow episode is
   in the record. Its own first clause, that a governed record narrows
@@ -50,7 +50,7 @@ summary: >-
   state of flow is shown by coordination. The wording is A's (ChatGPT, in
   the exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-162 ARG-016 ARG-237 CLAIM-872 — Proposed; the premise, its open objection, the argument filed beside this claim and neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-162, ARG-016, ARG-237, CLAIM-872 — Proposed; the premise, its open objection, the argument filed beside this claim and neighbours -->
 
 # CLAIM-1200: A governed record can align reward with value
 
@@ -92,5 +92,5 @@ experience-sampling evidence bears on flow and affect, not on this.
 
 ## Note of 2026-11-25: the owner's account of their motivation
 
-<!-- inactive-ok-block: CLAIM-1258 — new and Proposed; the claim the account is filed under -->
+<!-- pattern-ok-block: retired-citations CLAIM-1258 — new and Proposed; the claim the account is filed under -->
 At U9 of the exchange "Hyper article interpretation" (2026-11-22) the owner gave their own account of the gap this supposition is about: they found themselves "persistently motivated to continue moving forward the theory and struggling to put pen to paper to publish my ideas." The immediate reward of advancing the theory arrived and the conversion into a publication did not. ChatGPT's A24 reads this as a property of the publishing apparatus, not of the person ([CLAIM-1258](CLAIM-1258.md), which complements this claim). The account is one person's report, so it is an instance and not a measure. [LEAD-227](../leads.d/LEAD-227.md)'s measurement would still be needed. The note is the assistant's (Claude, in this session), quoting the owner; adopting it is the owner's call. No status change.

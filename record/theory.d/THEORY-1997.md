@@ -36,7 +36,7 @@ summary: >-
   review shapes what it finds, for hospitals. The wording is the filer's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-750 — new; the reading and the claim this corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-750 — new; the reading and the claim this corroborates -->
 
 # THEORY-1997: Just-culture sorting can carry blame along power
 

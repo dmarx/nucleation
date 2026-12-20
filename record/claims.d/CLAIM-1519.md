@@ -46,7 +46,7 @@ summary: >-
   [CLAIM-342](CLAIM-342.md) (unselected evidence, not action, stops lock-in) says what
   would break the loop. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1495 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1495 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1519: Curation distributes confirmation feedback, one perspective's judgement selecting another's evidence
 

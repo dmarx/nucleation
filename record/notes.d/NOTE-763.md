@@ -41,7 +41,7 @@ summary: >-
   from the occupancy measures, which needs restarts; samples from one
   running trajectory are outside it.
 ---
-<!-- inactive-ok-file: QUESTION-008 CLAIM-034 — Deferred or Proposed; the set-aside question this work was filed for and its surviving one-way claim, cited as open -->
+<!-- pattern-ok-file: retired-citations QUESTION-008, CLAIM-034 — Deferred or Proposed; the set-aside question this work was filed for and its surviving one-way claim, cited as open -->
 
 # NOTE-763: Calo et al. — Distances for Markov chains from sample streams
 

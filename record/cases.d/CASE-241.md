@@ -41,8 +41,8 @@ summary: >-
   dissolution condition included. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-240 CLAIM-649 — filed in this pull request, Proposed -->
-<!-- inactive-ok-file: THEORY-220 THEORY-628 THEORY-1646 — Proposed; readings cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-240, CLAIM-649 — filed in this pull request, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-220, THEORY-628, THEORY-1646 — Proposed; readings cited with their standing -->
 
 # CASE-241: Upkeep-set forager against stored-yield forager
 

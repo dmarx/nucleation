@@ -74,9 +74,9 @@ summary: >-
   definition, the mechanism an interpretation of anatomy, and the clinical
   evidence does not separate this account from its rivals.
 ---
-<!-- inactive-ok-file: THEORY-045 — Proposed; the account this one extends, declared and explained in prose -->
-<!-- inactive-ok-file: THEORY-096 — Proposed; the rival account, declared and explained in prose -->
-<!-- inactive-ok-file: THEORY-090 THEORY-101 THEORY-023 — Proposed; named in prose for their bearing, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; the account this one extends, declared and explained in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-096 — Proposed; the rival account, declared and explained in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-090, THEORY-101, THEORY-023 — Proposed; named in prose for their bearing, nothing here rests on them -->
 
 # THEORY-093: Homeostatic feelings make contents conscious
 

@@ -54,7 +54,7 @@ summary: >-
 answers:
 - QUESTION-181
 ---
-<!-- inactive-ok-file: CASE-352 CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-352, CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
 
 # THEORY-797: MSE nets reach collapse along the central path
 

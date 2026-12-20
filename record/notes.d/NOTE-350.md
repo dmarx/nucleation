@@ -28,7 +28,7 @@ summary: >-
   owes a "loan of intelligence" that must be repaid by analysing away a
   little man. Ends on belief's two norms, truth and accurate avowal.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
 
 # NOTE-350: Intentional Systems
 

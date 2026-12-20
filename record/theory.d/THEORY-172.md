@@ -75,7 +75,7 @@ bears_on:
 - QUESTION-209
 ---
 
-<!-- inactive-ok-file: THEORY-785 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-785 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
 # THEORY-172: Listeners infer speakers choose by informativeness
 
 ## Source

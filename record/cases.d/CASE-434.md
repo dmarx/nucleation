@@ -38,7 +38,7 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1472 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1472 — filed from the same exchange, Proposed -->
 
 # CASE-434: The withdrawal reflex and the baroreflex act on signals no one feels
 

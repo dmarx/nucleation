@@ -47,8 +47,8 @@ summary: >-
   [THEORY-1672](THEORY-1672.md)). The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-1908 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: THEORY-1703 THEORY-1672 — Proposed; the claim this account bears on and the agentic extension of the dispute -->
+<!-- pattern-ok-file: retired-citations THEORY-1908 — Proposed; new entries filed in the same contribution -->
+<!-- pattern-ok-file: retired-citations THEORY-1703, THEORY-1672 — Proposed; the claim this account bears on and the agentic extension of the dispute -->
 
 # THEORY-1880: RLVR sharpens sampling, doesn't expand reasoning
 

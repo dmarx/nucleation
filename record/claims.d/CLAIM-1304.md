@@ -43,7 +43,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1344 — Proposed; the owner's thesis this refines, and the assistant's claim on citing a version -->
+<!-- pattern-ok-file: retired-citations CLAIM-1344 — Proposed; the owner's thesis this refines, and the assistant's claim on citing a version -->
 
 # CLAIM-1304: Editorial tags as authored, versioned records
 
@@ -87,7 +87,7 @@ Not what vocabulary of tags a field should use.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5, U5–A9
 
-<!-- inactive-ok-file: CLAIM-1534 CLAIM-1532 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1534, CLAIM-1532 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Two bearings, in A's voice. A5 §11 reads the record itself as "an
 AI-assisted production and assurance ecology" whose hyperarticle design

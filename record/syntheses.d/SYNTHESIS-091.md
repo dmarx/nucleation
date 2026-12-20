@@ -131,11 +131,11 @@ summary: >-
   about an authority. The account adds nothing of its own; its standing is its
   components'.
 ---
-<!-- inactive-ok-file: SYNTHESIS-094 — Proposed; the split of organizational-normativity, and the sibling part account, cited at version 2 -->
-<!-- inactive-ok-file: SYNTHESIS-038 THEORY-464 — Proposed; the line's account, and a citation -->
-<!-- inactive-ok-file: CLAIM-511 CLAIM-648 CLAIM-649 CASE-240 CASE-241 ARG-043 ARG-082 ARG-083 THEORY-220 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-081 — Rejected; a component, with its standing -->
-<!-- inactive-ok-file: CASE-263 — Proposed; citations at version 3, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-094 — Proposed; the split of organizational-normativity, and the sibling part account, cited at version 2 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-038, THEORY-464 — Proposed; the line's account, and a citation -->
+<!-- pattern-ok-file: retired-citations CLAIM-511, CLAIM-648, CLAIM-649, CASE-240, CASE-241, ARG-043, ARG-082, ARG-083, THEORY-220 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-081 — Rejected; a component, with its standing -->
+<!-- pattern-ok-file: retired-citations CASE-263 — Proposed; citations at version 3, with their standing -->
 
 # SYNTHESIS-091: Viability does not settle what ought to persist
 

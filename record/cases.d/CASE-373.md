@@ -27,7 +27,7 @@ line:
 - realizability
 - formal-apparatus
 ---
-<!-- inactive-ok-file: CASE-202 CLAIM-968 — CASE-202 is the Proposed design this executes; CLAIM-968 is the finding filed beside it in this batch, grounded in this study -->
+<!-- pattern-ok-file: retired-citations CASE-202, CLAIM-968 — CASE-202 is the Proposed design this executes; CLAIM-968 is the finding filed beside it in this batch, grounded in this study -->
 
 # CASE-373: Compatibility-equivalent mechanisms by budget
 

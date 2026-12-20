@@ -105,10 +105,10 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmpe5u7i — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
-<!-- inactive-ok-file: THEORY-2613 THEORY-2627 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations THEORY-2613, THEORY-2627, CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-713: Moral commitment is an exploitable resource
 

@@ -47,8 +47,8 @@ bears_on:
 corroborates:
 - CLAIM-283
 ---
-<!-- inactive-ok-file: THEORY-500 — Proposed; the account this study was offered for, named in Connections, not leaned on -->
-<!-- inactive-ok-file: THEORY-045 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-500 — Proposed; the account this study was offered for, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-603: Iowa task doesn't show pre-aware advantage
 

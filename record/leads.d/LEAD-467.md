@@ -29,7 +29,7 @@ summary: >-
   session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1867 — Proposed; the record's nearest entry on democratic vulnerability -->
+<!-- pattern-ok-file: retired-citations CLAIM-1867 — Proposed; the record's nearest entry on democratic vulnerability -->
 
 # LEAD-467: Read the democratic-resilience works for the split between onset and breakdown resilience
 

@@ -46,9 +46,9 @@ summary: >-
   wording is A's (ChatGPT's, at A53 and A57 of the exchange "Hyper article
   interpretation"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1335 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CLAIM-1335 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1238 — Proposed or new; the manuscript-as-view claim it rests on, the manuscript protocol, the report that would measure it and the gap fill on transitions -->
+<!-- pattern-ok-file: retired-citations CLAIM-1238 — Proposed or new; the manuscript-as-view claim it rests on, the manuscript protocol, the report that would measure it and the gap fill on transitions -->
 
 # CLAIM-1263: Four separable dimensions of view coverage
 

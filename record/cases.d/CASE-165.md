@@ -112,9 +112,9 @@ draws_on:
 - THEORY-1044
 - THEORY-1045
 ---
-<!-- inactive-ok-file: CLAIM-263 — Proposed; the quotient test cited as one way to tell a birth from a split, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-1004 — Proposed; a reading of the same day, cited for its measure of presence against use -->
-<!-- inactive-ok-file: THEORY-1044 — Proposed; the beam sampler's mixing claim, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-263 — Proposed; the quotient test cited as one way to tell a birth from a split, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-1004 — Proposed; a reading of the same day, cited for its measure of presence against use -->
+<!-- pattern-ok-file: retired-citations THEORY-1044 — Proposed; the beam sampler's mixing claim, cited as open -->
 
 # CASE-165: Dynamic beta–Bernoulli member feature model
 
@@ -414,7 +414,7 @@ Gershman, Blei & Niv (2010), [LIT-2011](../literature.d/LIT-2011.md), read in [N
 
 ## Note of 2026-11-22: Option A run, in one linear family
 
-<!-- inactive-ok-block: CASE-337 CLAIM-910 — new; this date's study and its finding -->
+<!-- pattern-ok-block: retired-citations CASE-337, CLAIM-910 — new; this date's study and its finding -->
 The model was fitted for the first time, by [LEAD-144](../leads.d/LEAD-144.md)
 ([CASE-337](CASE-337.md); code under scratch/studies/lead-144/): the finite
 beta-Bernoulli allocation at K = 16 and α = 3, with the allocation held

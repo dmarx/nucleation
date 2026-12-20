@@ -44,7 +44,7 @@ summary: >-
   priorities, an adult parasitoid a sentience candidate.
 ---
 
-<!-- inactive-ok-file: CLAIM-1996 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1996 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # THEORY-2648: Where sentience is uncertain, precaution is owed against gratuitous suffering that human activity creates, with adult insects sentience candidates and insect larvae investigation priorities
 

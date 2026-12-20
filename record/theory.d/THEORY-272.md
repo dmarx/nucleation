@@ -54,8 +54,8 @@ summary: >-
 bears_on:
 - QUESTION-201
 ---
-<!-- inactive-ok-file: THEORY-800 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: CLAIM-179 CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-800 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 
 # THEORY-272: Hopfield nets recall up to about 0.15N
 

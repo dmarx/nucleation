@@ -101,8 +101,8 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-670 TERM-124 — Proposed or new; the bargaining case, the claims this complements, and the terms a verdict of exploitation or domination would need, cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-032 — Proposed; the account that declines a neighbouring join, and two executed studies with their claims, cited for contrast -->
+<!-- pattern-ok-file: retired-citations CLAIM-670, TERM-124 — Proposed or new; the bargaining case, the claims this complements, and the terms a verdict of exploitation or domination would need, cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-032 — Proposed; the account that declines a neighbouring join, and two executed studies with their claims, cited for contrast -->
 
 # CLAIM-1237: Supply doing one's work lowers one's terms
 

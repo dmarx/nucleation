@@ -39,7 +39,7 @@ summary: >-
   assistant's voice (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1397 CLAIM-1441 CLAIM-1460 — Proposed or new; the claims it joins -->
+<!-- pattern-ok-file: retired-citations CLAIM-1397, CLAIM-1441, CLAIM-1460 — Proposed or new; the claims it joins -->
 
 # CLAIM-1462: Regressional Goodhart is a gamed evaluator with no optimizer, the shape the counter gives false insight
 

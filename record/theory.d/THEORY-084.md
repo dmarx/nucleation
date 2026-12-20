@@ -89,7 +89,7 @@ corroborates:
 bounds:
 - CLAIM-377
 ---
-<!-- inactive-ok-file: THEORY-078 THEORY-080 — Proposed; THEORY-019 is extended and this account is no firmer than it, the others are named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-078, THEORY-080 — Proposed; THEORY-019 is extended and this account is no firmer than it, the others are named in Connections -->
 
 # THEORY-084: Lazy Fisher inherits NTK harmonic blocks
 

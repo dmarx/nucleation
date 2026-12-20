@@ -75,9 +75,9 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-1226 — Proposed; the wide form kept beside this narrowed reading -->
-<!-- inactive-ok-file: THEORY-091 THEORY-096 THEORY-023 THEORY-881 — Proposed; accounts this one is set beside, not leaned on -->
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the batch's claims and term, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1226 — Proposed; the wide form kept beside this narrowed reading -->
+<!-- pattern-ok-file: retired-citations THEORY-091, THEORY-096, THEORY-023, THEORY-881 — Proposed; accounts this one is set beside, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the batch's claims and term, cited as open -->
 
 # THEORY-865: Verbalizable directions carry verbal report
 

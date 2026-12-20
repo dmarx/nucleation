@@ -71,9 +71,9 @@ summary: >-
   what the claim must exclude. The hypothesis is the owner's; the wording
   and its test are A's, and adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-331 CLAIM-900 — new; the run of LEAD-172 and its finding, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2021 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-022 THEORY-1872 THEORY-1895 CLAIM-696 CASE-272 CASE-274 — Proposed or new; the held case and the entries filed with this one -->
+<!-- pattern-ok-file: retired-citations CASE-331, CLAIM-900 — new; the run of LEAD-172 and its finding, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2021 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-022, THEORY-1872, THEORY-1895, CLAIM-696, CASE-272, CASE-274 — Proposed or new; the held case and the entries filed with this one -->
 
 # CLAIM-698: Wave mathematics applies to learning systems
 

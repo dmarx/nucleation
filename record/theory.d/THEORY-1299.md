@@ -60,7 +60,7 @@ bears_on:
 - QUESTION-254
 - QUESTION-368
 ---
-<!-- inactive-ok-file: THEORY-063 THEORY-882 CLAIM-412 TERM-082 — Proposed or Open; the readings, questions, claims and terms this account bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-063, THEORY-882, CLAIM-412, TERM-082 — Proposed or Open; the readings, questions, claims and terms this account bears on, cited as open -->
 
 # THEORY-1299: Pure awareness models tonic alertness, selflessly
 

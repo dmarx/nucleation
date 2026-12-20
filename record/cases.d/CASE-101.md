@@ -42,7 +42,7 @@ draws_on:
 - THEORY-222
 - THEORY-424
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
 
 # CASE-101: Three populations, same turnover
 

@@ -27,7 +27,7 @@ source:
 bounds:
 - CLAIM-707
 ---
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1933: Following algorithms doesn't shield judges
 
 ## Source

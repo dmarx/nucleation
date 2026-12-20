@@ -59,7 +59,7 @@ summary: >-
   instance where preserving the graph would have kept a false dependency
   ([ARG-096](../arguments.d/ARG-096.md)). The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-096 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-096 — filed from the same exchange, Proposed -->
 
 # CLAIM-666: Faithful migration preserves accountability
 

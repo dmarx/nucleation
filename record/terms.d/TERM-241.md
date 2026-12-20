@@ -34,7 +34,7 @@ summary: >-
   session), restating Di Paolo's definition; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: TERM-249 DISTINCTION-018 THEORY-628 — new or Proposed; the term and distinction filed with this one, and an account it draws on -->
+<!-- pattern-ok-file: retired-citations TERM-249, DISTINCTION-018, THEORY-628 — new or Proposed; the term and distinction filed with this one, and an account it draws on -->
 
 # TERM-241: adaptivity
 

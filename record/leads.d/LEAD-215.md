@@ -33,10 +33,10 @@ summary: >-
   the readings on 2026-11-22, one delegated reader per work, each filed in
   its own pull request into staging.
 ---
-<!-- inactive-ok-file: THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- pattern-ok-file: retired-citations THEORY-2309, ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
-<!-- inactive-ok-file: THEORY-2310 ARG-247 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-949 — Proposed; the claim this lead tests -->
+<!-- pattern-ok-file: retired-citations THEORY-2310, ARG-247, CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-949 — Proposed; the claim this lead tests -->
 
 # LEAD-215: Read the type-theoretic sources for the account of specification, propositions as problems, realizability, refinement types and bidirectional typing, to test the correspondences the record states from memory
 
@@ -76,7 +76,7 @@ Each correspondence in [CLAIM-949](../claims.d/CLAIM-949.md) confirmed, narrowed
 source, with the claim revised or defeated accordingly.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 ARG-209 ARG-208 CLAIM-965 — Proposed or Rejected; filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, ARG-209, ARG-208, CLAIM-965 — Proposed or Rejected; filed from this reading -->
 
 The fourth item, Freeman and Pfenning (1991), is read: [LIT-3127](../literature.d/LIT-3127.md), [NOTE-2350](../notes.d/NOTE-2350.md),
 [THEORY-2259](../theory.d/THEORY-2259.md), with [ARG-209](../arguments.d/ARG-209.md), [ARG-208](../arguments.d/ARG-208.md) and [CLAIM-965](../claims.d/CLAIM-965.md) (pull request "Read Freeman and
@@ -88,7 +88,7 @@ is, so the bidirectional correspondence is left to the Dunfield and
 Krishnaswami reading.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 ARG-211 ARG-212 CLAIM-974 — Proposed or Rejected; filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2260, ARG-211, ARG-212, CLAIM-974 — Proposed or Rejected; filed from this reading -->
 
 Davies and Pfenning (2000), added to the readings at the owner's request,
 is read: [LIT-3128](../literature.d/LIT-3128.md), [NOTE-2351](../notes.d/NOTE-2351.md), [THEORY-2260](../theory.d/THEORY-2260.md), with [ARG-211](../arguments.d/ARG-211.md),
@@ -102,7 +102,7 @@ value. Whether a met ascription is a requirement is left to the owner, as
 two alternatives in [ARG-211](../arguments.d/ARG-211.md).
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 ARG-214 ARG-213 CLAIM-975 — Proposed or Rejected; filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2262, ARG-214, ARG-213, CLAIM-975 — Proposed or Rejected; filed from this reading -->
 
 Read beyond the five candidates, at the owner's request after the Freeman
 and Pfenning reading: Rondon, Kawaguchi and Jhala 2008, "Liquid Types"
@@ -142,7 +142,7 @@ answered by the survey; [LEAD-245](LEAD-245.md) plans that reading. The other fo
 readings remain.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 ARG-245 — Proposed; the reading of 2026-11-22 and its argument -->
+<!-- pattern-ok-block: retired-citations THEORY-2308, ARG-245 — Proposed; the reading of 2026-11-22 and its argument -->
 
 The first item is done: Kolmogorov 1932 read in full from the GDZ scan
 ([LIT-3229](../literature.d/LIT-3229.md), [NOTE-2422](../notes.d/NOTE-2422.md), [THEORY-2308](../theory.d/THEORY-2308.md)), and its bearing on [CLAIM-949](../claims.d/CLAIM-949.md)'s question as
@@ -153,7 +153,7 @@ one attribution corrected. The other four readings remain. Status and
 stage unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 — Proposed or Skimmed; filed from this reading, and the decision on running notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, ARG-249, ARG-253, ARG-255, CLAIM-1208, CLAIM-1289 — Proposed or Skimmed; filed from this reading, and the decision on running notes -->
 
 The third item, Martin-Löf (1984), is read, Skimmed: [LIT-3232](../literature.d/LIT-3232.md),
 [NOTE-2419](../notes.d/NOTE-2419.md), [THEORY-2307](../theory.d/THEORY-2307.md), with [ARG-249](../arguments.d/ARG-249.md), [ARG-253](../arguments.d/ARG-253.md),

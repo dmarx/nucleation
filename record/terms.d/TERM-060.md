@@ -42,9 +42,9 @@ draws_on:
 - THEORY-052
 - THEORY-232
 ---
-<!-- inactive-ok-file: THEORY-052 THEORY-232 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
-<!-- inactive-ok-file: CLAIM-147 CLAIM-187 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-133 — Superseded; cited in the note of 2026-10-21, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-052, THEORY-232 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
+<!-- pattern-ok-file: retired-citations CLAIM-147, CLAIM-187 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-133 — Superseded; cited in the note of 2026-10-21, nothing here rests on it -->
 
 # TERM-060: frustration
 

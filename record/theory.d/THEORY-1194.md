@@ -44,7 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-064
 ---
-<!-- inactive-ok-file: THEORY-579 — Proposed; the account this is split from, which holds the question whether the conditional is true -->
+<!-- pattern-ok-file: retired-citations THEORY-579 — Proposed; the account this is split from, which holds the question whether the conditional is true -->
 
 # THEORY-1194: Coupled external stores can carry beliefs
 

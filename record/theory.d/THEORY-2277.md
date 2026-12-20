@@ -40,8 +40,8 @@ summary: >-
   [QUESTION-303](../questions.d/QUESTION-303.md); it has no recall manipulation, and its background does not
   disambiguate. Proposed until replicated.
 ---
-<!-- inactive-ok-file: CLAIM-1076 CLAIM-1069 ARG-224 — new; this reading's work and note, and the verdict filed from it -->
-<!-- inactive-ok-file: THEORY-1179 — Proposed; the wide reading of the model whose promote_when this does not meet -->
+<!-- pattern-ok-file: retired-citations CLAIM-1076, CLAIM-1069, ARG-224 — new; this reading's work and note, and the verdict filed from it -->
+<!-- pattern-ok-file: retired-citations THEORY-1179 — Proposed; the wide reading of the model whose promote_when this does not meet -->
 
 # THEORY-2277: PTSD delays first gaze to background context
 

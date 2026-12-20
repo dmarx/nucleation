@@ -40,7 +40,7 @@ summary: >-
 corroborates:
 - CLAIM-474
 ---
-<!-- inactive-ok-file: THEORY-1056 — Proposed; the claims this bears on and the companion account of the cheap method, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1056 — Proposed; the claims this bears on and the companion account of the cheap method, cited as open -->
 
 # THEORY-1067: Below threshold no estimator recovers the angles
 

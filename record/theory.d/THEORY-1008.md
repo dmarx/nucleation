@@ -46,7 +46,7 @@ summary: >-
   information, not yet how much. It says nothing about whether the
   fifteen blocks are the fifteen functions.
 ---
-<!-- inactive-ok-file: CLAIM-427 — Proposed; the claim whose standard for recovered modes this is set against, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-427 — Proposed; the claim whose standard for recovered modes this is set against, open -->
 
 # THEORY-1008: MMSB memberships predict protein function
 

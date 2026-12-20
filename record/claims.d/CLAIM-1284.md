@@ -67,7 +67,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-785 CLAIM-1219 — Proposed; the operative-norm claim filed with this and the held claim on predicates as constraints -->
+<!-- pattern-ok-file: retired-citations CLAIM-785, CLAIM-1219 — Proposed; the operative-norm claim filed with this and the held claim on predicates as constraints -->
 
 # CLAIM-1284: Reliance can stabilize a norm
 

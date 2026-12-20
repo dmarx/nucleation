@@ -47,7 +47,7 @@ summary: >-
   of latent coordinates. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-698 CASE-270 THEORY-022 THEORY-1872 — Proposed or new; the claim this sharpens, its construction, and the readings it contrasts -->
+<!-- pattern-ok-file: retired-citations CLAIM-698, CASE-270, THEORY-022, THEORY-1872 — Proposed or new; the claim this sharpens, its construction, and the readings it contrasts -->
 
 # CLAIM-696: Explanatory modes must be symmetry-invariant
 

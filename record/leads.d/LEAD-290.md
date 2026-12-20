@@ -31,8 +31,8 @@ summary: >-
   differing only in which consumers read it. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1787 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1418 — new; the claim this lead would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1787 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1418 — new; the claim this lead would test -->
 
 # LEAD-290: Compare the information in J-space and J-orthogonal components against which consumers follow a swap
 

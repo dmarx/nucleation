@@ -56,8 +56,8 @@ summary: >-
 bears_on:
 - QUESTION-037
 ---
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis, whose change is the point -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-017 — Superseded; cited as the history of a thesis, whose change is the point -->
 
 # CLAIM-324: The drafted manuscript dropped items unargued
 

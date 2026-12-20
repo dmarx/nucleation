@@ -43,8 +43,8 @@ summary: >-
   case has exact answers, and so does a metric-enriched one. The
   stochastic, decision-relative version is open.
 ---
-<!-- inactive-ok-file: CLAIM-129 — listed as material that may bear on this question, not as settled -->
-<!-- inactive-ok-file: CLAIM-142 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-129 — listed as material that may bear on this question, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # QUESTION-031: When does a chosen family of observational probes separate the communicative realizations a task needs told apart, and when does it collapse distinct ones, beyond the cases in which the task's target and the probes' outcome laws are linear in one state?
 
@@ -172,7 +172,7 @@ the organization's own choices decide.
 
 ## Note of 2026-10-26: a nonlinear case, with a known catalog
 
-<!-- inactive-ok-file: CASE-163 — Proposed; the lab's identification runs filed 2026-10-26, cited as bearing on the remainder, not as settling it -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; the lab's identification runs filed 2026-10-26, cited as bearing on the remainder, not as settling it -->
 
 [CASE-163](../cases.d/CASE-163.md) is a case of the remainder: nonlinear production laws,
 noisy readouts, and a catalog of four known mechanisms

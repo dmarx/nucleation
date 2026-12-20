@@ -32,7 +32,7 @@ summary: >-
   enforced norms pass it. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-149 — new; the rival reading, filed with this term for LEAD-087 -->
+<!-- pattern-ok-file: retired-citations TERM-149 — new; the rival reading, filed with this term for LEAD-087 -->
 
 # TERM-148: shared perspective (restorative)
 

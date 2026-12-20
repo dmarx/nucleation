@@ -67,7 +67,7 @@ answers:
 - QUESTION-202
 ---
 
-<!-- inactive-ok-file: THEORY-286 — Proposed; the imbalanced-class geometry this claim defers to, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-286 — Proposed; the imbalanced-class geometry this claim defers to, cited as open -->
 
 # THEORY-788: Training past zero error yields neural collapse
 

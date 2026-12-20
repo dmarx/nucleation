@@ -30,7 +30,7 @@ summary: >-
   synchronization within posterior cortex, IIT's distinctive prediction,
   was not found. Each theory passed some predictions and failed others.
 ---
-<!-- inactive-ok-file: THEORY-096 THEORY-098 THEORY-094 THEORY-023 — Proposed; the onset-transient finding this result replicates in part, the workspace and sensory accounts it tests, the accounts of what consciousness evidence can settle, and the two accounts filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-096, THEORY-098, THEORY-094, THEORY-023 — Proposed; the onset-transient finding this result replicates in part, the workspace and sensory accounts it tests, the accounts of what consciousness evidence can settle, and the two accounts filed from this reading -->
 
 # NOTE-812: Cogitate Consortium — Adversarial testing of GNWT and IIT
 

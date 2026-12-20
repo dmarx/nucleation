@@ -50,7 +50,7 @@ summary: >-
   final stand", p. 19), and the real-versus-represented result rests on
   one domain and a cross-study comparison.
 ---
-<!-- inactive-ok-file: THEORY-520 — Proposed; the account this one contrasts with, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-520 — Proposed; the account this one contrasts with, named and not leaned on -->
 
 # THEORY-2571: Interaction effects are mostly social effects that need no interaction
 

@@ -47,6 +47,6 @@ Against it: no dependence of the outcome on noise where the threshold
 predicts one. What cannot settle it: more toy factorizations.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-<!-- inactive-ok-file: THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
 
 Chen and colleagues ([THEORY-2009](../theory.d/THEORY-2009.md), bears_on; [NOTE-2127](../notes.d/NOTE-2127.md)). On the first bullet: a condition beyond the diagonal argument, but for the continuous model and sufficient only, not for discrete SGD. On the second: neuron-coincidence distance falls with learning rate, at a 10% tolerance, but not to zero past a predicted threshold, and with no reparameterization control. The question stays open.

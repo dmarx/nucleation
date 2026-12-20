@@ -54,7 +54,7 @@ summary: >-
   reading of the gap, across different statistics, is CLAIM-507.
 ---
 
-<!-- inactive-ok-file: CLAIM-507 — Proposed; the record's reading split from this entry, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-507 — Proposed; the record's reading split from this entry, cited as open -->
 
 # THEORY-1134: Joint score-span metric reaches τ ≈ 0.4 with MQM
 

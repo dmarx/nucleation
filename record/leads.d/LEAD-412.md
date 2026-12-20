@@ -27,7 +27,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-007 CLAIM-1793 — Proposed; held neighbours named in the body -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-007, CLAIM-1793 — Proposed; held neighbours named in the body -->
 
 # LEAD-412: Compare equal advertising time placed at deliberate transition points against the same time distributed through a video, for comprehension, resumption and felt control
 

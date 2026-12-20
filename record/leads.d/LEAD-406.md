@@ -32,7 +32,7 @@ summary: >-
   of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-232 THEORY-2452 — Proposed; the response surface and the record's reading on sequential design -->
+<!-- pattern-ok-file: retired-citations TERM-232, THEORY-2452 — Proposed; the response surface and the record's reading on sequential design -->
 
 # LEAD-406: Price representational amendments by the experimental and developmental opportunities they open
 

@@ -74,9 +74,9 @@ bears_on:
 bounds:
 - CLAIM-131
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
-<!-- inactive-ok-file: LIT-813 — Superseded; the withdrawn predecessor, whose sheaf claim this account corrects -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn predecessor, whose sheaf claim this account corrects -->
 
 # THEORY-171: Causal structure is a source of contextuality
 

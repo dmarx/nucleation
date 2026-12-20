@@ -44,7 +44,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1706 CLAIM-1778 — Proposed; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1706, CLAIM-1778 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1916: An advertiser can profit from the gap between what an agent is susceptible to and what serves it, and adaptive targeting has an incentive to keep the gap open
 

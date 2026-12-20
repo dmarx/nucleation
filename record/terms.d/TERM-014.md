@@ -19,9 +19,9 @@ summary: >-
   move had just given up; the manuscript keeps both readings side by
   side (§3).
 ---
-<!-- inactive-ok-file: TERM-022 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: TERM-002 — Superseded; the neighbouring definition this entry was contrasted with, cited as history -->
-<!-- inactive-ok-file: CLAIM-142 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations TERM-022 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations TERM-002 — Superseded; the neighbouring definition this entry was contrasted with, cited as history -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # TERM-014: communicative object (equivalence class)
 

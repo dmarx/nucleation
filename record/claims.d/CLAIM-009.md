@@ -40,11 +40,11 @@ summary: >-
 bears_on:
 - QUESTION-001
 ---
-<!-- inactive-ok-file: CASE-329 CASE-328 THEORY-2226 CLAIM-895 — new; filed by LEAD-182 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-329, CASE-328, THEORY-2226, CLAIM-895 — new; filed by LEAD-182 on 2026-11-22 -->
 <!-- ref::uses-file: TERM-031 — stated in "frame, as a measurement context"; the body applies the term without naming it -->
-<!-- inactive-ok-file: THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-009: Pragmatic judgements may be contextual
 

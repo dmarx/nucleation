@@ -43,7 +43,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1367 CLAIM-1525 — Proposed; the held neighbours on search -->
+<!-- pattern-ok-file: retired-citations CLAIM-1367, CLAIM-1525 — Proposed; the held neighbours on search -->
 
 # CLAIM-1928: Commercial influence can redirect the realization of an already formed intention without changing the intention
 

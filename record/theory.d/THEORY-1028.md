@@ -39,7 +39,7 @@ summary: >-
   what their weak firings encode, or what fraction of the layer is
   understood.
 ---
-<!-- inactive-ok-file: THEORY-1022 THEORY-1013 — Proposed; the authors' full claim and the Zoom In account this example serves, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1022, THEORY-1013 — Proposed; the authors' full claim and the Zoom In account this example serves, cited as open -->
 # THEORY-1028: mixed3b curve units are orientation-tuned
 
 ## Source

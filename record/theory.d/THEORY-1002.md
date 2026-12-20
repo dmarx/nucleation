@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-234
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; a neighbouring account, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; a neighbouring account, cited as open -->
 
 # THEORY-1002: DAS finds unimplemented algorithms in wide nets
 

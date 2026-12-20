@@ -47,7 +47,7 @@ summary: >-
 extends:
 - THEORY-739
 ---
-<!-- inactive-ok-file: THEORY-001 — Proposed; the unconstrained-optimum account this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; the unconstrained-optimum account this one is set beside -->
 
 # THEORY-182: Contrastive embeddings learn eigenvectors serially
 

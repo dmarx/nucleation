@@ -35,8 +35,8 @@ summary: >-
   residual instability, they argue, is a virtue.
 ---
 
-<!-- inactive-ok-file: LIT-208 — Proposed: the paper this reading placed -->
-<!-- inactive-ok-file: THEORY-518 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-208 — Proposed: the paper this reading placed -->
+<!-- pattern-ok-file: retired-citations THEORY-518 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-158: Grindrod et al. — Distributional semantics & holism
 

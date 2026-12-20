@@ -68,7 +68,7 @@ summary: >-
   in 2. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1815 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1815 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- ref::uses-file: TERM-089 — the improver's suite and canary are apparatus in TERM-089's sense, which differentiates and revises, and the claim separates its revising from its keeping its own checks -->
 
 # CLAIM-928: Better improvers consult the record

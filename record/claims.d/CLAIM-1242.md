@@ -46,7 +46,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1226 CLAIM-1291 CLAIM-1283 — Proposed; A45's reference-implementation claim, A's guarantees and migration test, the owner's thesis, and the assistant's claim on registration -->
+<!-- pattern-ok-file: retired-citations CLAIM-1226, CLAIM-1291, CLAIM-1283 — Proposed; A45's reference-implementation claim, A's guarantees and migration test, the owner's thesis, and the assistant's claim on registration -->
 
 # CLAIM-1242: Git passes migration for sources, not host data
 

@@ -17,7 +17,7 @@ summary: >-
   [CLAIM-157](../claims.d/CLAIM-157.md). The record's neutral word for what such a whole is,
   used before asking whether it is an agent or a self.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-167 — Proposed; the criterion this term defers to and the claims that shaped it, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167 — Proposed; the criterion this term defers to and the claims that shaped it, open -->
 
 # TERM-049: combined form
 

@@ -38,8 +38,8 @@ summary: >-
   forked control), and is stage idea because the last two tiers have no
   measurement yet. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-967 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1823 CLAIM-1715 CLAIM-1100 CLAIM-1142 CLAIM-1807 — Proposed or new; the sibling lead and the claims bearing on its design -->
+<!-- pattern-ok-file: retired-citations CLAIM-967 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1823, CLAIM-1715, CLAIM-1100, CLAIM-1142, CLAIM-1807 — Proposed or new; the sibling lead and the claims bearing on its design -->
 
 # LEAD-372: Train a small transformer on environments with hidden causal structure, some observationally equivalent and interventionally different, and track five tiers of prediction and self-direction across checkpoints
 

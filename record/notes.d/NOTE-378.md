@@ -29,7 +29,7 @@ summary: >-
   independent force. §I is argued; the priority of connectedness is
   asserted; §VI is a sketch.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the open question Birch's argument feeds, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the open question Birch's argument feeds, not leaned on -->
 
 # NOTE-378: Personal Identity
 

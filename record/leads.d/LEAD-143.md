@@ -32,7 +32,7 @@ summary: >-
   Named in [CLAIM-498](../claims.d/CLAIM-498.md) and [QUESTION-318](../questions.d/QUESTION-318.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-498 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-498 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-143: Measure whether the features of model soups and SWA iterates equal the average of their members' features, and the barrier after alignment against depth at fixed width, including in transformers
 

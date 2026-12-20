@@ -41,7 +41,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-332 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-332 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # LEAD-260: Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline
 
@@ -127,6 +127,6 @@ No status change; whether to narrow the lead is the owner's call.
 
 ## Note of 2026-11-26: model retirements as natural seed withdrawal
 
-<!-- inactive-ok-block: CLAIM-1402 CLAIM-1391 — new; the claims, question and lead the note cites -->
+<!-- pattern-ok-block: retired-citations CLAIM-1402, CLAIM-1391 — new; the claims, question and lead the note cites -->
 
 [CLAIM-1402](../claims.d/CLAIM-1402.md) and [CLAIM-1391](../claims.d/CLAIM-1391.md) apply memetic nucleation to delusions during extended chatbot use ([QUESTION-548](../questions.d/QUESTION-548.md)). This lead's seed withdrawal can occur naturally there: when a model is retired or changed, the persona a user's conversations built loses its carrier. What follows tells nucleation from support, and whether users re-create the persona elsewhere measures the seed's reproduction. The site needs the reading in [LEAD-308](LEAD-308.md) first. The wording is the assistant's (Claude, in this session); adopting the site is the owner's call.

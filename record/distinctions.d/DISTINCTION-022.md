@@ -55,9 +55,9 @@ summary: >-
   DISTINCTION-025. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-442 CLAIM-1797 THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
+<!-- pattern-ok-file: retired-citations CLAIM-442, CLAIM-1797, THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-447 — Proposed; the sides of the distinction -->
+<!-- pattern-ok-file: retired-citations CLAIM-437, CLAIM-447 — Proposed; the sides of the distinction -->
 
 # DISTINCTION-022: Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first
 

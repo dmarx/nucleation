@@ -29,7 +29,7 @@ summary: >-
   component of the agent represents it, and it needs full observation,
   determinism and the regret bound on every listed goal.
 ---
-<!-- inactive-ok-file: CLAIM-1780 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1780 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-1249: Deep-goal competence determines the world model
 

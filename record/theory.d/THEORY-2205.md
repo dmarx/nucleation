@@ -42,8 +42,8 @@ summary: >-
   preferred questions." Their emergence is a coarse-graining predicted
   more efficiently (argon: 0.87 against 0.5), held in [TERM-146](../terms.d/TERM-146.md).
 ---
-<!-- inactive-ok-file: TERM-146 THEORY-257 CLAIM-861 — Proposed or new; the term filed from this reading, the account it contrasts with and the claim it grounds -->
-<!-- inactive-ok-file: THEORY-2167 — Proposed; the reading of Quinn and colleagues, joined with this one in CLAIM-861 -->
+<!-- pattern-ok-file: retired-citations TERM-146, THEORY-257, CLAIM-861 — Proposed or new; the term filed from this reading, the account it contrasts with and the claim it grounds -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed; the reading of Quinn and colleagues, joined with this one in CLAIM-861 -->
 
 # THEORY-2205: Macrostates are causal states of observables
 

@@ -39,7 +39,7 @@ summary: >-
   conjecture. Here because A56 used it for the in-context arm of CASE-294. On Pythia it says in-context ability is still rising at late
   checkpoints, and it qualifies [THEORY-990](THEORY-990.md). Read in its NOTE.
 ---
-<!-- inactive-ok-file: THEORY-990 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-990 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2042: Function-vector heads drive few-shot ICL
 

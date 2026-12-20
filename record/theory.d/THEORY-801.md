@@ -39,7 +39,7 @@ bears_on:
 rivals:
 - THEORY-1236
 ---
-<!-- inactive-ok-file: THEORY-249 THEORY-1236 — Proposed; the frame objection and the rival account, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-249, THEORY-1236 — Proposed; the frame objection and the rival account, cited as open -->
 
 
 # THEORY-801: Agents are systems that would adapt their policy

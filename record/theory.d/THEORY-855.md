@@ -49,7 +49,7 @@ bears_on:
 bounds:
 - CLAIM-342
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; the claim and accounts this model bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the claim and accounts this model bears on, cited as open -->
 
 # THEORY-855: Selective sharing misleads policymakers
 

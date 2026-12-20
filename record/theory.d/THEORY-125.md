@@ -64,8 +64,8 @@ corroborates:
 - CLAIM-039
 - CLAIM-432
 ---
-<!-- inactive-ok-file: THEORY-126 — Proposed; filed in the same batch, the convergence account this is compatible with and the group-judgment result this parallels, no relation declared -->
-<!-- inactive-ok-file: THEORY-043 THEORY-045 THEORY-055 THEORY-057 — Proposed; named in Connections for how this bears on them, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-126 — Proposed; filed in the same batch, the convergence account this is compatible with and the group-judgment result this parallels, no relation declared -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-045, THEORY-055, THEORY-057 — Proposed; named in Connections for how this bears on them, nothing here rests on them -->
 
 # THEORY-125: Group emotion is possible, though none is shown
 

@@ -57,7 +57,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-990 THEORY-967 — Proposed; the wider thesis and the developmental account beside this, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-990, THEORY-967 — Proposed; the wider thesis and the developmental account beside this, cited as open -->
 
 # THEORY-977: Two-layer induction heads compose via keys
 

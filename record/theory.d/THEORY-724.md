@@ -57,7 +57,7 @@ bears_on:
 corroborates:
 - CLAIM-376
 ---
-<!-- inactive-ok-file: THEORY-325 — Proposed; the stochastic account this half was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; the stochastic account this half was split from and that extends it, cited as open -->
 
 # THEORY-724: Destabilization by switching needs non-normality
 

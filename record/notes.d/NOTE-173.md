@@ -47,10 +47,10 @@ summary: >-
   community-level inheritance "seem[s] likely to evolve in tandem" with
   community-level individuality (§3).
 ---
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
-<!-- inactive-ok-file: LIT-188 — Proposed: the paper this reading placed, read in full and unproven -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: the paper this reading placed, read in full and unproven -->
 
 # NOTE-173: Griesemer & Shavit — Scaffolding individuality (3Cs)
 

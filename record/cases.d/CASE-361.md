@@ -39,7 +39,7 @@ summary: >-
   disagreement with results 2, 3, 4 and 6. The checks illustrate the proofs
   and bear none of their weight.
 ---
-<!-- inactive-ok-file: CLAIM-944 — new, filed with this case -->
+<!-- pattern-ok-file: retired-citations CLAIM-944 — new, filed with this case -->
 
 # CASE-361: Receiver-restricted order on finite experiments
 

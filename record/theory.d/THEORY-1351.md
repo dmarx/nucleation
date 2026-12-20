@@ -46,7 +46,7 @@ summary: >-
   from [THEORY-141](THEORY-141.md) on mechanism: group formation, not policing, does the
   work.
 ---
-<!-- inactive-ok-file: THEORY-141 — Proposed; the account this one differs from -->
+<!-- pattern-ok-file: retired-citations THEORY-141 — Proposed; the account this one differs from -->
 
 # THEORY-1351: Shared interests, not policing, drive transitions
 

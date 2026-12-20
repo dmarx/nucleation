@@ -69,7 +69,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed or new; the claims this run bears on, the grading of evidence it cites, and the claims filed with it -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed or new; the claims this run bears on, the grading of evidence it cites, and the claims filed with it -->
 
 # CASE-346: The self-protecting sentry, run
 

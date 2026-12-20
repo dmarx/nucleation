@@ -25,7 +25,7 @@ summary: >-
   the mother's translation.
 ---
 <!-- ref::uses-file: TERM-001 — stated in "fidelity, as the number of preserved constraints", the definition current when this claim was written; it has since been superseded -->
-<!-- inactive-ok-file: TERM-001 until 2027-02-10 — Superseded; a premise this entry depends on (`uses`): replaced; this entry is stated in its earlier sense, so ask again whether it holds in the successor's -->
+<!-- pattern-ok-file: retired-premises, retired-citations TERM-001 until 2027-02-10 — Superseded; a premise this entry depends on (`uses`): replaced; this entry is stated in its earlier sense, so ask again whether it holds in the successor's -->
 
 # CLAIM-020: Quality as preserved constraints
 

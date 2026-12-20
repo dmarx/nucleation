@@ -41,8 +41,8 @@ summary: >-
   relational and empathy-based approaches that reject argument from
   capacities altogether (§3).
 ---
-<!-- inactive-ok-file: LIT-126 — Rejected since its reading in NOTE-128: a related work named by a 2026-09-26 close reading on the agency tag -->
-<!-- inactive-ok-file: LIT-193 — Proposed since its reading in NOTE-120: a related work named by a 2026-09-26 close reading on the agency tag -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected since its reading in NOTE-128: a related work named by a 2026-09-26 close reading on the agency tag -->
+<!-- pattern-ok-file: retired-citations LIT-193 — Proposed since its reading in NOTE-120: a related work named by a 2026-09-26 close reading on the agency tag -->
 
 # NOTE-181: The Moral Status of Animals (SEP)
 

@@ -45,7 +45,7 @@ summary: >-
   add a joint term beside it ([TERM-160](../terms.d/TERM-160.md)). Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: TERM-159 — Proposed; the alternatives and the claims filed with this -->
+<!-- pattern-ok-file: retired-citations TERM-159 — Proposed; the alternatives and the claims filed with this -->
 
 # CLAIM-1009: The inquiry frontier needs an answer frontier
 

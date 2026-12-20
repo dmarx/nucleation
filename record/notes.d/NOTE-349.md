@@ -29,8 +29,8 @@ summary: >-
   answer to the systems reply rests on treating the internalised system
   as a part of the man, which is the point in dispute.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed: named as the account this reading bears on, not as support -->
-<!-- inactive-ok-file: THEORY-043 — Proposed: named as the account this reading bears on, not as support -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed: named as the account this reading bears on, not as support -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: named as the account this reading bears on, not as support -->
 
 # NOTE-349: Searle — Minds, brains, and programs
 

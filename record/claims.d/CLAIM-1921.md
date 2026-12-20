@@ -52,7 +52,7 @@ summary: >-
   at A6 to A8 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1420 TERM-200 DISTINCTION-009 — Proposed; the held neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-1420, TERM-200, DISTINCTION-009 — Proposed; the held neighbours -->
 
 # CLAIM-1921: Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority
 

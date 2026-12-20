@@ -69,7 +69,7 @@ owner, review of 2026-11-19).
 Hu and colleagues' setup ([NOTE-2157](../notes.d/NOTE-2157.md)) is prior research of the kind this lead looks for first, and a ready testbed for its mediation test: disrupt or reinitialize the subnetwork found after the formal-language phase, before natural-language pretraining, and see whether the token saving goes. Their first phases matching only local statistics are a partial analogue of the shortcut arm. That is the assistant's suggestion, not the paper's.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2067 THEORY-2075 THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2067, THEORY-2075, THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Candidates for the reading this lead now asks for first, from the
 follow-up readings, none a full match. Petty and colleagues
@@ -84,7 +84,7 @@ Jurafsky ([THEORY-2067](../theory.d/THEORY-2067.md)) transfer frozen structure t
 targeted search of the task-composition literature is still to do.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2086 THEORY-2087 THEORY-2088 THEORY-2089 THEORY-2090 THEORY-2091 THEORY-2092 THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2086, THEORY-2087, THEORY-2088, THEORY-2089, THEORY-2090, THEORY-2091, THEORY-2092, THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The search this lead asked for, and eight readings. No work runs the full
 design. The parts are covered separately. (a) A later cost with and

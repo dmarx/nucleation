@@ -75,7 +75,7 @@ summary: >-
   not support. Interpretive, with a discriminating prediction in its
   defeater. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1861 THEORY-1864 ARG-106 CLAIM-680 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1861, THEORY-1864, ARG-106, CLAIM-680 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CLAIM-683: Targeting measured meaning displaces it
 

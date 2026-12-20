@@ -30,7 +30,7 @@ summary: >-
   data-dependent except for a coupling term, and its experiment drops
   that term.
 ---
-<!-- inactive-ok-file: NOTE-216 — Superseded; the skim of this paper, whose open questions this reading answers -->
+<!-- pattern-ok-file: retired-citations NOTE-216 — Superseded; the skim of this paper, whose open questions this reading answers -->
 
 # NOTE-806: Sefidgaran & Zaidi — Data-Dependent Generalization Bounds via Variable-Size Compressibility
 

@@ -36,9 +36,9 @@ summary: >-
   general. The result survives. The "objectivity" is relative to the
   measuring instrument, as the paper's own logistic-map example shows.
 ---
-<!-- inactive-ok-file: THEORY-157 THEORY-257 — Proposed; readings this note connects to, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
-<!-- inactive-ok-file: TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-157, THEORY-257 — Proposed; readings this note connects to, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
 # NOTE-978: Crutchfield and Shalizi — Thermodynamic depth of causal states
 
 ## Contribution

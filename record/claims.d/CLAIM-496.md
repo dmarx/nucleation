@@ -104,7 +104,7 @@ the loss is read ([CASE-185](../cases.d/CASE-185.md)).
 
 ## Note of 2026-10-31: coexisting meanings, and the criterion they lack
 
-<!-- inactive-ok-file: THEORY-1278 THEORY-1283 — Proposed; readings filed on 2026-10-31 and set beside this claim -->
+<!-- pattern-ok-file: retired-citations THEORY-1278, THEORY-1283 — Proposed; readings filed on 2026-10-31 and set beside this claim -->
 
 Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md), [THEORY-1278](../theory.d/THEORY-1278.md)) hold that
 organizational becoming "is not constituted by the erasure of differences

@@ -41,7 +41,7 @@ summary: >-
   the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-2016 — Proposed; the claim this objects to -->
+<!-- pattern-ok-file: retired-citations CLAIM-2016 — Proposed; the claim this objects to -->
 
 # CLAIM-2010: Intergroup hostility does not of itself make a group cohesive; retaliation follows where cohesion is in doubt, and displays it
 

@@ -64,7 +64,7 @@ summary: >-
 corroborates:
 - CLAIM-604
 ---
-<!-- inactive-ok-file: THEORY-1544 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1544 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1510: Restoration must first break degraded feedbacks
 

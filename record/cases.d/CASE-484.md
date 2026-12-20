@@ -46,7 +46,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Academic Research on
   Prisons").
 ---
-<!-- inactive-ok-file: CLAIM-1869 CLAIM-1223 — Proposed; the claim A likens the case to, and the scholarly-publishing line's proxy claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-1869, CLAIM-1223 — Proposed; the claim A likens the case to, and the scholarly-publishing line's proxy claim -->
 
 # CASE-484: Journals influencing the citation metrics that justify their prestige
 

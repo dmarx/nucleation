@@ -53,7 +53,7 @@ summary: >-
 corroborates:
 - CLAIM-454
 ---
-<!-- inactive-ok-file: THEORY-1026 THEORY-1011 — Proposed; the account of why and the storage hypothesis this result bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1026, THEORY-1011 — Proposed; the account of why and the storage hypothesis this result bears on, cited as open -->
 
 # THEORY-1024: Causal tracing barely predicts editing success
 

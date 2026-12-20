@@ -67,7 +67,7 @@ bears_on:
 bounds:
 - CLAIM-272
 ---
-<!-- inactive-ok-file: THEORY-795 — Proposed; the population thesis this entry's narrowing dropped, filed apart and extending this one -->
+<!-- pattern-ok-file: retired-citations THEORY-795 — Proposed; the population thesis this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-216: r/place coalition survival is barely predictable
 

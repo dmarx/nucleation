@@ -50,7 +50,7 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 THEORY-507 THEORY-523 THEORY-633 THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043, THEORY-507, THEORY-523, THEORY-633, THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-577: Hard-problem judgments are an easy problem
 

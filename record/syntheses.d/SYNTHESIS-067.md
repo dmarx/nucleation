@@ -55,9 +55,9 @@ integrates:
 - CASE-068
 - QUESTION-137
 ---
-<!-- inactive-ok-file: CLAIM-059 ARG-035 CLAIM-078 CLAIM-117 CLAIM-007 THEORY-203 CLAIM-191 CLAIM-276 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-027 ARG-026 — Rejected; a component and a citation, with their standing -->
-<!-- inactive-ok-file: CLAIM-066 CLAIM-234 — Superseded; cited as the claims two components were moved from, and the history one answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-059, ARG-035, CLAIM-078, CLAIM-117, CLAIM-007, THEORY-203, CLAIM-191, CLAIM-276 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-027, ARG-026 — Rejected; a component and a citation, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-066, CLAIM-234 — Superseded; cited as the claims two components were moved from, and the history one answers -->
 
 # SYNTHESIS-067: Chain bounds give no test of the act's survival
 

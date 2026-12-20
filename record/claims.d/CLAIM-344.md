@@ -88,10 +88,10 @@ complements:
 bears_on:
 - QUESTION-440
 ---
-<!-- inactive-ok-file: CLAIM-1725 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1725 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: THEORY-067 — Proposed; an open claim this one cites and the reading that corroborates it, cited as open -->
-<!-- inactive-ok-file: THEORY-1795 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; an open claim this one cites and the reading that corroborates it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1795 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-344: Resolve is maintained organization, not slowness
 
@@ -246,7 +246,7 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The claim is unchanged.
 
 ## Note of 2026-11-17: the capacity to wait and the judgment that waiting is warranted, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: THEORY-232 — Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-232 — Proposed -->
 
 A51 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) answers the owner's U23, which linked "Self-restraint as an achievement of agency" to the marshmallow test ([CASE-281](../cases.d/CASE-281.md)). A51 §1 relays this claim faithfully on the Mischel finding that children who turned their attention away waited longer: "**The achievement of self-restraint may lie less in the strength of resistance than in the organization that makes resistance unnecessary or manageable.**" That is the claim's "Resolve without exertion", and the case illustrates it.
 

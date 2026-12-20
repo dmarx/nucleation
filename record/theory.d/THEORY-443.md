@@ -42,8 +42,8 @@ summary: >-
 bears_on:
 - QUESTION-035
 ---
-<!-- inactive-ok-file: THEORY-448 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-071 THEORY-128 THEORY-130 THEORY-135 THEORY-141 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-448 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-071, THEORY-128, THEORY-130, THEORY-135, THEORY-141 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-443: Biological individuals needn't be organisms
 

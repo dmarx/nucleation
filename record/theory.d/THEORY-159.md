@@ -54,8 +54,8 @@ summary: >-
   positive fact and the relation between signs opposition. The support is
   argument by example.
 ---
-<!-- inactive-ok-file: THEORY-2238, THEORY-2239, THEORY-2240 — Proposed; readings filed by LEAD-056, cited for what they show -->
-<!-- inactive-ok-file: ARG-205 — Proposed; the support judgement filed by LEAD-056 -->
+<!-- pattern-ok-file: retired-citations THEORY-2238, THEORY-2239, THEORY-2240 — Proposed; readings filed by LEAD-056, cited for what they show -->
+<!-- pattern-ok-file: retired-citations ARG-205 — Proposed; the support judgement filed by LEAD-056 -->
 
 # THEORY-159: A term's value is set by its coexisting terms
 

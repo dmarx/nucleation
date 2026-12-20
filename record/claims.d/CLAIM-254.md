@@ -38,12 +38,12 @@ summary: >-
   The objection is open. It does not say relational identity is false, only
   that Saussure, read correctly, does not support its transport.
 ---
-<!-- inactive-ok-file: CLAIM-242 — Proposed; the record's reply to this objection, cited in "Where it stands" as open -->
-<!-- inactive-ok-file: CLAIM-082 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: THEORY-159 — Proposed; the readings of Saussure and of relative representations, cited for what they say, not as settled -->
-<!-- inactive-ok-file: ARG-033 — Proposed; the argument this claim moved to -->
-<!-- inactive-ok-file: CLAIM-072 — Superseded; moved to arguments the same day, cited as the claim whose last paragraph this objected to -->
+<!-- pattern-ok-file: retired-citations CLAIM-242 — Proposed; the record's reply to this objection, cited in "Where it stands" as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-082 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations THEORY-159 — Proposed; the readings of Saussure and of relative representations, cited for what they say, not as settled -->
+<!-- pattern-ok-file: retired-citations ARG-033 — Proposed; the argument this claim moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-072 — Superseded; moved to arguments the same day, cited as the claim whose last paragraph this objected to -->
 
 # CLAIM-254: Saussure's value argues against transport
 

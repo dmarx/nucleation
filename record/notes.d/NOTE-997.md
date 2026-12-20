@@ -35,7 +35,7 @@ summary: >-
   multisensory mechanisms". The reply grants every number and disputes
   that the asynchronous condition controls for expectation.
 ---
-<!-- inactive-ok-file: THEORY-765 THEORY-769 THEORY-767 THEORY-768 THEORY-458 — Proposed; the accounts this comment bears on, examined and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-765, THEORY-769, THEORY-767, THEORY-768, THEORY-458 — Proposed; the accounts this comment bears on, examined and not leaned on -->
 
 # NOTE-997: Ehrsson et al. — No specific relationship between hypnotic suggestibility and the rubber hand illusion
 

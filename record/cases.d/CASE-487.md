@@ -44,7 +44,7 @@ summary: >-
   together, regulatory embedding and the issuer-pays conflict. The wording
   is A's (ChatGPT, in the exchange "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: CLAIM-1866 TERM-066 — Proposed; the claim this case illustrates and the term whose note reads the same works' evidence as reliance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1866, TERM-066 — Proposed; the claim this case illustrates and the term whose note reads the same works' evidence as reliance -->
 
 # CASE-487: Credit rating agencies under issuer-pays and regulatory reliance
 

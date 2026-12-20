@@ -40,7 +40,7 @@ summary: >-
   topology that satisfies (MSC), given Bayne and Chalmers's subsumptive
   unity thesis.
 ---
-<!-- inactive-ok-file: LIT-190 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-190 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-135: Kleiner & Ludwig — Mathematical structure of experience
 

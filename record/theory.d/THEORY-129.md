@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-063
 ---
-<!-- inactive-ok-file: THEORY-126 THEORY-069 THEORY-128 — Proposed; the record's accounts of synchrony from a shared cause and from coupling, named for a parallel and a contrast, and the reef-recovery account filed in the same batch; nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-126, THEORY-069, THEORY-128 — Proposed; the record's accounts of synchrony from a shared cause and from coupling, named for a parallel and a contrast, and the reef-recovery account filed in the same batch; nothing here rests on them -->
 
 # THEORY-129: Coral spawning needs the natural night light
 

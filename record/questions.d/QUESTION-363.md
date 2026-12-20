@@ -23,8 +23,8 @@ summary: >-
   strong" and kept a narrower one, which is this question. It refines
   [QUESTION-039](QUESTION-039.md), which asks what sets the order and moment of acquisition.
 ---
-<!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
 
 # QUESTION-363: When does the order in which stochastic gradient descent comes to occupy a network's organizations over training time follow the order in which they come to dominate the Bayesian posterior as the sample grows, and what fixes the correspondence where it holds: an effective temperature set by learning rate and batch size, the accessibility of regions and the barriers between them, or the time allowed to equilibrate?
 

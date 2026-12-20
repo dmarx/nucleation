@@ -45,7 +45,7 @@ summary: >-
   the architecture is a move. The construction is the filer's, from A's
   architecture-mediated transition; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-208 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-208 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # CASE-198: An architecture-mediated transition
 

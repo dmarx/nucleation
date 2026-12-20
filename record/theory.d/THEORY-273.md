@@ -47,7 +47,7 @@ summary: >-
 corroborates:
 - CLAIM-402
 ---
-<!-- inactive-ok-file: THEORY-036 THEORY-057 — Proposed; cited as parallel accounts, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-036, THEORY-057 — Proposed; cited as parallel accounts, not as settled -->
 
 # THEORY-273: Usefulness doesn't suffice for natural kinds
 

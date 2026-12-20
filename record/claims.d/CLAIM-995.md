@@ -42,7 +42,7 @@ summary: >-
   to the record's own checks. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2262 CLAIM-975 CLAIM-984 — Proposed; the reading and entries this is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2262, CLAIM-975, CLAIM-984 — Proposed; the reading and entries this is stated against -->
 
 # CLAIM-995: The record's checks are conservative
 

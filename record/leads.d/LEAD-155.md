@@ -30,7 +30,7 @@ advances:
 summary: >-
   Named in [CLAIM-476](../claims.d/CLAIM-476.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-476 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-155: File one corpus under two apparatuses and test whether the change of apparatus changes later inquiry beyond visualization
 

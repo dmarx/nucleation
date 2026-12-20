@@ -33,7 +33,7 @@ summary: >-
   construction makes scenarios with predicates a closed category.
 ---
 
-<!-- inactive-ok-file: CLAIM-100 CLAIM-001 CLAIM-105 — Proposed or Superseded; open, and cited as open: the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-100, CLAIM-001, CLAIM-105 — Proposed or Superseded; open, and cited as open: the claims this reading bears on -->
 
 # NOTE-650: Closing Bell
 

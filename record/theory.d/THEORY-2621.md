@@ -51,8 +51,8 @@ summary: >-
   organization's processes. The group level, between dyad and culture, is
   not placed on the gradient by the paper.
 ---
-<!-- inactive-ok-file: THEORY-2609 — new, filed by the lead's run of 2026-12-08 from the reading of Scarantino -->
-<!-- inactive-ok-file: CLAIM-1437 CLAIM-1973 — Proposed or new; the claims whose thin sense of communicating this reading bounds -->
+<!-- pattern-ok-file: retired-citations THEORY-2609 — new, filed by the lead's run of 2026-12-08 from the reading of Scarantino -->
+<!-- pattern-ok-file: retired-citations CLAIM-1437, CLAIM-1973 — Proposed or new; the claims whose thin sense of communicating this reading bounds -->
 
 # THEORY-2621: Functional explanation of emotion weakens from selected function to interpretive fit as the level of analysis rises
 

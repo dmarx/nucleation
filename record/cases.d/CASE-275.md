@@ -44,7 +44,7 @@ summary: >-
   without an unsafe one. Not run. Proposed because the design is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-118 THEORY-1900 THEORY-1902 — Proposed; the term whose masking, mimicking and finking the design separates -->
+<!-- pattern-ok-file: retired-citations TERM-118, THEORY-1900, THEORY-1902 — Proposed; the term whose masking, mimicking and finking the design separates -->
 
 # CASE-275: Suppressing one of two learned transformations
 

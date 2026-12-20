@@ -29,7 +29,7 @@ summary: >-
   request to file works for the factorization's components. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1723 CLAIM-1756 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1723, CLAIM-1756 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1772: The program's remaining difficulties lie at the bridges between its developed theories, so consolidation and discrimination are now worth more than further expansion
 

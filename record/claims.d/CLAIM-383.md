@@ -67,7 +67,7 @@ summary: >-
 grounds:
 - THEORY-727
 ---
-<!-- inactive-ok-file: THEORY-323 — Proposed; the account this bound was split from and that cites it, and the general non-normality account, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-323 — Proposed; the account this bound was split from and that cites it, and the general non-normality account, cited as open -->
 
 # CLAIM-383: Shear flows have transient growth at least cR
 

@@ -36,7 +36,7 @@ summary: >-
   the other way. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1382 — new; the alternative -->
+<!-- pattern-ok-file: retired-citations CLAIM-1382 — new; the alternative -->
 
 # CLAIM-1373: Felt need satisfaction from a chatbot is need satisfaction
 

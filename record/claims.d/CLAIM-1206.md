@@ -39,7 +39,7 @@ summary: >-
   through 1972 to 2004 are the transmission. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1047 CLAIM-1129 CASE-392 — new, Proposed; the verdict this reading rests on, the reading preferred to it and the coding study, filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1047, CLAIM-1129, CASE-392 — new, Proposed; the verdict this reading rests on, the reading preferred to it and the coding study, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1206: Washington's club is one tradition since 1901
 

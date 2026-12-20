@@ -79,7 +79,7 @@ corroborates:
 - CLAIM-601
 - CLAIM-605
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; cited from the reading of Balboni et al. (2022) as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; cited from the reading of Balboni et al. (2022) as open -->
 
 # THEORY-1465: Asset threshold creates an ultra-poor trap
 

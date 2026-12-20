@@ -58,8 +58,8 @@ summary: >-
   population is one owner and one family, which [CLAIM-177](CLAIM-177.md)'s own body
   called "a pattern, not a measurement".
 ---
-<!-- inactive-ok-file: CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-176 — Proposed; the dependent whose "exactly" leans on this half -->
+<!-- pattern-ok-file: retired-citations CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; the dependent whose "exactly" leans on this half -->
 
 # CLAIM-483: Memoryless collaboration fails at identity
 

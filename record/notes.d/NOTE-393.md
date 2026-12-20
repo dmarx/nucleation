@@ -33,8 +33,8 @@ summary: >-
   bibliography, and Schwitzgebel 2015 is listed with critics of group
   phenomenal states.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; this reading says how the framework bears on that account, and does not lean on it -->
-<!-- inactive-ok-file: LIT-188 — Proposed; Griesemer & Shavit, named as a neighbouring typology of collectives, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the framework bears on that account, and does not lean on it -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbouring typology of collectives, not leaned on -->
 
 # NOTE-393: Epstein — Social Ontology (SEP)
 

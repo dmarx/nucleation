@@ -36,7 +36,7 @@ summary: >-
   test in its defeated_if separates them. The wording is the assistant's
   (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1442 — Proposed or new; the claim it answers and the reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-1442 — Proposed or new; the claim it answers and the reading -->
 
 # CLAIM-1388: Coercion works through options and payoffs, and the load it imposes is a symptom, not the mechanism
 

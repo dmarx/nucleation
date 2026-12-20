@@ -39,7 +39,7 @@ summary: >-
   optimal Bayesian designs gain support points as the prior disperses rests
   on examples, not a theorem, and is not part of this account.
 ---
-<!-- inactive-ok-file: THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
 # THEORY-954: Bayesian design averages local criteria over prior
 
 ## Source

@@ -40,7 +40,7 @@ summary: >-
   investigate whether a model can learn in context how to be influenced by
   its context." The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1748: A context can change not only what a model outputs but how later inputs affect it, and the change is a contextually acquired developmental organization only if it is retained, generalizes and alters the cost or reliability of further learning
 

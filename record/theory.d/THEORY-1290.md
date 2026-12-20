@@ -53,8 +53,8 @@ corroborates:
 - CLAIM-515
 - CLAIM-519
 ---
-<!-- inactive-ok-file: THEORY-2423 — Proposed; the reading filed on 2026-12-04 -->
-<!-- inactive-ok-file: CLAIM-519 — Proposed; the record's world-model claim and its four-question principle, cited as the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2423 — Proposed; the reading filed on 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-519 — Proposed; the record's world-model claim and its four-question principle, cited as the claims this reading bears on -->
 
 # THEORY-1290: Fit alone can't choose among dynamical models
 

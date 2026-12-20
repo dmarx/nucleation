@@ -38,7 +38,7 @@ summary: >-
   general reversible counterpart with a size-independent slack. Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-1366 THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-1366, THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
 
 # THEORY-2137: Metastable exit times are mass over capacity
 

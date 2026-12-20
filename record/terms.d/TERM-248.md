@@ -29,7 +29,7 @@ summary: >-
   separates effective from rightful supremacy as power from authority. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1704 TERM-124 THEORY-2446 TERM-239 TERM-229 DISTINCTION-019 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1704, TERM-124, THEORY-2446, TERM-239, TERM-229, DISTINCTION-019 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-248: sovereignty
 

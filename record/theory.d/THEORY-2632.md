@@ -45,7 +45,7 @@ summary: >-
   information about safety; it shows only that expecting threat need not
   narrow sampling.
 ---
-<!-- inactive-ok-file: CLAIM-1069 — Proposed; the claim this corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1069 — Proposed; the claim this corroborates -->
 
 # THEORY-2632: Instructed threat search widens scanning of neutral scenes
 

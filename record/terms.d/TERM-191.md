@@ -28,7 +28,7 @@ summary: >-
   that [DISTINCTION-006](../distinctions.d/DISTINCTION-006.md) can bind it. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2325 DISTINCTION-006 — Proposed or new; the reading the sense is drawn from, and the distinction that binds it -->
+<!-- pattern-ok-file: retired-citations THEORY-2325, DISTINCTION-006 — Proposed or new; the reading the sense is drawn from, and the distinction that binds it -->
 
 # TERM-191: delusion about a chatbot
 

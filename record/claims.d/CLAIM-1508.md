@@ -41,7 +41,7 @@ summary: >-
   changing: the bounded odds can still be large, 3 for R_X = 0.8 and R_Y =
   0.4, 5.5 for 0.9 and 0.45. Checked with python3 -I. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1497 CLAIM-1505 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1497, CLAIM-1505 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1508: Under continuing fresh supply, recirculation bounds the odds unless a class is supercritical
 

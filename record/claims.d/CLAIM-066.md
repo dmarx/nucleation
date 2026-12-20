@@ -37,8 +37,8 @@ summary: >-
   Cornish and Smith ([NOTE-596](../notes.d/NOTE-596.md), Skimmed). The manuscript cites them as
   showing one thing; they show different things.
 ---
-<!-- inactive-ok-file: ARG-035 — Proposed; the argument this claim moved to -->
-<!-- inactive-ok-file: CLAIM-234 — Superseded; moved to an argument the same day, cited as the claim that rested on this one -->
+<!-- pattern-ok-file: retired-citations ARG-035 — Proposed; the argument this claim moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-234 — Superseded; moved to an argument the same day, cited as the claim that rested on this one -->
 
 # CLAIM-066: Kirby and Griffiths results are narrower
 

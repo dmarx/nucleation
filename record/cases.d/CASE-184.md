@@ -35,10 +35,10 @@ summary: >-
   observables. The rival is a text-similarity score. It has not been run,
   and [CASE-055](CASE-055.md) is the design the record filed to repair it.
 ---
-<!-- inactive-ok-file: CLAIM-220 CLAIM-204 — Proposed; the successors whose conditions are stated on CASE-055, open -->
-<!-- inactive-ok-file: CLAIM-005 CLAIM-078 — Proposed; open, cited as the theses whose defeat conditions state this test -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
-<!-- inactive-ok-file: ARG-026 — Rejected; the argument from this test to the theses, whose verdict this case reports -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-204 — Proposed; the successors whose conditions are stated on CASE-055, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-005, CLAIM-078 — Proposed; open, cited as the theses whose defeat conditions state this test -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations ARG-026 — Rejected; the argument from this test to the theses, whose verdict this case reports -->
 
 # CASE-184: The central defeat test as stated
 

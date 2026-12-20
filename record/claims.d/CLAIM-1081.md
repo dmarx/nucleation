@@ -55,7 +55,7 @@ summary: >-
   a bound rule never delegated. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-285 CLAIM-281 — Proposed; the claims tested, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-285, CLAIM-281 — Proposed; the claims tested, cited as open -->
 
 # CLAIM-1081: Bound operators delegate only to their own side
 

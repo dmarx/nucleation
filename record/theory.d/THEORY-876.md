@@ -45,8 +45,8 @@ summary: >-
 bears_on:
 - QUESTION-254
 ---
-<!-- inactive-ok-file: CLAIM-412 THEORY-063 — Proposed; the claims, terms and accounts it bears on, named, not leaned on -->
-<!-- inactive-ok-file: THEORY-882 — Proposed; filed in the same batch, named -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, THEORY-063 — Proposed; the claims, terms and accounts it bears on, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-882 — Proposed; filed in the same batch, named -->
 
 # THEORY-876: Consciousness needs an embodied generative model
 

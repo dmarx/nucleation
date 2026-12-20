@@ -35,7 +35,7 @@ summary: >-
   token. It says nothing causal: no unit was ablated or edited, and the
   patterns were not compared with those of random directions.
 ---
-<!-- inactive-ok-file: THEORY-1030 THEORY-1011 — Proposed; the general reading drawn from these results and the storage hypothesis it is not evidence for, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1030, THEORY-1011 — Proposed; the general reading drawn from these results and the storage hypothesis it is not evidence for, cited as open -->
 
 # THEORY-1033: FF keys show patterns; values rarely predict
 

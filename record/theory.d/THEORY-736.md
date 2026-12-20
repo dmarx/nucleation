@@ -55,7 +55,7 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-109 — Proposed; the synthesis this theorem was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-109 — Proposed; the synthesis this theorem was split from and that extends it, cited as open -->
 
 # THEORY-736: Dropout-stable solutions are mode connected
 

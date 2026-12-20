@@ -59,7 +59,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-281 CLAIM-285 — Proposed; the claims tested and the built model, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-281, CLAIM-285 — Proposed; the claims tested and the built model, cited as open -->
 
 # CLAIM-1029: Role-indexed grants avoid factions and capture
 

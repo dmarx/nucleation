@@ -38,7 +38,7 @@ summary: >-
   note on what the record already does is in the body. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1704 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1704 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1713: A governed record can keep an intention as externalized, revisable intentionality, effective without being held in working memory, with its authority, grounds and revision governed apart from the procedures that carry it out
 

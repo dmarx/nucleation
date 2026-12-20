@@ -57,7 +57,7 @@ summary: >-
   filer's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-142 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1227: Memes are characteristic values of perspectives
 

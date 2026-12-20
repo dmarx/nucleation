@@ -54,8 +54,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2202 THEORY-2198 THEORY-2199 THEORY-2206 THEORY-2197 — Proposed; the readings of 2026-11-22 this claim rests on -->
-<!-- inactive-ok-file: CLAIM-841 THEORY-1095 — Proposed; the claim this complements and the entries it uses -->
+<!-- pattern-ok-file: retired-citations THEORY-2202, THEORY-2198, THEORY-2199, THEORY-2206, THEORY-2197 — Proposed; the readings of 2026-11-22 this claim rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-841, THEORY-1095 — Proposed; the claim this complements and the entries it uses -->
 
 # CLAIM-862: Protected couplings give scale-free phases
 

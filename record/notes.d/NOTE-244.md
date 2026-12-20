@@ -36,7 +36,7 @@ summary: >-
   experiments.
 ---
 
-<!-- inactive-ok-file: LIT-271 — Rejected: the paper this note reads, placed by this reading; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-271 — Rejected: the paper this note reads, placed by this reading; the directive lapses when its status changes -->
 
 # NOTE-244: Neural Tangent Kernel of Matrix Product States: Convergence and Applications
 

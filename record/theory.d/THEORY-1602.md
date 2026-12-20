@@ -54,7 +54,7 @@ bears_on:
 bounds:
 - CLAIM-644
 ---
-<!-- inactive-ok-file: CLAIM-644 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-644 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
 
 # THEORY-1602: Paternal odour fear passes as odour sensitivity
 

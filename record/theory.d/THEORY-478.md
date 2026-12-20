@@ -53,7 +53,7 @@ bears_on:
 - QUESTION-025
 - QUESTION-160
 ---
-<!-- inactive-ok-file: CLAIM-119 THEORY-196 — Proposed; the lattice claim and the tree-embedding account set beside this one, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-119, THEORY-196 — Proposed; the lattice claim and the tree-embedding account set beside this one, not leaned on -->
 
 # THEORY-478: Diffusion hyperbolic distance keeps local tree
 

@@ -53,8 +53,8 @@ summary: >-
 bears_on:
 - QUESTION-274
 ---
-<!-- inactive-ok-file: THEORY-2692 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
-<!-- inactive-ok-file: THEORY-1016 — Proposed; the accounts and claim this one bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2692 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1016 — Proposed; the accounts and claim this one bears on, cited as open -->
 # THEORY-992: Feature existence tracks concept frequency
 
 ## Source

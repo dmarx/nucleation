@@ -63,7 +63,7 @@ summary: >-
 extends:
 - THEORY-123
 ---
-<!-- inactive-ok-file: THEORY-126 — Proposed; the convergence account named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-126 — Proposed; the convergence account named in Connections, not leaned on -->
 
 # THEORY-826: Pleasant mood contagion improves group cooperation
 

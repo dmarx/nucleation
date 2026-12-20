@@ -32,7 +32,7 @@ summary: >-
   forward–backward runs of an ImageNet diffusion model, and not for a
   Gaussian mixture.
 ---
-<!-- inactive-ok-file: THEORY-186 THEORY-199 — Proposed or open; cited as what this reading produced or bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-199 — Proposed or open; cited as what this reading produced or bears on -->
 
 # NOTE-685: A Phase Transition in Diffusion Models
 

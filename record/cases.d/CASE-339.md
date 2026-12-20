@@ -45,7 +45,7 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-907 — Proposed; the claim filed with this study -->
+<!-- pattern-ok-file: retired-citations CLAIM-907 — Proposed; the claim filed with this study -->
 
 # CASE-339: Holonomy across three evaluative contexts
 

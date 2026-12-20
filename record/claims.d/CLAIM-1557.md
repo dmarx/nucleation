@@ -69,7 +69,7 @@ summary: >-
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1554 — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1554 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1557: A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which
 

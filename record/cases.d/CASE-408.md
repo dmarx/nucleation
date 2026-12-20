@@ -31,8 +31,8 @@ summary: >-
   use it. The construction is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-371 CASE-271 TERM-079 — Proposed; cited as related or as the criterion applied, not relied on -->
-<!-- inactive-ok-file: CASE-413 CLAIM-1100 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-371, CASE-271, TERM-079 — Proposed; cited as related or as the criterion applied, not relied on -->
+<!-- pattern-ok-file: retired-citations CASE-413, CLAIM-1100, CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CASE-408: Probe-decodable fact the model contradicts
 

@@ -57,7 +57,7 @@ extends:
 bears_on:
 - QUESTION-149
 ---
-<!-- inactive-ok-file: CLAIM-193 CLAIM-209 THEORY-002 — Open or Proposed; cited for context, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-193, CLAIM-209, THEORY-002 — Open or Proposed; cited for context, nothing here rests on them -->
 
 # THEORY-234: Equal LM laws fix embeddings up to linear maps
 

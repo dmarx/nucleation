@@ -63,7 +63,7 @@ summary: >-
   variables. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1339 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CLAIM-1339 — not in force; named in the line-hygiene history note as relation targets -->
 
 
 # CLAIM-1305: Coupling alone cannot outlast representation

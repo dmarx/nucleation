@@ -39,7 +39,7 @@ summary: >-
   authors present the result as a property of the world's languages. This
   THEORY holds that general claim.
 ---
-<!-- inactive-ok-file: THEORY-2238 — Proposed; the Nafaanra reading filed by LEAD-056 -->
+<!-- pattern-ok-file: retired-citations THEORY-2238 — Proposed; the Nafaanra reading filed by LEAD-056 -->
 
 # THEORY-791: Colour naming lies near the IB bound
 

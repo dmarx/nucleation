@@ -41,7 +41,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2407 THEORY-2430 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- pattern-ok-file: retired-citations THEORY-2407, THEORY-2430, CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2556: Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
 
@@ -106,4 +106,4 @@ from observation of built systems.
 
 Bears on it, no edge ([THEORY-2561](THEORY-2561.md)). Drexler's target is reading the drives as applying "to any sufficiently intelligent system". The expected reading keeps Omohundro's condition, goal-seeking systems, so the two need not conflict; whether Omohundro's text drops the condition is for the reading of the work to settle. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

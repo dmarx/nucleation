@@ -33,7 +33,7 @@ summary: >-
   argument and an abductive one from anomalousness. Objections are
   answered by agreeing to weakened versions of their intuitions.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; named as accounts the reading may bear on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts the reading may bear on, not leaned on -->
 
 # NOTE-384: Frankish — Illusionism as a Theory of Consciousness
 

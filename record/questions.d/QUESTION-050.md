@@ -26,9 +26,9 @@ summary: >-
   [CLAIM-118](../claims.d/CLAIM-118.md), [CLAIM-046](../claims.d/CLAIM-046.md) and [QUESTION-029](QUESTION-029.md). [THEORY-089](../theory.d/THEORY-089.md) answers it in part;
   the body gives each one's limit.
 ---
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; quoted as one of the two answers as it stood -->
-<!-- inactive-ok-file: CLAIM-220 — Proposed; the receiver-side answer now held, open -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-204 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; quoted as one of the two answers as it stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-220 — Proposed; the receiver-side answer now held, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-204 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # QUESTION-050: Does a communicative act's identity split into a factor internal to the interpreter and a relational factor fixed by world and community, and which of the two must a translation preserve?
 

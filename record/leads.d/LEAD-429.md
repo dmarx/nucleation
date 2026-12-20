@@ -26,7 +26,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1706 CLAIM-1778 — Proposed; the claims it would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1706, CLAIM-1778 — Proposed; the claims it would test -->
 
 # LEAD-429: Test whether sustained ad exposure changes responsiveness to later commercial influence, not only immediate purchases
 

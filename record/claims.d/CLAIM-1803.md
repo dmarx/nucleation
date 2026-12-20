@@ -39,7 +39,7 @@ summary: >-
 complements:
 - CLAIM-1577
 ---
-<!-- inactive-ok-file: CLAIM-1574 CLAIM-1576 CLAIM-1577 CLAIM-1578 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1574, CLAIM-1576, CLAIM-1577, CLAIM-1578 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1803: The momentum of an inquiry is not an optimizer's momentum, because the inquiry can develop new directions of movement rather than retaining a direction in a fixed space
 

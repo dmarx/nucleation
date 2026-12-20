@@ -20,7 +20,7 @@ summary: >-
   former promote_when asked for the premise to be measured on real text, and this question holds
   that request.
 ---
-<!-- inactive-ok-file: CASE-344 — new, filed today by LEAD-147 -->
+<!-- pattern-ok-file: retired-citations CASE-344 — new, filed today by LEAD-147 -->
 
 # QUESTION-178: Is word co-occurrence close to independent, multiplicative binary attributes in the analogy families where spectral embeddings complete parallelograms, and does adding an interaction between two attributes break their parallelogram?
 

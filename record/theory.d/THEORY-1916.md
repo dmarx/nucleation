@@ -45,9 +45,9 @@ corroborates:
 - CLAIM-707
 - CLAIM-715
 ---
-<!-- inactive-ok-file: CLAIM-715 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-715 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpmdej3 — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1916: AI trial users became moral crumple zones
 
 ## Source

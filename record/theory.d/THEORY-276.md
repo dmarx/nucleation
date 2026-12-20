@@ -48,7 +48,7 @@ summary: >-
 bears_on:
 - QUESTION-147
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the coupling and boundary claims this account bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the coupling and boundary claims this account bears on, open -->
 
 # THEORY-276: Symmetry orbits are synchronization clusters
 

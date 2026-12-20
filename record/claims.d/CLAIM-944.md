@@ -58,7 +58,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: TERM-150 CASE-361 ARG-019 CLAIM-087 — Proposed or new; the term this is stated in, its checks, the argument it bears on and the improvement claim it formalises -->
+<!-- pattern-ok-file: retired-citations TERM-150, CASE-361, ARG-019, CLAIM-087 — Proposed or new; the term this is stated in, its checks, the argument it bears on and the improvement claim it formalises -->
 
 # CLAIM-944: Receiver-restricted order stands without Blackwell
 

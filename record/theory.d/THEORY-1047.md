@@ -52,7 +52,7 @@ summary: >-
   the reimplementation matches the natural units beyond strong cases, is
   shown by figures only.
 ---
-<!-- inactive-ok-file: THEORY-1022 — Proposed; the curve account this would serve, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1022 — Proposed; the curve account this would serve, cited as open -->
 # THEORY-1047: Curve circuit is a readable, simple algorithm
 
 ## Source

@@ -57,8 +57,8 @@ summary: >-
   delivery", is A's. Filed in the owner's voice; adopting it is the owner's call; it
   supersedes TERM-177 (2026-11-28).
 ---
-<!-- inactive-ok-file: CLAIM-1572 CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-1512 CLAIM-1517 DISTINCTION-007 TERM-177 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1572, CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- pattern-ok-file: retired-citations CLAIM-1302, CLAIM-1321, CLAIM-1344, CLAIM-1512, CLAIM-1517, DISTINCTION-007, TERM-177 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-197: feed (cache)
 

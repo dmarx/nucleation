@@ -58,10 +58,10 @@ summary: >-
 bears_on:
 - QUESTION-061
 ---
-<!-- inactive-ok-file: THEORY-097 — Proposed; filed in the same batch, named in Connections, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-100 — Proposed; the crow report-correlate account filed alongside, named in Connections for contrast, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-830 — Proposed; the general claim this measurement was filed to support, held apart when the title was narrowed -->
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account of what consciousness evidence can settle that this result bears on, not tested by it -->
+<!-- pattern-ok-file: retired-citations THEORY-097 — Proposed; filed in the same batch, named in Connections, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-100 — Proposed; the crow report-correlate account filed alongside, named in Connections for contrast, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-830 — Proposed; the general claim this measurement was filed to support, held apart when the title was narrowed -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account of what consciousness evidence can settle that this result bears on, not tested by it -->
 
 # THEORY-102: Ventral code is sustained; prefrontal is transient
 

@@ -59,10 +59,10 @@ summary: >-
 bears_on:
 - QUESTION-448
 ---
-<!-- inactive-ok-file: THEORY-170 — Proposed; Jakobson's point, CLAIM-033's prior statement -->
-<!-- inactive-ok-file: CLAIM-236 — Rejected; the objection this claim answers, cited as answered -->
-<!-- inactive-ok-file: CLAIM-111 CLAIM-033 — Proposed; the criterion this claim reads and Jakobson's point it extends, cited as open, not settled -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations THEORY-170 — Proposed; Jakobson's point, CLAIM-033's prior statement -->
+<!-- pattern-ok-file: retired-citations CLAIM-236 — Rejected; the objection this claim answers, cited as answered -->
+<!-- pattern-ok-file: retired-citations CLAIM-111, CLAIM-033 — Proposed; the criterion this claim reads and Jakobson's point it extends, cited as open, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
 
 # CLAIM-214: Posterior criterion needs no alternative sets
 

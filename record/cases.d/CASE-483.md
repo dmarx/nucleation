@@ -31,7 +31,7 @@ summary: >-
   almost wholly on captured workers without those workers gaining any
   hold on its terms.
 ---
-<!-- inactive-ok-file: CLAIM-1924 — Proposed; the substitutable-contributor claim the case illustrates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1924 — Proposed; the substitutable-contributor claim the case illustrates -->
 
 # CASE-483: Amazon ants dependent on the workers they capture
 

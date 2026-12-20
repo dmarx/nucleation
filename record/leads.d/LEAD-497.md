@@ -52,8 +52,8 @@ summary: >-
   do it alone. The plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: ARG-319 ARG-320 CLAIM-1984 CLAIM-1991 CLAIM-1992 CLAIM-1993 THEORY-2640 THEORY-2641 THEORY-2642 THEORY-2643 THEORY-2644 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
-<!-- inactive-ok-file: ARG-321 ARG-322 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
+<!-- pattern-ok-file: retired-citations ARG-319, ARG-320, CLAIM-1984, CLAIM-1991, CLAIM-1992, CLAIM-1993, THEORY-2640, THEORY-2641, THEORY-2642, THEORY-2643, THEORY-2644 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations ARG-321, ARG-322 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
 
 # LEAD-497: Read Wienhues et al.'s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one
 

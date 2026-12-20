@@ -48,7 +48,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the record's own claim and a neighbouring account, named, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the record's own claim and a neighbouring account, named, nothing here rests on them -->
 # THEORY-974: Transcoder feature edges are input-invariant
 
 ## Source

@@ -55,8 +55,8 @@ summary: >-
   Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-179 — Proposed; the record's claims on addressability and on who pays for capture, cited as what the record holds -->
-<!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
+<!-- pattern-ok-file: retired-citations CLAIM-179 — Proposed; the record's claims on addressability and on who pays for capture, cited as what the record holds -->
+<!-- pattern-ok-file: retired-citations ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
 
 # CLAIM-1677: The perpetual newcomer is the limiting case of the service triad
 

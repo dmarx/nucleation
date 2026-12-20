@@ -37,7 +37,7 @@ summary: >-
 corroborates:
 - CLAIM-477
 ---
-<!-- inactive-ok-file: THEORY-1091 — Proposed; the neighbour cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1091 — Proposed; the neighbour cited as open -->
 
 # THEORY-1071: Quantum mechanics doesn't entail agential realism
 

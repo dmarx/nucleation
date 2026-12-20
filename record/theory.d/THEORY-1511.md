@@ -63,7 +63,7 @@ summary: >-
 corroborates:
 - CLAIM-558
 ---
-<!-- inactive-ok-file: THEORY-1541 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1541 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1511: Controlled ventilation weakens the diaphragm
 

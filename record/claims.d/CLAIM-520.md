@@ -49,8 +49,8 @@ summary: >-
   the record's constructions do not establish that corrigibility ought to
   be kept, is [ARG-042](../arguments.d/ARG-042.md), which this claim undercuts.
 ---
-<!-- inactive-ok-file: ARG-053 ARG-042 — Proposed or new; A's proposals of 2026-11-04 on emergency readiness, cited as open -->
-<!-- inactive-ok-file: THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations ARG-053, ARG-042 — Proposed or new; A's proposals of 2026-11-04 on emergency readiness, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-520: Corrective capacity's value is conditional
 

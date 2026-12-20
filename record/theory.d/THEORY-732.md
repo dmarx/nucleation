@@ -63,8 +63,8 @@ summary: >-
 corroborates:
 - CLAIM-498
 ---
-<!-- inactive-ok-file: THEORY-116 — Proposed; named in Connections, nothing here rests on it -->
-<!-- inactive-ok-file: CLAIM-498 — Proposed; the claim this reading corroborates, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-116 — Proposed; named in Connections, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-498 — Proposed; the claim this reading corroborates, nothing here rests on it -->
 
 # THEORY-732: Layerwise linearity explains mode connectivity
 

@@ -51,8 +51,8 @@ summary: >-
   no timing to entrain. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion the study tests -->
-<!-- inactive-ok-file: CASE-334 — new; the study this claim states -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the criterion the study tests -->
+<!-- pattern-ok-file: retired-citations CASE-334 — new; the study this claim states -->
 
 # CLAIM-904: Compensation does not need a block
 

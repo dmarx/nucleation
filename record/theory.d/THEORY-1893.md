@@ -33,7 +33,7 @@ summary: >-
   kinks, not Kane–Lubensky polarization. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2010 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2010 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-1893: Bistable metamaterial walls form φ⁴ kink lattice
 

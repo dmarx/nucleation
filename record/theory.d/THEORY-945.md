@@ -44,7 +44,7 @@ summary: >-
   method works as claimed is [THEORY-1231](THEORY-1231.md).
 ---
 
-<!-- inactive-ok-file: THEORY-1231 — Proposed; the wide form this entry was narrowed from, which extends it -->
+<!-- pattern-ok-file: retired-citations THEORY-1231 — Proposed; the wide form this entry was narrowed from, which extends it -->
 
 # THEORY-945: Mean field Q reduces many agents to two bodies
 

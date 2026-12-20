@@ -52,7 +52,7 @@ summary: >-
   ones, which remain open.
 ---
 
-<!-- inactive-ok-file: CASE-163 — Proposed or Open; the executed studies and leads the thesis is checked against, cited whatever their standing -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed or Open; the executed studies and leads the thesis is checked against, cited whatever their standing -->
 
 # CLAIM-1338: The record holds most of the series' research
 

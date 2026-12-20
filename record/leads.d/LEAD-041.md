@@ -39,9 +39,9 @@ summary: >-
   owed. Named in [QUESTION-268](../questions.d/QUESTION-268.md) and [CLAIM-440](../claims.d/CLAIM-440.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: TERM-076 — Proposed; the term the argument is stated in, cited in the dated note -->
-<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
-<!-- inactive-ok-file: CLAIM-440 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed; the term the argument is stated in, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-897, CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-440 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-041: Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives
 

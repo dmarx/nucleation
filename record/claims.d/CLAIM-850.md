@@ -53,8 +53,8 @@ summary: >-
   record had no claim relating them. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: TERM-142 CLAIM-810 CLAIM-846 ARG-129 — filed with this claim on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations TERM-142, CLAIM-810, CLAIM-846, ARG-129 — filed with this claim on 2026-11-21 -->
 
 
 # CLAIM-850: Chaos, criticality and cascades are distinct

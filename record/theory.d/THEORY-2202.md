@@ -42,9 +42,9 @@ summary: >-
   ([ARG-195](../arguments.d/ARG-195.md)) and is one of the three cases of [CLAIM-862](../claims.d/CLAIM-862.md).
   Proposed until confirmed by an independent derivation.
 ---
-<!-- inactive-ok-file: THEORY-2201 — Proposed; the reading of Takeuchi and Sano -->
-<!-- inactive-ok-file: THEORY-2198 ARG-195 CLAIM-862 — new or Proposed; this reading, the retrospective read beside it, and the entries it grounds -->
-<!-- inactive-ok-file: CLAIM-841 — Proposed; the claim whose KPZ row it grounds -->
+<!-- pattern-ok-file: retired-citations THEORY-2201 — Proposed; the reading of Takeuchi and Sano -->
+<!-- pattern-ok-file: retired-citations THEORY-2198, ARG-195, CLAIM-862 — new or Proposed; this reading, the retrospective read beside it, and the entries it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-841 — Proposed; the claim whose KPZ row it grounds -->
 
 # THEORY-2202: KPZ nonlinearity is relevant in one dimension
 

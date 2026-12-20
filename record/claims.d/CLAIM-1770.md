@@ -35,7 +35,7 @@ summary: >-
   A's, from §7 of the turn on preconditioning and inductive priors. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-785 CLAIM-1721 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-785, CLAIM-1721 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1770: Part of developmental intelligence is anticipating the inductive biases an acquisition introduces, so that an organization selects some of the conditions under which it will later select hypotheses
 

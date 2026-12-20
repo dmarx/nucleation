@@ -76,8 +76,8 @@ summary: >-
   among hidden layers. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2133 THEORY-2135 THEORY-2138 THEORY-2134 THEORY-2139 THEORY-212 — Proposed; readings this claim now rests on -->
-<!-- inactive-ok-file: CLAIM-781 THEORY-813 THEORY-2077 CLAIM-774 — Proposed or Deferred; the claims this applies and the works it rests on until read -->
+<!-- pattern-ok-file: retired-citations THEORY-2133, THEORY-2135, THEORY-2138, THEORY-2134, THEORY-2139, THEORY-212 — Proposed; readings this claim now rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-781, THEORY-813, THEORY-2077, CLAIM-774 — Proposed or Deferred; the claims this applies and the works it rests on until read -->
 
 # CLAIM-775: Parameterization allocates rates among modules
 

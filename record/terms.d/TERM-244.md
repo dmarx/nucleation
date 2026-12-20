@@ -30,7 +30,7 @@ summary: >-
   learning-based control, which it names as the comparators. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2261 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2261 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-244: developmental dual control
 

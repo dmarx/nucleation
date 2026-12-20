@@ -35,8 +35,8 @@ grounds:
 - CASE-378
 ---
 
-<!-- inactive-ok-file: THEORY-022 — Proposed; cited in prose for the contrast with the abelian case -->
-<!-- inactive-ok-file: CASE-378 — Proposed; the study this claim is grounded in, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-022 — Proposed; cited in prose for the contrast with the abelian case -->
+<!-- pattern-ok-file: retired-citations CASE-378 — Proposed; the study this claim is grounded in, filed in the same batch -->
 
 # CLAIM-972: Irreducible recovery is gated by competence
 

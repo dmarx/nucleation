@@ -52,7 +52,7 @@ summary: >-
 bears_on:
 - QUESTION-255
 ---
-<!-- inactive-ok-file: CLAIM-412 CLAIM-198 THEORY-063 — Proposed; claims and readings cited as open, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, CLAIM-198, THEORY-063 — Proposed; claims and readings cited as open, nothing here rests on them -->
 
 # THEORY-875: Phenomenal binding modelled as a sheaf condition
 

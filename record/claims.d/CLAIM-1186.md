@@ -61,7 +61,7 @@ summary: >-
   the fills' wording is the assistant's (Claude, in this session); adopting
   either is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1112 — Proposed; the owner's thesis this works out and the term it extends -->
+<!-- pattern-ok-file: retired-citations CLAIM-1112 — Proposed; the owner's thesis this works out and the term it extends -->
 
 # CLAIM-1186: Declared tests give a pseudometric on measures
 

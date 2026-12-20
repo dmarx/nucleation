@@ -49,7 +49,7 @@ summary: >-
   default in "organizational perspective". A claim using "organization"
   or "organized" should say which.
 ---
-<!-- inactive-ok-file: TERM-063 — Proposed; the rival criterion of agency, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-063 — Proposed; the rival criterion of agency, cited as open -->
 
 # TERM-074: organization
 

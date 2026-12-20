@@ -36,7 +36,7 @@ summary: >-
   brain's primary function is allostasis, is not part of this account;
   the authors themselves do not claim allostasis-first is correct.
 ---
-<!-- inactive-ok-file: THEORY-045 THEORY-057 THEORY-090 THEORY-093 — Proposed; the accounts this anatomy bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-057, THEORY-090, THEORY-093 — Proposed; the accounts this anatomy bears on, open -->
 
 # THEORY-291: Visceromotor regions form one intrinsic system
 

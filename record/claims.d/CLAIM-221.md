@@ -66,10 +66,10 @@ summary: >-
 bears_on:
 - QUESTION-073
 ---
-<!-- inactive-ok-file: CLAIM-151 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-111 CLAIM-137 — Proposed; cited as the claim that uses that model and the theses that rest on CLAIM-151, not as settled -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-160 CLAIM-171 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-111, CLAIM-137 — Proposed; cited as the claim that uses that model and the theses that rest on CLAIM-151, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-160, CLAIM-171 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-221: Intention-based rivals meet the defeat condition
 

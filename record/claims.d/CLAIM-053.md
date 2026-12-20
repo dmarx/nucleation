@@ -40,10 +40,10 @@ summary: >-
   insufficiency. The case against necessity is A12's asymmetry and A24's
   compensation hypothesis, neither in the manuscript.
 ---
-<!-- inactive-ok-file: CLAIM-091 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: ARG-021 ARG-020 — Rejected; the arguments this claim moved to -->
-<!-- inactive-ok-file: CLAIM-229 — Superseded; moved to arguments the same day, cited as the reply this claim received -->
-<!-- inactive-ok-file: CLAIM-486 — Proposed; the necessity half, cited as the conclusion of the arguments this claim moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-091 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations ARG-021, ARG-020 — Rejected; the arguments this claim moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-229 — Superseded; moved to arguments the same day, cited as the reply this claim received -->
+<!-- pattern-ok-file: retired-citations CLAIM-486 — Proposed; the necessity half, cited as the conclusion of the arguments this claim moved to -->
 
 # CLAIM-053: Manuscript omits the unnecessity argument
 

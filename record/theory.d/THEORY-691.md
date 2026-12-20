@@ -44,8 +44,8 @@ summary: >-
   about selves, not about consciousness or about what makes a person
   persist.
 ---
-<!-- inactive-ok-file: THEORY-458 THEORY-490 THEORY-681 THEORY-684 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-023 THEORY-043 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-458, THEORY-490, THEORY-681, THEORY-684 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-691: The self is a narrative centre of gravity
 

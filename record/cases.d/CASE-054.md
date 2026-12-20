@@ -37,7 +37,7 @@ summary: >-
   material, for [CLAIM-210](../claims.d/CLAIM-210.md). Partial: independence is a fact of
   geography no source states, and the kind is an analyst's.
 ---
-<!-- inactive-ok-file: CLAIM-137 CLAIM-217 — Proposed; the work-identity claim, the kind thesis and the uptake standard this case sits beside, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-217 — Proposed; the work-identity claim, the kind thesis and the uptake standard this case sits beside, open -->
 
 # CASE-054: Joking relationships: Crow, Hidatsa and Africa
 

@@ -52,7 +52,7 @@ summary: >-
 bears_on:
 - QUESTION-202
 ---
-<!-- inactive-ok-file: THEORY-286 — Proposed; the account this core was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-286 — Proposed; the account this core was split from and that extends it, cited as open -->
 
 # THEORY-738: Imbalanced max-margin optimum is simplex labels
 

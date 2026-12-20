@@ -51,7 +51,7 @@ summary: >-
   asked for is the assistant's (Claude, in this session); adopting either
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-603 CLAIM-670 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-603, CLAIM-670 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
 
 # LEAD-254: Index the resource-bounded constraint system's reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition
 
@@ -124,7 +124,7 @@ Open, at stage idea.
 Not addressed by A51, but the gap stated above is narrower than it says. "No entry defines reach per actor": [CLAIM-675](../claims.d/CLAIM-675.md) (Active, demonstrated) holds that "support that does the work shrinks what the party can reach unaided while support that covers only its shortfall does not", and [CLAIM-602](../claims.d/CLAIM-602.md) (Active, demonstrated) that the order in which supply and capacity are used, not the amount, decides it. That is step 3's construction for solo reach under supply, with its negative control (shortfall support), already demonstrated. What stays open is the authority index W, the four predicates per transition, and whether solo reach's shrinkage, not a price, moves the terms the other can offer ([CLAIM-1221](../claims.d/CLAIM-1221.md)). Narrow the lead to those, citing [CLAIM-675](../claims.d/CLAIM-675.md) for the rest. The owner's U32 holds that the series' proposed experiments are "largely already satisfied by prior work" ([CLAIM-1338](../claims.d/CLAIM-1338.md)). The note is the assistant's (Claude, in this session); whether to narrow, lower or close the lead is the owner's call. No status change.
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: SYNTHESIS-125 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-125 — Proposed; cited with its standing -->
 
 Two points from the revision of the manuscript's Article 3 (§3.7.4).
 

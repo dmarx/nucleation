@@ -55,7 +55,7 @@ summary: >-
   and is THEORY-1220, Proposed.
 ---
 
-<!-- inactive-ok-file: THEORY-1220 — Proposed; the wider thesis split from this entry, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1220 — Proposed; the wider thesis split from this entry, cited as open -->
 
 # THEORY-1139: Learned sheaf maps top heterophilic benchmarks
 

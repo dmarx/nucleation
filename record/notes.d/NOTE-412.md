@@ -31,13 +31,13 @@ summary: >-
   theory. The data cannot be shared.
 ---
 
-<!-- inactive-ok-file: LIT-496 — Proposed: the paper this note reads, placed by it -->
+<!-- pattern-ok-file: retired-citations LIT-496 — Proposed: the paper this note reads, placed by it -->
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test, whose verdict this reading bears on -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test, whose verdict this reading bears on -->
 
-<!-- inactive-ok-file: LIT-503 — Proposed: the founding statement whose predictions this paper tests, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: the founding statement whose predictions this paper tests, filed in the same batch -->
 
-<!-- inactive-ok-file: LIT-509 — Proposed: Moral Molecules, which this paper's limitations section announces, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-509 — Proposed: Moral Molecules, which this paper's limitations section announces, filed in the same batch -->
 
 # NOTE-412: Curry, Jones Chesters & Van Lissa 2019, the MAC-Q
 

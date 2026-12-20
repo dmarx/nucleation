@@ -50,7 +50,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-854 CLAIM-856 ARG-174 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
+<!-- pattern-ok-file: retired-citations CLAIM-854, CLAIM-856, ARG-174 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
 
 # CLAIM-855: Top directions may mark under-training
 

@@ -31,8 +31,8 @@ summary: >-
   premature satiation of appetite limits what will can do for emotional
   reward.
 ---
-<!-- inactive-ok-file: THEORY-067 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-029 THEORY-049 THEORY-054 THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-049, THEORY-054, THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->
 
 # NOTE-443: Précis of Breakdown of Will
 

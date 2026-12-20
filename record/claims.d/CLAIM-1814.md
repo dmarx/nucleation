@@ -36,7 +36,7 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1576 CLAIM-1577 THEORY-2450 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1576, CLAIM-1577, THEORY-2450 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1814: Allocating all inquiry by present estimates of developmental value can exclude the experiences through which those estimates would improve, so protected exploration maintains intelligence
 

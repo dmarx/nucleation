@@ -26,7 +26,7 @@ summary: >-
   whole of the claim once generation was demoted from realization to
   analogue.
 ---
-<!-- inactive-ok-file: CLAIM-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-071: Generation shares vocabulary, not mechanism
 

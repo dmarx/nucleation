@@ -20,7 +20,7 @@ summary: >-
   groups' distributions are permutations of one another. Chains, and
   relations as against a categorical label, stay with [QUESTION-010](QUESTION-010.md).
 ---
-<!-- inactive-ok-file: THEORY-199 — Proposed; named as the partial answer that stays with the parent, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-199 — Proposed; named as the partial answer that stays with the parent, not leaned on -->
 
 # QUESTION-249: If a map of a representation X of finite support keeps no information about a categorical concept A, how much information about X can it keep, and when does it keep that much?
 

@@ -21,7 +21,7 @@ summary: >-
   A's (ChatGPT, at A6 of the exchange "Universal Memory Schema Argument");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2144 — Proposed; the reading whose first stage the question is about -->
+<!-- pattern-ok-file: retired-citations THEORY-2144 — Proposed; the reading whose first stage the question is about -->
 
 # QUESTION-582: How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work?
 

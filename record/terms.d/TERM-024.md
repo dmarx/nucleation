@@ -33,7 +33,7 @@ summary: >-
   versus noncommuting operations on probability states, which classical
   stochastic maps also show.
 ---
-<!-- inactive-ok-file: CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # TERM-024: noncommutativity
 

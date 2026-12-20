@@ -37,8 +37,8 @@ integrates:
 - CLAIM-596
 - CLAIM-599
 ---
-<!-- inactive-ok-file: SYNTHESIS-013 SYNTHESIS-045 — Proposed; components, decisions and accounts cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-076 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-013, SYNTHESIS-045 — Proposed; components, decisions and accounts cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-076 — Proposed; cited with its standing -->
 
 # SYNTHESIS-078: Nothing simple identifies a productive nucleus
 

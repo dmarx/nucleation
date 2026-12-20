@@ -63,8 +63,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2134 THEORY-2146 THEORY-2140 — Proposed; readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-772 — Proposed or Deferred; the model this applies, the works it rests on until read, and the claims filed with it -->
+<!-- pattern-ok-file: retired-citations THEORY-2134, THEORY-2146, THEORY-2140 — Proposed; readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed or Deferred; the model this applies, the works it rests on until read, and the claims filed with it -->
 
 # CLAIM-767: Residual depth is a restatement chain
 

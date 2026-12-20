@@ -43,8 +43,8 @@ summary: >-
   prediction; intelligence judges when that activity will be fruitful. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1577 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1577 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # CLAIM-1735: A learner can foresee structural properties of an acquisition's consequences without representing the questions it will open
 

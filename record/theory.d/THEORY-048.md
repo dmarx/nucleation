@@ -46,7 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-056
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-036 — Proposed; named as neighbouring accounts, no relation declared -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-036 — Proposed; named as neighbouring accounts, no relation declared -->
 
 # THEORY-048: Biology implements psychological functions
 

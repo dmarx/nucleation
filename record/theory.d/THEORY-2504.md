@@ -81,7 +81,7 @@ constraint acting without being consumed is not the same notion, and
 [QUESTION-580](../questions.d/QUESTION-580.md) turns on that difference.
 
 ## Note of 2026-12-08: Deshpande and Gopalkrishnan, read
-<!-- inactive-ok-block: THEORY-2617 CLAIM-1969 — Proposed or new; the account that corrects this one, and the claim that applies it -->
+<!-- pattern-ok-block: retired-citations THEORY-2617, CLAIM-1969 — Proposed or new; the account that corrects this one, and the claim that applies it -->
 
 Read from arXiv v4 ([NOTE-2468](../notes.d/NOTE-2468.md)). The account needs correcting, and
 [THEORY-2617](THEORY-2617.md) `corrects` it. The paper proves that a minimal critical

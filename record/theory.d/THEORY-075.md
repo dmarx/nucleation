@@ -53,8 +53,8 @@ summary: >-
 answers:
 - QUESTION-007
 ---
-<!-- inactive-ok-file: THEORY-2268 — Proposed; the reading of Leffler, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-029 THEORY-054 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-2268 — Proposed; the reading of Leffler, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-054, THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-075: Moral obligation follows from valuing humanity
 

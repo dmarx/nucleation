@@ -46,7 +46,7 @@ summary: >-
   or affiliation; they studied one artwork, and call the link from forum
   power to placements unclear.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1181: r/place content is decided off the canvas
 

@@ -143,7 +143,7 @@ did not happen.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A24
 
-<!-- inactive-ok-file: ARG-252 — new; filed from A23 and A24 of the exchange on 2026-11-24 -->
+<!-- pattern-ok-file: retired-citations ARG-252 — new; filed from A23 and A24 of the exchange on 2026-11-24 -->
 
 A24 §2 (ChatGPT, 2026-11-24) reads this account correctly through
 [NOTE-408](../notes.d/NOTE-408.md) ("seven domains of morality through distinct game-theoretic

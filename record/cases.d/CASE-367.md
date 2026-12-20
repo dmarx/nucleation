@@ -75,7 +75,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2054 — Proposed; the case this study runs, the claim it was filed for, and the reading behind degree correction -->
+<!-- pattern-ok-file: retired-citations THEORY-2054 — Proposed; the case this study runs, the claim it was filed for, and the reading behind degree correction -->
 
 # CASE-367: Simulated engagement laboratory
 

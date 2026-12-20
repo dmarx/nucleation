@@ -77,7 +77,7 @@ summary: >-
 grounds:
 - CASE-357
 ---
-<!-- inactive-ok-file: TERM-118 — Proposed or new; the claim this extends, the term it uses, and the claim filed beside it -->
+<!-- pattern-ok-file: retired-citations TERM-118 — Proposed or new; the claim this extends, the term it uses, and the claim filed beside it -->
 
 # CLAIM-697: Resource-bound success; coverage is not delivery
 
@@ -154,6 +154,6 @@ No status change.
 A parallel ([NOTE-2160](../notes.d/NOTE-2160.md)): few-shot elicitation of a frozen model fits this resource-conditional disposition, with the number of demonstrations and the context window as operating budget.
 
 ## Note of 2026-11-22: coverage after forgetting, in a toy
-<!-- inactive-ok-file: CASE-371 — new; the run of LEAD-043 -->
+<!-- pattern-ok-file: retired-citations CASE-371 — new; the run of LEAD-043 -->
 
 [LEAD-043](../leads.d/LEAD-043.md)'s toy run ([CASE-371](../cases.d/CASE-371.md)) shows both sides of the coverage formula after a fact is fine-tuned away. After overwriting, the old value's probability stays above that of a value the model never held (0.002 to 0.004 against under 0.001), and coverage at N = 256 is 0.24 to 0.37 against 0.06 to 0.08: the fact has moved to a higher realization cost. After unlearning toward a uniform output, p is 1/16 for the true value and the never-held value alike, and coverage at N = 256 is 1.00 for both. There coverage reflects the size of the output space, not retention: the claim's point that coverage is not delivery, and that without a selector it says nothing.

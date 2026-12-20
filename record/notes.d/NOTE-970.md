@@ -37,7 +37,7 @@ summary: >-
   fails: one-point skewness alone produces the inequality. No information
   quantity is tied to the energy balance, and none is transferred.
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-970: Granero-Belinchón, Roux and Garnier — Scaling of information in turbulence
 
 ## Contribution

@@ -32,8 +32,8 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1471 CLAIM-1467 CLAIM-1470 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-126 — Proposed; the two sides of the question this refines -->
+<!-- pattern-ok-file: retired-citations CLAIM-1471, CLAIM-1467, CLAIM-1470 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-126 — Proposed; the two sides of the question this refines -->
 
 # QUESTION-553: When do constituents' affective communications constitute a composite's own affect, rather than only moving its behaviour?
 

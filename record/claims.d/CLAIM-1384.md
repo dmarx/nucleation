@@ -41,7 +41,7 @@ summary: >-
   be checked. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1381 — Open or new; the question and the claim on what ends the game -->
+<!-- pattern-ok-file: retired-citations CLAIM-1381 — Open or new; the question and the claim on what ends the game -->
 
 # CLAIM-1384: Link farms are self-amplification through cyclic grants, and trust seeds are its remedy
 

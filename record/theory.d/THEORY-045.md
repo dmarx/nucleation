@@ -70,8 +70,8 @@ summary: >-
 rivals:
 - THEORY-570
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-057 THEORY-055 — Proposed; the account's bearing on them is stated, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-570 — Proposed; the rival account of feeling, named as the dissent, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-057, THEORY-055 — Proposed; the account's bearing on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-570 — Proposed; the rival account of feeling, named as the dissent, not leaned on -->
 
 # THEORY-045: Felt affect is experience of the regulatory state
 

@@ -24,7 +24,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1059 — Proposed; cited as a neighbouring reading of developmental value, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1059 — Proposed; cited as a neighbouring reading of developmental value, nothing here rests on it -->
 
 
 # QUESTION-524: What are the query side's payoff and the equilibrium concept of a query–target game in its diagnostic and developmental forms, where the two sides are not opponents, and in coevolving dynamics where neither side's update is a best response?

@@ -47,8 +47,8 @@ summary: >-
   condition is not met. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-367 — Proposed; the claim this reading objects to -->
-<!-- inactive-ok-file: CLAIM-1030 CLAIM-1138 — new; the result and the alternative reading filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; the claim this reading objects to -->
+<!-- pattern-ok-file: retired-citations CLAIM-1030, CLAIM-1138 — new; the result and the alternative reading filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1199: Optimizer and network share conflict regulation
 

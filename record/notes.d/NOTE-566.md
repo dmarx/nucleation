@@ -24,7 +24,7 @@ summary: >-
   beyond ceilings; managers may favour the response least threatening to
   them.
 ---
-<!-- inactive-ok-file: THEORY-151 — Proposed; Longino, named for a parallel -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; Longino, named for a parallel -->
 
 # NOTE-566: "Exit, Voice, and Loyalty": Further Reflections and a Survey of Recent Contributions
 

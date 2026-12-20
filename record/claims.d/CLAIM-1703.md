@@ -39,9 +39,9 @@ summary: >-
   candidate claim of the turn on attentional hijacking. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1821 — Proposed; cited in the note of 2026-12-06 on A21 §5 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1821 — Proposed; cited in the note of 2026-12-06 on A21 §5 -->
 
-<!-- inactive-ok-file: CLAIM-1898 CLAIM-1930 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1898, CLAIM-1930 — Proposed or new; cited in the note of 2026-12-06 -->
 
 # CLAIM-1703: Retaining a question durably with its context separates its persisting significance from its claim on present attention, so curiosity need not capture activity to survive
 

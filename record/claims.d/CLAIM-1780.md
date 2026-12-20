@@ -46,7 +46,7 @@ summary: >-
   et al. learn a policy for a learner that does not develop (THEORY-2439). [THEORY-1249](../theory.d/THEORY-1249.md) tells against the policy clause. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2428 THEORY-2439 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations THEORY-2428, THEORY-2439 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # CLAIM-1780: A model of what acquisitions will bring about is separable from the valuation that chooses among them, and intelligence is the model
 

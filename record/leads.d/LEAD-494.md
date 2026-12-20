@@ -40,7 +40,7 @@ summary: >-
   the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CASE-483 — Proposed; Amazon ants dependent on the workers they capture -->
+<!-- pattern-ok-file: retired-citations CASE-483 — Proposed; Amazon ants dependent on the workers they capture -->
 
 # LEAD-494: Read Czechowski and Godzińska, Wheeler, Okasha and Godfrey-Smith on slave-making ants, for whether the captive workers resist and whom the parasite exploits
 

@@ -88,8 +88,8 @@ bears_on:
 - QUESTION-278
 - QUESTION-041
 ---
-<!-- inactive-ok-file: CLAIM-1777 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1777 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 
 # CLAIM-462: Effectiveness can grow as correctability decays
 
@@ -249,7 +249,7 @@ application returns arbitrariness in a new form (§5.3). An independent instance
 coming apart. Relation: corroborates.
 
 ## Note of 2026-11-17: oversight pushed past its operating capacity by volume, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- pattern-ok-file: retired-citations CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 A33 §1 of the exchange "Assess Depp Heard Abuse" (2026-11-15), after the
 owner pointed to the record's resource-boundedness (U16): "**Formal
@@ -280,7 +280,7 @@ No status changes.
 [CASE-316](../cases.d/CASE-316.md) runs [CASE-285](../cases.d/CASE-285.md)'s design. With the overseer's authority, information and reviewers fixed, raising only how soon the acting institution's actions become irreversible raised its benefit per action (0.025 to 0.572 in the model's measure) while the share of objectionable actions stopped in time fell from 0.994 to 0.396; the overseer was less busy as it lost effect, since it skips what is already beyond stopping. That is this claim's capacity to act and capacity to be corrected coming apart by timing alone, shown possible in a construction. [CLAIM-879](CLAIM-879.md), which states the result, carries `corroborates` to this claim. No status changes.
 
 ## Note of 2026-11-22: a construction with the enforcer gated, [LEAD-168](../leads.d/LEAD-168.md)
-<!-- inactive-ok-file: CLAIM-978 CLAIM-979 — new; LEAD-168's executed study and its two alternative readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-978, CLAIM-979 — new; LEAD-168's executed study and its two alternative readings -->
 
 [CASE-380](../cases.d/CASE-380.md) illustrates this claim in a stipulated model: the executive's
 capacity for effective action is the same whether or not its signal gates
@@ -294,7 +294,7 @@ counterfactual baseline. No change of status or title.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
-<!-- inactive-ok-file: CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §5 (ChatGPT) cites this claim accurately and sets it in a control-theoretic table, observability, controllability, correctability and self-governance, "not equivalent achievements": "An organization may possess considerable power to intervene in its constituents' conditions while possessing very poor knowledge of those conditions." What it adds is the sensor point, that an organization's reporters change their willingness to report with how earlier reports were treated, filed as [CLAIM-1544](CLAIM-1544.md) and [CLAIM-1553](CLAIM-1553.md). An application. The reading is the assistant's (Claude, in this session). No status change.
 

@@ -64,8 +64,8 @@ summary: >-
   attention is prioritization by a collection of interests, with no
   endorsement anywhere, and no historical condition.
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed, Open, Deferred or new; cited from the reading of Jennings 2026 as open -->
-<!-- inactive-ok-file: THEORY-120 — Proposed or Open; the reading and the question the claim bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed, Open, Deferred or new; cited from the reading of Jennings 2026 as open -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed or Open; the reading and the question the claim bears on, cited as open -->
 
 # CLAIM-539: Jennings's attention is Frankfurt with a process
 

@@ -59,7 +59,7 @@ complements:
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: THEORY-1420 — Proposed; A's proposals of 2026-11-04 and a reading's account, cited as filed, nothing here rests on their being settled beyond the rests_on -->
+<!-- pattern-ok-file: retired-citations THEORY-1420 — Proposed; A's proposals of 2026-11-04 and a reading's account, cited as filed, nothing here rests on their being settled beyond the rests_on -->
 
 # CLAIM-585: Sufficient budgets form a nonconvex up-set
 

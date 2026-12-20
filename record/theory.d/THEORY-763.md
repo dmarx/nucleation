@@ -63,7 +63,7 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
-<!-- inactive-ok-file: THEORY-776 — Proposed; the admissible version, cited for contrast, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-776 — Proposed; the admissible version, cited for contrast, nothing here rests on it -->
 # THEORY-763: Euler solutions below 1/3 can dissipate
 
 ## Source

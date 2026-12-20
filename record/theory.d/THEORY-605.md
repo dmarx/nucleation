@@ -29,7 +29,7 @@ summary: >-
   outside the ontological-models framework.
 ---
 
-<!-- inactive-ok-file: THEORY-485 THEORY-586 THEORY-621 THEORY-630 THEORY-631 — Proposed; accounts that read or answer this theorem, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-485, THEORY-586, THEORY-621, THEORY-630, THEORY-631 — Proposed; accounts that read or answer this theorem, named, not leaned on -->
 
 # THEORY-605: Preparation independence makes ψ ontic
 

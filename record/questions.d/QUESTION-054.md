@@ -26,8 +26,8 @@ summary: >-
   system) asserts one. [CLAIM-025](../claims.d/CLAIM-025.md) and [CLAIM-099](../claims.d/CLAIM-099.md) speak of a governing
   organization among regimes, so the answer matters to this line.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-285 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-285 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-054: Is there a governing level among an agent's regimes, a system that specifies control apart from the systems that carry it out, or is governance the interaction of the regimes themselves?
 
@@ -100,7 +100,7 @@ aggregation rule no process controls is itself a governing level, is
 untouched.
 
 ## Note of 2026-11-20: Tomasello on tiers of control, read
-<!-- inactive-ok-file: THEORY-2101 — Proposed or Unavailable; the account and the book -->
+<!-- pattern-ok-file: retired-citations THEORY-2101 — Proposed or Unavailable; the account and the book -->
 
 Tomasello's model of agency ([LIT-2899](../literature.d/LIT-2899.md), read in [NOTE-2191](../notes.d/NOTE-2191.md); account
 [THEORY-2101](../theory.d/THEORY-2101.md); with [LIT-2913](../literature.d/LIT-2913.md)) gives a direct answer within one

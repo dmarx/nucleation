@@ -44,7 +44,7 @@ summary: >-
   emotion categories differ by mode of readiness, stays [THEORY-055](THEORY-055.md)'s
   question, Proposed against the rival [THEORY-057](THEORY-057.md).
 ---
-<!-- inactive-ok-file: THEORY-055 THEORY-057 — Proposed; the account this is split from and its rival -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-057 — Proposed; the account this is split from and its rival -->
 
 # THEORY-2334: Frijda characterizes emotion as action readiness with control precedence
 

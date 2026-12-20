@@ -65,7 +65,7 @@ summary: >-
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: THEORY-118 THEORY-120 — Proposed; the rival declared here and the accounts named in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-118, THEORY-120 — Proposed; the rival declared here and the accounts named in prose -->
 
 # THEORY-119: The alternate possibilities principle is false
 

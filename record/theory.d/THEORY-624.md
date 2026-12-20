@@ -68,9 +68,9 @@ bears_on:
 - QUESTION-032
 - QUESTION-228
 ---
-<!-- inactive-ok-file: THEORY-1236 — Proposed; filed beside this reading by the twenty-fourth status review: the relative definition of agency the paper proposes -->
-<!-- inactive-ok-file: CLAIM-168 CLAIM-174 THEORY-036 THEORY-249 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited for the position it states, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1236 — Proposed; filed beside this reading by the twenty-fourth status review: the relative definition of agency the paper proposes -->
+<!-- pattern-ok-file: retired-citations CLAIM-168, CLAIM-174, THEORY-036, THEORY-249 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited for the position it states, not leaned on -->
 
 # THEORY-624: Agent-or-device is observer-relative
 

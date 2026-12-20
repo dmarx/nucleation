@@ -46,7 +46,7 @@ summary: >-
 corroborates:
 - CLAIM-160
 ---
-<!-- inactive-ok-file: CLAIM-221 THEORY-511 THEORY-665 — Proposed; the objection, the rational-speech-act account and the neighbouring accounts of illocution and assertion, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-221, THEORY-511, THEORY-665 — Proposed; the objection, the rational-speech-act account and the neighbouring accounts of illocution and assertion, cited as open -->
 
 # THEORY-444: Meaning works through recognized intention
 
@@ -137,7 +137,6 @@ work could have counted as not meaning. Grice's cases sort the other way.
 
 ## Note of 2026-11-12: natural meaning in the debugger's "means", from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CLAIM-649 — filed from the same exchange, Proposed -->
 A3 §5 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) relays this reading's
 split between natural meaning and the intended meaning of an utterance,
 accurately, as the boundary the record keeps. The owner's "that *means*
@@ -151,7 +150,7 @@ non-factive, designed sense nearer the bus bell ([CASE-243](../cases.d/CASE-243.
 status changes.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
-<!-- inactive-ok-file: THEORY-2105 — Proposed; the readings' accounts -->
+<!-- pattern-ok-file: retired-citations THEORY-2105 — Proposed; the readings' accounts -->
 
 Tomasello's cooperation model ([LIT-2910](../literature.d/LIT-2910.md), [NOTE-2210](../notes.d/NOTE-2210.md); account
 [THEORY-2105](THEORY-2105.md); with [LIT-2914](../literature.d/LIT-2914.md)) keeps the Gricean communicative

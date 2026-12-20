@@ -53,7 +53,7 @@ One figure of single runs on validation error, and ablation tables at
 full data. Pretraining and unlabelled data are not counted as cost.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2059 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2059 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Hernandez and colleagues ([THEORY-2059](THEORY-2059.md)) use the same measure, from-
 scratch data equivalence, and generalize it to a power law in fine-tuning

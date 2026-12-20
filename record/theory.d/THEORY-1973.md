@@ -36,7 +36,7 @@ summary: >-
   NOTE) without a relation. The wording is the reader's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-708 QUESTION-068 — new, Proposed or Deferred; the reading and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-708, QUESTION-068 — new, Proposed or Deferred; the reading and the entries it bears on -->
 
 # THEORY-1973: Determinism can't undermine the reactive attitudes
 

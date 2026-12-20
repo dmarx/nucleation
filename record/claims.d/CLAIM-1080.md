@@ -49,7 +49,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1027 CLAIM-1020 CASE-398 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1027, CLAIM-1020, CASE-398 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1080: All-or-none containments turn on tolerance
 

@@ -21,7 +21,7 @@ summary: >-
   that Hofstadter came to judge perhaps the best. Refutes fidelity as a
   count of preserved constraints (A4). Absent from the manuscript.
 ---
-<!-- inactive-ok-file: CLAIM-020 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-020 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CASE-011: Hofstadter's mother's translation
 

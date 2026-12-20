@@ -46,7 +46,7 @@ summary: >-
   their simulations show it once per phenotype, with unreported
   parameters, and fit no patient data.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1179: Over-precise harm prior blocks its own correction
 
@@ -89,7 +89,7 @@ change and a precision-lowering drug does not. More simulations cannot
 settle it.
 
 ## Note of 2026-11-22: the promote_when is not met
-<!-- inactive-ok-block: THEORY-2277 THEORY-2284 — new; filed by the lead search of 2026-11-22 -->
+<!-- pattern-ok-block: retired-citations THEORY-2277, THEORY-2284 — new; filed by the lead search of 2026-11-22 -->
 
 [LEAD-106](../leads.d/LEAD-106.md) found no study of either kind this entry's promote_when asks
 for. The nearest, [THEORY-2277](THEORY-2277.md), has trauma-exposed controls and eye

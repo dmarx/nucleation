@@ -41,7 +41,7 @@ summary: >-
   addition is its speculation. The wording is the reader's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 THEORY-1892 THEORY-1874 THEORY-1898 THEORY-1872 THEORY-1890 — new tmp codes, or Proposed; this account's source and reading, and accounts that explain or qualify it, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1892, THEORY-1874, THEORY-1898, THEORY-1872, THEORY-1890 — new tmp codes, or Proposed; this account's source and reading, and accounts that explain or qualify it, named and not leaned on -->
 
 # THEORY-1904: Task vectors add and negate task skills
 

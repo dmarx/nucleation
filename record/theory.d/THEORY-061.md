@@ -54,7 +54,7 @@ summary: >-
 bears_on:
 - QUESTION-062
 ---
-<!-- inactive-ok-file: THEORY-059 — Proposed; companion accounts in this batch, named for what each adds -->
+<!-- pattern-ok-file: retired-citations THEORY-059 — Proposed; companion accounts in this batch, named for what each adds -->
 
 # THEORY-061: Goals set accumulation parameters, not responses
 

@@ -49,7 +49,7 @@ summary: >-
   by which discretionary labour is drawn out. Proposed because the case is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-728 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-728 — filed from the same exchange, Proposed -->
 
 # CASE-288: Three hospitals obtaining extra work
 

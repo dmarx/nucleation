@@ -30,7 +30,7 @@ summary: >-
   file works for the factorization's components. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1724 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1724 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1830: A formal result should be held apart from its mechanism interpretation, its empirical hypothesis and its normative implication
 

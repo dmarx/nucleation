@@ -44,7 +44,7 @@ summary: >-
   wording is A's (ChatGPT, at A43 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1875 — Proposed or new; the separation and the cartel claim this one sets beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1875 — Proposed or new; the separation and the cartel claim this one sets beside -->
 
 # CLAIM-1933: Evaluative influence gained by delegation should not convert into constitutional authority
 

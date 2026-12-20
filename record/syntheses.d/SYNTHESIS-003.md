@@ -82,8 +82,8 @@ summary: >-
   SYNTHESIS scheme on 2026-11-07; it was admitted as an independent hypothesis under
   [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: CLAIM-623 CLAIM-616 CLAIM-618 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
-<!-- inactive-ok-file: SYNTHESIS-001 — filed from the same exchange, Superseded by CLAIM-615; the later thesis that rested on this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-623, CLAIM-616, CLAIM-618, CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-001 — filed from the same exchange, Superseded by CLAIM-615; the later thesis that rested on this one -->
 
 # SYNTHESIS-003: What persists is the organization, not repertoire
 

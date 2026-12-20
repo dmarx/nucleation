@@ -48,7 +48,7 @@ summary: >-
   the first half of [CLAIM-660](../claims.d/CLAIM-660.md), for this fungus.
 ---
 
-<!-- inactive-ok-file: CLAIM-660 — Proposed; the claim this account corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; the claim this account corroborates -->
 
 # THEORY-2655: The zombie ant's death site is a fungal adaptation
 

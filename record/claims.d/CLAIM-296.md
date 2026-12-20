@@ -60,7 +60,7 @@ bears_on:
 - QUESTION-101
 - QUESTION-097
 ---
-<!-- inactive-ok-file: CASE-201 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-201 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # CLAIM-296: Deployability is a relation, not a property
 

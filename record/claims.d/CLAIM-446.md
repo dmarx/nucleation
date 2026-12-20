@@ -148,12 +148,12 @@ bears_on:
 - QUESTION-325
 - QUESTION-045
 ---
-<!-- inactive-ok-file: THEORY-2583 ARG-301 — new or Rejected; the reading of Vervliet and Indekeu filed by the lead's run of 2026-12-08, cited in the note of that date -->
-<!-- inactive-ok-file: THEORY-2622 ARG-311 — new; the reading of Pittig and Wong filed by the lead's run of 2026-12-08, cited in the note of that date -->
-<!-- inactive-ok-file: THEORY-2607 ARG-303 — new; the reading of Korn et al. filed by the lead's run of 2026-12-08, cited in the note of that date -->
-<!-- inactive-ok-file: THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
-<!-- inactive-ok-file: ARG-025 — new or Proposed; filed by LEAD-076 on 2026-11-22 and cited in its note of that date, ARG-025 for the grading -->
-<!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the classification as Bartók et al. state it, cited in the note of 2026-10-25 for the class of each variant beside THEORY-963 (Active), which the reading of Lattimore and Szepesvári proposes supersede it; nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-2583, ARG-301 — new or Rejected; the reading of Vervliet and Indekeu filed by the lead's run of 2026-12-08, cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations THEORY-2622, ARG-311 — new; the reading of Pittig and Wong filed by the lead's run of 2026-12-08, cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations THEORY-2607, ARG-303 — new; the reading of Korn et al. filed by the lead's run of 2026-12-08, cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
+<!-- pattern-ok-file: retired-citations ARG-025 — new or Proposed; filed by LEAD-076 on 2026-11-22 and cited in its note of that date, ARG-025 for the grading -->
+<!-- pattern-ok-file: retired-citations THEORY-964 — Superseded by THEORY-963; the classification as Bartók et al. state it, cited in the note of 2026-10-25 for the class of each variant beside THEORY-963 (Active), which the reading of Lattimore and Szepesvári proposes supersede it; nothing here rests on it -->
 
 # CLAIM-446: Anxiety may be governance-maintained
 

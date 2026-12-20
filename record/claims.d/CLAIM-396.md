@@ -43,7 +43,7 @@ summary: >-
   hierarchical architecture from the direction of coupling.
 ---
 
-<!-- inactive-ok-file: CLAIM-167 — Proposed; the architecture claims this one qualifies, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-167 — Proposed; the architecture claims this one qualifies, open -->
 
 # CLAIM-396: Information direction follows drive, not coupling
 

@@ -65,7 +65,7 @@ summary: >-
   paper does not cite her. It does not give a rate, a recovery time, or any
   test of its extension to AI assistants.
 ---
-<!-- inactive-ok-file: THEORY-1545 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1545 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1521: Automated subtasks' skills decay unnoticed
 

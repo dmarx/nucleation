@@ -38,7 +38,7 @@ summary: >-
 bears_on:
 - QUESTION-452
 ---
-<!-- inactive-ok-file: THEORY-671 — Proposed; a candidate selection principle named for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-671 — Proposed; a candidate selection principle named for contrast -->
 
 # THEORY-1261: Driving bounds a network's thermodynamic space
 

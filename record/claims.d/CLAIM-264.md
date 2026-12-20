@@ -65,7 +65,7 @@ summary: 'The general content of [CLAIM-142](CLAIM-142.md), filed alone under [A
 complements:
 - CLAIM-302
 ---
-<!-- inactive-ok-file: CLAIM-142 CLAIM-187 CLAIM-190 CLAIM-193 — Proposed; cited for what each holds or applies, open, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-142, CLAIM-187, CLAIM-190, CLAIM-193 — Proposed; cited for what each holds or applies, open, not settled -->
 
 # CLAIM-264: Probe equivalence coarser than isomorphism
 

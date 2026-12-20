@@ -44,7 +44,7 @@ summary: >-
   classifier or a regulator interprets in this sense. That is the cost
   [CLAIM-411](../claims.d/CLAIM-411.md) names. Adopted 2026-10-29, with significance kept apart from efficacy.
 ---
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the terms and claims filed with this one from the same exchange, cited as open, nothing here rests on their adoption -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the terms and claims filed with this one from the same exchange, cited as open, nothing here rests on their adoption -->
 
 # TERM-073: interpretation
 

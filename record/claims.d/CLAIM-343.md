@@ -57,8 +57,8 @@ summary: >-
 bears_on:
 - QUESTION-223
 ---
-<!-- inactive-ok-file: THEORY-497 — Proposed; cited for what each measure or account computes, not as settled -->
-<!-- inactive-ok-file: THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-497 — Proposed; cited for what each measure or account computes, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-343: No ΦID for three or more parts
 

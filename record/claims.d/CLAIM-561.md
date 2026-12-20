@@ -55,7 +55,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: ARG-053 — Rejected; the argument this claim undercuts -->
+<!-- pattern-ok-file: retired-citations ARG-053 — Rejected; the argument this claim undercuts -->
 
 # CLAIM-561: Mobilize early though cancellation is likely
 

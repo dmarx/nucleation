@@ -22,7 +22,7 @@ summary: >-
   representation, otherwise "character-like structural signature". None
   has yet been constructed for any communicative case.
 ---
-<!-- inactive-ok-file: THEORY-167 — Proposed; cited only to rule out a name clash -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; cited only to rule out a name clash -->
 
 # TERM-041: character-like signature
 

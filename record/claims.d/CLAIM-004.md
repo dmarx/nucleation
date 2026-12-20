@@ -66,9 +66,9 @@ summary: >-
   (§4) names structural reorganization but gives no criterion.
 ---
 <!-- ref::uses-file: TERM-030 — the passive/active distinction is between a change in the configuration of the communicative situation and a change in the act configured, which is TERM-030's sense; until 2026-10-27 it used TERM-016, now Superseded -->
-<!-- inactive-ok-file: ARG-004 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: CLAIM-006 TERM-016 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-129 — Proposed; later re-derivations of this distinction, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-004 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-006, TERM-016 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-129 — Proposed; later re-derivations of this distinction, cited as open -->
 
 # CLAIM-004: Some translation differences change the act
 

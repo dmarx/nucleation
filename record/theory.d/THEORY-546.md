@@ -61,7 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-043
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-531 THEORY-650 THEORY-681 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-447, THEORY-531, THEORY-650, THEORY-681 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
 
 # THEORY-546: Persons persist by psychological continuity
 

@@ -88,7 +88,7 @@ works:
 - organizational-origins-of-misalignment
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CASE-249 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CASE-249 — Proposed; filed from the same exchange -->
 
 # CLAIM-662: Recognizing more demands can only add violations
 

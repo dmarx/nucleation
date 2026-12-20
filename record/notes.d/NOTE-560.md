@@ -23,7 +23,7 @@ summary: >-
   plausibly the norm in the special sciences, which makes higher-level
   causes autonomous.
 ---
-<!-- inactive-ok-file: THEORY-048 — Proposed; named for a parallel, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-048 — Proposed; named for a parallel, nothing here rests on it -->
 
 # NOTE-560: Nonreductive Physicalism and the Limits of the Exclusion Principle
 

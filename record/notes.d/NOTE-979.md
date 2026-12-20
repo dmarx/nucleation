@@ -35,7 +35,7 @@ summary: >-
   are refined to overlap classes. Simon–Ando aggregation is treated as the
   approximate limiting case, without error bounds.
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-607 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-607 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-979: Shpak, Stadler, Wagner and Hermisson — Aggregation of variables and system decomposition
 
 ## Contribution

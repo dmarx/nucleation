@@ -44,7 +44,7 @@ summary: >-
   carry the next), and bears on [QUESTION-481](../questions.d/QUESTION-481.md). The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1931 — new; community appropriation, which A48 would sharpen with this reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-1931 — new; community appropriation, which A48 would sharpen with this reading -->
 
 # THEORY-1957: Property rights unbundle into five rights
 

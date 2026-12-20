@@ -38,7 +38,7 @@ defined, and show which fail when the learner's own learning changes the
 tasks it will face.
 
 ## Note of 2026-11-23: the lead run
-<!-- inactive-ok-file: CLAIM-1197 CLAIM-1036 CLAIM-1130 ARG-227 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1197, CLAIM-1036, CLAIM-1130, ARG-227 — new; filed by the lead run of 2026-11-23 -->
 
 Not held before: no claim stated the conditions or a counterexample.
 Filed, all Proposed and demonstrated:

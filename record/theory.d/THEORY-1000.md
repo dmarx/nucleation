@@ -50,7 +50,7 @@ summary: >-
   pairs and two small distributions. The paper's own diagnostic is what
   would let a single new setting be checked without exhaustive patching.
 ---
-<!-- inactive-ok-file: THEORY-1021 — Proposed; the method author's account, set beside this one -->
+<!-- pattern-ok-file: retired-citations THEORY-1021 — Proposed; the method author's account, set beside this one -->
 # THEORY-1000: Corrected attribution patching is a good prefilter
 
 ## Source

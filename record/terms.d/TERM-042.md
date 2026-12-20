@@ -42,8 +42,8 @@ draws_on:
 - THEORY-012
 - THEORY-168
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; cited for its note on which version of Contextuality-by-Default to cite -->
-<!-- inactive-ok-file: TERM-002 — Superseded; replaced by this entry, and cited as the history it corrects -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; cited for its note on which version of Contextuality-by-Default to cite -->
+<!-- pattern-ok-file: retired-citations TERM-002 — Superseded; replaced by this entry, and cited as the history it corrects -->
 
 # TERM-042: communicative object (constraint system)
 

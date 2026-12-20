@@ -23,8 +23,8 @@ summary: >-
   of its own potential (confidence and metacognition paradigms). The
   claims are tested where the layers come apart.
 ---
-<!-- inactive-ok-file: CLAIM-1477 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-440 CLAIM-439 — Proposed or Open; the account and candidate this question would test, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1477 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, CLAIM-439 — Proposed or Open; the account and candidate this question would test, cited as open -->
 
 # QUESTION-266: Can felt valence be operationalized, for systems that report and systems that cannot, by three layers measured independently, an ordering serving as the negotiation's potential in the system's conflicts, a hedonic marker that does not depend on choice, and the system's own model of its potential, and do the layers dissociate where the potential account and its rivals say they should?
 

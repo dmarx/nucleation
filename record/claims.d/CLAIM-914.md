@@ -59,7 +59,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-340 — Proposed; the construction this claim rests on, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations CASE-340 — Proposed; the construction this claim rests on, filed in the same batch -->
 
 # CLAIM-914: Golub–Jackson wisdom fails with many closed groups
 

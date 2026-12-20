@@ -28,7 +28,7 @@ summary: >-
   from linear growth plus energy-neutral nonlinear mixing is a conjecture,
   from a 2 × 2 model.
 ---
-<!-- inactive-ok-file: THEORY-323 — Proposed; the accounts this reading files -->
+<!-- pattern-ok-file: retired-citations THEORY-323 — Proposed; the accounts this reading files -->
 
 # NOTE-839: Trefethen et al. — Hydrodynamic Stability Without Eigenvalues
 

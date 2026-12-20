@@ -20,7 +20,7 @@ summary: >-
   collective form without will or authorization. This is the
   will-organization form.
 ---
-<!-- inactive-ok-file: THEORY-1279 — Proposed or Open; Tsoukas and Chia's mechanism of category extension, and the outward route filed as a question -->
+<!-- pattern-ok-file: retired-citations THEORY-1279 — Proposed or Open; Tsoukas and Chia's mechanism of category extension, and the outward route filed as a question -->
 
 # QUESTION-364: When an agent's own processes revise its will-organization, what makes the result the continuation of that agent's will rather than a replacement authored by something else, and how can a history of authorization count when the standards for reading authorization are themselves revised?
 

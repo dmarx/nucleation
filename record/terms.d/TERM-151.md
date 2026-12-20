@@ -35,8 +35,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2310 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: TERM-152 THEORY-162 CLAIM-943 CLAIM-942 — Proposed; the term filed with this, and the entries it is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2310, CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations TERM-152, THEORY-162, CLAIM-943, CLAIM-942 — Proposed; the term filed with this, and the entries it is stated against -->
 
 # TERM-151: direction of fit
 
@@ -67,7 +67,7 @@ can ([CLAIM-942](../claims.d/CLAIM-942.md)).
   to its object, not about what the test says.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 CLAIM-965 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, CLAIM-965 — Proposed; filed for LEAD-215 -->
 
 A case for this term's criterion that the thing as it stands, not the
 test's wording, sets the direction. In Freeman and Pfenning's refinement
@@ -79,7 +79,7 @@ outside the type system. So the direction does not divide inferred from
 checked types there ([CLAIM-965](../claims.d/CLAIM-965.md)). The definition stands.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 ARG-211 CLAIM-974 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260, ARG-211, CLAIM-974 — Proposed; filed for LEAD-215 -->
 
 Two cases from Davies and Pfenning's bidirectional checker
 ([THEORY-2260](../theory.d/THEORY-2260.md); [NOTE-2351](../notes.d/NOTE-2351.md)). A failing ascription is world to word
@@ -96,7 +96,7 @@ applied to and word to world toward those who read it. The definition
 stands; whether to add that distinction is the owner's call.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 CLAIM-975 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262, CLAIM-975 — Proposed; filed for LEAD-215 -->
 
 Two cases for this term (case and qualification; no edge). Liquid type
 inference ([THEORY-2262](../theory.d/THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) is informative update in the
@@ -136,7 +136,7 @@ directions: the survey's modes can be reversed without changing who must
 fit (§6.5).
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A parallel (no edge). Martin-Löf's table of readings ([THEORY-2307](../theory.d/THEORY-2307.md);
 [NOTE-2419](../notes.d/NOTE-2419.md)) reads one form of judgement, a ∈ A, both as "a is an

@@ -62,7 +62,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-885 CLAIM-886 — new, filed with this case by LEAD-049 -->
+<!-- pattern-ok-file: retired-citations CLAIM-885, CLAIM-886 — new, filed with this case by LEAD-049 -->
 
 # CASE-322: Recoverable-specialists theorem checked
 

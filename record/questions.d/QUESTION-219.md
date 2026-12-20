@@ -21,9 +21,9 @@ summary: >-
   dissipative structures ([THEORY-072](../theory.d/THEORY-072.md), [THEORY-532](../theory.d/THEORY-532.md), [CLAIM-273](../claims.d/CLAIM-273.md), [QUESTION-085](QUESTION-085.md))
   but has not set flux beside its block and closure tests.
 ---
-<!-- inactive-ok-file: CASE-334 — new; LEAD-083's study of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-763 THEORY-776 THEORY-772 THEORY-821 — Skimmed or Proposed; the negative half of Onsager, cited as open -->
-<!-- inactive-ok-file: CLAIM-157 THEORY-257 THEORY-532 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-334 — new; LEAD-083's study of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-763, THEORY-776, THEORY-772, THEORY-821 — Skimmed or Proposed; the negative half of Onsager, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257, THEORY-532 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # QUESTION-219: Can a persistent pattern of transfer through a system, kept while its constituents are replaced, pick out a unit that neither a block test nor a closed collective mode finds, and what separates such organized throughput from mere transport?
 
 ## Why it is a question
@@ -118,7 +118,7 @@ solution to zero: a transfer with no spatial pattern and no persistence,
 which fails A5's conditions outright.
 
 ## Note of 2026-11-15: a soliton as a candidate, and what the flux criterion would still need
-<!-- inactive-ok-file: CLAIM-694 — Proposed or new; claims cited in the note of 2026-11-15 -->
+<!-- pattern-ok-file: retired-citations CLAIM-694 — Proposed or new; claims cited in the note of 2026-11-15 -->
 
 A4 of the exchange "Explain String Theory" offers a soliton as "a candidate individual whose identity is carried by a spatially extended pattern rather than a fixed set of constituents", with the caution that whether it meets this question's flux criterion "would still require measuring a conserved quantity's transport and showing more than mere throughput".
 

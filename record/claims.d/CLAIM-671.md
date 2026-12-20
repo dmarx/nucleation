@@ -105,10 +105,10 @@ summary: >-
   support it ([ARG-099](../arguments.d/ARG-099.md)). It bears on the owner's [QUESTION-460](../questions.d/QUESTION-460.md),
   for the vulnerability ground and for the bearer question.
 ---
-<!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
-<!-- inactive-ok-file: CLAIM-603 — Proposed; cited with their standing -->
-<!-- inactive-ok-file: CLAIM-096 QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
-<!-- inactive-ok-file: THEORY-2582 THEORY-2627 THEORY-2613 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations ARG-099 — filed from the same exchange, Rejected -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-096, QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
+<!-- pattern-ok-file: retired-citations THEORY-2582, THEORY-2627, THEORY-2613 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-671: Imposed vulnerability strengthens responsibility
 
@@ -285,7 +285,7 @@ power, not from consent. It says nothing of organizational transformation, so th
 touched. Relation: none (note only).
 
 ## Note of 2026-11-17: responsibility can grow without authority, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: TERM-124 — Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed -->
 
 A71 §2E of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), surveying sources of legitimacy for the owner's U31 ([QUESTION-485](../questions.d/QUESTION-485.md)), takes role-based responsibility and vulnerability as the fifth. Its example: an employer that makes employees dependent on company-controlled infrastructure "may acquire additional responsibilities as the employees become increasingly vulnerable to its discretionary decisions. But the mere existence of dependence cannot by itself establish the obligation." It relays this claim correctly, as making "the inference conditional on an independently justified principle of responsibility".
 
@@ -341,7 +341,7 @@ where the agent also created the expectation or holds the decision, which
 is [CLAIM-690](CLAIM-690.md)'s condition. No status change.
 
 ## Note of 2026-12-09: the exchange "Parasitic life strategies", A19 §II.4
-<!-- inactive-ok-file: CLAIM-670 — Proposed or Unavailable; the neighbouring claim and Goodin's book, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed or Unavailable; the neighbouring claim and Goodin's book, cited with their standing -->
 
 A19 (ChatGPT, 2026-12-08) reports Clare Palmer ("The Idea of the
 Domesticated Animal Contract", 1997, and *Animal Ethics in Context*, 2010;

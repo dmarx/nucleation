@@ -60,7 +60,7 @@ bears_on:
 - QUESTION-025
 - QUESTION-150
 ---
-<!-- inactive-ok-file: CLAIM-119 — Proposed or open; cited as the accounts this one sits beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-119 — Proposed or open; cited as the accounts this one sits beside -->
 
 # THEORY-196: Hyperbolic trees need bits linear in depth
 

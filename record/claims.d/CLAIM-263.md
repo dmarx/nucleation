@@ -92,9 +92,9 @@ complements:
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-993 CLAIM-994 CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-986 — Proposed; Zoom In's universality hypothesis, cited as what the test would probe -->
-<!-- inactive-ok-file: THEORY-115 THEORY-116 THEORY-108 CLAIM-187 — Proposed; the readings the protocol is assembled from, a case for it, and the claim that carries it further, open -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-993, CLAIM-994, CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-986 — Proposed; Zoom In's universality hypothesis, cited as what the test would probe -->
+<!-- pattern-ok-file: retired-citations THEORY-115, THEORY-116, THEORY-108, CLAIM-187 — Proposed; the readings the protocol is assembled from, a case for it, and the claim that carries it further, open -->
 
 # CLAIM-263: Barrier after alignment marks another mechanism
 

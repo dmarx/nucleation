@@ -36,7 +36,7 @@ summary: >-
   systems in general, only that large deviations do not deliver it and
   that in the cycling case it has no limit.
 ---
-<!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # THEORY-1370: Large deviations fix only exit time's exponent
 

@@ -29,7 +29,7 @@ summary: >-
   compression, and is never evaluated numerically. A VIB variant with
   label-dependent learned priors gains about 2.5 points on CIFAR-10.
 ---
-<!-- inactive-ok-file: THEORY-035 — Rejected; the account whose Connections names this paper -->
+<!-- pattern-ok-file: retired-citations THEORY-035 — Rejected; the account whose Connections names this paper -->
 
 # NOTE-742: Sefidgaran, Zaidi & Krasnowski — MDL and Generalization Guarantees for Representation Learning
 

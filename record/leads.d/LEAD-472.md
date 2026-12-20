@@ -37,8 +37,8 @@ summary: >-
   The plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1977 CLAIM-1978 — Proposed; filed from the same exchange and named as what the reading checks -->
-<!-- inactive-ok-file: THEORY-2660 THEORY-2659 THEORY-2661 THEORY-2662 CLAIM-2002 ARG-329 — Proposed, Skimmed, Rejected or new; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1977, CLAIM-1978 — Proposed; filed from the same exchange and named as what the reading checks -->
+<!-- pattern-ok-file: retired-citations THEORY-2660, THEORY-2659, THEORY-2661, THEORY-2662, CLAIM-2002, ARG-329 — Proposed, Skimmed, Rejected or new; filed by the lead's run of 2026-12-11 -->
 
 # LEAD-472: Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable
 

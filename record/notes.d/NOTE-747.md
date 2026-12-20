@@ -30,9 +30,9 @@ summary: >-
   organization. It gives no threshold for an additional agent and no
   formula beyond comparing total frustration.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question this work was filed for, on a set-aside line -->
-<!-- inactive-ok-file: CLAIM-170 CLAIM-174 CLAIM-168 — Open or Proposed; the question, answers and objection this reading bears on, open -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection any account must meet, not as standing -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question this work was filed for, on a set-aside line -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-174, CLAIM-168 — Open or Proposed; the question, answers and objection this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection any account must meet, not as standing -->
 
 # NOTE-747: Watson — Agency, Goal-Directed Behavior, and Part-Whole Relationships
 

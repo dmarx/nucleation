@@ -34,7 +34,7 @@ summary: >-
   self-prediction, the credibility of precedents and the order of lapse
   districts, stays [THEORY-067](THEORY-067.md)'s question, Proposed.
 ---
-<!-- inactive-ok-file: THEORY-067 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
 
 # THEORY-1117: Hyperbolic discounting yields bargaining interests
 

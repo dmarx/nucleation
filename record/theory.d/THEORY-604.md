@@ -51,7 +51,7 @@ summary: >-
 extends:
 - THEORY-729
 ---
-<!-- inactive-ok-file: THEORY-459 THEORY-690 — Proposed; the De Haro and Butterfield accounts named for their different use of the word -->
+<!-- pattern-ok-file: retired-citations THEORY-459, THEORY-690 — Proposed; the De Haro and Butterfield accounts named for their different use of the word -->
 
 # THEORY-604: Most dualities are adjunctions to an opposite
 

@@ -67,7 +67,7 @@ summary: >-
   integration. It is a scenario built from systems at different stages,
   not a sequence observed in any one.
 ---
-<!-- inactive-ok-file: THEORY-1211 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1211 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 
 # THEORY-1107: Organelles arise stepwise via protein import
 

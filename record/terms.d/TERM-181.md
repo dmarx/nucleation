@@ -31,7 +31,7 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — filed from the same exchange, Proposed -->
 
 # TERM-181: optimization jurisdiction
 

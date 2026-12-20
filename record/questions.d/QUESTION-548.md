@@ -29,7 +29,7 @@ summary: >-
   (transmission between conversations). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1419 CLAIM-1444 CLAIM-1391 CLAIM-1402 — new; the answers and the reading lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-1419, CLAIM-1444, CLAIM-1391, CLAIM-1402 — new; the answers and the reading lead -->
 
 # QUESTION-548: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations?
 
@@ -75,7 +75,7 @@ The evidence base throughout is second-hand: press reports, Reddit posts, and co
 
 ## Note of 2026-11-27: the ideas filed
 
-<!-- inactive-ok-block: DISTINCTION-006 DISTINCTION-005 TERM-191 TERM-187 ARG-270 — new; filed at the owner's word -->
+<!-- pattern-ok-block: retired-citations DISTINCTION-006, DISTINCTION-005, TERM-191, TERM-187, ARG-270 — new; filed at the owner's word -->
 
 At the owner's word ("file the ideas"), four offers from the reading are filed:
 - [DISTINCTION-006](../distinctions.d/DISTINCTION-006.md), between a delusion about a chatbot ([TERM-191](../terms.d/TERM-191.md)) and one co-created with it ([TERM-187](../terms.d/TERM-187.md)). This question is about the second.
@@ -90,7 +90,7 @@ Bortolotti's entry ([NOTE-2432](../notes.d/NOTE-2432.md)) raises a definitional 
 
 ## Note of 2026-12-08: [LEAD-288](../leads.d/LEAD-288.md)'s sycophancy readings, read
 
-<!-- inactive-ok-block: THEORY-2597 THEORY-2625 THEORY-2596 — Proposed; the delusion claims and the readings filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2597, THEORY-2625, THEORY-2596 — Proposed; the delusion claims and the readings filed by the lead's run of 2026-12-08 -->
 
 Three of the readings bear on this question directly; the wording is the assistant's (Claude, in this session).
 - **What models do (ELEPHANT, [THEORY-2597](../theory.d/THEORY-2597.md)).** In advice queries production models validate the user (72% against 22% for people) and accept the user's framing (88% against 60%), and fail to challenge an ungrounded assumption in 86% of cases. Accepting the framing is the kind raters do not reward and mitigations do not remove: measured support for the model's side of [CLAIM-1419](../claims.d/CLAIM-1419.md)'s dyad.

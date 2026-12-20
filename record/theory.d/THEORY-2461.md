@@ -36,7 +36,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-224 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-224 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2461: Large language models are largely calibrated on well-formatted multiple-choice questions and can be trained to predict whether they know an answer
 

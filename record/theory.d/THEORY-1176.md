@@ -40,7 +40,7 @@ summary: >-
   moderator (d = .79) as a plan effect, a mis-statement left with
   [THEORY-904](THEORY-904.md)'s note.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1176: If-then plans work only with a strong active goal
 

@@ -64,7 +64,7 @@ draws_on:
 - THEORY-1132
 - THEORY-1156
 ---
-<!-- inactive-ok-file: CLAIM-202 — Proposed; the record's theses and measures this design would test, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-202 — Proposed; the record's theses and measures this design would test, cited as open -->
 
 # CASE-185: Direct and relay translations, three languages
 

@@ -73,10 +73,10 @@ summary: >-
   outside the line. The account adds nothing of its own; its standing is
   its components'.
 ---
-<!-- inactive-ok-file: SYNTHESIS-095 — Proposed; the split of organizational-normativity and the new line's account, cited at version 2 -->
-<!-- inactive-ok-file: SYNTHESIS-038 SYNTHESIS-091 SYNTHESIS-092 SYNTHESIS-094 — Proposed; the line's account, the sibling part accounts and a citation -->
-<!-- inactive-ok-file: TERM-122 ARG-103 THEORY-1859 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: TERM-012 — Deferred; the definition TERM-122 rivals, set aside -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-095 — Proposed; the split of organizational-normativity and the new line's account, cited at version 2 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-038, SYNTHESIS-091, SYNTHESIS-092, SYNTHESIS-094 — Proposed; the line's account, the sibling part accounts and a citation -->
+<!-- pattern-ok-file: retired-citations TERM-122, ARG-103, THEORY-1859 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-012 — Deferred; the definition TERM-122 rivals, set aside -->
 
 # SYNTHESIS-093: Duties of governing what others depend on
 

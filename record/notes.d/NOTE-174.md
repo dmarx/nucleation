@@ -31,7 +31,7 @@ summary: >-
   all times, may be held at different times for different systems, and
   there is no coherent global view and no quantum state of the universe.
 ---
-<!-- inactive-ok-file: LIT-133 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-133 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
 
 # NOTE-174: Rovelli — The relational interpretation (RQM)
 

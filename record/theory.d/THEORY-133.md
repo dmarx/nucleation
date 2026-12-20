@@ -50,7 +50,7 @@ summary: >-
 bears_on:
 - QUESTION-213
 ---
-<!-- inactive-ok-file: THEORY-048 — Proposed; named for a parallel, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-048 — Proposed; named for a parallel, nothing here rests on it -->
 
 # THEORY-133: Higher-level properties can be the real causes
 

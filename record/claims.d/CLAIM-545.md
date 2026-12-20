@@ -113,10 +113,10 @@ summary: >-
   CLAIM-545 at the synthesis review of 2026-11-07 ([ADR-078](../decisions.d/ADR-078.md)),
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: CLAIM-1712 CLAIM-1794 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-616 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
-<!-- inactive-ok-file: TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
-<!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13, the term proposed from this claim's domination clause and the claim that uses it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1712, CLAIM-1794, SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-616 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
+<!-- pattern-ok-file: retired-citations TERM-086, THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; filed 2026-11-13, the term proposed from this claim's domination clause and the claim that uses it -->
 
 # CLAIM-545: Free will as governance of one's governability
 
@@ -340,7 +340,7 @@ Both sit near this claim's domination as control over the relations
 through which demands become effective. Note only; no relation proposed.
 
 ## Note of 2026-11-17: the wrong the domination clause names, stated informally, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 
 A9 §8 of the exchange "Assess Depp Heard Abuse" (2026-11-15) compares a
 thief with someone who "systematically makes you dependent, fearful, and

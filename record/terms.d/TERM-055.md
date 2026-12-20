@@ -28,7 +28,7 @@ complements:
 - TERM-085
 - TERM-115
 ---
-<!-- inactive-ok-file: TERM-113 TERM-112 CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-113, TERM-112, CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
 
 # TERM-055: operational availability
 

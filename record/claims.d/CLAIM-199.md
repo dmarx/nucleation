@@ -80,10 +80,10 @@ bears_on:
 - QUESTION-016
 - QUESTION-110
 ---
-<!-- inactive-ok-file: CLAIM-944 TERM-150 — new, filed by LEAD-100 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-087 — Proposed; the Blackwell thesis and the improvement claim this reconciles, cited as open -->
-<!-- inactive-ok-file: CLAIM-076 — Proposed; the blind-captioner design, cited as open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; the manuscript's thesis, cited as it stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-944, TERM-150 — new, filed by LEAD-100 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-087 — Proposed; the Blackwell thesis and the improvement claim this reconciles, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-076 — Proposed; the blind-captioner design, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; the manuscript's thesis, cited as it stood -->
 
 # CLAIM-199: Blackwell bounds what any receiver can use
 

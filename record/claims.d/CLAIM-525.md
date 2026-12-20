@@ -68,7 +68,7 @@ summary: >-
   It does not say Simondon rejects the quantitative theory, and it is not
   Simondon's mapping: his text is unread here.
 ---
-<!-- inactive-ok-file: CLAIM-151 CLAIM-171 CLAIM-251 — Proposed; the dispute this claim stays out of, and the line's operational alternative to a change of cover, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-171, CLAIM-251 — Proposed; the dispute this claim stays out of, and the line's operational alternative to a change of cover, cited as open -->
 <!-- ref::uses-file: TERM-028 — Blackwell's order, which holds the receiver and problem fixed and gives "the ceiling a rendering sets for a fixed receiver, which report fidelity needs", is fidelity as TERM-028's inferential sufficiency -->
 
 # CLAIM-525: Simondonian information changes the interpreter

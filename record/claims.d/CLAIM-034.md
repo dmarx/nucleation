@@ -36,7 +36,7 @@ summary: >-
 complements:
 - CLAIM-147
 ---
-<!-- inactive-ok-file: QUESTION-008 — Deferred; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
+<!-- pattern-ok-file: retired-citations QUESTION-008 — Deferred; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
 
 # CLAIM-034: Fidelity is one translation goal among several
 

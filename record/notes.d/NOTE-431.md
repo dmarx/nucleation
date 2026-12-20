@@ -30,8 +30,8 @@ summary: >-
   mediation in seven trials, and weighted outcome effect sizes (d = .49
   post and .69 follow-up against active treatments).
 ---
-<!-- inactive-ok-file: THEORY-051 THEORY-044 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: THEORY-050 THEORY-052 — Proposed; named in Connections as compatible transdiagnostic accounts -->
+<!-- pattern-ok-file: retired-citations THEORY-051, THEORY-044 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-050, THEORY-052 — Proposed; named in Connections as compatible transdiagnostic accounts -->
 
 
 # NOTE-431: Acceptance and Commitment Therapy: Model, Processes and Outcomes

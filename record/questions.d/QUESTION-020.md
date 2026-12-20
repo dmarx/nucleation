@@ -37,7 +37,7 @@ summary: >-
   improving the interpreter (§5), and an implication (§11); the trade-
   off itself was dropped without critique.
 ---
-<!-- inactive-ok-file: CLAIM-258 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # QUESTION-020: Can improving the interpreter substitute for information transmitted in the utterance, and at what rate–distortion trade-off?
 

@@ -32,8 +32,8 @@ summary: >-
   also infeasible in two cells. It does not say that no quantum model of
   concepts does better.
 ---
-<!-- inactive-ok-file: LIT-270 — Rejected; named as the later programme whose error this account traces, not as support -->
-<!-- inactive-ok-file: THEORY-013 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations LIT-270 — Rejected; named as the later programme whose error this account traces, not as support -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-545: Quantum concept model is classical underneath
 

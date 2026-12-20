@@ -42,10 +42,10 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-660 — Proposed; the claim the Dawkins readings bear on -->
-<!-- inactive-ok-file: CLAIM-661 — Proposed; the claim Fulda's distinction is tested against -->
-<!-- inactive-ok-file: CLAIM-1962 — Proposed; the claim Parise's split may instance -->
-<!-- inactive-ok-file: CASE-485 — Proposed; the thought experiment the readings bear on -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; the claim the Dawkins readings bear on -->
+<!-- pattern-ok-file: retired-citations CLAIM-661 — Proposed; the claim Fulda's distinction is tested against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1962 — Proposed; the claim Parise's split may instance -->
+<!-- pattern-ok-file: retired-citations CASE-485 — Proposed; the thought experiment the readings bear on -->
 
 # LEAD-495: Read Fulda, Parise and Dawkins on the manipulated host, for in what sense a parasite sets the ends its host's own machinery pursues
 

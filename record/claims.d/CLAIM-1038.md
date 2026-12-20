@@ -68,7 +68,7 @@ summary: >-
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-222 ARG-226 THEORY-148 — Proposed, Open or new; the owner's thesis, the term, the check, the arguments and the reading that bounds it -->
+<!-- pattern-ok-file: retired-citations ARG-222, ARG-226, THEORY-148 — Proposed, Open or new; the owner's thesis, the term, the check, the arguments and the reading that bounds it -->
 
 # CLAIM-1038: Diversity tracks richness via independent routes
 

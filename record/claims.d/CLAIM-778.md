@@ -81,10 +81,10 @@ grounds:
 uses:
 - TERM-132
 ---
-<!-- inactive-ok-file: CLAIM-1721 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-785 — Proposed; filed on 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-191 — Proposed; open, cited for what each holds -->
-<!-- inactive-ok-file: CLAIM-768 CLAIM-772 — Proposed; filed in this contribution of 2026-11-20 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1721 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-785 — Proposed; filed on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-191 — Proposed; open, cited for what each holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-768, CLAIM-772 — Proposed; filed in this contribution of 2026-11-20 -->
 
 # CLAIM-778: An entry's local freedoms narrow like a prior
 

@@ -22,8 +22,8 @@ summary: >-
   with explicit preservation of pragmatic constraints. The manuscript's
   Case III keeps alternating against text-only. Proposed, not run.
 ---
-<!-- inactive-ok-file: CLAIM-076 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-087 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-076 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-087 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-009: Text-image-caption chains, four conditions
 

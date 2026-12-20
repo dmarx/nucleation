@@ -55,7 +55,7 @@ summary: >-
   about organizations. Active as a report of one meta-analysis; whether an
   independent synthesis agrees is open.
 ---
-<!-- inactive-ok-file: CASE-314 THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-314, THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
 
 # THEORY-1424: Motor skills decay roughly linearly with disuse
 

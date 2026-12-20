@@ -51,7 +51,7 @@ summary: >-
   organization and cost where Mitchell put performance. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-519 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-519 — Proposed; cited in this filing of 2026-11-19 -->
 
 # TERM-131: learning
 
@@ -113,12 +113,12 @@ against what counterfactual ([TERM-117](TERM-117.md)'s comparator). Self-formati
 ([TERM-099](TERM-099.md)) is a narrower sense, learning that the self governs.
 
 ## Note of 2026-11-19: Brown and colleagues, read
-<!-- inactive-ok-file: THEORY-2062 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2062 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Brown and colleagues ([THEORY-2062](../theory.d/THEORY-2062.md); [NOTE-2160](../notes.d/NOTE-2160.md)) prompted version 2. Their in-context learning "occurs within the forward-pass upon each sequence", with "no gradient updates or fine-tuning, just increasing numbers of demonstrations given as conditioning", and the authors call it learning ("the model really does appear to learn these tasks at test time"). A first reading of this note took the absence of weight changes to count against it. The owner's view, adopted in version 2, is that learning from context in activation space is learning: of the model running in an episode, over the episode. [THEORY-169](../theory.d/THEORY-169.md) (conditioning and per-sequence weight updates differ in what state is kept, not in kind) agrees: what differs is the system and horizon over which organization is retained, not the kind of change. Pretraining, the outer loop, is learning of the weights over the model's life.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2059 THEORY-2060 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2059, THEORY-2060 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Hernandez and colleagues' effective data transferred ([THEORY-2059](../theory.d/THEORY-2059.md)) is
 a worked operationalization of the counterfactual cost this term asks for,
@@ -132,7 +132,7 @@ learning from the experience in this term's sense, which needs a
 counterfactual.
 
 ## Note of 2026-11-19: identifiability and localization of what is retained (the owner)
-<!-- inactive-ok-file: CLAIM-765 THEORY-2058 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-765, THEORY-2058 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The owner (2026-11-19) proposed distinguishing learning merely persisted
 into a stable representation from learning that is concretely indexable,
@@ -153,7 +153,7 @@ ruling. [THEORY-1024](../theory.d/THEORY-1024.md) suggests a third property, edi
 apart from localization.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2095 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094, THEORY-2095 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Kuhn's exemplars ([THEORY-2095](../theory.d/THEORY-2095.md), [THEORY-2094](../theory.d/THEORY-2094.md)) illustrate the term: a
 retained change in what one sees as similar, learned by doing problems,

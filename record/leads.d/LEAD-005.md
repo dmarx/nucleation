@@ -27,7 +27,7 @@ summary: >-
   no-feedback result before adding feedback, so that the question's model
   is checked against what is known.
 ---
-<!-- inactive-ok-file: CASE-391 CLAIM-1123 CLAIM-1189 CLAIM-1124 CLAIM-1116 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-391, CLAIM-1123, CLAIM-1189, CLAIM-1124, CLAIM-1116 — filed by the lead run of 2026-11-23 -->
 
 # LEAD-005: Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps
 

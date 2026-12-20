@@ -24,8 +24,8 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2219 CASE-248 — Proposed; the reading of Ivern and Carbonell, 2026-11-22, and the case it bears on -->
-<!-- inactive-ok-file: CLAIM-653 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2219, CASE-248 — Proposed; the reading of Ivern and Carbonell, 2026-11-22, and the case it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-653 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-071: Read the inputs to the loot-box study
 

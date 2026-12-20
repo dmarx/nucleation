@@ -75,7 +75,7 @@ extends:
 - THEORY-674
 ---
 
-<!-- inactive-ok-file: LIT-079 — Proposed by its close reading for edges never validated against human labels; the only source, and that limit is why this account is Proposed -->
+<!-- pattern-ok-file: retired-citations LIT-079 — Proposed by its close reading for edges never validated against human labels; the only source, and that limit is why this account is Proposed -->
 # THEORY-824: Design-based identification rose fourfold
 
 ## Source

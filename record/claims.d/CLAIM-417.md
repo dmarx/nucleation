@@ -10,8 +10,7 @@ status_note: >-
   note found it citing Swidler and Wacquant, who disagree, for sense 2,
   and the claim has not said which it means.
 
-  On 2026-11-20: <!-- inactive-ok-block: ARG-025 — Proposed; the
-  competitor argument, unchanged --> The third disjunct of the defeat
+  On 2026-11-20:  The third disjunct of the defeat
   condition is still live: habitus and transposable schemas may explain
   the same transitions, and no model in the record out-predicts them at
   matched complexity, the third grade [ARG-025](../arguments.d/ARG-025.md) does not meet. Checked
@@ -108,7 +107,7 @@ summary: >-
   of realizations, and representations of any of these. The exchange ran these together; the claim
   does not.
 ---
-<!-- inactive-ok-file: CLAIM-137 CLAIM-196 CLAIM-412 CLAIM-415 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-196, CLAIM-412, CLAIM-415 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-084 — a perspective's "lineage, a chain of causal transmission from one realization to" the next, kept apart from its carriers and representations, is TERM-084's lineage sense -->
 
 # CLAIM-417: Organizational perspectives explain the self
@@ -288,7 +287,6 @@ change in how one's own view is held. The claim is unchanged.
 
 ## Note of 2026-11-07: a fifth object, and the habitus pairing again, from "Individuation, Possibility, and Disposition"
 
-<!-- inactive-ok-block: ARG-025 — Proposed; the competitor argument, unchanged -->
 A50 §5 adds a "dispositional basis" ([CLAIM-421](CLAIM-421.md)) beside realization, character and lineage; A52 §7 restores representation, which makes five objects. A50 again pairs habitus with Swidler, calling *Culture in Action* "a complementary account", the pairing this claim's note of 2026-10-22 flagged: Swidler's repertoire is not dispositional. A52 §16 concedes the competitor ("The novel contribution cannot be simply renaming those phenomena") and offers nothing that out-predicts it, so [ARG-025](../arguments.d/ARG-025.md) is unchanged.
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read

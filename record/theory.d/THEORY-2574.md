@@ -50,7 +50,7 @@ summary: >-
   constitution (n. 12), and argue from analogy and reported cases (the
   Mexican wave, the still-face experiment), not from measurement.
 ---
-<!-- inactive-ok-file: THEORY-520 — Proposed; a parallel account named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-520 — Proposed; a parallel account named in Connections, not leaned on -->
 
 # THEORY-2574: Social cognition is constituted over time by reciprocal causation in interaction
 

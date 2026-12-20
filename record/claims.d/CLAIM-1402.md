@@ -50,8 +50,8 @@ summary: >-
   instance). The mapping is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1391 — new; the question, the claim this extends, and the lead -->
-<!-- inactive-ok-file: THEORY-616 — Proposed or Open; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1391 — new; the question, the claim this extends, and the lead -->
+<!-- pattern-ok-file: retired-citations THEORY-616 — Proposed or Open; cited with their standing -->
 
 # CLAIM-1402: A conversation's persona can travel between instances as a meme
 

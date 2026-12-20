@@ -52,7 +52,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1406 DISTINCTION-002 — Proposed, Open or new; the claims and terms it maps, the distinction, the question, and the account of overconsolidation -->
+<!-- pattern-ok-file: retired-citations CLAIM-1406, DISTINCTION-002 — Proposed, Open or new; the claims and terms it maps, the distinction, the question, and the account of overconsolidation -->
 
 # CLAIM-1428: Shortcut learning is greedy agency at learning time
 
@@ -86,7 +86,7 @@ the family, the other optimizes it well.
 
 ## Note of 2026-11-27: the record's fuller account
 
-<!-- inactive-ok-block: CLAIM-1457 CLAIM-1452 — new; the claims that use the fuller account -->
+<!-- pattern-ok-block: retired-citations CLAIM-1457, CLAIM-1452 — new; the claims that use the fuller account -->
 
 The owner pointed to the record's fuller account of paperclip maximization, in the exchange "Alignment consequences brainstorm" (dmarx/nucleation#837, not yet merged into staging), which this claim's search missed. That account centres on optimization jurisdiction, the domain of decisions a criterion has authority over. [TERM-179](../terms.d/TERM-179.md)'s jurisdictional greed, used here, is a neighbouring sense: others' standing, as against the criterion's domain. Two claims apply the fuller account. [CLAIM-1457](CLAIM-1457.md): a shortcut's harm is set by the jurisdiction it is granted. [CLAIM-1452](CLAIM-1452.md): the sycophancy-to-tampering path is that account's three-stage pathology. Once [#837](https://github.com/dmarx/nucleation/issues/837) merges, this claim should name the account's entries by code.
 

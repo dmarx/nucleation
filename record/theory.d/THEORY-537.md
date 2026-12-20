@@ -35,8 +35,8 @@ summary: >-
   stop probing, is handed to context, and the four grades of warrant are
   admitted to be arbitrary.
 ---
-<!-- inactive-ok-file: THEORY-491 THEORY-451 — Proposed; neighbouring accounts of trial evidence, named in Connections -->
-<!-- inactive-ok-file: THEORY-442 — Proposed; the parallel account of values in inquiry, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-491, THEORY-451 — Proposed; neighbouring accounts of trial evidence, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-442 — Proposed; the parallel account of values in inquiry, filed in the same batch -->
 
 # THEORY-537: Causal warrant comes from eliminating rivals
 

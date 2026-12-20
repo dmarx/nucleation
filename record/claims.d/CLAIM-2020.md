@@ -52,7 +52,7 @@ summary: >-
   A12 of the exchange "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-1899 — Proposed; a neighbouring claim on a concern that mobilizes because it stays unresolved -->
+<!-- pattern-ok-file: retired-citations CLAIM-1899 — Proposed; a neighbouring claim on a concern that mobilizes because it stays unresolved -->
 
 # CLAIM-2020: A conflict's instrumental goals can gain regulatory precedence over the aim that recruited them
 

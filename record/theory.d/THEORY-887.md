@@ -54,7 +54,7 @@ summary: >-
 bears_on:
 - QUESTION-261
 ---
-<!-- inactive-ok-file: CLAIM-415 — Proposed; the claim and account this one bears on, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-415 — Proposed; the claim and account this one bears on, named, not leaned on -->
 
 # THEORY-887: Rare attributes can look majority locally
 
@@ -125,7 +125,7 @@ not, in the disassortative ones.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §6
 
-<!-- inactive-ok-file: CLAIM-1504 CLAIM-1515 — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1504, CLAIM-1515 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A22 reads this result onto a curatorial network, with a star in which 1 of
 13 nodes favours X and every peripheral node sees X favoured by its only

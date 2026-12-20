@@ -22,7 +22,7 @@ summary: >-
   given up twice: at A24 for a measurement context, at A30 for an
   operator.
 ---
-<!-- inactive-ok-file: ARG-004 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations ARG-004 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # TERM-016: frame (pragmatic reference)
 

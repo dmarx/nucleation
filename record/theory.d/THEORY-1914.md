@@ -31,7 +31,7 @@ corroborates:
 bears_on:
 - QUESTION-472
 ---
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1914: Unmeetable moral requirements still bind
 
 ## Source

@@ -37,8 +37,8 @@ complements:
 - CLAIM-210
 - CLAIM-098
 ---
-<!-- inactive-ok-file: CASE-379 — Proposed; the study that grounds this claim, filed with it on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-209 — Proposed; the thesis this advances and the linear-case claim it sits beside, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-379 — Proposed; the study that grounds this claim, filed with it on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-209 — Proposed; the thesis this advances and the linear-case claim it sits beside, cited as open -->
 
 # CLAIM-976: Directedness adds no obstruction for input tasks
 

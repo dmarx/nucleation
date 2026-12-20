@@ -21,7 +21,7 @@ summary: >-
   which team controls severity classification, plus a business-critical
   override held by senior management (Sections 5.3–5.5).
 ---
-<!-- inactive-ok-file: CLAIM-627 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-627 — filed from the same exchange, Proposed -->
 
 # CASE-002: Northstar classification
 

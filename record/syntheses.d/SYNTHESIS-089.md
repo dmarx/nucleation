@@ -32,8 +32,8 @@ integrates:
 - CLAIM-436
 - CLAIM-369
 ---
-<!-- inactive-ok-file: CLAIM-435 CLAIM-440 SYNTHESIS-020 SYNTHESIS-051 TERM-076 — Proposed; components, decisions and accounts cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-088 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-435, CLAIM-440, SYNTHESIS-020, SYNTHESIS-051, TERM-076 — Proposed; components, decisions and accounts cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-088 — Proposed; cited with its standing -->
 
 # SYNTHESIS-089: A potential tests whether an ordering prevails
 

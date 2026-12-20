@@ -25,7 +25,7 @@ summary: >-
   [THEORY-197](../theory.d/THEORY-197.md) and [THEORY-206](../theory.d/THEORY-206.md) answer it in part; the body gives each one's
   limit.
 ---
-<!-- inactive-ok-file: THEORY-241 THEORY-274 — Proposed; partial answers filed today, cited with their limits -->
+<!-- pattern-ok-file: retired-citations THEORY-241, THEORY-274 — Proposed; partial answers filed today, cited with their limits -->
 
 # QUESTION-060: When a network is trained on data from a structured system, are the variables it comes to represent fixed by its training objective or by what its architecture can represent cheaply, and since an architecture that can represent the system's coarse-graining need not learn it, when do they coincide with the system's own relevant variables?
 

@@ -23,7 +23,7 @@ summary: >-
   article interpretation"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1260 CLAIM-1238 TERM-175 — new; the owner's thesis, the lead that would make geodesic exact, the cycle claim and the hyperarticle term -->
+<!-- pattern-ok-file: retired-citations CLAIM-1260, CLAIM-1238, TERM-175 — new; the owner's thesis, the lead that would make geodesic exact, the cycle claim and the hyperarticle term -->
 
 # TERM-168: geodesic and orbit
 

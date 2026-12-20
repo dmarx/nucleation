@@ -24,7 +24,7 @@ summary: >-
   of the exchange "Contemporary Advertising Ecosystem"). Filed Active under
   [ADR-179](../decisions.d/ADR-179.md): the filer holds it; the owner may demote it.
 ---
-<!-- inactive-ok-file: SYNTHESIS-050 CLAIM-1869 — Proposed; the model and the neighbouring term -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-050, CLAIM-1869 — Proposed; the model and the neighbouring term -->
 
 # TERM-260: endorsement cycle
 

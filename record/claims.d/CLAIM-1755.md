@@ -47,8 +47,8 @@ summary: >-
   assistant's [CLAIM-1762](CLAIM-1762.md). The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: ARG-285 — new; the reading and argument filed on 2026-12-04 -->
-<!-- inactive-ok-file: CLAIM-1579 CLAIM-1762 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-285 — new; the reading and argument filed on 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1579, CLAIM-1762 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1755: Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention
 

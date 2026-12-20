@@ -93,9 +93,9 @@ summary: >-
   not claim the line's distinctive machinery is needed: that is
   [CLAIM-202](CLAIM-202.md).
 ---
-<!-- inactive-ok-file: CLAIM-115 CLAIM-082 — the thesis this supersedes, and the premises it keeps or drops, cited as they stand -->
-<!-- inactive-ok-file: CLAIM-202 CLAIM-242 — Proposed; the record's other replies of 2026-10-10, open, cited for the parts of the thesis they carry -->
-<!-- inactive-ok-file: CLAIM-244 — Proposed; an objection to CLAIM-115 this entry answers, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-082 — the thesis this supersedes, and the premises it keeps or drops, cited as they stand -->
+<!-- pattern-ok-file: retired-citations CLAIM-202, CLAIM-242 — Proposed; the record's other replies of 2026-10-10, open, cited for the parts of the thesis they carry -->
+<!-- pattern-ok-file: retired-citations CLAIM-244 — Proposed; an objection to CLAIM-115 this entry answers, cited as open -->
 
 # CLAIM-220: What survives is what receivers recover
 

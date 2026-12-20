@@ -45,8 +45,8 @@ summary: >-
   verdict here". The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; the thesis this reading supports, cited as under test -->
-<!-- inactive-ok-file: CLAIM-1176 CASE-417 CLAIM-1164 CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the thesis this reading supports, cited as under test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1176, CASE-417, CLAIM-1164, CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1166: BERT anaphora: only CbD 2.0 gives one verdict
 

@@ -35,7 +35,7 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-063 — Proposed or Open; the readings and question this gap bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed or Open; the readings and question this gap bears on, cited as open -->
 
 # THEORY-1295: Selfless-consciousness claim outruns its evidence
 

@@ -30,7 +30,7 @@ summary: >-
   compositional conditioning and transport between distributions; never
   shown for changing covers, and limited by A97 itself.
 ---
-<!-- inactive-ok-file: CLAIM-100 — Superseded; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-001: Conditional diffusion already covers transport
 

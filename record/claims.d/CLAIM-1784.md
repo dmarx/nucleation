@@ -40,7 +40,7 @@ summary: >-
   turns on autonomy, intention and sovereignty. It is A's candidate claim
   1. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-155 CLAIM-174 THEORY-2430 THEORY-2451 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-155, CLAIM-174, THEORY-2430, THEORY-2451 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1784: A sequence of recursively improving systems need not constitute a persisting self whose interests the improvement serves
 

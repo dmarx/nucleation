@@ -47,7 +47,7 @@ summary: >-
   fail. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-940 CASE-360 — new; filed with this claim from LEAD-039 -->
+<!-- pattern-ok-file: retired-citations CLAIM-940, CASE-360 — new; filed with this claim from LEAD-039 -->
 
 # CLAIM-939: Two-valued p(Y|x) gives nested IB optima
 

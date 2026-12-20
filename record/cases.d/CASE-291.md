@@ -36,7 +36,7 @@ summary: >-
   act, harm and knowledge fixed. The construction is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: ARG-114 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-114 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CASE-291: Identical harm, different histories of incapacity
 

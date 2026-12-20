@@ -28,7 +28,7 @@ summary: >-
   compatibility condition requires is [CLAIM-1238](CLAIM-1238.md).
 ---
 
-<!-- inactive-ok-file: CLAIM-1297 CLAIM-1238 — new; A's development, the assistant's gap fill and the question A49 asks the record to hold -->
+<!-- pattern-ok-file: retired-citations CLAIM-1297, CLAIM-1238 — new; A's development, the assistant's gap fill and the question A49 asks the record to hold -->
 
 # CLAIM-1335: A luria record is an atlas of charts
 

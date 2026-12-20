@@ -44,8 +44,8 @@ reported_in:
 - LIT-1425
 - NOTE-1095
 ---
-<!-- inactive-ok-file: ARG-071 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-432 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations ARG-071 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-432 — Proposed; cited in the note of 2026-11-07 -->
 
 # CASE-151: Wells Fargo's Community Bank, 2002–2016
 
@@ -236,7 +236,7 @@ procedure that weighs harm to customers. It is the case on which
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U5–A8, U6–A11)
 
-<!-- inactive-ok-file: CLAIM-1430 ARG-265 — new; the claims this case now illustrates, the argument that bounds their use of it and the registered settlement -->
+<!-- pattern-ok-file: retired-citations CLAIM-1430, ARG-265 — new; the claims this case now illustrates, the argument that bounds their use of it and the registered settlement -->
 
 An illustration, and A's reading of it. A8 §3 offers the case to the
 owner's U5 as "a corporation literally maximizing the number of accounts",

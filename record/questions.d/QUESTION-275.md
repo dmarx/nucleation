@@ -41,10 +41,10 @@ summary: >-
   conventional baselines at matched complexity. Nothing here says that a
   circuit is a perspective.
 ---
-<!-- inactive-ok-file: CASE-331 CLAIM-900 — new; the run of LEAD-172 and its finding, filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-367 CLAIM-427 CLAIM-278 CLAIM-263 CLAIM-286 THEORY-783 THEORY-039 — Proposed; the claims and readings the question is framed by or re-derives, cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-967 THEORY-1004 THEORY-1001 THEORY-997 — Proposed; readings of the same day, cited with their limits -->
-<!-- inactive-ok-file: THEORY-1013 THEORY-986 THEORY-1016 THEORY-1014 — Proposed; the circuits readings' wider accounts, cited as the units and targets the question uses, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-331, CLAIM-900 — new; the run of LEAD-172 and its finding, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-367, CLAIM-427, CLAIM-278, CLAIM-263, CLAIM-286, THEORY-783, THEORY-039 — Proposed; the claims and readings the question is framed by or re-derives, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-967, THEORY-1004, THEORY-1001, THEORY-997 — Proposed; readings of the same day, cited with their limits -->
+<!-- pattern-ok-file: retired-citations THEORY-1013, THEORY-986, THEORY-1016, THEORY-1014 — Proposed; the circuits readings' wider accounts, cited as the units and targets the question uses, nothing here rests on them -->
 
 # QUESTION-275: Can the development of a transformer's circuits in training be described as organizational regimes forming over shared, overlapping latent features, so that a model coupling feature allocation to circuit interaction, fitted to early checkpoints, predicts the effects of held-out training interventions that feature-only and circuit-only descriptions fitted to the same checkpoints miss?
 
@@ -329,7 +329,7 @@ No status changes.
 
 ## Note of 2026-11-15: circuit nucleation as coupling among existing features
 
-<!-- inactive-ok-file: CASE-272 CASE-274 — Proposed; A's experiments, filed 2026-11-15 from the continuation of "Explain String Theory", cited as proposed tests, not run -->
+<!-- pattern-ok-file: retired-citations CASE-272, CASE-274 — Proposed; A's experiments, filed 2026-11-15 from the continuation of "Explain String Theory", cited as proposed tests, not run -->
 
 A in the continuation of the exchange "Explain String Theory" (A16) proposes measuring, at each checkpoint t, the directed coupling C_ji(t, x) = u_j(t)ᵀ T_t(x) u_i(t) between learned feature directions under the network's input-conditioned transfer operator. On that picture, a circuit forms when a causally effective coupling structure appears among features. That may happen with the feature inventory nearly unchanged.
 
@@ -349,6 +349,6 @@ Only the third and fourth are missed by a feature-only model. That makes them th
 It is not the comparison the question sets. The network has no attention. The predicted change is a time, not a held-out ablation. The comparators are a feature-level measure and outcome measures, not the feature-allocation model and circuit-only descriptions fitted to the same checkpoints. What it rules out, for this case, is a coupling description that succeeds only by its number of edges. The question stays open. No status change.
 
 ## Note of 2026-11-22: a forgetting run, reduced
-<!-- inactive-ok-file: CASE-371 CLAIM-966 — new; the run of LEAD-043 and its finding -->
+<!-- pattern-ok-file: retired-citations CASE-371, CLAIM-966 — new; the run of LEAD-043 and its finding -->
 
 [LEAD-043](../leads.d/LEAD-043.md)'s toy-scale run of [CASE-274](../cases.d/CASE-274.md) ([CASE-371](../cases.d/CASE-371.md)) gives one fact about held-out training interventions in a small transformer: when memorized facts are fine-tuned away by unlearning or overwriting, reverting a single first-layer block's update restores 41 to 55 percent of them, and reverting the head almost none ([CLAIM-966](../claims.d/CLAIM-966.md)). The intervention changed how queries reach stored facts more than the store. It fits no feature-allocation or circuit model to checkpoints, so it is not the comparison this question sets. No status change.

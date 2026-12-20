@@ -56,7 +56,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-711 CLAIM-1144 — Proposed or Unavailable; cited in the assistant's answer of 2026-11-23 on wu-wei -->
+<!-- pattern-ok-file: retired-citations CLAIM-711, CLAIM-1144 — Proposed or Unavailable; cited in the assistant's answer of 2026-11-23 on wu-wei -->
 
 # CLAIM-1061: Stability vs adaptability is the wu-wei paradox
 

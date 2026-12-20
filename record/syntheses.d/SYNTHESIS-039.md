@@ -82,7 +82,7 @@ summary: >-
   conditions moved off its readings. The account adds nothing of its own;
   its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-465 SYNTHESIS-020 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-465, SYNTHESIS-020 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-039: Stability of a regime does not entail viability
 

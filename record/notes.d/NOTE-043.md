@@ -38,7 +38,7 @@ summary: >-
   examples the smallness "was [not] proved here analytically" (p. 12).
 ---
 
-<!-- inactive-ok-file: LIT-049 — Proposed; Bourrat's coarse-graining account, named in Connections -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed; Bourrat's coarse-graining account, named in Connections -->
 
 # NOTE-043: Observational entropy meets maximum entropy
 

@@ -106,8 +106,8 @@ summary: >-
   and can be its object. It does not say that inquiry makes what it
   investigates.
 ---
-<!-- inactive-ok-file: CLAIM-476 — Proposed; the frame this is a case of and the claims it sits beside, cited as open -->
-<!-- inactive-ok-file: THEORY-1785 THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; the frame this is a case of and the claims it sits beside, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1785, THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-470: Inquiry is a form of specification
 
@@ -253,7 +253,7 @@ definition. So the claim is stated in the term and not true by definition.
 
 ## Note of 2026-11-12: the debugger's question, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-240 CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-240, CASE-242 — filed from the same exchange, Proposed -->
 A8 §1 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) reads the owner's
 debugging case ([CASE-240](../cases.d/CASE-240.md)) through this claim: the debugger's
 question, "is this alarm mechanism operational?", fixes what would count
@@ -277,7 +277,7 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The claim is unchanged.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 ARG-245 CLAIM-949 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
+<!-- pattern-ok-block: retired-citations THEORY-2308, ARG-245, CLAIM-949 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
 
 Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)): a parallel and a contrast, cited
 as neither ground nor corroboration. **Parallel**: a problem, like this
@@ -294,7 +294,7 @@ Kolmogorov closes the case as a solution. Weighed for [CLAIM-949](CLAIM-949.md) 
 [ARG-245](../arguments.d/ARG-245.md). The claim is unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-255 CLAIM-949 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, ARG-255, CLAIM-949 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A qualification of the formal reading of this claim's last clause (no
 edge), from Martin-Löf's universes ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md);

@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-277
 ---
-<!-- inactive-ok-file: THEORY-2230 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
+<!-- pattern-ok-file: retired-citations THEORY-2230 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
 
 # CASE-168: Monocercomonoides
 

@@ -63,7 +63,7 @@ summary: >-
   first costs M more (success 0.27 against 0.35). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-991 CLAIM-990 — Proposed or new; the claims this study illustrates and the two it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-991, CLAIM-990 — Proposed or new; the claims this study illustrates and the two it grounds -->
 
 # CASE-384: Planner, value learner and demons in mazes
 

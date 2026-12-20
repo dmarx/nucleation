@@ -45,8 +45,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it,
   or one of the other readings, is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2268 ARG-217 CLAIM-987 CLAIM-988 — filed in the same batch, Proposed -->
-<!-- inactive-ok-file: CLAIM-648 — Proposed; the record's endogenous profile, and a case whose standard is not the organization's own -->
+<!-- pattern-ok-file: retired-citations THEORY-2268, ARG-217, CLAIM-987, CLAIM-988 — filed in the same batch, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-648 — Proposed; the record's endogenous profile, and a case whose standard is not the organization's own -->
 
 # CLAIM-989: Fixed relata leave the standard's force relative
 

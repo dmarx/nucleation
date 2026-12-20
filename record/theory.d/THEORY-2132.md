@@ -28,8 +28,8 @@ summary: >-
   overlapping regions rather than dependent levels ([CLAIM-771](../claims.d/CLAIM-771.md)).
   Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-1030 THEORY-104 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-771 THEORY-2144 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations THEORY-1030, THEORY-104 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-771, THEORY-2144 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2132: BERT puts syntax lower, semantics higher
 

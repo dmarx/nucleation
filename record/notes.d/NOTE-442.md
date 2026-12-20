@@ -39,7 +39,7 @@ summary: >-
   for well-being, and need-deprivation is offered as a principal source of
   distress and psychopathology.
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-040 — Proposed; the bearing of this reading on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040 — Proposed; the bearing of this reading on them is stated, nothing here rests on them -->
 
 # NOTE-442: Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being
 

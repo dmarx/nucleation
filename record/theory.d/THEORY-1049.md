@@ -65,8 +65,8 @@ summary: >-
   they no longer encode. The host's role is inferred, not shown: the
   mechanisms are, in the paper's word, mysteries.
 ---
-<!-- inactive-ok-file: THEORY-1208 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: CASE-171 — Open, Proposed or Deferred; the question, cases and unread works set beside this, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1208 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations CASE-171 — Open, Proposed or Deferred; the question, cases and unread works set beside this, nothing here rests on them -->
 # THEORY-1049: Tiny symbionts lose envelope, then translation
 
 ## Source

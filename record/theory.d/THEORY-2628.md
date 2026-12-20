@@ -37,7 +37,7 @@ summary: >-
   imitation source, and does not support the claim's report that RLHF
   made these models more sycophantic.
 ---
-<!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-2628: Larger pretrained language models repeat back a user's stated view, and RLHF does not train it away
 

@@ -28,7 +28,7 @@ summary: >-
   and causal appraisal theories are rejected; descriptive appraisals are
   kept as products of categorization.
 ---
-<!-- inactive-ok-file: THEORY-045 THEORY-056 THEORY-055 THEORY-057 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-056, THEORY-055, THEORY-057 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 
 
 # NOTE-434: The theory of constructed emotion: an active inference account of interoception and categorization

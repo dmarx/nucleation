@@ -37,8 +37,8 @@ integrates:
 - CLAIM-455
 ---
 
-<!-- inactive-ok-file: CLAIM-781 — Proposed or Open; filed on 2026-11-21 and cited in this note -->
-<!-- inactive-ok-file: CLAIM-823 CLAIM-802 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the second note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-781 — Proposed or Open; filed on 2026-11-21 and cited in this note -->
+<!-- pattern-ok-file: retired-citations CLAIM-823, CLAIM-802 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the second note of that date -->
 
 # SYNTHESIS-109: Seeing splits categories, acting merges them
 

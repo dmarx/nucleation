@@ -32,7 +32,7 @@ summary: >-
   ecological whole. Its job changed four times in the exchange; filed once
   so that each change is visible.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CASE-024: A coral reef
 

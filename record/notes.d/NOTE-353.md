@@ -31,7 +31,7 @@ summary: >-
   Evolution explains easily why the strategy works; how the machinery does
   it is open, and the language of thought is a bet, not a necessity.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
 
 # NOTE-353: True Believers: The Intentional Strategy and Why It Works
 

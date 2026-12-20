@@ -59,10 +59,10 @@ summary: >-
   candidate, unproved for the directed case (notes of 2026-10-12 and
   2026-10-30). A proposal; the owner argued none of it.
 ---
-<!-- inactive-ok-file: CLAIM-142 CLAIM-129 — Proposed; open, and cited as the negative results and restatements this thesis sits beside, not as settled -->
-<!-- inactive-ok-file: CLAIM-204 CLAIM-215 — Proposed; the revised October thesis, and the entries filed with this one on 2026-10-10, open -->
-<!-- inactive-ok-file: CLAIM-193 THEORY-005 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
-<!-- inactive-ok-file: CASE-379 CLAIM-976 CLAIM-977 — Proposed; the study and findings of 2026-11-22, cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-142, CLAIM-129 — Proposed; open, and cited as the negative results and restatements this thesis sits beside, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-204, CLAIM-215 — Proposed; the revised October thesis, and the entries filed with this one on 2026-10-10, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-193, THEORY-005 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CASE-379, CLAIM-976, CLAIM-977 — Proposed; the study and findings of 2026-11-22, cited in the note of that date -->
 
 # CLAIM-209: Signature identifiable when factors are not
 

@@ -40,7 +40,7 @@ summary: >-
   guarantee for individual stages or rolling windows, and none when the
   signal law is unknown.
 ---
-<!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the regret classification compared with, from this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-964 — Superseded by THEORY-963; the regret classification compared with, from this batch -->
 # THEORY-947: Partial-monitoring approachability at T^-1/3
 
 ## Source

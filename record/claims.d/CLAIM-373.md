@@ -53,7 +53,7 @@ summary: >-
   about whether the defects can be identified from data ([CLAIM-253](CLAIM-253.md)), or what
   bounds an observed order effect ([CLAIM-231](CLAIM-231.md)).
 ---
-<!-- inactive-ok-file: CLAIM-063 — Proposed; the thesis this identity was split from and that rests on it, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-063 — Proposed; the thesis this identity was split from and that rests on it, cited as open -->
 <!-- ref::uses-file: TERM-024 — the commutator is the noncommutativity of operations the term names -->
 
 # CLAIM-373: Approximate intertwiners carry commutators

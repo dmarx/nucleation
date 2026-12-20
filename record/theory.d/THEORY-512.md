@@ -51,8 +51,8 @@ summary: >-
   proposals defended against a few cases; the criterion is the author's
   earlier correlate of consciousness, not an argument made here.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; accounts the directness criterion bears on, named in Connections, not leaned on -->
-<!-- inactive-ok-file: THEORY-528 THEORY-591 THEORY-540 — Proposed; the rival accounts and a neighbouring account of implants, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; accounts the directness criterion bears on, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-528, THEORY-591, THEORY-540 — Proposed; the rival accounts and a neighbouring account of implants, named in Connections, not leaned on -->
 
 # THEORY-512: Extended mind can reach belief, not consciousness
 

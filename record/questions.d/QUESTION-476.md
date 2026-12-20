@@ -54,9 +54,9 @@ summary: >-
   question is the filer's (Claude, in this session), and adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: THEORY-144 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies?
 
@@ -137,7 +137,7 @@ accountability and repair while setting blame aside, and whether it keeps
 the upstream provenance blame supplies is a part of that question.
 
 ## Note of 2026-11-17: Shoemaker's corporate model, read: one kind of blame withheld, another kept
-<!-- inactive-ok-file: THEORY-1974 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread paper it stands in for -->
+<!-- pattern-ok-file: retired-citations THEORY-1974 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread paper it stands in for -->
 
 Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), standing in for Shoemaker 2011 ([LIT-2777](../literature.d/LIT-2777.md)). The THEORY now carries `bears_on` this question.
 
@@ -156,7 +156,7 @@ Elish 2019, read ([NOTE-2019](../notes.d/NOTE-2019.md), [THEORY-1928](../theory.
 No status changes.
 
 ## Note of 2026-11-18: blameless culture read, and two claims filed in answer
-<!-- inactive-ok-file: THEORY-2000 THEORY-1998 THEORY-1997 CLAIM-750 CASE-293 ARG-118 — new; the readings and the entries filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-2000, THEORY-1998, THEORY-1997, CLAIM-750, CASE-293, ARG-118 — new; the readings and the entries filed on 2026-11-18 -->
 
 On 2026-11-18 the owner asked the lead to "consider how blameless culture in modern engineering could be an interesting case for analysis here" and, on its proposals, "all of the above please". Of the candidate sources this question named, the SRE chapter was read ([THEORY-2000](../theory.d/THEORY-2000.md)); Allspaw's post is Unfetched behind a bot check ([LIT-2785](../literature.d/LIT-2785.md)); Dekker's *Just Culture* is Unavailable ([LIT-2781](../literature.d/LIT-2781.md)), with Dekker and Nyce (2013) read in its place ([THEORY-1997](../theory.d/THEORY-1997.md)). Cook's "How Complex Systems Fail" ([THEORY-1998](../theory.d/THEORY-1998.md)) and 49 U.S.C. § 1154 ([THEORY-1999](../theory.d/THEORY-1999.md)) were also read; Reason (1997) is Unavailable ([LIT-2780](../literature.d/LIT-2780.md)). Each reading now carries `bears_on` this question.
 
@@ -174,7 +174,7 @@ The question's second half, for engineering postmortems, now has a pilot bearing
 No status changes. The question stays Open.
 
 ## Note of 2026-11-22: the SRE example postmortem, the workbook and the Tempe prosecution, read
-<!-- inactive-ok-file: THEORY-2285 CASE-418 — new; filed by the lead run on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2285, CASE-418 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22; each reading now carries `bears_on` this question.
 

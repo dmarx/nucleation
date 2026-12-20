@@ -50,8 +50,8 @@ summary: >-
 draws_on:
 - THEORY-032
 ---
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-142 — Proposed; the evidential reading of probe agreement, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; the evidential reading of probe agreement, cited as open -->
 
 # TERM-069: observational equivalence
 

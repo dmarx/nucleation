@@ -55,8 +55,8 @@ summary: >-
   Advertising Ecosystem"). Filed Active under [ADR-179](../decisions.d/ADR-179.md): the filer holds
   it; the owner may demote it.
 ---
-<!-- inactive-ok-file: SYNTHESIS-050 CLAIM-1933 CLAIM-1903 — Proposed; the model and the delegation claims -->
-<!-- inactive-ok-file: TERM-248 — Proposed; the term whose body names the divergence the note of 2026-12-08 cites -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-050, CLAIM-1933, CLAIM-1903 — Proposed; the model and the delegation claims -->
+<!-- pattern-ok-file: retired-citations TERM-248 — Proposed; the term whose body names the divergence the note of 2026-12-08 cites -->
 
 # CLAIM-1943: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show
 

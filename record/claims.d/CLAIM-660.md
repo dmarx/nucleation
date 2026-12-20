@@ -56,12 +56,12 @@ summary: >-
   [ARG-087](../arguments.d/ARG-087.md) weighs the evidence. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2655 THEORY-2656 ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
-<!-- inactive-ok-file: ARG-094 THEORY-1717 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: CASE-244 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: ARG-087 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-413 — Proposed; the four roles in units of selection, the beneficiary among them -->
-<!-- inactive-ok-file: CLAIM-167 — Proposed; the authenticity candidate and the one-system-not-one-agent claim A19 tests against -->
+<!-- pattern-ok-file: retired-citations THEORY-2655, THEORY-2656, ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations ARG-094, THEORY-1717 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CASE-244 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations ARG-087 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-413 — Proposed; the four roles in units of selection, the beneficiary among them -->
+<!-- pattern-ok-file: retired-citations CLAIM-167 — Proposed; the authenticity candidate and the one-system-not-one-agent claim A19 tests against -->
 
 # CLAIM-660: Parasite control is not intentional agency
 

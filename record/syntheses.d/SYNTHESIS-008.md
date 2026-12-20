@@ -75,7 +75,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-553 — Proposed, the owner's; used only for the scalar corollary -->
+<!-- pattern-ok-file: retired-citations CLAIM-553 — Proposed, the owner's; used only for the scalar corollary -->
 
 # SYNTHESIS-008: Structural frustration forces an unmet actor
 

@@ -62,9 +62,9 @@ summary: >-
   integrated here. The account adds nothing of its own; its standing is
   its components'.
 ---
-<!-- inactive-ok-file: TERM-112 TERM-113 — Proposed; components cited with their standing -->
-<!-- inactive-ok-file: ARG-053 — Rejected; a component of SYNTHESIS-027, the inference that part rejects -->
-<!-- inactive-ok-file: SYNTHESIS-009 SYNTHESIS-010 — Superseded; the readiness line's former syntheses, returned to CLAIM-632 and CLAIM-600 -->
+<!-- pattern-ok-file: retired-citations TERM-112, TERM-113 — Proposed; components cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-053 — Rejected; a component of SYNTHESIS-027, the inference that part rejects -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-009, SYNTHESIS-010 — Superseded; the readiness line's former syntheses, returned to CLAIM-632 and CLAIM-600 -->
 
 # SYNTHESIS-031: Readiness: two accounts meeting at budget rules
 
@@ -196,7 +196,7 @@ review by [ADR-075](../decisions.d/ADR-075.md)'s step 5 and not filed:
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A10 §2
 
-<!-- inactive-ok-file: SYNTHESIS-124 — Proposed; the thematic account this one does not integrate -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-124 — Proposed; the thematic account this one does not integrate -->
 
 A10 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 drafts an executive summary of this line. The draft makes two standing

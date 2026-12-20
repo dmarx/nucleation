@@ -35,9 +35,9 @@ summary: >-
   row does not rest on Mermin–Wagner. Proposed until a second source
   confirms the scope.
 ---
-<!-- inactive-ok-file: THEORY-2197 — Proposed; the reading of Drouin-Touchette -->
-<!-- inactive-ok-file: ARG-200 — new; this reading and the argument it joins -->
-<!-- inactive-ok-file: CLAIM-841 CLAIM-842 — Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2197 — Proposed; the reading of Drouin-Touchette -->
+<!-- pattern-ok-file: retired-citations ARG-200 — new; this reading and the argument it joins -->
+<!-- pattern-ok-file: retired-citations CLAIM-841, CLAIM-842 — Proposed -->
 
 # THEORY-2203: Mermin–Wagner forbids only true long-range order
 

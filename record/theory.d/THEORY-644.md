@@ -41,7 +41,7 @@ summary: >-
   structure-preservation principle called plausible, not shown. The
   verdicts on which responses are most promising are judgements of promise.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-523 THEORY-577 THEORY-583 THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-523, THEORY-577, THEORY-583, THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-644: Panpsychism's combination problems stay unsolved
 

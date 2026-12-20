@@ -27,8 +27,8 @@ summary: >-
   are the occupiers, and two groups are identical at a time only with the
   same members in the same relations. A sketch of a view, silent on agency.
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour that also makes structure what a group is, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; named to say this paper does not move it -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour that also makes structure what a group is, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this paper does not move it -->
 
 # NOTE-390: Ritchie — What are groups?
 

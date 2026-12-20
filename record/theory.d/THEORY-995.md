@@ -44,7 +44,7 @@ summary: >-
   examined. Appendix F: "Both the reason and the mechanism of this
   compensation effect are still unclear."
 ---
-<!-- inactive-ok-file: CLAIM-367 — Proposed; the claim about training-time conditions this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; the claim about training-time conditions this bears on, cited as open -->
 
 # THEORY-995: Backup name movers arise from dropout
 

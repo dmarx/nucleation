@@ -33,7 +33,7 @@ summary: >-
   [CLAIM-388](../claims.d/CLAIM-388.md) shows that the converse fails: a closed aggregate need not
   be a weakly coupled block.
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-257 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # QUESTION-221: Does near-decomposability bound dynamical dependence: when the coupling into a block from the rest of the system is at most ε, is the dynamical dependence of the block's aggregate small to a stated order in ε?
 
 ## Why it is a question
@@ -119,7 +119,7 @@ non-implication as stated. It is one of the cells [QUESTION-252](QUESTION-252.md
 to be filled.
 
 ## Note of 2026-11-22: the aggregate's dependence, linear Gaussian VAR(1), one step
-<!-- inactive-ok-file: CASE-381 CLAIM-980 — new; filed from LEAD-178 -->
+<!-- pattern-ok-file: retired-citations CASE-381, CLAIM-980 — new; filed from LEAD-178 -->
 
 [LEAD-178](../leads.d/LEAD-178.md) worked the aggregate's dynamical dependence itself, which this
 question had left open. [CLAIM-980](../claims.d/CLAIM-980.md) (demonstrated, Proposed) offers:

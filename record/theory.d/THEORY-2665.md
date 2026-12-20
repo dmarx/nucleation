@@ -46,7 +46,7 @@ summary: >-
   [LEAD-501](../leads.d/LEAD-501.md); it qualifies the record's availability tiers ([TERM-186](../terms.d/TERM-186.md))
   and argues against its purged tier.
 ---
-<!-- inactive-ok-file: TERM-186 — Proposed; the term the reading qualifies -->
+<!-- pattern-ok-file: retired-citations TERM-186 — Proposed; the term the reading qualifies -->
 
 # THEORY-2665: Disuse costs an item its retrieval strength, not its storage strength, and the loss of access is caused by the use of its competitors
 

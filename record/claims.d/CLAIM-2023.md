@@ -55,7 +55,7 @@ summary: >-
   session), filling the gap that A gave no criterion. The wording is A's
   (ChatGPT, at A23 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1502 CLAIM-1470 TERM-198 TERM-192 — Proposed; the claim and terms this generalizes, and the conditions it must meet -->
+<!-- pattern-ok-file: retired-citations CLAIM-1502, CLAIM-1470, TERM-198, TERM-192 — Proposed; the claim and terms this generalizes, and the conditions it must meet -->
 
 # CLAIM-2023: Affective relations can individuate the organization that bears the affect
 

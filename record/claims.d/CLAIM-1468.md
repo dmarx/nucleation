@@ -50,9 +50,9 @@ summary: >-
   standards). The wording is A's (ChatGPT, in the exchange "Hyper Palatable
   Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-307 — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- pattern-ok-file: retired-citations ARG-307 — new, filed by the lead's run of 2026-12-08 from the reading -->
 
-<!-- inactive-ok-file: CLAIM-1437 — Proposed; alternative D, the claim objected to -->
+<!-- pattern-ok-file: retired-citations CLAIM-1437 — Proposed; alternative D, the claim objected to -->
 
 # CLAIM-1468: Uptake of an affective communication is not a grant
 

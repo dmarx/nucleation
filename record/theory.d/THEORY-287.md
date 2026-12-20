@@ -37,7 +37,7 @@ summary: >-
   constitutive, that causal features always win, or anything about shifts
   that change the mechanism.
 ---
-<!-- inactive-ok-file: CLAIM-078 — Proposed; the success criterion this result parallels, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-078 — Proposed; the success criterion this result parallels, open -->
 
 # THEORY-287: Located mediators predict OOD correctness
 

@@ -130,10 +130,10 @@ summary: >-
   Searle's status functions ([LIT-482](../literature.d/LIT-482.md)) are
   the nearer held prior art, and "moderate OSR" is the wrong name for it.
 ---
-<!-- inactive-ok-file: CLAIM-224 CLAIM-221 — Proposed; the open objections the version 2 restatement answers in part, cited in the history -->
-<!-- inactive-ok-file: CLAIM-004 — Proposed; the claims this one rests on, sits beside or leaves unrevised, cited as open, not settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-055 — Superseded; cited as the earlier appearance of the wording "partly constituted" -->
+<!-- pattern-ok-file: retired-citations CLAIM-224, CLAIM-221 — Proposed; the open objections the version 2 restatement answers in part, cited in the history -->
+<!-- pattern-ok-file: retired-citations CLAIM-004 — Proposed; the claims this one rests on, sits beside or leaves unrevised, cited as open, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-055 — Superseded; cited as the earlier appearance of the wording "partly constituted" -->
 
 # CLAIM-151: Changing relations can change the act
 
