@@ -40,7 +40,7 @@ summary: >-
   built on it are further, weaker steps.
 ---
 
-<!-- inactive-ok-file: THEORY-485 THEORY-586 THEORY-621 THEORY-669 — Proposed; the rival and related accounts, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-485, THEORY-586, THEORY-621, THEORY-669 — Proposed; the rival and related accounts, named, not leaned on -->
 
 # THEORY-630: Protective measurement needn't show ψ ontic
 

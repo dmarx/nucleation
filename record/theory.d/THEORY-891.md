@@ -74,7 +74,7 @@ bears_on:
 - QUESTION-063
 - QUESTION-342
 ---
-<!-- inactive-ok-file: CLAIM-167 THEORY-129 — Proposed or Open; the question it bears on and the accounts it sits beside, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-167, THEORY-129 — Proposed or Open; the question it bears on and the accounts it sits beside, named, not leaned on -->
 
 # THEORY-891: Music and sight sync different dance movements
 

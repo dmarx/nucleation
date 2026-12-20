@@ -42,7 +42,7 @@ summary: >-
   losing its recovery rate: [CLAIM-521](../claims.d/CLAIM-521.md)'s dissociation, with an HKB
   coupling. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-227 ARG-068 — Proposed, Rejected or new; the case this varies, the argument whose body held it, and the decision -->
+<!-- pattern-ok-file: retired-citations CASE-227, ARG-068 — Proposed, Rejected or new; the case this varies, the argument whose body held it, and the decision -->
 
 # CASE-304: HKB coordination mode near a capacity fold
 

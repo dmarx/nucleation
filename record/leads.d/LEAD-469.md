@@ -30,7 +30,7 @@ summary: >-
   resist oligarchization with those that do not".
 ---
 
-<!-- inactive-ok-file: CLAIM-1933 — Proposed; named as the record's statement of authority conversion -->
+<!-- pattern-ok-file: retired-citations CLAIM-1933 — Proposed; named as the record's statement of authority conversion -->
 
 # LEAD-469: Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman
 

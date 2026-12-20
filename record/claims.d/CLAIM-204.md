@@ -111,10 +111,10 @@ bears_on:
 ---
 <!-- ref::uses-file: TERM-040 — the claim's subject, named in its title: a communicative kind in this term's sense -->
 <!-- ref::uses-file: TERM-043 — listed by the claim's author and not named in the body; whether the fidelity clause is stated in this sense was raised for the owner when the branch was reconciled with main on 2026-10-12 -->
-<!-- inactive-ok-file: CLAIM-139 CLAIM-151 CLAIM-142 CLAIM-115 — the thesis this supersedes, the manuscript's, and the premises it keeps, cited as they stand -->
-<!-- inactive-ok-file: CLAIM-217 — Proposed; the record's other replies of 2026-10-10, open, on which this restatement rests -->
-<!-- inactive-ok-file: CLAIM-244 CLAIM-206 — Proposed; objections this entry answers, left open until the owner decides on the revised theses -->
-<!-- inactive-ok-file: CLAIM-246 — Rejected; the objection on descent, cited as answered -->
+<!-- pattern-ok-file: retired-citations CLAIM-139, CLAIM-151, CLAIM-142, CLAIM-115 — the thesis this supersedes, the manuscript's, and the premises it keeps, cited as they stand -->
+<!-- pattern-ok-file: retired-citations CLAIM-217 — Proposed; the record's other replies of 2026-10-10, open, on which this restatement rests -->
+<!-- pattern-ok-file: retired-citations CLAIM-244, CLAIM-206 — Proposed; objections this entry answers, left open until the owner decides on the revised theses -->
+<!-- pattern-ok-file: retired-citations CLAIM-246 — Rejected; the objection on descent, cited as answered -->
 <!-- ref::uses-file: TERM-084 — CLAIM-246's objection that kind-sharing is "blind to descent", and direction "fixed by the design, as a fact of provenance", are descent in TERM-084's provenance sense -->
 
 # CLAIM-204: Uptake-grounded kind, receiver-recovered fidelity

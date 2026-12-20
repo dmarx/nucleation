@@ -33,7 +33,7 @@ summary: >-
   ownership; the null is from small samples within the illusion's known
   spatial range.
 ---
-<!-- inactive-ok-file: THEORY-765 THEORY-769 THEORY-767 THEORY-768 THEORY-458 — Proposed; accounts this reading bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-765, THEORY-769, THEORY-767, THEORY-768, THEORY-458 — Proposed; accounts this reading bears on, named and not leaned on -->
 
 # NOTE-992: Abdulkarim & Ehrsson — No causal link between hand position sense and limb ownership
 

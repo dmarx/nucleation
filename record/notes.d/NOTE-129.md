@@ -32,7 +32,7 @@ summary: >-
   anthropocentrism objection is answered by grounding measurement in
   decoherence.
 ---
-<!-- inactive-ok-file: LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
 
 # NOTE-129: Effective ontic structural realism
 

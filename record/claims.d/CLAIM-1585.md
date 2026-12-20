@@ -48,7 +48,7 @@ summary: >-
   rests on, and the style rule in [ADR-160](../decisions.d/ADR-160.md) applies it to the
   assistant's own writing.
 ---
-<!-- inactive-ok-file: CLAIM-1461 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CLAIM-1461 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CLAIM-1585: An assistant that supplies the strongest alternative restores the outside frame
 

@@ -21,7 +21,7 @@ summary: >-
   without warranting attribution of an agent. The stock counterexample to
   will as regulation.
 ---
-<!-- inactive-ok-file: CLAIM-062 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-062 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CASE-034: The thermostat and the adaptive controller
 

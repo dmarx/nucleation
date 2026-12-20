@@ -65,7 +65,7 @@ corroborates:
 bears_on:
 - QUESTION-337
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-232 THEORY-069 — Proposed; the entrainment mark, block answer and accounts this bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-232, THEORY-069 — Proposed; the entrainment mark, block answer and accounts this bears on, open -->
 
 # THEORY-265: Module-matched synchrony makes modules units
 

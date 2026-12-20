@@ -51,7 +51,7 @@ summary: >-
   evaluator-capture arm. Not run. The design is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1731 THEORY-1738 THEORY-1743 THEORY-1776 THEORY-1784 THEORY-1793 THEORY-1794 THEORY-1799 THEORY-1801 THEORY-1802 THEORY-1803 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1731, THEORY-1738, THEORY-1743, THEORY-1776, THEORY-1784, THEORY-1793, THEORY-1794, THEORY-1799, THEORY-1801, THEORY-1802, THEORY-1803 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-255: Procedure improvement across generations
 

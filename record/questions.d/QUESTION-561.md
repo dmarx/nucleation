@@ -27,7 +27,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1566 SYNTHESIS-133 SYNTHESIS-035 — Proposed; the two regimes compared, the account that relates them, and the line's account -->
+<!-- pattern-ok-file: retired-citations CLAIM-1566, SYNTHESIS-133, SYNTHESIS-035 — Proposed; the two regimes compared, the account that relates them, and the line's account -->
 
 # QUESTION-561: Are protective lock-in and behavioural addiction one organizational kind, a regime whose own activity reproduces the conditions of its precedence, or two kinds that only resemble each other?
 

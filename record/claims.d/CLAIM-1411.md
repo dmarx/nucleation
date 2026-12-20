@@ -85,7 +85,7 @@ summary: >-
   the statement and the basis in standing grant relations are the
   assistant's (Claude, in this session). Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-440 CLAIM-441 TERM-076 THEORY-252 — Proposed; the claim objected to and the entries it bears on, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, CLAIM-441, TERM-076, THEORY-252 — Proposed; the claim objected to and the entries it bears on, with their standing -->
 
 # CLAIM-1411: Valence unobserved is not valence absent
 

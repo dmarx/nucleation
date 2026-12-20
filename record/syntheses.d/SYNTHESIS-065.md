@@ -43,9 +43,9 @@ summary: >-
   those and have their own account. The line's account is built over it.
   The account adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: ARG-033 ARG-040 CLAIM-082 CLAIM-220 CLAIM-242 THEORY-159 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-034 CLAIM-489 — Rejected; components, cited as the correction they record -->
-<!-- inactive-ok-file: CLAIM-072 CLAIM-115 CLAIM-254 — Superseded; cited as the entries their successors replaced, and not integrated -->
+<!-- pattern-ok-file: retired-citations ARG-033, ARG-040, CLAIM-082, CLAIM-220, CLAIM-242, THEORY-159 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-034, CLAIM-489 — Rejected; components, cited as the correction they record -->
+<!-- pattern-ok-file: retired-citations CLAIM-072, CLAIM-115, CLAIM-254 — Superseded; cited as the entries their successors replaced, and not integrated -->
 
 
 # SYNTHESIS-065: Saussurean value is contrast, not reference

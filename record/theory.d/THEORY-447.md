@@ -63,8 +63,8 @@ summary: >-
 corroborates:
 - CLAIM-287
 ---
-<!-- inactive-ok-file: THEORY-464 THEORY-476 THEORY-531 THEORY-546 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-464, THEORY-476, THEORY-531, THEORY-546 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-447: What matters in survival is not identity
 

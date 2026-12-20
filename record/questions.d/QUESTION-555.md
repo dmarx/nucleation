@@ -39,7 +39,7 @@ summary: >-
   composition ([CLAIM-1529](../claims.d/CLAIM-1529.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1073, CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, a member of a wider family of reciprocal specification–realization processes, or related to it only by composition?
 

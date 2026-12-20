@@ -62,8 +62,8 @@ summary: >-
   decisions themselves reducing capacity). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-701 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
-<!-- inactive-ok-file: CLAIM-327 — Proposed; the timescale claims, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-701 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; the timescale claims, cited with their standing -->
 
 # CASE-280: Corrective capacity kept or used up
 

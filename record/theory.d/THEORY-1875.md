@@ -37,7 +37,7 @@ summary: >-
   with any link to learning A's analogy. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1873 — Proposed or Skimmed entries of this filing -->
+<!-- pattern-ok-file: retired-citations THEORY-1873 — Proposed or Skimmed entries of this filing -->
 
 # THEORY-1875: Anisotropic disorder steers branched light flow
 

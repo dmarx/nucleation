@@ -18,7 +18,7 @@ summary: >-
   whether pragmatic dimensions show "an empirically identifiable
   incompatibility structure".
 ---
-<!-- inactive-ok-file: CLAIM-005 CLAIM-009 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-005, CLAIM-009 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # QUESTION-001: To what extent can an utterance's pragmatic identity be reconstructed from a globally consistent collection of context-relative judgements, and what fails when it cannot?
 

@@ -61,7 +61,7 @@ summary: >-
   as the empirical objection to the owner's thesis; both papers are
   unread, so the record holds the disagreement, not its resolution.
 ---
-<!-- inactive-ok-file: CLAIM-491 — Proposed or Open; the thesis objected to and its question -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Proposed or Open; the thesis objected to and its question -->
 
 # CLAIM-494: Empathic concern aims at the other's welfare
 

@@ -34,7 +34,7 @@ summary: >-
   prior's mean. The wording is A's; adopting it is the owner's call. The
   extension's wording is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1742 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1742 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1721: Preconditioned gradient descent on an underdetermined least-squares problem selects the solution a Gaussian prior with the preconditioner as covariance would
 

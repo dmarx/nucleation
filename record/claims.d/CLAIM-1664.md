@@ -52,7 +52,7 @@ summary: >-
   whole. The owner's U23 claim ([CLAIM-1601](CLAIM-1601.md)) is its motivation and
   follows from it.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1601 — Proposed; the premises this generalizes, and the motivation that follows from it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398, CLAIM-1601 — Proposed; the premises this generalizes, and the motivation that follows from it -->
 
 # CLAIM-1664: So-called alignment is an organizational problem that precedes AI
 
@@ -107,7 +107,7 @@ If the paper says this, it is outside support for this claim's first clause: one
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `corroborates` from [THEORY-2549](../theory.d/THEORY-2549.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues independently that "We already govern a world of superintelligent systems such as markets, corporations, legal institutions, and bureaucracies. None of these systems are 'naturally aligned'" (p.9), that "What we do have, functionally, are principal-agent problems" (p.18), and that "alignment" is "an incoherent mix of economics (principal-agent problems), morality (which values), and political science (whose values)" (p.21). That supports the first clause: the problem precedes AI, and the model enters it as one participant. It supports the second clause only in part. Krier finds the discourse misframed, but by a unitary-agent ontology, not by locating alignment at the model's fidelity; and he draws the opposite valence from the organizations, which for him are already steerable. His warrant is argument, not data. No change to the claim.
 

@@ -22,12 +22,12 @@ advances:
 summary: >-
   Named in [CLAIM-082](../claims.d/CLAIM-082.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2240, THEORY-2239, THEORY-2238 — Proposed; readings filed by this lead -->
-<!-- inactive-ok-file: ARG-205 — Proposed; the support judgement filed by this lead -->
-<!-- inactive-ok-file: THEORY-159 — Proposed; the account whose promote_when this lead serves -->
-<!-- inactive-ok-file: CLAIM-242 — Proposed; advanced by this lead -->
-<!-- inactive-ok-file: THEORY-791 — Proposed; given a dated note by this lead -->
-<!-- inactive-ok-file: CLAIM-082 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2240, THEORY-2239, THEORY-2238 — Proposed; readings filed by this lead -->
+<!-- pattern-ok-file: retired-citations ARG-205 — Proposed; the support judgement filed by this lead -->
+<!-- pattern-ok-file: retired-citations THEORY-159 — Proposed; the account whose promote_when this lead serves -->
+<!-- pattern-ok-file: retired-citations CLAIM-242 — Proposed; advanced by this lead -->
+<!-- pattern-ok-file: retired-citations THEORY-791 — Proposed; given a dated note by this lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-082 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-056: Find studies in which a term is added to, lost from or merged in a language's inventory and the use of its neighbours is measured against terms outside the field
 

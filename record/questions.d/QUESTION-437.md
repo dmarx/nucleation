@@ -24,7 +24,7 @@ summary: >-
   reduced variable. [CASE-224](../cases.d/CASE-224.md) is one instance where the answer is yes.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-224 CLAIM-623 CASE-227 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-224, CLAIM-623, CASE-227 — filed from the same exchange, Proposed -->
 
 # QUESTION-437: When locally realizable histories of a reduced variable have no common realization in the full system, does the failure identify a capacity or constraint the reduction omitted, and can it be told apart from modelling error or from observations of different systems?
 

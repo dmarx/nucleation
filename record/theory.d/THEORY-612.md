@@ -49,8 +49,8 @@ summary: >-
 bears_on:
 - QUESTION-033
 ---
-<!-- inactive-ok-file: THEORY-446 — Proposed; the unrolled model named under what this account does not say, not leaned on -->
-<!-- inactive-ok-file: THEORY-048 — Proposed; accounts that cite this paper or answer the same interlevel question, named as neighbours, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-446 — Proposed; the unrolled model named under what this account does not say, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-048 — Proposed; accounts that cite this paper or answer the same interlevel question, named as neighbours, not leaned on -->
 
 # THEORY-612: Niche construction can't cause selection itself
 

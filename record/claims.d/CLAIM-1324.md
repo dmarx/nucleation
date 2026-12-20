@@ -113,7 +113,7 @@ threshold in the toy comes from.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §8
 
-<!-- inactive-ok-file: CLAIM-1495 CLAIM-1519 — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1495, CLAIM-1519 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 states this model correctly and proposes a distributed form in which
 neighbours' curation tilts a node's sample ([CLAIM-1519](CLAIM-1519.md)), saying the

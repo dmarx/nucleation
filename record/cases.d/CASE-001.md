@@ -19,7 +19,7 @@ summary: >-
   state 2; AB = A and BA = B, so AB ≠ BA, and every state is an ordinary
   probability vector. Order dependence without nonclassical probability.
 ---
-<!-- inactive-ok-file: CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CASE-001: Two reset matrices: noncommuting and classical
 

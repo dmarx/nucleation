@@ -92,10 +92,10 @@ summary: >-
   project realizable.
 ---
 
-<!-- inactive-ok-file: CLAIM-1722 TERM-237 CLAIM-1896 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-465 TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
-<!-- inactive-ok-file: THEORY-1280 CLAIM-527 — Proposed; the parent paper's agency, and the claim that separates its quantity -->
+<!-- pattern-ok-file: retired-citations CLAIM-1722, TERM-237, CLAIM-1896 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-465, TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1280, CLAIM-527 — Proposed; the parent paper's agency, and the claim that separates its quantity -->
 
 # CLAIM-354: Free will and autonomy come in degrees
 

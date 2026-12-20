@@ -30,7 +30,7 @@ summary: >-
   ([THEORY-2133](THEORY-2133.md)) and the norm-based modular view ([THEORY-2138](THEORY-2138.md),
   [THEORY-2136](THEORY-2136.md)). Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2133 THEORY-2136 THEORY-2138 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations THEORY-2133, THEORY-2136, THEORY-2138 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2139: Spectral scaling keeps features order one
 

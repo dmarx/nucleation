@@ -68,8 +68,8 @@ summary: >-
   transformation. Two systems matched within a regime differ under it,
   and they diverge in behaviour once that regime breaks down.
 ---
-<!-- inactive-ok-file: THEORY-219 THEORY-071 — Proposed; the account the reading this claim bridges from is split from, the criterion it is tested against, the thesis it narrows and the objection about how it could be shown -->
-<!-- inactive-ok-file: THEORY-1793 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-219, THEORY-071 — Proposed; the account the reading this claim bridges from is split from, the criterion it is tested against, the thesis it narrows and the objection about how it could be shown -->
+<!-- pattern-ok-file: retired-citations THEORY-1793 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-485: Endogenous governance adds self-revision
 

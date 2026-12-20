@@ -24,7 +24,7 @@ summary: >-
   an answer could look like. No held question asks it. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1433 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed -->
+<!-- pattern-ok-file: retired-citations THEORY-1433 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed -->
 
 # QUESTION-381: Under what conditions can organizational constraint architectures be synthesized from a specified family of desired, jointly realizable capabilities?
 

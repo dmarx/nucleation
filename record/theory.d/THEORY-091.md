@@ -48,10 +48,10 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-090 THEORY-101 — Proposed; accounts that assign a function to felt states, named as where this one bears, no relation claimed -->
-<!-- inactive-ok-file: THEORY-094 THEORY-103 — Proposed; filed in the same batch, named in prose and Connections -->
-<!-- inactive-ok-file: THEORY-100 — Proposed; named in Connections for the same distinction applied to report, no relation claimed -->
-<!-- inactive-ok-file: THEORY-2229 — Deferred or Proposed; registrations and readings of LEAD-112 cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-090, THEORY-101 — Proposed; accounts that assign a function to felt states, named as where this one bears, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-094, THEORY-103 — Proposed; filed in the same batch, named in prose and Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-100 — Proposed; named in Connections for the same distinction applied to report, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-2229 — Deferred or Proposed; registrations and readings of LEAD-112 cited in the note of 2026-11-22 -->
 
 # THEORY-091: Joint loss doesn't show a phenomenal function
 
@@ -178,7 +178,7 @@ access divides, experience is undetermined. No status change.
 
 ## Note of 2026-12-08: Phillips and Overgaard et al., read
 
-<!-- inactive-ok-block: THEORY-2594 THEORY-2610 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2594, THEORY-2610 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 The note of 2026-11-22 said blindsight itself is contested. Read now: on
 Phillips's account ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-2488](../notes.d/NOTE-2488.md), [THEORY-2594](THEORY-2594.md)) blindsight

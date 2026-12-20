@@ -49,7 +49,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1527 CLAIM-1502 — Proposed or Open; entries this filing rests on or bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1527, CLAIM-1502 — Proposed or Open; entries this filing rests on or bears on -->
 
 # CLAIM-1872: Influence that bypasses a community's curatorial relations can disindividuate it as an agent while leaving its members in place
 

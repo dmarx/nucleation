@@ -40,8 +40,8 @@ summary: >-
   action is motivated in part by the understanding, is stated "briefly"
   and argued elsewhere. Frankfurt's reply is unread.
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-054 THEORY-120 THEORY-464 THEORY-546 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: QUESTION-011 — Deferred; the open question this account bears on, cited as such -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-054, THEORY-120, THEORY-464, THEORY-546 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations QUESTION-011 — Deferred; the open question this account bears on, cited as such -->
 
 # THEORY-590: Autonomy's self is not identity's self
 

@@ -73,8 +73,8 @@ bears_on:
 - QUESTION-080
 - QUESTION-181
 ---
-<!-- inactive-ok-file: THEORY-039 THEORY-286 — Proposed; the record's statement of collapse, its account of limiting dynamics, its comparison of late phases, and the imbalance account filed beside this one -->
-<!-- inactive-ok-file: THEORY-797 — Proposed; the wider proposal this entry's narrowing dropped, filed apart and extending this one -->
+<!-- pattern-ok-file: retired-citations THEORY-039, THEORY-286 — Proposed; the record's statement of collapse, its account of limiting dynamics, its comparison of late phases, and the imbalance account filed beside this one -->
+<!-- pattern-ok-file: retired-citations THEORY-797 — Proposed; the wider proposal this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-278: MSE training follows a central path to collapse
 

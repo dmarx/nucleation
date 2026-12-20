@@ -43,7 +43,7 @@ summary: >-
   The abstract's "in comparison with HC and TEHC" goes beyond the results
   section, and so did the record's earlier summary of the work.
 ---
-<!-- inactive-ok-file: CLAIM-1076 CLAIM-1069 ARG-312 THEORY-2632 — Proposed or new; the verdict, its alternative, the argument on this reading's support, and a reading filed beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1076, CLAIM-1069, ARG-312, THEORY-2632 — Proposed or new; the verdict, its alternative, the argument on this reading's support, and a reading filed beside it -->
 
 # THEORY-2578: Provisional PTSD shortens face-search scanpaths against unexposed controls
 

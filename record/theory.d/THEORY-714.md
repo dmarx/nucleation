@@ -55,7 +55,7 @@ summary: >-
 bears_on:
 - QUESTION-223
 ---
-<!-- inactive-ok-file: THEORY-804 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-804 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 
 # THEORY-714: I_ccs fails identity, monotonicity, subsets
 

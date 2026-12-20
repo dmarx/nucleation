@@ -58,8 +58,8 @@ summary: >-
 corroborates:
 - CLAIM-341
 ---
-<!-- inactive-ok-file: THEORY-096 THEORY-103 — Proposed; neighbouring accounts of the workspace and of perceptual consciousness, named in Connections, not leaned on -->
-<!-- inactive-ok-file: THEORY-541 — Proposed; a neighbouring account of concepts in perception, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-096, THEORY-103 — Proposed; neighbouring accounts of the workspace and of perceptual consciousness, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-541 — Proposed; a neighbouring account of concepts in perception, named in Connections, not leaned on -->
 
 # THEORY-454: Percepts enter cognition only when recoded
 

@@ -28,8 +28,8 @@ summary: >-
   ([CLAIM-1538](../claims.d/CLAIM-1538.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-1543 CLAIM-1538 DISTINCTION-008 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1543, CLAIM-1538, DISTINCTION-008 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # QUESTION-556: Are supply–demand games the same relation as production–consumption, and can the wanting–liking distinction tell them apart?
 

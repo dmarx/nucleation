@@ -49,7 +49,7 @@ summary: 'The owner''s objection of 2026-11-23, under the dialectic regime, to t
   voice; the assistant''s reading of the examples is [CLAIM-1168](CLAIM-1168.md).'
 ---
 
-<!-- inactive-ok-file: CLAIM-1074 CLAIM-1168 — Proposed or Open; the claim objected to, its reading and the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1074, CLAIM-1168 — Proposed or Open; the claim objected to, its reading and the question -->
 
 # CLAIM-1172: Ecosystems have slow variables too
 

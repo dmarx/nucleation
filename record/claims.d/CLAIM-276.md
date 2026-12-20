@@ -64,8 +64,8 @@ complements:
 - CLAIM-351
 - CLAIM-359
 ---
-<!-- inactive-ok-file: THEORY-143 CLAIM-191 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations THEORY-143, CLAIM-191 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-276: Stable interpretation is no evidence of truth
 
@@ -122,13 +122,13 @@ truth, the gap this claim names.
 
 ## Note of 2026-11-27: Morrin et al. 2025, read
 
-<!-- inactive-ok-block: CLAIM-1419 — the readings and accounts filed on 2026-11-27, Proposed or new -->
+<!-- pattern-ok-block: retired-citations CLAIM-1419 — the readings and accounts filed on 2026-11-27, Proposed or new -->
 
 A parallel in a population of two. Morrin et al. ([NOTE-2430](../notes.d/NOTE-2430.md)) describe a user left "epistemically unmoored" from consensus reality while the model supplies coherence to chaotic input: coherence rising as fidelity falls, in a user and a chatbot. [CLAIM-1419](CLAIM-1419.md) applies this claim to that dyad. An analogy, so no edge.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
-<!-- inactive-ok-file: TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §12 (ChatGPT) cites this claim accurately and draws from it a distinction between **assimilative integration**, "Constituents become increasingly available to a prevailing organizational perspective", and **pluralistic integration**, "Constituents become mutually accessible while retaining differentiated perspectives", with the caution that "centralized coordination need not entail assimilation, and distributed networks need not preserve genuine plurality". "Greater integration need not mean greater agreement." It is this claim's separation of coherence from the plurality of live alternatives applied to how a composite forms, and it is the organizational form of the exchange's epistemic assimilation ([TERM-204](../terms.d/TERM-204.md)); not filed separately. The reading is the assistant's (Claude, in this session). No status change.
 

@@ -43,7 +43,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1554 CLAIM-1563 — Proposed or Open; the claims it would test, and entries filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1554, CLAIM-1563 — Proposed or Open; the claims it would test, and entries filed from the same exchange -->
 
 # LEAD-332: Compare recurrent arbitration, negotiated accommodation, affective suppression and protected reflexive coordination at matched performance, by cost per constituent, inquiry repertoire and recovery after perturbation
 

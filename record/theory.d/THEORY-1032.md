@@ -50,7 +50,7 @@ summary: >-
 bears_on:
 - QUESTION-466
 ---
-<!-- inactive-ok-file: THEORY-982 — Proposed; the Biology paper's general thesis, which this model organism bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-982 — Proposed; the Biology paper's general thesis, which this model organism bears on, cited as open -->
 # THEORY-1032: RM-bias training generalizes to held-out biases
 
 ## Source

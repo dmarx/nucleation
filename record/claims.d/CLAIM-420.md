@@ -73,8 +73,8 @@ summary: >-
   survives is the distinction: "The persistence of a story about someone
   is not equivalent to the persistence of that person's perspective."
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: CLAIM-327 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-084 — later organizations that "descend from their activity", and "causal descent does not imply perspectival inheritance", are TERM-084's causal-descent sense -->
 
 # CLAIM-420: Influence persists in three separable ways

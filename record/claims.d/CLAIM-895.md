@@ -44,7 +44,7 @@ summary: >-
   and [CASE-329](../cases.d/CASE-329.md) analyses each cell apart. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-329 — new; the design that applies this claim -->
+<!-- pattern-ok-file: retired-citations CASE-329 — new; the design that applies this claim -->
 
 # CLAIM-895: Pooling noncontextual systems can be contextual
 

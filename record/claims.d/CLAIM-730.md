@@ -69,8 +69,8 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-711 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
-<!-- inactive-ok-file: TERM-124 — Proposed; the claims this rests on and the record's term for domination -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the claims this rests on and the record's term for domination -->
 
 # CLAIM-730: Slow rules can dominate fast processes
 

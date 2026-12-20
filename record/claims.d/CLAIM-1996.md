@@ -51,7 +51,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: ARG-326 THEORY-2648 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations ARG-326, THEORY-2648 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-1996: Under Birch's framework, the parasitized caterpillar and the parasitoid larva are investigation priorities and the adult wasp a sentience candidate, and precaution binds only harm people cause
 

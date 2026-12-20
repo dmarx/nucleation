@@ -38,10 +38,10 @@ summary: >-
   not well posed.
 
 ---
-<!-- inactive-ok-file: CLAIM-137 THEORY-116 — listed as material that may bear on this question, not as settled -->
-<!-- inactive-ok-file: CLAIM-092 — Proposed; open, and cited as the claims and reading this question is set beside, not as settled -->
-<!-- inactive-ok-file: CLAIM-209 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
-<!-- inactive-ok-file: CASE-398 CLAIM-1027 CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, THEORY-116 — listed as material that may bear on this question, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-092 — Proposed; open, and cited as the claims and reading this question is set beside, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-209 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CASE-398, CLAIM-1027, CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
 
 # QUESTION-027: Is there a relational signature of a communicative kind that is stable under admissible transformations, sufficient for a family of decisions and discriminating on designated contrasts, and can it be identified from the available probes, for decisions outside them, when the full latent model cannot?
 

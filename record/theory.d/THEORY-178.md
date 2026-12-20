@@ -59,7 +59,7 @@ summary: >-
 bears_on:
 - QUESTION-172
 ---
-<!-- inactive-ok-file: THEORY-780 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-780 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
 
 
 # THEORY-178: Attractor-switching genes reach positive circuits

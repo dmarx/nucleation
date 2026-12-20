@@ -73,7 +73,7 @@ summary: >-
   correlation but not of their functional coupling, which is what decides
   it.
 ---
-<!-- inactive-ok-file: THEORY-1243 — Proposed; filed beside this reading by the twenty-fourth status review: the inference the authors draw for nature -->
+<!-- pattern-ok-file: retired-citations THEORY-1243 — Proposed; filed beside this reading by the twenty-fourth status review: the inference the authors draw for nature -->
 # THEORY-1050: Dependence-first bias rests on one mapping
 
 ## Source

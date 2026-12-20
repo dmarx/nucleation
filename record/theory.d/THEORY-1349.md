@@ -36,7 +36,7 @@ summary: >-
 bears_on:
 - QUESTION-451
 ---
-<!-- inactive-ok-file: THEORY-1311 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1311 — Proposed; neighbours cited as open -->
 
 # THEORY-1349: Need frustration predicts later depression
 

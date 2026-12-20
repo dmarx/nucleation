@@ -218,7 +218,7 @@ arms are not matched, and no measure has been taken.
 
 ## Note of 2026-11-23: run on public records
 
-<!-- inactive-ok-block: CLAIM-1041 — new, Proposed; the run and the claim on the key measure -->
+<!-- pattern-ok-block: retired-citations CLAIM-1041 — new, Proposed; the run and the claim on the key measure -->
 Run as [CASE-411](CASE-411.md) on eleven cases of this study's list and the lead's
 brief; GIMP and SourceForge and `data.table` were excluded before coding,
 for the reasons this study's own text gives. Of the facts to check:

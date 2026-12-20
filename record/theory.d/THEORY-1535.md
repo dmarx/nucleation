@@ -28,7 +28,7 @@ summary: >-
   description discriminates from a scaling-up account stays
   [THEORY-1277](THEORY-1277.md)'s question, Proposed.
 ---
-<!-- inactive-ok-file: THEORY-1277 — Proposed; the account this is split from, which holds whether the description discriminates -->
+<!-- pattern-ok-file: retired-citations THEORY-1277 — Proposed; the account this is split from, which holds whether the description discriminates -->
 
 # THEORY-1535: Persons and organizations coexist as levels
 

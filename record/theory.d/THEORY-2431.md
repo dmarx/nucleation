@@ -35,7 +35,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1729 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1729 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2431: Implementation intentions, if-then plans linking a situation to a response, delegate the initiation of goal-directed action to the anticipated cue
 

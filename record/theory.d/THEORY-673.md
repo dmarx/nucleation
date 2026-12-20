@@ -139,7 +139,7 @@ specialisations can supply. Wave 5 found no change to the premises, the
 rivals or the promote_when since batch 056.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2095 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094, THEORY-2095 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The reading of f = ma as a generalization-sketch is confirmed in
 Structure's Postscript ("a law-sketch or a law-schema", [THEORY-2094](THEORY-2094.md))

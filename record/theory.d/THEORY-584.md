@@ -28,7 +28,7 @@ summary: >-
   Rényi overlaps and the quantum Chernoff bound are left open.
 ---
 
-<!-- inactive-ok-file: THEORY-416 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-416 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-584: Fidelity is minimized Bhattacharyya overlap
 

@@ -93,9 +93,9 @@ summary: >-
   discrepancies. Proposed: the separations are argued, not built.
 ---
 
-<!-- inactive-ok-file: CLAIM-1906 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1906 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 
 # CLAIM-523: Discrepancy to action needs three achievements
 
@@ -300,7 +300,7 @@ A108 §3 reads the three achievements as "an institutional extension of reasons-
 No status changes.
 
 ## Note of 2026-11-17: Arnstein, read
-<!-- inactive-ok-file: THEORY-1968 — new theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1968 — new theory of 2026-11-18, Proposed -->
 
 Arnstein 1969, read from an OCR scan ([NOTE-2037](../notes.d/NOTE-2037.md), [THEORY-1968](../theory.d/THEORY-1968.md)): it corroborates the claim independently ([THEORY-1968](../theory.d/THEORY-1968.md) carries `corroborates`). Under informing and consultation citizens "may indeed hear and be heard", "But under these conditions they lack the power to insure that their views will be heeded by the powerful" (p. 217); consultation "offers no assurance that citizen concerns and ideas will be taken into account" (p. 219). Legibility without volitional efficacy, as a practitioner's typology of where power is withheld. Placation shows efficacy failing through the powerholders' majority: "the have-nots can be easily outvoted and outfoxed" (p. 220). Illustration from 1960s programs, not systematic evidence. No status changes.
 
@@ -385,7 +385,7 @@ test in [LEAD-267](../leads.d/LEAD-267.md); the claim is unchanged. The wording 
 the assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1295 — Proposed; cited in the note of 2026-11-24 on A40 §3.4 and §7 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1295 — Proposed; cited in the note of 2026-11-24 on A40 §3.4 and §7 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U1–A2)
 

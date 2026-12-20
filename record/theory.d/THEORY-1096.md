@@ -31,7 +31,7 @@ summary: >-
   Theorem 3 of Blackwell (1953), [LIT-781](../literature.d/LIT-781.md), read in [NOTE-595](../notes.d/NOTE-595.md), and Blackwell's
   1951 result. The finite converse is [THEORY-717](THEORY-717.md), Active.
 ---
-<!-- inactive-ok-file: ADR-047 — Proposed and Superseded; the account this is split from, and the decision whose re-derivation ruling ADR-057 keeps -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Proposed and Superseded; the account this is split from, and the decision whose re-derivation ruling ADR-057 keeps -->
 
 # THEORY-1096: Garbling never improves attainable risk
 

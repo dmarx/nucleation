@@ -32,7 +32,7 @@ summary: >-
   against group minds, and a footnote objects to IIT's exclusion postulate
   that it makes consciousness extrinsic.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
 
 # NOTE-358: Chalmers — The combination problem for panpsychism
 

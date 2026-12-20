@@ -23,8 +23,8 @@ summary: >-
   [CLAIM-765](../claims.d/CLAIM-765.md) holds that the two come apart. This asks which of them
   the boundary and identity of a learner follow.
 ---
-<!-- inactive-ok-file: CLAIM-1707 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-765 CLAIM-519 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1707 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-765, CLAIM-519 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-497: When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history?
 

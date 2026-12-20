@@ -86,7 +86,6 @@ constraints; the bearing depends on how the record translates between them.
 The names and drawings of the five types are to be taken from the paper.
 
 ## Note of 2026-12-08: Blokhuis, Lacoste and Nghe, read
-<!-- inactive-ok-block: THEORY-2631 CLAIM-1972 — Proposed or new; the account that corrects this one, and the claim on catalytic closure -->
 
 Read from the authors' HAL deposit ([NOTE-2480](../notes.d/NOTE-2480.md)). The classification
 into five types, and every autocatalytic network containing a core, are

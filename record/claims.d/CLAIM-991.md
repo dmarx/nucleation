@@ -53,7 +53,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-384 CLAIM-514 — new or Proposed; the study that grounds this claim and the thesis it corroborates -->
+<!-- pattern-ok-file: retired-citations CASE-384, CLAIM-514 — new or Proposed; the study that grounds this claim and the thesis it corroborates -->
 
 # CLAIM-991: Competence fixes readable, not answerable, queries
 

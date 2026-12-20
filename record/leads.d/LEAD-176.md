@@ -32,7 +32,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2270 THEORY-2271 THEORY-2269 THEORY-2273 THEORY-2275 THEORY-418 — Proposed; the readings this lead filed, and the account it notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2270, THEORY-2271, THEORY-2269, THEORY-2273, THEORY-2275, THEORY-418 — Proposed; the readings this lead filed, and the account it notes -->
 
 # LEAD-176: Read the scaffolding and individuality works
 

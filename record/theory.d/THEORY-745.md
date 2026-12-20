@@ -42,7 +42,7 @@ summary: >-
 bears_on:
 - QUESTION-217
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-186 — Proposed; accounts this is contrasted with, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-186 — Proposed; accounts this is contrasted with, nothing here rests on their being settled -->
 
 # THEORY-745: Diffusion-map truncation error is absolute
 

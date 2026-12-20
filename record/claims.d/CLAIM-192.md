@@ -68,10 +68,10 @@ summary: >-
   intervention test of both. Proposed from the synthesis review; the
   owner's memory and veto are the main reason to doubt it.
 ---
-<!-- inactive-ok-file: CLAIM-017 CLAIM-133 — Superseded; cited as stages of the translation exchange's thesis sequence, not as standing -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; named as the question this claim sets aside -->
-<!-- inactive-ok-file: CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-017, CLAIM-133 — Superseded; cited as stages of the translation exchange's thesis sequence, not as standing -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; named as the question this claim sets aside -->
+<!-- pattern-ok-file: retired-citations CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-192: Thesis moves with no one arguing it
 

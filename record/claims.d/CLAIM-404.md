@@ -131,9 +131,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CASE-244 CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; open claims and readings this claim rests on or cites, and it is Proposed with them -->
-<!-- inactive-ok-file: TERM-066 — Proposed; cited for the outside standard a verdict of capture would need, not used -->
+<!-- pattern-ok-file: retired-citations CASE-244, CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; open claims and readings this claim rests on or cites, and it is Proposed with them -->
+<!-- pattern-ok-file: retired-citations TERM-066 — Proposed; cited for the outside standard a verdict of capture would need, not used -->
 <!-- ref::uses-file: TERM-064 — stated in "legible"; the body uses the word in the sense that term defines -->
 <!-- ref::uses-file: TERM-100 — an organization "governed from outside" while its own procedures make every decision is a question of whose processes shape and keep its evidence and criteria, TERM-100's formation and maintenance provenance, not of who issues its decisions -->
 
@@ -591,7 +591,7 @@ wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-11-27: the training loop as the closed loop
 
-<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 At the owner's word, [CLAIM-1438](CLAIM-1438.md) reads this claim's last clause as the loop of training on human approval. The evaluator, a rater or a reward model, scores a model whose responses are its evidence. Sycophancy acts on the evaluator's criteria, flattery on its evidence, and reward tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what generalizes up that ladder is specification gaming in general. An application; no change to this claim.
 

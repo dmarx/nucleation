@@ -117,8 +117,8 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- unresolved-ok-file: CLAIM-tmp0ogo4 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: SYNTHESIS-099 — Proposed; the part account whose audit found the second route -->
-<!-- inactive-ok-file: CLAIM-553 — Proposed; the budget cut result and the three thresholds, cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-099 — Proposed; the part account whose audit found the second route -->
+<!-- pattern-ok-file: retired-citations CLAIM-553 — Proposed; the budget cut result and the three thresholds, cited with their standing -->
 
 # CLAIM-700: Compensation read as adequacy locks in shortfall
 
@@ -267,7 +267,7 @@ quiet was the automation's and the routine's, not members' conscientious compens
 shortfall, which the claim requires. Relation: none.
 
 ## Note of 2026-11-18: blameless near-miss reporting as a remedy, a mechanism hypothesis
-<!-- inactive-ok-file: THEORY-2000 THEORY-1998 THEORY-1997 — new; the readings filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-2000, THEORY-1998, THEORY-1997 — new; the readings filed on 2026-11-18 -->
 
 The lead filer's, from the case of blameless culture ([QUESTION-476](../questions.d/QUESTION-476.md)), accepted for filing by the owner on 2026-11-18. **A mechanism hypothesis, unchecked.**
 

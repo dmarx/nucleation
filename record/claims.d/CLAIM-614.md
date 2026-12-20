@@ -107,7 +107,7 @@ summary: >-
   answers are [CLAIM-624](CLAIM-624.md) and [CLAIM-619](CLAIM-619.md), which are A's and not
   the owner's.
 ---
-<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-620 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
 
 # CLAIM-614: Reproducing non-legibility is a further wrong
 
@@ -247,7 +247,7 @@ Tronto's privileged hold a "delusion" that moderates "fellow feeling ... into a 
 philosophical compassion" (p. 278). Relation: none.
 
 ## Note of 2026-11-22: an argument for the wrong apart from the harm, for [LEAD-097](../leads.d/LEAD-097.md)
-<!-- inactive-ok-block: CLAIM-1184 — new or Proposed; filed for LEAD-097, and the held form of the wrong it argues from -->
+<!-- pattern-ok-block: retired-citations CLAIM-1184 — new or Proposed; filed for LEAD-097, and the held form of the wrong it argues from -->
 
 The note of 2026-11-18 said this claim gives no argument that reproducing
 the projections wrongs those affected beyond the harm's continuation.

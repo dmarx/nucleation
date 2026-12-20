@@ -29,7 +29,7 @@ summary: >-
   versus 0.23% for fast versus slow load 3 responses.
 ---
 
-<!-- inactive-ok-file: THEORY-063 — Proposed; named as an account this reading bears on only weakly, no support claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed; named as an account this reading bears on only weakly, no support claimed -->
 
 # NOTE-494: Cross-region neuron co-firing mediated by ripple oscillations
 

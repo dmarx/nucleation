@@ -32,7 +32,7 @@ operationalized_in:
 summary: >-
   Named in [CLAIM-662](../claims.d/CLAIM-662.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-249 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-249 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-181: Use the tolerance-indexed simulation to test whether penalizing newly recognized violations produces avoidance of inquiry
 

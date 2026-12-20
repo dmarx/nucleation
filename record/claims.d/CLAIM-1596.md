@@ -55,7 +55,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-268 — Proposed; the claim it complements, the existence case, and the claim the test belongs beside -->
+<!-- pattern-ok-file: retired-citations ARG-268 — Proposed; the claim it complements, the existence case, and the claim the test belongs beside -->
 
 # CLAIM-1596: Operationalizing a distinction frees its use from recalling why
 

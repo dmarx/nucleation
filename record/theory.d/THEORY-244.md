@@ -53,7 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-208
 ---
-<!-- inactive-ok-file: THEORY-277 THEORY-157 — Proposed; the companion theory filed today and the entries named under Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-277, THEORY-157 — Proposed; the companion theory filed today and the entries named under Connections -->
 
 # THEORY-244: Shannon is expected Kolmogorov up to K(f)
 

@@ -60,10 +60,10 @@ summary: >-
   test 4 must be priced on held-out interventions. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-174 CLAIM-487 — Proposed; the test this prices and the gain it bears on, open -->
-<!-- inactive-ok-file: CLAIM-089 — Rejected; its surviving case is one of the worlds -->
-<!-- inactive-ok-file: ARG-025 — Proposed; its third grade is the standard cited -->
-<!-- inactive-ok-file: CLAIM-890 — new; the study and the reading filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-174, CLAIM-487 — Proposed; the test this prices and the gain it bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-089 — Rejected; its surviving case is one of the worlds -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; its third grade is the standard cited -->
+<!-- pattern-ok-file: retired-citations CLAIM-890 — new; the study and the reading filed with this claim -->
 
 # CLAIM-889: Will-organization beats control on Northstar
 

@@ -44,7 +44,7 @@ summary: >-
   equal it.
 ---
 
-<!-- inactive-ok-file: LIT-813 — Superseded; the withdrawn predecessor whose polytope and causal-fraction claims this paper proves -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn predecessor whose polytope and causal-fraction claims this paper proves -->
 
 # NOTE-624: The Geometry of Causality
 

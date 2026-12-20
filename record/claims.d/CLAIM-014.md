@@ -40,8 +40,8 @@ summary: >-
   priority list (ninth) and is absent from the manuscript and the
   record.
 ---
-<!-- inactive-ok-file: CLAIM-054 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: THEORY-1749 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-054 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1749 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-014: Krifka fixes the updates, Blackwell tests them
 

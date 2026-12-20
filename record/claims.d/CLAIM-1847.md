@@ -49,7 +49,7 @@ summary: >-
   A's (ChatGPT, at A2 of the exchange "Universal Memory Schema Argument");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-278 — Proposed; the memory construction, the owner's thesis, the context-relative ranking, the developmental claim and the route, cited for what each says -->
+<!-- pattern-ok-file: retired-citations ARG-278 — Proposed; the memory construction, the owner's thesis, the context-relative ranking, the developmental claim and the route, cited for what each says -->
 
 # CLAIM-1847: Memory schemas and tokenizers are two instances of one principle: no fixed substantive representation is optimal apart from its demands, consumers and transformation costs
 

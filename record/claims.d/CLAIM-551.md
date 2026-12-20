@@ -56,7 +56,7 @@ summary: >-
   filer's. Both readings can stand: they put dysregulation at different
   loci. Adopting either is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-192 CLAIM-286 — Proposed, Unavailable, Open or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- pattern-ok-file: retired-citations CASE-192, CLAIM-286 — Proposed, Unavailable, Open or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
 # CLAIM-551: Cognitive dysregulation follows emotion's
 

@@ -29,9 +29,9 @@ summary: >-
   −k > 1/r: twice the cost to a sib, eight times to a cousin.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test of morality-as-cooperation, placed by NOTE-034; cited for the domains it coded -->
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation filed in the same batch; cited for which sources it credits for each domain -->
-<!-- inactive-ok-file: THEORY-655 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test of morality-as-cooperation, placed by NOTE-034; cited for the domains it coded -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation filed in the same batch; cited for which sources it credits for each domain -->
+<!-- pattern-ok-file: retired-citations THEORY-655 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-401: The Genetical Evolution of Social Behaviour. I
 

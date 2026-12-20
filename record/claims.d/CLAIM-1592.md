@@ -52,7 +52,7 @@ summary: >-
   claim the line's whole answer: the parts on collectives and transmission
   are argued, not budgeted. Filed under the dialectic regime, 2026-11-30.
 ---
-<!-- inactive-ok-file: CLAIM-1404 SYNTHESIS-111 SYNTHESIS-115 SYNTHESIS-118 — Proposed; a reading this claim complements, and the accounts it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1404, SYNTHESIS-111, SYNTHESIS-115, SYNTHESIS-118 — Proposed; a reading this claim complements, and the accounts it names -->
 
 # CLAIM-1592: The line's formal results are indexed by budgets
 

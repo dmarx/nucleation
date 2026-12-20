@@ -108,8 +108,8 @@ summary: >-
   H1/H2 contrast is [CLAIM-536](CLAIM-536.md). Interpretive: the contrast is argued, and
   no study yet separates the two kinds of model on a language model.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-367 THEORY-490 THEORY-614 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-367, THEORY-490, THEORY-614 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-543: Hierarchy is not what sets personas apart
 

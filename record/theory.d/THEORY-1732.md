@@ -48,7 +48,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: ARG-097 — filed from the exchange "luria experiment design", Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-097 — filed from the exchange "luria experiment design", Proposed -->
 
 # THEORY-1732: Unreliable channels can't create common knowledge
 

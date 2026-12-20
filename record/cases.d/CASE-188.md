@@ -39,7 +39,7 @@ summary: >-
   counterfactual test. Not run; every parameter is left to a
   preregistration.
 ---
-<!-- inactive-ok-file: THEORY-1751 THEORY-1763 THEORY-1765 THEORY-1777 THEORY-1791 THEORY-1795 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1751, THEORY-1763, THEORY-1765, THEORY-1777, THEORY-1791, THEORY-1795 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-188: Corrigible resolve versus entrenchment
 

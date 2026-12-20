@@ -56,4 +56,4 @@ The wording is the assistant's (Claude, in this session); adopting it is the own
 
 Used by [CLAIM-1861](../claims.d/CLAIM-1861.md), which reads luria's rule that a chain walks one scheme as enabling in this term's sense: it stores the work of keeping a chain's invariant checkable ([CASE-464](../cases.d/CASE-464.md)). The alternative reading of the owner's "productive constraint", [CLAIM-1862](../claims.d/CLAIM-1862.md), is productive by refusal, which this term does not name. Whether the term should take that sense too is the owner's call. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: CLAIM-1861 CASE-464 CLAIM-1862 — Proposed; the readings and the case that use this term -->
+<!-- pattern-ok-file: retired-citations CLAIM-1861, CASE-464, CLAIM-1862 — Proposed; the readings and the case that use this term -->

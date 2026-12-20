@@ -69,8 +69,8 @@ summary: >-
   as in analogy families. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-186 THEORY-201 LIT-267 CLAIM-119 — Proposed; cited as the accounts this derivation meets, not as settled -->
-<!-- inactive-ok-file: CLAIM-1035 CASE-344 — Proposed; the account that reads this claim, and its corpus test, named in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-201, LIT-267, CLAIM-119 — Proposed; cited as the accounts this derivation meets, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1035, CASE-344 — Proposed; the account that reads this claim, and its corpus test, named in the note of 2026-11-22 -->
 
 # CLAIM-902: Truncated PMI embedding keeps shallow attributes
 

@@ -51,10 +51,10 @@ summary: >-
   The question asks whether that happens, and whether it is a wrong in
   Fricker's sense or only a bias in what persists.
 ---
-<!-- inactive-ok-file: THEORY-326 — Proposed; the accounts filed 2026-10-14 from Fricker's own papers, named in a dated note -->
-<!-- inactive-ok-file: THEORY-317 — Proposed; the account filed from the précis, answering part 2 in definitional terms, not settled -->
-<!-- inactive-ok-file: THEORY-864 THEORY-834 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-326 — Proposed; the accounts filed 2026-10-14 from Fricker's own papers, named in a dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-317 — Proposed; the account filed from the précis, answering part 2 in definitional terms, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-864, THEORY-834 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-072: Does a project memory distribute credibility among an argument's contributors, by making some contributors' moves addressable and leaving others' as unfiled turns, so that what gets a code gets cited and what does not is re-derived or lost?
 
@@ -189,5 +189,5 @@ The question is unchanged.
 
 ## Note of 2026-11-25: the exchange "Hyper article interpretation", A5
 
-<!-- inactive-ok-block: CLAIM-1273 — new and Proposed; A's claim on credit at the level of the contribution -->
+<!-- pattern-ok-block: retired-citations CLAIM-1273 — new and Proposed; A's claim on credit at the level of the contribution -->
 ChatGPT's A5 proposes that credit attach "at the level where the contribution occurred" ([CLAIM-1273](../claims.d/CLAIM-1273.md)), which this record does at the level of the entry: each is filed in the voice of whoever put it forward. The question bears on that proposal directly. Credit at the level of the contribution reaches only contributions that are filed, so what decides who is credited is what gets a code, which is this question's part 1. The note is the assistant's (Claude, in this session); adopting it is the owner's call. The question is unchanged.

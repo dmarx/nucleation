@@ -37,8 +37,8 @@ summary: >-
   [CLAIM-611](../claims.d/CLAIM-611.md)). It does not hold the feedback. The wording is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2010 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-269 CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2010 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-269, CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-490: Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts?
 

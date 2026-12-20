@@ -50,7 +50,7 @@ summary: >-
   numbers. A's caveat is kept: none of this says whether the control is
   coercive. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2630 THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2630, THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CASE-225: Forced Stuart–Landau oscillator
 

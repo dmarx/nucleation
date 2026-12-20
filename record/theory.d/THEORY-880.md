@@ -50,9 +50,9 @@ summary: >-
   objections read with it, Negro ([THEORY-868](THEORY-868.md)) and Aldé
   ([THEORY-867](THEORY-867.md)), have a stated target.
 ---
-<!-- inactive-ok-file: THEORY-868 THEORY-867 — Proposed; the two objections filed from the same batch, named -->
-<!-- inactive-ok-file: CLAIM-412 CLAIM-136 CLAIM-138 — Proposed; the record's claims this account bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-959 — Proposed; a reading of Isaac filed on 2026-10-25, named -->
+<!-- pattern-ok-file: retired-citations THEORY-868, THEORY-867 — Proposed; the two objections filed from the same batch, named -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, CLAIM-136, CLAIM-138 — Proposed; the record's claims this account bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-959 — Proposed; a reading of Isaac filed on 2026-10-25, named -->
 
 # THEORY-880: Quality space fixes phenomenal character
 

@@ -28,7 +28,7 @@ summary: >-
   "Dysbiosis" names both the disruption and the healthy adaptive
   response, and the stages have no operational boundaries.
 ---
-<!-- inactive-ok-file: THEORY-130 — Proposed; filed from this batch, named as the theory this reading supports -->
+<!-- pattern-ok-file: retired-citations THEORY-130 — Proposed; filed from this batch, named as the theory this reading supports -->
 
 # NOTE-556: Defining Coral Bleaching as a Microbial Dysbiosis within the Coral Holobiont
 

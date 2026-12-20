@@ -29,7 +29,7 @@ summary: >-
   unread supplement; the review itself proves nothing.
 ---
 
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation filed in the same batch; cited for which sources it credits for each domain -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation filed in the same batch; cited for which sources it credits for each domain -->
 
 # NOTE-409: Five Rules for the Evolution of Cooperation
 

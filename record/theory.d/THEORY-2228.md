@@ -37,7 +37,7 @@ summary: >-
   post-perceptual cognition, and it neither promotes nor refutes
   [THEORY-094](THEORY-094.md). Proposed until confirmed.
 ---
-<!-- inactive-ok-file: THEORY-094 — Proposed; the account this reading is set against -->
+<!-- pattern-ok-file: retired-citations THEORY-094 — Proposed; the account this reading is set against -->
 
 # THEORY-2228: Prefrontal cortex tracks no-report rivalry
 

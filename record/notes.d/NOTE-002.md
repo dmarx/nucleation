@@ -38,7 +38,7 @@ summary: >-
   on average the model's projectiles are too small to make Copernicus.
 ---
 
-<!-- inactive-ok-file: LIT-009 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-009 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
 
 # NOTE-002: Eulalia impact shower
 

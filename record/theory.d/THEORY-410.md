@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-033
 ---
-<!-- inactive-ok-file: THEORY-048 THEORY-057 — Proposed; named because they cite the same paper, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-048, THEORY-057 — Proposed; named because they cite the same paper, nothing here rests on them -->
 
 # THEORY-410: BCI decoding fits intention–neural identity
 

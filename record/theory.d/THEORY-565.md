@@ -80,7 +80,7 @@ bears_on:
 - QUESTION-052
 ---
 
-<!-- inactive-ok-file: NOTE-784 — Superseded or Open; the skim this was first filed from, and the open heat-kernel step -->
+<!-- pattern-ok-file: retired-citations NOTE-784 — Superseded or Open; the skim this was first filed from, and the open heat-kernel step -->
 
 # THEORY-565: Diffusion maps can recover Laplace–Beltrami
 

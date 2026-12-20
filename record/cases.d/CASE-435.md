@@ -37,7 +37,7 @@ summary: >-
   (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1477 CLAIM-1487 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1477, CLAIM-1487 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CASE-435: Consummatory feedback in a softmax pursuit model
 

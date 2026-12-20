@@ -17,7 +17,7 @@ summary: >-
   Board's finding concerns two accidents in one agency; whether
   normalization of deviance is a general, causal pattern is this question.
 ---
-<!-- inactive-ok-file: THEORY-1279 — Proposed; Tsoukas and Chia's mechanism of category extension, set beside this question as an analogy -->
+<!-- pattern-ok-file: retired-citations THEORY-1279 — Proposed; Tsoukas and Chia's mechanism of category extension, set beside this question as an analogy -->
 
 # QUESTION-334: Outside NASA, does an organization's first acceptance of a deviation, traced prospectively, predict widening acceptance and later failure more often than in comparable organizations that eliminate deviations, and does an independent safety function interrupt the pattern?
 

@@ -52,7 +52,7 @@ summary: >-
   argues the transfer. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-854 THEORY-2174 CLAIM-855 ARG-173 ARG-162 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
+<!-- pattern-ok-file: retired-citations CLAIM-854, THEORY-2174, CLAIM-855, ARG-173, ARG-162 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
 
 # CLAIM-856: Spectral floor may be estimator noise
 

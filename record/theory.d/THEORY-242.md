@@ -67,7 +67,7 @@ bears_on:
 - QUESTION-356
 - QUESTION-261
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; accounts of community-level epistemic mechanisms this one sits beside -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; accounts of community-level epistemic mechanisms this one sits beside -->
 
 # THEORY-242: Silence can inflate a minority's apparent size
 

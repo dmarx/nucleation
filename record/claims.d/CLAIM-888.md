@@ -70,7 +70,7 @@ summary: >-
   the model, not about any system. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-336 CLAIM-286 ARG-065 CASE-324 — Proposed or new; the owner's unification and its premise and argument, cited as open, and the study filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-336, CLAIM-286, ARG-065, CASE-324 — Proposed or new; the owner's unification and its premise and argument, cited as open, and the study filed with this claim -->
 
 # CLAIM-888: Separate models miss the meaning–influence loop
 

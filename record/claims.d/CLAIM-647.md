@@ -79,8 +79,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-235 CASE-234 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: THEORY-1639 THEORY-1640 ARG-080 ARG-079 — Proposed; the readings and ARGs filed with this claim's second version -->
+<!-- pattern-ok-file: retired-citations CASE-235, CASE-234 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-1639, THEORY-1640, ARG-080, ARG-079 — Proposed; the readings and ARGs filed with this claim's second version -->
 
 # CLAIM-647: Reader turnover is a staleness term of its own
 

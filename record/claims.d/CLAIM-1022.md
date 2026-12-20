@@ -51,8 +51,8 @@ summary: >-
   that names the distributors. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-332 — Proposed; the thesis this reading corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-332 — Proposed; the thesis this reading corroborates -->
 
 # CLAIM-1022: Reading A: the redub's circulation carried it
 

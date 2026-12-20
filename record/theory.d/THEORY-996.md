@@ -50,8 +50,8 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-1000 THEORY-997 — Proposed; the wider thesis and a neighbouring account, cited as open -->
-<!-- inactive-ok-file: THEORY-1021 — Proposed; the method author's own map of where the estimate fails, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1000, THEORY-997 — Proposed; the wider thesis and a neighbouring account, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1021 — Proposed; the method author's own map of where the estimate fails, cited as open -->
 
 # THEORY-996: Attribution patching finds key nodes cheaply
 

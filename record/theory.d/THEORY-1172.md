@@ -42,7 +42,7 @@ summary: >-
   kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of 2026-10-30: the
   source asserts it, and [THEORY-114](THEORY-114.md), Active, is its evidence.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1172: Linear mode connectivity emerges during training
 

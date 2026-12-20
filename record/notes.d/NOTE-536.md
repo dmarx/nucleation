@@ -30,8 +30,8 @@ summary: >-
   steps.
 ---
 
-<!-- inactive-ok-file: THEORY-035 — Rejected; named as the record's verdict on the compression account of generalization, which this paper's vocabulary echoes -->
-<!-- inactive-ok-file: THEORY-039 — Proposed; named for the record's caution about later-phase claims, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-035 — Rejected; named as the record's verdict on the compression account of generalization, which this paper's vocabulary echoes -->
+<!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; named for the record's caution about later-phase claims, with no relation claimed -->
 
 # NOTE-536: The Generalization Ridge: Information Flow in Natural Language Generation
 

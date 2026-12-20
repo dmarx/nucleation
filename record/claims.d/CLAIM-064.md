@@ -37,8 +37,8 @@ summary: >-
   apparently inadvertently, never refuted.
 ---
 <!-- ref::uses-file: TERM-030 — the situation of saying is TERM-030's configuration of the communicative situation; until 2026-10-27 it used TERM-035, now Superseded -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-064: Translation reconstructs the situation of saying
 

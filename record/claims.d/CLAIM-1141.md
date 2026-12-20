@@ -48,7 +48,7 @@ summary: >-
   form. The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1110 — new; the run, the alternative reading and the claim on criterion revision -->
+<!-- pattern-ok-file: retired-citations CLAIM-1110 — new; the run, the alternative reading and the claim on criterion revision -->
 
 # CLAIM-1141: Forager's gains track a supplied variable
 

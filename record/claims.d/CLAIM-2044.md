@@ -59,7 +59,7 @@ summary: >-
   and gives no average-case lower bound.
 ---
 
-<!-- inactive-ok-file: THEORY-2694 — Proposed or new; the reading this qualifies and the lead it leaves -->
+<!-- pattern-ok-file: retired-citations THEORY-2694 — Proposed or new; the reading this qualifies and the lead it leaves -->
 
 # CLAIM-2044: The quadratic cost of a linear readout is a worst-case cost
 

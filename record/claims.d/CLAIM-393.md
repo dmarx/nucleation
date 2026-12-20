@@ -51,7 +51,7 @@ summary: >-
   The objection does not say [CLAIM-174](CLAIM-174.md)'s test is wrong, only that this
   route to defeating it is not open.
 ---
-<!-- inactive-ok-file: CLAIM-174 CLAIM-155 — Proposed; the claim objected to and the open claim it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-174, CLAIM-155 — Proposed; the claim objected to and the open claim it bears on -->
 
 # CLAIM-393: Folk agency attributions cannot defeat the test
 

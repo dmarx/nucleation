@@ -60,7 +60,7 @@ summary: >-
   2. The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1353 — Proposed; Dong's test of a temperature, cited as a check -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed; Dong's test of a temperature, cited as a check -->
 
 # CASE-402: SGD vs the 6-gon in the toy superposition model
 

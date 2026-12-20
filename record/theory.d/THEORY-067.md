@@ -79,10 +79,10 @@ summary: >-
 corroborates:
 - CLAIM-344
 ---
-<!-- inactive-ok-file: THEORY-076 — Proposed; the rival account, declared -->
-<!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
-<!-- inactive-ok-file: THEORY-062 — new in this batch; accounts this one is set against or beside -->
-<!-- inactive-ok-file: THEORY-2236 THEORY-2237 — new or Unavailable; the LEAD-078 readings and the two works it registered unread, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-076 — Proposed; the rival account, declared -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-029 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
+<!-- pattern-ok-file: retired-citations THEORY-062 — new in this batch; accounts this one is set against or beside -->
+<!-- pattern-ok-file: retired-citations THEORY-2236, THEORY-2237 — new or Unavailable; the LEAD-078 readings and the two works it registered unread, cited in the dated note -->
 
 # THEORY-067: Self-control needs no faculty of will
 

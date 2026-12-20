@@ -53,7 +53,7 @@ summary: >-
   assistant in the exchange "Rich Get Richer Power Laws", A17); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-820 — Proposed or new, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21, or Proposed entries the record already held -->
+<!-- pattern-ok-file: retired-citations CLAIM-820 — Proposed or new, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21, or Proposed entries the record already held -->
 
 # CLAIM-826: Criticality: no level separation, few classes
 

@@ -23,7 +23,7 @@ summary: >-
   necessarily possessing agency in its own right". No entry asks why taking
   part is rational for the constituents. The wording is A's (ChatGPT, at A2 of the exchange "Susan Hurley Themes"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2123 — Proposed; a reading named as a neighbour -->
+<!-- pattern-ok-file: retired-citations THEORY-2123 — Proposed; a reading named as a neighbour -->
 
 # QUESTION-603: When is taking part in a collective unit of activity rational for a constituent, and does the answer depend on the unit being an agent?
 

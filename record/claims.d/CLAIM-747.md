@@ -61,7 +61,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-747: Options are not a neutral baseline
 

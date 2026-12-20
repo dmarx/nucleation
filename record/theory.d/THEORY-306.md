@@ -55,7 +55,7 @@ summary: >-
 bears_on:
 - QUESTION-171
 ---
-<!-- inactive-ok-file: THEORY-805 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-805 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 
 # THEORY-306: Small-batch class counts hurt joint-embedding SSL
 

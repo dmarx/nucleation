@@ -31,7 +31,7 @@ summary: >-
   synchronization or coordination of differentiated parts. It refines
   [QUESTION-034](QUESTION-034.md) and bears on [CLAIM-162](../claims.d/CLAIM-162.md) and [CLAIM-163](../claims.d/CLAIM-163.md). Filed as advice.
 ---
-<!-- inactive-ok-file: CLAIM-162 CLAIM-163 THEORY-088 — Proposed; the claims and reading this question is set beside, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-162, CLAIM-163, THEORY-088 — Proposed; the claims and reading this question is set beside, open -->
 
 # QUESTION-078: If an agent's interests need not synchronize to act as one, can differentiated interests keep distinct roles, boundaries and pathways of influence within a stable or metastable pattern of coordination, and what collective variable would show it?
 

@@ -53,7 +53,7 @@ summary: >-
 bounds:
 - CLAIM-154
 ---
-<!-- inactive-ok-file: THEORY-277 — Proposed; the companion theory filed today and the entries named under Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-277 — Proposed; the companion theory filed today and the entries named under Connections -->
 
 # THEORY-259: Ideal MDL and MAP agree when data are random
 

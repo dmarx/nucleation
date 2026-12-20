@@ -30,8 +30,8 @@ summary: >-
   channels keep a whole's course correctable. This asks when using such a
   channel helps.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-151 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-089: When does a process that destabilizes a whole's prevailing pattern improve the organization rather than only disrupt it, and does that depend on others able to build on what it opens and on authority that can move to them?
 
@@ -95,7 +95,7 @@ The question is unchanged.
 
 ## Note of 2026-11-22: authority moving after a reversal, in a denoiser run
 
-<!-- inactive-ok-file: CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 In [LEAD-077](../leads.d/LEAD-077.md)'s run ([CASE-338](../cases.d/CASE-338.md)), when the specialist each region needs
 changed, authority moved to the newly right specialist under independent

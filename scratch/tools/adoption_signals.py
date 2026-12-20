@@ -48,7 +48,7 @@ for code, a in adrs.items():
         elif path.startswith('.github'): where['workflows'] += n
         elif path == 'luria.yaml': where['luria.yaml'] += n
         for line in t.splitlines():
-            if 'inactive-ok' in line and pat.search(line):
+            if ('inactive-ok' in line or 'pattern-ok' in line) and pat.search(line):
                 excuses += 1
                 if re.search(r'until the owner adopts|the decision (this|these|that) .*(follow|carr|appl)|applied|first application', line, re.I): adopt_excuses += 1
     try: age = (today - dt.date.fromisoformat(a['date'].strip("'"))).days

@@ -55,7 +55,7 @@ bears_on:
 corroborates:
 - CLAIM-443
 ---
-<!-- inactive-ok-file: ADR-047 THEORY-1176 — ADR-047 Superseded by ADR-057, which keeps its evidence rulings; THEORY-1176 Proposed, the reading that keeps the general clause of the old title -->
+<!-- pattern-ok-file: retired-citations ADR-047, THEORY-1176 — ADR-047 Superseded by ADR-057, which keeps its evidence rulings; THEORY-1176 Proposed, the reading that keeps the general clause of the old title -->
 
 # THEORY-904: Plans work only with strong goal intentions
 

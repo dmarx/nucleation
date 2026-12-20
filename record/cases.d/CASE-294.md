@@ -53,9 +53,9 @@ summary: >-
   is Dong's plasticity loss over Pythia training ([THEORY-1353](../theory.d/THEORY-1353.md), Proposed).
   Not run. The design is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1822 CLAIM-1831 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2013 THEORY-2019 THEORY-2039 THEORY-2042 THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1353 THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1822, CLAIM-1831 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2013, THEORY-2019, THEORY-2039, THEORY-2042, THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1353, THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CASE-294: Acquisition budgets across Pythia checkpoints
 
@@ -182,7 +182,7 @@ Design points. Howard and Ruder ([NOTE-2141](../notes.d/NOTE-2141.md)): labelled
 Design points. Liu and colleagues ([NOTE-2154](../notes.d/NOTE-2154.md)) ran the nearest design: the same model family and sizes, a checkpoint series each fine-tuned, forgetting scored on the pretraining distribution. They trained from scratch, measured final loss after four epochs rather than budget to a threshold, and chose learning rates on one checkpoint, which can bias late checkpoints under a cosine schedule, a confound this case already notes. Chen and colleagues ([NOTE-2165](../notes.d/NOTE-2165.md)): steps to a loss threshold is the estimand's form, and their pairwise probe runs are a cheap way to find which earlier skills lower a later cost. Hu and colleagues ([NOTE-2157](../notes.d/NOTE-2157.md)): a matched natural-language first phase is the control that separates content from schedule.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2060 THEORY-2068 THEORY-2076 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2060, THEORY-2068, THEORY-2076 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Several follow-up readings show what this study would add. Nishida and
 colleagues ([THEORY-2060](../theory.d/THEORY-2060.md)) run a checkpoint pipeline on Pythia that
@@ -192,7 +192,7 @@ scores without a cost to a threshold. None prices a later acquisition by
 checkpoint.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 He and colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) find that no model composes a new fact
 in the second hop after fine-tuning; a held-out two-hop family built that
@@ -200,7 +200,7 @@ way could fail for reasons unrelated to checkpoint age, a design caution
 for this study.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: THEORY-2305 THEORY-2290 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305, THEORY-2290 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 A design caution from the reading of Lippl and Lindsey
 ([THEORY-2305](../theory.d/THEORY-2305.md), [THEORY-2290](../theory.d/THEORY-2290.md); [NOTE-2415](../notes.d/NOTE-2415.md)): the overall scale of a

@@ -34,7 +34,7 @@ summary: >-
 bounds:
 - CLAIM-378
 ---
-<!-- inactive-ok-file: THEORY-002 CLAIM-193 — Proposed; cited for context, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-002, CLAIM-193 — Proposed; cited for context, nothing here rests on them -->
 
 # THEORY-236: Linear-invariant similarity fails at full rank
 

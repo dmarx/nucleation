@@ -63,8 +63,8 @@ summary: >-
   picks the generating structure when the parent model was itself
   learned. One initialisation; eight concepts, six binary features.
 ---
-<!-- inactive-ok-file: THEORY-2002 THEORY-2016 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-079 — Proposed; named as a caution about model reduction, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2002, THEORY-2016 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-079 — Proposed; named as a caution about model reduction, not leaned on -->
 
 # THEORY-564: Model can grow its own structure, unreliably
 

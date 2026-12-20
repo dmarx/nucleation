@@ -64,7 +64,7 @@ summary: >-
   2026-12-07.
 ---
 
-<!-- inactive-ok-file: THEORY-2627 THEORY-2620 THEORY-2613 THEORY-2582 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2627, THEORY-2620, THEORY-2613, THEORY-2582, CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 

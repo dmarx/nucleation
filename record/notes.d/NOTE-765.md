@@ -27,8 +27,8 @@ summary: >-
   beats a probe on its orthogonal complement on 7 of 10. Interchange
   accuracy and predictive power rise together only up to a point.
 ---
-<!-- inactive-ok-file: CLAIM-078 — Proposed; the success criterion this reading is set beside, open -->
-<!-- inactive-ok-file: THEORY-287 — Proposed; the account filed from this reading, and the one it is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-078 — Proposed; the success criterion this reading is set beside, open -->
+<!-- pattern-ok-file: retired-citations THEORY-287 — Proposed; the account filed from this reading, and the one it is read against -->
 
 # NOTE-765: Huang et al. — internal causal mechanisms predict out-of-distribution behaviour
 

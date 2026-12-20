@@ -23,7 +23,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); pursuing it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-111 CLAIM-128 CLAIM-220 — Proposed; the criterion, the task-relativity claim and the line's thesis, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-111, CLAIM-128, CLAIM-220 — Proposed; the criterion, the task-relativity claim and the line's thesis, cited with their standing -->
 
 # QUESTION-448: Where does the criterion that a faithful translation preserves the source's distribution over communicative situations sit in the fidelity profile: is it one component of the profile, a weighting of several, or a rival to the profile; and does the divergence and tolerance it needs fix a ranking of failing renderings that the theory of fidelity is said not to fix?
 

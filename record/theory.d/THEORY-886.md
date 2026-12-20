@@ -40,7 +40,7 @@ summary: >-
   others' activity; it does not cover one's own intentions, and does not
   mention the doorway effect.
 ---
-<!-- inactive-ok-file: THEORY-883 THEORY-888 — Proposed; claims and accounts this bears on, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-883, THEORY-888 — Proposed; claims and accounts this bears on, named, not leaned on -->
 
 # THEORY-886: Prediction error spikes mark event boundaries
 

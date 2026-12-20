@@ -63,7 +63,7 @@ bears_on:
 bounds:
 - CLAIM-360
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed or Open; the readings this account generalizes or is set beside, and the question it raises, open -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed or Open; the readings this account generalizes or is set beside, and the question it raises, open -->
 
 # THEORY-212: Layer balance sets rich versus lazy learning
 

@@ -34,8 +34,8 @@ summary: >-
   whether the measured (actual) and the dispositional readings agree,
   which bears on the counterfactual eraser ([THEORY-252](../theory.d/THEORY-252.md)).
 ---
-<!-- inactive-ok-file: TERM-076 — the demonstrated claim and term filed with this batch -->
-<!-- inactive-ok-file: CLAIM-440 THEORY-252 — Proposed; the term and claim this asks about, and the dilemma it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-076 — the demonstrated claim and term filed with this batch -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, THEORY-252 — Proposed; the term and claim this asks about, and the dilemma it bears on, cited as open -->
 
 # QUESTION-268: Does potential measured on the conflicts an organization or an animal actually wins give the same verdicts as potential read as a disposition?
 

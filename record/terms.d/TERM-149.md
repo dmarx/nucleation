@@ -34,9 +34,9 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: TERM-148 — new; the rival reading, filed with this term for LEAD-087 -->
-<!-- inactive-ok-file: CLAIM-417 — Proposed; its defeater is cited as the test this term must pass -->
-<!-- inactive-ok-file: THEORY-1800 — Proposed; cited for the measurement constraint and to mark what this term is not, nothing here rests on their adoption -->
+<!-- pattern-ok-file: retired-citations TERM-148 — new; the rival reading, filed with this term for LEAD-087 -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; its defeater is cited as the test this term must pass -->
+<!-- pattern-ok-file: retired-citations THEORY-1800 — Proposed; cited for the measurement constraint and to mark what this term is not, nothing here rests on their adoption -->
 
 # TERM-149: shared perspective (evidential)
 

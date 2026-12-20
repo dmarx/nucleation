@@ -57,8 +57,8 @@ bears_on:
 corroborates:
 - CLAIM-403
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; the network account filed in this batch -->
-<!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the network account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
 
 # THEORY-151: Objectivity lies in community criticism
 

@@ -35,7 +35,7 @@ grounds:
 - CASE-378
 ---
 
-<!-- inactive-ok-file: CLAIM-972, CASE-378 — Proposed; the sibling finding this one complements and the study, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations CLAIM-972, CASE-378 — Proposed; the sibling finding this one complements and the study, filed in the same batch -->
 
 # CLAIM-973: Embeddings concentrate on faithful irreducibles
 

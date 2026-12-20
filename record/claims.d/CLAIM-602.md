@@ -81,7 +81,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-2630 THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2630, THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CLAIM-602: Supplied work erodes learned capacity
 
@@ -257,7 +257,7 @@ the paper does not measure capacity, only output.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4)
 
-<!-- inactive-ok-file: CLAIM-1377 CLAIM-1364 ARG-263 — filed from the exchange of 2026-11-26, Open or Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1377, CLAIM-1364, ARG-263 — filed from the exchange of 2026-11-26, Open or Proposed -->
 
 A2 §7 carried this claim to AI assistance: an assistant could be
 "perfectly helpful by conventional measures while systematically

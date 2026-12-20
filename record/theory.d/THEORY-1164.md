@@ -30,7 +30,7 @@ summary: >-
   question, Proposed. The order is shown on 45 schemes Propp selected,
   partly for keeping it.
 ---
-<!-- inactive-ok-file: THEORY-167 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
 
 # THEORY-1164: Wondertales share 31 functions in one order
 

@@ -32,7 +32,7 @@ operationalized_in:
 summary: >-
   Named in [ARG-095](../arguments.d/ARG-095.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-095 CASE-248 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-095, CASE-248 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-132: Measure the real-money cost of a standardized loot-box reward across a game's releases, against the economic weight of its high spenders
 

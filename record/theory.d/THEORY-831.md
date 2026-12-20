@@ -49,7 +49,7 @@ summary: >-
 bears_on:
 - QUESTION-452
 ---
-<!-- inactive-ok-file: THEORY-412 THEORY-671 THEORY-673 — Proposed; the account this one is split from, the maximum-entropy-production contrast, and the earlier split it follows -->
+<!-- pattern-ok-file: retired-citations THEORY-412, THEORY-671, THEORY-673 — Proposed; the account this one is split from, the maximum-entropy-production contrast, and the earlier split it follows -->
 
 # THEORY-831: Likelier outcomes release more heat on average
 

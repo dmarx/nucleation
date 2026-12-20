@@ -40,8 +40,8 @@ summary: >-
   distinction by example. Whether anchoring is a relation distinct from
   grounding is reported as the author's view and as disputed.
 ---
-<!-- inactive-ok-file: THEORY-625 THEORY-414 THEORY-549 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
-<!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this survey in their bodies, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-625, THEORY-414, THEORY-549 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-057 — Proposed; accounts that use this survey in their bodies, named and not leaned on -->
 
 # THEORY-487: Grounding and anchoring are separable questions
 

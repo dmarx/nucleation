@@ -70,7 +70,7 @@ summary: >-
   or that the record's organizations have constituents in the mechanists'
   sense.
 ---
-<!-- inactive-ok-file: CASE-163 THEORY-1294 — Proposed, Open or Unfetched; neighbours and readings cited as open, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-163, THEORY-1294 — Proposed, Open or Unfetched; neighbours and readings cited as open, nothing here rests on them -->
 
 # CLAIM-528: Interventions show production, not constitution
 

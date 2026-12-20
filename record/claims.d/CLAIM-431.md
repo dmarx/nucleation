@@ -76,11 +76,11 @@ summary: >-
 answers:
 - QUESTION-265
 ---
-<!-- inactive-ok-file: THEORY-663 — Proposed; Trivers, the reading the lead set beside these -->
-<!-- inactive-ok-file: THEORY-2595 — new, filed by the lead's run of 2026-12-08 from the reading -->
-<!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-663 — Proposed; Trivers, the reading the lead set beside these -->
+<!-- pattern-ok-file: retired-citations THEORY-2595 — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 
-<!-- inactive-ok-file: CLAIM-432 — Proposed; the claims and reading this objection argues from or against, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-432 — Proposed; the claims and reading this objection argues from or against, cited as open -->
 
 # CLAIM-431: Corporate remorse cannot be told from prudence
 

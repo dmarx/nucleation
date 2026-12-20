@@ -59,7 +59,7 @@ bears_on:
 - QUESTION-168
 ---
 
-<!-- inactive-ok-file: THEORY-812 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-812 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 # THEORY-391: Non-Gaussian ℓ₁ transitions approach Gaussian's
 
 ## Source

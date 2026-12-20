@@ -79,8 +79,8 @@ complements:
 - CLAIM-143
 - CLAIM-310
 ---
-<!-- inactive-ok-file: CASE-417 CLAIM-1176 CLAIM-1164 CLAIM-1166 CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: THEORY-2615 — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CASE-417, CLAIM-1176, CLAIM-1164, CLAIM-1166, CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2615 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-037: Contextuality is failure of global extension
 

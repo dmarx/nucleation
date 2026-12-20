@@ -20,8 +20,8 @@ summary: >-
   U34; replaced by will-organization once the account became
   agent-indexed.
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: CLAIM-062 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-062 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-003: will (higher-order attractor)
 

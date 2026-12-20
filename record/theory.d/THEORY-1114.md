@@ -81,7 +81,7 @@ corroborates:
 bounds:
 - CLAIM-492
 ---
-<!-- inactive-ok-file: THEORY-406 THEORY-650 — Proposed; neighbouring accounts of the self, compared, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-406, THEORY-650 — Proposed; neighbouring accounts of the self, compared, not leaned on -->
 
 # THEORY-1114: Metacontrast sets salient self-categories
 

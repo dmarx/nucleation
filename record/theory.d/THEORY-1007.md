@@ -54,7 +54,7 @@ bears_on:
 corroborates:
 - CLAIM-454
 ---
-<!-- inactive-ok-file: THEORY-1014 — Proposed; the claim this bears on and the account filed from the same reading, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1014 — Proposed; the claim this bears on and the account filed from the same reading, cited as open -->
 # THEORY-1007: Feature circuits are small but lean on error nodes
 
 ## Source

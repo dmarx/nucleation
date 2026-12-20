@@ -35,8 +35,8 @@ summary: >-
   to be retuned before a voluntary movement, and optical information may
   set the tuning directly.
 ---
-<!-- inactive-ok-file: THEORY-069 — Proposed; the claim that names the term and the later coordination-dynamics account, open -->
-<!-- inactive-ok-file: THEORY-302 — Proposed; the account filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; the claim that names the term and the later coordination-dynamics account, open -->
+<!-- pattern-ok-file: retired-citations THEORY-302 — Proposed; the account filed from this reading -->
 
 # NOTE-826: Turvey — Preliminaries to a theory of action
 

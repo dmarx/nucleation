@@ -29,7 +29,7 @@ summary: >-
   experiment; the wording is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: DISTINCTION-039 TERM-271 — Proposed; entries filed together in the relay from simple-substrate's manuscript-record experiment, or the claim they split -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-039, TERM-271 — Proposed; entries filed together in the relay from simple-substrate's manuscript-record experiment, or the claim they split -->
 
 # TERM-272: reorganization viability kernel under the policy followed
 

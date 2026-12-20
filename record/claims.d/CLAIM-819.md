@@ -60,7 +60,7 @@ summary: >-
   session), filed Active on 2026-12-07 under ADR-179 and ADR-178
   v3.
 ---
-<!-- inactive-ok-file: ARG-125 — Proposed, Rejected or new; the route this states the finding of, and its users -->
+<!-- pattern-ok-file: retired-citations ARG-125 — Proposed, Rejected or new; the route this states the finding of, and its users -->
 
 # CLAIM-819: Short correlation is not near-decomposability
 

@@ -38,7 +38,7 @@ summary: >-
   the incoherence reply holds only on the reflective-equilibrium route.
   An advocate's survey, argued and not tested.
 ---
-<!-- inactive-ok-file: THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-467: Rule-consequentialism doesn't collapse into act
 

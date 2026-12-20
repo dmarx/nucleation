@@ -28,8 +28,8 @@ summary: >-
   non-hierarchical genus. The commonality and normativity objections are
   met by appeal to the project's values. Stipulative, with no evidence.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named to say this paper does not bear on it -->
-<!-- inactive-ok-file: THEORY-667 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this paper does not bear on it -->
+<!-- pattern-ok-file: retired-citations THEORY-667 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-394: Haslanger — Gender and Race: (What) Are They?
 

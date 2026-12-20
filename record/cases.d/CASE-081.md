@@ -34,7 +34,7 @@ summary: >-
 draws_on:
 - THEORY-071
 ---
-<!-- inactive-ok-file: THEORY-071 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-081: Self-maintenance learned for a designer's reward
 

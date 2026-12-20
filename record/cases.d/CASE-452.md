@@ -31,8 +31,8 @@ summary: >-
   follow only by inversion. The derivation is A's; the reading is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1825 — new; the bound filed on 2026-12-04 -->
-<!-- inactive-ok-file: CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1825 — new; the bound filed on 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CASE-452: Linear response: predicting interventions accurately recovers the response operator only on the directions the interventions excite
 

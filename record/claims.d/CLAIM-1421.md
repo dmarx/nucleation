@@ -48,8 +48,8 @@ summary: >-
   the word valence for signed position. Adopting either is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1366 CLAIM-1411 CLAIM-1459 CLAIM-1353 CLAIM-1413 — new; the result this rests on, the disposition claim, the jurisdiction case, and the alternative -->
-<!-- inactive-ok-file: TERM-076 CLAIM-437 — Proposed or Active; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1366, CLAIM-1411, CLAIM-1459, CLAIM-1353, CLAIM-1413 — new; the result this rests on, the disposition claim, the jurisdiction case, and the alternative -->
+<!-- pattern-ok-file: retired-citations TERM-076, CLAIM-437 — Proposed or Active; cited with their standing -->
 
 # CLAIM-1421: A cycle that does not resolve is indecision
 

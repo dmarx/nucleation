@@ -56,7 +56,7 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-1202 — Proposed; the reading of ontological security in securitized publics, cited in the note of 2026-12-14 -->
+<!-- pattern-ok-file: retired-citations THEORY-1202 — Proposed; the reading of ontological security in securitized publics, cited in the note of 2026-12-14 -->
 
 
 # CLAIM-1378: A collective can want a transition and lack the readiness for it

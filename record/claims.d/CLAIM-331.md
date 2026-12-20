@@ -75,9 +75,9 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-2301 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-747 — Proposed; the measured memory length cited for the graded ordering, open -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-327 THEORY-571 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2301 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-747 — Proposed; the measured memory length cited for the graded ordering, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-571 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # CLAIM-331: Levels have a temporal facet
 
 ## The claim

@@ -75,7 +75,7 @@ summary: >-
   architecture, alongside bounded legibility and the communicative-act
   account, rather than read as rival characterizations.
 ---
-<!-- inactive-ok-file: THEORY-665 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-665 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->
 
 # CLAIM-450: Three standards for a distinction come apart
 

@@ -18,8 +18,8 @@ summary: >-
   [THEORY-181](../theory.d/THEORY-181.md), [THEORY-021](../theory.d/THEORY-021.md) and [THEORY-184](../theory.d/THEORY-184.md) answer it in part; the body gives
   each one's limit.
 ---
-<!-- inactive-ok-file: THEORY-288 — Proposed; partial answers filed today, cited with their limits -->
-<!-- inactive-ok-file: CLAIM-972, CLAIM-973, CASE-378 — Proposed; the offered answer, its companion and the study, filed 2026-11-22 under LEAD-114 -->
+<!-- pattern-ok-file: retired-citations THEORY-288 — Proposed; partial answers filed today, cited with their limits -->
+<!-- pattern-ok-file: retired-citations CLAIM-972, CLAIM-973, CASE-378 — Proposed; the offered answer, its companion and the study, filed 2026-11-22 under LEAD-114 -->
 
 # QUESTION-058: When a trained network's representation carries a group's structure, how much of it comes from the task, the architecture, the training set's relations and the symmetry of the update, and how much can be read off the network without supplying the group?
 

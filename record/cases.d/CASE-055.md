@@ -42,9 +42,9 @@ summary: >-
 bears_on:
 - QUESTION-075
 ---
-<!-- inactive-ok-file: CLAIM-220 CLAIM-202 CLAIM-204 CLAIM-240 CLAIM-228 — Proposed; the record's revised theses and restated measures of 2026-10-10, open, which this design would test -->
-<!-- inactive-ok-file: CLAIM-244 — Proposed; an objection this design answers, left open until the owner decides on the revised theses -->
-<!-- inactive-ok-file: CLAIM-129 — Proposed; open, cited in the note of 2026-10-10 for the gap between recovering structure and reaching the act -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-202, CLAIM-204, CLAIM-240, CLAIM-228 — Proposed; the record's revised theses and restated measures of 2026-10-10, open, which this design would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-244 — Proposed; an objection this design answers, left open until the owner decides on the revised theses -->
+<!-- pattern-ok-file: retired-citations CLAIM-129 — Proposed; open, cited in the note of 2026-10-10 for the gap between recovering structure and reaching the act -->
 
 # CASE-055: The discriminating fidelity study
 
@@ -177,7 +177,7 @@ The design above is unchanged.
 
 ## Note of 2026-11-22: a draft preregistration, nothing fixed
 
-<!-- inactive-ok-file: CLAIM-504 — Proposed; the strong contextual baseline the draft specifies, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-504 — Proposed; the strong contextual baseline the draft specifies, open -->
 
 For [LEAD-146](../leads.d/LEAD-146.md) the assistant drafted the preregistration this design leaves
 to the owner. It is in scratch/studies/lead-146/preregistration-draft.md,

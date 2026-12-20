@@ -31,8 +31,8 @@ summary: >-
   primitive-ontology, spacetime-state, multi-field, Everettian,
   nomological and dispositional readings.
 ---
-<!-- inactive-ok-file: LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: THEORY-485 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations THEORY-485 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-112: Poltorak — Wave-function realism and causal closure
 

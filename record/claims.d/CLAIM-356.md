@@ -95,9 +95,9 @@ summary: >-
   governs it.
 ---
 
-<!-- inactive-ok-file: CLAIM-016 CLAIM-174 CLAIM-367 THEORY-054 THEORY-616 — Proposed or Deferred; open claims and readings, and a deferred claim cited in the body only, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, CLAIM-174, CLAIM-367, THEORY-054, THEORY-616 — Proposed or Deferred; open claims and readings, and a deferred claim cited in the body only, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-100 — "Provenance. Where the objective came from. Here, the trainer.", which the claim holds apart from realization and governance, is TERM-100's formation provenance -->
-<!-- inactive-ok-file: ARG-015 — Proposed; the argument CLAIM-288 undercuts, which holds the verdict on the sufficiency tests -->
+<!-- pattern-ok-file: retired-citations ARG-015 — Proposed; the argument CLAIM-288 undercuts, which holds the verdict on the sufficiency tests -->
 
 # CLAIM-356: Exogenous objectives can become own goals
 

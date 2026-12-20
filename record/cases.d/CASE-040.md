@@ -37,7 +37,7 @@ summary: >-
 draws_on:
 - THEORY-175
 ---
-<!-- inactive-ok-file: CLAIM-129 CLAIM-127 — Proposed; open, and cited as claims and a reading the case bears on, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-129, CLAIM-127 — Proposed; open, and cited as claims and a reading the case bears on, not as settled -->
 
 # CASE-040: Topic and act crossed: a factorial design
 

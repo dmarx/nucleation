@@ -24,7 +24,7 @@ summary: >-
   also surveys rival models, including Zollman's networks and the
   robustness critique of them.
 ---
-<!-- inactive-ok-file: THEORY-151 — Proposed; Longino's account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; Longino's account filed in this batch -->
 
 # NOTE-580: The Social Dimensions of Scientific Knowledge
 

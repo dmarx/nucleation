@@ -46,7 +46,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1352 CLAIM-1445 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1352, CLAIM-1445 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2465: Agents that set their own goals should internalize language and culture, using them to represent, imagine and receive guidance about goals
 

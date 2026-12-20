@@ -104,9 +104,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-584 — Proposed; cited in the note of 2026-11-13 with its standing -->
-<!-- inactive-ok-file: THEORY-1420 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-204 CASE-207 CASE-208 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-584 — Proposed; cited in the note of 2026-11-13 with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1420 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-204, CASE-207, CASE-208 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # CLAIM-571: Reaching a target can cost more than holding it
 

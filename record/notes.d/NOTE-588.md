@@ -42,7 +42,7 @@ summary: >-
   classical one only in FinStoch.
 ---
 
-<!-- inactive-ok-file: THEORY-157 — Proposed; filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-157 — Proposed; filed from this reading -->
 
 # NOTE-588: Fritz — A synthetic approach to Markov kernels
 

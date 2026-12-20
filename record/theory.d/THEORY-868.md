@@ -48,8 +48,8 @@ summary: >-
   view only by aligning it with eliminativism, which bears directly on
   [CLAIM-412](../claims.d/CLAIM-412.md).
 ---
-<!-- inactive-ok-file: THEORY-880 THEORY-867 — Proposed; the account this objects to and the other objection filed in the same batch, named -->
-<!-- inactive-ok-file: CLAIM-412 CLAIM-136 THEORY-633 — Proposed; the record's claims this account bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-880, THEORY-867 — Proposed; the account this objects to and the other objection filed in the same batch, named -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, CLAIM-136, THEORY-633 — Proposed; the record's claims this account bears on, not leaned on -->
 
 # THEORY-868: Structuralist evidence supports only weak thesis
 

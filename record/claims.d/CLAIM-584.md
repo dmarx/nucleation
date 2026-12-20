@@ -32,7 +32,7 @@ summary: >-
   capability is what [QUESTION-395](../questions.d/QUESTION-395.md) asks how to find out. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-053 ARG-042 — Proposed, Rejected or new; A's proposals of 2026-11-04 and the readings they cite, as open -->
+<!-- pattern-ok-file: retired-citations ARG-053, ARG-042 — Proposed, Rejected or new; A's proposals of 2026-11-04 and the readings they cite, as open -->
 
 # CLAIM-584: Unused specialized capability is wasteful
 

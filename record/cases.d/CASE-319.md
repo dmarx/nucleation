@@ -52,7 +52,7 @@ summary: >-
   run. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-883 CLAIM-882 THEORY-783 — Proposed or new; the claims this study grounds, and the wider reading it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-883, CLAIM-882, THEORY-783 — Proposed or new; the claims this study grounds, and the wider reading it bears on -->
 
 # CASE-319: Sign descent against gradient descent
 

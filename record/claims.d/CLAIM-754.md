@@ -134,7 +134,7 @@ Overconsolidation ([CLAIM-758](CLAIM-758.md)) is one pattern of divergence.
 ChatGPT (A80) proposed a test of the inquiry frontier: after a learner has a strong model, change the environment so the model is incomplete, and compare probe-selection policies (random, uncertainty sampling, information gain, expected free energy, and a planner counting future acquisition costs), asking whether acquired organization changes "the set of probes it can affordably formulate or considers worth performing". It separates "Learning a reusable inquiry strategy" from "Epistemic lock-in", with a forced-probe condition: give a locked-in learner the corrective evidence it would not seek; if it updates, the failure lies in inquiry selection, if not, in inference or plasticity. Two learners with the same present competence and different access to corrective inquiry would show the inquiry frontier moving apart from the operational one. Not run.
 
 ## Note of 2026-11-19: Anguita and colleagues, read
-<!-- inactive-ok-file: THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
 
 Anguita and colleagues ([THEORY-2077](../theory.d/THEORY-2077.md), corroborates; [NOTE-2159](../notes.d/NOTE-2159.md)): in diagonal linear networks with pretraining exact, every relative scale between the layers gives the same pretrained function, the same present capability, yet a different inductive bias for fine-tuning, a different developmental frontier: "even though in diagonal linear networks, the relative scale λP T does not impact the inductive bias of pretraining, it does impact the learned hidden representation and therefore the inductive bias of fine-tuning". And which initialization is best reverses with the declared fine-tuning task: "the optimal learning regime will depend on the task parameters". Independent evidence for the frontiers coming apart, in a solvable model; nothing on their moving in opposite directions over training. McDermott and colleagues ([NOTE-2138](../notes.d/NOTE-2138.md)) give an analogy only: which later tasks benefit depends on their agreement with the pre-training graph.
 
@@ -142,7 +142,7 @@ Anguita and colleagues ([THEORY-2077](../theory.d/THEORY-2077.md), corroborates;
 Parallels from two readings. Brown and colleagues ([NOTE-2160](../notes.d/NOTE-2160.md)) treat in-context use and fine-tuning as distinct "points on this spectrum" of task-specific data, with in-context use bounded by its own budget, the context window: the developmental frontier is indexed by admissible procedures, as the claim says. Howard and Ruder ([NOTE-2141](../notes.d/NOTE-2141.md)): one pretrained model reaches a target at very different cost under different fine-tuning procedures (last layer only, full, gradual unfreezing). Neither compares learners of equal present competence, so neither shows the frontiers coming apart.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2059 THEORY-2069 THEORY-2075 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2059, THEORY-2069, THEORY-2075 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Parallels from the follow-up readings, none naming this claim: the
 procedural paper ([THEORY-2075](../theory.d/THEORY-2075.md)) finds the same first phase lowers some
@@ -153,7 +153,7 @@ colleagues ([THEORY-2069](../theory.d/THEORY-2069.md)) find pretraining choices 
 base scores move what fine-tuning reaches. Analogies.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2086 THEORY-2090 THEORY-2091 THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2086, THEORY-2090, THEORY-2091, THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 He and colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) give the clearest illustration on
 record: a shortcut model ahead on present held-out accuracy is behind a
@@ -167,7 +167,7 @@ on what is held and on which part was transferred. Illustrations, not
 tests.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Structure ([THEORY-2094](../theory.d/THEORY-2094.md)) illustrates the frontiers moving apart: normal
 science extends what a community can do while narrowing what it can ask,
@@ -178,7 +178,7 @@ of anomalies in training in a tradition, an inquiry frontier set by
 acquired organization. Interpretive.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: THEORY-2305 CLAIM-1043 CLAIM-1013 CLAIM-1089 ARG-223 CASE-407 CLAIM-1011 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305, CLAIM-1043, CLAIM-1013, CLAIM-1089, ARG-223, CASE-407, CLAIM-1011 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 Lippl and Lindsey ([THEORY-2305](../theory.d/THEORY-2305.md); [NOTE-2415](../notes.d/NOTE-2415.md)), the precursor
 of Anguita and colleagues, read for the check of the lead that asked for
@@ -203,7 +203,7 @@ Nothing on the frontiers moving in opposite directions over training,
 since pretraining is always to convergence. No status change.
 
 ## Note of 2026-11-23: the scalar once declared
-<!-- inactive-ok-file: CLAIM-1197 CLAIM-1036 CLAIM-1130 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1197, CLAIM-1036, CLAIM-1130 — new; filed by the lead run of 2026-11-23 -->
 
 The lead run of 2026-11-23 qualifies this claim's last clause, that a
 scalar ranks learning processes once a task distribution, costs, horizon
@@ -225,7 +225,7 @@ A60 §3 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) uses th
 
 ## Note of 2026-11-23: which inquiry frontier, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: TERM-159 — Proposed; filed from the exchange -->
+<!-- pattern-ok-block: retired-citations TERM-159 — Proposed; filed from the exchange -->
 This claim's inquiry frontier, "what it can formulate and pursue", is
 [TERM-092](../terms.d/TERM-092.md)'s version-1 sense. Version 2 (2026-10-29) split it into the
 askable and the investigable sets, so the claim's third frontier should say

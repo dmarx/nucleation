@@ -29,7 +29,7 @@ summary: >-
   answer, as a risk.
 ---
 
-<!-- inactive-ok-file: THEORY-531 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-531 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-387: The Self and the Future
 

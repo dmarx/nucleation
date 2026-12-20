@@ -59,7 +59,7 @@ summary: >-
 complements:
 - CLAIM-318
 ---
-<!-- inactive-ok-file: CLAIM-004 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-004 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-098: Translations need not be group actions
 

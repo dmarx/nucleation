@@ -53,7 +53,7 @@ summary: >-
   from groups. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-043, CLAIM-927 — Proposed or new; the accounts the study tests and the claim it grounds -->
+<!-- pattern-ok-file: retired-citations THEORY-043, CLAIM-927 — Proposed or new; the accounts the study tests and the claim it grounds -->
 
 # CASE-350: Integrated information for a mind and a group
 

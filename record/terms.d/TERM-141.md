@@ -58,8 +58,8 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A13 and A21); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2200 — Proposed or new; the reading of Crutchfield and Feldman, 2026-11-22 -->
-<!-- inactive-ok-file: ARG-152 CLAIM-805 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed or new; the reading of Crutchfield and Feldman, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-152, CLAIM-805 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # TERM-141: predictive information
 

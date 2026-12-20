@@ -62,7 +62,7 @@ bears_on:
 - QUESTION-610
 ---
 
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
 
 # CLAIM-1656: Benign operation cannot show the absence of domination
 

@@ -61,7 +61,7 @@ summary: >-
   established".
 ---
 
-<!-- inactive-ok-file: THEORY-412 THEORY-532 THEORY-492 THEORY-517 — Proposed; named as accounts that reject or build on this one, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-412, THEORY-532, THEORY-492, THEORY-517 — Proposed; named as accounts that reject or build on this one, not leaned on -->
 
 # THEORY-671: Open systems settle at maximum entropy production
 

@@ -40,8 +40,8 @@ summary: >-
   be used. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-937 — new; the claim this study checks -->
-<!-- inactive-ok-file: CLAIM-896 — Proposed; LEAD-182's finding on the plug-in's bias, cited for comparison -->
+<!-- pattern-ok-file: retired-citations CLAIM-937 — new; the claim this study checks -->
+<!-- pattern-ok-file: retired-citations CLAIM-896 — Proposed; LEAD-182's finding on the plug-in's bias, cited for comparison -->
 
 # CASE-359: Signalling estimators, binary contextuality
 

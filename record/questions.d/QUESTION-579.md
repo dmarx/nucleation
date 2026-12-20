@@ -22,7 +22,7 @@ summary: >-
   declarations. The question is the owner's; the answers are A's, and
   adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1836 CLAIM-1834 CLAIM-1837 — Proposed or new; entries this entry cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1836, CLAIM-1834, CLAIM-1837 — Proposed or new; entries this entry cites as open -->
 
 # QUESTION-579: Which of the record's configuration is knowledge about the record that belongs in entries of its own, and how should the rest be factored so that each declaration is made once?
 

@@ -82,7 +82,7 @@ it as the owner's.
 
 ## Note of 2026-12-18: the two readings split out, relayed from simple-substrate
 
-<!-- inactive-ok-file: CLAIM-2047 CLAIM-2046 DISTINCTION-038 — Proposed; the two readings of this claim and the distinction binding them, filed with this note -->
+<!-- pattern-ok-file: retired-citations CLAIM-2047, CLAIM-2046, DISTINCTION-038 — Proposed; the two readings of this claim and the distinction binding them, filed with this note -->
 
 The two readings above are now entries of their own: the strong one,
 supposed, as [CLAIM-2047](CLAIM-2047.md), and the weak one, a thesis, as

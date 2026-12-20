@@ -51,7 +51,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1823 CLAIM-1106 CLAIM-1577 — Proposed or new; the premise, the held claim it meets, and the reading it sits beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1823, CLAIM-1106, CLAIM-1577 — Proposed or new; the premise, the held claim it meets, and the reading it sits beside -->
 
 # CLAIM-1753: A learner's model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence as a model of that movement is partly a population achievement
 

@@ -49,8 +49,8 @@ summary: >-
   [LEAD-501](../leads.d/LEAD-501.md); its limit for a record whose retrieval shapes its own
   demand is [ARG-330](../arguments.d/ARG-330.md).
 ---
-<!-- inactive-ok-file: ARG-330 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1368 — Proposed; the claim the argument filed with this reading concludes -->
+<!-- pattern-ok-file: retired-citations ARG-330 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1368 — Proposed; the claim the argument filed with this reading concludes -->
 
 # THEORY-2671: Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing
 

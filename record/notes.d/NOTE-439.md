@@ -29,7 +29,7 @@ summary: >-
   substitutes and rigid defences when needs are thwarted. Autonomy is
   self-organization, defended as an evolved, domain-general design feature.
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-056 THEORY-050 — Proposed; this reading's bearing on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-056, THEORY-050 — Proposed; this reading's bearing on them is stated, nothing here rests on them -->
 
 # NOTE-439: The "What" and "Why" of Goal Pursuits: Human Needs and the Self-Determination of Behavior
 

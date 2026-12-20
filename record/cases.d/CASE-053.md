@@ -38,10 +38,10 @@ reported_in:
 - LIT-264
 - NOTE-235
 ---
-<!-- inactive-ok-file: CASE-328 CASE-329 CLAIM-896 — new; filed by LEAD-182 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
-<!-- inactive-ok-file: CLAIM-105 CLAIM-037 — Proposed; open, and cited as open: the claim is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CASE-328, CASE-329, CLAIM-896 — new; filed by LEAD-182 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-105, CLAIM-037 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CASE-053: Contextuality tests on human judgement data
 

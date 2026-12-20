@@ -49,7 +49,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-268 — Proposed; the frontiers it moves, the neighbour on losing the ability to ask, the existence case and the census -->
+<!-- pattern-ok-file: retired-citations ARG-268 — Proposed; the frontiers it moves, the neighbour on losing the ability to ask, the existence case and the census -->
 
 # CLAIM-1609: A grammar amendment can move the inquiry frontier
 

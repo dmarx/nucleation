@@ -28,8 +28,8 @@ summary: >-
   only mark given that separates it from a sea wave. The no-understanding
   premise rests on anecdote, and no criteria for agency are stated.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred: named as the open question this editorial does not answer -->
-<!-- inactive-ok-file: THEORY-071 — Proposed: named as the account this editorial's thesis conflicts with, not as support -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred: named as the open question this editorial does not answer -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed: named as the account this editorial's thesis conflicts with, not as support -->
 
 # NOTE-697: Floridi — AI as agency without intelligence
 

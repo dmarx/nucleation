@@ -43,7 +43,7 @@ summary: >-
   the damped form informative. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-938 — new; the claim of LEAD-066 this study checks, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-938 — new; the claim of LEAD-066 this study checks, filed 2026-11-22 -->
 
 # CASE-358: Commutator bound on level-wise acquisition
 

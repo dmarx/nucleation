@@ -41,7 +41,7 @@ summary: >-
   the evidence and little on transport. The critique of RCT rigour is
   internal to the author's own reconstruction of "rigour".
 ---
-<!-- inactive-ok-file: LIT-079 THEORY-491 THEORY-637 — Proposed; named as neighbouring readings and accounts, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations LIT-079, THEORY-491, THEORY-637 — Proposed; named as neighbouring readings and accounts, nothing here rests on their being settled -->
 
 # THEORY-451: Singular causal claims need more than RCTs
 

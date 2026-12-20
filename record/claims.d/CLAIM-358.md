@@ -104,10 +104,10 @@ bears_on:
 - QUESTION-054
 - QUESTION-365
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-1283 — Open or Proposed; the outward route filed as a question, and Massumi's micropolitics set beside this claim -->
-<!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-056 THEORY-062 THEORY-077 — Proposed; the claims and readings this one rests on or is set beside, open -->
-<!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-1283 — Open or Proposed; the outward route filed as a question, and Massumi's micropolitics set beside this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-162, THEORY-056, THEORY-062, THEORY-077 — Proposed; the claims and readings this one rests on or is set beside, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
 
 # CLAIM-358: Local accommodation amortizes arbitration
 

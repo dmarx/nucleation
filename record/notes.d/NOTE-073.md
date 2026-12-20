@@ -35,7 +35,7 @@ summary: >-
   shown to cluster, and that is untested (§6).
 ---
 
-<!-- inactive-ok-file: LIT-031 — Proposed; Krauska & Lau, named in Connections as the psycholinguistic arm of the anti-lexicalist case -->
+<!-- pattern-ok-file: retired-citations LIT-031 — Proposed; Krauska & Lau, named in Connections as the psycholinguistic arm of the anti-lexicalist case -->
 
 # NOTE-073: Haspelmath 2011, the indeterminacy of word segmentation
 

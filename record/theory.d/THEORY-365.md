@@ -64,7 +64,7 @@ bears_on:
 - QUESTION-114
 - QUESTION-187
 ---
-<!-- inactive-ok-file: THEORY-815 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-815 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 
 # THEORY-365: HNSW cost grew logarithmically in uniform tests
 

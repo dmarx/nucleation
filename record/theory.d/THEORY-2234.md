@@ -48,8 +48,8 @@ summary: >-
   objection [CLAIM-920](../claims.d/CLAIM-920.md) to [CLAIM-648](../claims.d/CLAIM-648.md). Proposed: one reading, of a
   compressed statement whose account of function is cited, not given.
 ---
-<!-- inactive-ok-file: ARG-204 CLAIM-920 — Proposed; filed for LEAD-018 in this batch -->
-<!-- inactive-ok-file: CLAIM-648 THEORY-220 — Proposed; held entries this reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-204, CLAIM-920 — Proposed; filed for LEAD-018 in this batch -->
+<!-- pattern-ok-file: retired-citations CLAIM-648, THEORY-220 — Proposed; held entries this reading bears on, cited with their standing -->
 
 # THEORY-2234: Sign content comes from producer–consumer history
 

@@ -43,7 +43,7 @@ summary: >-
   below. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1823 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1823 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1762: Acquisitions an inquirer chooses are confounded with where its inquiry was already going
 

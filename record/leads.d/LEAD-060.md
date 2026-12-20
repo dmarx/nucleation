@@ -31,7 +31,7 @@ summary: >-
   [CLAIM-004](../claims.d/CLAIM-004.md) has nine dependents and is a premise of [CLAIM-151](../claims.d/CLAIM-151.md) and
   [CLAIM-143](../claims.d/CLAIM-143.md). Named in [CLAIM-004](../claims.d/CLAIM-004.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-004 CLAIM-151 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-004, CLAIM-151 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-060: State the criterion that separates reframing a communicative act from changing it, and test it by having judges sort pairs of renderings into the two classes
 

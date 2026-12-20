@@ -126,7 +126,7 @@ case studies, of which only the Introduction is registered here.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An instance, in A's voice, not cited by A. A9 §9: a reviewer who must
 establish elementary adequacy, because the producer displaced it (the

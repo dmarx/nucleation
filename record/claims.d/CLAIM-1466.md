@@ -51,7 +51,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1474 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1474 — filed from the same exchange, Proposed -->
 
 # CLAIM-1466: Affective integration may help individuate a composite agent
 

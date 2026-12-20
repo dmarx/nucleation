@@ -45,8 +45,8 @@ summary: >-
   pointers generational collectors remember qualifies [CLAIM-1395](../claims.d/CLAIM-1395.md)'s
   borrowing ([ARG-332](../arguments.d/ARG-332.md)).
 ---
-<!-- inactive-ok-file: ARG-332 ARG-339 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1412 CLAIM-1395 — Proposed; the claims the reading bears on -->
+<!-- pattern-ok-file: retired-citations ARG-332, ARG-339 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1412, CLAIM-1395 — Proposed; the claims the reading bears on -->
 
 # THEORY-2664: A garbage collector frees what no legal future action can reach, and every strategy trades space for detection work
 

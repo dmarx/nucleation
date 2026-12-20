@@ -42,11 +42,11 @@ summary: >-
   through translation. The objection is open. It does not say acts never
   survive translation.
 ---
-<!-- inactive-ok-file: CLAIM-212 — Proposed; re-performance fidelity, cited in "Where it stands" as open -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-138 CLAIM-004 — Proposed; the objection and the distinction this one rests on, open -->
-<!-- inactive-ok-file: CLAIM-091 — Proposed; cited for the model of translation, not as settled -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; cited for the clause that inherits CLAIM-151, as it stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-212 — Proposed; re-performance fidelity, cited in "Where it stands" as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-138, CLAIM-004 — Proposed; the objection and the distinction this one rests on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-091 — Proposed; cited for the model of translation, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; cited for the clause that inherits CLAIM-151, as it stood -->
 
 # CLAIM-224: Translation always changes the act's relations
 

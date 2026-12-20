@@ -42,7 +42,7 @@ summary: >-
 corroborates:
 - CLAIM-354
 ---
-<!-- inactive-ok-file: THEORY-1336 — Proposed; the cart-pole result, cited for what this definition does not say -->
+<!-- pattern-ok-file: retired-citations THEORY-1336 — Proposed; the cart-pole result, cited for what this definition does not say -->
 
 # THEORY-1344: Empowerment is action-to-sensor channel capacity
 

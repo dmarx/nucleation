@@ -23,7 +23,7 @@ summary: >-
   owner's request (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: DISTINCTION-020 — Proposed; named as one answer's ground -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-020 — Proposed; named as one answer's ground -->
 
 # QUESTION-639: What do the kinds of persistence an organization has, and lacks, tell us about what kind of organization it is?
 

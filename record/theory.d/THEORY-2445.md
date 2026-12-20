@@ -35,7 +35,7 @@ summary: >-
   owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1805 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1805 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2445: Training a model to rank instructions by source privilege makes it more robust to prompt injection while keeping its capabilities
 

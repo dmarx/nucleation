@@ -46,7 +46,7 @@ summary: >-
   argue that organicism is true, and the line between distinctive and
   characteristic properties of life is left without a criterion.
 ---
-<!-- inactive-ok-file: CLAIM-412 THEORY-767 — Proposed or Open; the claims, terms, question and account this one bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, THEORY-767 — Proposed or Open; the claims, terms, question and account this one bears on, named and not leaned on -->
 
 # THEORY-874: Organicism is orthogonal to embodiment
 

@@ -43,7 +43,7 @@ summary: >-
 corroborates:
 - CLAIM-342
 ---
-<!-- inactive-ok-file: THEORY-1092 — Proposed; the localization finding filed beside this one, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1092 — Proposed; the localization finding filed beside this one, cited as open -->
 
 # THEORY-1077: Consistency radius bounds distance to sections
 

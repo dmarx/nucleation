@@ -39,7 +39,7 @@ summary: >-
   of the logic, remains free.
 ---
 
-<!-- inactive-ok-file: THEORY-024 — Rejected; the account this one corrects, cited as such -->
+<!-- pattern-ok-file: retired-citations THEORY-024 — Rejected; the account this one corrects, cited as such -->
 
 # THEORY-516: Base category, not global sections, fixes logic
 

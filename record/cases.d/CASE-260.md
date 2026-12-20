@@ -41,9 +41,9 @@ summary: >-
   Life is the owner's; the construction and its wording are the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-311 CLAIM-871 CLAIM-870 — new; LEAD-069's study and claims of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-311, CLAIM-871, CLAIM-870 — new; LEAD-069's study and claims of 2026-11-22 -->
 
-<!-- inactive-ok-file: CLAIM-157 — Proposed; named as the record's individuation claim the case does not apply -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; named as the record's individuation claim the case does not apply -->
 
 # CASE-260: The block in Conway's Game of Life
 

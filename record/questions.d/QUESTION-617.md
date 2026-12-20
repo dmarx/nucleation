@@ -21,8 +21,8 @@ summary: >-
   service paid by the unit. A asks it and does not answer it. The wording
   is A's (ChatGPT, at A1 of the exchange "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: CASE-496 THEORY-2658 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
-<!-- inactive-ok-file: CLAIM-1664 — Proposed; cited as a framing this question may fall under, not relied on -->
+<!-- pattern-ok-file: retired-citations CASE-496, THEORY-2658 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1664 — Proposed; cited as a framing this question may fall under, not relied on -->
 
 # QUESTION-617: Can the commercial incentives of a provider paid per unit of a coercive service be aligned with reducing the need for it?
 

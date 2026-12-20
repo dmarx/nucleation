@@ -53,7 +53,7 @@ bears_on:
 - QUESTION-065
 - QUESTION-185
 ---
-<!-- inactive-ok-file: CLAIM-092 — Proposed or open; cited as the accounts this one underpins or is set beside, and the question and claim it does not answer -->
+<!-- pattern-ok-file: retired-citations CLAIM-092 — Proposed or open; cited as the accounts this one underpins or is set beside, and the question and claim it does not answer -->
 
 # THEORY-205: IB encoder first destabilizes at (λ0/λ1)^(2L_B)
 

@@ -50,8 +50,8 @@ summary: >-
   not a counterexample. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-993 CLAIM-994 — new; the study, the finding this rests on, and the alternative reading -->
-<!-- inactive-ok-file: CLAIM-263 CLAIM-142 — Proposed; the claim this narrows and the probe caution it invokes, open -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-993, CLAIM-994 — new; the study, the finding this rests on, and the alternative reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-263, CLAIM-142 — Proposed; the claim this narrows and the probe caution it invokes, open -->
 
 # CLAIM-992: Feature grain narrows the alignment test
 

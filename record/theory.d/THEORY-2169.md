@@ -50,7 +50,7 @@ summary: >-
   theory for citations, cities and income. Proposed until the reading is
   confirmed.
 ---
-<!-- inactive-ok-file: CLAIM-795 CLAIM-815 — Proposed; the claims this reading grounds or corroborates, and the argument for the first -->
+<!-- pattern-ok-file: retired-citations CLAIM-795, CLAIM-815 — Proposed; the claims this reading grounds or corroborates, and the argument for the first -->
 
 # THEORY-2169: Fit power laws by MLE, not log-log regression
 

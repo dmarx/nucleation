@@ -22,9 +22,9 @@ summary: >-
   crossing of the interests' valuations. Open: every answer filed is
   Proposed.
 ---
-<!-- inactive-ok-file: CLAIM-156 CLAIM-162 CLAIM-163 CLAIM-169 — Proposed; the proposed answers and the open objection, cited as open -->
-<!-- inactive-ok-file: THEORY-043 THEORY-051 THEORY-056 THEORY-067 THEORY-076 — Proposed; the readings the question is posed from, with their standing as it is -->
-<!-- inactive-ok-file: THEORY-2236 ARG-206 — new on 2026-11-22; the LEAD-078 readings cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-156, CLAIM-162, CLAIM-163, CLAIM-169 — Proposed; the proposed answers and the open objection, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-051, THEORY-056, THEORY-067, THEORY-076 — Proposed; the readings the question is posed from, with their standing as it is -->
+<!-- pattern-ok-file: retired-citations THEORY-2236, ARG-206 — new on 2026-11-22; the LEAD-078 readings cited in the dated note -->
 
 # QUESTION-034: If an agent is a population of interests, what makes it act as one: bargaining among the interests, a change in which of them may act, or agreement among them?
 

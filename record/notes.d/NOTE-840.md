@@ -39,8 +39,8 @@ summary: >-
   in-dispersion guarantee it. How fast consensus is reached is unrelated
   to whether it is right.
 ---
-<!-- inactive-ok-file: CLAIM-914 CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-143 THEORY-148 — Proposed; the bandit-model accounts this reading sits beside, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-914, CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-143, THEORY-148 — Proposed; the bandit-model accounts this reading sits beside, open -->
 
 # NOTE-840: Golub & Jackson — Naïve Learning in Social Networks and the Wisdom of Crowds
 

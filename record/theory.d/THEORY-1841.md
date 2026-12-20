@@ -29,7 +29,7 @@ summary: >-
   Contingent technical code; deskilling as a code's choice. Corroborates
   [CLAIM-675](../claims.d/CLAIM-675.md).
 ---
-<!-- inactive-ok-file: THEORY-1859 — filed from the stand-ins of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1859 — filed from the stand-ins of 2026-11-13, Proposed -->
 
 # THEORY-1841: Technical codes embody dominant groups' values
 

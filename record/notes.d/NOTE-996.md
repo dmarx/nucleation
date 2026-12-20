@@ -38,8 +38,8 @@ summary: >-
   results describe a concept under framing; they do not show what
   persistence is, and the Pain item may test bare sentience, not identity.
 ---
-<!-- inactive-ok-file: THEORY-531 THEORY-546 THEORY-447 THEORY-476 — Proposed; the accounts of Williams's two tellings, psychological continuity, what matters and stages, which this survey bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-769 THEORY-767 THEORY-768 THEORY-458 — Proposed; the bodily-self THEORYs, named to say this work does not bear on them -->
+<!-- pattern-ok-file: retired-citations THEORY-531, THEORY-546, THEORY-447, THEORY-476 — Proposed; the accounts of Williams's two tellings, psychological continuity, what matters and stages, which this survey bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-768, THEORY-458 — Proposed; the bodily-self THEORYs, named to say this work does not bear on them -->
 
 # NOTE-996: Nichols & Bruno — Intuitions about personal identity
 

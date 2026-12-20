@@ -28,7 +28,7 @@ summary: >-
   wording is A's (ChatGPT, at A7 of the exchange "Parasitic life
   strategies").
 ---
-<!-- inactive-ok-file: THEORY-561 — Proposed; the record's nearest reading on small harms -->
+<!-- pattern-ok-file: retired-citations THEORY-561 — Proposed; the record's nearest reading on small harms -->
 
 # CASE-490: A million one-dollar extractions
 

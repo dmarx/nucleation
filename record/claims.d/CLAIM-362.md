@@ -57,9 +57,9 @@ summary: >-
   on 2026-10-05; filing this does not reopen it, and whether it reopens is
   the owner's call. The manipulation objection stands ([CLAIM-364](CLAIM-364.md)).
 ---
-<!-- inactive-ok-file: THEORY-1283 — Proposed; Massumi's micropolitics, a neighbouring form of non-domination -->
-<!-- inactive-ok-file: CLAIM-016 TERM-006 QUESTION-011 — Deferred; the set-aside authenticity line this claim is a candidate repair for, cited to say what it would repair -->
-<!-- inactive-ok-file: THEORY-040 THEORY-054 — Proposed; the claims and readings set beside this one, open -->
+<!-- pattern-ok-file: retired-citations THEORY-1283 — Proposed; Massumi's micropolitics, a neighbouring form of non-domination -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, TERM-006, QUESTION-011 — Deferred; the set-aside authenticity line this claim is a candidate repair for, cited to say what it would repair -->
+<!-- pattern-ok-file: retired-citations THEORY-040, THEORY-054 — Proposed; the claims and readings set beside this one, open -->
 
 # CLAIM-362: Non-domination is part of authenticity, not all
 

@@ -27,7 +27,7 @@ summary: >-
   wrong unit for most of intelligence, and that the method scales are
   assertion or labelled hypothesis.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-056 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-056 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-689: Layered FSMs control a robot without a model
 

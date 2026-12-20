@@ -68,8 +68,8 @@ summary: >-
   either from rights or obligations. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-282 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: TERM-080 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-282 — filed from the same exchange, Proposed or new -->
+<!-- pattern-ok-file: retired-citations TERM-080 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-738: Rights, demands and commitments are distinct
 

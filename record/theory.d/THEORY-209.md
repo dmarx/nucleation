@@ -62,8 +62,8 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-085 THEORY-210 — Proposed or Open; readings and a question set beside this account on 2026-10-13, open -->
-<!-- inactive-ok-file: THEORY-108 — Proposed; the reading whose temperature axis this account interprets, open -->
+<!-- pattern-ok-file: retired-citations THEORY-085, THEORY-210 — Proposed or Open; readings and a question set beside this account on 2026-10-13, open -->
+<!-- pattern-ok-file: retired-citations THEORY-108 — Proposed; the reading whose temperature axis this account interprets, open -->
 
 # THEORY-209: Converged SGD samples a modified Gibbs law
 

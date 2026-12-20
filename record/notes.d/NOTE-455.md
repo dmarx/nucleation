@@ -27,9 +27,9 @@ summary: >-
   sets the task of rebuilding it, so unity of agency is "an achievement, not
   a given".
 ---
-<!-- inactive-ok-file: THEORY-065 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-029 — Proposed; named in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-065 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; named in Bearing on the record -->
 
 # NOTE-455: The Normative Constitution of Agency
 

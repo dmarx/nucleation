@@ -57,7 +57,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1304 CLAIM-1321 CLAIM-1330 — Proposed; the owner's feed and hyperarticle, A's refinement, the assistant's gap fill, and the owner's U6 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1304, CLAIM-1321, CLAIM-1330 — Proposed; the owner's feed and hyperarticle, A's refinement, the assistant's gap fill, and the owner's U6 -->
 
 # CLAIM-1344: A journal can be a feed over editors
 
@@ -97,8 +97,8 @@ which "already uses volunteer taggers to curate scholarly information".
 
 ## Note of 2026-11-28: [TERM-177](../terms.d/TERM-177.md) superseded (the assistant, at the owner's request)
 
-<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`): replaced by the owner's feed (cache), so ask again whether the owner restates this claim in the new terms -->
-<!-- inactive-ok-file: CLAIM-1573 DISTINCTION-007 — Proposed or new; the owner's new terms and the assistant's restatement of the feed-memory claim -->
+<!-- pattern-ok-file: retired-citations TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`): replaced by the owner's feed (cache), so ask again whether the owner restates this claim in the new terms -->
+<!-- pattern-ok-file: retired-citations CLAIM-1573, DISTINCTION-007 — Proposed or new; the owner's new terms and the assistant's restatement of the feed-memory claim -->
 
 This claim is stated in [TERM-177](../terms.d/TERM-177.md), "a view (with a memory) over data". The
 owner's U17 in the exchange "Explain Questions Answer Game" narrows feed

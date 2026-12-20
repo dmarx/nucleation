@@ -44,7 +44,7 @@ summary: >-
   wondertale is conjectured to be morphologically a myth.
 ---
 
-<!-- inactive-ok-file: THEORY-167 — Proposed; filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; filed from this reading -->
 
 # NOTE-615: Морфология сказки
 

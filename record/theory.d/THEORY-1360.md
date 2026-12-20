@@ -41,7 +41,7 @@ summary: >-
   that the model is hierarchical; that word is A's, from the owner's pasted
   synthesis.
 ---
-<!-- inactive-ok-file: THEORY-769 — Proposed; cited from the reading of Körding et al. (2007) as open -->
+<!-- pattern-ok-file: retired-citations THEORY-769 — Proposed; cited from the reading of Körding et al. (2007) as open -->
 
 # THEORY-1360: Observers infer whether cues share a cause
 

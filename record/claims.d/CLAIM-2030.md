@@ -50,7 +50,7 @@ summary: >-
   "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: THEORY-135 — Proposed; the biological reading of cheater suppression, and the claim of this filing on overlapping organizations -->
+<!-- pattern-ok-file: retired-citations THEORY-135 — Proposed; the biological reading of cheater suppression, and the claim of this filing on overlapping organizations -->
 
 # CLAIM-2030: A feud among an organization's factions can compete with the organization it arose in
 

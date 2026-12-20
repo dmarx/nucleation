@@ -62,7 +62,7 @@ summary: >-
   coupled ones, below, is the assistant's. The wording is A's (ChatGPT, at
   A6, A8 and A12 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: QUESTION-011 — Proposed or Deferred; the hyperstition claim A cites, and the record's other sense of co-individuation -->
+<!-- pattern-ok-file: retired-citations QUESTION-011 — Proposed or Deferred; the hyperstition claim A cites, and the record's other sense of co-individuation -->
 
 # CLAIM-2012: A transient injury can nucleate an antagonistic organization spread across two opposed collectives, whose opposition maintains it
 

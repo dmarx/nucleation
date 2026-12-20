@@ -60,8 +60,8 @@ summary: >-
   all Proposed. The record has not surveyed the discourse it diagnoses;
   [LEAD-341](../leads.d/LEAD-341.md) starts on the provenance the owner asks for.
 ---
-<!-- inactive-ok-file: CLAIM-1664 — Proposed; the thesis this motivation follows from, named in the version-2 history -->
-<!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's and A's claims this one rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1664 — Proposed; the thesis this motivation follows from, named in the version-2 history -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — Proposed; the owner's and A's claims this one rests on -->
 
 # CLAIM-1601: The discourse on alignment is myopic and overdue for a course correction
 
@@ -121,13 +121,13 @@ pointer to the paperclip material.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: CLAIM-1630 THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1630, THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Partial support, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), finds the discourse misframed: its "dominant ontology" of creatures and "singular unitary rational agents" distorts "threat models, economic analysis, and governance prescriptions" (abstract), and many of its ideas "continue to shape" interpretation though "Most frontier researchers have moved well past the older safety literature" (p.1). His diagnosis is the unitary-agent ontology, not the neglect of the organization's development that this claim names. And the paper is itself evidence for the objection [CLAIM-1630](CLAIM-1630.md) (corroborated by [THEORY-2549](../theory.d/THEORY-2549.md)): it is the discourse taking the institutional turn. Read both ways, it narrows the claim toward "insufficiently central", as [CLAIM-1630](CLAIM-1630.md) does. No change to the claim.
 
 ## Note of 2026-12-08: seven works of A85's map, read
 
-<!-- inactive-ok-file: CLAIM-1967 ARG-302 THEORY-2577 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1967, ARG-302, THEORY-2577 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
 
 [LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map in full: Bostrom (2012),
 Hadfield-Menell et al. (2016), Soares et al. (2015), Greenblatt et al.

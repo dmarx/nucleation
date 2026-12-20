@@ -33,8 +33,8 @@ summary: >-
   distance is a softmax identity with weak correlations.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; cited for what this reading bears on, not as settled -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-037 CLAIM-044 — Proposed; open, and cited as open: the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading bears on, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-037, CLAIM-044 — Proposed; open, and cited as open: the claims this reading bears on -->
 
 # NOTE-648: Quantum-Like Contextuality in Large Language Models
 

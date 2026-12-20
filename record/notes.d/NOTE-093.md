@@ -34,7 +34,7 @@ summary: >-
   not generate agent-neutral reasons at all, and if it does, the reasons
   concerning non-conscious subjects are "extremely weak" (Bradford 2023).
 ---
-<!-- inactive-ok-file: LIT-193 — Proposed since its reading in NOTE-120: a related work named by a 2026-09-26 close reading on the agency tag -->
+<!-- pattern-ok-file: retired-citations LIT-193 — Proposed since its reading in NOTE-120: a related work named by a 2026-09-26 close reading on the agency tag -->
 
 # NOTE-093: Bruckner — Welfare Subjects and Autopoiesis
 

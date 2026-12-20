@@ -22,8 +22,8 @@ draws_on:
 bears_on:
 - QUESTION-005
 ---
-<!-- inactive-ok-file: CLAIM-201 CLAIM-251 — Proposed; the thesis and its counter this construction is built to adjudicate -->
-<!-- inactive-ok-file: CLAIM-961 CLAIM-962 — new in this contribution; the two alternative readings this case grounds and the term it uses -->
+<!-- pattern-ok-file: retired-citations CLAIM-201, CLAIM-251 — Proposed; the thesis and its counter this construction is built to adjudicate -->
+<!-- pattern-ok-file: retired-citations CLAIM-961, CLAIM-962 — new in this contribution; the two alternative readings this case grounds and the term it uses -->
 
 # CASE-368: Operational cover as determinacy sub-cover
 

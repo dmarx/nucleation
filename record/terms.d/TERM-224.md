@@ -27,7 +27,7 @@ summary: >-
   as "a particularly important milestone". The wording is A's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-232 THEORY-2461 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-232, THEORY-2461 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-224: developmental metacognition
 

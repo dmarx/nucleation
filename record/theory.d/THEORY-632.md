@@ -28,7 +28,7 @@ summary: >-
   not a blind count of what societies moralize, and it does not say whether
   purity is cooperative.
 ---
-<!-- inactive-ok-file: LIT-496 LIT-503 THEORY-468 THEORY-539 THEORY-494 THEORY-613 THEORY-626 THEORY-558 — Proposed; the questionnaire studies this account reads results from, and the theories it sets against each other, each cited as open -->
+<!-- pattern-ok-file: retired-citations LIT-496, LIT-503, THEORY-468, THEORY-539, THEORY-494, THEORY-613, THEORY-626, THEORY-558 — Proposed; the questionnaire studies this account reads results from, and the theories it sets against each other, each cited as open -->
 
 # THEORY-632: Purity is moralized, against cooperation theory
 

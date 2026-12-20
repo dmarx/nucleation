@@ -58,8 +58,8 @@ summary: >-
   to, is [CLAIM-1094](CLAIM-1094.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1094 — new; the leaned-to alternative filed with this claim for LEAD-195 -->
-<!-- inactive-ok-file: CLAIM-134 — Proposed; the frame this objects to and the Wigner discussion -->
+<!-- pattern-ok-file: retired-citations CLAIM-1094 — new; the leaned-to alternative filed with this claim for LEAD-195 -->
+<!-- pattern-ok-file: retired-citations CLAIM-134 — Proposed; the frame this objects to and the Wigner discussion -->
 
 # CLAIM-1105: Fundamental symmetries defeat relata–realization
 

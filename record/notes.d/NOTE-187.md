@@ -49,7 +49,7 @@ summary: >-
   consciousness as an adaptation, and graded, partial unity (Suzuki); and
   the link to welfare science (Chincarini).
 ---
-<!-- inactive-ok-file: LIT-193 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-193 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-187: On the Evolution, Science, and Metaphysics of Consciousness
 

@@ -23,10 +23,10 @@ summary: >-
   question it raises. The ordering of the three events and the sorting of
   "weak" by spectrum are A41's, set out in the body as A's.
 ---
-<!-- inactive-ok-file: THEORY-2193 THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2193, THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
 
-<!-- inactive-ok-file: TERM-143 — Proposed; filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2161 THEORY-2162 THEORY-2159 — Proposed or Deferred; the readings of 2026-11-21, and works registered from them -->
+<!-- pattern-ok-file: retired-citations TERM-143 — Proposed; filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2161, THEORY-2162, THEORY-2159 — Proposed or Deferred; the readings of 2026-11-21, and works registered from them -->
 
 # QUESTION-511: Does recent work on the informativeness of small-eigenvalue subspaces during learning bear on the signature of a transition the exchange proposed, in which a previously weak direction becomes informative, a local degeneracy changes and a new distinction becomes independently decodable?
 

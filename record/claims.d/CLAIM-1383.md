@@ -46,7 +46,7 @@ summary: >-
   reading was surfaced by the delegated reader. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1419 CLAIM-1444 — new or Proposed; the question, the other alternatives, and the reading it is drawn from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1419, CLAIM-1444 — new or Proposed; the question, the other alternatives, and the reading it is drawn from -->
 
 # CLAIM-1383: The culture's narratives of machines can be the dyad's attractor
 

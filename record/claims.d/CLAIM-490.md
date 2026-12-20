@@ -47,7 +47,7 @@ summary: >-
   preference falsification. It does not say the committed segment is a
   minority, or that its stance is illegitimate.
 ---
-<!-- inactive-ok-file: THEORY-1111 — Open or Proposed; the question answered, the reading it derives from, and its companion claim -->
+<!-- pattern-ok-file: retired-citations THEORY-1111 — Open or Proposed; the question answered, the reading it derives from, and its companion claim -->
 
 # CLAIM-490: Fanbase stance weighted toward the committed
 

@@ -28,9 +28,9 @@ summary: >-
   on self-maintaining governance. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-220 — Proposed; A's committor study, cited from the note on A's second synthesis -->
-<!-- inactive-ok-file: CLAIM-1085 CLAIM-1205 CLAIM-1204 CLAIM-1090 CLAIM-1078 THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CASE-406 CLAIM-1160 CLAIM-1107 CLAIM-1063 THEORY-2296 THEORY-2282 THEORY-2283 — new; filed by the lead run of 2026-11-23 on equal budgets -->
+<!-- pattern-ok-file: retired-citations CASE-220 — Proposed; A's committor study, cited from the note on A's second synthesis -->
+<!-- pattern-ok-file: retired-citations CLAIM-1085, CLAIM-1205, CLAIM-1204, CLAIM-1090, CLAIM-1078, THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-406, CLAIM-1160, CLAIM-1107, CLAIM-1063, THEORY-2296, THEORY-2282, THEORY-2283 — new; filed by the lead run of 2026-11-23 on equal budgets -->
 
 # QUESTION-380: When does establishing a small, internally compatible subsystem make global organization more likely, and how can its effectiveness be predicted from the constraint architecture?
 

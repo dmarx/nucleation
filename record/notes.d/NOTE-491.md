@@ -25,7 +25,7 @@ summary: >-
   psychological states may be computational states of an automaton, typed
   by the laws they fall under.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named for the premise this reading narrows, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named for the premise this reading narrows, no relation claimed -->
 
 # NOTE-491: Block & Fodor — What Psychological States are Not
 

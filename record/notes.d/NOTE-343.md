@@ -28,7 +28,7 @@ summary: >-
   generation effect, power laws) shows external stores are a different
   kind, and a generic kind spanning both does no explanatory work.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
 
 # NOTE-343: Rupert — Challenges to the Hypothesis of Extended Cognition
 

@@ -22,7 +22,7 @@ summary: >-
 complements:
 - TERM-095
 ---
-<!-- inactive-ok-file: CLAIM-189 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-189 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # TERM-056: question drift
 

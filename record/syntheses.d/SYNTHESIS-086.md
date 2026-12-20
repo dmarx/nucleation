@@ -39,8 +39,8 @@ integrates:
 - CLAIM-400
 - CLAIM-346
 ---
-<!-- inactive-ok-file: SYNTHESIS-050 SYNTHESIS-051 — Proposed; components, decisions and accounts cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-088 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-050, SYNTHESIS-051 — Proposed; components, decisions and accounts cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-088 — Proposed; cited with its standing -->
 
 # SYNTHESIS-086: Precommitment curbs capture only conditionally
 

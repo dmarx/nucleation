@@ -38,7 +38,7 @@ summary: >-
   when the jump comes, which drift delays and noise can advance, nor that
   observed indicators reliably reveal the exponent.
 ---
-<!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # THEORY-1429: Critical transitions leave slow manifolds
 

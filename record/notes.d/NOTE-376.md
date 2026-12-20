@@ -25,7 +25,7 @@ summary: >-
   candidate site survives scrutiny, which is read as Buddhist emptiness and
   applied back to human selves. Examples are invented usages, not data.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
 
 # NOTE-376: Shanahan — Palatable Conceptions of Disembodied Being
 

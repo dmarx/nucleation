@@ -70,8 +70,8 @@ summary: >-
 bears_on:
 - QUESTION-058
 ---
-<!-- inactive-ok-file: THEORY-183 — Proposed; cited as the data-side mechanism, not as settled -->
-<!-- inactive-ok-file: THEORY-288 — Proposed; cited as the qualification of "not the network", not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-183 — Proposed; cited as the data-side mechanism, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-288 — Proposed; cited as the qualification of "not the network", not leaned on -->
 
 # THEORY-022: Grokked modular addition multiplies characters
 

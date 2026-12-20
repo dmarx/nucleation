@@ -37,8 +37,8 @@ summary: >-
   bearer of the remedy. The wording is the assistant's (Claude, in this
   session), after A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-124 — filed with this term, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-124 — filed with this term, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
 
 # TERM-123: exploitation
 

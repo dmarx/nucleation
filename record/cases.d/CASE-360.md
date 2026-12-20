@@ -39,7 +39,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-939 CLAIM-940 CLAIM-941 — new; the claims this study checks or cites, filed with it from LEAD-039 -->
+<!-- pattern-ok-file: retired-citations CLAIM-939, CLAIM-940, CLAIM-941 — new; the claims this study checks or cites, filed with it from LEAD-039 -->
 
 # CASE-360: Information-bottleneck nesting on simplex grids
 

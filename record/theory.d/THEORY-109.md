@@ -61,7 +61,7 @@ extends:
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-110 — Proposed; the accounts filed with this one that extend it, named in the body and in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-110 — Proposed; the accounts filed with this one that extend it, named in the body and in Connections -->
 
 # THEORY-109: SGD solutions form one connected low-loss set
 

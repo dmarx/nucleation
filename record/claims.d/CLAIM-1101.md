@@ -59,7 +59,7 @@ summary: >-
   check, which is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-267 — Proposed; the paper this checks, and the lattice claim this rests on, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations LIT-267 — Proposed; the paper this checks, and the lattice claim this rests on, filed 2026-11-22 -->
 
 # CLAIM-1101: Linear tests are not closed under min and max
 

@@ -31,7 +31,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1820 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1820 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1781: Benchmark succession is a candidate instance of requirements developing through a community's own activity
 

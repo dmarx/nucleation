@@ -36,7 +36,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1705 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1705 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2438: Autonomy is the second-order capacity to reflect on one's first-order preferences and to accept or change them, exercised under procedural independence
 

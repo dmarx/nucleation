@@ -52,7 +52,7 @@ summary: >-
   CannotDetect_{t₁}(A, r) does not imply NotResponsibleForIncapacity(A,
   r). The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-114 CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-114, CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CLAIM-714: Self-made incapacity does not excuse
 

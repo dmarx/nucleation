@@ -69,10 +69,10 @@ summary: >-
 complements:
 - CLAIM-332
 ---
-<!-- inactive-ok-file: TERM-080 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: THEORY-1838 THEORY-1858 THEORY-1864 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-144 — Proposed; open, and cited as open: under test, not settled -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations TERM-080 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations THEORY-1838, THEORY-1858, THEORY-1864 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; open, and cited as open: under test, not settled -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CLAIM-030: Whole's intention is not members' expectation
 

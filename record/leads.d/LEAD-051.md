@@ -34,7 +34,7 @@ summary: >-
   Filed by the backlog audit of 2026-11-19.
 ---
 
-<!-- inactive-ok-file: THEORY-1658 CASE-356 — Proposed or new; the account, the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1658, CASE-356 — Proposed or new; the account, the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
 
 # LEAD-051: Read Peng and colleagues on maternal microchimerism and specify the comparison of own-maternal-cell tolerance against donor-supplied tolerogenic cells
 

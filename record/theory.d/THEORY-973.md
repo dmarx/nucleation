@@ -43,8 +43,8 @@ summary: >-
 bears_on:
 - QUESTION-039
 ---
-<!-- inactive-ok-file: THEORY-2042 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-990 THEORY-783 — Proposed; the wider thesis and neighbouring accounts, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2042 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-990, THEORY-783 — Proposed; the wider thesis and neighbouring accounts, cited as open -->
 # THEORY-973: Induction heads cause abrupt in-context learning
 
 ## Source

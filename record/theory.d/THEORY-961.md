@@ -62,7 +62,7 @@ summary: >-
 bears_on:
 - QUESTION-272
 ---
-<!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; its summary of the lower bound repeats the slip corrected here, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-964 — Superseded by THEORY-963; its summary of the lower bound repeats the slip corrected here, nothing here rests on it -->
 # THEORY-961: Degenerate actions don't create neighbour pairs
 
 ## Source

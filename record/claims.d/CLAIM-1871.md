@@ -44,7 +44,7 @@ summary: >-
   becomes increasingly granular."
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1706 — Proposed; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398, CLAIM-1706 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1871: Targeted advertising lets moneyed interests aim influence at chosen populations while those populations lose discretion over the influence they receive
 

@@ -39,7 +39,7 @@ summary: >-
   good; this extends it from entries to the grammar. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-785 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-785 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1766: Preconditioning is selective: a configuration that makes some intellectual operations cheaper inclines the organization to perform them, so adding structure is not by itself developmental progress
 

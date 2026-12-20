@@ -55,7 +55,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-750 — Proposed; the claim this finding corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-750 — Proposed; the claim this finding corroborates -->
 
 # CLAIM-905: Postmortems rarely trace causes above the team
 

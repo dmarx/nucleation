@@ -21,7 +21,7 @@ summary: >-
   (ChatGPT, at A48 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1516 — Proposed; the centrality claim A43 §11 draws on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1516 — Proposed; the centrality claim A43 §11 draws on -->
 
 # QUESTION-596: When does delegation increase rather than reduce distributed intelligence?
 

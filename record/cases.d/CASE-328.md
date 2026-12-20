@@ -38,7 +38,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2226 CLAIM-896 CASE-329 — new; the reading, the finding and the design this run belongs to -->
+<!-- pattern-ok-file: retired-citations THEORY-2226, CLAIM-896, CASE-329 — new; the reading, the finding and the design this run belongs to -->
 
 # CASE-328: Contextuality-by-default power, four contexts
 

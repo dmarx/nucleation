@@ -29,8 +29,8 @@ summary: >-
   which a purely epistemic criterion is said not to separate natural from
   conventional kinds.
 ---
-<!-- inactive-ok-file: NOTE-217 — Superseded by this reading; cited as the skim it replaces -->
-<!-- inactive-ok-file: THEORY-036 THEORY-057 — Proposed; cited as accounts this reading sits beside, not as settled -->
+<!-- pattern-ok-file: retired-citations NOTE-217 — Superseded by this reading; cited as the skim it replaces -->
+<!-- pattern-ok-file: retired-citations THEORY-036, THEORY-057 — Proposed; cited as accounts this reading sits beside, not as settled -->
 
 # NOTE-769: Bird & Tobin — Natural Kinds (SEP)
 

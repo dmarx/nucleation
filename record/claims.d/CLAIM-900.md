@@ -58,7 +58,7 @@ summary: >-
   where the task's group supplies the modes. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-331 CLAIM-698 CASE-272 — new or Proposed; the run this claim reports, the thesis it bears on and the design it reduces -->
+<!-- pattern-ok-file: retired-citations CASE-331, CLAIM-698, CASE-272 — new or Proposed; the run this claim reports, the thesis it bears on and the design it reduces -->
 
 # CLAIM-900: Selection-rule energy forecasts generalization
 

@@ -44,7 +44,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-511 — Proposed; a neighbour cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-511 — Proposed; a neighbour cited as open -->
 
 # CLAIM-1903: An institution that supplies a governance capability should keep its own governance contestable and replaceable
 

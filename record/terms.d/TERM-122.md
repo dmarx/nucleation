@@ -44,9 +44,9 @@ summary: >-
   who are owed, and the bearers of what is owed, are kept apart as
   [QUESTION-460](../questions.d/QUESTION-460.md) keeps them.
 ---
-<!-- inactive-ok-file: THEORY-1835 THEORY-1840 THEORY-1849 THEORY-1864 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: TERM-012 TERM-006 — Deferred; the term this one rivals and the term that absorbed it, set aside with the authenticity line -->
-<!-- inactive-ok-file: CLAIM-511 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1835, THEORY-1840, THEORY-1849, THEORY-1864 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-012, TERM-006 — Deferred; the term this one rivals and the term that absorbed it, set aside with the authenticity line -->
+<!-- pattern-ok-file: retired-citations CLAIM-511 — Proposed; the record's nearest entries, cited with their standing -->
 
 # TERM-122: cross-scale concordance (relative)
 

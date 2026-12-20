@@ -28,13 +28,13 @@ summary: >-
   societies and societies that do not value bravery or reciprocity.
 ---
 
-<!-- inactive-ok-file: LIT-512 — Proposed: the paper this note reads, placed by it -->
+<!-- pattern-ok-file: retired-citations LIT-512 — Proposed: the paper this note reads, placed by it -->
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test this paper extends, whose verdict this reading bears on -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test this paper extends, whose verdict this reading bears on -->
 
-<!-- inactive-ok-file: LIT-509 — Proposed: Moral Molecules, whose examples this paper reports, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-509 — Proposed: Moral Molecules, whose examples this paper reports, filed in the same batch -->
 
-<!-- inactive-ok-file: LIT-496 — Proposed: the MAC-Q, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-496 — Proposed: the MAC-Q, filed in the same batch -->
 
 # NOTE-406: Alfano, Cheong & Curry 2024, moral universals in 256 societies
 

@@ -24,7 +24,7 @@ summary: >-
   permissiveness objection's standard case, here given a code at its second
   appearance after [CLAIM-010](../claims.d/CLAIM-010.md).
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
 
 # CASE-044: The thermostat: Dennett's knife edge
 

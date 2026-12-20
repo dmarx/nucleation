@@ -27,8 +27,8 @@ summary: >-
   from the choice of examples or from relabelled categories leave the class
   manifolds separable and fail at the readout.
 ---
-<!-- inactive-ok-file: CLAIM-029 THEORY-251 THEORY-264 — Proposed; the claims this reading bears on and the theories it files, open -->
-<!-- inactive-ok-file: THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations CLAIM-029, THEORY-251, THEORY-264 — Proposed; the claims this reading bears on and the theories it files, open -->
+<!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # NOTE-789: Kirsanov et al. — The Geometry of Prompting
 

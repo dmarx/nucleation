@@ -43,7 +43,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the reading -->
 
 # THEORY-2314: Emotions have social functions at four levels
 

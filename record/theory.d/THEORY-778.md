@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-025
 ---
-<!-- inactive-ok-file: THEORY-201 THEORY-673 — Proposed; the account that extends this one, and the split this one follows -->
+<!-- pattern-ok-file: retired-citations THEORY-201, THEORY-673 — Proposed; the account that extends this one, and the split this one follows -->
 
 # THEORY-778: Level-ℓ correlations need P ≈ v m^(2ℓ−1) samples
 

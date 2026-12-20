@@ -46,8 +46,8 @@ summary: >-
   ln 2 to 0 and leaves its heat per step unchanged. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1123 CLAIM-1189 CLAIM-1124 CLAIM-1116 — filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-1071 — Proposed; cited for what the run bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1123, CLAIM-1189, CLAIM-1124, CLAIM-1116 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1071 — Proposed; cited for what the run bears on -->
 
 # CASE-391: Thermodynamics of prediction reproduced
 

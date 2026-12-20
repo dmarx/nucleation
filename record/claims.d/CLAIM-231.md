@@ -38,8 +38,8 @@ summary: >-
   elementary and checkable. It does not say the state-model account is
   wrong, and it does not identify the defects.
 ---
-<!-- inactive-ok-file: CLAIM-117 — Proposed; the commutator thesis and the dynamics thesis this restates on observations, cited as open -->
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the procedure-level measure that fixes the kernel across items, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; the commutator thesis and the dynamics thesis this restates on observations, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the procedure-level measure that fixes the kernel across items, cited as open -->
 
 # CLAIM-231: Observed order effect bounded by 2ε
 

@@ -18,7 +18,7 @@ summary: >-
   promoted on 2026-10-19. The embedding theorem is settled. Whether the training behaviour holds beyond
   one synthetic family and one objective, and what the lossy case costs, has not been measured.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 
 # QUESTION-157: Do networks trained on factored sequence processes other than Mess3 and Bloch Walk factors, or under an objective other than next-token prediction, also settle near the factored dimension in per-factor subspaces, and what loss gap does the factored representation pay when noise makes it lossy?
 

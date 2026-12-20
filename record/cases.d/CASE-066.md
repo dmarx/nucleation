@@ -26,7 +26,7 @@ summary: >-
   of the compensation mechanism; the evidence on what readers recover is
   translators' and the author's, not readers'.
 ---
-<!-- inactive-ok-file: CLAIM-091 — Proposed; open, and cited as the claim this case is filed for, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-091 — Proposed; open, and cited as the claim this case is filed for, not as settled -->
 
 # CASE-066: Dolly's slip into ты in Anna Karenina
 

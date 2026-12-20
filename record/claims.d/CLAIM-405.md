@@ -75,9 +75,9 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-174 — Proposed; the owner's thesis this complements and the claims it is read beside, open -->
+<!-- pattern-ok-file: retired-citations THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations CLAIM-174 — Proposed; the owner's thesis this complements and the claims it is read beside, open -->
 
 # CLAIM-405: Fixed criteria make individuation non-arbitrary
 

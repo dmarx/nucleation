@@ -37,7 +37,7 @@ integrates:
 - QUESTION-106
 - QUESTION-024
 ---
-<!-- inactive-ok-file: CLAIM-007 CLAIM-029 CLAIM-058 CLAIM-095 CLAIM-220 — Proposed; components and citations, open, with their standing given in the text -->
+<!-- pattern-ok-file: retired-citations CLAIM-007, CLAIM-029, CLAIM-058, CLAIM-095, CLAIM-220 — Proposed; components and citations, open, with their standing given in the text -->
 
 # SYNTHESIS-059: Models test frame theory only under controls
 

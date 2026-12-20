@@ -23,7 +23,7 @@ summary: >-
   the contrary of [TERM-247](TERM-247.md); how they differ is [DISTINCTION-016](../distinctions.d/DISTINCTION-016.md).
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-016 TERM-247 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-016, TERM-247 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-221: epistemic acquisition
 

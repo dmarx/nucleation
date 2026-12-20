@@ -61,7 +61,7 @@ summary: >-
   reversing goggles, phantom limbs); the dominance conditions are fitted
   after the fact, and synaesthesia is unexplained (p. 160).
 ---
-<!-- inactive-ok-file: THEORY-507 THEORY-095 THEORY-512 — Proposed; accounts set beside this one in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-507, THEORY-095, THEORY-512 — Proposed; accounts set beside this one in Connections, not leaned on -->
 
 # THEORY-2589: Which modality or quality an experience has follows the sensorimotor pattern its neural activity takes part in, not the cortical area active
 

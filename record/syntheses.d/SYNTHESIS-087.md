@@ -29,9 +29,9 @@ integrates:
 - CLAIM-375
 - CLAIM-502
 ---
-<!-- inactive-ok-file: CLAIM-285 SYNTHESIS-050 — Proposed; components, decisions and accounts cited with their standing -->
-<!-- inactive-ok-file: TERM-053 — Superseded; cited as the entry of its time -->
-<!-- inactive-ok-file: SYNTHESIS-088 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-285, SYNTHESIS-050 — Proposed; components, decisions and accounts cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded; cited as the entry of its time -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-088 — Proposed; cited with its standing -->
 
 # SYNTHESIS-087: Banning self-grants leaves authority amplifiable
 

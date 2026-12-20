@@ -27,7 +27,7 @@ summary: >-
   additivity, and by the author's own admission it is empirically
   indistinguishable from the finitely additive real-valued solution.
 ---
-<!-- inactive-ok-file: THEORY-647 — Proposed; the companion account from the same thesis, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-647 — Proposed; the companion account from the same thesis, named in Connections -->
 
 # THEORY-401: Numerosity gives a fair lottery on ℕ
 

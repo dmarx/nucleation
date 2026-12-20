@@ -36,7 +36,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-893 CLAIM-894 — new; the claims filed from this study -->
+<!-- pattern-ok-file: retired-citations CLAIM-893, CLAIM-894 — new; the claims filed from this study -->
 
 # CASE-327: Effective-description conditions in linear VAR
 

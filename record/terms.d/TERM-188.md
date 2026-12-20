@@ -27,7 +27,7 @@ summary: >-
   unread work). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2329 CLAIM-1413 DISTINCTION-004 — Proposed or new; the reading the sense is fixed against, the claim that reads it, and the distinction that binds it -->
+<!-- pattern-ok-file: retired-citations THEORY-2329, CLAIM-1413, DISTINCTION-004 — Proposed or new; the reading the sense is fixed against, the claim that reads it, and the distinction that binds it -->
 
 # TERM-188: outcome valence (Lewin's sense)
 

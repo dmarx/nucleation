@@ -49,7 +49,7 @@ summary: >-
 corroborates:
 - CLAIM-445
 ---
-<!-- inactive-ok-file: THEORY-1229 — Proposed; filed beside this reading by the twenty-third status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1229 — Proposed; filed beside this reading by the twenty-third status review: the wider thesis it reports -->
 
 # THEORY-906: Emergency powers helped erode five democracies
 

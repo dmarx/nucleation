@@ -41,8 +41,8 @@ summary: >-
   operationalist one, which it would leave open as a tension rather than
   resolve. Proposed and not adopted.
 ---
-<!-- inactive-ok-file: CLAIM-142 CLAIM-209 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-142, CLAIM-209 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
 # CLAIM-213: Kinds are invariance hypotheses
 
 ## The claim

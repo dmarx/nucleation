@@ -32,7 +32,7 @@ summary: >-
   allostatic trade-off. The authors say they do not claim the hypothesis
   is correct.
 ---
-<!-- inactive-ok-file: THEORY-045 THEORY-057 THEORY-093 THEORY-090 THEORY-101 — Proposed; the accounts this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-057, THEORY-093, THEORY-090, THEORY-101 — Proposed; the accounts this reading bears on, open -->
 
 # NOTE-761: Theriault et al. — Allostasis at the core of brain function
 

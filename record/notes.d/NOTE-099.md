@@ -33,7 +33,7 @@ summary: >-
   "informational structural realism", on which "the ultimate nature of
   reality is informational" (p. 32).
 ---
-<!-- inactive-ok-file: LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
 
 # NOTE-099: Floridi — A defence of informational structural realism
 

@@ -51,11 +51,11 @@ summary: >-
   reading of the record. It is minor because [CLAIM-068](CLAIM-068.md) is off the central
   chains, and it does not say stances are not stabilized by transmission.
 ---
-<!-- inactive-ok-file: THEORY-167 THEORY-173 — Proposed; the readings whose scope is described, cited for what they measure, not as settled -->
-<!-- inactive-ok-file: CLAIM-059 — Proposed; cited as the claim CLAIM-068 feeds, not as settled -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the central theses CLAIM-068 does not feed, cited as they stood -->
-<!-- inactive-ok-file: ARG-027 — Rejected; the argument this claim moved to -->
-<!-- inactive-ok-file: CLAIM-066 until 2027-01-28 — Superseded; moved to an argument the same day, cited for what it said of the readings -->
+<!-- pattern-ok-file: retired-citations THEORY-167, THEORY-173 — Proposed; the readings whose scope is described, cited for what they measure, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-059 — Proposed; cited as the claim CLAIM-068 feeds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the central theses CLAIM-068 does not feed, cited as they stood -->
+<!-- pattern-ok-file: retired-citations ARG-027 — Rejected; the argument this claim moved to -->
+<!-- pattern-ok-file: retired-premises, retired-citations CLAIM-066 until 2027-01-28 — Superseded; moved to an argument the same day, cited for what it said of the readings -->
 
 # CLAIM-234: No iterated-learning reading measures stance
 

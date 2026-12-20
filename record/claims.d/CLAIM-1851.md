@@ -40,8 +40,8 @@ summary: >-
   A9 of the exchange "Universal Memory Schema Argument"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2634 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
-<!-- inactive-ok-file: CLAIM-1801 CLAIM-1711 — Proposed; the premises, and the term for evaluative capability -->
+<!-- pattern-ok-file: retired-citations THEORY-2634 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- pattern-ok-file: retired-citations CLAIM-1801, CLAIM-1711 — Proposed; the premises, and the term for evaluative capability -->
 
 # CLAIM-1851: The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them
 

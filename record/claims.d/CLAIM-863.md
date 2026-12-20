@@ -59,7 +59,7 @@ summary: >-
   coded. The wording is the admission's, filed as a claim by the assistant
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-778 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CLAIM-778 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CLAIM-863: Inbound edges lower revision chance per audit
 

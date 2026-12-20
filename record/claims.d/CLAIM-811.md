@@ -64,8 +64,8 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-843 CLAIM-844 — claims filed with this one -->
-<!-- inactive-ok-file: THEORY-2163 THEORY-2164 ARG-158 ARG-157 — Proposed or Rejected; filed 2026-11-21 from the readings of Amari, Park & Ozeki and Wei et al. -->
+<!-- pattern-ok-file: retired-citations CLAIM-843, CLAIM-844 — claims filed with this one -->
+<!-- pattern-ok-file: retired-citations THEORY-2163, THEORY-2164, ARG-158, ARG-157 — Proposed or Rejected; filed 2026-11-21 from the readings of Amari, Park & Ozeki and Wei et al. -->
 
 # CLAIM-811: Relaxation rate not fixed by learning coefficient
 

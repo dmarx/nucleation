@@ -42,7 +42,7 @@ summary: >-
 complements:
 - TERM-114
 ---
-<!-- inactive-ok-file: CASE-205 CASE-201 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
+<!-- pattern-ok-file: retired-citations CASE-205, CASE-201 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
 
 # TERM-105: resource constraint
 

@@ -60,8 +60,8 @@ summary: >-
 bears_on:
 - QUESTION-075
 ---
-<!-- inactive-ok-file: CLAIM-111 CLAIM-160 — Proposed; the support and the target, both open -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-111, CLAIM-160 — Proposed; the support and the target, both open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-171: An unread text has no fixed meaning
 
@@ -108,7 +108,7 @@ and Goffman on keying, both unread.
 
 ## Note of 2026-10-31: held readings on this side, and what they cost
 
-<!-- inactive-ok-file: THEORY-1278 — Proposed; readings filed on 2026-10-31 that take a systemic form of this claim's position -->
+<!-- pattern-ok-file: retired-citations THEORY-1278 — Proposed; readings filed on 2026-10-31 that take a systemic form of this claim's position -->
 
 This claim says "No reader-response or reception theory is held". Since
 2026-10-31 the record holds three readings, all Proposed, that take a

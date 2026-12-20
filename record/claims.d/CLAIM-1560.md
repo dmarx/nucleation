@@ -65,7 +65,7 @@ summary: >-
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1471 CLAIM-1563 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1471, CLAIM-1563 — Proposed; filed from the same exchange -->
 
 # CLAIM-1560: What a whole counts as friction can be a part's attempt at regulation
 

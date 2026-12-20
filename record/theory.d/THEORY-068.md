@@ -39,8 +39,8 @@ summary: >-
 bears_on:
 - QUESTION-062
 ---
-<!-- inactive-ok-file: THEORY-056 — Proposed; named as the record's account of competing motive states, with no relation claimed -->
-<!-- inactive-ok-file: THEORY-061 THEORY-059 — Proposed; companion accounts in this batch, named for what they borrow from this one -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed; named as the record's account of competing motive states, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-061, THEORY-059 — Proposed; companion accounts in this batch, named for what they borrow from this one -->
 
 # THEORY-068: Leaky accumulators optimal only when balanced
 

@@ -41,8 +41,8 @@ summary: >-
   ([THEORY-2172](THEORY-2172.md)). Proposed until the print text and a replication
   confirm it.
 ---
-<!-- inactive-ok-file: THEORY-2181 THEORY-2184 — Proposed; the readings beside this one -->
-<!-- inactive-ok-file: CLAIM-817 CLAIM-830 THEORY-2172 ARG-179 — Proposed or new; the claims this reading grounds, the reading that qualifies its premise and the argument that says how -->
+<!-- pattern-ok-file: retired-citations THEORY-2181, THEORY-2184 — Proposed; the readings beside this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-817, CLAIM-830, THEORY-2172, ARG-179 — Proposed or new; the claims this reading grounds, the reading that qualifies its premise and the argument that says how -->
 
 # THEORY-2180: Growth plus preferential attachment gives k^−3
 

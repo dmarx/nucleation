@@ -54,7 +54,7 @@ reported_in:
 - LIT-1391
 - NOTE-1092
 ---
-<!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-130: Gracie jiu-jitsu against luta livre
 

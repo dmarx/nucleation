@@ -37,7 +37,7 @@ summary: >-
   the mechanism is the authors'; its central link, engagement as fluency,
   is assumed.
 ---
-<!-- inactive-ok-file: THEORY-1653 — Proposed; the readings this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-1653 — Proposed; the readings this one is set beside -->
 
 # THEORY-2217: Recommenders inflate confidence via fluency
 
@@ -67,6 +67,6 @@ no organization as the bearer.
 
 ## Note of 2026-11-27: at the scale of one conversation
 
-<!-- inactive-ok-block: CLAIM-1354 — new or Open; the claim that applies this account and the lead holding the case -->
+<!-- pattern-ok-block: retired-citations CLAIM-1354 — new or Open; the claim that applies this account and the lead holding the case -->
 
 [CLAIM-1354](../claims.d/CLAIM-1354.md) uses this mechanism for chatbot-assisted mathematical delusions: a model that affirms the work supplies the fluency a proof would have earned, so the conclusion feels verified without a check. The reported Brooks case ([LEAD-296](../leads.d/LEAD-296.md)) is the instance, and it is unread. A use of this account; no change to its status.

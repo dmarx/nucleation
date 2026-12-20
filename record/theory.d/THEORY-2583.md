@@ -29,7 +29,7 @@ summary: >-
   Extinction was incomplete, so the return is not shown to outlast a
   corrected belief. Proposed until replicated.
 ---
-<!-- inactive-ok-file: ARG-301 — new or Rejected; this reading's note and support judgement -->
+<!-- pattern-ok-file: retired-citations ARG-301 — new or Rejected; this reading's note and support judgement -->
 
 # THEORY-2583: Low-cost avoidance returns when it becomes available again after extinction with response prevention
 

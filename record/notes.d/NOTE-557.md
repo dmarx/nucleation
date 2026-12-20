@@ -26,7 +26,7 @@ summary: >-
   time. The GPCR and melanopsin cascade is a model built from correlated
   expression.
 ---
-<!-- inactive-ok-file: THEORY-129 THEORY-126 THEORY-069 — Proposed; the theory filed from this reading, and the record's account of collective emotion as synchrony from a shared cause, and the coupled-oscillator account, named for a parallel and a contrast with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-129, THEORY-126, THEORY-069 — Proposed; the theory filed from this reading, and the record's account of collective emotion as synchrony from a shared cause, and the coupled-oscillator account, named for a parallel and a contrast with no relation claimed -->
 
 # NOTE-557: Signaling cascades and the importance of moonlight in coral broadcast mass spawning
 

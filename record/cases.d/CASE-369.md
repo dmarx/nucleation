@@ -39,7 +39,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-170 CLAIM-174 — Proposed (CLAIM-154 Active); the admission test this run enumerates, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-170, CLAIM-174 — Proposed (CLAIM-154 Active); the admission test this run enumerates, open -->
 
 # CASE-369: Self-consistent factorizations, enumerated
 

@@ -31,7 +31,7 @@ summary: >-
   far-from-equilibrium extremal principles "has not been settled".
 ---
 
-<!-- inactive-ok-file: THEORY-671 — Proposed; named as the account whose derivation this finding examines, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-671 — Proposed; named as the account whose derivation this finding examines, not leaned on -->
 
 # THEORY-676: Dewar's MaxEP derivations don't reach far regime
 

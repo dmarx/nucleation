@@ -22,7 +22,7 @@ summary: >-
   relation. The exchange's first statement of relational invariance
   (A4).
 ---
-<!-- inactive-ok-file: CLAIM-082 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-082 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-019: "Hug from Doug"
 

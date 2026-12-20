@@ -49,9 +49,9 @@ summary: >-
   the body, which says one "pretend[s] as if" the level of selection
   changed.
 ---
-<!-- inactive-ok-file: CASE-320 CLAIM-884 — new, filed 2026-11-22 from LEAD-167's computation -->
-<!-- inactive-ok-file: LIT-049 LIT-005 — Proposed; LIT-049 is the source this account was read from, and its NOTE places it; LIT-005 is named as its successor -->
-<!-- inactive-ok-file: THEORY-141 THEORY-257 THEORY-418 THEORY-465 — Proposed; a rival and neighbouring accounts named for comparison, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-320, CLAIM-884 — new, filed 2026-11-22 from LEAD-167's computation -->
+<!-- pattern-ok-file: retired-citations LIT-049, LIT-005 — Proposed; LIT-049 is the source this account was read from, and its NOTE places it; LIT-005 is named as its successor -->
+<!-- pattern-ok-file: retired-citations THEORY-141, THEORY-257, THEORY-418, THEORY-465 — Proposed; a rival and neighbouring accounts named for comparison, nothing here rests on their being settled -->
 
 # THEORY-607: Evolved individuals are coarse-grained summaries
 

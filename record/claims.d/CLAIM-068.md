@@ -66,9 +66,9 @@ bears_on:
 works:
 - memes-that-make-worlds
 ---
-<!-- inactive-ok-file: THEORY-167 — Proposed; cited as bearing on this claim, not as settled -->
-<!-- inactive-ok-file: CLAIM-234 — Superseded by ARG-027; the objection as conceded on 2026-10-10, cited as history -->
-<!-- inactive-ok-file: THEORY-173 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; cited as bearing on this claim, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-234 — Superseded by ARG-027; the objection as conceded on 2026-10-10, cited as history -->
+<!-- pattern-ok-file: retired-citations THEORY-173 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-068: Transmission stabilizes pragmatic stances
 

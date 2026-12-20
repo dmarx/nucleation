@@ -33,8 +33,8 @@ summary: >-
   not say whether a compact implementation must have a separable
   predictive part.
 ---
-<!-- inactive-ok-file: THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: THEORY-092 — Proposed; Block's argument, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-092 — Proposed; Block's argument, cited as open -->
 
 # THEORY-1260: Extractable world models needn't be inside agents
 

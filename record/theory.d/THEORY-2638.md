@@ -41,7 +41,7 @@ summary: >-
   analysis is correlational, on one dataset, and the RL evidence is one run
   per preference model. It corroborates [CLAIM-1387](../claims.d/CLAIM-1387.md)'s selection source.
 ---
-<!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-2638: Human preference judgments reward sycophancy in part, and optimizing against them does not train it out
 

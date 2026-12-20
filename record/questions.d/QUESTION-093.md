@@ -38,10 +38,10 @@ summary: >-
   necessary, and whether the others come apart, is open, and r/place
   ([CASE-079](../cases.d/CASE-079.md)) offers coalitions on which to test it.
 ---
-<!-- inactive-ok-file: THEORY-2273 THEORY-2275 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-2273, THEORY-2275 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-174 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
-<!-- inactive-ok-file: CLAIM-170 QUESTION-009 THEORY-071 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, QUESTION-009, THEORY-071 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-093: Which of predictive autonomy, interventional autonomy, organizational closure and self-individuation must a coalition of processes have before it is a higher-level agent and not a convenient aggregate, and, beyond an effective-information advantage without closure or self-individuation, which of them can it have without the others?
 
@@ -116,7 +116,7 @@ demonstrated twice: noise is closed, and closure does not compose
 
 ## Note of 2026-11-01: top-down influence without top-down causes
 
-<!-- inactive-ok-file: THEORY-1291 — Proposed; the readings and claim filed from the mechanism literature, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1291 — Proposed; the readings and claim filed from the mechanism literature, cited as open -->
 
 Craver and Bechtel ([LIT-1928](../literature.d/LIT-1928.md), [THEORY-1291](../theory.d/THEORY-1291.md)) read the influence of
 a whole on its members as a mechanistically mediated effect. Members are

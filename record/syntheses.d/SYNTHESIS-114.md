@@ -58,7 +58,7 @@ integrates:
 - CLAIM-424
 - QUESTION-457
 ---
-<!-- inactive-ok-file: CLAIM-785 — Proposed; two components, the claim named under "Not stated on the record", the candidates the history note declines, and the decision it applies -->
+<!-- pattern-ok-file: retired-citations CLAIM-785 — Proposed; two components, the claim named under "Not stated on the record", the candidates the history note declines, and the decision it applies -->
 
 # SYNTHESIS-114: Inquiry is specification that can revise answers
 

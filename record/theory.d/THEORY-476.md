@@ -56,7 +56,7 @@ summary: >-
   are the maximal R-interrelated aggregates. Conceded as costly: counting
   persons by tensed identity, which "is not a kind of identity".
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-448 THEORY-490 THEORY-531 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-447, THEORY-448, THEORY-490, THEORY-531 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
 
 # THEORY-476: Stage-aggregate persons make identity matter
 

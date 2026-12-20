@@ -77,8 +77,8 @@ summary: >-
 bears_on:
 - QUESTION-036
 ---
-<!-- inactive-ok-file: CLAIM-137 CLAIM-136 — Proposed; the owner's two theses this entry bounds, both open -->
-<!-- inactive-ok-file: CLAIM-063 — Proposed; cited as the parallel commutator bound, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-136 — Proposed; the owner's two theses this entry bounds, both open -->
+<!-- pattern-ok-file: retired-citations CLAIM-063 — Proposed; cited as the parallel commutator bound, open -->
 
 # CLAIM-132: Characters classify kinds only in characteristic 0
 

@@ -73,8 +73,8 @@ summary: >-
 complements:
 - CLAIM-301
 ---
-<!-- inactive-ok-file: SYNTHESIS-012 — Proposed; cited in the note of 2026-11-12 for what each holds, not as settled -->
-<!-- inactive-ok-file: THEORY-1736 THEORY-1791 THEORY-1802 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-012 — Proposed; cited in the note of 2026-11-12 for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1736, THEORY-1791, THEORY-1802 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-184: Anchors entrench early framings
 
@@ -150,7 +150,7 @@ record's seed ([CLAIM-185](CLAIM-185.md), note of this date). No status, title o
 changes.
 
 ## Note of 2026-11-01: lock-in as generative entrenchment
-<!-- inactive-ok-block: LIT-188 — Deferred, unread; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Deferred, unread; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 The mechanism this claim names has a standard source the record now
 holds as a registration: Wimsatt's generative entrenchment
@@ -310,6 +310,6 @@ first half, that an early anchor makes alternatives hard to reach, nor the loop
 [TERM-020](../terms.d/TERM-020.md) requires. No status change.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U15–A27), retirement's remedy and the owner's controlled forgetting
-<!-- inactive-ok-file: TERM-186 — Proposed or Open; filed from the same exchange on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations TERM-186 — Proposed or Open; filed from the same exchange on 2026-11-26 -->
 
 The owner's U15 ([CLAIM-1440](CLAIM-1440.md)) names a cost this claim's remedy leaves: "retired and superseded content still impacts retrieval cost and discoverability". This claim asks whether superseded anchors stop attracting new structure; the owner's point is that they go on costing attention even if they do. A27 §1 cites this claim for it: "It explicitly says that retirement by status works as a remedy for entrenchment only insofar as superseded anchors stop attracting new structure. That is almost exactly the deficiency you are identifying." The fit is partial: this claim is about growth on a retired anchor, the owner's about the cost of meeting it. A count made for this filing ([CLAIM-1440](CLAIM-1440.md), "The record as it stands") puts retired entries at 1.9 % of the record's entries at commit 95013454, so the retrieval cost of retired content is small at this size, whatever its anchoring effect. An availability tier ([TERM-186](../terms.d/TERM-186.md)) would be a second remedy beside retirement by status: a retired anchor could be cooled, so that it is met only through its successor. [QUESTION-552](../questions.d/QUESTION-552.md) asks when. A parallel; no edge. The note is the assistant's (Claude, in this session). No status change.

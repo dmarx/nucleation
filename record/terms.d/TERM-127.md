@@ -65,8 +65,8 @@ summary: >-
   A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-708 — Proposed; cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed; cited in the note of 2026-12-02 -->
+<!-- pattern-ok-file: retired-citations THEORY-122, THEORY-147, THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
 
 # TERM-127: responsibility
 
@@ -165,7 +165,7 @@ It adds: the record has no TERM for responsibility. [CLAIM-742](../claims.d/CLAI
 would be misread without it.
 
 ## Note of 2026-11-17: Miller is registered; Watson's and Shoemaker's senses through their neighbours
-<!-- inactive-ok-file: THEORY-1958 THEORY-1987 THEORY-1974 — Unavailable, new or Proposed; the works and readings filed on 2026-11-18 and the sibling term -->
+<!-- pattern-ok-file: retired-citations THEORY-1958, THEORY-1987, THEORY-1974 — Unavailable, new or Proposed; the works and readings filed on 2026-11-18 and the sibling term -->
 
 Shaw-Young 2008 for Miller ([NOTE-2064](../notes.d/NOTE-2064.md), [THEORY-1958](../theory.d/THEORY-1958.md)), King 2013 for Watson ([NOTE-2053](../notes.d/NOTE-2053.md), [THEORY-1987](../theory.d/THEORY-1987.md)), Shoemaker 2019 for Shoemaker 2011 ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), and Mazinani & O'Connor 2026 ([NOTE-2000](../notes.d/NOTE-2000.md)), read.
 
@@ -180,7 +180,7 @@ Shaw-Young 2008 for Miller ([NOTE-2064](../notes.d/NOTE-2064.md), [THEORY-1958](
 No status changes.
 
 ## Note of 2026-11-17: Zeiser and Rubel et al. read: a narrower attributability sense, and a neighbouring taxonomy
-<!-- inactive-ok-file: THEORY-1915 THEORY-1946 — new; the readings filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1915, THEORY-1946 — new; the readings filed on 2026-11-18 -->
 
 Zeiser 2024, read ([NOTE-2007](../notes.d/NOTE-2007.md), [THEORY-1915](../theory.d/THEORY-1915.md)). The term's attributability sense asks "Whose action, judgment, or institutional process was it?" Zeiser's is narrower: attributability is "rooted in the idea that actions express an agent's character", read as whose value-judgements a decision expresses, and it comes apart from accountability, "the practice of holding agents responsible in reacting to misconduct by assigning blame or imposing legal sanctions", in both directions. That bears out the term's last clause, that a verdict in one sense does not settle another: "the right person to blame didn't actually make the decision, such as when a manager takes the blame for her employee". Proposed, for the owner: the term `draws_on` [THEORY-1915](../theory.d/THEORY-1915.md) for its attributability sense ([ADR-095](../decisions.d/ADR-095.md)).
 

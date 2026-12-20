@@ -51,7 +51,7 @@ summary: >-
   computation was re-run by a second checker on 2026-11-06
   (scratch/formal/tms_critical_sizes_check.py).
 ---
-<!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
 
 # THEORY-1275: SGD transitions only partly match the posterior
 

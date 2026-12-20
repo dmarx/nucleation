@@ -88,9 +88,9 @@ complements:
 - CLAIM-174
 - CLAIM-155
 ---
-<!-- inactive-ok-file: CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
-<!-- inactive-ok-file: CLAIM-168 CLAIM-174 — Proposed; the owner's drive claim, the open objection and the admission test, open -->
-<!-- inactive-ok-file: TERM-063 THEORY-801 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-168, CLAIM-174 — Proposed; the owner's drive claim, the open objection and the admission test, open -->
+<!-- pattern-ok-file: retired-citations TERM-063, THEORY-801 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
 # CLAIM-170: Agents are factorizations relative to a target
 

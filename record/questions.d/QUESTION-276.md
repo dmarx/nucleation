@@ -36,7 +36,7 @@ summary: >-
   candidate methods, not its answer. It does not ask whether perspectives
   exist in firms.
 ---
-<!-- inactive-ok-file: CLAIM-327 CLAIM-427 — Proposed; the claims and terms the question is framed by, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-327, CLAIM-427 — Proposed; the claims and terms the question is framed by, cited as open, nothing here rests on their being settled -->
 
 # QUESTION-276: How can overlapping higher-level perspectives be identified from the activity of the members who realize them, without being inserted into the model and without their number being fixed in advance, and told apart from coactivity that a common cause produces; and does a structure so inferred, such as a feature allocation under an Indian buffet prior or a nested topic hierarchy, predict an organization's responses to interventions on its records, membership and authority better than its communication and authorization relations alone?
 
@@ -231,7 +231,7 @@ Körding et al. (2007), [LIT-2010](../literature.d/LIT-2010.md), read in [NOTE-1
 
 ## Note of 2026-11-22: the feature prior against a matched shared-driver null, run
 
-<!-- inactive-ok-block: CASE-337 CLAIM-910 — new; this date's study and its finding -->
+<!-- pattern-ok-block: retired-citations CASE-337, CLAIM-910 — new; this date's study and its finding -->
 [LEAD-144](../leads.d/LEAD-144.md) ran conditions (ii) and (iii) in one linear family
 ([CASE-337](../cases.d/CASE-337.md)), with the communication relations and without the
 authorization ones. With a shared driver tuned to give the same

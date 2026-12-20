@@ -21,8 +21,8 @@ bears_on:
 - QUESTION-278
 - QUESTION-261
 ---
-<!-- inactive-ok-file: ARG-277 CLAIM-1571 CLAIM-1553 CLAIM-1546 CLAIM-1556 CLAIM-1568 CLAIM-1563 TERM-206 CLAIM-1564 CASE-437 — Proposed; the line's offered members, reported with their standing -->
-<!-- inactive-ok-file: ARG-275 — Rejected; the argument from the model check to CLAIM-1561, reported as rejected -->
+<!-- pattern-ok-file: retired-citations ARG-277, CLAIM-1571, CLAIM-1553, CLAIM-1546, CLAIM-1556, CLAIM-1568, CLAIM-1563, TERM-206, CLAIM-1564, CASE-437 — Proposed; the line's offered members, reported with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-275 — Rejected; the argument from the model check to CLAIM-1561, reported as rejected -->
 
 # EXEC-007: How an organization can know and fail to correct
 

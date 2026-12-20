@@ -83,7 +83,7 @@ complements:
 - CLAIM-437
 - CLAIM-468
 ---
-<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-439 — Proposed; the claim this objects to, the reading it rests on, and the term and candidate it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, TERM-076, CLAIM-439 — Proposed; the claim this objects to, the reading it rests on, and the term and candidate it bears on, cited as open -->
 
 # CLAIM-438: The potential tracks wanting, not liking
 
@@ -158,7 +158,7 @@ The owner conceded this objection on 2026-10-23, and [CLAIM-433](CLAIM-433.md) i
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U1–A5
 
-<!-- inactive-ok-file: CASE-433 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CASE-433 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's research, it distinguishes incentive motivation from hedonic impact") and extends it with hyper-palatable food ([CASE-433](../cases.d/CASE-433.md)) into four quantities, homeostatic, hedonic and motivational value and granted authority, "A fifth quantity would be conscious access": "It is conceivable for a person to continue eating something that they no longer particularly enjoy, do not physiologically need, and would reflectively prefer not to consume." A applies the claim without testing it. The registered DiFeliceantonio et al. ([LIT-3325](../literature.d/LIT-3325.md)), unread, would bear on it only if its valuation measure is 'wanting'. No change.
 

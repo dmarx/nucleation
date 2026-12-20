@@ -50,7 +50,7 @@ answers:
 bears_on:
 - QUESTION-182
 ---
-<!-- inactive-ok-file: THEORY-001 THEORY-005 — Proposed; accounts this one bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-001, THEORY-005 — Proposed; accounts this one bears on, not leaned on -->
 
 # THEORY-319: Contrastive ratio's linear readout nears Bayes
 

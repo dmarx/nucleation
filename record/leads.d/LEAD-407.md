@@ -27,7 +27,7 @@ summary: >-
   names the test and gives no design; the design below is the
   assistant's (Claude, in this session). Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1711 — Proposed; the bound used to size the evaluation -->
+<!-- pattern-ok-file: retired-citations CLAIM-1711 — Proposed; the bound used to size the evaluation -->
 
 # LEAD-407: Manipulate tokenizer, model capacity and training budget separately, to tell which is the binding resolution bottleneck where adapting the tokenizer does or does not help
 

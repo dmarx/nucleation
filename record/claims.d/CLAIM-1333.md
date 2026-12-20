@@ -55,7 +55,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-426 — Proposed; the held claim whose open item this narrows, and the gap fill filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-426 — Proposed; the held claim whose open item this narrows, and the gap fill filed with it -->
 
 # CLAIM-1333: Circulation amplifies realization if gains win
 

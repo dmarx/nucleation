@@ -38,7 +38,7 @@ summary: >-
   with π > u_t, of which there are finitely many per row. It says the
   sampler is exact, not how fast it mixes ([THEORY-1044](THEORY-1044.md)).
 ---
-<!-- inactive-ok-file: THEORY-1044 — Proposed; the mixing claim this account leaves out, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1044 — Proposed; the mixing claim this account leaves out, cited as open -->
 
 # THEORY-1037: Beam slicing samples the iHMM without truncation
 

@@ -72,9 +72,9 @@ bears_on:
 bounds:
 - CLAIM-397
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-167 — Proposed; the locality accounts on QUESTION-065 and the boundary claims this account bears on, open -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-861 — Proposed; alternative (a), filed 2026-11-22 from the readings of Quinn and colleagues and of Shalizi and Moore -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167 — Proposed; the locality accounts on QUESTION-065 and the boundary claims this account bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-861 — Proposed; alternative (a), filed 2026-11-22 from the readings of Quinn and colleagues and of Shalizi and Moore -->
 
 # THEORY-257: VAR models rarely have exact emergent macros
 

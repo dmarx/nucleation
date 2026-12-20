@@ -45,10 +45,10 @@ summary: >-
   does not say that random starts follow the solution, which is
   [THEORY-186](THEORY-186.md)'s.
 ---
-<!-- inactive-ok-file: THEORY-2193 THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-774 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
-<!-- inactive-ok-file: THEORY-186 — Proposed; the account this core was split from and that extends it, and the depth account set beside it, cited as open -->
-<!-- inactive-ok-file: THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
+<!-- pattern-ok-file: retired-citations THEORY-2193, THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-774 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; the account this core was split from and that extends it, and the depth account set beside it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
 
 # THEORY-740: Deep linear nets learn modes one at a time
 

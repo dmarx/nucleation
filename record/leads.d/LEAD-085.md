@@ -62,7 +62,7 @@ governance.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §9
 
-<!-- inactive-ok-block: SYNTHESIS-090 — Proposed; the reading of A-MEM and the account A names -->
+<!-- pattern-ok-block: retired-citations SYNTHESIS-090 — Proposed; the reading of A-MEM and the account A names -->
 
 A23 §9 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 proposes "The interesting experimental comparison" with four systems:

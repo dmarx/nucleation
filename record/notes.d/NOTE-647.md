@@ -34,7 +34,7 @@ summary: >-
   cloned.
 ---
 
-<!-- inactive-ok-file: CLAIM-100 — Superseded; open, and cited as open: the claim this reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; open, and cited as open: the claim this reading bears on -->
 
 # NOTE-647: A comonadic view of simulation and quantum resources
 

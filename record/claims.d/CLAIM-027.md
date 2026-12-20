@@ -69,13 +69,13 @@ complements:
 - CLAIM-465
 - CLAIM-539
 ---
-<!-- inactive-ok-file: CLAIM-156 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations CLAIM-156 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 <!-- ref::uses-file: TERM-019 — stated in "action-generating regime"; the body names the term only inside quotations of its source, which are not altered (ADR-038) -->
 <!-- ref::uses-file: TERM-023 — stated in "will-organization"; the body applies the term without naming it -->
-<!-- inactive-ok-file: ARG-005 ARG-009 CLAIM-024 CLAIM-487 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: CLAIM-089 — Rejected; answered on 2026-10-27, cited as the history of this claim's objections -->
-<!-- inactive-ok-file: ARG-215 — new in this filing and Proposed or Rejected; the support verdict of LEAD-141, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-005, ARG-009, CLAIM-024, CLAIM-487 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-089 — Rejected; answered on 2026-10-27, cited as the history of this claim's objections -->
+<!-- pattern-ok-file: retired-citations ARG-215 — new in this filing and Proposed or Rejected; the support verdict of LEAD-141, cited as open -->
 
 # CLAIM-027: Effective regime set by maintained relations
 

@@ -58,7 +58,7 @@ summary: >-
   [CASE-405](../cases.d/CASE-405.md) is no evidence between them. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the two claims whose predictions this claim compares -->
+<!-- pattern-ok-file: retired-citations CLAIM-431, CLAIM-432 — Proposed; the two claims whose predictions this claim compares -->
 
 # CLAIM-1169: Reversion test separates only in redesigned arm
 

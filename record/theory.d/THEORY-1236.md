@@ -40,7 +40,7 @@ summary: >-
   holds what the paper does and argues; whether the comparison is a criterion of agency for real systems is this
   entry's question, with [THEORY-624](THEORY-624.md)'s old condition word for word.
 ---
-<!-- inactive-ok-file: THEORY-801 — Proposed or Open; the rival account and the questions this bears on, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-801 — Proposed or Open; the rival account and the questions this bears on, nothing here rests on them -->
 
 # THEORY-1236: Agency is relative to an observer's prior
 

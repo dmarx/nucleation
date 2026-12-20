@@ -49,9 +49,9 @@ summary: >-
   rough fields; it does not show a one-way dissipative cascade, since these
   solutions gain energy and then lose it.
 ---
-<!-- inactive-ok-file: THEORY-763 — Proposed; the account this reading files, cited as its outcome -->
-<!-- inactive-ok-file: THEORY-776 — Proposed; the admissible version, cited as the later reading -->
-<!-- inactive-ok-file: CLAIM-157 THEORY-257 CLAIM-327 — Proposed; entries named as not bearing, open -->
+<!-- pattern-ok-file: retired-citations THEORY-763 — Proposed; the account this reading files, cited as its outcome -->
+<!-- pattern-ok-file: retired-citations THEORY-776 — Proposed; the admissible version, cited as the later reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257, CLAIM-327 — Proposed; entries named as not bearing, open -->
 # NOTE-974: Isett — A proof of Onsager's conjecture
 
 ## Contribution

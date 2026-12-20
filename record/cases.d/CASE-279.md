@@ -54,7 +54,7 @@ summary: >-
   call.
 ---
 <!-- unresolved-ok-file: CASE-tmpzt3zf — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: ARG-113 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-113 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 
 # CASE-279: Two couples, stipulated
 
@@ -172,7 +172,7 @@ case's method draws on the coercive-control notion, `draws_on:
 [LIT-2673]` would be fitting. Otherwise none.
 
 ## Note of 2026-11-17: Johnson's typology read through neighbours, and a documented group with control and no violence
-<!-- inactive-ok-file: THEORY-1961 THEORY-1991 THEORY-1929 THEORY-1986 — new or Unavailable; the readings filed on 2026-11-18 and the unread book -->
+<!-- pattern-ok-file: retired-citations THEORY-1961, THEORY-1991, THEORY-1929, THEORY-1986 — new or Unavailable; the readings filed on 2026-11-18 and the unread book -->
 
 Johnson 2006, Hardesty et al. 2015, Mazinani & O'Connor 2026 and Stark 2015, read ([THEORY-1961](../theory.d/THEORY-1961.md), [THEORY-1991](../theory.d/THEORY-1991.md), [THEORY-1929](../theory.d/THEORY-1929.md), [THEORY-1986](../theory.d/THEORY-1986.md)). The case's "Michael P. Johnson's typology as A relays it" can now cite Johnson's own words, though the 2008 book ([LIT-2715](../literature.d/LIT-2715.md)) is unread.
 

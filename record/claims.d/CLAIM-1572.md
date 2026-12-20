@@ -55,9 +55,9 @@ summary: >-
   wording is A's (ChatGPT's, at A11 and A29); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1344 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-1321 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1573 DISTINCTION-007 — Proposed or Superseded; the claim this restates, its premise and successor, and the owner's terms -->
+<!-- pattern-ok-file: retired-citations CLAIM-1344 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CLAIM-1321 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- pattern-ok-file: retired-citations CLAIM-1302, CLAIM-1573, DISTINCTION-007 — Proposed or Superseded; the claim this restates, its premise and successor, and the owner's terms -->
 
 # CLAIM-1572: A record keeps the provenance of selection
 

@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-369
 ---
-<!-- inactive-ok-file: THEORY-052 THEORY-054 THEORY-049 — Proposed, Open or Unfetched; neighbours whose promote_when this map bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-052, THEORY-054, THEORY-049 — Proposed, Open or Unfetched; neighbours whose promote_when this map bears on, cited as open -->
 
 # THEORY-1327: SDT meta-evidence is cross-sectional, uneven
 

@@ -59,8 +59,8 @@ summary: >-
   ingested, is held; whether the representation survives exchange and
   whether sharing helps is THEORY-1238's question.
 ---
-<!-- inactive-ok-file: THEORY-1238 — Proposed; filed beside this reading by the twenty-fourth status review: whether the representation survives exchange and sharing helps -->
-<!-- inactive-ok-file: LIT-083 — Proposed; the preprint this account reports, read in full in NOTE-028; its standing is the LIT's question -->
+<!-- pattern-ok-file: retired-citations THEORY-1238 — Proposed; filed beside this reading by the twenty-fourth status review: whether the representation survives exchange and sharing helps -->
+<!-- pattern-ok-file: retired-citations LIT-083 — Proposed; the preprint this account reports, read in full in NOTE-028; its standing is the LIT's question -->
 
 # THEORY-651: STIX holds disinformation, losing most detail
 

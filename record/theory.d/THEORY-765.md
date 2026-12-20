@@ -52,8 +52,8 @@ summary: >-
   synchrony alone, apart from expectation, produces the report, and it
   concerns a hand, not the whole body or the self.
 ---
-<!-- inactive-ok-file: THEORY-769 THEORY-767 THEORY-768 — Proposed; filed from the same batch, named -->
-<!-- inactive-ok-file: THEORY-458 — Proposed; accounts this finding bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-768 — Proposed; filed from the same batch, named -->
+<!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; accounts this finding bears on, named and not leaned on -->
 
 # THEORY-765: Synchronous brushing induces rubber hand illusion
 

@@ -59,7 +59,7 @@ summary: >-
 draws_on:
 - THEORY-1279
 ---
-<!-- inactive-ok-file: THEORY-1742 THEORY-1768 THEORY-1775 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1742, THEORY-1768, THEORY-1775 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-178: How the record's grammar grows
 
@@ -230,7 +230,7 @@ separated by this case.
 
 ## Note of 2026-10-31: what would make this a test of radial extension
 
-<!-- inactive-ok-file: THEORY-1279 — Proposed; the reading this case is set against -->
+<!-- pattern-ok-file: retired-citations THEORY-1279 — Proposed; the reading this case is set against -->
 
 Tsoukas and Chia ([THEORY-1279](../theory.d/THEORY-1279.md)) hold that a category changes when it
 is applied to nonprototypical cases. This case is consistent with that:

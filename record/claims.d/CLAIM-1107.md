@@ -43,7 +43,7 @@ summary: >-
   instruments at one place. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1160 THEORY-2296 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1160, THEORY-2296 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1107: School case is an example, not a test
 

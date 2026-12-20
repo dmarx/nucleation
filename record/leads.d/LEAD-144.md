@@ -55,7 +55,7 @@ Features that beat the shared-driver null and predict interventions answer
 
 ## Note of 2026-11-22: run, in one linear family, and what remains
 
-<!-- inactive-ok-block: CASE-337 CLAIM-910 — new; this date's study and its finding -->
+<!-- pattern-ok-block: retired-citations CASE-337, CLAIM-910 — new; this date's study and its finding -->
 Done by the assistant on this date ([CASE-337](../cases.d/CASE-337.md); code, tests and
 outputs under scratch/studies/lead-144/, about twenty minutes of CPU). The
 simulator has 24 members in six overlapping groups and three worlds:
@@ -88,7 +88,7 @@ In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A15 §8
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-498 ADR-195 — new; the pre-registration and the decision it applies -->
+<!-- pattern-ok-block: retired-citations CASE-498, ADR-195 — new; the pre-registration and the decision it applies -->
 The joint state-space arm run on this date (pull request
 dmarx/nucleation#1083, not yet merged) was fitted to worlds its own model
 generated, and no world held a perspective realized by its members. Its

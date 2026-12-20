@@ -39,7 +39,7 @@ summary: >-
   other a distinction between normative and descriptive fidelity. The
   manuscript keeps part of the remedy and neither argument.
 ---
-<!-- inactive-ok-file: CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-085: Model framing effects cannot settle the norm
 

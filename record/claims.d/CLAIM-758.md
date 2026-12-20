@@ -88,9 +88,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1822 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2019 THEORY-2034 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1822 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2019, THEORY-2034 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-758: Overconsolidation, a generalization of overfitting
 
@@ -219,12 +219,12 @@ Its standing. No reading shows the full signature: present competence rising, a 
 No status change.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-<!-- inactive-ok-file: THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
 
 An analogy with the right shape ([THEORY-2009](../theory.d/THEORY-2009.md); [NOTE-2127](../notes.d/NOTE-2127.md)), not evidence. Long training at a large learning rate keeps improving present generalization while driving the network toward invariant sets from which escape is slower ("the repulsive escape will take longer the closer it starts from the invariant set", p. 10). Chen and colleagues value this as preventing overfitting; whether it raises the cost of a declared family outside the training distribution is untested. A candidate mechanism for the claim, to measure in [CASE-294](../cases.d/CASE-294.md). The claim is unchanged.
 
 ## Note of 2026-11-19: the pretraining works, read
-<!-- inactive-ok-file: THEORY-2072 THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2072, THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
 
 Neither bears on the claim's time course. Anguita and colleagues ([THEORY-2077](../theory.d/THEORY-2077.md); [NOTE-2159](../notes.d/NOTE-2159.md)) never vary pretraining length; they show, in a solvable model, that how cheaply something is learned later can depend on a property of the representation the present objective does not see (the relative scale of the layers), which makes the claim's mechanism coherent without showing it operate. McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md); [NOTE-2138](../notes.d/NOTE-2138.md)) give, as a bound, a pre-training form of the overcompression mechanism this claim lists: a label-defined constraint caps a later task whose labels vary within the pre-training classes ("once saturation is reached, it will not improve beyond this fixed upper bound relating to task correlation"). It does not grow with training there. The claim is unchanged.
 
@@ -235,7 +235,7 @@ Neither reading bears on the claim's time course; pretraining length is varied i
 Three parallels, none the claim's signature. Liu and colleagues ([NOTE-2154](../notes.d/NOTE-2154.md)): in a 160M checkpoint series, in-domain loss after fine-tuning is flat after about 40B tokens and general loss after fine-tuning slightly rises late, within the bands, at most a faint version of Springer and colleagues' pattern. Hu and colleagues ([NOTE-2157](../notes.d/NOTE-2157.md)): "there is an optimal duration after which additional formal language pre-pretraining leads to less effective transfer overall", continued first-phase training raising the cost of a later family outside its distribution, without the first phase's own objective or held capabilities reported. Gururangan and colleagues ([NOTE-2151](../notes.d/NOTE-2151.md)) measure general-domain loss rising after domain adaptation, on a shifted distribution, not continued stabilization. The claim is unchanged.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2059 THEORY-2069 THEORY-2075 THEORY-2081 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2059, THEORY-2069, THEORY-2075, THEORY-2081 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Hernandez and colleagues ([THEORY-2059](../theory.d/THEORY-2059.md), corroborates) give independent
 evidence: in the high-data regime, pretraining leaves small models unable
@@ -249,7 +249,7 @@ Akter and colleagues ([THEORY-2069](../theory.d/THEORY-2069.md)) qualify: reason
 does not worsen later fine-tuning at 8B and 1T tokens, one run per arm.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2086 THEORY-2092 THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2086, THEORY-2092, THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Weak parallels from the task-composition readings: frozen grokked modules
 block later grokking that training from scratch reaches ([THEORY-2086](../theory.d/THEORY-2086.md)),
@@ -259,7 +259,7 @@ colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) qualify: longer training 
 raise later cost there. No time course of stabilization in any of them.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Kuhn qualifies this claim. Structure ([THEORY-2094](../theory.d/THEORY-2094.md)) describes the
 pattern, training "almost perfectly equipped" for puzzles and resistant to
@@ -281,7 +281,7 @@ destructive lock-in ([TERM-164](../terms.d/TERM-164.md)), with the justification
 open.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 A parallel only ([THEORY-2305](../theory.d/THEORY-2305.md); [NOTE-2415](../notes.d/NOTE-2415.md)): pretraining is
 always to convergence, so nothing on time course. But the scale of the

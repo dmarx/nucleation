@@ -47,8 +47,8 @@ summary: >-
   metric and Einstein's equation on "optimistic assumptions", and emergent
   fields on a hope.
 ---
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
 
 
 # NOTE-134: Carroll — Reality as a vector in Hilbert space

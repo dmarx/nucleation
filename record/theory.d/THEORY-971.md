@@ -37,7 +37,7 @@ summary: >-
   mixes them, break it, and that mixing is exactly the intermediate step
   the result says is required.
 ---
-<!-- inactive-ok-file: THEORY-022 — Proposed; the neighbouring account of modular addition, named, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-022 — Proposed; the neighbouring account of modular addition, named, nothing here rests on it -->
 # THEORY-971: Additive units cannot detect a given sum
 
 ## Source

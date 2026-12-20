@@ -46,7 +46,7 @@ summary: >-
   knowledge was retrieved. The paper also keeps an adjustment-like route for implausible
   anchors, which anchored at least as strongly.
 ---
-<!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # NOTE-877: Strack & Mussweiler — Explaining the enigmatic anchoring effect
 

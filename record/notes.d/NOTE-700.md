@@ -33,9 +33,9 @@ summary: >-
   GoAs interconvert) fails under its own definition of nestedness, and its
   "pluralism without relativism" ranks LoAs only once a purpose is fixed.
 ---
-<!-- inactive-ok-file: LIT-215 — Rejected on its 2026-09-26 close reading: cited for its misreading of LoAs, which this paper contradicts -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited to say what this method would and would not supply for it -->
-<!-- inactive-ok-file: CLAIM-010 CLAIM-110 — Rejected; cited as the history the comparison is about -->
+<!-- pattern-ok-file: retired-citations LIT-215 — Rejected on its 2026-09-26 close reading: cited for its misreading of LoAs, which this paper contradicts -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what this method would and would not supply for it -->
+<!-- pattern-ok-file: retired-citations CLAIM-010, CLAIM-110 — Rejected; cited as the history the comparison is about -->
 
 # NOTE-700: Floridi — The Method of Levels of Abstraction
 

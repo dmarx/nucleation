@@ -68,9 +68,9 @@ summary: >-
 bears_on:
 - QUESTION-191
 ---
-<!-- inactive-ok-file: THEORY-2011 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-817 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: CASE-391 CLAIM-1123 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2011 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-817 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-391, CLAIM-1123 — filed by the lead run of 2026-11-23 -->
 
 # THEORY-026: Only nonpredictive memory wastes driven work
 

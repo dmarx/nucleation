@@ -44,7 +44,7 @@ extends:
 answers:
 - QUESTION-233
 ---
-<!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # THEORY-784: Data-limited loss falls as context horizon grows
 

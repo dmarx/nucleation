@@ -42,7 +42,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1712 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1712 — Proposed; neighbours cited as open -->
 
 # CLAIM-1922: A representative's success can create the conditions of its independence from those it represents
 

@@ -62,8 +62,8 @@ summary: >-
 bears_on:
 - QUESTION-042
 ---
-<!-- inactive-ok-file: THEORY-571 — Proposed; named as the discrete-substate description, weighed against this account and not leaned on -->
-<!-- inactive-ok-file: THEORY-069 — Proposed; named in Connections as the record's other phase-dynamics account of coordination, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-571 — Proposed; named as the discrete-substate description, weighed against this account and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; named in Connections as the record's other phase-dynamics account of coordination, no relation claimed -->
 
 # THEORY-088: Cortical slow waves are organized by spirals
 

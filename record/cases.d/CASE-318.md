@@ -51,7 +51,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-251 THEORY-210 — Proposed or new; the study this pilots, a reading a correction revised, and the claim filed from this pilot -->
+<!-- pattern-ok-file: retired-citations CASE-251, THEORY-210 — Proposed or new; the study this pilots, a reading a correction revised, and the claim filed from this pilot -->
 
 # CASE-318: Curation-completeness pilot
 

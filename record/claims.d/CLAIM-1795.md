@@ -40,7 +40,7 @@ summary: >-
   develop beyond prediction". The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1576 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1576 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1795: Developmental foresight comes in levels, from a specific acquisition to a formative arrangement and its governability, and the higher levels can remain adequate where the specific acquisitions cannot be predicted
 

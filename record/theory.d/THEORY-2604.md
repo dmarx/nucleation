@@ -47,7 +47,7 @@ summary: >-
   empirical base is the priming literature of 1996-2006, taken at face
   value. It is a neighbour of Hurley 2004 ([LIT-3751](../literature.d/LIT-3751.md)), not a reading of it.
 ---
-<!-- inactive-ok-file: CLAIM-1358 CLAIM-1409 — Proposed; a parallel and a contrast, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1358, CLAIM-1409 — Proposed; a parallel and a contrast, named and not leaned on -->
 
 # THEORY-2604: Speech that bypasses rational control falls outside the autonomy defence of free speech
 

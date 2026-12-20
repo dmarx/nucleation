@@ -140,12 +140,12 @@ summary: >-
 bears_on:
 - QUESTION-228
 ---
-<!-- inactive-ok-file: CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
-<!-- inactive-ok-file: CLAIM-168 CLAIM-170 — Proposed; the premise, the objection answered and the thesis made testable, open -->
-<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
-<!-- inactive-ok-file: TERM-063 — Proposed; the rival sense of agent this claim says it does not claim -->
-<!-- inactive-ok-file: THEORY-249 — Proposed; filed today, cited for the frame-dependence of test 3, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-168, CLAIM-170 — Proposed; the premise, the objection answered and the thesis made testable, open -->
+<!-- pattern-ok-file: retired-premises, retired-citations CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
+<!-- pattern-ok-file: retired-citations TERM-063 — Proposed; the rival sense of agent this claim says it does not claim -->
+<!-- pattern-ok-file: retired-citations THEORY-249 — Proposed; filed today, cited for the frame-dependence of test 3, not leaned on -->
 
 # CLAIM-174: Three tests for agency, a fourth for will
 
@@ -318,7 +318,7 @@ that fail the further, minimal-agency sense. No change to the claim.
 
 ## Note of 2026-12-09: premise superseded
 
-<!-- inactive-ok-block: CLAIM-2000 CLAIM-1999 — new; the claims that superseded this one's premise -->
+<!-- pattern-ok-block: retired-citations CLAIM-2000, CLAIM-1999 — new; the claims that superseded this one's premise -->
 [CLAIM-157](CLAIM-157.md), which this claim rests on, was superseded on 2026-12-09 by
 [CLAIM-2000](CLAIM-2000.md) (relative separation on realized interaction is necessary for
 a combined form) and [CLAIM-1999](CLAIM-1999.md) (a gap-isolated block is not

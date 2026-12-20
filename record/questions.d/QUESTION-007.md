@@ -19,8 +19,8 @@ summary: >-
   all, gives it downward from an agent to its constituents, and not
   sideways between peers. Set aside with the authenticity line.
 ---
-<!-- inactive-ok-file: CLAIM-016 CLAIM-096 CLAIM-104 — Deferred; set aside, and cited to say what was set aside with it -->
-<!-- inactive-ok-file: THEORY-151 THEORY-414 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, CLAIM-096, CLAIM-104 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations THEORY-151, THEORY-414 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
 # QUESTION-007: What grounds normativity across agents that share an environment and a level of organization?
 

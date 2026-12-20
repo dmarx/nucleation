@@ -53,7 +53,7 @@ summary: >-
   is lower; the PCA baseline for sharing across data is weak; the
   representations are pooled sentence embeddings, not residual streams.
 ---
-<!-- inactive-ok-file: THEORY-2691 — Proposed; the account these measurements are offered for -->
+<!-- pattern-ok-file: retired-citations THEORY-2691 — Proposed; the account these measurements are offered for -->
 
 # THEORY-2690: Many SAE directions persist across width and data
 

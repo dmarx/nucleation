@@ -29,7 +29,7 @@ summary: >-
   its nearest relative. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-564 THEORY-2035 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-564, THEORY-2035, THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-392: When does an intervention on a constraint architecture create a capability the system lacked, rather than make one it already had cheaper, faster or more reliable to reach, and how can the two be told apart?
 
@@ -98,7 +98,7 @@ A's research programme in Part 3 compares architectures on seven dimensions: sta
 The pasted synthesis on resource-bounded realizability states this question's distinction as "a central theorem schema": "Increasing available resources while holding the architecture fixed may make previously inaccessible configurations affordable. Changing the architecture can alter the set of admissible configurations or processes itself." Among its open questions: "Could architectural transformations be classified by the kinds of computational obstructions they remove?" [CLAIM-556](../claims.d/CLAIM-556.md) gives one form of such a classification: six levels from compatibility to regeneration, each paired with what repairs it, so that an intervention can be typed by the level it acts on. The fixed-architecture half of the schema is shown for joint demands by [CLAIM-586](../claims.d/CLAIM-586.md) and for transitions by [CLAIM-571](../claims.d/CLAIM-571.md). The other half, what a change of architecture creates, is what stays open here. A offers it as a schema, not a theorem. No status changes.
 
 ## Note of 2026-11-15: a test where the reward is also a test-time verifier
-<!-- inactive-ok-file: CLAIM-699 — Proposed or new; the assistant's hypothesis and the owner's claims it joins -->
+<!-- pattern-ok-file: retired-citations CLAIM-699 — Proposed or new; the assistant's hypothesis and the owner's claims it joins -->
 
 The assistant's hypothesis [CLAIM-699](../claims.d/CLAIM-699.md) puts this question to RL post-training on a verifiable reward. Where the reward's verifier can run at test time, the base model under best-of-N filtered by that verifier reaches what the RL model reaches, at matched total compute, and the RL gain is cheaper reaching, not new capability. Where it cannot run, the gain is reach for the deployed system, which lacks the selector.
 

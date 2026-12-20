@@ -35,8 +35,8 @@ complements:
 - CLAIM-076
 ---
 <!-- ref::uses-file: TERM-021 — applied unnamed: the D_obs this objection examines is context-indexed distribution matching summed over source contexts -->
-<!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-076 CLAIM-087 CLAIM-128 CLAIM-034 — Proposed; the claims on added relations, the profile and adaptive translation, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-076, CLAIM-087, CLAIM-128, CLAIM-034 — Proposed; the claims on added relations, the profile and adaptive translation, cited as open -->
 
 # CLAIM-256: D_obs charges nothing for added relations
 

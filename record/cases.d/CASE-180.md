@@ -48,7 +48,7 @@ summary: >-
   validation runs at the rate of the edits it follows, not on a scale of its
   own.
 ---
-<!-- inactive-ok-file: CLAIM-476 — Proposed or new; the claims the measurement bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed or new; the claims the measurement bears on -->
 
 # CASE-180: The record's own rates
 

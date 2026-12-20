@@ -40,7 +40,7 @@ summary: >-
   does not say what symmetries are for: that they supply the yardstick for
   non-symmetric transports is [CLAIM-103](CLAIM-103.md)'s, and interpretive.
 ---
-<!-- inactive-ok-file: CLAIM-103 — Proposed; the semigroup claim this complements and the claim this was split from, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-103 — Proposed; the semigroup claim this complements and the claim this was split from, cited as open -->
 
 # CLAIM-318: Exact symmetries are invertible transports
 

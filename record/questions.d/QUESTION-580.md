@@ -22,8 +22,8 @@ summary: >-
   ([CLAIM-956](../claims.d/CLAIM-956.md)) and as autocatalysis ([CLAIM-958](../claims.d/CLAIM-958.md)); this asks it in general.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2600 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
-<!-- inactive-ok-file: THEORY-2471 THEORY-221 CLAIM-956 CLAIM-958 — Proposed or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2600 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2471, THEORY-221, CLAIM-956, CLAIM-958 — Proposed or new; entries this filing cites as open -->
 
 # QUESTION-580: Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks?
 
@@ -86,7 +86,7 @@ Two readings for [LEAD-393](../leads.d/LEAD-393.md) bear on this question; neith
 The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: the RAF definition, autocatalytic cores and siphons, read for [LEAD-399](../leads.d/LEAD-399.md)
-<!-- inactive-ok-block: THEORY-2612 CLAIM-1972 — Proposed or new; the readings and claims filed by the lead's run of this date -->
+<!-- pattern-ok-block: retired-citations THEORY-2612, CLAIM-1972 — Proposed or new; the readings and claims filed by the lead's run of this date -->
 
 A partial answer, for the degenerate case. Hordijk's restatement of the RAF
 definition ([THEORY-2612](../theory.d/THEORY-2612.md), standing in for [LIT-3552](../literature.d/LIT-3552.md), Unfetched) counts a

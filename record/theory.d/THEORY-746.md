@@ -45,7 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-217
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed; claims and accounts this bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; claims and accounts this bears on, nothing here rests on their being settled -->
 
 # THEORY-746: Slow feature analysis is an eigenproblem
 

@@ -54,7 +54,7 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1430 — Proposed; the held claims on shaped demand and on the warrant of a producer's influence -->
+<!-- pattern-ok-file: retired-citations CLAIM-1430 — Proposed; the held claims on shaped demand and on the warrant of a producer's influence -->
 
 # CLAIM-1626: Published CIRL fixes the reward parameter, and extending it does not say which changes are warranted
 

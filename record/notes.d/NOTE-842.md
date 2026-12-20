@@ -30,7 +30,7 @@ summary: >-
   generically, with less variation needed the more non-normal and the
   less damped the mean operator.
 ---
-<!-- inactive-ok-file: THEORY-325 — Proposed; the account this reading files -->
+<!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; the account this reading files -->
 
 # NOTE-842: Farrell & Ioannou — Generalized Stability Theory II
 

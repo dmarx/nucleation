@@ -31,8 +31,8 @@ summary: >-
   principles, the distinctness of perceptions and the imperceptibility of
   real connexions, leave the unity of the mind unexplained.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the question this reading does not bear on, not leaned on -->
-<!-- inactive-ok-file: THEORY-681 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the question this reading does not bear on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-681 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-386: Of Personal Identity
 

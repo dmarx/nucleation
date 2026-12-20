@@ -46,8 +46,8 @@ summary: >-
   say why the frontier need not collapse. The wording is A's (ChatGPT, at A4
   of the exchange "Paper Neighborhood Overview").
 ---
-<!-- inactive-ok-file: CLAIM-1197 — Proposed; cited for the general form this claim specializes -->
-<!-- inactive-ok-file: THEORY-2660 ARG-329 — Proposed or Rejected; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1197 — Proposed; cited for the general form this claim specializes -->
+<!-- pattern-ok-file: retired-citations THEORY-2660, ARG-329 — Proposed or Rejected; filed by the lead's run of 2026-12-11 -->
 
 # CLAIM-1977: Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable
 

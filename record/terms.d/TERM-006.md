@@ -15,7 +15,7 @@ summary: >-
   through, remain integrated with, and are answerable to its own
   constitutive organization (A252). Set aside with its line on 2026-10-05.
 ---
-<!-- inactive-ok-file: TERM-012 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations TERM-012 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # TERM-006: organizational authenticity
 

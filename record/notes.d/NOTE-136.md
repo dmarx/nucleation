@@ -43,7 +43,7 @@ summary: >-
   constructions shaped by embodiment, dynamics, goals and social
   learning".
 ---
-<!-- inactive-ok-file: LIT-133 — Rejected on its 2026-09-26 close reading: cited as a related framing, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-133 — Rejected on its 2026-09-26 close reading: cited as a related framing, not as a result -->
 
 # NOTE-136: Safron et al. — World models and life–mind continuity
 

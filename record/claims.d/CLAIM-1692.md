@@ -55,8 +55,8 @@ summary: >-
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-496 THEORY-2658 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the mechanisms this generalizes -->
+<!-- pattern-ok-file: retired-citations CASE-496, THEORY-2658 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the mechanisms this generalizes -->
 
 # CLAIM-1692: A provider can grow more valuable by utilization as its relation grows less empowering
 

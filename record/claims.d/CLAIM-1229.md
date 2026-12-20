@@ -49,7 +49,7 @@ summary: >-
   at A24 of the exchange "Hyper article interpretation"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1223 — Proposed; the premise about proxies, and a neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1223 — Proposed; the premise about proxies, and a neighbour -->
 
 # CLAIM-1229: Reward capacity for inquiry, not accumulation
 

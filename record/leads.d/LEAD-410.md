@@ -28,7 +28,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the claim the lead measures -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the claim the lead measures -->
 
 # LEAD-410: Compare independent competence, migration cost and governance alternatives before and after different forms of assistance
 

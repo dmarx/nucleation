@@ -47,8 +47,8 @@ summary: >-
   the transfer entropy from X to Y unchanged. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the account whose criterion the transfer-entropy result bears on, nothing here rests on it -->
-<!-- inactive-ok-file: CASE-349 — new; the numerical study filed with this claim -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the account whose criterion the transfer-entropy result bears on, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CASE-349 — new; the numerical study filed with this claim -->
 
 # CLAIM-925: Kalman filter gives exact Markov augmentation
 

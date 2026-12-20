@@ -25,7 +25,7 @@ summary: >-
   a bounded operator between Hilbert spaces through this bijection, and
   shows it is the transpose read through the two Riesz maps.
 ---
-<!-- inactive-ok-file: NOTE-214 — Superseded; the seeded skim this reading replaces -->
+<!-- pattern-ok-file: retired-citations NOTE-214 — Superseded; the seeded skim this reading replaces -->
 
 # NOTE-861: Riesz representation theorem (Wikipedia)
 

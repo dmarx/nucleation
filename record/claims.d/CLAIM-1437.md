@@ -58,10 +58,10 @@ summary: >-
   epistemic. The wording is the assistant's, from the owner's proposal;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1973 THEORY-2609 THEORY-2595 ARG-314 ARG-307 THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the readings -->
-<!-- inactive-ok-file: CLAIM-1479 CLAIM-1492 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 — new; the question, the sibling alternatives and the reading lead -->
-<!-- inactive-ok-file: CLAIM-431 CLAIM-439 CLAIM-442 THEORY-055 THEORY-663 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1973, THEORY-2609, THEORY-2595, ARG-314, ARG-307, THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-1479, CLAIM-1492 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1349, CLAIM-1348, CLAIM-1347 — new; the question, the sibling alternatives and the reading lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-431, CLAIM-439, CLAIM-442, THEORY-055, THEORY-663 — Proposed; cited with their standing -->
 
 # CLAIM-1437: Emotion communicates affect to the grantor
 
@@ -127,7 +127,7 @@ record should adopt.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U2–A9
 
-<!-- inactive-ok-file: CLAIM-1472 CLAIM-1471 CASE-434 ARG-271 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1472, CLAIM-1471, CASE-434, ARG-271 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §1 (ChatGPT, 2026-11-28), after the owner's U3 on the reflex, takes hunger as "a relatively tractable biological instance" of this alternative and states its distinctions correctly: affect as "A perspective's concern-relative state and the action readiness it conditions", valence its sign, emotion "the act of communicating affect as a claim to precedence". A cites the claim by the code it has on main, 1437. Three things bear on it:
 

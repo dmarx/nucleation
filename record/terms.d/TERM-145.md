@@ -30,7 +30,7 @@ summary: >-
   rule used for different things. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-144 CLAIM-817 — Proposed; the term this one parallels, the claim that uses the name and the readings its senses come from -->
+<!-- pattern-ok-file: retired-citations TERM-144, CLAIM-817 — Proposed; the term this one parallels, the claim that uses the name and the readings its senses come from -->
 
 # TERM-145: Matthew effect
 

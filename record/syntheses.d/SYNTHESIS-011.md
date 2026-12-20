@@ -82,8 +82,8 @@ summary: >-
   2026-11-07 ([ADR-078](../decisions.d/ADR-078.md)); the thesis is the owner's and the mapping the
   assistant's, as filed.
 ---
-<!-- inactive-ok-file: CLAIM-336 — Superseded by this entry, which it was -->
-<!-- inactive-ok-file: CLAIM-286 ARG-065 — Proposed; a premise and the argument that concludes this, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-336 — Superseded by this entry, which it was -->
+<!-- pattern-ok-file: retired-citations CLAIM-286, ARG-065 — Proposed; a premise and the argument that concludes this, cited with their standing -->
 
 # SYNTHESIS-011: Transport and will-organization are one model
 

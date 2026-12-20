@@ -107,7 +107,7 @@ is a case of noticing becoming procedural; none was counted by the census.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13)
 
-<!-- inactive-ok-file: CLAIM-1449 ARG-266 — new; the claim, argument and lead of 2026-11-26 that use this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-1449, ARG-266 — new; the claim, argument and lead of 2026-11-26 that use this one -->
 
 Support for half of an application. A13 §7 offers the record as "a
 counterexample" to the generalization that externalizing capabilities

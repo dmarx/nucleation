@@ -46,8 +46,8 @@ summary: >-
   sample. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-441 CLAIM-440 THEORY-2208 THEORY-2207 — Proposed, new or Unfetched; the objection this corroborates, the account it bears on, the readings it rests on and the unread works that could defeat or extend it -->
-<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-441, CLAIM-440, THEORY-2208, THEORY-2207 — Proposed, new or Unfetched; the objection this corroborates, the account it bears on, the readings it rests on and the unread works that could defeat or extend it -->
+<!-- pattern-ok-file: retired-citations THEORY-2605, THEORY-2590, ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-872: Flow's positivity is during, not after
 

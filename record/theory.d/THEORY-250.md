@@ -51,7 +51,7 @@ summary: >-
 bears_on:
 - QUESTION-018
 ---
-<!-- inactive-ok-file: CLAIM-013 — Proposed; the claims and theory this bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-013 — Proposed; the claims and theory this bears on, open -->
 
 # THEORY-250: DALL-E 3 isn't robustly compositional
 

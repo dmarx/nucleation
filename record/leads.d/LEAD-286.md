@@ -35,7 +35,7 @@ summary: >-
   design, not yet worked out. The wording is the assistant's (Claude, in
   this session).
 ---
-<!-- inactive-ok-file: CLAIM-1406 — Proposed, Open or new; the entries this lead would advance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1406 — Proposed, Open or new; the entries this lead would advance -->
 
 # LEAD-286: Read Geirhos and colleagues on shortcut learning, and test whether shortcuts are the earliest-learnable reliable correlates
 

@@ -57,9 +57,9 @@ summary: >-
   any one of the middle MLP layers". The support is causal tracing and the
   success of rank-one edits at the traced site.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
-<!-- inactive-ok-file: THEORY-1026 — Proposed; Hase et al.'s account of why tracing and editing come apart, cited beside the conjecture it resembles -->
-<!-- inactive-ok-file: THEORY-1039 — Proposed; the conjecture split out of this entry when it was rejected -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
+<!-- pattern-ok-file: retired-citations THEORY-1026 — Proposed; Hase et al.'s account of why tracing and editing come apart, cited beside the conjecture it resembles -->
+<!-- pattern-ok-file: retired-citations THEORY-1039 — Proposed; the conjecture split out of this entry when it was rejected -->
 
 # THEORY-1011: Facts stored as mid-layer MLP key–values
 

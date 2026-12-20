@@ -30,7 +30,7 @@ summary: >-
   Named in the curation entry of 2026-10-29 (223817). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-430 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-430 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-120: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
 

@@ -29,9 +29,9 @@ summary: >-
   "cognitive cases" are conjectured to precede and shape linguistic
   cases. Speculation throughout; the author says so.
 ---
-<!-- inactive-ok-file: LIT-031 — Proposed; named as a neighbour, not leaned on -->
-<!-- inactive-ok-file: LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-031 — Proposed; named as a neighbour, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-344: Plain Talk About Neurodevelopmental Epistemology
 

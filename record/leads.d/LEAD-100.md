@@ -37,8 +37,8 @@ advances:
 summary: >-
   Named in [ARG-019](../arguments.d/ARG-019.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-944 TERM-150 CASE-361 — new, filed by LEAD-100 on 2026-11-22 -->
-<!-- inactive-ok-file: ARG-019 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-944, TERM-150, CASE-361 — new, filed by LEAD-100 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-019 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-100: Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness
 

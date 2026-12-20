@@ -34,8 +34,8 @@ summary: >-
   are a candidate. It does not say that every boundary mode is
   topological, or that the linear zero modes extend to finite motions.
 ---
-<!-- inactive-ok-file: THEORY-2010 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1369 — Proposed and new; the related account from Chen et al. (2016), cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2010 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1369 — Proposed and new; the related account from Chen et al. (2016), cited as open -->
 
 # THEORY-1408: Topological count fixes isostatic zero modes
 

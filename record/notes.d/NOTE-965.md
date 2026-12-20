@@ -29,7 +29,7 @@ summary: >-
   synergistic information violate left monotonicity.
 ---
 
-<!-- inactive-ok-file: THEORY-497 — Proposed; named as the account the theorem bears on, as the record's inference -->
+<!-- pattern-ok-file: retired-citations THEORY-497 — Proposed; named as the account the theorem bears on, as the record's inference -->
 
 # NOTE-965: Rauh, Bertschinger, Olbrich and Jost — Reconsidering unique information
 

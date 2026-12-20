@@ -65,7 +65,7 @@ summary: >-
   Checked by linear programming against brute-force cycle enumeration on
   random graphs.
 ---
-<!-- inactive-ok-file: CLAIM-618 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-618 — filed from the same exchange, Proposed -->
 <!-- ref::uses-file: TERM-093 — the preferred offsets a_e on overlaps, which say when two contexts' local values count as agreeing, are TERM-093's correspondence structure -->
 
 # CLAIM-538: Compatible iff no holonomy exceeds tolerance

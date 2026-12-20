@@ -29,7 +29,7 @@ summary: >-
   with a double-aspect theory of information as a speculative basic one.
   Nothing is measured; the invariance argument is a one-page sketch.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 
 # NOTE-336: Chalmers — Facing Up to the Problem of Consciousness
 

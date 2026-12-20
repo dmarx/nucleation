@@ -70,8 +70,8 @@ summary: >-
   moves the fidelity object from propositions to justificatory relations.
   Proposed and not adopted.
 ---
-<!-- inactive-ok-file: CLAIM-189 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
-<!-- inactive-ok-file: THEORY-1756 THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-189 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1756, THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 # CLAIM-250: Preserve accountability, not propositions
 
 ## The claim

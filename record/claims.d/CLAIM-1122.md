@@ -50,7 +50,7 @@ summary: >-
   interface. The wording is A's (ChatGPT, in the exchange of 2026-11-22);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-711 CASE-419 — Proposed; the claims this applies and the case it answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-711, CASE-419 — Proposed; the claims this applies and the case it answers -->
 
 # CLAIM-1122: Adaptation need not cost perceptual latency
 

@@ -86,7 +86,7 @@ summary: >-
   A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-118 — filed from the same exchange, Proposed; the term used and the thesis whose fission correction this follows -->
+<!-- pattern-ok-file: retired-citations TERM-118 — filed from the same exchange, Proposed; the term used and the thesis whose fission correction this follows -->
 
 # CLAIM-613: A fork can empower a suppressed disposition
 

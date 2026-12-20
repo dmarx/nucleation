@@ -51,7 +51,7 @@ bears_on:
 - QUESTION-217
 - QUESTION-220
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; components, citations and the decisions this account follows, with their standing -->
 
 # SYNTHESIS-029: Optimal compressions at two budgets need not nest
 

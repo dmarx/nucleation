@@ -172,7 +172,7 @@ case for metrics ([CLAIM-1375](CLAIM-1375.md)). A11 states the status correctly:
 
 ## Note of 2026-11-27: reward tampering as the limit
 
-<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 [CLAIM-1438](CLAIM-1438.md) proposes that reward tampering in Denison and colleagues' curriculum ([LEAD-288](../leads.d/LEAD-288.md), unread) is this claim's erosion of the constraint, in a model optimized on a reward that disciplines it. A parallel and a proposed instance; no change to this claim.
 

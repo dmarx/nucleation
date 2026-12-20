@@ -81,7 +81,7 @@ summary: >-
 corroborates:
 - CLAIM-508
 ---
-<!-- inactive-ok-file: THEORY-1228 — Proposed; filed beside this reading by the twenty-third status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1228 — Proposed; filed beside this reading by the twenty-third status review: the wider thesis it reports -->
 
 # THEORY-1100: Integration needs no endosymbiont gene transfer
 

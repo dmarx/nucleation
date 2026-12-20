@@ -40,7 +40,7 @@ summary: >-
   property within development and names a further, reflexive stage. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1743 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1743 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1759: Intelligence emerges when a learner's acquired organization begins to support adequate anticipation of what further acquisition will bring about, and its reflexive development begins when those anticipations guide acquisitions that improve them
 

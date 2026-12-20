@@ -41,9 +41,9 @@ corroborates:
 bears_on:
 - QUESTION-281
 ---
-<!-- inactive-ok-file: THEORY-2199 ARG-197 — Proposed, Skimmed or new; the reading of the long paper and its argument, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1095 CLAIM-157 — Proposed or Open; neighbours cited as open -->
-<!-- inactive-ok-file: CLAIM-841 — filed 2026-11-21 from the exchange "Rich Get Richer Power Laws"; Deferred and Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2199, ARG-197 — Proposed, Skimmed or new; the reading of the long paper and its argument, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1095, CLAIM-157 — Proposed or Open; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-841 — filed 2026-11-21 from the exchange "Rich Get Richer Power Laws"; Deferred and Proposed -->
 
 # THEORY-1085: Flock order is a broken continuous symmetry
 

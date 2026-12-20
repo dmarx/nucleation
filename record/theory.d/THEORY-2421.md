@@ -37,7 +37,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1764 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1764 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2421: The training compute needed to reach AlexNet-level ImageNet accuracy fell 44-fold from 2012 to 2019, halving about every sixteen months
 

@@ -34,7 +34,7 @@ summary: >-
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1405 — Proposed; cited as a neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1405 — Proposed; cited as a neighbour -->
 
 # TERM-218: Justificatory debt
 

@@ -19,7 +19,7 @@ summary: >-
   keeping itself going. An answer says which rung an artwork reaches, by a
   test that could fail on the placement and forum records.
 ---
-<!-- inactive-ok-file: CLAIM-274 THEORY-220 — Proposed; readings and claims cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-274, THEORY-220 — Proposed; readings and claims cited as open, nothing here rests on their being settled -->
 
 # QUESTION-085: Does a maintained r/place artwork feed back into the flow of repair that keeps it, so that it is self-maintaining like a candle flame, or is its defence supplied from outside like the heat under a convection cell, and does the answer change when its coalition starts switching strategies?
 

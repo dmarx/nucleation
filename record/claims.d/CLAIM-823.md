@@ -65,9 +65,9 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A37); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2193 THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-802 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21, or a Deferred work registered from it and not yet read -->
-<!-- inactive-ok-file: ARG-156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- pattern-ok-file: retired-citations THEORY-2193, THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-802 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21, or a Deferred work registered from it and not yet read -->
+<!-- pattern-ok-file: retired-citations ARG-156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-823: Phase transition as change of dominant singularity
 

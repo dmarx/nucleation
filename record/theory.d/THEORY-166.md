@@ -63,8 +63,8 @@ bears_on:
 - QUESTION-210
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; named as the neighbouring account this one is consistent with -->
-<!-- inactive-ok-file: THEORY-796 — Proposed; the general law this entry's narrowing dropped, filed apart and extending this one -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; named as the neighbouring account this one is consistent with -->
+<!-- pattern-ok-file: retired-citations THEORY-796 — Proposed; the general law this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-166: Question-order equality doesn't favour quantum
 

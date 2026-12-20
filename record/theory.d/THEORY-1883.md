@@ -33,7 +33,7 @@ summary: >-
   [THEORY-1876](THEORY-1876.md), with composition by correlation and learned embeddings.
   The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1876 — Proposed or Skimmed entries of this filing -->
+<!-- pattern-ok-file: retired-citations THEORY-1876 — Proposed or Skimmed entries of this filing -->
 
 # THEORY-1883: Circular correlation scores asymmetric relations
 

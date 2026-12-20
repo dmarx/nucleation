@@ -33,8 +33,8 @@ summary: >-
   outside probe, use the stored fact. The construction is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-079 CASE-371 — Proposed; cited as the criteria applied or as related, not relied on -->
-<!-- inactive-ok-file: CASE-408 CLAIM-1100 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations TERM-079, CASE-371 — Proposed; cited as the criteria applied or as related, not relied on -->
+<!-- pattern-ok-file: retired-citations CASE-408, CLAIM-1100, CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CASE-413: Fact accessible under one cue only
 

@@ -84,11 +84,11 @@ summary: >-
   with Tools for Conviviality. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1863 THEORY-1859 THEORY-1839 THEORY-1846 ARG-107 — filed from the stand-ins of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-1835 THEORY-1838 THEORY-1840 THEORY-1841 THEORY-1844 THEORY-1855 THEORY-1858 THEORY-1862 THEORY-1864 THEORY-1865 THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
-<!-- inactive-ok-file: ARG-104 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-108 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1863, THEORY-1859, THEORY-1839, THEORY-1846, ARG-107 — filed from the stand-ins of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1835, THEORY-1838, THEORY-1840, THEORY-1841, THEORY-1844, THEORY-1855, THEORY-1858, THEORY-1862, THEORY-1864, THEORY-1865, THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-104 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-108, THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
 
 # CLAIM-677: Technology can become compulsory without a rule
 

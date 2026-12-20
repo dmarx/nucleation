@@ -40,7 +40,7 @@ summary: >-
   rules out. Named in [CLAIM-467](../claims.d/CLAIM-467.md), [CASE-158](../cases.d/CASE-158.md) and [ARG-036](../arguments.d/ARG-036.md). Filed by the
   backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-036 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-036 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-077: Run audited governance against a contextual router, given the same audit delay and cost, after expertise reverses and in the arms where a router could lose
 
@@ -69,7 +69,7 @@ adds something. The router matching or beating it in every arm supports
 
 ## Note of 2026-11-22: run, and what remains
 
-<!-- inactive-ok-file: CASE-338 CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338, CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 Run on 2026-11-22 by a delegated worker ([CASE-338](../cases.d/CASE-338.md), [CLAIM-906](../claims.d/CLAIM-906.md);
 scratch/studies/lead-077/). [CASE-158](../cases.d/CASE-158.md)'s design was built in numpy with
@@ -95,7 +95,7 @@ grant-reset counterfactual. The status and stage are the owner's.
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-499 ADR-195 CLAIM-1754 — new or Proposed; the pre-registration and the decision it applies -->
+<!-- pattern-ok-block: retired-citations CASE-499, ADR-195, CLAIM-1754 — new or Proposed; the pre-registration and the decision it applies -->
 The run of this date with [LEAD-350](LEAD-350.md) (pull request dmarx/nucleation#1085, not
 yet merged) gave the router every governing procedure, in a world where the
 region alone picks the best member. Its pre-registration for the next run,

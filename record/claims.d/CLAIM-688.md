@@ -75,7 +75,7 @@ summary: >-
   items the first filing left. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-120 ARG-104 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-120, ARG-104 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CLAIM-688: Declining a technology may need coordination
 

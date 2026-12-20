@@ -59,8 +59,8 @@ summary: >-
   nor discharges it. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-332 — Proposed; the thesis whose defeater this tests -->
-<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-332 — Proposed; the thesis whose defeater this tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-1022, CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-410: The Juggernaut line's route to the reshoot
 

@@ -32,8 +32,8 @@ integrates:
 - QUESTION-205
 - QUESTION-232
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; cited with its standing -->
-<!-- inactive-ok-file: SYNTHESIS-075 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; cited with its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-075 — Proposed; cited with its standing -->
 
 # SYNTHESIS-084: Whether info criteria find RG variables is open
 

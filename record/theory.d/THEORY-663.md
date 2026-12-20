@@ -42,7 +42,7 @@ summary: >-
   division of a disputed resource.
 ---
 
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the exchange domain it takes from Trivers -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the exchange domain it takes from Trivers -->
 
 # THEORY-663: Reciprocal altruism can evolve between non-kin
 

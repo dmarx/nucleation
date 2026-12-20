@@ -50,7 +50,7 @@ summary: >-
   self-loop, and a self-loop is not closure in [TERM-070](../terms.d/TERM-070.md)'s sense or
   [CLAIM-395](CLAIM-395.md)'s, which need two or more constraints.
 ---
-<!-- inactive-ok-file: THEORY-2600 — new and Proposed; a reading cited in the note of 2026-12-08, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2600 — new and Proposed; a reading cited in the note of 2026-12-08, not leaned on -->
 
 # CLAIM-516: Persistent capacities need a production cycle
 

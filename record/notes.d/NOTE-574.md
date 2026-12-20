@@ -25,9 +25,9 @@ summary: >-
   industry-funded work counteracts it. Integrity safeguards do not touch
   the mechanism.
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # NOTE-574: Experimentation by Industrial Selection
 

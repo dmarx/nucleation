@@ -39,10 +39,10 @@ summary: >-
   2008 for autonomy; interventional MI across grains, Griffiths et al.'s
   INF, for control), and neither is computed.
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: THEORY-465 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations THEORY-465 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-100: Bourrat — Reproducees, reproducers, Darwinian individuals
 

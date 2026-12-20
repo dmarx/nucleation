@@ -42,7 +42,7 @@ summary: >-
   test it, are left open. It does not say that values are inert: within
   an established strategy they "fine-tune the regulation of action".
 ---
-<!-- inactive-ok-file: CLAIM-417 — Proposed; the claims this account bears on, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; the claims this account bears on, named, not leaned on -->
 
 # THEORY-890: Culture supplies a toolkit, not ends
 

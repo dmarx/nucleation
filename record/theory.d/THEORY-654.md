@@ -28,7 +28,7 @@ summary: >-
   the notes are an adequate free citation for it.
 ---
 
-<!-- inactive-ok-file: THEORY-325 — Proposed; named in Connections for contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; named in Connections for contrast, not leaned on -->
 
 # THEORY-654: LQR has ≥60° margin, lost with observers
 

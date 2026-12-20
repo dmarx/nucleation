@@ -48,7 +48,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-728 — Proposed or new; residual control, the separation of constitutional functions, and ambiguity resolved at one party's discretion -->
+<!-- pattern-ok-file: retired-citations CLAIM-728 — Proposed or new; residual control, the separation of constitutional functions, and ambiguity resolved at one party's discretion -->
 
 # CLAIM-1620: Incomplete specification is no argument for unrestricted discretion
 
@@ -102,6 +102,6 @@ they suffice is what the defeater asks.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `corroborates` from [THEORY-2548](../theory.d/THEORY-2548.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), makes the same inference independently: objectives are "hard to specify and monitor completely", what Hadfield-Menell and Hadfield call incomplete contracts, and this "is not addressed by encoding a mathematically complete utility function into model weights … but managing discretion structurally, just as law and organizations deal with similar problems" (p.18), by restricting "the agent's allowable action space" and by least authority, "narrowly attenuated permissions for the exact set of tasks at hand" (p.18). His instruments differ from the claim's. Permission limits and task partition replace the claim's procedures, provisional decisions, consultation, suspension and proposals without adoption; only relativized commitment and deference "when re-prompted" (p.14) come near consultation. The core step, from incompleteness to structured rather than unrestricted discretion, is the same. No change to the claim.

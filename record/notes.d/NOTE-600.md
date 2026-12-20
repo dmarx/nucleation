@@ -33,7 +33,7 @@ summary: >-
   variation minus 1 measures the degree of contextuality.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->
 
 # NOTE-600: Contextuality-by-Default theory
 

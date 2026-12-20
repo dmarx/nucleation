@@ -40,7 +40,7 @@ summary: >-
   not say randomisation is worthless. Haphazard allocation is asserted to
   serve as well, without discussing whether such rules are predictable.
 ---
-<!-- inactive-ok-file: THEORY-451 THEORY-637 — Proposed; named as neighbouring accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-451, THEORY-637 — Proposed; named as neighbouring accounts, not leaned on -->
 
 # THEORY-491: Randomisation adds only selection-bias control
 

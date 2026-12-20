@@ -66,8 +66,8 @@ bears_on:
 corroborates:
 - CLAIM-356
 ---
-<!-- inactive-ok-file: THEORY-054 — new, Proposed or Deferred; cited as open -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; the relations are stated, nothing here rests on THEORY-040 -->
+<!-- pattern-ok-file: retired-citations THEORY-054 — new, Proposed or Deferred; cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; the relations are stated, nothing here rests on THEORY-040 -->
 
 # THEORY-047: Controlled internalization yields introjection
 

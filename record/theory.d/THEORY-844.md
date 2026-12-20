@@ -41,7 +41,7 @@ summary: >-
   It assumes commitment, a designer who picks the equilibrium, and
   Bayesian players; it says nothing about bounded receivers.
 ---
-<!-- inactive-ok-file: THEORY-853 — Proposed; filed from the same reading, the incentive order, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-853 — Proposed; filed from the same reading, the incentive order, cited as open -->
 
 # THEORY-844: Information design attains exactly the BCE
 

@@ -64,7 +64,7 @@ summary: >-
   failure, which departs from the conditions it claims to apply. It does
   not say such groups are responsible agents.
 ---
-<!-- inactive-ok-file: THEORY-071 DISTINCTION-020 CLAIM-174 — Proposed; the account whose conditions this applies and entries it is set against, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-071, DISTINCTION-020, CLAIM-174 — Proposed; the account whose conditions this applies and entries it is set against, named and not leaned on -->
 
 # THEORY-2573: Groups bound by their own precedent are minimal agents
 

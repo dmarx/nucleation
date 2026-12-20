@@ -37,7 +37,7 @@ summary: >-
 bears_on:
 - QUESTION-451
 ---
-<!-- inactive-ok-file: THEORY-052 — Proposed; the account this does not move -->
+<!-- pattern-ok-file: retired-citations THEORY-052 — Proposed; the account this does not move -->
 
 # THEORY-1320: SDT health interventions help, health gain fades
 

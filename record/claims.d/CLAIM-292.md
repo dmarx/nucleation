@@ -36,7 +36,7 @@ summary: >-
 bears_on:
 - QUESTION-109
 ---
-<!-- inactive-ok-file: CLAIM-190 CLAIM-301 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-190, CLAIM-301 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-292: Belief-dependent retrieval is not itself bias
 

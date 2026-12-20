@@ -54,8 +54,8 @@ summary: >-
   accompanies control, which withholds the principle's causal reading.
   "Deliberately" also does work: inhibition can be wholly subpersonal.
 ---
-<!-- inactive-ok-file: ARG-051 — Proposed or Open; the question, inference and neighbours this reading bears on, cited as open -->
-<!-- inactive-ok-file: THEORY-2264 THEORY-2265 — new in this filing and Proposed or Rejected; the readings of LEAD-141, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-051 — Proposed or Open; the question, inference and neighbours this reading bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2264, THEORY-2265 — new in this filing and Proposed or Rejected; the readings of LEAD-141, cited as open -->
 
 # THEORY-1300: Mind-wandering hides veto, doesn't remove it
 

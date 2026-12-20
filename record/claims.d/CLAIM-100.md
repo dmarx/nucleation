@@ -32,7 +32,7 @@ summary: >-
 superseded_by:
 - CLAIM-125
 ---
-<!-- inactive-ok-file: CLAIM-001 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-001 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-100: Changing-cover transport is the open problem
 

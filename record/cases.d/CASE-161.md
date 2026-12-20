@@ -156,7 +156,7 @@ dmarx/PerspectiveLab@11c1495 and passed.
 
 ## Note of 2026-11-12: rediscovered in a fire-alarm toy, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-242 — filed from the same exchange, Proposed -->
 A10 §4 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) finds in its toy that
 "When both internal diagnostic channels are destroyed, the mutually
 maintained architecture fails. Two mutually repairing components do not

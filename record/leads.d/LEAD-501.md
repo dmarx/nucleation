@@ -46,7 +46,7 @@ summary: >-
   assistant's (Claude, in this session); the owner approved it ("make it
   so").
 ---
-<!-- inactive-ok-file: CLAIM-1361 CLAIM-1365 CLAIM-1368 CLAIM-1389 CLAIM-1412 CLAIM-1448 TERM-186 — Proposed or newly registered; the works this lead reads and the claims it reads them against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1361, CLAIM-1365, CLAIM-1368, CLAIM-1389, CLAIM-1412, CLAIM-1448, TERM-186 — Proposed or newly registered; the works this lead reads and the claims it reads them against -->
 
 # LEAD-501: Read the garbage-collection, compiler, belief-revision and cognitive literatures on forgetting, for a theory of productive pruning that the record's forgetting claims can rest on
 

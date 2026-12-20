@@ -27,7 +27,7 @@ summary: >-
   audit of 2026-11-19.
 ---
 
-<!-- inactive-ok-file: THEORY-853, THEORY-2261, THEORY-2263 — Proposed accounts named in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-853, THEORY-2261, THEORY-2263 — Proposed accounts named in the note of 2026-11-22 -->
 
 # LEAD-145: Read dual control and the value-of-information literature for shared observe-and-act budgets
 

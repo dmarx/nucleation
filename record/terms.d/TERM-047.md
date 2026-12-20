@@ -26,7 +26,7 @@ summary: >-
   reach, as distinct from [TERM-017](TERM-017.md)'s jurisdiction, which is one relation
   inside a will-organization.
 ---
-<!-- inactive-ok-file: CLAIM-170 — Proposed; the owner's thesis this term is stated for, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-170 — Proposed; the owner's thesis this term is stated for, open -->
 
 # TERM-047: jurisdiction
 

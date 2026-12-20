@@ -41,7 +41,7 @@ summary: >-
   needs a chooser.
 ---
 
-<!-- inactive-ok-file: CLAIM-1994 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1994 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # THEORY-2649: Darwin finds the ichneumon incompatible with a beneficent and omnipotent designer who intended it, and draws from it doubt about design in detail, not a verdict that nature is evil
 

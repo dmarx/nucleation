@@ -16,7 +16,7 @@ summary: >-
   dependencies (A249). Defined at least five ways in the exchange; set
   aside as future work.
 ---
-<!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 
 # TERM-012: cross-scale concordance
 

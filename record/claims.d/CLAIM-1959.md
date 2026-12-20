@@ -46,7 +46,7 @@ complements:
 - CLAIM-671
 ---
 
-<!-- inactive-ok-file: ARG-099 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- pattern-ok-file: retired-citations ARG-099 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-1959: Integration need not increase a member's vulnerability
 

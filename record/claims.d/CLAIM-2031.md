@@ -51,7 +51,7 @@ summary: >-
   condition are the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: DISTINCTION-020 — Proposed; named as a candidate defeater -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-020 — Proposed; named as a candidate defeater -->
 
 # CLAIM-2031: Kinds of individual organization correspond to combinations of the kinds of persistence an organization has
 

@@ -48,7 +48,7 @@ summary: >-
   third. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2259 THEORY-2260 — Proposed; the readings and claims this is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, THEORY-2260 — Proposed; the readings and claims this is stated against -->
 
 # CLAIM-984: Closed vocabulary lets description be inferred
 
@@ -82,7 +82,7 @@ annotation over that set and need annotations only beyond it. An outcome
 in which it needs annotations over its own qualifiers goes against this.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; the reading noted here -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; the reading noted here -->
 
 The discriminating prediction is met. Liquid types infer refinements over
 the finite qualifier set Q with no annotation, the restriction to Q being
@@ -93,7 +93,7 @@ agrees; the claim stays Proposed. The note names the reading as evidence,
 so [THEORY-2262](../theory.d/THEORY-2262.md) gains a `corroborates` edge to this claim ([ADR-093](../decisions.d/ADR-093.md)).
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A parallel on another axis (no edge), from Martin-Löf ([THEORY-2307](../theory.d/THEORY-2307.md);
 [NOTE-2419](../notes.d/NOTE-2419.md)). The book separates a set, given by rules that form its

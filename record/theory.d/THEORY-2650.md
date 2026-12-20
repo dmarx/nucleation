@@ -43,7 +43,7 @@ summary: >-
   rule for their conflict.
 ---
 
-<!-- inactive-ok-file: CLAIM-1995 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1995 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # THEORY-2650: Leopold's land ethic sets the criterion of right action at the biotic community while asking respect for its members too, and gives no rule for weighing the two
 

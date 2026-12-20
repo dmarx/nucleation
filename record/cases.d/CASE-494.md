@@ -39,7 +39,7 @@ summary: >-
   [THEORY-2379](../theory.d/THEORY-2379.md)'s kindly master. The wording is A's (ChatGPT, at A21 of the
   exchange "Parasitic life strategies").
 ---
-<!-- inactive-ok-file: THEORY-2379 TERM-124 — Proposed; Pettit's non-domination as filed, and the record's term for domination -->
+<!-- pattern-ok-file: retired-citations THEORY-2379, TERM-124 — Proposed; Pettit's non-domination as filed, and the record's term for domination -->
 
 # CASE-494: The perfect pet keeper
 

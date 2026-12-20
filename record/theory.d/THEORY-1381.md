@@ -69,7 +69,7 @@ summary: >-
 corroborates:
 - CLAIM-590
 ---
-<!-- inactive-ok-file: THEORY-1557 — Proposed; the wider clause this narrowing set aside -->
+<!-- pattern-ok-file: retired-citations THEORY-1557 — Proposed; the wider clause this narrowing set aside -->
 
 # THEORY-1381: Degree-4 vertices have two closed-form modes
 

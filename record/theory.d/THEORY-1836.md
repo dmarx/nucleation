@@ -45,7 +45,7 @@ summary: >-
   objective attractiveness, with active engagement; no theory of the
   objective standard.
 ---
-<!-- inactive-ok-file: CLAIM-680 CLAIM-683 ARG-106 — filed from the exchange's Convivial Modernity programme, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-680, CLAIM-683, ARG-106 — filed from the exchange's Convivial Modernity programme, Proposed -->
 
 # THEORY-1836: Meaning is loving worthy objects actively
 

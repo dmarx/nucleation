@@ -46,8 +46,8 @@ summary: >-
   list would. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1022 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-332 — Proposed; the thesis this reading objects to -->
+<!-- pattern-ok-file: retired-citations CLAIM-1022 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-332 — Proposed; the thesis this reading objects to -->
 
 # CLAIM-1052: Reading B: one contributor, the director
 

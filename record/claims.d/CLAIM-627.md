@@ -71,7 +71,7 @@ summary: >-
   will-organization's relations, not to the perspective's. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-057 — filed from the same exchange, Rejected -->
+<!-- pattern-ok-file: retired-citations ARG-057 — filed from the same exchange, Rejected -->
 
 # CLAIM-627: Jurisdiction partly settles concept compatibility
 

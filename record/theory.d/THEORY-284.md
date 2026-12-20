@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-058
 ---
-<!-- inactive-ok-file: THEORY-022 CLAIM-193 — Proposed; accounts this one bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-022, CLAIM-193 — Proposed; accounts this one bears on -->
 
 # THEORY-284: Manifold paths recover feature metric to scale
 

@@ -51,7 +51,7 @@ summary: >-
   first edge fall within a day of it, so edges and revisions come in the
   same working sessions.
 ---
-<!-- inactive-ok-file: CLAIM-778 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
+<!-- pattern-ok-file: retired-citations CLAIM-778 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # CASE-307: Revision rates of claims with inbound edges
 

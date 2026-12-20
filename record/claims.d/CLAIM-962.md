@@ -41,8 +41,8 @@ complements:
 bears_on:
 - QUESTION-005
 ---
-<!-- inactive-ok-file: CLAIM-251 CLAIM-201 — Proposed; the counter this reading objects to, the thesis it corroborates, and the measure that uses the operational sense -->
-<!-- inactive-ok-file: CLAIM-961 TERM-155 CASE-368 — new in this contribution; the alternative reading, the term this claim uses, and the construction it rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-251, CLAIM-201 — Proposed; the counter this reading objects to, the thesis it corroborates, and the measure that uses the operational sense -->
+<!-- pattern-ok-file: retired-citations CLAIM-961, TERM-155, CASE-368 — new in this contribution; the alternative reading, the term this claim uses, and the construction it rests on -->
 
 # CLAIM-962: Operational cover is a genuine sub-cover
 

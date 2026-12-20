@@ -52,7 +52,7 @@ defeated_if: >-
   often. Emptiness does not make the condition false, but it makes it
   uninformative, and then the claim is withdrawn rather than defeated.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-1999 CASE-334 CASE-500 — Proposed or new; the claim this splits, its companion, the study it rests on, and the pre-registration that tests it -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-1999, CASE-334, CASE-500 — Proposed or new; the claim this splits, its companion, the study it rests on, and the pre-registration that tests it -->
 
 # CLAIM-2000: Relative separation on realized interaction is necessary for a combined form
 

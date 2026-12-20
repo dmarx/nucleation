@@ -47,9 +47,9 @@ corroborates:
 - CLAIM-708
 - CLAIM-707
 ---
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpnmvsj — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1939: Meaningful control needs tracking and tracing
 
 ## Source

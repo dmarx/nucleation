@@ -53,7 +53,7 @@ summary: >-
   plasticity is lost while the network keeps practising on varied tasks.
   Read in its NOTE.
 ---
-<!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2027: Backprop loses plasticity over many tasks
 

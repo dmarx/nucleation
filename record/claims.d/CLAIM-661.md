@@ -62,9 +62,9 @@ summary: >-
   boundary of the individual" and "the boundary of its governance" need
   not coincide. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: CASE-244 THEORY-1658 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-2233 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CASE-244, THEORY-1658 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2233 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
 
 # CLAIM-661: Origin does not settle self-governance
 

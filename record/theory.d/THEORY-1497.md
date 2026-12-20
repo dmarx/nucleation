@@ -63,7 +63,7 @@ summary: >-
 corroborates:
 - CLAIM-603
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed or new; cited from the reading of St John (2017) as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed or new; cited from the reading of St John (2017) as open -->
 
 # THEORY-1497: Burning Man gifts sustain generalized reciprocity
 

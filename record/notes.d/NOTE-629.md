@@ -31,7 +31,7 @@ summary: >-
   leave the poset and that distributivity fails.
 ---
 
-<!-- inactive-ok-file: LIT-813 — Superseded: the paper this note reads, withdrawn by its authors -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded: the paper this note reads, withdrawn by its authors -->
 
 # NOTE-629: Sheaf-theoretic structure of definite causality
 

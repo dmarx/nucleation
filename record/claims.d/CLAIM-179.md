@@ -73,8 +73,8 @@ summary: >-
   flooding. This claim states why. Proposed: the record has run for one
   week.
 ---
-<!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
-<!-- inactive-ok-file: THEORY-1726 THEORY-1739 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1726, THEORY-1739 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-179: Agent filing removes the cost disparity
 

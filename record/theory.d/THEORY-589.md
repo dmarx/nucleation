@@ -40,8 +40,8 @@ summary: >-
   "rather uncontroversial". It corrects the record's earlier summary, which
   called the partial-order core uncontroversial.
 ---
-<!-- inactive-ok-file: LIT-005 LIT-049 LIT-188 — Proposed; biological-individuality readings named as what the distinction bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-452 THEORY-540 — Proposed; accounts from the same batch named as instances, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-005, LIT-049, LIT-188 — Proposed; biological-individuality readings named as what the distinction bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-452, THEORY-540 — Proposed; accounts from the same batch named as instances, not leaned on -->
 
 # THEORY-589: No mereological principle is merely definitional
 

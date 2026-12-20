@@ -68,8 +68,8 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-127 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-750 ARG-118 THEORY-1998 — new; filed with this claim -->
+<!-- pattern-ok-file: retired-citations TERM-127 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-750, ARG-118, THEORY-1998 — new; filed with this claim -->
 
 # CLAIM-751: Provenance can be carried without blame
 
@@ -156,7 +156,7 @@ In the pilot [CASE-335](../cases.d/CASE-335.md), 7 of the 10 most recent CSB inv
 No status changes.
 
 ## Note of 2026-11-22: the Tempe prosecution, read: the blame-based process on the same failure stopped at the operator
-<!-- inactive-ok-file: ARG-232 — new; filed by the lead run on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-232 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22: the AP's report of the plea, with NPR's reports of the declination and the charge ([THEORY-2289](../theory.d/THEORY-2289.md); [NOTE-2389](../notes.d/NOTE-2389.md), [NOTE-2397](../notes.d/NOTE-2397.md), [NOTE-2398](../notes.d/NOTE-2398.md)). The theory now `corroborates` this claim. This claim's "What it does not say" had left "prosecution and press" unread.
 

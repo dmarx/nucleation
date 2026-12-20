@@ -87,7 +87,7 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-841 — Proposed; Hayek's argument, cited as context for the transfer case, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-841 — Proposed; Hayek's argument, cited as context for the transfer case, nothing here rests on it -->
 
 # CLAIM-410: Removing a constraint reshapes governance profile
 
@@ -244,8 +244,8 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The claim is unchanged.
 
 ## Note of 2026-11-17: attributional and formative positions, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: SYNTHESIS-093 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, or Proposed (SYNTHESIS-093) -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-093 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, or Proposed (SYNTHESIS-093) -->
 
 A15 §9 of the exchange "Assess Depp Heard Abuse" (2026-11-15) proposes
 "five kinds of power over another person's morality": "**Predictive
@@ -267,11 +267,11 @@ position, or is a kind of rule-making about evaluation, is left open.
 No status changes.
 
 ## Note of 2026-11-17: Citron, read
-<!-- inactive-ok-file: THEORY-1947 — new theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1947 — new theory of 2026-11-18, Proposed -->
 
 Citron 2008, read ([NOTE-2003](../notes.d/NOTE-2003.md), [THEORY-1947](../theory.d/THEORY-1947.md)): it corroborates the claim's "transferred" case independently ([THEORY-1947](../theory.d/THEORY-1947.md) carries `corroborates`). "Although programmers building automated systems may not intend to engage in rulemaking, they in fact do so" (p. 1254); "Such inadvertent rulemaking by programmers constitutes a troubling delegation of legislative power" (p. 1288). Rule-making moves to programmers while adjudication stays nominally with officials whom automation bias makes confirmers. No status changes.
 
 ## Note of 2026-11-17: Bovens and Zouridis, read
-<!-- inactive-ok-file: THEORY-1938 — new theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1938 — new theory of 2026-11-18, Proposed -->
 
 Bovens and Zouridis 2002, read from the authors' manuscript ([NOTE-2030](../notes.d/NOTE-2030.md), [THEORY-1938](../theory.d/THEORY-1938.md)): it corroborates the claim independently ([THEORY-1938](../theory.d/THEORY-1938.md) carries `corroborates`). In two Dutch agencies, "The hundreds of individual case-managers have all vanished. Their pivotal role in the organization has been taken by the system and process designers" (ms p. 14), and the accountability owed changes with the locus: "This is mainly a matter of political control and accountability rather than of legality and the rule of law" (ms p. 17). The traffic-fine case also eliminates the prosecutor's and judge's case-level discretion. A profile, not a quantity: discretion leaves one position and lands in another. Two qualitative cases. No status changes.

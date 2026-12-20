@@ -49,8 +49,8 @@ summary: >-
   ([CLAIM-1458](CLAIM-1458.md)); the saturation side is [CLAIM-1534](CLAIM-1534.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1534 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1534 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1535: Curatorial capacity and the alignment of its objective fail independently
 

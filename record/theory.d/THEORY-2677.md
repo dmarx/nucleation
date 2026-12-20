@@ -39,9 +39,9 @@ summary: >-
   corroborates [CLAIM-1412](../claims.d/CLAIM-1412.md)'s contrast between counting and tracing from
   roots, and sharpens it ([ARG-331](../arguments.d/ARG-331.md)).
 ---
-<!-- inactive-ok-file: ARG-331 THEORY-2678 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-331, THEORY-2678 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
-<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1412 — Proposed; the claim this reading corroborates -->
 
 # THEORY-2677: Dead code is code that reaches no effect, not code that nothing uses
 

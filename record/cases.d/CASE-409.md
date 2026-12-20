@@ -33,8 +33,8 @@ summary: >-
   verdicts, are the assistant's (Claude, in this session); adopting them
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-519 TERM-079 THEORY-438 — Proposed; cited as the criteria applied, not relied on -->
-<!-- inactive-ok-file: CASE-394 CASE-403 CLAIM-1092 CLAIM-1059 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-519, TERM-079, THEORY-438 — Proposed; cited as the criteria applied, not relied on -->
+<!-- pattern-ok-file: retired-citations CASE-394, CASE-403, CLAIM-1092, CLAIM-1059, CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CASE-409: Memorized table versus found x²
 

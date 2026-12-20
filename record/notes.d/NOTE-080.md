@@ -37,7 +37,7 @@ summary: >-
   produces Eq. (73).
 ---
 
-<!-- inactive-ok-file: LIT-001 — Rejected; named in Connections as the Nelson-line paper this one disowns -->
+<!-- pattern-ok-file: retired-citations LIT-001 — Rejected; named in Connections as the Nelson-line paper this one disowns -->
 
 # NOTE-080: Barandes, The Stochastic-Quantum Correspondence
 

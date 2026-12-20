@@ -61,10 +61,10 @@ summary: >-
 bears_on:
 - QUESTION-165
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
-<!-- inactive-ok-file: THEORY-786 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
-<!-- inactive-ok-file: THEORY-186 — Proposed or open; cited as the accounts this one is set beside and the question it does not answer -->
+<!-- pattern-ok-file: retired-citations THEORY-786 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed or open; cited as the accounts this one is set beside and the question it does not answer -->
 
 # THEORY-195: Deep CNNs learn hierarchies via synonym invariance
 

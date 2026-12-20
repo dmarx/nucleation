@@ -71,7 +71,7 @@ summary: >-
   abundance" is thus made exact. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-215 — Proposed or new; the model, the companion claim, the question it bears on, and the slack claim it qualifies -->
+<!-- pattern-ok-file: retired-citations CASE-215 — Proposed or new; the model, the companion claim, the question it bears on, and the slack claim it qualifies -->
 
 # CLAIM-598: More resource can raise or lower assembly odds
 

@@ -48,7 +48,7 @@ Small experiments with seeds averaged; final error only; baseline-tuned
 hyperparameters.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2060 THEORY-2082 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2060, THEORY-2082 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Three parallel tests of easy-first ordering. Zhang and colleagues
 ([THEORY-2074](THEORY-2074.md)) find it reaches a random baseline's best in 18 to 45 per cent

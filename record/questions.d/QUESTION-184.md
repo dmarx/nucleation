@@ -19,7 +19,7 @@ summary: >-
   connected society. The former promote_when asked for a case outside the model; this question holds
   it, together with a check of the theorem for societies with several closed groups.
 ---
-<!-- inactive-ok-file: CLAIM-914 CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-914, CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
 
 # QUESTION-184: Do real groups whose members update by averaging reach a settled estimate that moves away from the truth as the largest influence weight grows, as DeGroot's model predicts?
 

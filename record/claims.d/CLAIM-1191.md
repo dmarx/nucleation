@@ -44,7 +44,7 @@ summary: >-
   scrolling, not indifference. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-419 — Proposed; the reading and the case this fills a gap in -->
+<!-- pattern-ok-file: retired-citations CASE-419 — Proposed; the reading and the case this fills a gap in -->
 
 # CLAIM-1191: Gain alone has no comfortable optimum
 

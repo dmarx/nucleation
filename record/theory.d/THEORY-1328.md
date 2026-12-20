@@ -36,7 +36,7 @@ summary: >-
   concession, that indeterminism lessens control, is what [CLAIM-533](../claims.d/CLAIM-533.md)
   turns on.
 ---
-<!-- inactive-ok-file: THEORY-328 — Proposed; the entries this reply bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-328 — Proposed; the entries this reply bears on -->
 
 # THEORY-1328: Indeterminism hinders effort, not responsibility
 

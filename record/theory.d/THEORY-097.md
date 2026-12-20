@@ -46,8 +46,8 @@ summary: >-
 bears_on:
 - QUESTION-042
 ---
-<!-- inactive-ok-file: THEORY-088 — Proposed; filed in the same batch, named for contrast, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-063 — Proposed; named in Connections as an account of integration this one does not test, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-088 — Proposed; filed in the same batch, named for contrast, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed; named in Connections as an account of integration this one does not test, no relation claimed -->
 
 # THEORY-097: Distant co-ripples carry forebrain coordination
 

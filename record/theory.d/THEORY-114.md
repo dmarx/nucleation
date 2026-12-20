@@ -53,8 +53,8 @@ bears_on:
 - QUESTION-069
 - QUESTION-312
 ---
-<!-- inactive-ok-file: LIT-370 — Proposed; named as a re-measurement of the shared-state onset, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-109 — Proposed; the account this extends, and the symmetry account filed with it, named in the body -->
+<!-- pattern-ok-file: retired-citations LIT-370 — Proposed; named as a re-measurement of the shared-state onset, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-109 — Proposed; the account this extends, and the symmetry account filed with it, named in the body -->
 
 # THEORY-114: Image classifiers gain SGD stability after 1.5–20%
 

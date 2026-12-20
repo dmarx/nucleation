@@ -47,7 +47,7 @@ summary: >-
   [QUESTION-483](../questions.d/QUESTION-483.md) and [QUESTION-484](../questions.d/QUESTION-484.md). The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-729 — Proposed or new; the reading and the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-729 — Proposed or new; the reading and the claim it corroborates -->
 
 # THEORY-1977: Failing to help establish needed norms is a wrong
 

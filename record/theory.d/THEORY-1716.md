@@ -39,7 +39,7 @@ summary: >-
   predicted to bind ant GPCRs), and disruption and resetting of the host's
   biological clock.
 ---
-<!-- inactive-ok-file: THEORY-2656 — Proposed; the reading filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-2656 — Proposed; the reading filed by the lead's run of 2026-12-11 -->
 
 # THEORY-1716: Ophiocordyceps steers ants without neural damage
 

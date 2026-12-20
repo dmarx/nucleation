@@ -56,7 +56,7 @@ summary: >-
 bears_on:
 - QUESTION-281
 ---
-<!-- inactive-ok-file: THEORY-323 THEORY-325 — Proposed; the account this was split from and its companions, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-323, THEORY-325 — Proposed; the account this was split from and its companions, cited as open -->
 
 # THEORY-727: Transient growth exceeds what eigenvalues show
 

@@ -50,7 +50,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-1021 — Proposed; the post's empirical account of where the estimate is reliable, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1021 — Proposed; the post's empirical account of where the estimate is reliable, cited as open -->
 # THEORY-1023: Attribution patching is a first-order estimate
 
 ## Source

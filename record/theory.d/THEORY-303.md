@@ -36,7 +36,7 @@ summary: >-
   smallest contextual scenarios. Stated and illustrated in the review,
   not proved there.
 ---
-<!-- inactive-ok-file: THEORY-013 — Proposed; the account of context-dependent marginals named as outside this one -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; the account of context-dependent marginals named as outside this one -->
 
 # THEORY-303: Acyclic scenarios admit no contextuality
 

@@ -38,7 +38,7 @@ summary: >-
   The wording of the statement is the assistant's reading of the owner's
   parenthesis.
 ---
-<!-- inactive-ok-file: CLAIM-1574 CLAIM-1576 — Proposed or new; the question, the alternative, the assistant's claims, the lead, and the held claim on inquiry as specification -->
+<!-- pattern-ok-file: retired-citations CLAIM-1574, CLAIM-1576 — Proposed or new; the question, the alternative, the assistant's claims, the lead, and the held claim on inquiry as specification -->
 
 # CLAIM-1577: Intelligence outruns predictions of its own inquiry
 
@@ -73,7 +73,7 @@ reading B holds and reading A does not.
 
 ## Note of 2026-11-29: what the owner's sharper reading A leaves of this one
 
-<!-- inactive-ok-file: CLAIM-1578 — Proposed or new; the owner's claim and the assistant's claims that place this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-1578 — Proposed or new; the owner's claim and the assistant's claims that place this one -->
 
 The owner's next turn sharpened reading A into [CLAIM-1580](CLAIM-1580.md):
 intelligence is a low-error model of how the question distribution moves,

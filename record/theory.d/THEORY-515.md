@@ -42,7 +42,7 @@ summary: >-
 corroborates:
 - CLAIM-001
 ---
-<!-- inactive-ok-file: CLAIM-001 — Proposed; the decisions and the claim named in the reading review's history note of 2026-11-14 -->
+<!-- pattern-ok-file: retired-citations CLAIM-001 — Proposed; the decisions and the claim named in the reading review's history note of 2026-11-14 -->
 
 
 # THEORY-515: Joint-space Schrödinger bridges sample posteriors

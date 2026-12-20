@@ -46,7 +46,7 @@ summary: >-
   informal constraints bind, which is the question Hindriks and Guala put
   to rules accounts.
 ---
-<!-- inactive-ok-file: THEORY-414 THEORY-043 — Proposed; the rules-in-equilibrium account and the group-mind account, named in Connections and in what this does not say, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-414, THEORY-043 — Proposed; the rules-in-equilibrium account and the group-mind account, named in Connections and in what this does not say, not leaned on -->
 
 # THEORY-429: Institutions shape growth and are path dependent
 

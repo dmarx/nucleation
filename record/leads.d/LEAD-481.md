@@ -42,9 +42,9 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: THEORY-2406 — Proposed; Goodin's vulnerability account, the rival ground -->
-<!-- inactive-ok-file: CLAIM-670 — Proposed; produced dependence, Palmer's subject -->
-<!-- inactive-ok-file: CASE-480 — Proposed; the cuckoo raised by its host -->
+<!-- pattern-ok-file: retired-citations THEORY-2406 — Proposed; Goodin's vulnerability account, the rival ground -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; produced dependence, Palmer's subject -->
+<!-- pattern-ok-file: retired-citations CASE-480 — Proposed; the cuckoo raised by its host -->
 
 # LEAD-481: Read Porter, Brake, Burgess-Jackson and Palmer on obligations to dependents, for who owes care when one party creates a dependence and another is left to meet it
 

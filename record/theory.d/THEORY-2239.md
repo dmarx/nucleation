@@ -37,8 +37,8 @@ summary: >-
   Between-group and colour only; the bilinguals also live in a more
   industrialised town.
 ---
-<!-- inactive-ok-file: CLAIM-082 — Proposed; the claim this reading corroborates -->
-<!-- inactive-ok-file: ARG-205 — Proposed; the argument for that corroboration -->
+<!-- pattern-ok-file: retired-citations CLAIM-082 — Proposed; the claim this reading corroborates -->
+<!-- pattern-ok-file: retired-citations ARG-205 — Proposed; the argument for that corroboration -->
 
 # THEORY-2239: Bilinguals split green-blue without borrowing
 

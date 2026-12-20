@@ -39,7 +39,7 @@ summary: >-
   [CLAIM-228](CLAIM-228.md)'s version 2, which changes the title only. It does not
   touch the derivation or the defeat condition.
 ---
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the claim this objection is to, repaired at version 2 and still open on its defeat condition -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the claim this objection is to, repaired at version 2 and still open on its defeat condition -->
 
 # CLAIM-200: Single renderings can still be judged
 

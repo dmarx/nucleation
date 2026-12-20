@@ -27,8 +27,8 @@ summary: >-
   whoever would restrict liberty. The record holds the point, not the
   reviewers' reading of Birch's books, which it has not read.
 ---
-<!-- inactive-ok-file: THEORY-449 THEORY-554 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-126 — Rejected; cited for the position it states, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-449, THEORY-554 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected; cited for the position it states, not leaned on -->
 
 # THEORY-677: Precaution alone can't settle sentience errors
 

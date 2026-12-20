@@ -51,7 +51,7 @@ summary: >-
   [CLAIM-197](CLAIM-197.md) with [CASE-048](../cases.d/CASE-048.md) and the operational cover of [CLAIM-201](CLAIM-201.md). It
   keeps the empirical notion and denies it the sheaf-theoretic name. Open.
 ---
-<!-- inactive-ok-file: CLAIM-201 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
 # CLAIM-251: Answerability change is not a change of cover
 
 ## The objection

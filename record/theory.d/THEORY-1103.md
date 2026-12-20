@@ -64,7 +64,7 @@ summary: >-
   inferences. The paper names no mechanism of loss beyond a homeostatic
   niche: it says nothing of drift.
 ---
-<!-- inactive-ok-file: THEORY-1219 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1219 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 # THEORY-1103: Buchnera keeps only what its host lacks
 
 ## Source

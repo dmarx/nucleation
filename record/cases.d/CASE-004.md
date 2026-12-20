@@ -36,7 +36,7 @@ summary: >-
 bears_on:
 - QUESTION-018
 ---
-<!-- inactive-ok-file: CLAIM-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-004: Two people and an empty wallet
 

@@ -41,7 +41,7 @@ summary: >-
   summed corpus counts, not by gluing distributions.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; cited for the distinction it draws, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for the distinction it draws, not as settled -->
 
 # NOTE-644: Semantic Unification
 

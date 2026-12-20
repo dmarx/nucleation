@@ -60,7 +60,7 @@ draws_on:
 - THEORY-958
 - THEORY-955
 ---
-<!-- inactive-ok-file: CLAIM-278 TERM-066 — Proposed; the objection this design is built to meet and the claim and term it bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-278, TERM-066 — Proposed; the objection this design is built to meet and the claim and term it bears on, nothing here rests on their being settled -->
 
 # CASE-158: Audited governance against a router
 
@@ -186,7 +186,7 @@ is c54617e, v2.9). The case is unchanged.
 
 ## Note of 2026-11-22: the design built and run, with the router matched
 
-<!-- inactive-ok-file: CASE-338 CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338, CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 This case's design was built in numpy and run for [LEAD-077](../leads.d/LEAD-077.md) ([CASE-338](../cases.d/CASE-338.md);
 scratch/studies/lead-077/). It does not reproduce A47's software, which is

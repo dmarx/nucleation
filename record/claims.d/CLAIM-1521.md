@@ -49,10 +49,10 @@ summary: >-
   tracks wanting, not liking. The step inside a self of A7 §14's
   collective claim ([CLAIM-1527](CLAIM-1527.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1726 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1726 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: TERM-200 CLAIM-1527 TERM-199 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1196 CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations TERM-200, CLAIM-1527, TERM-199 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1196, CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1521: A perspective can curate other perspectives' outputs, an internal attention economy within a self
 

@@ -48,7 +48,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
 # CLAIM-300: Sufficiency voids history until it lapses
 

@@ -34,11 +34,11 @@ summary: >-
   [CLAIM-660](../claims.d/CLAIM-660.md)'s defeater; neither needs a copy from the owner. The plan is
   the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: THEORY-2656 THEORY-2655 ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-2656, THEORY-2655, ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
 
-<!-- inactive-ok-file: THEORY-1716 — Proposed; the reading named for its promote_when -->
-<!-- inactive-ok-file: CLAIM-660 — Proposed; the claim whose defeater the reading tests -->
-<!-- inactive-ok-file: CASE-244 — Proposed; the case whose wording the first reading is the source of -->
+<!-- pattern-ok-file: retired-citations THEORY-1716 — Proposed; the reading named for its promote_when -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; the claim whose defeater the reading tests -->
+<!-- pattern-ok-file: retired-citations CASE-244 — Proposed; the case whose wording the first reading is the source of -->
 
 # LEAD-478: Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant's nervous tissue is intact and its last climb an adaptation of the fungus
 

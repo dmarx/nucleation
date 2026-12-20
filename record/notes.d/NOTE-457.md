@@ -27,9 +27,9 @@ summary: >-
   unblending, attention to polarizations, non-pathologizing burdens,
   movement between system levels, and innate self-healing.
 ---
-<!-- inactive-ok-file: THEORY-044 — Proposed; named in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-050 — Proposed; named in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-051 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-050 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed; named in Bearing on the record -->
 
 # NOTE-457: Internal Family Systems Therapy
 

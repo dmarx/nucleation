@@ -32,9 +32,9 @@ summary: >-
   3.4), and the additive Rademacher bound said to call for decoupled
   training holds for joint training too.
 ---
-<!-- inactive-ok-file: LIT-374 LIT-375 LIT-376 — Proposed; the programme this account reads, cited for what its proofs show, which is the account, and for what they do not -->
-<!-- inactive-ok-file: LIT-373 — Rejected; the programme's informal origin, named, not leaned on -->
-<!-- inactive-ok-file: THEORY-039 — Proposed; neighbouring accounts named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-374, LIT-375, LIT-376 — Proposed; the programme this account reads, cited for what its proofs show, which is the account, and for what they do not -->
+<!-- pattern-ok-file: retired-citations LIT-373 — Rejected; the programme's informal origin, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; neighbouring accounts named in Connections, not leaned on -->
 
 # THEORY-574: Width bound is metric, and doesn't entail routing
 

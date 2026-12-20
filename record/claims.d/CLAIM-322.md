@@ -50,7 +50,7 @@ summary: >-
   so it is interpretive. It does not say which probes to choose, or that
   held-out probes are neutral.
 ---
-<!-- inactive-ok-file: CLAIM-142 — Proposed; the exact half this rests on, the application that first drew the rule, and the anchored-correspondence remedy, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; the exact half this rests on, the application that first drew the rule, and the anchored-correspondence remedy, cited as open -->
 
 # CLAIM-322: Probe agreement counts only if probes independent
 

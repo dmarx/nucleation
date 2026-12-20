@@ -26,7 +26,7 @@ summary: >-
   the exchange "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: CLAIM-1999 — Proposed; the record's current split of the combined-form test, which frames the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1999 — Proposed; the record's current split of the combined-form test, which frames the question -->
 
 # QUESTION-637: Does a basin of attraction in a conflict's dynamics suffice for the conflict to be one system?
 

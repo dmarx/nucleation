@@ -40,7 +40,7 @@ summary: >-
   is already an interesting resource-bounded result." Checked by the
   assistant (Claude, in this session), by derivation and simulation. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1498 CLAIM-1505 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1498, CLAIM-1505 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1517: A feed's coverage is its sampling rate over its arrival rate, so a better-connected position can see less of what reaches it
 

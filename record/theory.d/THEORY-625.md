@@ -68,9 +68,9 @@ summary: >-
 corroborates:
 - CLAIM-363
 ---
-<!-- inactive-ok-file: THEORY-414 — Proposed; the rival account, named as one end of the rivalry -->
-<!-- inactive-ok-file: QUESTION-007 — Deferred; named to say why no answers edge is filed -->
-<!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this paper in their bodies, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-414 — Proposed; the rival account, named as one end of the rivalry -->
+<!-- pattern-ok-file: retired-citations QUESTION-007 — Deferred; named to say why no answers edge is filed -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-057 — Proposed; accounts that use this paper in their bodies, named and not leaned on -->
 
 # THEORY-625: Institutions are accepted status functions
 

@@ -90,9 +90,9 @@ presupposes:
 bears_on:
 - QUESTION-061
 ---
-<!-- inactive-ok-file: THEORY-103 THEORY-094 — Proposed; filed in the same batch, the overflow account and the methodological account this one presupposes -->
-<!-- inactive-ok-file: THEORY-100 — Proposed; named in Connections as data this account reads, no relation claimed -->
-<!-- inactive-ok-file: THEORY-096 — Proposed; the rival account, the relation declared on its file -->
+<!-- pattern-ok-file: retired-citations THEORY-103, THEORY-094 — Proposed; filed in the same batch, the overflow account and the methodological account this one presupposes -->
+<!-- pattern-ok-file: retired-citations THEORY-100 — Proposed; named in Connections as data this account reads, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-096 — Proposed; the rival account, the relation declared on its file -->
 
 # THEORY-098: Consciousness is sensory recurrence, not PFC
 

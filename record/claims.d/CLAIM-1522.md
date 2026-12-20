@@ -48,8 +48,8 @@ summary: >-
   A9 gives the hypothesis that would test it ([LEAD-328](../leads.d/LEAD-328.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-199 TERM-201 DISTINCTION-008 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations TERM-199, TERM-201, DISTINCTION-008 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1522: Attention-based revenue can favour the appetitive effects of journalism over its consummatory, epistemic and developmental effects
 

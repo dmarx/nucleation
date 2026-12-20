@@ -38,9 +38,9 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-785 — Proposed; filed on 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-189 — Proposed; the partial-contraction reading the term's "conserved part" is fixed against, and the claim on legitimate change -->
-<!-- inactive-ok-file: CLAIM-772 CLAIM-778 — Proposed or Deferred; filed in this contribution of 2026-11-20 -->
+<!-- pattern-ok-file: retired-citations CLAIM-785 — Proposed; filed on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-189 — Proposed; the partial-contraction reading the term's "conserved part" is fixed against, and the claim on legitimate change -->
+<!-- pattern-ok-file: retired-citations CLAIM-772, CLAIM-778 — Proposed or Deferred; filed in this contribution of 2026-11-20 -->
 
 # TERM-132: local degrees of freedom
 

@@ -34,7 +34,7 @@ summary: >-
   ([THEORY-2443](../theory.d/THEORY-2443.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-666 THEORY-2443 DISTINCTION-018 TERM-241 — Proposed, new or Unavailable; the readings it draws on, the distinction filed with it and the unread classic source -->
+<!-- pattern-ok-file: retired-citations THEORY-666, THEORY-2443, DISTINCTION-018, TERM-241 — Proposed, new or Unavailable; the readings it draws on, the distinction filed with it and the unread classic source -->
 
 # TERM-249: autopoiesis
 

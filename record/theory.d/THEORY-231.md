@@ -50,7 +50,7 @@ summary: >-
 answers:
 - QUESTION-246
 ---
-<!-- inactive-ok-file: CLAIM-142 — Open or Proposed; the question this answers in part and the claims its conditions bear on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Open or Proposed; the question this answers in part and the claims its conditions bear on, named and not leaned on -->
 
 # THEORY-231: Noncontextuality no-go refutes Leibnizianity
 

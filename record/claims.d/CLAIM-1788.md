@@ -37,7 +37,7 @@ summary: >-
   strategic problems met afterwards. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1788: Strategic and developmental valuation come apart: an experience can be bad to meet in play and valuable to learn from
 

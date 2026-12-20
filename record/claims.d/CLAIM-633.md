@@ -60,7 +60,7 @@ summary: >-
   up to symmetry. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-263 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-263 — Proposed; components, citations and the decisions this account follows, with their standing -->
 
 # CLAIM-633: Disconnected realizations share a symmetry orbit
 

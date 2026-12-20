@@ -35,7 +35,7 @@ summary: >-
   requires does not exist ([THEORY-704](../theory.d/THEORY-704.md)). Measuring every boid does not
   help, by [CLAIM-333](CLAIM-333.md).
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed, Open, Deferred or new; cited from the reading of Jennings 2026 as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed, Open, Deferred or new; cited from the reading of Jennings 2026 as open -->
 
 # CLAIM-334: Downward Granger causation is not intervention
 

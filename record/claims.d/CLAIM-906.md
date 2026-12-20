@@ -50,8 +50,8 @@ summary: >-
   readings below. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-338 — new; the run this claim rests on -->
-<!-- inactive-ok-file: ARG-036 — Proposed; cited as the argument whose failed question this bears on -->
+<!-- pattern-ok-file: retired-citations CASE-338 — new; the run this claim rests on -->
+<!-- pattern-ok-file: retired-citations ARG-036 — Proposed; cited as the argument whose failed question this bears on -->
 
 # CLAIM-906: Best router matches audited governance
 

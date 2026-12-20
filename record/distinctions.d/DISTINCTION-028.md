@@ -55,7 +55,7 @@ summary: >-
   tells_apart are the assistant's (Claude, in this session). The wording
   is A's (ChatGPT, at A24 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-670 CLAIM-1694 — Proposed; the claims holding the two sides -->
+<!-- pattern-ok-file: retired-citations CLAIM-670, CLAIM-1694 — Proposed; the claims holding the two sides -->
 
 # DISTINCTION-028: An organization can integrate through its constituents' dependence or through their developing autonomy
 

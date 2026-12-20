@@ -18,9 +18,9 @@ summary: >-
   been calling a delivery frame". Kept as "convention induction" in
   outlines v3 and v4; absent from the manuscript.
 ---
-<!-- inactive-ok-file: THEORY-2039 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-029 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: THEORY-264 — Proposed; filed today, cited as a reading that does not answer this question -->
+<!-- pattern-ok-file: retired-citations THEORY-2039 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-029 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-264 — Proposed; filed today, cited as a reading that does not answer this question -->
 
 # QUESTION-024: Can a pragmatic frame be induced from examples of communicative behaviour, and does the induced frame transfer across different wordings?
 

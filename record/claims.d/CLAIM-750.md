@@ -76,8 +76,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->
-<!-- inactive-ok-file: CASE-293 THEORY-2000 THEORY-1997 THEORY-1998 — new; filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-293, THEORY-2000, THEORY-1997, THEORY-1998 — new; filed with this claim -->
 
 # CLAIM-750: Blameless review's trace stops at its governor
 
@@ -163,7 +163,7 @@ The first coded corpus bearing on this claim's prediction is [CASE-335](../cases
 No status changes.
 
 ## Note of 2026-11-22: the SRE workbook read: the mechanism corroborated, an exemplar that fits, and an objection to the unit
-<!-- inactive-ok-file: THEORY-2285 CASE-418 ARG-219 — new; filed by the lead run on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2285, CASE-418, ARG-219 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22: Google's SRE workbook chapter on postmortem culture ([THEORY-2294](../theory.d/THEORY-2294.md), [NOTE-2391](../notes.d/NOTE-2391.md)), which now `corroborates` this claim, and the SRE book's example postmortem ([THEORY-2285](../theory.d/THEORY-2285.md), [NOTE-2386](../notes.d/NOTE-2386.md)).
 

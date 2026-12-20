@@ -36,8 +36,8 @@ summary: >-
   disagree for several matrix types, so "departs from the null" and
   "carries information" are not shown to coincide in general.
 ---
-<!-- inactive-ok-file: LIT-369 — Proposed; named as a neighbour in the random-matrix reading of trained weights, not leaned on -->
-<!-- inactive-ok-file: THEORY-078 — Proposed; named for the bulk-edge convention this reading qualifies, not as settled -->
+<!-- pattern-ok-file: retired-citations LIT-369 — Proposed; named as a neighbour in the random-matrix reading of trained weights, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-078 — Proposed; named for the bulk-edge convention this reading qualifies, not as settled -->
 
 # NOTE-659: Small Singular Values Matter
 

@@ -60,7 +60,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-327 — Proposed; the case this study runs and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; the case this study runs and the claims it bears on -->
 
 # CLAIM-954: Only randomized exposure separates class roles
 
@@ -111,7 +111,7 @@ one is [CLAIM-402](CLAIM-402.md)'s question, and this result is an instance of
 [CLAIM-402](CLAIM-402.md)'s worry, not an answer to it.
 
 ## Note of 2026-11-25: where this result sits in [CLAIM-402](CLAIM-402.md)'s decomposition, from the review of the manuscript governance-of-becoming, Part III
-<!-- inactive-ok-file: CLAIM-415 SYNTHESIS-062 — Proposed; the claim whose note gives the person-scale forms, and the account that declines neighbouring mappings onto CLAIM-402, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-415, SYNTHESIS-062 — Proposed; the claim whose note gives the person-scale forms, and the account that declines neighbouring mappings onto CLAIM-402, cited with their standing -->
 
 The manuscript's Article 7 (§7.5, join J7.3) read [CASE-367](../cases.d/CASE-367.md)'s arms as the
 model form of [CLAIM-402](CLAIM-402.md)'s two feedbacks, the fixed-preference arm as

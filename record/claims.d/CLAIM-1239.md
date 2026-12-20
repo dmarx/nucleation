@@ -60,7 +60,7 @@ summary: >-
   Normativity'); the owner adopted it on
   2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1239: Contract-like relations govern deviation
 
@@ -136,7 +136,7 @@ notes that a contract "requiring impossible performance could instead
 induce resource exhaustion, deceptive reporting or cascading failure."
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: SYNTHESIS-125 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-125 — Proposed; cited with their standing -->
 
 Two points that the revision of the manuscript's Article 2 left for this
 entry.

@@ -63,7 +63,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-772 RETRO-004 — Proposed or Draft; the claim objected to and the case -->
+<!-- pattern-ok-file: retired-citations CLAIM-772, RETRO-004 — Proposed or Draft; the claim objected to and the case -->
 
 # CLAIM-789: Exact copying conserves staleness
 

@@ -52,7 +52,7 @@ summary: >-
   "productive pressure" on [CLAIM-1437](CLAIM-1437.md) (which A cites by its code on main). The wording is A's (ChatGPT, in the exchange "Explain
   Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1476 CLAIM-1437 THEORY-126 THEORY-1286 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1476, CLAIM-1437, THEORY-126, THEORY-1286 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1479: Affective communication can reshape how the receiver appraises, not only what it pursues
 

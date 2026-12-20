@@ -32,8 +32,8 @@ summary: >-
   identity but states neither limit nor remedy, apparently by
   inadvertence.
 ---
-<!-- inactive-ok-file: CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-138 — Proposed; open, and cited as the later uses of this claim, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-138 — Proposed; open, and cited as the later uses of this claim, not as settled -->
 
 # CLAIM-011: Correspondence must be independently anchored
 

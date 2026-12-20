@@ -59,10 +59,10 @@ summary: >-
   return is part of the best policy. The wording is A's with the filer's
   numbers; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1758 CLAIM-1771 TERM-236 THEORY-2075 THEORY-2318 THEORY-2428 THEORY-2432 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: ARG-120 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1758, CLAIM-1771, TERM-236, THEORY-2075, THEORY-2318, THEORY-2428, THEORY-2432, THEORY-2444, THEORY-2447, THEORY-2452, THEORY-2455, THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-120 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-756: Acquisitions valued by effects on later ones
 
@@ -121,22 +121,22 @@ No status change.
 The second share of the exchange (2026-11-19) adds U34 to U39. At A80 ChatGPT proposed this claim's test: a compositional task family, f = h∘g, where learners matched on first-stage performance (structured, memorizing, shortcut) are compared on the cost of later acquiring h∘g, with an intervention that disrupts the learned representation of g to show it mediates the saving. The owner answered (U37): "I think the pretraining literature ought to already demonstrate this for us." ChatGPT agreed (A82): the basic phenomenon, prior learning making later learning cheaper, is "established background, not ... the novelty we need to prove", and the sharper question is "when the same historically acquired organization both lowers the cost of some future acquisitions and raises the cost of others", which is [CLAIM-754](CLAIM-754.md)'s and [CLAIM-758](CLAIM-758.md)'s. It cited two works, registered and unread: McDermott and colleagues on structure-inducing pre-training ([LIT-2847](../literature.d/LIT-2847.md)) and Anguita and colleagues on how pretraining shapes inductive bias in fine-tuning ([LIT-2861](../literature.d/LIT-2861.md)). If they show what is cited, the claim's possibility has real instances; the claim is about valuation, which they would not test. No status change.
 
 ## Note of 2026-11-19: the pretraining works, read
-<!-- inactive-ok-file: THEORY-2072 THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2072, THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
 
 The two works cited after the owner's point at U37 (that the pretraining literature ought to show acquired organization making later learning cheaper) were read. They carry less than that. Anguita and colleagues ([THEORY-2077](../theory.d/THEORY-2077.md); [NOTE-2159](../notes.d/NOTE-2159.md)) give an analytical instance: pretrained features lower the sample cost of fine-tuning where the tasks' features overlap, and beat training from scratch in one deep-network comparison. McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md); [NOTE-2138](../notes.d/NOTE-2138.md)) measure final downstream performance, with one convergence curve and no threshold or budget, so at most a weak instance. Neither bears on the claim's own content, valuation by effect on later acquisitions. The owner's point stands as a reasonable expectation that these two works do not yet bear out in cost terms; a reading of work that measures sample or compute cost to a threshold would. No status change.
 
 ## Note of 2026-11-19: Brown and colleagues, and Howard and Ruder, read
-<!-- inactive-ok-file: THEORY-2062 THEORY-2084 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2062, THEORY-2084 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The readings the owner asked for after the earlier note ([LEAD-009](../leads.d/LEAD-009.md)). Howard and Ruder ([THEORY-2084](../theory.d/THEORY-2084.md), corroborates; [NOTE-2141](../notes.d/NOTE-2141.md)) are the first work on record to measure prior learning lowering the cost of a later acquisition to a stated level: with 100 labelled examples their pretrained and fine-tuned model "matches the performance of training from scratch with 10× and 20× more data" on IMDb and AG. That is the claim's premise in cost terms, and the owner's point at U37 borne out. Qualified: the saving is joint between pretraining and the fine-tuning method, which the comparison does not separate, and pretraining is not counted as cost ("it only needs to be performed once"). Brown and colleagues ([THEORY-2062](../theory.d/THEORY-2062.md), corroborates; [NOTE-2160](../notes.d/NOTE-2160.md)) are evidence of a different kind: pretraining makes in-context learning, which is learning of the model running in an episode ([TERM-131](../terms.d/TERM-131.md), version 2), cheap, with a rough exchange rate of fewer than eight demonstrations against a BERT-Large fine-tuned on 125,000 examples on SuperGLUE. The comparisons are across model sizes and across systems, not one model with and without pretraining. Neither touches the claim's own content, valuing an acquisition by its effect on others. No status change.
 
 ## Note of 2026-11-19: the data-scheduling readings, read
-<!-- inactive-ok-file: THEORY-2057 THEORY-2065 THEORY-2071 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2057, THEORY-2065, THEORY-2071 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Six works read for [LEAD-002](../leads.d/LEAD-002.md), the owner's suggestion that ordering experiments have this claim's shape. Two add evidence for the premise with the earlier acquisition's cost counted, which ULMFiT ([THEORY-2084](../theory.d/THEORY-2084.md)) did not. Hu and colleagues ([THEORY-2071](../theory.d/THEORY-2071.md), corroborates): a short formal-language first phase lets a 1B model reach its baseline's final loss with 33 per cent fewer total tokens, the first phase included; a matched natural-language first phase gets much of the saving. Chen and colleagues ([THEORY-2065](../theory.d/THEORY-2065.md), corroborates): at a fixed total budget, mixing a target skill's prerequisites in reaches a loss threshold in about a third fewer steps, though by co-acquisition, not one then the other. Bengio and colleagues ([THEORY-2057](../theory.d/THEORY-2057.md), corroborates) give the claim's pattern in final-error terms: easier shapes, poor alone, belong to the best policy within a fixed budget ([CASE-295](../cases.d/CASE-295.md)'s shape). Gururangan and colleagues, Liu and colleagues, and Feng and colleagues measure final performance: relevant earlier training helps, irrelevant hurts, specialized data early beats late, and developmental order within one corpus barely matters. None tests the claim's own content, valuing an acquisition by its effect on others. No status change.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: ARG-122 THEORY-2058 THEORY-2059 THEORY-2060 THEORY-2064 THEORY-2069 THEORY-2074 THEORY-2076 THEORY-2081 THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-122, THEORY-2058, THEORY-2059, THEORY-2060, THEORY-2064, THEORY-2069, THEORY-2074, THEORY-2076, THEORY-2081, THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Fifteen works read for [LEAD-008](../leads.d/LEAD-008.md). Two add evidence for the premise in
 cost terms (corroborates). Hernandez and colleagues ([THEORY-2059](../theory.d/THEORY-2059.md)):
@@ -160,7 +160,7 @@ effect on later ones, the accounting this claim says is missing. None
 tests the claim's own content. No status change.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2086 THEORY-2087 THEORY-2088 THEORY-2089 THEORY-2090 THEORY-2091 THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2086, THEORY-2087, THEORY-2088, THEORY-2089, THEORY-2090, THEORY-2091, THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Four of the eight task-composition readings add evidence for the premise
 (corroborates): a transplanted subnetwork for a shared subtask lowers
@@ -177,7 +177,7 @@ grokked modules raise later cost as often as they lower it
 valuation. No status change.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2095 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094, THEORY-2095 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The owner proposed Kuhn as corroborating theory. Structure
 ([THEORY-2094](../theory.d/THEORY-2094.md), corroborates) and "Second Thoughts on Paradigms"
@@ -192,7 +192,7 @@ the claim's own content, valuation by effect on later acquisitions. No
 status change.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 An instance of the premise, nothing on valuation ([THEORY-2305](../theory.d/THEORY-2305.md);
 [NOTE-2415](../notes.d/NOTE-2415.md)): features learned on an auxiliary task lower the samples a

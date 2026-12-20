@@ -37,7 +37,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1725 CLAIM-1731 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1725, CLAIM-1731 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2456: Reinforcement learning from verifiable outcome rewards alone can elicit long reasoning, with reflection and verification emerging during training
 

@@ -29,7 +29,7 @@ summary: >-
   them is the owner's call. The wording is the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: CLAIM-1426 CLAIM-1433 CLAIM-1385 — Proposed, Open or new; the entries this lead would advance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1426, CLAIM-1433, CLAIM-1385 — Proposed, Open or new; the entries this lead would advance -->
 
 # LEAD-299: Read the work on heightened meaningfulness under psychedelics, against apophany: meaning attribution, the noetic quality and false insights, relaxed beliefs, and psilocybin as a model of early psychosis
 

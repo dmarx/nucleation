@@ -50,7 +50,7 @@ summary: >-
   freedom space alone leaves it open. Proposed until an independent
   classification and a second test exist.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-1556: Freedom–constraint pairs fall into 50 types
 

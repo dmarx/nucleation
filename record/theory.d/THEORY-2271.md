@@ -36,7 +36,7 @@ summary: >-
   far the case meets ETI criteria. It is the application of [LIT-188](../literature.d/LIT-188.md)'s
   sketch, not a test of it.
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed; the companion paper whose sketch this applies -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed; the companion paper whose sketch this applies -->
 
 # THEORY-2271: Neolithic was a transition in individuality
 

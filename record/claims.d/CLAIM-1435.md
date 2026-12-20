@@ -58,8 +58,8 @@ summary: >-
   predictions are the assistant's (Claude, in this session). Adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1447 — new; the cover-control claim the cure rests on -->
-<!-- inactive-ok-file: CLAIM-196 CLAIM-317 CLAIM-037 CLAIM-417 — Proposed or new; the base case, its empirical half, the contextuality definition, and the reading cited -->
+<!-- pattern-ok-file: retired-citations CLAIM-1447 — new; the cover-control claim the cure rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-196, CLAIM-317, CLAIM-037, CLAIM-417 — Proposed or new; the base case, its empirical half, the contextuality definition, and the reading cited -->
 
 # CLAIM-1435: A self can be contextual: pairwise-consistent roles with no global presentation
 

@@ -46,7 +46,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1728 CLAIM-1522 CLAIM-1726 — Proposed; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1728, CLAIM-1522, CLAIM-1726 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1899: A concern can sustain intense political mobilization without the mobilization realizing it
 

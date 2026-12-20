@@ -51,7 +51,7 @@ summary: >-
 bounds:
 - CLAIM-334
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed; the reading of Jennings 2026 this corrects -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed; the reading of Jennings 2026 this corrects -->
 
 # THEORY-1333: Large-scale contexts constrain without new powers
 

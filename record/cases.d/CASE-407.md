@@ -47,7 +47,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1043 THEORY-2305 CLAIM-1011 — Proposed; the claim this run grounds, the reading whose setup it uses, the verdict it illustrates, and the identity it is read with -->
+<!-- pattern-ok-file: retired-citations CLAIM-1043, THEORY-2305, CLAIM-1011 — Proposed; the claim this run grounds, the reading whose setup it uses, the verdict it illustrates, and the identity it is read with -->
 
 # CASE-407: Function-preserving rescaling before fine-tuning
 

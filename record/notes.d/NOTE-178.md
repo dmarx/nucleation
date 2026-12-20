@@ -37,7 +37,7 @@ summary: >-
   epistemically. Fourth, quasi-dualities motivate a "geometric view" on
   which models are charts on a successor theory's moduli space.
 ---
-<!-- inactive-ok-file: LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
 
 # NOTE-178: De Haro & Butterfield — Philosophy and Physics of Duality
 

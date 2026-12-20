@@ -36,11 +36,11 @@ summary: >-
   function from the dynamics and tells it from mere contribution to
   persistence, and an account of what a standard needs beyond it.
 ---
-<!-- inactive-ok-file: CLAIM-1940 — Proposed; cited with its standing by A28 of "Wars of the Roses" -->
-<!-- inactive-ok-file: THEORY-2268 CLAIM-987 CLAIM-989 CLAIM-988 ARG-217 — Proposed; Leffler's reading and the three readings of the test, filed for LEAD-158 -->
-<!-- inactive-ok-file: THEORY-220 THEORY-071 THEORY-628 CLAIM-648 — Proposed; the record's route to self-generated norms -->
+<!-- pattern-ok-file: retired-citations CLAIM-1940 — Proposed; cited with its standing by A28 of "Wars of the Roses" -->
+<!-- pattern-ok-file: retired-citations THEORY-2268, CLAIM-987, CLAIM-989, CLAIM-988, ARG-217 — Proposed; Leffler's reading and the three readings of the test, filed for LEAD-158 -->
+<!-- pattern-ok-file: retired-citations THEORY-220, THEORY-071, THEORY-628, CLAIM-648 — Proposed; the record's route to self-generated norms -->
 
-<!-- inactive-ok-file: QUESTION-007 — Deferred; set aside with the authenticity line, and cited to say where the cross-agent half went -->
+<!-- pattern-ok-file: retired-citations QUESTION-007 — Deferred; set aside with the authenticity line, and cited to say where the cross-agent half went -->
 
 # QUESTION-128: Does the record's organizational account give a path to normativity from first principles: can norms of function and failure be defined from an organization's own dynamics, and what more do practical and moral authority need?
 
@@ -132,8 +132,7 @@ derivation." The relational form of the judgments at every rung is
 
 ## Note of 2026-11-12: the designer's norm in the alarm cases, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-block: THEORY-217 — Proposed; readings cited with their standing -->
+<!-- pattern-ok-block: retired-citations CASE-240 — filed from the same exchange, Proposed -->
 The owner's smoke detector ([CASE-243](../cases.d/CASE-243.md)) and debugging test
 ([CASE-240](../cases.d/CASE-240.md)), from the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07), are the
 plainest cases on the record of a norm of function and failure that is
@@ -158,7 +157,7 @@ nothing on this question. The question stays Open.
 
 ## Note of 2026-11-12: a study of endogenous revision, at the review of [#483](https://github.com/dmarx/nucleation/issues/483)
 
-<!-- inactive-ok-block: CASE-241 THEORY-1646 — filed in this pull request, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-241, THEORY-1646 — filed in this pull request, Proposed -->
 The review of [#483](https://github.com/dmarx/nucleation/issues/483) the owner relayed on 2026-11-12 found that the two-profile forager ([CASE-241](../cases.d/CASE-241.md))
 "compares two criteria, not endogenous norm formation", and asked for a
 forager whose criterion of failure is revisable. The proposed study is
@@ -198,7 +197,7 @@ relationships have moral authority". The question is unchanged.
 
 ## Note of 2026-11-22: Millikan and the SEP survey, read
 
-<!-- inactive-ok-block: THEORY-2235 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
+<!-- pattern-ok-block: retired-citations THEORY-2235 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
 The selection-based route to the third rung, representational norms,
 is now read: Millikan's biosemantics ([THEORY-2234](../theory.d/THEORY-2234.md)) and the SEP
 survey of teleological theories of content ([THEORY-2235](../theory.d/THEORY-2235.md)), both now
@@ -255,7 +254,7 @@ Open.
 
 ## Note of 2026-11-22: the forager run, [LEAD-177](../leads.d/LEAD-177.md)
 
-<!-- inactive-ok-block: CLAIM-1141 CLAIM-1110 — new or Proposed; the run of CASE-239, the design itself, and the claims drawn from it -->
+<!-- pattern-ok-block: retired-citations CLAIM-1141, CLAIM-1110 — new or Proposed; the run of CASE-239, the design itself, and the claims drawn from it -->
 [CASE-239](../cases.d/CASE-239.md)'s forager was run as [CASE-421](../cases.d/CASE-421.md). A learner that forms its
 warnings from its own energy account, with no feature-to-failure mapping
 supplied, revised which features count where a change needed it
@@ -268,7 +267,7 @@ design's main threat asks ([CLAIM-1110](../claims.d/CLAIM-1110.md)). The questio
 
 ## Note of 2026-11-23: at the synthesis review
 
-<!-- inactive-ok-block: CLAIM-1110 CLAIM-1141 CLAIM-920 — Proposed or new; the run and its readings -->
+<!-- pattern-ok-block: retired-citations CLAIM-1110, CLAIM-1141 — Proposed or new; the run and its readings -->
 The synthesis review of 2026-11-23 asked whether an integration across this
 question's answers is held in parts and stated by no entry. It is stated:
 in this question's own body (A16's verdict and ladder) and its notes, and in

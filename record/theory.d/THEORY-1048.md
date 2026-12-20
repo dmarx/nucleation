@@ -65,8 +65,8 @@ summary: >-
   on a peroxide-removing community. The dependence it produces is one-way,
   from beneficiaries to helpers, and involves no collective.
 ---
-<!-- inactive-ok-file: THEORY-1235 — Proposed; filed beside this reading by the twenty-fourth status review: the hypothesis itself, whether it is true -->
-<!-- inactive-ok-file: THEORY-141 — Open, Deferred or Proposed; the question this bears on and the accounts set beside it, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1235 — Proposed; filed beside this reading by the twenty-fourth status review: the hypothesis itself, whether it is true -->
+<!-- pattern-ok-file: retired-citations THEORY-141 — Open, Deferred or Proposed; the question this bears on and the accounts set beside it, nothing here rests on them -->
 # THEORY-1048: Leaky functions are lost by individual selection
 
 ## Source

@@ -29,7 +29,7 @@ summary: >-
   harm is to autonomy, which it always carries even when beneficent,
   without being wrong in every case.
 ---
-<!-- inactive-ok-file: THEORY-040 CLAIM-016 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-040, CLAIM-016 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
 
 # NOTE-745: Susser, Roessler and Nissenbaum — Technology, autonomy, and manipulation
 

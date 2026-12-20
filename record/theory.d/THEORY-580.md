@@ -38,7 +38,7 @@ summary: >-
   The quantum switches witness indefinite order only relative to an ambient
   space with known no-signalling constraints, not absolutely.
 ---
-<!-- inactive-ok-file: LIT-813 — Superseded; the withdrawn predecessor whose results this paper proves -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn predecessor whose results this paper proves -->
 
 # THEORY-580: Causal explainability is a linear program
 

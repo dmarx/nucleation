@@ -51,7 +51,7 @@ summary: >-
   without evidence of it. Read so, `complements` is right on content. A
   proposal: it is a reading of [CLAIM-139](CLAIM-139.md), not what A218 says.
 ---
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded; the two theses this reading relates, read as worded, which is what it reads -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded; the two theses this reading relates, read as worded, which is what it reads -->
 
 # CLAIM-223: Survival is recovery; showing it is probing
 

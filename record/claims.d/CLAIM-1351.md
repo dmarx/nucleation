@@ -44,7 +44,7 @@ summary: >-
   the next." Both tie operative purpose to [CLAIM-030](CLAIM-030.md) and [CLAIM-482](CLAIM-482.md). The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1445 SYNTHESIS-091 THEORY-666 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1445, SYNTHESIS-091, THEORY-666 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1351: Senses of purpose come apart
 

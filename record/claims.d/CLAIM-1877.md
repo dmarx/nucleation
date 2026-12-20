@@ -46,7 +46,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1519 DISTINCTION-007 CLAIM-1515 — Proposed; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1519, DISTINCTION-007, CLAIM-1515 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1877: Personalized advertising removes the shared object a population needs to scrutinize a campaign collectively, while the advertiser keeps the aggregate view
 

@@ -43,7 +43,7 @@ summary: >-
   ends. The wording is A's (ChatGPT, at A23 of the exchange "Parasitic life
   strategies").
 ---
-<!-- inactive-ok-file: CASE-310 CLAIM-868 CLAIM-660 CASE-244 CLAIM-661 — Proposed; the manipulated-will pair, its claim, and the parasite claim and case this extends -->
+<!-- pattern-ok-file: retired-citations CASE-310, CLAIM-868, CLAIM-660, CASE-244, CLAIM-661 — Proposed; the manipulated-will pair, its claim, and the parasite claim and case this extends -->
 
 # CASE-485: The conscious host
 

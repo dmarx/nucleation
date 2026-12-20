@@ -105,19 +105,19 @@ summary: >-
 bears_on:
 - QUESTION-391
 ---
-<!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-2291 THEORY-2300 THEORY-2301 THEORY-2292 THEORY-2298 THEORY-2279 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 THEORY-2276 ARG-220 — Proposed or new; the reading of Ott and Antonsen for LEAD-094 and the verdict filed from it -->
-<!-- inactive-ok-file: THEORY-2199 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
-<!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-473 — Proposed, Open, Rejected, Deferred or new; cited in the note of U15–U23, as open -->
-<!-- inactive-ok-file: CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
-<!-- inactive-ok-file: THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
-<!-- inactive-ok-file: CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
-<!-- inactive-ok-file: CLAIM-805 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
-<!-- inactive-ok-file: ARG-125 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-1094 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2291, THEORY-2300, THEORY-2301, THEORY-2292, THEORY-2298, THEORY-2279 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1058, CLAIM-1088, THEORY-2276, ARG-220 — Proposed or new; the reading of Ott and Antonsen for LEAD-094 and the verdict filed from it -->
+<!-- pattern-ok-file: retired-citations THEORY-2199 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
+<!-- pattern-ok-file: retired-citations CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-473 — Proposed, Open, Rejected, Deferred or new; cited in the note of U15–U23, as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-805 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
+<!-- pattern-ok-file: retired-citations ARG-125 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1094 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
 
 # CLAIM-478: Rate differences make structure
 

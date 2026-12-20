@@ -37,8 +37,8 @@ summary: >-
   Named in the curation entry of 2026-11-14 (094408) and [NOTE-1080](../notes.d/NOTE-1080.md). Filed
   by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-415 CLAIM-426 CLAIM-694 — Proposed, Skimmed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-415, CLAIM-426, CLAIM-694 — Proposed, Skimmed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-092: Read the single unread works under central entries
 

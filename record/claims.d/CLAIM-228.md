@@ -94,8 +94,8 @@ summary: >-
 ---
 <!-- ref::uses-file: TERM-021 — applied unnamed: the D_obs this claim restates is context-indexed distribution matching -->
 <!-- ref::uses-file: TERM-043 — applied unnamed: D_obs is the computable component of the profile of directed distortions -->
-<!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as the claim whose measure this restates -->
-<!-- inactive-ok-file: CLAIM-258 — Proposed; open, cited for its point that Blackwell's order needs a common parameter -->
+<!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claim whose measure this restates -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; open, cited for its point that Blackwell's order needs a common parameter -->
 
 # CLAIM-228: Procedure-level D_obs is informative
 

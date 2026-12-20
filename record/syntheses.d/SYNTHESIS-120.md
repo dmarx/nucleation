@@ -108,12 +108,12 @@ bears_on:
 - QUESTION-514
 - QUESTION-510
 ---
-<!-- inactive-ok-file: THEORY-2194 THEORY-2203 THEORY-2199 ARG-200 — Unavailable, Deferred, Proposed or new; the Mermin–Wagner neighbours and their argument, 2026-11-22 -->
-<!-- inactive-ok-file: ARG-169 THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: CLAIM-802 CLAIM-823 CLAIM-833 ARG-126 ARG-137 ARG-130 ARG-142 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
-<!-- inactive-ok-file: CLAIM-798 CLAIM-842 CLAIM-847 CLAIM-848 CLAIM-804 CLAIM-816 ARG-153 CLAIM-808 ARG-138 CLAIM-843 CLAIM-844 ARG-139 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: SYNTHESIS-034 SYNTHESIS-030 SYNTHESIS-029 — Proposed or new; accounts this one sits beside -->
-<!-- inactive-ok-file: THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2194, THEORY-2203, THEORY-2199, ARG-200 — Unavailable, Deferred, Proposed or new; the Mermin–Wagner neighbours and their argument, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-169, THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations CLAIM-802, CLAIM-823, CLAIM-833, ARG-126, ARG-137, ARG-130, ARG-142 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
+<!-- pattern-ok-file: retired-citations CLAIM-798, CLAIM-842, CLAIM-847, CLAIM-848, CLAIM-804, CLAIM-816, ARG-153, CLAIM-808, ARG-138, CLAIM-843, CLAIM-844, ARG-139 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-034, SYNTHESIS-030, SYNTHESIS-029 — Proposed or new; accounts this one sits beside -->
+<!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # SYNTHESIS-120: Drawing new distinctions: parts held, stages open
 

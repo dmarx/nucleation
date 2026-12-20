@@ -41,7 +41,7 @@ summary: >-
   "Parasitic life strategies"); the point about the record's terms is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's term for domination, cited as the vocabulary the question is asked in -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's term for domination, cited as the vocabulary the question is asked in -->
 # QUESTION-616: Does it change whether a relationship is exploitation, whether it is excused, or what the exploited may do, when exploiting the other is a precondition of the exploiter's existence?
 
 ## Why it is a question

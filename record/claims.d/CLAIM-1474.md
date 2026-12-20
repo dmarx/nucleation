@@ -66,7 +66,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1376 THEORY-1278 THEORY-1286 THEORY-126 — Proposed; the held entries set beside this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-1376, THEORY-1278, THEORY-1286, THEORY-126 — Proposed; the held entries set beside this claim -->
 
 # CLAIM-1474: Inter-level affective communication translates significance between action repertoires
 

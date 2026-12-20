@@ -49,7 +49,7 @@ Controlled runs, one per condition, at small scale; fine-tuning with
 seeds; final loss after a fixed budget; schedule confound unaddressed.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2068 THEORY-2076 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2068, THEORY-2076 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Blakeney and colleagues ([THEORY-2068](THEORY-2068.md)) qualify the reading of late code
 most directly: a late phase heavy in code and domain data raises code and

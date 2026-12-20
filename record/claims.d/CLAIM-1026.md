@@ -58,7 +58,7 @@ summary: >-
   over either if the case was ascertained by fame. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-332 — Proposed; the thesis whose defeater is priced here -->
+<!-- pattern-ok-file: retired-citations CLAIM-332 — Proposed; the thesis whose defeater is priced here -->
 
 # CLAIM-1026: One adopted line cannot settle the defeater
 

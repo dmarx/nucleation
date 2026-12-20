@@ -24,7 +24,7 @@ summary: >-
   cognition is brain-bound as a contingent fact, and human-plus-tool systems
   are too motley for a science.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
 
 # NOTE-368: Adams & Aizawa — The bounds of cognition
 

@@ -25,7 +25,7 @@ summary: 'The owner''s question of 2026-11-23, under the dialectic regime, promp
   regularized; the two answers filed for it are the assistant''s.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1074 CLAIM-1153 — Proposed or Open; the terms of the question and its answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-1074, CLAIM-1153 — Proposed or Open; the terms of the question and its answers -->
 
 # QUESTION-521: Is there a principled distinction between a collective that is a pseudo-self and an ecosystem of such collectives that is not one, or is the difference a function of the order or scale from which the system is analyzed?
 
@@ -62,5 +62,5 @@ family, so that the distinction is the analyst's.
 
 ## Note of 2026-11-23: criteria that might divide the cases
 
-<!-- inactive-ok-block: CLAIM-1048 CLAIM-1126 CLAIM-1172 — Proposed or new; the criteria, the answer they come near and the objection they meet -->
+<!-- pattern-ok-block: retired-citations CLAIM-1048, CLAIM-1126, CLAIM-1172 — Proposed or new; the criteria, the answer they come near and the objection they meet -->
 A64b of the exchange's branch of 2026-11-23 08:51 proposed five criteria for a pseudo-self ([CLAIM-1048](../claims.d/CLAIM-1048.md)), which bears on this question. Integration alone does not divide pseudo-self from ecosystem, given [CLAIM-1172](../claims.d/CLAIM-1172.md). Consequential governance (authority allocated among the members' contributions) and reflexive revisability (the rules of inquiry taken as its object) might, since an ecosystem does neither; that is near [CLAIM-1126](../claims.d/CLAIM-1126.md)'s answer. Like the criteria already filed, they are stated without a regime, so [CLAIM-1153](../claims.d/CLAIM-1153.md)'s relativity applies to them. The note is the assistant's (Claude, in this session); adopting it is the owner's call.

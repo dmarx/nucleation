@@ -31,7 +31,7 @@ summary: >-
   only verbal. It is a conceptual argument over published data; no
   experiment is run.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 
 # NOTE-367: Dennett & Kinsbourne — Time and the Observer
 

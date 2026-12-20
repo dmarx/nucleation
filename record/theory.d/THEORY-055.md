@@ -90,8 +90,8 @@ summary: >-
 answers:
 - QUESTION-044
 ---
-<!-- inactive-ok-file: THEORY-2595 — new, filed by the lead's run of 2026-12-08 from the reading -->
-<!-- inactive-ok-file: THEORY-057 THEORY-045 THEORY-056 — Proposed; the rival and the neighbours, stated as such -->
+<!-- pattern-ok-file: retired-citations THEORY-2595 — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- pattern-ok-file: retired-citations THEORY-057, THEORY-045, THEORY-056 — Proposed; the rival and the neighbours, stated as such -->
 
 # THEORY-055: Appraisal elicits emotion as action readiness
 

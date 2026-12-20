@@ -28,8 +28,8 @@ summary: >-
   lack evidence.
 ---
 
-<!-- inactive-ok-file: THEORY-055 — Proposed; the record's appraisal account, named because the paper presupposes one -->
-<!-- inactive-ok-file: THEORY-057 — Proposed; Barrett's population view, named as the rival explanation of convergence -->
+<!-- pattern-ok-file: retired-citations THEORY-055 — Proposed; the record's appraisal account, named because the paper presupposes one -->
+<!-- pattern-ok-file: retired-citations THEORY-057 — Proposed; Barrett's population view, named as the rival explanation of convergence -->
 
 # NOTE-552: Towards a Theory of Collective Emotions
 

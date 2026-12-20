@@ -68,8 +68,8 @@ summary: >-
   Carmichael case reaches the record secondhand, so it stays Proposed. It
   says nothing about overlaps, covers or gluing; that is [CLAIM-196](CLAIM-196.md)'s.
 ---
-<!-- inactive-ok-file: THEORY-406 — Proposed; the reading of boyd this claim grounds in, resting on the same skim -->
-<!-- inactive-ok-file: CLAIM-196 — Proposed; the claim this was split from, which rests on it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-406 — Proposed; the reading of boyd this claim grounds in, resting on the same skim -->
+<!-- pattern-ok-file: retired-citations CLAIM-196 — Proposed; the claim this was split from, which rests on it, cited as open -->
 
 # CLAIM-317: Networked media collapse kept-apart audiences
 
@@ -126,7 +126,7 @@ status change.
 
 ## Note of 2026-11-26: tautology, and where the content is
 
-<!-- inactive-ok-block: CLAIM-1435 — new; the claim this note points to -->
+<!-- pattern-ok-block: retired-citations CLAIM-1435 — new; the claim this note points to -->
 
 A consequence drawn in [CLAIM-1435](CLAIM-1435.md): collapse that brings three
 audiences into pairwise contact can make a presentation incoherent though
@@ -136,7 +136,7 @@ claim's "the presentations collide" does not yet name. No status change.
 
 ## Note of 2026-11-26: what the management manages
 
-<!-- inactive-ok-block: CLAIM-1447 — new; the claim this note points to -->
+<!-- pattern-ok-block: retired-citations CLAIM-1447 — new; the claim this note points to -->
 
 [CLAIM-1447](CLAIM-1447.md) rests on this claim. It reads the management this claim
 describes ("people keep them apart and script the occasions where they must

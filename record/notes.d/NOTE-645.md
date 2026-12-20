@@ -46,9 +46,9 @@ summary: >-
   noncontextual (probabilities above .56 and .08), on very small counts.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; cited for what this reading bears on, not as settled -->
-<!-- inactive-ok-file: CASE-318 — Proposed; the LEAD-014 pilot, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-037 CLAIM-044 — Proposed; open, and cited as open: the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading bears on, not as settled -->
+<!-- pattern-ok-file: retired-citations CASE-318 — Proposed; the LEAD-014 pilot, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-037, CLAIM-044 — Proposed; open, and cited as open: the claims this reading bears on -->
 
 # NOTE-645: On the Quantum-like Contextuality of Ambiguous Phrases
 

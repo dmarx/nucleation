@@ -39,8 +39,8 @@ summary: >-
   account is not a no-cognition design. Limit: scalp EEG, two percepts that
   differ in integration itself, and an OKN decoder trained on report.
 ---
-<!-- inactive-ok-file: CLAIM-643 THEORY-094 — Proposed; the claim this reading corroborates and the account whose diagnosis it states -->
-<!-- inactive-ok-file: ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-643, THEORY-094 — Proposed; the claim this reading corroborates and the account whose diagnosis it states -->
+<!-- pattern-ok-file: retired-citations ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
 
 # THEORY-2602: Feedback information tracks bistable percepts without report
 

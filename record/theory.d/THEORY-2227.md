@@ -38,7 +38,7 @@ summary: >-
   perceptual change from awareness of the change, not experience from
   access. Proposed until confirmed.
 ---
-<!-- inactive-ok-file: THEORY-094 — Proposed; the account this reading tests -->
+<!-- pattern-ok-file: retired-citations THEORY-094 — Proposed; the account this reading tests -->
 
 # THEORY-2227: Frontoparietal rivalry activity tracks report
 

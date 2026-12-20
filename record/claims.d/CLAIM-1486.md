@@ -51,7 +51,7 @@ summary: >-
   The wording is A's (ChatGPT, in the exchange "Explain Questions Answer
   Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1484 CLAIM-1487 CLAIM-1490 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1484, CLAIM-1487, CLAIM-1490 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1486: Hedonic feedback and curation both reweight later selection by what was consumed
 

@@ -58,7 +58,7 @@ summary: >-
   responsibility". Interpretive. Filed by the assistant (Claude, in this
   session) in the owner's terms; the claim is the owner's.
 ---
-<!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations THEORY-1813 — Proposed, filed 2026-11-12 -->
 
 # CLAIM-657: Two non-censoring routes to normative ignorance
 
@@ -159,7 +159,7 @@ adopting what it reports is the owner's call.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §11
 
-<!-- inactive-ok-file: CLAIM-1501 CLAIM-1436 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1501, CLAIM-1436 — Proposed; the entries this note of 2026-12-06 names -->
 
 A13 §11 (A's voice, on the owner's U10) lists seven suppression mechanisms
 and what each compromises:

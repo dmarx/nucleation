@@ -69,8 +69,8 @@ summary: >-
   For SDM and the fly, the record's SDM recall account and its LSH
   account offer candidate thresholds of a different shape.
 ---
-<!-- inactive-ok-file: THEORY-2694 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
-<!-- inactive-ok-file: THEORY-106 — Proposed; the accounts the random-features and SDM threads are set against -->
+<!-- pattern-ok-file: retired-citations THEORY-2694 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
+<!-- pattern-ok-file: retired-citations THEORY-106 — Proposed; the accounts the random-features and SDM threads are set against -->
 
 # QUESTION-120: Beyond distances and sparse recovery, whose thresholds share a sufficiency proof and not a necessity proof, when the record meets a random linear map that keeps what a later stage needs, in random features for kernels, the superposition toy model's bound and phase changes, and the expand-and-threshold codes of sparse distributed memory and the fly, is it one concentration-of-measure fact applied to different families, and does each threshold count the same thing?
 

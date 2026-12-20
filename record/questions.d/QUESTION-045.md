@@ -28,7 +28,7 @@ summary: >-
   and [CLAIM-018](../claims.d/CLAIM-018.md). [THEORY-058](../theory.d/THEORY-058.md), [THEORY-050](../theory.d/THEORY-050.md), [THEORY-052](../theory.d/THEORY-052.md) and [THEORY-053](../theory.d/THEORY-053.md) answer
   it in part; the body gives each one's limit.
 ---
-<!-- inactive-ok-file: THEORY-2242 THEORY-2243 THEORY-2244 — new, Proposed, Deferred or Unfetched; the works and readings of LEAD-032 cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2242, THEORY-2243, THEORY-2244 — new, Proposed, Deferred or Unfetched; the works and readings of LEAD-032 cited in the note of 2026-11-22 -->
 
 # QUESTION-045: Is a mental disorder that outlasts its trigger a protective lock-in at the individual scale, a regime kept stable by behaviour that blocks its own disconfirmation while the capacity to leave it degrades, and does cutting the maintaining link, with the regime's content held fixed, produce lasting change?
 
@@ -184,7 +184,7 @@ The question is unchanged and stays Open. Both its routes are now
 specified more exactly, and neither has been run.
 
 ## Note of 2026-11-22: Zidda and colleagues, read for [LEAD-106](../leads.d/LEAD-106.md)
-<!-- inactive-ok-block: THEORY-2277 — new; the reading filed by the lead search of 2026-11-22 -->
+<!-- pattern-ok-block: retired-citations THEORY-2277 — new; the reading filed by the lead search of 2026-11-22 -->
 
 Background, not evidence for the lock-in. [THEORY-2277](../theory.d/THEORY-2277.md) reports a gaze
 bias in PTSD, against trauma-exposed controls, toward a trauma cue and

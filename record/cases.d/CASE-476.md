@@ -49,7 +49,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1969 — Proposed; the claim the check checks -->
+<!-- pattern-ok-file: retired-citations CLAIM-1969 — Proposed; the claim the check checks -->
 
 # CASE-476: Numeric check of siphons, self-replicable siphons and RAF sets on the production-cycle model
 

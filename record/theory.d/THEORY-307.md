@@ -43,7 +43,7 @@ summary: >-
   into independent parts. Exact for the type-cases; the fit to brains is
   qualitative.
 ---
-<!-- inactive-ok-file: CLAIM-176 CLAIM-180 CLAIM-179 — Proposed; the claims this account bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-176, CLAIM-180, CLAIM-179 — Proposed; the claims this account bears on, open -->
 
 # THEORY-307: Adaptation needs parts separated by constancies
 

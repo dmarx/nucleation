@@ -65,10 +65,10 @@ summary: >-
 bears_on:
 - QUESTION-505
 ---
-<!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: TERM-144 — Proposed; the term filed on the name Gibrat -->
-<!-- inactive-ok-file: THEORY-2183 THEORY-2182 ARG-183 — Proposed, Skimmed or new; the neighbours' readings of 2026-11-22 and the argument on them -->
-<!-- inactive-ok-file: CLAIM-830 CLAIM-795 CLAIM-803 THEORY-2150 ARG-140 — Proposed or new; claims filed with this one from the same exchange, and the reading and argument of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173, THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations TERM-144 — Proposed; the term filed on the name Gibrat -->
+<!-- pattern-ok-file: retired-citations THEORY-2183, THEORY-2182, ARG-183 — Proposed, Skimmed or new; the neighbours' readings of 2026-11-22 and the argument on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-830, CLAIM-795, CLAIM-803, THEORY-2150, ARG-140 — Proposed or new; claims filed with this one from the same exchange, and the reading and argument of 2026-11-21 -->
 
 # CLAIM-824: Growth with a floor gives a power-law tail
 

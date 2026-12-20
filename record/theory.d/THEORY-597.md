@@ -31,7 +31,7 @@ summary: >-
   difficulty, and causation is self-attributed, with a causality score of
   2 or more built into inclusion.
 ---
-<!-- inactive-ok-file: THEORY-051 THEORY-458 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-051, THEORY-458 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-597: Meditation difficulties arise outside retreats
 

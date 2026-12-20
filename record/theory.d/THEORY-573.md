@@ -38,8 +38,8 @@ summary: >-
   integration is causal. No study cited measures unity of experience. The
   LIT is itself Proposed; this account carries its promotion condition.
 ---
-<!-- inactive-ok-file: THEORY-063 THEORY-096 THEORY-523 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
-<!-- inactive-ok-file: LIT-190 — Proposed: read in full and unproven; this account states the hypothesis at the strength the reading gives it -->
+<!-- pattern-ok-file: retired-citations THEORY-063, THEORY-096, THEORY-523 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations LIT-190 — Proposed: read in full and unproven; this account states the hypothesis at the strength the reading gives it -->
 
 # THEORY-573: Pooled fluency signals help unify experience
 

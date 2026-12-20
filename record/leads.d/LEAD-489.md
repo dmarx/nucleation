@@ -38,7 +38,7 @@ summary: >-
   this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1978 — Proposed; the correction-budget hierarchy a retroactive bound would be prior art for -->
+<!-- pattern-ok-file: retired-citations CLAIM-1978 — Proposed; the correction-budget hierarchy a retroactive bound would be prior art for -->
 
 # LEAD-489: Read Demaine, Iacono and Langerman on retroactive data structures, with Chen et al., Chung et al., Kaplan et al. and Naor and Teague, for what revising a past costs beyond correcting the present
 

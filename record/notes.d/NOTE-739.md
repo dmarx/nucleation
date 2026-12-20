@@ -35,7 +35,7 @@ summary: >-
   family I_α trades InfoNCE's bias against NWJ's variance, and none of them
   gives low bias and low variance when MI is large and the batch small.
 ---
-<!-- inactive-ok-file: THEORY-001 NOTE-233 — Proposed or Superseded; a theory that cites this paper, and the skim this reading replaces -->
+<!-- pattern-ok-file: retired-citations THEORY-001, NOTE-233 — Proposed or Superseded; a theory that cites this paper, and the skim this reading replaces -->
 
 # NOTE-739: Poole et al. — On Variational Bounds of Mutual Information
 

@@ -52,7 +52,7 @@ summary: >-
   examples are elementary. It does not say [THEORY-174](../theory.d/THEORY-174.md) is wrong, which is
   about no-signalling models.
 ---
-<!-- inactive-ok-file: CLAIM-105 — Proposed; cited for the reading of its headline these examples bear on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; cited for the reading of its headline these examples bear on, open -->
 
 # CLAIM-245: Recoding can create or erase contextuality
 

@@ -46,7 +46,7 @@ summary: >-
   measures out from A's text and added nothing else. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- pattern-ok-file: retired-citations CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 # CASE-285: Oversight against speed of irreversibility
 

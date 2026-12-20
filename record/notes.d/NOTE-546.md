@@ -32,7 +32,7 @@ summary: >-
   otherwise", and Frankfurt says it is compatible with determinism.
 ---
 
-<!-- inactive-ok-file: THEORY-118 THEORY-119 THEORY-040 — Proposed; the theories this reading bears on, named in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-118, THEORY-119, THEORY-040 — Proposed; the theories this reading bears on, named in prose -->
 
 # NOTE-546: Alternate Possibilities and Moral Responsibility
 

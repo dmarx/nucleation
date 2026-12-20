@@ -64,9 +64,9 @@ summary: >-
 bears_on:
 - QUESTION-045
 ---
-<!-- inactive-ok-file: THEORY-050 THEORY-048 — Proposed; the inflexibility account, named to say the two are compatible, and the implementation account, named for the cross-level loops -->
-<!-- inactive-ok-file: THEORY-2242 THEORY-2243 THEORY-2244 — new, Proposed or Deferred; the works and readings of LEAD-032 cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-069 — Proposed; named as the record's measured case of a transition with hysteresis and critical slowing, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-050, THEORY-048 — Proposed; the inflexibility account, named to say the two are compatible, and the implementation account, named for the cross-level loops -->
+<!-- pattern-ok-file: retired-citations THEORY-2242, THEORY-2243, THEORY-2244 — new, Proposed or Deferred; the works and readings of LEAD-032 cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; named as the record's measured case of a transition with hysteresis and critical slowing, not leaned on -->
 
 # THEORY-058: Disorders are causal loops, not latent causes
 

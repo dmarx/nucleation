@@ -31,7 +31,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1700 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1700 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
 # LEAD-386: Test the argument for justificatory stewardship against the literature on professional ethics, epistemic dependence, collective responsibility, maintenance and repair
 

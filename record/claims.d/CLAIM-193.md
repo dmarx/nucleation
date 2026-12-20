@@ -93,7 +93,7 @@ complements:
 bears_on:
 - QUESTION-031
 ---
-<!-- inactive-ok-file: CLAIM-142 CLAIM-204 CLAIM-206 CLAIM-209 CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-142, CLAIM-204, CLAIM-206, CLAIM-209, CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-193: Beyond kernel symmetry, the analyst decides
 

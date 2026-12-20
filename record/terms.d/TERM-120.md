@@ -34,7 +34,7 @@ summary: >-
   on 2026-11-13 from the items the first filing left. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1866 CLAIM-680 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1866, CLAIM-680 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # TERM-120: value-constituting limit
 

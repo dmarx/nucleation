@@ -55,10 +55,10 @@ summary: >-
 superseded_by:
 - CLAIM-1573
 ---
-<!-- inactive-ok-file: CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- pattern-ok-file: retired-citations CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
-<!-- inactive-ok-file: CLAIM-1302 until 2027-02-28 — Superseded; a premise this claim depends on (`rests_on`), restated in the owner's terms; this claim is itself superseded -->
-<!-- inactive-ok-file: CLAIM-1344 CLAIM-1304 CLAIM-1242 — Proposed; the owner's feed and journal, A's claims on the memory and the tag, and the assistant's claim on what lives on the host -->
+<!-- pattern-ok-file: retired-premises, retired-citations CLAIM-1302 until 2027-02-28 — Superseded; a premise this claim depends on (`rests_on`), restated in the owner's terms; this claim is itself superseded -->
+<!-- pattern-ok-file: retired-citations CLAIM-1344, CLAIM-1304, CLAIM-1242 — Proposed; the owner's feed and journal, A's claims on the memory and the tag, and the assistant's claim on what lives on the host -->
 
 # CLAIM-1321: Only judgements need keeping as feed memory
 

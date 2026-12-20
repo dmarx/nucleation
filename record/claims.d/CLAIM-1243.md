@@ -57,7 +57,7 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-044 CLAIM-151 CLAIM-430 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-044, CLAIM-151, CLAIM-430 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # CLAIM-1243: Three kinds of relational uncertainty
 

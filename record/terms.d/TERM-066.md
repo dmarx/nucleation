@@ -112,7 +112,7 @@ draws_on:
 - THEORY-859
 - THEORY-860
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # TERM-066: interpretive capture
 
@@ -253,7 +253,7 @@ meaning" is a mild, non-captured cousin; the paper does not claim capture.
 
 ## Note of 2026-11-27: an instance in training
 
-<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 [CLAIM-1438](../claims.d/CLAIM-1438.md) uses this term for the evaluation in training on human approval, when it is driven by the model being evaluated: by its agreement, its flattery, or its editing of the evaluation's record. No change to this term.
 

@@ -31,9 +31,9 @@ summary: >-
   target or a validation against a known contrast. Granted, because it
   is a reading of the record. It does not say footing cannot be measured.
 ---
-<!-- inactive-ok-file: CLAIM-084 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-014 — Proposed; open, cited for their defeat conditions, not as settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-084 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-014 — Proposed; open, cited for their defeat conditions, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-227: No validated measure of footing or stance
 

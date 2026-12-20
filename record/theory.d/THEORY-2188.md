@@ -36,7 +36,7 @@ summary: >-
   Grounds [CLAIM-798](../claims.d/CLAIM-798.md)'s weak reading and gives nothing toward its strong one
   ([ARG-189](../arguments.d/ARG-189.md)).
 ---
-<!-- inactive-ok-file: CLAIM-798 ARG-189 — Proposed or new; the claim this reading grounds and the argument for it -->
+<!-- pattern-ok-file: retired-citations CLAIM-798, ARG-189 — Proposed or new; the claim this reading grounds and the argument for it -->
 
 # THEORY-2188: InfoNCE converges to a convex free energy
 

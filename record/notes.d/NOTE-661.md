@@ -36,8 +36,8 @@ summary: >-
   heavy-tailed spectra and LASSO-rate scaling laws.
 ---
 
-<!-- inactive-ok-file: THEORY-106 — Proposed; its scope is compared with this paper's interpolation peak -->
-<!-- inactive-ok-file: THEORY-085 — Proposed; named as an analogous outlier-and-bulk account -->
+<!-- pattern-ok-file: retired-citations THEORY-106 — Proposed; its scope is compared with this paper's interpolation peak -->
+<!-- pattern-ok-file: retired-citations THEORY-085 — Proposed; named as an analogous outlier-and-bulk account -->
 
 # NOTE-661: Single-Head Attention in High Dimensions
 

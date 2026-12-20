@@ -22,8 +22,8 @@ summary: >-
   imposed separately at each level, a macro description can have higher EI than the micro one. Whether that gain survives a single
   intervention distribution, and whether the EI peak marks where causation happens, is open.
 ---
-<!-- inactive-ok-file: THEORY-787 — Rejected on 2026-10-30; the causal thesis this question was filed to test, cited as such -->
-<!-- inactive-ok-file: ARG-041 — Proposed or Open; the record's own answer, its argument and the case split off, cited in the note of 2026-10-30 -->
+<!-- pattern-ok-file: retired-citations THEORY-787 — Rejected on 2026-10-30; the causal thesis this question was filed to test, cited as such -->
+<!-- pattern-ok-file: retired-citations ARG-041 — Proposed or Open; the record's own answer, its argument and the case split off, cited in the note of 2026-10-30 -->
 
 # QUESTION-204: Does a macro description's effective-information advantage survive when the same intervention distribution over micro states is used at both levels, and does the EI-optimal level agree with an independent interventionist test of which level the effects track?
 

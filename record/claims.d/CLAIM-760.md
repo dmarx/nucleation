@@ -77,8 +77,8 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1554 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: THEORY-2030 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1554 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations THEORY-2030 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-760: Cheaper is not work saved
 

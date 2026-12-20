@@ -87,10 +87,10 @@ summary: >-
 complements:
 - CLAIM-518
 ---
-<!-- inactive-ok-file: THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CASE-228 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1813 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations CASE-228 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 # CLAIM-348: No coarse-graining is normatively adequate per se
 
@@ -360,6 +360,6 @@ to be read. The claim is unchanged. The wording of this note is the assistant's 
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
-<!-- inactive-ok-file: TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A12 §9 (ChatGPT) cites this claim and [CASE-110](../cases.d/CASE-110.md) accurately, M(w₁) = M(w₂) while V_i(w₁) ≠ V_i(w₂), and reads organizational empathy as "a capacity to preserve or recover **constituent-relative distinctions that disappear under the whole's ordinary coarse-graining**", with the qualification that representing every distinction is infeasible and the question is "whether it maintains means of discovering and acting upon those distinctions that matter under justified normative standards". The term is [TERM-204](../terms.d/TERM-204.md). An application, not new evidence. The reading is the assistant's (Claude, in this session). No status change.

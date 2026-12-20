@@ -26,7 +26,7 @@ summary: >-
   and fails on institutional acts. What all illocutions share is an
   overt intention meant to be understood.
 ---
-<!-- inactive-ok-file: CLAIM-221 CLAIM-151 — Proposed or Open; the objection, claim, question and cases this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-221, CLAIM-151 — Proposed or Open; the objection, claim, question and cases this reading bears on, open -->
 
 # NOTE-736: Strawson — Intention and Convention in Speech Acts
 

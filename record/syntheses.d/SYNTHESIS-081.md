@@ -51,7 +51,7 @@ summary: >-
   asks how the criteria relate. The line's account is built over it. It
   adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-161 CLAIM-174 CLAIM-209 CLAIM-332 SYNTHESIS-054 SYNTHESIS-057 THEORY-079 THEORY-080 — Proposed; components' relations and citations, and the other lines' accounts that also set out some of its components, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-161, CLAIM-174, CLAIM-209, CLAIM-332, SYNTHESIS-054, SYNTHESIS-057, THEORY-079, THEORY-080 — Proposed; components' relations and citations, and the other lines' accounts that also set out some of its components, with their standing -->
 
 # SYNTHESIS-081: Criteria for naming a structure, relation open
 

@@ -21,7 +21,7 @@ summary: >-
   local sections; the manuscript keeps it as the special case with a
   shared ambient space (§2).
 ---
-<!-- inactive-ok-file: TERM-002 — Superseded; the term that replaced this one, itself since superseded, cited as history -->
+<!-- pattern-ok-file: retired-citations TERM-002 — Superseded; the term that replaced this one, itself since superseded, cited as history -->
 
 # TERM-022: communicative object (constraint regions)
 

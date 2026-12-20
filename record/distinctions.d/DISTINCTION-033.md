@@ -63,7 +63,7 @@ summary: >-
   by the assistant.
 ---
 
-<!-- inactive-ok-file: CLAIM-1168 — Proposed; the division between common drivers and regenerated variables that supplies the criterion -->
+<!-- pattern-ok-file: retired-citations CLAIM-1168 — Proposed; the division between common drivers and regenerated variables that supplies the criterion -->
 
 # DISTINCTION-033: Suffering adversity together and regulating it together are different routes to a collective
 

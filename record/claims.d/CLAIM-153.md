@@ -54,7 +54,7 @@ complements:
 - CLAIM-534
 - CLAIM-618
 ---
-<!-- inactive-ok-file: CLAIM-163 — Proposed; the open objection this result partly answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Proposed; the open objection this result partly answers -->
 
 # CLAIM-153: Self-incoherence as monodromy over three contexts
 
@@ -114,17 +114,17 @@ class." The two senses of frustration are kept apart in [TERM-060](../terms.d/TE
 A12 §2.3 of the exchange (2026-11-06 to 07) studies three phase demands: A and B in phase, B and C in phase, C and A in antiphase (offsets 0, 0, π). That is this claim's three-context minimal obstruction at Φ = π. A's compromise configuration (0, π/3, 2π/3) has energy 3/2, which is this claim's closed form min_k 3(1 − cos((2πk − Φ)/3)) at Φ = π. The reader reran it: gradient descent from 60 random starts always ends at 1.5, with two mirror minima (k = 1, 2) and each edge violated by π/3. A did not cite this claim, and A12 §2.4 calls the circle-valued case "a natural next step", though the record holds it here and in [THEORY-1082](../theory.d/THEORY-1082.md). Supports; no status change.
 
 ## Note of 2026-11-07: two contexts can suffice outside a sheaf, from "Individuation, Possibility, and Disposition"
-<!-- inactive-ok-block: CLAIM-623 CASE-224 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CLAIM-623, CASE-224 — filed from the same exchange, Proposed -->
 
 In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07; https://chatgpt.com/share/6aee7a9b-f13c-83e9-a865-6a29c2c3ff7e), A29 §4 gives a presheaf of realizable observations in which two contexts that agree on their overlap fail to glue ([CASE-224](../cases.d/CASE-224.md), [CLAIM-623](CLAIM-623.md)). This claim's result, that two contexts always glue and an obstruction needs three, is for its torsor sheaf and stands. The case shows only that outside a sheaf two contexts can suffice. No status changes.
 
 ## Note of 2026-11-22: Bačić, Schaub, Kurths and Witthaut, read
-<!-- inactive-ok-file: THEORY-2247 CLAIM-935 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2247, CLAIM-935 — Proposed; filed by LEAD-023 -->
 
 Bačić and colleagues ([THEORY-2247](../theory.d/THEORY-2247.md); [NOTE-2338](../notes.d/NOTE-2338.md); [LIT-2253](../literature.d/LIT-2253.md)) generalize the cycle condition this claim uses, "the accumulated phase differences around each independent cycle must be equal to an integer multiple of 2π", to phases on cells of any dimension, as A said at A12. Their couplings carry no offsets, so their case is this claim's Φ = 0. What they add bears on the energy readout: with zero monodromy, stable states of nonzero winding exist once a cycle has five or more units. [CLAIM-935](CLAIM-935.md) draws the consequence: this claim's statement about the minimum holds for the global minimum, and on five or more contexts a local minimization can stop at a twisted state of positive energy with no obstruction present (checked numerically). On three contexts, this claim's minimal model, the readout is safe. It also gives the cover-refinement point under "What it does not say" a concrete form. Qualifies the readout, not the claim; no status change.
 
 ## Note of 2026-11-22: Manik, Timme and Witthaut, read
-<!-- inactive-ok-file: THEORY-2248 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2248 — Proposed; filed by LEAD-023 -->
 
 Manik, Timme and Witthaut ([THEORY-2248](../theory.d/THEORY-2248.md); [NOTE-2339](../notes.d/NOTE-2339.md); [LIT-2267](../literature.d/LIT-2267.md)) give the graph case of the Bačić reading above. They split phase locking as this claim splits coherence: a linear local condition (flow conservation at each node) whose solutions differ by cycle flows, and a global condition, "the phase differences over every simple cycle ... must add up to an integer multiple of 2π". Their rings with four or fewer nodes have one stable locked state, which corroborates [CLAIM-935](CLAIM-935.md)'s threshold. Their "geometric frustration" (Definition 8: conserved flows exist, consistent phases do not) has no offsets on the couplings and is a third sense beside this claim's monodromy and [TERM-060](../terms.d/TERM-060.md)'s; it is not this claim's obstruction. No status change.
 
@@ -134,7 +134,7 @@ Background from Battiston and colleagues' review ([NOTE-2348](../notes.d/NOTE-23
 
 ## Note of 2026-11-26: tautology, and where the content is
 
-<!-- inactive-ok-block: CLAIM-1435 — new; the claim this note points to -->
+<!-- pattern-ok-block: retired-citations CLAIM-1435 — new; the claim this note points to -->
 
 Applied to presented selves in [CLAIM-1435](CLAIM-1435.md): roles consistent on every
 pairwise meeting occasion, with no global presentation around a cycle of

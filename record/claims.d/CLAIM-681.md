@@ -60,7 +60,7 @@ summary: >-
   Filed on 2026-11-13 from the items the first filing left. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-680 THEORY-1845 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-680, THEORY-1845 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CLAIM-681: Time surrendered to necessity limits freedom
 

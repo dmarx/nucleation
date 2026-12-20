@@ -39,7 +39,7 @@ summary: >-
   simulation. It is a whole-system number over fixed components: it does
   not find units or boundaries.
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-097 THEORY-063 — Proposed; the block criterion and the block-duration finding this measure is compared with, and the dynamic-core account named for lineage -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-097, THEORY-063 — Proposed; the block criterion and the block-duration finding this measure is compared with, and the dynamic-core account named for lineage -->
 
 # THEORY-262: Complexity peaks with segregated integration
 

@@ -57,7 +57,7 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1088 — Proposed; the claim this corroborates and its live objection, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1088 — Proposed; the claim this corroborates and its live objection, cited with their standing -->
 
 # CLAIM-1633: Fast relaxation keeps a moving relation within M/a; bifurcation makes slow modes
 

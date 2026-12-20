@@ -49,7 +49,7 @@ summary: >-
   alternative to Rolston and Smith.
 ---
 
-<!-- inactive-ok-file: THEORY-2645 THEORY-2646 — Proposed or new; filed or cited by the runs of 2026-12-09 on a species' value -->
+<!-- pattern-ok-file: retired-citations THEORY-2645, THEORY-2646 — Proposed or new; filed or cited by the runs of 2026-12-09 on a species' value -->
 
 # THEORY-2647: Species have instrumental and subjective final value but neither inherent worth nor natural historical value, so they are not sacred and may sometimes be let go extinct
 

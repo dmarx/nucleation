@@ -42,8 +42,8 @@ summary: >-
   felt/unfelt levels are proposals. "Felt" here means attended and
   reportable, not phenomenal, and fluency is not offered as affect.
 ---
-<!-- inactive-ok-file: LIT-190 — Proposed; the other fluency reading, named in Connections -->
-<!-- inactive-ok-file: THEORY-045 THEORY-057 THEORY-093 THEORY-500 — Proposed; neighbouring accounts named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-190 — Proposed; the other fluency reading, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-057, THEORY-093, THEORY-500 — Proposed; neighbouring accounts named in Connections, not leaned on -->
 
 # THEORY-662: Fluency is inferred processing precision
 

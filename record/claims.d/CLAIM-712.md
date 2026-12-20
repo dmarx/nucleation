@@ -63,8 +63,8 @@ summary: >-
   not a theory of fair attribution. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: CASE-277 ARG-112 CLAIM-707 CLAIM-708 THEORY-1915 — filed from the exchange "Assess Depp Heard Abuse" or its reviews, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CASE-277, ARG-112, CLAIM-707, CLAIM-708, THEORY-1915 — filed from the exchange "Assess Depp Heard Abuse" or its reviews, Proposed -->
 
 # CLAIM-712: Traceability does not settle fair attribution
 

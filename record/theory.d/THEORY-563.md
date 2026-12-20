@@ -62,7 +62,7 @@ summary: >-
 corroborates:
 - CLAIM-355
 ---
-<!-- inactive-ok-file: THEORY-036 THEORY-043 THEORY-103 THEORY-415 THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-036, THEORY-043, THEORY-103, THEORY-415, THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-563: Consciousness is a coarse real pattern
 

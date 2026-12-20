@@ -23,7 +23,7 @@ summary: >-
   recurring touchstone (A205) and then silently dropped from the drafts;
   retired here by status rather than left as a promise nobody kept.
 ---
-<!-- inactive-ok-file: QUESTION-019 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations QUESTION-019 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CASE-014: Microsoft, as the philosophical target
 

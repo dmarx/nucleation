@@ -36,8 +36,8 @@ summary: >-
   alternative-possibilities conditions but not the core incompatibilist
   condition, which concerns an action's causal history.
 ---
-<!-- inactive-ok-file: THEORY-316 — Proposed; the account filed from this reading -->
-<!-- inactive-ok-file: THEORY-040 THEORY-119 — Proposed; the accounts this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-316 — Proposed; the account filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-040, THEORY-119 — Proposed; the accounts this reading bears on, open -->
 
 # NOTE-823: Pereboom — Living without Free Will
 

@@ -62,7 +62,7 @@ summary: >-
   The wording is A's (ChatGPT, at A21 of the exchange "Wars of the Roses");
   the criterion and the test are the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-425 CLAIM-415 — Proposed; the sides as the record states them -->
+<!-- pattern-ok-file: retired-citations CLAIM-425, CLAIM-415 — Proposed; the sides as the record states them -->
 
 # DISTINCTION-030: Fusion and differentiation are both close connection, told apart by whether the relationship sets the terms of response
 

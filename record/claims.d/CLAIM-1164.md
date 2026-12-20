@@ -44,8 +44,8 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; the thesis this reading bears on, cited as under test -->
-<!-- inactive-ok-file: CLAIM-1176 CASE-417 CLAIM-1166 CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the thesis this reading bears on, cited as under test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1176, CASE-417, CLAIM-1166, CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1164: BERT anaphora data cannot settle the verdicts
 

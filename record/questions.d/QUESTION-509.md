@@ -24,7 +24,7 @@ summary: >-
   that the conclusions the sweep under [ADR-136](../decisions.d/ADR-136.md) left without an entry
   "don't look useless". The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-037 — Rejected, Deferred or new; the history this question carries -->
+<!-- pattern-ok-file: retired-citations ARG-037 — Rejected, Deferred or new; the history this question carries -->
 
 # QUESTION-509: How common is signalling in language data, once it is estimated without the bias that makes plug-in signalling positive when the true marginals agree?
 

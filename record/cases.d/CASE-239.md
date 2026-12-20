@@ -56,8 +56,8 @@ summary: >-
   the assistant's (Claude, in this session), from the review's request;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-241 CASE-240 — filed in this pull request, Proposed -->
-<!-- inactive-ok-file: THEORY-220 THEORY-1646 THEORY-628 — Proposed; readings cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-241, CASE-240 — filed in this pull request, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-220, THEORY-1646, THEORY-628 — Proposed; readings cited with their standing -->
 
 # CASE-239: Forager learning its own failure criteria
 
@@ -166,7 +166,7 @@ toward the boundary, is what the warning margin approximates.
 
 ## Note of 2026-11-22: run
 
-<!-- inactive-ok-block: CLAIM-1141 CLAIM-1110 — new; the run of this design and the claims drawn from it -->
+<!-- pattern-ok-block: retired-citations CLAIM-1141, CLAIM-1110 — new; the run of this design and the claims drawn from it -->
 Built and run for [LEAD-177](../leads.d/LEAD-177.md) as [CASE-421](CASE-421.md), with all five arms, three
 changes, two learning rules, a features-only freeze and two replacements of
 the viability variable. The learner beat arm 5 where the change needed a new

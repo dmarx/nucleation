@@ -39,7 +39,7 @@ summary: >-
   theorem it states has a proof and the inference it describes an
   implementation.
 ---
-<!-- inactive-ok-file: ARG-209 ARG-208 CLAIM-965 CLAIM-949 — Proposed or Rejected; the arguments and counter filed from this reading, and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations ARG-209, ARG-208, CLAIM-965, CLAIM-949 — Proposed or Rejected; the arguments and counter filed from this reading, and the claims it bears on -->
 
 # THEORY-2259: Refinement types keep ML inference decidable
 
@@ -89,7 +89,7 @@ It parallels [CLAIM-783](../claims.d/CLAIM-783.md)'s result that descriptors can
 with σ and τ has σ ∧ τ, inhabited by its value.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->
 
 A contrast from the same line of work. Davies and Pfenning
 ([THEORY-2260](THEORY-2260.md); [NOTE-2351](../notes.d/NOTE-2351.md)), citing this paper as [7], drop its
@@ -103,7 +103,7 @@ later system gives up, and the programmer states per function what this
 one read off. No change.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 The later account (no edge). Rondon, Kawaguchi and Jhala 2008
 ([THEORY-2262](THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) cite this paper as where "The notion of

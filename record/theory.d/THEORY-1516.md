@@ -64,7 +64,7 @@ summary: >-
 bears_on:
 - QUESTION-431
 ---
-<!-- inactive-ok-file: THEORY-1549 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1549 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1516: Glucocorticoids invariably suppress the HPA axis
 

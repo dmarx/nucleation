@@ -30,7 +30,7 @@ summary: >-
   behaviour therapy is "inadequate", and ACT's acceptance, defusion and
   values are given RFT readings explicitly labelled heuristic.
 ---
-<!-- inactive-ok-file: THEORY-051 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 
 
 # NOTE-430: Relational Frame Theory: Some Implications for Understanding and Treating Human Psychopathology

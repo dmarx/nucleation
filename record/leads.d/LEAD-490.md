@@ -37,8 +37,8 @@ summary: >-
   (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1974 — Proposed; its clause that recursive misalignment needs no private ownership is what the lead tests -->
-<!-- inactive-ok-file: CASE-495 — Proposed; the captive-market case Swanson and Katzenstein ground -->
+<!-- pattern-ok-file: retired-citations CLAIM-1974 — Proposed; its clause that recursive misalignment needs no private ownership is what the lead tests -->
+<!-- pattern-ok-file: retired-citations CASE-495 — Proposed; the captive-market case Swanson and Katzenstein ground -->
 
 # LEAD-490: Read Bayer and Pozen, Burkhardt, Dippel and Poyker, Galinato and Rohla, and Swanson and Katzenstein for whether the incentive to incarcerate follows how a provider is paid or who owns it
 

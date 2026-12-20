@@ -74,7 +74,7 @@ summary: >-
   the present misses the stored norms. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-167 THEORY-257 LIT-005 — Proposed; the block criterion tested, the claim on one-way drive it is read with, the dynamical-independence reading, and Bourrat's paper -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167, THEORY-257, LIT-005 — Proposed; the block criterion tested, the claim on one-way drive it is read with, the dynamical-independence reading, and Bourrat's paper -->
 
 # CASE-347: Priced lagged block test on three populations
 

@@ -53,9 +53,9 @@ summary: >-
   function together. Interpretive. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-680 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: ARG-108 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: QUESTION-057 — Deferred; the authenticity line's question of avowal, cited for the boundary -->
+<!-- pattern-ok-file: retired-citations CLAIM-680 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-108 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations QUESTION-057 — Deferred; the authenticity line's question of avowal, cited for the boundary -->
 
 # CLAIM-689: Social origin does not discredit a want
 

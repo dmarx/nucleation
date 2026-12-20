@@ -28,10 +28,10 @@ summary: >-
   The MFQ-2 predicts criterion scales better than the MFQ-1.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test, which this paper criticizes by name for leaving out purity -->
-<!-- inactive-ok-file: THEORY-539 THEORY-613 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on them -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test, which this paper criticizes by name for leaving out purity -->
+<!-- pattern-ok-file: retired-citations THEORY-539, THEORY-613 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on them -->
 
-<!-- inactive-ok-file: LIT-496 — Proposed: the MAC-Q, filed in the same batch, the questionnaire this one would be compared with -->
+<!-- pattern-ok-file: retired-citations LIT-496 — Proposed: the MAC-Q, filed in the same batch, the questionnaire this one would be compared with -->
 
 
 # NOTE-398: Atari et al. 2023, the MFQ-2

@@ -61,7 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-211
 ---
-<!-- inactive-ok-file: THEORY-798 — Proposed; the wider hypothesis this entry's narrowing dropped, filed apart and extending this one -->
+<!-- pattern-ok-file: retired-citations THEORY-798 — Proposed; the wider hypothesis this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-175: Relative representations transfer only roughly
 

@@ -28,8 +28,8 @@ summary: >-
 illustrates:
 - CLAIM-240
 ---
-<!-- inactive-ok-file: CLAIM-240 — Proposed; the reply this case illustrates, open, and cited as open -->
-<!-- inactive-ok-file: CLAIM-244 CLAIM-128 — Proposed; the objection the claim answers and the relativity thesis it reconciles, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-240 — Proposed; the reply this case illustrates, open, and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-244, CLAIM-128 — Proposed; the objection the claim answers and the relativity thesis it reconciles, cited as open -->
 
 # CASE-067: The reception of Smith's The Vegetarian
 

@@ -34,10 +34,10 @@ summary: >-
   [CLAIM-873](../claims.d/CLAIM-873.md) and [CLAIM-874](../claims.d/CLAIM-874.md) argue the two answers as alternatives.
   The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-873 CLAIM-874 CASE-312 — new; filed with this term for LEAD-121 -->
-<!-- inactive-ok-file: TERM-066 — Proposed; interpretive capture, the condition independent scoring is meant to prevent, cited for its wording -->
-<!-- inactive-ok-file: CLAIM-851 CLAIM-831 — Proposed; null scoring, a different sense of scoring, named so as not to be confused with this one -->
-<!-- inactive-ok-file: THEORY-1927 — Proposed; Ensign et al., cited for independent arrival -->
+<!-- pattern-ok-file: retired-citations CLAIM-873, CLAIM-874, CASE-312 — new; filed with this term for LEAD-121 -->
+<!-- pattern-ok-file: retired-citations TERM-066 — Proposed; interpretive capture, the condition independent scoring is meant to prevent, cited for its wording -->
+<!-- pattern-ok-file: retired-citations CLAIM-851, CLAIM-831 — Proposed; null scoring, a different sense of scoring, named so as not to be confused with this one -->
+<!-- pattern-ok-file: retired-citations THEORY-1927 — Proposed; Ensign et al., cited for independent arrival -->
 
 # TERM-147: independent scoring
 

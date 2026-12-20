@@ -69,7 +69,7 @@ summary: >-
   defeaters include that it may say no more than PSPACE-completeness
   already does. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-111 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-111 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 
 # CLAIM-573: Substrates can share process structures
 

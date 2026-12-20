@@ -38,7 +38,7 @@ summary: >-
 bears_on:
 - QUESTION-140
 ---
-<!-- inactive-ok-file: THEORY-002 — Proposed; cited for context, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-002 — Proposed; cited for context, nothing here rests on them -->
 
 # THEORY-233: CKA and Bures bound each other by rank only
 

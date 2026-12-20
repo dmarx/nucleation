@@ -35,9 +35,9 @@ summary: >-
   texts. The claim that the Fisher is the only invariant metric is
   Chentsov's, cited and not held.
 ---
-<!-- inactive-ok-file: THEORY-2161 — new; the reading of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-078 — Proposed or Unavailable; named in Connections, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-2163 THEORY-2164 THEORY-2009 — Proposed readings; the first two filed 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2161 — new; the reading of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-078 — Proposed or Unavailable; named in Connections, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-2163, THEORY-2164, THEORY-2009 — Proposed readings; the first two filed 2026-11-21 -->
 
 # THEORY-082: Natural-gradient efficiency needs full-rank Fisher
 

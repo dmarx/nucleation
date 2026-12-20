@@ -202,14 +202,14 @@ summary: >-
   with this line's. The account adds nothing of its own; its standing is
   its components'.
 ---
-<!-- inactive-ok-file: SYNTHESIS-095 SYNTHESIS-092 SYNTHESIS-093 — Proposed; the split and its line rule, and the new line's account and part accounts, cited at version 5 -->
-<!-- inactive-ok-file: ARG-063 CASE-241 CLAIM-511 — Proposed; decisions, components and citations, with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-091 SYNTHESIS-094 — Proposed; the part accounts this account is built over -->
-<!-- inactive-ok-file: CLAIM-648 TERM-122 TERM-124 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-102 SYNTHESIS-099 SYNTHESIS-101 SYNTHESIS-098 SYNTHESIS-103 — filed at the interim synthesis review of 2026-11-17, Proposed -->
-<!-- inactive-ok-file: ARG-114 CLAIM-729 CASE-282 TERM-127 CASE-291 CLAIM-707 CLAIM-708 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: ARG-112 CASE-277 CLAIM-701 CLAIM-712 CLAIM-715 — Proposed; components, directly integrated entries and citations at version 7, with their standing -->
-<!-- inactive-ok-file: THEORY-1933 THEORY-1946 THEORY-1954 THEORY-1976 — readings of 2026-11-16 or 2026-11-18, Proposed; cited at version 7 as the support components have -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-095, SYNTHESIS-092, SYNTHESIS-093 — Proposed; the split and its line rule, and the new line's account and part accounts, cited at version 5 -->
+<!-- pattern-ok-file: retired-citations ARG-063, CASE-241, CLAIM-511 — Proposed; decisions, components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-091, SYNTHESIS-094 — Proposed; the part accounts this account is built over -->
+<!-- pattern-ok-file: retired-citations CLAIM-648, TERM-122, TERM-124 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-102, SYNTHESIS-099, SYNTHESIS-101, SYNTHESIS-098, SYNTHESIS-103 — filed at the interim synthesis review of 2026-11-17, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-114, CLAIM-729, CASE-282, TERM-127, CASE-291, CLAIM-707, CLAIM-708 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations ARG-112, CASE-277, CLAIM-701, CLAIM-712, CLAIM-715 — Proposed; components, directly integrated entries and citations at version 7, with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1933, THEORY-1946, THEORY-1954, THEORY-1976 — readings of 2026-11-16 or 2026-11-18, Proposed; cited at version 7 as the support components have -->
 
 # SYNTHESIS-038: Organizational normativity: four accounts mapped
 

@@ -49,7 +49,7 @@ summary: >-
   manuscript, not that it cannot fail as stated. It does not say error
   propagation is unimportant.
 ---
-<!-- inactive-ok-file: CLAIM-078 CLAIM-059 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-078, CLAIM-059 — Proposed; open, and cited as the claims this objection is to -->
 
 # CLAIM-208: Compositional criterion cannot fail
 

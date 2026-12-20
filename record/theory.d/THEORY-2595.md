@@ -51,7 +51,7 @@ summary: >-
   [CLAIM-283](../claims.d/CLAIM-283.md), which separates claimed precedence from granted authority,
   says how far it bears there.
 ---
-<!-- inactive-ok-file: THEORY-055 CLAIM-1437 — Proposed; Frijda's account, which this reading uses, and the claim it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-055, CLAIM-1437 — Proposed; Frijda's account, which this reading uses, and the claim it bears on -->
 
 # THEORY-2595: Emotional expressions commit the expresser because the emotion's action tendency has control precedence
 

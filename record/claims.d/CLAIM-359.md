@@ -69,9 +69,9 @@ summary: >-
   specification; this claim is about protecting the capacity to change it,
   which no protocol of that kind supplies.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
-<!-- inactive-ok-file: CLAIM-276 CLAIM-281 THEORY-135 THEORY-141 — Proposed; claims this one complements and cites, and readings that corroborate it, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-276, CLAIM-281, THEORY-135, THEORY-141 — Proposed; claims this one complements and cites, and readings that corroborate it, nothing here rests on them -->
 
 # CLAIM-359: Capture robustness lies in authority processes
 
@@ -290,7 +290,7 @@ Proposed. They were written on the day the fifteenth status review
 promoted it (version 2), and are of their time: the claim is Active.
 
 ## Note of 2026-11-23: both halves, in a run of the design
-<!-- inactive-ok-block: CLAIM-1091 CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1091, CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
 
 [CASE-415](../cases.d/CASE-415.md) runs [CASE-108](../cases.d/CASE-108.md). Both halves appear. A safeguard serving both:
 role-limited audit by evaluators with evidence of their own, judging

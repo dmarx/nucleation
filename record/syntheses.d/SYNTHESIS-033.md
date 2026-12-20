@@ -34,7 +34,7 @@ integrates:
 bears_on:
 - QUESTION-051
 ---
-<!-- inactive-ok-file: THEORY-286 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-286 — Proposed; components, citations and the decisions this account follows, with their standing -->
 
 # SYNTHESIS-033: What classification leaves in last layers is open
 

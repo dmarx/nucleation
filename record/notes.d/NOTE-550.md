@@ -31,7 +31,7 @@ summary: >-
   group is judged unintelligible (§6).
 ---
 
-<!-- inactive-ok-file: THEORY-043 — Proposed; the record's account of composed and decomposed minds, named for what this paper bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; the record's account of composed and decomposed minds, named for what this paper bears on -->
 
 # NOTE-550: List & Pettit — Group Agency and Supervenience
 

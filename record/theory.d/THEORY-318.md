@@ -48,8 +48,8 @@ bears_on:
 - QUESTION-040
 - QUESTION-196
 ---
-<!-- inactive-ok-file: CLAIM-1024 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
-<!-- inactive-ok-file: CLAIM-1711 CLAIM-1736 SYNTHESIS-111 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1024 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-1711, CLAIM-1736, SYNTHESIS-111 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-318: DP bounds max-information, hence overfitting
 

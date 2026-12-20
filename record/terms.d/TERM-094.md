@@ -51,7 +51,7 @@ draws_on:
 - THEORY-055
 - THEORY-2334
 ---
-<!-- inactive-ok-file: THEORY-055 THEORY-057 — Proposed; the account this term is separated from, its neighbour and its rival, and the term that builds on its marks -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-057 — Proposed; the account this term is separated from, its neighbour and its rival, and the term that builds on its marks -->
 
 # TERM-094: action readiness
 

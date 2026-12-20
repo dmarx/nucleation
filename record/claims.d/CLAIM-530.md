@@ -80,8 +80,8 @@ summary: >-
   produces, is a candidate that [CLAIM-522](CLAIM-522.md)'s one-variable model cannot
   express.
 ---
-<!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
 
 # CLAIM-530: Where maintenance is realized turns on parthood
 

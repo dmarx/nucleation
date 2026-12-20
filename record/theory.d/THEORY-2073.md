@@ -47,7 +47,7 @@ Eight classification tasks, five seeds, one base model; no learning
 curves; general pretraining not ablated.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2059 THEORY-2068 THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2059, THEORY-2068, THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Yıldız and colleagues ([THEORY-2083](THEORY-2083.md)) extend domain-adaptive pretraining
 to 159 domains with decoders: continuing through earlier domains beats

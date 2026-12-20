@@ -19,7 +19,7 @@ summary: >-
   earlier question of what makes a developmental trajectory just. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1644 CLAIM-729 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1644, CLAIM-729 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-576: How should independently justified normative principles apply to developmental histories and accessible organizational transformations, and how are responsibilities for those transformations allocated?
 

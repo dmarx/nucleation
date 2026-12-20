@@ -38,8 +38,8 @@ summary: >-
   stream direction passes the same test. One-dimensional fact patches and
   rank-1 edits are shown to be nearly interchangeable.
 ---
-<!-- inactive-ok-file: THEORY-1011 — Proposed; ROME's storage reading, cited as the hypothesis THEORY-282 bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-1026 — Proposed; Hase et al.'s account of why tracing and editing come apart, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1011 — Proposed; ROME's storage reading, cited as the hypothesis THEORY-282 bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1026 — Proposed; Hase et al.'s account of why tracing and editing come apart, cited as open -->
 
 # NOTE-782: Makelov, Lange and Nanda — an interpretability illusion for subspace activation patching
 

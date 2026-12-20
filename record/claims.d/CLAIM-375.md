@@ -86,8 +86,8 @@ summary: >-
 complements:
 - CLAIM-502
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); named in the history as the term of its time -->
-<!-- inactive-ok-file: CLAIM-285 — Proposed; the incentive thesis this construction was split from and that rests on it, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); named in the history as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-285 — Proposed; the incentive thesis this construction was split from and that rests on it, cited as open -->
 <!-- ref::uses-file: TERM-101 — the grants E_kj of the title and the one-hop rule, conferral through a maintained grant relation, are TERM-101's grant -->
 <!-- ref::uses-file: TERM-103 — a grant's effect on the ally's authority, Δ = b_i δ added to I_j and nothing else, is conferral in TERM-103's sense, of which the grant is the case -->
 

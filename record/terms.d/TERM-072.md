@@ -64,11 +64,11 @@ summary: >-
   the definition. Adopted 2026-10-29, with character and lineage read as
   relations among realizations.
 ---
-<!-- inactive-ok-file: TERM-118 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-627 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: ADR-050 — Proposed; claims, questions, terms, readings and decisions cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-137 CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the terms and claims filed with this one from the same exchange, cited as open, nothing here rests on their adoption -->
+<!-- pattern-ok-file: retired-citations TERM-118 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-627 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ADR-050 — Proposed; claims, questions, terms, readings and decisions cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the terms and claims filed with this one from the same exchange, cited as open, nothing here rests on their adoption -->
 
 # TERM-072: perspective
 

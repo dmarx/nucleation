@@ -45,7 +45,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1312 — Proposed or Open; the question, the alternative and the precedents -->
+<!-- pattern-ok-file: retired-citations CLAIM-1312 — Proposed or Open; the question, the alternative and the precedents -->
 
 # CLAIM-1261: The atlas as a manuscript of manuscripts
 

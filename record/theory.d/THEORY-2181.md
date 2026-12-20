@@ -40,7 +40,7 @@ summary: >-
   stretched exponential and a power law are hard to tell apart up to
   k = 1000. Proposed until an independent derivation confirms it.
 ---
-<!-- inactive-ok-file: CLAIM-817 CLAIM-806 ARG-184 — Proposed or new; the claims this reading grounds and the argument that says how -->
+<!-- pattern-ok-file: retired-citations CLAIM-817, CLAIM-806, ARG-184 — Proposed or new; the claims this reading grounds and the argument that says how -->
 
 # THEORY-2181: Only linear attachment gives a power law
 

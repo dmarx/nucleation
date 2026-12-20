@@ -31,7 +31,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2582 THEORY-2627 THEORY-2620 THEORY-2613 CLAIM-1963 — Proposed; the readings and claim filed by the readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2582, THEORY-2627, THEORY-2620, THEORY-2613, CLAIM-1963 — Proposed; the readings and claim filed by the readings run of 2026-12-08 -->
 
 # LEAD-395: Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance
 

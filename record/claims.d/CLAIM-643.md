@@ -57,8 +57,8 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-091 THEORY-094 THEORY-100 THEORY-023 THEORY-298 — Proposed; the readings that give each kind of evidence its limit, grounds of a Proposed claim -->
-<!-- inactive-ok-file: CLAIM-003 — Proposed; the claims QUESTION-048 says need the answer, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-091, THEORY-094, THEORY-100, THEORY-023, THEORY-298 — Proposed; the readings that give each kind of evidence its limit, grounds of a Proposed claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-003 — Proposed; the claims QUESTION-048 says need the answer, named, not leaned on -->
 
 # CLAIM-643: No evidence held separates experience from access
 

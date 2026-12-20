@@ -38,7 +38,7 @@ summary: >-
   Proposed for that reason. Its "there simply are no qualia at all" is a
   tactical choice of words by the author's endnote 2.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-095 THEORY-103 THEORY-507 THEORY-563 THEORY-633 THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-095, THEORY-103, THEORY-507, THEORY-563, THEORY-633, THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-415: Nothing has all the marks of qualia
 

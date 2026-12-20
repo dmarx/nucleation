@@ -50,7 +50,7 @@ summary: >-
   (Bénard convection), with no measurement.
 ---
 
-<!-- inactive-ok-file: THEORY-512 — Proposed; an account this reading answers, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-512 — Proposed; an account this reading answers, named in Connections, not leaned on -->
 
 # THEORY-2585: Phenomenal attunement is constituted diachronically by coupling to cultural practice
 

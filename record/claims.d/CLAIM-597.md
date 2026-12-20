@@ -91,7 +91,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CLAIM-597: Independent of founders, never of feeders
 

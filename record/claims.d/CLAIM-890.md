@@ -61,9 +61,9 @@ summary: >-
   institutional one. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-024 CLAIM-487 — Proposed; the objection and the gain this reading bears on, open -->
-<!-- inactive-ok-file: THEORY-076 — Proposed; held readings of what Bratman, Polski and Ostrom, and Basurto et al. propose, used for what the theories say, not for whether it is true -->
-<!-- inactive-ok-file: THEORY-048 — Proposed; Kendler's implement-or-replace relation, which QUESTION-056 already applies -->
+<!-- pattern-ok-file: retired-citations CLAIM-024, CLAIM-487 — Proposed; the objection and the gain this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-076 — Proposed; held readings of what Bratman, Polski and Ostrom, and Basurto et al. propose, used for what the theories say, not for whether it is true -->
+<!-- pattern-ok-file: retired-citations THEORY-048 — Proposed; Kendler's implement-or-replace relation, which QUESTION-056 already applies -->
 
 # CLAIM-890: Existing theories give Northstar's difference
 

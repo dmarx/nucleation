@@ -60,7 +60,7 @@ summary: >-
   permission) is the assistant's (Claude, in this session). The wording is
   A's (ChatGPT, at A5 of the exchange "Parasitic life strategies").
 ---
-<!-- inactive-ok-file: CLAIM-1698 — Proposed; the claim whose line on need bears on the third clause -->
+<!-- pattern-ok-file: retired-citations CLAIM-1698 — Proposed; the claim whose line on need bears on the third clause -->
 # CLAIM-1984: Innocence of constitution, harm in existence and no entitlement to the means of survival can hold together
 
 ## The claim

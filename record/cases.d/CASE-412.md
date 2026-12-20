@@ -62,7 +62,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-584 — Proposed or new; the claims this study illustrates or bears on, the simulator it extends, its novel-demand variant and the account that maps it -->
+<!-- pattern-ok-file: retired-citations CLAIM-584 — Proposed or new; the claims this study illustrates or bears on, the simulator it extends, its novel-demand variant and the account that maps it -->
 
 # CASE-412: Regulation model under six budget regimes
 

@@ -51,7 +51,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-354 THEORY-2028 THEORY-2048 — Proposed or new; cited in this filing of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-354, THEORY-2028, THEORY-2048 — Proposed or new; cited in this filing of 2026-11-22 -->
 
 # CLAIM-932: Transfer entropy misses pinned walls
 

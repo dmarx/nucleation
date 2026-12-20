@@ -47,7 +47,7 @@ summary: >-
   assistant's (Claude, in this session), from that note.
 ---
 
-<!-- inactive-ok-file: TERM-271 TERM-272 — Proposed; entries filed together in the relay from simple-substrate's manuscript-record experiment, or the claim they split -->
+<!-- pattern-ok-file: retired-citations TERM-271, TERM-272 — Proposed; entries filed together in the relay from simple-substrate's manuscript-record experiment, or the claim they split -->
 
 # DISTINCTION-039: The kernel under the policy followed is not the kernel under admissible revisions
 

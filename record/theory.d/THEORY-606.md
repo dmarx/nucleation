@@ -41,7 +41,7 @@ summary: >-
   worth preserving", no "person behind the mask") are asserted and are not
   part of this account.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-090 THEORY-093 THEORY-460 THEORY-490 THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-090, THEORY-093, THEORY-460, THEORY-490, THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-606: Disembodied chat agents aren't candidates
 

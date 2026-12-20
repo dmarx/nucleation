@@ -65,7 +65,7 @@ summary: >-
   [CLAIM-1287](CLAIM-1287.md) (narrow optimizers value weakening the constraints on them).
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1744 CLAIM-1813 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1744, CLAIM-1813 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1371: A purpose can govern its own reconsideration
 

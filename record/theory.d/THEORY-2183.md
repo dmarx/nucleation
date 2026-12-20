@@ -36,7 +36,7 @@ summary: >-
   It is the record's ground for [CLAIM-824](../claims.d/CLAIM-824.md)'s Kesten half, at second hand.
   Proposed until the reading is confirmed.
 ---
-<!-- inactive-ok-file: CLAIM-824 — Deferred or Proposed; Goldie, registered from this reading, and the claim it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-824 — Deferred or Proposed; Goldie, registered from this reading, and the claim it grounds -->
 
 # THEORY-2183: X = AX + B has a Pareto tail, index EA^κ = 1
 

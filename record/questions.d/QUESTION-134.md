@@ -33,8 +33,8 @@ summary: >-
   test for one mechanism of domination without defining domination as
   holding less authority.
 ---
-<!-- inactive-ok-file: CLAIM-919 — Proposed, filed 2026-11-22 by LEAD-016's study and cited in the note of that date -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-919 — Proposed, filed 2026-11-22 by LEAD-016's study and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # QUESTION-134: When influence decides access to learning opportunities, does the resulting feedback make a marginalized specialist lose its competence, so that it cannot recover influence even when its former niche becomes relevant again?
 
@@ -91,7 +91,7 @@ under-use, which [QUESTION-132](QUESTION-132.md)'s recovery exponent already cov
 
 ## Note of 2026-10-26: inside one network, access follows influence by construction
 
-<!-- inactive-ok-file: THEORY-186 — Proposed; the staged learning from small weights cited as the same product structure, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; the staged learning from small weights cited as the same product structure, nothing here rests on it -->
 
 The reply at T24 of the exchange "Experimental Infrastructure Review"
 brought this question's split into a single transformer

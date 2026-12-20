@@ -63,9 +63,9 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-100 — Proposed; the accounts this methodological point bears on, named in prose, no relation claimed -->
-<!-- inactive-ok-file: THEORY-098 THEORY-103 — Proposed; filed in the same batch and named in Connections -->
-<!-- inactive-ok-file: THEORY-2227 THEORY-2228 — Proposed; the readings of LEAD-112 cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-100 — Proposed; the accounts this methodological point bears on, named in prose, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-098, THEORY-103 — Proposed; filed in the same batch and named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-2227, THEORY-2228 — Proposed; the readings of LEAD-112 cited in the note of 2026-11-22 -->
 
 # THEORY-094: Neither report nor no-report isolates the NCC
 
@@ -204,7 +204,7 @@ Frässle et al. 2014 is still unread. No status change.
 
 ## Note of 2026-12-08: Canales-Johnson et al., read
 
-<!-- inactive-ok-block: THEORY-2602 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2602 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-2531](../notes.d/NOTE-2531.md), [THEORY-2602](THEORY-2602.md))
 contrast report and passive viewing of a bistable plaid, with percepts

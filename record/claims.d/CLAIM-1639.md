@@ -160,7 +160,7 @@ condition in all 20,000.
   The route from this claim to [CLAIM-1611](CLAIM-1611.md) is [ARG-280](../arguments.d/ARG-280.md).
 
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §9 and A7 §§9, 10.1, 14.2
-<!-- inactive-ok-file: CLAIM-1746 — Proposed; cited in the note of 2026-12-05 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1746 — Proposed; cited in the note of 2026-12-05 -->
 
 A7 §9 (lines 2553-2627) states for representations generally what this
 claim states for memory schemas, without citing it: "**Proposition V —

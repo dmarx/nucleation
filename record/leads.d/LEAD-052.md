@@ -56,7 +56,7 @@ these classes and bears on [QUESTION-039](../questions.d/QUESTION-039.md).
 
 ## Note of 2026-11-22: carried out
 
-<!-- inactive-ok-file: CASE-351 CLAIM-929 CLAIM-930 — new; the study and claims of this lead, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-351, CLAIM-929, CLAIM-930 — new; the study and claims of this lead, filed 2026-11-22 -->
 
 Done on 2026-11-22 (scratch/studies/lead-052/, with eleven tests): exact
 kernel flow, NTK-parametrized ReLU networks of width 64 to 4096, deep
@@ -74,5 +74,4 @@ and the three-layer linear network's heavier weighting of target strength.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-351](../cases.d/CASE-351.md), [CLAIM-929](../claims.d/CLAIM-929.md), [CLAIM-930](../claims.d/CLAIM-930.md). What remains: Off-symmetry data, larger trees and networks. Further work on it would be a new lead.

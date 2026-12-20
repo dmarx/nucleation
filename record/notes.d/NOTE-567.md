@@ -20,7 +20,7 @@ summary: >-
   and learning by trying favours sparse ones. Intuitions that a group
   communicates too little or is too centralised are often wrong.
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; the network account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the network account filed in this batch -->
 
 # NOTE-567: Network Epistemology: Communication in Epistemic Communities
 

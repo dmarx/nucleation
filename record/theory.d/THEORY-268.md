@@ -56,8 +56,8 @@ bounds:
 - CLAIM-161
 - CLAIM-157
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-161 — Proposed; the answer, persistence test and account this bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-161 — Proposed; the answer, persistence test and account this bears on, open -->
 
 # THEORY-268: Averaged emergence can be locally negative
 

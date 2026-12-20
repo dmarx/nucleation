@@ -60,8 +60,8 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
-<!-- inactive-ok-file: THEORY-763 THEORY-776 — Proposed; the negative half, cited as open -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the block criterion named for context, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-763, THEORY-776 — Proposed; the negative half, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion named for context, nothing here rests on it -->
 # THEORY-749: Euler solutions above 1/3 conserve energy
 
 ## Source

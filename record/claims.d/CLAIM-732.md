@@ -81,7 +81,7 @@ works:
 - governance-of-becoming
 - from-obstruction-to-reorganization
 ---
-<!-- inactive-ok-file: TERM-124 TERM-086 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-124, TERM-086 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-732: Objection needs six achievements together
 

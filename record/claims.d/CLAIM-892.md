@@ -60,7 +60,7 @@ summary: >-
   erosion term matters. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-343 — Proposed; the reading that names the term, cited as such -->
+<!-- pattern-ok-file: retired-citations THEORY-343 — Proposed; the reading that names the term, cited as such -->
 
 # CLAIM-892: Erosion costs most when reuse is unforecastable
 

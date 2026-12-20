@@ -81,7 +81,7 @@ no open copy found, would complete the near literature. The lead stays
 Open; whether to mark it Done is the owner's.
 
 ## Note of 2026-12-08: the Deferred works read
-<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2629 THEORY-2593 ARG-312 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2578, THEORY-2632, THEORY-2629, THEORY-2593, ARG-312, CLAIM-1076, CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
 
 A readings run on the branch claude/lead-106-readings took the seven
 works registered as Deferred by the note above, in its order, following

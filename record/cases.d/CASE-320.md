@@ -52,8 +52,8 @@ summary: >-
   cell. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-005 LIT-049 — Proposed; the measures computed here, and the reading whose promote_when the result bears on -->
-<!-- inactive-ok-file: CLAIM-884 — new, filed with this case -->
+<!-- pattern-ok-file: retired-citations LIT-005, LIT-049 — Proposed; the measures computed here, and the reading whose promote_when the result bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-884 — new, filed with this case -->
 
 # CASE-320: Bourrat's individuality measures computed
 

@@ -44,7 +44,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1712 CLAIM-1476 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1712, CLAIM-1476 — Proposed; neighbours cited as open -->
 
 # CLAIM-1874: Representation expands autonomy while the represented keep authority to contest and revise the terms of delegation
 

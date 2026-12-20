@@ -27,7 +27,7 @@ summary: >-
   perception makes availability indirect. Both moves are proposed and
   defended against a few cases, not demonstrated.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed: accounts this reading bears on, cited for where they stand, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed: accounts this reading bears on, cited for where they stand, not as settled -->
 
 # NOTE-356: Chalmers — Extended Cognition and Extended Consciousness
 

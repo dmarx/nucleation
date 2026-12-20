@@ -58,7 +58,7 @@ summary: >-
   the assistant's (Claude, in this session). Adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1411 CLAIM-1413 — Proposed or new; the reading this rests on and the claims it complements -->
+<!-- pattern-ok-file: retired-citations CLAIM-1411, CLAIM-1413 — Proposed or new; the reading this rests on and the claims it complements -->
 
 # CLAIM-1386: Action readiness is subthreshold potentiation
 

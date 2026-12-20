@@ -125,8 +125,8 @@ summary: >-
   physically operative correspondence structure, rather than revealing or
   redescribing it.
 ---
-<!-- inactive-ok-file: CASE-387 THEORY-2281 CLAIM-510 — new or Proposed; the case LEAD-164 filed, its reading, and the claim it bears on -->
-<!-- inactive-ok-file: CLAIM-473 — Proposed or new; the claims this rests on and sits beside, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-387, THEORY-2281, CLAIM-510 — new or Proposed; the case LEAD-164 filed, its reading, and the claim it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-473 — Proposed or new; the claims this rests on and sits beside, cited as open -->
 <!-- ref::uses-file: TERM-093 — the "correspondences among local descriptions" that measurement estimates and adaptive apparatuses revise, held apart from physical coupling, are TERM-093's correspondence structure, held as discovered or adapted -->
 
 # CLAIM-471: Gluing alone yields no physical relations

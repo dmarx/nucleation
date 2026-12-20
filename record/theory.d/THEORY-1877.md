@@ -45,7 +45,7 @@ summary: >-
   attention step computes, not that trained keys act as attractors. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1030 — Proposed; the FFN-memory reading, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1030 — Proposed; the FFN-memory reading, cited as open -->
 
 # THEORY-1877: Modern Hopfield update is transformer attention
 

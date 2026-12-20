@@ -46,8 +46,8 @@ summary: >-
   is the fine-tuned edge-of-chaos route that the read stand-in LIT-2840 ([THEORY-2051](THEORY-2051.md)) claims to avoid over a whole symmetry-broken
   phase. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-767 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
-<!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-767 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
+<!-- pattern-ok-file: retired-citations THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
 
 # THEORY-2041: Trainable depth is set by a correlation scale
@@ -61,7 +61,7 @@ In a wide random network, iterating the mean-field maps for one input's variance
 Anything for ReLU or other unbounded activations, convolutional or residual architectures, or trained (not initial) networks; why the threshold is about 6ξc; anything about generalization; any route to depth that does not require tuning to criticality.
 
 ## Note of 2026-11-19: Poole and colleagues, read
-<!-- inactive-ok-file: THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
 
 The direct ancestor, read ([THEORY-2031](THEORY-2031.md); [NOTE-2099](../notes.d/NOTE-2099.md)). Poole and colleagues derive the length and correlation maps, χ1 and the phase diagram this account rests on, and already note that "correlations typically take about 20 layers to approach the fixed point, while lengths need only 4" (§3), anticipating the two depth scales. They have no gradients, depth scales or trainability, and their emphasis is on the chaotic phase, not on criticality.
 

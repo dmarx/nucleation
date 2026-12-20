@@ -15,7 +15,7 @@ status_note: >-
   "not a subject" is still a stipulation, as the note of 2026-10-30
   says.
 
-  On 2026-11-23: <!-- inactive-ok-block: CASE-350 CLAIM-927 — Proposed;
+  On 2026-11-23: <!-- pattern-ok-block: retired-citations CASE-350, CLAIM-927 — Proposed;
   the measure checked --> Rechecked after NOTE-1728 (LIT-2348), which
   only marks a homonym, and QUESTION-046's note of 2026-11-22: CASE-350
   and CLAIM-927 give one measure (Phi_AR with an exclusion rule) under

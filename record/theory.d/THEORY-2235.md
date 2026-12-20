@@ -42,8 +42,8 @@ summary: >-
   survey reports. Read for [LEAD-018](../leads.d/LEAD-018.md) beside Millikan's own statement
   ([THEORY-2234](THEORY-2234.md)). Proposed.
 ---
-<!-- inactive-ok-file: ARG-204 CLAIM-920 — Proposed; filed for LEAD-018 in this batch -->
-<!-- inactive-ok-file: CLAIM-648 THEORY-220 — Proposed; held entries this reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-204, CLAIM-920 — Proposed; filed for LEAD-018 in this batch -->
+<!-- pattern-ok-file: retired-citations CLAIM-648, THEORY-220 — Proposed; held entries this reading bears on, cited with their standing -->
 
 # THEORY-2235: Teleosemantics derives content from function
 

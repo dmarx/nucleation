@@ -64,7 +64,7 @@ summary: >-
   [CASE-358](../cases.d/CASE-358.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-358 — new; the study of LEAD-066, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-358 — new; the study of LEAD-066, filed 2026-11-22 -->
 
 # CLAIM-938: Commutator bounds cross-level coupling
 

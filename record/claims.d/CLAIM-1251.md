@@ -60,7 +60,7 @@ summary: >-
   the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-1322 — Proposed; the held parts and the claims filed from A42, A44 and A46 with this -->
+<!-- pattern-ok-file: retired-citations CLAIM-1322 — Proposed; the held parts and the claims filed from A42, A44 and A46 with this -->
 
 # CLAIM-1251: Observability is also a surface for domination
 

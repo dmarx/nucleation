@@ -55,7 +55,7 @@ summary: >-
   what makes sense in the story, denies it truth-directedness and
   intention, and never uses the word "sycophancy".
 ---
-<!-- inactive-ok-file: THEORY-173 THEORY-461 THEORY-490 THEORY-538 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-173, THEORY-461, THEORY-490, THEORY-538 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-547: Idealized LMs track narrative, not truth
 

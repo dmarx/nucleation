@@ -22,8 +22,8 @@ summary: >-
   pairs (A38), pilot validation, classical baselines first and five
   falsifiers (A40). Proposed, not run.
 ---
-<!-- inactive-ok-file: CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-052 CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-052, CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-029: The dynamical-fidelity research programme
 

@@ -26,7 +26,7 @@ summary: >-
   Named in the curation entry of 2026-11-11 (061331). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-1127 — new; the objection this lead filed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1127 — new; the objection this lead filed -->
 
 # LEAD-194: Resolve the tension between the claims on curation as revision and on admission
 

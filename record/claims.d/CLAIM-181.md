@@ -117,8 +117,8 @@ complements:
 - CLAIM-476
 - CLAIM-479
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: CLAIM-1049 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations CLAIM-1049 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
 
 # CLAIM-181: Record fixes the grammar, not the shape
 
@@ -256,7 +256,7 @@ So for the misfits that were eventually noticed, the claim's sequence holds: for
 What the count cannot reach is this claim's remaining test, a misfit never noticed. Only decisions were coded. The claim is unchanged.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 A parallel from type inference (no edge). In liquid types
 ([THEORY-2262](../theory.d/THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) the vocabulary of inferable types is a
@@ -287,7 +287,7 @@ its grammar. The claim is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13)
 
-<!-- inactive-ok-file: CLAIM-1200 — new or Proposed; the term of 2026-11-26 and the held claims the note names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1200 — new or Proposed; the term of 2026-11-26 and the held claims the note names -->
 
 A qualification, from A13. A cites this claim for the risk that "an
 organization comes to see the world through the categories its

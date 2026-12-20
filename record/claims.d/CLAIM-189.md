@@ -48,7 +48,7 @@ complements:
 - CLAIM-250
 - CLAIM-299
 ---
-<!-- inactive-ok-file: CLAIM-034 CLAIM-191 — Proposed; open, and cited as open: under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-034, CLAIM-191 — Proposed; open, and cited as open: under test, not settled -->
 
 # CLAIM-189: Arguments need traceability, not fidelity
 
@@ -111,7 +111,7 @@ pragmatic-transport aside no longer takes this premise with it.
 
 ## Note of 2026-10-31: organizational becoming on change and tracing
 
-<!-- inactive-ok-file: THEORY-1284 THEORY-1279 — Proposed; the readings set beside this counter -->
+<!-- pattern-ok-file: retired-citations THEORY-1284, THEORY-1279 — Proposed; the readings set beside this counter -->
 
 Tsoukas and Chia ([LIT-1913](../literature.d/LIT-1913.md); [THEORY-1284](../theory.d/THEORY-1284.md), [THEORY-1279](../theory.d/THEORY-1279.md)) take
 this counter's view of concepts in general. Categories change as they

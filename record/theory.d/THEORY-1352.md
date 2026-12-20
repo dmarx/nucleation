@@ -60,7 +60,7 @@ summary: >-
   cooperation between groups does not need conflicting interests, and harm
   to the out-group does.
 ---
-<!-- inactive-ok-file: THEORY-1529 — Proposed or new; the thesis filed beside this report, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1529 — Proposed or new; the thesis filed beside this report, cited as open -->
 
 # THEORY-1352: Cooperation holds in dyads, frays between groups
 

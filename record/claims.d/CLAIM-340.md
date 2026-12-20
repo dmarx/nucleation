@@ -53,8 +53,8 @@ summary: >-
   evidence sets γ = 0 but also stops authority from tracking who predicts
   well. Linear, at the symmetric state, for squared-error scoring.
 ---
-<!-- inactive-ok-file: SYNTHESIS-050 — Proposed; cited in the note of 2026-11-13 with its standing -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-050 — Proposed; cited in the note of 2026-11-13 with its standing -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # CLAIM-340: Commitment alone is not Regime B
 

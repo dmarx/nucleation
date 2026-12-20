@@ -22,7 +22,7 @@ summary: >-
   assumed." Distinct from [QUESTION-134](QUESTION-134.md). The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: ARG-053 — Proposed, Rejected or new; A's proposals of 2026-11-04 and the readings they cite, as open -->
+<!-- pattern-ok-file: retired-citations ARG-053 — Proposed, Rejected or new; A's proposals of 2026-11-04 and the readings they cite, as open -->
 
 # QUESTION-386: Under what funding and incentive rules does allocating resources according to observed activity cause an organization to lose capabilities whose value is concentrated in rarely encountered circumstances?
 

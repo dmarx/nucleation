@@ -59,7 +59,7 @@ summary: >-
 works:
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-653 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-653 — filed from the same exchange, Proposed -->
 
 # CLAIM-658: A responsive minority can set a revenue design
 

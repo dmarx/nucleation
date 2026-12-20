@@ -28,7 +28,7 @@ summary: >-
   analgesia and anaesthesia.
 ---
 
-<!-- inactive-ok-file: THEORY-100 THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-100, THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
 
 # NOTE-493: On a confusion about a function of consciousness
 

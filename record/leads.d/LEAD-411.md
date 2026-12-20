@@ -28,7 +28,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1826 — Proposed; the debt the lead measures -->
+<!-- pattern-ok-file: retired-citations CLAIM-1826 — Proposed; the debt the lead measures -->
 
 # LEAD-411: In controlled settings vary an assistant's commercial objective with user requirements held fixed, and assess omissions, dependency graphs, portability and independently judged suitability
 

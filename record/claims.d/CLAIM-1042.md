@@ -64,7 +64,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-222 — Open or new; the question this bears on, the claims whose model it checks, and the argument that applies it -->
+<!-- pattern-ok-file: retired-citations ARG-222 — Open or new; the question this bears on, the claims whose model it checks, and the argument that applies it -->
 
 # CLAIM-1042: Duplicate perspectives add no coverage
 

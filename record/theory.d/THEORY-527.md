@@ -75,9 +75,9 @@ rivals:
 bears_on:
 - QUESTION-228
 ---
-<!-- inactive-ok-file: THEORY-801 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-1236 — Proposed; the rival account named in this entry's history, which now carries the rivals edge -->
-<!-- inactive-ok-file: CLAIM-170 CLAIM-174 THEORY-208 THEORY-249 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-801 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1236 — Proposed; the rival account named in this entry's history, which now carries the rivals edge -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-174, THEORY-208, THEORY-249 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-527: Causal game graphs recoverable by intervention
 

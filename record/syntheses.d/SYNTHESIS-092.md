@@ -102,11 +102,11 @@ summary: >-
   terms. Every bearer a component names is an agent or a role. The
   account adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: SYNTHESIS-095 SYNTHESIS-093 — Proposed; the split of organizational-normativity and the new line's account, cited at version 2 -->
-<!-- inactive-ok-file: SYNTHESIS-038 — Proposed; the line's account -->
-<!-- inactive-ok-file: CASE-261 CLAIM-603 CLAIM-670 TERM-124 ARG-100 THEORY-1817 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-099 — Rejected; a component, with its standing -->
-<!-- inactive-ok-file: CASE-436 — not in force; cited in version 3 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-095, SYNTHESIS-093 — Proposed; the split of organizational-normativity and the new line's account, cited at version 2 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-038 — Proposed; the line's account -->
+<!-- pattern-ok-file: retired-citations CASE-261, CLAIM-603, CLAIM-670, TERM-124, ARG-100, THEORY-1817 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-099 — Rejected; a component, with its standing -->
+<!-- pattern-ok-file: retired-citations CASE-436 — not in force; cited in version 3 from the exchange "Hyper Palatable Foods Explained" -->
 
 # SYNTHESIS-092: Control of terms sorts dependence into domination
 

@@ -54,9 +54,9 @@ summary: >-
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: THEORY-119 — Proposed; the PAP-is-false claim, declared this one's rival on blame -->
-<!-- inactive-ok-file: THEORY-122 — Proposed; the Reason View this extends and Fischer and Ravizza's rival account, filed in the same batch -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; named as the account of manipulation this view is exposed to, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-119 — Proposed; the PAP-is-false claim, declared this one's rival on blame -->
+<!-- pattern-ok-file: retired-citations THEORY-122 — Proposed; the Reason View this extends and Fischer and Ravizza's rival account, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; named as the account of manipulation this view is exposed to, nothing here rests on it -->
 
 # THEORY-118: Praise fits determinism; blame needs alternatives
 

@@ -50,7 +50,7 @@ summary: >-
   Thresholdout's guarantee with it. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1968 CLAIM-1970 — Proposed; the claim this one completes, the reading it rests on, and a claim named in prose -->
+<!-- pattern-ok-file: retired-citations CLAIM-1968, CLAIM-1970 — Proposed; the claim this one completes, the reading it rests on, and a claim named in prose -->
 
 # CLAIM-2001: Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short
 

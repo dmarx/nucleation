@@ -62,8 +62,8 @@ summary: >-
 bears_on:
 - QUESTION-421
 ---
-<!-- inactive-ok-file: CLAIM-817 — new; cited in the note of 2026-11-21 on the exchange "Rich Get Richer Power Laws" -->
-<!-- inactive-ok-file: ARG-127 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-817 — new; cited in the note of 2026-11-21 on the exchange "Rich Get Richer Power Laws" -->
+<!-- pattern-ok-file: retired-citations ARG-127 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 
 # THEORY-1499: Bombed Japanese cities regained their size
 

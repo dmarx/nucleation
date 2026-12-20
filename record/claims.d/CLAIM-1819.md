@@ -37,7 +37,7 @@ summary: >-
   instruction, after the turns on susceptibility, in-context learning and
   thinking tokens. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2424 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2424 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1819: Susceptibility can be engineered at several points, exposure, discrimination, salience, appraisal, authority, incorporation and revisability, and interventions that protect equally can differ in what capacity they develop
 

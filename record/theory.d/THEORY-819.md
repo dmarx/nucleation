@@ -45,7 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-222
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the criterion whose conditioning set this matches, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the criterion whose conditioning set this matches, nothing here rests on its being settled -->
 
 # THEORY-819: Wiener projection removes Mori–Zwanzig memory
 

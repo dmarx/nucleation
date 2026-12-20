@@ -45,7 +45,7 @@ summary: >-
   example is the assistant's, checked with python3 -I. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-226 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-226 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1746: The change in a learner's coverage splits into a readiness gain and a shift in which questions it meets, so apparent competence can fall as its frontier expands and rise with no gain
 

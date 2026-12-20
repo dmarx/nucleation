@@ -54,10 +54,10 @@ summary: >-
   is A's (the other assistant in the exchange "Rich Get Richer Power
   Laws", A6, A8, A23); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-841 — filed with this question on 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2202 THEORY-2198 THEORY-2201 THEORY-2199 THEORY-2206 THEORY-2197 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22 and the assistant's claim filed from them -->
-<!-- inactive-ok-file: THEORY-2179 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld and the record's reproduction of the sandpile -->
-<!-- inactive-ok-file: THEORY-1095 — Proposed; Toner–Tu long-range order in two dimensions -->
+<!-- pattern-ok-file: retired-citations CLAIM-841 — filed with this question on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2202, THEORY-2198, THEORY-2201, THEORY-2199, THEORY-2206, THEORY-2197, CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22 and the assistant's claim filed from them -->
+<!-- pattern-ok-file: retired-citations THEORY-2179, CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld and the record's reproduction of the sandpile -->
+<!-- pattern-ok-file: retired-citations THEORY-1095 — Proposed; Toner–Tu long-range order in two dimensions -->
 
 # QUESTION-508: Why do some systems reach scale invariance without any parameter being tuned, while others show it only at a tuned critical point?
 

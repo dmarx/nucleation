@@ -34,7 +34,7 @@ operationalized_in:
 summary: >-
   Named in [CASE-220](../cases.d/CASE-220.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-219 CASE-220 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-219, CASE-220 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-116: Run stochastic and factorial assembly scored by committor
 

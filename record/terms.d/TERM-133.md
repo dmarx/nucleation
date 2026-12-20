@@ -38,7 +38,7 @@ summary: >-
   are the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2043 CLAIM-772 — Proposed; the contraction reading, the terms and claims this is stated against, and those filed with it on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2043, CLAIM-772 — Proposed; the contraction reading, the terms and claims this is stated against, and those filed with it on 2026-11-21 -->
 
 # TERM-133: stabilization
 

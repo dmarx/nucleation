@@ -123,8 +123,8 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CLAIM-584 — Proposed; components cited with their standing -->
-<!-- inactive-ok-file: ARG-053 — Rejected; the inference from use counts this replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-584 — Proposed; components cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-053 — Rejected; the inference from use counts this replaces -->
 
 # CLAIM-632: Capacity records bound reserve readiness
 
@@ -228,7 +228,7 @@ The assistant (Claude, in the filing session) offered the comparative criterion 
 
 ## Note of 2026-11-12: a sprinkler response as a conjunction of capacities
 
-<!-- inactive-ok-block: CASE-242 CASE-240 — filed from the exchange "Meaning Transmission Explained", Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-242, CASE-240 — filed from the exchange "Meaning Transmission Explained", Proposed -->
 The fire-alarm chain filed from the exchange "Meaning Transmission Explained" ([CASE-242](../cases.d/CASE-242.md)) is
 this claim's setting in miniature. A sprinkler response to a fire needs
 the sensor, the relay and the actuator to hold together, a pure

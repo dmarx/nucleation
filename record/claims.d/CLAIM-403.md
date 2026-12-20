@@ -71,12 +71,12 @@ works:
 - from-obstruction-to-reorganization
 ---
 
-<!-- inactive-ok-file: ARG-047 — Rejected; cited by A41 of the exchange "Contemporary Advertising Ecosystem" in the note of 2026-12-06, with its standing -->
-<!-- inactive-ok-file: SYNTHESIS-058 — Proposed; cited in the note of 2026-11-13 with its standing -->
-<!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: THEORY-834 — Proposed; Collins's outsider within, cited as the standing condition before recognition, a reading that corroborates this claim, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; a claim this one cites and a reading that corroborates it, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-1723 THEORY-1729 THEORY-1747 THEORY-1770 THEORY-1805 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations ARG-047 — Rejected; cited by A41 of the exchange "Contemporary Advertising Ecosystem" in the note of 2026-12-06, with its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-058 — Proposed; cited in the note of 2026-11-13 with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1820, THEORY-1816 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations THEORY-834 — Proposed; Collins's outsider within, cited as the standing condition before recognition, a reading that corroborates this claim, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; a claim this one cites and a reading that corroborates it, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1723, THEORY-1729, THEORY-1747, THEORY-1770, THEORY-1805 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-403: Five separable stages of epistemic inclusion
 
@@ -314,13 +314,13 @@ objection, justification, and claims of right", is recorded here and not
 filed. No change.
 
 ## Note of 2026-11-17: Arnstein, read
-<!-- inactive-ok-file: THEORY-1968 — new theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1968 — new theory of 2026-11-18, Proposed -->
 
 Arnstein 1969, read from an OCR scan ([NOTE-2037](../notes.d/NOTE-2037.md), [THEORY-1968](../theory.d/THEORY-1968.md)): it corroborates the claim independently ([THEORY-1968](../theory.d/THEORY-1968.md) carries `corroborates`). Her tokenism band is admission and recognition without uptake ("this rung of the ladder is still a sham since it offers no assurance that citizen concerns and ideas will be taken into account", p. 219), and her partnership rung reaches the claim's last stage, a part in revising the standards: "After the groundrules have been established through some form of give-and-take, they are not subject to unilateral change" (p. 221). No status changes.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12, U9–A14, U10–A16
 
-<!-- inactive-ok-file: CLAIM-1546 TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1546, TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 Three turns of the exchange (ChatGPT) use this claim's stages. A12 §10 "extends the five separable stages" with a ladder of epistemic accessibility, perspectival recognition, normative recognition, practical responsiveness and reflexive correctability; its second rung is this claim's recognition in apt terms, which the exchange calls organizational empathy and whose failure it calls epistemic assimilation ([TERM-204](../terms.d/TERM-204.md)). A14 §6: "Psychological safety facilitates admission. Organizational learning additionally requires recognition, credibility, uptake and potentially participation in the revision of governing standards." A16 §9 puts psychological safety before admission. The exchange adds that admission itself is relational: safe on one edge of an organization and closed on the next ([CLAIM-1546](CLAIM-1546.md)), and safe for operational contributions while unsafe for challenges to the standards that the fifth stage revises ([CLAIM-1550](CLAIM-1550.md)). Cited accurately. The reading is the assistant's (Claude, in this session). No status change.
 

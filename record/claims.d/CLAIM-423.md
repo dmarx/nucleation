@@ -75,7 +75,7 @@ complements:
 bears_on:
 - QUESTION-440
 ---
-<!-- inactive-ok-file: CLAIM-327 CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-327, CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-423: Political timescales are not merely nested
 
@@ -207,7 +207,7 @@ his one-negotiation frame.
 Of the owner's U29 "super stable" perspectives that this claim's note declined to file as cases from the replies' summaries, "anti-vax" came back at U19 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07), with sources cited by A41. It is filed as [CASE-222](../cases.d/CASE-222.md), Proposed until they are read. It bears on this claim's subject only through the label's persistence, not through components of different speeds. No status changes.
 
 ## Note of 2026-11-17: tempo as a source of authority among branches, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- pattern-ok-file: retired-citations CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 A25 of the exchange "Assess Depp Heard Abuse" (2026-11-15) gives this
 claim an instance among branches of government. Beside "*Who has authority

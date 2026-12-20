@@ -49,7 +49,7 @@ bears_on:
 - QUESTION-441
 - QUESTION-449
 ---
-<!-- inactive-ok-file: THEORY-219 THEORY-071 — Proposed; the account this is split from, which holds the question whether the proposal is true, and a neighbouring account it is set apart from -->
+<!-- pattern-ok-file: retired-citations THEORY-219, THEORY-071 — Proposed; the account this is split from, which holds the question whether the proposal is true, and a neighbouring account it is set apart from -->
 
 # THEORY-1165: Agency needs a self-revising standpoint
 

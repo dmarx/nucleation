@@ -51,8 +51,8 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-461 CLAIM-212 — Proposed; the objection this places, the distinction it bears on and the compensation claim, cited as open -->
-<!-- inactive-ok-file: CLAIM-258 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-461, CLAIM-212 — Proposed; the objection this places, the distinction it bears on and the compensation claim, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; cited with its standing -->
 
 # CLAIM-636: Compensation can't beat a lossless literal
 

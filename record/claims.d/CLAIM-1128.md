@@ -55,7 +55,7 @@ summary: >-
   The interventions are [LEAD-221](../leads.d/LEAD-221.md). The wording is A's (ChatGPT, in
   the exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1039 CLAIM-1159 — Proposed; claims and the term filed from the same turns -->
+<!-- pattern-ok-file: retired-citations CLAIM-1039, CLAIM-1159 — Proposed; claims and the term filed from the same turns -->
 
 # CLAIM-1128: Members are separable sites of intervention
 

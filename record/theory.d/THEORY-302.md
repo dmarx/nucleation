@@ -39,7 +39,7 @@ summary: >-
   conditions. Its extension to all levels, and to tuning set directly by
   vision, is the author's speculation.
 ---
-<!-- inactive-ok-file: THEORY-069 — Proposed; the later coordination-dynamics account and the claim that names the term, open -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; the later coordination-dynamics account and the claim that names the term, open -->
 
 # THEORY-302: Action is controlled via coordinative structures
 

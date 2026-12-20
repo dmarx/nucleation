@@ -85,8 +85,8 @@ summary: >-
   [CLAIM-670](CLAIM-670.md). Alicea ([LIT-2522](../literature.d/LIT-2522.md)) is Unavailable. Interpretive. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the record's claims this one joins or sets beside, cited with their standing -->
-<!-- inactive-ok-file: THEORY-1817 ARG-100 CLAIM-670 — filed with the readings of 2026-11-12, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the record's claims this one joins or sets beside, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1817, ARG-100, CLAIM-670 — filed with the readings of 2026-11-12, Proposed -->
 
 # CLAIM-669: Exploitation through successful inclusion
 

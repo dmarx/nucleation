@@ -139,7 +139,7 @@ T5-base, it falls below task arithmetic, 69.7 against 73.2.
 
 ## Note of 2026-11-15: nine readings on where merge loss lives
 
-<!-- inactive-ok-file: THEORY-1898 THEORY-1903 THEORY-1901 THEORY-1874 THEORY-1872 THEORY-1892 THEORY-1905 THEORY-1879 THEORY-1897 — Proposed; the merging readings of 2026-11-15, cited as other accounts of the same loss, none tests this one -->
+<!-- pattern-ok-file: retired-citations THEORY-1898, THEORY-1903, THEORY-1901, THEORY-1874, THEORY-1872, THEORY-1892, THEORY-1905, THEORY-1879, THEORY-1897 — Proposed; the merging readings of 2026-11-15, cited as other accounts of the same loss, none tests this one -->
 
 Nine readings filed on 2026-11-15 give accounts of the same loss, within one pretrained start, that do not run through sign. None runs the oracle-sign merge this account's promote_when names, so none settles it.
 

@@ -43,7 +43,7 @@ summary: >-
   paper's practical criterion; it says nothing about the PID quantities
   themselves.
 ---
-<!-- inactive-ok-file: THEORY-257 THEORY-497 — Proposed; the accounts this one relates, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-257, THEORY-497 — Proposed; the accounts this one relates, nothing here rests on their being settled -->
 
 # THEORY-764: Ψ emergence is not dynamical independence
 

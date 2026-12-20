@@ -87,8 +87,8 @@ bears_on:
 - QUESTION-232
 ---
 
-<!-- inactive-ok-file: THEORY-789 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
-<!-- inactive-ok-file: THEORY-036 — Proposed or open; cited as accounts this one bears on and the question it does not answer -->
+<!-- pattern-ok-file: retired-citations THEORY-789 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-036 — Proposed or open; cited as accounts this one bears on and the question it does not answer -->
 
 # THEORY-194: Mutual-information coarse-graining recovers RG
 

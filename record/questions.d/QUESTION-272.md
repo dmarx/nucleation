@@ -42,7 +42,7 @@ summary: >-
   decision-relative case, where the target or the outcome laws are not
   linear in a common state, stays with [QUESTION-031](QUESTION-031.md).
 ---
-<!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the four-class classification as Bartók et al. state it, cited for context beside THEORY-963 (Active), nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-964 — Superseded by THEORY-963; the four-class classification as Bartók et al. state it, cited for context beside THEORY-963 (Active), nothing here rests on it -->
 
 # QUESTION-272: When the task's target and the probes' outcome laws are both linear in one unknown state, as for the pairwise comparisons of actions under partial monitoring and for the authority shares of a mixture of known response profiles, when does a family of probes separate what the task needs told apart?
 

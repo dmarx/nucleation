@@ -36,7 +36,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
   Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1727 CLAIM-1768 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1727, CLAIM-1768 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-174: operational standing
 

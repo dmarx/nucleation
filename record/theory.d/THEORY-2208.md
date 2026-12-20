@@ -40,7 +40,7 @@ summary: >-
   no enjoyment item, a two-hour lag, and a sample it appears to share with
   Rheinberg et al.
 ---
-<!-- inactive-ok-file: THEORY-2207 CLAIM-441 — new or Proposed; the work, its reading, the companion reading, the unread contrary study and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2207, CLAIM-441 — new or Proposed; the work, its reading, the companion reading, the unread contrary study and the claims it bears on -->
 
 # THEORY-2208: Flow doesn't predict later valence
 

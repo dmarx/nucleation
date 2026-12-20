@@ -29,9 +29,9 @@ summary: >-
   stated with a prediction, not argued; the examples are cited. The online
   text has editing slips and reference gaps.
 ---
-<!-- inactive-ok-file: THEORY-050 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the open question the article bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-050 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the open question the article bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
 
 # NOTE-372: Self models
 

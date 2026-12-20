@@ -42,7 +42,7 @@ summary: >-
   the handsfree regime ([ADR-127](../decisions.d/ADR-127.md)); the wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2658, THEORY-2657 — Proposed; filed with the same reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2658, THEORY-2657 — Proposed; filed with the same reading -->
 
 # LEAD-500: Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes
 

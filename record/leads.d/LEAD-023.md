@@ -32,7 +32,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-167 — Deferred, Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-167 — Deferred, Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-023: Read the rest of the dynamics batch: synchrony, sheaves and time-varying data
 
@@ -79,7 +79,7 @@ Read the works, all Deferred and never tried, in four sets: for [CLAIM-172](../c
 Each reading is filed against the entries it was registered for.
 
 ## Note of 2026-11-22: what the run did and what remains
-<!-- inactive-ok-file: CLAIM-935 CLAIM-623 — Proposed; filed by or noted in this lead's run -->
+<!-- pattern-ok-file: retired-citations CLAIM-935, CLAIM-623 — Proposed; filed by or noted in this lead's run -->
 
 Carried out on 2026-11-22 by a delegated worker on branch `claude/lead-023-dynamics-batch` (progress in scratch/studies/lead-023/PROGRESS.md). Of the fifteen works, fourteen were reached and filed with a NOTE, a THEORY and a new LIT version (Active); one was not.
 

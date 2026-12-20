@@ -26,7 +26,7 @@ summary: >-
   the owner's U2 ([CLAIM-1836](../claims.d/CLAIM-1836.md)). The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1836 CLAIM-1835 — Proposed or new; entries this entry cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1836, CLAIM-1835 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-381: Promote the topics to a TOPIC scheme with broader, differentiated-from and related relations, the vocabulary derived from it
 

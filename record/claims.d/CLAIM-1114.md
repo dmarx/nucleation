@@ -48,7 +48,7 @@ summary: 'A gap fill: a gap of the manuscript governance-of-possibility, §10.3 
   is the assistant''s (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-711 — Proposed; the claims the manuscript's join also uses, and the case of competing stages -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — Proposed; the claims the manuscript's join also uses, and the case of competing stages -->
 
 # CLAIM-1114: Response time is a property of the route
 

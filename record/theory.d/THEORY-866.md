@@ -68,8 +68,8 @@ summary: >-
 corroborates:
 - CLAIM-412
 ---
-<!-- inactive-ok-file: THEORY-1246 — Proposed; filed beside this reading by the twenty-fourth status review: the thesis about the experiences themselves -->
-<!-- inactive-ok-file: CLAIM-412 THEORY-063 — Proposed; the claims, terms and accounts this one bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1246 — Proposed; filed beside this reading by the twenty-fourth status review: the thesis about the experiences themselves -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, THEORY-063 — Proposed; the claims, terms and accounts this one bears on, named and not leaned on -->
 
 # THEORY-866: Contentless meditation states retain content
 

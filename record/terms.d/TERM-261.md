@@ -62,7 +62,7 @@ summary: >-
   and the owner chose. The wording is the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: CLAIM-1974 CLAIM-1778 CASE-481 TERM-262 TERM-248 TERM-066 DISTINCTION-026 — Proposed or new; the claims stated in the term, the term it refines and its neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-1974, CLAIM-1778, CASE-481, TERM-262, TERM-248, TERM-066, DISTINCTION-026 — Proposed or new; the claims stated in the term, the term it refines and its neighbours -->
 
 # TERM-261: recursive misalignment
 

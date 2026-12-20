@@ -50,7 +50,7 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-009, CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1536: Correct artifacts do not make an adequate collection
 

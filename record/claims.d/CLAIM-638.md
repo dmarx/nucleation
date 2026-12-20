@@ -44,7 +44,7 @@ summary: >-
   creates an order effect the source lacks. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-063 CLAIM-117 CLAIM-228 — Proposed; the theses this bears on, the measure it cites and the decision whose test it passes, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-063, CLAIM-117, CLAIM-228 — Proposed; the theses this bears on, the measure it cites and the decision whose test it passes, open -->
 
 # CLAIM-638: Order-effect growth bounds distortion
 

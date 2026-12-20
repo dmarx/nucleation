@@ -36,8 +36,8 @@ summary: >-
   manuscript cites the 2016 paper; its general observational covers need
   the later version.
 ---
-<!-- inactive-ok-file: ARG-022 — Proposed; the argument this claim moved to -->
-<!-- inactive-ok-file: CLAIM-037 — Proposed; the claim this objection was to, open -->
+<!-- pattern-ok-file: retired-citations ARG-022 — Proposed; the argument this claim moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the claim this objection was to, open -->
 
 # CLAIM-069: Multimaximal couplings replaced 2016 CbD
 

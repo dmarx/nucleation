@@ -66,7 +66,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13 from A's predicates kept in the note of 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; filed 2026-11-13 from A's predicates kept in the note of 2026-11-12 -->
 
 # CLAIM-546: Coexistence does not make cooperation
 

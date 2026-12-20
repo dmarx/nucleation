@@ -48,7 +48,7 @@ summary: >-
   inferred, not the inference region of the whole history.
 ---
 
-<!-- inactive-ok-file: CLAIM-1977 CLAIM-2002 ARG-329 — Proposed, Rejected or new; filed by the lead's run of 2026-12-11, or named as what the reading checks -->
+<!-- pattern-ok-file: retired-citations CLAIM-1977, CLAIM-2002, ARG-329 — Proposed, Rejected or new; filed by the lead's run of 2026-12-11, or named as what the reading checks -->
 
 # THEORY-2660: Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal
 

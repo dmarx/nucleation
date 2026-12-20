@@ -104,7 +104,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CASE-314 THEORY-2211 ARG-201 — new; filed for LEAD-124 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-314, THEORY-2211, ARG-201 — new; filed for LEAD-124 on 2026-11-22 -->
 
 # CLAIM-558: Rare capabilities are kept by practice
 

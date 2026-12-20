@@ -57,7 +57,7 @@ summary: >-
   Checked numerically. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-885 — Proposed, filed 2026-11-22 by another lead and cited for its many-component bound -->
+<!-- pattern-ok-file: retired-citations CLAIM-885 — Proposed, filed 2026-11-22 by another lead and cited for its many-component bound -->
 
 # CLAIM-1181: Chesson's overlap is a cosine of niche vectors
 

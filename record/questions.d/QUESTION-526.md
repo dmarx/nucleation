@@ -60,7 +60,7 @@ adds to cost-benefit.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4, U3–A5)
 
-<!-- inactive-ok-file: CLAIM-1364 — filed from the exchange of 2026-11-26, Open or Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1364 — filed from the exchange of 2026-11-26, Open or Proposed -->
 
 A4 §16 quotes this question and says "The record acknowledges that its
 existing criteria are insufficient", which is accurate ([TERM-164](../terms.d/TERM-164.md)'s

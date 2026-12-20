@@ -24,8 +24,8 @@ summary: >-
   nothing at the level of units or partitions, so the link is untested.
   The question's wording is the filer's; the hunch is the owner's.
 ---
-<!-- inactive-ok-file: THEORY-2003 THEORY-2005 THEORY-2055 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2014 THEORY-2035 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2003, THEORY-2005, THEORY-2055 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2014, THEORY-2035 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-492: In networks trained on relational-rule tasks under varied data diversity, does the emergence of role abstraction (a quotient of inputs by token relabelling) coincide with balanced-partition (fibration) structure among the network's units, or can either occur without the other?
 
@@ -93,6 +93,6 @@ Geiger and colleagues ([THEORY-2003](../theory.d/THEORY-2003.md)), skimmed; the 
 No status change.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-<!-- inactive-ok-file: THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
 
 Chen and colleagues ([THEORY-2009](../theory.d/THEORY-2009.md); [NOTE-2127](../notes.d/NOTE-2127.md)), read: background that qualifies the source Velarde cited. Learned unit partitions with no data symmetry arise from the architecture's permutation symmetry plus noise, which pulls units toward exact copies. Those are redundancies, not quotients of inputs by relabelling, and no relational task is involved, so the owner's hunch is untested. A usable measure: the fraction of independent neurons at a tolerance (p. 7), a weight-space diagnostic to set beside Velarde's colourings.

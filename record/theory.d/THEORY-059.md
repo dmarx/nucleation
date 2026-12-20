@@ -52,8 +52,8 @@ summary: >-
 bears_on:
 - QUESTION-062
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-040 — Proposed; the record's free-will accounts, named to say they do not rest on Libet -->
-<!-- inactive-ok-file: THEORY-061 — Proposed; companion account named for the goal mechanism it generalises from this one -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040 — Proposed; the record's free-will accounts, named to say they do not rest on Libet -->
+<!-- pattern-ok-file: retired-citations THEORY-061 — Proposed; companion account named for the goal mechanism it generalises from this one -->
 
 # THEORY-059: Readiness potential doesn't show a prior decision
 

@@ -31,7 +31,7 @@ summary: >-
   of learning among modules, in ratios, with width handled by the atoms'
   norms. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: CLAIM-775 THEORY-2136 THEORY-2139 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations CLAIM-775, THEORY-2136, THEORY-2139 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2138: Modular norm lets learning rates transfer
 

@@ -48,7 +48,7 @@ pairwise image-classifier measurements would not.
 
 ## Note of 2026-11-15: Zhou et al. (2024) and Zhu (2026), read
 
-<!-- inactive-ok-file: THEORY-1890 THEORY-1897 THEORY-1892 — Proposed; the readings of 2026-11-15 that bear on this question, cited as partial evidence, none answers it -->
+<!-- pattern-ok-file: retired-citations THEORY-1890, THEORY-1897, THEORY-1892 — Proposed; the readings of 2026-11-15 that bear on this question, cited as partial evidence, none answers it -->
 
 Two readings of 2026-11-15 answer parts of both halves; neither half is settled.
 

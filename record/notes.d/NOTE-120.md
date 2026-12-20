@@ -39,7 +39,7 @@ summary: >-
   contested plant-behaviour findings.
 ---
 
-<!-- inactive-ok-file: LIT-193 — Proposed: the paper this note reads, placed by it -->
+<!-- pattern-ok-file: retired-citations LIT-193 — Proposed: the paper this note reads, placed by it -->
 
 # NOTE-120: Better to be a pig dissatisfied than a plant satisfied
 

@@ -115,9 +115,9 @@ summary: >-
   filed as [CLAIM-354](CLAIM-354.md) and [CLAIM-345](CLAIM-345.md), and the sensitivity half had no code.
   This is its second appearance. Its demonstrated part is [CLAIM-542](CLAIM-542.md).
 ---
-<!-- inactive-ok-file: THEORY-1329 THEORY-1328 — new; Kane 2009 and La Guardia et al. 2000, read on 2026-11-03 -->
-<!-- inactive-ok-file: THEORY-1302 THEORY-1321 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
-<!-- inactive-ok-file: THEORY-040 THEORY-328 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations THEORY-1329, THEORY-1328 — new; Kane 2009 and La Guardia et al. 2000, read on 2026-11-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-1302, THEORY-1321 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-040, THEORY-328 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-533: Chaotic sensitivity is not control
 

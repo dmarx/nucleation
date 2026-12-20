@@ -31,7 +31,7 @@ summary: >-
   2026-11-28). The definition is the assistant's, assembled from that
   claim; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1471 CLAIM-1474 TERM-192 — Proposed; the claims stated in this term and the term that depends on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1471, CLAIM-1474, TERM-192 — Proposed; the claims stated in this term and the term that depends on it -->
 
 # TERM-209: level (of organization)
 

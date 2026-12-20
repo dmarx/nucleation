@@ -111,10 +111,10 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-2017 CLAIM-2013 DISTINCTION-019 — Proposed or new; named in the note of 2026-12-14 -->
-<!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
-<!-- inactive-ok-file: CLAIM-1974 TERM-261 — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations CLAIM-2017, CLAIM-2013, DISTINCTION-019 — Proposed or new; named in the note of 2026-12-14 -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
+<!-- pattern-ok-file: retired-citations CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1974, TERM-261 — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 

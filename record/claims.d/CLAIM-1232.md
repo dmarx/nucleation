@@ -60,7 +60,7 @@ summary: >-
   reproduction makes those readings into perspectives. Barthes's essay is
   registered as LIT-3225 (Deferred, not read).
 ---
-<!-- inactive-ok-file: CLAIM-171 — Proposed; the owner's readings and the held claims this extends -->
+<!-- pattern-ok-file: retired-citations CLAIM-171 — Proposed; the owner's readings and the held claims this extends -->
 
 # CLAIM-1232: Memes can diversify the perspectives they touch
 

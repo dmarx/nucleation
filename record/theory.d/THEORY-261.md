@@ -50,7 +50,7 @@ bears_on:
 - QUESTION-096
 - QUESTION-120
 ---
-<!-- inactive-ok-file: CLAIM-180 — Proposed; open, and cited as open: a thesis of the nucleating-argument line under test -->
+<!-- pattern-ok-file: retired-citations CLAIM-180 — Proposed; open, and cited as open: a thesis of the nucleating-argument line under test -->
 
 # THEORY-261: SDM capacity scales with hard locations
 

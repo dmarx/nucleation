@@ -55,12 +55,12 @@ summary: >-
   conceptual argument; the mathematics and the experiments cannot
   supply it.
 ---
-<!-- inactive-ok-file: CLAIM-417 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-476 CLAIM-472 — Proposed; the claims that name this guard, cited as open -->
-<!-- inactive-ok-file: THEORY-038 — Proposed; cited for the categorial point it shares with THEORY-032, not as settled -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-137 — Proposed; the two theses this disclaimer guards, both open -->
-<!-- inactive-ok-file: ARG-023 ARG-038 — Rejected; the arguments this claim's support verdicts moved to, which it undercuts -->
-<!-- inactive-ok-file: CLAIM-206 — Proposed; the claim that rests on this one, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations CLAIM-476, CLAIM-472 — Proposed; the claims that name this guard, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-038 — Proposed; cited for the categorial point it shares with THEORY-032, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-137 — Proposed; the two theses this disclaimer guards, both open -->
+<!-- pattern-ok-file: retired-citations ARG-023, ARG-038 — Rejected; the arguments this claim's support verdicts moved to, which it undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-206 — Proposed; the claim that rests on this one, cited as open -->
 
 # CLAIM-150: Identification underdetermines constitution
 

@@ -34,7 +34,7 @@ summary: >-
   "practically indistinguishable" and ask for the theory or the measures
   to change.
 ---
-<!-- inactive-ok-file: THEORY-054 — Proposed; the account this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-054 — Proposed; the account this reading bears on -->
 
 # THEORY-2223: SDT continuum holds; integrated rung unmeasured
 

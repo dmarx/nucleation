@@ -39,7 +39,7 @@ summary: >-
   both layers, *without* a collapse (Fig. 6, Table 2). That undercuts its
   headline claim that α < 2 "invariably" heralds collapse.
 ---
-<!-- inactive-ok-file: THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
 
 # NOTE-317: Grokking and Generalization Collapse: Insights from HTSR theory
 

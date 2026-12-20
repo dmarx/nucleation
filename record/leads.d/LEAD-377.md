@@ -31,7 +31,7 @@ summary: >-
   and the mapping are the assistant's (Claude, in this session), and
   adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2476 — Open, Proposed or new; entries this lead advances or draws on -->
+<!-- pattern-ok-file: retired-citations THEORY-2476 — Open, Proposed or new; entries this lead advances or draws on -->
 
 # LEAD-377: Adapt the matched-cause design of CausalTrustBench to the governed schema adaptation study
 

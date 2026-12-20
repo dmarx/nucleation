@@ -56,7 +56,7 @@ summary: >-
   assistant's (Claude, in this session); the sides are A's (ChatGPT, at A8
   of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: THEORY-446 THEORY-612 CLAIM-1339 — Proposed; niche-construction readings checked for this distinction, and the withdrawal test it shares -->
+<!-- pattern-ok-file: retired-citations THEORY-446, THEORY-612, CLAIM-1339 — Proposed; niche-construction readings checked for this distinction, and the withdrawal test it shares -->
 
 # DISTINCTION-032: Adaptation to a given environment is judged by that environment; adaptation to an environment it helped produce is not
 

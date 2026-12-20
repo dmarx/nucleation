@@ -88,10 +88,10 @@ complements:
 - CLAIM-126
 - CLAIM-127
 ---
-<!-- inactive-ok-file: CLAIM-937 CASE-359 — new; what LEAD-072 filed on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-001 — Proposed; open, and cited as the objection the superseded claim drew -->
-<!-- inactive-ok-file: CLAIM-100 — Superseded; replaced, and cited as the history this entry narrows -->
-<!-- inactive-ok-file: CLAIM-127 — Proposed; cited for its routes to signalling in elicitation, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-937, CASE-359 — new; what LEAD-072 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-001 — Proposed; open, and cited as the objection the superseded claim drew -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; replaced, and cited as the history this entry narrows -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; cited for its routes to signalling in elicitation, open -->
 
 # CLAIM-125: Two open problems for cover-changing transport
 

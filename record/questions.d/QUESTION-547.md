@@ -25,7 +25,7 @@ summary: >-
   ideas did. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-006 TERM-187 CLAIM-1383 — Open, Proposed or new; the reading lead and the delusion question it bears on -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-006, TERM-187, CLAIM-1383 — Open, Proposed or new; the reading lead and the delusion question it bears on -->
 
 # QUESTION-547: What do described experiences of delusions with mathematical content have in common, and is their felt certainty the felt quality of mathematical insight?
 
@@ -60,18 +60,18 @@ follows the culture.
 
 ## Note of 2026-11-27: apophany
 
-<!-- inactive-ok-block: CLAIM-1385 CLAIM-1434 — new; filed in answer to part 3 and to the chatbot question -->
+<!-- pattern-ok-block: retired-citations CLAIM-1385, CLAIM-1434 — new; filed in answer to part 3 and to the chatbot question -->
 
 After the owner asked about apophany, two claims were filed. [CLAIM-1385](../claims.d/CLAIM-1385.md) answers part 3: on Conrad's account, the delusional aha is closure reached on an unfinished Gestalt, so its certainty can feel like insight. [CLAIM-1434](../claims.d/CLAIM-1434.md) joins Conrad's loss of perspective-taking to the sycophantic dyad of the chatbot question. Mishara's 2010 review, the source of the account of Conrad, could not be fetched directly (reCAPTCHA) and is not registered.
 
 ## Note of 2026-11-27: psychedelic meaningfulness
 
-<!-- inactive-ok-block: CLAIM-1426 CLAIM-1433 — new; the two alternatives and their reading lead -->
+<!-- pattern-ok-block: retired-citations CLAIM-1426, CLAIM-1433 — new; the two alternatives and their reading lead -->
 
 The owner asked whether psilocybin's "everything is meaningful" is also apophany. Two alternatives are filed, both bearing on part 3. A ([CLAIM-1426](../claims.d/CLAIM-1426.md)): it is the same phenomenon, held at a reversible stage. B ([CLAIM-1433](../claims.d/CLAIM-1433.md)): the feeling is shared but the dynamics are opposite, a loosened frame against a locked one. If B holds, the felt quality of insight is shared by three states with different relations to truth: genuine insight, psychedelic insight and delusional certainty. [LEAD-299](../leads.d/LEAD-299.md) holds the reading.
 
 ## Note of 2026-11-27: the felt quality of insight
 
-<!-- inactive-ok-block: CLAIM-1354 — new; filed in answer to part 3 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1354 — new; filed in answer to part 3 -->
 
 At the owner's word ("double click on the felt quality of insight"), two claims answer part 3. [CLAIM-1374](../claims.d/CLAIM-1374.md): the aha is a rise in inferred precision credited to the content ([THEORY-662](../theory.d/THEORY-662.md)). It is a valid cue when the rise comes from fit, and misleading when precision rises from a change of state, from closure on an unfinished form, or from fluency supplied by a partner, so the three states feel alike. [CLAIM-1354](../claims.d/CLAIM-1354.md): mathematics separates illumination from verification, and a mathematical delusion is illumination with verification refused or counterfeited. The reading is [LEAD-301](../leads.d/LEAD-301.md).

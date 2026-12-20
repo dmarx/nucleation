@@ -18,7 +18,7 @@ summary: >-
   The owner's sense at U6: the frame "from which it is being delivered".
   Silently narrowed at A11 to an interpretive lens, and restored at U7.
 ---
-<!-- inactive-ok-file: CLAIM-006 TERM-005 TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-006, TERM-005, TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-029: frame (delivery position)
 

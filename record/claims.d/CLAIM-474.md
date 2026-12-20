@@ -169,8 +169,8 @@ summary: >-
   owner delegated, and returned to CLAIM under its own code on 2026-11-08
   (ADR-084).
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-1351 — Proposed; components and a corroborating reading, cited with their standing -->
-<!-- inactive-ok-file: ADR-077 — Proposed; the audit, the review and the decision that moved this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-1351 — Proposed; components and a corroborating reading, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ADR-077 — Proposed; the audit, the review and the decision that moved this entry -->
 <!-- ref::uses-file: TERM-090 — "Effective constraint without a new law", composition yielding "boundary constraints that no part has", is TERM-090's effective boundary constraint -->
 <!-- ref::uses-file: TERM-092 — "Askable without answerable", "Formulating a question is itself bounded", is TERM-092's inquiry frontier, kept apart from what the evidence can answer -->
 <!-- ref::uses-file: TERM-093 — QUESTION-282's "how correspondence structures are themselves generated", and CASE-179's correspondence maps manipulated apart from physical coupling, are TERM-093's correspondence structure -->
@@ -318,7 +318,7 @@ entrench ([CLAIM-184](CLAIM-184.md)). The status and warrant are unchanged.
 
 ## Note of 2026-10-31: an account in which resolving incompatibility is individuation
 
-<!-- inactive-ok-block: THEORY-1277 — Proposed or new; the readings filed 2026-10-31 and the claim filed on them, cited as context -->
+<!-- pattern-ok-block: retired-citations THEORY-1277 — Proposed or new; the readings filed 2026-10-31 and the claim filed on them, cited as context -->
 The Simondonian readings filed today ([THEORY-1276](../theory.d/THEORY-1276.md), [THEORY-1277](../theory.d/THEORY-1277.md))
 hold a position this claim denies, and do not argue for it.
 
@@ -350,7 +350,7 @@ hold a position this claim denies, and do not argue for it.
 No status, title or warrant changes.
 
 ## Note of 2026-11-01: reproduction, individuality and inheritance in Griesemer and Shavit
-<!-- inactive-ok-block: LIT-188 — Proposed, filed 2026-11-01; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Proposed, filed 2026-11-01; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 [LIT-188](../literature.d/LIT-188.md) ([NOTE-173](../notes.d/NOTE-173.md), re-read 2026-11-01) is a source for this claim's form,
 from evolutionary transitions, though it does not say so.
@@ -418,7 +418,7 @@ this claim for the same distinctions (§2). The wording of this note is the assi
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U10–A17)
 
-<!-- inactive-ok-file: CLAIM-1445 CLAIM-1351 — Proposed or Open; filed from the exchange of 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1445, CLAIM-1351 — Proposed or Open; filed from the exchange of 2026-11-26 -->
 
 A17 §6 gives a dynamical reading of purpose formation, constituent demands producing a maintained collective structure C that in turn changes the demands, (d₁, …, dₙ) → C → (d₁′, …, dₙ′), and lists stages:
 

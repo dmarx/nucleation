@@ -54,7 +54,7 @@ summary: >-
   2006 correction was not read. It does not settle pressure support against
   T-tube trials, on which the two trials disagree.
 ---
-<!-- inactive-ok-file: THEORY-1552 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1552 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1512: Most patients can stop ventilation abruptly
 

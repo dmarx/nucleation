@@ -56,8 +56,8 @@ summary: >-
 bears_on:
 - QUESTION-034
 ---
-<!-- inactive-ok-file: THEORY-067 — Proposed; the rival account, declared -->
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-065 THEORY-060 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; the rival account, declared -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-065, THEORY-060 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-076: Self-governance is intrapersonal shared intention
 

@@ -61,10 +61,10 @@ summary: >-
   [CLAIM-233](CLAIM-233.md), that the central tests are easy to pass. Open, because
   a design could answer it.
 ---
-<!-- inactive-ok-file: ARG-026 — Rejected; the argument this claim undercuts, whose verdict it moved to -->
-<!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses this objection is to, as worded; the objection stays pointed at them -->
-<!-- inactive-ok-file: CLAIM-220 CLAIM-202 CLAIM-204 — Proposed; the record's revised theses of 2026-10-10, open, cited in the history as the repair -->
+<!-- pattern-ok-file: retired-citations ARG-026 — Rejected; the argument this claim undercuts, whose verdict it moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses this objection is to, as worded; the objection stays pointed at them -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-202, CLAIM-204 — Proposed; the record's revised theses of 2026-10-10, open, cited in the history as the repair -->
 
 # CLAIM-232: Human stance and fidelity ratings share construal
 

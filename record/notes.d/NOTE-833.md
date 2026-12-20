@@ -30,8 +30,8 @@ summary: >-
   general error bound (Theorem 5.6) is approximate and averages all
   known classes into one block.
 ---
-<!-- inactive-ok-file: NOTE-227 — Superseded; the skim of HaoChen et al. that first listed this paper -->
-<!-- inactive-ok-file: THEORY-005 THEORY-320 — Proposed; an operator account this paper does not restate, and the account filed from this reading -->
+<!-- pattern-ok-file: retired-citations NOTE-227 — Superseded; the skim of HaoChen et al. that first listed this paper -->
+<!-- pattern-ok-file: retired-citations THEORY-005, THEORY-320 — Proposed; an operator account this paper does not restate, and the account filed from this reading -->
 
 # NOTE-833: Sun, Shi, Liang & Li — when known classes help discover novel ones
 

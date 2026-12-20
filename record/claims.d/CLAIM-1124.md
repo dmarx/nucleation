@@ -49,7 +49,7 @@ summary: >-
   assistant leans to this reading. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-391 CLAIM-1116 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-391, CLAIM-1116 — filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1124: Cheapest memory keeps the interventional partition
 

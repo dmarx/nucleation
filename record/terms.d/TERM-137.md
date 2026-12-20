@@ -38,8 +38,8 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-186 THEORY-078 — Proposed or new; cited for the sense each fixes -->
-<!-- inactive-ok-file: THEORY-2161 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-078 — Proposed or new; cited for the sense each fixes -->
+<!-- pattern-ok-file: retired-citations THEORY-2161 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
 # TERM-137: weak direction
 

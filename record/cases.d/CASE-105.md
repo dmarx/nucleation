@@ -81,7 +81,7 @@ work the exchange found.
 
 ## Note of 2026-11-23: how the 2005 Nationals are counted
 
-<!-- inactive-ok-block: CASE-392 CLAIM-1047 — new, Proposed; the study and verdict filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CASE-392, CLAIM-1047 — new, Proposed; the study and verdict filed by the lead run of 2026-11-23 -->
 This case said the Nationals' "Washington identity invokes the city's
 older baseball history while their franchise lineage runs through
 Montreal". [CASE-392](CASE-392.md) read what that invocation is, from fourteen

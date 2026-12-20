@@ -29,7 +29,7 @@ summary: >-
   resource. The reader checked it by enumeration. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-623 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-623 — filed from the same exchange, Proposed -->
 
 # CASE-224: One hidden mode over three periods
 

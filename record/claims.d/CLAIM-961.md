@@ -39,8 +39,8 @@ complements:
 bears_on:
 - QUESTION-005
 ---
-<!-- inactive-ok-file: CLAIM-251 CLAIM-201 — Proposed; the counter this reading corroborates, the thesis whose "cover" it would rename, and the measure that uses the operational sense -->
-<!-- inactive-ok-file: CLAIM-962 TERM-155 CASE-368 — new in this contribution; the alternative reading, the term this claim uses, and the construction it rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-251, CLAIM-201 — Proposed; the counter this reading corroborates, the thesis whose "cover" it would rename, and the measure that uses the operational sense -->
+<!-- pattern-ok-file: retired-citations CLAIM-962, TERM-155, CASE-368 — new in this contribution; the alternative reading, the term this claim uses, and the construction it rests on -->
 
 # CLAIM-961: The determinacy cover is not a sheaf cover
 

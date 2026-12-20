@@ -32,7 +32,7 @@ summary: >-
   seconds). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-694 — Proposed or new; the claims the run illustrates in a field -->
+<!-- pattern-ok-file: retired-citations CLAIM-694 — Proposed or new; the claims the run illustrates in a field -->
 
 # CASE-267: The pinned kink under Allen–Cahn relaxation
 

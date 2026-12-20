@@ -48,11 +48,11 @@ summary: >-
   the 99.9% is weak evidence for universality.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
-<!-- inactive-ok-file: THEORY-468 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations THEORY-468 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
-<!-- inactive-ok-file: LIT-046 — Proposed by its close reading; named in Connections -->
-<!-- inactive-ok-file: LIT-503 LIT-496 LIT-509 LIT-512 — Proposed (Watching): the programme papers, each named for what it does or does not test -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed by its close reading; named in Connections -->
+<!-- pattern-ok-file: retired-citations LIT-503, LIT-496, LIT-509, LIT-512 — Proposed (Watching): the programme papers, each named for what it does or does not test -->
 
 # NOTE-034: Curry et al. 2019, morality-as-cooperation in 60 societies
 

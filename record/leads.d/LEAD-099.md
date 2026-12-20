@@ -27,7 +27,7 @@ advances:
 summary: >-
   Named in [CLAIM-329](../claims.d/CLAIM-329.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-392 CLAIM-1047 CLAIM-1129 CLAIM-1206 — new, Proposed; the study and claims filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-392, CLAIM-1047, CLAIM-1129, CLAIM-1206 — new, Proposed; the study and claims filed by the lead run of 2026-11-23 -->
 
 # LEAD-099: Find out whether the league, the club or its supporters count the 2005 Washington Nationals as the original Senators' continuation
 

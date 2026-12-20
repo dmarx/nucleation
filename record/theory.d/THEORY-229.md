@@ -61,8 +61,8 @@ bears_on:
 - QUESTION-039
 - QUESTION-175
 ---
-<!-- inactive-ok-file: THEORY-793 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
-<!-- inactive-ok-file: THEORY-182 THEORY-186 — Proposed or Open, or Active and cited for context; this account rests on none of them -->
+<!-- pattern-ok-file: retired-citations THEORY-793 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-182, THEORY-186 — Proposed or Open, or Active and cited for context; this account rests on none of them -->
 
 # THEORY-229: Barlow Twins learns eigenvectors in order
 

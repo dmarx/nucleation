@@ -42,7 +42,7 @@ summary: >-
   "bits" can mean for a continuous representation. The wording is A's,
   with those precisions; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1732 CLAIM-1106 — Proposed; the bound this counts from and the held claim A ties it to -->
+<!-- pattern-ok-file: retired-citations CLAIM-1732, CLAIM-1106 — Proposed; the bound this counts from and the held claim A ties it to -->
 
 # CLAIM-1745: Predicting developmental tests to within ε needs at least as many distinguishable representational states as a 2ε-separated packing of the histories
 

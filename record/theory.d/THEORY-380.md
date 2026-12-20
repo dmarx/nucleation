@@ -57,7 +57,7 @@ summary: >-
 bears_on:
 - QUESTION-105
 ---
-<!-- inactive-ok-file: CLAIM-1389 — Proposed; cited in the note of 2026-12-13 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1389 — Proposed; cited in the note of 2026-12-13 -->
 
 # THEORY-380: Datalog provenance is formal power series
 

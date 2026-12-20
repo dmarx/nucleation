@@ -135,7 +135,7 @@ So V_adm \ V_π is the set of states the arrangement loses by keeping its policy
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U1–A4)
 
-<!-- inactive-ok-file: CLAIM-1378 — Proposed; the study and the entries of 2026-11-26 that use this kernel -->
+<!-- pattern-ok-file: retired-citations CLAIM-1378 — Proposed; the study and the entries of 2026-11-26 that use this kernel -->
 
 A2 §6 proposed the governance of possibility as "a formal framework for AI
 control", a reachable set ℛ_T(x, B; 𝒢) of corrective states for a
@@ -216,7 +216,7 @@ session's scratchpad and is not committed. The wording is the assistant's (Claud
 
 ## Note of 2026-12-18: the two kernels filed as terms, relayed from simple-substrate
 
-<!-- inactive-ok-file: TERM-272 TERM-271 DISTINCTION-039 CLAIM-2045 — Proposed; the two kernels of the note of 2026-11-23, their distinction and the claim on their difference, filed with this note -->
+<!-- pattern-ok-file: retired-citations TERM-272, TERM-271, DISTINCTION-039, CLAIM-2045 — Proposed; the two kernels of the note of 2026-11-23, their distinction and the claim on their difference, filed with this note -->
 
 The note of 2026-11-23, "a gap of the manuscript governance-of-possibility",
 said that this term should say which kernel it means, or carry both. It

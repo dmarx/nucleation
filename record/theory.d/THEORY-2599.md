@@ -45,8 +45,8 @@ summary: >-
   is conscious, not about access against experience; it shares two authors
   with [THEORY-298](THEORY-298.md)'s source.
 ---
-<!-- inactive-ok-file: CLAIM-643 THEORY-298 — Proposed; the claim this reading corroborates and the account it restates -->
-<!-- inactive-ok-file: ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-643, THEORY-298 — Proposed; the claim this reading corroborates and the account it restates -->
+<!-- pattern-ok-file: retired-citations ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
 
 # THEORY-2599: Tests for consciousness are validated by bootstrapping from report
 

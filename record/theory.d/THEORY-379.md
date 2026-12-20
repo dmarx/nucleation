@@ -54,8 +54,8 @@ summary: >-
 bears_on:
 - QUESTION-114
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: THEORY-832 — Proposed; the lower bound this entry dropped when it was narrowed, open -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations THEORY-832 — Proposed; the lower bound this entry dropped when it was narrowed, open -->
 
 # THEORY-379: FA top-k is sublinear for independent lists
 

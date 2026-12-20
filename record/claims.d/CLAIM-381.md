@@ -53,7 +53,7 @@ summary: >-
   finite computation. It does not say the measure is informative, which is
   [CLAIM-228](CLAIM-228.md)'s empirical question.
 ---
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the proposal this was split from, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the proposal this was split from, cited as open -->
 
 # CLAIM-381: Constant outcome kernels need item-blind readers
 

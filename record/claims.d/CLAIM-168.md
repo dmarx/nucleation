@@ -33,9 +33,9 @@ summary: >-
   order of explanation that was chosen deliberately. Open: [CLAIM-174](CLAIM-174.md)
   replies that the test is run on candidate factors, not on agents.
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-174 — Proposed; the criterion and the reply this objection is set against, open -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; cited for its history of the permissiveness objection -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-174 — Proposed; the criterion and the reply this objection is set against, open -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; cited for its history of the permissiveness objection -->
 
 # CLAIM-168: Will-organization identification is circular
 

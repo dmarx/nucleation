@@ -44,7 +44,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1090 CLAIM-1205 CLAIM-1204 — new; the study, the reading this objects to and the claims it grants, filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1090, CLAIM-1205, CLAIM-1204 — new; the study, the reading this objects to and the claims it grants, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1078: Race reading's failure does not reach its home
 

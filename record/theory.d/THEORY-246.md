@@ -56,7 +56,7 @@ bears_on:
 - QUESTION-051
 - QUESTION-236
 ---
-<!-- inactive-ok-file: THEORY-104 — Proposed; the statement of collapse it measures short of, the layer-wise account it is set against, and the MSE derivation it touches -->
+<!-- pattern-ok-file: retired-citations THEORY-104 — Proposed; the statement of collapse it measures short of, the layer-wise account it is set against, and the MSE derivation it touches -->
 
 # THEORY-246: Class separation hurts linear transfer
 

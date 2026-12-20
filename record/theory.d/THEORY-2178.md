@@ -39,7 +39,7 @@ summary: >-
   application of the self-fulfilling prophecy". Proposed until a study
   that holds contribution fixed confirms the effect.
 ---
-<!-- inactive-ok-file: CLAIM-817 TERM-145 — Proposed; the claim that uses the name and the term that separates its senses -->
+<!-- pattern-ok-file: retired-citations CLAIM-817, TERM-145 — Proposed; the claim that uses the name and the term that separates its senses -->
 
 # THEORY-2178: Credit accrues to already eminent scientists
 

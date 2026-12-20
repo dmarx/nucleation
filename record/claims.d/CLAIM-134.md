@@ -51,8 +51,8 @@ summary: >-
 complements:
 - CLAIM-593
 ---
-<!-- inactive-ok-file: THEORY-453 — Proposed; the second position THEORY-034's census finds, cited as open -->
-<!-- inactive-ok-file: CLAIM-136 CLAIM-137 — Proposed; the owner's theses this objection presses, both open -->
+<!-- pattern-ok-file: retired-citations THEORY-453 — Proposed; the second position THEORY-034's census finds, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-136, CLAIM-137 — Proposed; the owner's theses this objection presses, both open -->
 
 # CLAIM-134: Bare relata fall to Chakravartty's dilemma
 

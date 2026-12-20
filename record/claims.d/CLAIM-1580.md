@@ -47,11 +47,11 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1715 CLAIM-1732 CLAIM-1755 CLAIM-1762 CLAIM-1776 THEORY-2433 THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-1735 CLAIM-1758 CLAIM-1771 CLAIM-1780 THEORY-2428 THEORY-2432 THEORY-2436 THEORY-2439 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1743 CLAIM-1751 CLAIM-1759 TERM-224 TERM-232 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1731 CLAIM-1763 CLAIM-1795 CLAIM-1818 CLAIM-1832 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
+<!-- pattern-ok-file: retired-citations CLAIM-1715, CLAIM-1732, CLAIM-1755, CLAIM-1762, CLAIM-1776, THEORY-2433, THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-1735, CLAIM-1758, CLAIM-1771, CLAIM-1780, THEORY-2428, THEORY-2432, THEORY-2436, THEORY-2439 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1743, CLAIM-1751, CLAIM-1759, TERM-224, TERM-232 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1731, CLAIM-1763, CLAIM-1795, CLAIM-1818, CLAIM-1832 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1574, CLAIM-1577, CLAIM-1576, CLAIM-1579, CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
 

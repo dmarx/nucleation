@@ -31,7 +31,7 @@ summary: >-
   optimal performance curve (peak decision time about 0.2 of the delay at
   ER about 18%).
 ---
-<!-- inactive-ok-file: THEORY-061 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-061 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 
 # NOTE-461: The Physics of Optimal Decision Making: A Formal Analysis of Models of Performance in Two-Alternative Forced-Choice Tasks
 

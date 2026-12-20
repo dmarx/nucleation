@@ -25,7 +25,7 @@ summary: >-
   necessary. The definition is a proposal: the authors say asymmetry's
   formalization is incomplete and modeller-relative.
 ---
-<!-- inactive-ok-file: THEORY-071 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 
 # NOTE-458: Defining Agency: Individuality, Normativity, Asymmetry, and Spatio-temporality in Action
 

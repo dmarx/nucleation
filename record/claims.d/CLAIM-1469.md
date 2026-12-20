@@ -54,7 +54,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-286 — Proposed; the held entries set beside this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-286 — Proposed; the held entries set beside this claim -->
 
 # CLAIM-1469: Maladaptation can lie in how perspectives are organized
 

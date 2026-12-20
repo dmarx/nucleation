@@ -61,9 +61,9 @@ summary: >-
   [ADR-088](../decisions.d/ADR-088.md)). The account adds nothing of its own; its standing is its
   components'.
 ---
-<!-- inactive-ok-file: SYNTHESIS-106 — Proposed; the part account integrated on 2026-11-19 and its hinge -->
-<!-- inactive-ok-file: CLAIM-663 CLAIM-699 CASE-214 CASE-215 CASE-219 CASE-220 CLAIM-573 CLAIM-616 CLAIM-623 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-003 SYNTHESIS-010 — Superseded; cited as the entries their claims returned to, and not integrated -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-106 — Proposed; the part account integrated on 2026-11-19 and its hinge -->
+<!-- pattern-ok-file: retired-citations CLAIM-663, CLAIM-699, CASE-214, CASE-215, CASE-219, CASE-220, CLAIM-573, CLAIM-616, CLAIM-623 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-003, SYNTHESIS-010 — Superseded; cited as the entries their claims returned to, and not integrated -->
 
 # SYNTHESIS-043: Realizability: four accounts, one separation
 

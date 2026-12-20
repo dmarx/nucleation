@@ -48,7 +48,7 @@ summary: >-
 bears_on:
 - QUESTION-115
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; named as an untested candidate for the size cost, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; named as an untested candidate for the size cost, nothing here rests on it -->
 
 # THEORY-1163: Information individuality favours largest boundary
 

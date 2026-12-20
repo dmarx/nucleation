@@ -42,7 +42,7 @@ summary: >-
   at A5 of the exchange "Academic Research on Prisons").
 ---
 
-<!-- inactive-ok-file: CLAIM-1918 — Proposed; the record's case of a replacement that reproduces the mechanism -->
+<!-- pattern-ok-file: retired-citations CLAIM-1918 — Proposed; the record's case of a replacement that reproduces the mechanism -->
 
 # CLAIM-1990: A remedy for an institutional pathology must target the mechanism by which it persists, not its symptoms
 

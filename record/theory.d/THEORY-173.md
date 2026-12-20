@@ -60,8 +60,8 @@ rivals:
 corroborates:
 - CLAIM-068
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as an adjacent account, not leaned on -->
-<!-- inactive-ok-file: THEORY-226 — Proposed; named in promote_when as partial evidence, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as an adjacent account, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-226 — Proposed; named in promote_when as partial evidence, not leaned on -->
 
 # THEORY-173: Large models are cultural technologies, not agents
 

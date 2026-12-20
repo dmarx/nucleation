@@ -47,7 +47,7 @@ summary: >-
   Research on Prisons").
 ---
 
-<!-- inactive-ok-file: CLAIM-1918 — Proposed; named as the record's statement of a replacement that needs its own governance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1918 — Proposed; named as the record's statement of a replacement that needs its own governance -->
 
 # CLAIM-1975: Preventing, detecting and reversing capture are distinct problems
 

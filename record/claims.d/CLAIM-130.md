@@ -70,11 +70,11 @@ summary: >-
   an experiment manipulates. The sharp edge: in a vignette or rating
   study every manipulation is a do(I).
 ---
-<!-- inactive-ok-file: CLAIM-220 — Proposed; cited beside this claim, not as a premise -->
-<!-- inactive-ok-file: CLAIM-127 — Proposed; open, cited beside this claim, not as premises -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; the constitution thesis this claim complements, cited as open -->
-<!-- inactive-ok-file: ARG-012 — Rejected; the argument this claim's support verdict moved to, which it undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-220 — Proposed; cited beside this claim, not as a premise -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; open, cited beside this claim, not as premises -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; the constitution thesis this claim complements, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-012 — Rejected; the argument this claim's support verdict moved to, which it undercuts -->
 
 # CLAIM-130: Telling is not changing the situation
 

@@ -73,9 +73,9 @@ summary: >-
   proposal; it does not say which kind of fidelity literary translation
   aims at.
 ---
-<!-- inactive-ok-file: CLAIM-258 — Proposed; open, and cited as the objection this replies to, which stands for re-performance -->
-<!-- inactive-ok-file: CLAIM-091 CLAIM-128 — Proposed; the Blackwell thesis, the compensation claim and the profile claim, cited as open -->
-<!-- inactive-ok-file: CLAIM-240 — Proposed; the weighting claim, cited in a dated note as the rival reading of a reception split, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; open, and cited as the objection this replies to, which stands for re-performance -->
+<!-- pattern-ok-file: retired-citations CLAIM-091, CLAIM-128 — Proposed; the Blackwell thesis, the compensation claim and the profile claim, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-240 — Proposed; the weighting claim, cited in a dated note as the rival reading of a reception split, open -->
 
 # CLAIM-212: Report and re-performance are different targets
 

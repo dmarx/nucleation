@@ -29,7 +29,7 @@ summary: >-
   acyclic sequence. The wording is A's (ChatGPT, at A8 of the exchange
   "Wars of the Roses").
 ---
-<!-- inactive-ok-file: THEORY-446 — Proposed; the reading of niche construction whose diachronic representation this term uses -->
+<!-- pattern-ok-file: retired-citations THEORY-446 — Proposed; the reading of niche construction whose diachronic representation this term uses -->
 
 # TERM-266: reflexive adaptation
 

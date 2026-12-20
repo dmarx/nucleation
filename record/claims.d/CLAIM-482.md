@@ -59,8 +59,8 @@ works:
 - organizational-origins-of-misalignment
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: THEORY-2218 — Proposed; the reading of Caliari, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-089 — Rejected; the objection this answers -->
+<!-- pattern-ok-file: retired-citations THEORY-2218 — Proposed; the reading of Caliari, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-089 — Rejected; the objection this answers -->
 
 # CLAIM-482: Revealed preference is fitted to authority
 
@@ -142,7 +142,7 @@ authority. No new claim is filed; the status is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U6–A11)
 
-<!-- inactive-ok-file: CLAIM-1396 — new; the claim of 2026-11-26 that rests on this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-1396 — new; the claim of 2026-11-26 that rests on this one -->
 
 An application. A11 §12 states this claim correctly ("Where its winning
 choices admit a consistent ordering, one may fit an objective-like

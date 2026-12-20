@@ -39,7 +39,7 @@ bears_on:
 bounds:
 - CLAIM-1038
 ---
-<!-- inactive-ok-file: THEORY-143 — Proposed; the network account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the network account filed in this batch -->
 
 # THEORY-148: Transient diversity lets groups learn
 
@@ -88,7 +88,7 @@ They report this observation, that transient diversity is necessary,
   record's, and no relation is declared.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 [NOTE-564](../notes.d/NOTE-564.md) places Zollman "against Kuhn". Structure ([THEORY-2094](THEORY-2094.md)) needs
 that qualified: Kuhn himself argues that individual variability in
@@ -97,6 +97,6 @@ The disagreement is over whether diversity needs differences in how values
 are applied, not over valuing diversity.
 
 ## Note of 2026-11-23: "transient" in two senses, from "Explain First Contact RL"
-<!-- inactive-ok-block: ARG-226 — new; the claim this account bounds and the argument that says how -->
+<!-- pattern-ok-block: retired-citations ARG-226 — new; the claim this account bounds and the argument that says how -->
 
 A60 §5 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) argues "maintained diversity matters more than transient variety", where transient variety is opinion voiced with no enduring support. That is not this account's transient diversity, which is diversity of pursuit supported for a while and then given up, and is the virtue here. Read together ([ARG-226](../arguments.d/ARG-226.md)), this account bounds A60's claim ([CLAIM-1038](../claims.d/CLAIM-1038.md)): diversity of pursuit kept indefinitely stops a group settling, so what A60 can ask to be maintained is capacity that can be taken up again, not pursuit. The note is the assistant's (Claude, in this session); adopting it is the owner's call.

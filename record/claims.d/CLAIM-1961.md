@@ -50,7 +50,7 @@ summary: >-
   Themes"); adopting it is the owner's call. The split of the third is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: DISTINCTION-009 TERM-229 TERM-237 — Proposed; the nearest held distinction, named as what the claim must add to -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-009, TERM-229, TERM-237 — Proposed; the nearest held distinction, named as what the claim must add to -->
 
 # CLAIM-1961: Available, salient and practically effective possibilities need not coincide
 

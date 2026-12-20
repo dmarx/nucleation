@@ -81,7 +81,7 @@ summary: >-
   symbiotic interaction", and also say their data "do not provide
   information on the host or endosymbiotic nature of any partner".
 ---
-<!-- inactive-ok-file: THEORY-1215 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1215 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 # THEORY-1105: LECA acquired partners in serial waves
 
 ## Source

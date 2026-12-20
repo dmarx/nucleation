@@ -77,9 +77,9 @@ summary: >-
 bears_on:
 - QUESTION-505
 ---
-<!-- inactive-ok-file: THEORY-2169 ARG-168 — Proposed or Deferred; Newman's reading, the argument for it, and the works it names for the further mechanisms, registered and unread -->
-<!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 ARG-175 ARG-177 ARG-176 THEORY-2179 — Proposed; the readings of 2026-11-22 for items 4, 5 and 6 and the sandpile, the assistant's condition on the spread, and the arguments for their support -->
-<!-- inactive-ok-file: CLAIM-815 CLAIM-824 CLAIM-803 THEORY-2150 — Proposed or new; held readings and claims, and entries filed with this one -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, ARG-168 — Proposed or Deferred; Newman's reading, the argument for it, and the works it names for the further mechanisms, registered and unread -->
+<!-- pattern-ok-file: retired-citations THEORY-2176, THEORY-2175, THEORY-2177, CLAIM-857, ARG-175, ARG-177, ARG-176, THEORY-2179 — Proposed; the readings of 2026-11-22 for items 4, 5 and 6 and the sandpile, the assistant's condition on the spread, and the arguments for their support -->
+<!-- pattern-ok-file: retired-citations CLAIM-815, CLAIM-824, CLAIM-803, THEORY-2150 — Proposed or new; held readings and claims, and entries filed with this one -->
 
 # CLAIM-795: Power laws without positive feedback
 

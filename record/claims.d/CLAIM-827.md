@@ -58,9 +58,9 @@ grounds:
 - THEORY-2152
 - THEORY-2149
 ---
-<!-- inactive-ok-file: ARG-171 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: ARG-153 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2148 ARG-135 ARG-151 ARG-145 — Proposed; the readings and arguments of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations ARG-171 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations ARG-153 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2148, ARG-135, ARG-151, ARG-145 — Proposed; the readings and arguments of 2026-11-21 -->
 
 # CLAIM-827: Three alignment thresholds; BBP warns early
 

@@ -31,7 +31,7 @@ summary: >-
   subdemon selection "did not do what we hoped", and the best single
   subdemon was right 90% of the time.
 ---
-<!-- inactive-ok-file: LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
 
 # NOTE-360: Selfridge — Pandemonium
 

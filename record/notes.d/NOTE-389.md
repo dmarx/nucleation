@@ -29,8 +29,8 @@ summary: >-
   that intuitively exist or figure in explanations keeps arbitrary
   collections out. Motivated, not proved; nothing on agency or minds.
 ---
-<!-- inactive-ok-file: LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; named to say this paper does not move it -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this paper does not move it -->
 
 # NOTE-389: Ritchie — Social Structures and the Ontology of Social Groups
 

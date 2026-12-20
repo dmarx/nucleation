@@ -34,7 +34,7 @@ summary: >-
   group, not chosen to fit. Not run. Proposed because the design is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-022 CLAIM-698 — Proposed or new; the held mechanism and the claim the study tests -->
+<!-- pattern-ok-file: retired-citations THEORY-022, CLAIM-698 — Proposed or new; the held mechanism and the claim the study tests -->
 
 # CASE-272: Modular-addition transformers over checkpoints
 

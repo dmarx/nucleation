@@ -37,8 +37,8 @@ summary: >-
   ([ARG-198](../arguments.d/ARG-198.md)); it gives [CLAIM-694](../claims.d/CLAIM-694.md) the barrier condition; and it is one
   case of [CLAIM-862](../claims.d/CLAIM-862.md). Proposed until the primary papers are read.
 ---
-<!-- inactive-ok-file: THEORY-2197 ARG-198 CLAIM-862 — new or Proposed; this reading, its companion and the entries it grounds -->
-<!-- inactive-ok-file: CLAIM-841 CLAIM-694 — Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2197, ARG-198, CLAIM-862 — new or Proposed; this reading, its companion and the entries it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-841, CLAIM-694 — Proposed -->
 
 # THEORY-2206: 2D rotors have a topological ordered phase
 

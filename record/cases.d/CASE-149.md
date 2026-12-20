@@ -42,7 +42,7 @@ reported_in:
 - NOTE-1093
 - THEORY-891
 ---
-<!-- inactive-ok-file: CLAIM-167 CLAIM-157 — Proposed or Open; the questions, proposed study and claims it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-167, CLAIM-157 — Proposed or Open; the questions, proposed study and claims it bears on, cited as open -->
 
 # CASE-149: Dancing to the same or different music
 

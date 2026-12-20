@@ -35,10 +35,10 @@ summary: >-
   that separates continuation, branching descent and independent
   reconstitution, and returns verdicts on the Senators lineages.
 ---
-<!-- inactive-ok-file: CLAIM-1159 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
-<!-- inactive-ok-file: CASE-320 CLAIM-884 — new, filed 2026-11-22 from LEAD-167's computation -->
+<!-- pattern-ok-file: retired-citations CLAIM-1159 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CASE-320, CLAIM-884 — new, filed 2026-11-22 from LEAD-167's computation -->
 
-<!-- inactive-ok-file: THEORY-221 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-221 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # QUESTION-118: When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence?
 
 ## Why it is a question
@@ -185,7 +185,7 @@ Neither reading separates continuation from independent reconstitution.
 The question is unchanged and stays Open.
 
 ## Note of 2026-11-01: Griesemer and Shavit on community reproduction, re-read
-<!-- inactive-ok-block: LIT-188 THEORY-418 — Deferred, unread; Proposed; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188, THEORY-418 — Deferred, unread; Proposed; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 [LIT-188](../literature.d/LIT-188.md) ([NOTE-173](../notes.d/NOTE-173.md), re-read in full on 2026-11-01) bears on this question
 from the side of reproduction, not persistence, and [THEORY-418](../theory.d/THEORY-418.md) already
@@ -269,7 +269,7 @@ causally continuous ([CLAIM-1159](../claims.d/CLAIM-1159.md), Proposed). The des
 
 ## Note of 2026-11-23: open-source successions, coded
 
-<!-- inactive-ok-block: CLAIM-1067 CLAIM-1154 CLAIM-1041 — new, Proposed; the run and the claims filed from it -->
+<!-- pattern-ok-block: retired-citations CLAIM-1067, CLAIM-1154, CLAIM-1041 — new, Proposed; the run and the claims filed from it -->
 [CASE-411](../cases.d/CASE-411.md) coded eight contested open-source successions. The
 community's recognition followed the maintainers, not the name, where the
 maintainers moved wholesale, and split where part of them moved
@@ -282,7 +282,7 @@ is unchanged and stays Open.
 
 ## Note of 2026-11-23 (later): the Senators' successors as participants count them
 
-<!-- inactive-ok-block: CASE-392 CLAIM-1047 CLAIM-1129 CLAIM-1206 — new, Proposed; the study, the verdict and the two readings filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CASE-392, CLAIM-1047, CLAIM-1129, CLAIM-1206 — new, Proposed; the study, the verdict and the two readings filed by the lead run of 2026-11-23 -->
 [CASE-392](../cases.d/CASE-392.md) coded how the league's reported count, the club and
 supporters count the 2005 Nationals. Participants keep two units apart: a
 franchise, traced through Montreal and never through the Senators, and the

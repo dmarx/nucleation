@@ -35,7 +35,7 @@ summary: >-
   correction may need several of them and none governs the rest. An answer
   names relations that could be checked in a case and could fail.
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 
 # QUESTION-278: When several institutions can together produce an outcome, what relations among them must hold for a challenge to it to produce authorized, timely and effective correction, without their forming one collective agent?
 
@@ -108,7 +108,7 @@ difference equally well."
 [CASE-316](../cases.d/CASE-316.md), a queueing model of [CASE-285](../cases.d/CASE-285.md)'s design, bears on one relation this question asks for: the time an acting institution leaves before its actions are irreversible, against the time the institution that would correct it needs to detect, evaluate and act. With the corrector's authority fixed, correction became less timely as that margin shrank, gradually rather than at a threshold. Of the remedies, those that hold an action until the corrector acts (precommitted limits, automatic suspension) kept correction timely for what they caught; a fixed pause did so only by giving up the speed. [CLAIM-879](../claims.d/CLAIM-879.md) states the result. No status changes.
 
 ## Note of 2026-11-22: A9's construction built, [LEAD-168](../leads.d/LEAD-168.md)
-<!-- inactive-ok-file: CLAIM-978 CLAIM-979 — new; LEAD-168's executed study and its two alternative readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-978, CLAIM-979 — new; LEAD-168's executed study and its two alternative readings -->
 
 [CASE-380](../cases.d/CASE-380.md) builds the executive, reviewer and enforcer this question
 proposes, in two arrangements differing only in whether the executive's

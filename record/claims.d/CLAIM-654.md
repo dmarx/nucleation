@@ -61,7 +61,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: ARG-086 CLAIM-663 ARG-093 THEORY-1703 — Proposed; filed from the exchange of 2026-11-11 and its follow-up -->
+<!-- pattern-ok-file: retired-citations ARG-086, CLAIM-663, ARG-093, THEORY-1703 — Proposed; filed from the exchange of 2026-11-11 and its follow-up -->
 
 # CLAIM-654: Only budget-blind reach is monotone in budget
 
@@ -116,6 +116,6 @@ monotone in T, and BudgetMix deliberately trains that dependence.
 
 ## Note of 2026-11-15: the single-turn readings, read
 
-<!-- inactive-ok-file: THEORY-1908 — Proposed; the single-turn readings of 2026-11-15, cited as an instance of the monotone case and as not bearing on the other, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1908 — Proposed; the single-turn readings of 2026-11-15, cited as an instance of the monotone case and as not bearing on the other, nothing here rests on them -->
 
 Brown et al. ([THEORY-1894](../theory.d/THEORY-1894.md)) is the monotone case: independent attempts with the same prompt and hyperparameters, whose choices do not read the remaining budget, and coverage rises with k as the claim's proof says it must. As an instance the claim does not need, it corroborates the claim. Yue et al. ([THEORY-1880](../theory.d/THEORY-1880.md)) and ProRL ([THEORY-1908](../theory.d/THEORY-1908.md)) compare two processes at each k, not one process across budgets, so they neither support nor test the non-monotone case. No status change.

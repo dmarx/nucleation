@@ -49,7 +49,7 @@ summary: >-
 bears_on:
 - QUESTION-052
 ---
-<!-- inactive-ok-file: THEORY-001 — Proposed; the three-way account this half was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; the three-way account this half was split from and that extends it, cited as open -->
 
 # THEORY-719: Two contrastive losses share a density-ratio min
 

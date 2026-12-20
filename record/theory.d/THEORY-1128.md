@@ -28,7 +28,7 @@ summary: >-
   The authors say the model is not a model of language, and nothing here
   shows real corpora satisfy it.
 ---
-<!-- inactive-ok-file: THEORY-183 — Deferred or Proposed; the alignment paper and the spectral result this is set beside, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-183 — Deferred or Proposed; the alignment paper and the spectral result this is set beside, cited as open -->
 
 # THEORY-1128: Log co-occurrence of walks recovers geodesics
 

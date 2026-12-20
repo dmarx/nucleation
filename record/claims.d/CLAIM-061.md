@@ -72,9 +72,9 @@ complements:
 ---
 
 <!-- ref::uses-file: TERM-030 — footing and the speaker's position are components of TERM-030's configuration c = (u, s, a, k, n, g, h), which is where the delivery frame's who-to-whom-from-what-position went; until 2026-10-27 it used TERM-035, now Superseded -->
-<!-- inactive-ok-file: THEORY-162 CLAIM-486 — Proposed; the reading that corroborates this claim, and the necessity half split from it, cited as open -->
-<!-- inactive-ok-file: CLAIM-006 TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations THEORY-162, CLAIM-486 — Proposed; the reading that corroborates this claim, and the necessity half split from it, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-006, TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-061: Keeping the proposition is not sufficient
 

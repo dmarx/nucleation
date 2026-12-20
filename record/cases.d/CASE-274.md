@@ -50,7 +50,7 @@ summary: >-
   hologram, test-time compute and RL into one experiment. Not run.
   Proposed because the design is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-271 CLAIM-698 THEORY-1888 THEORY-1870 — Proposed or new; the construction and claims the design tests, and the erasure bound it uses -->
+<!-- pattern-ok-file: retired-citations CASE-271, CLAIM-698, THEORY-1888, THEORY-1870 — Proposed or new; the construction and claims the design tests, and the erasure bound it uses -->
 
 # CASE-274: Forgetting of synthetic facts in transformers
 
@@ -101,6 +101,6 @@ Synthetic facts in small models. Natural facts have unknown training
 histories, which this design avoids on purpose.
 
 ## Note of 2026-11-22: a toy-scale run
-<!-- inactive-ok-file: CASE-371 — new; the run of LEAD-043 -->
+<!-- pattern-ok-file: retired-citations CASE-371 — new; the run of LEAD-043 -->
 
 [CASE-371](CASE-371.md) runs a reduced form of this design for [LEAD-043](../leads.d/LEAD-043.md): a two-layer numpy transformer, random facts, matched twin worlds, unlearning, gradient ascent, overwriting and a new task, read by other cues, runner-up answers, probes, reversion of each block's update, coverage and relearning. Of the outcome table, readdressing and interference show clearly, the shift to a higher realization cost shows after overwriting, downstream suppression does not (the update sits early), and loss appears only where gradient ascent damages the whole model. The outcomes are not exclusive: a recovered fact typically shows three signatures. The design's interventions beyond fine-tuning and its response-geometry prediction were not run.

@@ -53,7 +53,7 @@ summary: >-
 bounds:
 - CLAIM-406
 ---
-<!-- inactive-ok-file: THEORY-317 — Proposed; the précis-based account whose group condition this one shows is the systematic case only -->
+<!-- pattern-ok-file: retired-citations THEORY-317 — Proposed; the précis-based account whose group condition this one shows is the systematic case only -->
 
 # THEORY-326: Hermeneutical injustice needs no powerless group
 

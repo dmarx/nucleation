@@ -40,7 +40,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1862 CLAIM-1861 TERM-234 — Proposed; the readings this case illustrates, the decisions it records and the entries it is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1862, CLAIM-1861, TERM-234 — Proposed; the readings this case illustrates, the decisions it records and the entries it is set beside -->
 
 # CASE-464: The dialectic chain that would not cross schemes
 

@@ -40,9 +40,9 @@ summary: >-
   of personal identity, and its positive answer to the synchronic question,
   the three-membranes model, is "somewhat figurative" by its author's word.
 ---
-<!-- inactive-ok-file: THEORY-453 — Proposed; named in THEORY-034's corrected census, not leaned on -->
-<!-- inactive-ok-file: THEORY-447 THEORY-490 THEORY-531 THEORY-546 THEORY-681 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: LIT-005 LIT-049 — Proposed; named as a parallel the reading draws, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-453 — Proposed; named in THEORY-034's corrected census, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-447, THEORY-490, THEORY-531, THEORY-546, THEORY-681 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-005, LIT-049 — Proposed; named as a parallel the reading draws, not leaned on -->
 
 # THEORY-650: Diachronic self-identity is level-relative
 

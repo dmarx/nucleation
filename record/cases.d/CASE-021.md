@@ -21,7 +21,7 @@ summary: >-
   sequential state-update and quantum models compared. Becomes the
   manuscript's Case I (§10).
 ---
-<!-- inactive-ok-file: CLAIM-005 CLAIM-009 CLAIM-052 CLAIM-091 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-005, CLAIM-009, CLAIM-052, CLAIM-091 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-021: Wording, speaker and judgement order factorial
 

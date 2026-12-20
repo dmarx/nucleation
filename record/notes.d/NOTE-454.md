@@ -25,7 +25,7 @@ summary: >-
   novelty. Its scalability is argued from pruning, not demonstrated; its
   first-principles grounding is cited, not developed.
 ---
-<!-- inactive-ok-file: THEORY-045 — Proposed; named because its source LIT-542 is the record's other active-inference holding, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; named because its source LIT-542 is the record's other active-inference holding, not leaned on -->
 
 # NOTE-454: Sophisticated Inference
 

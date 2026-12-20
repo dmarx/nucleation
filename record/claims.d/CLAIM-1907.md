@@ -41,7 +41,7 @@ summary: >-
   [LEAD-415](../leads.d/LEAD-415.md). The claim is the owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1712 — Proposed or Open; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1712 — Proposed or Open; neighbours cited as open -->
 
 # CLAIM-1907: Delegated ad curation resembles representative democracy
 

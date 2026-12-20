@@ -40,7 +40,7 @@ summary: >-
   stated research programme.
 ---
 
-<!-- inactive-ok-file: THEORY-532 THEORY-671 — Proposed; named as neighbouring and contrary accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-532, THEORY-671 — Proposed; named as neighbouring and contrary accounts, not leaned on -->
 
 # THEORY-492: Geochemistry forced metabolism into existence
 

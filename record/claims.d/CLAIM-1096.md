@@ -55,7 +55,7 @@ summary: >-
   except the fill, which is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-267 — Proposed; the graded perspectives this lattice orders, filed with it on 2026-11-22, and the paper whose lattice it is compared with -->
+<!-- pattern-ok-file: retired-citations LIT-267 — Proposed; the graded perspectives this lattice orders, filed with it on 2026-11-22, and the paper whose lattice it is compared with -->
 
 # CLAIM-1096: Graded predicates against concept lattices
 

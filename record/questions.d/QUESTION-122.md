@@ -39,7 +39,7 @@ summary: >-
   the natural line, set aside on 2026-10-04 and reopened by the owner on
   2026-10-23.
 ---
-<!-- inactive-ok-file: CLAIM-367 — Proposed; candidate answers and readings, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; candidate answers and readings, cited as open -->
 
 # QUESTION-122: Can a deep network during training have meaningful affect-like states, such as frustration of its demands, and to which unit, the network, the network–optimizer pair or the training process, would they belong?
 

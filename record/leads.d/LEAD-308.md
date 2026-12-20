@@ -36,7 +36,7 @@ summary: >-
   Registering the works is the owner's call. The wording is the assistant's
   (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1419 CLAIM-1444 CLAIM-1391 CLAIM-1402 — new; the question and claims this would advance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1419, CLAIM-1444, CLAIM-1391, CLAIM-1402 — new; the question and claims this would advance -->
 
 # LEAD-308: Read the clinical and documented reports of delusions during extended chatbot use, for theme convergence across users, exposure dose, course after use stops, and personas carried between instances
 

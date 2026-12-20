@@ -94,8 +94,8 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-936 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-936 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-064 — the "third, maintained legibility state" that authority moves and that moves interpretation or conferral, read as "a legibility regime", is TERM-064's legibility -->
 
 # CLAIM-400: A legibility state adds a mode to the loop

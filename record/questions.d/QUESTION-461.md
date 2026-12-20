@@ -30,10 +30,10 @@ summary: >-
   and the comparisons it proposed are in the body; colonial theatre in
   Saint-Domingue ([CASE-257](../cases.d/CASE-257.md)) is its case.
 ---
-<!-- inactive-ok-file: CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CASE-261 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
-<!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the record's nearest claims, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CASE-261 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1820, THEORY-1816 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the record's nearest claims, cited with their standing -->
 
 # QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it?
 

@@ -21,7 +21,7 @@ summary: >-
   and never fixed one.
 ---
 
-<!-- inactive-ok-file: THEORY-2659 THEORY-2661 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-2659, THEORY-2661 — Proposed; filed by the lead's run of 2026-12-11 -->
 
 # QUESTION-110: How should the cost of recovering a distinction from a representation be defined, relative to an encoding, a class of procedures and a success criterion?
 

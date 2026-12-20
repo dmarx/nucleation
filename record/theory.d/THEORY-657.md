@@ -38,7 +38,7 @@ summary: >-
   the logical relations among the characteristics are left open by its own
   account (§24). This is the part of it that the counterexamples carry.
 ---
-<!-- inactive-ok-file: THEORY-459 THEORY-497 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-459, THEORY-497 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
 
 # THEORY-657: Emergence marks are independent of novelty
 

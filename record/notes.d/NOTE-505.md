@@ -26,7 +26,7 @@ summary: >-
   biological theory is the least friendly to machine consciousness.
 ---
 
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
 
 # NOTE-505: Comparing the Major Theories of Consciousness
 

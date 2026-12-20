@@ -27,7 +27,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-728 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-728 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-133: Read the works on exploited commitment, with Hart and Moore on control rights
 
@@ -54,7 +54,7 @@ Readings that show commitment exploited by design test [CLAIM-713](../claims.d/C
 [CLAIM-703](../claims.d/CLAIM-703.md).
 
 ## Note of 2026-11-22: carried out; works not reached, the argument filed
-<!-- inactive-ok-file: ARG-210 — Rejected, Proposed; the argument filed and the two readings it starts from -->
+<!-- pattern-ok-file: retired-citations ARG-210 — Rejected, Proposed; the argument filed and the two readings it starts from -->
 
 Carried out on a branch cut from staging. The four works were
 route-checked again; all remain Unfetched, and none was reached:

@@ -34,7 +34,7 @@ summary: >-
   spirals, so no bearing on [THEORY-088](THEORY-088.md). The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-088 — Proposed; cited as a contrast the result does not bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-088 — Proposed; cited as a contrast the result does not bear on -->
 
 # THEORY-1907: Single-trial V1 responses are travelling waves
 

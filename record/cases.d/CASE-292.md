@@ -61,7 +61,7 @@ summary: >-
   does not cover. Proposed because filing it is the reader's proposal;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 — new, Proposed or Open; the report, its reading, the earlier account and the entries this bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — new, Proposed or Open; the report, its reading, the earlier account and the entries this bears on -->
 
 # CASE-292: Uber automated-vehicle crash, Tempe 2018
 

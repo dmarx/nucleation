@@ -41,8 +41,8 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-180 — Proposed; the claims this reading is read with, cited as under test -->
-<!-- inactive-ok-file: CLAIM-1068 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-180 — Proposed; the claims this reading is read with, cited as under test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1068 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1023: Re-derivation shows undiscovered codes
 

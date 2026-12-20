@@ -51,7 +51,7 @@ corroborates:
 bears_on:
 - QUESTION-391
 ---
-<!-- inactive-ok-file: THEORY-1528 — Proposed and new; the authors' generalization split off at the status review of 2026-11-06, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1528 — Proposed and new; the authors' generalization split off at the status review of 2026-11-06, cited as open -->
 
 # THEORY-1418: Distractor branches grow with boundary length
 

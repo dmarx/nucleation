@@ -51,7 +51,7 @@ summary: >-
   parameters can be recovered, or whether people learn this way. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1365 — Proposed or new; cited from the reading of Mathys et al. (2014) as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1365 — Proposed or new; cited from the reading of Mathys et al. (2014) as open -->
 
 # THEORY-1362: HGF updates take the same form at every level
 

@@ -44,9 +44,9 @@ summary: >-
   Kesten's additive term, and it treats only linear attachment kernels.
   Proposed until the reading is confirmed.
 ---
-<!-- inactive-ok-file: THEORY-2169 THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: TERM-144 — Proposed; the term on the name Gibrat -->
-<!-- inactive-ok-file: THEORY-2177 THEORY-2175 — Proposed; the readings of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations TERM-144 — Proposed; the term on the name Gibrat -->
+<!-- pattern-ok-file: retired-citations THEORY-2177, THEORY-2175 — Proposed; the readings of 2026-11-22 -->
 
 # THEORY-2150: Multiplicative growth can yield power laws
 

@@ -69,8 +69,8 @@ summary: >-
 draws_on:
 - THEORY-142
 ---
-<!-- inactive-ok-file: CLAIM-327 — Proposed; the claims and terms this design restates or bears on, cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-427 — Superseded by ARG-025; its note of 2026-10-26 is cited for the runs, which stay there -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; the claims and terms this design restates or bears on, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-427 — Superseded by ARG-025; its note of 2026-10-26 is cited for the runs, which stay there -->
 
 # CASE-166: Northstar as a multilevel simulation
 

@@ -48,7 +48,7 @@ bears_on:
 complements:
 - CLAIM-478
 ---
-<!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 — Proposed; the claim whose defeater names this one and the verdict on Ott and Antonsen, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1058, CLAIM-1088 — Proposed; the claim whose defeater names this one and the verdict on Ott and Antonsen, 2026-11-22 -->
 
 # CLAIM-394: Reversible VAR slow features are closed
 

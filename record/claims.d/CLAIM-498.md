@@ -48,7 +48,7 @@ summary: >-
   (THEORY-1890); SWA iterates, the other half of its defeater, are not
   measured.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-2 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-2 rule this entry is filed under -->
 
 # CLAIM-498: Averaging weights in a basin averages features
 
@@ -75,7 +75,7 @@ improves accuracy where it does.
 
 ## Note of 2026-11-15: Zhou, Chen, Chen, Zhang & Yan (2024), read
 
-<!-- inactive-ok-file: THEORY-1890 — Proposed; the reading of 2026-11-15 that measures this claim for soups, cited as corroboration, the claim does not rest on it -->
+<!-- pattern-ok-file: retired-citations THEORY-1890 — Proposed; the reading of 2026-11-15 that measures this claim for soups, cited as corroboration, the claim does not rest on it -->
 
 The 2026-10-30 note said no reading in the record compares an averaged network's layer features with the average of its members' features. That is no longer so. Zhou et al. (2024), [LIT-2646](../literature.d/LIT-2646.md), read in [NOTE-1973](../notes.d/NOTE-1973.md), assert the step ("We explain the averaging of weights as the averaging of features at each layer", §1) and measure it. For soups of 5 CIFAR-10 and 10 ImageNet ViT-B/32 fine-tunes from CLIP, the averaged network's features approximate the average of the members' features, with cosine near 1 and projection-length ratio near 1 (§4.2), in all blocks for the ImageNet soup (App. C.4) and the last 7 blocks for the other. That is approximate equality, the stronger form this note asked a reading to test. [THEORY-1890](../theory.d/THEORY-1890.md), filed from it, corroborates the claim; the claim does not rest on it. The defeater is not tripped: the soups measured agree with the pairs.
 

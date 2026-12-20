@@ -50,7 +50,7 @@ summary: >-
   [CASE-327](../cases.d/CASE-327.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-327 CLAIM-894 — new; the study this claim rests on and the alternative declaration filed beside it -->
+<!-- pattern-ok-file: retired-citations CASE-327, CLAIM-894 — new; the study this claim rests on and the alternative declaration filed beside it -->
 
 # CLAIM-893: Three entailments among five conditions
 

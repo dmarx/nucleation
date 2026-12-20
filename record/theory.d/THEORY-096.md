@@ -73,8 +73,8 @@ summary: >-
 answers:
 - QUESTION-061
 ---
-<!-- inactive-ok-file: THEORY-103 THEORY-098 — Proposed; the rival accounts, declared and explained in prose -->
-<!-- inactive-ok-file: THEORY-094 THEORY-093 THEORY-023 — Proposed; named in prose for their bearing, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-103, THEORY-098 — Proposed; the rival accounts, declared and explained in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-094, THEORY-093, THEORY-023 — Proposed; named in prose for their bearing, nothing here rests on them -->
 
 # THEORY-096: Consciousness is global neuronal ignition
 

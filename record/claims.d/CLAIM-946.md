@@ -59,8 +59,8 @@ summary: >-
   advance that counts against this reading. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-148 TERM-149 — new; filed with this claim for LEAD-087 -->
-<!-- inactive-ok-file: CLAIM-417 — Proposed; its defeater is what this claim bears on -->
+<!-- pattern-ok-file: retired-citations TERM-148, TERM-149 — new; filed with this claim for LEAD-087 -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; its defeater is what this claim bears on -->
 
 # CLAIM-946: Restoration does not mark shared perspective
 

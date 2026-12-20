@@ -34,7 +34,7 @@ summary: >-
   faster 4/3 decay. Locality here is in scale, for one field. Nothing in
   it bears on units.
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-969: Eyink and Aluie — Localness of energy cascade I
 
 ## Contribution

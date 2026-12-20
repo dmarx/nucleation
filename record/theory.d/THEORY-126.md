@@ -66,7 +66,7 @@ presupposes:
 bears_on:
 - QUESTION-053
 ---
-<!-- inactive-ok-file: THEORY-055 THEORY-057 — Proposed; the appraisal account this one presupposes, and its constructionist rival, named for where convergence comes from -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-057 — Proposed; the appraisal account this one presupposes, and its constructionist rival, named for where convergence comes from -->
 
 # THEORY-126: Collective emotion needs no group subject
 

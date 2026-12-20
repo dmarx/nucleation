@@ -40,7 +40,7 @@ summary: >-
   2026-10-30: the source asserts it, and [THEORY-113](THEORY-113.md), Active, is its
   evidence.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1185: Merging fails on features without counterparts
 

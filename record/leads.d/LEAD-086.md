@@ -36,7 +36,7 @@ summary: >-
   the curation entry of 2026-11-05 (201805). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-274 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-274 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-086: Reanalyse the released r/place placement logs: recruitment after visible growth or damage, retention as a function of the survival of one's own pixels, and the population of overwrites and repairs
 

@@ -57,8 +57,8 @@ bounds:
 - CLAIM-157
 - CLAIM-174
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-174 — Proposed; the claims whose scope this reading bounds, cited in the history note of 2026-11-11 -->
-<!-- inactive-ok-file: THEORY-071 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-174 — Proposed; the claims whose scope this reading bounds, cited in the history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
 
 # THEORY-1119: Minimal agency needs three sufficient marks
 

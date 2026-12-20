@@ -29,7 +29,7 @@ advances:
 summary: >-
   Named in [QUESTION-128](../questions.d/QUESTION-128.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2218 — Proposed; the reading of Caliari, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2218 — Proposed; the reading of Caliari, 2026-11-22 -->
 
 # LEAD-158: Read the works on the objectivity of relational norms, with Leffler on constitutivism as the adversarial test
 
@@ -70,7 +70,7 @@ unread.
 
 ## Note of 2026-11-22: Leffler, Monnier and a neighbour of Massimi, read; the constitutivism test filed
 
-<!-- inactive-ok-block: THEORY-2268 THEORY-2272 THEORY-2274 CLAIM-987 CLAIM-989 CLAIM-988 ARG-217 — Proposed; filed for this lead -->
+<!-- pattern-ok-block: retired-citations THEORY-2268, THEORY-2272, THEORY-2274, CLAIM-987, CLAIM-989, CLAIM-988, ARG-217 — Proposed; filed for this lead -->
 - **Leffler** ([LIT-2444](../literature.d/LIT-2444.md)), read from the author's own upload of the
   version of record: [NOTE-2360](../notes.d/NOTE-2360.md), [THEORY-2268](../theory.d/THEORY-2268.md); now Active.
 - **Monnier et al.** ([LIT-2451](../literature.d/LIT-2451.md)), read from a co-author's own upload of
@@ -94,5 +94,5 @@ the owner supplies would let it be read.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ARG-217 CLAIM-987 CLAIM-988 CLAIM-989 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+<!-- pattern-ok-block: retired-citations ARG-217, CLAIM-987, CLAIM-988, CLAIM-989 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [ARG-217](../arguments.d/ARG-217.md); [CLAIM-987](../claims.d/CLAIM-987.md), [CLAIM-988](../claims.d/CLAIM-988.md), [CLAIM-989](../claims.d/CLAIM-989.md) alternatives. What remains: Massimi's book ([LIT-1228](../literature.d/LIT-1228.md)) unfetched; owner's choice. Further work on it would be a new lead.

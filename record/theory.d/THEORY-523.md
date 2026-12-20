@@ -41,7 +41,7 @@ summary: >-
   defences of IIT (the multi-dimensional measure, the "proto-consciousness"
   panpsychism) are revisions of the theory, not readings of it.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 THEORY-100 THEORY-240 THEORY-262 THEORY-577 THEORY-644 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043, THEORY-100, THEORY-240, THEORY-262, THEORY-577, THEORY-644 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-523: PCI is a proxy for Φ, not an approximation
 

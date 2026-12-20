@@ -47,8 +47,8 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named because this account is evidence of the comparative kind its promote_when asks for, with no relation claimed -->
-<!-- inactive-ok-file: THEORY-090 — Proposed; the ALARM account, named because this evidence bears on the cortical clause it leaves out -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named because this account is evidence of the comparative kind its promote_when asks for, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-090 — Proposed; the ALARM account, named because this evidence bears on the cortical clause it leaves out -->
 
 # THEORY-100: Conscious report correlate needs no laminar cortex
 

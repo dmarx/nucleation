@@ -41,8 +41,8 @@ summary: >-
   wording is the assistant's (Claude, in this session), from A11.
 ---
 
-<!-- inactive-ok-file: CLAIM-1992 THEORY-2642 THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
-<!-- inactive-ok-file: ARG-323 ARG-324 ARG-325 ARG-326 CLAIM-1994 CLAIM-1995 CLAIM-1996 CLAIM-1997 CLAIM-1998 THEORY-2648 THEORY-2649 THEORY-2650 THEORY-2651 THEORY-2652 THEORY-2653 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1992, THEORY-2642, THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations ARG-323, ARG-324, ARG-325, ARG-326, CLAIM-1994, CLAIM-1995, CLAIM-1996, CLAIM-1997, CLAIM-1998, THEORY-2648, THEORY-2649, THEORY-2650, THEORY-2651, THEORY-2652, THEORY-2653 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # QUESTION-627: Is harm built into a way of life, as in parasitoidism, an evil, and at what level of organization are its harm and its value to be reckoned?
 

@@ -99,7 +99,7 @@ corroborates:
 bounds:
 - CLAIM-273
 ---
-<!-- inactive-ok-file: THEORY-071 — Proposed; compared, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; compared, nothing here rests on them -->
 
 # THEORY-220: Self-maintenance grounds intrinsic function
 
@@ -229,7 +229,7 @@ adaptivity. Δ_p measures the all-or-nothing norm. The status is unchanged.
 
 ## Note of 2026-11-12: the system's own expected profile, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-240, CLAIM-649 — filed from the same exchange, Proposed -->
 The exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) ends each of its turns on whether a
 diagnostic standard can be the system's own. A5 §5: "whether the
 expected-response profile itself must originate in an intentional
@@ -245,7 +245,7 @@ names it among its candidate readings, and the relation is now written.
 
 ## Note of 2026-11-22: the etiological side, read
 
-<!-- inactive-ok-block: THEORY-2235 CLAIM-920 CLAIM-648 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
+<!-- pattern-ok-block: retired-citations THEORY-2235, CLAIM-920, CLAIM-648 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
 This account's case against etiology, the lion's duplicate with no
 functions, is the Swampman objection that the SEP survey of
 teleosemantics reports ([THEORY-2235](THEORY-2235.md), §4.2). The survey also reports

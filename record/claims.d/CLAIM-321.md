@@ -89,7 +89,7 @@ summary: >-
 bears_on:
 - QUESTION-018
 ---
-<!-- inactive-ok-file: THEORY-678 — Proposed; the Attend-and-Excite account, which corroborates the omission example without carrying the claim -->
+<!-- pattern-ok-file: retired-citations THEORY-678 — Proposed; the Attend-and-Excite account, which corroborates the omission example without carrying the claim -->
 
 # CLAIM-321: Diffusion models meet conditions, fail binding
 

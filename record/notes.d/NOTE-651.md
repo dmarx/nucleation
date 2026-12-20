@@ -29,7 +29,7 @@ summary: >-
   reductions are simulations, and contextual models cannot be cloned.
 ---
 
-<!-- inactive-ok-file: CLAIM-100 CLAIM-105 — Proposed or Superseded; open, and cited as open: the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-100, CLAIM-105 — Proposed or Superseded; open, and cited as open: the claims this reading bears on -->
 
 # NOTE-651: Categories of Empirical Models
 

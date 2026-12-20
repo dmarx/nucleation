@@ -34,7 +34,7 @@ summary: >-
 draws_on:
 - THEORY-137
 ---
-<!-- inactive-ok-file: THEORY-137 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations THEORY-137 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
 
 # CASE-103: A fanbase's reputation outlasting its behaviour
 

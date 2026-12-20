@@ -45,8 +45,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2310 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: THEORY-162 — Proposed; the claims, term and reading this joins, and the claim filed with it -->
+<!-- pattern-ok-file: retired-citations THEORY-2310, CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-162 — Proposed; the claims, term and reading this joins, and the claim filed with it -->
 
 # CLAIM-943: Descriptors inform, impositions perform
 
@@ -87,7 +87,7 @@ imposition fits the entry to the predicate (world to word).
   by the entry as it stands when the predicate is added.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 CLAIM-965 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, CLAIM-965 — Proposed; filed for LEAD-215 -->
 
 A contrast, from Freeman and Pfenning's refinement types ([THEORY-2259](../theory.d/THEORY-2259.md);
 [NOTE-2350](../notes.d/NOTE-2350.md)): a type system with informative update only. Inference and
@@ -98,7 +98,7 @@ pass a type it fails, lies with the programmer, outside the system
 ([CLAIM-965](CLAIM-965.md)). No change.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 CLAIM-974 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260, CLAIM-974 — Proposed; filed for LEAD-215 -->
 
 A contrast, again, from Davies and Pfenning's bidirectional checker
 ([THEORY-2260](../theory.d/THEORY-2260.md); [NOTE-2351](../notes.d/NOTE-2351.md)): informative update only inside the

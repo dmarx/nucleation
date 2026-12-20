@@ -24,7 +24,7 @@ summary: >-
   models, or human measurements". Executed; results are exact properties
   of the chosen matrices. None reached a later draft.
 ---
-<!-- inactive-ok-file: CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-017: E1: synthetic three-state computations
 

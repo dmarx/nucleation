@@ -29,8 +29,8 @@ advances:
 summary: >-
   Named in [QUESTION-069](../questions.d/QUESTION-069.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-993 CLAIM-994 CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-263 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-993, CLAIM-994, CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-263 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-157: Measure the permutation-aligned barrier over several path families, and test whether alignment always removes the barrier between networks known to share a mechanism
 

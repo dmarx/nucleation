@@ -53,7 +53,7 @@ summary: >-
   chooses. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-873 CASE-312 — new; filed together for LEAD-121 -->
+<!-- pattern-ok-file: retired-citations CLAIM-873, CASE-312 — new; filed together for LEAD-121 -->
 
 # CLAIM-874: Share-dependent advantage counts as independent
 

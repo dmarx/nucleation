@@ -53,8 +53,8 @@ summary: >-
   and qualifications are A's and are marked. Proposed. Their wording is
   A's; adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-649 CLAIM-651 CASE-242 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-202 — Proposed; the control it names is cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-649, CLAIM-651, CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-202 — Proposed; the control it names is cited with its standing -->
 
 # CASE-240: The debugger's test with test smoke
 

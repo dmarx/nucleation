@@ -59,7 +59,7 @@ summary: >-
   result, and its case on coherence rests on two blog posts.
 ---
 
-<!-- inactive-ok-file: CLAIM-1620 THEORY-2407 THEORY-2419 THEORY-1978 — Proposed; the claims it corroborates and the readings it is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1620, THEORY-2407, THEORY-2419, THEORY-1978 — Proposed; the claims it corroborates and the readings it is set beside -->
 
 # THEORY-2548: Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority
 
@@ -130,4 +130,4 @@ Krier (2026), [LIT-3580](../literature.d/LIT-3580.md), §4 (pp.14–19), read in
 
 Parallel, no edge ([THEORY-2561](THEORY-2561.md)). Drexler states the condition this account develops: convergence arguments assume a system that acts on final goals, and "Without that condition, convergence arguments don't follow". He does not recast the remainder as a principal-agent problem; Krier does. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

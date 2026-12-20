@@ -262,7 +262,7 @@ other a mechanism.
 No status, title or warrant changes.
 
 ## Note of 2026-11-01: cooperation before the shared goal, in Griesemer and Shavit
-<!-- inactive-ok-block: LIT-188 — Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 Griesemer and Shavit ([LIT-188](../literature.d/LIT-188.md), §1; [NOTE-173](../notes.d/NOTE-173.md)) order the stages of an
 "egalitarian" transition in this claim's way: participants "must first
@@ -300,7 +300,7 @@ invocation in [CLAIM-1319](CLAIM-1319.md). A32 §20 ranks this claim first among
 points of contact. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
 ## Note of 2026-11-25: who coined "perspectival invitation", from the review of the manuscript governance-of-becoming, Part III
-<!-- inactive-ok-file: CLAIM-417 — Proposed; one of the nearest entries A3 found, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; one of the nearest entries A3 found, cited with its standing -->
 
 The summary says "The phrase was coined in A3; the record had not used it
 before", and the body that A3 "found the nearest entries … and coined

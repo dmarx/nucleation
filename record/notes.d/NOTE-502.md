@@ -28,7 +28,7 @@ summary: >-
   that route task activity flow.
 ---
 
-<!-- inactive-ok-file: THEORY-088 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-088 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-502: Interacting spiral wave patterns underlie complex brain dynamics
 

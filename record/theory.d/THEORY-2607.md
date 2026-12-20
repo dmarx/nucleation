@@ -35,7 +35,7 @@ summary: >-
   of defensive policy from threat-probability belief only
   ([ARG-303](../arguments.d/ARG-303.md)).
 ---
-<!-- inactive-ok-file: ARG-303 — new; this reading's note and support judgement -->
+<!-- pattern-ok-file: retired-citations ARG-303 — new; this reading's note and support judgement -->
 
 # THEORY-2607: Lorazepam and amygdala lesions reduce loss-adaptive caution in a human approach-avoidance conflict task
 

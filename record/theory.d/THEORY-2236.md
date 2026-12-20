@@ -38,7 +38,7 @@ summary: >-
   [THEORY-067](THEORY-067.md)'s first promotion condition, in part, and on [QUESTION-034](../questions.d/QUESTION-034.md)'s
   bargaining route.
 ---
-<!-- inactive-ok-file: THEORY-067 — Proposed; the account whose promotion condition this reading partly meets -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; the account whose promotion condition this reading partly meets -->
 
 # THEORY-2236: Expecting repeat choices weakens self-control
 

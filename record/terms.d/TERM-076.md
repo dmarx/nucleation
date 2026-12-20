@@ -113,8 +113,8 @@ draws_on:
 - THEORY-894
 - THEORY-896
 ---
-<!-- inactive-ok-file: THEORY-045 THEORY-055 THEORY-101 THEORY-628 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-055, THEORY-101, THEORY-628 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # TERM-076: goal-conduciveness valence
 

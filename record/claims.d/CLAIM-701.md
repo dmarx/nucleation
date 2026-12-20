@@ -92,7 +92,7 @@ summary: >-
   why construction should continue"). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-708 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 
 # CLAIM-701: Accommodating created harms does not absolve
 

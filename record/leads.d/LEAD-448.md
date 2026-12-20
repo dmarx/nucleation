@@ -32,7 +32,7 @@ summary: >-
   group agency. The wording is A's (ChatGPT, at A3); the design note is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed; the pattern the design would follow -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the pattern the design would follow -->
 
 # LEAD-448: Design a matched-outcome contrast for group agency
 

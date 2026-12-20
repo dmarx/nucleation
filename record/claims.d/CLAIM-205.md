@@ -59,8 +59,8 @@ summary: >-
   Narrowed and promoted on 2026-10-30, when Nida, Nord and Gutt were read;
   the baseline it proposed is CLAIM-504.
 ---
-<!-- inactive-ok-file: ARG-031 — Rejected; the argument this claim undercuts, defeated by it -->
-<!-- inactive-ok-file: CLAIM-202 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
+<!-- pattern-ok-file: retired-citations ARG-031 — Rejected; the argument this claim undercuts, defeated by it -->
+<!-- pattern-ok-file: retired-citations CLAIM-202 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
 # CLAIM-205: Nida, Nord and Gutt need not fix one context
 
 ## The objection

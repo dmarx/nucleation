@@ -36,8 +36,8 @@ summary: >-
   precision δ, which is wrong: the bound is absolute. Several displays
   carry errors, and the heat-kernel proof has a gap.
 ---
-<!-- inactive-ok-file: NOTE-784 — Skimmed; the earlier reading whose phrase is checked here -->
-<!-- inactive-ok-file: CLAIM-157 THEORY-186 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations NOTE-784 — Skimmed; the earlier reading whose phrase is checked here -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-186 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
 
 # NOTE-985: Coifman and Lafon — Diffusion maps
 

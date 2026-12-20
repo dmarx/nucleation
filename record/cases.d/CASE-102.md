@@ -31,7 +31,7 @@ summary: >-
   persistence of performance across seasons with no player overlap.
 ---
 
-<!-- inactive-ok-file: LIT-005 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # CASE-102: A college program's lasting strength or weakness
 
 ## The case

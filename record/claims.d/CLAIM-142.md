@@ -84,8 +84,8 @@ summary: >-
   equivalence class probe-relative, and puts a realist reading over
   [CLAIM-046](CLAIM-046.md)'s methodological ordering.
 ---
-<!-- inactive-ok-file: TERM-002 — Superseded; cited as the definition the Yoneda reading restates, not as current -->
-<!-- inactive-ok-file: CLAIM-206 CLAIM-217 — Proposed; the objection that prompted version 2 and the record's reply to it, both open -->
+<!-- pattern-ok-file: retired-citations TERM-002 — Superseded; cited as the definition the Yoneda reading restates, not as current -->
+<!-- pattern-ok-file: retired-citations CLAIM-206, CLAIM-217 — Proposed; the objection that prompted version 2 and the record's reply to it, both open -->
 
 # CLAIM-142: Only held-out probes evidence preserved structure
 

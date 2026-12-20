@@ -39,7 +39,7 @@ summary: >-
   connection, gives no decision rule, and the critique targets an ideal
   type the author admits many initiatives do not fit.
 ---
-<!-- inactive-ok-file: THEORY-317 THEORY-326 THEORY-451 THEORY-491 — Proposed; named as related accounts, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-317, THEORY-326, THEORY-451, THEORY-491 — Proposed; named as related accounts, nothing here rests on their being settled -->
 
 # THEORY-637: Unlimited sharing can harm open science
 

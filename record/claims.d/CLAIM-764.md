@@ -71,7 +71,7 @@ first; that is [QUESTION-496](../questions.d/QUESTION-496.md).
 
 ## Note of 2026-11-25: the exchange "Hyper article interpretation", U22 and A47
 
-<!-- inactive-ok-block: CLAIM-1337 CLAIM-1277 — new; the owner's thesis, A's development and the test -->
+<!-- pattern-ok-block: retired-citations CLAIM-1337, CLAIM-1277 — new; the owner's thesis, A's development and the test -->
 The owner's U22 of the exchange "Hyper article interpretation" (2026-11-23)
 names how one of this claim's kinds of advance works: "noticing a
 distinction that maintains class stability contributes to the progression

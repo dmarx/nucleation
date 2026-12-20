@@ -38,7 +38,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-2017 CLAIM-2016 — Proposed; the claims of this filing that the lead would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-2017, CLAIM-2016 — Proposed; the claims of this filing that the lead would test -->
 
 # LEAD-521: Fit relational event models to gang conflict to test whether a rivalry is individuated as a generating relation
 

@@ -25,8 +25,8 @@ summary: >-
   impossibility side ([THEORY-127](../theory.d/THEORY-127.md), [CLAIM-030](../claims.d/CLAIM-030.md), [CLAIM-271](../claims.d/CLAIM-271.md)) for aggregating
   judgments, not for allocating jurisdiction.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-285 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-285 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-094: When an organization allocates authority over related propositions to different processes by grant, what keeps its collective judgments consistent, and must that be a separate integration step as in judgment aggregation?
 

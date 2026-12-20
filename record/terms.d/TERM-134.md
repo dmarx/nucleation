@@ -29,8 +29,8 @@ summary: >-
   test functions; the definition is the assistant's (Claude, in this
   session), and adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2310 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-772 — Proposed; the term this complements, and the claims filed with it on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2310, CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed; the term this complements, and the claims filed with it on 2026-11-21 -->
 
 # TERM-134: predicate
 
@@ -89,7 +89,7 @@ convention, a reviewer's habit).
   allowed, not when two things count as the same.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259 — Proposed; filed for LEAD-215 -->
 
 Freeman and Pfenning's refinement types ([THEORY-2259](../theory.d/THEORY-2259.md); [NOTE-2350](../notes.d/NOTE-2350.md)) have a
 descriptor and lack an imposition. An annotation is accepted only when the
@@ -104,7 +104,7 @@ make explicit the distinctions which currently must remain implicit or
 informal in code comments" (p. 2). Parallels only; the definition stands.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->
 
 A parallel. Freeman and Pfenning's refinements ([THEORY-2259](../theory.d/THEORY-2259.md)) are a
 closed vocabulary declared in advance, and can be inferred; Davies and
@@ -115,7 +115,7 @@ from a closed vocabulary can be read off an entry; one from an open
 vocabulary has to be written. No change.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 A parallel (no edge). In liquid types ([THEORY-2262](../theory.d/THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md))
 the descriptors that can be inferred are conjunctions from a finite set

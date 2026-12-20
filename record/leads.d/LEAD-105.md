@@ -33,7 +33,7 @@ operationalized_in:
 summary: >-
   Named in [CLAIM-367](../claims.d/CLAIM-367.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-367 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-105: Run the crossed intervention on a conventionally trained network: change the optimizer with the network fixed, and disrupt a learned state with the optimizer fixed
 
@@ -52,7 +52,7 @@ The outcome is [CLAIM-367](../claims.d/CLAIM-367.md)'s defeat condition.
 
 ## Note of 2026-11-23: carried out on one small network
 
-<!-- inactive-ok-file: CASE-404 CLAIM-1030 CLAIM-1138 CLAIM-1199 CLAIM-1011 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-404, CLAIM-1030, CLAIM-1138, CLAIM-1199, CLAIM-1011 — new; filed by the lead run of 2026-11-23 -->
 
 Done on 2026-11-23 (scratch/studies/lead-105/, eight tests): both
 interventions, crossed, on a width-32 two-layer ReLU network trained
@@ -80,5 +80,4 @@ disruption control matched on activity as well as on number.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-404](../cases.d/CASE-404.md), [CLAIM-1030](../claims.d/CLAIM-1030.md): defeat not met; [CLAIM-1138](../claims.d/CLAIM-1138.md) / [CLAIM-1199](../claims.d/CLAIM-1199.md). What remains: Larger network; System B or C disruption. Further work on it would be a new lead.

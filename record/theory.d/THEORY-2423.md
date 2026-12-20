@@ -39,7 +39,7 @@ summary: >-
   account that observational equivalence leaves intervention effects open
   is [THEORY-419](THEORY-419.md)'s ([ARG-285](../arguments.d/ARG-285.md)).
 ---
-<!-- inactive-ok-file: ARG-285 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations ARG-285 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2423: Explaining and predicting are different modelling goals, and a misspecified model can predict better than the true one
 

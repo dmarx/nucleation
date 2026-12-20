@@ -43,7 +43,7 @@ summary: >-
   pairwise and content-free. The gateway/broadcaster split is imposed by
   the method; only where its two classes fall is measured.
 ---
-<!-- inactive-ok-file: CLAIM-003 THEORY-096 THEORY-098 — Deferred or Proposed; the set-aside question and claim this bears on, and the accounts it is compared with, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-003, THEORY-096, THEORY-098 — Deferred or Proposed; the set-aside question and claim this bears on, and the accounts it is compared with, cited as open -->
 
 # THEORY-240: Unconsciousness cuts integration at gateways
 

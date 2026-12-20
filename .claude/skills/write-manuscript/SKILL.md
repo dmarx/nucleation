@@ -3,7 +3,7 @@ name: write-manuscript
 description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work in the `works` vocabulary and a motivating draft (an assistant's write-up, an owner's outline) through an outline workshopped with the owner before drafting and revised from each draft, to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-178 the membership rule (superseding ADR-104).
 ---
 <!-- .claude/skills/write-manuscript/SKILL.md -->
-<!-- inactive-ok-file: ADR-104 — Superseded by ADR-178; named as the rule ADR-178 replaced -->
+<!-- pattern-ok-file: retired_in_working_document, retired-citations ADR-104 — Superseded by ADR-178; named as the rule ADR-178 replaced -->
 
 # Writing a manuscript from the record
 

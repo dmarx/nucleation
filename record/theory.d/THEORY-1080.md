@@ -49,7 +49,7 @@ summary: >-
   (p. 15); whether it holds in general is THEORY-1222, Proposed. Rovelli's own relativity analogy breaks where relativity
   supplies an invariant, which bears on [QUESTION-021](../questions.d/QUESTION-021.md) by analogy only.
 ---
-<!-- inactive-ok-file: THEORY-621 CLAIM-137 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-621, CLAIM-137 — Proposed; neighbours cited as open -->
 
 # THEORY-1080: No observer's view is deducible from another's
 

@@ -30,7 +30,7 @@ summary: >-
   The wording of the plan is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2443 THEORY-2600 THEORY-2603 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2443, THEORY-2600, THEORY-2603 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
 
 # LEAD-393: Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure
 
@@ -103,7 +103,7 @@ OpenAlex or arXiv knows of. The lead's status and stage are the owner's.
 The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: reaction-network readings for the comparison
-<!-- inactive-ok-block: THEORY-2587 THEORY-2617 THEORY-2631 THEORY-2612 CLAIM-1969 — Proposed or new; readings and the claim filed by a reading run of this date -->
+<!-- pattern-ok-block: retired-citations THEORY-2587, THEORY-2617, THEORY-2631, THEORY-2612, CLAIM-1969 — Proposed or new; readings and the claim filed by a reading run of this date -->
 
 [LEAD-399](LEAD-399.md) read three of the formal works this lead names and a stand-in for
 the fourth ([LIT-3552](../literature.d/LIT-3552.md), Unfetched): [THEORY-2587](../theory.d/THEORY-2587.md), [THEORY-2617](../theory.d/THEORY-2617.md),

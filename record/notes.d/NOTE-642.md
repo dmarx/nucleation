@@ -53,7 +53,7 @@ summary: >-
   the tales to the later Afanas'ev numbering.
 ---
 
-<!-- inactive-ok-file: THEORY-167 — Proposed; the record's theory from the Russian reading, compared here -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; the record's theory from the Russian reading, compared here -->
 
 # NOTE-642: Morphology of the Folktale
 

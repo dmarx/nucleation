@@ -33,7 +33,7 @@ summary: >-
   lowering a target's cost at a fixed budget, the earlier data's cost
   counted. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2081 THEORY-2444 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2081, THEORY-2444, THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2065: Mixing prerequisite skills speeds learning
 
@@ -54,7 +54,7 @@ Continual pretraining of 125M to 3B models; synthetic results without
 stated variance, later ones over five seeds; small gains on real corpora.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2076 THEORY-2078 THEORY-2082 THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2076, THEORY-2078, THEORY-2082, THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Parallels on mixing against sequencing. Stern and colleagues
 ([THEORY-2081](THEORY-2081.md)) find interleaving keeps what a front-loaded first phase loses,
@@ -69,7 +69,7 @@ arithmetic targets, not natural-language ones. Analogies; none contradicts
 this account.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2089 THEORY-2091 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2089, THEORY-2091 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Thomm and colleagues ([THEORY-2089](THEORY-2089.md)) are in tension: mixing a
 composition's sub-tasks into training barely lowers the composed task's

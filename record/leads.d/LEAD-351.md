@@ -38,7 +38,7 @@ summary: >-
   developmental active learning. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1743 TERM-224 TERM-232 TERM-233 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1743, TERM-224, TERM-232, TERM-233 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-351: Measure across Pythia checkpoints when in-context learning, cross-capability developmental transfer, the prediction of that transfer, and its use in choosing formative experiences each emerge
 

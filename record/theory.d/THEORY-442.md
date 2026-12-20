@@ -40,7 +40,7 @@ summary: >-
   sharply in the conclusion but only sketched, and the reply that
   scientists could report uncertainty instead of accepting is not engaged.
 ---
-<!-- inactive-ok-file: THEORY-151 THEORY-537 — Proposed; named as parallel accounts, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-151, THEORY-537 — Proposed; named as parallel accounts, nothing here rests on them -->
 
 # THEORY-442: Non-epistemic values enter only via error costs
 

@@ -41,7 +41,7 @@ summary: >-
   information about V's next value minus V's one-step dynamical dependence,
   which ties it to Barnett–Seth dynamical independence ([THEORY-764](../theory.d/THEORY-764.md)).
 ---
-<!-- inactive-ok-file: THEORY-497 THEORY-257 — Proposed; the accounts this reading bears on, open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-497, THEORY-257 — Proposed; the accounts this reading bears on, open, nothing here rests on their being settled -->
 
 # NOTE-987: Rosas, Mediano et al. — Reconciling emergences
 

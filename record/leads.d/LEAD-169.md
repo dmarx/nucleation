@@ -26,7 +26,7 @@ advances:
 summary: >-
   Named in [CLAIM-091](../claims.d/CLAIM-091.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-091 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-091 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-169: Run the reader test with Russian readers as the reference for Dolly's slip into the familiar form, against the English versions
 

@@ -39,7 +39,7 @@ summary: >-
   budget to basic assurance." Checked with `python3 -I`. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-272 CLAIM-1485 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations ARG-272, CLAIM-1485 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1483: Under abundance, richer appraisal thins as one over the population, and vanishes only where assurance has budget priority
 

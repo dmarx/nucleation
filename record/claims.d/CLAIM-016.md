@@ -49,7 +49,7 @@ summary: >-
 complements:
 - CLAIM-362
 ---
-<!-- inactive-ok-file: CLAIM-096 CLAIM-104 TERM-006 TERM-012 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-096, CLAIM-104, TERM-006, TERM-012 — Deferred; set aside, and cited to say what was set aside with it -->
 # CLAIM-016: Own will is integrated, answerable commitment
 
 ## The claim

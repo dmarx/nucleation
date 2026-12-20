@@ -43,10 +43,10 @@ summary: >-
   filer's spelling-out of that sentence, to meet what a proposed study
   must state. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1645 THEORY-1644 THEORY-1642 THEORY-1643 — Proposed; the readings of 2026-11-12, cited in its note -->
-<!-- inactive-ok-file: CASE-235 — Proposed; the owner's case this study would measure -->
-<!-- inactive-ok-file: THEORY-331 — Proposed; the lifetime-compute objective the design borrows -->
-<!-- inactive-ok-file: SYNTHESIS-015 — Proposed; the account A proposed to revise -->
+<!-- pattern-ok-file: retired-citations THEORY-1645, THEORY-1644, THEORY-1642, THEORY-1643 — Proposed; the readings of 2026-11-12, cited in its note -->
+<!-- pattern-ok-file: retired-citations CASE-235 — Proposed; the owner's case this study would measure -->
+<!-- pattern-ok-file: retired-citations THEORY-331 — Proposed; the lifetime-compute objective the design borrows -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-015 — Proposed; the account A proposed to revise -->
 
 # CASE-234: Character LoRA break-even across model generations
 

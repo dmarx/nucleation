@@ -46,7 +46,7 @@ summary: >-
   other alternative is [LEAD-213](LEAD-213.md). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-028 CLAIM-206 CLAIM-217 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
+<!-- pattern-ok-file: retired-citations ARG-028, CLAIM-206, CLAIM-217 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # LEAD-214: Judge retention and drift with raters as the criterion: readers outside the project, blind to the hypothesis, score content units of the originating turn in each version against a rubric fixed in advance, with a second rater
 

@@ -33,7 +33,7 @@ summary: >-
   Named in [CLAIM-208](../claims.d/CLAIM-208.md) and [CLAIM-059](../claims.d/CLAIM-059.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-059 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-059 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-174: Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift
 

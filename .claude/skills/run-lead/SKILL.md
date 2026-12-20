@@ -166,12 +166,12 @@ From here on, a stop at any moment must lose at most the step in hand.
   in that entry's dated note.
 - **Excuses for codes not in force.** For every code cited in prose whose
   entry is not in force (Proposed, Deferred, Unfetched, Unavailable,
-  Rejected, or new), add `<!-- inactive-ok-file: CODES — reason -->`
+  Rejected, or new), add `<!-- pattern-ok-file: retired-citations CODES — reason -->`
   after the frontmatter.
   - Open questions and leads, and Active entries, need none.
   - A non-active entry that a claim depends on through `grounds`, and
     that is Unavailable or Unfetched, needs its own line:
-    `<!-- inactive-ok-file: CODE until <date a few months on> — reason -->`.
+    `<!-- pattern-ok-file: retired-premises, retired-citations CODE until <date a few months on> — reason -->`.
   - An unused excuse fails lint.
   - Write no code in an excuse's reason other than the codes it excuses:
     not the lead's own code, and not the code of the file it sits in. A

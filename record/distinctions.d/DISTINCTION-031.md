@@ -62,7 +62,7 @@ summary: >-
   The wording is A's (ChatGPT, at A21 of the exchange "Wars of the Roses");
   the observations are the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-415 — Proposed; the record's statement of being shaped by a judgement one rejects -->
+<!-- pattern-ok-file: retired-citations CLAIM-415 — Proposed; the record's statement of being shaped by a judgement one rejects -->
 
 # DISTINCTION-031: Physical separation, functional independence and emotional differentiation are three ways of leaving a relationship, and the first two can be had without the third
 

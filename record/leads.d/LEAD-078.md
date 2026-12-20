@@ -25,8 +25,8 @@ summary: >-
   Named in [CLAIM-169](../claims.d/CLAIM-169.md) and [CLAIM-156](../claims.d/CLAIM-156.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-156 CLAIM-169 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-067 THEORY-2236 THEORY-2237 THEORY-2241 ARG-206 — Proposed, new or Unavailable; the account, readings and registered works this lead produced, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-156, CLAIM-169 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-067, THEORY-2236, THEORY-2237, THEORY-2241, ARG-206 — Proposed, new or Unavailable; the account, readings and registered works this lead produced, cited in the dated note -->
 
 # LEAD-078: Find evidence on bundling by self-prediction rather than an imposed bundle, and on whether discounting mediates self-control change after mindfulness practice
 

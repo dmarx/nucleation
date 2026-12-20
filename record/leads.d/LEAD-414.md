@@ -28,7 +28,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1518 — Proposed; the separation the lead runs -->
+<!-- pattern-ok-file: retired-citations CLAIM-1518 — Proposed; the separation the lead runs -->
 
 # LEAD-414: Vary encounter availability with independently elicited commitments and response dispositions held fixed, and measure attainment of endorsed pursuits rather than clicks
 

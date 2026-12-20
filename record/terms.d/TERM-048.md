@@ -17,7 +17,7 @@ summary: >-
   The middle tier between agency and selfhood; the owner's name,
   2026-10-11.
 ---
-<!-- inactive-ok-file: CLAIM-155 — Proposed; the will paper's thesis listing the governed relations, and the tiers claim, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-155 — Proposed; the will paper's thesis listing the governed relations, and the tiers claim, open -->
 
 # TERM-048: willed agent
 

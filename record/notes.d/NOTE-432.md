@@ -33,7 +33,7 @@ summary: >-
   is philosophical, illustrated by an alcohol-dependence sketch and cited
   findings; it reports no data of its own.
 ---
-<!-- inactive-ok-file: THEORY-048 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-048 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 
 # NOTE-432: Explanatory Models for Psychiatric Illness
 

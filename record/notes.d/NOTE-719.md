@@ -42,7 +42,7 @@ summary: >-
   argument is conceptual, with one footnoted model (the Chemoton), and the
   closing section on non-metabolic values is declared speculative.
 ---
-<!-- inactive-ok-file: THEORY-071 — Proposed; the reading of the later paper that takes its agency definition from this one -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; the reading of the later paper that takes its agency definition from this one -->
 
 # NOTE-719: Di Paolo — Autopoiesis, Adaptivity, Teleology, Agency
 

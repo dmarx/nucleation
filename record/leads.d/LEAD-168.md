@@ -51,7 +51,7 @@ Where the record names it:
 The first difference answers [QUESTION-278](../questions.d/QUESTION-278.md) by construction.
 
 ## Note of 2026-11-22: the construction built and run
-<!-- inactive-ok-file: CLAIM-978 CLAIM-979 — new; the executed study and the two alternative readings filed for this lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-978, CLAIM-979 — new; the executed study and the two alternative readings filed for this lead -->
 
 Carried out by the assistant. [CASE-380](../cases.d/CASE-380.md) builds the three institutions
 and the two arrangements (scratch/studies/lead-168/), sharing every rule

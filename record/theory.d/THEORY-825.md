@@ -34,7 +34,7 @@ summary: >-
   reads level only partly. The general form was the lead clause of [THEORY-421](THEORY-421.md) until that account was narrowed to
   the measurement on 2026-10-20; it is filed here so that it stays a thesis evidence can confirm or reject.
 ---
-<!-- inactive-ok-file: THEORY-196 — Proposed; the tree-embedding result this is set beside, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-196 — Proposed; the tree-embedding result this is set beside, named, not leaned on -->
 
 # THEORY-825: Hyperbolic embeddings don't put roots at origin
 

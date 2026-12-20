@@ -33,7 +33,7 @@ summary: >-
   utility as well as in distribution. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1579 TERM-232 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1579, TERM-232 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-360: In a procedurally generated mathematical world, compare the question distributions reached with and without an acquisition against the learner's prediction of them, scoring error both in distribution and in utility
 

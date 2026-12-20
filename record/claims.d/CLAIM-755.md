@@ -73,7 +73,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-121 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations ARG-121 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-755: Dynamical and economic separation differ
 

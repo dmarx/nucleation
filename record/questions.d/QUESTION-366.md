@@ -30,7 +30,7 @@ summary: >-
   record's objects are constituted by its inquiry in any sense beyond
   [CLAIM-469](../claims.d/CLAIM-469.md)'s operational one, which is [CLAIM-476](../claims.d/CLAIM-476.md)'s unanswered defeater.
 ---
-<!-- inactive-ok-file: CLAIM-476 — Proposed; the claim this question would test and the readings it is drawn from, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; the claim this question would test and the readings it is drawn from, cited as open -->
 
 # QUESTION-366: Does an inquiry need the record of its own development to know its object, as Simondon's method and its organization-studies readers hold, or only to revise its conclusions, which is what the record has shown?
 

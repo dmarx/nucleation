@@ -30,7 +30,7 @@ summary: >-
   difference in distribution contextual.
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; cited for what this reading adds to them -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading adds to them -->
 
 # NOTE-640: Contextuality in canonical systems
 

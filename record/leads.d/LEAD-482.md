@@ -41,8 +41,8 @@ summary: >-
   session).
 ---
 
-<!-- inactive-ok-file: TERM-261 — Proposed; the term whose second-order sense A3 sets against HSV -->
-<!-- inactive-ok-file: SYNTHESIS-101 — Proposed; its note of 2026-12-08 holds A2's two kinds of critique -->
+<!-- pattern-ok-file: retired-citations TERM-261 — Proposed; the term whose second-order sense A3 sets against HSV -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-101 — Proposed; its note of 2026-12-08 holds A2's two kinds of critique -->
 
 # LEAD-482: Read Hart, Shleifer and Vishny with Dorfman and Harel, Crewe, Cordelli and Burkhardt for whether privatization's harm lies beyond what its measured performance shows
 

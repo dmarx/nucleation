@@ -134,11 +134,11 @@ integrates:
 - TERM-197
 - CLAIM-1536
 ---
-<!-- inactive-ok-file: CLAIM-1572 CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
-<!-- inactive-ok-file: CLAIM-189 CLAIM-314 CLAIM-301 CLAIM-763 CLAIM-764 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: CLAIM-1365 TERM-186 TERM-182 CLAIM-1361 CLAIM-1403 ARG-262 CLAIM-1394 CLAIM-1369 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1395 CLAIM-1368 CLAIM-1380 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
-<!-- inactive-ok-file: SYNTHESIS-015 — Proposed; the synthesis that holds the pricing of filing, and the decision on how a synthesis is written -->
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 DISTINCTION-007 TERM-177 — not in force; cited in version 5 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1572, CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- pattern-ok-file: retired-citations CLAIM-189, CLAIM-314, CLAIM-301, CLAIM-763, CLAIM-764 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1365, TERM-186, TERM-182, CLAIM-1361, CLAIM-1403, ARG-262, CLAIM-1394, CLAIM-1369, CLAIM-1412, CLAIM-1389, CLAIM-1448, CLAIM-1395, CLAIM-1368, CLAIM-1380 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-015 — Proposed; the synthesis that holds the pricing of filing, and the decision on how a synthesis is written -->
+<!-- pattern-ok-file: retired-citations CLAIM-1302, CLAIM-1321, CLAIM-1344, DISTINCTION-007, TERM-177 — not in force; cited in version 5 from the exchange "Explain Questions Answer Game" -->
 
 # SYNTHESIS-017: Records secure traceability, not correctness
 

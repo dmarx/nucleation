@@ -28,8 +28,8 @@ summary: >-
   appetitive curation ([TERM-199](TERM-199.md)) by [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1531 TERM-200 TERM-199 DISTINCTION-008 CLAIM-1522 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1531, TERM-200, TERM-199, DISTINCTION-008, CLAIM-1522 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # TERM-201: consummatory curation
 

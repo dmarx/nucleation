@@ -57,7 +57,7 @@ summary: >-
   typical case is much cheaper.
 ---
 
-<!-- inactive-ok-file: THEORY-2694 CLAIM-2044 — Proposed and new; the reading this applies and its companion claim -->
+<!-- pattern-ok-file: retired-citations THEORY-2694, CLAIM-2044 — Proposed and new; the reading this applies and its companion claim -->
 
 # CLAIM-2043: Uniform recovery in the superposition toy model needs about k² dimensions
 

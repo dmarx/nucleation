@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-361
 ---
-<!-- inactive-ok-file: THEORY-1262 — Proposed; the empirical companion, cited as not established -->
+<!-- pattern-ok-file: retired-citations THEORY-1262 — Proposed; the empirical companion, cited as not established -->
 
 # THEORY-1274: MTP gradient equals self-distillation plus NTP
 

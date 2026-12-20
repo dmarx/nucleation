@@ -44,7 +44,7 @@ summary: >-
   independent study found no loss of hits, only more false alarms under
   load. It is about recognizing object labels, not intentions.
 ---
-<!-- inactive-ok-file: THEORY-886 — Proposed; claims and accounts this bears on, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-886 — Proposed; claims and accounts this bears on, named, not leaned on -->
 
 # THEORY-888: Doorways impair memory via event interference
 

@@ -51,9 +51,9 @@ summary: >-
   alternatives, [CLAIM-851](CLAIM-851.md) and [CLAIM-831](CLAIM-831.md). The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 date: '2026-11-21'
 ---
-<!-- inactive-ok-file: THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: CLAIM-841 CLAIM-803 CLAIM-851 CLAIM-831 — Proposed or new; filed 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations CLAIM-841, CLAIM-803, CLAIM-851, CLAIM-831 — Proposed or new; filed 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-821: No certification without a null
 

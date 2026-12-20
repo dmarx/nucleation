@@ -57,7 +57,7 @@ summary: >-
   and predicts that motivation follows that criterion and not caring
   alone.
 ---
-<!-- inactive-ok-file: CLAIM-491 — Proposed, Open or Deferred; the thesis objected to, its question, an unread work and a reading named as an example -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Proposed, Open or Deferred; the thesis objected to, its question, an unread work and a reading named as an example -->
 
 # CLAIM-492: Self-interest by definition rules nothing out
 
@@ -143,7 +143,7 @@ objection lists.
   by definition. The same triviality, one level down.
 
 ## Note of 2026-11-22: Simić, Sacchi and Perugini, read; a design filed
-<!-- inactive-ok-file: CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
 
 - **A continuity criterion that came apart from caring, and worked only
   with it** (Simić et al., [LIT-3081](../literature.d/LIT-3081.md), [NOTE-2302](../notes.d/NOTE-2302.md)). The expected

@@ -28,7 +28,7 @@ summary: >-
   vignette causation shows no effect where intentionality does. The
   "model" is verbal; robustness is never measured.
 ---
-<!-- inactive-ok-file: THEORY-616 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-616 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-636: Desire judgments track intentionality under luck
 

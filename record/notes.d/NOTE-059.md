@@ -36,7 +36,7 @@ summary: >-
   σ²ρ/2 (Eqs. 5.12–5.13).
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed by its close reading; named in Connections -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed by its close reading; named in Connections -->
 
 # NOTE-059: Peters & Adamou 2022, the ergodicity solution of cooperation
 

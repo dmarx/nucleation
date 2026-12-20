@@ -101,10 +101,10 @@ summary: >-
 bears_on:
 - QUESTION-267
 ---
-<!-- inactive-ok-file: CLAIM-442 THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
-<!-- inactive-ok-file: CLAIM-1477 CLAIM-1480 CLAIM-1482 CLAIM-1487 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
-<!-- inactive-ok-file: CLAIM-1566 CLAIM-1471 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-442, THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1477, CLAIM-1480, CLAIM-1482, CLAIM-1487, CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, TERM-076, CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1566, CLAIM-1471 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-437: Wanting and liking are perspective-relative
 
@@ -259,7 +259,7 @@ marked; the claim is unchanged.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: DISTINCTION-008 CLAIM-1531 CLAIM-1538 CLAIM-1521 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-008, CLAIM-1531, CLAIM-1538, CLAIM-1521 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Used by the owner as a lever, and extended by A. The owner's U5
 proposes "the wanting-liking distinction might be a useful lever for
@@ -291,7 +291,7 @@ the note there). An illustration, not evidence; part of [CLAIM-1566](CLAIM-1566.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §1, U11 and A14
 
-<!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-447, CLAIM-1522, CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
 **Alternative (b), not taken.** The owner chose reading (c) on
 2026-12-06: endorsement is the will-organization's grant ([CLAIM-1939](CLAIM-1939.md),

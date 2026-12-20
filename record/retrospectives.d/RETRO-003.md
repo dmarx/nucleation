@@ -42,9 +42,9 @@ summary: >-
   not delete. What changes: four small rules, and the reader-branch ending
   [ADR-108](../decisions.d/ADR-108.md) left open.
 ---
-<!-- inactive-ok-file: THEORY-2058 — Proposed; cited as open -->
-<!-- inactive-ok-file: POSTMORTEM-001 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
-<!-- inactive-ok-file: POSTMORTEM-002 — Proposed or newly filed; the decisions this postmortem reviews -->
+<!-- pattern-ok-file: retired-citations THEORY-2058 — Proposed; cited as open -->
+<!-- pattern-ok-file: retired-citations POSTMORTEM-001 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
+<!-- pattern-ok-file: retired-citations POSTMORTEM-002 — Proposed or newly filed; the decisions this postmortem reviews -->
 
 # RETRO-003: The batch of 2026-11-19: pull requests 535 to 540, a stacked series folded top-down
 

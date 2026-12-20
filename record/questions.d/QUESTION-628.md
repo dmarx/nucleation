@@ -25,7 +25,7 @@ summary: >-
   wording is A's (ChatGPT, at A20 of the exchange "Wars of the Roses"); what
   would count as an answer is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1705 CLAIM-2026 — Proposed or new; the claims this question is set against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1705, CLAIM-2026 — Proposed or new; the claims this question is set against -->
 
 # QUESTION-628: Can an organization reproduce itself by producing members who are free not to reproduce it?
 

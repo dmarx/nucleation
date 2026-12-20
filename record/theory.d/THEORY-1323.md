@@ -43,7 +43,7 @@ corroborates:
 - CLAIM-331
 - CLAIM-478
 ---
-<!-- inactive-ok-file: THEORY-1343 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1343 — Proposed; neighbours cited as open -->
 
 # THEORY-1323: Small integrals of motion decay slowest in noise
 

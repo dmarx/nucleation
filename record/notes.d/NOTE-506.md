@@ -25,7 +25,7 @@ summary: >-
   not require our kind of processing, only processing that is not of the
   most elementary sort.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this bears on, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this bears on, no relation claimed -->
 
 # NOTE-506: Block — Psychologism and Behaviorism
 

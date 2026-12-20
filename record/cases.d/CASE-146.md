@@ -48,7 +48,7 @@ bears_on:
 draws_on:
 - THEORY-044
 ---
-<!-- inactive-ok-file: THEORY-044 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
 
 # CASE-146: Two friendships across a group line
 

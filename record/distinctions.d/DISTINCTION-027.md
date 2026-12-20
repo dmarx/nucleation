@@ -67,7 +67,7 @@ summary: >-
   strategies"); the binding, criterion and observation are the
   assistant's.
 ---
-<!-- inactive-ok-file: CLAIM-1698 CLAIM-1678 THEORY-1696 — Proposed; the claims bound and the survey that holds Thomson -->
+<!-- pattern-ok-file: retired-citations CLAIM-1698, CLAIM-1678, THEORY-1696 — Proposed; the claims bound and the survey that holds Thomson -->
 
 # DISTINCTION-027: Need, entitlement to take and obligation to provide are three separate relations
 

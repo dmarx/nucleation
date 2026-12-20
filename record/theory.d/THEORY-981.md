@@ -65,8 +65,8 @@ bears_on:
 corroborates:
 - CLAIM-367
 ---
-<!-- inactive-ok-file: THEORY-783 THEORY-802 CLAIM-263 — Proposed; accounts and claims this one is set beside, cited as open -->
-<!-- inactive-ok-file: CLAIM-367 — Proposed; the claim this reading corroborates, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-783, THEORY-802, CLAIM-263 — Proposed; accounts and claims this one is set beside, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; the claim this reading corroborates, nothing here rests on it -->
 
 # THEORY-981: Symmetry fixes a subspace gradient descent keeps
 

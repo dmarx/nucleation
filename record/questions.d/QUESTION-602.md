@@ -22,7 +22,7 @@ summary: >-
   institutions, computational systems, or other organizations, and which
   cannot?" The wording is A's (ChatGPT, at A3 of the exchange "Susan Hurley Themes"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-020 DISTINCTION-018 — Proposed; the axes the gap fill uses -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-020, DISTINCTION-018 — Proposed; the axes the gap fill uses -->
 
 # QUESTION-602: Which properties of biological self-constitution carry over to institutions and computational systems?
 

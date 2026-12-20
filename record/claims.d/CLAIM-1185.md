@@ -89,7 +89,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
 
 # CLAIM-1185: A miscalibrated protected beacon bounds correction
 

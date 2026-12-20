@@ -34,8 +34,8 @@ promote_when: >-
 summary: >-
   Fineman (2010), read in [NOTE-1899](../notes.d/NOTE-1899.md) (Read). The vulnerable subject replaces the liberal subject; institutions confer resilience; the state that constitutes them must monitor them and justify the privilege it confers or tolerates.
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the held claim A's reading restates, cited with its standing -->
-<!-- inactive-ok-file: ARG-099 — filed with this reading, Rejected -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the held claim A's reading restates, cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-099 — filed with this reading, Rejected -->
 
 # THEORY-1818: Universal vulnerability makes states answerable
 

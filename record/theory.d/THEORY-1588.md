@@ -43,7 +43,7 @@ summary: >-
   behaviour they explain. The authors call identity a nonpecuniary
   motive and never call it self-interest. Filed from [NOTE-1311](../notes.d/NOTE-1311.md).
 ---
-<!-- inactive-ok-file: CLAIM-491 — Proposed; the claim that names this work, and the tie rule under which its edge to QUESTION-300 was removed -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Proposed; the claim that names this work, and the tie rule under which its edge to QUESTION-300 was removed -->
 
 # THEORY-1588: Identity belongs in the utility function
 

@@ -34,8 +34,8 @@ summary: >-
   The reception is contested on record. No reader has been asked a
   report question and a re-performance question about the same lines.
 ---
-<!-- inactive-ok-file: CLAIM-212 CLAIM-258 — Proposed; the reply this case is filed for and the objection it answers, both open and cited as open -->
-<!-- inactive-ok-file: CLAIM-091 CLAIM-240 CLAIM-201 — Proposed; the compensation claim, the weighting claim and the change-of-cover claim, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-212, CLAIM-258 — Proposed; the reply this case is filed for and the objection it answers, both open and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-091, CLAIM-240, CLAIM-201 — Proposed; the compensation claim, the weighting claim and the change-of-cover claim, cited as open -->
 
 # CASE-063: The English localization of Ace Attorney
 

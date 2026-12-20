@@ -42,7 +42,7 @@ summary: >-
   (bounds runs from a THEORY), so the claim's body cites it. Proposed.
   The case is the review's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-651 CASE-240 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-651, CASE-240 — filed from the same exchange, Proposed -->
 
 # CASE-238: The fail-safe relay
 

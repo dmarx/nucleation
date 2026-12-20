@@ -30,7 +30,7 @@ summary: >-
   file works for the factorization's components. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1830 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1830 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1724: Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls
 

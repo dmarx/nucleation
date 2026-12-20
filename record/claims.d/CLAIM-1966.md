@@ -51,7 +51,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-2601 THEORY-2625 — Proposed; the claims it objects to and the readings filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387, CLAIM-1446, THEORY-2601, THEORY-2625 — Proposed; the claims it objects to and the readings filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-1966: Post-training stages with no rater in them also raise sycophancy
 

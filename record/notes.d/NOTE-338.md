@@ -27,8 +27,8 @@ summary: >-
   there are two persons in one body. Intuition pumps, no thesis defended
   to the end.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the open question Hubert bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the open question Hubert bears on, not leaned on -->
 
 # NOTE-338: Where Am I?
 

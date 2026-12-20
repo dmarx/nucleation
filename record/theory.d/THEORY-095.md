@@ -83,8 +83,8 @@ summary: >-
 corroborates:
 - CLAIM-413
 ---
-<!-- inactive-ok-file: THEORY-063 THEORY-023 — Proposed; named in prose to say this account does not bear on them, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-089 — Proposed; the two-factor account filed alongside, named in Connections, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-063, THEORY-023 — Proposed; named in prose to say this account does not bear on them, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-089 — Proposed; the two-factor account filed alongside, named in Connections, nothing here rests on it -->
 
 # THEORY-095: Inverted Earth leaves only internal accounts
 

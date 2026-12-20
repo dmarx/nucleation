@@ -35,7 +35,7 @@ summary: >-
   level, which [NOTE-597](../notes.d/NOTE-597.md) notes is in general not the score of the noised
   product.
 ---
-<!-- inactive-ok-file: THEORY-678 — Proposed; neighbouring accounts named in Connections, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-678 — Proposed; neighbouring accounts named in Connections, nothing here rests on them -->
 
 # THEORY-405: Summed guidance composes concepts, not relations
 

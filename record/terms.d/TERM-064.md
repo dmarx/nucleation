@@ -86,9 +86,9 @@ draws_on:
 - THEORY-846
 - THEORY-1342
 ---
-<!-- inactive-ok-file: CLAIM-553 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-841 — Proposed; Hayek's argument and James et al.'s bidirectionality, cited as readings that bear on the term, nothing rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-553 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations CLAIM-620 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-841 — Proposed; Hayek's argument and James et al.'s bidirectionality, cited as readings that bear on the term, nothing rests on them -->
 
 # TERM-064: legibility
 
@@ -310,7 +310,7 @@ The owner's U26 asked what the framework holds on the legibility of distinctions
 
 ## Note of 2026-11-15: erasure is relative to a class of reader
 
-<!-- inactive-ok-file: THEORY-1910 THEORY-1888 THEORY-1870 THEORY-1878 THEORY-1909 THEORY-1911 THEORY-1886 — Proposed; the concept-erasure readings of 2026-11-15, cited as cases of the term, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1910, THEORY-1888, THEORY-1870, THEORY-1878, THEORY-1909, THEORY-1911, THEORY-1886 — Proposed; the concept-erasure readings of 2026-11-15, cited as cases of the term, nothing here rests on them -->
 
 Seven readings on concept erasure, from the continuation of "Explain String Theory", support the term's relational form in a setting where it is measured. A concept is "erased" only for some class of observers.
 

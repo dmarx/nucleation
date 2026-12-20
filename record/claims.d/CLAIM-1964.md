@@ -38,7 +38,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-329 — Proposed; a design this claim does not touch -->
+<!-- pattern-ok-file: retired-citations CASE-329 — Proposed; a design this claim does not touch -->
 
 # CLAIM-1964: A forced one-of-two choice on a four-cycle cannot be contextual
 

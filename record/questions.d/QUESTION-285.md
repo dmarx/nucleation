@@ -33,9 +33,9 @@ summary: >-
   rung from confirming itself. [TERM-089](../terms.d/TERM-089.md) names the apparatus whose
   functions the rungs are.
 ---
-<!-- inactive-ok-file: THEORY-1055 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
-<!-- inactive-ok-file: CLAIM-476 THEORY-621 — Proposed or new; the claims, reading and term the question presses on, cited as open -->
-<!-- inactive-ok-file: SYNTHESIS-068 SYNTHESIS-064 SYNTHESIS-012 SYNTHESIS-050 CLAIM-160 CLAIM-171 — Proposed; the part accounts, decisions on scope and components cited in the note of 2026-11-12 on a cross-line account -->
+<!-- pattern-ok-file: retired-citations THEORY-1055 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-476, THEORY-621 — Proposed or new; the claims, reading and term the question presses on, cited as open -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-068, SYNTHESIS-064, SYNTHESIS-012, SYNTHESIS-050, CLAIM-160, CLAIM-171 — Proposed; the part accounts, decisions on scope and components cited in the note of 2026-11-12 on a cross-line account -->
 
 # QUESTION-285: What organization turns an interaction into a measurement, a measurement into a record that something uses, and observation into inquiry, without a conscious investigator; and what keeps an apparatus that revises its own discriminations answerable to what it did not produce?
 
@@ -204,7 +204,7 @@ question is filed for it.
 
 ## Note of 2026-10-31: Simondon's signification at the measurement rung
 
-<!-- inactive-ok-block: THEORY-1278 — Proposed; the readings filed 2026-10-31, cited as context -->
+<!-- pattern-ok-block: retired-citations THEORY-1278 — Proposed; the readings filed 2026-10-31, cited as context -->
 The Simondonian readings filed today ([THEORY-1276](../theory.d/THEORY-1276.md), [THEORY-1278](../theory.d/THEORY-1278.md))
 give an observer-free account of meaning, and it lands on this question's
 second rung and stops there.
@@ -242,7 +242,7 @@ The question is unchanged and stays Open.
 
 ## Note of 2026-11-12: meaning with no sentient emitter or receiver, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: THEORY-1646 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations THEORY-1646 — filed from the same exchange, Proposed -->
 The owner asked, at U1 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07), for the
 record's "account of how meaning can be transmitted independent of any
 sentient emitter or receiver". That is this question's scope, and A's
@@ -255,7 +255,7 @@ is "exogenously determined by the scientist analyzing the system", and
 Simondonian signification, on this question's note of 2026-10-31, counts
 nothing as a failure to inform.
 
-<!-- inactive-ok-block: CASE-240 CLAIM-649 CLAIM-651 CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-240, CLAIM-651, CASE-242 — filed from the same exchange, Proposed -->
 The owner's two cases put the question's rungs to work. In the smoke
 detector that sets off sprinklers ([CASE-243](../cases.d/CASE-243.md)) a difference is
 differentiated, kept and enforced with no one present: the rung of use,
@@ -308,7 +308,7 @@ The map such an account would carry is in the curation entry of
 
 ## Note of 2026-11-12: the review's research problem, held here
 
-<!-- inactive-ok-block: CASE-240 CLAIM-651 CASE-242 CASE-163 — filed in this pull request or Proposed, cited with their standing -->
+<!-- pattern-ok-block: retired-citations CASE-240, CLAIM-651, CASE-242, CASE-163 — filed in this pull request or Proposed, cited with their standing -->
 The review of [#483](https://github.com/dmarx/nucleation/issues/483) the owner relayed on 2026-11-12 names "the next research problem": "Can a
 system make its own unexpected non-responses informative, use them to
 discover failures in its organization, and revise the criteria by which

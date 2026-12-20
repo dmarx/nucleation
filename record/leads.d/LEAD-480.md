@@ -38,9 +38,9 @@ summary: >-
   in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1974 CLAIM-1982 CLAIM-1869 — Proposed; the claims the cases would instance -->
-<!-- inactive-ok-file: CASE-487 CASE-478 CASE-491 CASE-479 CASE-484 — Proposed; the cases as A reports them -->
-<!-- inactive-ok-file: ARG-318 — Proposed; alternative (a) on academic publishing, the owner's choice -->
+<!-- pattern-ok-file: retired-citations CLAIM-1974, CLAIM-1982, CLAIM-1869 — Proposed; the claims the cases would instance -->
+<!-- pattern-ok-file: retired-citations CASE-487, CASE-478, CASE-491, CASE-479, CASE-484 — Proposed; the cases as A reports them -->
+<!-- pattern-ok-file: retired-citations ARG-318 — Proposed; alternative (a) on academic publishing, the owner's choice -->
 
 # LEAD-480: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation
 

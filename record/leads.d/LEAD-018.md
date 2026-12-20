@@ -49,7 +49,7 @@ distinction is cited; one that conflicts is filed as an objection.
 
 ## Note of 2026-11-22: read, by a delegated worker
 
-<!-- inactive-ok-block: THEORY-2235 — Proposed; filed for this lead, and the claims it advances -->
+<!-- pattern-ok-block: retired-citations THEORY-2235 — Proposed; filed for this lead, and the claims it advances -->
 Two works were registered and read from lawful copies: Millikan's own
 statement, "Biosemantics" (Oxford Handbook of Philosophy of Mind, 2009),
 from her pre-print on her faculty page ([LIT-3103](../literature.d/LIT-3103.md), [NOTE-2324](../notes.d/NOTE-2324.md),
@@ -72,5 +72,4 @@ The status and stage are the owner's to change.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ARG-204 CLAIM-648 CLAIM-920 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [ARG-204](../arguments.d/ARG-204.md) (for [CLAIM-650](../claims.d/CLAIM-650.md)); [CLAIM-920](../claims.d/CLAIM-920.md) objection to [CLAIM-648](../claims.d/CLAIM-648.md). What remains: Neander 2017 and derived proper functions for artefacts unread. Further work on it would be a new lead.

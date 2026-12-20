@@ -41,9 +41,9 @@ corroborates:
 bears_on:
 - QUESTION-471
 ---
-<!-- inactive-ok-file: CLAIM-715 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-715 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpiwzpj — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: THEORY-1765 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1765 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1937: Designed friction should counter automation bias
 
 ## Source

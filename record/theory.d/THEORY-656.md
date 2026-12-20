@@ -40,7 +40,7 @@ summary: >-
   be verbal.
 ---
 
-<!-- inactive-ok-file: THEORY-621 THEORY-669 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-621, THEORY-669 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-656: Holistic power can't ground effective ψ
 

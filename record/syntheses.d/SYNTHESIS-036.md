@@ -121,10 +121,10 @@ summary: >-
   Proposed. The account adds nothing of its own; its standing is its
   components'.
 ---
-<!-- inactive-ok-file: ARG-005 ARG-009 ARG-051 ARG-065 ARG-069 CLAIM-024 CLAIM-336 CLAIM-417 CLAIM-440 CLAIM-487 CLAIM-613 CLAIM-627 TERM-118 THEORY-1297 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-046 ARG-057 CLAIM-010 CLAIM-089 — Rejected; components and citations, with their standing -->
-<!-- inactive-ok-file: CASE-014 — Deferred; components and citations, set aside -->
-<!-- inactive-ok-file: CLAIM-012 CLAIM-062 TERM-003 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
+<!-- pattern-ok-file: retired-citations ARG-005, ARG-009, ARG-051, ARG-065, ARG-069, CLAIM-024, CLAIM-336, CLAIM-417, CLAIM-440, CLAIM-487, CLAIM-613, CLAIM-627, TERM-118, THEORY-1297 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-046, ARG-057, CLAIM-010, CLAIM-089 — Rejected; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-014 — Deferred; components and citations, set aside -->
+<!-- pattern-ok-file: retired-citations CLAIM-012, CLAIM-062, TERM-003 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
 
 # SYNTHESIS-036: Maintained efficacy relations decide the regime
 
@@ -338,7 +338,7 @@ None is filed as a claim.
 - Anything with standing of its own.
 
 ## Note of 2026-11-25: what has moved since version 3, from the manuscript governance-of-becoming, Article 4
-<!-- inactive-ok-file: CLAIM-890 — not in force; cited in the note of 2026-11-25 with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-890 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 The manuscript's Article 4 (G4.1) and README open item 21 list this
 account as lagging (the audit of what was left out (2026-11-25), B21). Checked on 2026-11-25, with one correction

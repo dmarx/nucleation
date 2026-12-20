@@ -39,7 +39,7 @@ summary: >-
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1476 CLAIM-1479 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1476, CLAIM-1479 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # LEAD-324: Test whether curation develops evaluative capability rather than transmitting preference, by transfer to new objects after the curator is withdrawn
 

@@ -58,7 +58,7 @@ summary: >-
   reported. Its figure of 64% weak after 24 h is weakness on ICU admission,
   not loss caused by ventilation.
 ---
-<!-- inactive-ok-file: THEORY-1537 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1537 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1514: Ventilate to quiet-breathing diaphragm effort
 

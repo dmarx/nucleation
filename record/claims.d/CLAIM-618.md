@@ -64,7 +64,7 @@ summary: >-
   tongue are the reader's. The conjecture is the owner's; the wording of
   the construction is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-061 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-061 — filed from the same exchange, Proposed -->
 
 # CLAIM-618: Arnold tongues are compatibility regions
 

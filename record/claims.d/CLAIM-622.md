@@ -70,7 +70,7 @@ summary: >-
   claim does. The bearing on the first filing's comparative designs is the
   reader's. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-226 — filed from the same exchange, Proposed; the comparative study this claim bears on -->
+<!-- pattern-ok-file: retired-citations CASE-226 — filed from the same exchange, Proposed; the comparative study this claim bears on -->
 <!-- ref::uses-file: TERM-072 — the "different perspectives on the same circumstances" two organizations develop, the distinctions each draws under its policy, are TERM-072's organizational perspectives -->
 
 # CLAIM-622: Equally adequate, incomparably discerning

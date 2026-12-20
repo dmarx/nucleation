@@ -74,9 +74,9 @@ summary: >-
   [CASE-330](../cases.d/CASE-330.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1489 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the claim whose debt this pays, the term it is stated in and the narrowing it keeps, cited as open -->
-<!-- inactive-ok-file: CLAIM-898 — new on 2026-11-22; the alternative, the procedure and its application filed with this claim for LEAD-041 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1489 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, TERM-076 — Proposed; the claim whose debt this pays, the term it is stated in and the narrowing it keeps, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-898 — new on 2026-11-22; the alternative, the procedure and its application filed with this claim for LEAD-041 -->
 
 # CLAIM-897: Evaluative-space channels are perspectives
 

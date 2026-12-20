@@ -27,7 +27,7 @@ summary: >-
   stage. The wording is A's (ChatGPT, at A7 of the exchange "Universal Memory
   Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2144 — Proposed or Open; the entries this lead would advance or cites -->
+<!-- pattern-ok-file: retired-citations THEORY-2144 — Proposed or Open; the entries this lead would advance or cites -->
 
 # LEAD-402: Compare a model's original and domain-adapted tokenizers layer by layer, with interventions, to see whether adaptation moves compositional work out of the early layers
 

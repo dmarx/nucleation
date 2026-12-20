@@ -30,8 +30,8 @@ summary: >-
   what availability takes, and how a record could tell an anchor from a
   structure that merely persists.
 ---
-<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-180 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1422, CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-180 — Proposed; cited in the note of 2026-11-07 -->
 
 # QUESTION-038: What turns a structure that persists into an anchor that later structure can be built on?
 

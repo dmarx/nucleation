@@ -32,8 +32,8 @@ summary: >-
   is general to any excess-entropy measure; it shows instances, not a
   theorem.
 ---
-<!-- inactive-ok-file: THEORY-268 — Proposed; the theory filed from this reading -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-161 THEORY-036 — Proposed; the answer, persistence test and accounts this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-268 — Proposed; the theory filed from this reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-161, THEORY-036 — Proposed; the answer, persistence test and accounts this reading bears on, open -->
 
 # NOTE-756: Varley — Flickering Emergences
 

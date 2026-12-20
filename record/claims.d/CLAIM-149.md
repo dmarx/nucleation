@@ -43,8 +43,8 @@ summary: >-
   case, in image generation, and one selection case, in translation
   (CASE-071).
 ---
-<!-- inactive-ok-file: CLAIM-142 — Proposed; open, and cited as open: the claim is under test, not settled -->
-<!-- inactive-ok-file: THEORY-1738 THEORY-1782 THEORY-1807 THEORY-1811 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1738, THEORY-1782, THEORY-1807, THEORY-1811 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-149: Training probes cannot certify preservation
 

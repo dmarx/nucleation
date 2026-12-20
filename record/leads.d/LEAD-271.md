@@ -42,7 +42,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-142 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # LEAD-271: Extend perspective transplantation to memes: transfer chosen memes between matched populations and test whether characteristic response profiles, their blind spots included, are reproduced when evidence is held fixed and its source, medium and implications are varied
 

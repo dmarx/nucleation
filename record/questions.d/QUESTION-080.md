@@ -24,7 +24,7 @@ summary: >-
   Nothing in the record relates them. Drawn by the assistant from the
   reading of Kunin et al., and filed at the owner's request.
 ---
-<!-- inactive-ok-file: THEORY-085 THEORY-210 THEORY-286 — Proposed; the two pictures of the end of training and the readings that bear on relating them, open -->
+<!-- pattern-ok-file: retired-citations THEORY-085, THEORY-210, THEORY-286 — Proposed; the two pictures of the end of training and the readings that bear on relating them, open -->
 
 # QUESTION-080: When a trained network's parameters keep moving after its loss has converged, what about the network stays fixed, and is the last-layer geometry of neural collapse among the things that do?
 
@@ -88,7 +88,7 @@ diffusion measured at the same time. Or a derivation of collapse as a
 property of SGD's stationary distribution rather than of a limit point.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-<!-- inactive-ok-file: THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
 
 Chen and colleagues ([THEORY-2009](../theory.d/THEORY-2009.md), bears_on; [NOTE-2127](../notes.d/NOTE-2127.md)): at a large learning rate collapse continues after the training loss plateaus, "even after the training loss plateaus, further extended training with a large learning rate η will continue to drive stochastic collapse of small singular modes" (p. 10). Neuron coincidence is one structure that keeps tightening while the loss stands still.
 

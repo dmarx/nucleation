@@ -56,8 +56,8 @@ summary: >-
   the cost is, how EVC is computed, or that it governs emotion
   regulation.
 ---
-<!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; THEORY-056 is the account this one is weighed against, THEORY-029 is named to say this one does not bear on it -->
-<!-- inactive-ok-file: THEORY-067 THEORY-062 THEORY-061 — new in this batch; accounts this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-029 — Proposed; THEORY-056 is the account this one is weighed against, THEORY-029 is named to say this one does not bear on it -->
+<!-- pattern-ok-file: retired-citations THEORY-067, THEORY-062, THEORY-061 — new in this batch; accounts this one is set beside -->
 
 # THEORY-070: Control allocation is a cost-benefit computation
 

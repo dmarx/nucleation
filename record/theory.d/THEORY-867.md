@@ -46,8 +46,8 @@ summary: >-
   rests on inspection of CIELAB and extrapolation to better models; no
   analysis is reported. The target is similarity structuralism only.
 ---
-<!-- inactive-ok-file: THEORY-880 THEORY-868 — Proposed; the account this objects to and the other objection filed in the same batch, named -->
-<!-- inactive-ok-file: CLAIM-412 CLAIM-136 — Proposed; the record's claims this account bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-880, THEORY-868 — Proposed; the account this objects to and the other objection filed in the same batch, named -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, CLAIM-136 — Proposed; the record's claims this account bears on, not leaned on -->
 
 # THEORY-867: Colour space geometry misses unique hues
 

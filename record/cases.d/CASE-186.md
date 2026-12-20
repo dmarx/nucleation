@@ -54,7 +54,7 @@ summary: >-
   the hypothesis family; and external restoration that is paid for. Not
   run. The analytic error rates hold only where admission is protected.
 ---
-<!-- inactive-ok-file: THEORY-1750 THEORY-1755 THEORY-1766 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1750, THEORY-1755, THEORY-1766 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-186: Diagnostic machinery under regime reversal
 
@@ -255,7 +255,7 @@ A21's simulation of a smaller version is not filed as an executed study:
 
 ## Note of 2026-11-12: a smoke-detector substrate, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-242 — filed from the same exchange, Proposed -->
 A8 §5 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) describes this study
 accurately, its four capacities included, and translates it into the
 owner's smoke detector: a detector that still detects fires while its

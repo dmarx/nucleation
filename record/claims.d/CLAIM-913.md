@@ -55,7 +55,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-911 CLAIM-912 — new, filed for LEAD-033 -->
+<!-- pattern-ok-file: retired-citations CLAIM-911, CLAIM-912 — new, filed for LEAD-033 -->
 
 # CLAIM-913: Sole say is no less legitimate when use is fixed
 
@@ -96,7 +96,7 @@ wrong about benevolent discretion or picks out something other than a
 wrong; the reading has to say which.
 
 ## Note of 2026-11-25: a parallel instrumentalism, from the manuscript governance-of-becoming, Article 8
-<!-- inactive-ok-file: CLAIM-1184 — Proposed; the two constructions, their instrumentalist readings and the alternatives the owner has not ruled on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1184 — Proposed; the two constructions, their instrumentalist readings and the alternatives the owner has not ruled on, cited with their standing -->
 
 The manuscript's Article 8 (§8.5, join J8.2) sets two constructions side
 by side that the record has not linked. [ARG-228](../arguments.d/ARG-228.md)'s matched utilities,

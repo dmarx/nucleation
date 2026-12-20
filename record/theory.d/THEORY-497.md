@@ -60,7 +60,7 @@ summary: >-
 bounds:
 - CLAIM-333
 ---
-<!-- inactive-ok-file: THEORY-240 THEORY-257 THEORY-268 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-240, THEORY-257, THEORY-268 — Proposed; neighbouring accounts named for comparison, nothing here rests on their being settled -->
 
 # THEORY-497: Synergy lets macro features predict the future
 

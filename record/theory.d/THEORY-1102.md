@@ -79,7 +79,7 @@ summary: >-
   chimaeric host could have come from partners or from transfer, which
   the paper cannot tell apart.
 ---
-<!-- inactive-ok-file: THEORY-1206 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1206 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 
 # THEORY-1102: Mitochondria arrived late to a chimaeric host
 

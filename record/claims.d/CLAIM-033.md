@@ -69,7 +69,7 @@ complements:
 - CLAIM-128
 - CLAIM-214
 ---
-<!-- inactive-ok-file: THEORY-170 — Proposed; Jakobson's obligatory-categories thesis, cited as prior statement of this claim, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-170 — Proposed; Jakobson's obligatory-categories thesis, cited as prior statement of this claim, not as settled -->
 
 # CLAIM-033: Translation loss is not one-dimensional
 

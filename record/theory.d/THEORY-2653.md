@@ -42,7 +42,7 @@ summary: >-
   recognition of one will in both.
 ---
 
-<!-- inactive-ok-file: CLAIM-1994 CLAIM-1998 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations CLAIM-1994, CLAIM-1998 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # THEORY-2653: Schopenhauer reads the ichneumon as the will to live preying upon itself, bad only relative to a striving will and blameworthy only in a conscious agent, with compassion arising from recognizing one will in sufferer and inflicter
 

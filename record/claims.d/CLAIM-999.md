@@ -68,7 +68,7 @@ summary: >-
   is false of the later one. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1044 — new; the conjecture this corrects and its revision, filed in the same batch of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1044 — new; the conjecture this corrects and its revision, filed in the same batch of 2026-11-22 -->
 
 # CLAIM-999: Nested enrichment cannot erase a distinction
 

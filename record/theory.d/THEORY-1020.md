@@ -49,7 +49,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-990 — Proposed; the wider thesis this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-990 — Proposed; the wider thesis this bears on, cited as open -->
 
 # THEORY-1020: Standard induction circuit explains only 35%
 

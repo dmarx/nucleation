@@ -59,9 +59,9 @@ summary: >-
 bears_on:
 - QUESTION-505
 ---
-<!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 TERM-144 — Proposed; the readings of 2026-11-22 and the term filed as the other alternative -->
-<!-- inactive-ok-file: THEORY-2180 THEORY-2184 THEORY-2181 THEORY-2178 TERM-145 ARG-182 — Proposed; the readings of 2026-11-22, the term and the argument filed with them -->
-<!-- inactive-ok-file: CLAIM-795 CLAIM-824 CLAIM-817 CLAIM-806 THEORY-2150 ARG-144 — Proposed or new; claims and the question filed with this one from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173, THEORY-2172, TERM-144 — Proposed; the readings of 2026-11-22 and the term filed as the other alternative -->
+<!-- pattern-ok-file: retired-citations THEORY-2180, THEORY-2184, THEORY-2181, THEORY-2178, TERM-145, ARG-182 — Proposed; the readings of 2026-11-22, the term and the argument filed with them -->
+<!-- pattern-ok-file: retired-citations CLAIM-795, CLAIM-824, CLAIM-817, CLAIM-806, THEORY-2150, ARG-144 — Proposed or new; claims and the question filed with this one from the same exchange -->
 
 # CLAIM-830: New entry, not proportionality, makes BA's law
 

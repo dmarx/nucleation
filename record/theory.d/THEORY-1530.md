@@ -42,7 +42,7 @@ summary: >-
   twenty-seventh status review ([ADR-065](../decisions.d/ADR-065.md)). The criterion is inferred, not tested, and the stalemate mechanism is taken
   from one model, Voigt 2022.
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed; the paper's metaphysical half, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed; the paper's metaphysical half, cited as open -->
 
 # THEORY-1530: Attention breaks stalemates, forming interests
 

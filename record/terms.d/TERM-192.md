@@ -40,8 +40,8 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1471 CLAIM-1467 CLAIM-1474 CLAIM-1470 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-1376 — Proposed; alternative E, set beside this term -->
+<!-- pattern-ok-file: retired-citations CLAIM-1471, CLAIM-1467, CLAIM-1474, CLAIM-1470 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1376 — Proposed; alternative E, set beside this term -->
 
 # TERM-192: compositional affect
 

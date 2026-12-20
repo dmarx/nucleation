@@ -34,8 +34,8 @@ summary: >-
   The direct defeat test of [CLAIM-157](../claims.d/CLAIM-157.md). Named in [QUESTION-218](../questions.d/QUESTION-218.md) and
   [QUESTION-219](../questions.d/QUESTION-219.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-334 CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
-<!-- inactive-ok-file: CASE-269 CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-334, CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-269, CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-083: Measure compensation and entrainment in a mode that is dynamically closed but not a weakly coupled block, to see whether the block test misses a unit
 
@@ -79,7 +79,7 @@ verdict. The lead's status and stage are the owner's.
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-500 ADR-195 — new; the pre-registration, the decision it applies, and the split claims it tests -->
+<!-- pattern-ok-block: retired-citations CASE-500, ADR-195 — new; the pre-registration, the decision it applies, and the split claims it tests -->
 The run of this date (pull request dmarx/nucleation#1082, not yet merged) found
 that τ is undefined for [CASE-334](../cases.d/CASE-334.md)'s noise-free models, and could only offer two
 thresholds after the ratios were in. Its pre-registration for the next run,

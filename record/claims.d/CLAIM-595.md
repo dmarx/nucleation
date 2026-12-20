@@ -68,7 +68,7 @@ complements:
 - CLAIM-599
 - CLAIM-601
 ---
-<!-- inactive-ok-file: CASE-218 — Proposed or new; cited from the note on A's predictions -->
+<!-- pattern-ok-file: retired-citations CASE-218 — Proposed or new; cited from the note on A's predictions -->
 
 # CLAIM-595: Residence and committor vary independently
 

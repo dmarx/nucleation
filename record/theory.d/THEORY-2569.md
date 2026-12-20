@@ -51,7 +51,7 @@ summary: >-
   and the Realization refinements say which stages make one group only by
   stipulation.
 ---
-<!-- inactive-ok-file: THEORY-549 — Proposed; Ritchie 2013, whose promote_when this reading addresses and does not meet -->
+<!-- pattern-ok-file: retired-citations THEORY-549 — Proposed; Ritchie 2013, whose promote_when this reading addresses and does not meet -->
 
 # THEORY-2569: Goal matters more than structure to group identity
 

@@ -55,9 +55,9 @@ summary: >-
   ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1497 — Proposed; the compounding A23 §VII.3 joins to it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1497 — Proposed; the compounding A23 §VII.3 joins to it -->
 
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393, CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1542: Displaced quality assurance crowds out the higher-order curation the same reviewers were to do
 
@@ -96,7 +96,7 @@ applicable QA requirements."
 
 ## Note of 2026-11-28: the lead's reconciliation of the filing's sections
 
-<!-- inactive-ok-file: CLAIM-1483 ARG-272 CLAIM-1485 — Proposed; filed in the same pull request, from another section of the exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1483, ARG-272, CLAIM-1485 — Proposed; filed in the same pull request, from another section of the exchange -->
 
 This claim (A9 §9) and [CLAIM-1485](CLAIM-1485.md) (A15 and A18) were filed by
 different sections of the same exchange and state one mechanism: a

@@ -35,7 +35,7 @@ summary: >-
   function with different later learning. Proposed until its promote_when
   is met.
 ---
-<!-- inactive-ok-file: THEORY-2077 CLAIM-1043 — Proposed; the reading that extends this one, and the claim filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2077, CLAIM-1043 — Proposed; the reading that extends this one, and the claim filed by the lead run of 2026-11-23 -->
 
 # THEORY-2305: Fine-tuning biases toward reusing features
 

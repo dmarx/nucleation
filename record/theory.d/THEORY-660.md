@@ -44,7 +44,7 @@ summary: >-
   breakpoints are chosen per dataset with no null. Real motifs are about
   25% longer than Steiner, which the model leaves unexplained.
 ---
-<!-- inactive-ok-file: LIT-069 — Proposed by its close reading; the only source, and the account is Proposed for the reasons that reading gives -->
+<!-- pattern-ok-file: retired-citations LIT-069 — Proposed by its close reading; the only source, and the account is Proposed for the reasons that reading gives -->
 
 # THEORY-660: Branching minimises surface, not length
 

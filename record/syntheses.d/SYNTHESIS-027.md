@@ -60,9 +60,9 @@ integrates:
 - QUESTION-435
 - QUESTION-444
 ---
-<!-- inactive-ok-file: CLAIM-584 CASE-203 TERM-112 TERM-113 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-053 — Rejected; a component, the inference the part rejects -->
-<!-- inactive-ok-file: SYNTHESIS-009 — Superseded; cited as the entry CLAIM-632 returned from -->
+<!-- pattern-ok-file: retired-citations CLAIM-584, CASE-203, TERM-112, TERM-113 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-053 — Rejected; a component, the inference the part rejects -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-009 — Superseded; cited as the entry CLAIM-632 returned from -->
 
 # SYNTHESIS-027: Low use does not show a reserve is waste
 

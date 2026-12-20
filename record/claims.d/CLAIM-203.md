@@ -51,11 +51,11 @@ summary: >-
   "What it cannot show" covers neither point. It does not say the design
   is useless as a first pilot.
 ---
-<!-- inactive-ok-file: ARG-011 — Rejected; the argument this claim moved to under ADR-061 -->
-<!-- inactive-ok-file: CLAIM-204 — Proposed; the revised October thesis, cited in the history as where the strong text-model rival is placed -->
-<!-- inactive-ok-file: CLAIM-129 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-127 CLAIM-078 — Proposed; open, cited as the claims the design is meant to bear on, those its own limits name, and the success criterion that quotes A218, not as settled -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations ARG-011 — Rejected; the argument this claim moved to under ADR-061 -->
+<!-- pattern-ok-file: retired-citations CLAIM-204 — Proposed; the revised October thesis, cited in the history as where the strong text-model rival is placed -->
+<!-- pattern-ok-file: retired-citations CLAIM-129 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-127, CLAIM-078 — Proposed; open, cited as the claims the design is meant to bear on, those its own limits name, and the success criterion that quotes A218, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
 
 # CLAIM-203: October design builds its outcome in
 

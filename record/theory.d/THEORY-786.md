@@ -64,7 +64,7 @@ answers:
 - QUESTION-165
 ---
 
-<!-- inactive-ok-file: THEORY-201 — Proposed; the companion mechanism for next-token prediction, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-201 — Proposed; the companion mechanism for next-token prediction, cited as open -->
 
 # THEORY-786: Nets learn grammar when correlations beat noise
 

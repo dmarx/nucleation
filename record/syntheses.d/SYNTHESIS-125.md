@@ -220,8 +220,8 @@ integrates:
 - ARG-256
 ---
 
-<!-- inactive-ok-file: ARG-248 ARG-251 ARG-252 ARG-258 ARG-259 ARG-260 CLAIM-1219 CLAIM-1254 CLAIM-1274 CLAIM-1294 CLAIM-1295 CLAIM-1315 CLAIM-1322 CLAIM-1328 CLAIM-1339 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
-<!-- inactive-ok-file: CLAIM-683 CLAIM-728 CLAIM-750 — Proposed; held entries the audited syntheses cite or drop -->
+<!-- pattern-ok-file: retired-citations ARG-248, ARG-251, ARG-252, ARG-258, ARG-259, ARG-260, CLAIM-1219, CLAIM-1254, CLAIM-1274, CLAIM-1294, CLAIM-1295, CLAIM-1315, CLAIM-1322, CLAIM-1328, CLAIM-1339 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
+<!-- pattern-ok-file: retired-citations CLAIM-683, CLAIM-728, CLAIM-750 — Proposed; held entries the audited syntheses cite or drop -->
 
 # SYNTHESIS-125: Memes, Contracts exchange: norms from reliance
 
@@ -652,7 +652,7 @@ readings' demands bear on different situations). The others:
 
 
 ### The joins of the manuscript governance-of-becoming, Part III
-<!-- inactive-ok-file: CLAIM-415 SYNTHESIS-102 CLAIM-670 CLAIM-1184 CLAIM-913 TERM-124 CLAIM-603 — Proposed or new; the joins' components and the entries their verdicts name, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-415, SYNTHESIS-102, CLAIM-670, CLAIM-1184, CLAIM-913, TERM-124, CLAIM-603 — Proposed or new; the joins' components and the entries their verdicts name, cited with their standing -->
 
 The drafts of Articles 7 to 9 closed with 19 joins: J7.1 to J7.4, JR7.1
 and JR7.2; J8.1 to J8.5, JR8.1 and JR8.2; J9.1 to J9.6. An independent
@@ -743,7 +743,7 @@ and four failed as stated, of which J4.1 passed in a corrected form
 adopting it is the owner's call.
 
 ## Note of 2026-11-25: the verdicts on Part I's new joins J1.8 and J1.9
-<!-- inactive-ok-file: CLAIM-417 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-047 SYNTHESIS-049 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
+<!-- pattern-ok-file: retired-citations CLAIM-417, SYNTHESIS-040, SYNTHESIS-043, SYNTHESIS-047, SYNTHESIS-049 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
 
 The refresh of the manuscript governance-of-becoming to A51's order
 (2026-11-25) added two joins to Article 1, which the section "The joins of

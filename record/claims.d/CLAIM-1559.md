@@ -71,7 +71,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1556 CLAIM-1564 CLAIM-1568 CASE-437 — Proposed or Deferred; held readings and claims, works registered in this filing, and entries filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1556, CLAIM-1564, CLAIM-1568, CASE-437 — Proposed or Deferred; held readings and claims, works registered in this filing, and entries filed from the same exchange -->
 
 # CLAIM-1559: Affective consequences of speaking can change what a whole knows with no member changing a belief
 

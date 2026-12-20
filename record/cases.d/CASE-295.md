@@ -33,7 +33,7 @@ summary: >-
   Fictional by construction. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1758 THEORY-2432 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1758, THEORY-2432, THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CASE-295: A stipulated two-step acquisition
 
@@ -74,7 +74,7 @@ horizon, the worst case, or future acquisition capacity, would test the
 first.
 
 ## Note of 2026-11-19: Bengio, Louradour, Collobert and Weston, read
-<!-- inactive-ok-file: THEORY-2057 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2057 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 A real instance of this case's pattern ([THEORY-2057](../theory.d/THEORY-2057.md); [NOTE-2156](../notes.d/NOTE-2156.md)), in final-error terms: training on easier shapes alone "yielded poor results", yet spending half of a fixed budget on them first gave the best final error, better than unordered training on both sets. Chen and colleagues ([NOTE-2165](../notes.d/NOTE-2165.md)) add a cost this case leaves out, finding which earlier acquisition helps, and show it can be paid and recouped.
 

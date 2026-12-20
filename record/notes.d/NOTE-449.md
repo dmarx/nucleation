@@ -30,7 +30,7 @@ summary: >-
   law in all three models simulated, so it does not discriminate them.
 ---
 
-<!-- inactive-ok-file: THEORY-056 — Proposed; named as the record's nearest account of competing motive states, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed; named as the record's nearest account of competing motive states, with no relation claimed -->
 
 # NOTE-449: The Time Course of Perceptual Choice: The Leaky, Competing Accumulator Model
 

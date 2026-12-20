@@ -45,7 +45,7 @@ summary: >-
   entries that turn on formation provenance, so that they can cite it.
   [ADR-056](../decisions.d/ADR-056.md)'s proposed kinds would class it as a disambiguation.
 ---
-<!-- inactive-ok-file: TERM-066 CLAIM-544 THEORY-040 THEORY-328 THEORY-054 QUESTION-011 — Proposed, Open, Deferred or new; cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-066, CLAIM-544, THEORY-040, THEORY-328, THEORY-054, QUESTION-011 — Proposed, Open, Deferred or new; cited as open -->
 
 # TERM-100: provenance
 

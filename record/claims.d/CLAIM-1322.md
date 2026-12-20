@@ -58,7 +58,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-432 CLAIM-431 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
+<!-- pattern-ok-file: retired-citations CLAIM-432, CLAIM-431 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
 
 # CLAIM-1322: Sociopathy: legibility without standing
 
@@ -156,6 +156,6 @@ it is recorded as A's extension.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U7–A10, U8–A12
 
-<!-- inactive-ok-file: CLAIM-1551 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1551 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A10 §8's organization that "Accurately measures distress but disregards it", "Legibility without concern", and A12 §8's institution that can "understand their conditions with great precision, and maintain no concern for their well-being beyond preserving their usefulness" ("That is not a failure of organizational intelligence") restate this claim for an institution's own constituents. A (ChatGPT) does not cite it. The exchange sets it in a triad, legibility, concern and mobilization ([CLAIM-1551](CLAIM-1551.md)), of which this claim's profile is the first without the second. The reading is the assistant's (Claude, in this session). No status change.

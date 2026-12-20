@@ -38,7 +38,7 @@ summary: >-
   is a Proposed claim of its own; the promote_when here is the layerwise
   half of the old one.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1187: Low-loss paths interpolate every layer's features
 

@@ -69,8 +69,8 @@ summary: >-
   its rates are the assistant's and invented. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-219 CASE-220 — Proposed; the proposed studies this executed study realises and extends -->
-<!-- inactive-ok-file: CLAIM-969 — new; the claim grounded in this study, filed with it -->
+<!-- pattern-ok-file: retired-citations CASE-219, CASE-220 — Proposed; the proposed studies this executed study realises and extends -->
+<!-- pattern-ok-file: retired-citations CLAIM-969 — new; the claim grounded in this study, filed with it -->
 
 # CASE-374: Assembly chain with two alternative seams
 

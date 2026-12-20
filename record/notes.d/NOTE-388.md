@@ -33,7 +33,7 @@ summary: >-
   the more general form. Collective
   intentionality is assumed, not argued for.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; named for an indirect bearing, which this NOTE says is the reader's inference -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named for an indirect bearing, which this NOTE says is the reader's inference -->
 
 # NOTE-388: Social ontology: Some basic principles
 

@@ -73,7 +73,7 @@ summary: The general content of [CLAIM-143](CLAIM-143.md), filed alone under [AD
   frames ([CASE-039](../cases.d/CASE-039.md)) show disagreement with no obstruction once the maps are
   known.
 ---
-<!-- inactive-ok-file: CLAIM-004 — Proposed; cited for what each holds or applies, open, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-004 — Proposed; cited for what each holds or applies, open, not settled -->
 
 # CLAIM-265: Ad hoc correspondences decide nothing
 

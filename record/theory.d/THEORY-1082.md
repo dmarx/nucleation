@@ -99,6 +99,6 @@ holonomy, or none for a flat one; the spanning-tree argument rules out both.
   synchronization reading, not in the criterion.
 
 ## Note of 2026-11-22: Bačić, Schaub, Kurths and Witthaut, read
-<!-- inactive-ok-file: THEORY-2247 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2247 — Proposed; filed by LEAD-023 -->
 
 A parallel ([THEORY-2247](THEORY-2247.md); [NOTE-2338](../notes.d/NOTE-2338.md)). This account's compatibility condition, phase around every cycle 0 mod 2π, is the linear and frustrated form of the nonlinear voltage law Bačić and colleagues derive for the Kuramoto model on cell complexes without offsets, where the cycle sums of inverse sines equal 2πz. No change to this account.

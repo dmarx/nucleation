@@ -63,7 +63,7 @@ draws_on:
 - THEORY-055
 - THEORY-2334
 ---
-<!-- inactive-ok-file: ADR-056 CLAIM-430 CLAIM-437 CLAIM-440 CLAIM-442 CLAIM-447 THEORY-055 THEORY-056 THEORY-680 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- pattern-ok-file: retired-citations ADR-056, CLAIM-430, CLAIM-437, CLAIM-440, CLAIM-442, CLAIM-447, THEORY-055, THEORY-056, THEORY-680 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
 # TERM-104: motivating perspective
 
@@ -171,5 +171,5 @@ say which it means.
 
 ## Note of 2026-11-07: its states restated, from "Individuation, Possibility, and Disposition"
 
-<!-- inactive-ok-block: CLAIM-553 TERM-118 — Proposed; the claim the chain adds, and the term filed from the same exchange -->
+<!-- pattern-ok-block: retired-citations CLAIM-553 — Proposed; the claim the chain adds, and the term filed from the same exchange -->
 A47 §8's table row "Motivating perspective | Its characteristic, concern-relative dispositions toward action readiness" restates this term's title without citing it. A47 §4's chain (dispositional response, activation, access, granted efficacy), A50 §6's D, A, P and W and A52 §8's possession, activation, claimed precedence and granted efficacy reproduce "Three states kept apart", with [CLAIM-553](../claims.d/CLAIM-553.md)'s channel and [CLAIM-283](../claims.d/CLAIM-283.md)'s grant. This term uses "disposition" in the tendency sense, sense 2 of [TERM-118](TERM-118.md). Cited correctly; supports, and adds nothing.

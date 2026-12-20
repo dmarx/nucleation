@@ -53,7 +53,7 @@ summary: >-
   matched. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-384 CLAIM-519 CLAIM-991 — new or Proposed; the study that grounds this claim, the thesis it corroborates and its companion claim -->
+<!-- pattern-ok-file: retired-citations CASE-384, CLAIM-519, CLAIM-991 — new or Proposed; the study that grounds this claim, the thesis it corroborates and its companion claim -->
 
 # CLAIM-990: Intervention discriminates only within its scope
 

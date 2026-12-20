@@ -29,7 +29,7 @@ summary: >-
   versus low-dimensional fundamental space (Table 1, 10 of 56 cells "?"),
   and declares no winner.
 ---
-<!-- inactive-ok-file: LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-175: Chen — Realism about the Wave Function
 

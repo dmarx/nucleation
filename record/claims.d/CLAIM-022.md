@@ -39,8 +39,8 @@ summary: >-
   ownership." What the authenticity line tried to supply, the paper now
   disclaims; [QUESTION-011](../questions.d/QUESTION-011.md) holds the question.
 ---
-<!-- inactive-ok-file: THEORY-316 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
-<!-- inactive-ok-file: QUESTION-011 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations THEORY-316 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations QUESTION-011 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CLAIM-022: Efficacy does not settle whose the will is
 
@@ -154,7 +154,7 @@ governance is genuinely theirs." That is this claim, with the gut and
 microbiome as its examples. Not filed separately.
 
 ## Note of 2026-11-17: Zeiser read: a decision made by a human that is not hers
-<!-- inactive-ok-file: THEORY-1915 — new; the reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1915 — new; the reading filed on 2026-11-18 -->
 
 Zeiser 2024, read ([NOTE-2007](../notes.d/NOTE-2007.md), [THEORY-1915](../theory.d/THEORY-1915.md), corroborates). An instance of the claim in a new domain. A recruiter using a decision-support tool makes the decision, but "Despite being technically made by a human the decision doesn't reflect characteristics of Susan's judgement", and "This is not merely a problem of Susan over-relying on the DSS's recommendation". The gap arises when the tool "presupposes values that have a significant influence on the outcome of the decision and that they haven't endorsed as their own values". That the human's decision was effective does not settle whose values it expresses.
 
@@ -164,7 +164,7 @@ No status changes.
 
 ## Note of 2026-11-22: testable in the historical way
 
-<!-- inactive-ok-file: CASE-310 CASE-309 CLAIM-868 — new; filed for LEAD-038 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-310, CASE-309, CLAIM-868 — new; filed for LEAD-038 on 2026-11-22 -->
 
 [LEAD-038](../leads.d/LEAD-038.md)'s case pair ([CASE-310](../cases.d/CASE-310.md), [CASE-309](../cases.d/CASE-309.md)) and [CLAIM-868](CLAIM-868.md),
 which corroborates this claim, argue that a will installed within the

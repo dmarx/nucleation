@@ -73,7 +73,7 @@ bears_on:
 - QUESTION-048
 - QUESTION-350
 ---
-<!-- inactive-ok-file: THEORY-098 — Proposed; the sensory-recurrence account this bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-098 — Proposed; the sensory-recurrence account this bears on -->
 
 # THEORY-296: No sustained posterior–visual synchronization
 

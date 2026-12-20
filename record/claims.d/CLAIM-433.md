@@ -70,9 +70,9 @@ summary: >-
   thesis and its term now reads "goal-conduciveness", the owner having
   made that revision.
 ---
-<!-- inactive-ok-file: CLAIM-442 — Proposed; named in the note of 2026-12-06 on the reading the owner chose for U11 -->
-<!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
-<!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the objection, the thesis, the reading and the term this reply bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-442 — Proposed; named in the note of 2026-12-06 on the reading the owner chose for U11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, TERM-076 — Proposed; the objection, the thesis, the reading and the term this reply bears on, cited as open -->
 
 # CLAIM-433: The potential account is goal-conduciveness
 

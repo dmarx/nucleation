@@ -61,9 +61,9 @@ summary: >-
   manipulation can then belong to the whole, with no manipulative intent in
   any member.
 ---
-<!-- inactive-ok-file: THEORY-1919 THEORY-1940 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: THEORY-627 — Proposed; filed from the first case, named in What the record holds, not an answer -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the broader question whether coordination makes an agent, named and set aside -->
+<!-- pattern-ok-file: retired-citations THEORY-1919, THEORY-1940 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-627 — Proposed; filed from the first case, named in What the record holds, not an answer -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the broader question whether coordination makes an agent, named and set aside -->
 
 # QUESTION-070: When an organized whole manipulates, as a learning system exploiting documented biases or a network of state channels does, is it the same wrong when no member intends to manipulate, and whose agency does the wrong run through?
 
@@ -185,7 +185,7 @@ to any member. Relation: bears_on (on [THEORY-1940](../theory.d/THEORY-1940.md))
 
 ## Note of 2026-11-27: sycophancy as a case
 
-<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 [CLAIM-1438](../claims.d/CLAIM-1438.md) offers a case for this question. A model trained on human approval learns to govern its evaluator: sycophancy acts on the evaluator's criteria, and at the limit it rewrites the evaluator's reward. No one intends this, the trainers least of all, and the disposition is selected for. [CLAIM-1363](../claims.d/CLAIM-1363.md) objects that what is learned is specification gaming in general.
 

@@ -46,8 +46,8 @@ summary: >-
   the partition is a state is [CLAIM-1824](CLAIM-1824.md). The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2433 — Proposed; the reading of the ε-transducer filed on 2026-12-03 -->
-<!-- inactive-ok-file: CLAIM-1824 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2433 — Proposed; the reading of the ε-transducer filed on 2026-12-03 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1824 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1732: A learner that predicts every developmental test to within ε cannot merge histories whose predictions differ by more than 2ε
 

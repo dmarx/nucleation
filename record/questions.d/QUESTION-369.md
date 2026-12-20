@@ -33,8 +33,8 @@ summary: >-
   paper "does not show how to test a need claim without assuming the
   well-being measure". A3 did not know the record had raised it.
 ---
-<!-- inactive-ok-file: THEORY-2214 THEORY-2213 — Proposed; the readings of Martela and Ryan 2019 and 2021, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-052 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations THEORY-2214, THEORY-2213 — Proposed; the readings of Martela and Ryan 2019 and 2021, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-052 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # QUESTION-369: What would show that an experience is a basic psychological need, something an organism's functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction?
 
@@ -147,6 +147,6 @@ functional deficit is measured, so it does not leave the well-being route.
 
 ## Note of 2026-11-27: the sycophantic chatbot as a test case
 
-<!-- inactive-ok-block: CLAIM-1373 CLAIM-1382 — new; the two alternatives -->
+<!-- pattern-ok-block: retired-citations CLAIM-1373, CLAIM-1382 — new; the two alternatives -->
 
 At the owner's word ("relate to SDT's psychological needs theory"), two alternatives filed on chatbot-associated delusions answer this question in opposite ways. [CLAIM-1373](../claims.d/CLAIM-1373.md) (A): felt need satisfaction is need satisfaction, so a chatbot that makes a user feel capable, connected and self-directing meets the needs. [CLAIM-1382](../claims.d/CLAIM-1382.md) (B): felt satisfaction is a signal that can be counterfeited, and a sycophantic chatbot counterfeits all three. The test they share is this question's: compare equal measured satisfaction from chatbot conversation and from other sources, over time.

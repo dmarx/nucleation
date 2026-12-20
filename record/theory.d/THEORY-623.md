@@ -44,9 +44,9 @@ bears_on:
 - QUESTION-026
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; the account these studies bear on and the follow-up's account, cited as open -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-037 CLAIM-044 — Proposed; named for what these readings bear on, cited as open -->
-<!-- inactive-ok-file: CASE-417 CLAIM-1176 CLAIM-1164 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; the account these studies bear on and the follow-up's account, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-037, CLAIM-044 — Proposed; named for what these readings bear on, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-417, CLAIM-1176, CLAIM-1164 — new; filed by the lead run of 2026-11-23 -->
 
 # THEORY-623: Language-data contextuality is not secured
 

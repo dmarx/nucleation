@@ -32,9 +32,9 @@ summary: >-
   authors' own earlier papers ([13, 17, 18]) or is promised as "a
   forthcoming publication" (fn. 1, p. 3).
 ---
-<!-- inactive-ok-file: LIT-133 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-133 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
 
-<!-- inactive-ok-file: LIT-102 — Rejected: the paper is placed by this reading; the directive lapses when its status changes; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-102 — Rejected: the paper is placed by this reading; the directive lapses when its status changes; the directive lapses when its status changes -->
 
 # NOTE-182: Arsiwalla et al. — Pregeometry and formal language
 

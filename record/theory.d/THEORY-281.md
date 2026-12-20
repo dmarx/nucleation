@@ -43,7 +43,7 @@ summary: >-
 answers:
 - QUESTION-249
 ---
-<!-- inactive-ok-file: THEORY-199 — Proposed; the partial answer of the same shape, open -->
+<!-- pattern-ok-file: retired-citations THEORY-199 — Proposed; the partial answer of the same shape, open -->
 
 # THEORY-281: Perfect erasure caps kept information at H(X|A)
 
@@ -151,7 +151,7 @@ LEACE ([LIT-2551](../literature.d/LIT-2551.md), [NOTE-1912](../notes.d/NOTE-1912
 
 ## Note of 2026-11-15: practical erasure falls short of perfect erasure
 
-<!-- inactive-ok-file: THEORY-1910 THEORY-1886 THEORY-1870 THEORY-1878 THEORY-1909 — Proposed; the concept-erasure readings of 2026-11-15, cited as methods that do not reach this entry's target, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-1910, THEORY-1886, THEORY-1870, THEORY-1878, THEORY-1909 — Proposed; the concept-erasure readings of 2026-11-15, cited as methods that do not reach this entry's target, nothing here rests on them -->
 
 None of the seven erasure readings of 2026-11-15 attempts this entry's target, independence of the representation and the concept. Each falls short of it in a measured way.
 

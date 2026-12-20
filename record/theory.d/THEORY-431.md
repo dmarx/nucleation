@@ -41,8 +41,8 @@ bears_on:
 - QUESTION-452
 ---
 
-<!-- inactive-ok-file: THEORY-412 THEORY-671 — Proposed; named as accounts these theorems are background to or contrasted with, not leaned on -->
-<!-- inactive-ok-file: THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-412, THEORY-671 — Proposed; named as accounts these theorems are background to or contrasted with, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
 
 # THEORY-431: Crooks symmetry holds for entropy production
 

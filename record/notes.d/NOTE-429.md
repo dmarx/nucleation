@@ -28,7 +28,7 @@ summary: >-
   deployment, cognitive change, response modulation. The paper's own open
   problem is whether regulation can be told apart from generation at all.
 ---
-<!-- inactive-ok-file: THEORY-056 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 
 
 # NOTE-429: The Emerging Field of Emotion Regulation: An Integrative Review

@@ -51,7 +51,7 @@ summary: >-
   agent's contribution (pp. 117–122).
 ---
 
-<!-- inactive-ok-file: THEORY-029 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-265: What Happens When Someone Acts?
 

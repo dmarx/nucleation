@@ -71,7 +71,7 @@ bears_on:
 - QUESTION-072
 - QUESTION-322
 ---
-<!-- inactive-ok-file: THEORY-317 THEORY-326 — Proposed; the précis-based account this one refines on the testimonial side, and the hermeneutical account filed with it -->
+<!-- pattern-ok-file: retired-citations THEORY-317, THEORY-326 — Proposed; the précis-based account this one refines on the testimonial side, and the hermeneutical account filed with it -->
 
 # THEORY-327: Testimonial injustice is ingenuous, not deliberate
 

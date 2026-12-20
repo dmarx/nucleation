@@ -70,8 +70,8 @@ summary: >-
 bears_on:
 - QUESTION-264
 ---
-<!-- inactive-ok-file: CLAIM-1133 CLAIM-1039 CLAIM-1019 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-417 TERM-063 — Proposed; claims and terms cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1133, CLAIM-1039, CLAIM-1019 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-417, TERM-063 — Proposed; claims and terms cited as open, nothing here rests on their being settled -->
 
 # CLAIM-418: A perspective does not make an agent
 
@@ -229,7 +229,7 @@ to, and on reading does not.
 No status, title or warrant changes.
 
 ## Note of 2026-11-01: membership that comes apart by dimension
-<!-- inactive-ok-block: LIT-188 — Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 Griesemer and Shavit ([LIT-188](../literature.d/LIT-188.md), §2; [NOTE-173](../notes.d/NOTE-173.md)) give a case of this claim's
 boundaries not coinciding, at the level of membership. Reference groups

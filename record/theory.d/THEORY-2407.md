@@ -41,7 +41,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 — the unread source and the entries not in force that the expected account is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2407: Agents with varied final goals converge on instrumental goals
 
@@ -84,7 +84,7 @@ paper beside the claim.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Qualifies, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), quotes the paper directly: an agent optimizing a final goal "would have a convergent instrumental reason, in many situations, to acquire an unlimited amount of physical resources and, if possible, to eliminate potential threats to itself and its goal system" (p.14), and gives Bostrom's definition and Omohundro's drives ("self-preservation, preventing the alteration of final goals, and resource acquisition", p.14). That agrees with the expected account, but it is second-hand and covers only part of the list, so the promote_when is not met. Krier is the critic this entry's "What it does not show" anticipates: the thesis holds "only insofar as" a "persistent, utility-maximizing agent operating over an open-ended action space" is assumed (p.14), filed as [THEORY-2548](THEORY-2548.md). He conditions the thesis; he does not deny it.
 
@@ -97,7 +97,7 @@ Rivals [THEORY-2548](THEORY-2548.md) (Krier 2026). Bostrom holds that agents wit
 
 Conditions it, no edge ([THEORY-2561](THEORY-2561.md)). Drexler holds instrumental convergence arguments "correct given their conditions", the condition being "that AI systems act on (not merely reason about) final goals", and objects only that "Many discussions drop this condition". This is the conditional reading Krier develops ([THEORY-2548](THEORY-2548.md)). The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
 
 ## Note of 2026-12-08: Bostrom (2012), read
 

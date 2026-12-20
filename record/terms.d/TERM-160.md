@@ -39,7 +39,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-159 — Proposed; the owner's thesis, the other alternative and the claims filed with this -->
+<!-- pattern-ok-file: retired-citations TERM-159 — Proposed; the owner's thesis, the other alternative and the claims filed with this -->
 
 # TERM-160: joint inquiry frontier
 

@@ -49,7 +49,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1813 CLAIM-1527 CLAIM-1525 — Proposed; the account of autonomy this applies, curation as constitutive, the owner's sense of curation, and the curator's objective -->
+<!-- pattern-ok-file: retired-citations CLAIM-1813, CLAIM-1527, CLAIM-1525 — Proposed; the account of autonomy this applies, curation as constitutive, the owner's sense of curation, and the curator's objective -->
 
 # CLAIM-1913: Distributed curation can be external infrastructure for autonomy
 

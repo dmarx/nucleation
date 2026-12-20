@@ -72,7 +72,7 @@ summary: >-
   corrected, and within behaviour vaccination and voting did not differ
   from zero.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1192: If-then plans help, but bias shrinks d to .15
 

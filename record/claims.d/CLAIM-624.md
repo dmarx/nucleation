@@ -143,15 +143,15 @@ summary: >-
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md), and returned to
   CLAIM under its own code on 2026-11-08 (ADR-084).
 ---
-<!-- inactive-ok-file: ARG-070 THEORY-2616 — Deferred or Proposed; cited in the note of 2026-12-08 with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-070, THEORY-2616 — Deferred or Proposed; cited in the note of 2026-12-08 with their standing -->
 
-<!-- inactive-ok-file: CLAIM-1911 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1911 — Proposed or new; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-610 — filed from the same exchange, Proposed or Deferred; cited as filed -->
-<!-- inactive-ok-file: CLAIM-016 TERM-086 — Deferred, Proposed; cited with their standing -->
-<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
-<!-- inactive-ok-file: CLAIM-511 CLAIM-472 QUESTION-068 — Proposed, Deferred or Superseded; components and boundaries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ADR-076 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-610 — filed from the same exchange, Proposed or Deferred; cited as filed -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, TERM-086 — Deferred, Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-620 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
+<!-- pattern-ok-file: retired-citations CLAIM-511, CLAIM-472, QUESTION-068 — Proposed, Deferred or Superseded; components and boundaries, cited with their standing -->
 
 # CLAIM-624: A second-order duty of answerability
 
@@ -415,7 +415,7 @@ is [CLAIM-685](CLAIM-685.md). No change.
 Rubel, Castro and Pham (2021, [LIT-2691](../literature.d/LIT-2691.md), [NOTE-2031](../notes.d/NOTE-2031.md)) give, from outside the exchange that produced this claim, the same structure for an agent's own part in an outcome: a wrong that is distinct from any substantive violation and consists in a failure of answerability. Agency laundering "does not require that one infringe one’s substantive role responsibilities" (n. 21); its defining feature is "forestalling others’ ability to demand an account" (p. 143). It supports the claim's thesis that such a wrong exists and is not reducible to the loss. It does not support the claim's specific duty (to maintain means for violations to become knowable, contestable and correctable): the chapter's wrong is obscuring one's own causal role, and it gives no criterion of feasible alternatives.
 
 ## Note of 2026-11-17: protection of corrective capabilities against restriction by those they constrain, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: ARG-058 — Proposed, the bound on the duty -->
+<!-- pattern-ok-file: retired-citations ARG-058 — Proposed, the bound on the duty -->
 
 A41 §6 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), answering the owner's U20 ([QUESTION-478](../questions.d/QUESTION-478.md)), lists capabilities that matter "precisely because they permit resistance": to challenge an official decision, organize collectively, refuse an unsafe instruction, obtain independent information, interrupt an automated process, withdraw from an exploitative arrangement. It cites this claim and proposes: "**Capabilities necessary to make justified objections effective deserve special protection against restriction by the actors whose conduct those objections would constrain.**" A relays the claim faithfully, with its conditions ("given independently justified obligations and feasible alternatives").
 
@@ -424,7 +424,7 @@ The rule is the claim's duty turned into a constraint on restriction. If an orga
 No status changes.
 
 ## Note of 2026-11-17: legitimate authority incurs capability obligations: four restatements, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: ARG-114 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-114 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 The exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b) restates this claim's duty four times without treating it as held. A74 §9 (2026-11-16): "**Where an actor legitimately assumes authority over a consequential relationship, that authority may carry an obligation to maintain the capabilities reasonably necessary to fulfill the duties that justify it.**" and "**The actor's legitimate authority can generate responsibilities concerning which capabilities it must possess, preserve, or develop.**" A81 §13 separates "**A failure to honor a justified obligation**" from "**A failure to maintain the conditions of honoring justified obligations**", which "can exist before a first-order violation is observed", and defines self-insulation as the organization of powers that "progressively diminishes the capacity of those with legitimate standing to make its obligations effective". A83 §11 cites this claim and [CLAIM-523](CLAIM-523.md) and draws "a powerful thesis": "**Where answerability is a justified condition of authority, the authority's responsibility may extend to maintaining the organizational capabilities required to make that answerability effective.**" A85 §7 grounds it in the Declaration's "instituted to *secure*" rights, which "supplies a possible basis for these positive institutional responsibilities. It does not mechanically establish their precise scope."
 
@@ -443,7 +443,7 @@ A's descriptions checked. A calls this claim "*reflexive counter-normativity*"; 
 No status changes.
 
 ## Note of 2026-11-22: who bears the duty, and which sense of "organization", two readings
-<!-- inactive-ok-block: CLAIM-876 CLAIM-877 — new; filed for LEAD-131 -->
+<!-- pattern-ok-block: retired-citations CLAIM-876, CLAIM-877 — new; filed for LEAD-131 -->
 
 For [LEAD-131](../leads.d/LEAD-131.md), on the curation entry of 2026-11-15 (044148), which found that whether this claim's duty falls on an arrangement's controllers is not on the record. The claim declares no sense of [TERM-074](../terms.d/TERM-074.md) and uses "an organization" both for what is reproduced and for who owes. Senses 2 and 4 are set aside on its own text: sense 2 is the reproducing the verdict is about, and the claim covers reproduction maintained from outside ("What it does not say", [CLAIM-522](CLAIM-522.md)), so closure is not required. Two readings remain, filed as alternatives. [CLAIM-876](CLAIM-876.md), reading (a), the assistant's lean: the organization is a sense-1 arrangement, the ground and object of the verdict; the duty falls on the agents or roles that control the reproduction, inside or outside the boundary, each as far as its control reaches, and where no one controls it the duty is breached by no one. [CLAIM-877](CLAIM-877.md), reading (b): the organization is a sense-3 institution that is an agent, the duty is its own, and arrangements no such institution governs fall outside the claim. Declaring a sense in this claim, or revising its wording to name the bearer, is the owner's. No status change.
 

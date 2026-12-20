@@ -48,10 +48,10 @@ corroborates:
 bears_on:
 - QUESTION-517
 ---
-<!-- inactive-ok-file: THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: THEORY-157 — Proposed; named as the general sufficiency result this is an instance of, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
-<!-- inactive-ok-file: TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-157 — Proposed; named as the general sufficiency result this is an instance of, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
 # THEORY-756: Thermodynamic depth rate depends on macrostates
 
 ## Source

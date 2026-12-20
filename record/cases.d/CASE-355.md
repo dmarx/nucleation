@@ -61,7 +61,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-934 — new, filed with this case -->
+<!-- pattern-ok-file: retired-citations CLAIM-934 — new, filed with this case -->
 
 # CASE-355: Registered evaluation in synthetic organizations
 

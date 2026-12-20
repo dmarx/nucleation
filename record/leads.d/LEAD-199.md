@@ -36,8 +36,8 @@ summary: >-
   [CLAIM-768](../claims.d/CLAIM-768.md) it cannot by itself say whether exact copying or contraction
   did the settling, which is what [LEAD-201](LEAD-201.md) adds.
 ---
-<!-- inactive-ok-file: CLAIM-778 CLAIM-768 — Proposed or Open; filed in this contribution of 2026-11-20 -->
-<!-- inactive-ok-file: ARG-028 — Proposed; its inbound-reference measure is the one reused here -->
+<!-- pattern-ok-file: retired-citations CLAIM-778, CLAIM-768 — Proposed or Open; filed in this contribution of 2026-11-20 -->
+<!-- pattern-ok-file: retired-citations ARG-028 — Proposed; its inbound-reference measure is the one reused here -->
 
 # LEAD-199: Count, from the record's git history, how often each claim takes a substantive revision before and after its first inbound rests_on or grounds edge, to see whether entries settle as relations accrue
 
@@ -99,5 +99,5 @@ over staging's commits. This lead's status is unchanged.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+<!-- pattern-ok-block: retired-citations ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-307](../cases.d/CASE-307.md); [CLAIM-864](../claims.d/CLAIM-864.md), [CLAIM-863](../claims.d/CLAIM-863.md); meets [CLAIM-778](../claims.d/CLAIM-778.md) defeater (a). What remains: Remainder is [LEAD-201](LEAD-201.md)'s retention measure; [LEAD-305](LEAD-305.md) extends. Further work on it would be a new lead.

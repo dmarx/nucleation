@@ -84,8 +84,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-060 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-060 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-620 — filed from the same exchange, Proposed -->
 
 # CLAIM-535: Policy needs one action per observation class
 
@@ -156,7 +156,7 @@ Two additions. First, A's moral reading, which the claim's text does not draw: "
 No status changes.
 
 ## Note of 2026-11-22: the reverse swipe, from the exchange "Explain First Contact RL"
-<!-- inactive-ok-file: CASE-419 — Proposed; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
+<!-- pattern-ok-file: retired-citations CASE-419 — Proposed; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
 
 A8 §3A of that exchange applies this claim to an adaptive scroll interface
 ([CASE-419](../cases.d/CASE-419.md), which illustrates it): a quick reverse swipe can mean
@@ -172,7 +172,7 @@ needs no distinction among the three intents. No status change.
 
 ## Note of 2026-11-25: applied to research evaluation, and the half it drops
 
-<!-- inactive-ok-block: CLAIM-1323 CLAIM-1325 — new and Proposed; A's application and the assistant's correction -->
+<!-- pattern-ok-block: retired-citations CLAIM-1323, CLAIM-1325 — new and Proposed; A's application and the assistant's correction -->
 ChatGPT, at A24 §4 of the exchange "Hyper article interpretation" (2026-11-22), states this claim's condition correctly and applies it to academic evaluation. Publication count is adequate to a throughput question and inadequate to one about contribution ([CLAIM-1323](CLAIM-1323.md)). Its design goal, "Provide the distinctions required for justified action", drops this claim's second half: where acceptable actions overlap, the coarsest sufficient observations are several and incomparable. [CLAIM-1325](CLAIM-1325.md) makes the point with a three-circumstance example checked by script. Two evaluators facing one decision over one record can need incomparable minimal views. The note is the assistant's (Claude, in this session); adopting it is the owner's call. The claim is unchanged.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A41 §2 and A43's outline §9.5

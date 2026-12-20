@@ -19,7 +19,7 @@ summary: >-
   between agents in the other. The distinction is what [CLAIM-963](../claims.d/CLAIM-963.md)
   turns on, and what [CLAIM-170](../claims.d/CLAIM-170.md)'s `defeated_if` needs read correctly.
 ---
-<!-- inactive-ok-file: CLAIM-170 CLAIM-963 — Proposed or new; the thesis and the finding this distinction is drawn for -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-963 — Proposed or new; the thesis and the finding this distinction is drawn for -->
 
 # TERM-156: crosscutting and nested factorizations
 

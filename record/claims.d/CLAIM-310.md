@@ -72,7 +72,7 @@ works:
 - conditions-of-correction
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed or new; open claims cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed or new; open claims cited as open, nothing here rests on their being settled -->
 
 # CLAIM-310: Sortings conflict as arrangements, not facts
 
@@ -167,7 +167,7 @@ trade of space against query time.
 
 ## Note of 2026-10-31: concurrent significations, and usurpation as a one-copy constraint
 
-<!-- inactive-ok-file: THEORY-1278 — Proposed; the readings this note bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-1278 — Proposed; the readings this note bears on -->
 
 Bencherki ([LIT-1901](../literature.d/LIT-1901.md), pp. 782–783; [THEORY-1285](../theory.d/THEORY-1285.md)) holds that an
 action has as many significations as the individuations it takes part

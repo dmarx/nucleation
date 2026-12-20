@@ -37,9 +37,9 @@ summary: >-
   and Kerr's fifth stage. Nothing is computed on any model.
 ---
 
-<!-- inactive-ok-file: LIT-049 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
 
-<!-- inactive-ok-file: LIT-005 — Proposed; this reading is of the paper LIT-005 cites, read against it -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed; this reading is of the paper LIT-005 cites, read against it -->
 
 # NOTE-064: Bourrat 2023, a coarse-graining account of individuality
 

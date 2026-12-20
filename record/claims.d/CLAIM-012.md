@@ -27,7 +27,7 @@ summary: >-
   [CLAIM-027](CLAIM-027.md).
 ---
 <!-- ref::uses-file: TERM-003 — stated in "will, as a second- or higher-order attractor", the definition current when this claim was written; it has since been superseded -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CLAIM-012: Will is a higher-order attractor
 

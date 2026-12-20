@@ -62,7 +62,7 @@ summary: >-
   self thesis. The wording is A's (ChatGPT, in the exchange of
   2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1112 — Proposed; the owner's thesis and the constructions this rests on, filed with it on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1112 — Proposed; the owner's thesis and the constructions this rests on, filed with it on 2026-11-22 -->
 
 # CLAIM-1055: A self is better modelled as measure-valued
 

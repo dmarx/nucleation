@@ -21,7 +21,7 @@ summary: >-
   effective, with Frankfurt's higher-order volition ([TERM-102](../terms.d/TERM-102.md)). The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1418 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1418 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-573: Does a representation of which process should govern have causal access to the mechanisms that allocate governance, or does it chiefly reach report?
 

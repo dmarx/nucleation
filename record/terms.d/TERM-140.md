@@ -110,12 +110,12 @@ summary: >-
   manifold; versions 2 and 3 record what they say. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-820 CLAIM-848 TERM-142 — Proposed, Deferred or new; the entries this term defines a word for, and the unread works it comes from -->
-<!-- inactive-ok-file: THEORY-2154 THEORY-2165 THEORY-2163 ARG-160 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- pattern-ok-file: retired-citations CLAIM-820, CLAIM-848, TERM-142 — Proposed, Deferred or new; the entries this term defines a word for, and the unread works it comes from -->
+<!-- pattern-ok-file: retired-citations THEORY-2154, THEORY-2165, THEORY-2163, ARG-160 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
-<!-- inactive-ok-file: THEORY-2167 — Proposed or new; the 2023 review's reading, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-861 — Proposed; alternative (a), filed 2026-11-22 from the readings of Quinn and colleagues and of Shalizi and Moore -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the 2023 review's reading, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-861 — Proposed; alternative (a), filed 2026-11-22 from the readings of Quinn and colleagues and of Shalizi and Moore -->
 
 # TERM-140: sloppy
 

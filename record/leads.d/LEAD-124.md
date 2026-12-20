@@ -27,7 +27,7 @@ summary: >-
   One reading may answer a question outright. From the record's Deferred
   and Unfetched works. Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-314 THEORY-2211 ARG-201 — new; filed for LEAD-124 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-314, THEORY-2211, ARG-201 — new; filed for LEAD-124 on 2026-11-22 -->
 
 # LEAD-124: Read the meta-analysis of procedural skill retention and decay
 

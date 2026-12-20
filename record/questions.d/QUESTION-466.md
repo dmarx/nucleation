@@ -28,7 +28,7 @@ summary: >-
   behaviours. No entry asks whether it does by the record's own tests.
   The wording is the assistant's; filing it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-174 — Proposed; the admission test this question names as its standard -->
+<!-- pattern-ok-file: retired-citations CLAIM-174 — Proposed; the admission test this question names as its standard -->
 
 # QUESTION-466: In a language model trained to act on some of the reward-model preferences it read about, is the objective the trained system maintains the behaviours it was trained on or "what reward models prefer": does a goal-directed description with that objective beat a device description of the trained behaviours on held-out and newly described preferences, and does the network restore it when it is perturbed?
 

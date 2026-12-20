@@ -34,10 +34,10 @@ summary: >-
   as input. The owner's U21 answered with resource-bounded identification
   ([CLAIM-663](../claims.d/CLAIM-663.md), [CLAIM-662](../claims.d/CLAIM-662.md)).
 ---
-<!-- inactive-ok-file: THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2218 THEORY-1693 — Proposed; the reading of Caliari, 2026-11-22, and Freer and Nosratabadi's beside it -->
-<!-- inactive-ok-file: CLAIM-663 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-627 — Proposed; jurisdiction over a concept's contexts, which A42 cites as held -->
+<!-- pattern-ok-file: retired-citations THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2218, THEORY-1693 — Proposed; the reading of Caliari, 2026-11-22, and Freer and Nosratabadi's beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-663 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-627 — Proposed; jurisdiction over a concept's contexts, which A42 cites as held -->
 
 # QUESTION-456: How can the set of demands an organization's compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization's own governance?
 

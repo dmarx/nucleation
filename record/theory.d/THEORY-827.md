@@ -68,8 +68,8 @@ summary: >-
 extends:
 - THEORY-766
 ---
-<!-- inactive-ok-file: THEORY-769 — Proposed; the inference account named in Connections, not leaned on -->
-<!-- inactive-ok-file: THEORY-765 — Rejected; the earlier stimulation account this one does not revive, named -->
+<!-- pattern-ok-file: retired-citations THEORY-769 — Proposed; the inference account named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-765 — Rejected; the earlier stimulation account this one does not revive, named -->
 
 # THEORY-827: Rubber hand illusion isn't driven by expectation
 

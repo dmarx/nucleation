@@ -198,7 +198,7 @@ a configuration's profiles here are one organization's. An application,
 with that extension; [CLAIM-1319](../claims.d/CLAIM-1319.md). The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: SYNTHESIS-125 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-125 — Proposed; cited with their standing -->
 
 The note above records A30 §8's "A relationship may be easy to enter,
 inexpensive to maintain and extremely expensive to leave" as an

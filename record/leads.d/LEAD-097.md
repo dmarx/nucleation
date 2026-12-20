@@ -54,7 +54,6 @@ Where the record names it:
 An argument that survives the boundary test supports [CLAIM-614](../claims.d/CLAIM-614.md).
 
 ## Note of 2026-11-22: argued; the review not read
-<!-- inactive-ok-block: CLAIM-1184 — new or Proposed; filed for this lead, the held form of the wrong it argues from, and the answer it complements -->
 
 The argument is written. [CLAIM-1155](../claims.d/CLAIM-1155.md) states the wrong apart from the
 harm: where those affected have standing to contest the harm with the

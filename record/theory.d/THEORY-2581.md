@@ -53,7 +53,7 @@ summary: >-
   causal interdependence as constitution; it argues from coupling to
   constitution.
 ---
-<!-- inactive-ok-file: THEORY-520 — Proposed; the same programme's account, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-520 — Proposed; the same programme's account, named in Connections, not leaned on -->
 
 # THEORY-2581: Social interaction can be constitutive of social cognition, not only its context or enabling condition
 

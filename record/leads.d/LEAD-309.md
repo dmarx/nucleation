@@ -31,7 +31,7 @@ summary: >-
   unverified and unregistered. Registering and reading them is the owner's
   call. The wording is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1358 CLAIM-1442 — new; the claims this lead would advance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1358, CLAIM-1442 — new; the claims this lead would advance -->
 
 # LEAD-309: Read the psychology of persuasion, and of influence under load
 

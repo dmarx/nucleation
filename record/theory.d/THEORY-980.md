@@ -51,7 +51,7 @@ summary: >-
 bears_on:
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-995 — Proposed; the hypothesis for the backups, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-995 — Proposed; the hypothesis for the backups, cited as open -->
 
 # THEORY-980: IOI circuit faithful on average, not complete
 

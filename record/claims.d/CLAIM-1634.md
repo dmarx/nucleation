@@ -58,7 +58,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1571 — Proposed; the claims it joins and its neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-1571 — Proposed; the claims it joins and its neighbours -->
 
 # CLAIM-1634: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails
 

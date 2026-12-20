@@ -33,7 +33,7 @@ summary: >-
   Roses"); the wording of the design is the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: CLAIM-1339 — Proposed; the hyperstition claim whose withdrawal test this lead applies to feuds -->
+<!-- pattern-ok-file: retired-citations CLAIM-1339 — Proposed; the hyperstition claim whose withdrawal test this lead applies to feuds -->
 
 # LEAD-504: Find long feuds whose record lets the four sources of persistence be told apart
 

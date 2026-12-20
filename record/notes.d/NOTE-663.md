@@ -31,9 +31,9 @@ summary: >-
   ηλ_max far below 1.
 ---
 
-<!-- inactive-ok-file: THEORY-039 — Proposed; the record's account of later training phases, which this reading bears on -->
-<!-- inactive-ok-file: LIT-370 — Proposed; the two-phase paper this one cites, named for the lineage -->
-<!-- inactive-ok-file: THEORY-182 — Proposed; named as the 2026-10-09 batch's accounts, on which this reading was checked for bearing -->
+<!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the record's account of later training phases, which this reading bears on -->
+<!-- pattern-ok-file: retired-citations LIT-370 — Proposed; the two-phase paper this one cites, named for the lineage -->
+<!-- pattern-ok-file: retired-citations THEORY-182 — Proposed; named as the 2026-10-09 batch's accounts, on which this reading was checked for bearing -->
 
 # NOTE-663: Topological Invariance and Breakdown in Learning
 

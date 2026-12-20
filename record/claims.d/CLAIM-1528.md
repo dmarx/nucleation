@@ -55,7 +55,7 @@ summary: >-
   simultaneously an act of production and an act of consumption." The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-1839 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- pattern-ok-file: retired-citations THEORY-1839 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1528: Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity
 

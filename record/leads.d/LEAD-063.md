@@ -30,7 +30,7 @@ advances:
 summary: >-
   Named in [QUESTION-046](../questions.d/QUESTION-046.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-043, CASE-350, CLAIM-927 — Proposed or new; the account the lead tests and the study and claim of the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-043, CASE-350, CLAIM-927 — Proposed or new; the account the lead tests and the study and claim of the note of 2026-11-22 -->
 
 # LEAD-063: Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model
 

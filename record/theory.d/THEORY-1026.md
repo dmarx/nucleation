@@ -52,7 +52,7 @@ summary: >-
   authors note that this would be surprising, since layers cannot be
   swapped freely.
 ---
-<!-- inactive-ok-file: THEORY-1011 — Proposed; the storage hypothesis this account bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1011 — Proposed; the storage hypothesis this account bears on, cited as open -->
 
 # THEORY-1026: Localizing a fact differs from editing it
 

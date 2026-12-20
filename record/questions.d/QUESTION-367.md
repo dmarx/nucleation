@@ -24,8 +24,8 @@ summary: >-
   regime. If the first answer is right, the will-organization includes a
   self-representational relation the record has not named.
 ---
-<!-- inactive-ok-file: THEORY-1300 THEORY-1296 THEORY-1298 — Proposed; the readings this question is filed from, cited as open -->
-<!-- inactive-ok-file: THEORY-2265 — new in this filing and Proposed or Rejected; the reading of LEAD-141, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1300, THEORY-1296, THEORY-1298 — Proposed; the readings this question is filed from, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2265 — new in this filing and Proposed or Rejected; the reading of LEAD-141, cited as open -->
 
 # QUESTION-367: Is an agent's representation of its own capacity to control a process a condition of that capacity's efficacy, and so one of the relations a will-organization maintains, or only its accompaniment, and what intervention would tell the two apart?
 

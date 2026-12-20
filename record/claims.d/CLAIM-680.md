@@ -61,8 +61,8 @@ summary: >-
   neighbour with a different reason. Interpretive. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-106 CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-411 — Proposed; Sen's public reasoning, cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-106, CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-411 — Proposed; Sen's public reasoning, cited with its standing -->
 
 # CLAIM-680: Judged worth licenses cultivation, not coercion
 

@@ -64,7 +64,7 @@ line:
 - will-organization
 - distributed-agency
 ---
-<!-- inactive-ok-file: TERM-249 THEORY-2443 THEORY-666 TERM-241 — new; the term and the reading filed with this distinction -->
+<!-- pattern-ok-file: retired-citations TERM-249, THEORY-2443, THEORY-666, TERM-241 — new; the term and the reading filed with this distinction -->
 
 # DISTINCTION-018: Autopoiesis conserves an organization; self-formation adds a capacity to it
 

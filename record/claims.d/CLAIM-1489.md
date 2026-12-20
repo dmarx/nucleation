@@ -57,7 +57,7 @@ summary: >-
   Proposed ("I'd posit"). A15's qualification and its formal core are
   recorded in the body and in [CLAIM-1475](CLAIM-1475.md).
 ---
-<!-- inactive-ok-file: CASE-240 CLAIM-649 CLAIM-651 CLAIM-897 CLAIM-1475 CLAIM-1482 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CASE-240, CLAIM-649, CLAIM-651, CLAIM-897, CLAIM-1475, CLAIM-1482 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1489: Any process can signal obstruction, but only some can register pleasantness
 

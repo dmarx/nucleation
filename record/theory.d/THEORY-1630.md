@@ -72,7 +72,7 @@ a collective good close to a larger self's, and Sugden's cooperative
 reasoner intends each member's benefit with no larger self in play.
 
 ## Note of 2026-11-20: empirical tests of team reasoning, read
-<!-- inactive-ok-file: THEORY-2123 THEORY-2100 THEORY-2122 — Proposed; the accounts cited -->
+<!-- pattern-ok-file: retired-citations THEORY-2123, THEORY-2100, THEORY-2122 — Proposed; the accounts cited -->
 
 Three readings of 2026-11-20 test team reasoning. Bardsley, Mehta, Starmer
 and Sugden ([THEORY-2123](THEORY-2123.md)) find it in one adult sample and

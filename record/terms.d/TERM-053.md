@@ -37,8 +37,8 @@ summary: >-
 complements:
 - TERM-102
 ---
-<!-- inactive-ok-file: CLAIM-553 TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
-<!-- inactive-ok-file: CLAIM-285 THEORY-120 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-553, TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-285, THEORY-120 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # TERM-053: endorsement
 
@@ -98,7 +98,7 @@ behaviour, applied to training: raised influence is observed, and who
 raised it is the question. Where the governance of updates sits is
 [CLAIM-367](../claims.d/CLAIM-367.md).
 
-<!-- inactive-ok-file: CLAIM-367 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
 
 ## Note of 2026-11-04: a proposed narrowing, two thresholds, and the Frankfurtian sense, from "Organizational Nucleation and SLT"
 

@@ -37,8 +37,8 @@ summary: >-
   and no implementation.
 ---
 
-<!-- inactive-ok-file: LIT-031 — Proposed: the paper this reading placed -->
-<!-- inactive-ok-file: THEORY-588 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-031 — Proposed: the paper this reading placed -->
+<!-- pattern-ok-file: retired-citations THEORY-588 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-029: Krauska & Lau 2023, moving away from lexicalism
 

@@ -45,9 +45,9 @@ summary: >-
   against IIT's single Self is a bracket, and the closing remarks on
   experience are labelled speculation.
 ---
-<!-- inactive-ok-file: THEORY-418 — Proposed; a neighbouring account, named for contrast -->
-<!-- inactive-ok-file: THEORY-043 THEORY-071 THEORY-232 — Proposed; accounts of agency named as rival or neighbouring, not leaned on -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question this account partly answers -->
+<!-- pattern-ok-file: retired-citations THEORY-418 — Proposed; a neighbouring account, named for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-071, THEORY-232 — Proposed; accounts of agency named as rival or neighbouring, not leaned on -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question this account partly answers -->
 
 # THEORY-583: Living systems are many nested agents
 

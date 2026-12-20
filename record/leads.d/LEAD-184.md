@@ -29,7 +29,7 @@ advances:
 summary: >-
   Named in [QUESTION-047](../questions.d/QUESTION-047.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-192 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-192 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-184: Change a structural variable in a community or a multi-session argument with members' reasoning held fixed, as the anchoring-rate test proposes
 

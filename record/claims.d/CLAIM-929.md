@@ -66,8 +66,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-351 CLAIM-930 — new; the study and the empirical claim of LEAD-052, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-186 — Proposed; the deep linear solution this claim applies under its own assumptions -->
+<!-- pattern-ok-file: retired-citations CASE-351, CLAIM-930 — new; the study and the empirical claim of LEAD-052, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; the deep linear solution this claim applies under its own assumptions -->
 
 # CLAIM-929: Kernels and linear nets order levels differently
 

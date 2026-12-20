@@ -64,7 +64,7 @@ bears_on:
 - QUESTION-023
 ---
 <!-- ref::uses-file: TERM-043 — applied unnamed: the weighted observational distortion D_obs computed in the example is the observational component of the profile this term defines -->
-<!-- inactive-ok-file: CLAIM-105 — Proposed; the headline this claim narrows, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; the headline this claim narrows, open -->
 
 # CLAIM-201: Data leave open only a change of cover
 

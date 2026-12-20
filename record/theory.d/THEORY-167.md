@@ -61,7 +61,7 @@ summary: >-
   and the claims of a single source tale and of mythic origin are
   conjectures the book does not support.
 ---
-<!-- inactive-ok-file: THEORY-432 — Skimmed and Proposed; the English translation's skim and the Lévi-Strauss account, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-432 — Skimmed and Proposed; the English translation's skim and the Lévi-Strauss account, named in Connections, not leaned on -->
 
 # THEORY-167: All wondertales share one function sequence
 

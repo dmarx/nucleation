@@ -60,8 +60,8 @@ summary: >-
   What is new is that [CLAIM-058](CLAIM-058.md)'s validity bar is too low, and the
   contamination point. Minor.
 ---
-<!-- inactive-ok-file: CLAIM-058 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-029 — Proposed; open, cited for its reading of LIT-833, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-058 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-029 — Proposed; open, cited for its reading of LIT-833, not as settled -->
 
 # CLAIM-248: Founding stimuli may be in training data
 

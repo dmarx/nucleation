@@ -40,7 +40,7 @@ summary: >-
   the owner's voice. It is the diagnosis behind the pilot of ADR-tmpgf3fk
   in its own pull request.
 ---
-<!-- inactive-ok-file: CLAIM-1581 — Proposed or new; the assistant's test for the distinction -->
+<!-- pattern-ok-file: retired-citations CLAIM-1581 — Proposed or new; the assistant's test for the distinction -->
 
 # CLAIM-1582: Integration is assembly, not co-location
 

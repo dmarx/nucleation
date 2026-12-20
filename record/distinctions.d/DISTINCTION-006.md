@@ -50,7 +50,7 @@ summary: >-
   ("file the ideas"). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-191 TERM-187 THEORY-2325 — Proposed or new; the terms bound and the readings they come from -->
+<!-- pattern-ok-file: retired-citations TERM-191, TERM-187, THEORY-2325 — Proposed or new; the terms bound and the readings they come from -->
 
 # DISTINCTION-006: A delusion about a chatbot is not one co-created with it
 

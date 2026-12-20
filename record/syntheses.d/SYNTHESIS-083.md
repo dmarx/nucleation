@@ -31,8 +31,8 @@ integrates:
 - CLAIM-385
 - CLAIM-269
 ---
-<!-- inactive-ok-file: CLAIM-193 CLAIM-263 SYNTHESIS-030 THEORY-002 THEORY-005 THEORY-080 — Proposed; components, decisions and accounts cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-075 SYNTHESIS-088 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-193, CLAIM-263, SYNTHESIS-030, THEORY-002, THEORY-005, THEORY-080 — Proposed; components, decisions and accounts cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-075, SYNTHESIS-088 — Proposed; cited with its standing -->
 
 # SYNTHESIS-083: A readout separates exactly what its kernel does
 

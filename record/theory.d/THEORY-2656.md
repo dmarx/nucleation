@@ -43,7 +43,7 @@ summary: >-
   nervous tissue, so it is not independent of that review.
 ---
 
-<!-- inactive-ok-file: THEORY-1716 — Proposed; the review whose evidence this study is -->
+<!-- pattern-ok-file: retired-citations THEORY-1716 — Proposed; the review whose evidence this study is -->
 
 # THEORY-2656: Ophiocordyceps manipulates the biting ant without entering its brain
 

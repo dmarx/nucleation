@@ -30,7 +30,7 @@ summary: >-
   beamsplitters already admit a no-go.
 ---
 
-<!-- inactive-ok-file: THEORY-010 THEORY-586 — Proposed; named in Connections as related accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-010, THEORY-586 — Proposed; named in Connections as related accounts, not leaned on -->
 
 # THEORY-403: Classical toy field reproduces Mach–Zehnder
 

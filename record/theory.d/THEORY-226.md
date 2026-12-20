@@ -35,8 +35,8 @@ summary: >-
   position: the paper does not show that the writer's intended meaning
   changed, and the "grammar" prompt came with content feedback.
 ---
-<!-- inactive-ok-file: CLAIM-147 THEORY-173 — Open or Proposed; the question, claims and account this bears on, named and not leaned on -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-147, THEORY-173 — Open or Proposed; the question, claims and account this bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # THEORY-226: LLM revisions move essays in a shared direction
 

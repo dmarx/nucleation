@@ -35,7 +35,7 @@ summary: >-
   aviation's topic was stable; famed and famous rose together with
   interwar celebrity. The measure is frequency, not range of use.
 ---
-<!-- inactive-ok-file: THEORY-159 — Proposed; the account whose test LEAD-056 looks for -->
+<!-- pattern-ok-file: retired-citations THEORY-159 — Proposed; the account whose test LEAD-056 looks for -->
 
 # THEORY-2240: Rising words displace neighbours if topic stable
 

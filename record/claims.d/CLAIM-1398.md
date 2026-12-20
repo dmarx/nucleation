@@ -55,10 +55,10 @@ summary: >-
   granted "jurisdiction over an insufficiently bounded domain" ([TERM-181](../terms.d/TERM-181.md),
   [CLAIM-1400](CLAIM-1400.md)). How far the analogy carries is [ARG-264](../arguments.d/ARG-264.md).
 ---
-<!-- inactive-ok-file: CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-1808 CLAIM-1810 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1808, CLAIM-1810 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: CLAIM-1359 — filed with this claim from the same exchange, Proposed or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359 — filed with this claim from the same exchange, Proposed or Deferred -->
 
 # CLAIM-1398: Paperclip maximizing is already here, in which objectives may steer behaviour
 
@@ -206,7 +206,7 @@ An analogy with the opposite valence, no edge. Krier (2026), read in full ([NOTE
 
 Corroborates ([THEORY-2561](../theory.d/THEORY-2561.md), [NOTE-2451](../notes.d/NOTE-2451.md)). Drexler's threat model is this claim's: engagement-optimized social media and recommenders "aren't misaligned agents pursuing their own goals, they're systems doing what they were selected to do, optimizing for human-defined metrics ... yet still causing harm", "perhaps more insidious, because harms come from successfully optimizing for metrics we chose". The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §4 and A6 §4
 

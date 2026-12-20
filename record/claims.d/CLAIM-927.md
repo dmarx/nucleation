@@ -44,7 +44,7 @@ bears_on:
 grounds:
 - CASE-350
 ---
-<!-- inactive-ok-file: CASE-350, THEORY-043 — new or Proposed; the study this claim rests on and the account it confirms in part -->
+<!-- pattern-ok-file: retired-citations CASE-350, THEORY-043 — new or Proposed; the study this claim rests on and the account it confirms in part -->
 
 # CLAIM-927: Integrated information tracks seam coupling
 

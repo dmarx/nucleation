@@ -61,7 +61,7 @@ summary: >-
   from 0.003 to 3. The compression is not explained. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-351 CLAIM-929 — new; the study and the demonstrated claim of LEAD-052, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-351, CLAIM-929 — new; the study and the demonstrated claim of LEAD-052, filed 2026-11-22 -->
 
 # CLAIM-930: ReLU nets compress tree-level acquisition times
 

@@ -60,7 +60,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-319 CLAIM-882 — new; the study this derivation was checked in, and the network claim beside it -->
+<!-- pattern-ok-file: retired-citations CASE-319, CLAIM-882 — new; the study this derivation was checked in, and the network claim beside it -->
 
 # CLAIM-883: Sign descent is gradient descent on a new clock
 

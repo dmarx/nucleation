@@ -60,8 +60,8 @@ summary: >-
 bears_on:
 - QUESTION-203
 ---
-<!-- inactive-ok-file: THEORY-799 THEORY-803 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-188 — Proposed or Open; cited as the model this extends and the question it bears on weakly -->
+<!-- pattern-ok-file: retired-citations THEORY-799, THEORY-803 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-188 — Proposed or Open; cited as the model this extends and the question it bears on weakly -->
 
 # THEORY-190: S¹ model is self-similar under coarse-graining
 

@@ -60,8 +60,8 @@ bears_on:
 - QUESTION-039
 - QUESTION-233
 ---
-<!-- inactive-ok-file: THEORY-784 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
-<!-- inactive-ok-file: THEORY-201 — Proposed or open; cited as the accounts this one extends or is set beside and the question it does not answer -->
+<!-- pattern-ok-file: retired-citations THEORY-784 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-201 — Proposed or open; cited as the accounts this one extends or is set beside and the question it does not answer -->
 
 # THEORY-204: Data-limited loss exponent overlaps γ/(2β)
 

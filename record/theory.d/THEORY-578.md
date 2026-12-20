@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-109 — Proposed; the connectivity accounts this path family is set beside, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-109 — Proposed; the connectivity accounts this path family is set beside, not leaned on -->
 
 # THEORY-578: Fisher–Rao geodesics can be low-loss paths
 

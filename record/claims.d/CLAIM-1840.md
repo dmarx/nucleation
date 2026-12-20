@@ -42,7 +42,7 @@ summary: >-
   The wording is A's (ChatGPT, at A5 of the exchange "Universal Memory
   Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-182 — Proposed; the overconsolidation claim this complements and the record's consolidation term -->
+<!-- pattern-ok-file: retired-citations TERM-182 — Proposed; the overconsolidation claim this complements and the record's consolidation term -->
 
 # CLAIM-1840: Where a representation's boundaries belong depends on the operations that must cross them
 

@@ -57,7 +57,7 @@ summary: >-
   Rival reading: [CLAIM-1107](CLAIM-1107.md). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1107 THEORY-2296 CASE-406 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1107, THEORY-2296, CASE-406 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1160: Where a budget enters matters more than its size
 

@@ -43,7 +43,7 @@ summary: >-
   for some loss, and misrepresentation and engineered systems are not
   addressed.
 ---
-<!-- inactive-ok-file: THEORY-036 THEORY-089 THEORY-593 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-036, THEORY-089, THEORY-593 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-529: Representation is efficient transmission
 

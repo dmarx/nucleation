@@ -50,7 +50,7 @@ summary: >-
   in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1994 CLAIM-1995 CLAIM-1996 CLAIM-1997 CLAIM-1998 — Proposed or new; filed or sought by this lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1994, CLAIM-1995, CLAIM-1996, CLAIM-1997, CLAIM-1998 — Proposed or new; filed or sought by this lead's run of 2026-12-09 -->
 
 # LEAD-498: Read Darwin's letter to Gray, Nagasawa, Schopenhauer and Gould for whether parasitoidism is an evil or nature is nonmoral, and Leopold, Rolston, Wille and Birch for the level at which its harm is reckoned and whose suffering counts
 

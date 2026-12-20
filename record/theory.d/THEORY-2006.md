@@ -74,7 +74,7 @@ A parallel ([NOTE-2141](../notes.d/NOTE-2141.md)): Howard and Ruder also find th
 Two parallels. Gururangan and colleagues ([NOTE-2151](../notes.d/NOTE-2151.md)): more relevant continued pretraining helps and irrelevant hurts, so content, not only length, decides. Liu and colleagues ([NOTE-2154](../notes.d/NOTE-2154.md)) cite this account and find at most a faint version of its pattern at 160M, and suggest midtraining "may prevent overtraining", untested.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Yıldız and colleagues ([THEORY-2083](THEORY-2083.md)) find Llama2-7B, pretrained on 2T
 tokens, degraded by small-domain continued pretraining where GPT2-XL is

@@ -49,11 +49,11 @@ summary: >-
   functional incorporation at the level of cells, and leaves gradedness
   of individuality open ([ARG-090](../arguments.d/ARG-090.md)).
 ---
-<!-- inactive-ok-file: CLAIM-661 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: THEORY-1715 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: THEORY-448 — Proposed; Meincke's process view, which the owner's link extends -->
-<!-- inactive-ok-file: ARG-090 THEORY-1658 THEORY-1654 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-443 — Proposed; evolutionary against physiological individuality -->
+<!-- pattern-ok-file: retired-citations CLAIM-661 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-1715 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations THEORY-448 — Proposed; Meincke's process view, which the owner's link extends -->
+<!-- pattern-ok-file: retired-citations ARG-090, THEORY-1658, THEORY-1654 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-443 — Proposed; evolutionary against physiological individuality -->
 
 # CLAIM-659: Microchimerism: separation unfinished at birth
 

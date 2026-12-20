@@ -111,10 +111,10 @@ summary: >-
   line, most of them promotion conditions moved from THEORY entries, six far from the line's subjects. The
   account adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-170 CLAIM-174 CLAIM-327 CLAIM-332 CLAIM-417 CLAIM-430 CLAIM-432 CLAIM-440 CLAIM-491 CLAIM-494 CLAIM-519 CLAIM-544 CLAIM-553 CLAIM-603 CLAIM-610 CLAIM-616 CLAIM-620 CLAIM-634 SYNTHESIS-047 SYNTHESIS-048 SYNTHESIS-050 SYNTHESIS-051 SYNTHESIS-052 SYNTHESIS-054 SYNTHESIS-055 SYNTHESIS-056 SYNTHESIS-057 TERM-086 — Proposed; the part accounts, components and citations, with their standing -->
-<!-- inactive-ok-file: CLAIM-110 — Rejected; a component, the claim CLAIM-045 corrected -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question QUESTION-093 and QUESTION-049 refine -->
-<!-- inactive-ok-file: CASE-028 — Superseded by CASE-006; named as not integrated -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-170, CLAIM-174, CLAIM-327, CLAIM-332, CLAIM-417, CLAIM-430, CLAIM-432, CLAIM-440, CLAIM-491, CLAIM-494, CLAIM-519, CLAIM-544, CLAIM-553, CLAIM-603, CLAIM-610, CLAIM-616, CLAIM-620, CLAIM-634, SYNTHESIS-047, SYNTHESIS-048, SYNTHESIS-050, SYNTHESIS-051, SYNTHESIS-052, SYNTHESIS-054, SYNTHESIS-055, SYNTHESIS-056, SYNTHESIS-057, TERM-086 — Proposed; the part accounts, components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-110 — Rejected; a component, the claim CLAIM-045 corrected -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question QUESTION-093 and QUESTION-049 refine -->
+<!-- pattern-ok-file: retired-citations CASE-028 — Superseded by CASE-006; named as not integrated -->
 
 # SYNTHESIS-049: Distributed agency: ten parts, no further claim
 

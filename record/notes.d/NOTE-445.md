@@ -27,7 +27,7 @@ summary: >-
   Drift variability gives slow errors and starting-point variability fast
   ones. Reviews aging, aphasia and neural-firing applications.
 ---
-<!-- inactive-ok-file: THEORY-061 — Proposed; named as the theory that rests on this model, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-061 — Proposed; named as the theory that rests on this model, nothing here rests on it -->
 
 # NOTE-445: The Diffusion Decision Model: Theory and Data for Two-Choice Decision Tasks
 

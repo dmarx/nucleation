@@ -44,8 +44,8 @@ summary: >-
   wording is A's (the other assistant in the exchange "Rich Get Richer
   Power Laws", A27 §9, A10 §2); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: TERM-142 CLAIM-810 CLAIM-841 CLAIM-840 — filed from the same exchange on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations TERM-142, CLAIM-810, CLAIM-841, CLAIM-840 — filed from the same exchange on 2026-11-21 -->
 
 # CLAIM-846: Scale-free correlations without heavy tails
 

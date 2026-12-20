@@ -71,7 +71,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-003 CLAIM-439 THEORY-454 THEORY-1226 — Proposed or new; entries this claim joins or is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-003, CLAIM-439, THEORY-454, THEORY-1226 — Proposed or new; entries this claim joins or is set beside -->
 
 # CLAIM-1418: Unconscious access is the same content in a format flexible consumers cannot read
 
@@ -146,7 +146,7 @@ has.
 
 ## Note of 2026-12-08: blindsight as an example
 
-<!-- inactive-ok-block: THEORY-2594 THEORY-2610 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2594, THEORY-2610 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 The claim's body calls blindsight one of the standard cases of
 "unconscious access". Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-2488](../notes.d/NOTE-2488.md),

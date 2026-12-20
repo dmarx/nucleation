@@ -26,7 +26,7 @@ summary: >-
   tension was never resolved; the manuscript states its recursion "in
   the chosen metric".
 ---
-<!-- inactive-ok-file: CLAIM-059 — listed as material that may bear on this question, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-059 — listed as material that may bear on this question, not as settled -->
 
 # QUESTION-017: Where the additive bound fails, what bound on accumulated drift holds when distortion is directed and need not satisfy the triangle inequality?
 

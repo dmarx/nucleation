@@ -40,7 +40,7 @@ summary: >-
   a point. A rival diagnosis to sign conflict, [THEORY-107](THEORY-107.md). The wording is
   the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 THEORY-1874 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1874 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 
 # THEORY-1898: Shared directions inflate merged singular values
 

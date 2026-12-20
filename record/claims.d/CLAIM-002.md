@@ -90,7 +90,7 @@ C6 dropped it; its two uses of "descent" are gradient descent.
 
 ## Note of 2026-10-31: communication as transduction is continuity of transmission taken alone
 
-<!-- inactive-ok-file: THEORY-1278 THEORY-1286 — Proposed; readings filed on 2026-10-31 and set beside this claim -->
+<!-- pattern-ok-file: retired-citations THEORY-1278, THEORY-1286 — Proposed; readings filed on 2026-10-31 and set beside this claim -->
 
 Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md), read in [THEORY-1278](../theory.d/THEORY-1278.md))
 define communication as "the continuity of action through beings who are

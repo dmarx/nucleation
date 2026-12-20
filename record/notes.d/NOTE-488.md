@@ -25,7 +25,7 @@ summary: >-
   mostly met"; the authors call the evidence short of a strong conclusion.
 ---
 
-<!-- inactive-ok-file: THEORY-023 — Proposed; named because its promote_when describes the comparative-animal evidence this review supplies, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named because its promote_when describes the comparative-animal evidence this review supplies, with no relation claimed -->
 
 # NOTE-488: Conscious birds
 

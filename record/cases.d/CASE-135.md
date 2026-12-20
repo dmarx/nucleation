@@ -41,7 +41,7 @@ reported_in:
 - LIT-1374
 - NOTE-1073
 ---
-<!-- inactive-ok-file: CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
 
 # CASE-135: The Brookhollow Apartments fire, Wichita
 

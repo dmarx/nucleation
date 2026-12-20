@@ -27,7 +27,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-234 TERM-251 DISTINCTION-021 CASE-464 CLAIM-755 CLAIM-1861 CLAIM-1862 — Proposed; the senses it covers, the distinction between them, the case and the earlier use of the phrase -->
+<!-- pattern-ok-file: retired-citations TERM-234, TERM-251, DISTINCTION-021, CASE-464, CLAIM-755, CLAIM-1861, CLAIM-1862 — Proposed; the senses it covers, the distinction between them, the case and the earlier use of the phrase -->
 
 # TERM-250: productive constraint, broadly
 

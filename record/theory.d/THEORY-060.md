@@ -60,8 +60,8 @@ rivals:
 bears_on:
 - QUESTION-043
 ---
-<!-- inactive-ok-file: THEORY-684 — Proposed; Strawson's account, a rival, named as open -->
-<!-- inactive-ok-file: THEORY-044 THEORY-050 THEORY-051 THEORY-076 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-684 — Proposed; Strawson's account, a rival, named as open -->
+<!-- pattern-ok-file: retired-citations THEORY-044, THEORY-050, THEORY-051, THEORY-076 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-060: Life story is the form of diachronic identity
 

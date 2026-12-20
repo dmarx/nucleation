@@ -74,7 +74,7 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-757: Relief's deadline turns on how capacity is lost
 
@@ -162,6 +162,6 @@ No status change.
 An analogy only ([NOTE-2159](../notes.d/NOTE-2159.md)): rescaling the readout, or shrinking all weights, at the start of fine-tuning moves a network back toward learning new features, which resembles the branch where an intervention renews what training used up. There is no loss of capacity over training and no threshold in their model, so no evidence for either branch.
 
 ## Note of 2026-11-19: Liu, Neubig and Xiong, read
-<!-- inactive-ok-file: THEORY-2066 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2066 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 The nearest thing on record to a deadline in language-model pretraining ([THEORY-2066](../theory.d/THEORY-2066.md); [NOTE-2154](../notes.d/NOTE-2154.md)): a heavy code mix helps most started early and, started late, ends worse than none, which the authors call a plasticity window. The decline with start time is gradual, with no threshold, which fits the depletion branch better than the disuse branch. But nothing renews practice or resets units, and later starts also fall at a lower learning rate under the cosine schedule, which the authors do not separate from plasticity. A parallel; the claim's test should name the schedule confound.

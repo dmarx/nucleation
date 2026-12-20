@@ -52,7 +52,7 @@ belief. More simulations with other parameters cannot settle it, and nor
 can symptom improvement alone.
 
 ## Note of 2026-11-22: [LEAD-106](../leads.d/LEAD-106.md) searched; no study yet answers either half
-<!-- inactive-ok-block: THEORY-2284 — new; filed by the lead search of 2026-11-22 -->
+<!-- pattern-ok-block: retired-citations THEORY-2284 — new; filed by the lead search of 2026-11-22 -->
 
 [LEAD-106](../leads.d/LEAD-106.md) searched Europe PMC for both kinds of evidence this question
 names. **Neither has been collected.** No study measures context sampling
@@ -86,7 +86,7 @@ The refutation condition, equal sampling with the belief kept, is untested.
 The question stays Open.
 
 ## Note of 2026-12-08: the near literature read; neither half answered
-<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2629 THEORY-2593 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2578, THEORY-2632, THEORY-2629, THEORY-2593, CLAIM-1076, CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
 
 [LEAD-106](../leads.d/LEAD-106.md)'s readings run read four of the seven studies the note above
 named from their abstracts; three could not be fetched ([LIT-3171](../literature.d/LIT-3171.md),

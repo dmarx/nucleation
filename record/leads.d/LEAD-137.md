@@ -33,7 +33,7 @@ advances:
 summary: >-
   Named in [QUESTION-065](../questions.d/QUESTION-065.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-137: Check on a non-lattice system of coupled agents whether variables chosen for informativeness across a buffer match the gap-isolated block
 
@@ -73,5 +73,4 @@ system, is left open. Status and stage unchanged; the owner marks the lead.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-970 ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-375](../cases.d/CASE-375.md), [CLAIM-970](../claims.d/CLAIM-970.md): diverge off lattice. What remains: Uniqueness part; lagged or nonlinear readings. Further work on it would be a new lead.

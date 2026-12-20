@@ -23,7 +23,7 @@ summary: >-
   thermostats, adaptive controllers and organizationally closed systems
   regulate without warranting an agent.
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CLAIM-116: Regulation does not establish a will
 

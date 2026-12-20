@@ -33,7 +33,7 @@ summary: >-
   thinking tokens, to study the engineering of susceptibility as more than
   a metaphor. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1802 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1802 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-349: Give organizations the same intellectual material under different rules for exposure, retention, evaluation and adoption, and compare the curiosity, vulnerabilities and self-correction they develop
 

@@ -26,7 +26,7 @@ summary: >-
   claim, that experiment is not the only way to progress, is
   [CLAIM-764](../claims.d/CLAIM-764.md).
 ---
-<!-- inactive-ok-file: CLAIM-763 CLAIM-764 — Proposed; filed with this question -->
+<!-- pattern-ok-file: retired-citations CLAIM-763, CLAIM-764 — Proposed; filed with this question -->
 
 # QUESTION-496: How should the record triage its open questions, so that the questions it hopes to answer choose the method, given that experiment is not the only way to advance them?
 

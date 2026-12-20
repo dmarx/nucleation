@@ -34,7 +34,7 @@ summary: >-
   decomposable systems. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-980 — new; the claim this study checks -->
+<!-- pattern-ok-file: retired-citations CLAIM-980 — new; the claim this study checks -->
 
 # CASE-381: Block aggregates in nearly decomposable VAR
 

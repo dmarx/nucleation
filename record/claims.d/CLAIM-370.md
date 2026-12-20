@@ -49,7 +49,7 @@ summary: >-
   condition is exact: Hilbert–Schmidt if and only if finite χ². It says
   nothing about what trained features span.
 ---
-<!-- inactive-ok-file: THEORY-005 THEORY-001 — Proposed; the reading this was split from, and the InfoNCE account, cited as open, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-005, THEORY-001 — Proposed; the reading this was split from, and the InfoNCE account, cited as open, not leaned on -->
 
 # CLAIM-370: Positive-pair operator is Hilbert–Schmidt iff χ²
 

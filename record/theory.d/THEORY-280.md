@@ -52,7 +52,7 @@ summary: >-
 bears_on:
 - QUESTION-190
 ---
-<!-- inactive-ok-file: QUESTION-008 — Deferred or Proposed; the set-aside question this bears on, and the identification this account inherits, cited as open -->
+<!-- pattern-ok-file: retired-citations QUESTION-008 — Deferred or Proposed; the set-aside question this bears on, and the identification this account inherits, cited as open -->
 
 # THEORY-280: Bisimulation metric estimable without a model
 

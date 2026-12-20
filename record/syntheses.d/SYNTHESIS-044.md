@@ -69,9 +69,9 @@ summary: >-
   co-satisfaction within recognizable tolerances. The account adds nothing
   of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CASE-192 CASE-195 CLAIM-417 CLAIM-437 CLAIM-440 CLAIM-442 CLAIM-447 CLAIM-527 CLAIM-553 SYNTHESIS-020 TERM-079 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: ARG-049 — Rejected; components and citations, with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-008 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
+<!-- pattern-ok-file: retired-citations CASE-192, CASE-195, CLAIM-417, CLAIM-437, CLAIM-440, CLAIM-442, CLAIM-447, CLAIM-527, CLAIM-553, SYNTHESIS-020, TERM-079 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-049 — Rejected; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-008 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
 
 # SYNTHESIS-044: Regulatory difficulty is frustration of demands
 

@@ -56,7 +56,7 @@ bears_on:
 corroborates:
 - CLAIM-360
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed or open; cited as the account this one extends and those it is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed or open; cited as the account this one extends and those it is set beside -->
 
 # THEORY-200: Deep nets gain synonym invariance as they learn
 

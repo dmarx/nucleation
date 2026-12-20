@@ -53,9 +53,9 @@ summary: >-
 bears_on:
 - QUESTION-226
 ---
-<!-- inactive-ok-file: CLAIM-1755 ARG-285 — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
-<!-- inactive-ok-file: CLAIM-127 — Proposed; the claims that cite this account, named in Connections -->
-<!-- inactive-ok-file: THEORY-491 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1755, ARG-285 — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; the claims that cite this account, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-491 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-419: Observational equivalence leaves effects open
 

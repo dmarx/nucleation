@@ -39,7 +39,7 @@ summary: >-
   is A's (ChatGPT, at A17 of the exchange "Parasitic life strategies").
 ---
 
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's term for domination, on which CLAIM-1656 rests -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's term for domination, on which CLAIM-1656 rests -->
 
 # CASE-482: A social parasite that sustains the society it controls
 

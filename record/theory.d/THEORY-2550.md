@@ -56,7 +56,7 @@ summary: >-
   its scope.
 ---
 
-<!-- inactive-ok-file: CLAIM-1359 CLAIM-1815 THEORY-1784 THEORY-1789 THEORY-1793 THEORY-1938 — Proposed; the claims and readings it is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359, CLAIM-1815, THEORY-1784, THEORY-1789, THEORY-1793, THEORY-1938 — Proposed; the claims and readings it is set beside -->
 
 # THEORY-2550: Recursive improvement has no self, and selection on AI systems takes its direction from the fitness criteria people set
 
@@ -124,4 +124,4 @@ in [NOTE-2450](../notes.d/NOTE-2450.md).
 
 Carries further [THEORY-2561](THEORY-2561.md). Drexler argues that automating AI research "isn't 'self'-modification of an entity—it's an accelerating development process with no persistent self", and that selection on AI points to human utility, which are this account's two parts. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

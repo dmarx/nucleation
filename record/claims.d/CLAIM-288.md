@@ -92,8 +92,8 @@ summary: >-
 complements:
 - CLAIM-367
 ---
-<!-- inactive-ok-file: THEORY-628 — Proposed; Di Paolo's account, named in the history as the reading the grounds moved from -->
-<!-- inactive-ok-file: ARG-015 — Proposed; the argument this claim undercuts, split from it under ADR-061 -->
+<!-- pattern-ok-file: retired-citations THEORY-628 — Proposed; Di Paolo's account, named in the history as the reading the grounds moved from -->
+<!-- pattern-ok-file: retired-citations ARG-015 — Proposed; the argument this claim undercuts, split from it under ADR-061 -->
 
 # CLAIM-288: Modeller-fixed objectives set the norms
 

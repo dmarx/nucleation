@@ -37,8 +37,8 @@ summary: 'One of two answers to the owner''s question of 2026-11-23 ([QUESTION-5
   in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1074 — Proposed; the premise, the term and the alternative -->
-<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
+<!-- pattern-ok-file: retired-citations CLAIM-1074 — Proposed; the premise, the term and the alternative -->
+<!-- pattern-ok-file: retired-premises, retired-citations CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
 
 # CLAIM-1153: Pseudo-self or ecosystem is regime-relative
 
@@ -75,7 +75,7 @@ shows no threshold when a shared standard is adopted at a fixed horizon.
 
 ## Note of 2026-12-09: premise superseded
 
-<!-- inactive-ok-block: CLAIM-2000 CLAIM-1999 — new; the claims that superseded this one's premise -->
+<!-- pattern-ok-block: retired-citations CLAIM-2000, CLAIM-1999 — new; the claims that superseded this one's premise -->
 [CLAIM-157](CLAIM-157.md), which this claim rests on, was superseded on 2026-12-09 by
 [CLAIM-2000](CLAIM-2000.md) (relative separation on realized interaction is necessary for
 a combined form) and [CLAIM-1999](CLAIM-1999.md) (a gap-isolated block is not

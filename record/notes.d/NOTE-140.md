@@ -37,7 +37,7 @@ summary: >-
   with relativity, it requires a detectable preferred Lorentz frame (ch.
   9).
 ---
-<!-- inactive-ok-file: LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-140: Gao — The Meaning of the Wave Function
 

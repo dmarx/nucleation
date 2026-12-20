@@ -69,8 +69,8 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: ARG-067 — Proposed; the design this runs, the claim it would test and the argument it was to rule -->
-<!-- inactive-ok-file: CLAIM-1067 CLAIM-1154 CLAIM-1041 — new, Proposed; the claims filed from this run -->
+<!-- pattern-ok-file: retired-citations ARG-067 — Proposed; the design this runs, the claim it would test and the argument it was to rule -->
+<!-- pattern-ok-file: retired-citations CLAIM-1067, CLAIM-1154, CLAIM-1041 — new, Proposed; the claims filed from this run -->
 
 # CASE-411: Eleven open-source successions
 

@@ -35,7 +35,7 @@ summary: >-
   counted. Its rulings on kin and group selection, the cheater problem and
   the Price equation are one school's, not consensus.
 ---
-<!-- inactive-ok-file: THEORY-465 — Proposed; Bourrat on reproducers, named for contrast, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-465 — Proposed; Bourrat on reproducers, named for contrast, filed in the same batch -->
 
 # THEORY-413: Units of selection need not be adapted
 
