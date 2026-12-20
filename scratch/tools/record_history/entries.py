@@ -16,7 +16,7 @@ CODE = r"[A-Z]+-(?:tmp[a-z0-9]+|\d+)"
 CODE_RE = re.compile(rf"\b({CODE})\b")
 _PATH_RE = re.compile(rf"(?:^|/)({CODE})\.md$")
 _LINK_RE = re.compile(rf"\[({CODE})\]\([^)]*\)")
-_DIRECTIVE_RE = re.compile(r"<!--\s*inactive-ok[^>]*-->", re.S)
+_DIRECTIVE_RE = re.compile(r"<!--\s*(?:inactive|pattern)-ok[^>]*-->", re.S)
 _WS_RE = re.compile(r"\s+")
 
 

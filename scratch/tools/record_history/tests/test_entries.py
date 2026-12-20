@@ -58,6 +58,12 @@ def test_normalize_body_ignores_inactive_ok_directives():
     assert normalize_body(body, {}) == ["Text."]
 
 
+def test_normalize_body_ignores_pattern_ok_directives():
+    # luria 2.2 rewrote each `inactive-ok` as `pattern-ok: retired-citations`.
+    body = "<!-- pattern-ok-file: retired-citations CLAIM-1 -- why -->\nText.\n"
+    assert normalize_body(body, {}) == ["Text."]
+
+
 def test_canonical_follows_chains_and_stops_on_cycles():
     alias = {"A-tmp1": "A-tmp2", "A-tmp2": "A-5", "B-1": "B-2", "B-2": "B-1"}
     assert canonical("A-tmp1", alias) == "A-5"

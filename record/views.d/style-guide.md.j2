@@ -3,7 +3,7 @@
     for how entries are written, read from the decision when the page is built
     (DP-2: derived, never copied). In force first, then proposed. Codes are
     written bare; the link fixer spells them. -#}
-{%- set active = docs("ADR", in_force=True, tags="style") -%}
+{%- set active = docs("ADR", group={'status': 'in_force'}, tags="style") -%}
 {%- set proposed = docs("ADR", status="Proposed", tags="style") -%}
 # Style guide
 

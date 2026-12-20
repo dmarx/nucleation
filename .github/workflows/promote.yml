@@ -59,18 +59,24 @@ jobs:
           python-version: "3.12"
       - name: Lint the merged tree before it reaches main
         if: steps.ahead.outputs.count != '0'
-        uses: dmarx/luria/actions/lint@2.0.0
+        uses: dmarx/luria/actions/lint@2.2.0
         with:
-          pip-spec: luria==2.0.0
+          # luria.yaml names the `luria-sources` extension (LU-ADR-164).
+          pip-spec: luria==2.2.0 git+https://github.com/dmarx/luria@2.2.0#subdirectory=extensions/luria-sources
+      # Since luria 2.2 the lint renders nothing (LU-ADR-166): what only the
+      # rendered views show is `luria index --verify`, which writes nothing.
+      - name: Verify the views of the merged tree before it reaches main
+        if: steps.ahead.outputs.count != '0'
+        run: luria index --verify
       - name: Push the promotion
         if: steps.ahead.outputs.count != '0'
         run: git push origin HEAD:main
       - id: generate
         name: Repair, regenerate and concretize, as docs-generate does on main
         if: steps.ahead.outputs.count != '0'
-        uses: dmarx/luria/actions/generate@2.0.0
+        uses: dmarx/luria/actions/generate@2.2.0
         with:
-          pip-spec: luria==2.0.0
+          pip-spec: luria==2.2.0
           concretize: "true"
 
   lint:
@@ -84,9 +90,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@2.0.0
+      - uses: dmarx/luria/actions/lint@2.2.0
         with:
-          pip-spec: luria==2.0.0
+          pip-spec: luria==2.2.0 git+https://github.com/dmarx/luria@2.2.0#subdirectory=extensions/luria-sources
 
   back-merge:
     # Staging takes main's permanent codes and views. Docs does the same

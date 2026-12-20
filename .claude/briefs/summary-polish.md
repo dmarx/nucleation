@@ -85,7 +85,7 @@ to write the polished draft for each line assigned to you.
    files". Codes stay in, for traceability.
 7. **Format.** Use bare codes only, never link targets, and put no
    codes in titles or H1. Each code cited in prose that is not in force
-   goes in an `<!-- inactive-ok-file: ... — reason -->` directive below
+   goes in an `<!-- pattern-ok-file: retired-citations ... — reason -->` directive below
    the frontmatter, as in the EXEC models.
 
 ## File shape
@@ -100,7 +100,7 @@ line: [<line>]
 summarizes: [SYNTHESIS-NNN]
 bears_on: [QUESTION-..., ...]
 ---
-<!-- inactive-ok-file: ... -->
+<!-- pattern-ok-file: retired-citations ... -->
 
 # <Line label>
 
