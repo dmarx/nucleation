@@ -4,12 +4,19 @@ status: Current
 formerly:
 - EXEC-tmp4pept
 title: 'Nucleating an argument'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    Its standing brought up to the record after the promotion review of
+    2026-12-07, which made the threshold, addressability, the drift
+    derivations and most of the promotion candidates Active; the revision
+    count carried out (LEAD-199 Done) and dmarx/nucleation#920 merged.
 tags:
 - design-rationale
 - epistemology
@@ -54,7 +61,7 @@ more times. A manuscript drafted straight from an exchange's current
 state of argument, what the owner calls its crystallized argument
 ([TERM-052](../terms.d/TERM-052.md)), changed its thesis with no turn arguing the move and dropped
 24 of that argument's items, none on request ([CLAIM-324](../claims.d/CLAIM-324.md)). The failure is
-offered as one of identity, not of structure, so the remedy is coding
+one of identity, not of structure, so the remedy is coding
 what recurs, not mapping the argument ([CLAIM-483](../claims.d/CLAIM-483.md)). A coding of a later
 exchange, move by move under a codebook fixed in advance, found identity
 failures outnumbering structure failures about 43 to 5 ([CASE-306](../cases.d/CASE-306.md)). The
@@ -97,7 +104,7 @@ this to the record's account of contraction, the assistant offered that
 forgetting a source and anchoring to it are one contraction, told apart
 by what each step conserves exactly ([CLAIM-772](../claims.d/CLAIM-772.md), argued in [ARG-124](../arguments.d/ARG-124.md)). An
 entry's local degrees of freedom ([TERM-132](../terms.d/TERM-132.md)) are then the features still
-copied with error. Two consequences are offered: the ideas furthest from the
+copied with error. Two consequences are drawn: the ideas furthest from the
 collaborators' framings are lost soonest ([CLAIM-776](../claims.d/CLAIM-776.md)), and whether slowing
 an exchange helps as much as anchoring turns on whether drift accrues per
 restatement or per unit of time ([CLAIM-782](../claims.d/CLAIM-782.md)). Two objections stand:
@@ -141,8 +148,8 @@ recognition cost a per-use price leaves out, since certifying that stored
 answers cover a new question is NP-complete even in simple cases
 ([CLAIM-314](../claims.d/CLAIM-314.md)). When an agent does the filing, its cost falls on the party
 that would otherwise re-derive, which removes the disparity that design
-rationale systems were abandoned over ([CLAIM-179](../claims.d/CLAIM-179.md)). One cost model is
-offered for a cockpit's speed bugs, a filed argument and a LEGO bin
+rationale systems were abandoned over ([CLAIM-179](../claims.d/CLAIM-179.md)). One cost model
+covers a cockpit's speed bugs, a filed argument and a LEGO bin
 ([CLAIM-891](../claims.d/CLAIM-891.md), [CASE-326](../cases.d/CASE-326.md)).
 
 **What anchors entrench.** The assistant's counter is that anchors can
@@ -157,44 +164,44 @@ fed back into an exchange, become instruments of the argument
 ## Its standing
 
 Held (Active): the motivating observation and the manuscript's losses
-([CLAIM-177](../claims.d/CLAIM-177.md), [CLAIM-324](../claims.d/CLAIM-324.md), empirical); the filing rule and its counter
-([CLAIM-303](../claims.d/CLAIM-303.md) interpretive, [CLAIM-308](../claims.d/CLAIM-308.md) demonstrated); sameness as stipulated
-([CLAIM-195](../claims.d/CLAIM-195.md)); retrieval not itself a bias ([CLAIM-292](../claims.d/CLAIM-292.md)); the limits of
-reconstructions ([CLAIM-1056](../claims.d/CLAIM-1056.md)); and the terms crystallized argument, question
-drift and productive nucleus.
+(CLAIM-177, CLAIM-324, empirical), and the failure as one of identity
+(CLAIM-483); the threshold (CLAIM-185, the owner's) and addressability
+(CLAIM-182); the drift derivations (CLAIM-779, CLAIM-773, CLAIM-777) and
+drift tracking arrival against anchoring (CLAIM-186); the filing rule and
+its counter (CLAIM-303 interpretive, CLAIM-308 demonstrated); sameness as
+stipulated (CLAIM-195); retrieval not itself a bias (CLAIM-292); anchors
+locking in early framings (CLAIM-184); the manuscript as a view
+(CLAIM-178) and the record fixing the grammar (CLAIM-181); anchoring by
+nucleation (CLAIM-1272); the one cost model (CLAIM-891, CASE-326); the
+limits of reconstructions (CLAIM-1056); the settling study's finding
+against the simple prediction (CASE-307, CLAIM-864); and the terms
+crystallized argument, question drift, local degrees of freedom
+(TERM-132), predicate (TERM-134) and productive nucleus.
 
-The anchoring account itself is offered (Proposed): the threshold
-([CLAIM-185](../claims.d/CLAIM-185.md), the owner's), recurrence ([CLAIM-176](../claims.d/CLAIM-176.md)), addressability
-([CLAIM-182](../claims.d/CLAIM-182.md)), drift toward framings ([CLAIM-191](../claims.d/CLAIM-191.md)) and the contraction
-reading ([CLAIM-772](../claims.d/CLAIM-772.md)). The drift derivations are derived but not yet
-adopted: [CLAIM-779](../claims.d/CLAIM-779.md) (nineteen entries rest on it), [CLAIM-773](../claims.d/CLAIM-773.md) (fourteen),
-[CLAIM-777](../claims.d/CLAIM-777.md) and [CLAIM-630](../claims.d/CLAIM-630.md). The promotion candidates, Proposed entries five
-or more rest on, are twelve, so the record already argues from much of
-what it has only offered:
-- the drift derivations [CLAIM-779](../claims.d/CLAIM-779.md) and [CLAIM-773](../claims.d/CLAIM-773.md);
-- local degrees of freedom ([TERM-132](../terms.d/TERM-132.md), nineteen) and predicate ([TERM-134](../terms.d/TERM-134.md),
-  sixteen);
-- the recognition cost of reuse ([CLAIM-314](../claims.d/CLAIM-314.md), nineteen);
-- the priced tier ([CLAIM-1403](../claims.d/CLAIM-1403.md), seventeen);
-- the manuscript as a view ([CLAIM-178](../claims.d/CLAIM-178.md), twelve) and the record fixing the
-  grammar ([CLAIM-181](../claims.d/CLAIM-181.md), eight);
-- addressability ([CLAIM-182](../claims.d/CLAIM-182.md), eleven), drift toward framings ([CLAIM-191](../claims.d/CLAIM-191.md),
-  nine) and the contraction reading ([CLAIM-772](../claims.d/CLAIM-772.md), six);
-- anchoring by nucleation ([CLAIM-1272](../claims.d/CLAIM-1272.md), six).
+Still offered (Proposed): recurrence as the trigger (CLAIM-176), drift
+toward framings (CLAIM-191) and the contraction reading (CLAIM-772), so
+the anchoring account is held in its threshold and addressability but
+not yet in how drift works; the derived waiting rule (CLAIM-630); and
+the settling claims (CLAIM-778, CLAIM-785, CLAIM-768), with reliance and
+revision arriving together (CLAIM-1362). Six Proposed entries have five
+or more resting on them, so the record still argues from some of what it
+has only offered:
+- the recognition cost of reuse (CLAIM-314, twenty);
+- the priced tier (CLAIM-1403, eighteen);
+- drift toward framings (CLAIM-191, twelve) and the contraction reading
+  (CLAIM-772, nine);
+- the settling claims CLAIM-778 (six) and CLAIM-785 (five).
 
-The settling claims meet the record's own evidence against them
-([CLAIM-864](../claims.d/CLAIM-864.md), [CLAIM-1362](../claims.d/CLAIM-1362.md)) and remain Proposed.
-
-Four leads have been carried out and are still Open: the move-by-move
-coding ([LEAD-079](../leads.d/LEAD-079.md), [CASE-306](../cases.d/CASE-306.md)), the restatement coding ([LEAD-107](../leads.d/LEAD-107.md), [CASE-393](../cases.d/CASE-393.md)),
-the revision count ([LEAD-199](../leads.d/LEAD-199.md), [CASE-307](../cases.d/CASE-307.md)) and a reading on scaffolding
-([LEAD-176](../leads.d/LEAD-176.md)). Their status is the owner's to set.
+Three of the four leads carried out are still Open: the move-by-move
+coding (LEAD-079, CASE-306), the restatement coding (LEAD-107, CASE-393)
+and a reading on scaffolding (LEAD-176). The revision count is Done
+(LEAD-199, CASE-307).
 
 ## What is open
 
-- **What anchors** ([QUESTION-038](../questions.d/QUESTION-038.md)): addressability is offered; whether an
-  anchor also needs endorsement, whether unaccepted entries are built on
-  less ([QUESTION-064](../questions.d/QUESTION-064.md)), is untested.
+- **Whether an anchor also needs endorsement**, whether unaccepted
+  entries are built on less (QUESTION-064), is untested. What anchors is
+  answered by addressability (QUESTION-038, CLAIM-182).
 - **When filing stops paying** once upkeep and staleness are counted
   ([QUESTION-098](../questions.d/QUESTION-098.md)); the fixed-cost part is answered ([QUESTION-489](../questions.d/QUESTION-489.md)).
 - **Whether history can be lost with nothing deleted**, recoverable in
@@ -214,9 +221,8 @@ the revision count ([LEAD-199](../leads.d/LEAD-199.md), [CASE-307](../cases.d/CA
   triangulated probes ([LEAD-214](../leads.d/LEAD-214.md), [LEAD-213](../leads.d/LEAD-213.md)).
 - **The anchoring measures run against drift judged blind** ([LEAD-028](../leads.d/LEAD-028.md)).
 - **One cost model checked** on its three cases ([LEAD-108](../leads.d/LEAD-108.md)).
-- **A status review** of the twelve promotion candidates and the four
-
-  derived claims, and the owner's ruling on the four leads carried out.
+- **A status review** of the six Proposed entries the record leans on,
+  and the owner's ruling on the three leads carried out and still Open.
 
 ## Where to read more
 
@@ -237,7 +243,7 @@ subject, how an argument settles into stable, addressable structure
 line's blurb and its questions.
 
 **Applied.** The line additions and links the summary proposed were
-applied in dmarx/nucleation#920, not yet merged: [QUESTION-172](../questions.d/QUESTION-172.md) gains
+applied in dmarx/nucleation#920: [QUESTION-172](../questions.d/QUESTION-172.md) gains
 transient-support and [QUESTION-201](../questions.d/QUESTION-201.md) learned-structure, [QUESTION-237](../questions.d/QUESTION-237.md)
 `refines` [QUESTION-095](../questions.d/QUESTION-095.md), and [CLAIM-863](../claims.d/CLAIM-863.md) `complements` [CLAIM-778](../claims.d/CLAIM-778.md).
 

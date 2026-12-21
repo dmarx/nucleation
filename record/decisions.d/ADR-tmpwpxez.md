@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'Lines of inquiry are LINE documents, and the lines vocabulary is read off them'
 version: 2
 history:
@@ -25,7 +25,7 @@ summary: >-
   new line is a new LINE, filed by decision, and a line set aside is
   Deferred. Rejected: luria's mechanical migration, pointing a line at its
   EXEC, and longer blurbs. The reasons beyond the owner's request are the
-  assistant's (Claude, in this session); adopting them is the owner's call.
+  assistant's (Claude, in this session).
 ---
 # ADR-tmpwpxez: Lines of inquiry are LINE documents, and the lines vocabulary is read off them
 
