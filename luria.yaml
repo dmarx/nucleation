@@ -730,6 +730,9 @@ vocabularies:
       exec-promote:
         label: Promote a workshop summary to an EXEC entry
         blurb: promoting a workshop summary to an EXEC entry, refreshed against the current view
+      exec-weak-points:
+        label: Say where a summary's line is weak
+        blurb: refreshing an executive summary so its third section says where its line is weak and what would strengthen it (ADR-tmpgui9x)
       expected-readings:
         label: File the readings the record expects from unread works
         blurb: filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected

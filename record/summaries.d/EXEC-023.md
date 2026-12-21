@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmpxq35n
 title: 'The record as its own apparatus'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The status review in "What
+    would move it next" points at the new section, and the revision count
+    (LEAD-199) is done.
 tags:
 - design-rationale
 - epistemology
@@ -26,7 +34,7 @@ bears_on:
 - QUESTION-503
 - QUESTION-541
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-476, TERM-087, CLAIM-472, ARG-268, CLAIM-943, CLAIM-942, CLAIM-949, TERM-152, TERM-153, TERM-154, CLAIM-995, ARG-097, CLAIM-1049, CLAIM-1159, CASE-372, CLAIM-1335, CLAIM-1297, CLAIM-1238, TERM-186, CASE-240, CLAIM-1292, CLAIM-772, CLAIM-649, CLAIM-1258, CLAIM-1448, CLAIM-1573, ARG-098, CLAIM-1449, ARG-266, ARG-084, ARG-085, CLAIM-1369, CLAIM-1263, TERM-159, CLAIM-1337, CLAIM-965, CLAIM-974, CLAIM-975, CLAIM-1289, CLAIM-1283, CLAIM-1306, CLAIM-1325, CLAIM-648, CASE-238, CASE-241, CASE-242, CLAIM-768, CLAIM-793, CLAIM-1422, CLAIM-1223, CLAIM-1229, CLAIM-1323 — Proposed, except ARG-098 and ARG-266 (Rejected, the arguments the summary reports as rejected) and TERM-159 (Deferred); the entries the summary reports, counts as promotion candidates, or names in its membership proposals -->
+<!-- pattern-ok-file: retired-citations CLAIM-476, TERM-087, CLAIM-472, ARG-268, CLAIM-943, CLAIM-942, CLAIM-949, TERM-152, TERM-153, TERM-154, CLAIM-995, ARG-097, CLAIM-1049, CLAIM-1159, CASE-372, CLAIM-1335, CLAIM-1297, CLAIM-1238, TERM-186, CASE-240, CLAIM-1292, CLAIM-772, CLAIM-649, CLAIM-1258, ARG-084, ARG-085, CLAIM-1369, CLAIM-1263, TERM-159, CLAIM-1337, CLAIM-965, CLAIM-974, CLAIM-975, CLAIM-1289, CLAIM-1283, CLAIM-1306, CLAIM-1325, CLAIM-648, CASE-238, CASE-241, CASE-242, CLAIM-768, CLAIM-793, CLAIM-1422, CLAIM-1223, CLAIM-1229, CLAIM-1323, CLAIM-1621, CLAIM-778, CLAIM-785, TERM-245 — Proposed, except TERM-159 (Deferred); the entries the summary reports, names where its line is weak, or names in its membership proposals -->
 
 # EXEC-023: The record as its own apparatus
 
@@ -171,40 +179,71 @@ can agree on every overlap and fail around a cycle, as charts of one
 space cannot ([CLAIM-1238](../claims.d/CLAIM-1238.md)). A citation by code resolves to the entry's
 current version, not the one cited ([CLAIM-1290](../claims.d/CLAIM-1290.md)).
 
-## Its standing
+## Where it is weak
 
-The centre is held (Active): the apparatus ([CLAIM-469](../claims.d/CLAIM-469.md)) and the
-constraint of relations ([CLAIM-479](../claims.d/CLAIM-479.md)), both demonstrated; grammar amended by
-misfits ([CLAIM-419](../claims.d/CLAIM-419.md), empirical); the frame ([CLAIM-470](../claims.d/CLAIM-470.md), [CLAIM-475](../claims.d/CLAIM-475.md),
-interpretive); the record's cases of itself ([CASE-131](../cases.d/CASE-131.md), [CASE-178](../cases.d/CASE-178.md),
-[CASE-180](../cases.d/CASE-180.md), [CASE-299](../cases.d/CASE-299.md), [CASE-300](../cases.d/CASE-300.md)); and [CLAIM-1139](../claims.d/CLAIM-1139.md) and [CLAIM-1075](../claims.d/CLAIM-1075.md). The
-frame and the apparatus claim are the owner's, from late October 2026;
-the counts of the record are the assistant's, from its git history and
-decision record.
-
-Everything else is offered (Proposed). Fifteen Proposed entries have five
-or more entries resting on them, counted through the chain of support,
-and are the line's candidates for promotion: availability ([TERM-186](../terms.d/TERM-186.md),
-twenty-one), local degrees of freedom ([TERM-132](../terms.d/TERM-132.md), nineteen), the cost of
-keeping an entry in its retrieval ([CLAIM-1440](../claims.d/CLAIM-1440.md), seventeen), predicate
-([TERM-134](../terms.d/TERM-134.md), sixteen), direction of fit ([TERM-151](../terms.d/TERM-151.md), sixteen), the debugger's
-test ([CASE-240](../cases.d/CASE-240.md), nine), the record fixing an argument's grammar and not
-its shape ([CLAIM-181](../claims.d/CLAIM-181.md), eight), the drift bound ([CLAIM-783](../claims.d/CLAIM-783.md), eight), one
-tangle in place of a flood of papers ([CLAIM-1292](../claims.d/CLAIM-1292.md), seven), shared
-epistemic state ([TERM-119](../terms.d/TERM-119.md), seven), forgetting and anchoring as one
-contraction ([CLAIM-772](../claims.d/CLAIM-772.md), six), an absent response as diagnostic evidence
-([CLAIM-649](../claims.d/CLAIM-649.md), five), legible form split from productive form ([CLAIM-1258](../claims.d/CLAIM-1258.md),
-five), and certificate and witness ([TERM-153](../terms.d/TERM-153.md), [TERM-154](../terms.d/TERM-154.md), five each).
-Three of them, [CASE-240](../cases.d/CASE-240.md), [CLAIM-649](../claims.d/CLAIM-649.md) and [CLAIM-1292](../claims.d/CLAIM-1292.md), are among the members
-proposed off this line. Seven are derived but not yet adopted:
-[CLAIM-783](../claims.d/CLAIM-783.md), [CLAIM-943](../claims.d/CLAIM-943.md), [CLAIM-928](../claims.d/CLAIM-928.md), [CLAIM-1238](../claims.d/CLAIM-1238.md), [CLAIM-1290](../claims.d/CLAIM-1290.md), [CLAIM-1448](../claims.d/CLAIM-1448.md) and
-[CLAIM-1573](../claims.d/CLAIM-1573.md). Two empirical claims about governed schema change, that it
-helps where inherited categories fail ([CLAIM-667](../claims.d/CLAIM-667.md)) and only adds cost on
-routine tasks ([CLAIM-665](../claims.d/CLAIM-665.md)), are a language model's predictions for a study
-not yet run; the argument from a published system to the first is
-rejected ([ARG-098](../arguments.d/ARG-098.md)). The claim that delegating the record's upkeep widens
-the owner's governance ([CLAIM-1449](../claims.d/CLAIM-1449.md)) is offered, and the argument from the
-decision census to it is rejected ([ARG-266](../arguments.d/ARG-266.md)).
+- **Its frame is interpretive, and most of what rests on the line rests
+  on it.** That inquiry is a form of specification ([CLAIM-470](../claims.d/CLAIM-470.md), 103
+  entries resting on it through the chain) and that specifying is
+  resource-bounded realization ([CLAIM-475](../claims.d/CLAIM-475.md), 82) are the owner's theses,
+  argued from predecessors and analogy. The study of investigators
+  starting from an equilibrium-only schema ([LEAD-193](../leads.d/LEAD-193.md)), which would show
+  whether a schema bounds what an inquiry can find, and the type-theoretic
+  reading of [LEAD-215](../leads.d/LEAD-215.md) would strengthen it.
+- **That misfits amend the grammar rests on one case and the record's
+  coding of itself.** The answer to the record fixing an argument's
+  grammar ([CLAIM-181](../claims.d/CLAIM-181.md), interpretive, eleven) is that ungrammatical moves
+  amend the grammar ([CLAIM-419](../claims.d/CLAIM-419.md), empirical, eighteen), grounded on one
+  case ([CASE-131](../cases.d/CASE-131.md)), as is the inert distinction made consequential
+  ([CLAIM-1451](../claims.d/CLAIM-1451.md)). The decision census ([CASE-300](../cases.d/CASE-300.md); [CLAIM-791](../claims.d/CLAIM-791.md), [CLAIM-792](../claims.d/CLAIM-792.md)) was
+  coded by an instance of the same model that files, and [CLAIM-181](../claims.d/CLAIM-181.md)'s own
+  test, a move the record still cannot hold, is one no reading can meet.
+  A human second coder for the census ([LEAD-206](../leads.d/LEAD-206.md)), and cases of misfit
+  from records other than this one, would widen it.
+- **Three empirical claims have no evidence on the record.** That keeping
+  an entry costs its retrieval ([CLAIM-1440](../claims.d/CLAIM-1440.md), eighteen) is the owner's
+  observation with nothing grounding it, and that governed schema change
+  helps where inherited categories fail ([CLAIM-667](../claims.d/CLAIM-667.md)) and only adds cost on
+  routine tasks ([CLAIM-665](../claims.d/CLAIM-665.md)) are a language model's predictions for a
+  study not yet run. The replay and comparison of retention policies
+  ([LEAD-294](../leads.d/LEAD-294.md), [LEAD-295](../leads.d/LEAD-295.md)) and governed schema adaptation with a
+  performance-gated arm ([LEAD-085](../leads.d/LEAD-085.md), [CASE-253](../cases.d/CASE-253.md)) would supply it.
+- **The settling account meets the record's own evidence against it.**
+  That an entry's local freedoms narrow like a prior ([CLAIM-778](../claims.d/CLAIM-778.md),
+  interpretive, six) and that each predicate constrains later revisions
+  ([CLAIM-785](../claims.d/CLAIM-785.md), five) are objected to by the finding that cited claims are
+  revised more, not less ([CLAIM-864](../claims.d/CLAIM-864.md), empirical, on [CASE-307](../cases.d/CASE-307.md)). [CASE-307](../cases.d/CASE-307.md)
+  already leaves dated notes and history out of what it counts, but its
+  hand-check found vocabulary sweeps counted as substantive. Measuring
+  the dated notes as events ([LEAD-502](../leads.d/LEAD-502.md)) and an event log that keeps
+  mechanical edits apart from substantive ones ([LEAD-305](../leads.d/LEAD-305.md)) would say how
+  much of the excess is the workflow rather than the prose.
+- **The contraction reading stands under two objections.** That
+  forgetting and anchoring are one contraction ([CLAIM-772](../claims.d/CLAIM-772.md), interpretive,
+  nine) is objected to by the held finding that exact copying conserves
+  staleness ([CLAIM-789](../claims.d/CLAIM-789.md)) and by re-reading settling at a fixed offset
+  ([CLAIM-793](../claims.d/CLAIM-793.md)). An answer to them, and retention judged blind ([LEAD-201](../leads.d/LEAD-201.md),
+  [LEAD-214](../leads.d/LEAD-214.md), [LEAD-213](../leads.d/LEAD-213.md)), would strengthen it.
+- **Distributing alignment across a governed organization meets an
+  objection not yet answered.** [CLAIM-1390](../claims.d/CLAIM-1390.md) (interpretive, eight) is
+  objected to by the reading that distribution only relocates the
+  alignment problem ([CLAIM-1621](../claims.d/CLAIM-1621.md)). Experiments varying one governing
+  arrangement at a time ([LEAD-316](../leads.d/LEAD-316.md)) would bear on it.
+- **It leans on entries the record does not yet hold.** Availability
+  ([TERM-186](../terms.d/TERM-186.md), twenty-two resting on it), the debugger's test ([CASE-240](../cases.d/CASE-240.md),
+  nine), the contraction reading ([CLAIM-772](../claims.d/CLAIM-772.md), nine), one tangle in place
+  of a flood of papers ([CLAIM-1292](../claims.d/CLAIM-1292.md), eight), will engineering ([TERM-245](../terms.d/TERM-245.md),
+  seven), legible and productive form ([CLAIM-1258](../claims.d/CLAIM-1258.md), six), the settling
+  claims ([CLAIM-778](../claims.d/CLAIM-778.md), [CLAIM-785](../claims.d/CLAIM-785.md)), certificate and witness ([TERM-153](../terms.d/TERM-153.md),
+  [TERM-154](../terms.d/TERM-154.md)) and an absent response as evidence ([CLAIM-649](../claims.d/CLAIM-649.md)) each have
+  five or more resting on them. [CASE-240](../cases.d/CASE-240.md), [CLAIM-649](../claims.d/CLAIM-649.md) and [CLAIM-1292](../claims.d/CLAIM-1292.md) are
+  among the members proposed off this line. A status review would settle
+  whether the record holds the rest.
+- **Leads carried out wait on a ruling, and self-improvement is shown
+  only in simulation.** The census of filing by contributor ([LEAD-122](../leads.d/LEAD-122.md),
+  [CASE-372](../cases.d/CASE-372.md)) and the improver comparison ([LEAD-140](../leads.d/LEAD-140.md), [CASE-348](../cases.d/CASE-348.md)) are carried
+  out and still Open; better improvement without losing failure
+  detection is shown in a simulation, not a working collective
+  ([QUESTION-457](../questions.d/QUESTION-457.md)).
 
 ## What is open
 
@@ -238,9 +277,8 @@ decision census to it is rejected ([ARG-266](../arguments.d/ARG-266.md)).
   census was coded by an instance of the same model that files.
 - **Reading the type-theoretic sources** the specification account states
   from memory ([LEAD-215](../leads.d/LEAD-215.md)).
-- **A status review** of the fifteen promotion candidates and seven derived
-  claims, and the owner's ruling on leads carried out but still Open
-  ([LEAD-122](../leads.d/LEAD-122.md), [LEAD-140](../leads.d/LEAD-140.md), [LEAD-199](../leads.d/LEAD-199.md)).
+- **The status review and the rulings** "Where it is weak" names
+  ([LEAD-122](../leads.d/LEAD-122.md), [LEAD-140](../leads.d/LEAD-140.md)); [LEAD-199](../leads.d/LEAD-199.md), the revision count, is done.
 
 ## Where to read more
 

@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmpp8tyj
 title: 'Organizational affect'
-version: 2
+version: 3
 date: '2026-11-29'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The owner's correction
+    (CLAIM-1411) is no longer counted among the objections the valence
+    account waits on, since its concession is written into TERM-076 and
+    CLAIM-440.
 tags:
 - emotion-and-affect
 - social-ontology
@@ -25,7 +34,7 @@ bears_on:
 - QUESTION-053
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-437, CLAIM-441, CLAIM-468, CLAIM-1411, CLAIM-439, TERM-082, CLAIM-1583 — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
-<!-- pattern-ok-file: retired-citations CLAIM-440, CLAIM-1471, CLAIM-1474, CLAIM-1489, CLAIM-1482, CLAIM-1492, CLAIM-1518, CLAIM-1566 — Proposed; the claims the summary reports, cited where it reports them -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, CLAIM-1471, CLAIM-1474, CLAIM-1489, CLAIM-1482, CLAIM-1492, CLAIM-1518, CLAIM-1566, CLAIM-1512, CLAIM-505 — Proposed; the claims the summary reports, cited where it reports them or names them as where the line is weak -->
 <!-- pattern-ok-file: retired-citations TERM-076, TERM-209, TERM-207, TERM-192, TERM-200 — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- pattern-ok-file: retired-citations SYNTHESIS-021, SYNTHESIS-131, SYNTHESIS-129, SYNTHESIS-130, SYNTHESIS-133, SYNTHESIS-020, SYNTHESIS-132, THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
 
@@ -42,7 +51,7 @@ if it can.
 ## Where it has got to
 
 The record's answer is a chain of ideas. Its root is held; much of
-the rest is Proposed (see "Its standing").
+the rest is Proposed (see "Where it is weak").
 
 The chain starts from one thesis ([CLAIM-039](../claims.d/CLAIM-039.md)): affect can be a
 functional property of an organized system ([TERM-074](../terms.d/TERM-074.md)). On this view,
@@ -93,35 +102,58 @@ Three further parts hang off this chain without feeding it:
   what a whole owes its parts;
 - how affect decides what an organization comes to know.
 
-## Its standing
+## Where it is weak
 
-A status review of the line on 2026-11-29 decided its load-bearing
-entries. The root thesis is now held ([CLAIM-039](../claims.d/CLAIM-039.md)), and so are action
-readiness as subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md)), cycling winning
-moves as nonintegrability ([CLAIM-451](../claims.d/CLAIM-451.md)), anxiety as governance-maintained
-([CLAIM-446](../claims.d/CLAIM-446.md)), the motivating perspective ([TERM-104](../terms.d/TERM-104.md)), the feed
-([TERM-197](../terms.d/TERM-197.md)), the case of corporate sanctions that ended ([CASE-405](../cases.d/CASE-405.md)) and
-four derivations whose steps were checked.
-
-The valence account is not, although the record argues from it more than
-from anything else in the line. Valence as goal-conduciveness ([TERM-076](../terms.d/TERM-076.md)),
-appraisal as negotiation among perspectives ([CLAIM-440](../claims.d/CLAIM-440.md)) and wanting and
-liking as perspective-relative ([CLAIM-437](../claims.d/CLAIM-437.md)) are Proposed on three
-unanswered objections: the case of flow ([CLAIM-441](../claims.d/CLAIM-441.md)), the intensity clause
-([CLAIM-468](../claims.d/CLAIM-468.md)), and the owner's own correction that where no contest was seen,
-valence is unobserved rather than undefined ([CLAIM-1411](../claims.d/CLAIM-1411.md)). The level
-account ([CLAIM-1471](../claims.d/CLAIM-1471.md)) rests on [CLAIM-437](../claims.d/CLAIM-437.md) and waits with it. Most of the
-rest of the line was filed in the last days of November 2026; where
-nothing yet argues from an entry, it stays Proposed until something does.
-Each entry kept Proposed says what holds it back.
-
-One objection reaches the root itself. Veit holds that hedonic valence is
-a felt state, so that an organization that feels nothing cannot have it.
-The root answers it for action readiness from Veit's own text, since he
-does not take evaluation as such to be felt. For hedonic valence the
-objection stands, and the answer the record asks for, an organizational
-account of what it is for a state to be felt in the phenomenal sense
-([QUESTION-560](../questions.d/QUESTION-560.md)), it does not yet hold.
+- **Its root is argued, and one objection to it stands.** That affect can
+  be a functional property of an organized system ([CLAIM-039](../claims.d/CLAIM-039.md)), which
+  everything else in the line assumes, is interpretive, with 34 entries
+  resting on it through the chain. Veit's identity of hedonic valence
+  with a felt state ([THEORY-101](../theory.d/THEORY-101.md)) is answered for action readiness from
+  his own text, not for hedonic valence, and the thesis itself is argued
+  in a work the record has not read. An organizational account of being
+  felt ([QUESTION-560](../questions.d/QUESTION-560.md)) would answer it; reading Veit first-hand on whether
+  action readiness can be had without hedonic valence ([LEAD-148](../leads.d/LEAD-148.md)) would
+  narrow it.
+- **The valence account it argues from most is not yet held.**
+  Goal-conduciveness valence ([TERM-076](../terms.d/TERM-076.md), 50 resting on it through the
+  chain), appraisal as negotiation among perspectives ([CLAIM-440](../claims.d/CLAIM-440.md), 28) and
+  wanting and liking as perspective-relative ([CLAIM-437](../claims.d/CLAIM-437.md), 21) are
+  load-bearing and Proposed, and the level account ([CLAIM-1471](../claims.d/CLAIM-1471.md), 9) rests
+  on them. Two objections are unanswered: the flow case ([CLAIM-441](../claims.d/CLAIM-441.md)),
+  whose exits need in-episode reports ([LEAD-054](../leads.d/LEAD-054.md)), and the intensity
+  clause ([CLAIM-468](../claims.d/CLAIM-468.md)), pressed by Carver's satisficing reading ([CLAIM-505](../claims.d/CLAIM-505.md)).
+  The owner's correction ([CLAIM-1411](../claims.d/CLAIM-1411.md)) is written into both. Answers to the
+  two, and then a status review, would settle them.
+- **Two objections to it are held.** An acyclic record can be the
+  artifact of a legibility regime that selects which contests are
+  recorded ([CLAIM-448](../claims.d/CLAIM-448.md)), and the potential tracks wanting, not liking
+  ([CLAIM-438](../claims.d/CLAIM-438.md)), both objecting to [CLAIM-440](../claims.d/CLAIM-440.md). The agenda model in which a
+  chair or a legibility regime controls which contests enter the record
+  ([LEAD-123](../leads.d/LEAD-123.md)) would show what the first costs the account.
+- **The wanting–liking evidence comes through its authors' reviews.** The
+  held empirical claim the valence account turns on ([CLAIM-438](../claims.d/CLAIM-438.md)) is grounded on
+  two reviews by the theory's own authors ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), the
+  second of which calls the evidence weak for behavioural addictions, and
+  on one model of valence ([LIT-1468](../literature.d/LIT-1468.md)). A primary dissociation study and an
+  outside replication ([LEAD-336](../leads.d/LEAD-336.md)) would strengthen it, and with it the
+  addiction part that builds on it.
+- **Action readiness and anxiety are readings.** Action readiness as
+  subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md), 21) is the owner's reading of
+  Frijda, and governance-maintained anxiety ([CLAIM-446](../claims.d/CLAIM-446.md), 15) a candidate
+  account of avoidance; both are interpretive. Running the self-protecting
+  sentry in full, with hidden state and evidence restriction ([LEAD-076](../leads.d/LEAD-076.md)),
+  would test the second.
+- **Curation and addiction are the newest parts, from two exchanges.**
+  Curation as resharing ([CLAIM-1512](../claims.d/CLAIM-1512.md), 11) and the feed as an affective
+  environment ([CLAIM-1518](../claims.d/CLAIM-1518.md), 12) are load-bearing and Proposed, and they
+  stand against each other on what the owner meant by "the affect of this
+  network". Addiction as a regime that reproduces its precedence
+  ([CLAIM-1566](../claims.d/CLAIM-1566.md)) rests on the same two reviews. The owner's reading of that
+  turn, the minimal feed model ([LEAD-325](../leads.d/LEAD-325.md)), and the hyper-palatability
+  studies ([LEAD-322](../leads.d/LEAD-322.md)) would strengthen them.
+- **What affect is, as a kind, is open** ([QUESTION-544](../questions.d/QUESTION-544.md)): five candidate
+  answers, none chosen. The chain is written to hold on any answer, but
+  the line cannot say it has answered its question until one is.
 
 ## What is open
 
@@ -144,10 +176,8 @@ answered its question.
 
 ## What would move it next
 
-- **Answers to three objections.** The valence account, and the level
-  account with it, wait on the flow case ([CLAIM-441](../claims.d/CLAIM-441.md)), the intensity clause
-  ([CLAIM-468](../claims.d/CLAIM-468.md)) and the owner's correction ([CLAIM-1411](../claims.d/CLAIM-1411.md)), the last of
-  which is the owner's to adopt.
+- **Answers to the two objections** the valence account waits on, as
+  "Where it is weak" names them.
 - **Reading.** The works the newest parts rest on have been identified
   but not read: the hyper-palatability studies, a recent review of
   incentive sensitization, and the I-PACE model of behavioural

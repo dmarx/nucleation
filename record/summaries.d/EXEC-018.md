@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmpqfgap
 title: 'Rightful power: restriction, answerability and rights'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: CLAIM-737 and the general
+    constitutional claims are no longer called offered, dmarx/nucleation#920
+    is merged, and the status review asked for in what would move it next
+    is narrowed to the two load-bearing Proposed entries.
 tags:
 - ethics
 - society-and-governance
@@ -25,7 +34,7 @@ bears_on:
 - QUESTION-485
 - QUESTION-486
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-734, ARG-203, CLAIM-913, CLAIM-911, CLAIM-912, ARG-118, CLAIM-750, CLAIM-1274, CLAIM-1254, CLAIM-1315, CLAIM-1295, CLAIM-1294, ARG-260, CLAIM-1398, CLAIM-1457, CLAIM-1359 — Proposed; entries the summary reports, cited where it reports them -->
+<!-- pattern-ok-file: retired-citations CLAIM-734, ARG-203, CLAIM-913, CLAIM-911, CLAIM-912, ARG-118, CLAIM-750, CLAIM-1274, CLAIM-1254, CLAIM-1315, CLAIM-1295, CLAIM-1294, ARG-260, CLAIM-1398, CLAIM-1457, CLAIM-1359, CLAIM-1648, CLAIM-1635, CLAIM-1894 — Proposed; entries the summary reports, cited where it reports them -->
 <!-- pattern-ok-file: retired-citations ARG-258, ARG-259 — Rejected; arguments the summary reports as rejected -->
 
 # EXEC-018: Rightful power: restriction, answerability and rights
@@ -54,7 +63,7 @@ line was set beside dependence-and-domination, whose entries it shares.
 **Restricting is one judgment, the authority to restrict another.** The
 line's first answer, a model's, is that a capability should be limited
 and that a given party may limit it are separate conclusions on
-separate grounds ([CLAIM-737](../claims.d/CLAIM-737.md), offered as the answer to [QUESTION-478](../questions.d/QUESTION-478.md)). The
+separate grounds ([CLAIM-737](../claims.d/CLAIM-737.md), the answer to [QUESTION-478](../questions.d/QUESTION-478.md)). The
 power to restrict is itself a capability, whose legitimacy turns on how
 it is bounded and answerable, not on whether the limit is right. A
 capability here decomposes into competence, exercise, authority and
@@ -144,7 +153,7 @@ the line to constitutional design. The owner held that the record's
 framework can say what is deficient in originalist, unitary-executive
 and conservative theories ([CLAIM-1274](../claims.d/CLAIM-1274.md)), each failing its own rationale
 ([CLAIM-1250](../claims.d/CLAIM-1250.md)); they locate authority in three different places
-([CLAIM-1254](../claims.d/CLAIM-1254.md)). The general claims are offered: fidelity to a founding
+([CLAIM-1254](../claims.d/CLAIM-1254.md)). The general claims are that fidelity to a founding
 specification can coexist with drift ([CLAIM-1255](../claims.d/CLAIM-1255.md)), unity of activity is
 not unity of authority ([CLAIM-1220](../claims.d/CLAIM-1220.md)), and preserving a structure does not
 preserve its capacities ([CLAIM-1253](../claims.d/CLAIM-1253.md)). Each application ([CLAIM-1315](../claims.d/CLAIM-1315.md),
@@ -172,26 +181,60 @@ part joins the line: it applies [CLAIM-737](../claims.d/CLAIM-737.md)'s split, b
 rightness and the authority to impose it, to objectives. No relation
 says so.
 
-## Its standing
+## Where it is weak
 
-Seven claims are held (Active), all interpretive, promoted at status
-reviews in November 2026: [CLAIM-703](../claims.d/CLAIM-703.md), [CLAIM-727](../claims.d/CLAIM-727.md), [CLAIM-725](../claims.d/CLAIM-725.md), [CLAIM-687](../claims.d/CLAIM-687.md),
-[CLAIM-716](../claims.d/CLAIM-716.md), [CLAIM-749](../claims.d/CLAIM-749.md) and [CLAIM-1033](../claims.d/CLAIM-1033.md). Two are objections, so the line
-holds its limits more firmly than its theses. Everything else is
-Proposed: offered, on evidence that is suggestive rather than settling.
-That includes the first answers to both root questions ([CLAIM-737](../claims.d/CLAIM-737.md) and
-[CLAIM-739](../claims.d/CLAIM-739.md)), which are a model's and await the owner. Two members are
-derived but not yet adopted, Proposed with demonstrated warrant:
-[CLAIM-741](../claims.d/CLAIM-741.md) (respecting a right is a property of policy) and [CLAIM-950](../claims.d/CLAIM-950.md)
-(the competence-restriction loop). Four Proposed entries have five or
-more resting on them, counted through the chain, and are the first
-candidates for promotion: optimization jurisdiction ([TERM-181](../terms.d/TERM-181.md),
-eighteen), jurisdiction rather than the objective setting what an
-optimizer can harm ([CLAIM-1400](../claims.d/CLAIM-1400.md), ten), the courier constructions
-([CASE-336](../cases.d/CASE-336.md), six) and paperclip maximizing already here ([CLAIM-1398](../claims.d/CLAIM-1398.md),
-five). The
-constitutional part waits on reading ([LEAD-253](../leads.d/LEAD-253.md)), and its objections are
-the assistant's from memory.
+- **Its most relied-on claims are interpretive and untested.** That
+  effective reach, not the objective, sets what an optimizer can harm
+  ([CLAIM-1400](../claims.d/CLAIM-1400.md), seventeen entries resting on it through the chain) and the
+  authorization claim beneath it ([CLAIM-1702](../claims.d/CLAIM-1702.md), eighteen) are argued, not
+  shown; A says so. [CLAIM-1400](../claims.d/CLAIM-1400.md) is under the objection that an adequately
+  specified objective could carry every requirement the organization
+  must meet ([CLAIM-1648](../claims.d/CLAIM-1648.md)), met only by A's own reply ([CLAIM-1622](../claims.d/CLAIM-1622.md)).
+  Measuring reach apart from harm, against incentive and capture
+  accounts ([LEAD-318](../leads.d/LEAD-318.md)), would test it.
+- **The line's centre is interpretive and comes from one exchange.**
+  Authority over a decision not carrying authority over its challenge
+  ([CLAIM-727](../claims.d/CLAIM-727.md), fourteen), satisfaction conditions not carrying warrant
+  ([CLAIM-725](../claims.d/CLAIM-725.md), thirteen) and manipulation creating a genuine obligation
+  ([CLAIM-703](../claims.d/CLAIM-703.md), ten) are A's, from "Assess Depp Heard Abuse", as are the
+  answers to both root questions ([CLAIM-737](../claims.d/CLAIM-737.md), [CLAIM-739](../claims.d/CLAIM-739.md)); A calls the
+  second "a schema, not an independent derivation". A documented case of
+  an actor controlling the terms of its own review, set against
+  [CLAIM-727](../claims.d/CLAIM-727.md)'s defeater, would give the centre evidence it lacks.
+- **Its tests of contractualism and of rights are stipulated cases.**
+  The line's most relied-on case ([CASE-336](../cases.d/CASE-336.md)) is a set of stipulated
+  constructions, and the readings drawn from it ([CLAIM-908](../claims.d/CLAIM-908.md), [CLAIM-909](../claims.d/CLAIM-909.md))
+  are interpretive; the three readings of the residual wrong ([CLAIM-911](../claims.d/CLAIM-911.md),
+  [CLAIM-912](../claims.d/CLAIM-912.md), [CLAIM-913](../claims.d/CLAIM-913.md)) object to one another, unresolved. Inalienability
+  ([CLAIM-720](../claims.d/CLAIM-720.md)) rests on one stipulated case ([CASE-286](../cases.d/CASE-286.md)). Working the
+  constructions through ([LEAD-033](../leads.d/LEAD-033.md)) and the owner's choice on [QUESTION-483](../questions.d/QUESTION-483.md)
+  would settle the first.
+- **The evidence on blame is one pilot and one incident.** That
+  postmortems rarely trace causes above the team ([CLAIM-905](../claims.d/CLAIM-905.md), empirical)
+  rests on one pilot coding ([CASE-335](../cases.d/CASE-335.md)) by one coder of the same model
+  family as the claim it tests, with domain and severity not held fixed.
+  The hypothesis it fits ([CLAIM-750](../claims.d/CLAIM-750.md)) is objected to as testing the wrong
+  unit ([CLAIM-1062](../claims.d/CLAIM-1062.md)), and the Tempe contrast ([CLAIM-1005](../claims.d/CLAIM-1005.md), one documented
+  case, [CASE-292](../cases.d/CASE-292.md)) as a contrast with the criminal law, not with blame
+  ([CLAIM-1033](../claims.d/CLAIM-1033.md)). A corpus coding, internal against independent ([LEAD-119](../leads.d/LEAD-119.md)),
+  and what reviews across incidents produce ([LEAD-457](../leads.d/LEAD-457.md)) would strengthen it.
+- **The constitutional objections are unread.** Each application
+  ([CLAIM-1315](../claims.d/CLAIM-1315.md), [CLAIM-1295](../claims.d/CLAIM-1295.md), [CLAIM-1294](../claims.d/CLAIM-1294.md)) is met by an objection stating the
+  defenders' position ([CLAIM-1301](../claims.d/CLAIM-1301.md), [CLAIM-1313](../claims.d/CLAIM-1313.md), [CLAIM-1266](../claims.d/CLAIM-1266.md)) from the
+  assistant's knowledge, grounded on works the record has not read.
+  Reading the defenders in their own words ([LEAD-253](../leads.d/LEAD-253.md)) would decide both.
+- **It leans on what the record does not yet hold.** Two Proposed
+  entries have five or more entries resting on them: paperclip
+  maximizing already here ([CLAIM-1398](../claims.d/CLAIM-1398.md), ten), which faces the rival that
+  some alignment risks are distinctively artificial ([CLAIM-1635](../claims.d/CLAIM-1635.md)) with no
+  reply on the record ([QUESTION-568](../questions.d/QUESTION-568.md)), and display advertising ignoring the
+  creator's standing ([CLAIM-1894](../claims.d/CLAIM-1894.md), five). A reply to the rival, and a status
+  review, would settle whether the record holds them.
+- **Its account of rights and of contest has no answer yet.** Where
+  legitimacy and adequacy come from ([QUESTION-485](../questions.d/QUESTION-485.md)), whether
+  institution-independent rights can serve as criteria ([QUESTION-486](../questions.d/QUESTION-486.md)),
+  and the limits on raising the cost of a constraint ([QUESTION-479](../questions.d/QUESTION-479.md)) are
+  open; the line has mechanisms for the last and no rule.
 
 ## What is open
 
@@ -209,9 +252,8 @@ the assistant's from memory.
 
 ## What would move it next
 
-- **A status review** of [CLAIM-737](../claims.d/CLAIM-737.md), [CLAIM-739](../claims.d/CLAIM-739.md), the four promotion
-  candidates ([TERM-181](../terms.d/TERM-181.md), [CLAIM-1400](../claims.d/CLAIM-1400.md), [CASE-336](../cases.d/CASE-336.md), [CLAIM-1398](../claims.d/CLAIM-1398.md)) and the two
-  derived claims, and the owner's choice on [QUESTION-483](../questions.d/QUESTION-483.md).
+- **A status review** of the two load-bearing Proposed entries named
+  under "Where it is weak", and the owner's choice on [QUESTION-483](../questions.d/QUESTION-483.md).
 - **Studies.** Code a corpus of postmortems, internal against
   independent ([LEAD-119](../leads.d/LEAD-119.md)); test whether corrective processes stay
   effective against the authority that funds them ([LEAD-280](../leads.d/LEAD-280.md));
@@ -240,7 +282,7 @@ description and questions state it. Lines hold several values, so a
 member about another line's subject as well keeps this one.
 
 **What was applied.** The line additions and links proposed were applied
-to Proposed and held entries in pull request [#920](https://github.com/dmarx/nucleation/issues/920), not yet merged:
+to Proposed and held entries in pull request [#920](https://github.com/dmarx/nucleation/issues/920), merged on 2026-12-02:
 
 - 10 lines added: rightful-power on eight entries that tell this line's
   story and lacked it ([TERM-129](../terms.d/TERM-129.md), [CLAIM-748](../claims.d/CLAIM-748.md), [CLAIM-740](../claims.d/CLAIM-740.md), [CLAIM-745](../claims.d/CLAIM-745.md),
