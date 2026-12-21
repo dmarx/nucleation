@@ -2607,8 +2607,6 @@ views:
   briefs-index:
     template: .claude/briefs/parts/index.md.j2
     output: docs/briefs/README.md
-site:
-  social_cards: false
 roles:
   scanned:
     scanned: true
