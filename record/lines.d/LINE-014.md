@@ -44,5 +44,5 @@ tell other lines' stories.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-005. Its
+The line told at length for a reader outside the record is [EXEC-005](../summaries.d/EXEC-005.md). Its
 questions and members are listed in the line's map.

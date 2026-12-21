@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   regulation as the governance of which organizations a system can attain, sustain and revise,
   not only of conduct within one; readiness under matched present performance, and identity
-  stabilization as filtering indexed to the timescales of demands; atlas scope 14 (ADR-146). The
+  stabilization as filtering indexed to the timescales of demands; atlas scope 14 ([ADR-146](../decisions.d/ADR-146.md)). The
   cost structure of what is realizable stays with realizability, slack with readiness
 ---
 
@@ -24,7 +24,7 @@ governs, what shape the space it acts on has, and what an institution would
 need in order to govern its own development. Its scope includes readiness
 under matched present performance, and identity stabilization as filtering
 indexed to the timescales of demands. It is scope 14 of the atlas
-(ADR-146).
+([ADR-146](../decisions.d/ADR-146.md)).
 
 The cost structure of what is realizable stays with `realizability`, and
 slack with `readiness`.
@@ -47,5 +47,5 @@ enough to be a candidate for promotion.
 
 ## Read more
 
-EXEC-004 tells the line at length for a reader outside the record. Every
+[EXEC-004](../summaries.d/EXEC-004.md) tells the line at length for a reader outside the record. Every
 entry filed under it is listed on the line's map.

@@ -11,8 +11,8 @@ summary: >-
   that does not establish what ought to persist, histories a present state does not show, a
   failure norm set by a system's own upkeep, and a bounded duty of answerability for the wrong
   beyond harm, with the routes by which an organization becomes normatively less informed; split
-  from will-organization (ADR-089). What wholes and parts owe each other, and what those who
-  govern an arrangement others depend on owe, is a line of its own (ADR-100)
+  from will-organization ([ADR-089](../decisions.d/ADR-089.md)). What wholes and parts owe each other, and what those who
+  govern an arrangement others depend on owe, is a line of its own ([ADR-100](../decisions.d/ADR-100.md))
 ---
 
 # LINE-003: Normative judgment about organizations
@@ -31,10 +31,10 @@ standpoint can still be objective about the standpoints themselves.
 From these the line grew a more practical question: what wrong an
 organization commits, beyond the harm it does, when it keeps that harm
 from being recognized, and by what routes it becomes less informed about
-what it owes. The line was split from `will-organization` (ADR-089).
+what it owes. The line was split from `will-organization` ([ADR-089](../decisions.d/ADR-089.md)).
 What wholes and parts owe each other, and what those who govern an
 arrangement others depend on owe, belong to `dependence-and-domination`
-(ADR-100).
+([ADR-100](../decisions.d/ADR-100.md)).
 
 ## Where it stands
 
@@ -51,5 +51,5 @@ its joints.
 
 ## Read more
 
-EXEC-021 tells the line at length for a reader outside the record. The
+[EXEC-021](../summaries.d/EXEC-021.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

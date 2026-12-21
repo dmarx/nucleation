@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   how an argument developed across stateless sessions settles into stable, addressable structure
   — what drifts, what anchors it, and what anchoring costs. What a record of it keeps, and the
-  record as its own apparatus, are lines of their own (ADR-082)
+  record as its own apparatus, are lines of their own ([ADR-082](../decisions.d/ADR-082.md))
 ---
 
 # LINE-009: Nucleating an argument
@@ -26,7 +26,7 @@ persists into an anchor that later structure can be built on.
 
 What a record of the argument keeps is a line of its own,
 `records-of-inquiry`, and so is the record as its own apparatus,
-`record-as-apparatus` (ADR-082).
+`record-as-apparatus` ([ADR-082](../decisions.d/ADR-082.md)).
 
 ## Where it stands
 
@@ -42,5 +42,5 @@ of its leads have been carried out and are still open.
 
 ## Read more
 
-EXEC-006 tells the line at length for a reader outside the record. The
+[EXEC-006](../summaries.d/EXEC-006.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

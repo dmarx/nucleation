@@ -41,5 +41,5 @@ is load-bearing.
 
 ## Read more
 
-EXEC-003 tells the line at length for a reader outside the record. The
+[EXEC-003](../summaries.d/EXEC-003.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

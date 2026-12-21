@@ -49,5 +49,5 @@ on reading.
 
 ## Read more
 
-EXEC-018 tells the line at length for a reader outside the record. The
+[EXEC-018](../summaries.d/EXEC-018.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

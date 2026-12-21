@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   the separable achievements of recognizing, making legible, acting on and correcting an error,
   and how the coupling of evidence, evaluation and authority decides whether a system can
-  correct itself; atlas scope 10 (ADR-146), first named as a candidate line at the synthesis
+  correct itself; atlas scope 10 ([ADR-146](../decisions.d/ADR-146.md)), first named as a candidate line at the synthesis
   review of 2026-11-23
 ---
 
@@ -23,7 +23,7 @@ being corrected, namely recognizing it, making it legible, acting on it and
 correcting it, and how the coupling of evidence, evaluation and authority
 decides whether a system can correct itself.
 
-It is scope 10 of the atlas (ADR-146), first named as a candidate line at
+It is scope 10 of the atlas ([ADR-146](../decisions.d/ADR-146.md)), first named as a candidate line at
 the synthesis review of 2026-11-23. The question it answers to, which
 channels from members keep an organized whole correctable, is filed on
 `distributed-agency`. It shares its one question of its own with
@@ -46,5 +46,5 @@ capacity is rejected. The line has no candidates for promotion.
 
 ## Read more
 
-EXEC-007 tells the line at length for a reader outside the record. Every
+[EXEC-007](../summaries.d/EXEC-007.md) tells the line at length for a reader outside the record. Every
 entry filed under it is listed on the line's map.

@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   what an apparatus of record-keeping makes determinate and how its grammar is fixed and revised
   through use — the record itself as the case; inquiry as specification in general is
-  learning-and-inquiry's; split from nucleating-argument (ADR-082)
+  learning-and-inquiry's; split from nucleating-argument ([ADR-082](../decisions.d/ADR-082.md))
 ---
 
 # LINE-011: The record as its own apparatus
@@ -30,7 +30,7 @@ detect failures in them? Does a shared, typed record help agents who hold
 different parts of the evidence integrate it? And what does such a record
 do to its keepers' perspectives? Inquiry as specification in general
 belongs to `learning-and-inquiry`, from which this line borrows its frame.
-The line was split from `nucleating-argument` (ADR-082).
+The line was split from `nucleating-argument` ([ADR-082](../decisions.d/ADR-082.md)).
 
 ## Where it stands
 
@@ -46,5 +46,5 @@ record as an atlas of charts over an inquiry.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-023. Its
+The line told at length for a reader outside the record is [EXEC-023](../summaries.d/EXEC-023.md). Its
 questions and members are listed in the line's map.

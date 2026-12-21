@@ -7,7 +7,7 @@ version: 1
 date: '2026-12-21'
 summary: >-
   how a perspective is organized, held and changed by an individual or a collective, and how an
-  organization of perspectives keeps or loses its identity; atlas scope 09 (ADR-146). What an
+  organization of perspectives keeps or loses its identity; atlas scope 09 ([ADR-146](../decisions.d/ADR-146.md)). What an
   organized whole is stays with distributed-agency
 ---
 
@@ -20,7 +20,7 @@ things: what counts as relevant to them, what counts as a reason, what they
 notice and what they pass over. The line asks how such a perspective is
 organized, how it is held and changed, by one person or by many, and how an
 organization of perspectives keeps its identity or loses it. It is scope 09
-of the atlas (ADR-146).
+of the atlas ([ADR-146](../decisions.d/ADR-146.md)).
 
 The prior question of what an organized whole is stays with
 `distributed-agency`, where the questions this line answers to were first
@@ -45,5 +45,5 @@ the perspective it is.
 
 ## Read more
 
-EXEC-020 tells the line at length for a reader outside the record. Every
+[EXEC-020](../summaries.d/EXEC-020.md) tells the line at length for a reader outside the record. Every
 entry filed under it is listed on the line's map.

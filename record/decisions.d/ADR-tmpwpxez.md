@@ -23,11 +23,11 @@ summary: >-
 ## Context
 
 A line of inquiry has been a term of the `lines` vocabulary in luria.yaml:
-a label and one sentence of blurb (ADR-032). Entries carry it in `line`,
-and the record's views read it: the map of a line (ADR-162), the readings
+a label and one sentence of blurb ([ADR-032](ADR-032.md)). Entries carry it in `line`,
+and the record's views read it: the map of a line ([ADR-162](ADR-162.md)), the readings
 by line, the current account. But a line has more to say than a sentence.
 It has a scope, neighbours it leaves things to, a history of splits
-(ADR-082, ADR-087, ADR-089, ADR-100) and a standing. The executive summary
+([ADR-082](ADR-082.md), [ADR-087](ADR-087.md), [ADR-089](ADR-089.md), [ADR-100](ADR-100.md)) and a standing. The executive summary
 (EXEC) tells a line at length to a reader outside it, but EXEC is a
 summary of where the line has got to, written for that reader, and it is
 superseded when it is rewritten. Nothing says, in one place the record
@@ -51,9 +51,9 @@ luria's mechanical migration.
    the three newest lines, which have no EXEC, from their maps. LINE
    documents are numbered when filed, not at promotion: the vocabulary
    reads its terms in number order, which is the order every view lists
-   lines in, so LINE-001 to LINE-027 keep the vocabulary's old order.
+   lines in, so [LINE-001](../lines.d/LINE-001.md) to [LINE-027](../lines.d/LINE-027.md) keep the vocabulary's old order.
 2. **The `lines` vocabulary is read off the LINE documents** (`source:
-   LINE`, luria's LU-ADR-156). Its label, blurb and alert stay; its
+   LINE`, luria's [LU-ADR-156](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-156.md)). Its label, blurb and alert stay; its
    terms move into the documents. No entry changes: `line` still holds
    slugs, and every check and view that read the vocabulary reads the
    same terms.

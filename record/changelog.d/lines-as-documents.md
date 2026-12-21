@@ -2,7 +2,7 @@
 
 - Lines of inquiry are documents: one LINE per line, in `record/lines.d`,
   saying what the line asks, what it leaves to its neighbours, where it
-  stands, and where to read more (ADR-tmpwpxez). The `lines` vocabulary is
+  stands, and where to read more ([ADR-tmpwpxez](record/decisions.d/ADR-tmpwpxez.md)). The `lines` vocabulary is
   read off them; entries keep their `line` values unchanged.
 
 ### Changed

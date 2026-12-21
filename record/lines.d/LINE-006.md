@@ -43,5 +43,5 @@ Most of the rest of the line was filed in the last days of November
 
 ## Read more
 
-EXEC-001 tells the line at length for a reader outside the record. The
+[EXEC-001](../summaries.d/EXEC-001.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

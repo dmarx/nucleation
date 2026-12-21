@@ -48,5 +48,5 @@ sheaf-theoretic headline did not survive as stated. Of its 316 claims,
 
 ## Read more
 
-EXEC-017 tells the line at length for a reader outside the record. The
+[EXEC-017](../summaries.d/EXEC-017.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

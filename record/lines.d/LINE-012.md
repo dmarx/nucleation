@@ -46,5 +46,5 @@ its extensions to bounded cognition and to production and consumption.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-002. Its
+The line told at length for a reader outside the record is [EXEC-002](../summaries.d/EXEC-002.md). Its
 questions and members are listed in the line's map.

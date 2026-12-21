@@ -7,7 +7,7 @@ version: 1
 date: '2026-12-21'
 summary: >-
   what organizes practical efficacy in an agent, and how that organization becomes precarious.
-  Normative judgment about organizations is a line of its own (ADR-089)
+  Normative judgment about organizations is a line of its own ([ADR-089](../decisions.d/ADR-089.md))
 ---
 
 # LINE-002: Will-organization
@@ -30,7 +30,7 @@ on this account, whose will it is when another party can shape it, and
 whether the account explains anything that control theory and
 executive-control research do not. Normative judgment about
 organizations is a line of its own, `organizational-normativity`
-(ADR-089).
+([ADR-089](../decisions.d/ADR-089.md)).
 
 ## Where it stands
 
@@ -48,5 +48,5 @@ organization.
 
 ## Read more
 
-EXEC-019 tells the line at length for a reader outside the record. The
+[EXEC-019](../summaries.d/EXEC-019.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

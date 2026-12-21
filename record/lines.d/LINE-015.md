@@ -9,7 +9,7 @@ summary: >-
   results that hold whatever any substantive line concludes — gluing and contextuality,
   comparison of experiments and probes, identifiability, conservation, and thresholds for naming
   a unit; held as a second line by the general results other lines borrow, so that setting a
-  substantive line aside does not retire them (ADR-040)
+  substantive line aside does not retire them ([ADR-040](../decisions.d/ADR-040.md))
 ---
 
 # LINE-015: Formal apparatus
@@ -25,7 +25,7 @@ contextuality, comparison of experiments and probes, identifiability,
 conservation, and thresholds for naming a unit. They hold whatever any
 substantive line concludes. Most of its members are carried here as a
 second line, beside the line that first needed them, so that setting a
-substantive line aside does not retire them (ADR-040).
+substantive line aside does not retire them ([ADR-040](../decisions.d/ADR-040.md)).
 
 It has no single root question but a family of them. Its working questions
 ask when the distinctions drawn by a declared family of probes agree with
@@ -46,5 +46,5 @@ assumptions, and each entry says what it does not show.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-015. Its
+The line told at length for a reader outside the record is [EXEC-015](../summaries.d/EXEC-015.md). Its
 questions and members are listed in the line's map.

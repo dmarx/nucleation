@@ -44,5 +44,5 @@ be given an organizational account.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-016. Its
+The line told at length for a reader outside the record is [EXEC-016](../summaries.d/EXEC-016.md). Its
 questions and members are listed in the line's map.

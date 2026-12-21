@@ -9,7 +9,7 @@ summary: >-
   what a constrained system can realize, reach, tell apart and become under computational and
   physical bounds — compatibility against reachability, budgeted composition of processes,
   finding against navigating, restricted and enriched Yoneda profiles, isomorphism against
-  persistence, with origami as the laboratory (ADR-073)
+  persistence, with origami as the laboratory ([ADR-073](../decisions.d/ADR-073.md))
 ---
 
 # LINE-018: Resource-bounded realizability and individuation
@@ -25,7 +25,7 @@ system can get there, whether it can afford to, whether it gets there
 reliably, and whether what it reaches lasts. Its scope is compatibility
 against reachability, budgeted composition of processes, finding against
 navigating, restricted and enriched Yoneda profiles, and isomorphism
-against persistence (ADR-073). Origami is its laboratory, because a crease
+against persistence ([ADR-073](../decisions.d/ADR-073.md)). Origami is its laboratory, because a crease
 pattern makes each of these separations visible.
 
 It has no single root question. Its oldest open questions ask who supplies
@@ -49,5 +49,5 @@ are mostly offered.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-008. Its
+The line told at length for a reader outside the record is [EXEC-008](../summaries.d/EXEC-008.md). Its
 questions and members are listed in the line's map.

@@ -13,7 +13,7 @@ summary: >-
   around a proxy for its good, and how arrangements and technologies widen or narrow the lives
   open to people. Whose a will is stays with authenticity, what organizes efficacy with
   will-organization, judging an organization with organizational-normativity, and a whole's
-  success against its members' good with distributed-agency (ADR-099)
+  success against its members' good with distributed-agency ([ADR-099](../decisions.d/ADR-099.md))
 ---
 
 # LINE-019: Flourishing and meaning in life
@@ -36,7 +36,7 @@ distortions when a life is organized around a proxy for its good. Whose a
 will is stays with `authenticity`, and what organizes efficacy with
 `will-organization`. Judging an organization stays with
 `organizational-normativity`, and a whole's success against its members'
-good with `distributed-agency`. The line was drawn under ADR-099.
+good with `distributed-agency`. The line was drawn under [ADR-099](../decisions.d/ADR-099.md).
 
 ## Where it stands
 
@@ -53,5 +53,5 @@ line's one candidate for promotion.
 
 ## Read more
 
-EXEC-009 tells the line at length for a reader outside the record. Every
+[EXEC-009](../summaries.d/EXEC-009.md) tells the line at length for a reader outside the record. Every
 entry filed under it is listed on the line's map.

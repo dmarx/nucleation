@@ -12,10 +12,10 @@ summary: >-
   part's hold; exploitation and domination are judged against a standard declared with the
   judgment; and those who control an arrangement others depend on owe accountability and
   justification that rise with how indispensable it has become and how durably their choices
-  narrow what is later open. "Organization" here is TERM-074's sense 1, a relational
+  narrow what is later open. "Organization" here is [TERM-074](../terms.d/TERM-074.md)'s sense 1, a relational
   arrangement, unless an entry says otherwise, and the bearers of obligations, agents or roles,
   are kept apart from the ground of the obligation; split from organizational-normativity
-  (ADR-100)
+  ([ADR-100](../decisions.d/ADR-100.md))
 ---
 
 # LINE-004: Wholes, parts and dependence
@@ -36,7 +36,7 @@ domination, by which standard.
 "Organization" here means a relational arrangement, which need not be an
 agent, unless an entry says otherwise. The bearers of an obligation,
 agents or roles, are kept apart from its ground. The line was split from
-`organizational-normativity` (ADR-100).
+`organizational-normativity` ([ADR-100](../decisions.d/ADR-100.md)).
 
 ## Where it stands
 
@@ -53,5 +53,5 @@ part gives a mechanism by which constraints erode without bad actors.
 
 ## Read more
 
-EXEC-014 tells the line at length for a reader outside the record. The
+[EXEC-014](../summaries.d/EXEC-014.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

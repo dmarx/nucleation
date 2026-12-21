@@ -10,7 +10,7 @@ summary: >-
   supplied upkeep that never becomes optional, supply that does the party's work and lowers the
   capacity it keeps, a savings buffer as a stock of time, dependency against division of labour
   by who supplies, and independence from what founded an organization against independence from
-  what feeds it; split from readiness (ADR-087)
+  what feeds it; split from readiness ([ADR-087](../decisions.d/ADR-087.md))
 ---
 
 # LINE-017: Withdrawing transient support
@@ -30,7 +30,7 @@ keeps, a savings buffer as a stock of time, dependency against division of
 labour by who supplies, and independence from what founded an
 organization against independence from what feeds it.
 
-The line was split from `readiness` (ADR-087).
+The line was split from `readiness` ([ADR-087](../decisions.d/ADR-087.md)).
 
 ## Where it stands
 
@@ -45,5 +45,5 @@ most of them interpretive.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-013. Its
+The line told at length for a reader outside the record is [EXEC-013](../summaries.d/EXEC-013.md). Its
 questions and members are listed in the line's map.

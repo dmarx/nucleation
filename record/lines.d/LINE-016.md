@@ -9,8 +9,8 @@ summary: >-
   what it takes to keep, reach and pay for capacities whose value lies in rare circumstances —
   readiness as response capability, slack and reconfiguration slack as different reserves, the
   resource threshold of a transition and its obstructions, and budget rules that remove options
-  no one chose to give up (ADR-073). When transient support can be withdrawn is a line of its
-  own (ADR-087)
+  no one chose to give up ([ADR-073](../decisions.d/ADR-073.md)). When transient support can be withdrawn is a line of its
+  own ([ADR-087](../decisions.d/ADR-087.md))
 ---
 
 # LINE-016: Readiness and slack
@@ -25,12 +25,12 @@ to pay for it, and why the usual ways of budgeting lose it. Its scope is
 readiness as response capability, slack and reconfiguration slack as
 different reserves, the resource threshold of a transition and its
 obstructions, and budget rules that remove options no one chose to give up
-(ADR-073). Its working questions ask under what funding rules allocating
+([ADR-073](../decisions.d/ADR-073.md)). Its working questions ask under what funding rules allocating
 by observed activity loses rare capabilities, and what evidence can tell a
 warranted reserve from wasteful redundancy.
 
 When transient support can be withdrawn is a line of its own,
-`transient-support` (ADR-087).
+`transient-support` ([ADR-087](../decisions.d/ADR-087.md)).
 
 ## Where it stands
 
@@ -46,5 +46,5 @@ interpretive claims carries the mechanism into other settings.
 
 ## Read more
 
-The line told at length for a reader outside the record is EXEC-022. Its
+The line told at length for a reader outside the record is [EXEC-022](../summaries.d/EXEC-022.md). Its
 questions and members are listed in the line's map.

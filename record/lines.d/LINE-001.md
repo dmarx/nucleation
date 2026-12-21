@@ -45,5 +45,5 @@ reviewed.
 
 ## Read more
 
-EXEC-010 tells the line at length for a reader outside the record. The
+[EXEC-010](../summaries.d/EXEC-010.md) tells the line at length for a reader outside the record. The
 line's map lists every entry filed under it.

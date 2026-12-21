@@ -10,7 +10,7 @@ summary: >-
   is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in
   an agent acting on it from outside — and what restores the evaluator; the integrating argument
   of the threads on false insight, sycophancy, shortcut learning, search and influence, and the
-  super-line over them, whose entries carry this line beside their own (ADR-155, as amended)
+  super-line over them, whose entries carry this line beside their own ([ADR-155](../decisions.d/ADR-155.md), as amended)
 ---
 
 # LINE-024: Gamed evaluators
@@ -27,7 +27,7 @@ The line asks this of five threads the record first filed apart: false
 insight, the sycophancy of language models, shortcut learning, search and
 the governing metrics it resembles, and influence. It is the super-line
 over them: every entry about one of the threads carries this line beside
-its own (ADR-155, as amended). So the line holds both the threads and the
+its own ([ADR-155](../decisions.d/ADR-155.md), as amended). So the line holds both the threads and the
 argument that joins them.
 
 ## Where it stands
@@ -47,5 +47,5 @@ All six of the line's questions are Open.
 
 ## Read more
 
-EXEC-012 tells the line at length for a reader outside the record. Every
+[EXEC-012](../summaries.d/EXEC-012.md) tells the line at length for a reader outside the record. Every
 entry filed under it is listed on the line's map.
