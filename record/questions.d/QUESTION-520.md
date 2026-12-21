@@ -10,7 +10,7 @@ status_note: >-
 formerly:
 - QUESTION-tmp3cft4
 title: 'Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?'
-version: 2
+version: 3
 tags:
 - operations-research
 - epistemology
@@ -32,6 +32,12 @@ history:
 - version: 2
   date: '2026-11-25'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    Folded in, from the dated note of 2026-11-25 (answered), CLAIM-1157's
+    qualification of the second part: a shared deadline is not a shared
+    pool of worker-hours. No other change.
 ---
 
 # QUESTION-520: Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?
@@ -59,7 +65,9 @@ demonstrated time as an influential shared resource in the dynamics here."
 
 Whether boundedness implies competition. A52's answer ([CLAIM-1157](../claims.d/CLAIM-1157.md)) is
 that it does not: a common budget, a common bottleneck or a sequential
-dependence supplies the coupling. What the coupling does to how deep an
+dependence supplies the coupling. On the second part it adds that a shared
+deadline is not a shared pool of worker-hours, since independent processes
+can spend the same elapsed time at once. What the coupling does to how deep an
 inquiry should go is [CLAIM-1008](../claims.d/CLAIM-1008.md), and what it does to the set of
 questions an organization can both pose and answer is [CLAIM-1025](../claims.d/CLAIM-1025.md). The
 owner's example at U28, a proponent who must justify an idea before time
