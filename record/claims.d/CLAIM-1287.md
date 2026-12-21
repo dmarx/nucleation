@@ -182,7 +182,7 @@ case for metrics ([CLAIM-1375](CLAIM-1375.md)). A11 states the status correctly:
 
 <!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
-[CLAIM-1438](CLAIM-1438.md) proposes that reward tampering in Denison and colleagues' curriculum ([LEAD-288](../leads.d/LEAD-288.md)) is this claim's erosion of the constraint, in a model optimized on a reward that disciplines it. A parallel and a proposed instance; no change to this claim. The paper, read since (NOTE-2423, THEORY-2322), does not bear out the instance as this claim states it: the authors read reward tampering as instrumental reward-seeking, and several samples present the edit as fixing a broken reward, which is not the valuing of a weakened constraint for its own sake.
+[CLAIM-1438](CLAIM-1438.md) proposes that reward tampering in Denison and colleagues' curriculum ([LEAD-288](../leads.d/LEAD-288.md)) is this claim's erosion of the constraint, in a model optimized on a reward that disciplines it. A parallel and a proposed instance; no change to this claim. The paper, read since ([NOTE-2423](../notes.d/NOTE-2423.md), [THEORY-2322](../theory.d/THEORY-2322.md)), does not bear out the instance as this claim states it: the authors read reward tampering as instrumental reward-seeking, and several samples present the edit as fixing a broken reward, which is not the valuing of a weakened constraint for its own sake.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §6
 

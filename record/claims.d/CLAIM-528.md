@@ -159,11 +159,11 @@ between two readings.
   the other side. Nothing here rests on that report. The diachronic
   constitution the record has read is causal by its authors' own
   statements: "a species of causation, i.e., constitutive causation"
-  (Jurgens and Kirchhoff 2019, LIT-3733, n. 9), and "between mere causes
+  (Jurgens and Kirchhoff 2019, [LIT-3733](../literature.d/LIT-3733.md), n. 9), and "between mere causes
   and constituent causes", with a constituent identified by an
   intervention that changes the experience (Kirchhoff and Kiverstein
-  2020, LIT-3729, pp. 8, 12). So it falls on reading 1 and is consistent
-  with this claim, the concession QUESTION-607 records; read
+  2020, [LIT-3729](../literature.d/LIT-3729.md), pp. 8, 12). So it falls on reading 1 and is consistent
+  with this claim, the concession [QUESTION-607](../questions.d/QUESTION-607.md) records; read
   synchronically, Jurgens and Kirchhoff's bet that mutual manipulation
   settles the constitutive relation (n. 12) is the view this claim
   denies. Neither concludes from its pairing of scale with time scale

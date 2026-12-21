@@ -123,7 +123,7 @@ in [NOTE-2450](../notes.d/NOTE-2450.md).
 
 ## Parallels
 
-- CASE-428: a contrast. Krier's reassurance that fitness criteria are "mediated by many layers of human approval, consumer demand, and legal liability" (p. 17) meets a case, as A reports it and unverified, in which the firm shaped demand and the evidence of harm for decades and liability came late, demand engineered (CLAIM-1430's second rung): a question for the premise, not a finding against it.
+- [CASE-428](../cases.d/CASE-428.md): a contrast. Krier's reassurance that fitness criteria are "mediated by many layers of human approval, consumer demand, and legal liability" (p. 17) meets a case, as A reports it and unverified, in which the firm shaped demand and the evidence of harm for decades and liability came late, demand engineered ([CLAIM-1430](../claims.d/CLAIM-1430.md)'s second rung): a question for the premise, not a finding against it.
 - [CASE-432](../cases.d/CASE-432.md): a contrast: Krier relies on "human approval, consumer demand, and legal liability" to set the direction of selection (p. 17) and on iterative correction (p. 23); the case, as A reports it and unverified, is a regulated sector where dependence made correction too costly to come in time, which bears on the assumption that correction stays affordable as dependence grows.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read

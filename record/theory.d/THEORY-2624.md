@@ -135,5 +135,5 @@ treatment" carries the perspective (§4, p. 210).
 
 ## Parallels
 
-- CLAIM-491: the paper gives the same contrast as that claim's note of 2026-10-29 "team reasoners and team benefactors", from Bacharach, but defines the team reasoner by profile selection and a change of the subject of intention (§6, p. 214), not by self-transformation; that reasoner need not "have a conception of the collective in any important sense" (§6, p. 214). Nothing on whose good either one aims at. Background.
+- [CLAIM-491](../claims.d/CLAIM-491.md): the paper gives the same contrast as that claim's note of 2026-10-29 "team reasoners and team benefactors", from Bacharach, but defines the team reasoner by profile selection and a change of the subject of intention (§6, p. 214), not by self-transformation; that reasoner need not "have a conception of the collective in any important sense" (§6, p. 214). Nothing on whose good either one aims at. Background.
 - [CLAIM-030](../claims.d/CLAIM-030.md): background. Petersson works within mental individualism and sets group agents aside (fn. 3, p. 201); the nearest contact is that a member's intention resting on expectations of the others' parts can miss the profile a team reasoner selects (§3, p. 205).
