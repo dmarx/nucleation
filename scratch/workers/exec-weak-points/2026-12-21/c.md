@@ -70,3 +70,42 @@ Other corrections:
 Directive: added CLAIM-1047, CLAIM-1129, CLAIM-1206; removed none. Gloss extended to name them.
 
 Unsettled: LEAD-099 is Open though its run is filed (CLAIM-1047); left to the owner. The line now has 58 members against the twelve the old standing section counted; Membership's "all eleven" describes the review of the day and was left.
+
+## EXEC-024: What a record of inquiry keeps (version 2 → 3)
+
+Where it is weak (7):
+1. Motivating observation is the record's own history, no case grounds it: CLAIM-177 (38), empirical; outside coding with a non-same-model coder.
+2. Retention part on an ungrounded observation: CLAIM-1440 (18), empirical, nothing on the record; CLAIM-1403, TERM-186, CLAIM-1408 rest on it; LEAD-294, LEAD-295.
+3. Logical core demonstrated on constructed cases: CLAIM-294, CLAIM-300, CLAIM-293, CLAIM-299 on CASE-093, CASE-082, CASE-089, CASE-084; CLAIM-295 interpretive, objected to by CLAIM-293; LEAD-091 (CASE-091), QUESTION-108.
+4. Traceability argued on fictional cases: CLAIM-189, CLAIM-250 (5); CASE-086, CASE-090; CASE-318/CLAIM-881; LEAD-014.
+5. Manuscript-as-view and its objection both interpretive: CLAIM-178 (13) vs CLAIM-181 (11), answered by CLAIM-419 on one case (CASE-131); QUESTION-258.
+6. Gamed probes under a demonstrated objection with no ruling: CLAIM-266 (16) vs CLAIM-1127; LEAD-194.
+7. Load-bearing Proposed: TERM-186 (22), CLAIM-1403 (18), CLAIM-1408 (17), CLAIM-1292 (8); a status review; CLAIM-1389 vs CLAIM-1448, LEAD-338.
+
+Other corrections:
+- "The line's offered synthesis" (CLAIM-295, now Active) → "The line's synthesis".
+- Where to read more: "the offered conclusions CLAIM-189, CLAIM-250, CLAIM-295 and CLAIM-178" (three now Active) → "the conclusions drawn from them".
+- What would move it next: "A status review of CLAIM-178, CLAIM-1427 and CLAIM-1573" (the first two now Active) → the load-bearing Proposed members and the feed result (CLAIM-1573).
+- Membership: #920 "not yet merged" → merged on 2026-12-02.
+- version 3, history item added.
+
+Directive: unchanged; it already listed exactly the codes cited that are not in force (none added, none removed).
+
+Left as written: "offered as a distinction … (DISTINCTION-007, Proposed)" restates a status that is still true.
+
+## FILES
+
+- /home/user/nucleation/record/summaries.d/EXEC-019.md
+- /home/user/nucleation/record/summaries.d/EXEC-017.md
+- /home/user/nucleation/record/summaries.d/EXEC-020.md
+- /home/user/nucleation/record/summaries.d/EXEC-024.md
+
+New prose in all four is in bare codes; `luria link --fix` is still to run.
+
+## For the retro
+
+- Went right: a small script that reads each scheme's `citable` statuses from `luria.yaml` and compares them with a summary's directive. It was checked first against EXEC-006, where it agreed exactly, and then made every directive list exact by construction rather than by eye.
+- Went right: checking the PR state with the REST API (`gh api repos/…/pulls/920`). `gh pr view` is refused here (GraphQL).
+- Went wrong: a merged PR changes more than the "not yet merged" sentence. In EXEC-020, #920 had put the self thesis on the line, given the line questions of its own and made LEAD-331 advance CLAIM-1527, so three other sentences had gone false as well. I found them only on a second pass, by reading the PR's applied changes against the prose. The brief's list of correction kinds does not mention these knock-on effects.
+- Theory that was wrong: I took "What would move it next" items to be safe to compress into pointers. EXEC-017's status review of the eighteen derived members, and EXEC-019's of the seventeen demonstrated Proposed claims, had no counterpart in the new section, and dropping them lost a true item. I restored them with counts recomputed from the record (fifteen and eight). The old counts had drifted.
+- A run that was carried out leaves its LEAD Open: LEAD-099, and LEAD-081 (CLAIM-880 says its experiment ran as CASE-317). The "leads carried out and awaiting a ruling" category in {DATA} cannot see these, because it reads only the status.
