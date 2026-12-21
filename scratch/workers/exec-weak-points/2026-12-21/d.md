@@ -69,3 +69,45 @@ Other corrections:
 Directive: added none; removed none.
 
 Not settled: the six proposed drops in Membership are all still on the line, so left as they are.
+
+## EXEC-012: Gamed evaluators (v2 → v3)
+
+Where it is weak (8 bullets):
+1. Root interpretive, under a demonstrated objection: CLAIM-266 (16, one case CASE-041) objected to by CLAIM-1127; CLAIM-1443 (13) ChatGPT's hypothesis.
+2. Integrating claim has an unanswered counter: CLAIM-1393 (7) vs CLAIM-1441, CLAIM-1460; CLAIM-1441's defeater, the integrating defeater.
+3. Inside position rests on research not read: CLAIM-1374 (18) on THEORY-662 with unregistered insight research; CLAIM-1385 (6) on one review; LEAD-301, LEAD-299.
+4. Sycophancy under objection from its own reading: CLAIM-1387 (13), CLAIM-1446 (10) vs CLAIM-1966; CLAIM-1438 vs CLAIM-1363, ARG-269 unrun.
+5. Search thread interpretive, one result under demonstrated objection: CLAIM-1406 (23), CLAIM-1381 (16), CLAIM-1397 (9); CLAIM-1410 vs CLAIM-1655 (Active, demonstrated); LEAD-286, LEAD-311.
+6. Influence and co-created delusion on readings not done and constructed cases: CLAIM-1358 (12), CLAIM-1382 (15), CLAIM-1391 (5), CLAIM-868 on stipulated CASE-310/CASE-309; LEAD-309, LEAD-308, LEAD-038.
+7. Governing-metric and organizational claims interpretive: CLAIM-404 (19, stipulated CASE-123), CLAIM-1334 (16, CASE-151 alone), CLAIM-703 (10, unread paper); LEAD-074.
+8. Load-bearing Proposed (status review, integrating claim last): CLAIM-1406, TERM-261, CLAIM-1381, CLAIM-1382, CLAIM-1387, CLAIM-1358, CLAIM-1446, CLAIM-1397, CLAIM-1393, CLAIM-1385, CLAIM-1391.
+
+Other corrections:
+- What would move it next: LEAD-288 (drivers of sycophancy) is Done; dropped from the reading item, and the experiment item notes the reading is done and asks for an answer to the objection it produced (CLAIM-1966).
+- What would move it next: "status review of the thirteen load-bearing entries" → the load-bearing entries the new section names (CLAIM-1374, CLAIM-1334 and DISTINCTION-001 are now Active; TERM-261 is new); reading, experiment and defeater items point at the new section.
+- Membership: dmarx/nucleation#920 "not yet merged" → merged on 2026-12-02.
+- The four retired-citations directives merged into one (one of them had a malformed leading comma).
+
+Directive: added CLAIM-1127, CLAIM-1966, TERM-261; removed none.
+
+Not settled:
+- "(CLAIM-1387, the line's one empirical claim)" in Where it has got to: CLAIM-1966 (empirical) is now on the line too; not a status correction, left.
+- "Seventeen entries rest on it" (CLAIM-266) in Where it has got to: the data counts 16; left.
+- "Links not yet applied" in Membership: not checked against the record.
+
+## FILES
+
+- /home/user/nucleation/record/summaries.d/EXEC-005.md
+- /home/user/nucleation/record/summaries.d/EXEC-007.md
+- /home/user/nucleation/record/summaries.d/EXEC-011.md
+- /home/user/nucleation/record/summaries.d/EXEC-012.md
+
+The new "Where it is weak" sections, and the lines of "What would move it next" I rewrote, carry bare codes; the lead's `luria link --fix` will link them.
+
+## For the retro
+
+- Went right: a small script computing each directive from the scheme's own `citable` group in `luria.yaml` made "added/removed" mechanical and matched EXEC-006's practice (Answered questions and Done leads not excused). The brief's wording "questions that are not Open" is stricter than the lint's citable group (Open, Answered); I followed the lint and EXEC-006, and the brief may want rewording.
+- Went wrong: my first new section (EXEC-005) came out with full link targets, copied from the linked prose I had been reading, against "write bare codes". I caught it by grepping the file and stripped them with a regex; checking for `](../` after each write is a cheap guard worth adding to the brief.
+- Went wrong: a history-insertion helper put the new item at the top of the list on its first use (its pattern matched the `- version:` line); caught on reading the frontmatter back, fixed before the other three.
+- Theory that turned out wrong: I expected "leads carried out and awaiting a ruling" to be Done leads, as in EXEC-006's wording; in EXEC-006 those leads are Open, and the Done ones here were closed at the owner's word of 2026-12-09 ("promotes nothing"). So Done leads went into the corrections (EXEC-005's LEAD-052 and LEAD-175, EXEC-012's LEAD-288) and not into a "waiting on a ruling" bullet.
+- Several git commands in the worker worktree were refused once with "repeat the identical call"; repeating worked. It cost retries, not work.
