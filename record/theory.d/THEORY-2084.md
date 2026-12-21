@@ -55,8 +55,8 @@ full data. Pretraining and unlabelled data are not counted as cost.
 
 ## Parallels
 
-- THEORY-2006: full fine-tuning at an aggressive rate loses the pretrained benefit and a gentler schedule keeps it; pretraining length is not varied (no page in the note; NOTE-2141).
-- THEORY-2045: The same measure, labels needed to reach a level, met by transfer rather than by choosing which examples to label.
+- [THEORY-2006](THEORY-2006.md): full fine-tuning at an aggressive rate loses the pretrained benefit and a gentler schedule keeps it; pretraining length is not varied (no page in the note; [NOTE-2141](../notes.d/NOTE-2141.md)).
+- [THEORY-2045](THEORY-2045.md): The same measure, labels needed to reach a level, met by transfer rather than by choosing which examples to label.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
 <!-- pattern-ok-file: retired-citations THEORY-2059 — Proposed or newly filed; cited from the readings of 2026-11-19 -->

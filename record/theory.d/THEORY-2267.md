@@ -90,4 +90,4 @@ regulator; see the NOTE.
 
 ## Parallels
 
-- CLAIM-711: the content-neutral regulations are standing rules set in advance, with triggers that delay what they catch and leave the rest alone (pp. 437–42), the shape the claim describes. They are justified by the deliberation they allow, not by interruptibility, and no test is reported. Background, not evidence.
+- [CLAIM-711](../claims.d/CLAIM-711.md): the content-neutral regulations are standing rules set in advance, with triggers that delay what they catch and leave the rest alone (pp. 437–42), the shape the claim describes. They are justified by the deliberation they allow, not by interruptibility, and no test is reported. Background, not evidence.

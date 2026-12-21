@@ -99,9 +99,9 @@ criticality set by the readout).
 
 ## Parallels
 
-- ARG-148: unaveraged, critically slowed fluctuations push the optimum away from the transition, the opposite of CLAIM-814's readout noise. The study shows no bound on total capacity, so it does not bear on the argument's "redistribute, not raise" reading. Background and a contrast (no page in the note).
-- CLAIM-626: in a branching network read out over a finite window, critical slowing is the loss term: slowed fluctuations outlast the window and blur the discrimination of inputs, so the optimum sits below the transition; slowing that neither helps nor breaks a reduction but costs a finite-time observer confidence (no page in the note; NOTE-2259).
-- CASE-303: background: a branching network of the case's kind driven by Poisson input, its transition at λ = 1, using the subcritical regime for computation; nothing on the cascade-size distributions the case computes.
+- [ARG-148](../arguments.d/ARG-148.md): unaveraged, critically slowed fluctuations push the optimum away from the transition, the opposite of [CLAIM-814](../claims.d/CLAIM-814.md)'s readout noise. The study shows no bound on total capacity, so it does not bear on the argument's "redistribute, not raise" reading. Background and a contrast (no page in the note).
+- [CLAIM-626](../claims.d/CLAIM-626.md): in a branching network read out over a finite window, critical slowing is the loss term: slowed fluctuations outlast the window and blur the discrimination of inputs, so the optimum sits below the transition; slowing that neither helps nor breaks a reduction but costs a finite-time observer confidence (no page in the note; [NOTE-2259](../notes.d/NOTE-2259.md)).
+- [CASE-303](../cases.d/CASE-303.md): background: a branching network of the case's kind driven by Poisson input, its transition at λ = 1, using the subcritical regime for computation; nothing on the cascade-size distributions the case computes.
 
 ## Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read
 

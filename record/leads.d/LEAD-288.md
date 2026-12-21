@@ -5,8 +5,8 @@ formerly:
 - LEAD-tmp71xhs
 status_note: >-
   On 2026-12-09: marked Done at the owner's word, the triage of that date
-  finding its criterion met: all eight items read, among them LIT-3294 and
-  ARG-269. The Nature version of item 5 was not sought; further work would
+  finding its criterion met: all eight items read, among them [LIT-3294](../literature.d/LIT-3294.md) and
+  [ARG-269](../arguments.d/ARG-269.md). The Nature version of item 5 was not sought; further work would
   be a new lead.
 title: 'Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering'
 version: 2

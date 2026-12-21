@@ -4,11 +4,11 @@ status: Active
 formerly:
 - CLAIM-tmpumy4f
 status_note: >-
-  On 2026-10-28: promoted by the status review of that date (ADR-057):
-  CASE-015 and the terms it uses are Active, and no judgement data in the
+  On 2026-10-28: promoted by the status review of that date ([ADR-057](../decisions.d/ADR-057.md)):
+  [CASE-015](../cases.d/CASE-015.md) and the terms it uses are Active, and no judgement data in the
   record show fidelity verdicts behaving as an equivalence. Its one
-  objection, CLAIM-218, is aimed at the measure and is conceded in what the
-  claim does not say; the directed repair is CLAIM-259.
+  objection, [CLAIM-218](CLAIM-218.md), is aimed at the measure and is conceded in what the
+  claim does not say; the directed repair is [CLAIM-259](CLAIM-259.md).
 title: 'Pragmatic fidelity is graded, not equivalence'
 statement: >-
   Pragmatic fidelity is a graded, potentially asymmetric property of

@@ -99,4 +99,4 @@ the identity criteria, not the constraints, expose the error (p. 164).
 
 ## Parallels
 
-- CLAIM-195: a parallel. "Our identity judgements ultimately depend on our conceptualization of the world" (§2.2), and the method makes such choices "explicit" and checks their "logical consequences" without claiming them non-arbitrary, as the claim says of a claim's sameness.
+- [CLAIM-195](../claims.d/CLAIM-195.md): a parallel. "Our identity judgements ultimately depend on our conceptualization of the world" (§2.2), and the method makes such choices "explicit" and checks their "logical consequences" without claiming them non-arbitrary, as the claim says of a claim's sameness.

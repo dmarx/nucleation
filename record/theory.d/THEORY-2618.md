@@ -92,6 +92,6 @@ stopped with synthesis.
 
 ## Parallels
 
-- CLAIM-616: A material whose activity a gene circuit governs from within, a parallel to the claim's "a drive fixes where control lies".
-- CLAIM-597: A parallel, not a molecular instance: the active material becomes independent of its founding production, the gene expression that made the motors, but not of what feeds it; flow runs on a supplied energy stock and ends once it is spent, as the claim's decay on withdrawal predicts (no decay curve is plotted), and filaments and energy are never replaced from within. The authors frame it as programmable active matter.
-- CLAIM-603: a parallel, not evidence (the connection is the reader's). The material's energy and filaments are a one-way supply set at assembly, and when spent the activity ends with no turn to another source: the one-way supply the claim contrasts with reciprocity.
+- [CLAIM-616](../claims.d/CLAIM-616.md): A material whose activity a gene circuit governs from within, a parallel to the claim's "a drive fixes where control lies".
+- [CLAIM-597](../claims.d/CLAIM-597.md): A parallel, not a molecular instance: the active material becomes independent of its founding production, the gene expression that made the motors, but not of what feeds it; flow runs on a supplied energy stock and ends once it is spent, as the claim's decay on withdrawal predicts (no decay curve is plotted), and filaments and energy are never replaced from within. The authors frame it as programmable active matter.
+- [CLAIM-603](../claims.d/CLAIM-603.md): a parallel, not evidence (the connection is the reader's). The material's energy and filaments are a one-way supply set at assembly, and when spent the activity ends with no turn to another source: the one-way supply the claim contrasts with reciprocity.

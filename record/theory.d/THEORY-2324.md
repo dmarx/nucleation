@@ -38,5 +38,5 @@ Seventeen press and Reddit vignettes, coded informally. The authors flag the mis
 
 ## Parallels
 
-- TERM-027: a cultural-attractor account without the term: the history of technology in delusional content, content that follows each era's technology (pp. 6–8); CLAIM-1383 reads it so.
-- CLAIM-276: An analogy in a population of two: a user left "epistemically unmoored" from consensus reality while the model supplies coherence to chaotic input, coherence rising as fidelity falls; CLAIM-1419 applies the claim to that dyad.
+- [TERM-027](../terms.d/TERM-027.md): a cultural-attractor account without the term: the history of technology in delusional content, content that follows each era's technology (pp. 6–8); [CLAIM-1383](../claims.d/CLAIM-1383.md) reads it so.
+- [CLAIM-276](../claims.d/CLAIM-276.md): An analogy in a population of two: a user left "epistemically unmoored" from consensus reality while the model supplies coherence to chaotic input, coherence rising as fidelity falls; [CLAIM-1419](../claims.d/CLAIM-1419.md) applies the claim to that dyad.

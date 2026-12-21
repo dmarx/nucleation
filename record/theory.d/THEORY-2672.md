@@ -121,5 +121,5 @@ minimizing change in view" (p. 61).
 
 ## Parallels
 
-- CLAIM-300: Harman's closed inquiry is the claim's sufficiency in a mind: "it is no longer necessary to remember the reasons for the verdict, since the inquiry is now closed" (p. 50). Karen's withdrawn test report (pp. 33–35) is the lapse, whose cost, beliefs surviving their discredited evidence, Harman accepts. A parallel, no edge.
-- CLAIM-294: a parallel: Karen's case (pp. 33-35) has the claim's structure, the same current beliefs calling for different revisions with and without the remembered report behind them, as does the order of inference (pp. 59-60); Harman's conclusion differs from the claim's use: a bounded reasoner should revise without the missing state.
+- [CLAIM-300](../claims.d/CLAIM-300.md): Harman's closed inquiry is the claim's sufficiency in a mind: "it is no longer necessary to remember the reasons for the verdict, since the inquiry is now closed" (p. 50). Karen's withdrawn test report (pp. 33–35) is the lapse, whose cost, beliefs surviving their discredited evidence, Harman accepts. A parallel, no edge.
+- [CLAIM-294](../claims.d/CLAIM-294.md): a parallel: Karen's case (pp. 33-35) has the claim's structure, the same current beliefs calling for different revisions with and without the remembered report behind them, as does the order of inference (pp. 59-60); Harman's conclusion differs from the claim's use: a bounded reasoner should revise without the missing state.

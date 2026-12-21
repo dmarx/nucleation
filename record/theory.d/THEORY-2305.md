@@ -68,5 +68,5 @@ account, a postdiction.
 
 ## Parallels
 
-- CLAIM-758: pretraining always runs to convergence, so nothing on time course; but the scale of the weights after pretraining, which the pretraining objective does not see, decides whether fine-tuning can still pick out a sparse set of new or reused features (no page in the note; NOTE-2415).
-- CLAIM-675: a parallel in learning theory, not evidence. A pretrained network and a function-preserving rescaling of it have the same capabilities now and different later learning under fine-tuning (CLAIM-1043); it concerns a learner's own training, not support given to a party.
+- [CLAIM-758](../claims.d/CLAIM-758.md): pretraining always runs to convergence, so nothing on time course; but the scale of the weights after pretraining, which the pretraining objective does not see, decides whether fine-tuning can still pick out a sparse set of new or reused features (no page in the note; [NOTE-2415](../notes.d/NOTE-2415.md)).
+- [CLAIM-675](../claims.d/CLAIM-675.md): a parallel in learning theory, not evidence. A pretrained network and a function-preserving rescaling of it have the same capabilities now and different later learning under fine-tuning ([CLAIM-1043](../claims.d/CLAIM-1043.md)); it concerns a learner's own training, not support given to a party.

@@ -88,4 +88,4 @@ use it. It `corroborates` [CLAIM-769](../claims.d/CLAIM-769.md); [CLAIM-795](../
 
 ## Parallels
 
-- CLAIM-781: superstatistics rests on a separation of time scales, the inverse temperature changing on a scale "much larger than the relaxation time that the single cells need to reach local equilibrium" (p. 2). That is the claim's separation of rates between levels, in physics, with two levels and no tree. A parallel, no edge.
+- [CLAIM-781](../claims.d/CLAIM-781.md): superstatistics rests on a separation of time scales, the inverse temperature changing on a scale "much larger than the relaxation time that the single cells need to reach local equilibrium" (p. 2). That is the claim's separation of rates between levels, in physics, with two levels and no tree. A parallel, no edge.

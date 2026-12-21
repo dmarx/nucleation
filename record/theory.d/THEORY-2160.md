@@ -82,8 +82,8 @@ settings.
 
 ## Parallels
 
-- THEORY-967: the heads that later form the induction circuit begin to compose in LM2, "the foundations ... laid in advance of any measurable change in model outputs or attention patterns" (§6.2). That is groundwork before a visible change of role, which neither tests nor contradicts repurposing. A parallel, weak support at most.
-- THEORY-1275: background: the paper cites it as its only empirical precedent, transitions of SGD and the posterior "reflected as sudden changes in the estimated LLC" (§5), and extends the coefficient to stages of transformer training.
+- [THEORY-967](THEORY-967.md): the heads that later form the induction circuit begin to compose in LM2, "the foundations ... laid in advance of any measurable change in model outputs or attention patterns" (§6.2). That is groundwork before a visible change of role, which neither tests nor contradicts repurposing. A parallel, weak support at most.
+- [THEORY-1275](THEORY-1275.md): background: the paper cites it as its only empirical precedent, transitions of SGD and the posterior "reflected as sudden changes in the estimated LLC" (§5), and extends the coefficient to stages of transformer training.
 
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 

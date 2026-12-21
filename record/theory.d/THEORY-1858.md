@@ -46,4 +46,4 @@ Anything about business models, which the LIT for the book had attributed; the b
 
 ## Parallels
 
-- CLAIM-030: Lanier's treatment of that attribution to technology as dogma is an objection to the application to technology, not to the claim.
+- [CLAIM-030](../claims.d/CLAIM-030.md): Lanier's treatment of that attribution to technology as dogma is an objection to the application to technology, not to the claim.

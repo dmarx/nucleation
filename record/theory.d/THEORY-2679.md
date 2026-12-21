@@ -86,4 +86,4 @@ roles" (p. 21).
 
 ## Parallels
 
-- CLAIM-329: a parallel: formal reproduction, form without the parent's matter (pp. 14-15), is causal transmission without material continuity; the divide of persisting through turnover from reproducing something new (p. 20; LIT-4336, p. 58) places the claim's own divide, transmission against resemblance, within continuation.
+- [CLAIM-329](../claims.d/CLAIM-329.md): a parallel: formal reproduction, form without the parent's matter (pp. 14-15), is causal transmission without material continuity; the divide of persisting through turnover from reproducing something new (p. 20; [LIT-4336](../literature.d/LIT-4336.md), p. 58) places the claim's own divide, transmission against resemblance, within continuation.

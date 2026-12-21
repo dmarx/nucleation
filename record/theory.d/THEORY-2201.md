@@ -84,4 +84,4 @@ fluctuations. Each was open, and the data excluded it.
 
 ## Parallels
 
-- THEORY-2148: background: the GUE Tracy–Widom law the theorem gives at the edge of a sample covariance spectrum turns up in a growing interface, the local radius of a curved turbulent front distributed as GUE TW (skewness about 0.2241, kurtosis about 0.09345), with GOE for flat fronts (p. 3); the same distribution from a different object, nothing on the threshold or the outlier.
+- [THEORY-2148](THEORY-2148.md): background: the GUE Tracy–Widom law the theorem gives at the edge of a sample covariance spectrum turns up in a growing interface, the local radius of a curved turbulent front distributed as GUE TW (skewness about 0.2241, kurtosis about 0.09345), with GOE for flat fronts (p. 3); the same distribution from a different object, nothing on the threshold or the outlier.

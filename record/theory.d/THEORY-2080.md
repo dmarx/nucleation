@@ -55,4 +55,4 @@ on prior activity. No causal design.
 
 ## Parallels
 
-- CLAIM-613: the "better" and schism pairs are fork-like ("Politic was created because some users" disliked the rules of politics), yet users who try a "true" community become more active in the original, so such a fork is not exit there; nothing on efficacy (no page in the note; NOTE-2164).
+- [CLAIM-613](../claims.d/CLAIM-613.md): the "better" and schism pairs are fork-like ("Politic was created because some users" disliked the rules of politics), yet users who try a "true" community become more active in the original, so such a fork is not exit there; nothing on efficacy (no page in the note; [NOTE-2164](../notes.d/NOTE-2164.md)).

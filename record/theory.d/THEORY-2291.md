@@ -85,4 +85,4 @@ model held only with a large gap, which bears on the verdict of [LEAD-094](../le
 
 ## Parallels
 
-- CLAIM-481: in hierarchically modular networks the gaps between time scales come from the Laplacian spectrum of the modular structure, which is the claim's mechanism for a Laplacian flow, and they explain which states appear in which layer. A parallel, no edge (no page in the note).
+- [CLAIM-481](../claims.d/CLAIM-481.md): in hierarchically modular networks the gaps between time scales come from the Laplacian spectrum of the modular structure, which is the claim's mechanism for a Laplacian flow, and they explain which states appear in which layer. A parallel, no edge (no page in the note).

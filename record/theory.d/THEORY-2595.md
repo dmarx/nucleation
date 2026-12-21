@@ -96,4 +96,4 @@ about expressions inside an organization.
 
 ## Parallels
 
-- THEORY-663: a parallel for LEAD-313's question of honest and dishonest emotional signalling: a feigned anger display "naturally mean[s] anger and consequently express[es] it, whether or not anger is actually instantiated" (p. 177), and credibility rests on control precedence and reputational costs (pp. 180-181), a mechanism by which sham versions can be discounted.
+- [THEORY-663](THEORY-663.md): a parallel for [LEAD-313](../leads.d/LEAD-313.md)'s question of honest and dishonest emotional signalling: a feigned anger display "naturally mean[s] anger and consequently express[es] it, whether or not anger is actually instantiated" (p. 177), and credibility rests on control precedence and reputational costs (pp. 180-181), a mechanism by which sham versions can be discounted.

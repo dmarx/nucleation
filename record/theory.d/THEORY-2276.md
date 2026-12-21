@@ -76,4 +76,4 @@ oscillators, long-time motion off the manifold exists.
 
 ## Parallels
 
-- CLAIM-405: an illustration. Whether a population settles onto a low-dimensional state depends on the metric (yes in the frequency-weighted metric, no for the distribution itself); once the metric is fixed the verdict is settled and could have been false, as the claim says of a fixed criterion.
+- [CLAIM-405](../claims.d/CLAIM-405.md): an illustration. Whether a population settles onto a low-dimensional state depends on the metric (yes in the frequency-weighted metric, no for the distribution itself); once the metric is fixed the verdict is settled and could have been false, as the claim says of a fixed criterion.

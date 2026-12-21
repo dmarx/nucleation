@@ -86,4 +86,4 @@ is silent.
 
 ## Parallels
 
-- CLAIM-162: background: flow sampled at work, where the longer-run stake is present by design; it does not measure whether any interest is overridden, so it does not test the conjecture.
+- [CLAIM-162](../claims.d/CLAIM-162.md): background: flow sampled at work, where the longer-run stake is present by design; it does not measure whether any interest is overridden, so it does not test the conjecture.

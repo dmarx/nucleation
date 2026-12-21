@@ -79,8 +79,8 @@ shape with all the learning in outliers.
 
 ## Parallels
 
-- THEORY-813: a parallel. Learned structure appears only off the kernel regime, after a maximal-update step, not in random features.
-- THEORY-106: background. Its baseline is this random-features ridge model, the dashed initialization spectrum of Fig. 1; one maximal-update step turns it into a spiked random-features model whose bulk "is modified from the unspiked RF spectrum".
-- THEORY-2133: background. The step size η = Θ(d) is the maximal-update scaling, the regime in which THEORY-2133 says features are learned; the one-step theorem, a rank-one spike along the target in the first-layer weights, is a concrete instance of what is learned there.
-- CLAIM-832: after one large step the feature covariance's bulk grows "longer tails", which the authors tie to earlier observations that heavier tails emerge after feature learning, shown "in this particular instance" only. Background, no relation (no page in the note).
-- CLAIM-775: background. At the maximal-update step size, η = Θ(d), the bulk is reshaped, against finitely many spikes at Moniri and colleagues' smaller steps (LIT-3032): a parametrization allocating rates also sets the learned spectrum.
+- [THEORY-813](THEORY-813.md): a parallel. Learned structure appears only off the kernel regime, after a maximal-update step, not in random features.
+- [THEORY-106](THEORY-106.md): background. Its baseline is this random-features ridge model, the dashed initialization spectrum of Fig. 1; one maximal-update step turns it into a spiked random-features model whose bulk "is modified from the unspiked RF spectrum".
+- [THEORY-2133](THEORY-2133.md): background. The step size η = Θ(d) is the maximal-update scaling, the regime in which [THEORY-2133](THEORY-2133.md) says features are learned; the one-step theorem, a rank-one spike along the target in the first-layer weights, is a concrete instance of what is learned there.
+- [CLAIM-832](../claims.d/CLAIM-832.md): after one large step the feature covariance's bulk grows "longer tails", which the authors tie to earlier observations that heavier tails emerge after feature learning, shown "in this particular instance" only. Background, no relation (no page in the note).
+- [CLAIM-775](../claims.d/CLAIM-775.md): background. At the maximal-update step size, η = Θ(d), the bulk is reshaped, against finitely many spikes at Moniri and colleagues' smaller steps ([LIT-3032](../literature.d/LIT-3032.md)): a parametrization allocating rates also sets the learned spectrum.

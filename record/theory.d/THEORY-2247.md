@@ -54,4 +54,4 @@ not sufficient.
 
 ## Parallels
 
-- THEORY-1082: a parallel. The account's compatibility condition, phase around every cycle 0 mod 2π, is the linear, frustrated form of the nonlinear voltage law derived for the Kuramoto model on cell complexes, cycle sums of inverse sines equal to 2πz.
+- [THEORY-1082](THEORY-1082.md): a parallel. The account's compatibility condition, phase around every cycle 0 mod 2π, is the linear, frustrated form of the nonlinear voltage law derived for the Kuramoto model on cell complexes, cycle sums of inverse sines equal to 2πz.

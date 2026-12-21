@@ -44,4 +44,4 @@ The reading in [NOTE-1733](../notes.d/NOTE-1733.md); its key results are quoted 
 
 ## Parallels
 
-- THEORY-448: no bearing; ex vivo embryos are outside gestation.
+- [THEORY-448](THEORY-448.md): no bearing; ex vivo embryos are outside gestation.

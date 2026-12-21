@@ -64,9 +64,9 @@ and a one-layer Transformer. Pretraining length is never varied.
 
 ## Parallels
 
-- THEORY-2015: in both papers, how pretraining leaves the weights, not the pretraining loss, ranks the model after fine-tuning: there through the initialization's scales, here through weight decay. The mechanisms are not shown to be the same. A parallel (no page in the note).
-- QUESTION-236: background. The lazy, pretraining-dependent regime is fixed-feature transfer, optimal only when the fine-tuning task's features coincide with the pretrained ones; it does not settle the question.
-- THEORY-2025: a parallel: the lazy, pretraining-dependent regime is reuse with little adaptation, optimal under complete overlap of the fine-tuning task's features with the pretrained ones; an analogy, not evidence about MAML.
+- [THEORY-2015](THEORY-2015.md): in both papers, how pretraining leaves the weights, not the pretraining loss, ranks the model after fine-tuning: there through the initialization's scales, here through weight decay. The mechanisms are not shown to be the same. A parallel (no page in the note).
+- [QUESTION-236](../questions.d/QUESTION-236.md): background. The lazy, pretraining-dependent regime is fixed-feature transfer, optimal only when the fine-tuning task's features coincide with the pretrained ones; it does not settle the question.
+- [THEORY-2025](THEORY-2025.md): a parallel: the lazy, pretraining-dependent regime is reuse with little adaptation, optimal under complete overlap of the fine-tuning task's features with the pretrained ones; an analogy, not evidence about MAML.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
 <!-- pattern-ok-file: retired-citations THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->

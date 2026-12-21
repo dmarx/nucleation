@@ -91,4 +91,4 @@ arithmetic "is equivalent to Kleene's 1945-realizability".
 
 ## Parallels
 
-- CLAIM-783: part 6's witness argument has the shape of Kleene's existential clause, since the entry, with trivial realizers of the tests it passes, realizes "some version passes them all". A parallel to a demonstrated result, not support (no page in the note).
+- [CLAIM-783](../claims.d/CLAIM-783.md): part 6's witness argument has the shape of Kleene's existential clause, since the entry, with trivial realizers of the tests it passes, realizes "some version passes them all". A parallel to a demonstrated result, not support (no page in the note).

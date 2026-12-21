@@ -140,5 +140,5 @@ stress cases. Neither is tested against anything but intuition.
 
 ## Parallels
 
-- THEORY-575: background: Pham restricts her account to organized groups and sets aside larger and unorganized collectives (fn 2, p. 93; fn 3), so she neither uses nor tests the feature-group half.
-- CLAIM-1165: a parallel: a group may "evolve over time by adopting new goals" and persists "as long as there is still an overarching goal that remains" (p. 111, fn 39), with no account of the means by which goals are revised, which is where CLAIM-1165 locates identity.
+- [THEORY-575](THEORY-575.md): background: Pham restricts her account to organized groups and sets aside larger and unorganized collectives (fn 2, p. 93; fn 3), so she neither uses nor tests the feature-group half.
+- [CLAIM-1165](../claims.d/CLAIM-1165.md): a parallel: a group may "evolve over time by adopting new goals" and persists "as long as there is still an overarching goal that remains" (p. 111, fn 39), with no account of the means by which goals are revised, which is where [CLAIM-1165](../claims.d/CLAIM-1165.md) locates identity.

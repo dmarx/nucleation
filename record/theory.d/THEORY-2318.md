@@ -68,8 +68,8 @@ optimal".
 
 ## Parallels
 
-- CLAIM-754: an agent learns which targets to predict, 128 cumulants and discounts chosen only for their effect on one fixed main task, never pursued and never used to act. What a learner predicts can be learned, but this is not formulation of questions in the claim's inquiry-frontier sense. A parallel only (no page in the note).
-- THEORY-2305: empirical evidence that the choice of auxiliary target decides whether useful shared features form at all, in the multi-task setting the account treats; no account of which features are reused (no page in the note; NOTE-2427).
+- [CLAIM-754](../claims.d/CLAIM-754.md): an agent learns which targets to predict, 128 cumulants and discounts chosen only for their effect on one fixed main task, never pursued and never used to act. What a learner predicts can be learned, but this is not formulation of questions in the claim's inquiry-frontier sense. A parallel only (no page in the note).
+- [THEORY-2305](THEORY-2305.md): empirical evidence that the choice of auxiliary target decides whether useful shared features form at all, in the multi-task setting the account treats; no account of which features are reused (no page in the note; [NOTE-2427](../notes.d/NOTE-2427.md)).
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 

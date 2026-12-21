@@ -74,6 +74,6 @@ declared outputs, and the original is kept.
 
 ## Parallels
 
-- CLAIM-1403: Weiser weighs reusing earlier slicing work "at the expense of remembering the value of R for all slices" (p. 355): retention against reconstruction, named but not priced.
-- CLAIM-1427: a slice is a condensation exact for one declared family of observations and no other, "there is no way to guarantee that a slice will fail to halt whenever the original program fails to halt" (footnote 1, p. 353), safety relative to a declared family as in the claim; the merging of slices within 30 statements (p. 356) is a lossy condensation with no such condition.
-- CLAIM-1365: a parallel: a slice is a view for one purpose, and the original program keeps its standing.
+- [CLAIM-1403](../claims.d/CLAIM-1403.md): Weiser weighs reusing earlier slicing work "at the expense of remembering the value of R for all slices" (p. 355): retention against reconstruction, named but not priced.
+- [CLAIM-1427](../claims.d/CLAIM-1427.md): a slice is a condensation exact for one declared family of observations and no other, "there is no way to guarantee that a slice will fail to halt whenever the original program fails to halt" (footnote 1, p. 353), safety relative to a declared family as in the claim; the merging of slices within 30 statements (p. 356) is a lossy condensation with no such condition.
+- [CLAIM-1365](../claims.d/CLAIM-1365.md): a parallel: a slice is a view for one purpose, and the original program keeps its standing.

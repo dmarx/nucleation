@@ -2,8 +2,8 @@
 number: 171
 status: Done
 status_note: >-
-  On 2026-11-25: closed as Done in the recomputation pass of LEAD-252. The
-  lead's model is CLAIM-605, Active, as the audit of 2026-11-22 found, and
+  On 2026-11-25: closed as Done in the recomputation pass of [LEAD-252](LEAD-252.md). The
+  lead's model is [CLAIM-605](../claims.d/CLAIM-605.md), Active, as the audit of 2026-11-22 found, and
   nothing of the lead remains.
 formerly:
 - LEAD-tmpurgpv

@@ -79,5 +79,5 @@ over the spectrum; it was not.
 
 ## Parallels
 
-- THEORY-738: a parallel. Xu's suggested training origin for the unembedding's bottom band (after LIT-3011 and LIT-3013) is an implicit-geometry result of this account's family, odds among plausible next tokens staying finite while their separation grows in norm; untested by Xu.
-- THEORY-420: a parallel and a contrast: Xu cites THEORY-420's source for the same divergence of magnitude and consequence "inside the network", but removes a final-state component along the unembedding's least-amplified directions, whose singular values "decline smoothly" with no gap, so its effect rests on no outlier mechanism.
+- [THEORY-738](THEORY-738.md): a parallel. Xu's suggested training origin for the unembedding's bottom band (after [LIT-3011](../literature.d/LIT-3011.md) and [LIT-3013](../literature.d/LIT-3013.md)) is an implicit-geometry result of this account's family, odds among plausible next tokens staying finite while their separation grows in norm; untested by Xu.
+- [THEORY-420](THEORY-420.md): a parallel and a contrast: Xu cites [THEORY-420](THEORY-420.md)'s source for the same divergence of magnitude and consequence "inside the network", but removes a final-state component along the unembedding's least-amplified directions, whose singular values "decline smoothly" with no gap, so its effect rests on no outlier mechanism.

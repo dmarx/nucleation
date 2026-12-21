@@ -71,9 +71,9 @@ sufficient; the auxiliary system has to be found case by case.
 
 ## Parallels
 
-- QUESTION-218: in Wang and Slotine's networks the synchronized mode is a closed collective mode with its own dynamics, reached from any initial condition above a threshold; whether such a mode acts as a unit is not their question (no page in the note; NOTE-2096).
-- CASE-112: Which of two collective patterns a coupled pair settles into can be set by the sign of the coupling (§3.3), not only by a tilt between basins.
-- CLAIM-408: a parallel. The sign of the coupling selects synchrony or anti-synchrony, and oscillator death as a transition state "does not exist except when γ = 0" (§3.3): differentiation by sign, not by a bifurcation of basins.
-- THEORY-773: background. The partial contraction this account finds insufficient is Wang and Slotine's construction, and they grant "the overall system itself in general is not contracting" (p. 7); nothing bears on the O(ε) bounds.
-- THEORY-265: a parallel: high-density regions of a network synchronize fast and act as leaders for sparse ones (p. 23), the same within-module-first ordering in a deterministic setting.
-- THEORY-1070: a parallel: with no uncoupled dynamics the coupled system converges to the initial average (Ex. 4.7), the Laplacian consensus THEORY-1070 generalizes to sheaves.
+- [QUESTION-218](../questions.d/QUESTION-218.md): in Wang and Slotine's networks the synchronized mode is a closed collective mode with its own dynamics, reached from any initial condition above a threshold; whether such a mode acts as a unit is not their question (no page in the note; [NOTE-2096](../notes.d/NOTE-2096.md)).
+- [CASE-112](../cases.d/CASE-112.md): Which of two collective patterns a coupled pair settles into can be set by the sign of the coupling (§3.3), not only by a tilt between basins.
+- [CLAIM-408](../claims.d/CLAIM-408.md): a parallel. The sign of the coupling selects synchrony or anti-synchrony, and oscillator death as a transition state "does not exist except when γ = 0" (§3.3): differentiation by sign, not by a bifurcation of basins.
+- [THEORY-773](THEORY-773.md): background. The partial contraction this account finds insufficient is Wang and Slotine's construction, and they grant "the overall system itself in general is not contracting" (p. 7); nothing bears on the O(ε) bounds.
+- [THEORY-265](THEORY-265.md): a parallel: high-density regions of a network synchronize fast and act as leaders for sparse ones (p. 23), the same within-module-first ordering in a deterministic setting.
+- [THEORY-1070](THEORY-1070.md): a parallel: with no uncoupled dynamics the coupled system converges to the initial average (Ex. 4.7), the Laplacian consensus [THEORY-1070](THEORY-1070.md) generalizes to sheaves.

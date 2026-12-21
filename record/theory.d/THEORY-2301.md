@@ -65,4 +65,4 @@ the transitions themselves are not identified.
 
 ## Parallels
 
-- CLAIM-331: a parallel: slow behavioral states that bias fast movement are metastable basins in a transfer operator's slow eigenvectors, slowness as an operational mark of a behavioral level; where the gap between fast and slow rates is wide, a single-resolution analysis misses the slow level.
+- [CLAIM-331](../claims.d/CLAIM-331.md): a parallel: slow behavioral states that bias fast movement are metastable basins in a transfer operator's slow eigenvectors, slowness as an operational mark of a behavioral level; where the gap between fast and slow rates is wide, a single-resolution analysis misses the slow level.

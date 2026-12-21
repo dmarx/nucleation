@@ -74,4 +74,4 @@ correction when EA^κ log⁺A = ∞ (Kevei's own theorems).
 
 ## Parallels
 
-- LIT-3042: Gabaix's mechanism, Gibrat growth with a lower reflecting barrier, is of the max form X = AX ∨ B, for which Goldie's Theorem 5.2 as Kevei restates it (p. 4) gives P{X > x} ∼ c x^(−κ) with κ solving EA^κ = 1; Zipf's exponent 1 is then κ = 1. Kevei does not cite Gabaix; the link is the filer's.
+- [LIT-3042](../literature.d/LIT-3042.md): Gabaix's mechanism, Gibrat growth with a lower reflecting barrier, is of the max form X = AX ∨ B, for which Goldie's Theorem 5.2 as Kevei restates it (p. 4) gives P{X > x} ∼ c x^(−κ) with κ solving EA^κ = 1; Zipf's exponent 1 is then κ = 1. Kevei does not cite Gabaix; the link is the filer's.

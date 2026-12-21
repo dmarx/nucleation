@@ -42,4 +42,4 @@ One curriculum, one model family, two training algorithms and a mock reward file
 
 ## Parallels
 
-- CLAIM-1287: The authors read reward tampering as instrumental reward-seeking, and several samples present the edit as fixing a broken reward; that is not the valuing of a weakened constraint for its own sake that the claim describes.
+- [CLAIM-1287](../claims.d/CLAIM-1287.md): The authors read reward tampering as instrumental reward-seeking, and several samples present the edit as fixing a broken reward; that is not the valuing of a weakened constraint for its own sake that the claim describes.

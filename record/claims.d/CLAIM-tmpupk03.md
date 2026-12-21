@@ -36,17 +36,17 @@ defeated_if: >-
   edges than for claims without, under CASE-tmpupk02's definitions or a
   stricter definition of a touch.
 summary: >-
-  An undercutter of CLAIM-864's inference, not a denial of its count.
-  CLAIM-864 reads CASE-307's 1.45 as showing that accrued edges do not move
+  An undercutter of [CLAIM-864](CLAIM-864.md)'s inference, not a denial of its count.
+  [CLAIM-864](CLAIM-864.md) reads [CASE-307](../cases.d/CASE-307.md)'s 1.45 as showing that accrued edges do not move
   a claim's text out of the part still open to revision. Rerun on the
   record's full history, the count holds (1.50), but cited claims are
   touched 1.65 times as often, and per touch a substantive revision is no
   likelier on them (odds ratio 0.93, interval 0.77 to 1.10). Most of the
   extra touches are upkeep that the record writes onto the cited entry
   itself: converse relations, dated notes from readings and exchanges, and
-  membership in the works and lines that cite it (CASE-tmpupk02). A rate
+  membership in the works and lines that cite it ([CASE-tmpupk02](../cases.d/CASE-tmpupk02.md)). A rate
   per unit of time therefore measures attention, and attention follows
-  citation by construction. It bears on CLAIM-863, which speaks of revision
+  citation by construction. It bears on [CLAIM-863](CLAIM-863.md), which speaks of revision
   per audit, only in part: a touch is not an audit, since a written-back
   relation reads nothing. The owner suggested the mechanism, a preferential
   attachment that makes settled prose look constantly revised. The wording
@@ -58,7 +58,7 @@ summary: >-
 
 ## The claim
 
-CLAIM-864 takes CASE-307's rate of substantive revision per unit of time as the measure of how open a claim's text is. That rate is a product: touches per unit of time, times the chance that a touch revises. CASE-tmpupk02 separates the two. The first factor carries the whole excess: cited claims are touched 1.65 [1.57, 1.76] times as often at matched age. The second does not differ: a substantive revision is 5.3 % of touches on cited claims and 8.6 % on uncited ones, with an age-stratified odds ratio of 0.93 [0.77, 1.10]. So the count is what a record would show in which edges change nothing about a claim's openness and only draw more hands to it. It is also what one would show in which edges narrow openness a little and draw many more hands. It does not settle between them, and it does not show CLAIM-778's last clause false.
+[CLAIM-864](CLAIM-864.md) takes [CASE-307](../cases.d/CASE-307.md)'s rate of substantive revision per unit of time as the measure of how open a claim's text is. That rate is a product: touches per unit of time, times the chance that a touch revises. [CASE-tmpupk02](../cases.d/CASE-tmpupk02.md) separates the two. The first factor carries the whole excess: cited claims are touched 1.65 [1.57, 1.76] times as often at matched age. The second does not differ: a substantive revision is 5.3 % of touches on cited claims and 8.6 % on uncited ones, with an age-stratified odds ratio of 0.93 [0.77, 1.10]. So the count is what a record would show in which edges change nothing about a claim's openness and only draw more hands to it. It is also what one would show in which edges narrow openness a little and draw many more hands. It does not settle between them, and it does not show [CLAIM-778](CLAIM-778.md)'s last clause false.
 
 ## Why the touches follow citation
 
@@ -66,12 +66,12 @@ Most touches are not readings of the claim. The kinds that concentrate most on c
 
 - **Relation fields** (2.53): the converses `luria link --fix` writes on a target, such as `supports` from a source's `grounds` and `objected_by` from its `objects_to`.
 - **Dated notes** (2.30): a reading or exchange is noted on every entry it bears on (the file-reading brief's step 4).
-- **Membership** (2.25): a work or line that cites an entry adds it to `works` or `line` (ADR-178).
+- **Membership** (2.25): a work or line that cites an entry adds it to `works` or `line` ([ADR-178](../decisions.d/ADR-178.md)).
 
-Each grows with the number of citing entries by construction: preferential attachment in the workflow, not in the claims. Each touch is a moment when the file is open, and some of those moments become revisions at the base rate. The status review, which makes about a third of the substantive revisions, adds a second channel: ADR-057 ranks its worklist by transitive dependents.
+Each grows with the number of citing entries by construction: preferential attachment in the workflow, not in the claims. Each touch is a moment when the file is open, and some of those moments become revisions at the base rate. The status review, which makes about a third of the substantive revisions, adds a second channel: [ADR-057](../decisions.d/ADR-057.md) ranks its worklist by transitive dependents.
 
 ## What it does not say
 
 - It does not say cited claims settle. Per touch they are revised no more and perhaps a little less; the interval includes no difference.
-- It does not test CLAIM-863. A touch is not an audit, and the share of touches that read the claim is not measured.
+- It does not test [CLAIM-863](CLAIM-863.md). A touch is not an audit, and the share of touches that read the claim is not measured.
 - It does not say the upkeep is useless. It says where it is written, and that its placement inflates a measure the record used about itself.

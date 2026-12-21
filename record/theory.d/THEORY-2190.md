@@ -78,6 +78,6 @@ Representation Learning", ICML 2025 (PMLR 267), arXiv 2506.05826,
 
 ## Parallels
 
-- ARG-153: the aperture depends on the apex's radius (Eq. 11), and every cone holds only points farther out than its apex (CLAIM-860), which agrees that the cost of restriction is set by radius as well as by angle. Nothing on dimension (d = 128 throughout). A parallel, no edge.
-- THEORY-188: no bearing beyond the shared geometry: the Lorentz model for embeddings whose radius is read as certainty, where the account uses the hyperbolic disk to generate degree distributions and clustering (no page in the note).
-- LIT-850: background: the work is cited in the related work (§6) among efforts to align representations across models, beside backward-compatible training, the paper's own setting.
+- [ARG-153](../arguments.d/ARG-153.md): the aperture depends on the apex's radius (Eq. 11), and every cone holds only points farther out than its apex ([CLAIM-860](../claims.d/CLAIM-860.md)), which agrees that the cost of restriction is set by radius as well as by angle. Nothing on dimension (d = 128 throughout). A parallel, no edge.
+- [THEORY-188](THEORY-188.md): no bearing beyond the shared geometry: the Lorentz model for embeddings whose radius is read as certainty, where the account uses the hyperbolic disk to generate degree distributions and clustering (no page in the note).
+- [LIT-850](../literature.d/LIT-850.md): background: the work is cited in the related work (§6) among efforts to align representations across models, beside backward-compatible training, the paper's own setting.

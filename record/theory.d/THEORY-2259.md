@@ -91,7 +91,7 @@ with σ and τ has σ ∧ τ, inhabited by its value.
 
 ## Parallels
 
-- TERM-152: an ML type with its declared refinements is a layered specification in the term's sense. The declarations are stored specification, and their finiteness is what keeps checking decidable (p. 2). A parallel, no edge.
+- [TERM-152](../terms.d/TERM-152.md): an ML type with its declared refinements is a layered specification in the term's sense. The declarations are stored specification, and their finiteness is what keeps checking decidable (p. 2). A parallel, no edge.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
 <!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->

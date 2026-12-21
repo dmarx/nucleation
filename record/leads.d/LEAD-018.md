@@ -3,8 +3,8 @@ number: 18
 status: Done
 status_note: >-
   On 2026-12-09: marked Done at the owner's word, its criterion met by
-  derivation, construction or reading. Evidence: ARG-204 (for CLAIM-650) and
-  CLAIM-920, an objection to CLAIM-648. Neander 2017 and derived proper
+  derivation, construction or reading. Evidence: [ARG-204](../arguments.d/ARG-204.md) (for [CLAIM-650](../claims.d/CLAIM-650.md)) and
+  [CLAIM-920](../claims.d/CLAIM-920.md), an objection to [CLAIM-648](../claims.d/CLAIM-648.md). Neander 2017 and derived proper
   functions for artefacts remain unread, for a new lead if wanted.
 formerly:
 - LEAD-tmp0imlo

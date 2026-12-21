@@ -47,4 +47,4 @@ What remains open to someone who declines a technology. Kelly's measure is the a
 
 ## Parallels
 
-- CLAIM-030: a point of contact, not evidence. The technium's tendencies "outside of our wants", from self-reinforcing feedback, apply the claim's thesis to technology by analogy and assertion.
+- [CLAIM-030](../claims.d/CLAIM-030.md): a point of contact, not evidence. The technium's tendencies "outside of our wants", from self-reinforcing feedback, apply the claim's thesis to technology by analogy and assertion.

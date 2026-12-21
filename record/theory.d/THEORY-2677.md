@@ -67,4 +67,4 @@ too; seeding from effects is what frees it ([ARG-331](../arguments.d/ARG-331.md)
 
 ## Parallels
 
-- THEORY-380: a parallel: liveness stated as Datalog-style rules saturated to their least model (L4 §3), with Datalog implementations of program analysis cited.
+- [THEORY-380](THEORY-380.md): a parallel: liveness stated as Datalog-style rules saturated to their least model (L4 §3), with Datalog implementations of program analysis cited.

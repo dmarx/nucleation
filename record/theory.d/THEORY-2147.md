@@ -74,4 +74,4 @@ ground truth the method never saw, and in one domain it failed outright at
 
 ## Parallels
 
-- THEORY-1344: First Contact scores an interface by the information from a command to the state Δ steps later, and names the choice of Δ as its primary limit. Empowerment carries the same choice of horizon, which CLAIM-787 reads as the level at which influence is judged. A parallel, not evidence (no page in the note).
+- [THEORY-1344](THEORY-1344.md): First Contact scores an interface by the information from a command to the state Δ steps later, and names the choice of Δ as its primary limit. Empowerment carries the same choice of horizon, which [CLAIM-787](../claims.d/CLAIM-787.md) reads as the level at which influence is judged. A parallel, not evidence (no page in the note).

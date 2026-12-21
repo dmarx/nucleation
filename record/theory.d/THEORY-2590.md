@@ -76,4 +76,4 @@ being intrinsic pleasantness alone ([NOTE-2526](../notes.d/NOTE-2526.md), "Beari
 
 ## Parallels
 
-- CLAIM-162: background: flow taken as the challenge-skill quadrant, "the conditions that facilitate flow, rather than the actual experience of flow"; it does not measure whether any interest is overridden.
+- [CLAIM-162](../claims.d/CLAIM-162.md): background: flow taken as the challenge-skill quadrant, "the conditions that facilitate flow, rather than the actual experience of flow"; it does not measure whether any interest is overridden.

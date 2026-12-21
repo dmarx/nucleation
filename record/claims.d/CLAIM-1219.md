@@ -4,8 +4,8 @@ status: Superseded
 formerly:
 - CLAIM-tmp1nubb
 status_note: >-
-  On 2026-11-24: superseded by CLAIM-1270 at the owner's word on
-  duplicates: the two state one proposition, and CLAIM-1270 came first and
+  On 2026-11-24: superseded by [CLAIM-1270](CLAIM-1270.md) at the owner's word on
+  duplicates: the two state one proposition, and [CLAIM-1270](CLAIM-1270.md) came first and
   carries the separating case. This entry's six probes are now listed
   there.
 title: 'Implicit contracts can''t be read off behaviour'

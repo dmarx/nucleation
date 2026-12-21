@@ -106,5 +106,5 @@ formulas get their sense as problems.
 
 ## Parallels
 
-- TERM-152: a problem with many solutions is a partial specification of them, and an "inhaltslos" problem (p. 59) is one that no realization passes. How far a question is such a problem is weighed in ARG-245. A parallel, no edge.
-- TERM-153: logical and mathematical problems have "die spezielle Eigenschaft der Allgemeingültigkeit ihrer Lösungen" (p. 61), which is what a certificate is for; but Kolmogorov makes it a property of the domain, not a record kept with the solution.
+- [TERM-152](../terms.d/TERM-152.md): a problem with many solutions is a partial specification of them, and an "inhaltslos" problem (p. 59) is one that no realization passes. How far a question is such a problem is weighed in [ARG-245](../arguments.d/ARG-245.md). A parallel, no edge.
+- [TERM-153](../terms.d/TERM-153.md): logical and mathematical problems have "die spezielle Eigenschaft der Allgemeingültigkeit ihrer Lösungen" (p. 61), which is what a certificate is for; but Kolmogorov makes it a property of the domain, not a record kept with the solution.

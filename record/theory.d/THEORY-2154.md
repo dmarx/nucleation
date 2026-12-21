@@ -92,4 +92,4 @@ A review; what it reports, with its sources:
 
 ## Parallels
 
-- THEORY-742: background: the review names "parameter space compression" under coarse-graining as the reason continuum and renormalizable theories succeed (§V), which the account makes exact for Boltzmann families as a conditional covariance; the review gives no computation and does not treat the information a coarse-graining loses.
+- [THEORY-742](THEORY-742.md): background: the review names "parameter space compression" under coarse-graining as the reason continuum and renormalizable theories succeed (§V), which the account makes exact for Boltzmann families as a conditional covariance; the review gives no computation and does not treat the information a coarse-graining loses.

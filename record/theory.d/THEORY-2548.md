@@ -128,4 +128,4 @@ Krier (2026), [LIT-3580](../literature.d/LIT-3580.md), §4 (pp.14–19), read in
 
 ## Parallels
 
-- DISTINCTION-015: Krier works with two of the four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18). His "broad ambient authority" (p.23) is a case of reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction. A parallel, no edge.
+- [DISTINCTION-015](../distinctions.d/DISTINCTION-015.md): Krier works with two of the four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18). His "broad ambient authority" (p.23) is a case of reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction. A parallel, no edge.

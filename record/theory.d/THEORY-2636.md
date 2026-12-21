@@ -84,4 +84,4 @@ measured.
 
 ## Parallels
 
-- QUESTION-300: no direct bearing: continuity with one's own future self does not lead concern for future people over a year of panel waves, which says nothing on whether the concern is aimed at a self (no page in the note; NOTE-2494).
+- [QUESTION-300](../questions.d/QUESTION-300.md): no direct bearing: continuity with one's own future self does not lead concern for future people over a year of panel waves, which says nothing on whether the concern is aimed at a self (no page in the note; [NOTE-2494](../notes.d/NOTE-2494.md)).

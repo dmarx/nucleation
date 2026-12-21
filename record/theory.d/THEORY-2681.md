@@ -83,4 +83,4 @@ channels them and uses them to survive] ("El conflicto y la sociedad").
 
 ## Parallels
 
-- CLAIM-621: Luhmann, read through Gonnet, has conflicts serve "la continuación de la comunicación" through "la utilización del no" (Luhmann 1998: 350). Communication reproduced by its contest is the claim's expression kept in circulation by communities using it against one another, generalized to any communication. A parallel.
+- [CLAIM-621](../claims.d/CLAIM-621.md): Luhmann, read through Gonnet, has conflicts serve "la continuación de la comunicación" through "la utilización del no" (Luhmann 1998: 350). Communication reproduced by its contest is the claim's expression kept in circulation by communities using it against one another, generalized to any communication. A parallel.

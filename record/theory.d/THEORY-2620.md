@@ -89,4 +89,4 @@ replaced by successive small expectations judged at birth.
 
 ## Parallels
 
-- CLAIM-690: a parallel, not evidence for the claim's sorting: laws imposed on those who cannot choose strengthen their expectation, since the authorities "not only propose a legal framework, they also impose it. At the same time, they are able to modify it" (p. 12), and the authority "should then bear an important part of the risks" of changing it (p. 14): obligation through control of the terms, as in the claim's last clause, not through vulnerability.
+- [CLAIM-690](../claims.d/CLAIM-690.md): a parallel, not evidence for the claim's sorting: laws imposed on those who cannot choose strengthen their expectation, since the authorities "not only propose a legal framework, they also impose it. At the same time, they are able to modify it" (p. 12), and the authority "should then bear an important part of the risks" of changing it (p. 14): obligation through control of the terms, as in the claim's last clause, not through vulnerability.

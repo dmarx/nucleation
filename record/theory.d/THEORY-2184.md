@@ -85,4 +85,4 @@ optimisation "lead to linear preferential attachment" (§5.9).
 
 ## Parallels
 
-- NOTE-678: frames geometric and optimisation models as generating linear preferential attachment, a rival framing of the record's hyperbolic route, which is recorded on THEORY-188. Background, no edge (no page in the note).
+- [NOTE-678](../notes.d/NOTE-678.md): frames geometric and optimisation models as generating linear preferential attachment, a rival framing of the record's hyperbolic route, which is recorded on [THEORY-188](THEORY-188.md). Background, no edge (no page in the note).

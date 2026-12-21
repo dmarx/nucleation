@@ -152,7 +152,7 @@ out otherwise is only each case's verdict, and these are informal.
 
 ## Parallels
 
-- NOTE-458: a parallel reading. The chapter reads NOTE-458's individuality condition the same way, observer-independent, after Jonas, the agent "defining its environment for itself" (p. 40), and is a worked attempt at the social application NOTE-458 records Varela-style autonomy as allowing ("social habits"). (NOTE-2453 already says this.)
+- [NOTE-458](../notes.d/NOTE-458.md): a parallel reading. The chapter reads [NOTE-458](../notes.d/NOTE-458.md)'s individuality condition the same way, observer-independent, after Jonas, the agent "defining its environment for itself" (p. 40), and is a worked attempt at the social application [NOTE-458](../notes.d/NOTE-458.md) records Varela-style autonomy as allowing ("social habits"). ([NOTE-2453](../notes.d/NOTE-2453.md) already says this.)
 
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A25 §2
 

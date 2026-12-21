@@ -65,4 +65,4 @@ runs on the same self-reported well-being.
 
 ## Parallels
 
-- NOTE-1515: a parallel. Beneficence frustration correlates .81 with competence frustration, "noteworthy given that the items … don't have much content overlap" (p. 124): need measures that do not separate.
+- [NOTE-1515](../notes.d/NOTE-1515.md): a parallel. Beneficence frustration correlates .81 with competence frustration, "noteworthy given that the items … don't have much content overlap" (p. 124): need measures that do not separate.

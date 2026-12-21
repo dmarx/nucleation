@@ -123,6 +123,6 @@ the extended-mind model; the authors show they do not.
 
 ## Parallels
 
-- QUESTION-259: Background. Socially extended institutions are "built upon (constituted by) social interactions" and organized by task dependency, after Slors (p. 6); the paper says how such an institution is sustained, not how it comes to govern itself.
-- LIT-1721: a parallel. Both set interpersonal, non-substitutable relations against an impersonal model, León's mutual individualization against Gallagher and Petracca's relational trust (Nelson quoted, p. 14); neither cites the other.
-- TERM-066: background. The rating agencies' high ratings came from "organizational imbalances" and "an inadequate evaluation model" (p. 18): misplaced reliance on an evaluator, not evaluation driven by the party evaluated; no sense of capture is said to apply.
+- [QUESTION-259](../questions.d/QUESTION-259.md): Background. Socially extended institutions are "built upon (constituted by) social interactions" and organized by task dependency, after Slors (p. 6); the paper says how such an institution is sustained, not how it comes to govern itself.
+- [LIT-1721](../literature.d/LIT-1721.md): a parallel. Both set interpersonal, non-substitutable relations against an impersonal model, León's mutual individualization against Gallagher and Petracca's relational trust (Nelson quoted, p. 14); neither cites the other.
+- [TERM-066](../terms.d/TERM-066.md): background. The rating agencies' high ratings came from "organizational imbalances" and "an inadequate evaluation model" (p. 18): misplaced reliance on an evaluator, not evaluation driven by the party evaluated; no sense of capture is said to apply.

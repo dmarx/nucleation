@@ -76,4 +76,4 @@ risen as d fell. None did.
 
 ## Parallels
 
-- SYNTHESIS-120: the measured spectrum (exponent 1.04 over ranks 11 to 500) and the smoothness bound, strict and on the tail only, behind CLAIM-848's table leave the synthesis's use of the participation ratio unaffected. Background (no page in the note).
+- [SYNTHESIS-120](../syntheses.d/SYNTHESIS-120.md): the measured spectrum (exponent 1.04 over ranks 11 to 500) and the smoothness bound, strict and on the tail only, behind [CLAIM-848](../claims.d/CLAIM-848.md)'s table leave the synthesis's use of the participation ratio unaffected. Background (no page in the note).

@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmpgxgcj
 status_note: >-
   On 2026-12-09: marked Done at the owner's word, after the transfer
-  theorem was read and checked (CLAIM-2001); nothing remains in the lead.
+  theorem was read and checked ([CLAIM-2001](../claims.d/CLAIM-2001.md)); nothing remains in the lead.
 title: 'Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout''s reuse guarantee'
 version: 2
 history:

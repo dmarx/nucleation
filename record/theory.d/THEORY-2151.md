@@ -97,4 +97,4 @@ or the basis; it does not, in the annealed calculation.
 
 ## Parallels
 
-- THEORY-743: a parallel: statistical complexity identified with the entropy of the minimal compression of the past that keeps the predictive information, framed as an information bottleneck (§5.2, §6); THEORY-743's result that bottleneck optima coarsen the causal-state partition is the precise form of that sketch.
+- [THEORY-743](THEORY-743.md): a parallel: statistical complexity identified with the entropy of the minimal compression of the past that keeps the predictive information, framed as an information bottleneck (§5.2, §6); [THEORY-743](THEORY-743.md)'s result that bottleneck optima coarsen the causal-state partition is the precise form of that sketch.

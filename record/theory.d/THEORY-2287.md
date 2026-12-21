@@ -109,4 +109,4 @@ Neither happened.
 
 ## Parallels
 
-- CLAIM-279: "Differences in performance under specific conditions lead to tolerance of average performance differences" (p. 48), A46's point about complementary operators said of species; it concerns the coexistence of differentiated components, not whether a role is a regime or a kind, which is the claim's thesis.
+- [CLAIM-279](../claims.d/CLAIM-279.md): "Differences in performance under specific conditions lead to tolerance of average performance differences" (p. 48), A46's point about complementary operators said of species; it concerns the coexistence of differentiated components, not whether a role is a regime or a kind, which is the claim's thesis.

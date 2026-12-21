@@ -63,13 +63,13 @@ threshold tested in a deep network, necessity, or the discrete SGD case.
 
 ## Parallels
 
-- THEORY-981: learned structure is located in the architecture's symmetry plus noise, not in the data's, and "the interplay between symmetries in data and invariant sets" is left open (p. 10). A parallel.
-- THEORY-211: the same mechanism class, position-dependent gradient noise pulling dynamics toward low-noise sets, for permutation and sign symmetries rather than rescaling (no page in the note; NOTE-2127).
-- THEORY-209: a parallel. Stochastic collapse is defined as the divergence of the partition function of this account's modified loss (fn. 11).
-- QUESTION-164: a parallel. Noise-driven attraction toward symmetry-induced sets is shown for permutation and sign symmetries; the rescaling case the question asks about is not theirs.
-- THEORY-186: background. Extends deep linear analysis to stochastic gradient flow, where collapse keeps weak noisy singular modes from being learned (§6).
-- QUESTION-058: a parallel: one answer to where learned structure comes from is the parameterization's own symmetry plus gradient noise, which pulls units toward exact copies with no data symmetry; the sets are redundancies, not structure of the data.
-- THEORY-790: a parallel: the same mechanism class as stochastic collapse, applied to a different symmetry.
+- [THEORY-981](THEORY-981.md): learned structure is located in the architecture's symmetry plus noise, not in the data's, and "the interplay between symmetries in data and invariant sets" is left open (p. 10). A parallel.
+- [THEORY-211](THEORY-211.md): the same mechanism class, position-dependent gradient noise pulling dynamics toward low-noise sets, for permutation and sign symmetries rather than rescaling (no page in the note; [NOTE-2127](../notes.d/NOTE-2127.md)).
+- [THEORY-209](THEORY-209.md): a parallel. Stochastic collapse is defined as the divergence of the partition function of this account's modified loss (fn. 11).
+- [QUESTION-164](../questions.d/QUESTION-164.md): a parallel. Noise-driven attraction toward symmetry-induced sets is shown for permutation and sign symmetries; the rescaling case the question asks about is not theirs.
+- [THEORY-186](THEORY-186.md): background. Extends deep linear analysis to stochastic gradient flow, where collapse keeps weak noisy singular modes from being learned (§6).
+- [QUESTION-058](../questions.d/QUESTION-058.md): a parallel: one answer to where learned structure comes from is the parameterization's own symmetry plus gradient noise, which pulls units toward exact copies with no data symmetry; the sets are redundancies, not structure of the data.
+- [THEORY-790](THEORY-790.md): a parallel: the same mechanism class as stochastic collapse, applied to a different symmetry.
 
 ## Note of 2026-11-21: Amari, Park & Ozeki (2006) and Wei et al. (2008), read
 

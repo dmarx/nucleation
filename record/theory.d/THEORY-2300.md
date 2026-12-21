@@ -71,4 +71,4 @@ crises.
 
 ## Parallels
 
-- CLAIM-172: identical oscillators in an adaptive network, with no imposed groups, split by themselves into a mutually entrained cluster and a desynchronized group, the cluster carrying a collective frequency no member has alone; it does not test the claim's sufficiency (no page in the note).
+- [CLAIM-172](../claims.d/CLAIM-172.md): identical oscillators in an adaptive network, with no imposed groups, split by themselves into a mutually entrained cluster and a desynchronized group, the cluster carrying a collective frequency no member has alone; it does not test the claim's sufficiency (no page in the note).

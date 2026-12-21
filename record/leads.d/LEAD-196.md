@@ -3,7 +3,7 @@ number: 196
 status: Done
 status_note: >-
   On 2026-12-09: marked Done at the owner's word, its criterion met by
-  reading: LIT-3154, read, with CLAIM-1181 and ARG-236 ("They do"). Chesson
+  reading: [LIT-3154](../literature.d/LIT-3154.md), read, with [CLAIM-1181](../claims.d/CLAIM-1181.md) and [ARG-236](../arguments.d/ARG-236.md) ("They do"). Chesson
   1990 and 1994 still need copies, for a new lead if wanted.
 formerly:
 - LEAD-tmpzg55g

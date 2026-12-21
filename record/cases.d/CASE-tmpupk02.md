@@ -31,7 +31,7 @@ line:
 bears_on:
 - QUESTION-552
 summary: >-
-  CASE-307's count, rerun on staging's full history (4,540 commits to
+  [CASE-307](CASE-307.md)'s count, rerun on staging's full history (4,540 commits to
   2026-12-21, 2,047 claims) with its own classifier, reproduces its result
   (1.50 at matched age, 95% interval 1.23 to 1.83). Each change to a claim
   file is then sorted by what the commit changed and by its occasion. Of
@@ -57,12 +57,12 @@ summary: >-
 
 ## What was counted
 
-CASE-307's population, classifier and exposure, rerun on staging's history to 2026-12-21 (scripts in `scratch/studies/upkeep-attention/`, copied from `scratch/studies/lead-199/` and extended):
+[CASE-307](CASE-307.md)'s population, classifier and exposure, rerun on staging's history to 2026-12-21 (scripts in `scratch/studies/upkeep-attention/`, copied from `scratch/studies/lead-199/` and extended):
 
-- **Touch.** Any change to a claim's file in a commit that CASE-307's classifier does not set aside as mechanical (the CI bot; repair, regenerate, promote and concretization commits) or as the claim's creation or deletion. 13,656 touches.
-- **What a touch changed** (`touchkinds.py`), in order: a substantive revision as CASE-307 defines it; a status change; a dated note added; a history item with nothing counted; a dated note edited; a warrant or role backfill; works, line or tags only; relation fields; the status note; other frontmatter; directive comments only; link markup or re-wrapping; text the classifier masks (cited codes, the H1, parentheses of citations).
+- **Touch.** Any change to a claim's file in a commit that [CASE-307](CASE-307.md)'s classifier does not set aside as mechanical (the CI bot; repair, regenerate, promote and concretization commits) or as the claim's creation or deletion. 13,656 touches.
+- **What a touch changed** (`touchkinds.py`), in order: a substantive revision as [CASE-307](CASE-307.md) defines it; a status change; a dated note added; a history item with nothing counted; a dated note edited; a warrant or role backfill; works, line or tags only; relation fields; the status note; other frontmatter; directive comments only; link markup or re-wrapping; text the classifier masks (cited codes, the H1, parentheses of citations).
 - **Occasion and form of a substantive revision** (`forms.py`): the occasion from the commit's subject (status review, defect or synthesis review, owner's ruling, reading, exchange, sweep, other), the form from the word-level diff (content, an added section, status or relation wording, a pointer to another entry, vocabulary, warrant).
-- **Rates** as CASE-307: Mantel-Haenszel by age bin and risk-set matching over seven days, cluster bootstrap over claims. **Per touch** (`per_touch.py`): the odds that a touch is a substantive revision, cited against uncited, stratified by age bin.
+- **Rates** as [CASE-307](CASE-307.md): Mantel-Haenszel by age bin and risk-set matching over seven days, cluster bootstrap over claims. **Per touch** (`per_touch.py`): the odds that a touch is a substantive revision, cited against uncited, stratified by age bin.
 - **Dated notes** (`notekinds.py`): the 6,677 notes on staging sorted into eleven kinds from heading and opening. Two workers labelled a stratified sample of 154 (14 per kind) blind to the sorter, each note with a kind, whether it is upkeep (it changes nothing about what its entry says or how it stands with the evidence) and whether its content is held in an entry it names.
 
 ## Results
@@ -71,7 +71,7 @@ Rates, cited against uncited at matched age (95 % intervals; bootstraps of 40 to
 
 | Events counted | n | MH by age | Matched, 7 days |
 |---|---|---|---|
-| Substantive revisions (CASE-307's count) | 969 | 1.50 [1.23, 1.83] | 1.48 [1.21, 1.80] |
+| Substantive revisions ([CASE-307](CASE-307.md)'s count) | 969 | 1.50 [1.23, 1.83] | 1.48 [1.21, 1.80] |
 | Touches of any kind | 13,656 | 1.65 [1.57, 1.76] | 1.85 [1.76, 1.97] |
 | Relation fields | 1,053 | 2.53 [2.18, 2.94] | 2.85 |
 | Dated notes added | 2,636 | 2.30 [2.03, 2.58] | 2.33 |
@@ -90,8 +90,8 @@ Dated notes, hand-labelled share that is upkeep by the sorter's kind: status rep
 
 ## What it shows and what it does not
 
-- **The excess is in touching.** Cited claims take more substantive revisions per unit of time because they are touched more; a touch is no likelier to revise them. So CASE-307's rate ratio measures attention, as its own validity section suspected (148 of 303 revisions within a day of a first edge).
-- **Most attention is upkeep, and the upkeep that concentrates is the record writing onto the entry that is cited.** Relation fields are converses that `luria link --fix` writes on a target from its sources' `grounds` and `objects_to`; membership is the target added to a work or line that cites it (ADR-178); dated notes are readings and exchanges written on every entry they bear on (the file-reading brief's step 4). All three grow with the entry's citations by construction.
-- **The status review chooses by reliance.** ADR-057 ranks its worklist by transitive dependents, so the review that makes 31 % of substantive revisions looks at cited entries first.
-- **It does not measure audits.** A touch is not an audit: a written-back relation reads nothing. Per audit, CLAIM-863's form, would need the touches that read the entry, which this count cannot separate.
+- **The excess is in touching.** Cited claims take more substantive revisions per unit of time because they are touched more; a touch is no likelier to revise them. So [CASE-307](CASE-307.md)'s rate ratio measures attention, as its own validity section suspected (148 of 303 revisions within a day of a first edge).
+- **Most attention is upkeep, and the upkeep that concentrates is the record writing onto the entry that is cited.** Relation fields are converses that `luria link --fix` writes on a target from its sources' `grounds` and `objects_to`; membership is the target added to a work or line that cites it ([ADR-178](../decisions.d/ADR-178.md)); dated notes are readings and exchanges written on every entry they bear on (the file-reading brief's step 4). All three grow with the entry's citations by construction.
+- **The status review chooses by reliance.** [ADR-057](../decisions.d/ADR-057.md) ranks its worklist by transitive dependents, so the review that makes 31 % of substantive revisions looks at cited entries first.
+- **It does not measure audits.** A touch is not an audit: a written-back relation reads nothing. Per audit, [CLAIM-863](../claims.d/CLAIM-863.md)'s form, would need the touches that read the entry, which this count cannot separate.
 - **Limits.** The same young record (about 75 days). The touch kinds are mechanical and checked only by their definitions; the note kinds were checked by hand on 154 notes. Sorting a commit's occasion from its subject is rough, and the residual group is mostly owner's rulings the patterns missed.

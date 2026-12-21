@@ -97,5 +97,5 @@ Qualifies [CLAIM-809](../claims.d/CLAIM-809.md) ([ARG-196](../arguments.d/ARG-19
 
 ## Parallels
 
-- ARG-148: a classic case that tests on nonlinear tasks (delayed parity, random Boolean functions), marking the territory the argument says its case leaves untouched. It reports task-averaged performance only, with no total capacity. Background (no page in the note).
-- ARG-128: the companion of the 2004 edge-of-chaos work also cites Langton (1990), and it shows task-averaged readout performance near the order–chaos line, not a total capacity. So it neither strengthens nor weakens the bound the argument reads. Background (no page in the note).
+- [ARG-148](../arguments.d/ARG-148.md): a classic case that tests on nonlinear tasks (delayed parity, random Boolean functions), marking the territory the argument says its case leaves untouched. It reports task-averaged performance only, with no total capacity. Background (no page in the note).
+- [ARG-128](../arguments.d/ARG-128.md): the companion of the 2004 edge-of-chaos work also cites Langton (1990), and it shows task-averaged readout performance near the order–chaos line, not a total capacity. So it neither strengthens nor weakens the bound the argument reads. Background (no page in the note).

@@ -57,7 +57,7 @@ warmup in all two-phase arms; post-hoc ablation for mechanism.
 
 ## Parallels
 
-- THEORY-967: in this paper, bracket-matching heads arise from natural text. In that account, a bracket corpus seeds heads that are later used for natural text. A parallel (no page in the note).
+- [THEORY-967](THEORY-967.md): in this paper, bracket-matching heads arise from natural text. In that account, a bracket corpus seeds heads that are later used for natural text. A parallel (no page in the note).
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
 <!-- pattern-ok-file: retired-citations ARG-122, THEORY-2067, THEORY-2075, THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->

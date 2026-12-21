@@ -99,5 +99,5 @@ that a witness is a value, a second reason beside Freeman and Pfenning's
 
 ## Parallels
 
-- TERM-134: once refinements are open to any intersection, inference becomes "most likely undecidable" (p. 2) and properties must be stated and checked. Read across: a predicate from a closed vocabulary can be read off an entry, while one from an open vocabulary has to be written. A parallel, no edge.
-- TERM-153: types "may, but need not be carried at runtime" (p. 2) and ascriptions are erased (p. 7): the checking derivation is found and then discarded, a witness kept without its certificate.
+- [TERM-134](../terms.d/TERM-134.md): once refinements are open to any intersection, inference becomes "most likely undecidable" (p. 2) and properties must be stated and checked. Read across: a predicate from a closed vocabulary can be read off an entry, while one from an open vocabulary has to be written. A parallel, no edge.
+- [TERM-153](../terms.d/TERM-153.md): types "may, but need not be carried at runtime" (p. 2) and ascriptions are erased (p. 7): the checking derivation is found and then discarded, a witness kept without its certificate.

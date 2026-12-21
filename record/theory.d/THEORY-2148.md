@@ -81,5 +81,5 @@ M^(−1/3) in ℓ (Theorem 1.2).
 
 ## Parallels
 
-- NOTE-660: the source of the spiked covariance model that the analogy analysis borrows. The theorem is for complex Gaussian samples and the largest eigenvalue, while real data and several outliers are Baik and Silverstein's (LIT-2988). Background, no edge (no page in the note).
-- NOTE-805: the spiked-matrix transition the "BBP-type weak-recovery transitions" are named after: a threshold in an estimator's top eigenvalue, with the eigenvector overlap vanishing below it (Paul, LIT-3006) (no page in the note).
+- [NOTE-660](../notes.d/NOTE-660.md): the source of the spiked covariance model that the analogy analysis borrows. The theorem is for complex Gaussian samples and the largest eigenvalue, while real data and several outliers are Baik and Silverstein's ([LIT-2988](../literature.d/LIT-2988.md)). Background, no edge (no page in the note).
+- [NOTE-805](../notes.d/NOTE-805.md): the spiked-matrix transition the "BBP-type weak-recovery transitions" are named after: a threshold in an estimator's top eigenvalue, with the eigenvector overlap vanishing below it (Paul, [LIT-3006](../literature.d/LIT-3006.md)) (no page in the note).

@@ -92,4 +92,4 @@ hypervigilant scanpaths in PTSD, and found the opposite sign.
 
 ## Parallels
 
-- THEORY-285: shorter search scanpaths in PTSD, which the authors read as a lowered detection threshold, not as withheld evidence. A contrast, not a test of the model (no page in the note).
+- [THEORY-285](THEORY-285.md): shorter search scanpaths in PTSD, which the authors read as a lowered detection threshold, not as withheld evidence. A contrast, not a test of the model (no page in the note).

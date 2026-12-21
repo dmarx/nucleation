@@ -47,4 +47,4 @@ That no one could build the capacity to correct it: Ellul says such a reactive c
 
 ## Parallels
 
-- CLAIM-030: consistent, asserted. Ellul's autonomy of the technical system, in which "particular choices no longer have much significance", agrees with the claim without arguing it.
+- [CLAIM-030](../claims.d/CLAIM-030.md): consistent, asserted. Ellul's autonomy of the technical system, in which "particular choices no longer have much significance", agrees with the claim without arguing it.

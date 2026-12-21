@@ -129,4 +129,4 @@ precedent ([THEORY-2573](THEORY-2573.md)) and Lewis-Martin's operational closure
 
 ## Parallels
 
-- CLAIM-418: a parallel for part 1, background for part 2: an ethos gives no group action until members accept it and act for the group's reason (p. 16; formal roles, p. 17), so it is not by itself an agent; the agent's boundary in its cases is the formal one (p. 14), not argued in general.
+- [CLAIM-418](../claims.d/CLAIM-418.md): a parallel for part 1, background for part 2: an ethos gives no group action until members accept it and act for the group's reason (p. 16; formal roles, p. 17), so it is not by itself an agent; the agent's boundary in its cases is the formal one (p. 14), not argued in general.

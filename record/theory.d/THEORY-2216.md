@@ -73,4 +73,4 @@ grounding blame.
 
 ## Parallels
 
-- THEORY-137: a parallel. Recognizing a corporate group as a moral agent decided by what the recognition does (pp. 906-907), and a new group that "must first demonstrate that it will be morally reliable" (p. 910): a normative version of regulative attribution, offered as proposal, not description.
+- [THEORY-137](THEORY-137.md): a parallel. Recognizing a corporate group as a moral agent decided by what the recognition does (pp. 906-907), and a new group that "must first demonstrate that it will be morally reliable" (p. 910): a normative version of regulative attribution, offered as proposal, not description.

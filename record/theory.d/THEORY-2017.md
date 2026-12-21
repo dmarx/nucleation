@@ -72,6 +72,6 @@ fruitfulness. It is a methodological proposal, not a finding.
 
 ## Parallels
 
-- THEORY-259: Carnap states the problem a universal prior answers. What holds for every admissible measure leaves every value open (§59), there is "an overabundance" of functions (§47), and he chooses among them by adequacy and consequences (§110A), not by a universal measure. Background.
-- THEORY-433: Background: the replacement of an inexact question by an exact one is what Carnap calls explication (§2), judged more or less satisfactory rather than right. Carnap does not cite Turing.
-- THEORY-600: background. Defining health is explication in Carnap's sense, and his requirements (clarity of the explicandum, similarity, exactness, fruitfulness, simplicity) are a ready set of criteria for this account's comparison; Carnap does not discuss health.
+- [THEORY-259](THEORY-259.md): Carnap states the problem a universal prior answers. What holds for every admissible measure leaves every value open (§59), there is "an overabundance" of functions (§47), and he chooses among them by adequacy and consequences (§110A), not by a universal measure. Background.
+- [THEORY-433](THEORY-433.md): Background: the replacement of an inexact question by an exact one is what Carnap calls explication (§2), judged more or less satisfactory rather than right. Carnap does not cite Turing.
+- [THEORY-600](THEORY-600.md): background. Defining health is explication in Carnap's sense, and his requirements (clarity of the explicandum, similarity, exactness, fruitfulness, simplicity) are a ready set of criteria for this account's comparison; Carnap does not discuss health.

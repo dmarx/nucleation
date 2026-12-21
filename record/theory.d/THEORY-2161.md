@@ -80,7 +80,7 @@ metric of descent.
 
 ## Parallels
 
-- THEORY-209: a parallel. SGD noise kicks iterates up a steep valley's walls, aligning the gradient with the Hessian's top subspace while the loss falls along the floor, gone under full-batch descent: noise shaping motion across curvature, before convergence and with no claim about diffusion.
+- [THEORY-209](THEORY-209.md): a parallel. SGD noise kicks iterates up a steep valley's walls, aligning the gradient with the Hessian's top subspace while the loss falls along the floor, gone under full-batch descent: noise shaping motion across curvature, before convergence and with no claim about diffusion.
 
 ## Note of 2026-11-22: Park and colleagues, read
 

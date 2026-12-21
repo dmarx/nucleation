@@ -78,4 +78,4 @@ frequency depends nonlinearly on ω.
 
 ## Parallels
 
-- CLAIM-616: External forcing for support and dependence, and entrainment against learning as the route by which forcing leaves a lasting change, the claim's individuation transition.
+- [CLAIM-616](../claims.d/CLAIM-616.md): External forcing for support and dependence, and entrainment against learning as the route by which forcing leaves a lasting change, the claim's individuation transition.

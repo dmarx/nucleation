@@ -80,6 +80,6 @@ is not in `corroborates` on [CLAIM-795](../claims.d/CLAIM-795.md): the claim's i
 
 ## Parallels
 
-- CLAIM-817: Yule's genera are killed pure-birth processes with new genera entering, so entry, the claim's second ingredient, is built in, in a non-network setting. Preferential attachment is never mentioned. A parallel, no edge (no page in the note).
-- CLAIM-815: a contrast: a supercritical Galton–Watson process killed at a geometric generation gives P(X̄ = m) ∼ R(m)m^(−1−κ), κ = ln[(1 − p)^(−1)]/ln μ, with log-periodic R(m) (pp. 3–4); the exponent is a ratio of log-rates, unrelated to the critical 3/2 or the hitting-time identity the claim holds.
-- CASE-303: a contrast: a power law from a supercritical branching process killed at a geometric generation, exponent 1 + κ with κ = ln[1/(1 − p)]/ln μ, where the case's s^(−3/2) needs the process exactly critical.
+- [CLAIM-817](../claims.d/CLAIM-817.md): Yule's genera are killed pure-birth processes with new genera entering, so entry, the claim's second ingredient, is built in, in a non-network setting. Preferential attachment is never mentioned. A parallel, no edge (no page in the note).
+- [CLAIM-815](../claims.d/CLAIM-815.md): a contrast: a supercritical Galton–Watson process killed at a geometric generation gives P(X̄ = m) ∼ R(m)m^(−1−κ), κ = ln[(1 − p)^(−1)]/ln μ, with log-periodic R(m) (pp. 3–4); the exponent is a ratio of log-rates, unrelated to the critical 3/2 or the hitting-time identity the claim holds.
+- [CASE-303](../cases.d/CASE-303.md): a contrast: a power law from a supercritical branching process killed at a geometric generation, exponent 1 + κ with κ = ln[1/(1 − p)]/ln μ, where the case's s^(−3/2) needs the process exactly critical.

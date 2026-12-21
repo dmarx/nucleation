@@ -65,4 +65,4 @@ schema change or a record's own governance; that reading is an analogy.
 
 ## Parallels
 
-- CLAIM-277: a contrast from agent supervision: a supervisor whose trust is outcome-only memory is miscalibrated when one failure can have different causes, over-penalizing transient failures and under-reacting to persistent weakness; it bears neither on the claim's point that durable authority need not be primitive nor on the entrenchment loop.
+- [CLAIM-277](../claims.d/CLAIM-277.md): a contrast from agent supervision: a supervisor whose trust is outcome-only memory is miscalibrated when one failure can have different causes, over-penalizing transient failures and under-reacting to persistent weakness; it bears neither on the claim's point that durable authority need not be primitive nor on the entrenchment loop.

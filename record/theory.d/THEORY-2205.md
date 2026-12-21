@@ -105,5 +105,5 @@ colleagues ([THEORY-2167](THEORY-2167.md)), [CLAIM-861](../claims.d/CLAIM-861.md
 
 ## Parallels
 
-- TERM-140: background, with a parallel. Shalizi and Moore reduce states by prediction, not parameters by sensitivity, and use no Fisher information; their macrostate is relative to the observables chosen, as sloppiness is relative to a design. CLAIM-861 (alternative a) states the shared shape.
-- CLAIM-348: descriptive, not normative: coexisting levels of description "are intended to answer different questions" and no coarse-graining is preferred by nature (§VI), adequacy fixed by the target, for prediction; the claim's target is evaluative, which the reading does not reach.
+- [TERM-140](../terms.d/TERM-140.md): background, with a parallel. Shalizi and Moore reduce states by prediction, not parameters by sensitivity, and use no Fisher information; their macrostate is relative to the observables chosen, as sloppiness is relative to a design. [CLAIM-861](../claims.d/CLAIM-861.md) (alternative a) states the shared shape.
+- [CLAIM-348](../claims.d/CLAIM-348.md): descriptive, not normative: coexisting levels of description "are intended to answer different questions" and no coarse-graining is preferred by nature (§VI), adequacy fixed by the target, for prediction; the claim's target is evaluative, which the reading does not reach.

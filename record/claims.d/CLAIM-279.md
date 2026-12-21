@@ -5,9 +5,9 @@ formerly:
 - CLAIM-tmpgfyls
 status_note: >-
   On 2026-10-29: promoted by the fourteenth status review, at its ruling
-  (the owner delegated these rulings): its ground CASE-079 is Active, no
-  objection is filed, nothing meets its defeated_if, and THEORY-214
-  corroborates it. The niche-emergence test it disclaims (QUESTION-083) is
+  (the owner delegated these rulings): its ground [CASE-079](../cases.d/CASE-079.md) is Active, no
+  objection is filed, nothing meets its defeated_if, and [THEORY-214](../theory.d/THEORY-214.md)
+  corroborates it. The niche-emergence test it disclaims ([QUESTION-083](../questions.d/QUESTION-083.md)) is
   unrun; the claim does not depend on it.
 title: 'Denoiser, critic, re-noiser are regimes'
 statement: >-

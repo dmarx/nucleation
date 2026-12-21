@@ -125,9 +125,9 @@ report neither.
 
 ## Parallels
 
-- CLAIM-528: background, no defeater; the paper does not discuss interventions on constitution. Its §3 confound (an interactive-versus-observational manipulation changes co-presence, task knowledge, communication and attention at once, pp. 10, 12) is a cousin of fat-handedness about causes, not constituents, and its §4 conclusion that interactivity is "often the distal cause" (p. 21) is production on the claim's division.
-- THEORY-582: a parallel by citation: the paper reports the charge that interactionism "amounts to a confusion of constitution and causation" (p. 6), the social-cognition counterpart of the coupling-constitution fallacy, without arguing it or citing Adams and Aizawa.
-- QUESTION-605: background, reported second-hand. Level-2 perspective-taking arising spontaneously with a co-present partner though "the actions of the other agent were always irrelevant" (p. 13, Elekes et al. 2016), and alignment by forward models (p. 18); neither addresses development.
+- [CLAIM-528](../claims.d/CLAIM-528.md): background, no defeater; the paper does not discuss interventions on constitution. Its §3 confound (an interactive-versus-observational manipulation changes co-presence, task knowledge, communication and attention at once, pp. 10, 12) is a cousin of fat-handedness about causes, not constituents, and its §4 conclusion that interactivity is "often the distal cause" (p. 21) is production on the claim's division.
+- [THEORY-582](THEORY-582.md): a parallel by citation: the paper reports the charge that interactionism "amounts to a confusion of constitution and causation" (p. 6), the social-cognition counterpart of the coupling-constitution fallacy, without arguing it or citing Adams and Aizawa.
+- [QUESTION-605](../questions.d/QUESTION-605.md): background, reported second-hand. Level-2 perspective-taking arising spontaneously with a co-present partner though "the actions of the other agent were always irrelevant" (p. 13, Elekes et al. 2016), and alignment by forward models (p. 18); neither addresses development.
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 

@@ -120,7 +120,7 @@ The authors argue they do not; they offer no observation that tests it.
 
 ## Parallels
 
-- LIT-1721: a parallel. Both use the socially extended mind against an internalist account, León through second-wave integrationist criteria, Petracca and Gallagher through the third wave (Sutton quoted, p. 5); neither cites the other.
+- [LIT-1721](../literature.d/LIT-1721.md): a parallel. Both use the socially extended mind against an internalist account, León through second-wave integrationist criteria, Petracca and Gallagher through the third wave (Sutton quoted, p. 5); neither cites the other.
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 

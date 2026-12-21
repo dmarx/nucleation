@@ -2,7 +2,7 @@
 number: 74
 status: Active
 status_note: >-
-  On 2026-10-29: Promoted once its one premise, CLAIM-118, was stated
+  On 2026-10-29: Promoted once its one premise, [CLAIM-118](CLAIM-118.md), was stated
   the same way and went Active.
 formerly:
 - CLAIM-tmpk2ltq

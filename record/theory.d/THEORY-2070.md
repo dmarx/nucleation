@@ -58,7 +58,7 @@ created communities' fate.
 
 ## Parallels
 
-- CLAIM-617: participants' acts of reference may produce the community referred to, as judgements of legitimacy are said in the claim to produce succession (no page in the note; NOTE-2140).
-- CLAIM-426: Close to evidence in form: the chance that a proposed subreddit is created rises with how often it is linked, saturating near a third at about twenty links; but the links are proposals or jokes, not judgements, and the result is correlational.
-- CLAIM-402: a parallel. A link to a subreddit that does not yet exist is a name whose use can bring about its referent, and links to existing subreddits are as often reactive as proactive, so a measure built from links is endogenous in the claim's way.
-- THEORY-854: a parallel. Self-fulfilling reference on Reddit: naming a community that does not exist is sometimes followed by its creation.
+- [CLAIM-617](../claims.d/CLAIM-617.md): participants' acts of reference may produce the community referred to, as judgements of legitimacy are said in the claim to produce succession (no page in the note; [NOTE-2140](../notes.d/NOTE-2140.md)).
+- [CLAIM-426](../claims.d/CLAIM-426.md): Close to evidence in form: the chance that a proposed subreddit is created rises with how often it is linked, saturating near a third at about twenty links; but the links are proposals or jokes, not judgements, and the result is correlational.
+- [CLAIM-402](../claims.d/CLAIM-402.md): a parallel. A link to a subreddit that does not yet exist is a name whose use can bring about its referent, and links to existing subreddits are as often reactive as proactive, so a measure built from links is endogenous in the claim's way.
+- [THEORY-854](THEORY-854.md): a parallel. Self-fulfilling reference on Reddit: naming a community that does not exist is sometimes followed by its creation.

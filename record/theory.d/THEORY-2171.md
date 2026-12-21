@@ -81,4 +81,4 @@ phase structure.
 
 ## Parallels
 
-- CLAIM-832: a route to heavy-tailed weight spectra under SGD, Σ = H⁻¹FH⁻¹ with a power-law Hessian density near zero, which the authors call "purely schematic" and "highly heuristic". Background, no relation (no page in the note).
+- [CLAIM-832](../claims.d/CLAIM-832.md): a route to heavy-tailed weight spectra under SGD, Σ = H⁻¹FH⁻¹ with a power-law Hessian density near zero, which the authors call "purely schematic" and "highly heuristic". Background, no relation (no page in the note).

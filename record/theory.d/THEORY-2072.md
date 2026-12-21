@@ -62,10 +62,10 @@ an ablation shrinks; small semi-synthetic models.
 
 ## Parallels
 
-- THEORY-805: A built-in relational prior costs transfer where it does not match the later task, in structure-inducing pre-training as in volume-maximizing SSL.
-- QUESTION-236: background. Corollary 1 gives a mechanism of the question's shape, a label-collapsed structure capping transfer, without ResNet evidence.
-- THEORY-688: a parallel. A pre-training graph that fits the later task helps and one that does not hurts, relative to language-model pre-training; it compares organizations by performance, not cost.
-- THEORY-228: a parallel: downstream error bounded by how well the label agrees with a graph, the task's local consistency over an explicit pre-training graph for a nearest-neighbour classifier, a weaker and asymptotic counterpart of THEORY-228; HaoChen and colleagues are not cited.
+- [THEORY-805](THEORY-805.md): A built-in relational prior costs transfer where it does not match the later task, in structure-inducing pre-training as in volume-maximizing SSL.
+- [QUESTION-236](../questions.d/QUESTION-236.md): background. Corollary 1 gives a mechanism of the question's shape, a label-collapsed structure capping transfer, without ResNet evidence.
+- [THEORY-688](THEORY-688.md): a parallel. A pre-training graph that fits the later task helps and one that does not hurts, relative to language-model pre-training; it compares organizations by performance, not cost.
+- [THEORY-228](THEORY-228.md): a parallel: downstream error bounded by how well the label agrees with a graph, the task's local consistency over an explicit pre-training graph for a nearest-neighbour classifier, a weaker and asymptotic counterpart of [THEORY-228](THEORY-228.md); HaoChen and colleagues are not cited.
 
 ## Note of 2026-11-19: Gururangan and colleagues, read
 Independent support for relevance deciding transfer ([NOTE-2151](../notes.d/NOTE-2151.md)), by another method: continued pretraining on an irrelevant domain or another task's text does worse than none.

@@ -106,5 +106,5 @@ breaks the invariance except at full locking.
 
 ## Parallels
 
-- CLAIM-481: with Lorentzian frequencies of width Δ, coupling slows the collective mode, whose damping Δ − K/2 goes to zero at Kc = 2Δ (eq. 10). Coupling therefore separates time scales only near threshold, which is CLAIM-478's second half rather than this claim's splitting, and the result is consistent with coupling not separating time scales by itself. A parallel, no edge.
-- CLAIM-157: a parallel: each community's order parameter obeys a closed equation at any coupling between communities (eq. 15), so closure of a collective variable does not wait on a weakly coupled block, the nonlinear counterpart of CLAIM-388 and the gap QUESTION-218 asks about.
+- [CLAIM-481](../claims.d/CLAIM-481.md): with Lorentzian frequencies of width Δ, coupling slows the collective mode, whose damping Δ − K/2 goes to zero at Kc = 2Δ (eq. 10). Coupling therefore separates time scales only near threshold, which is [CLAIM-478](../claims.d/CLAIM-478.md)'s second half rather than this claim's splitting, and the result is consistent with coupling not separating time scales by itself. A parallel, no edge.
+- [CLAIM-157](../claims.d/CLAIM-157.md): a parallel: each community's order parameter obeys a closed equation at any coupling between communities (eq. 15), so closure of a collective variable does not wait on a weakly coupled block, the nonlinear counterpart of [CLAIM-388](../claims.d/CLAIM-388.md) and the gap [QUESTION-218](../questions.d/QUESTION-218.md) asks about.

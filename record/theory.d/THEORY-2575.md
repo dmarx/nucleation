@@ -46,4 +46,4 @@ None of its own. Each cause is a list of possibilities with a citation, and seve
 
 ## Parallels
 
-- CLAIM-1387: A parallel, not evidence: the survey names the same two sources, biased training data and RLHF, but asserts both; its only sentence for imitation (§4.1) is cited to Sharma et al., who do not say it.
+- [CLAIM-1387](../claims.d/CLAIM-1387.md): A parallel, not evidence: the survey names the same two sources, biased training data and RLHF, but asserts both; its only sentence for imitation (§4.1) is cited to Sharma et al., who do not say it.

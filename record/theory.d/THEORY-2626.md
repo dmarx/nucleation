@@ -115,4 +115,4 @@ Evans's remark (p.67), not an argument of her own.
 
 ## Parallels
 
-- QUESTION-607: poses the question without answering it. Footnote 14 (p. 71): external mechanisms of integration might support unified consciousness for an acallosal dependent on them since infancy but not for a recent commissurotomy patient; whether the history constitutes the unity is left open.
+- [QUESTION-607](../questions.d/QUESTION-607.md): poses the question without answering it. Footnote 14 (p. 71): external mechanisms of integration might support unified consciousness for an acallosal dependent on them since infancy but not for a recent commissurotomy patient; whether the history constitutes the unity is left open.

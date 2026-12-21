@@ -91,4 +91,4 @@ did not coexist with oscillation.
 
 ## Parallels
 
-- CLAIM-616: Coupling that quenches oscillation is a control held by the relation, not by either unit, which fits the claim's driven and suppressed oscillator; the review frames amplitude death as "stabilization control" and says nothing of legitimacy.
+- [CLAIM-616](../claims.d/CLAIM-616.md): Coupling that quenches oscillation is a control held by the relation, not by either unit, which fits the claim's driven and suppressed oscillator; the review frames amplitude death as "stabilization control" and says nothing of legitimacy.

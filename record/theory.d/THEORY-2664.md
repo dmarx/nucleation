@@ -93,5 +93,5 @@ follow.
 
 ## Parallels
 
-- CLAIM-1403: every collection strategy trades space for detection work, "garbage collections are postponed so that garbage detection work is done less often" (§2.7, p. 16); deferring review trades detection work against carrying cost, which for the claim is attention in contexts that do not need the entry.
-- CLAIM-1440: Wilson puts the cost of unreclaimed garbage in locality rather than space, since by the time space is reclaimed "it's likely to have been paged out" (§2.7, p. 16); the record's counterpart is the owner's point that retired and idle content "still impacts retrieval cost and discoverability": what is kept crowds the working set.
+- [CLAIM-1403](../claims.d/CLAIM-1403.md): every collection strategy trades space for detection work, "garbage collections are postponed so that garbage detection work is done less often" (§2.7, p. 16); deferring review trades detection work against carrying cost, which for the claim is attention in contexts that do not need the entry.
+- [CLAIM-1440](../claims.d/CLAIM-1440.md): Wilson puts the cost of unreclaimed garbage in locality rather than space, since by the time space is reclaimed "it's likely to have been paged out" (§2.7, p. 16); the record's counterpart is the owner's point that retired and idle content "still impacts retrieval cost and discoverability": what is kept crowds the working set.

@@ -70,4 +70,4 @@ models the first happened.
 
 ## Parallels
 
-- THEORY-420: a parallel: the paper cites THEORY-420's source and LASER (LIT-3012), which removes small singular components to improve a model.
+- [THEORY-420](THEORY-420.md): a parallel: the paper cites [THEORY-420](THEORY-420.md)'s source and LASER ([LIT-3012](../literature.d/LIT-3012.md)), which removes small singular components to improve a model.

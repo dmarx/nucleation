@@ -51,8 +51,8 @@ seeds; final loss after a fixed budget; schedule confound unaddressed.
 
 ## Parallels
 
-- THEORY-2027: Plasticity is inferred from timing and assumed in the theory, where this account measures its loss directly; the gradual decline is consistent with it but is not independent evidence.
-- THEORY-1353: a parallel. Both locate a loss of malleability late in Pythia-family training; Liu and colleagues' is behavioural, inferred from when specialized data is introduced, and confounded with the learning-rate schedule.
+- [THEORY-2027](THEORY-2027.md): Plasticity is inferred from timing and assumed in the theory, where this account measures its loss directly; the gradual decline is consistent with it but is not independent evidence.
+- [THEORY-1353](THEORY-1353.md): a parallel. Both locate a loss of malleability late in Pythia-family training; Liu and colleagues' is behavioural, inferred from when specialized data is introduced, and confounded with the learning-rate schedule.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
 <!-- pattern-ok-file: retired-citations THEORY-2068, THEORY-2076 — Proposed or newly filed; cited from the readings of 2026-11-19 -->

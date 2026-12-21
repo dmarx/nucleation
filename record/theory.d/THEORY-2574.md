@@ -122,8 +122,8 @@ only causes the infant's states; the paper does not separate the two.
 
 ## Parallels
 
-- LIT-571: carries participatory sense-making's programme into a diachronic account of constitution for social cognition, without citing that paper. Background (no page in the note).
-- CLAIM-172: conceding that coupled dancers stay "ontologically distinct", the paper says only that the agents' activity co-constitutes "the ongoing and temporally extended act of dancing" (ms. p. 9): the claim's route, individuating a new system by a collective variable without parthood in the members, approached and not taken; no collective variable is named.
+- [LIT-571](../literature.d/LIT-571.md): carries participatory sense-making's programme into a diachronic account of constitution for social cognition, without citing that paper. Background (no page in the note).
+- [CLAIM-172](../claims.d/CLAIM-172.md): conceding that coupled dancers stay "ontologically distinct", the paper says only that the agents' activity co-constitutes "the ongoing and temporally extended act of dancing" (ms. p. 9): the claim's route, individuating a new system by a collective variable without parthood in the members, approached and not taken; no collective variable is named.
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 

@@ -92,4 +92,4 @@ and being remembered are absent.
 
 ## Parallels
 
-- QUESTION-300: no direct bearing: concern for future people is moved by an argument with no self in it, but no measure of the self's extent was taken, so the paper cannot say the concern moved without one (no page in the note; NOTE-2485).
+- [QUESTION-300](../questions.d/QUESTION-300.md): no direct bearing: concern for future people is moved by an argument with no self in it, but no measure of the self's extent was taken, so the paper cannot say the concern moved without one (no page in the note; [NOTE-2485](../notes.d/NOTE-2485.md)).

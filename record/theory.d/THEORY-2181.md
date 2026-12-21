@@ -81,4 +81,4 @@ marginal in γ.
 
 ## Parallels
 
-- NOTE-678: the Krapivsky side of the master-equation treatment of growing networks that the note cites. Background, no edge (no page in the note).
+- [NOTE-678](../notes.d/NOTE-678.md): the Krapivsky side of the master-equation treatment of growing networks that the note cites. Background, no edge (no page in the note).

@@ -77,6 +77,6 @@ retiring) and [CLAIM-1403](../claims.d/CLAIM-1403.md) (recovery over frequency; 
 
 ## Parallels
 
-- CLAIM-1427: coalescing merges a copy's source and target "only if these nodes do not interfere with each other" (§2, p. 99), a merge safe because no use tells the two apart.
-- CLAIM-1594: Chaitin's spill cost, uses "weighted by its estimated execution frequency" (§5, p. 100), prices the first ground, recurring economy; recomputation, where possible, is the reconstruction the other grounds are priced against.
-- CLAIM-1395: a parallel: a spilled value must still be stored "at each definition point" and reloaded "at each use" (§5, p. 100), so a demoted item stays wired to everything that uses it.
+- [CLAIM-1427](../claims.d/CLAIM-1427.md): coalescing merges a copy's source and target "only if these nodes do not interfere with each other" (§2, p. 99), a merge safe because no use tells the two apart.
+- [CLAIM-1594](../claims.d/CLAIM-1594.md): Chaitin's spill cost, uses "weighted by its estimated execution frequency" (§5, p. 100), prices the first ground, recurring economy; recomputation, where possible, is the reconstruction the other grounds are priced against.
+- [CLAIM-1395](../claims.d/CLAIM-1395.md): a parallel: a spilled value must still be stored "at each definition point" and reloaded "at each use" (§5, p. 100), so a demoted item stays wired to everything that uses it.

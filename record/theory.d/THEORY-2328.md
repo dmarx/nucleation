@@ -56,7 +56,7 @@ reading confirm the work states this account.
 
 ## Parallels
 
-- THEORY-663: a parallel: people use displays of emotion strategically, "such as expressing sadness to solicit help" (p. 185).
+- [THEORY-663](THEORY-663.md): a parallel: people use displays of emotion strategically, "such as expressing sadness to solicit help" (p. 185).
 
 ## Note of 2026-12-08: Van Kleef (2009), read
 

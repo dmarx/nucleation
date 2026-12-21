@@ -73,8 +73,8 @@ no directed pattern at all.
 
 ## Parallels
 
-- TERM-057: SURD's unique and synergistic terms decompose the same kind of conditional predictive information the term measures. The paper benchmarks against conditional transfer entropy, which "may yield negative values" in its multivariate form, and its "leak" measures what the conditioning set misses. Background, no relation (no page in the note).
-- LIT-1172: background: the paper cites this work as its main rival decomposition, whose number of terms "grows as the Dedekind numbers", and builds one with 2^N terms instead (SI §S1.2).
-- SYNTHESIS-073: background, consistent. SURD is a predictive quantity relative to an information set, its leak an explicit measure of what the set lacks; the leak gives no interventional reading.
-- THEORY-754: background. Its variables, volume-averaged interscale fluxes of filtered fields, are the kind this account bounds; it measures prediction among the fluxes, not the flux.
-- TERM-058: background: SURD is a predictive measure relative to a stated information set, in this term's sense, and names its shortfall a "causality leak"; in its turbulence case conditional Granger causality does "not support the hypothesis of a forward energy cascade".
+- [TERM-057](../terms.d/TERM-057.md): SURD's unique and synergistic terms decompose the same kind of conditional predictive information the term measures. The paper benchmarks against conditional transfer entropy, which "may yield negative values" in its multivariate form, and its "leak" measures what the conditioning set misses. Background, no relation (no page in the note).
+- [LIT-1172](../literature.d/LIT-1172.md): background: the paper cites this work as its main rival decomposition, whose number of terms "grows as the Dedekind numbers", and builds one with 2^N terms instead (SI §S1.2).
+- [SYNTHESIS-073](../syntheses.d/SYNTHESIS-073.md): background, consistent. SURD is a predictive quantity relative to an information set, its leak an explicit measure of what the set lacks; the leak gives no interventional reading.
+- [THEORY-754](THEORY-754.md): background. Its variables, volume-averaged interscale fluxes of filtered fields, are the kind this account bounds; it measures prediction among the fluxes, not the flux.
+- [TERM-058](../terms.d/TERM-058.md): background: SURD is a predictive measure relative to a stated information set, in this term's sense, and names its shortfall a "causality leak"; in its turbulence case conditional Granger causality does "not support the hypothesis of a forward energy cascade".

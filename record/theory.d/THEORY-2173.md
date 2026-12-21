@@ -81,4 +81,4 @@ excluded the lognormal; they did not.
 
 ## Parallels
 
-- CLAIM-821: a parallel. The bootstrap p-value scores the data against a null fitted to the same data, refitting each synthetic set by "the same calculation that we performed for the real data set" (§4.1, p. 17), and warns that "a large p-value does not necessarily mean the power law is the correct distribution": a measure read against its null, and a null that cannot certify by itself.
+- [CLAIM-821](../claims.d/CLAIM-821.md): a parallel. The bootstrap p-value scores the data against a null fitted to the same data, refitting each synthetic set by "the same calculation that we performed for the real data set" (§4.1, p. 17), and warns that "a large p-value does not necessarily mean the power law is the correct distribution": a measure read against its null, and a null that cannot certify by itself.
