@@ -36,7 +36,7 @@ summary: >-
   separability [CLAIM-1446](../claims.d/CLAIM-1446.md)'s table cites, and does not bear on the claim's
   account of where the kinds come from.
 ---
-<!-- inactive-ok-file: CLAIM-1446 — Proposed; the claim whose premise it confirms -->
+<!-- pattern-ok-file: retired-citations CLAIM-1446 — Proposed; the claim whose premise it confirms -->
 
 # THEORY-2588: Sycophantic agreement, genuine agreement and sycophantic praise are separately encoded and separately steerable
 

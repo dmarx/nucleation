@@ -90,9 +90,9 @@ corroborates:
 - CLAIM-354
 - CLAIM-356
 ---
-<!-- inactive-ok-file: THEORY-2223 — Proposed; the reading of Howard, Gagné and Bureau, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account, declared this one's rival -->
-<!-- inactive-ok-file: THEORY-029 THEORY-040 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-2223 — Proposed; the reading of Howard, Gagné and Bureau, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed; the hierarchical account, declared this one's rival -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
 
 # THEORY-054: Autonomy is graded integration, not order
 

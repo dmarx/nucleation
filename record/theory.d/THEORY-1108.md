@@ -67,7 +67,7 @@ summary: >-
   individuality may have begun from a host already dependent on others,
   with no partner specificity, cohesion or control.
 ---
-<!-- inactive-ok-file: THEORY-1200 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1200 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 
 # THEORY-1108: Asgard ancestor was likely syntrophic
 

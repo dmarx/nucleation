@@ -18,7 +18,7 @@ summary: >-
   states are its own. Reframed by [QUESTION-015](QUESTION-015.md) once the work narrowed
   from what a collective is to what organizes its action.
 ---
-<!-- inactive-ok-file: CASE-014 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations CASE-014 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # QUESTION-019: What is it like to be Microsoft?
 

@@ -30,11 +30,11 @@ summary: >-
   answer says, for a stated kind, what evidence would tell constitution
   from characterization and from ordinary causal modification.
 ---
-<!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: CASE-321 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-476 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed or Open; the partial answers and neighbouring questions, cited as open -->
-<!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2270, THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CASE-321 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed or Open; the partial answers and neighbouring questions, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1094, CLAIM-1105, CLAIM-1161, CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
 
 # QUESTION-284: In any domain, for a stated kind of entity, what tells when the constraints on its relations partly constitute its identity, its boundary or what it can do, rather than only characterizing an entity individuated without them; and are a boundary a process detects, one it maintains and one it constitutes three different things?
 

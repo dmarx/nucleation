@@ -29,7 +29,7 @@ summary: >-
   would need independent evidence, which is absent. Argument by analogy,
   with one introspective premise.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 
 # NOTE-346: Dennett — Facing Backwards on the Problem of Consciousness
 

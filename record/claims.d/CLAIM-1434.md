@@ -42,7 +42,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1419 CLAIM-1385 — Proposed or new; the claims it rests on and the questions it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1419, CLAIM-1385 — Proposed or new; the claims it rests on and the questions it bears on -->
 
 # CLAIM-1434: A sycophantic chatbot withholds the other's eyes that apophany has lost
 

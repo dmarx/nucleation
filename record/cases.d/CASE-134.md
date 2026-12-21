@@ -34,7 +34,7 @@ summary: >-
   organization from continuity of any person in it. Not shown: anything
   about whether the response is experienced.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; works registered unread, or entries set aside, cited as such -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; works registered unread, or entries set aside, cited as such -->
 
 # CASE-134: Northstar's commander handoff
 

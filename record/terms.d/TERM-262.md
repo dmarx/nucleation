@@ -31,7 +31,7 @@ summary: >-
   authorization" and A4's criterion 3, "recursive conversion", from the
   exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08). The wording is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: TERM-261 CLAIM-1982 CLAIM-1933 THEORY-1927 — Proposed; the term that refines this one and the claims on conversion between kinds of authority -->
+<!-- pattern-ok-file: retired-citations TERM-261, CLAIM-1982, CLAIM-1933, THEORY-1927 — Proposed; the term that refines this one and the claims on conversion between kinds of authority -->
 
 # TERM-262: warrant conversion
 

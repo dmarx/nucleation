@@ -44,8 +44,8 @@ draws_on:
 - THEORY-820
 - THEORY-822
 ---
-<!-- inactive-ok-file: CLAIM-119 — Proposed; named only for the homonym or the sense they use, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-071 — Proposed; the demarcation and agency readings that use organizational closure, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-119 — Proposed; named only for the homonym or the sense they use, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; the demarcation and agency readings that use organizational closure, cited as open -->
 
 # TERM-068: closure
 

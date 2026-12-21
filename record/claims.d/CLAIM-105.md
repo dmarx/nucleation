@@ -98,11 +98,11 @@ complements:
 bears_on:
 - QUESTION-004
 ---
-<!-- inactive-ok-file: CLAIM-937 — new; what LEAD-072 filed on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-896 CASE-328 CASE-329 — new; filed by LEAD-182 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing of the headline after the audit, cited in the history -->
-<!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-937 — new; what LEAD-072 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-896, CASE-328, CASE-329 — new; filed by LEAD-182 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing of the headline after the audit, cited in the history -->
+<!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-105: Local meanings kept, global structure changed
 

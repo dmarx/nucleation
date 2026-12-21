@@ -28,8 +28,8 @@ summary: >-
   noncontextuality. Measurement noncontextuality alone is consistent with
   quantum theory.
 ---
-<!-- inactive-ok-file: CLAIM-044 CLAIM-142 — Proposed or Open; the theories, question and claims this reading bears on, open -->
-<!-- inactive-ok-file: NOTE-238 — Superseded; the seeding skim this reading replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-044, CLAIM-142 — Proposed or Open; the theories, question and claims this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations NOTE-238 — Superseded; the seeding skim this reading replaces -->
 
 # NOTE-748: Spekkens — Contextuality for preparations, transformations, and unsharp measurements
 

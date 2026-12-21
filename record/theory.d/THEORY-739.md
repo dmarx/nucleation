@@ -52,7 +52,7 @@ summary: >-
 corroborates:
 - CLAIM-082
 ---
-<!-- inactive-ok-file: THEORY-182 — Proposed; the account this core was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-182 — Proposed; the account this core was split from and that extends it, cited as open -->
 
 # THEORY-739: word2vec proxy learns eigenvectors in sequence
 

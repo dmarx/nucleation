@@ -66,7 +66,7 @@ complements:
 draws_on:
 - THEORY-2334
 ---
-<!-- inactive-ok-file: THEORY-055 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
+<!-- pattern-ok-file: retired-citations THEORY-055 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
 
 # TERM-078: persistent potential
 

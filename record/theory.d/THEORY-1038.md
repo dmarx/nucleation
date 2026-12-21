@@ -41,7 +41,7 @@ summary: >-
   one model's neuron basis and says nothing about weak firings or other
   families.
 ---
-<!-- inactive-ok-file: THEORY-1047 THEORY-1013 THEORY-1022 — Proposed; the authors' full claim, the Zoom In account and the curve account it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1047, THEORY-1013, THEORY-1022 — Proposed; the authors' full claim, the Zoom In account and the curve account it bears on, cited as open -->
 # THEORY-1038: Hand-written curve circuit partly replaces units
 
 ## Source

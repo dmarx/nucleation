@@ -179,7 +179,7 @@ The claim's "What it does not say" names Darwall, Forst and Pettit as "three can
 No status changes.
 
 ## Note of 2026-11-17: Bovens, read
-<!-- inactive-ok-file: THEORY-1976 — new reading and theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1976 — new reading and theory of 2026-11-18, Proposed -->
 
 Bovens 2007, read ([NOTE-2069](../notes.d/NOTE-2069.md), [THEORY-1976](../theory.d/THEORY-1976.md)): corroboration of the claim's last clause but one, which the THEORY carries. Bovens separates the forum from the principal, "in many accountability relations, the forums are not principals of the actors" (p. 451), and the forum from the party that imposes consequences, "the consequences are not necessarily brought upon the actor by the forum itself" (p. 452), with ombudsmen and audit offices that report to parliament as examples. That is the claim's "the forum that judges and the party that remedies can differ". He also allows the obligation to be "informal ... or even self-imposed" (p. 451), and finds horizontal obligations to the public "usually moral in nature" (p. 460). He gives none of the claim's grounds of the duty: his "why" sorts obligations by source (hierarchy, law, voluntary or moral) and his framework is "analytical", not normative. No status changes.
 

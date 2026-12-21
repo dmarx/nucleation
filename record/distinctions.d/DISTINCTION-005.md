@@ -51,7 +51,7 @@ summary: >-
   in [CLAIM-1444](../claims.d/CLAIM-1444.md) and [CLAIM-1383](../claims.d/CLAIM-1383.md) began. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1419 CLAIM-1444 CLAIM-1383 — Proposed or new; the claims bound and the reading cited -->
+<!-- pattern-ok-file: retired-citations CLAIM-1419, CLAIM-1444, CLAIM-1383 — Proposed or new; the claims bound and the reading cited -->
 
 # DISTINCTION-005: Three sources of a co-created delusion's themes
 

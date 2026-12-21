@@ -60,7 +60,7 @@ summary: >-
   that the search finds the causal one, in toy problems only. Active as a
   report (ADR-065); whether search finds it at scale is QUESTION-346.
 ---
-<!-- inactive-ok-file: CLAIM-1755 CLAIM-1762 — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1755, CLAIM-1762 — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
 
 
 # THEORY-1146: Causal IB recovers causal partition under confound

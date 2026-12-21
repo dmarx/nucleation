@@ -35,8 +35,8 @@ summary: >-
   model and reports whether a loop's holonomy is trivial.
 ---
 
-<!-- inactive-ok-file: LIT-038 — Rejected; cited as the record's rejection that is this question's first objection -->
-<!-- inactive-ok-file: CLAIM-907, CASE-339 — Proposed; filed 2026-11-22 for LEAD-067 and cited in its note -->
+<!-- pattern-ok-file: retired-citations LIT-038 — Rejected; cited as the record's rejection that is this question's first objection -->
+<!-- pattern-ok-file: retired-citations CLAIM-907, CASE-339 — Proposed; filed 2026-11-22 for LEAD-067 and cited in its note -->
 
 # QUESTION-130: Does transport of evaluative representations between contexts, with the evaluated situation held fixed, admit a connection fixed by independently established relations rather than chosen, and is its holonomy around a loop of contexts ever nontrivial?
 
@@ -147,7 +147,7 @@ an answer. The question is unchanged and stays Open.
 
 ## Note of 2026-10-31: the Simondonian readings fall on the excluded side
 
-<!-- inactive-ok-file: THEORY-1277 — Proposed; a reading filed on 2026-10-31, cited as not an answer -->
+<!-- pattern-ok-file: retired-citations THEORY-1277 — Proposed; a reading filed on 2026-10-31, cited as not an answer -->
 
 The readings filed on 2026-10-31 describe one action propagating through
 a series of organizational domains, each reordered as it passes

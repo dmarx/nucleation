@@ -50,7 +50,7 @@ summary: >-
   a toy and not in language models. The wording is the reader's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1030 THEORY-1039 — Proposed readings of FFN memory and fact recall, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1030, THEORY-1039 — Proposed readings of FFN memory and fact recall, cited as open -->
 
 # THEORY-1884: Facts memorized as superposed embeddings
 

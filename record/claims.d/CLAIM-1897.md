@@ -38,7 +38,7 @@ summary: >-
   at A30 of the exchange "Contemporary Advertising Ecosystem"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1813 — Proposed; the neighbouring claim and term -->
+<!-- pattern-ok-file: retired-citations CLAIM-1813 — Proposed; the neighbouring claim and term -->
 
 # CLAIM-1897: Autonomy protection examines how accumulated transactions transform capabilities, which consumer protection does not
 

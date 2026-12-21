@@ -51,7 +51,7 @@ summary: >-
 bears_on:
 - QUESTION-384
 ---
-<!-- inactive-ok-file: QUESTION-008 CLAIM-034 — Deferred or Proposed; the set-aside question this bears on, its surviving one-way claim, and the companion account filed the same day, cited as open -->
+<!-- pattern-ok-file: retired-citations QUESTION-008, CLAIM-034 — Deferred or Proposed; the set-aside question this bears on, its surviving one-way claim, and the companion account filed the same day, cited as open -->
 
 # THEORY-247: Bisimulation metric is optimal transport
 

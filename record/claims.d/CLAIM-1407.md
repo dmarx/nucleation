@@ -46,7 +46,7 @@ summary: >-
   assistant's reading, not a result the record holds. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1397 CLAIM-1392 — Proposed, Open or new; the claims it rests on and the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1397, CLAIM-1392 — Proposed, Open or new; the claims it rests on and the question -->
 
 # CLAIM-1407: An engine steers toward a stable point by lowering publishers' responsiveness
 

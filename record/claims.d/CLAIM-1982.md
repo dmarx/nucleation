@@ -58,7 +58,7 @@ summary: >-
   "allocative authority". The wording is A's (ChatGPT, in the exchange
   "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: CLAIM-1933 TERM-248 CLAIM-1903 — Proposed; the claims it complements or sits beside and the term whose triple it is compared with -->
+<!-- pattern-ok-file: retired-citations CLAIM-1933, TERM-248, CLAIM-1903 — Proposed; the claims it complements or sits beside and the term whose triple it is compared with -->
 
 # CLAIM-1982: Recursive misalignment is partly unwarranted conversion between kinds of authority
 

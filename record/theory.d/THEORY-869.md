@@ -67,9 +67,9 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-1224 — Proposed; the wide form kept beside this narrowed reading -->
-<!-- inactive-ok-file: THEORY-577 THEORY-633 THEORY-023 — Proposed; accounts this one is set beside, not leaned on -->
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the batch's claim, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1224 — Proposed; the wide form kept beside this narrowed reading -->
+<!-- pattern-ok-file: retired-citations THEORY-577, THEORY-633, THEORY-023 — Proposed; accounts this one is set beside, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the batch's claim, cited as open -->
 
 # THEORY-869: Ablating J-space cuts experiential language
 

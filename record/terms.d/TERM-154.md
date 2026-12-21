@@ -36,8 +36,8 @@ draws_on:
 - THEORY-2309
 - THEORY-2308
 ---
-<!-- inactive-ok-file: THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
-<!-- inactive-ok-file: TERM-153 TERM-152 CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- pattern-ok-file: retired-citations TERM-153, TERM-152, CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
 
 # TERM-154: witness
 
@@ -81,7 +81,7 @@ A proof-relevant answer, in the sense of [CLAIM-949](../claims.d/CLAIM-949.md), 
   string is the witness, the verifier's accepting run its certificate.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 ARG-209 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, ARG-209 — Proposed; filed for LEAD-215 -->
 
 Freeman and Pfenning's refinement types ([THEORY-2259](../theory.d/THEORY-2259.md); [NOTE-2350](../notes.d/NOTE-2350.md)) use the
 witness argument without the word: a term that has σ and τ has σ ∧ τ, and
@@ -94,7 +94,7 @@ term has a refinement is a derivation found and not kept, a witness
 without certificate in the sense above ([ARG-209](../arguments.d/ARG-209.md)). No change.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->
 
 Davies and Pfenning's value restriction ([THEORY-2260](../theory.d/THEORY-2260.md); [NOTE-2351](../notes.d/NOTE-2351.md))
 gives this term's "a realization exhibited" a second reason, beside
@@ -109,7 +109,7 @@ would stop: at tests about what is still to be done to the thing. No
 change to the definition.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 A parallel, from the other side (no edge). Liquid inference
 ([THEORY-2262](../theory.d/THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) types a function's inputs as the
@@ -132,7 +132,7 @@ k is 0, so a Kleene realizer of "some version passes them all" is the
 witness and nothing else. Recorded as `draws_on`. No status changes.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
+<!-- pattern-ok-block: retired-citations THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
 
 Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)) gives the witness's sense for
 existence. Brouwer's existence statement splits into "das objektive Element
@@ -144,7 +144,7 @@ found is a subjective fact (p. 61), which the term's "exhibited" keeps. The
 term now `draws_on` the reading. Unchanged otherwise.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
 
 Borne out, from the source this term's type-theoretic sense comes from
 ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md); [ARG-253](../arguments.d/ARG-253.md)). A canonical proof of

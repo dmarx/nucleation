@@ -74,8 +74,8 @@ bears_on:
 bounds:
 - CLAIM-151
 ---
-<!-- inactive-ok-file: CLAIM-151 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-453 THEORY-038 — Proposed; the second position of the target kind, placed in the table and named, and the eliminative-horn account, named; nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-453, THEORY-038 — Proposed; the second position of the target kind, placed in the table and named, and the eliminative-horn account, named; nothing here rests on their being settled -->
 
 # THEORY-034: Chakravartty's dilemma reaches only two of seven
 

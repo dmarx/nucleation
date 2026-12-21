@@ -39,7 +39,7 @@ summary: >-
   report of how the memo supports the rest; the further claim is
   THEORY-1239, Proposed.
 ---
-<!-- inactive-ok-file: THEORY-057 THEORY-541 — Proposed; accounts that cite the same memo, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-057, THEORY-541 — Proposed; accounts that cite the same memo, named in Connections, not leaned on -->
 
 # THEORY-462: Monotonic logic can't represent displaced defaults
 

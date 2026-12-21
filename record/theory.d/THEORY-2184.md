@@ -46,7 +46,7 @@ summary: >-
   framing that reads geometric and optimisation models as generating
   attachment, which the record does not adopt ([CLAIM-817](../claims.d/CLAIM-817.md), [THEORY-188](THEORY-188.md)).
 ---
-<!-- inactive-ok-file: CLAIM-817 CLAIM-806 THEORY-2181 THEORY-188 — Proposed; the claims this reading bears on and the readings beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-817, CLAIM-806, THEORY-2181, THEORY-188 — Proposed; the claims this reading bears on and the readings beside it -->
 
 # THEORY-2184: BA model needs growth and linear attachment
 

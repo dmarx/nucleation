@@ -69,7 +69,7 @@ corroborates:
 bounds:
 - CLAIM-340
 ---
-<!-- inactive-ok-file: LIT-190 THEORY-529 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations LIT-190, THEORY-529 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-593: Perceptual learning can reshape individuation
 

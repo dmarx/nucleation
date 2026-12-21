@@ -56,7 +56,7 @@ summary: >-
 bounds:
 - CLAIM-355
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-101 THEORY-415 THEORY-563 THEORY-577 THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-101, THEORY-415, THEORY-563, THEORY-577, THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-633: Experiences have no phenomenal properties
 

@@ -27,7 +27,7 @@ summary: >-
   computational witness. The wording is A's (ChatGPT, at A7 of the exchange
   "Universal Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1417 — Proposed or Open; the entries this lead would advance or cites -->
+<!-- pattern-ok-file: retired-citations CLAIM-1417 — Proposed or Open; the entries this lead would advance or cites -->
 
 # LEAD-401: Apply one representational intervention to consumers with different prior domain experience, to test whether its value falls with the reconstructive capability already acquired
 

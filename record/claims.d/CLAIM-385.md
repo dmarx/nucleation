@@ -59,8 +59,8 @@ grounds:
 - LIT-346
 - LIT-362
 ---
-<!-- inactive-ok-file: THEORY-2691 THEORY-1016 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
-<!-- inactive-ok-file: THEORY-005 — Proposed; the precedent named in the history, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2691, THEORY-1016 — Proposed; readings cited in the note of 2026-12-18 on Peng, Kleinberg and Garg -->
+<!-- pattern-ok-file: retired-citations THEORY-005 — Proposed; the precedent named in the history, not leaned on -->
 
 # CLAIM-385: Symmetry forces eigenvalue multiplicities
 

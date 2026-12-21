@@ -42,8 +42,8 @@ summary: >-
   component should build words and phrases.
 ---
 
-<!-- inactive-ok-file: LIT-031 — Proposed; Krauska & Lau, named in Connections as the psycholinguistic arm of the anti-lexicalist case -->
-<!-- inactive-ok-file: THEORY-643 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-031 — Proposed; Krauska & Lau, named in Connections as the psycholinguistic arm of the anti-lexicalist case -->
+<!-- pattern-ok-file: retired-citations THEORY-643 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-065: Bruening 2018, lexicalism: wrong and superfluous
 

@@ -53,7 +53,7 @@ summary: >-
   object-centered baselines. [CLAIM-097](CLAIM-097.md) qualifies that for
   T2I-CompBench.
 ---
-<!-- inactive-ok-file: THEORY-250 — Proposed; filed today, cited for what LIT-938 measures, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-250 — Proposed; filed today, cited for what LIT-938 measures, not leaned on -->
 
 # CLAIM-013: T2I benchmarks miss stance and uptake
 

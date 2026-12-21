@@ -32,7 +32,7 @@ summary: >-
   intermediate organization of their own. The wording is A's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1759 TERM-224 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1759, TERM-224 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-369: Across checkpoints, separate using, constructing, selecting and foreseeing intermediate organization, from direct answers to predictions of later benefit
 

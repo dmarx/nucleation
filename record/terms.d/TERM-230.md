@@ -23,7 +23,7 @@ summary: >-
   instruction, evidence or temptation, and another party can engineer it.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1738 DISTINCTION-017 TERM-246 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1738, DISTINCTION-017, TERM-246 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-230: engineering of susceptibility
 

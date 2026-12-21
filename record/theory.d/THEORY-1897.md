@@ -51,7 +51,7 @@ summary: >-
   on whether the merge works. The wording is the reader's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 — Proposed; the coordinate account this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account this one is set beside -->
 
 # THEORY-1897: Merge non-additivity is mostly carried transport
 
@@ -126,7 +126,7 @@ Appendix A; v3 skimmed (abstract, introduction, Figure 1, §4.2, §6).
 
 ## Note of 2026-11-18: Zhu, Li and Cai (2026), read
 
-<!-- inactive-ok-file: THEORY-1996 — new; the companion's account -->
+<!-- pattern-ok-file: retired-citations THEORY-1996 — new; the companion's account -->
 
 The companion paper ([LIT-2779](../literature.d/LIT-2779.md), [NOTE-2078](../notes.d/NOTE-2078.md); [THEORY-1996](THEORY-1996.md))
 supplies the estimand this account uses and qualifies two things around

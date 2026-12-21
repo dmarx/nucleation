@@ -23,8 +23,8 @@ summary: >-
   a fit target of reactive attitudes is offered as a hunch: an intelligent
   self that perceives, understands and appreciates the world as we do.
 ---
-<!-- inactive-ok-file: THEORY-147 — Proposed; the account filed from this reading -->
-<!-- inactive-ok-file: THEORY-122 THEORY-118 — Proposed; Wolf's Reason View, Fischer and Ravizza's account and Wolf's asymmetry, named for how the lecture bears on them -->
+<!-- pattern-ok-file: retired-citations THEORY-147 — Proposed; the account filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-122, THEORY-118 — Proposed; Wolf's Reason View, Fischer and Ravizza's account and Wolf's asymmetry, named for how the lecture bears on them -->
 
 # NOTE-565: Responsibility, Moral and Otherwise
 

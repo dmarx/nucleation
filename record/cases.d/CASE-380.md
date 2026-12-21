@@ -59,7 +59,7 @@ summary: >-
   nothing. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-978 CLAIM-979 — new; the two alternative readings filed from this case for LEAD-168 -->
+<!-- pattern-ok-file: retired-citations CLAIM-978, CLAIM-979 — new; the two alternative readings filed from this case for LEAD-168 -->
 
 # CASE-380: Executive, reviewer and enforcer arrangements
 

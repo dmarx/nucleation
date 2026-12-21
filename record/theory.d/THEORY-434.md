@@ -40,8 +40,8 @@ summary: >-
   moderate. The claims about *The Idea of Justice* are second-hand, and
   Sen's own reply is unread.
 ---
-<!-- inactive-ok-file: THEORY-1850 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1850 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-434: Rawls is incomplete, not transcendentalist
 

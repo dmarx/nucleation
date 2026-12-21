@@ -36,7 +36,7 @@ summary: >-
   of those runs; the general form is THEORY-1245, Proposed.
 ---
 
-<!-- inactive-ok-file: THEORY-045 — Proposed; named as the record's other active-inference accounts, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; named as the record's other active-inference accounts, nothing here rests on them -->
 
 # THEORY-426: Recursive EFE prunes plans as a tree search
 

@@ -43,7 +43,7 @@ history:
     Cited the works by their codes, now registered; set the reading order with Cherapanamjeri et al. first; stage specified, urgency high, priority 12, at the owner's "file LEADs to prioritize readings of the recently added literature".
 ---
 
-<!-- inactive-ok-file: CLAIM-1978 — Proposed; the claim whose novelty check this lead carries -->
+<!-- pattern-ok-file: retired-citations CLAIM-1978 — Proposed; the claim whose novelty check this lead carries -->
 
 # LEAD-464: Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion
 

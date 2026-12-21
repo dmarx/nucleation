@@ -75,9 +75,9 @@ summary: >-
   and neither has a marker that tells a felt alarm from an unfelt one.
   The function clause rests on ALARM alone, and Veit's account rivals it.
 ---
-<!-- inactive-ok-file: THEORY-045 — Proposed; the account this one extends, named in prose, and this account's subcortical clause leans on its sources rather than on its status -->
-<!-- inactive-ok-file: THEORY-101 — Proposed; the rival account of what consciousness was first for, declared and explained in prose -->
-<!-- inactive-ok-file: THEORY-100 — Proposed; the avian account, named for its bearing on ALARM's cortical clause, which this account leaves out -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; the account this one extends, named in prose, and this account's subcortical clause leans on its sources rather than on its status -->
+<!-- pattern-ok-file: retired-citations THEORY-101 — Proposed; the rival account of what consciousness was first for, declared and explained in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-100 — Proposed; the avian account, named for its bearing on ALARM's cortical clause, which this account leaves out -->
 
 # THEORY-090: Basic affective consciousness is subcortical
 
@@ -238,7 +238,7 @@ trade-off curves are continuous, and if not, which form the override
 takes. The statement is unchanged.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
-<!-- inactive-ok-file: THEORY-2098 — Proposed; the reading's account -->
+<!-- pattern-ok-file: retired-citations THEORY-2098 — Proposed; the reading's account -->
 
 Solms 2019 ([LIT-2891](../literature.d/LIT-2891.md), [NOTE-2186](../notes.d/NOTE-2186.md); account [THEORY-2098](THEORY-2098.md)), a
 stand-in for The Hidden Spring, supports the subcortical, affective

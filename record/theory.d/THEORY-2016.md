@@ -41,7 +41,7 @@ summary: >-
   promote_when, and it shows the mechanism [CASE-153](../cases.d/CASE-153.md)'s sentry would block.
   Read in its NOTE.
 ---
-<!-- inactive-ok-file: THEORY-564 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-564 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2016: Structure info gain speeds rule discovery
 

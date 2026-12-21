@@ -67,8 +67,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: THEORY-1736 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1736 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-294: Current belief is not sufficient for updating
 
@@ -146,7 +146,7 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The claim is unchanged.
 
 ## Note of 2026-11-19: Carnap, read
-<!-- inactive-ok-file: THEORY-2004 — newly filed; the reading of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2004 — newly filed; the reading of 2026-11-19 -->
 
 Carnap's relevance theory ([THEORY-2004](../theory.d/THEORY-2004.md), corroborates): c(h,e) and
 the separate relevance of i and of j to h do not fix the relevance of i
@@ -158,7 +158,7 @@ state, in a different setting. Analogy of structure, not the claim's own
 case. The claim is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U16–A29), logical forgetting and correction
-<!-- inactive-ok-file: THEORY-1753 THEORY-1778 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations THEORY-1753, THEORY-1778 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
 
 A29 §10 reaches this claim from the logic of forgetting without citing it. K = {P, P → Q, Q → R} and its forgetting over {Q, R}, K′ = {Q, Q → R}, have the same consequences over Q and R, and "a representation can preserve all present logical consequences in a vocabulary while failing to preserve the consequences of future revisions. Entailment-preserving forgetting is not necessarily correction-preserving forgetting." That is this claim's two histories that agree on every current conclusion and call for different revisions, with K′ and the base {Q, Q → R} as the pair: retracting P removes Q from the first and not from the second. [CLAIM-1427](CLAIM-1427.md), the assistant's, generalizes both: a condensation is safe for a declared family of corrections exactly when it never merges two records some sequence of those corrections tells apart, so this claim is the case where the condensation is to the current conclusions. Checked by truth tables with python3 -I. A29 §11 points to the truth maintenance systems this claim's line already holds ([THEORY-1753](../theory.d/THEORY-1753.md), [THEORY-1778](../theory.d/THEORY-1778.md)) for what a condensed claim should keep: "the conditions under which the conclusion stands". The note is the assistant's (Claude, in this session). No status change.
 

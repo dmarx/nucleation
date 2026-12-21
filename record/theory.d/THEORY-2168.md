@@ -45,7 +45,7 @@ summary: >-
   the transition. Grounds [CLAIM-809](../claims.d/CLAIM-809.md)'s window- and task-dependence
   ([ARG-163](../arguments.d/ARG-163.md)).
 ---
-<!-- inactive-ok-file: ARG-163 — Proposed, Deferred or new; the reading, the works it names and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations ARG-163 — Proposed, Deferred or new; the reading, the works it names and the claims it bears on -->
 
 # THEORY-2168: Integration time moves optimum off criticality
 

@@ -22,7 +22,7 @@ summary: >-
   routines. A CEO workshop transcript shows the pattern, and a
   quasi-experimental design to test it is proposed but not run.
 ---
-<!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for a contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; Rasmussen, named for a contrast -->
 
 # NOTE-561: Double-Loop Learning, Teaching, and Research
 

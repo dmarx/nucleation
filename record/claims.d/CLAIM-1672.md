@@ -65,7 +65,7 @@ summary: >-
   at A5 of the exchange "Philosophical Discourse on Care Transfer");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-708 — Proposed; cited as the neighbour this claim extends, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed; cited as the neighbour this claim extends, not as settled -->
 
 # CLAIM-1672: Service responsibility includes keeping the grounds others will need
 

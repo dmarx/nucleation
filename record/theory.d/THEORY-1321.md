@@ -39,7 +39,7 @@ summary: >-
   and no model with motivated irruptions is given. It bears directly on
   [CLAIM-533](../claims.d/CLAIM-533.md) and on the luck objection ([THEORY-328](THEORY-328.md), [THEORY-040](THEORY-040.md)).
 ---
-<!-- inactive-ok-file: THEORY-328 THEORY-040 — Proposed; the claim and the objection this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-328, THEORY-040 — Proposed; the claim and the objection this bears on, cited as open -->
 
 # THEORY-1321: Irruption model can't tell motivation from noise
 

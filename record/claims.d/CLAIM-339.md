@@ -66,7 +66,7 @@ summary: >-
 complements:
 - CLAIM-460
 ---
-<!-- inactive-ok-file: THEORY-628 — Proposed; named in the history as the reading the grounds moved from -->
+<!-- pattern-ok-file: retired-citations THEORY-628 — Proposed; named in the history as the reading the grounds moved from -->
 
 # CLAIM-339: A loop cut off from action loses evidence
 

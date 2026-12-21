@@ -68,8 +68,8 @@ summary: >-
 bears_on:
 - QUESTION-002
 ---
-<!-- inactive-ok-file: CLAIM-220 CLAIM-228 — Proposed; the record's other replies of 2026-10-10, open, cited for the revised thesis and the measures this one tests -->
-<!-- inactive-ok-file: CLAIM-083 — Superseded; cited as the earlier thesis whose body first noticed the weak baseline -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-228 — Proposed; the record's other replies of 2026-10-10, open, cited for the revised thesis and the measures this one tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-083 — Superseded; cited as the earlier thesis whose body first noticed the weak baseline -->
 
 # CLAIM-202: Context-indexed profile beats static pragmatics
 

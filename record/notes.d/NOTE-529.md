@@ -28,7 +28,7 @@ summary: >-
   the domain-adaptation gap.
 ---
 
-<!-- inactive-ok-file: LIT-676 — Proposed by this reading; the note is the reading that placed it -->
+<!-- pattern-ok-file: retired-citations LIT-676 — Proposed by this reading; the note is the reading that placed it -->
 
 # NOTE-529: Unveiling Mode Connectivity in Graph Neural Networks
 

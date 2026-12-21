@@ -38,7 +38,7 @@ summary: >-
   the prospective part is by its nature blind to whether control was
   actually exercised.
 ---
-<!-- inactive-ok-file: THEORY-300 — Proposed; filed from the same reading, named -->
+<!-- pattern-ok-file: retired-citations THEORY-300 — Proposed; filed from the same reading, named -->
 
 # THEORY-322: Agency draws on prospective signals too
 

@@ -46,7 +46,7 @@ summary: >-
   dynamic. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2480 CLAIM-1969 CLAIM-1972 — Proposed; the expected reading of the work this stands in for, and the claims that use this account -->
+<!-- pattern-ok-file: retired-citations THEORY-2480, CLAIM-1969, CLAIM-1972 — Proposed; the expected reading of the work this stands in for, and the claims that use this account -->
 
 # THEORY-2612: A RAF set is found by pruning to the largest set whose reactions all have food-generated reactants and catalysts
 

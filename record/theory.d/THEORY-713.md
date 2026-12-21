@@ -27,7 +27,7 @@ summary: >-
   I_ccs by accepting the −1-bit atom.
 ---
 
-<!-- inactive-ok-file: THEORY-497 — Proposed; named as the account the theorem bears on and as one escape route, nothing here rests on either being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-497 — Proposed; named as the account the theorem bears on and as one escape route, nothing here rests on either being settled -->
 
 # THEORY-713: No three-source PID satisfies all axioms
 

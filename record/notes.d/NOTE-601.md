@@ -36,7 +36,7 @@ summary: >-
   openings and summaries.
 ---
 
-<!-- inactive-ok-file: CLAIM-119 — Proposed; named for the bearing reported, not edited -->
+<!-- pattern-ok-file: retired-citations CLAIM-119 — Proposed; named for the bearing reported, not edited -->
 
 # NOTE-601: Seven Sketches in Compositionality
 

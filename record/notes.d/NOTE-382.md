@@ -26,7 +26,7 @@ summary: >-
   "person behind the mask" for a role player, whose identity is a shifting
   distribution of roles. Argued by method and scenario; nothing is measured.
 ---
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
 
 # NOTE-382: Shanahan — Simulacra as Conscious Exotica
 

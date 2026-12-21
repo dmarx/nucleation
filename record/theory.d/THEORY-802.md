@@ -38,7 +38,7 @@ answers:
 bears_on:
 - QUESTION-274
 ---
-<!-- inactive-ok-file: THEORY-1016 — Proposed; the sparse-autoencoder resolution account, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1016 — Proposed; the sparse-autoencoder resolution account, cited as open -->
 
 
 # THEORY-802: Causal abstractions are fixed only up to basis

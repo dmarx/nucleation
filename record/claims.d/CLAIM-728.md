@@ -74,7 +74,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-124 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-124, CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-728: Residual control leaves terms at discretion
 
@@ -156,7 +156,7 @@ Grossman and Hart 1986, read ([NOTE-2063](../notes.d/NOTE-2063.md), [THEORY-1985
 Hart 2016, read in part ([NOTE-2052](../notes.d/NOTE-2052.md), [THEORY-1979](../theory.d/THEORY-1979.md)), as the neighbour of Hart and Moore 1990 ([LIT-2742](../literature.d/LIT-2742.md), Unfetched): it corroborates the first clause in an author's words, "who has the right to decide about the missing things? We called this right the residual control or decision right" (§2) ([THEORY-1979](../theory.d/THEORY-1979.md) carries `corroborates`). The veto example is a clean case of discretion over an uncovered contingency: "Now that the manager is an employee she has to get permission to implement the idea from her boss: the owner of the power plant has veto power." It qualifies the claim's worker example: property rights theory "emphasizes control over physical (more generally non-human) assets", and "purchasing the mine would not be worth much if the coal mine manager is indispensable", so power over a worker runs through the assets she needs and her replaceability, not the employment label. And "the power plant does anticipate that it will be at the mercy of the coal mine": the discretion shapes conduct before the contingency, as in Grossman and Hart. No status changes.
 
 ## Note of 2026-11-22: the argument of 2026-11-17 is now filed ([LEAD-133](../leads.d/LEAD-133.md))
-<!-- inactive-ok-file: ARG-210 — Rejected; the argument this note files -->
+<!-- pattern-ok-file: retired-citations ARG-210 — Rejected; the argument this note files -->
 
 The ARG the note of 2026-11-17 asked for, and the note of 2026-11-18 said
 was unfiled, is now filed as [ARG-210](../arguments.d/ARG-210.md) ([LEAD-133](../leads.d/LEAD-133.md)). Hart and Moore

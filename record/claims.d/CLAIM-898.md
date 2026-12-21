@@ -50,8 +50,8 @@ summary: >-
   turn. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the claim and term whose reading of the model this concerns, cited as open -->
-<!-- inactive-ok-file: CLAIM-897 — new on 2026-11-22; the reading this is the alternative to, and the procedure, filed together for LEAD-041 -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, TERM-076 — Proposed; the claim and term whose reading of the model this concerns, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-897 — new on 2026-11-22; the reading this is the alternative to, and the procedure, filed together for LEAD-041 -->
 
 # CLAIM-898: Evaluative-space channels feed one evaluator
 

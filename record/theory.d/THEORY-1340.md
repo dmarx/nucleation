@@ -66,7 +66,7 @@ summary: >-
   and a network simulation, with no intervention on the pattern; that
   thesis is kept, Proposed, in THEORY-1559, which extends this one.
 ---
-<!-- inactive-ok-file: THEORY-1314 THEORY-1559 — Proposed or new; the entry it bears on and the wide form that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1314, THEORY-1559 — Proposed or new; the entry it bears on and the wide form that extends it, cited as open -->
 
 # THEORY-1340: Task-trained neural subspaces govern from above
 

@@ -43,7 +43,7 @@ summary: >-
 bears_on:
 - QUESTION-039
 ---
-<!-- inactive-ok-file: THEORY-106 THEORY-108 — Proposed; neighbouring accounts of complexity, double descent and phase diagrams, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-106, THEORY-108 — Proposed; neighbouring accounts of complexity, double descent and phase diagrams, named in Connections, not leaned on -->
 
 # THEORY-521: Generalization error can jump at critical load
 

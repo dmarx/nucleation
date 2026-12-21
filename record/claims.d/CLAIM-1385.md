@@ -43,7 +43,7 @@ summary: >-
   here. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-276 — Proposed; the separation of coherence from fidelity this claim applies inside one mind -->
+<!-- pattern-ok-file: retired-citations CLAIM-276 — Proposed; the separation of coherence from fidelity this claim applies inside one mind -->
 
 # CLAIM-1385: A delusional aha is closure reached on an unfinished Gestalt
 

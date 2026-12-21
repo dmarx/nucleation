@@ -38,7 +38,7 @@ summary: >-
   [ARG-202](../arguments.d/ARG-202.md). Limit: a review, behavioural evidence, a lesioned brain,
   and no removal of post-perceptual cognition. Proposed until confirmed.
 ---
-<!-- inactive-ok-file: CLAIM-003 ARG-202 — Proposed; the claim this account corroborates and the argument that says how far -->
+<!-- pattern-ok-file: retired-citations CLAIM-003, ARG-202 — Proposed; the claim this account corroborates and the argument that says how far -->
 
 # THEORY-2229: Split-brain splits perception, not responses
 

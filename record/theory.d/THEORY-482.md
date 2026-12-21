@@ -31,7 +31,7 @@ summary: >-
   contested. It says nothing about work defined without them.
 ---
 
-<!-- inactive-ok-file: THEORY-416 — Proposed; the sibling account of work notions, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-416 — Proposed; the sibling account of work notions, named, not leaned on -->
 
 # THEORY-482: Two-point work obeys classical fluctuation laws
 

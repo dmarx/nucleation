@@ -45,7 +45,7 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1213 — new; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1213 — new; filed from the same exchange -->
 
 # CLAIM-1299: Attributions as reliable as the attributing step
 

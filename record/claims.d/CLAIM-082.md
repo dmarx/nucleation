@@ -85,10 +85,10 @@ complements:
 - CLAIM-242
 - CLAIM-489
 ---
-<!-- inactive-ok-file: THEORY-2238, THEORY-2239, THEORY-2240 — Proposed; readings filed by LEAD-056, cited for what they show -->
-<!-- inactive-ok-file: ARG-205 — Proposed; the support judgement filed by LEAD-056 -->
-<!-- inactive-ok-file: CLAIM-489 — Rejected; the first title, kept as its own entry and rejected on its own condition -->
-<!-- inactive-ok-file: THEORY-182 — Proposed; cited as a reading that bears on this claim, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2238, THEORY-2239, THEORY-2240 — Proposed; readings filed by LEAD-056, cited for what they show -->
+<!-- pattern-ok-file: retired-citations ARG-205 — Proposed; the support judgement filed by LEAD-056 -->
+<!-- pattern-ok-file: retired-citations CLAIM-489 — Rejected; the first title, kept as its own entry and rejected on its own condition -->
+<!-- pattern-ok-file: retired-citations THEORY-182 — Proposed; cited as a reading that bears on this claim, not as settled -->
 
 # CLAIM-082: Value is fixed by contrasts within the system
 

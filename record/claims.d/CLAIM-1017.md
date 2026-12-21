@@ -63,7 +63,7 @@ summary: >-
   [CLAIM-1103](CLAIM-1103.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2297 THEORY-2280 THEORY-2299 THEORY-2303 THEORY-2293 CLAIM-1182 CLAIM-1103 CLAIM-644 ARG-229 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2297, THEORY-2280, THEORY-2299, THEORY-2303, THEORY-2293, CLAIM-1182, CLAIM-1103, CLAIM-644, ARG-229 — filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1017: No design isolates germline trauma transmission
 

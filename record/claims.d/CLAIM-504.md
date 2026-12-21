@@ -36,7 +36,7 @@ summary: >-
   relevance-theoretic accounts need not fix one context or a static profile; this claim says what their
   strongest operationalization is.
 ---
-<!-- inactive-ok-file: CLAIM-202 — Proposed; the thesis whose rival set this claim proposes to extend, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-202 — Proposed; the thesis whose rival set this claim proposes to extend, open -->
 
 # CLAIM-504: Strongest rival: rich contextual baseline
 

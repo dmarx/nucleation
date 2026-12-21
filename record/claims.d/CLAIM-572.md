@@ -84,8 +84,8 @@ summary: >-
   systems checked. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2432 THEORY-2447 THEORY-2452 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2045 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2432, THEORY-2447, THEORY-2452, THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2045 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-572: Shared budgets give disconnected splits
 

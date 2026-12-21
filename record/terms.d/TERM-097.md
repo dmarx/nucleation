@@ -96,7 +96,7 @@ around loops without a word.
 
 ## Note of 2026-10-31: coexisting meanings are not yet incoherence
 
-<!-- inactive-ok-file: THEORY-1278 — Proposed; the reading this note qualifies -->
+<!-- pattern-ok-file: retired-citations THEORY-1278 — Proposed; the reading this note qualifies -->
 
 Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md), p. 1358) set "Coexisting
 meanings of the same action" against Weick's sensemaking as the

@@ -21,7 +21,7 @@ summary: >-
   is the assistant's (Claude, in this session), from its prior knowledge of
   those works; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 — Proposed; the readings and claims this question is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359 — Proposed; the readings and claims this question is set beside -->
 
 # QUESTION-584: Under market competition, does selection among deployed AI systems favour the more autonomous and less constrained, or the bounded and auditable ones that developers' approval, consumers' demand and legal liability reward?
 
@@ -56,4 +56,4 @@ environments compared.
 
 Bears on it ([THEORY-2561](../theory.d/THEORY-2561.md)). Drexler answers that selection favours "human utility and satisfaction", as in domestication, so that the risk is harm from pleasing humans, not autonomous agents. He does not show that the utility selected for disfavours autonomy and persistence, which is what this question asks ([NOTE-2451](../notes.d/NOTE-2451.md), Limitations). The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

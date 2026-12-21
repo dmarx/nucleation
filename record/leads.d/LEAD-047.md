@@ -26,7 +26,7 @@ summary: >-
   Two Proposed claims, one with dependants, wait on it. Named in
   [CLAIM-446](../claims.d/CLAIM-446.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2607 THEORY-2622 THEORY-2583 ARG-303 ARG-311 ARG-301 — new or Rejected; filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2607, THEORY-2622, THEORY-2583, ARG-303, ARG-311, ARG-301 — new or Rejected; filed by the lead's run of 2026-12-08 -->
 
 # LEAD-047: Find a study that measures a defensive process's authority apart from threat belief, intervening on its authority or evidence access while the represented threat stays fixed
 

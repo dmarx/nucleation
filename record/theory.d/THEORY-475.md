@@ -31,7 +31,7 @@ summary: >-
   DDM.
 ---
 
-<!-- inactive-ok-file: THEORY-061 — Proposed; named as the account whose parameters this method would measure, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-061 — Proposed; named as the account whose parameters this method would measure, nothing here rests on it -->
 
 # THEORY-475: Hierarchical Bayes recovers DDM parameters best
 

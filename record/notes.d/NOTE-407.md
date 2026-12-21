@@ -30,8 +30,8 @@ summary: >-
   broad and a narrow position they have not settled between them.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test, whose seven domains this paper's single-domain theory is compared with -->
-<!-- inactive-ok-file: THEORY-457 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test, whose seven domains this paper's single-domain theory is compared with -->
+<!-- pattern-ok-file: retired-citations THEORY-457 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-407: Baumard, André & Sperber 2013, mutualistic morality
 

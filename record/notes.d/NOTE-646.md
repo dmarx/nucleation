@@ -33,8 +33,8 @@ summary: >-
   have no gluing or several.
 ---
 
-<!-- inactive-ok-file: LIT-813 — Superseded; the withdrawn causal sheaf paper this one builds on and claims to recover -->
-<!-- inactive-ok-file: CLAIM-037 CLAIM-100 — Proposed or Superseded; open, and cited as open: the claims this reading bears on -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn causal sheaf paper this one builds on and claims to recover -->
+<!-- pattern-ok-file: retired-citations CLAIM-037, CLAIM-100 — Proposed or Superseded; open, and cited as open: the claims this reading bears on -->
 
 # NOTE-646: Combining contextuality and causality
 

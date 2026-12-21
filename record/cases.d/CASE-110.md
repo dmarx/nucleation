@@ -29,7 +29,7 @@ summary: >-
   total recovers it. Fictional by construction; it shows a possibility,
   not how often institutions are like this.
 ---
-<!-- inactive-ok-file: CASE-228 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-228 — filed from the same exchange, Proposed -->
 
 # CASE-110: Two members, one total
 

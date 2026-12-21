@@ -43,7 +43,7 @@ summary: >-
   construction is A's; the run and the tie are the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-278 — Proposed; the thesis this illustrates and the route it instances -->
+<!-- pattern-ok-file: retired-citations ARG-278 — Proposed; the thesis this illustrates and the route it instances -->
 
 # CASE-439: One retained bit of two fair bits: the best memory reverses with the workload
 

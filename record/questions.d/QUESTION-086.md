@@ -24,11 +24,11 @@ summary: >-
   that separates the pair, or an argument that none can short of the
   removal.
 ---
-<!-- inactive-ok-file: THEORY-2603 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
-<!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
-<!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2603 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-086: Can two systems with matching behaviour and persistence be told apart by whether their own processes generate and revise the constraints that keep them going, and by what intervention?
 
@@ -136,7 +136,7 @@ answer.
 
 ## Note of 2026-10-26: interventions named, for arrangements the modeller assigns
 
-<!-- inactive-ok-file: CASE-163 — Proposed; the lab's maintenance and identification runs filed 2026-10-26, cited as bearing on the question, not as answering it -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; the lab's maintenance and identification runs filed 2026-10-26, cited as bearing on the question, not as answering it -->
 
 A seventh appearance, and the first to carry this question's own
 distinction into a population. [CASE-126](../cases.d/CASE-126.md) and [CLAIM-414](../claims.d/CLAIM-414.md) (Active) had already
@@ -172,7 +172,7 @@ self-constituting.
 
 ## Note of 2026-11-01: a candidate short of removal, and the boundary again
 
-<!-- inactive-ok-file: THEORY-1292 — Proposed; the reading and claim filed from the mechanism literature, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1292 — Proposed; the reading and claim filed from the mechanism literature, cited as open -->
 
 - **A candidate answer from biology, with a condition.** Bechtel and
   Abrahamsen ([LIT-1936](../literature.d/LIT-1936.md), p. 328) report an open question: are

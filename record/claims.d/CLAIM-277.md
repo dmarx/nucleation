@@ -68,9 +68,9 @@ grounds:
 answers:
 - QUESTION-295
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 # CLAIM-277: Trust as a regularity of earned grants
 
 ## The claim
@@ -234,7 +234,7 @@ Ensign, Friedler, Neville, Scheidegger and Venkatasubramanian ([LIT-2688](../lit
 
 ## Note of 2026-11-22: the entrenchment loop in a denoiser run
 
-<!-- inactive-ok-file: CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 [LEAD-077](../leads.d/LEAD-077.md) ran [CASE-158](../cases.d/CASE-158.md)'s arm in which specialists keep training on
 the regions they are granted ([CASE-338](../cases.d/CASE-338.md)). Neither audited governance nor a

@@ -48,7 +48,7 @@ summary: >-
   for the owner to choose between.
 ---
 
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the held routes to exploitation, the alternative reading, and the claims filed with this from U16–U19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the held routes to exploitation, the alternative reading, and the claims filed with this from U16–U19 -->
 
 # CLAIM-1209: Reliance exposes the party who relies
 

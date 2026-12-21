@@ -33,7 +33,7 @@ summary: >-
   rather than matching failure cases. The wording is A's (ChatGPT, in the
   exchange "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: ARG-265 — Rejected; the argument whose limit on failure-selected cases the lead keeps -->
+<!-- pattern-ok-file: retired-citations ARG-265 — Rejected; the argument whose limit on failure-selected cases the lead keeps -->
 
 # LEAD-462: Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment
 

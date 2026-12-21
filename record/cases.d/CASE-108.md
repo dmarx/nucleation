@@ -39,7 +39,7 @@ summary: >-
   independent scoring. Federated learning is the natural testbed. Not run.
 ---
 
-<!-- inactive-ok-file: THEORY-1738 THEORY-1801 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1738, THEORY-1801 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-108: Robust governance under internal compromise
 
@@ -184,7 +184,7 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The case is unchanged.
 
 ## Note of 2026-11-23: run in reduced form
-<!-- inactive-ok-block: CLAIM-1091 CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1091, CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
 
 [CASE-415](CASE-415.md) runs this design in a small federated learner, with an oracle, an
 overt attack and one that mimics dissent. With honest evaluators,

@@ -37,7 +37,7 @@ summary: >-
   expected reading of the instruction hierarchy and carries its Proposed
   standing. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2445 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2445 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1805: The security problem of in-context learning is that the channels through which a model learns and the channels through which it is governed can be inadequately differentiated, so the remedy is differentiated susceptibility, not insensitivity
 

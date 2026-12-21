@@ -43,7 +43,7 @@ summary: >-
   slices, one laboratory per region, and the reviewers grant that other
   mechanisms could bridge the gap.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1178: Eligibility traces support three-factor learning
 

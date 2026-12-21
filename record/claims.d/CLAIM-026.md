@@ -31,9 +31,9 @@ summary: >-
   v6 (A100); the manuscript's closing sentence is its descendant.
 ---
 <!-- ref::uses-file: TERM-028 — stated in "fidelity, as inferential sufficiency"; the body applies the term without naming it -->
-<!-- inactive-ok-file: CLAIM-036 CLAIM-048 CLAIM-108 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-124 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-036, CLAIM-048, CLAIM-108 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-124 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-026: Translation preserves what decisions need
 

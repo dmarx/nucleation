@@ -57,8 +57,8 @@ bears_on:
 bounds:
 - CLAIM-412
 ---
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-023 THEORY-043 THEORY-095 THEORY-252 THEORY-415 THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043, THEORY-095, THEORY-252, THEORY-415, THEORY-694 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-507: Functional isomorphs share experiences
 

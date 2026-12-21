@@ -55,7 +55,7 @@ corroborates:
 - CLAIM-274
 - CLAIM-279
 ---
-<!-- inactive-ok-file: THEORY-224 — Proposed; open claims and sister readings, cited as what this bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-224 — Proposed; open claims and sister readings, cited as what this bears on, nothing here rests on their being settled -->
 
 # THEORY-218: Mona Lisa on r/place was decided in a forum
 

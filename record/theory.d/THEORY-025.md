@@ -75,8 +75,8 @@ corroborates:
 bears_on:
 - QUESTION-610
 ---
-<!-- inactive-ok-file: THEORY-1845 THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-411 — Proposed; named in Connections as the positive structure, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-1845, THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-411 — Proposed; named in Connections as the positive structure, nothing here rests on it -->
 
 # THEORY-025: Neither utility nor resources track capabilities
 

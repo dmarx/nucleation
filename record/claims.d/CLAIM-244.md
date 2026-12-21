@@ -54,10 +54,10 @@ summary: >-
 bears_on:
 - QUESTION-075
 ---
-<!-- inactive-ok-file: CLAIM-005 CLAIM-078 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses this objection is to, as worded; the objection stays pointed at them -->
-<!-- inactive-ok-file: CLAIM-128 — Proposed; open, and cited as the line's own theses the defeat conditions are inconsistent with, not as settled -->
-<!-- inactive-ok-file: CLAIM-240 CLAIM-220 CLAIM-204 — Proposed; the record's replies of 2026-10-10, open, cited in "Where it stands" -->
+<!-- pattern-ok-file: retired-citations CLAIM-005, CLAIM-078 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses this objection is to, as worded; the objection stays pointed at them -->
+<!-- pattern-ok-file: retired-citations CLAIM-128 — Proposed; open, and cited as the line's own theses the defeat conditions are inconsistent with, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-240, CLAIM-220, CLAIM-204 — Proposed; the record's replies of 2026-10-10, open, cited in "Where it stands" -->
 
 # CLAIM-244: Defeat tests take holistic fidelity as truth
 

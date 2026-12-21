@@ -27,7 +27,7 @@ summary: >-
   and slot filling. Classical IR named query drift (LIT-1079, read in NOTE-1460). An agent
   that rewrites its own task adds [TERM-056](../terms.d/TERM-056.md).
 ---
-<!-- inactive-ok-file: CLAIM-301 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-301 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-107: When does iterative query reformulation improve access to relevant evidence, and when does it entrench an initial interpretation by narrowing what is encountered next?
 

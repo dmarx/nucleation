@@ -49,7 +49,7 @@ summary: >-
   construction are the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-076 CLAIM-1421 — Proposed or new; the definition of valence used and the indecision reading -->
+<!-- pattern-ok-file: retired-citations TERM-076, CLAIM-1421 — Proposed or new; the definition of valence used and the indecision reading -->
 
 # CLAIM-1459: Jurisdictions over shared states can leave a system without valence
 

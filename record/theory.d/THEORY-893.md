@@ -68,7 +68,7 @@ corroborates:
 bears_on:
 - QUESTION-266
 ---
-<!-- inactive-ok-file: CLAIM-440 — Proposed; the account this reading bears on and the objection filed from it, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-440 — Proposed; the account this reading bears on and the objection filed from it, cited as open -->
 
 # THEORY-893: Wanting can rise without liking
 

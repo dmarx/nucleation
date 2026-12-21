@@ -31,7 +31,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-011 CLAIM-1496 CLAIM-1490 — Proposed; neighbouring entries -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-011, CLAIM-1496, CLAIM-1490 — Proposed; neighbouring entries -->
 
 # TERM-258: Organizationally induced collective akrasia
 

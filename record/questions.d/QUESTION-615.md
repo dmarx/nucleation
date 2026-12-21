@@ -21,7 +21,7 @@ summary: >-
   exchange "Parasitic life strategies"); the section on what bears on it
   is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CASE-494 — new; the perfect pet keeper, filed with this question -->
+<!-- pattern-ok-file: retired-citations CASE-494 — new; the perfect pet keeper, filed with this question -->
 
 # QUESTION-615: Can one want another being's happiness for its own sake while wanting that happiness to stay dependent on oneself?
 

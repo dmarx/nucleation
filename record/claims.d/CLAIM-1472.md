@@ -66,8 +66,8 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1437 CLAIM-439 — Proposed; the held entries this claim rests on or is set beside -->
-<!-- inactive-ok-file: CASE-434 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1437, CLAIM-439 — Proposed; the held entries this claim rests on or is set beside -->
+<!-- pattern-ok-file: retired-citations CASE-434 — filed from the same exchange, Proposed -->
 
 # CLAIM-1472: Affective communication can be consequential without phenomenal uptake
 

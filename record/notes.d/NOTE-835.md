@@ -28,7 +28,7 @@ summary: >-
   management, an abandoned issue-based system. Email succeeds because the
   sender who does the work is also the one who wants the message read.
 ---
-<!-- inactive-ok-file: CLAIM-179 CLAIM-176 — Proposed; the claims this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-176 — Proposed; the claims this reading bears on, open -->
 
 # NOTE-835: Grudin — Groupware and social dynamics
 

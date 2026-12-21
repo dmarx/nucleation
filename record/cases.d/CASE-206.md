@@ -83,7 +83,7 @@ summary: >-
 bears_on:
 - QUESTION-390
 ---
-<!-- inactive-ok-file: CASE-204 — Proposed; the entries filed beside it on 2026-11-05, cited as filed, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-204 — Proposed; the entries filed beside it on 2026-11-05, cited as filed, nothing here rests on their being settled -->
 
 # CASE-206: A degree-4 vertex under a footprint budget
 

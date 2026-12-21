@@ -32,7 +32,7 @@ summary: >-
   work is registered yet. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1576 — Proposed or new; the claims this lead would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1576 — Proposed or new; the claims this lead would test -->
 
 # LEAD-335: Read the arguments that future knowledge cannot be predicted
 

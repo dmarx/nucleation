@@ -37,7 +37,7 @@ summary: >-
   whenever she acts for the sender. The paper never cites Blackwell, does
   not analyse manipulation, and has the receiver know the design.
 ---
-<!-- inactive-ok-file: THEORY-040 — Proposed; the present-structure account QUESTION-071 holds, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; the present-structure account QUESTION-071 holds, cited as open -->
 
 # NOTE-717: Kamenica & Gentzkow — Bayesian Persuasion
 

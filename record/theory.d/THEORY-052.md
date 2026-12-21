@@ -78,7 +78,7 @@ summary: >-
 bears_on:
 - QUESTION-045
 ---
-<!-- inactive-ok-file: THEORY-050 — Proposed; relations stated in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-050 — Proposed; relations stated in prose, nothing here rests on them -->
 
 # THEORY-052: Need frustration is transdiagnostic
 
@@ -206,6 +206,6 @@ unchanged.
 
 ## Note of 2026-11-27: applied to chatbot-associated delusions
 
-<!-- inactive-ok-block: CLAIM-1401 CLAIM-1391 — new or Proposed; the claims that use this account -->
+<!-- pattern-ok-block: retired-citations CLAIM-1401, CLAIM-1391 — new or Proposed; the claims that use this account -->
 
 [CLAIM-1401](../claims.d/CLAIM-1401.md) uses this account: need frustration is part of the receptivity window in which a conversation can nucleate a delusion ([CLAIM-1391](../claims.d/CLAIM-1391.md)), and the delusion's themes are satisfactions of the frustrated needs. A use of this account, not new evidence for it; no change to its status.

@@ -26,7 +26,7 @@ advances:
 summary: >-
   Named in [QUESTION-184](../questions.d/QUESTION-184.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-914 CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-914, CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
 
 # LEAD-061: Read Golub and Jackson's Proposition 2 and Theorem 3 with their definitions of influence and wisdom for several closed groups
 

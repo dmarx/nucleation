@@ -32,7 +32,7 @@ summary: >-
   warning. The interpretation of the precursors is the authors' conjecture
   from SHAP curves.
 ---
-<!-- inactive-ok-file: CLAIM-163 THEORY-069 — Proposed; open claims and readings, cited as what this reading bears on, nothing rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-163, THEORY-069 — Proposed; open claims and readings, cited as what this reading bears on, nothing rests on their being settled -->
 
 # NOTE-731: Falmagne, Stephenson & Levin — Interpretable early warnings using machine learning in an online game-experiment
 

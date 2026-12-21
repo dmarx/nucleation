@@ -129,7 +129,7 @@ No status changes.
 An application of the term ([NOTE-2157](../notes.d/NOTE-2157.md)): a declared target (the no-first-phase baseline's final loss), comparators (no first phase, random strings, natural language), a horizon, and productivity as timeliness. The formal-language first phase passes the interventional test as a whole; the heads identified by pruning do not, since their evidence is a post-hoc ablation, the kind of association the term says is not enough. The first phase's optimal duration and the copy language's harm fit the term's point that a nucleus can promote one form while obstructing another.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Applications from the follow-up readings: in the procedural paper
 ([THEORY-2075](../theory.d/THEORY-2075.md)) productivity is a vector over targets (one procedure raises
@@ -139,7 +139,7 @@ test; Petty and colleagues ([THEORY-2078](../theory.d/THEORY-2078.md)) find code
 output composition and obstructs natural-language transduction. Analogies.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2086 THEORY-2087 THEORY-2088 THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2086, THEORY-2087, THEORY-2088, THEORY-2093 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Applications from the task-composition readings: a transplanted subnetwork
 for a shared subtask ([THEORY-2087](../theory.d/THEORY-2087.md)) and a reused decision subspace
@@ -149,7 +149,7 @@ own operation ([THEORY-2086](../theory.d/THEORY-2086.md)); and random-label pret
 hurts by setting ([THEORY-2093](../theory.d/THEORY-2093.md)).
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 A Kuhnian paradigm is an analogue: an achievement "sufficiently
 open-ended" to leave problems to solve, identified by what it does to

@@ -56,5 +56,4 @@ Done by the first route, a simulation; no organizational history was sought. A's
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-343](../cases.d/CASE-343.md), [CLAIM-921](../claims.d/CLAIM-921.md): eroded only under coupling. What remains: Other route (organizational history); practice-as-activity run. Further work on it would be a new lead.

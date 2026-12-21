@@ -28,7 +28,7 @@ summary: >-
   to detect drift differences and covariate effects, by up to 20% for the
   latter with larger effects and few trials.
 ---
-<!-- inactive-ok-file: THEORY-061 — Proposed; named as the batch theory whose parameters this tool would estimate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-061 — Proposed; named as the batch theory whose parameters this tool would estimate, nothing here rests on it -->
 
 # NOTE-466: HDDM: Hierarchical Bayesian Estimation of the Drift-Diffusion Model in Python
 

@@ -47,10 +47,10 @@ summary: >-
   metastable it stays until seeded (p. 308). The word "Stufenregel" does
   not appear in the paper.
 ---
-<!-- inactive-ok-file: CLAIM-108 — Superseded; cited as the earlier thesis whose wording CLAIM-133 brings back -->
-<!-- inactive-ok-file: CLAIM-017 CLAIM-133 — Superseded; cited as the history of a thesis, whose change is the point -->
-<!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the claims this reading bears on are under test, not settled -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-108 — Superseded; cited as the earlier thesis whose wording CLAIM-133 brings back -->
+<!-- pattern-ok-file: retired-citations CLAIM-017, CLAIM-133 — Superseded; cited as the history of a thesis, whose change is the point -->
+<!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; open, and cited as open: the claims this reading bears on are under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->
 
 # NOTE-709: Ostwald — Studies on the formation and transformation of solids, I
 

@@ -37,7 +37,7 @@ summary: >-
   apart. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-040 — Proposed; cited in prose with their standing, whatever it is -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-040 — Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-246: Build resource-bounded profiles of two organizations matched on their ordinary trajectories, under nested probe families and a pair of observing and acting budgets, and find whether and at which budget the profiles tell them apart
 

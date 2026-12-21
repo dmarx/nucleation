@@ -43,7 +43,7 @@ summary: >-
   exchange "Philosophical Discourse on Care Transfer"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1365 — Proposed; the claim this one complements, and a neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1365 — Proposed; the claim this one complements, and a neighbour -->
 
 # CLAIM-1682: Justificatory access is usability, not volume
 

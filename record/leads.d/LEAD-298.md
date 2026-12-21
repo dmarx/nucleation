@@ -49,7 +49,7 @@ summary: >-
   named, the environment and the measure of a concern are not. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1351 CLAIM-1423 CLAIM-1445 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1351, CLAIM-1423, CLAIM-1445 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # LEAD-298: Run a multi-agent test of whether a reflexively governed organization constitutes a maintained collective concern that survives removal of its stimulus, a change of membership and conflict with local objectives, against a fixed global objective, local optimization and negotiated commitments
 

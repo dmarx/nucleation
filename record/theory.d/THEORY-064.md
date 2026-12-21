@@ -56,7 +56,7 @@ summary: >-
 corroborates:
 - CLAIM-156
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-044 THEORY-045 THEORY-051 THEORY-063 THEORY-060 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-044, THEORY-045, THEORY-051, THEORY-063, THEORY-060 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-064: Self is an unrecognised self-model's content
 

@@ -32,7 +32,7 @@ summary: >-
   Active counters ask for it. Named in [CASE-055](../cases.d/CASE-055.md), [CLAIM-205](../claims.d/CLAIM-205.md), [CLAIM-226](../claims.d/CLAIM-226.md) and
   [CLAIM-222](../claims.d/CLAIM-222.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-202 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-202 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-146: Fix what the discriminating fidelity study must fix before data: a strong contextual baseline, named receiver populations and sampling frames, an equivalence margin with power, and an interlingual arm
 

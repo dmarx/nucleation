@@ -32,7 +32,7 @@ summary: >-
   registered. Registering and reading them is the owner's call. The
   wording is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: DISTINCTION-006 CLAIM-1383 — Open, Proposed or new; the entries this lead would advance -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-006, CLAIM-1383 — Open, Proposed or new; the entries this lead would advance -->
 
 # LEAD-296: Read the literatures on delusions with mathematical content: the phenomenology of delusion formation, delusions of invention, mathematical ability and psychosis, first-person accounts, mathematical cranks, and chatbot cases with transcripts
 

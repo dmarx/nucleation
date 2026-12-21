@@ -38,7 +38,7 @@ summary: >-
   subsequent activity." Checked with `python3 -I`. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-273 CASE-435 CLAIM-1491 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations ARG-273, CASE-435, CLAIM-1491 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1477: In the softmax pursuit model, feedback strength and its authority enter only as a product
 

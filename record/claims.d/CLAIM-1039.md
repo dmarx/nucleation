@@ -47,7 +47,7 @@ summary: >-
   is A's (ChatGPT, in the exchange of 2026-11-22); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1133 TERM-148 — Proposed; the claim objected to, the restatement filed beside this one, and neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-1133, TERM-148 — Proposed; the claim objected to, the restatement filed beside this one, and neighbours -->
 
 # CLAIM-1039: Members separable, perspectives not
 

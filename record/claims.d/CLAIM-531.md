@@ -65,8 +65,8 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: THEORY-2273 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: LIT-188 — Proposed: read in full; the sketch whose step from entrenchment to closure this claim examines -->
+<!-- pattern-ok-file: retired-citations THEORY-2273 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: read in full; the sketch whose step from entrenchment to closure this claim examines -->
 
 # CLAIM-531: Entrenchment does not give closure
 

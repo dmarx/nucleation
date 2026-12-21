@@ -29,7 +29,7 @@ summary: >-
   bridges "generative analogues", and §7 claims only a shared
   vocabulary; no turn up to U37 argues for the demotion.
 ---
-<!-- inactive-ok-file: CLAIM-048 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-048 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-120: Generators as stochastic constraint transports
 

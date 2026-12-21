@@ -37,7 +37,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1739 THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1739, THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2440: Linear transformers trained on random linear regression implement preconditioned gradient descent in context, with the preconditioner adapted to the input distribution and sample size
 

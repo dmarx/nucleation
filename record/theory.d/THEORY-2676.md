@@ -43,7 +43,7 @@ summary: >-
   for, and corroborates [CLAIM-1412](../claims.d/CLAIM-1412.md)'s relativity to declared roots.
 ---
 
-<!-- inactive-ok-file: CLAIM-1412 — Proposed; the claim this reading corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1412 — Proposed; the claim this reading corroborates -->
 
 # THEORY-2676: What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable
 

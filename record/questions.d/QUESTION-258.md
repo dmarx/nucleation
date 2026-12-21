@@ -26,7 +26,7 @@ summary: >-
   choice of claims for one should optimize, and how to test that against
   the record's own history.
 ---
-<!-- inactive-ok-file: CLAIM-190 CLAIM-301 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-190, CLAIM-301 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-258: Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve?
 
@@ -92,7 +92,7 @@ records an earlier exchange making the same turn).
 
 ## Note of 2026-11-25: when two manuscripts are one contribution, from "Hyper article interpretation"
 
-<!-- inactive-ok-block: CLAIM-1306 CLAIM-1292 CLAIM-1238 — new; A57's criterion, the owner's thesis it sharpens and the cycle check -->
+<!-- pattern-ok-block: retired-citations CLAIM-1306, CLAIM-1292, CLAIM-1238 — new; A57's criterion, the owner's thesis it sharpens and the cycle check -->
 Asked for a decomposition of the whole record into hyperarticles (U25),
 ChatGPT drafted thirty and then judged its own draft "a lot like the paper
 proliferation we're trying to avoid" (A57). Its criterion, filed as

@@ -31,7 +31,7 @@ summary: >-
   interaction category remains near ceiling for humans.
 ---
 
-<!-- inactive-ok-file: CLAIM-013 — Proposed; named as the manuscript claim this reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-013 — Proposed; named as the manuscript claim this reading bears on -->
 
 # NOTE-610: T2I-CompBench++
 

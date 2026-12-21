@@ -2,7 +2,7 @@
 number: 200
 status: Proposed
 status_note: >-
-  On 2026-11-29: <!-- inactive-ok-file: TERM-201 DISTINCTION-008 —
+  On 2026-11-29: <!-- pattern-ok-file: retired-citations TERM-201, DISTINCTION-008 —
   Proposed, Open or new; cited in the note of 2026-11-29 -->
 
   TERM-201 refines this term while doing what its clause 3 excludes: by
@@ -40,7 +40,7 @@ summary: >-
   is not this concept. The wording is the filing's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1532 — Proposed; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1532 — Proposed; cited in the note of 2026-12-06 -->
 
 # TERM-200: curation (consumption that redistributes further consumption)
 

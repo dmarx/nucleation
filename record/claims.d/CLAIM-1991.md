@@ -60,7 +60,7 @@ summary: >-
   (ChatGPT, at A25 of the exchange "Parasitic life strategies").
 ---
 
-<!-- inactive-ok-file: CLAIM-1992 CLAIM-1993 THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1992, CLAIM-1993, THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 
 # CLAIM-1991: Conserving a capability need not conserve what is valuable in a lineage
 

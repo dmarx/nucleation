@@ -48,7 +48,7 @@ summary: >-
   incorporation ([CLAIM-1538](CLAIM-1538.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1538 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1538 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1543: Supply–demand and production–consumption are distinct relations that can be coupled without being one
 

@@ -50,7 +50,7 @@ summary: >-
   is [LEAD-214](LEAD-214.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-028 CLAIM-206 CLAIM-217 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
+<!-- pattern-ok-file: retired-citations ARG-028, CLAIM-206, CLAIM-217 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # LEAD-213: Judge retention and drift by triangulating three probe families, a mechanical retention measure, blind model raters and the owner on a subsample, and count a finding only where they agree
 

@@ -37,7 +37,7 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1322 CLAIM-1551 DISTINCTION-010 TERM-203 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1322, CLAIM-1551, DISTINCTION-010, TERM-203 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # TERM-204: organizational empathy
 

@@ -82,8 +82,8 @@ summary: >-
   it is a thesis of the line. The relativity example motivates it and
   is not evidence for it.
 ---
-<!-- inactive-ok-file: CLAIM-004 CLAIM-005 CLAIM-009 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: ARG-004 — Rejected; cited as the earlier use of the same analogy, which this claim does not revive -->
+<!-- pattern-ok-file: retired-citations CLAIM-004, CLAIM-005, CLAIM-009 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations ARG-004 — Rejected; cited as the earlier use of the same analogy, which this claim does not revive -->
 
 # CLAIM-143: Disagreeing locals are not thereby incompatible
 

@@ -43,9 +43,9 @@ summary: >-
   corroborates [CLAIM-1365](../claims.d/CLAIM-1365.md) and [CLAIM-1403](../claims.d/CLAIM-1403.md), and narrows the latter's price
   to a relational one ([ARG-337](../arguments.d/ARG-337.md)).
 ---
-<!-- inactive-ok-file: ARG-337 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-337 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
-<!-- inactive-ok-file: CLAIM-1403 CLAIM-1365 — Proposed; the claims this reading corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1403, CLAIM-1365 — Proposed; the claims this reading corroborates -->
 
 # THEORY-2675: A register allocator demotes the value whose recovery costs least per conflict relieved, keeping every value correct
 

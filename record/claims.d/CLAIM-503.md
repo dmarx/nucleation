@@ -66,7 +66,7 @@ summary: >-
 complements:
 - CLAIM-517
 ---
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the empirical question this result leaves open, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the empirical question this result leaves open, cited as open -->
 
 # CLAIM-503: ε-deficiency is a kernel within ε in TV
 

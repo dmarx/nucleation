@@ -63,11 +63,11 @@ summary: >-
   estimator. It does not say signalling is rare in pragmatic judgements,
   where order effects are themselves signalling.
 ---
-<!-- inactive-ok-file: CLAIM-937 CASE-359 — new; what LEAD-072 filed on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-105 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-127 — Proposed; cited for its separation of corpus from elicitation and its two routes to signalling, open -->
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the record's repair that makes deficiency computable, cited as open -->
-<!-- inactive-ok-file: ARG-037 — Rejected; the argument this claim's support verdict moved to, which it undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-937, CASE-359 — new; what LEAD-072 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; cited for its separation of corpus from elicitation and its two routes to signalling, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the record's repair that makes deficiency computable, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-037 — Rejected; the argument this claim's support verdict moved to, which it undercuts -->
 
 # CLAIM-235: Proposed quantities have no estimators
 

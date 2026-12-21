@@ -90,10 +90,10 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: CLAIM-618 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
-<!-- inactive-ok-file: THEORY-1761 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-618 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1761 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-347: Frustration is ordinal before quantitative
 

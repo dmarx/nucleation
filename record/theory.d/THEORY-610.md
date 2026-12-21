@@ -40,7 +40,7 @@ summary: >-
   undefined. The view is agnostic about what there is; the ontic turn,
   Ramsey sentences and the Newman objection belong to later work.
 ---
-<!-- inactive-ok-file: THEORY-594 THEORY-690 — Proposed; named as later or analogous accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-594, THEORY-690 — Proposed; named as later or analogous accounts, not leaned on -->
 
 # THEORY-610: Structure, not ontology, survives theory change
 

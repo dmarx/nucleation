@@ -82,9 +82,9 @@ summary: >-
   the guarantee was violated; it is correct only when it was. The first
   is the general reading, the second its limiting case. Proposed.
 ---
-<!-- inactive-ok-file: CASE-240 CLAIM-1489 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-651 CASE-242 ARG-085 ARG-084 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-220 — Proposed; readings cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-240, CLAIM-1489 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-651, CASE-242, ARG-085, ARG-084 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-220 — Proposed; readings cited with their standing -->
 
 # CLAIM-649: Absent response is diagnostic evidence
 

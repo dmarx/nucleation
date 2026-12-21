@@ -54,7 +54,7 @@ summary: >-
 bears_on:
 - QUESTION-025
 ---
-<!-- inactive-ok-file: THEORY-182 THEORY-022 — Proposed; cited as the premise and the accounts this one bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-182, THEORY-022 — Proposed; cited as the premise and the accounts this one bears on -->
 
 # THEORY-183: Translation symmetry puts words on Fourier modes
 

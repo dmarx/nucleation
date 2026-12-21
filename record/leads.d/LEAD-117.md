@@ -31,7 +31,7 @@ summary: >-
   Named in [CLAIM-699](../claims.d/CLAIM-699.md) and [QUESTION-392](../questions.d/QUESTION-392.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-699 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-699 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-117: Compare an RL-trained model with no verifier against its base under best-of-N with the training verifier, at matched total compute and across k, after searching for work that already does so
 

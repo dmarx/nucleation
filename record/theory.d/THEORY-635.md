@@ -30,7 +30,7 @@ summary: >-
   on ψ's category.
 ---
 
-<!-- inactive-ok-file: THEORY-656 THEORY-669 — Proposed; named as neighbouring readings, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-656, THEORY-669 — Proposed; named as neighbouring readings, not leaned on -->
 
 # THEORY-635: Bohmian dispositions erase state differences
 

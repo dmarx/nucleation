@@ -49,9 +49,9 @@ integrates:
 bears_on:
 - QUESTION-071
 ---
-<!-- inactive-ok-file: CLAIM-016 CLAIM-096 CLAIM-104 TERM-006 TERM-012 QUESTION-007 QUESTION-011 QUESTION-057 QUESTION-068 — Deferred; components set aside with the line on 2026-10-05, cited with their standing -->
-<!-- inactive-ok-file: ARG-030 — Proposed; components on the line, open -->
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-054 THEORY-074 THEORY-075 THEORY-118 THEORY-119 THEORY-122 THEORY-147 THEORY-1283 — Proposed; cited as the components cite them, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, CLAIM-096, CLAIM-104, TERM-006, TERM-012, QUESTION-007, QUESTION-011, QUESTION-057, QUESTION-068 — Deferred; components set aside with the line on 2026-10-05, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-030 — Proposed; components on the line, open -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-054, THEORY-074, THEORY-075, THEORY-118, THEORY-119, THEORY-122, THEORY-147, THEORY-1283 — Proposed; cited as the components cite them, nothing here rests on them -->
 
 # SYNTHESIS-023: Authenticity, deferred, gains non-domination
 

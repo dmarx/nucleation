@@ -49,9 +49,9 @@ summary: >-
   built over this one. It adds nothing of its own; its standing is its
   components'.
 ---
-<!-- inactive-ok-file: CLAIM-063 CLAIM-117 CLAIM-228 — Proposed; entries the components cite, with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-063 SYNTHESIS-064 — Proposed; pragmatic-transport accounts that already integrate components, named and not integrated -->
-<!-- inactive-ok-file: SYNTHESIS-074 SYNTHESIS-075 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-063, CLAIM-117, CLAIM-228 — Proposed; entries the components cite, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-063, SYNTHESIS-064 — Proposed; pragmatic-transport accounts that already integrate components, named and not integrated -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-074, SYNTHESIS-075 — Proposed; cited with its standing -->
 
 # SYNTHESIS-072: A correspondence says only what it is anchored to
 

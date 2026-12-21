@@ -22,7 +22,7 @@ summary: >-
   and corporate narratives and counter-narratives. The paper is agnostic
   about whether institutions have minds.
 ---
-<!-- inactive-ok-file: THEORY-137 — Proposed; the account filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-137 — Proposed; the account filed from this reading -->
 
 # NOTE-570: Shaping the Institutional Mind
 

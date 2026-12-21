@@ -39,7 +39,7 @@ summary: >-
   Proposed. It does not say how large a variation closure can absorb,
   nor that recovery follows whenever the structural condition holds.
 ---
-<!-- inactive-ok-file: THEORY-514 — Proposed; Baedke's demarcation and the flame contrast, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-514 — Proposed; Baedke's demarcation and the flame contrast, cited as open -->
 
 # THEORY-1271: Closure both stabilizes and propagates variation
 

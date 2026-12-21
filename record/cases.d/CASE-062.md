@@ -41,7 +41,7 @@ draws_on:
 - THEORY-156
 - THEORY-176
 ---
-<!-- inactive-ok-file: CLAIM-087 — Proposed; the improvement claim and the Blackwell thesis, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-087 — Proposed; the improvement claim and the Blackwell thesis, cited as open -->
 
 # CASE-062: Simplified texts for restricted and full readers
 

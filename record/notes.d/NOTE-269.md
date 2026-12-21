@@ -42,7 +42,7 @@ summary: >-
   control as the two replacement accounts.
 ---
 
-<!-- inactive-ok-file: THEORY-119 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-119 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-269: Moral Responsibility and the Principle of Alternative Possibilities
 

@@ -51,8 +51,8 @@ summary: >-
   activation. The paper's own first open problem is whether regulation can
   be told apart from generation at all.
 ---
-<!-- inactive-ok-file: THEORY-056 — Proposed; the rival account -->
-<!-- inactive-ok-file: THEORY-050 THEORY-055 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed; the rival account -->
+<!-- pattern-ok-file: retired-citations THEORY-050, THEORY-055 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-680: Emotion regulation differs by point of action
 

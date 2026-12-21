@@ -28,8 +28,8 @@ summary: >-
 illustrates:
 - CLAIM-136
 ---
-<!-- inactive-ok-file: CLAIM-136 — Proposed; the thesis this case illustrates, open -->
-<!-- inactive-ok-file: CLAIM-134 CLAIM-138 — Proposed; the two objections to CLAIM-136 each version's answer meets, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-136 — Proposed; the thesis this case illustrates, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-134, CLAIM-138 — Proposed; the two objections to CLAIM-136 each version's answer meets, open -->
 
 # CASE-060: Two identical unnumbered ballots in one tally
 

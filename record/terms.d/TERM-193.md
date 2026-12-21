@@ -42,8 +42,8 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-661 — Proposed; the held claim on origin and self-governance -->
-<!-- inactive-ok-file: CLAIM-1473 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-661 — Proposed; the held claim on origin and self-governance -->
+<!-- pattern-ok-file: retired-citations CLAIM-1473 — filed from the same exchange, Proposed -->
 
 # TERM-193: affective capture
 

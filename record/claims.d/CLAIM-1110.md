@@ -56,8 +56,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1141 — new; the run and the alternative reading -->
-<!-- inactive-ok-file: CASE-241 CLAIM-648 CLAIM-920 — Proposed or new; the study design whose defeater is read, and the claim and objection on whose terms the result is read -->
+<!-- pattern-ok-file: retired-citations CLAIM-1141 — new; the run and the alternative reading -->
+<!-- pattern-ok-file: retired-citations CASE-241, CLAIM-648, CLAIM-920 — Proposed or new; the study design whose defeater is read, and the claim and objection on whose terms the result is read -->
 
 # CLAIM-1110: Matched-score loss supports endogenous revision
 

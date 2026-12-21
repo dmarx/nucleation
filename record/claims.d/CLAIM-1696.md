@@ -52,7 +52,7 @@ summary: >-
   in this session), from its prior knowledge of Moral Responsibility and
   the Problem of Many Hands; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-712 — Proposed; cited as a neighbour, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-712 — Proposed; cited as a neighbour, not as settled -->
 
 # CLAIM-1696: Justificatory responsibility can fall into a many-hands gap
 

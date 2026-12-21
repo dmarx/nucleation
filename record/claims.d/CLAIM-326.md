@@ -89,7 +89,7 @@ summary: >-
   [CLAIM-259](CLAIM-259.md)'s proposal, and it does not state the prior-free relation to Le
   Cam's deficiency.
 ---
-<!-- inactive-ok-file: CLAIM-258 — Proposed; the proposal this was split from, the objection whose worked case it measures, and the directed-fidelity thesis, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; the proposal this was split from, the objection whose worked case it measures, and the directed-fidelity thesis, cited as open -->
 
 # CLAIM-326: Positive Bayes-risk increase tracks Blackwell
 

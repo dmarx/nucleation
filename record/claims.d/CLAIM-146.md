@@ -33,7 +33,7 @@ summary: >-
   nonnegative representation, and uniquely only under separability or
   anchor-word conditions.
 ---
-<!-- inactive-ok-file: CLAIM-100 — Superseded; replaced, and cited as the history of an earlier prior-art retraction -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; replaced, and cited as the history of an earlier prior-art retraction -->
 
 # CLAIM-146: Relational recovery is decades-old prior art
 

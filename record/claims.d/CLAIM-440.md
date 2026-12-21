@@ -167,13 +167,13 @@ summary: >-
   read through Frijda's marks of control precedence, the kind of ordering
   fixed as one over the system's own states, and five consequences drawn.
 ---
-<!-- inactive-ok-file: CLAIM-1482 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
-<!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
-<!-- inactive-ok-file: THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1482 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-897, CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-056, THEORY-101, TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
 <!-- ref::uses-file: TERM-094 — Frijda's appraisal "eliciting action readiness with control precedence", read as a claim to authority over action, is TERM-094's sense -->
-<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-872, THEORY-2208, THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2605, THEORY-2590, ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-440: Appraisal is negotiation among perspectives
 
@@ -520,7 +520,6 @@ owner's [CLAIM-1482](CLAIM-1482.md) requires. A parallel, noted; the claim is un
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §3
 
-<!-- inactive-ok-block: CLAIM-1411 CLAIM-441 CLAIM-468 CLAIM-505 — Proposed; the conceded objection, the two open ones, the reply and the term -->
 
 A20 §3 (ChatGPT, 2026-11-30) reviewed this claim for standing and agrees
 with the note of 2026-11-30: [CLAIM-441](CLAIM-441.md) and [CLAIM-468](CLAIM-468.md) are unanswered. (A

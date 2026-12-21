@@ -38,10 +38,10 @@ summary: >-
   or a reduction of it, inside one of these models, or names the outcome
   they forbid and it allows.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
-<!-- inactive-ok-file: THEORY-143 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-916 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-916 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->
 # QUESTION-117: Does coupling the construction of meaning to the allocation of interpretive authority produce modes, attractors or transitions that established models of opinion dynamics with evolving influence (reflected appraisal, adaptive networks, persuasion bias) cannot reproduce as economically?
 
 ## Why it is a question

@@ -38,7 +38,7 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1893 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1893 — Proposed or new; cited in the note of 2026-12-06 -->
 
 # CLAIM-1793: Some regulatory difficulties are better investigated as the organization of transitions among regimes than as a generic deficit of motivation, with ADHD a candidate domain for testing it
 

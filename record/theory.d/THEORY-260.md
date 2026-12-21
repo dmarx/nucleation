@@ -53,7 +53,7 @@ summary: >-
 corroborates:
 - CLAIM-289
 ---
-<!-- inactive-ok-file: THEORY-036 THEORY-157 — Proposed; the real-patterns account this bears on, and the probabilistic sufficiency account it is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-036, THEORY-157 — Proposed; the real-patterns account this bears on, and the probabilistic sufficiency account it is set beside -->
 
 # THEORY-260: Structure–noise split needs non-universal models
 

@@ -39,7 +39,7 @@ summary: >-
   of this account.
 ---
 
-<!-- inactive-ok-file: LIT-017 — Proposed; the account is filed Proposed for the same reason the reading placed the paper there -->
+<!-- pattern-ok-file: retired-citations LIT-017 — Proposed; the account is filed Proposed for the same reason the reading placed the paper there -->
 
 # THEORY-486: Family Floer equals GMN non-abelianization
 

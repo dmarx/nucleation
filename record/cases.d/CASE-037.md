@@ -37,7 +37,7 @@ summary: >-
 draws_on:
 - THEORY-165
 ---
-<!-- inactive-ok-file: CLAIM-037 CLAIM-105 CLAIM-009 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-037, CLAIM-105, CLAIM-009 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # CASE-037: The parity triangle with uniform weights
 

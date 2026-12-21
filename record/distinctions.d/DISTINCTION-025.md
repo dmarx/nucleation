@@ -58,7 +58,7 @@ summary: >-
   from the cue. The wording is the assistant's (Claude, in this session);
   the reading is the owner's choice.
 ---
-<!-- inactive-ok-file: CLAIM-447 CLAIM-1797 THEORY-062 — Proposed; the will-organization and affect entries this distinction joins -->
+<!-- pattern-ok-file: retired-citations CLAIM-447, CLAIM-1797, THEORY-062 — Proposed; the will-organization and affect entries this distinction joins -->
 
 # DISTINCTION-025: An endorsed pursuit and a predisposition differ in whether the will-organization grants their precedence
 

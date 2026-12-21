@@ -45,7 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-218
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
 # THEORY-755: Exact aggregation needs column-equitability
 
 ## Source

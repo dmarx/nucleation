@@ -65,7 +65,7 @@ summary: >-
 complements:
 - CLAIM-541
 ---
-<!-- inactive-ok-file: CLAIM-162 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations CLAIM-162 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-337: Active inference already runs an inner loop
 

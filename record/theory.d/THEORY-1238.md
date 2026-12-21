@@ -34,7 +34,7 @@ summary: >-
   demonstration; nothing beyond ingestion was measured, so whether the representation is faithful and whether sharing
   helps is this entry's question, with [THEORY-651](THEORY-651.md)'s old condition.
 ---
-<!-- inactive-ok-file: LIT-083 — Proposed; the preprint this thesis comes from, read in full in NOTE-028 -->
+<!-- pattern-ok-file: retired-citations LIT-083 — Proposed; the preprint this thesis comes from, read in full in NOTE-028 -->
 
 # THEORY-1238: STIX-mapped disinformation incidents interoperate
 

@@ -56,9 +56,9 @@ draws_on:
 - THEORY-583
 - THEORY-801
 ---
-<!-- inactive-ok-file: CLAIM-155 CLAIM-157 CLAIM-167 CLAIM-168 CLAIM-170 THEORY-801 — Proposed; the claims stated in TERM-044 and the wider reading of its third test, named as unchanged -->
-<!-- inactive-ok-file: THEORY-071 THEORY-583 — Proposed; the reading this definition is taken from and a rival account of the self, cited as open -->
-<!-- inactive-ok-file: CLAIM-174 CLAIM-367 — Proposed; the test TERM-044 is defined by and the claims behind the differing verdicts, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-155, CLAIM-157, CLAIM-167, CLAIM-168, CLAIM-170, THEORY-801 — Proposed; the claims stated in TERM-044 and the wider reading of its third test, named as unchanged -->
+<!-- pattern-ok-file: retired-citations THEORY-071, THEORY-583 — Proposed; the reading this definition is taken from and a rival account of the self, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-174, CLAIM-367 — Proposed; the test TERM-044 is defined by and the claims behind the differing verdicts, open -->
 
 # TERM-063: agent (Barandiaran et al.)
 

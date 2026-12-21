@@ -75,8 +75,8 @@ summary: >-
   follows from the stated rules. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1091 CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-281 — Proposed; a model considered and not used, and a claim cited for comparison, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1091, CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-281 — Proposed; a model considered and not used, and a claim cited for comparison, nothing here rests on them -->
 
 # CASE-415: Four governance architectures, federated
 

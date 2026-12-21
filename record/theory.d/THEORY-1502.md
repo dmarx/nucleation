@@ -68,7 +68,7 @@ summary: >-
   oscillons last a few thousand oscillations at most, is [THEORY-1555](THEORY-1555.md).
   Whether fine-tuned resonant oscillons are permanent is left open.
 ---
-<!-- inactive-ok-file: THEORY-1555 — Proposed; the wider statement this entry was narrowed from -->
+<!-- pattern-ok-file: retired-citations THEORY-1555 — Proposed; the wider statement this entry was narrowed from -->
 
 # THEORY-1502: Only sine-Gordon breathers are exactly periodic
 

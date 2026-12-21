@@ -50,7 +50,7 @@ summary: >-
   set out for the owner. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-285 — Proposed; the claim whose word is read, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-285 — Proposed; the claim whose word is read, cited as open -->
 
 # CLAIM-1147: Delegation goes to own side's most extreme
 

@@ -89,10 +89,10 @@ summary: >-
   and the line's other part accounts. It adds nothing; its standing is its
   components'.
 ---
-<!-- inactive-ok-file: ARG-017 CLAIM-001 CLAIM-005 CLAIM-034 CLAIM-052 CLAIM-063 CLAIM-105 CLAIM-117 CLAIM-127 CLAIM-138 CLAIM-147 CLAIM-202 CLAIM-220 CLAIM-228 CLAIM-244 CLAIM-258 CLAIM-298 CLAIM-637 CLAIM-638 — Proposed; components and citations, open, with their standing -->
-<!-- inactive-ok-file: QUESTION-008 — Deferred; a component, set aside and not answered -->
-<!-- inactive-ok-file: CLAIM-100 — Superseded; cited as the claim a component narrows -->
-<!-- inactive-ok-file: ARG-014 ARG-037 — Rejected; components, the verdicts on support that failed -->
+<!-- pattern-ok-file: retired-citations ARG-017, CLAIM-001, CLAIM-005, CLAIM-034, CLAIM-052, CLAIM-063, CLAIM-105, CLAIM-117, CLAIM-127, CLAIM-138, CLAIM-147, CLAIM-202, CLAIM-220, CLAIM-228, CLAIM-244, CLAIM-258, CLAIM-298, CLAIM-637, CLAIM-638 — Proposed; components and citations, open, with their standing -->
+<!-- pattern-ok-file: retired-citations QUESTION-008 — Deferred; a component, set aside and not answered -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; cited as the claim a component narrows -->
+<!-- pattern-ok-file: retired-citations ARG-014, ARG-037 — Rejected; components, the verdicts on support that failed -->
 
 # SYNTHESIS-063: Kernels constrain only rendering procedures
 

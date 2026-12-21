@@ -71,10 +71,10 @@ summary: >-
   lexical structure is irrelevant to the act, or that a richer
   factorization cannot capture acts.
 ---
-<!-- inactive-ok-file: CLAIM-220 — Proposed; the thesis this claim complements, open -->
-<!-- inactive-ok-file: CLAIM-204 — Proposed; the revised October thesis, cited in the history as where the strong text-model rival is placed -->
-<!-- inactive-ok-file: CLAIM-004 CLAIM-142 — Proposed; open, and cited as the claims this one stands on, under test, not settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-220 — Proposed; the thesis this claim complements, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-204 — Proposed; the revised October thesis, cited in the history as where the strong text-model rival is placed -->
+<!-- pattern-ok-file: retired-citations CLAIM-004, CLAIM-142 — Proposed; open, and cited as the claims this one stands on, under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-129: Factorizations see only fitted relations
 

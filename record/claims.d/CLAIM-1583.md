@@ -63,7 +63,7 @@ summary: >-
   on signals no one feels ([CASE-434](../cases.d/CASE-434.md)), but not this. The wording and
   the three-way split are A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-434 CLAIM-439 CLAIM-1464 CLAIM-1547 — Proposed or Open; the held entries this claim meets, filed with it or from the same exchange -->
+<!-- pattern-ok-file: retired-citations CASE-434, CLAIM-439, CLAIM-1464, CLAIM-1547 — Proposed or Open; the held entries this claim meets, filed with it or from the same exchange -->
 
 # CLAIM-1583: Organizational self-perception has three kinds of access that come apart
 

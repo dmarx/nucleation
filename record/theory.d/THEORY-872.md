@@ -43,7 +43,7 @@ summary: >-
 corroborates:
 - CLAIM-355
 ---
-<!-- inactive-ok-file: THEORY-563 THEORY-877 — Proposed; claims and readings cited as open, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-563, THEORY-877 — Proposed; claims and readings cited as open, nothing here rests on them -->
 
 # THEORY-872: The self is real as a pattern, not a substance
 

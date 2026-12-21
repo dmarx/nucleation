@@ -54,7 +54,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1213 CLAIM-1299 — new; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-1213, CLAIM-1299 — new; filed from the same exchange -->
 
 # CLAIM-1314: Collaboration record grounds questioning
 

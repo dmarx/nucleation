@@ -71,10 +71,10 @@ complements:
 - CLAIM-451
 - CLAIM-553
 ---
-<!-- inactive-ok-file: THEORY-040 CLAIM-162 — Proposed; the objection's grounds and the claims it bears on, open -->
-<!-- inactive-ok-file: CLAIM-016 — Deferred; the set-aside claim whose manipulation defeater this repeats -->
-<!-- inactive-ok-file: ARG-030 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
-<!-- inactive-ok-file: CLAIM-1564 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations THEORY-040, CLAIM-162 — Proposed; the objection's grounds and the claims it bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-016 — Deferred; the set-aside claim whose manipulation defeater this repeats -->
+<!-- pattern-ok-file: retired-citations ARG-030 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-1564 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-364: Silenced and negotiating processes look alike
 

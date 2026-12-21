@@ -70,8 +70,8 @@ summary: >-
   gives adopters. Interpretive. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-680 THEORY-1845 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: THEORY-1861 ARG-106 ARG-102 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-680, THEORY-1845 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1861, ARG-106, ARG-102 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CLAIM-674: Satisfied preferences do not show better lives
 

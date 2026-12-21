@@ -44,7 +44,7 @@ bears_on:
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the account whose dependence this bounds, open -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the account whose dependence this bounds, open -->
 # CLAIM-390: A bound on a block's dynamical dependence
 
 ## The claim
@@ -89,7 +89,7 @@ covariances. The bound held in all 80 cases. The ratio T/ε² stayed between
   applies lag by lag and was not written out.
 
 ## Note of 2026-11-22: a lower bound, and the aggregate
-<!-- inactive-ok-file: CLAIM-980 — new; filed from LEAD-178 -->
+<!-- pattern-ok-file: retired-citations CLAIM-980 — new; filed from LEAD-178 -->
 
 [CLAIM-980](CLAIM-980.md) extends this bound to any linear aggregate Y = LX and adds
 a lower bound: T lies between ½ log det(I + G⁻¹ LA Σ_|L AᵀLᵀ) and

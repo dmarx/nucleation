@@ -31,10 +31,10 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2309 CLAIM-487 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- pattern-ok-file: retired-citations THEORY-2309, CLAIM-487 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
-<!-- inactive-ok-file: THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-942 SYNTHESIS-114 — Proposed; the term filed with this, and the entries it is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-942, SYNTHESIS-114 — Proposed; the term filed with this, and the entries it is stated against -->
 
 # TERM-152: specification
 
@@ -74,7 +74,7 @@ specification of requirements of the second ([CLAIM-942](../claims.d/CLAIM-942.m
   maintaining apparatus ([TERM-089](TERM-089.md)) is not the specification.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259 — Proposed; filed for LEAD-215 -->
 
 A parallel, from Freeman and Pfenning's refinement types ([THEORY-2259](../theory.d/THEORY-2259.md);
 [NOTE-2350](../notes.d/NOTE-2350.md)). An ML type with its declared refinements is a specification in
@@ -113,7 +113,7 @@ A ⊃ B" (§4.6): one specification tested against another by containment,
 not by a realization.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 ARG-245 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
+<!-- pattern-ok-block: retired-citations THEORY-2308, ARG-245 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
 
 Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)): a parallel, no edge. A problem
 with many solutions is a partial specification of them, and a problem
@@ -122,7 +122,7 @@ realization passes; Kolmogorov counts the proof of that as its solution.
 How far a question is such a problem is weighed in [ARG-245](../arguments.d/ARG-245.md). Unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A qualification, from Martin-Löf's Intuitionistic Type Theory
 ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md); [CLAIM-1289](../claims.d/CLAIM-1289.md)). The book uses this

@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-222
 ---
-<!-- inactive-ok-file: THEORY-257 CLAIM-157 — Proposed; the α-family limit this reading's bridge rests on, and open criteria set beside this result, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-257, CLAIM-157 — Proposed; the α-family limit this reading's bridge rests on, and open criteria set beside this result, nothing here rests on their being settled -->
 # THEORY-762: Eigenfunctions are memoryless in mean only
 
 ## Source

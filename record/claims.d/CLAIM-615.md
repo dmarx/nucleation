@@ -140,11 +140,11 @@ works:
 - governance-of-becoming
 - from-obstruction-to-reorganization
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed; the analogy from CLAIM-593 -->
-<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed; the later theses that rest on this one -->
-<!-- inactive-ok-file: CLAIM-136 — Proposed; components, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-983 CLAIM-986 ARG-216 — new; the two readings that fill the admission slot, and the argument they share (LEAD-163) -->
+<!-- pattern-ok-file: retired-citations ADR-076 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-075 — filed from the same exchange, Proposed; the analogy from CLAIM-593 -->
+<!-- pattern-ok-file: retired-citations CLAIM-620 — filed from the same exchange, Proposed; the later theses that rest on this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-136 — Proposed; components, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-983, CLAIM-986, ARG-216 — new; the two readings that fill the admission slot, and the argument they share (LEAD-163) -->
 
 # CLAIM-615: Identity is carried by causal transmission
 
@@ -309,7 +309,7 @@ section takes the replica, are the owner's.
 
 ## Note of 2026-11-23: restated for collectives, uncited
 
-<!-- inactive-ok-block: CLAIM-1165 — new; the restatement, the kernel it is tested by and the correction to its distance -->
+<!-- pattern-ok-block: retired-citations CLAIM-1165 — new; the restatement, the kernel it is tested by and the correction to its distance -->
 A64b of the exchange "Explain First Contact RL" (ChatGPT, the branch of 2026-11-23 08:51) reached this claim's criterion for a collective without citing it: "Two independently formed organizations might have identical response kernels without being the same historically continuous organization", so collective identity needs "historical organizational continuity" and "maintained, revisable causal organization"; "The first distinguishes continuation from duplication." Its thesis is [CLAIM-1165](CLAIM-1165.md), which rests on this claim. What it adds is which relations carry a collective: those of its question–answer game, the means of revising its rules included. With the repair in [CLAIM-1095](CLAIM-1095.md), duplicates are at observational distance zero and differ only historically, as this claim says. The note is the assistant's (Claude, in this session); adopting it is the owner's call.
 
 ## Note of 2026-12-08: Pham (2025), read

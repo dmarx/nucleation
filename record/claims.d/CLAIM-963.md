@@ -57,8 +57,8 @@ summary: >-
   as stated do not fix. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-170 CLAIM-174 CLAIM-168 — Proposed; the admission test, the owner's thesis and the objections this claim settles a part of, open -->
-<!-- inactive-ok-file: TERM-156 CASE-369 — new in this contribution; the distinction and the study this claim rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-170, CLAIM-174, CLAIM-168 — Proposed; the admission test, the owner's thesis and the objections this claim settles a part of, open -->
+<!-- pattern-ok-file: retired-citations TERM-156, CASE-369 — new in this contribution; the distinction and the study this claim rests on -->
 
 # CLAIM-963: Agent factorizations differ only in grain
 

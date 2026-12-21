@@ -53,8 +53,8 @@ summary: >-
   and activation-binned labels, while most of the unit's firings, and 45%
   of its contribution to expected value, are not shown to be curves.
 ---
-<!-- inactive-ok-file: THEORY-1013 — Proposed; the general account this case would serve, cited as open -->
-<!-- inactive-ok-file: THEORY-1047 — Proposed; the Curve Circuits authors' claim of a readable algorithm, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1013 — Proposed; the general account this case would serve, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1047 — Proposed; the Curve Circuits authors' claim of a readable algorithm, cited as open -->
 # THEORY-1022: Curve units detect curves as such
 
 ## Source

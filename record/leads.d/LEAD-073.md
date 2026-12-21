@@ -26,7 +26,7 @@ advances:
 summary: >-
   Named in [NOTE-746](../notes.d/NOTE-746.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-398 CLAIM-1020 CLAIM-1027 CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-398, CLAIM-1020, CLAIM-1027, CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
 
 # LEAD-073: Measure the quantities of the pragmatic-geometry account in released language models
 

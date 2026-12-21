@@ -31,7 +31,7 @@ summary: >-
 draws_on:
 - THEORY-214
 ---
-<!-- inactive-ok-file: CLAIM-274 — Proposed; claims and readings cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-274 — Proposed; claims and readings cited as open -->
 
 # TERM-054: canvas temperature
 

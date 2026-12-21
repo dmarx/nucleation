@@ -34,7 +34,7 @@ summary: >-
   [THEORY-865](../theory.d/THEORY-865.md)'s J-space and [CLAIM-1418](CLAIM-1418.md)'s consumer-relative access to
   thinking. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1418 CLAIM-1739 THEORY-2466 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1418, CLAIM-1739, THEORY-2466 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1787: Verbalizing an intermediate achievement in thinking tokens can make it available to computational consumers that could not use its earlier encoding, a coordination surface the model builds for itself
 

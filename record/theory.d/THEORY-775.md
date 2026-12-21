@@ -37,7 +37,7 @@ summary: >-
 bears_on:
 - QUESTION-217
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; entries this bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; entries this bears on, nothing here rests on their being settled -->
 
 # THEORY-775: VAE slowness prior gives SFA only when whitened
 

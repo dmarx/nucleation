@@ -85,7 +85,7 @@ summary: >-
   owner proposed on 2026-12-09, and the claim is stated in it. The wording is A's (ChatGPT, at A3 and A4 of the
   exchange "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: CLAIM-1778 — Proposed; cited for a name collision, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1778 — Proposed; cited for a name collision, nothing here rests on it -->
 
 # CLAIM-1974: Recursive misalignment can befall any authority warranted by a contribution, not only protective regimes
 

@@ -32,7 +32,7 @@ summary: >-
   compositions on their own operation. Proposed until its promote_when is
   met.
 ---
-<!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # THEORY-2086: Pre-grokked parts can hinder polynomial grokking
 

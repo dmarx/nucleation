@@ -26,7 +26,7 @@ summary: >-
   this review; those would be worthwhile inputs to the initial
   hierarchy". The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1836 CLAIM-1835 CLAIM-1833 CASE-344 — Proposed or new; entries this entry cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1836, CLAIM-1835, CLAIM-1833, CASE-344 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-375: Compute the record's topic co-occurrence graph and reconstruct the history of its splits, and compare them
 

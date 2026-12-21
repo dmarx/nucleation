@@ -54,7 +54,7 @@ summary: >-
   The wording is A's (ChatGPT's, at A24 of the exchange "Hyper article
   interpretation"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1325 CLAIM-1292 — Proposed; the assistant's qualification, and the owner's many-views claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-1325, CLAIM-1292 — Proposed; the assistant's qualification, and the owner's many-views claim -->
 
 # CLAIM-1323: Evaluation needs decision-relevant distinctions
 

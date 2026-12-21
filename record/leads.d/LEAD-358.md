@@ -35,7 +35,7 @@ summary: >-
   deliberate engineering. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1743 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1743 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-358: Study developmental prediction in self-play twice: whether representations that predict training consequences emerge in ordinary self-play, and whether a developmental head trained on branch outcomes and given control of the curriculum improves development
 

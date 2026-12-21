@@ -46,7 +46,7 @@ reported_in:
 draws_on:
 - THEORY-060
 ---
-<!-- inactive-ok-file: CLAIM-417 THEORY-060 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-417, THEORY-060 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-137: Clive Wearing
 

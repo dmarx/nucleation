@@ -46,7 +46,7 @@ answers:
 presupposes:
 - THEORY-619
 ---
-<!-- inactive-ok-file: LIT-276 — Rejected; named in Connections as the claim this group rejects, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-276 — Rejected; named in Connections as the claim this group rejects, not leaned on -->
 
 # THEORY-037: Topos quantum logic is Heyting, not orthomodular
 

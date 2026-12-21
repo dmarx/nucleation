@@ -35,7 +35,7 @@ summary: >-
   Dretskean accounts are rejected as epiphenomenal or observer-dependent.
   The argument is conceptual, with no model.
 ---
-<!-- inactive-ok-file: THEORY-071 — Proposed; compared, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; compared, nothing here rests on them -->
 
 # NOTE-729: Bickhard — Autonomy, Function, and Representation
 

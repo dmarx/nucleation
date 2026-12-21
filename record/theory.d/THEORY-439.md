@@ -62,7 +62,7 @@ bears_on:
 - QUESTION-020
 - QUESTION-095
 ---
-<!-- inactive-ok-file: THEORY-2007 THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2007, THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-439: Test-time training beats in-context alone
 

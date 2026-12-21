@@ -87,7 +87,7 @@ summary: >-
   directions, so a molecule's decomposition presupposes the atoms it is
   offered to show.
 ---
-<!-- inactive-ok-file: THEORY-1016 THEORY-2692 — Proposed; the rival reading and the theorems this account presupposes -->
+<!-- pattern-ok-file: retired-citations THEORY-1016, THEORY-2692 — Proposed; the rival reading and the theorems this account presupposes -->
 
 # THEORY-2691: SAE feature splitting is a budget mixing fixed atoms
 

@@ -48,7 +48,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2259 CLAIM-949 CLAIM-943 — Proposed; the reading this rests on, the claim it objects to, and the terms and claim it is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, CLAIM-949, CLAIM-943 — Proposed; the reading this rests on, the claim it objects to, and the terms and claim it is stated against -->
 
 # CLAIM-965: Freeman–Pfenning annotations move nothing
 
@@ -90,7 +90,7 @@ performative update, and it is outside the type system.
   in that is the same as in describing.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 CLAIM-974 ARG-211 — Proposed; filed from the reading for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260, CLAIM-974, ARG-211 — Proposed; filed from the reading for LEAD-215 -->
 
 This claim left open whether checking moves a term in a bidirectional
 system. Davies and Pfenning's checker ([THEORY-2260](../theory.d/THEORY-2260.md); [NOTE-2351](../notes.d/NOTE-2351.md)) is
@@ -104,7 +104,7 @@ whether a met ascription was written before its term. [ARG-211](../arguments.d/A
 this claim's reading and the opposing one as alternatives. No change.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 CLAIM-975 — Proposed; filed from the reading for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262, CLAIM-975 — Proposed; filed from the reading for LEAD-215 -->
 
 A second system where the same holds (parallel; this claim is about
 Freeman and Pfenning's system, so the reading is not evidence for it and

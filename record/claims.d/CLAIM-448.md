@@ -80,10 +80,10 @@ summary: >-
 bears_on:
 - QUESTION-269
 ---
-<!-- inactive-ok-file: ARG-066 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-073 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-553 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: THEORY-916 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations ARG-066 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-073 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-553 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations THEORY-916 — Proposed; cited in the note of 2026-11-07 -->
 <!-- ref::uses-file: TERM-064 — the "legibility regime" that selects which contests are admitted or recorded, and "Raising the legibility of a marginalized perspective", are TERM-064's legibility -->
 <!-- ref::uses-file: TERM-078 — "even a persistent potential", the acyclic record that selective contestation can produce, is TERM-078's persistent potential -->
 

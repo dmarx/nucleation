@@ -57,7 +57,7 @@ summary: >-
   40 seeds. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2305 CASE-407 CLAIM-1013 CLAIM-1089 — Proposed; the reading and the run this rests on, and the readings of it filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305, CASE-407, CLAIM-1013, CLAIM-1089 — Proposed; the reading and the run this rests on, and the readings of it filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1043: Rescaling changes what fine-tuning learns
 

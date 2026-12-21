@@ -36,7 +36,7 @@ summary: >-
   [CLAIM-810](../claims.d/CLAIM-810.md)'s turbulence row that does not test its separations
   ([ARG-187](../arguments.d/ARG-187.md)).
 ---
-<!-- inactive-ok-file: CLAIM-810 ARG-185 ARG-187 — Proposed or new; the claim this reading bears on and the arguments that weigh it -->
+<!-- pattern-ok-file: retired-citations CLAIM-810, ARG-185, ARG-187 — Proposed or new; the claim this reading bears on and the arguments that weigh it -->
 
 # THEORY-2187: Turbulent energy causality runs large to small
 

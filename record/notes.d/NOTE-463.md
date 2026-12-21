@@ -31,8 +31,8 @@ summary: >-
   carry model-based evaluations. A kappa-transformation model fits the data
   but is described as phenomenological, and no algorithm is offered.
 ---
-<!-- inactive-ok-file: THEORY-062 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-045 THEORY-056 — Proposed theories and Deferred seeds, named as accounts this reading bears on; written from the lint report -->
+<!-- pattern-ok-file: retired-citations THEORY-062 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-045, THEORY-056 — Proposed theories and Deferred seeds, named as accounts this reading bears on; written from the lint report -->
 
 # NOTE-463: Model-based and model-free Pavlovian reward learning: Revaluation, revision, and revelation
 

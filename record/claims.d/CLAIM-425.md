@@ -60,7 +60,7 @@ summary: >-
   edge: the opposite of conformity is not independence, since resisting
   every judgement is governed by the judgements as much as obeying them.
 ---
-<!-- inactive-ok-file: CLAIM-415 — Proposed; claims, cases and terms cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-415 — Proposed; claims, cases and terms cited as open, nothing here rests on their being settled -->
 
 # CLAIM-425: Self-governance: authority from grounds
 

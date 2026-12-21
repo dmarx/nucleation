@@ -45,7 +45,7 @@ summary: >-
   assistant leans to [CLAIM-1067](CLAIM-1067.md); the owner chooses. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1067 — new, Proposed; the study and the reading this is the alternative to -->
+<!-- pattern-ok-file: retired-citations CLAIM-1067 — new, Proposed; the study and the reading this is the alternative to -->
 
 # CLAIM-1154: In forks, a verdict is given by moving
 

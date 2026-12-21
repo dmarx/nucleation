@@ -94,10 +94,10 @@ rests_on:
 bears_on:
 - QUESTION-507
 ---
-<!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: ARG-196 ARG-199 — Proposed or new; the companion's reading, the supplement and their arguments, 2026-11-22 -->
-<!-- inactive-ok-file: ARG-163 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
-<!-- inactive-ok-file: ARG-128 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-196, ARG-199 — Proposed or new; the companion's reading, the supplement and their arguments, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-163 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ARG-128 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
 
 # CLAIM-809: Criticality reshapes, not raises, computation
 

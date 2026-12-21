@@ -476,7 +476,7 @@ Nothing in the source is dropped silently. Add a changelog fragment
 ## 11. Acknowledge, and push
 
 - **Each code cited in prose whose entry is not in force** gets an
-  `inactive-ok-file` directive with a reason. Proposed, Deferred,
+  `pattern-ok-file: retired-citations` directive with a reason. Proposed, Deferred,
   Unfetched and Unavailable entries count as not in force. Open questions
   and Active or Read entries need none.
 - **Relation fields need no excuse**, so name no code in a directive that

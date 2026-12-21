@@ -20,7 +20,7 @@ summary: >-
   ([TERM-262](../terms.d/TERM-262.md)) leaves it open to be asked. The wording is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: TERM-262 TERM-261 CLAIM-1974 CLAIM-1933 CASE-481 — Proposed or new; the terms the question is stated in and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations TERM-262, TERM-261, CLAIM-1974, CLAIM-1933, CASE-481 — Proposed or new; the terms the question is stated in and the claims it bears on -->
 
 # QUESTION-614: Does warrant conversion bring a lag in the converting agent's answerability to those whose purposes warrant its authority?
 

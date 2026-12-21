@@ -38,7 +38,7 @@ summary: >-
   sharing polity-level values.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed by its close reading; named in Connections -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed by its close reading; named in Connections -->
 
 # NOTE-049: Feinman et al. 2025, grand narratives of inequality
 

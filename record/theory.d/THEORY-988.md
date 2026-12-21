@@ -41,7 +41,7 @@ summary: >-
 corroborates:
 - CLAIM-545
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the basis-relative account this is set beside, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the basis-relative account this is set beside, cited as open -->
 
 # THEORY-988: Attention-only logits decompose into path terms
 

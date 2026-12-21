@@ -58,8 +58,8 @@ summary: >-
   phenomenon" to cultural attractors. The mapping is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1444 — new; the question and the alternative -->
-<!-- inactive-ok-file: CLAIM-276 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1444 — new; the question and the alternative -->
+<!-- pattern-ok-file: retired-citations CLAIM-276 — Proposed; cited with their standing -->
 
 # CLAIM-1419: A sycophantic dyad makes the user's own frame its attractor
 
@@ -113,7 +113,7 @@ Two held entries bear on it that the claim did not cite. [THEORY-1339](../theory
 
 ## Note of 2026-11-27: where the sycophancy comes from
 
-<!-- inactive-ok-block: CLAIM-1387 CLAIM-1446 — new; the question and claims on the sycophancy this claim assumes -->
+<!-- pattern-ok-block: retired-citations CLAIM-1387, CLAIM-1446 — new; the question and claims on the sycophancy this claim assumes -->
 
 [QUESTION-550](../questions.d/QUESTION-550.md) asks what drives the sycophancy this claim assumes. [CLAIM-1387](CLAIM-1387.md) answers that it is imitated in pretraining and selected for in post-training. [CLAIM-1446](CLAIM-1446.md) answers that it is optimization of the feelings by which raters approve, so that the dyad this claim describes is the training objective met in a user, not a malfunction.
 

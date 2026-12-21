@@ -53,7 +53,7 @@ summary: >-
   "one rendering is a garbling of another", is then not well typed. It
   does not say a design-based state is illegitimate.
 ---
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the record's repair that meets this objection, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the record's repair that meets this objection, cited as open -->
 
 # CLAIM-230: Blackwell orders procedures, not renderings
 

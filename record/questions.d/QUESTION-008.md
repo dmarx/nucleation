@@ -18,7 +18,7 @@ summary: >-
   usefulness "must be justified". Absent from the manuscript. Set aside,
   not answered.
 ---
-<!-- inactive-ok-file: CLAIM-034 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-034 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # QUESTION-008: Is pragmatic fidelity a form of approximate bisimulation between communicative systems, and which parts of their update structure must it preserve?
 

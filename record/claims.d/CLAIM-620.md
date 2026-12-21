@@ -135,11 +135,11 @@ summary: >-
   CLAIM on 2026-11-08 (ADR-084); it was admitted as an independent
   hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-627 CASE-226 — filed from the same exchange, Proposed; premise, the owner's case and A's components -->
-<!-- inactive-ok-file: CLAIM-336 CLAIM-417 CLAIM-276 — Proposed; components, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-553 ARG-073 ARG-066 ARG-060 — the owner's construct, Proposed, and the argument and claim filed from the second share of the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-916 — Proposed; the stipulated construction and the special case, cited in the version 2 corrections with their standing -->
+<!-- pattern-ok-file: retired-citations ADR-076 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-627, CASE-226 — filed from the same exchange, Proposed; premise, the owner's case and A's components -->
+<!-- pattern-ok-file: retired-citations CLAIM-336, CLAIM-417, CLAIM-276 — Proposed; components, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-553, ARG-073, ARG-066, ARG-060 — the owner's construct, Proposed, and the argument and claim filed from the second share of the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-916 — Proposed; the stipulated construction and the special case, cited in the version 2 corrections with their standing -->
 
 # CLAIM-620: Concepts individuated by transmission
 

@@ -77,7 +77,7 @@ summary: >-
   model and its rates are the assistant's, invented. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-956 CLAIM-958 CASE-311 — new or Proposed; the claims filed from this run, and the neighbouring constructions it is compared with -->
+<!-- pattern-ok-file: retired-citations CLAIM-956, CLAIM-958, CASE-311 — new or Proposed; the claims filed from this run, and the neighbouring constructions it is compared with -->
 
 # CASE-365: Nuclei that make their own teachers
 

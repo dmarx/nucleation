@@ -37,7 +37,7 @@ grounds:
 complements:
 - CLAIM-157
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the block criterion this claim bounds, its joint-mode unit, and the readings the study operationalizes -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion this claim bounds, its joint-mode unit, and the readings the study operationalizes -->
 
 # CLAIM-970: Best buffer variable is not the gap block
 

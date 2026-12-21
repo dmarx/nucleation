@@ -54,7 +54,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-371 CASE-274 — new or Proposed; the run this rests on and the design it reduces -->
+<!-- pattern-ok-file: retired-citations CASE-371, CASE-274 — new or Proposed; the run this rests on and the design it reduces -->
 
 # CLAIM-967: Multi-reader retention tests need matched nulls
 

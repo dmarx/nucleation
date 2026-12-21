@@ -26,7 +26,7 @@ advances:
 summary: >-
   Named in [CLAIM-147](../claims.d/CLAIM-147.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-147 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-147 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-139: Test relational measures against surface or embedding similarity as predictors of trope-identity judgements on recasts, with held-out trope families
 

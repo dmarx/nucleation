@@ -50,8 +50,8 @@ summary: >-
 bears_on:
 - QUESTION-368
 ---
-<!-- inactive-ok-file: THEORY-449 THEORY-699 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-126 — Rejected; cited for the position it states, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-449, THEORY-699 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected; cited for the position it states, not leaned on -->
 
 # THEORY-554: Standing grounds don't secure human priority
 

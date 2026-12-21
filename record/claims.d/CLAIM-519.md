@@ -74,9 +74,9 @@ summary: >-
   lookup-table argument ([THEORY-092](../theory.d/THEORY-092.md)) applied to agency, so it is
   elementary; the thesis is the reading of it.
 ---
-<!-- inactive-ok-file: CLAIM-1776 THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: CASE-384 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-092 — Proposed or Open; Block's argument and the question of endogenous revision, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1776, THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CASE-384, CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-092 — Proposed or Open; Block's argument and the question of endogenous revision, cited as open -->
 
 # CLAIM-519: Competence does not establish a world model
 

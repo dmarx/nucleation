@@ -55,7 +55,7 @@ summary: >-
   unstated premise, from A27's qualification.
 ---
 
-<!-- inactive-ok-file: THEORY-2567 THEORY-666 THEORY-2606 DISTINCTION-020 — Proposed; the readings the claim is aimed at, and the record's split of how a structure is kept in being -->
+<!-- pattern-ok-file: retired-citations THEORY-2567, THEORY-666, THEORY-2606, DISTINCTION-020 — Proposed; the readings the claim is aimed at, and the record's split of how a structure is kept in being -->
 
 # CLAIM-2021: Precariousness is definitionally true of any individual we observe, as the anthropic principle is of any observer, and so does not explain its individuality
 

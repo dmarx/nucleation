@@ -49,7 +49,7 @@ summary: >-
   criterion for when the alternative is ready. The wording is A's
   (ChatGPT, at A24 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1378 — Proposed; a premise -->
+<!-- pattern-ok-file: retired-citations CLAIM-1378 — Proposed; a premise -->
 
 # CLAIM-2009: Ending a self-maintaining conflict can require organizational succession, not only removing its causes
 

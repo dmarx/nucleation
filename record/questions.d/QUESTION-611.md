@@ -28,8 +28,8 @@ summary: >-
   exchange "Paper Neighborhood Overview"); the revisability gap is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: THEORY-1780 — Proposed; cited as the reported failure the question turns on -->
-<!-- inactive-ok-file: THEORY-2660 THEORY-2661 THEORY-2662 CLAIM-2002 — Proposed, Skimmed or new; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-1780 — Proposed; cited as the reported failure the question turns on -->
+<!-- pattern-ok-file: retired-citations THEORY-2660, THEORY-2661, THEORY-2662, CLAIM-2002 — Proposed, Skimmed or new; filed by the lead's run of 2026-12-11 -->
 
 # QUESTION-611: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable?
 

@@ -61,7 +61,7 @@ bears_on:
 corroborates:
 - CLAIM-082
 ---
-<!-- inactive-ok-file: THEORY-183 THEORY-182 — Proposed; the empirical account this was split from, and the premise about trained embeddings that this result does not assume -->
+<!-- pattern-ok-file: retired-citations THEORY-183, THEORY-182 — Proposed; the empirical account this was split from, and the premise about trained embeddings that this result does not assume -->
 
 # THEORY-730: Lattice co-occurrence gives Fourier embeddings
 

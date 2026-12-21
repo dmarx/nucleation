@@ -55,8 +55,8 @@ summary: >-
   not evidence of storage, since an edit can work wherever a layer can
   write the needed output ([LIT-968](../literature.d/LIT-968.md)).
 ---
-<!-- inactive-ok-file: THEORY-1011 — Rejected; the entry this conjecture was split from, cited as its origin -->
-<!-- inactive-ok-file: THEORY-1026 — Proposed; Hase et al.'s neighbouring account, cited as the nearest rival reading -->
+<!-- pattern-ok-file: retired-citations THEORY-1011 — Rejected; the entry this conjecture was split from, cited as its origin -->
+<!-- pattern-ok-file: retired-citations THEORY-1026 — Proposed; Hase et al.'s neighbouring account, cited as the nearest rival reading -->
 
 # THEORY-1039: Any middle MLP layer could store a fact
 

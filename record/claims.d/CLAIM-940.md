@@ -48,7 +48,7 @@ summary: >-
   with any number of distinct rows. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-939 CASE-360 — new; filed with this claim from LEAD-039 -->
+<!-- pattern-ok-file: retired-citations CLAIM-939, CASE-360 — new; filed with this claim from LEAD-039 -->
 
 # CLAIM-940: IB refinability is closed under products
 

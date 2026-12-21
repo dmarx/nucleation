@@ -28,7 +28,7 @@ summary: >-
   cells. It asks, without answering, whether the holobiont is the unit of
   selection.
 ---
-<!-- inactive-ok-file: THEORY-130 — Proposed; filed from this batch, named as the theory this reading supports -->
+<!-- pattern-ok-file: retired-citations THEORY-130 — Proposed; filed from this batch, named as the theory this reading supports -->
 
 # NOTE-555: Conceptualization of the Holobiont Paradigm as It Pertains to Corals
 

@@ -29,7 +29,7 @@ summary: >-
   supervenience of experience on organisation, and it says nothing about
   systems that are not isomorphs.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 
 # NOTE-347: Chalmers — Absent Qualia, Fading Qualia, Dancing Qualia
 

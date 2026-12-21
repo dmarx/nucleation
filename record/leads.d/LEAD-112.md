@@ -31,7 +31,7 @@ summary: >-
   in [QUESTION-048](../questions.d/QUESTION-048.md) and [QUESTION-061](../questions.d/QUESTION-061.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-003 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-003 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-112: Find cases where access and experience come apart and each kind of evidence follows one of them: superblindsight, inconspicuous rivalry recorded intracranially, a marker accepted in advance
 

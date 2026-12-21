@@ -44,8 +44,8 @@ draws_on:
 - THEORY-176
 - THEORY-156
 ---
-<!-- inactive-ok-file: CLAIM-127 — Proposed; open, and cited as claims this case bears on, not as settled -->
-<!-- inactive-ok-file: LIT-677 THEORY-182 — Proposed; cited as readings the record already held that bear on the case -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; open, and cited as claims this case bears on, not as settled -->
+<!-- pattern-ok-file: retired-citations LIT-677, THEORY-182 — Proposed; cited as readings the record already held that bear on the case -->
 
 # CASE-042: Latent structure in collaborative filtering
 

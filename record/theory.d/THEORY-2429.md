@@ -38,7 +38,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1751 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1751 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2429: One self-play algorithm, with search and a learned policy and value, reaches superhuman play in chess, shogi and Go from the rules alone
 

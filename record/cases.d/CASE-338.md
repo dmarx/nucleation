@@ -52,7 +52,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-906 — new; the claim this run grounds, cited for the owner's reading of the defeat condition -->
+<!-- pattern-ok-file: retired-citations CLAIM-906 — new; the claim this run grounds, cited for the owner's reading of the defeat condition -->
 
 # CASE-338: Audited governance vs a matched router
 

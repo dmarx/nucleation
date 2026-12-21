@@ -33,7 +33,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1789 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1789 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2454: Stimuli previously paired with reward capture attention involuntarily even when no longer rewarded or relevant to the task
 

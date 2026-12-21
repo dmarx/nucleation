@@ -29,7 +29,7 @@ summary: >-
   on unrecorded observation. One ant species, one puzzle, one human
   population.
 ---
-<!-- inactive-ok-file: THEORY-402 — Proposed; the account that leans on this finding, named for context -->
+<!-- pattern-ok-file: retired-citations THEORY-402 — Proposed; the account that leans on this finding, named for context -->
 
 # THEORY-608: Ant groups improve with size; humans don't
 

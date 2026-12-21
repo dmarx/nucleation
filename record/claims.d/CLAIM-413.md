@@ -90,7 +90,7 @@ summary: >-
 bears_on:
 - QUESTION-254
 ---
-<!-- inactive-ok-file: CLAIM-412 THEORY-095 — Proposed; the claim this complements and a reading cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, THEORY-095 — Proposed; the claim this complements and a reading cited as open, nothing here rests on their being settled -->
 # CLAIM-413: Grounding is a relation, not a property
 
 ## The claim

@@ -51,7 +51,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1471 CASE-434 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1471, CASE-434 — filed from the same exchange, Proposed -->
 
 # CLAIM-1470: Attributing affect at a level takes three conditions
 

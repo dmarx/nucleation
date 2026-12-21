@@ -63,7 +63,7 @@ bears_on:
 bounds:
 - CLAIM-355
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-063: Unity of experience needs no self-model
 
@@ -165,7 +165,7 @@ phenomenological inference from reported states, which is all it claims.
 
 ## Note of 2026-11-01: Metzinger's later minimal case
 
-<!-- inactive-ok-block: THEORY-1299 — Proposed or newly filed; the readings of Metzinger's later work -->
+<!-- pattern-ok-block: retired-citations THEORY-1299 — Proposed or newly filed; the readings of Metzinger's later work -->
 Metzinger's later work qualifies this reading's second clause; it does not
 confirm it. The new readings are "Minimal phenomenal experience" (2020,
 [LIT-1946](../literature.d/LIT-1946.md)) and *The Elephant and the Blind* (2024, [LIT-1943](../literature.d/LIT-1943.md)).

@@ -59,8 +59,8 @@ summary: >-
   case is their smallest common substrate. The construction's wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-163 CASE-202 THEORY-1092 — Proposed; the held cases and reading the construction restates, with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-240, CLAIM-649 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-163, CASE-202, THEORY-1092 — Proposed; the held cases and reading the construction restates, with their standing -->
 
 # CASE-242: Fire-alarm chain probed at four points
 

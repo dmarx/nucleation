@@ -41,7 +41,7 @@ summary: >-
   target of its own. [CLAIM-021](CLAIM-021.md) concedes the mechanisms; this is what is
   left to show: that one description across realizers earns its keep.
 ---
-<!-- inactive-ok-file: CLAIM-890 — new; LEAD-089's study, finding and reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-890 — new; LEAD-089's study, finding and reading -->
 
 # CLAIM-487: Will-organization unifies four realizer theories
 
@@ -71,7 +71,7 @@ with planning theory and with institutional theory is not made.
 show the agent-level description idle.
 
 ## Note of 2026-11-20: Tomasello's agency model, a test case
-<!-- inactive-ok-file: THEORY-2101 — Proposed; the account -->
+<!-- pattern-ok-file: retired-citations THEORY-2101 — Proposed; the account -->
 
 Tomasello's feedback-control model of agency ([LIT-2899](../literature.d/LIT-2899.md), [NOTE-2191](../notes.d/NOTE-2191.md);
 account [THEORY-2101](../theory.d/THEORY-2101.md)) is a single control-theoretic framework carried

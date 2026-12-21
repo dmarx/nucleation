@@ -30,15 +30,15 @@ summary: >-
   does not predict which molecules exist.
 ---
 
-<!-- inactive-ok-file: LIT-509 — Proposed: the paper this note reads, placed by it -->
+<!-- pattern-ok-file: retired-citations LIT-509 — Proposed: the paper this note reads, placed by it -->
 
-<!-- inactive-ok-file: LIT-503 — Proposed: the founding statement, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: the founding statement, filed in the same batch -->
 
-<!-- inactive-ok-file: LIT-496 — Proposed: the MAC-Q, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-496 — Proposed: the MAC-Q, filed in the same batch -->
 
-<!-- inactive-ok-file: LIT-512 — Proposed: the machine-read replication, which reports molecules in ethnography, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-512 — Proposed: the machine-read replication, which reports molecules in ethnography, filed in the same batch -->
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test, whose verdict this reading bears on -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test, whose verdict this reading bears on -->
 
 # NOTE-399: Curry et al. 2021, moral molecules
 

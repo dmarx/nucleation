@@ -52,7 +52,7 @@ summary: >-
   (p. 16), without reconciling them. This account holds the first; the
   second is its defeater's direction.
 ---
-<!-- inactive-ok-file: CLAIM-1961 — Proposed; the claim this account corroborates for one pair of its sets -->
+<!-- pattern-ok-file: retired-citations CLAIM-1961 — Proposed; the claim this account corroborates for one pair of its sets -->
 
 # THEORY-2635: Opportunities are a commons; institutions govern them only by allocating their specification
 

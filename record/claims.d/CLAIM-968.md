@@ -38,7 +38,7 @@ grounds:
 uses:
 - TERM-114
 ---
-<!-- inactive-ok-file: CASE-373 CASE-202 — CASE-373 is the executed study this claim is grounded in, filed in this batch; CASE-202 is the Proposed design it runs -->
+<!-- pattern-ok-file: retired-citations CASE-373, CASE-202 — CASE-373 is the executed study this claim is grounded in, filed in this batch; CASE-202 is the Proposed design it runs -->
 
 # CLAIM-968: Distinguishing budget is a measurable threshold
 

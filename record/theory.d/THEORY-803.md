@@ -23,7 +23,7 @@ summary: >-
 extends:
 - THEORY-190
 ---
-<!-- inactive-ok-file: THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
 
 
 # THEORY-803: Real networks self-similar under renormalization

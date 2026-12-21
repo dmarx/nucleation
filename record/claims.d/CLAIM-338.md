@@ -69,9 +69,9 @@ summary: >-
   is [CLAIM-337](CLAIM-337.md)'s move reversed, and it holds only if the agent's own
   store can surprise it as the world can.
 ---
-<!-- inactive-ok-file: CLAIM-336 — Proposed; the premise this claim rests on, open -->
-<!-- inactive-ok-file: SYNTHESIS-011 ADR-080 — Superseded; named in the history as the synthesis this claim rested on from 2026-11-07 to 2026-11-08, and the decision that let it -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-336 — Proposed; the premise this claim rests on, open -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-011, ADR-080 — Superseded; named in the history as the synthesis this claim rested on from 2026-11-07 to 2026-11-08, and the decision that let it -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # CLAIM-338: Authority plays active inference's selectivity
 

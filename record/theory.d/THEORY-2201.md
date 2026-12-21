@@ -37,8 +37,8 @@ summary: >-
   Parisi and Zhang ([THEORY-2202](THEORY-2202.md)), and qualifies its "generically"
   for experiment ([ARG-195](../arguments.d/ARG-195.md)). Proposed until confirmed independently.
 ---
-<!-- inactive-ok-file: THEORY-2202 ARG-195 — new; this reading, its companion and the argument on the claim it grounds -->
-<!-- inactive-ok-file: CLAIM-841 — Proposed or Open; the claim and lead it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2202, ARG-195 — new; this reading, its companion and the argument on the claim it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-841 — Proposed or Open; the claim and lead it bears on -->
 
 # THEORY-2201: Turbulent liquid-crystal fronts follow GUE TW
 

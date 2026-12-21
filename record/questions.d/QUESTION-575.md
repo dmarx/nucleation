@@ -25,7 +25,7 @@ summary: >-
   implies about a world model; here, what prediction across acquisitions
   implies about a model of development.
 ---
-<!-- inactive-ok-file: CLAIM-1578 CLAIM-519 CLAIM-1732 CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1578, CLAIM-519, CLAIM-1732, CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # QUESTION-575: Is a learner's accuracy in predicting the consequences of formative interventions evidence of the causal organization it has acquired, and of how much?
 

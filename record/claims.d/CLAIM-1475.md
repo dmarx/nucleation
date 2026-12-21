@@ -45,7 +45,7 @@ summary: >-
   does not preserve." The wording is A's (ChatGPT, in the exchange
   "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1485 CLAIM-1489 TERM-194 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1485, CLAIM-1489, TERM-194 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1475: No function of adequacy verdicts recovers an ordering within an adequacy class
 

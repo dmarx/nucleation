@@ -46,8 +46,8 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: THEORY-828 — Proposed; the geometric thesis this narrowing dropped, named in the promotion note -->
-<!-- inactive-ok-file: THEORY-115 THEORY-107 THEORY-110 — Proposed; the account this one extends and siblings named in Connections, nothing here rests on their open parts -->
+<!-- pattern-ok-file: retired-citations THEORY-828 — Proposed; the geometric thesis this narrowing dropped, named in the promotion note -->
+<!-- pattern-ok-file: retired-citations THEORY-115, THEORY-107, THEORY-110 — Proposed; the account this one extends and siblings named in Connections, nothing here rests on their open parts -->
 
 # THEORY-105: Fine-tuned hull points beat their own members
 

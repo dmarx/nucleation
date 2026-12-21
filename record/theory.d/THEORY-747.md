@@ -51,7 +51,7 @@ summary: >-
   memory length shortens as the resolved dynamics speed up, so the memory
   belongs to the cutoff as much as to the flow.
 ---
-<!-- inactive-ok-file: THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # THEORY-747: Finite-memory MZ closure rivals Smagorinsky
 

@@ -58,7 +58,7 @@ summary: >-
   untested. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-797 CASE-352 — Proposed or new; the proposal this claim bears against and the study it rests on -->
+<!-- pattern-ok-file: retired-citations THEORY-797, CASE-352 — Proposed or new; the proposal this claim bears against and the study it rests on -->
 
 # CLAIM-933: Quarter-power law is not gradient descent
 

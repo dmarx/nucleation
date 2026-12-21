@@ -61,7 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-082
 ---
-<!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 
 # CLAIM-271: Polling can contradict the collective's reasons
 

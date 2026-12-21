@@ -68,9 +68,9 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2012 THEORY-2018 THEORY-2033 THEORY-2043 THEORY-2047 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-473 CLAIM-157 — Rejected or Proposed; the conjecture this answers and the claims it serves -->
+<!-- pattern-ok-file: retired-citations THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2012, THEORY-2018, THEORY-2033, THEORY-2043, THEORY-2047 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-473, CLAIM-157 — Rejected or Proposed; the conjecture this answers and the claims it serves -->
 
 # CLAIM-481: Coupling alone does not separate time scales
 

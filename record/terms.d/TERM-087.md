@@ -81,7 +81,7 @@ draws_on:
 - THEORY-1076
 - THEORY-2333
 ---
-<!-- inactive-ok-file: CLAIM-476 — Proposed; the claim stated in the agential sense -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; the claim stated in the agential sense -->
 
 # TERM-087: cut
 

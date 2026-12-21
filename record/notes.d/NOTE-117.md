@@ -36,7 +36,7 @@ summary: >-
   identify S with the belief and so to be a realist rather than a
   fictionalist.
 ---
-<!-- inactive-ok-file: THEORY-089 — Proposed; named as where the record now states the two-factor reply -->
+<!-- pattern-ok-file: retired-citations THEORY-089 — Proposed; named as where the record now states the two-factor reply -->
 
 # NOTE-117: Drayson — What motivates mental fictionalism?
 

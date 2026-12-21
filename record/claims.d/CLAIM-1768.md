@@ -36,7 +36,7 @@ summary: >-
   intention and sovereignty. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1757 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1757 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1768: Luria's status field records institutional standing and this record's warrant field epistemic standing; neither records operational or moral standing
 

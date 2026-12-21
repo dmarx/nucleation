@@ -43,8 +43,8 @@ summary: >-
 grounds:
 - CASE-071
 ---
-<!-- inactive-ok-file: ARG-028 — Proposed; the argument this claim moved to under ADR-061 -->
-<!-- inactive-ok-file: CLAIM-206 CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations ARG-028 — Proposed; the argument this claim moved to under ADR-061 -->
+<!-- pattern-ok-file: retired-citations CLAIM-206, CLAIM-217 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-190: Anchoring measures cannot certify drift fell
 

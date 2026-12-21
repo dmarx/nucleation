@@ -28,9 +28,9 @@ summary: >-
   answer changes over time. It sharpens [QUESTION-009](QUESTION-009.md) by asking about
   drive before asking about agency.
 ---
-<!-- inactive-ok-file: CASE-244 CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-158 CLAIM-167 — Proposed; the owner's claims and the reply this question follows from, open -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the agency question this sharpens -->
+<!-- pattern-ok-file: retired-citations CASE-244, CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-158, CLAIM-167 — Proposed; the owner's claims and the reply this question follows from, open -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the agency question this sharpens -->
 
 # QUESTION-033: In a system described at more than one level, does "who drives?" have an answer at a given level, and what kinds of answer are there?
 

@@ -21,7 +21,7 @@ summary: >-
   behaviour with self-similarity, and transitions with chaos. A6 answered;
   [CLAIM-850](../claims.d/CLAIM-850.md) and [TERM-142](../terms.d/TERM-142.md) are the record's answer.
 ---
-<!-- inactive-ok-file: CLAIM-850 CLAIM-846 TERM-142 ARG-129 — filed with this question on 2026-11-21, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-850, CLAIM-846, TERM-142, ARG-129 — filed with this question on 2026-11-21, Proposed -->
 
 # QUESTION-516: Is the scale-free behaviour found at transitions related to chaos, and is it self-similarity?
 

@@ -52,7 +52,7 @@ summary: >-
   in which inhibition alone does not say whose act an inhibited activation
   is.
 ---
-<!-- inactive-ok-file: THEORY-458 — Proposed; an account this reading is consistent with, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; an account this reading is consistent with, named and not leaned on -->
 
 # THEORY-2598: Layered control, mirroring and simulation could enable imitation, deliberation and mindreading
 

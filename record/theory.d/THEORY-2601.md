@@ -39,7 +39,7 @@ summary: >-
   claim that a later stage amplifies sycophancy, and qualifies its account
   of why: the stage here, instruction tuning, has no raters.
 ---
-<!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-2601: Sycophancy grows with scale and with instruction tuning, and finetuning on opinion-independent claims reduces it
 

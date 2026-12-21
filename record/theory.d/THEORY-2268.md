@@ -42,7 +42,7 @@ summary: >-
   none of the views as true. It is the adversarial test [LEAD-158](../leads.d/LEAD-158.md) asked
   for; its application to organizations is [ARG-217](../arguments.d/ARG-217.md).
 ---
-<!-- inactive-ok-file: ARG-217 — filed from this reading, Proposed or new -->
+<!-- pattern-ok-file: retired-citations ARG-217 — filed from this reading, Proposed or new -->
 
 # THEORY-2268: Normative force is relative to constitution
 

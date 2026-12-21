@@ -44,7 +44,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1815 THEORY-2407 THEORY-2419 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1815, THEORY-2407, THEORY-2419 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2559: Advanced AI can be delivered as comprehensive services bounded in task, time and resources, without a unitary agent
 
@@ -104,4 +104,4 @@ of the framework read as dated, written before large language models.
 
 Carried further by [THEORY-2561](THEORY-2561.md), the same author's later statement: Comprehensive AI Services argued from architecture, the resource frame from the unit of selection. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

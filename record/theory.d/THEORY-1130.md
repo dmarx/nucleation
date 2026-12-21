@@ -41,7 +41,7 @@ summary: >-
 corroborates:
 - CLAIM-645
 ---
-<!-- inactive-ok-file: CLAIM-645 — Proposed; the decisions and the claim named in the reading review's history note of 2026-11-14 -->
+<!-- pattern-ok-file: retired-citations CLAIM-645 — Proposed; the decisions and the claim named in the reading review's history note of 2026-11-14 -->
 
 # THEORY-1130: GW distance is zero only for weak isomorphs
 

@@ -42,7 +42,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1438 — Open or new; the claim objected to, and the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1438 — Open or new; the claim objected to, and the question -->
 
 # CLAIM-1363: What generalizes to reward tampering is specification gaming, not influence over the evaluator
 

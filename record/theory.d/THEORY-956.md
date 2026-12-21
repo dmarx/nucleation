@@ -36,7 +36,7 @@ summary: >-
   and in nonlinear models the criteria are approximations
   ([THEORY-954](THEORY-954.md)). E- and G-optimality have no utility behind them.
 ---
-<!-- inactive-ok-file: CLAIM-1775 THEORY-2447 THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1775, THEORY-2447, THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
 # THEORY-956: Bayes D- and A-optimality are data-free
 
 ## Source

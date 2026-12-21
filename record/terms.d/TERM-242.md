@@ -30,7 +30,7 @@ summary: >-
   intelligence come apart. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1011 CLAIM-1721 CLAIM-1738 THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1011, CLAIM-1721, CLAIM-1738, THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-242: developmental preconditioning
 

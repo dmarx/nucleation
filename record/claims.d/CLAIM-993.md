@@ -54,8 +54,8 @@ summary: >-
   than of the mechanism. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-994 CLAIM-992 — new; the study this rests on and the two readings filed with it -->
-<!-- inactive-ok-file: CLAIM-263 THEORY-108 — Proposed; the claim and the reading this finding tests, open -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-994, CLAIM-992 — new; the study this rests on and the two readings filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-263, THEORY-108 — Proposed; the claim and the reading this finding tests, open -->
 
 # CLAIM-993: Barrier set by width, group and path family
 

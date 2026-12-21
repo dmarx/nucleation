@@ -44,7 +44,7 @@ summary: >-
   in the text. The authors: "the only evidence we can offer today is
   anecdotal".
 ---
-<!-- inactive-ok-file: CLAIM-263 THEORY-1013 — Proposed; the claims this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-263, THEORY-1013 — Proposed; the claims this bears on, cited as open -->
 
 # THEORY-986: Similar features recur across networks
 

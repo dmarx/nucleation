@@ -29,7 +29,7 @@ integrates:
 - QUESTION-251
 - QUESTION-168
 ---
-<!-- inactive-ok-file: SYNTHESIS-082 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-082 — Proposed; cited with its standing -->
 
 # SYNTHESIS-085: Random-map thresholds: shared sufficiency only
 

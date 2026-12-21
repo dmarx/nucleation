@@ -67,7 +67,7 @@ summary: >-
   the habit comparison are set out for the owner. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed or new; the claims whose defeaters this bears on, the grading cited, the study this rests on and the constructions filed with it -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed or new; the claims whose defeaters this bears on, the grading cited, the study this rests on and the constructions filed with it -->
 
 # CLAIM-924: Success-rewarded authority mimics habit
 

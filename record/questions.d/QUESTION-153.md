@@ -29,7 +29,7 @@ summary: >-
   On a thin shell, hyperbolic distance is nearly a monotone function of angle, and uniform hyperbolic sampling is nearly an
   exponential spread of scales, so flat rivals remain. Neither study has been repeated on other data or by another group.
 ---
-<!-- inactive-ok-file: THEORY-618 — Proposed; named as the general hypothesis an answer would bear on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-618 — Proposed; named as the general hypothesis an answer would bear on, not leaned on -->
 
 # QUESTION-153: Do the hyperbolic Betti-curve matches in odour space and in CA1 separate a hyperbolic metric from a flat sphere or a flat multiscale code, and do they replicate on other data?
 

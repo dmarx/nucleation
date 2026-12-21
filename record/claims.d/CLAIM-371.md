@@ -41,7 +41,7 @@ summary: >-
   trade-off can be resolved either way by positive weights, and that a
   dominance cannot.
 ---
-<!-- inactive-ok-file: CLAIM-128 — Proposed; the thesis this claim was split from and that rests on it, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-128 — Proposed; the thesis this claim was split from and that rests on it, cited as open -->
 
 # CLAIM-371: Incomparable profiles are trade-offs
 

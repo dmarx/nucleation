@@ -46,8 +46,8 @@ summary: >-
   mechanism side; the record has not read it. Proposed: adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-124 — Proposed or new; the entries that use the word, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-016 — Deferred; the record's other use of "answerable", set aside -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed or new; the entries that use the word, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-016 — Deferred; the record's other use of "answerable", set aside -->
 
 # TERM-126: answerability
 
@@ -123,7 +123,7 @@ needs that does not fit the relation, for instance an answerability owed
 by an arrangement that is not an agent, which [QUESTION-460](../questions.d/QUESTION-460.md) leaves open.
 
 ## Note of 2026-11-17: Shoemaker's answerability is a homonym; Darwall's is this term's sense
-<!-- inactive-ok-file: THEORY-1974 — new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
+<!-- pattern-ok-file: retired-citations THEORY-1974 — new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
 
 Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), for Shoemaker 2011 ([LIT-2777](../literature.d/LIT-2777.md), unread); Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md), unread).
 
@@ -134,6 +134,6 @@ Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974
 No status changes.
 
 ## Note of 2026-11-17: Bovens read; his nesting is the reverse
-<!-- inactive-ok-file: THEORY-1976 — new reading and theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1976 — new reading and theory of 2026-11-18, Proposed -->
 
 Bovens 2007, read ([NOTE-2069](../notes.d/NOTE-2069.md), [THEORY-1976](../theory.d/THEORY-1976.md)), which the term's summary says "the record has not read". The term's "accountability mechanisms" side is accurately Bovens's actor–forum relation (p. 450). But Bovens uses "answerability" for a stage inside accountability: "there needs to be a possibility for the forum to interrogate the actor ... hence, the close semantic connection between 'accountability' and 'answerability'" (p. 451). The term nests the other way, answerability as "the broader normative relationship" and accountability mechanisms as "its institutional realization" (A83). The record may keep its usage; the term should say that the nesting is the record's (A83's), not Bovens's, and that in Bovens's narrow sense the possibility of consequences is constitutive of accountability ("The possibility of sanctions—not the actual imposition of sanctions—makes the difference between non-committal provision of information and being held to account", p. 451). Bovens also sets aside a "broad" sense of accountability as "basically an evaluative, not an analytical, concept" (p. 450), which is nearer the term's normative dimension. No status changes.

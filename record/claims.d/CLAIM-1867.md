@@ -62,7 +62,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1778 — Proposed; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1778 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1867: Authoritarian susceptibility can rise without a change in democratic commitments
 

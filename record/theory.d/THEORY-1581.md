@@ -52,7 +52,7 @@ bears_on:
 corroborates:
 - CLAIM-491
 ---
-<!-- inactive-ok-file: CLAIM-491 — Proposed or Unavailable; the claims and works this reading bears on or cites, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Proposed or Unavailable; the claims and works this reading bears on or cites, named, not leaned on -->
 
 # THEORY-1581: Self-activation raises fused willingness to die
 

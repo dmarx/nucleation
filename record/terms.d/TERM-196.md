@@ -39,7 +39,7 @@ summary: >-
   wording of the definition is A's (ChatGPT, in the exchange "Explain
   Questions Answer Game"); adopting either is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 DISTINCTION-007 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1302, CLAIM-1321, DISTINCTION-007 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-196: record (structured memory)
 

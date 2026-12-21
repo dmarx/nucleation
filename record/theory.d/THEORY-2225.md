@@ -66,7 +66,7 @@ at r = .21, and manipulating it does not reliably raise that concern.
 Legacy itself is not measured.
 
 ## Note of 2026-12-08: the same group's longitudinal follow-up, read
-<!-- inactive-ok-file: THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 The `promote_when` names "the same group's longitudinal follow-up, read,
 confirms the direction of the association". That follow-up is [LIT-3084](../literature.d/LIT-3084.md),

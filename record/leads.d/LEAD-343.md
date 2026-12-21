@@ -130,13 +130,13 @@ and oversight. None is one of A85's central interlocutors.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1601, CLAIM-1630 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 The paper belongs in the survey. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), is an insider's map and critique of the alignment discourse's canonical concepts (singletons, instrumental convergence, preference stability, selection, recursive self-improvement, "solving" alignment), citing Bostrom, Omohundro, Yudkowsky, Hendrycks, Bengio, Christiano, Cotra, Carlsmith, Greenblatt and Kokotajlo. It also shows where the discourse already reaches the institution: the GDM control roadmap (Phuong et al. 2026, p.22), multi-agent market design (Tomašev et al.), and Omohundro's own turn to "software 'harnesses' around potentially risky AI models" (p.18). Its bearing on the lead's three targets is in the notes of 2026-12-05 on [CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md) and [QUESTION-568](../questions.d/QUESTION-568.md). The lead's scope, stage and status are unchanged.
 
 ## Note of 2026-12-08: first run, seven works read
 
-<!-- inactive-ok-file: CLAIM-1967 ARG-302 — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1967, ARG-302 — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
 
 A delegated run read seven works of A85's map in full: [LIT-3309](../literature.d/LIT-3309.md) (Bostrom
 2012), [LIT-3361](../literature.d/LIT-3361.md) (CIRL), [LIT-3366](../literature.d/LIT-3366.md) (Corrigibility), [LIT-3355](../literature.d/LIT-3355.md) (AI Control),

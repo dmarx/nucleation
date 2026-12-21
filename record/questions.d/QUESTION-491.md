@@ -25,8 +25,8 @@ summary: >-
   relative to a target. What it does not hold is the comparison on a
   learned feature. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2003 THEORY-2008 THEORY-2021 THEORY-2026 THEORY-2028 THEORY-2048 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-694 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2003, THEORY-2008, THEORY-2021, THEORY-2026, THEORY-2028, THEORY-2048 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-694, THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-491: In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart?
 
@@ -90,11 +90,11 @@ Kaschube, Schnabel and Wolf ([THEORY-2026](../theory.d/THEORY-2026.md), read as 
 No status change.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CLAIM-763 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-763 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 ChatGPT (A84) ranks this question specialized in its triage ([CLAIM-763](../claims.d/CLAIM-763.md)): "Identify exact conditions under which topological, predictive, and interventional criteria agree or diverge".
 
 ## Note of 2026-11-22: [LEAD-040](../leads.d/LEAD-040.md)'s executed study
-<!-- inactive-ok-file: CASE-354 CLAIM-932 — new; filed by LEAD-040 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-354, CLAIM-932 — new; filed by LEAD-040 on 2026-11-22 -->
 
 [LEAD-040](../leads.d/LEAD-040.md) ran Experiment B on six small one-dimensional Z2-equivariant recurrent lattices, trained to report a quantity set by where the walls in a noisy input are, with frozen random networks as the control ([CASE-354](../cases.d/CASE-354.md)). It bears on the question as a partial answer ([CLAIM-932](../claims.d/CLAIM-932.md)). Once the input was off, walls, causal-state coherent structures and operative sites agreed, and moving a wall by interchange moved the answer as a wall model predicts (IIA 0.92 to 0.96, against 0.10 to 0.21 for the controls). Local transfer entropy missed the pinned walls. While the input was on, the walls were present but not operative. A closed pair did not shrink unless made shorter than any trained domain. A boundary-forced wall erased by intervention reappeared at the clamped end in four of six networks and not at all in two. Not reached: two-dimensional walls that shrink by line tension, hard boundary conditions, a sweep of the partition thresholds, and Experiment E. No status change.

@@ -33,8 +33,8 @@ summary: >-
   satisfiable in its own context but admit no global assignment. Stated
   to demonstrate an obstruction, not to describe actual judgements.
 ---
-<!-- inactive-ok-file: CASE-008 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-037 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CASE-008 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-037 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-035: Solidarity, condemnation, humour: parity
 

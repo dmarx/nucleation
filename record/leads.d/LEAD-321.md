@@ -42,7 +42,7 @@ summary: >-
   Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1470 — filed from the same exchange, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1470 — filed from the same exchange, Proposed or Open -->
 
 # LEAD-321: Build organizations that behave alike and differ in affective architecture, perturb them, and test the distinction against standard models of action selection
 

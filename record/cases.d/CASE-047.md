@@ -32,7 +32,7 @@ reported_in:
 - NOTE-703
 - NOTE-706
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-166 — Proposed; the threshold criterion and the owner's claim this case serves, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-166 — Proposed; the threshold criterion and the owner's claim this case serves, open -->
 
 # CASE-047: Gut microbes and the host's hunger and mood
 
@@ -100,6 +100,6 @@ hormones, nerves).
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A5
 
-<!-- inactive-ok-file: CLAIM-1474 CLAIM-1472 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1474, CLAIM-1472 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §3 (ChatGPT, 2026-11-28) reads this case's point correctly ("a lower-level collective can influence higher-level behavior and even phenomenological experience", citing [CLAIM-166](../claims.d/CLAIM-166.md)) and proposes "extending this beyond the microbiome to the interoceptive architecture of the organism generally": "**Interoception may be one biological implementation of inter-level affective communication in a composite agent.**" That phrase is what the owner took up in U5. A's caption keeps the case's caution, "not a claim that each depicted subsystem is independently an agent". The extension is filed as [CLAIM-1474](../claims.d/CLAIM-1474.md) and, for its non-conscious side, [CLAIM-1472](../claims.d/CLAIM-1472.md). The case is unchanged.

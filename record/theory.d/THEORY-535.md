@@ -42,7 +42,7 @@ summary: >-
   Kochen–Specker and non-separability are recharacterizations by
   definition, not results.
 ---
-<!-- inactive-ok-file: THEORY-038 THEORY-453 — Proposed; the record's structural-realism accounts, named as neighbours, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-038, THEORY-453 — Proposed; the record's structural-realism accounts, named as neighbours, not leaned on -->
 
 # THEORY-535: Quasi-sets count indistinguishable particles
 

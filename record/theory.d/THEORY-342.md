@@ -60,7 +60,7 @@ bears_on:
 - QUESTION-095
 - QUESTION-338
 ---
-<!-- inactive-ok-file: THEORY-331 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-331 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-342: Training and search compute trade log-linearly
 

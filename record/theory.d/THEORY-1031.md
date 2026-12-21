@@ -38,7 +38,7 @@ summary: >-
   stored: the layer range is chosen from traces averaged over facts, which
   do not predict per fact where an edit works ([THEORY-1024](THEORY-1024.md)).
 ---
-<!-- inactive-ok-file: THEORY-1011 — Proposed; the storage hypothesis this result is offered for and does not support, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1011 — Proposed; the storage hypothesis this result is offered for and does not support, cited as open -->
 
 # THEORY-1031: Spread MLP edits insert 10,000 facts at once
 

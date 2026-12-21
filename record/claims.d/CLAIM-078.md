@@ -61,9 +61,9 @@ summary: >-
 complements:
 - CLAIM-202
 ---
-<!-- inactive-ok-file: CLAIM-059 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-202 — Proposed; the line's distinctive test, cited as carrying the stronger rival, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-059 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-202 — Proposed; the line's distinctive test, cited as carrying the stronger rival, open -->
 
 # CLAIM-078: Success: predicting what text similarity misses
 

@@ -52,7 +52,7 @@ summary: >-
   (held-out R² 0.82); the other relations less so. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1020 CLAIM-1027 CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1020, CLAIM-1027, CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-398: Logit subspaces in GPT-2 small and Pythia-70m
 

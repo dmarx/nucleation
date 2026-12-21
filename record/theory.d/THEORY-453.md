@@ -43,8 +43,8 @@ summary: >-
   covariance the view rests on. The no-priority argument assumes three
   options are exhaustive.
 ---
-<!-- inactive-ok-file: THEORY-038 THEORY-535 — Proposed; neighbouring accounts, named for comparison and for the census this reading corrects -->
-<!-- inactive-ok-file: CLAIM-134 CLAIM-136 CLAIM-138 — Proposed; the record's open claims this reading bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-038, THEORY-535 — Proposed; neighbouring accounts, named for comparison and for the census this reading corrects -->
+<!-- pattern-ok-file: retired-citations CLAIM-134, CLAIM-136, CLAIM-138 — Proposed; the record's open claims this reading bears on, cited as open -->
 
 # THEORY-453: Physical objects can be mere relation-bearers
 

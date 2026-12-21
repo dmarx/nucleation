@@ -78,7 +78,7 @@ summary: >-
   deadline-bound search is the record's nearest held case. The wording is
   A's and the review's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-240 CLAIM-649 CASE-238 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CASE-240, CLAIM-649, CASE-238 — filed from the same exchange, Proposed -->
 
 # CLAIM-651: Registering absence needs no sentience
 

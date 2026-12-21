@@ -63,7 +63,7 @@ extends:
 answers:
 - QUESTION-167
 ---
-<!-- inactive-ok-file: THEORY-785 — Proposed; the listener-side counterpart of this thesis, cited to say how the two differ -->
+<!-- pattern-ok-file: retired-citations THEORY-785 — Proposed; the listener-side counterpart of this thesis, cited to say how the two differ -->
 
 
 # THEORY-816: Size principle follows from informative speakers

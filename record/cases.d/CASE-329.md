@@ -42,9 +42,9 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2226 CLAIM-895 CLAIM-896 CASE-328 — new; the reading, findings and simulation this design rests on -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-105 — Proposed; the claims this study would test, open -->
-<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2226, CLAIM-895, CLAIM-896, CASE-328 — new; the reading, findings and simulation this design rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-105 — Proposed; the claims this study would test, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CASE-329: Contextuality-by-default test, pragmatics
 

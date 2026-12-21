@@ -18,7 +18,7 @@ summary: >-
   = A in Krakauer's model is false in general.
 ---
 
-<!-- inactive-ok-file: LIT-005 — Proposed by this reading; the note is the reading that placed it -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed by this reading; the note is the reading that placed it -->
 
 # NOTE-027: Adding causality to individuality
 

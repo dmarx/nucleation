@@ -40,7 +40,7 @@ summary: >-
   and is this question. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: TERM-124 ARG-058 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-124, ARG-058 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-479: May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which?
 
@@ -130,7 +130,7 @@ can be procedurally available.
   [QUESTION-478](QUESTION-478.md)'s account of the authority to restrict.
 
 ## Note of 2026-11-17: Federal Rules of Civil Procedure and Galanter, read
-<!-- inactive-ok-file: THEORY-1966 THEORY-1981 — new readings and theories of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1966, THEORY-1981 — new readings and theories of 2026-11-18, Proposed -->
 
 Federal Rules of Civil Procedure, Rules 11, 26 and 37, read ([NOTE-2067](../notes.d/NOTE-2067.md), [THEORY-1966](../theory.d/THEORY-1966.md)): a partial answer in positive law, confined to US federal civil procedure. A party may not present a paper or a discovery request "for any improper purpose, such as to harass, cause unnecessary delay, or needlessly increase the cost of litigation" (Rules 11(b)(1), 26(g)). The 2015 Committee Note, quoting 1983, asks courts to prevent "use of discovery to wage a war of attrition or as a device to coerce a party, whether financially weak or affluent", and says resources do not "foreclose discovery requests addressed to an impecunious party, nor justify unlimited discovery requests addressed to a wealthy party". So the law's answer is "not for an improper purpose", within limits set by proportionality, and the limit binds both sides. It leaves open delay and cost imposed by means proper under the rules, and how far the guard works.
 

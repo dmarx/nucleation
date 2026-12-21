@@ -47,10 +47,10 @@ summary: >-
 refines:
 - QUESTION-039
 ---
-<!-- inactive-ok-file: CLAIM-1721 — Proposed; cited in the note of 2026-12-05 for the acquisition-order example -->
-<!-- inactive-ok-file: CASE-331 — new; the run of LEAD-172, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: THEORY-186 THEORY-199 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1721 — Proposed; cited in the note of 2026-12-05 for the acquisition-order example -->
+<!-- pattern-ok-file: retired-citations CASE-331 — new; the run of LEAD-172, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-199 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # QUESTION-217: When a learning system is said to go from coarse to fine, do the order in which its representations refine one another, the order of their relevance to a task and the order in which training acquires them admit one common chain, and under what conditions on the learning operator?
 
 ## Why it is a question
@@ -242,7 +242,7 @@ In [LEAD-172](../leads.d/LEAD-172.md)'s reduced run ([CASE-331](../cases.d/CASE-
 
 ## Note of 2026-11-22: the tree with strengths set per level, run
 
-<!-- inactive-ok-file: CASE-351 CLAIM-929 CLAIM-930 — new; the study and claims of LEAD-052, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-351, CLAIM-929, CLAIM-930 — new; the study and claims of LEAD-052, filed 2026-11-22 -->
 
 A2's first project, run for [LEAD-052](../leads.d/LEAD-052.md) ([CASE-351](../cases.d/CASE-351.md)): eight items on a
 depth-3 tree, inputs and targets each given a strength per level, and the
@@ -273,7 +273,7 @@ relevance order untouched. No status change.
 
 ## Note of 2026-11-22: a commutator bound of Conjecture A's kind
 
-<!-- inactive-ok-file: CASE-358 CLAIM-938 — new; the study and claim of LEAD-066, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-358, CLAIM-938 — new; the study and claim of LEAD-066, filed 2026-11-22 -->
 
 [LEAD-066](../leads.d/LEAD-066.md) gives Conjecture A a formal half ([CLAIM-938](../claims.d/CLAIM-938.md), demonstrated;
 checked in [CASE-358](../cases.d/CASE-358.md)). For a learner whose residual obeys ė = −A e

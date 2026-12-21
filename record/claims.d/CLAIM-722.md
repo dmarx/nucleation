@@ -71,7 +71,7 @@ summary: >-
   the authority it does not give. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-734 — filed from the same exchange, Proposed or new -->
+<!-- pattern-ok-file: retired-citations CLAIM-734 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-722: Unreachable remedy gains no normative power
 

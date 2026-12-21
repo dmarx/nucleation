@@ -38,7 +38,7 @@ summary: >-
   The plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1977 — Proposed; the claim the reading tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-1977 — Proposed; the claim the reading tests -->
 
 # LEAD-493: Read Raz, Gonen, Lovett and Moshkovitz, Sharan, Sidford and Valiant, Marsden et al., Peng and Rubinstein, and Li et al. on memory lower bounds and trade-offs, for whether learning's resources trade along a frontier or each bind alone
 

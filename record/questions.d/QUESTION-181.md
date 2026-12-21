@@ -18,7 +18,7 @@ summary: >-
   training follows that model's dynamics, and whether the central path holds in settings the paper did not test. This question holds
   both.
 ---
-<!-- inactive-ok-file: CASE-352 CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-352, CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
 
 # QUESTION-181: Do trained networks follow the continually renormalized gradient flow toward neural collapse under MSE loss, and does the classifier stay near the least-squares classifier of its features outside Han, Papyan and Donoho's settings?
 

@@ -27,7 +27,7 @@ summary: >-
   held responsible in their own right, with rights restricted by
   normative individualism.
 ---
-<!-- inactive-ok-file: THEORY-147 — Proposed; Wolf on accountability, named for the psychopathic corporation -->
+<!-- pattern-ok-file: retired-citations THEORY-147 — Proposed; Wolf on accountability, named for the psychopathic corporation -->
 
 # NOTE-582: Episteme Symposium on Group Agency: Replies to Gaus, Cariani, Sylvan, and Briggs
 

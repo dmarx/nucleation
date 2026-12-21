@@ -75,9 +75,9 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
-<!-- inactive-ok-file: THEORY-821 — Proposed; Isett's Hölder flows with the local inequality, cited for contrast -->
-<!-- inactive-ok-file: THEORY-772 — Proposed; the local version in another class, cited for contrast -->
-<!-- inactive-ok-file: THEORY-763 — Proposed; Isett's non-admissible half, cited for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-821 — Proposed; Isett's Hölder flows with the local inequality, cited for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-772 — Proposed; the local version in another class, cited for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-763 — Proposed; Isett's non-admissible half, cited for contrast -->
 # THEORY-776: Euler solutions can follow any decreasing energy
 
 ## Source

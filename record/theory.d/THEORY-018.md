@@ -56,9 +56,9 @@ summary: >-
   ruled out holds only once the true concept directions are known. Under
   superposition ([LIT-323](../literature.d/LIT-323.md)) no inner product can make all features orthogonal.
 ---
-<!-- inactive-ok-file: THEORY-2693 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
-<!-- inactive-ok-file: THEORY-1016 — Proposed; the sparse-autoencoder resolution account, cited as open -->
-<!-- inactive-ok-file: CLAIM-852 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
+<!-- pattern-ok-file: retired-citations THEORY-2693 — filed 2026-12-18 from the reading of Garg, Kleinberg and Peng, Proposed and new -->
+<!-- pattern-ok-file: retired-citations THEORY-1016 — Proposed; the sparse-autoencoder resolution account, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-852 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
 # THEORY-018: LM final-layer inner product is not intrinsic
 

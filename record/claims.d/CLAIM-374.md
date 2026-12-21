@@ -47,7 +47,7 @@ summary: >-
   coupling. The two criteria come apart only when marginals shift with
   context.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; the methodological thesis this result was split from and that rests on it, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the methodological thesis this result was split from and that rests on it, cited as open -->
 
 # CLAIM-374: CbD and sheaf criterion agree when consistent
 

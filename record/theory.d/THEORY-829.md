@@ -36,7 +36,7 @@ summary: >-
   framework: it says nothing about whether belief has levels, and any
   explicit level boundary collapses the model back to a fixed threshold.
 ---
-<!-- inactive-ok-file: THEORY-647 — Proposed; the thesis this result was split from, cited for what it argues -->
+<!-- pattern-ok-file: retired-citations THEORY-647 — Proposed; the thesis this result was split from, cited for what it argues -->
 
 # THEORY-829: Ultralarge conjunctions of beliefs can fail
 

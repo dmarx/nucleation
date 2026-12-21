@@ -41,7 +41,7 @@ summary: >-
   construction, and on extensional equivalence of behaviour. The reply
   adds that a right is a bundle of others' regulative obligations.
 ---
-<!-- inactive-ok-file: THEORY-625 — Proposed; the rival account, named as one end of the rivalry -->
+<!-- pattern-ok-file: retired-citations THEORY-625 — Proposed; the rival account, named as one end of the rivalry -->
 
 # THEORY-414: Institutions are rules in equilibrium
 

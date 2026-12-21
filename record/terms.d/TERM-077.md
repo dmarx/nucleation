@@ -47,7 +47,7 @@ draws_on:
 - THEORY-894
 - THEORY-896
 ---
-<!-- inactive-ok-file: TERM-076 — Proposed; the terms built on this one, the second-hand reading of Monderer and Shapley, and the currency result it is distinguished from, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed; the terms built on this one, the second-hand reading of Monderer and Shapley, and the currency result it is distinguished from, cited as open -->
 
 # TERM-077: ordinal potential
 

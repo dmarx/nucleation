@@ -60,8 +60,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-097 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-1735 THEORY-1777 THEORY-1779 THEORY-1783 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations ARG-097 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1735, THEORY-1777, THEORY-1779, THEORY-1783 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-668: A shared record shows standing, not belief
 
@@ -146,5 +146,5 @@ The claim is unchanged.
 
 ## Note of 2026-11-25: the exchange "Hyper article interpretation", U17 and A35
 
-<!-- inactive-ok-block: CLAIM-1213 CLAIM-1314 CLAIM-1299 — new; filed from the same exchange -->
+<!-- pattern-ok-block: retired-citations CLAIM-1213, CLAIM-1314, CLAIM-1299 — new; filed from the same exchange -->
 The owner's U17 makes this claim's first half the premise of a use in teaching: a record of a student's collaboration with an LLM that keeps "which contributions were theirs vs the LLM's" ([CLAIM-1213](CLAIM-1213.md)). A35 cites this claim for that, correctly: it "distinguishes what a shared record says from what any individual collaborator actually believes", and builds on it the point that provenance is a basis for questioning understanding, not proof of it ([CLAIM-1314](CLAIM-1314.md)). The use exposes a condition this claim leaves implicit: a record represents who contributed reliably only when its attributions are checked against an account the contributor did not write ([CLAIM-1299](CLAIM-1299.md)). The note is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.

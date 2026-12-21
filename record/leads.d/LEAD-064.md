@@ -26,7 +26,7 @@ advances:
 summary: >-
   Named in [CLAIM-301](../claims.d/CLAIM-301.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-301 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-301 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-064: Run the study at matched budgets of adaptive single trajectories against fixed queries and independent trajectories
 

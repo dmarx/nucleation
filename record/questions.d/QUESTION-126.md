@@ -28,7 +28,7 @@ summary: >-
   weights." An answer measures both in one organization and says whether
   w follows λ, and if not what it follows instead.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # QUESTION-126: Does an organization's actual allocation of authority track the demands that bind its feasible adaptation, or does it systematically privilege something else?
 

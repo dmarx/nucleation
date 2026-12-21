@@ -149,8 +149,8 @@ summary: >-
   2026-11-08 (ADR-084); the thesis is the owner's and the mapping the
   assistant's, as filed.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited in the note of 2026-10-25 and the history as the term of its time -->
-<!-- inactive-ok-file: CLAIM-286 ARG-065 — Proposed; a premise and the argument that concludes this, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited in the note of 2026-10-25 and the history as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-286, ARG-065 — Proposed; a premise and the argument that concludes this, cited with their standing -->
 <!-- ref::uses-file: TERM-101 — the lab's governor combining proposals "by nominal grants", and its arm with "a raised grant for the reframer", are grants in TERM-101's sense -->
 
 # CLAIM-336: Transport and will-organization are one model
@@ -406,7 +406,7 @@ No status change.
 
 ## Note of 2026-11-22: a joint prediction derived, and A55 §7's test run in simulation
 
-<!-- inactive-ok-block: CASE-324 CLAIM-888 — new; LEAD-029's study and its finding -->
+<!-- pattern-ok-block: retired-citations CASE-324, CLAIM-888 — new; LEAD-029's study and its finding -->
 [LEAD-029](../leads.d/LEAD-029.md) derived a joint prediction of the two lines through this claim's mapping and ran the held-out comparison the second clause of the defeated_if names, on simulated data ([CASE-324](../cases.d/CASE-324.md); [CLAIM-888](CLAIM-888.md)). Read through the mapping, a frame is the context q, a judgement the read-out of x, and a governance intervention a conferral on one operator's influence. The prediction: an intervention's effect on a judgement under a later frame has the sign of the treated operator's reading under that frame, and how much of it survives depends on the operators' dissent under the frames passed through, growing where η·Δa²/2 > κ ([CLAIM-330](CLAIM-330.md)'s condition for this model). On data generated with the loop, separate models of matched complexity and training data (a model whose authority ignores interpretation, the same with more freedom, and an interpretation model plus a governance model) predicted the held-out compositions two to thirty times worse than the joint model; on data generated without it the joint model gained nothing and the BIC preferred the cut one.
 
 So the blocker's "no joint prediction has been derived through the mapping" is answered within the model, and the defeater's comparison is shown to have power in both directions at this size. The clause itself is not met or escaped: the data were made by the joint model's family, and no observations of an interpreter were used. The claim stays Proposed; its status is the owner's.

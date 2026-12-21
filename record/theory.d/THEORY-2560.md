@@ -42,7 +42,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2560: That AI development meets the minimal conditions for natural selection says little about which traits it favours, since humans largely set the selective environment
 
@@ -92,4 +92,4 @@ Hendrycks's reply.
 
 Parallel, no edge ([THEORY-2561](THEORY-2561.md)). Drexler makes the domestication point independently: AI is selected for "human utility and satisfaction", as domestic animals were for traits humans wanted, which "decrease wild fitness". The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

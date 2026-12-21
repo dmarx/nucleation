@@ -45,9 +45,9 @@ summary: >-
   forms are only as good as the full posterior, and with no constraint on
   the prior family the optimum is maximum likelihood.
 ---
-<!-- inactive-ok-file: THEORY-079 — Proposed; named in Connections, no relation leans on them -->
+<!-- pattern-ok-file: retired-citations THEORY-079 — Proposed; named in Connections, no relation leans on them -->
 
-<!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # THEORY-081: Reduced-model evidence is a prior-ratio average
 

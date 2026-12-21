@@ -33,7 +33,7 @@ summary: >-
   normativity needs no constitutive rules, because a right is a bundle of
   other people's regulative obligations.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
 
 # NOTE-395: Hindriks & Guala — Institutions, rules, and equilibria
 

@@ -39,7 +39,7 @@ summary: >-
   that software and server are distinct coinciding objects is hedged. The
   conflict over servers is narrowed, not dissolved.
 ---
-<!-- inactive-ok-file: THEORY-589 — Proposed; the survey verdict this relation is placed against, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-589 — Proposed; the survey verdict this relation is placed against, not leaned on -->
 
 # THEORY-540: BCI software can be a body part, server not
 

@@ -76,9 +76,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-772 — Proposed; filed in this contribution or the one it builds on -->
-<!-- inactive-ok-file: SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 — Proposed or Unfetched; the claims and readings this joins -->
-<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
+<!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed; filed in this contribution or the one it builds on -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-048, SYNTHESIS-108, CLAIM-755 — Proposed or Unfetched; the claims and readings this joins -->
+<!-- pattern-ok-file: retired-premises, retired-citations CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
 
 # CLAIM-781: Rate ratios close levels and space the tree
 
@@ -179,7 +179,7 @@ with two levels and no tree. The claim is unchanged.
 
 ## Note of 2026-12-09: premise superseded
 
-<!-- inactive-ok-block: CLAIM-2000 CLAIM-1999 — new; the claims that superseded this one's premise -->
+<!-- pattern-ok-block: retired-citations CLAIM-2000, CLAIM-1999 — new; the claims that superseded this one's premise -->
 [CLAIM-157](CLAIM-157.md), which this claim rests on, was superseded on 2026-12-09 by
 [CLAIM-2000](CLAIM-2000.md) (relative separation on realized interaction is necessary for
 a combined form) and [CLAIM-1999](CLAIM-1999.md) (a gap-isolated block is not

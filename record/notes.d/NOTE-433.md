@@ -29,8 +29,8 @@ summary: >-
   action's sensory effects (PPC, premotor, cerebellum), with
   frontostriatal circuits for stopping.
 ---
-<!-- inactive-ok-file: THEORY-055 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: THEORY-056 — Proposed; named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-055 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed; named in Connections -->
 
 
 # NOTE-433: Impulsive action: emotional impulses and their control

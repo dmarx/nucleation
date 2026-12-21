@@ -38,7 +38,7 @@ summary: >-
 bears_on:
 - QUESTION-010
 ---
-<!-- inactive-ok-file: THEORY-186 — Proposed or open; cited as the accounts this one is set beside and the question it does not answer -->
+<!-- pattern-ok-file: retired-citations THEORY-186 — Proposed or open; cited as the accounts this one is set beside and the question it does not answer -->
 
 # THEORY-199: Top class is lost at a sharp noise threshold
 

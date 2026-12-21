@@ -49,9 +49,9 @@ summary: >-
 bears_on:
 - QUESTION-053
 ---
-<!-- inactive-ok-file: THEORY-826 — Proposed; the wider claim this narrowing dropped, named in the promotion note -->
-<!-- inactive-ok-file: THEORY-126 — Proposed; filed in the same batch, the convergence account that widens this one, named for that -->
-<!-- inactive-ok-file: THEORY-055 THEORY-045 — Proposed; named in What this does not say for how contagion stands to appraisal and bodily feedback, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-826 — Proposed; the wider claim this narrowing dropped, named in the promotion note -->
+<!-- pattern-ok-file: retired-citations THEORY-126 — Proposed; filed in the same batch, the convergence account that widens this one, named for that -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-045 — Proposed; named in What this does not say for how contagion stands to appraisal and bodily feedback, nothing here rests on them -->
 
 # THEORY-123: Moods spread through groups by contagion
 

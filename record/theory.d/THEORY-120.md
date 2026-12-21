@@ -80,7 +80,7 @@ summary: >-
 bounds:
 - CLAIM-548
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-054 THEORY-122 THEORY-119 — Proposed; the rival accounts declared here, the manipulation account named in prose, and the PAP account filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-054, THEORY-122, THEORY-119 — Proposed; the rival accounts declared here, the manipulation account named in prose, and the PAP account filed in the same batch -->
 
 # THEORY-120: Free will is identification with one's motives
 

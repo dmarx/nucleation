@@ -27,8 +27,8 @@ summary: >-
   Γ ⊆ N and Γ_q ⊆ M. Parallelism survives only inside N. There are no
   experiments.
 ---
-<!-- inactive-ok-file: CLAIM-209 CLAIM-193 CLAIM-142 — Open or Proposed; the question this work was registered for and the entries it is set beside, open -->
-<!-- inactive-ok-file: CASE-398 CLAIM-1020 CLAIM-1027 CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-209, CLAIM-193, CLAIM-142 — Open or Proposed; the question this work was registered for and the entries it is set beside, open -->
+<!-- pattern-ok-file: retired-citations CASE-398, CLAIM-1020, CLAIM-1027, CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
 
 # NOTE-746: Marconato et al. — All or None: identifiable linear properties of next-token predictors
 

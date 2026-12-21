@@ -63,10 +63,10 @@ summary: >-
   accusation is true and that the arranger's use of it is aimed at
   observers. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-701 CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's mechanism this rests on and its nearest entries -->
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: TERM-127 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- pattern-ok-file: retired-citations CLAIM-701, CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's mechanism this rests on and its nearest entries -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations TERM-127 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 # CLAIM-726: Arranged wrongs: true accusation vindicates none
 
@@ -160,7 +160,7 @@ work is read.
 - Nothing about any real dispute or state.
 
 ## Note of 2026-11-17: Harsey and Freyd and Gaboriaud et al., read: neither tests the audience move
-<!-- inactive-ok-file: THEORY-1926 THEORY-1935 THEORY-1987 — new or Unavailable; the readings filed on 2026-11-18 and the unread paper one of them quotes -->
+<!-- pattern-ok-file: retired-citations THEORY-1926, THEORY-1935, THEORY-1987 — new or Unavailable; the readings filed on 2026-11-18 and the unread paper one of them quotes -->
 
 Harsey & Freyd 2023, read ([NOTE-2020](../notes.d/NOTE-2020.md), [THEORY-1926](../theory.d/THEORY-1926.md)); Gaboriaud et al. 2024, read ([NOTE-2013](../notes.d/NOTE-2013.md), [THEORY-1935](../theory.d/THEORY-1935.md)).
 

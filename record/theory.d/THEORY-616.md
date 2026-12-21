@@ -63,7 +63,7 @@ summary: >-
 bears_on:
 - QUESTION-032
 ---
-<!-- inactive-ok-file: THEORY-173 THEORY-208 THEORY-490 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-173, THEORY-208, THEORY-490 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-616: LLM attitudes belong to instances, not models
 

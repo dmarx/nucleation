@@ -50,8 +50,8 @@ summary: >-
   hypotheses kept apart, and three levels of data. Not run. The cost
   figures were rechecked by the filer.
 ---
-<!-- inactive-ok-file: THEORY-2219 — Proposed; the reading of Ivern and Carbonell, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-653 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2219 — Proposed; the reading of Ivern and Carbonell, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-653 — filed from the same exchange, Proposed -->
 
 # CASE-248: Loot-box economies and minority spending
 

@@ -39,7 +39,7 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-094 — Proposed; the evidential accounts this one sits beside, open -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-094 — Proposed; the evidential accounts this one sits beside, open -->
 
 # THEORY-298: Report can't test posterior sufficiency
 
@@ -114,7 +114,7 @@ markers whose validation is the problem THEORY-298 names.
 
 ## Note of 2026-12-08: Bayne et al. 2024, read
 
-<!-- inactive-ok-block: THEORY-2599 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2599 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 Bayne et al. ([LIT-3096](../literature.d/LIT-3096.md), [NOTE-2509](../notes.d/NOTE-2509.md), [THEORY-2599](THEORY-2599.md)) widen this
 account's second half from posterior sufficiency to tests for

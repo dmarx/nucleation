@@ -35,7 +35,7 @@ summary: >-
   it. This asks whether it predicts anything. [CLAIM-024](../claims.d/CLAIM-024.md)'s objection, that
   every mechanism has its own literature, applies here too.
 ---
-<!-- inactive-ok-file: CLAIM-024 CLAIM-198 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-024, CLAIM-198 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-088: Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive?
 
@@ -69,7 +69,7 @@ better or do not.
 
 ## Note of 2026-10-26: the lab is not yet the comparison
 
-<!-- inactive-ok-file: CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as tools for the comparison, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as tools for the comparison, nothing here rests on them -->
 
 The Perspective Population Lab (dmarx/PerspectiveLab, through v2.2 at
 @9f82bfd) is one engineered lineage in which authority, selected
@@ -120,5 +120,5 @@ answer. The question is unchanged.
 
 ## Note of 2026-11-22: a held-out comparison with flexibility penalized, in simulation
 
-<!-- inactive-ok-block: CASE-324 CLAIM-888 CLAIM-336 CLAIM-286 — new or Proposed; LEAD-029's study and its finding, and the claims it bears on -->
+<!-- pattern-ok-block: retired-citations CASE-324, CLAIM-888, CLAIM-336, CLAIM-286 — new or Proposed; LEAD-029's study and its finding, and the claims it bears on -->
 [LEAD-029](../leads.d/LEAD-029.md) ran the form of comparison this question asks for, on simulated data and for one prediction ([CASE-324](../cases.d/CASE-324.md), [CLAIM-888](../claims.d/CLAIM-888.md)). A model in which processes allocate one another's influence by how well each agrees with the interpretation they produce was fitted beside models of 15 to 19 parameters in which influence is set only from outside, or in which an interpretation model and a governance model are added, all on the same training data, and scored on held-out compositions of governance interventions and frame changes, with BIC beside held-out error. Where the data had that loop, the shared model predicted two to thirty times better; where they did not, it gained nothing and the BIC preferred the simpler model. So the comparison is feasible and can come out either way. It is not this question's answer: the world was built, the shared model was its family, and none of habit, rumination, rigidity, akrasia or insight, nor a model built for one, is in it. That bears on [CLAIM-336](../claims.d/CLAIM-336.md)'s joint test more than on [CLAIM-286](../claims.d/CLAIM-286.md). The question is unchanged.

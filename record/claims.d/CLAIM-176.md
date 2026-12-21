@@ -92,9 +92,9 @@ complements:
 - CLAIM-179
 - CLAIM-186
 ---
-<!-- inactive-ok-file: CLAIM-776 — Proposed; filed in the contribution of 2026-11-20 on a formal account of drift -->
-<!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis or term, whose change is the point -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-776 — Proposed; filed in the contribution of 2026-11-20 on a formal account of drift -->
+<!-- pattern-ok-file: retired-citations CLAIM-017 — Superseded; cited as the history of a thesis or term, whose change is the point -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 
 # CLAIM-176: Recurrence triggers persistence
 

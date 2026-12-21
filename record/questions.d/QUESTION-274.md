@@ -38,8 +38,8 @@ summary: >-
   question [THEORY-802](../theory.d/THEORY-802.md) asks of alignments, asked of dictionaries. No work
   the record holds has run the comparison.
 ---
-<!-- inactive-ok-file: THEORY-2691 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
-<!-- inactive-ok-file: THEORY-802 THEORY-1016 THEORY-1014 — Proposed; the thesis this is the dictionary-level form of, and the circuits readings' accounts it is raised by, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2691 — Proposed; readings of Peng, Kleinberg and Garg cited in the note of 2026-12-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-802, THEORY-1016, THEORY-1014 — Proposed; the thesis this is the dictionary-level form of, and the circuits readings' accounts it is raised by, cited as open -->
 
 # QUESTION-274: Do two dictionaries of equal fidelity, trained on the same model with different seeds or widths, give the same validated circuit for the same prompt and behaviour, or is a feature circuit fixed only relative to the dictionary that supplies its units?
 

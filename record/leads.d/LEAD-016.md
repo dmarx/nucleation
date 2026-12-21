@@ -36,7 +36,7 @@ summary: >-
   One study bears on six open questions. Named in [CASE-117](../cases.d/CASE-117.md), [QUESTION-133](../questions.d/QUESTION-133.md)
   and [QUESTION-134](../questions.d/QUESTION-134.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-918 CLAIM-919 — Proposed, filed 2026-11-22 by LEAD-016's study and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-918, CLAIM-919 — Proposed, filed 2026-11-22 by LEAD-016's study and cited in the note of that date -->
 
 # LEAD-016: Run emergent specialization in a population of identical adaptive operators, holding the final diversity fixed while changing the mechanism that produced it
 

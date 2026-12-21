@@ -84,10 +84,10 @@ summary: >-
   owner's call. Moved from [CLAIM-615](../claims.d/CLAIM-615.md) into the SYNTHESIS scheme on 2026-11-07; it was
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: SYNTHESIS-003 — filed from the same exchange, Proposed; premise, component and the owner's study -->
-<!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed; the analogy from CLAIM-593 -->
-<!-- inactive-ok-file: SYNTHESIS-005 — filed from the same exchange, Proposed; the later theses that rest on this one -->
-<!-- inactive-ok-file: CLAIM-136 — Proposed; components, cited with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-003 — filed from the same exchange, Proposed; premise, component and the owner's study -->
+<!-- pattern-ok-file: retired-citations ARG-075 — filed from the same exchange, Proposed; the analogy from CLAIM-593 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-005 — filed from the same exchange, Proposed; the later theses that rest on this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-136 — Proposed; components, cited with their standing -->
 
 # SYNTHESIS-001: Structuralism about individuals must be historical
 

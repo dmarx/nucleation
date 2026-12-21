@@ -40,7 +40,7 @@ summary: >-
   out. The study and its wording are the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-157 CASE-269 CASE-266 — Proposed; the criterion tested and the testbed whose kink is used -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CASE-269, CASE-266 — Proposed; the criterion tested and the testbed whose kink is used -->
 
 # CASE-334: Block test on a phi4 kink and Kuramoto cluster
 

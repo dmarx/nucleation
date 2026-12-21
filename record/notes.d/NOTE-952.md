@@ -30,7 +30,7 @@ summary: >-
   Pattee's account control of construction came first, not measurement.
 ---
 
-<!-- inactive-ok-file: CLAIM-337 — Proposed; the record's own claims this reading bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-337 — Proposed; the record's own claims this reading bears on, cited as open -->
 
 # NOTE-952: Pattee — the physics of symbols
 

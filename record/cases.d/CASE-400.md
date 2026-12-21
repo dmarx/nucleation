@@ -30,8 +30,8 @@ summary: >-
   holds it. The construction is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-079 — Proposed; cited as the criteria applied, not relied on -->
-<!-- inactive-ok-file: CASE-414 CLAIM-1109 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations TERM-079 — Proposed; cited as the criteria applied, not relied on -->
+<!-- pattern-ok-file: retired-citations CASE-414, CLAIM-1109, CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CASE-400: Correct once in two hundred samples
 

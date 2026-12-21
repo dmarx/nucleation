@@ -43,8 +43,8 @@ summary: >-
   conditions for greedy to succeed and worst-case hardness without them,
   not that. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2045 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1758 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations THEORY-2045, THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1758 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # CLAIM-1771: An important contribution of intelligence is anticipating where developmental returns increase, so that a locally attractive acquisition is worse than an investment in enabling organization
 

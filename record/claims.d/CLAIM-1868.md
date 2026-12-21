@@ -57,7 +57,7 @@ summary: >-
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1734 — Proposed; the term and decompositions this proposition sits beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1734 — Proposed; the term and decompositions this proposition sits beside -->
 
 # CLAIM-1868: An aligned organization reproduces the conditions under which its alignment can continue to be legitimately determined
 

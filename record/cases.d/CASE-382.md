@@ -32,7 +32,7 @@ illustrates:
 - CLAIM-358
 - CLAIM-162
 ---
-<!-- inactive-ok-file: CLAIM-162 — Proposed; the claims this study illustrates and the EVC account it fits, all open -->
+<!-- pattern-ok-file: retired-citations CLAIM-162 — Proposed; the claims this study illustrates and the EVC account it fits, all open -->
 
 # CASE-382: Effort-cost model of control
 

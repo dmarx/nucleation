@@ -64,8 +64,8 @@ summary: >-
 complements:
 - CLAIM-476
 ---
-<!-- inactive-ok-file: THEORY-137 — Proposed; open, and cited as open: under test, not settled -->
-<!-- inactive-ok-file: TERM-002 — Superseded; cited as the history of a thesis or term, whose change is the point -->
+<!-- pattern-ok-file: retired-citations THEORY-137 — Proposed; open, and cited as open: under test, not settled -->
+<!-- pattern-ok-file: retired-citations TERM-002 — Superseded; cited as the history of a thesis or term, whose change is the point -->
 
 # CLAIM-183: Generated views become argument instruments
 

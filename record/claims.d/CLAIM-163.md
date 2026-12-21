@@ -49,9 +49,9 @@ summary: >-
   word is only a name. The body says what would turn the analogy into a
   mechanism.
 ---
-<!-- inactive-ok-file: CLAIM-162 — Proposed; the claim this objection targets, open -->
-<!-- inactive-ok-file: THEORY-069 — Proposed; the coordination-dynamics reading that sets the standard the analogy is held to -->
-<!-- inactive-ok-file: ARG-016 CLAIM-169 CLAIM-198 — Proposed; the argument this claim moved to, its premises and the reply that still names this claim, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-162 — Proposed; the claim this objection targets, open -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; the coordination-dynamics reading that sets the standard the analogy is held to -->
+<!-- pattern-ok-file: retired-citations ARG-016, CLAIM-169, CLAIM-198 — Proposed; the argument this claim moved to, its premises and the reply that still names this claim, open -->
 
 # CLAIM-163: "Synchronization" lacks a mechanism
 

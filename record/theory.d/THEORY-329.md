@@ -55,9 +55,9 @@ summary: >-
   Active as a report of the association (ADR-065); the paper's causal
   thesis is THEORY-1221, Proposed.
 ---
-<!-- inactive-ok-file: LIT-083 THEORY-055 THEORY-057 — Proposed; named in Connections to mark what this account is not about, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-083, THEORY-055, THEORY-057 — Proposed; named in Connections to mark what this account is not about, not leaned on -->
 
-<!-- inactive-ok-file: THEORY-1221 — Proposed; the paper's thesis split from this entry, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1221 — Proposed; the paper's thesis split from this entry, cited as open -->
 
 # THEORY-329: Fake Weibo posts carry more anger than true ones
 
@@ -140,7 +140,7 @@ which extends this entry and keeps its old condition.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §11
 
-<!-- inactive-ok-file: CLAIM-1518 — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1518 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 reads this result correctly ("It does not establish that anger causes
 virality or that falsity itself accounts for the differences") and uses it

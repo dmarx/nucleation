@@ -38,7 +38,7 @@ summary: >-
 bears_on:
 - QUESTION-451
 ---
-<!-- inactive-ok-file: THEORY-052 THEORY-1311 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-052, THEORY-1311 — Proposed; neighbours cited as open -->
 
 # THEORY-1322: Need frustration absorbs depression–eating link
 

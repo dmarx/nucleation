@@ -48,9 +48,9 @@ summary: >-
 superseded_by:
 - CLAIM-139
 ---
-<!-- inactive-ok-file: CLAIM-108 CLAIM-017 — Superseded; cited as the earlier theses whose wording this one brings back or follows -->
-<!-- inactive-ok-file: CLAIM-142 — Proposed; open, and cited as open: the premise is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the manuscript's thesis and this entry's successor, cited as they stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-108, CLAIM-017 — Superseded; cited as the earlier theses whose wording this one brings back or follows -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; open, and cited as open: the premise is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the manuscript's thesis and this entry's successor, cited as they stood -->
 
 # CLAIM-133: Identity as relational continuity
 

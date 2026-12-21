@@ -30,8 +30,8 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
-<!-- inactive-ok-file: ARG-307 — new, filed by the lead's run of 2026-12-08; the support judgement for the corroboration -->
+<!-- pattern-ok-file: retired-citations CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
+<!-- pattern-ok-file: retired-citations ARG-307 — new, filed by the lead's run of 2026-12-08; the support judgement for the corroboration -->
 
 # THEORY-2328: Expressed emotions inform observers by inference and by reaction
 

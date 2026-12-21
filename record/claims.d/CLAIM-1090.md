@@ -56,7 +56,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1205 CLAIM-1204 CLAIM-1078 CLAIM-1085 — new; the study, the claims this reading rests on or cites, and the alternative that objects to it, filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1205, CLAIM-1204, CLAIM-1078, CLAIM-1085 — new; the study, the claims this reading rests on or cites, and the alternative that objects to it, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1090: Seeds are decided by what is forced at binding
 

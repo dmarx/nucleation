@@ -62,9 +62,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-028 — Proposed or Superseded; cited in the correction of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-189 CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations ARG-028 — Proposed or Superseded; cited in the correction of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations CLAIM-189, CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-299: Sufficiency, accountability, correctness split
 

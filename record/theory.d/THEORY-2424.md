@@ -36,7 +36,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1737 CLAIM-1819 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1737, CLAIM-1819 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2424: Self-control strategies that act early, by selecting or modifying situations, can work better than willpower exercised against an impulse already under way
 

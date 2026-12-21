@@ -52,7 +52,7 @@ summary: >-
   composition heads, formed in the same window, carry more of it above some
   size.
 ---
-<!-- inactive-ok-file: THEORY-2042 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2042 — Proposed; cited in this filing of 2026-11-19 -->
 # THEORY-990: Induction heads drive most in-context learning
 
 ## Source

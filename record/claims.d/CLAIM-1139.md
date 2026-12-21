@@ -77,7 +77,7 @@ summary: >-
   hypothesis, not implied. The wording is A's (ChatGPT, in the exchange
   of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-711 — Proposed; neighbours and the claims filed beside this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — Proposed; neighbours and the claims filed beside this one -->
 
 # CLAIM-1139: Governed records are not learned coordination
 
@@ -149,7 +149,7 @@ ranking separately: if the rankings agree, nothing needed settling. The
 wording of this paragraph is the assistant's (Claude, in this session);
 adopting it is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1061 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
+<!-- pattern-ok-file: retired-citations CLAIM-1061 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
 
 ## Note of 2026-11-23: the Daoist reading of the developmental sequence
 

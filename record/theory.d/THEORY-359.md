@@ -46,7 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-095
 ---
-<!-- inactive-ok-file: ARG-330 — Proposed; an argument of the forgetting lead, cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-330 — Proposed; an argument of the forgetting lead, cited with its standing -->
 
 # THEORY-359: Resource-rational analysis rederives heuristics
 

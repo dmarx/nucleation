@@ -46,7 +46,7 @@ summary: >-
   A's (ChatGPT, at A7 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-179 — Proposed; the claim this one is in tension with -->
+<!-- pattern-ok-file: retired-citations CLAIM-179 — Proposed; the claim this one is in tension with -->
 
 # CLAIM-1689: Leaving justificatory debt shifts epistemic labour onto others
 

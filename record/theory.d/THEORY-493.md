@@ -30,7 +30,7 @@ summary: >-
   infinitary principles as axiom schemas, and it is a fact about axiom
   systems: it does not say classical mereology is true of anything.
 ---
-<!-- inactive-ok-file: THEORY-589 THEORY-622 — Proposed; neighbouring accounts named for comparison; this result does not rest on them -->
+<!-- pattern-ok-file: retired-citations THEORY-589, THEORY-622 — Proposed; neighbouring accounts named for comparison; this result does not rest on them -->
 
 # THEORY-493: Three axiom pairings yield GEM; Simons' doesn't
 

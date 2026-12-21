@@ -37,7 +37,7 @@ bears_on:
 - QUESTION-453
 ---
 
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the hawk-dove contests it credits to Maynard Smith & Price -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the hawk-dove contests it credits to Maynard Smith & Price -->
 
 # THEORY-466: Hawk isn't stable; conventional fighting can be
 

@@ -32,7 +32,7 @@ summary: >-
   it was made for anyone, and that is the respect the storage variant
   changes.
 ---
-<!-- inactive-ok-file: CLAIM-171 — not in force; named in the line-hygiene history note as relation targets -->
+<!-- pattern-ok-file: retired-citations CLAIM-171 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CASE-049: A tree falls with no one to hear it
 

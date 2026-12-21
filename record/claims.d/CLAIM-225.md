@@ -69,10 +69,10 @@ summary: >-
 rests_on:
 - CLAIM-270
 ---
-<!-- inactive-ok-file: CLAIM-944 TERM-150 — new, filed by LEAD-100 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-087 CLAIM-076 — Proposed; the improvement, legibility and cross-modal claims this objection rests on or cites, open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: ARG-019 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-944, TERM-150 — new, filed by LEAD-100 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-087, CLAIM-076 — Proposed; the improvement, legibility and cross-modal claims this objection rests on or cites, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations ARG-019 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
 
 # CLAIM-225: Blackwell measures ideal, not real, receivers
 

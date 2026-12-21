@@ -62,7 +62,7 @@ summary: >-
 bears_on:
 - QUESTION-124
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 
 # CLAIM-330: Only the meaning–influence loop breaks symmetry

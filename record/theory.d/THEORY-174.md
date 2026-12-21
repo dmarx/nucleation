@@ -83,7 +83,7 @@ bounds:
 - CLAIM-245
 ---
 
-<!-- inactive-ok-file: CLAIM-100 — Superseded; open, and cited as open: the claim this theory bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; open, and cited as open: the claim this theory bears on -->
 
 # THEORY-174: Classical simulations never create contextuality
 

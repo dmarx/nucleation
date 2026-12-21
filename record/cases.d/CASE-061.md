@@ -47,9 +47,9 @@ summary: >-
 bears_on:
 - QUESTION-023
 ---
-<!-- inactive-ok-file: CLAIM-224 CLAIM-221 — Proposed; the objection this case illustrates, and the intention-based objection whose reply it meets, open -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; the thesis the objection is to, the do(S)/do(I) distinction, cited as open -->
-<!-- inactive-ok-file: ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
+<!-- pattern-ok-file: retired-citations CLAIM-224, CLAIM-221 — Proposed; the objection this case illustrates, and the intention-based objection whose reply it meets, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; the thesis the objection is to, the do(S)/do(I) distinction, cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
 
 # CASE-061: Wonder-working power in a national address
 

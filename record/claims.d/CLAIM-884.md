@@ -37,8 +37,8 @@ grounds:
 - CASE-320
 - THEORY-424
 ---
-<!-- inactive-ok-file: LIT-005 LIT-049 THEORY-607 — Proposed; the papers whose measures are computed, and the reading whose promote_when this bears on -->
-<!-- inactive-ok-file: CASE-320 — new, filed with this claim -->
+<!-- pattern-ok-file: retired-citations LIT-005, LIT-049, THEORY-607 — Proposed; the papers whose measures are computed, and the reading whose promote_when this bears on -->
+<!-- pattern-ok-file: retired-citations CASE-320 — new, filed with this claim -->
 
 # CLAIM-884: Interventional variance tracks endogenisation
 

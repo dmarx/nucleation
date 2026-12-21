@@ -45,7 +45,7 @@ complements:
 - CLAIM-728
 ---
 
-<!-- inactive-ok-file: ARG-210 CLAIM-728 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- pattern-ok-file: retired-citations ARG-210, CLAIM-728 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-1958: Residual control acts ex ante, through anticipated bargaining
 

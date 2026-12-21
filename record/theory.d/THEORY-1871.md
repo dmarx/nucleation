@@ -49,7 +49,7 @@ summary: >-
   about, without stating a train-then-predict identity for it. The wording
   is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1030 — Proposed; the FFN-memory reading, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1030 — Proposed; the FFN-memory reading, cited as open -->
 
 # THEORY-1871: Linear attention is a fast weight programmer
 

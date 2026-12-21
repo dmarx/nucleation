@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-024
 ---
-<!-- inactive-ok-file: CLAIM-029 THEORY-251 — Proposed; claims and theories this account bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-029, THEORY-251 — Proposed; claims and theories this account bears on, open -->
 
 # THEORY-264: Demos and instructions use different heads
 

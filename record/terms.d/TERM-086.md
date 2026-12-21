@@ -154,7 +154,6 @@ supplies observations or a construction."
 
 ## Note of 2026-10-31: an augmented ability to act, with no target named
 
-<!-- inactive-ok-block: THEORY-1280 — Proposed; the readings filed 2026-10-31, cited as context -->
 Bencherki, Brummans and Vézy define agency as "the affective force that
 governs the transition from a lesser to an augmented ability to act"
 ([LIT-1902](../literature.d/LIT-1902.md), p. 1354; [THEORY-1280](../theory.d/THEORY-1280.md)). Massumi's definition, from
@@ -185,7 +184,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-07: which sense of "dispositional", and a fourth mode, from "Individuation, Possibility, and Disposition"
 
-<!-- inactive-ok-block: TERM-118 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-block: retired-citations TERM-118 — Proposed; filed from the same exchange -->
 A47 §1 (answering the owner's U22) calls the three modes "remarkably close to exactly what we've been trying to articulate" and reads them correctly. A47 §2 then separates a disposition ("What is this system characteristically disposed to manifest across relevant circumstances?") from a capacity ("What can it actually accomplish under specified conditions?"). This term's dispositional mode is the second of those: it "sustains a capacity for J across a declared family of conditions, exercised or not". It is the ability sense, sense 1 of [TERM-118](TERM-118.md), not the tendency sense.
 
 A49, A50 §9 and A52 §3 read this term's note of 2026-11-06 correctly and propose a fourth, "Transformative" row: "Transformation might be a special reproductive process in some systems, but not by definition." "A system can also be excellent at faithfully reproducing an old capacity while unable to invent or adapt it." That second point is [CLAIM-025](../claims.d/CLAIM-025.md), which the earlier note did not cite, with [CLAIM-018](../claims.d/CLAIM-018.md)'s norm-changing capacity; a capability brought in from outside is [TERM-099](TERM-099.md)'s "Installation" ([CASE-191](../cases.d/CASE-191.md)). The open question therefore has held material on the side of a separate thing: [CLAIM-025](../claims.d/CLAIM-025.md), [CLAIM-018](../claims.d/CLAIM-018.md) and [QUESTION-362](../questions.d/QUESTION-362.md). No status or title changes.

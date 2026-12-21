@@ -42,7 +42,7 @@ summary: >-
   names that structural situation. Institutional sociopathy itself is
   [TERM-170](TERM-170.md), and the owner's distinction is [CLAIM-1320](../claims.d/CLAIM-1320.md).
 ---
-<!-- inactive-ok-file: TERM-124 — Proposed or new; the corrected term, the owner's claim, the claim this term came from, and its neighbours -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed or new; the corrected term, the owner's claim, the claim this term came from, and its neighbours -->
 
 # TERM-169: asymmetric legibility
 

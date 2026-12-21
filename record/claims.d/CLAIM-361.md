@@ -69,7 +69,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: THEORY-232 — Proposed; Watson's comparison, cited as the half of the principle that is his and as corroboration, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-232 — Proposed; Watson's comparison, cited as the half of the principle that is his and as corroboration, not leaned on -->
 
 # CLAIM-361: Judge relief against fixed original demands
 
@@ -245,7 +245,7 @@ hierarchy.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U6–A9
 
-<!-- inactive-ok-file: CLAIM-1474 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1474 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A9 §7 (ChatGPT, 2026-11-28) cites this claim correctly, "suppressing or removing a demand does not constitute relief of its frustration", with [CLAIM-550](CLAIM-550.md), and extends it across levels as "**affective invisibility**": "A concern can remain active and consequential at its originating level while becoming effectively invisible to another level", a company whose employees stop complaining, a regulatory problem that stays subjectively imperceptible. "Affective silence is not evidence of satisfaction": an organization can improve the constituent's conditions or "change its sensitivity to the constituent's communication", and both reduce observable distress. That is this claim's suppression judged at the receiving level, with A's exclusion ([CLAIM-1474](CLAIM-1474.md)'s taxonomy) as one route. Held here, not filed separately; the observational side is the note of the same date on [QUESTION-063](../questions.d/QUESTION-063.md). No change.
 

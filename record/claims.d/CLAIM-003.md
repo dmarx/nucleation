@@ -46,7 +46,7 @@ summary: >-
 answers:
 - QUESTION-061
 ---
-<!-- inactive-ok-file: THEORY-2229 ARG-202 — Proposed or Unfetched; the reading, registration and argument of LEAD-112, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2229, ARG-202 — Proposed or Unfetched; the reading, registration and argument of LEAD-112, cited in the note of 2026-11-22 -->
 
 # CLAIM-003: Global workspace access is compartmented
 
@@ -114,7 +114,7 @@ claim is unchanged.
 
 ## Note of 2026-11-26: format, not content
 
-<!-- inactive-ok-block: CLAIM-1418 — new; the claim this note reports -->
+<!-- pattern-ok-block: retired-citations CLAIM-1418 — new; the claim this note reports -->
 
 Supported, in language models, by [THEORY-865](../theory.d/THEORY-865.md) ([NOTE-1069](../notes.d/NOTE-1069.md)). There,
 continuation and line wrapping use information outside the J-space, and
@@ -125,7 +125,7 @@ consumers that can read it. No status change.
 
 ## Note of 2026-12-08: blindsight is not the compartment it might seem
 
-<!-- inactive-ok-block: THEORY-2594 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2594 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 From [LEAD-112](../leads.d/LEAD-112.md)'s second readings. A reader might cite blindsight for this
 claim's access half: the same information reaches forced choice and not

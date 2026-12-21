@@ -74,8 +74,8 @@ bears_on:
 bounds:
 - CLAIM-387
 ---
-<!-- inactive-ok-file: THEORY-2692 — Proposed; the theorems of the paper noted on 2026-12-18 -->
-<!-- inactive-ok-file: THEORY-791 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2692 — Proposed; the theorems of the paper noted on 2026-12-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-791 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
 
 # THEORY-163: Colour naming lies near the bottleneck bound
 

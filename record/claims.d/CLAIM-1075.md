@@ -60,8 +60,8 @@ summary: >-
   record should keep. The wording is A's (ChatGPT, in the exchange of
   2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-711 CLAIM-162 — Proposed; neighbours and the claim filed beside this one -->
-<!-- inactive-ok-file: CLAIM-1563 CLAIM-1562 CLAIM-1560 TERM-206 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-711, CLAIM-162 — Proposed; neighbours and the claim filed beside this one -->
+<!-- pattern-ok-file: retired-citations CLAIM-1563, CLAIM-1562, CLAIM-1560, TERM-206 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1075: Flow-regulation, not flow, is the achievement
 

@@ -25,10 +25,10 @@ summary: >-
   the trial (P = 0.64). The neural decision to move is placed at the
   threshold crossing about 150 ms before movement.
 ---
-<!-- inactive-ok-file: THEORY-059 THEORY-061 — Proposed; named as the THEORY documents filed for this note's candidates, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-059, THEORY-061 — Proposed; named as the THEORY documents filed for this note's candidates, nothing here rests on them -->
 
-<!-- inactive-ok-file: THEORY-029 — Proposed; named to say this reading does not bear on it -->
-<!-- inactive-ok-file: THEORY-040 — Proposed; named to say this reading does not bear on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; named to say this reading does not bear on it -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; named to say this reading does not bear on it -->
 
 # NOTE-462: An Accumulator Model for Spontaneous Neural Activity Prior to Self-Initiated Movement
 

@@ -27,7 +27,7 @@ summary: >-
   filed. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1452 CLAIM-1463 CLAIM-367 — Proposed; the thesis's ground and the material checked for a reply -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398, CLAIM-1452, CLAIM-1463, CLAIM-367 — Proposed; the thesis's ground and the material checked for a reply -->
 
 # QUESTION-568: What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem?
 
@@ -111,13 +111,13 @@ literature's own account of these risks says which are new in kind.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `bears_on` from [THEORY-2549](../theory.d/THEORY-2549.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), offers a reply of the second kind the question lists, inseparability by mechanism, for two of the rival's families. Reward hacking and misgeneralization are "a standard statistical robustness and specification failure" (p.18); bureaucracies reward-hack too, which the Government Accountability Office exists to discourage (p.11) and Jensen and Meckling's monitoring and bonding mitigate (pp.20–21); and the remedy is shared, "better RL … (on the model side) and better scaffolds and sandboxes (on the deployment side)" (p.18). It meets the question's "reason the shared mechanism needs a shared remedy" only in part, since it keeps a model-side remedy. It says nothing on unfamiliar capabilities or rapid scalable execution beyond the general claim that harness boundaries hold. The reply is argued, not shown. If the owner wants it filed as an answer candidate, it would be a claim in Krier's voice tested against [ADR-075](../decisions.d/ADR-075.md); this note does not file one.
 
 ## Note of 2026-12-08: what seven works of A85's map hold new in kind
 
-<!-- inactive-ok-file: THEORY-2407 THEORY-2577 — Proposed or new; the readings named as evidence -->
+<!-- pattern-ok-file: retired-citations THEORY-2407, THEORY-2577 — Proposed or new; the readings named as evidence -->
 
 [LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map and asked each which risks it holds
 new in kind. Most of the technical works give an organizational analogue

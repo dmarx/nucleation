@@ -34,8 +34,8 @@ summary: >-
   wrong of the kind A names. The term is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CASE-261 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-261 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # QUESTION-463: What makes the terms on which an organization's sustaining activities are organized unjust, so that an organization reproducing them exploits the participants it depends on and does not only subordinate them?
 

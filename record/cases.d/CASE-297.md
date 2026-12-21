@@ -51,7 +51,7 @@ summary: >-
   sequence, a measure of a community's developmental productivity and two
   works, since read: correlational, carrying less than A82 said. A specimen with a study proposed on it; nothing measured.
 ---
-<!-- inactive-ok-file: THEORY-2080 THEORY-2061 — Proposed or Deferred; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2080, THEORY-2061 — Proposed or Deferred; cited in this filing of 2026-11-19 -->
 
 # CASE-297: Subcommunities forming on Reddit
 

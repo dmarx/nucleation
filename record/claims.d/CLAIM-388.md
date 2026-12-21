@@ -65,7 +65,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # CLAIM-388: Closure needs no nearly decomposable block
 
 ## The claim

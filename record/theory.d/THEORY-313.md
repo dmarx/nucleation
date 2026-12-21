@@ -62,8 +62,8 @@ bears_on:
 - QUESTION-198
 ---
 
-<!-- inactive-ok-file: THEORY-811 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-001 THEORY-005 — Proposed; accounts this one is set beside and does not rest on -->
+<!-- pattern-ok-file: retired-citations THEORY-811 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-001, THEORY-005 — Proposed; accounts this one is set beside and does not rest on -->
 
 # THEORY-313: Kernel quantum relative entropy lower-bounds KL
 

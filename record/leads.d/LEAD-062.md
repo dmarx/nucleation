@@ -61,7 +61,7 @@ Concern that follows measured continuity apart from caring supports
 alone counts against it.
 
 ## Note of 2026-11-22: searched, one neighbour read, the design specified
-<!-- inactive-ok-file: THEORY-2212 CASE-323 — new; filed by this lead's run on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2212, CASE-323 — new; filed by this lead's run on 2026-11-22 -->
 
 Carried out on 2026-11-22 by a delegated worker.
 
@@ -109,7 +109,7 @@ identification, a warning for the case's salience arm. The lead's "no study
 separates continuity with future people from caring" stands.
 
 ## Note of 2026-12-08: Law and colleagues 2025 and 2026, read
-<!-- inactive-ok-file: THEORY-2637 THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2637, THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 Carried out on 2026-12-08 by a delegated worker, the reading part only; no
 study was designed. The lead names four works; [LIT-3081](../literature.d/LIT-3081.md) and [LIT-3082](../literature.d/LIT-3082.md) were

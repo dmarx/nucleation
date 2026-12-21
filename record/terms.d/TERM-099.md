@@ -45,10 +45,10 @@ summary: >-
   and this term says nothing about determinism. [ADR-056](../decisions.d/ADR-056.md)'s proposed kinds
   would class it as a construct.
 ---
-<!-- inactive-ok-file: ADR-056 CLAIM-544 CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-249 DISTINCTION-018 — new or Unfetched; cited in the note of 2026-12-04 -->
-<!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations ADR-056, CLAIM-544, CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-249, DISTINCTION-018 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- pattern-ok-file: retired-citations CLAIM-174 — Proposed; cited in the note of 2026-11-07 -->
+<!-- pattern-ok-file: retired-citations THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-099: self-formation
 

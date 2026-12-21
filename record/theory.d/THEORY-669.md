@@ -43,8 +43,8 @@ summary: >-
   the case it treats as a reductio.
 ---
 
-<!-- inactive-ok-file: THEORY-485 THEORY-586 THEORY-630 THEORY-656 — Proposed; named as neighbouring accounts, not leaned on -->
-<!-- inactive-ok-file: LIT-200 — Proposed; read in full in NOTE-154 and cited as the functionalist variant of the weak reading, whose cost this account states -->
+<!-- pattern-ok-file: retired-citations THEORY-485, THEORY-586, THEORY-630, THEORY-656 — Proposed; named as neighbouring accounts, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed; read in full in NOTE-154 and cited as the functionalist variant of the weak reading, whose cost this account states -->
 
 # THEORY-669: Nomological ψ pays in the theory of laws
 

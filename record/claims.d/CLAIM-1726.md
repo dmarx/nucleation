@@ -35,8 +35,8 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: TERM-248 — Proposed; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-1521 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-248 — Proposed; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1521 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1726: Agency can be recruited into the erosion of autonomy: a person can act intelligently and deliberately within an arrangement whose governance of their activity lies elsewhere
 

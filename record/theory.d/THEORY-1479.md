@@ -70,7 +70,7 @@ summary: >-
 bears_on:
 - QUESTION-425
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed or new; cited from the reading of Cesarini, Lindqvist, Notowidigdo and Östling (2015) as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed or new; cited from the reading of Cesarini, Lindqvist, Notowidigdo and Östling (2015) as open -->
 
 # THEORY-1479: Lottery wealth modestly cuts labour earnings
 

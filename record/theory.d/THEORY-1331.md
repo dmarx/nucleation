@@ -27,7 +27,7 @@ summary: >-
   orientations parallel the three kinds of event of cognitive evaluation
   theory, which the paper asserts and its data only suggest.
 ---
-<!-- inactive-ok-file: THEORY-049 THEORY-054 — Proposed; neighbours named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-049, THEORY-054 — Proposed; neighbours named in Connections -->
 
 # THEORY-1331: GCOS orientations independent, weakly validated
 

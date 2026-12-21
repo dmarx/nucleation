@@ -64,8 +64,8 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-093 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: THEORY-1420 — Proposed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
+<!-- pattern-ok-file: retired-citations ARG-093 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-1420 — Proposed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 <!-- ref::uses-file: TERM-114 — "an architecture with configurations Q, moves between them, a capacity requirement r and demands", with reachability R(b) indexed by budget, is TERM-114's resource-bounded constraint system -->
 
 # CLAIM-560: Budget filtrations: neither fixes the other

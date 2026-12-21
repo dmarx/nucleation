@@ -52,7 +52,7 @@ answers:
 bears_on:
 - QUESTION-183
 ---
-<!-- inactive-ok-file: THEORY-005 — Proposed or Open, or Active and cited for context; this account rests on none of them -->
+<!-- pattern-ok-file: retired-citations THEORY-005 — Proposed or Open, or Active and cited for context; this account rests on none of them -->
 
 # THEORY-228: Probe error bounded by augmentation conductance
 

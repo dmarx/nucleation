@@ -37,7 +37,7 @@ summary: >-
   overlapping-or-not ±1 SE bands.
 ---
 
-<!-- inactive-ok-file: LIT-046 — Proposed by its close reading; named in Connections -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed by its close reading; named in Connections -->
 
 # NOTE-040: Dreyer et al. 2024, ants vs humans on a piano-movers puzzle
 

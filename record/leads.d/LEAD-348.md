@@ -33,7 +33,7 @@ summary: >-
   curiosity competes with commitments. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-348: Compare an open-ended research task with no capture mechanism, an ordinary notes document and a structured record of questions with review, for interruptions, resumption, retained questions, later learning and felt control
 

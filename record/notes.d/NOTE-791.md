@@ -33,10 +33,10 @@ summary: >-
   exactly independent for VAR order above 1. The minima are many, and the
   authors treat them all as the "emergence portrait".
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-167 — Proposed; the partial answers to QUESTION-065 and the boundary claims this reading bears on, open -->
-<!-- inactive-ok-file: THEORY-257 — Proposed; the account filed from this reading -->
-<!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
-<!-- inactive-ok-file: TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167 — Proposed; the partial answers to QUESTION-065 and the boundary claims this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the account filed from this reading -->
+<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
 
 # NOTE-791: Barnett and Seth — Dynamical independence
 

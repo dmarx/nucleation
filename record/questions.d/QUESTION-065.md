@@ -19,7 +19,7 @@ summary: >-
   [CLAIM-157](../claims.d/CLAIM-157.md), [CLAIM-164](../claims.d/CLAIM-164.md) and [QUESTION-035](QUESTION-035.md). [THEORY-198](../theory.d/THEORY-198.md), [THEORY-205](../theory.d/THEORY-205.md) and
   [THEORY-157](../theory.d/THEORY-157.md) answer it in part; the body gives each one's limit.
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; a reading listed with its limits, an answer in part -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; a reading listed with its limits, an answer in part -->
 
 # QUESTION-065: Can the target that a sufficiency-based boundary is relative to be supplied by the system's own locality, as informativeness about its far environment across a buffer, so that the coarse variables kept no longer depend on the analyst, and is the partition that wins for a given target unique?
 

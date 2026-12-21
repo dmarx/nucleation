@@ -119,9 +119,9 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmp76x3e — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: CLAIM-708 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CLAIM-660 — Proposed; the same exchange's resource claim and the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; the same exchange's resource claim and the record's nearest entries, cited with their standing -->
 
 # CLAIM-703: Manipulation can create a genuine obligation
 

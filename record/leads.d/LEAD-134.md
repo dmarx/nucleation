@@ -31,7 +31,7 @@ operationalized_in:
 summary: >-
   Named in [CLAIM-355](../claims.d/CLAIM-355.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-376 CLAIM-971 — the executed study and finding filed by this lead on 2026-11-22 (new; CLAIM-971 Proposed) -->
+<!-- pattern-ok-file: retired-citations CASE-376, CLAIM-971 — the executed study and finding filed by this lead on 2026-11-22 (new; CLAIM-971 Proposed) -->
 
 # LEAD-134: Run the imagined owner: a case with cause and report recorded apart, in which a unified self-model misdescribes who controls what
 

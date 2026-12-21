@@ -62,7 +62,7 @@ summary: >-
 bears_on:
 - QUESTION-285
 ---
-<!-- inactive-ok-file: THEORY-621 — Proposed; the earlier statement whose consistency gap this restates, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-621 — Proposed; the earlier statement whose consistency gap this restates, cited as open -->
 
 # THEORY-1074: Perspectives merge by coupling, in examples only
 

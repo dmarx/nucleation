@@ -34,7 +34,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: ARG-284 CLAIM-1717 CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- pattern-ok-file: retired-citations ARG-284, CLAIM-1717, CLAIM-1776 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # LEAD-371: Read the system-identification and experimental-design results that would say when a family of formative interventions is separating
 

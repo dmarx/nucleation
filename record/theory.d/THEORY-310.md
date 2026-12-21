@@ -35,8 +35,8 @@ summary: >-
   to responsibility in general, and Vargas is read here only through
   Harland's quotations.
 ---
-<!-- inactive-ok-file: QUESTION-068 — Deferred; the question this account bears on, on a set-aside line -->
-<!-- inactive-ok-file: THEORY-118 THEORY-119 THEORY-122 THEORY-147 — Proposed; the accounts of the competence and avoidability conditions this one is set beside, open -->
+<!-- pattern-ok-file: retired-citations QUESTION-068 — Deferred; the question this account bears on, on a set-aside line -->
+<!-- pattern-ok-file: retired-citations THEORY-118, THEORY-119, THEORY-122, THEORY-147 — Proposed; the accounts of the competence and avoidability conditions this one is set beside, open -->
 
 # THEORY-310: Forward-looking blame makes capacity redundant
 

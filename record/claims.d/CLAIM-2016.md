@@ -58,7 +58,7 @@ summary: >-
   this session).
 ---
 
-<!-- inactive-ok-file: THEORY-1113 CLAIM-2012 CLAIM-2017 — Proposed; the fandom reading of rivalry and cohesion, and the claims of this filing on the feud as an organization -->
+<!-- pattern-ok-file: retired-citations THEORY-1113, CLAIM-2012, CLAIM-2017 — Proposed; the fandom reading of rivalry and cohesion, and the claims of this filing on the feud as an organization -->
 
 # CLAIM-2016: Intergroup antagonism can integrate each group within and the relation between them at once, each level sustaining the other
 

@@ -27,7 +27,7 @@ summary: >-
   a higher order, without being effective. What it is taken to show about
   identification and ownership is [THEORY-120](../theory.d/THEORY-120.md)'s business.
 ---
-<!-- inactive-ok-file: THEORY-120 — Proposed; the account the case is separated from -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed; the account the case is separated from -->
 
 # CASE-181: Frankfurt's unwilling addict
 

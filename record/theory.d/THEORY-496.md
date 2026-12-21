@@ -41,8 +41,8 @@ summary: >-
 bears_on:
 - QUESTION-024
 ---
-<!-- inactive-ok-file: THEORY-2037 THEORY-2039 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-029 — Proposed; the claim that reads this result as support, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2037, THEORY-2039 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-029 — Proposed; the claim that reads this result as support, named, not leaned on -->
 
 # THEORY-496: Demo label correctness barely matters in ICL
 

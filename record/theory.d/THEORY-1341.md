@@ -50,9 +50,9 @@ summary: >-
   not say the subject is contextually emergent ([THEORY-1314](THEORY-1314.md)) or that
   attention is the source of a free will.
 ---
-<!-- inactive-ok-file: THEORY-1530 — Proposed or new; the thesis filed beside this report, cited as open -->
-<!-- inactive-ok-file: THEORY-1326 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
-<!-- inactive-ok-file: THEORY-1314 — Proposed; the paper's metaphysical half -->
+<!-- pattern-ok-file: retired-citations THEORY-1530 — Proposed or new; the thesis filed beside this report, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1326 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed; the paper's metaphysical half -->
 
 # THEORY-1341: Attention is prioritizing by one's interests
 

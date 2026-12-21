@@ -70,8 +70,8 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
-<!-- inactive-ok-file: THEORY-821 — Proposed; Isett's Hölder flows with the local inequality, cited for contrast -->
-<!-- inactive-ok-file: THEORY-776 THEORY-763 — Proposed; the whole-box dissipative and the two-signed accounts, cited for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-821 — Proposed; Isett's Hölder flows with the local inequality, cited for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-776, THEORY-763 — Proposed; the whole-box dissipative and the two-signed accounts, cited for contrast -->
 # THEORY-772: Euler solutions can confine dissipation to pipes
 
 ## Source

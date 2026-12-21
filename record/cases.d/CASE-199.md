@@ -41,7 +41,7 @@ summary: >-
   contrast with directed moves. The construction is the filer's, from A's
   toy; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-202 — Proposed; A's proposals of 2026-11-05, the assistant's own, the entries filed beside them and the record's open term for the senses of individuation, cited as filed, nothing here resting on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-202 — Proposed; A's proposals of 2026-11-05, the assistant's own, the entries filed beside them and the record's open term for the senses of individuation, cited as filed, nothing here resting on their being settled -->
 
 # CASE-199: Three configurations with one-way costs
 

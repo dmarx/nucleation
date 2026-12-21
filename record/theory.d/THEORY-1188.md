@@ -49,7 +49,7 @@ summary: >-
   alignment rises with depth, were the record's composition, not a
   source's, and are a Proposed claim of their own.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-1 rule this entry is filed under -->
 
 # THEORY-1188: Full symmetry alignment removes most LMC barrier
 

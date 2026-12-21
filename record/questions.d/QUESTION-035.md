@@ -36,13 +36,13 @@ summary: >-
   constitutes one system, and makes the target explicit, as
   [CLAIM-152](../claims.d/CLAIM-152.md) requires.
 ---
-<!-- inactive-ok-file: CLAIM-659 THEORY-1654 THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-161 — Proposed; one of the candidate tests, open -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection an answer must avoid, not as standing -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the broader question this sharpens, set aside since the will paper -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-167 — Proposed; the answers filed against this question, open -->
-<!-- inactive-ok-file: CLAIM-173 — Rejected; cited as the answered objection and the withdrawn adequacy condition -->
-<!-- inactive-ok-file: THEORY-268 THEORY-254 — Proposed; readings of 2026-10-14 named beside the candidate tests, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-659, THEORY-1654, THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-161 — Proposed; one of the candidate tests, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection an answer must avoid, not as standing -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the broader question this sharpens, set aside since the will paper -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167 — Proposed; the answers filed against this question, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-173 — Rejected; cited as the answered objection and the withdrawn adequacy condition -->
+<!-- pattern-ok-file: retired-citations THEORY-268, THEORY-254 — Proposed; readings of 2026-10-14 named beside the candidate tests, open -->
 
 # QUESTION-035: Relative to a stated target, when is a combined form one system, where does its boundary lie, and how long does it last?
 

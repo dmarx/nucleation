@@ -65,7 +65,7 @@ bears_on:
 rivals:
 - THEORY-1353
 ---
-<!-- inactive-ok-file: THEORY-781 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-781 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
 
 # THEORY-213: Weight decay puts minima on mirror subspaces
 
@@ -171,6 +171,6 @@ Han and colleagues ([THEORY-2015](THEORY-2015.md)), read: consistent with the ti
 No status change.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-<!-- inactive-ok-file: THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
 
 Parallel and independent ([THEORY-2009](THEORY-2009.md); [NOTE-2127](../notes.d/NOTE-2127.md)): Chen and colleagues derive the invariance of identical-neuron sets from reflection symmetries of the parameterization, by their own proof (Prop. 3.2, Thm 3.1), agreeing with this account's invariance half. They say nothing of weight decay as a mechanism. The attraction half is [THEORY-781](THEORY-781.md)'s.

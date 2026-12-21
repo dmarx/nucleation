@@ -33,7 +33,7 @@ summary: >-
   [CLAIM-437](../claims.d/CLAIM-437.md)'s wanting and liking, [CLAIM-403](../claims.d/CLAIM-403.md)'s ladder from access to uptake,
   and [CASE-124](../cases.d/CASE-124.md)'s legibility.
 ---
-<!-- inactive-ok-file: CLAIM-1477 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1477, CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 
 # QUESTION-270: When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation's not being recognized at all?
 
@@ -110,7 +110,7 @@ run. The question is unchanged.
 
 ## Note of 2026-10-26: a synthetic separation of denied uptake from nonregistration
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-427 — Proposed; the claims the lab's v2.6 bears on, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-437, CLAIM-427 — Proposed; the claims the lab's v2.6 bears on, cited as open, nothing here rests on their being settled -->
 
 The lab's v2.6 (dmarx/PerspectiveLab@74621fb
 experiments/affective_dissociation/) runs the note of 2026-10-25's four
@@ -255,7 +255,7 @@ No status changes.
 
 ## Note of 2026-11-22: registration measured from the record, in A13's three organizations
 
-<!-- inactive-ok-file: CLAIM-934 — new, filed by LEAD-017 -->
+<!-- pattern-ok-file: retired-citations CLAIM-934 — new, filed by LEAD-017 -->
 
 [LEAD-017](../leads.d/LEAD-017.md) built the three organizations of the note of 2026-11-04, read as
 denied uptake, deliberate accommodation under a tolerance widened by

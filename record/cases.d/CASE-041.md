@@ -38,7 +38,7 @@ summary: >-
   show that such a generator can match FID while doing worse in an
   independent feature space and with human judges.
 ---
-<!-- inactive-ok-file: CLAIM-142 CLAIM-005 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-142, CLAIM-005 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # CASE-041: FID and Projected GANs
 

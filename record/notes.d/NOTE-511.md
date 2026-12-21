@@ -26,7 +26,7 @@ summary: >-
   shifted-spectrum argument from normal variation in colour vision. What
   stays the same across representational change is mental paint.
 ---
-<!-- inactive-ok-file: THEORY-063 — Proposed; named to say it is not bearing, no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed; named to say it is not bearing, no relation claimed -->
 
 # NOTE-511: Block — Mental Paint
 

@@ -56,7 +56,7 @@ summary: >-
 bears_on:
 - QUESTION-073
 ---
-<!-- inactive-ok-file: CLAIM-151 CLAIM-160 CLAIM-217 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-160, CLAIM-217 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
 # CLAIM-255: Intention, act and recognition are distinct
 
 ## The claim

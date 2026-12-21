@@ -62,7 +62,7 @@ summary: >-
 bears_on:
 - QUESTION-231
 ---
-<!-- inactive-ok-file: NOTE-784 — Skimmed; the earlier reading whose phrase is checked here -->
+<!-- pattern-ok-file: retired-citations NOTE-784 — Skimmed; the earlier reading whose phrase is checked here -->
 
 # THEORY-744: α sets the limit diffusion's invariant density
 

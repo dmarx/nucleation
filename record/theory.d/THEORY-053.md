@@ -32,7 +32,7 @@ summary: >-
 answers:
 - QUESTION-292
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-050 THEORY-048 — Proposed; a parallel case of evidence that cannot discriminate, and the batch's theories of change and of explanation, named as the accounts this standard applies to -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-050, THEORY-048 — Proposed; a parallel case of evidence that cannot discriminate, and the batch's theories of change and of explanation, named as the accounts this standard applies to -->
 
 # THEORY-053: Efficacy is not evidence for a theory of change
 

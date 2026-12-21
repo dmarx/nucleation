@@ -37,7 +37,7 @@ summary: >-
   outside. A conceptual necessary condition, applied to cases; not a
   sufficient theory and not measured.
 ---
-<!-- inactive-ok-file: CLAIM-285 THEORY-071 — Proposed; open claims and readings, cited as what this reading bears on, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-285, THEORY-071 — Proposed; open claims and readings, cited as what this reading bears on, nothing here rests on their being settled -->
 
 # NOTE-723: Kahl — How continuity distinguishes autonomy from agency in agentic AI
 

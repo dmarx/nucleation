@@ -28,8 +28,8 @@ summary: >-
   and in how virtues cluster. No data are reported.
 ---
 
-<!-- inactive-ok-file: LIT-047 — Proposed: the sixty-society test, whose quotations of this essay this reading checks -->
-<!-- inactive-ok-file: THEORY-539 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations LIT-047 — Proposed: the sixty-society test, whose quotations of this essay this reading checks -->
+<!-- pattern-ok-file: retired-citations THEORY-539 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-400: Haidt & Joseph 2004, intuitive ethics
 

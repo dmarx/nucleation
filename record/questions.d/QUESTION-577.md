@@ -25,8 +25,8 @@ summary: >-
   realized, under resource and compositional conditions. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1710 CLAIM-1732 CLAIM-1776 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-519 — Proposed; the thesis that marks the gap this question asks about -->
+<!-- pattern-ok-file: retired-citations CLAIM-1710, CLAIM-1732, CLAIM-1776 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-519 — Proposed; the thesis that marks the gap this question asks about -->
 
 # QUESTION-577: Under what conditions does developmental predictive sufficiency imply a resource-efficient, compositionally usable, internally realized causal model, rather than a merely behaviourally recoverable one?
 

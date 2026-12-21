@@ -9,7 +9,7 @@ status_note: >-
   unwitting decision reaches the 1987/88 view turns on the conflict
   case, which has not been run against the essay's text. The other
   replies the promote_when names (LIT-695, LIT-596, Watson 1975) are
-  unread. <!-- inactive-ok-file: CLAIM-281 — Proposed; cited in the
+  unread. <!-- pattern-ok-file: retired-citations CLAIM-281 — Proposed; cited in the
   history note of 2026-11-11, the first application of bounds -->
 formerly:
 - THEORY-tmp82qc5
@@ -122,11 +122,11 @@ bounds:
 - CLAIM-281
 - CLAIM-285
 ---
-<!-- inactive-ok-file: CLAIM-285 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account this one argues against, declared its rival -->
-<!-- inactive-ok-file: THEORY-056 THEORY-040 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: THEORY-054 — Proposed; the SDT account named in Connections, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-076 THEORY-065 THEORY-075 — Proposed; Bratman's and Korsgaard's accounts, named in Connections as candidate stopping points, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-285 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-120 — Proposed; the hierarchical account this one argues against, declared its rival -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-040 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-054 — Proposed; the SDT account named in Connections, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-076, THEORY-065, THEORY-075 — Proposed; Bratman's and Korsgaard's accounts, named in Connections as candidate stopping points, nothing here rests on them -->
 
 # THEORY-029: Higher-order attitudes can't confer ownership
 

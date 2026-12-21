@@ -107,10 +107,10 @@ summary: >-
 bears_on:
 - QUESTION-366
 ---
-<!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1056 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
-<!-- inactive-ok-file: TERM-111 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
-<!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1056 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
+<!-- pattern-ok-file: retired-citations TERM-111 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-475: Specifying is resource-bounded realization
 
@@ -339,7 +339,7 @@ At U17 the owner endorsed A37's "stored inquiry" and its "Questions that could n
 No status change.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Structure ([THEORY-2094](../theory.d/THEORY-2094.md), corroborates) is the closest historical
 illustration: a paradigm gives "a criterion for choosing problems that,
@@ -370,4 +370,4 @@ heuristics ([CLAIM-1341](CLAIM-1341.md)). Bearing: an instance, a contract as a 
 specification, with [CLAIM-761](CLAIM-761.md)'s stored work and [CLAIM-358](CLAIM-358.md)'s amortized
 accommodation. The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->

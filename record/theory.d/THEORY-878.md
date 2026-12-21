@@ -47,8 +47,8 @@ summary: >-
 bears_on:
 - QUESTION-054
 ---
-<!-- inactive-ok-file: THEORY-056 THEORY-680 — Proposed; the accounts this result bears on, named, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the claim whose grounds include the dispute this bears on, named -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-680 — Proposed; the accounts this result bears on, named, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the claim whose grounds include the dispute this bears on, named -->
 
 # THEORY-878: Reappraisal partly runs apart from generation
 

@@ -52,7 +52,7 @@ bears_on:
 - QUESTION-028
 - QUESTION-113
 ---
-<!-- inactive-ok-file: THEORY-273 — Proposed; a neighbouring account of natural kinds, named for comparison -->
+<!-- pattern-ok-file: retired-citations THEORY-273 — Proposed; a neighbouring account of natural kinds, named for comparison -->
 
 # THEORY-556: Algorithms evidence kinds but don't define them
 

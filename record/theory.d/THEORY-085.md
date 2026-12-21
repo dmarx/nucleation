@@ -61,7 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-051
 ---
-<!-- inactive-ok-file: THEORY-078 — Proposed; this account extends it per layer and is no firmer than it -->
+<!-- pattern-ok-file: retired-citations THEORY-078 — Proposed; this account extends it per layer and is no firmer than it -->
 
 # THEORY-085: K-FAC misplaces cross-class Fisher pairings
 

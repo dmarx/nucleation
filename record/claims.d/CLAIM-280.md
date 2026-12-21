@@ -65,7 +65,7 @@ complements:
 - CLAIM-273
 - CLAIM-329
 ---
-<!-- inactive-ok-file: CLAIM-161 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-161 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-280: Product and producer persist separately
 

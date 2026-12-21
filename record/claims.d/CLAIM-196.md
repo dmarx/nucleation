@@ -73,7 +73,7 @@ summary: >-
 uses:
 - TERM-045
 ---
-<!-- inactive-ok-file: CLAIM-198 — Proposed; the diachronic partner of this claim, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-198 — Proposed; the diachronic partner of this claim, open -->
 
 # CLAIM-196: Roles only respectively available in disjoint contexts cannot conflict
 
@@ -207,7 +207,6 @@ status change.
 
 ## Note of 2026-11-26: tautology, and where the content is
 
-<!-- inactive-ok-block: CLAIM-1435 — new; the claim this note points to -->
 
 The owner, the same day, on version 2: "sort of a tautological statement
 though, isn't it? 'two things can only come into conflict if they are
@@ -230,7 +229,7 @@ a status change and is left to the owner. No status change.
 
 ## Note of 2026-11-26: the cover-control point, filed on its own
 
-<!-- inactive-ok-block: CLAIM-1447 — new; the claim this note points to -->
+<!-- pattern-ok-block: retired-citations CLAIM-1447 — new; the claim this note points to -->
 
 At the owner's question, this claim's sentence that a presented self "is a
 global section relative to a cover the person partly controls" is filed as

@@ -43,7 +43,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1986 CLAIM-1990 CLAIM-1975 — Proposed; the claims the readings would ground or defeat -->
+<!-- pattern-ok-file: retired-citations CLAIM-1986, CLAIM-1990, CLAIM-1975 — Proposed; the claims the readings would ground or defeat -->
 
 # LEAD-475: Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on
 

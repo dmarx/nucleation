@@ -20,8 +20,8 @@ summary: >-
   Pareto frontier. Undercut in the same reply by the mother's
   translation.
 ---
-<!-- inactive-ok-file: CLAIM-020 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: TERM-013 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-020 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations TERM-013 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-001: fidelity (preserved constraints)
 

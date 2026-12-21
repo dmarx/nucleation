@@ -70,7 +70,7 @@ rivals:
 bears_on:
 - QUESTION-035
 ---
-<!-- inactive-ok-file: CLAIM-157 THEORY-343 THEORY-646 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-343, THEORY-646 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-579: Constantly used external stores can hold beliefs
 

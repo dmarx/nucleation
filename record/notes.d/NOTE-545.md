@@ -30,7 +30,7 @@ summary: >-
   neutral on determinism, and on how the will came to be (n. 10).
 ---
 
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-054 THEORY-122 THEORY-120 — Proposed; the theories this reading bears on, named in prose -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-054, THEORY-122, THEORY-120 — Proposed; the theories this reading bears on, named in prose -->
 
 # NOTE-545: Freedom of the Will and the Concept of a Person
 

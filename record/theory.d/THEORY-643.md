@@ -47,7 +47,7 @@ summary: >-
   and Müller's reply in the same volume disputes extraction, coordination
   and the resultative argument.
 ---
-<!-- inactive-ok-file: THEORY-588 — Proposed; the account that presupposes this one, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-588 — Proposed; the account that presupposes this one, cited as open -->
 
 # THEORY-643: One component can build words and phrases
 

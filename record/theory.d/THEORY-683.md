@@ -27,7 +27,7 @@ summary: >-
   classification, with the transfer analysis resting on one example set,
   and the paper finds no property of an order that predicts its effect.
 ---
-<!-- inactive-ok-file: THEORY-251 — Proposed; a qualification of this measurement, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-251 — Proposed; a qualification of this measurement, named, not leaned on -->
 
 # THEORY-683: Example order swings few-shot accuracy widely
 

@@ -70,8 +70,8 @@ summary: >-
   assistant's (Claude, in this session); filed Active on 2026-12-07 under
   ADR-179.
 ---
-<!-- inactive-ok-file: CASE-321 — new; the study this claim is grounded in -->
-<!-- inactive-ok-file: CLAIM-476 — Proposed; the record's constitutive claim for its own objects, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-321 — new; the study this claim is grounded in -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; the record's constitutive claim for its own objects, cited as open -->
 
 # CLAIM-887: Apparatus constitution predicts nothing of its own
 

@@ -47,8 +47,8 @@ summary: >-
   [CLAIM-1361](../claims.d/CLAIM-1361.md)'s borrowing, and its entry tables qualify [CLAIM-1412](../claims.d/CLAIM-1412.md)
   ([ARG-333](../arguments.d/ARG-333.md)).
 ---
-<!-- inactive-ok-file: ARG-333 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1361 CLAIM-1412 — Proposed; the claims the reading bears on -->
+<!-- pattern-ok-file: retired-citations ARG-333 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1361, CLAIM-1412 — Proposed; the claims the reading bears on -->
 
 # THEORY-2667: A collector that condemns small regions less often as they age, routing the rare pointers from older to younger objects through entry tables, makes short-lived storage cheap without changing which objects are kept
 

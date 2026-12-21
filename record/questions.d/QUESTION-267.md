@@ -25,10 +25,10 @@ summary: >-
   is whether such potential is valence, and whether it is a common form of
   organizational metric fixation and of addiction.
 ---
-<!-- inactive-ok-file: CLAIM-442 THEORY-062 — Proposed; named in the note of 2026-12-06 on the reading the owner chose for U11 -->
-<!-- inactive-ok-file: CLAIM-432 — Proposed; the readings and claims this note relates, cited as open -->
-<!-- inactive-ok-file: TERM-076 — Proposed; the term whose restriction this tests, cited as open -->
-<!-- inactive-ok-file: CLAIM-1566 CLAIM-437 — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-442, THEORY-062 — Proposed; named in the note of 2026-12-06 on the reading the owner chose for U11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-432 — Proposed; the readings and claims this note relates, cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed; the term whose restriction this tests, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1566, CLAIM-437 — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # QUESTION-267: When the ordering that prevails a system's negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm's potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share?
 

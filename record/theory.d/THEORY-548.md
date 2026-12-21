@@ -61,7 +61,7 @@ bears_on:
 bounds:
 - CLAIM-369
 ---
-<!-- inactive-ok-file: LIT-057 — Proposed; the preprint this account was read from, placed by its NOTE -->
+<!-- pattern-ok-file: retired-citations LIT-057 — Proposed; the preprint this account was read from, placed by its NOTE -->
 
 # THEORY-548: Delay destabilizes Lotka–Volterra at τ_c
 

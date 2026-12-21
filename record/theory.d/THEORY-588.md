@@ -43,8 +43,8 @@ summary: >-
   predictions are a verbal sketch, and this account does not rest on
   them.
 ---
-<!-- inactive-ok-file: THEORY-643 — Proposed; the account this one presupposes, open, so this one is Proposed too -->
-<!-- inactive-ok-file: LIT-031 — Proposed; the reading that sources this account, which is itself Proposed and says so -->
+<!-- pattern-ok-file: retired-citations THEORY-643 — Proposed; the account this one presupposes, open, so this one is Proposed too -->
+<!-- pattern-ok-file: retired-citations LIT-031 — Proposed; the reading that sources this account, which is itself Proposed and says so -->
 
 # THEORY-588: Separate lemma stage fails polysynthesis, idioms
 

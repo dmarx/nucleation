@@ -25,7 +25,7 @@ summary: >-
   three rival pictures of the whole. Rejected after the owner's objection
   at U7, which the assistant conceded at A10.
 ---
-<!-- inactive-ok-file: THEORY-069 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-110: Brooks, Kelso and Levin: three views of wholes
 

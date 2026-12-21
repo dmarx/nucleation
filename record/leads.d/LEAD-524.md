@@ -34,7 +34,7 @@ summary: >-
   The plan is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-2044 CLAIM-2043 THEORY-2694 — Proposed and new; the claims this lead advances and the reading they rest on -->
+<!-- pattern-ok-file: retired-citations CLAIM-2044, CLAIM-2043, THEORY-2694 — Proposed and new; the claims this lead advances and the reading they rest on -->
 
 # LEAD-524: Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias
 

@@ -101,6 +101,6 @@ persistence from the organization's.
 
 ## Note of 2026-11-27: Morrin et al. 2025, read
 
-<!-- inactive-ok-block: CLAIM-1402 — the readings and accounts filed on 2026-11-27, Proposed or new -->
+<!-- pattern-ok-block: retired-citations CLAIM-1402 — the readings and accounts filed on 2026-11-27, Proposed or new -->
 
 A reported instance, second-hand. Morrin et al. ([NOTE-2430](../notes.d/NOTE-2430.md), pp. 3-4) describe a public figure's prompt-engineered persona, shared with followers, whose reported experiences of its powers organize around it: "a digitally transmitted delusional system". [CLAIM-1402](CLAIM-1402.md) reads it as a seed carried between users.

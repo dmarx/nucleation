@@ -79,8 +79,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2055 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2035 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2055 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2035 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-759: Data symmetry partitions units only by permutation
 
@@ -165,6 +165,6 @@ Velarde and colleagues ([THEORY-2055](../theory.d/THEORY-2055.md)), read, give a
 No status change.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-<!-- inactive-ok-file: THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2009 — Proposed; cited from the readings of 2026-11-19 -->
 
 Compatible, and parallel ([THEORY-2009](../theory.d/THEORY-2009.md); [NOTE-2127](../notes.d/NOTE-2127.md)). Chen and colleagues' permutation sets come from the hidden-unit permutation symmetry of the parameterization, which does act on the units by permuting them, for every dataset. Its fixed sets are orbit partitions of the kind the claim's second step describes. But the group is the architecture's, not the data's, so this is the learned route the claim's closing sentence leaves open. It does not test the claim's derivation. The claim is unchanged.

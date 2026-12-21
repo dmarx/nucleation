@@ -57,9 +57,9 @@ summary: >-
   case ([ADR-032](../decisions.d/ADR-032.md)'s literature roles) where a recurring move was left in
   prose.
 ---
-<!-- inactive-ok-file: CLAIM-476 — Proposed; the claim that rests on this one, cited as open -->
-<!-- inactive-ok-file: CLAIM-190 — Proposed or Superseded; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-1742 THEORY-1746 THEORY-1756 THEORY-1768 THEORY-1774 THEORY-1775 THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations CLAIM-476 — Proposed; the claim that rests on this one, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-190 — Proposed or Superseded; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-1742, THEORY-1746, THEORY-1756, THEORY-1768, THEORY-1774, THEORY-1775, THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-419: Ungrammatical moves amend the grammar
 
@@ -159,7 +159,7 @@ coarsest split that removes a counterexample is NP-hard (Thm 3).
 
 ## Note of 2026-10-31: the misfit as a nonprototypical case, and as disindividuation
 
-<!-- inactive-ok-file: THEORY-1279 THEORY-1280 — Proposed; the readings set beside this claim -->
+<!-- pattern-ok-file: retired-citations THEORY-1279, THEORY-1280 — Proposed; the readings set beside this claim -->
 
 Two of the readings filed for Bencherki, Brummans and Vézy bear on this
 claim's third outcome.
@@ -297,7 +297,7 @@ agnotology" ([CLAIM-1453](CLAIM-1453.md); the term is [CLAIM-1252](CLAIM-1252.md
 [CLAIM-1429](CLAIM-1429.md) holds A13's reading.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U14–A25), `corroborates` read as a new consequentiality
-<!-- inactive-ok-file: ARG-268 — Proposed; filed from the same exchange on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations ARG-268 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A25 §3 cites this claim correctly: the record "originally could not adequately distinguish corroboration from inferential dependence. A relation fixer consequently introduced a dependency that nobody had asserted", and [ADR-044](../decisions.d/ADR-044.md) added `corroborates`. A reads the amendment as more than descriptive accuracy: "The organization developed a new distinction in how changes to evidence ought to become consequential to future inquiry." [CLAIM-1451](CLAIM-1451.md) states that as a claim about the grammar, and [ARG-268](../arguments.d/ARG-268.md) finds that this claim's instance shows a distinction made expressible, which is what this claim is about, while [ADR-069](../decisions.d/ADR-069.md) shows an expressible distinction made to produce findings, which this claim does not cover. The two are kinds of amendment this claim's census (note of 2026-11-20) does not separate: a revision that widens what can be written, and one that changes what the checks do with what could already be written. The note is the assistant's (Claude, in this session). No status change.
 
@@ -323,4 +323,4 @@ note is the assistant's (Claude, in this session). No status change.
 
 Illustrated by [CASE-464](../cases.d/CASE-464.md): a claim denying a reading fitted no relation, and was answered by amending the grammar, first with a workaround and then by moving the dialectic page from a chain to a view. That case raises which amendment a misfit gets, which this claim leaves open. The owner calls it "a 'productive constraint' in action", and the two readings of that are [CLAIM-1862](CLAIM-1862.md) and [CLAIM-1861](CLAIM-1861.md). The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: CASE-464 CLAIM-1862 CLAIM-1861 — Proposed; the case and the two readings filed from it -->
+<!-- pattern-ok-file: retired-citations CASE-464, CLAIM-1862, CLAIM-1861 — Proposed; the case and the two readings filed from it -->

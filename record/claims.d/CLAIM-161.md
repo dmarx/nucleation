@@ -59,7 +59,7 @@ complements:
 - CLAIM-287
 - CLAIM-329
 ---
-<!-- inactive-ok-file: THEORY-268 — Proposed; the reading that sets the window question, open -->
+<!-- pattern-ok-file: retired-citations THEORY-268 — Proposed; the reading that sets the window question, open -->
 
 # CLAIM-161: Selfhood as conserved coherence
 

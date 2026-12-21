@@ -103,9 +103,9 @@ works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
 
 # CLAIM-603: The supply, not the loss, decides dependency
 
@@ -401,7 +401,7 @@ the loss is exposed as it forms. That is filed in A's voice as
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4)
 
-<!-- inactive-ok-file: CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed -->
 
 A4 §7 cites this claim as the record's "explicit response" to the owner's
 U2 ([QUESTION-551](../questions.d/QUESTION-551.md)), whether the account of supplied work eroding

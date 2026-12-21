@@ -56,7 +56,7 @@ summary: >-
   owner's voice; the readings are the filer's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-137 CLAIM-417 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-417 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1278: Memes are characters of perspectives
 

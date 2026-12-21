@@ -28,7 +28,7 @@ summary: >-
   complex. Apparent relief that comes only from removing a demand or
   redefining success does not count.
 ---
-<!-- inactive-ok-file: CLAIM-885 CLAIM-886 CASE-322 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-885, CLAIM-886, CASE-322 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
 
 # QUESTION-133: Can a population of operators whose demands are jointly infeasible under one functional organization develop a differentiated or compositional repertoire that makes them jointly feasible, without suppressing, weakening or deleting any of those demands?
 

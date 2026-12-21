@@ -44,7 +44,7 @@ summary: >-
   truth and on whether public views were heard), or that the mechanism is
   a self-reinforcing loop.
 ---
-<!-- inactive-ok-file: TERM-066 — Proposed; the claim and term this account bears on, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations TERM-066 — Proposed; the claim and term this account bears on, nothing here rests on them -->
 # THEORY-859: Capture can work through evaluative frameworks
 
 ## Source

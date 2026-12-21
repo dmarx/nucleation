@@ -69,8 +69,8 @@ summary: >-
 ---
 <!-- ref::uses-file: TERM-028 — applied unnamed: the decision term is inferential sufficiency, risk on the same decision problem -->
 <!-- ref::uses-file: TERM-043 — applied unnamed: the restated D_dec is the decision component of the profile -->
-<!-- inactive-ok-file: CLAIM-212 — Proposed; the report/re-performance distinction, cited as open -->
-<!-- inactive-ok-file: CLAIM-258 — Proposed; open, cited for its worked case -->
+<!-- pattern-ok-file: retired-citations CLAIM-212 — Proposed; the report/re-performance distinction, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; open, cited for its worked case -->
 
 # CLAIM-259: Decision term as positive risk increase
 

@@ -40,7 +40,7 @@ summary: >-
   ([THEORY-1890](../theory.d/THEORY-1890.md)). Proposed because the
   construction is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1892 THEORY-1890 — Proposed; the readings the construction is set against -->
+<!-- pattern-ok-file: retired-citations THEORY-1892, THEORY-1890 — Proposed; the readings the construction is set against -->
 
 # CASE-273: Orthogonal task updates that interact
 
@@ -72,7 +72,7 @@ term can be small in practice.
 
 ## Note of 2026-11-18: Zhu, Li and Cai (2026), read
 
-<!-- inactive-ok-file: THEORY-1996 — new; the reading's account -->
+<!-- pattern-ok-file: retired-citations THEORY-1996 — new; the reading's account -->
 
 Zhu, Li and Cai ([LIT-2779](../literature.d/LIT-2779.md), [NOTE-2078](../notes.d/NOTE-2078.md); [THEORY-1996](../theory.d/THEORY-1996.md)) find in
 merged LoRA task vectors what this construction shows in miniature: the

@@ -70,10 +70,10 @@ summary: >-
 bears_on:
 - QUESTION-033
 ---
-<!-- inactive-ok-file: CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: THEORY-560 — Proposed; the account of the gut–brain evidence this claim relied on, added to its grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations THEORY-560 — Proposed; the account of the gut–brain evidence this claim relied on, added to its grounds -->
 <!-- ref::uses-file: TERM-045 — stated in "self, and which sense"; the body applies the term without naming it -->
-<!-- inactive-ok-file: THEORY-045 — Proposed; the felt-affect reading through which microbial influence reaches experience, untested -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; the felt-affect reading through which microbial influence reaches experience, untested -->
 
 # CLAIM-166: Microbiome can drive behaviour; human data modest
 

@@ -47,7 +47,7 @@ summary: >-
   grokking is a set of timing coincidences in spectral measures.
 ---
 
-<!-- inactive-ok-file: THEORY-039 — Proposed; the synthesis of training phases this reading adds a case to -->
+<!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the synthesis of training phases this reading adds a case to -->
 
 # NOTE-658: Exact Learning Dynamics of In-Context Learning in Linear Transformers
 

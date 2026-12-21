@@ -48,7 +48,7 @@ summary: >-
   power to decide what follows) to the ranking. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1381 — Proposed, Open or new; the claims it applies and the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1381 — Proposed, Open or new; the claims it applies and the question -->
 
 # CLAIM-1392: A ranking legible enough to be fair is legible enough to game
 

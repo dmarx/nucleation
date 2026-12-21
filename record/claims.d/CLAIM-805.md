@@ -46,10 +46,10 @@ summary: >-
   (the other assistant in the exchange "Rich Get Richer Power Laws", A13
   and A21); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-262 — Proposed reading, the neural-complexity measure -->
-<!-- inactive-ok-file: CLAIM-836 — filed with this claim from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-152 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
-<!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-262 — Proposed reading, the neural-complexity measure -->
+<!-- pattern-ok-file: retired-citations CLAIM-836 — filed with this claim from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-152 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # CLAIM-805: Criticality is not maximal complexity
 

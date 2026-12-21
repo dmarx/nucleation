@@ -42,11 +42,11 @@ bears_on:
 - QUESTION-047
 - QUESTION-315
 ---
-<!-- inactive-ok-file: ADR-047 THEORY-1174 — ADR-047 Superseded by ADR-057, which keeps its evidence rulings; THEORY-1174 Proposed, the reading that keeps the old title without its "only if" -->
-<!-- inactive-ok-file: THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations ADR-047, THEORY-1174 — ADR-047 Superseded by ADR-057, which keeps its evidence rulings; THEORY-1174 Proposed, the reading that keeps the old title without its "only if" -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # THEORY-146: Industry funding skews unbiased researchers
 

@@ -61,8 +61,8 @@ summary: >-
 bears_on:
 - QUESTION-032
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; the permissiveness objection, cited as answered here on its merits rather than set aside -->
-<!-- inactive-ok-file: CLAIM-170 CLAIM-174 — Proposed; the owner's thesis this narrows, the admission test and the drive claim, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited as answered here on its merits rather than set aside -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-174 — Proposed; the owner's thesis this narrows, the admission test and the drive claim, open -->
 
 # CLAIM-155: Willed agency between agency and selfhood
 

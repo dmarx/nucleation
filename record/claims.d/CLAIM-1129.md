@@ -45,7 +45,7 @@ summary: >-
   collective's persistence without transmission. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1047 CLAIM-1206 — new, Proposed; the verdict this reading rests on and the alternative reading, filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1047, CLAIM-1206 — new, Proposed; the verdict this reading rests on and the alternative reading, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1129: The 2005 Nationals do not continue the Senators
 

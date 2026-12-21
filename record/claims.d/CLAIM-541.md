@@ -65,7 +65,7 @@ summary: >-
   claims. A18 §7's statement that OGY gives "persistent" effects is
   corrected: OGY's effect lasts only while the control continues.
 ---
-<!-- inactive-ok-file: CLAIM-162 CLAIM-337 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- pattern-ok-file: retired-citations CLAIM-162, CLAIM-337 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-541: Wu-wei as well-placed control
 
@@ -132,7 +132,7 @@ The assistant, answering the owner's "relate the conversation to wuwei" (2026-11
 [LEAD-231](../leads.d/LEAD-231.md) would read a neighbour of the unavailable [LIT-1994](../literature.d/LIT-1994.md) to check
 these readings.
 
-<!-- inactive-ok-file: CLAIM-1071 — Proposed; the owner's ruling and the reading filed with it, 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1071 — Proposed; the owner's ruling and the reading filed with it, 2026-11-23 -->
 
 ## Note of 2026-11-23: the owner's ruling on precedence
 

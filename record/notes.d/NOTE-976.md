@@ -32,7 +32,7 @@ summary: >-
   supplies the proof of the limit and shows that every finite-β optimum is
   a stochastic coarsening of the causal partition ([THEORY-743](../theory.d/THEORY-743.md)).
 ---
-<!-- inactive-ok-file: THEORY-157 — Proposed; readings this note connects to, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-157 — Proposed; readings this note connects to, nothing here rests on their being settled -->
 # NOTE-976: Shalizi and Crutchfield — Information bottlenecks, causal states and statistical relevance bases
 
 ## Contribution

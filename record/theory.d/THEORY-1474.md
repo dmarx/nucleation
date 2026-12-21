@@ -65,7 +65,7 @@ corroborates:
 bears_on:
 - QUESTION-277
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the reading review's history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; cited in the reading review's history note of 2026-11-11 -->
 
 # THEORY-1474: Unreturnable aid gifts breed resentment
 

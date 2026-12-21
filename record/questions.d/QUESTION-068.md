@@ -39,8 +39,8 @@ summary: >-
 refines:
 - QUESTION-011
 ---
-<!-- inactive-ok-file: CLAIM-016 — Deferred; the ownership claim on the set-aside authenticity line -->
-<!-- inactive-ok-file: QUESTION-011 — Deferred; the ownership question on the set-aside authenticity line -->
+<!-- pattern-ok-file: retired-citations CLAIM-016 — Deferred; the ownership claim on the set-aside authenticity line -->
+<!-- pattern-ok-file: retired-citations QUESTION-011 — Deferred; the ownership question on the set-aside authenticity line -->
 
 # QUESTION-068: Would settling whose a will-organization is settle the agent's accountability for what it does, or does accountability need conditions, such as normative competence and avoidability, that ownership does not supply?
 
@@ -68,7 +68,7 @@ A case in which an agent's will-organization is plainly her own and she is still
 Zeiser (2024, [LIT-2666](../literature.d/LIT-2666.md), [NOTE-2007](../notes.d/NOTE-2007.md)) holds that "who is to blame?", "who made the decision?" and "who is in a position justify this decision?" can have different answers, and gives ordinary cases: "Sometimes, for example, the right person to blame didn’t actually make the decision", and a user relying on a black-box tool may lack answerability and still deserve blame for negligence. In decision support, a human can be the accountable decision-maker of a decision whose values are not hers (the attributability gap), and he treats "responsibility without attributability" as a coherent aim where blame and liability are what matter. This is evidence for the question's second horn, that accountability does not follow from ownership. It leaves open the question's real target, whether ownership of a will-organization (not of a single decision's values) would supply the competence and control conditions.
 
 ## Note of 2026-11-17: Watson's fairness and standing conditions, through King, and Strawson's exemptions, read
-<!-- inactive-ok-file: THEORY-1987 THEORY-1973 — new or Unavailable; the readings filed on 2026-11-18 and the unread paper one quotes -->
+<!-- pattern-ok-file: retired-citations THEORY-1987, THEORY-1973 — new or Unavailable; the readings filed on 2026-11-18 and the unread paper one quotes -->
 
 King 2013, read ([NOTE-2053](../notes.d/NOTE-2053.md), [THEORY-1987](../theory.d/THEORY-1987.md)), quoting Watson 1996 ([LIT-2718](../literature.d/LIT-2718.md), unread); Strawson 1962, read ([NOTE-2058](../notes.d/NOTE-2058.md), [THEORY-1973](../theory.d/THEORY-1973.md)). Both THEORYs now carry `bears_on` this question.
 
@@ -82,6 +82,6 @@ Neither settles the question for will-organizations; both are evidence that sett
 No status changes.
 
 ## Note of 2026-11-17: Zeiser read: for AI-supported decisions, accountability can be had without attributability
-<!-- inactive-ok-file: THEORY-1915 — new; the reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1915 — new; the reading filed on 2026-11-18 -->
 
 Zeiser 2024, read ([NOTE-2007](../notes.d/NOTE-2007.md), [THEORY-1915](../theory.d/THEORY-1915.md), bears_on). For AI decision support, settling whose a decision is does not settle accountability, and accountability can be had without attributability: "the right person to blame didn't actually make the decision, such as when a manager takes the blame for her employee"; and, where only "structures for blame and liability" are wanted, "we could still aim for responsibility without attributability, for example through 'blank check responsibility'" (Conclusion). He still holds that attributability gives "a more robust basis for accountability". The domain is individual decisions with tools, not will-organizations.

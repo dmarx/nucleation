@@ -38,8 +38,8 @@ summary: >-
   and take this only as an analogy. The wording is the reader's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1902 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: TERM-118 — Proposed; the term this account instances and a claim it is an analogy for -->
+<!-- pattern-ok-file: retired-citations THEORY-1902 — Proposed; new entries filed in the same contribution -->
+<!-- pattern-ok-file: retired-citations TERM-118 — Proposed; the term this account instances and a claim it is an analogy for -->
 
 # THEORY-1900: Sleeper-agent backdoors survive safety training
 

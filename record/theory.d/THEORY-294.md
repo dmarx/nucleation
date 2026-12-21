@@ -57,8 +57,8 @@ bears_on:
 - QUESTION-192
 ---
 
-<!-- inactive-ok-file: THEORY-813 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-212 THEORY-286 — Proposed; the record's statement of collapse, its lazy-versus-rich regime and NTK-spectrum accounts, and the two UFM accounts filed today -->
+<!-- pattern-ok-file: retired-citations THEORY-813 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-212, THEORY-286 — Proposed; the record's statement of collapse, its lazy-versus-rich regime and NTK-spectrum accounts, and the two UFM accounts filed today -->
 
 # THEORY-294: Lazy training leaves NC1 where it started
 

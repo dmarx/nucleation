@@ -44,7 +44,7 @@ bears_on:
 - QUESTION-025
 ---
 
-<!-- inactive-ok-file: THEORY-186 CLAIM-092 CLAIM-119 — Open or Proposed; named for what this result bears on, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-186, CLAIM-092, CLAIM-119 — Open or Proposed; named for what this result bears on, nothing here rests on them -->
 
 # THEORY-668: Hierarchy-pruned IB is solved exactly bottom-up
 

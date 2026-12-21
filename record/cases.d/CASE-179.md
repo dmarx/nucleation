@@ -64,9 +64,9 @@ draws_on:
 - THEORY-1088
 - THEORY-1090
 ---
-<!-- inactive-ok-file: THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-616 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-251 — Proposed, Open, Deferred or new; cited from U27–U33 of the exchange "Assess SDT Coverage" as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-616 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-251 — Proposed, Open, Deferred or new; cited from U27–U33 of the exchange "Assess SDT Coverage" as open -->
 
 # CASE-179: Coupling, correspondence maps and revision
 
@@ -200,6 +200,6 @@ The study is still proposed. No status change.
 [LEAD-098](../leads.d/LEAD-098.md) ran this design for the first time, in eight Stuart–Landau units on a ring with one chord, with phase-offset maps on the edges; the result is [CASE-333](CASE-333.md) (executed study) and [CLAIM-903](../claims.d/CLAIM-903.md). Run: the regimes of the table above, with higher-dimensional stalks run as linear sheaves rather than in the oscillators; A12's three arms (forcing withdrawal, suppression, adaptive capacity with knockouts); revision none, by consistency, and checked against held-out interventions; [QUESTION-063](../questions.d/QUESTION-063.md)'s displacement and perturbation; and a plastic-maps arm, the variant above in which revision feeds back into the coupling. The regimes come apart as the table says they would isolate: maps that glue in the weak and conservative regimes without attraction; strong coupling enforcing other relations, locked and far from the apparatus's sections; a frustrated network locked into one compromise state; a shared drive bringing uncoupled units near the sections. Revision by consistency reached coherence without changing prediction. Not run: the arms of the notes of 2026-11-03 and 2026-11-19, except one maintenance knockout. This proposed study keeps its standing and kind; the run is the new case.
 
 ## Note of 2026-11-22: Ko, read
-<!-- inactive-ok-file: THEORY-2245 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2245 — Proposed; filed by LEAD-023 -->
 
 Ko ([THEORY-2245](../theory.d/THEORY-2245.md); [NOTE-2335](../notes.d/NOTE-2335.md)) gives this design's row "common drive, no reciprocal coupling" at the level of groups: uncoupled groups sharing one common noise synchronize their order parameters, and coupling within each group weakens that. A reference model for the row, not a change to the design.

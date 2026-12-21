@@ -39,7 +39,7 @@ summary: >-
   weights are fixed and no evidence enters, so nothing here says the
   consensus is right, and the periodic failure is a discrete-time one.
 ---
-<!-- inactive-ok-file: CLAIM-262 — Proposed; named for the exchange's reading of influence, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-262 — Proposed; named for the exchange's reading of influence, nothing here rests on it -->
 # THEORY-960: DeGroot consensus needs one aperiodic closed class
 
 ## Source

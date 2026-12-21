@@ -46,7 +46,7 @@ summary: >-
   is A's and unverified. Proposed because the construction is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1876 THEORY-1871 THEORY-1877 — Proposed; the claim the construction illustrates -->
+<!-- pattern-ok-file: retired-citations THEORY-1876, THEORY-1871, THEORY-1877 — Proposed; the claim the construction illustrates -->
 
 # CASE-271: Reconstruction channels in associative memory
 

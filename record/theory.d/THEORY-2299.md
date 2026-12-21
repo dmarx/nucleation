@@ -39,7 +39,7 @@ summary: >-
   separates is set out in [CLAIM-1017](../claims.d/CLAIM-1017.md) and its alternative,
   [CLAIM-1103](../claims.d/CLAIM-1103.md).
 ---
-<!-- inactive-ok-file: CLAIM-1017 CLAIM-1103 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1017, CLAIM-1103 — filed by the lead run of 2026-11-23 -->
 
 # THEORY-2299: Hama violence linked to grandchild methylation
 

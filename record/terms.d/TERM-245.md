@@ -32,7 +32,7 @@ summary: >-
   argues follows from its criticism. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1728 CLAIM-1757 CLAIM-1774 CLAIM-1782 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1728, CLAIM-1757, CLAIM-1774, CLAIM-1782 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-245: will engineering
 

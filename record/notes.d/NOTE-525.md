@@ -30,7 +30,7 @@ summary: >-
   factored, above chance, not perfect.
 ---
 
-<!-- inactive-ok-file: THEORY-002 — Proposed; named for the record's account of representational convergence, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-002 — Proposed; named for the record's account of representational convergence, with no relation claimed -->
 
 # NOTE-525: Does Data Scaling Lead to Visual Compositional Generalization?
 

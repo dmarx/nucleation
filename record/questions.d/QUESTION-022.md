@@ -34,7 +34,7 @@ summary: >-
   and that part is [QUESTION-240](QUESTION-240.md), Answered. Necessary conditions, and
   transports that change the cover, are open.
 ---
-<!-- inactive-ok-file: CLAIM-100 — Superseded; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # QUESTION-022: Beyond restriction-compatible kernels and kernels induced by one global kernel, which stochastic transports carry compatible empirical models to compatible ones and preserve global extendability: which conditions are necessary, and what does a transport that changes the cover do?
 

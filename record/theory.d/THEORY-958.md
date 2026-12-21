@@ -45,7 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-273
 ---
-<!-- inactive-ok-file: CLAIM-336 — Proposed; the operator model whose influence slot this instantiates, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-336 — Proposed; the operator model whose influence slot this instantiates, open -->
 
 # THEORY-958: MultiDiffusion step is a per-pixel weighted mean
 

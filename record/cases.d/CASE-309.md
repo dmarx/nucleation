@@ -39,7 +39,7 @@ summary: >-
   pair. The construction is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-310 CLAIM-868 — new; filed with this case for LEAD-038 -->
+<!-- pattern-ok-file: retired-citations CASE-310, CLAIM-868 — new; filed with this case for LEAD-038 -->
 
 # CASE-309: The manipulated will's unmanipulated twin
 

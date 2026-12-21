@@ -33,7 +33,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CASE-433 — filed or registered from the same exchange, Proposed or Deferred -->
+<!-- pattern-ok-file: retired-citations CASE-433 — filed or registered from the same exchange, Proposed or Deferred -->
 
 # LEAD-322: Read the hyper-palatability studies for which of five mechanisms their evidence can tell apart
 

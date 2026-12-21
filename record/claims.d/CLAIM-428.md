@@ -53,7 +53,7 @@ summary: >-
   coupling.
 ---
 
-<!-- inactive-ok-file: CLAIM-2013 DISTINCTION-035 — new, named in the note of 2026-12-14 -->
+<!-- pattern-ok-file: retired-citations CLAIM-2013, DISTINCTION-035 — new, named in the note of 2026-12-14 -->
 
 # CLAIM-428: Interdependence does not fix its organization
 

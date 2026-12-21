@@ -43,7 +43,7 @@ summary: >-
   are A's (ChatGPT, A41 of the exchange "Propose Executive Summaries",
   2026-11-30); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-278 — Proposed; the thesis this illustrates and the route whose step it instances -->
+<!-- pattern-ok-file: retired-citations ARG-278 — Proposed; the thesis this illustrates and the route whose step it instances -->
 
 # CASE-441: Two users whose coarsest adequate schemas are incomparable
 

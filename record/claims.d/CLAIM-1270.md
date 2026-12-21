@@ -118,7 +118,7 @@ its characteristic structure, rather than to its circumstances.
 
 ## Note of 2026-11-24: supersedes the later statement of the same claim, with its probes
 
-<!-- inactive-ok-file: CLAIM-1219 — Superseded by this claim on 2026-11-24 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1219 — Superseded by this claim on 2026-11-24 -->
 
 At the owner's word on duplicates (2026-11-24: "your discretion how to best
 handle merges, they might not all merit the same resolution strategy"),

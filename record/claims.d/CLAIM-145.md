@@ -74,9 +74,9 @@ summary: >-
   which is close to granted; the circularity half, that the catalogue's
   labels cannot validate [CLAIM-147](CLAIM-147.md), is [ARG-014](../arguments.d/ARG-014.md), Rejected.
 ---
-<!-- inactive-ok-file: CLAIM-147 — Proposed; the account this claim says is not new, open -->
-<!-- inactive-ok-file: THEORY-167 — Proposed; cited in the circularity half kept as moved text, for the warning its promote_when carries -->
-<!-- inactive-ok-file: ARG-014 — Rejected; the argument this claim's circularity half moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-147 — Proposed; the account this claim says is not new, open -->
+<!-- pattern-ok-file: retired-citations THEORY-167 — Proposed; cited in the circularity half kept as moved text, for the warning its promote_when carries -->
+<!-- pattern-ok-file: retired-citations ARG-014 — Rejected; the argument this claim's circularity half moved to -->
 
 # CLAIM-145: Trope analysis is Propp and Lévi-Strauss
 

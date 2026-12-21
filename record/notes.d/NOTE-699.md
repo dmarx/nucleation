@@ -42,10 +42,10 @@ summary: >-
   examples the default is overridden by ease of rectification, which is
   a control criterion, not a causal one.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited as the question this paper sidesteps -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; the permissiveness objection, cited because the paper's causal criterion meets its form again -->
-<!-- inactive-ok-file: THEORY-147 THEORY-118 THEORY-122 — Proposed; named as the record's corporate-responsibility and responsibility accounts this one is set beside -->
-<!-- inactive-ok-file: THEORY-208 THEORY-207 — Proposed; the line's agency account, and the record's statement of this paper's account, filed from this reading -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited as the question this paper sidesteps -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited because the paper's causal criterion meets its form again -->
+<!-- pattern-ok-file: retired-citations THEORY-147, THEORY-118, THEORY-122 — Proposed; named as the record's corporate-responsibility and responsibility accounts this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-208, THEORY-207 — Proposed; the line's agency account, and the record's statement of this paper's account, filed from this reading -->
 
 # NOTE-699: Floridi — Faultless responsibility
 

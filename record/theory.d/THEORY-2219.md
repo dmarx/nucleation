@@ -32,7 +32,7 @@ summary: >-
   the features largely unstudied, and place the risk in interacting
   features within monetization systems rather than in any single one.
 ---
-<!-- inactive-ok-file: CASE-248 — Proposed; the case this reading bears on -->
+<!-- pattern-ok-file: retired-citations CASE-248 — Proposed; the case this reading bears on -->
 
 # THEORY-2219: Loot-box design features are largely unstudied
 

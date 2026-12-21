@@ -52,7 +52,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-323 CLAIM-1998 THEORY-2649 THEORY-2651 THEORY-2653 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations ARG-323, CLAIM-1998, THEORY-2649, THEORY-2651, THEORY-2653 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-1994: Harm no one chose and no one could have chosen otherwise is a harm, not an evil
 

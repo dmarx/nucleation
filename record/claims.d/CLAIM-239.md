@@ -34,7 +34,7 @@ summary: >-
   experiments do not test these two theses; argument does. Active,
   because it is read off the rule.
 ---
-<!-- inactive-ok-file: CLAIM-137 — Proposed; open, and cited for the wording of their defeat conditions, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-137 — Proposed; open, and cited for the wording of their defeat conditions, not as settled -->
 
 # CLAIM-239: Impossibility is met by argument, not failures
 

@@ -74,7 +74,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-124 — Proposed; the premise, the claim it qualifies, the drill, and the account filed with this claim -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-124 — Proposed; the premise, the claim it qualifies, the drill, and the account filed with this claim -->
 
 # CLAIM-1180: Shrunk reserve loses transitions in (θ′, θ]
 

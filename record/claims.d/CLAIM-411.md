@@ -70,7 +70,7 @@ complements:
 bears_on:
 - QUESTION-254
 ---
-<!-- inactive-ok-file: CLAIM-412 THEORY-577 — Proposed; claims, questions and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-412, THEORY-577 — Proposed; claims, questions and readings cited as open, nothing here rests on their being settled -->
 # CLAIM-411: Broad interpretation admits unconscious processing
 
 ## The objection
@@ -181,7 +181,7 @@ None meets its defeater.
 
 ## Note of 2026-11-26: format, not content
 
-<!-- inactive-ok-block: CLAIM-1418 — new; the claim this note reports -->
+<!-- pattern-ok-block: retired-citations CLAIM-1418 — new; the claim this note reports -->
 
 A candidate for the further property this claim asks the constitutive
 thesis to name. [CLAIM-1418](CLAIM-1418.md) reads the J-space results ([THEORY-865](../theory.d/THEORY-865.md),
@@ -193,7 +193,7 @@ not settled, so the claim's question stays open. No status change.
 
 ## Note of 2026-12-08: blindsight's standing as a case of unconscious processing
 
-<!-- inactive-ok-block: THEORY-2594 THEORY-2610 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2594, THEORY-2610 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 This claim names blindsight's "apparently unconscious visual
 discrimination" among the processing that meets the broad definition

@@ -51,8 +51,8 @@ integrates:
 - QUESTION-238
 - QUESTION-308
 ---
-<!-- inactive-ok-file: SYNTHESIS-015 SYNTHESIS-039 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: CLAIM-306 — Superseded; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-015, SYNTHESIS-039 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-306 — Superseded; components and citations, with their standing -->
 
 # SYNTHESIS-057: Deployable by a deadline is not what is held
 

@@ -83,8 +83,8 @@ summary: >-
   claim bears on the organizational-affect line, which the owner reopened on 2026-10-23
   ([CLAIM-039](CLAIM-039.md), Proposed).
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-052 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-052 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 
 # CLAIM-368: Frustration, not distress, is the primitive
 

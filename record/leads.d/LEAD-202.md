@@ -35,7 +35,7 @@ summary: >-
   training ([LIT-2941](../literature.d/LIT-2941.md)). The claims rest on recollections and abstracts
   until they are read. All seven were read on 2026-11-21.
 ---
-<!-- inactive-ok-file: THEORY-2134 THEORY-2146 THEORY-2138 THEORY-2133 THEORY-2135 CLAIM-767 CLAIM-775 CLAIM-774 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2134, THEORY-2146, THEORY-2138, THEORY-2133, THEORY-2135, CLAIM-767, CLAIM-775, CLAIM-774 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
 
 # LEAD-202: Read the μP, depth-scaling and modular papers registered on 2026-11-20, to test the three claims that relate the record's rate and drift results to them: the order of learning under spectral steepest descent, residual depth scaling as a choice of drift kind, and parameterization as an allocation of rates among modules
 

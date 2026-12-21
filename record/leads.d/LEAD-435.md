@@ -28,7 +28,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1703 — Proposed; the individual-scale claim A27 draws the analogy from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1703 — Proposed; the individual-scale claim A27 draws the analogy from -->
 
 # LEAD-435: Compare attention with actual investigative follow-up across institutions with different continuity mechanisms, separating interruption from resumption and correction
 

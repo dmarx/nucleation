@@ -36,7 +36,7 @@ summary: >-
   interaction category is the nearest existing measurement of what Case
   III proposes, and its weaknesses are the manuscript's argument.
 ---
-<!-- inactive-ok-file: THEORY-250 — Proposed; filed today, cited for what LIT-938 measures, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-250 — Proposed; filed today, cited for what LIT-938 measures, not leaned on -->
 
 # CLAIM-097: T2I-CompBench is not purely object-centered
 

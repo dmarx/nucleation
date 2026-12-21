@@ -54,9 +54,9 @@ summary: >-
   second account. It is answered by a prediction the framework makes and
   its rivals do not.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-286 CLAIM-024 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: ARG-036 — Proposed; the argument this claim moved to -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-286, CLAIM-024 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations ARG-036 — Proposed; the argument this claim moved to -->
 
 # CLAIM-278: An all-fitting framework explains nothing
 
@@ -105,7 +105,7 @@ allows. The claim is unchanged.
 
 ## Note of 2026-10-26: the router result reproduced, and run on equal terms
 
-<!-- inactive-ok-file: CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as evidence reported for the objection, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; the lab's runs filed 2026-10-26, cited as evidence reported for the objection, nothing here rests on their being settled -->
 
 The software behind A47's result is now held, as dmarx/PerspectiveLab
 (v1.0 at dmarx/PerspectiveLab@41e56df). Its v1.1 (@7e2edc2) reproduces

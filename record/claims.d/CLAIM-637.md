@@ -47,7 +47,7 @@ summary: >-
   as a faithful one does. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-228 CLAIM-005 — Proposed; the measure and theses this bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228, CLAIM-005 — Proposed; the measure and theses this bears on, open -->
 
 # CLAIM-637: Kernel fit runs in the garbling direction
 

@@ -33,8 +33,8 @@ summary: >-
   relations and statuses. Inbound references per code were counted on 2026-11-06 (CLAIM-185's note
   of that date); turns per filed entry have not been computed.
 ---
-<!-- inactive-ok-file: CLAIM-190 — Superseded; the claim about these measures, moved to an ARG under ADR-061 -->
-<!-- inactive-ok-file: ARG-028 — Proposed; the argument from these measures, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-190 — Superseded; the claim about these measures, moved to an ARG under ADR-061 -->
+<!-- pattern-ok-file: retired-citations ARG-028 — Proposed; the argument from these measures, open -->
 
 # CASE-183: The anchoring measures
 

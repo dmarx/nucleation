@@ -35,7 +35,7 @@ advances:
 summary: >-
   Named in [ARG-007](../arguments.d/ARG-007.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-917 CLAIM-915 — new, filed under LEAD-053 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-917, CLAIM-915 — new, filed under LEAD-053 on 2026-11-22 -->
 
 # LEAD-053: Find a non-arbitrary way to choose the constraint set for an agent's regulatory capacities
 

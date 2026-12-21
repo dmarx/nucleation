@@ -17,7 +17,7 @@ summary: >-
 complements:
 - TERM-066
 ---
-<!-- inactive-ok-file: THEORY-2243 — new; the reading cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2243 — new; the reading cited in the note of 2026-11-22 -->
 
 # TERM-020: protective lock-in
 

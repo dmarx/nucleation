@@ -104,9 +104,9 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
-<!-- inactive-ok-file: THEORY-2663 — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2663 — Proposed; the reading of Crafting Interpreters filed with this entry, and the entries it bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1693, CLAIM-1694, CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-761: Stabilized constraints as stored work
 
@@ -183,9 +183,9 @@ can pay by moving work to a moment when work is cheaper, with total work
 unchanged. No status change.
 
 ## Note of 2026-11-22: learned scroll parameters as amortized coordination, from the exchange "Explain First Contact RL"
-<!-- inactive-ok-file: CASE-419 CLAIM-1122 ARG-240 — Proposed or Rejected; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
-<!-- inactive-ok-file: CLAIM-2040 — Proposed; named in the note of 2026-12-17 -->
-<!-- inactive-ok-file: CASE-459 — Proposed; K-Tokeniser, named in the note of 2026-12-05 -->
+<!-- pattern-ok-file: retired-citations CASE-419, CLAIM-1122, ARG-240 — Proposed or Rejected; filed 2026-11-22 from the exchange "Explain First Contact RL" -->
+<!-- pattern-ok-file: retired-citations CLAIM-2040 — Proposed; named in the note of 2026-12-17 -->
+<!-- pattern-ok-file: retired-citations CASE-459 — Proposed; K-Tokeniser, named in the note of 2026-12-05 -->
 
 A8 §4 of that exchange reads the parameters an adaptive scroll interface
 learns ([CASE-419](../cases.d/CASE-419.md)) through this claim: repeated interaction exposes a

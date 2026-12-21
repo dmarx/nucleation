@@ -70,7 +70,7 @@ summary: >-
 bears_on:
 - QUESTION-318
 ---
-<!-- inactive-ok-file: THEORY-116 — Proposed; the account this one extends, and a sibling named in Connections, nothing here rests on their open parts -->
+<!-- pattern-ok-file: retired-citations THEORY-116 — Proposed; the account this one extends, and a sibling named in Connections, nothing here rests on their open parts -->
 
 # THEORY-111: Linear connectivity implies feature linearity
 
@@ -166,6 +166,6 @@ the claim implies.
 
 ## Note of 2026-11-15: Zhou, Chen, Chen, Zhang & Yan (2024), read
 
-<!-- inactive-ok-file: THEORY-1890 — Proposed; the reading of 2026-11-15 that extends this account, cited as a qualification of its title's contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-1890 — Proposed; the reading of 2026-11-15 that extends this account, cited as a qualification of its title's contrast -->
 
 A qualification of the title's contrast, "pairs that were not linearly connected were far from it". Zhou et al. (2024), [LIT-2646](../literature.d/LIT-2646.md), read in [NOTE-1973](../notes.d/NOTE-1973.md), take pairs fine-tuned on different tasks from one pretrained checkpoint, which are not linearly connected in loss. They find the interpolated network's features approximately equal, not only proportional, to the interpolated features in the layers reported (MLPs and ResNet-18 on continual-learning splits, CLIP ViT-B/32 and L/14, T5-base). So the contrast holds for the independently trained pairs this account measured, not for absence of linear connectivity as such: a shared pretrained start can give layerwise linearity without connectivity in loss. The title stays true of what it names, since its contrast cases were independent runs; it should not be read as "no linear connectivity, no linear features". [THEORY-1890](THEORY-1890.md) extends this account to that case, and bears on [QUESTION-318](../questions.d/QUESTION-318.md), where the regularity's reach beyond image classifiers is asked. No status change.

@@ -44,7 +44,7 @@ summary: >-
   ([CLAIM-678](../claims.d/CLAIM-678.md)) or the resources a form needs ([CLAIM-569](../claims.d/CLAIM-569.md)). The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-239 TERM-229 DISTINCTION-019 — filed from the same exchange, Proposed or new -->
+<!-- pattern-ok-file: retired-citations TERM-239, TERM-229, DISTINCTION-019 — filed from the same exchange, Proposed or new -->
 
 # TERM-129: capability
 

@@ -56,8 +56,8 @@ integrates:
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-2 rule its components were filed under -->
-<!-- inactive-ok-file: CASE-273 CLAIM-263 CLAIM-498 CLAIM-499 THEORY-107 THEORY-108 THEORY-109 THEORY-110 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-2 rule its components were filed under -->
+<!-- pattern-ok-file: retired-citations CASE-273, CLAIM-263, CLAIM-498, CLAIM-499, THEORY-107, THEORY-108, THEORY-109, THEORY-110 — Proposed; components, citations and the decisions this account follows, with their standing -->
 
 # SYNTHESIS-028: Mode connectivity is relative to paths and regime
 

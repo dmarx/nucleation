@@ -25,7 +25,7 @@ summary: >-
   annotation, which changes no behaviour. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-949 — Proposed; the claim this lead tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-949 — Proposed; the claim this lead tests -->
 
 # LEAD-245: Read an elaborating type system to test whether elaboration or coercion insertion is the update that moves a term to fit the type it is checked against, as the record's account of specification says
 

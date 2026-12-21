@@ -68,7 +68,7 @@ corroborates:
 bears_on:
 - QUESTION-414
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed or new; cited from the reading of Baird, McKenzie & Özler (2018) as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed or new; cited from the reading of Baird, McKenzie & Özler (2018) as open -->
 
 # THEORY-1466: Cash transfers barely change adult work
 

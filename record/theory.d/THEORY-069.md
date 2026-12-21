@@ -95,7 +95,7 @@ corroborates:
 - CLAIM-045
 - CLAIM-172
 ---
-<!-- inactive-ok-file: THEORY-056 — Proposed; the record's account of disorder as an alternative stable state, and its account of control without a regulator, named for their bearing -->
+<!-- pattern-ok-file: retired-citations THEORY-056 — Proposed; the record's account of disorder as an alternative stable state, and its account of control without a regulator, named for their bearing -->
 
 # THEORY-069: Bimanual switching is an HKB phase transition
 

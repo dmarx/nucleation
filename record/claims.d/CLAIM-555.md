@@ -84,7 +84,7 @@ summary: >-
   has been checked. The wording of the construction is A's, sharpened by
   the reader; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 
 # CLAIM-555: Compatibility and SLT geometry share one object
 

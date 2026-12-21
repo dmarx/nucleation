@@ -47,7 +47,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1430 CLAIM-1531 ARG-088 — Proposed; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1430, CLAIM-1531, ARG-088 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1914: Allocation that registers realized consumption cannot register frustrated pursuits
 

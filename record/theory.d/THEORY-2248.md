@@ -34,7 +34,7 @@ summary: >-
   case of Bačić and colleagues' cell-complex result ([THEORY-2247](THEORY-2247.md)), by
   an overlapping group. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2247 — Proposed; filed by LEAD-023 -->
+<!-- pattern-ok-file: retired-citations THEORY-2247 — Proposed; filed by LEAD-023 -->
 
 # THEORY-2248: Kuramoto locked states are cycle-flow solutions
 

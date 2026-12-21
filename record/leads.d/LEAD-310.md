@@ -28,8 +28,8 @@ summary: >-
   Offered on 2026-11-26 from the von Oswald et al. reading ([NOTE-2426](../notes.d/NOTE-2426.md)): [THEORY-2313](../theory.d/THEORY-2313.md)'s promote_when asks for an intervention, not only probes or loss matching. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1739 THEORY-2466 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2313 — new or Proposed; the entries this lead would advance and the works it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1739, THEORY-2466 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2313 — new or Proposed; the entries this lead would advance and the works it names -->
 
 # LEAD-310: Intervene on the decoded in-context training set to test mesa-optimization
 

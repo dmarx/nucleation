@@ -123,9 +123,9 @@ summary: >-
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md), and returned to
   CLAIM under its own code on 2026-11-08 (ADR-084).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-487 — Proposed or Superseded; parts of the supposed account, cited as held -->
-<!-- inactive-ok-file: CLAIM-417 — Proposed; the owner's recasting of selves, cited for what the claim leaves out -->
+<!-- pattern-ok-file: retired-citations ADR-076 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-487 — Proposed or Superseded; parts of the supposed account, cited as held -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; the owner's recasting of selves, cited for what the claim leaves out -->
 
 # CLAIM-610: Agency and autonomy organize the same unit
 

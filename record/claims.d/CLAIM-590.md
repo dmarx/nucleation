@@ -93,7 +93,7 @@ summary: >-
   Checked by the filer with python3 -I. The construction is the filer's,
   from A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-204 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-204 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 <!-- ref::uses-file: TERM-114 — the configurations of a degree-4 vertex and the category enriched in peak footprint, whose groupoids keep "the costs a budget at a time", are TERM-114's configurations, costed processes and budget-indexed reachability -->
 
 # CLAIM-590: Choice of category decides what is the same

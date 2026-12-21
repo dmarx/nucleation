@@ -46,12 +46,12 @@ summary: >-
   in the exchange "Rich Get Richer Power Laws", A13 and A15); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2051 — Proposed readings bearing on the question -->
-<!-- inactive-ok-file: CLAIM-805 — filed with this question from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-196 — Proposed or new; the companion's reading and its argument, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-850 — Proposed; the reading of 2026-11-21 and a claim it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-2051 — Proposed readings bearing on the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-805 — filed with this question from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-196 — Proposed or new; the companion's reading and its argument, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-850 — Proposed; the reading of 2026-11-21 and a claim it bears on -->
 
-<!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # QUESTION-507: Do systems near a dynamical transition, or with scale-free dynamics, have a distinctive computational capacity, or does nearness to the transition only redistribute a bounded capacity among kinds of computation, by task?
 

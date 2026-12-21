@@ -28,7 +28,7 @@ summary: >-
   was made, and the paper's "facilitate" and Jennings's "improve" outrun
   it.
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed; the reading of Jennings 2026 this bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed; the reading of Jennings 2026 this bears on -->
 
 # THEORY-1317: High gamma coupling to 2–5 Hz tracks attention
 

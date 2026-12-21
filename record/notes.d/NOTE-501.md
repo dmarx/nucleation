@@ -26,7 +26,7 @@ summary: >-
   best explanation.
 ---
 
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
 
 # NOTE-501: The Harder Problem of Consciousness
 

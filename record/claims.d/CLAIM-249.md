@@ -53,9 +53,9 @@ summary: >-
 bears_on:
 - QUESTION-036
 ---
-<!-- inactive-ok-file: CLAIM-137 — Proposed; the owner's thesis, open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-103 — Proposed; cited for the semigroup of transformations and the invertible core of stochastic maps, open -->
-<!-- inactive-ok-file: CLAIM-138 — Proposed; the Newman counter this objection complements, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-137 — Proposed; the owner's thesis, open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-103 — Proposed; cited for the semigroup of transformations and the invertible core of stochastic maps, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-138 — Proposed; the Newman counter this objection complements, open -->
 
 # CLAIM-249: Same character is relative to correspondence
 

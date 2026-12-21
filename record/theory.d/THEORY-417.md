@@ -46,8 +46,8 @@ summary: >-
 bears_on:
 - QUESTION-043
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-448 THEORY-464 THEORY-476 THEORY-546 THEORY-650 — Proposed; filed in the same batch and named to show which question each answers, not leaned on -->
-<!-- inactive-ok-file: THEORY-060 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-447, THEORY-448, THEORY-464, THEORY-476, THEORY-546, THEORY-650 — Proposed; filed in the same batch and named to show which question each answers, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-060 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-417: Personal identity is several separate questions
 

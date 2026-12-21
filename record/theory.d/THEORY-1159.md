@@ -57,7 +57,7 @@ summary: >-
   joint fitting is THEORY-1210, Proposed.
 ---
 
-<!-- inactive-ok-file: THEORY-1210 — Proposed; the wider thesis split from this entry, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1210 — Proposed; the wider thesis split from this entry, cited as open -->
 
 # THEORY-1159: Joint three-network FGW alignment beats pairwise
 

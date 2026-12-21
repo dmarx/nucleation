@@ -24,7 +24,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1518 — Proposed; an entry this question builds on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1518 — Proposed; an entry this question builds on -->
 
 # QUESTION-593: How is an environment organized to decide which of an agent's processes, what it endorses pursuing or what it is predisposed to consume, acquires practical efficacy?
 

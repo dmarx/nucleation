@@ -40,8 +40,8 @@ summary: >-
   institutional systems whose standards are "authored elsewhere". This
   asks which way the organizational case goes.
 ---
-<!-- inactive-ok-file: THEORY-040 THEORY-328 — Proposed; the two sides of TERM-100's open dispute, cited as such -->
-<!-- inactive-ok-file: THEORY-1560 THEORY-1561 — Proposed; the readings filed with this entry, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-040, THEORY-328 — Proposed; the two sides of TERM-100's open dispute, cited as such -->
+<!-- pattern-ok-file: retired-citations THEORY-1560, THEORY-1561 — Proposed; the readings filed with this entry, cited with their standing -->
 
 # QUESTION-449: When an organization reproduces a mechanism that keeps its harm non-legible, does it matter to whether the counter-normativity is the organization's own that another installed the mechanism, or does only whose process now maintains it decide?
 
@@ -149,7 +149,7 @@ the attribution of organizational responsibility." The case is A's
 report of unread works. The question is unchanged.
 
 ## Note of 2026-11-17: formation and the act can belong to different people, for persons, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 
 A9 §3 of the exchange "Assess Depp Heard Abuse" (2026-11-15) separates
 corrupting someone's choices (values intact, acting on them made costly)

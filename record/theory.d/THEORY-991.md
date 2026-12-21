@@ -50,7 +50,7 @@ summary: >-
 corroborates:
 - CLAIM-454
 ---
-<!-- inactive-ok-file: THEORY-1016 — Proposed; the wider account filed from the same reading and the claim this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1016 — Proposed; the wider account filed from the same reading and the claim this bears on, cited as open -->
 # THEORY-991: SAE features beat neurons for interpretability
 
 ## Source

@@ -26,7 +26,7 @@ advances:
 summary: >-
   Named in [QUESTION-130](../questions.d/QUESTION-130.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-907, CASE-339 — Proposed; filed 2026-11-22 carrying out this lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-907, CASE-339 — Proposed; filed 2026-11-22 carrying out this lead -->
 
 # LEAD-067: Build the finite evaluative-transport construction: three overlapping contexts, comparisons on overlaps, derived transport, and the null of trivial holonomy
 

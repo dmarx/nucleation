@@ -52,10 +52,10 @@ summary: >-
 complements:
 - CLAIM-038
 ---
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
-<!-- inactive-ok-file: CLAIM-142 — Proposed; the claim that names the change, open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; the manuscript's thesis, cited as it stood -->
-<!-- inactive-ok-file: ARG-029 — Proposed; the argument this claim moved to -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; the claim that names the change, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; the manuscript's thesis, cited as it stood -->
+<!-- pattern-ok-file: retired-citations ARG-029 — Proposed; the argument this claim moved to -->
 
 # CLAIM-247: Bearer of identity reversed, unargued
 

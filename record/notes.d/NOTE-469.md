@@ -29,8 +29,8 @@ summary: >-
   and against disliked actual-self primes (Study 5, contrast F = 5.07),
   with disliked true-self traits as effective as liked ones.
 ---
-<!-- inactive-ok-file: THEORY-074 — Proposed; named as the THEORY filed from this note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-054 THEORY-029 — Proposed; named as accounts this reading bears on, from the file statuses, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-074 — Proposed; named as the THEORY filed from this note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-054, THEORY-029 — Proposed; named as accounts this reading bears on, from the file statuses, nothing here rests on them -->
 
 # NOTE-469: Thine Own Self: True Self-Concept Accessibility and Meaning in Life
 

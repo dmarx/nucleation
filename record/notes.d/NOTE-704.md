@@ -30,8 +30,8 @@ summary: >-
   aggregate dynamics between them. The theorem is cited, not shown; the
   evolutionary numbers are illustrative; the social claims are asserted.
 ---
-<!-- inactive-ok-file: CLAIM-160 CLAIM-163 — Proposed; claims this reading bears on, open -->
-<!-- inactive-ok-file: THEORY-056 THEORY-067 — Proposed; readings named as sharing the no-governor architecture -->
+<!-- pattern-ok-file: retired-citations CLAIM-160, CLAIM-163 — Proposed; claims this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-067 — Proposed; readings named as sharing the no-governor architecture -->
 
 # NOTE-704: Simon — The Architecture of Complexity
 

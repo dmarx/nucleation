@@ -71,7 +71,7 @@ summary: >-
 presupposes:
 - THEORY-114
 ---
-<!-- inactive-ok-file: LIT-676 — Proposed; Li et al. on GNNs, named as a limit on scope, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-676 — Proposed; Li et al. on GNNs, named as a limit on scope, not leaned on -->
 
 # THEORY-115: Shared-start connectivity needs shared objectives
 

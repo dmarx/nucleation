@@ -41,9 +41,9 @@ corroborates:
 bears_on:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: TERM-127 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-127 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpzdtc8 — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: QUESTION-068 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations QUESTION-068 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1915: AI support opens an attributability gap
 
 ## Source

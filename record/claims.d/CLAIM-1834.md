@@ -40,7 +40,7 @@ summary: >-
   parent, a status, relations, a history), that's a type error." A does
   not cite it. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1836 — Proposed or new; entries this entry cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1836 — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-1834: A vocabulary value should become an entry when it acquires an identity governed on its own
 

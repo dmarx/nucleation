@@ -80,8 +80,8 @@ complements:
 bears_on:
 - QUESTION-028
 ---
-<!-- inactive-ok-file: QUESTION-007 — Deferred; named only in the owner's question as quoted -->
-<!-- inactive-ok-file: THEORY-273 — Proposed; corroborates this claim, cited under what it does not say -->
+<!-- pattern-ok-file: retired-citations QUESTION-007 — Deferred; named only in the owner's question as quoted -->
+<!-- pattern-ok-file: retired-citations THEORY-273 — Proposed; corroborates this claim, cited under what it does not say -->
 
 # CLAIM-402: Predictive success not via own use warrants kinds
 
@@ -223,7 +223,7 @@ recognition rather than in kinds. Status unchanged; no edge.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11
 
-<!-- inactive-ok-file: CLAIM-426 — Proposed; cited as A11 cites it -->
+<!-- pattern-ok-file: retired-citations CLAIM-426 — Proposed; cited as A11 cites it -->
 
 A11 §11 cites this claim, with [CLAIM-426](CLAIM-426.md), for bias "participating in the
 production of reality", where "The attribution can become accurate while

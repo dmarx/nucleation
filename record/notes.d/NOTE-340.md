@@ -31,7 +31,7 @@ summary: >-
   computed. The result is used to ground a normative asymmetry: group
   agents have only derivative rights.
 ---
-<!-- inactive-ok-file: LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
 
 # NOTE-340: List — What is it like to be a group agent?
 

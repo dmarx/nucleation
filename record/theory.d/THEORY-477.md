@@ -27,7 +27,7 @@ summary: >-
   morphology and syntax are shown to be one domain; whether units cluster
   on a boundness scale is open.
 ---
-<!-- inactive-ok-file: LIT-031 THEORY-588 THEORY-643 — Proposed; the readings and accounts that take up this finding, cited as open -->
+<!-- pattern-ok-file: retired-citations LIT-031, THEORY-588, THEORY-643 — Proposed; the readings and accounts that take up this finding, cited as open -->
 
 # THEORY-477: No cross-linguistic definition of word yet
 

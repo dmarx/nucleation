@@ -57,8 +57,8 @@ summary: >-
 bears_on:
 - QUESTION-260
 ---
-<!-- inactive-ok-file: TERM-149 TERM-148 — new, filed by LEAD-087's run -->
-<!-- inactive-ok-file: THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations TERM-149, TERM-148 — new, filed by LEAD-087's run -->
+<!-- pattern-ok-file: retired-citations THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-145: Perspective without collective agency
 

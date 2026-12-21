@@ -45,7 +45,7 @@ summary: >-
   clause on precedence exercised again without being won again is the
   filer's statement of what the mechanism implies.
 ---
-<!-- inactive-ok-file: CLAIM-1797 — Proposed; amortized endorsement, cited as the inverse -->
+<!-- pattern-ok-file: retired-citations CLAIM-1797 — Proposed; amortized endorsement, cited as the inverse -->
 
 # CLAIM-1938: Salience at the point of acquisition fills a cache whose contents then govern consumption through availability
 

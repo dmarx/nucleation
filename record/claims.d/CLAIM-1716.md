@@ -42,7 +42,7 @@ summary: >-
   second moment unchanged (checked). The wording is A's, made exact by the
   assistant (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1776 — Proposed; the bound this claim's modulus comes from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1776 — Proposed; the bound this claim's modulus comes from -->
 
 # CLAIM-1716: Adding tests that probe directions an evaluation already probes cannot raise its resolution of causal models
 

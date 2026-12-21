@@ -66,9 +66,9 @@ summary: >-
   level and target. [CLAIM-284](CLAIM-284.md) is its nearest held neighbour, a self as an
   organization that takes part in governing its own transformation.
 ---
-<!-- inactive-ok-file: CLAIM-167 — Proposed, Open, Deferred or new; cited as open -->
-<!-- inactive-ok-file: CLAIM-170 — Proposed, Superseded, Open or new; cited as open -->
-<!-- inactive-ok-file: SYNTHESIS-007 ADR-080 — Proposed; the synthesis this claim rests on, and the decision that let it -->
+<!-- pattern-ok-file: retired-citations CLAIM-167 — Proposed, Open, Deferred or new; cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-170 — Proposed, Superseded, Open or new; cited as open -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-007, ADR-080 — Proposed; the synthesis this claim rests on, and the decision that let it -->
 <!-- ref::uses-file: TERM-023 — "a willed agent is the jurisdiction of a will-organization", whose revision changes which agent there is, is TERM-023's will-organization -->
 <!-- ref::uses-file: TERM-099 — "A self-forming revision" that adds a channel or a distinction under the organization's governance is TERM-099's self-formation -->
 <!-- ref::uses-file: TERM-100 — continuation as "how the later organization came from the earlier", and "Whose revision it was", are questions of TERM-100's formation provenance -->

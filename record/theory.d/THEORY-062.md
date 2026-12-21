@@ -73,9 +73,9 @@ bears_on:
 bounds:
 - CLAIM-169
 ---
-<!-- inactive-ok-file: CLAIM-169 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-056 THEORY-045 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
-<!-- inactive-ok-file: THEORY-067 — new in this batch; accounts this one is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-169 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-045 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
+<!-- pattern-ok-file: retired-citations THEORY-067 — new in this batch; accounts this one is set beside -->
 
 # THEORY-062: Reliability, not a supervisor, arbitrates control
 

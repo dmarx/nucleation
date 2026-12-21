@@ -45,7 +45,7 @@ summary: >-
   on reading a difference in revision, are marked. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-627 — filed from the same exchange, Proposed; the claim the study bears on and the owner's example -->
+<!-- pattern-ok-file: retired-citations CLAIM-627 — filed from the same exchange, Proposed; the claim the study bears on and the owner's example -->
 
 # CASE-230: Applying "anti-vax", a matched study
 

@@ -42,7 +42,7 @@ bears_on:
 corroborates:
 - CLAIM-491
 ---
-<!-- inactive-ok-file: CLAIM-491 — Proposed; the owner's thesis, whose own note cites this reading as evidence, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Proposed; the owner's thesis, whose own note cites this reading as evidence, cited with its standing -->
 
 # THEORY-1574: Existential risk reduction is a global priority
 

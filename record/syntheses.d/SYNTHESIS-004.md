@@ -83,10 +83,10 @@ summary: >-
   A's, corrected by the filer; adopting it is the owner's call. Moved from [CLAIM-610](../claims.d/CLAIM-610.md) into the
   SYNTHESIS scheme on 2026-11-07; it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: CLAIM-610 — filed from the same exchange, Superseded -->
-<!-- inactive-ok-file: SYNTHESIS-003 — filed from the same exchange, Proposed; the proposed thesis this supposed one is not a version of -->
-<!-- inactive-ok-file: CLAIM-487 SYNTHESIS-007 — Proposed or Superseded; parts of the supposed account, cited as held -->
-<!-- inactive-ok-file: CLAIM-417 — Proposed; the owner's recasting of selves, cited for what the claim leaves out -->
+<!-- pattern-ok-file: retired-citations CLAIM-610 — filed from the same exchange, Superseded -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-003 — filed from the same exchange, Proposed; the proposed thesis this supposed one is not a version of -->
+<!-- pattern-ok-file: retired-citations CLAIM-487, SYNTHESIS-007 — Proposed or Superseded; parts of the supposed account, cited as held -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; the owner's recasting of selves, cited for what the claim leaves out -->
 
 # SYNTHESIS-004: Agency and autonomy organize one individuated unit
 

@@ -69,8 +69,8 @@ corroborates:
 bounds:
 - CLAIM-543
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-476 THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-023 THEORY-173 CLAIM-029 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-447, THEORY-476, THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-173, CLAIM-029 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-490: Chat agent's 'I' is fixed by context of use
 

@@ -45,7 +45,7 @@ complements:
 - CLAIM-667
 ---
 
-<!-- inactive-ok-file: ARG-098 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- pattern-ok-file: retired-citations ARG-098 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-1956: A performance gate on schema change is governance's rival, not governance
 

@@ -52,7 +52,7 @@ complements:
 - CLAIM-478
 - CLAIM-516
 ---
-<!-- inactive-ok-file: THEORY-085 — Proposed; the account this was filed from, which keeps the demarcation thesis, and the precedent named in the history; neither is leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-085 — Proposed; the account this was filed from, which keeps the demarcation thesis, and the precedent named in the history; neither is leaned on -->
 
 # CLAIM-395: Closure needs one slow and one fast dependence
 

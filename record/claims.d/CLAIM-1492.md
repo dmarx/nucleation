@@ -52,7 +52,7 @@ summary: >-
 uses:
 - TERM-200
 ---
-<!-- inactive-ok-file: CLAIM-442 CLAIM-1484 CLAIM-1437 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-442, CLAIM-1484, CLAIM-1437 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1492: A recommendation is a claim to preferential consumption
 

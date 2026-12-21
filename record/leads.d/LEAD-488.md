@@ -41,9 +41,9 @@ summary: >-
   the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1987 CLAIM-1869 — Proposed; the claim the reading would ground, and the claim ARG-317 tested -->
-<!-- inactive-ok-file: CASE-481 — Proposed; the Social Security case as A reports Campbell -->
-<!-- inactive-ok-file: ARG-317 — Rejected; named so the reading does not reopen it on A's say-so -->
+<!-- pattern-ok-file: retired-citations CLAIM-1987, CLAIM-1869 — Proposed; the claim the reading would ground, and the claim ARG-317 tested -->
+<!-- pattern-ok-file: retired-citations CASE-481 — Proposed; the Social Security case as A reports Campbell -->
+<!-- pattern-ok-file: retired-citations ARG-317 — Rejected; named so the reading does not reopen it on A's say-so -->
 
 # LEAD-488: Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead
 

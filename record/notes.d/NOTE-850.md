@@ -32,7 +32,7 @@ summary: >-
   power-law prior in MSN gains about 1–3 points on long-tailed iNat18 and
   loses heavily on ImageNet.
 ---
-<!-- inactive-ok-file: NOTE-201 — Superseded; the skim this reading replaces -->
+<!-- pattern-ok-file: retired-citations NOTE-201 — Superseded; the skim this reading replaces -->
 
 # NOTE-850: Assran et al. — The Hidden Uniform Cluster Prior in Self-Supervised Learning
 

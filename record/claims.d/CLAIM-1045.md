@@ -39,7 +39,7 @@ summary: 'The assistant''s reading of the owner''s addition of 2026-11-23 to the
   the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1172 CLAIM-327 CLAIM-1126 CLAIM-1168 CLAIM-1153 THEORY-446 — Proposed or Open; the objection, the criteria, the alternatives, the lead and the readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-1172, CLAIM-327, CLAIM-1126, CLAIM-1168, CLAIM-1153, THEORY-446 — Proposed or Open; the objection, the criteria, the alternatives, the lead and the readings -->
 
 # CLAIM-1045: Migration leaves no plurality–ecosystem divide
 

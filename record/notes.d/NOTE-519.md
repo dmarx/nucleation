@@ -28,7 +28,7 @@ summary: >-
   regression. Theory matches MNIST, Fashion- and Kannada-MNIST.
 ---
 
-<!-- inactive-ok-file: THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->
 
 # NOTE-519: A Random Matrix Analysis of Random Fourier Features: Beyond the Gaussian Kernel, a Precise Phase Transition, and the Corresponding Double Descent
 

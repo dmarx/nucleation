@@ -34,7 +34,7 @@ summary: >-
   earned at less than the maximum; neutral or positive effects for rewards
   tied to a standard or to beating others. All of it is small.
 ---
-<!-- inactive-ok-file: THEORY-049 THEORY-154 — Proposed; the accounts this reading bears on, named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-049, THEORY-154 — Proposed; the accounts this reading bears on, named in Bearing on the record -->
 
 # NOTE-587: Pervasive negative effects of rewards on intrinsic motivation: The myth continues
 

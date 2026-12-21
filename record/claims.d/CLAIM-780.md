@@ -85,8 +85,8 @@ summary: >-
   ([LEAD-203](../leads.d/LEAD-203.md)); the proof here stands on its own. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1366 THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-196 — Proposed; the readings and claims this links -->
+<!-- pattern-ok-file: retired-citations THEORY-1366, THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-196 — Proposed; the readings and claims this links -->
 
 # CLAIM-780: Log commute time converges to the budget tree
 

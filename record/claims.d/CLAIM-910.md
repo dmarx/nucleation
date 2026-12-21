@@ -50,8 +50,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-337 — new; the study this claim rests on -->
-<!-- inactive-ok-file: CLAIM-327 — Proposed; cited as a mechanism the study did not simulate -->
+<!-- pattern-ok-file: retired-citations CASE-337 — new; the study this claim rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; cited as a mechanism the study did not simulate -->
 
 # CLAIM-910: IBP features cannot tell drive from coupling
 

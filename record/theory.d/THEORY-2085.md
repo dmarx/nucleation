@@ -29,7 +29,7 @@ summary: >-
   [NOTE-2172](../notes.d/NOTE-2172.md). A hypothesis, not a finding; the design to test it is
   [CASE-298](../cases.d/CASE-298.md). Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: CASE-298 — newly filed in this contribution -->
+<!-- pattern-ok-file: retired-citations CASE-298 — newly filed in this contribution -->
 
 # THEORY-2085: Identity learning may proceed in phases
 

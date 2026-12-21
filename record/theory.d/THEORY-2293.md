@@ -37,7 +37,7 @@ summary: >-
   corroborates [CLAIM-644](../claims.d/CLAIM-644.md) independently of the sceptics' school. Filed
   Proposed; the reading is the lead run's.
 ---
-<!-- inactive-ok-file: CLAIM-1017 CLAIM-644 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1017, CLAIM-644 — filed by the lead run of 2026-11-23 -->
 
 # THEORY-2293: Epigenetic trauma transmission evidence is thin
 

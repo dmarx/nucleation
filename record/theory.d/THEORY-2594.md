@@ -47,8 +47,8 @@ summary: >-
   patient (GY), with the perceptual-criterion rival set aside by
   parsimony.
 ---
-<!-- inactive-ok-file: CLAIM-643 THEORY-091 — Proposed; the claim this account corroborates and the account whose test case it removes -->
-<!-- inactive-ok-file: ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CLAIM-643, THEORY-091 — Proposed; the claim this account corroborates and the account whose test case it removes -->
+<!-- pattern-ok-file: retired-citations ARG-296 — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
 
 # THEORY-2594: Blindsight is degraded conscious vision
 

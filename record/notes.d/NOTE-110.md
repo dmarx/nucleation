@@ -30,7 +30,7 @@ summary: >-
   multi-field reading; Belot, on van Fraassen's view of interpretation,
   prefers to keep the others alive.
 ---
-<!-- inactive-ok-file: LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-110: Belot — Quantum states for primitive ontologists
 

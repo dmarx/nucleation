@@ -30,7 +30,7 @@ status_note: >-
   readership together, and report correlations rather than response
   distributions, so no ε can be computed from them.
 
-  On 2026-11-18: <!-- inactive-ok: CLAIM-638 — Proposed; filed since the
+  On 2026-11-18: <!-- pattern-ok: retired-citations CLAIM-638 — Proposed; filed since the
   note of 2026-10-29, cited as open --> Still no study of the order
   effects of different renderings of the same sources under one outcome
   correspondence fixed across items, which is what the defeat condition

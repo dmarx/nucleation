@@ -67,7 +67,7 @@ summary: >-
   edge: two interpretations are necessary for a one-dimensional reduction,
   not sufficient.
 ---
-<!-- inactive-ok-file: CLAIM-262 — Proposed; the owner's earlier statement this one corroborates in a construction, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-262 — Proposed; the owner's earlier statement this one corroborates in a construction, nothing here rests on it -->
 
 # CLAIM-453: Collective choice by drift diffusion
 

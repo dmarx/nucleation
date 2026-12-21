@@ -25,7 +25,7 @@ summary: >-
   granting. The conditional role of [CLAIM-552](../claims.d/CLAIM-552.md)'s table, "i grants j
   support when the conditions are met", is a grant's criterion.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070; named as the former word for conferral -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070; named as the former word for conferral -->
 
 # TERM-101: grant
 
@@ -60,7 +60,7 @@ intervening on the relation and seeing the conferral go.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U3–A5
 
-<!-- inactive-ok-file: CASE-434 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations CASE-434 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §2 (ChatGPT, 2026-11-28) cites this term correctly, a grant "requires a maintained relation mediating influence, rather than reflective endorsement", and offers the owner's reflex example (U3; [CASE-434](../cases.d/CASE-434.md)) as "a *standing grant of authority*": "Authority is, in a sense, already delegated." It then names the difficulty: "Not every causal coupling is necessarily a grant ... The framework needs to identify what distinguishes a maintained relation of authority from an ordinary causal mechanism. The reflex could serve as a boundary case."
 

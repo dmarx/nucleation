@@ -83,12 +83,12 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
 
-<!-- inactive-ok-file: THEORY-2166 — new; the reading of 2026-11-21 -->
-<!-- inactive-ok-file: ARG-134 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- pattern-ok-file: retired-citations THEORY-2166 — new; the reading of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations ARG-134 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
-<!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # CLAIM-812: Sloppiness and strata meet twice, part once
 

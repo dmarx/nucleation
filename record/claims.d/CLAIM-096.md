@@ -27,7 +27,7 @@ summary: >-
   Reciprocal agency (A271), the assistant's answer to [QUESTION-007](../questions.d/QUESTION-007.md).
   Deferred at the audit: it "requires independent moral argument".
 ---
-<!-- inactive-ok-file: CLAIM-016 QUESTION-007 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, QUESTION-007 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CLAIM-096: Interacting wills are a normative object
 

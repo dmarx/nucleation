@@ -33,8 +33,8 @@ summary: >-
   bifurcation runs on past birth through lactation ("postnatal
   pregnancy").
 ---
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven as a formal criterion; cited as a related account, not as an established result -->
 
 # NOTE-115: Meincke — A process view of pregnancy
 

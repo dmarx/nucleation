@@ -26,9 +26,9 @@ bears_on:
 - QUESTION-007
 - QUESTION-071
 ---
-<!-- inactive-ok-file: CLAIM-016 CLAIM-096 CLAIM-104 TERM-006 TERM-012 QUESTION-007 QUESTION-011 QUESTION-057 QUESTION-068 — Deferred; the line set aside on 2026-10-05, cited with its standing -->
-<!-- inactive-ok-file: ARG-030 — Proposed; the claims and the argument the summary reports, cited where it reports them -->
-<!-- inactive-ok-file: TERM-122 TERM-127 THEORY-029 THEORY-040 THEORY-054 THEORY-074 — Proposed; the terms and readings the summary names beside the line's entries -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, CLAIM-096, CLAIM-104, TERM-006, TERM-012, QUESTION-007, QUESTION-011, QUESTION-057, QUESTION-068 — Deferred; the line set aside on 2026-10-05, cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-030 — Proposed; the claims and the argument the summary reports, cited where it reports them -->
+<!-- pattern-ok-file: retired-citations TERM-122, TERM-127, THEORY-029, THEORY-040, THEORY-054, THEORY-074 — Proposed; the terms and readings the summary names beside the line's entries -->
 
 # EXEC-003: Authenticity
 

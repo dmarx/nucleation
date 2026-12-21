@@ -30,7 +30,7 @@ summary: >-
   illustration. Whether treating communication this way changes any
   verdict stays [THEORY-1278](THEORY-1278.md)'s question, Proposed.
 ---
-<!-- inactive-ok-file: THEORY-1278 — Proposed; the account this is split from, which holds whether the treatment changes a verdict -->
+<!-- pattern-ok-file: retired-citations THEORY-1278 — Proposed; the account this is split from, which holds whether the treatment changes a verdict -->
 
 # THEORY-1531: Communication as transduction dissolves scaling
 

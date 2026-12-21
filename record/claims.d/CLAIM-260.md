@@ -48,7 +48,7 @@ answers:
 bears_on:
 - QUESTION-074
 ---
-<!-- inactive-ok-file: CLAIM-059 — Proposed; the graded-fidelity and regimes claims, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-059 — Proposed; the graded-fidelity and regimes claims, cited as open -->
 
 # CLAIM-260: Approximate transports compose only conditionally
 

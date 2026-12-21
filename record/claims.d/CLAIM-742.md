@@ -72,9 +72,9 @@ summary: >-
   are credited below. "The grounds of correction are not exhausted by the
   grounds of blame" is A110 §12's compression of the owner's point.
 ---
-<!-- inactive-ok-file: TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: QUESTION-068 — Deferred; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- pattern-ok-file: retired-citations QUESTION-068 — Deferred; the record's nearest entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations THEORY-122, THEORY-147, THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-742: Blame and accountability are not the same
 
@@ -217,7 +217,7 @@ The claim corrects A110's attribution of attributability, answerability and acco
 No status changes.
 
 ## Note of 2026-11-18: Google's blameless postmortem, read: correction kept, blame withheld, by rule
-<!-- inactive-ok-file: THEORY-2000 — new; the reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-2000 — new; the reading filed on 2026-11-18 -->
 
 Lunney and Lueder 2016, the SRE chapter "Postmortem Culture", read ([THEORY-2000](../theory.d/THEORY-2000.md), corroborates). An organization's codified practice keeps correction, "effective preventive actions", while withholding blame: a postmortem "must focus on identifying the contributing causes of the incident without indicting any individual or team", and "Writing a postmortem is not punishment". The ground it gives is disclosure, not the agent's innocence: under blame "people will not bring issues to light for fear of punishment". That is a practice in which the grounds of correction are explicitly not the grounds of blame. It corroborates the claim as a practice that exists; it is not evidence that correction so grounded works.
 

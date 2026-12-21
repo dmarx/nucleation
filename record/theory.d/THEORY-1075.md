@@ -39,7 +39,7 @@ summary: >-
 bears_on:
 - QUESTION-280
 ---
-<!-- inactive-ok-file: THEORY-621 — Proposed; the RQM rule this rests on and the interpretive neighbour, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-621 — Proposed; the RQM rule this rests on and the interpretive neighbour, cited as open -->
 
 # THEORY-1075: Relative facts are only approximately stable
 

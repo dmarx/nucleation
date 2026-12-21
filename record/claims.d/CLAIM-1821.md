@@ -34,7 +34,7 @@ summary: >-
   2026-12-04, without instruction, after the turns on autonomy, intention
   and sovereignty. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1747 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1747 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1821: Intelligence can enlarge the regulatory burden it helps to carry, by making more competing inquiries recognizably valuable
 

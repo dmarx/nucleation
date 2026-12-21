@@ -49,8 +49,8 @@ summary: >-
   Nucleation program." Proposed: a definition and an organizing thesis,
   with the study [CASE-187](../cases.d/CASE-187.md) as its test.
 ---
-<!-- inactive-ok-file: CASE-384 CLAIM-991 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-519 TERM-086 — Proposed or Open; the premises and question this joins, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-384, CLAIM-991 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-519, TERM-086 — Proposed or Open; the premises and question this joins, cited as open -->
 <!-- ref::uses-file: TERM-086 — the title's "further achievements", producing, maintaining and revising world-modeling capabilities, are TERM-086's organizational achievement as episode, maintained capacity and its reproduction -->
 
 # CLAIM-514: World-modeling as a family of capabilities

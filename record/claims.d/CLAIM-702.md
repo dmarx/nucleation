@@ -61,7 +61,7 @@ summary: >-
   [CLAIM-700](CLAIM-700.md)'s loop needs. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 
 # CLAIM-702: Hidden compensation splits credit from blame
 
@@ -118,7 +118,7 @@ invisibility. Kept apart, each link can be looked for where it occurs.
 - **That anyone intends it.**
 
 ## Note of 2026-11-18: Cook, read: prevention seen only after it lapses
-<!-- inactive-ok-file: THEORY-1998 — new; the reading filed on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations THEORY-1998 — new; the reading filed on 2026-11-18 -->
 
 Cook 1998/2000, read ([THEORY-1998](../theory.d/THEORY-1998.md), corroborates). The claim's first half has a statement in safety science. Complex systems run "because people can make it function, despite the presence of many flaws" (point 5); "People continuously create safety", in activities that are "for the most part, part of normal operations and superficially straightforward" (point 17); and "Outsiders rarely acknowledge the duality of this role. In non-accident filled times, the production role is emphasized. After accidents, the defense against failure role is emphasized" (point 9). That is prevention leaving little trace while its lapse is seen. Cook says nothing about the organization being credited with what the compensation produced, so the claim's second half, credit and blame by different principles, is not supported. Argued, not shown by data.
 

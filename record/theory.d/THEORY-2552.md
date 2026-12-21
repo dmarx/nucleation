@@ -47,7 +47,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2552: Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment
 
@@ -104,4 +104,4 @@ is functional, not a claim that AIs will have motives.
 
 Rivals [THEORY-2561](THEORY-2561.md) (Drexler). Both take AI development to be under selection. Hendrycks has competition favour selfish, unconstrained agents; Drexler has selection for "perceived value" favour what serves and pleases humans, "more similar to domestic animal breeding than to evolution in wild environments". Both cannot be right about the default direction; [QUESTION-584](../questions.d/QUESTION-584.md) asks which holds under market competition. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

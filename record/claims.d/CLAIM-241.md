@@ -44,11 +44,11 @@ summary: >-
   whether a defeasible standard re-opens the horn [CLAIM-217](CLAIM-217.md) closed.
   It does not say uptake is not a standard.
 ---
-<!-- inactive-ok-file: CLAIM-255 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
-<!-- inactive-ok-file: CLAIM-217 — Proposed; the claim this objection is to, open -->
-<!-- inactive-ok-file: CLAIM-215 — Proposed; the ontological thesis split out at A240, cited because its qualification states this objection's position -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; open, cited as the premise of partial constitution the inference starts from -->
-<!-- inactive-ok-file: CLAIM-206 CLAIM-204 — Proposed; the objection CLAIM-217 answers and the revised October thesis, open, cited in "Where it stands" -->
+<!-- pattern-ok-file: retired-citations CLAIM-255 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-217 — Proposed; the claim this objection is to, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-215 — Proposed; the ontological thesis split out at A240, cited because its qualification states this objection's position -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; open, cited as the premise of partial constitution the inference starts from -->
+<!-- pattern-ok-file: retired-citations CLAIM-206, CLAIM-204 — Proposed; the objection CLAIM-217 answers and the revised October thesis, open, cited in "Where it stands" -->
 
 # CLAIM-241: Uptake a standard, not the criterion
 

@@ -47,8 +47,8 @@ summary: >-
 bounds:
 - CLAIM-174
 ---
-<!-- inactive-ok-file: CLAIM-174 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-170 THEORY-071 THEORY-232 — Proposed; the claims and accounts this bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-174 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, THEORY-071, THEORY-232 — Proposed; the claims and accounts this bears on, open -->
 
 # THEORY-249: Agency is decidable only to a reference frame
 

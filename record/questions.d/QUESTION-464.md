@@ -43,8 +43,8 @@ summary: >-
   parameter, so it is filed as the question of what fixes it. The term is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-121 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
-<!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-121 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 
 # QUESTION-464: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted?
 
@@ -92,7 +92,7 @@ technique a more precise foundation".
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U9–A16, U10–A17)
 
-<!-- inactive-ok-file: CLAIM-1445 CLAIM-661 — Proposed; filed from the exchange of 2026-11-26 and a held claim it is set beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1445, CLAIM-661 — Proposed; filed from the exchange of 2026-11-26 and a held claim it is set beside -->
 
 A17 §13 cites this question as "an especially relevant open question already in the record" and states it accurately. It narrows what an answer can be, given that purposes can be constituted by the organization ([CLAIM-1445](../claims.d/CLAIM-1445.md), A's):
 

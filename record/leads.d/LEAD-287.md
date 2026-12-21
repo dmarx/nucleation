@@ -21,7 +21,7 @@ summary: >-
   Filed with [CLAIM-1435](../claims.d/CLAIM-1435.md) on 2026-11-26, which has no outside evidence: [CASE-052](../cases.d/CASE-052.md) is a pairwise collapse, not a cycle. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1435 — new or Proposed; the entries this lead would advance and the works it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1435 — new or Proposed; the entries this lead would advance and the works it names -->
 
 # LEAD-287: Find a documented case of a contextual self: three audiences meeting pairwise
 

@@ -38,7 +38,7 @@ summary: >-
   to "not indicative": on a theoretically equivalent reading, its
   "emergent gravity" "cannot be understood as ontological emergence".
 ---
-<!-- inactive-ok-file: THEORY-690 — Proposed; named as a contrasting emergence account and as the same book's companion account, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-690 — Proposed; named as a contrasting emergence account and as the same book's companion account, not leaned on -->
 
 # THEORY-459: Exact duality excludes ontological emergence
 

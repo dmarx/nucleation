@@ -41,7 +41,7 @@ summary: >-
   sets, proved. Checked on 30 random models. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-327 CLAIM-893 — new; the study whose regime this varies and the claim under the primary declaration -->
+<!-- pattern-ok-file: retired-citations CASE-327, CLAIM-893 — new; the study whose regime this varies and the claim under the primary declaration -->
 
 # CLAIM-894: Own-future target leaves three conditions
 

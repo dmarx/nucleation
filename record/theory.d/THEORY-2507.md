@@ -82,7 +82,7 @@ over to [CLAIM-516](../claims.d/CLAIM-516.md)'s production graph is a translatio
 to justify.
 
 ## Note of 2026-12-08: Angeli, De Leenheer and Sontag, read
-<!-- inactive-ok-block: THEORY-2587 CLAIM-1969 — Proposed or new; the account filed from the reading, and the claim that applies it -->
+<!-- pattern-ok-block: retired-citations THEORY-2587, CLAIM-1969 — Proposed or new; the account filed from the reading, and the claim that applies it -->
 
 Read in full from the arXiv preprint ([NOTE-2536](../notes.d/NOTE-2536.md)). The account is
 confirmed in substance and its `promote_when` is met: Theorem 2 is a

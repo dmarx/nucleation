@@ -16,7 +16,7 @@ summary: >-
   return channel. This asks whether continuity can be lost with nothing deleted,
   because reconstructing it costs too much.
 ---
-<!-- inactive-ok-file: CLAIM-191 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-191 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-099: Can a sequence of restatements keep an argument's history recoverable in principle while making it infeasible to reconstruct?
 

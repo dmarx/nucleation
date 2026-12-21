@@ -39,7 +39,7 @@ summary: >-
   them, and [CLAIM-327](../claims.d/CLAIM-327.md) already locates a collective in a variable members
   read from the past.
 ---
-<!-- inactive-ok-file: CLAIM-157 CLAIM-327 THEORY-257 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-257 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # QUESTION-222: Beyond the scalar linear Gaussian case and the deterministic case of a fast, contracting eliminated variable, when a coarse variable's reduced dynamics carry memory of the eliminated variables, does it admit a finite-dimensional Markovian augmentation whose prediction error is bounded in terms of the eliminated dynamics, and is a level whose history, not its present state, does the predicting still a level?
 
 ## Why it is a question
@@ -158,7 +158,7 @@ spectrum, and the ruling on levels.
 
 ## Note of 2026-10-26: history against state, in finite chains
 
-<!-- inactive-ok-file: CASE-164 — Proposed; the 192-state construction filed 2026-10-26, cited as bearing on the question, not as answering it -->
+<!-- pattern-ok-file: retired-citations CASE-164 — Proposed; the 192-state construction filed 2026-10-26, cited as bearing on the question, not as answering it -->
 
 Three results from the Perspective Population Lab:
 
@@ -200,7 +200,7 @@ from the side of the block criterion, and neither question is a part of
 the other.
 
 ## Note of 2026-11-22: vector coarse variables and a truncation bound, linear Gaussian VAR(1)
-<!-- inactive-ok-file: CASE-349 CLAIM-925 — new; filed from LEAD-084 -->
+<!-- pattern-ok-file: retired-citations CASE-349, CLAIM-925 — new; filed from LEAD-084 -->
 
 [LEAD-084](../leads.d/LEAD-084.md) worked the linear Gaussian VAR(1) with a coarse variable Y = LX
 of any dimension m, observed without noise. [CLAIM-925](../claims.d/CLAIM-925.md) (demonstrated,

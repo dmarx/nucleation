@@ -61,8 +61,8 @@ summary: >-
   governs the arrangement. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-876 — new; the rival reading, filed with this one for LEAD-131 -->
-<!-- inactive-ok-file: TERM-063 ARG-114 — Proposed; the claim whose bearer is fixed here and its neighbours, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-876 — new; the rival reading, filed with this one for LEAD-131 -->
+<!-- pattern-ok-file: retired-citations TERM-063, ARG-114 — Proposed; the claim whose bearer is fixed here and its neighbours, cited with their standing -->
 
 # CLAIM-877: Answerability duty is the institution's own
 

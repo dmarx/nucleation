@@ -49,8 +49,8 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-391 — filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: THEORY-817 — Proposed; cited as an account this claim does not touch -->
+<!-- pattern-ok-file: retired-citations CASE-391 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-817 — Proposed; cited as an account this claim does not touch -->
 
 # CLAIM-1123: With feedback, nostalgia can be negative
 

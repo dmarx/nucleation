@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-300
 ---
-<!-- inactive-ok-file: CLAIM-494 — Proposed or Unavailable; the claims and works this reading bears on or cites, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-494 — Proposed or Unavailable; the claims and works this reading bears on or cites, named, not leaned on -->
 
 # THEORY-1624: Psychological altruism is not yet established
 

@@ -74,10 +74,10 @@ summary: >-
 bears_on:
 - QUESTION-075
 ---
-<!-- inactive-ok-file: CLAIM-128 — Proposed; open, and cited as the relativity thesis this reconciles, not as settled -->
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses whose conditions it bears on, cited as they stood -->
-<!-- inactive-ok-file: CLAIM-244 — Proposed; the objection this entry answers, left open until the owner decides on the revised theses -->
-<!-- inactive-ok-file: CLAIM-220 CLAIM-204 — Proposed; the record's revised theses of 2026-10-10, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-128 — Proposed; open, and cited as the relativity thesis this reconciles, not as settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses whose conditions it bears on, cited as they stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-244 — Proposed; the objection this entry answers, left open until the owner decides on the revised theses -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-204 — Proposed; the record's revised theses of 2026-10-10, open -->
 
 # CLAIM-240: Holistic judgement as default-task fidelity
 

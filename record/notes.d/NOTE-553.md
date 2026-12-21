@@ -31,8 +31,8 @@ summary: >-
   individual commitments.
 ---
 
-<!-- inactive-ok-file: THEORY-057 — Proposed; the record's constructionist account of emotion categories, named for contrast -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; the record's account of composed and decomposed minds, named as the nearest THEORY -->
+<!-- pattern-ok-file: retired-citations THEORY-057 — Proposed; the record's constructionist account of emotion categories, named for contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; the record's account of composed and decomposed minds, named as the nearest THEORY -->
 
 # NOTE-553: Huebner — Genuinely collective emotions
 

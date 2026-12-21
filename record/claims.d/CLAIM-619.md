@@ -96,8 +96,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-1824 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: TERM-118 — filed from the same exchange, Proposed; the term it is stated in, A's companion thesis and the owner's question and claim -->
+<!-- pattern-ok-file: retired-citations THEORY-1824 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations TERM-118 — filed from the same exchange, Proposed; the term it is stated in, A's companion thesis and the owner's question and claim -->
 
 # CLAIM-619: Suppressed challenge reads as success
 
@@ -228,6 +228,6 @@ and 2 are the next reading. No status change.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
-<!-- inactive-ok-file: CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §2 (ChatGPT) cites this claim accurately, "organizations that respond to credible challenges by diminishing the capacity for future challenge", and offers psychological safety research as "a plausible, empirically investigable mechanism through which such self-immunization can occur", with the self-immunizing organization in whose sequence "The communicator is penalized", "Subsequent failures remain unreported", "Existing governance appears increasingly successful". A16 §8's "The organization can effectively transform a communication *about a problem* into a problem *about the communicator*" is this claim's "classifying the challenge as the problem", which A reads as a cross-level translation of the communication's significance (A16 §8's table of receiving interpretations). The exchange adds two entries beside it: [CLAIM-1553](CLAIM-1553.md), that a response's effect on the problem and its effect on future reporting are separate, so an organization can act on every report and still be this claim's; and [CLAIM-1544](CLAIM-1544.md), the counting identity under "absence reads as success". The mechanism A cites is registered, unread ([LIT-3333](../literature.d/LIT-3333.md), [LIT-3338](../literature.d/LIT-3338.md), [LIT-3344](../literature.d/LIT-3344.md)). The reading is the assistant's (Claude, in this session). No status change.

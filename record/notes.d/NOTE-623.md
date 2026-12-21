@@ -31,7 +31,7 @@ summary: >-
   multimaximality, characterized by adjacent pairs (Theorem II.3).
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; cited for what this reading adds to it -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading adds to it -->
 
 # NOTE-623: Probabilistic Foundations of Contextuality
 

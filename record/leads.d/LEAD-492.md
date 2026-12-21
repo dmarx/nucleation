@@ -41,8 +41,8 @@ summary: >-
   is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1976 — Proposed; the claim the readings test -->
-<!-- inactive-ok-file: CASE-486 — Proposed; domestication transforms the capacities of the domesticated -->
+<!-- pattern-ok-file: retired-citations CLAIM-1976 — Proposed; the claim the readings test -->
+<!-- pattern-ok-file: retired-citations CASE-486 — Proposed; domestication transforms the capacities of the domesticated -->
 
 # LEAD-492: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it
 

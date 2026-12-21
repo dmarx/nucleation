@@ -53,8 +53,8 @@ summary: >-
   is the owner's; the evidence relayed is the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: THEORY-2174 CLAIM-855 CLAIM-856 ARG-174 ARG-173 — Proposed or new; the readings of 2026-11-22 and the rival readings filed from them -->
-<!-- inactive-ok-file: THEORY-2162 ARG-162 TERM-143 — Proposed or new; the reading, its argument, its test and the term it uses -->
+<!-- pattern-ok-file: retired-citations THEORY-2174, CLAIM-855, CLAIM-856, ARG-174, ARG-173 — Proposed or new; the readings of 2026-11-22 and the rival readings filed from them -->
+<!-- pattern-ok-file: retired-citations THEORY-2162, ARG-162, TERM-143 — Proposed or new; the reading, its argument, its test and the term it uses -->
 
 # CLAIM-854: Discrimination peaks in a truncated band
 

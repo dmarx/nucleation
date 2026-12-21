@@ -48,7 +48,7 @@ summary: >-
 corroborates:
 - CLAIM-404
 ---
-<!-- inactive-ok-file: THEORY-838 — Proposed; the causal hypothesis these correlations are offered for, filed beside this one -->
+<!-- pattern-ok-file: retired-citations THEORY-838 — Proposed; the causal hypothesis these correlations are offered for, filed beside this one -->
 
 # THEORY-842: Voters' issue emphasis tracks news emphasis
 

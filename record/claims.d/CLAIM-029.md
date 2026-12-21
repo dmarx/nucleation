@@ -62,8 +62,8 @@ summary: >-
 complements:
 - CLAIM-543
 ---
-<!-- inactive-ok-file: THEORY-490 — Proposed; the role-play framing's statement, a ground of this Proposed claim, cited as open -->
-<!-- inactive-ok-file: THEORY-251 — Proposed; filed today, cited as a qualification of the defeater, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-490 — Proposed; the role-play framing's statement, a ground of this Proposed claim, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-251 — Proposed; filed today, cited as a qualification of the defeater, not leaned on -->
 
 # CLAIM-029: A model's response is a pragmatic frame
 

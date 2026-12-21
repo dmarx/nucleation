@@ -36,8 +36,8 @@ summary: >-
   fact-and-requirement reading of the two modes in [CLAIM-949](../claims.d/CLAIM-949.md), which
   [ARG-247](../arguments.d/ARG-247.md) narrows. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: CLAIM-949 — Proposed; the claim this reading bears on -->
-<!-- inactive-ok-file: ARG-247 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-949 — Proposed; the claim this reading bears on -->
+<!-- pattern-ok-file: retired-citations ARG-247 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 
 # THEORY-2310: Bidirectional typing splits checking and synthesis
 

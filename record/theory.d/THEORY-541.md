@@ -39,7 +39,7 @@ summary: >-
   domain's relevant relations, and the symbol-grounding objection to SME
   applies to it equally. Nothing is measured in either text.
 ---
-<!-- inactive-ok-file: THEORY-454 — Proposed; neighbouring accounts of representation and of perception, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-454 — Proposed; neighbouring accounts of representation and of perception, named in Connections, not leaned on -->
 
 # THEORY-541: Hand-built representations give away the answer
 

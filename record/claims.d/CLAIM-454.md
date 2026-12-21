@@ -89,8 +89,8 @@ summary: >-
   ever one feature's carriers. It says the allocation underdetermines the
   perspective.
 ---
-<!-- inactive-ok-file: CLAIM-367 — Proposed; cited for where the governance of training lies, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-1011 THEORY-1014 — Rejected and Proposed; circuits readings cited as hypotheses, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; cited for where the governance of training lies, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-1011, THEORY-1014 — Rejected and Proposed; circuits readings cited as hypotheses, not leaned on -->
 
 # CLAIM-454: A recovered mode is not a perspective
 

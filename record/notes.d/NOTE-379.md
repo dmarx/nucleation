@@ -32,7 +32,7 @@ summary: >-
   without verificationism: the two readings compress and predict equally,
   so neither better describes the pattern.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; named as accounts the reading may bear on, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts the reading may bear on, not leaned on -->
 
 # NOTE-379: Taylor — Consciousness interpreted
 

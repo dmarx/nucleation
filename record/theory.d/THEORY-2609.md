@@ -53,7 +53,7 @@ summary: >-
   state". Scarantino states it as the currently dominant notion and cites
   his own earlier work (2013) for it; he does not argue it here.
 ---
-<!-- inactive-ok-file: CLAIM-1437 ARG-314 — Proposed or new; the claim this reading corroborates and the support judgement for it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1437, ARG-314 — Proposed or new; the claim this reading corroborates and the support judgement for it -->
 
 # THEORY-2609: Communication is information transfer designed to influence, by intention or by selection
 

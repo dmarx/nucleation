@@ -45,7 +45,7 @@ corroborates:
 bears_on:
 - QUESTION-285
 ---
-<!-- inactive-ok-file: THEORY-621 — Proposed; the earlier statement, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-621 — Proposed; the earlier statement, cited as open -->
 
 # THEORY-1093: Perspectives belong to commutative subalgebras
 

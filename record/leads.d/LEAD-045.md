@@ -59,7 +59,7 @@ changes separate the gradient-flow steps from the Domino steps, answering
 
 ## Note of 2026-11-22: carried out, except the hierarchical task
 
-<!-- inactive-ok-file: CASE-319 CLAIM-883 CLAIM-882 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-319, CLAIM-883, CLAIM-882 — new; the study and claims of LEAD-045, filed 2026-11-22 -->
 
 Done on 2026-11-22 (scratch/studies/lead-045/, with tests): the derivation
 for sign descent ([CLAIM-883](../claims.d/CLAIM-883.md): the delayed onset of each weaker

@@ -59,7 +59,7 @@ summary: >-
   (ChatGPT, at A75 of the exchange "Branch · Branch · Propose Executive
   Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-747 — Proposed; the held claim that options are not a neutral baseline -->
+<!-- pattern-ok-file: retired-citations CLAIM-747 — Proposed; the held claim that options are not a neutral baseline -->
 
 # CLAIM-1646: A trade-off that holds over every affordable option can be an artefact of scarcity, and the options in view cannot tell
 

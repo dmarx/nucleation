@@ -30,8 +30,8 @@ summary: >-
   decomposition, so it is immune to the pure shift term but not to the
   weighting. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2428 THEORY-2436 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1746 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations THEORY-2428, THEORY-2436 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1746 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # TERM-226: developmental acquisition function
 

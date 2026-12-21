@@ -55,7 +55,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1532 CLAIM-1542 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- pattern-ok-file: retired-citations CLAIM-1532, CLAIM-1542, TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # DISTINCTION-009: Quality assurance decides what is available; curation favours some of what is available
 

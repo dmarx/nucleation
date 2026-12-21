@@ -37,7 +37,7 @@ summary: >-
   those assumptions, or how well the noise scale predicts the measured
   critical batch, which is [THEORY-033](THEORY-033.md).
 ---
-<!-- inactive-ok-file: THEORY-033 — Proposed; the measured account this derivation was split from, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-033 — Proposed; the measured account this derivation was split from, not leaned on -->
 
 # THEORY-735: Batch size trades steps against examples
 

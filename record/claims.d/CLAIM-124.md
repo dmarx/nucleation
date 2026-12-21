@@ -34,7 +34,7 @@ summary: >-
 ---
 <!-- ref::uses-file: TERM-002 — stated in "communicative object, as a compatible family of local sections", the definition current when this claim was written; it has since been superseded -->
 <!-- ref::uses-file: TERM-015 — stated in "fidelity, as graded, directed transport distortion"; the body names the term only inside quotations of its source, which are not altered (ADR-038) -->
-<!-- inactive-ok-file: CLAIM-026 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-026 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # CLAIM-124: Translation transports local constraint structures
 

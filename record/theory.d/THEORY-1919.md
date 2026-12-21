@@ -27,7 +27,7 @@ corroborates:
 bears_on:
 - QUESTION-070
 ---
-<!-- inactive-ok-file: CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1919: No test settles how coercion affects blame
 
 ## Source

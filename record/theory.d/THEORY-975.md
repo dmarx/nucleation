@@ -54,7 +54,7 @@ bears_on:
 - QUESTION-039
 - QUESTION-275
 ---
-<!-- inactive-ok-file: THEORY-967 — Proposed; the companion account from the same reading, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-967 — Proposed; the companion account from the same reading, cited as open -->
 # THEORY-975: Head learning coefficients cluster by function
 
 ## Source

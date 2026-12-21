@@ -24,9 +24,9 @@ summary: >-
   relational — and how preservation can be measured rather than
   asserted.
 ---
-<!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; named as the answers those restatements replaced -->
-<!-- inactive-ok-file: CLAIM-220 CLAIM-204 — Proposed; the answers the record holds open, not settled -->
-<!-- inactive-ok-file: THEORY-226 — Proposed; a measured case held for this question, which it does not answer -->
+<!-- pattern-ok-file: retired-citations CLAIM-115, CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; named as the answers those restatements replaced -->
+<!-- pattern-ok-file: retired-citations CLAIM-220, CLAIM-204 — Proposed; the answers the record holds open, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-226 — Proposed; a measured case held for this question, which it does not answer -->
 
 # QUESTION-002: What survives when an utterance is translated, retold or rendered in another medium?
 

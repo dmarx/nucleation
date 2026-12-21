@@ -43,7 +43,7 @@ summary: >-
   mechanical specimen; its organizational reading is an analogy.
   Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-207 — Proposed; the entries filed beside it on 2026-11-05, cited as filed, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-207 — Proposed; the entries filed beside it on 2026-11-05, cited as filed, nothing here rests on their being settled -->
 
 # CASE-204: A positively curved origami vertex
 

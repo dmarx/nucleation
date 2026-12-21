@@ -45,7 +45,7 @@ summary: >-
   say what that is, beyond a footnote allowing integration outside the
   nervous system, and it names no dynamical criterion.
 ---
-<!-- inactive-ok-file: THEORY-2229 — Proposed; a reading this account is a parallel to, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2229 — Proposed; a reading this account is a parallel to, named and not leaned on -->
 
 # THEORY-2626: Hurley (1994) holds that whether conscious states are co-conscious cannot be settled from the contents of consciousness alone
 

@@ -77,7 +77,7 @@ summary: >-
   three sources of change (evidence, transient computation, parameters).
   The manuscript §5 keeps it in two sentences.
 ---
-<!-- inactive-ok-file: THEORY-2007 THEORY-2023 THEORY-2037 THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2007, THEORY-2023, THEORY-2037, THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-118: Context and interpreter are separate sources
 

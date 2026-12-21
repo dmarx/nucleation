@@ -62,7 +62,7 @@ summary: >-
   not, because some satisfiable demands go unmet through the allocation of influence. Untested; A39's case study 2 on
   [CASE-099](../cases.d/CASE-099.md) would test it.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- ref::uses-file: TERM-060 — "governance-induced frustration", demands an admissible update would meet left unmet because of how influence is allocated, is TERM-060's frustration under the organization's governance -->
 
 # CLAIM-500: Governance-induced frustration is not idle

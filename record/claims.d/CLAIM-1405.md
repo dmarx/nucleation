@@ -46,7 +46,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1258 CLAIM-1424 CLAIM-1392 — Proposed or new; the claims it rests on, and the claims and term it ties to -->
+<!-- pattern-ok-file: retired-citations CLAIM-1258, CLAIM-1424, CLAIM-1392 — Proposed or new; the claims it rests on, and the claims and term it ties to -->
 
 # CLAIM-1405: Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it
 

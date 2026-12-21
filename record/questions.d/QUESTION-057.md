@@ -18,8 +18,8 @@ summary: >-
   [THEORY-074](../theory.d/THEORY-074.md) answers it in part; the body gives each one's limit. Deferred
   with its line.
 ---
-<!-- inactive-ok-file: CLAIM-016 — Deferred; the ownership claim on the set-aside authenticity line -->
-<!-- inactive-ok-file: QUESTION-011 — Deferred; the ownership question on the set-aside authenticity line -->
+<!-- pattern-ok-file: retired-citations CLAIM-016 — Deferred; the ownership claim on the set-aside authenticity line -->
+<!-- pattern-ok-file: retired-citations QUESTION-011 — Deferred; the ownership question on the set-aside authenticity line -->
 
 # QUESTION-057: Can the integration that marks a will-organization as the agent's own be detected apart from the agent's own avowal that her commitments are hers?
 

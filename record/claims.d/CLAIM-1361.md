@@ -43,8 +43,8 @@ summary: >-
   test it. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-334 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-176 CLAIM-1365 — Proposed; held and filed claims cited -->
+<!-- pattern-ok-file: retired-citations ARG-334 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-176, CLAIM-1365 — Proposed; held and filed claims cited -->
 
 # CLAIM-1361: Most new entries are short-lived, by hypothesis
 

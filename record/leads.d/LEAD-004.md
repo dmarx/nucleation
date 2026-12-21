@@ -28,7 +28,7 @@ summary: >-
   ChatGPT's inquiry experiment (A80), filed as a dated note on [CLAIM-754](../claims.d/CLAIM-754.md):
   the test of the inquiry frontier moving apart from the operational one.
 ---
-<!-- inactive-ok-file: TERM-233 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-233 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-004: Test whether acquired organization changes which probes a learner can afford or chooses to make: random, uncertainty, information-gain, expected-free-energy and cost-aware probe selection after the environment changes, with a forced-probe condition separating inquiry failure from inference failure
 
@@ -45,7 +45,7 @@ A task-composition setting, found in prior work or built ([LEAD-006](LEAD-006.md
 with the same present competence.
 
 ## Note of 2026-11-19: the task-composition readings, read
-<!-- inactive-ok-file: THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2092 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 He and colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) give a concrete pair of learners with
 similar present competence (a grokked and a shortcut model) whose later

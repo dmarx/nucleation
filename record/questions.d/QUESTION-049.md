@@ -24,7 +24,7 @@ summary: >-
   shaping the institution, whether or not it has a mind. It bears on
   whether a pattern of coordination is an additional agent ([QUESTION-009](QUESTION-009.md)).
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question this one refines -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question this one refines -->
 
 # QUESTION-049: When a corporation is said to know or intend something no member does, is the attribution tracking a mind the corporation has, or shaping the corporation to meet it?
 

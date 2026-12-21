@@ -59,7 +59,7 @@ summary: >-
 bounds:
 - CLAIM-383
 ---
-<!-- inactive-ok-file: THEORY-325 — Proposed; companion accounts filed from the same readings -->
+<!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; companion accounts filed from the same readings -->
 
 # THEORY-323: Non-normal systems hold variance spectra miss
 

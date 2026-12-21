@@ -102,9 +102,9 @@ complements:
 - CLAIM-496
 - CLAIM-525
 ---
-<!-- inactive-ok-file: CLAIM-944 TERM-150 — new, filed by LEAD-100 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-944, TERM-150 — new, filed by LEAD-100 on 2026-11-22 -->
 <!-- ref::uses-file: TERM-028 — stated in "fidelity, as inferential sufficiency", which the claim restates through Blackwell's order of experiments; the body names fidelity only in its prior-art comparison -->
-<!-- inactive-ok-file: CLAIM-212 — Proposed; the record's replies that scope this claim's restated condition, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-212 — Proposed; the record's replies that scope this claim's restated condition, cited as open -->
 
 # CLAIM-050: Blackwell order bounds report fidelity
 

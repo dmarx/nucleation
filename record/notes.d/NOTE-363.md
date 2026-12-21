@@ -24,7 +24,7 @@ summary: >-
   matters. He closes on brains as open-ended controllers and persons as
   forensic, not biological, items.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
 
 # NOTE-363: Clark — Intrinsic content, active memory and the extended mind
 

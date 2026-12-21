@@ -29,7 +29,7 @@ summary: >-
   names the question of manipulation without intent, including by a
   selecting algorithm, as open and lists five possible answers.
 ---
-<!-- inactive-ok-file: THEORY-040 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
 
 # NOTE-744: Noggle — The Ethics of Manipulation
 

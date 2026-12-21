@@ -63,7 +63,7 @@ bears_on:
 bounds:
 - CLAIM-258
 ---
-<!-- inactive-ok-file: CLAIM-258 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
 
 
 # THEORY-161: Semantic rate–distortion is indirect source coding

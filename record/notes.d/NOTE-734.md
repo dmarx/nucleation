@@ -23,7 +23,7 @@ summary: >-
   Manner. Grice flags the second Quantity maxim as disputable, defers
   Relation, and calls the information-exchange framing too narrow.
 ---
-<!-- inactive-ok-file: CLAIM-221 — Proposed or Open; the objection, claim and question this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-221 — Proposed or Open; the objection, claim and question this reading bears on, open -->
 
 # NOTE-734: Grice — Logic and Conversation
 

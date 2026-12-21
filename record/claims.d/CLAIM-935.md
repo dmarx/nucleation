@@ -37,7 +37,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2247 THEORY-2248 THEORY-2252 — Proposed; the readings this claim rests on, filed with it -->
+<!-- pattern-ok-file: retired-citations THEORY-2247, THEORY-2248, THEORY-2252 — Proposed; the readings this claim rests on, filed with it -->
 
 # CLAIM-935: XY minimization can report false obstructions
 

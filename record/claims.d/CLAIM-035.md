@@ -37,8 +37,8 @@ summary: >-
 complements:
 - CLAIM-144
 ---
-<!-- inactive-ok-file: CLAIM-004 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: ARG-004 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-004 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations ARG-004 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CLAIM-035: Non-invertible translation, negotiated invariants
 

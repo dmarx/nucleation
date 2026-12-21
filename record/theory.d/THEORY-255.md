@@ -63,8 +63,8 @@ summary: >-
 bears_on:
 - QUESTION-156
 ---
-<!-- inactive-ok-file: THEORY-807 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: CLAIM-119 THEORY-013 — Proposed; the claims and account this bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-807 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-119, THEORY-013 — Proposed; the claims and account this bears on, named and not leaned on -->
 
 # THEORY-255: Meet and join can't overextend concepts
 

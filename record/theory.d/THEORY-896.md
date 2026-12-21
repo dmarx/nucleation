@@ -72,7 +72,7 @@ corroborates:
 bears_on:
 - QUESTION-354
 ---
-<!-- inactive-ok-file: TERM-076 — Proposed or draft; the term and claims this result bears on, and the cardinal decomposition filed with it -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed or draft; the term and claims this result bears on, and the cardinal decomposition filed with it -->
 
 # THEORY-896: Finite improvement iff ordinal potential exists
 

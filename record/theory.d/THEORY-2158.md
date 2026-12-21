@@ -44,7 +44,7 @@ summary: >-
   ([ARG-146](../arguments.d/ARG-146.md)). Its edge is the undriven system's stability edge, and its
   sweep is input scaling. Proposed until the theorems are confirmed.
 ---
-<!-- inactive-ok-file: ARG-128 ARG-146 — Proposed; the claims that use this reading, and the arguments of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations ARG-128, ARG-146 — Proposed; the claims that use this reading, and the arguments of 2026-11-21 -->
 
 # THEORY-2158: Reservoir capacity sums to at most N
 

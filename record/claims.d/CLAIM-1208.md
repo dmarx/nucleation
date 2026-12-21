@@ -48,7 +48,7 @@ summary: >-
   are a case on the proof-relevant side. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2307 CLAIM-949 — Proposed or Skimmed; the reading this rests on and the entries it is stated against -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, CLAIM-949 — Proposed or Skimmed; the reading this rests on and the entries it is stated against -->
 
 # CLAIM-1208: Proof relevance turns on later use of evidence
 
@@ -94,6 +94,6 @@ passing, "A true", and there it is not.
   projection rule and the reals; the generalization is the filer's.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U15–A29), use-relative fidelity
-<!-- inactive-ok-file: CLAIM-1365 TERM-182 — Proposed; filed from the same exchange on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1365, TERM-182 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A27 §1 cites this claim correctly for consolidation: "Evidence can be condensed when subsequent reasoning does not depend on the discarded construction." A29 §11 generalizes it: "Some later operations depend on the construction establishing a result. Others depend only on the result. The former require more fidelity than the latter. This gives us a potential theory of use-relative representational fidelity." Fidelity is the third of the separate dimensions A proposes ([CLAIM-1365](CLAIM-1365.md)), and this claim is its formal case: a finding may be kept proof-irrelevantly, as "A true", exactly where nothing later uses its evidence. A29 §9's slices (explanatory, justificatory, correction, developmental, historical; [TERM-182](../terms.d/TERM-182.md)) are families of later uses, so a finding can be proof-relevant for one slice and not another. An application; no edge. The note is the assistant's (Claude, in this session). No status change.

@@ -76,7 +76,7 @@ summary: >-
   words at the owner's review. The wording is A's, sharpened by the reader; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- ref::uses-file: TERM-060 — "grants can be jointly frustrated" when no attainable arrangement meets every ordered pair's acceptance relation is TERM-060's frustration -->
 
 # CLAIM-552: Tolerances are directed

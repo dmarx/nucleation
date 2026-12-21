@@ -29,8 +29,8 @@ summary: >-
   active healer, not a witness. A practitioner's essay; its evidence is
   clinical experience.
 ---
-<!-- inactive-ok-file: THEORY-044 — Proposed; named in Bearing on the record -->
-<!-- inactive-ok-file: THEORY-051 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; named in Bearing on the record -->
+<!-- pattern-ok-file: retired-citations THEORY-051 — Proposed; named in Bearing on the record -->
 
 # NOTE-453: Evolution of the Internal Family Systems Model
 

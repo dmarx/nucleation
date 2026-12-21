@@ -39,7 +39,7 @@ summary: >-
   [QUESTION-035](../questions.d/QUESTION-035.md), [CLAIM-157](../claims.d/CLAIM-157.md) and [CASE-045](../cases.d/CASE-045.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-037: Measure the dancing couple: is the pair a gap-isolated block during the dance and not after it, with direction, compensation and the time-lagged form of the block criterion
 

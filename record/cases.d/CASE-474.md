@@ -40,7 +40,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1736 — Proposed; the claim the practical-scale result bears on, named in prose -->
+<!-- pattern-ok-file: retired-citations CLAIM-1736 — Proposed; the claim the practical-scale result bears on, named in prose -->
 
 # CASE-474: Numeric check of the reusable-holdout bounds
 

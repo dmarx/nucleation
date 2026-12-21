@@ -28,7 +28,7 @@ summary: >-
   the descriptive half of the paper; the claim that values are therefore
   required is [THEORY-442](THEORY-442.md).
 ---
-<!-- inactive-ok-file: THEORY-442 — Proposed; the normative claim built on this finding, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-442 — Proposed; the normative claim built on this finding, filed in the same batch -->
 
 # THEORY-639: Inductive risk pervades the whole inquiry
 

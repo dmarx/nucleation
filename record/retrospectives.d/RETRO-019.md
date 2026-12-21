@@ -63,15 +63,15 @@ summary: >-
   client, which decided a third of what could be read; and conflicts
   between parallel runs on shared entries.
 ---
-<!-- inactive-ok-file: ARG-292 — Rejected; named as a reading's verdict -->
-<!-- inactive-ok-file: ARG-299 — Rejected; named as a reading's verdict -->
-<!-- inactive-ok-file: ARG-305 — Rejected; named as a reading's verdict -->
-<!-- inactive-ok-file: ARG-312 — Rejected; named as a reading's verdict -->
-<!-- inactive-ok-file: CLAIM-037 — Proposed; named as an entry a reading corrected -->
-<!-- inactive-ok-file: CLAIM-1387 — Proposed; named as an entry a reading corrected -->
-<!-- inactive-ok-file: CLAIM-441 — Proposed; named as the claim a lead tested -->
-<!-- inactive-ok-file: RETRO-018 — Draft; the previous retrospective -->
-<!-- inactive-ok-file: THEORY-2586 — Rejected; named as a status choice put to the owner -->
+<!-- pattern-ok-file: retired-citations ARG-292 — Rejected; named as a reading's verdict -->
+<!-- pattern-ok-file: retired-citations ARG-299 — Rejected; named as a reading's verdict -->
+<!-- pattern-ok-file: retired-citations ARG-305 — Rejected; named as a reading's verdict -->
+<!-- pattern-ok-file: retired-citations ARG-312 — Rejected; named as a reading's verdict -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; named as an entry a reading corrected -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; named as an entry a reading corrected -->
+<!-- pattern-ok-file: retired-citations CLAIM-441 — Proposed; named as the claim a lead tested -->
+<!-- pattern-ok-file: retired-citations RETRO-018 — Draft; the previous retrospective -->
+<!-- pattern-ok-file: retired-citations THEORY-2586 — Rejected; named as a status choice put to the owner -->
 
 # RETRO-019: The session of 2026-12-08: an exchange filed, two reading batches, and fourteen LEAD runs by delegated workers
 

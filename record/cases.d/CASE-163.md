@@ -68,8 +68,8 @@ summary: >-
   of four known mechanisms whose equations the forecaster is given, and
   every probe is a separate branch from the same starting state.
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: CLAIM-427 CLAIM-278 — Superseded, by ARG-025 and ARG-036; the grades of evidence, the objection and the question on probes this case bears on, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
+<!-- pattern-ok-file: retired-citations CLAIM-427, CLAIM-278 — Superseded, by ARG-025 and ARG-036; the grades of evidence, the objection and the question on probes this case bears on, nothing here rests on them -->
 
 # CASE-163: Identifying rule maintenance from probes
 
@@ -184,7 +184,7 @@ and passed.
 
 ## Note of 2026-11-12: cited for a fire-alarm toy, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-242 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-242 — filed from the same exchange, Proposed -->
 A8 §2 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) reports this case
 accurately: four mechanisms alike in ordinary operation, a complete
 pulse with a short interruption identifying the class "in 100% of the

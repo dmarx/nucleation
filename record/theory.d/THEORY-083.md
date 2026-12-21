@@ -74,11 +74,11 @@ bears_on:
 - QUESTION-080
 - QUESTION-202
 ---
-<!-- inactive-ok-file: THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
-<!-- inactive-ok-file: THEORY-788 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
-<!-- inactive-ok-file: THEORY-078 THEORY-039 — Proposed; named in Connections, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-286 — Proposed; derivations in free-features models, cited for the limits they set on this account, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-788 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-078, THEORY-039 — Proposed; named in Connections, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-286 — Proposed; derivations in free-features models, cited for the limits they set on this account, not leaned on -->
 
 # THEORY-083: Neural collapse forms, only partly on ImageNet
 

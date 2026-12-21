@@ -54,8 +54,8 @@ bears_on:
 corroborates:
 - CLAIM-454
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the claim and account this bears on, cited as open -->
-<!-- inactive-ok-file: THEORY-965 — Proposed; the thesis this account tests, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the claim and account this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-965 — Proposed; the thesis this account tests, cited as open -->
 
 # THEORY-968: SAE features never beat raw dimensions on MIB
 

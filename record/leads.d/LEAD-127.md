@@ -28,7 +28,7 @@ advances:
 summary: >-
   Named in [QUESTION-369](../questions.d/QUESTION-369.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2214 THEORY-2213 — Proposed; the readings of Martela and Ryan 2019 and 2021, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2214, THEORY-2213 — Proposed; the readings of Martela and Ryan 2019 and 2021, 2026-11-22 -->
 
 # LEAD-127: Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention
 

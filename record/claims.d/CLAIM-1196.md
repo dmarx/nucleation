@@ -58,8 +58,8 @@ summary: >-
   [CLAIM-1174](CLAIM-1174.md); the two would be argued differently, and the owner
   chooses. The owner's.
 ---
-<!-- inactive-ok-file: CLAIM-1174 CLAIM-1044 — new; the alternative reading, the term and A's conjectures, filed in the same batch of 2026-11-22 -->
-<!-- inactive-ok-file: SYNTHESIS-109 CLAIM-417 — Proposed; class separation, the observational profile, the budgeted-individuation account, binding without a single owner and the self as perspectives, cited 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1174, CLAIM-1044 — new; the alternative reading, the term and A's conjectures, filed in the same batch of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-109, CLAIM-417 — Proposed; class separation, the observational profile, the budgeted-individuation account, binding without a single owner and the self as perspectives, cited 2026-11-22 -->
 
 # CLAIM-1196: A self as a sloppy mess of perspectives
 
@@ -95,5 +95,5 @@ A15 developed it ([CLAIM-1044](CLAIM-1044.md), [CLAIM-1175](CLAIM-1175.md)).
 
 ## Note of 2026-11-23: carried to collectives
 
-<!-- inactive-ok-block: CLAIM-1179 CLAIM-1165 — new; the owner's thesis and A's development -->
+<!-- pattern-ok-block: retired-citations CLAIM-1179, CLAIM-1165 — new; the owner's thesis and A's development -->
 At U33b, on the exchange's branch of 2026-11-23 08:51, the owner carried this proposal to collectives: "collective identity as a (sloppy?) mess of (governed) perspectives (i.e. a pseudo-self?) playing a question-answer game" ([CLAIM-1179](CLAIM-1179.md)). The question mark on "sloppy" leaves the choice between this reading and [CLAIM-1174](CLAIM-1174.md) open there too. A64b gave the word a third meaning, a decomposition "not necessarily unique, stable, or equally resolvable under every observational regime", which is [CLAIM-1044](CLAIM-1044.md)'s; its development is [CLAIM-1165](CLAIM-1165.md). The note is the assistant's (Claude, in this session); adopting it is the owner's call.

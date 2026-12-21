@@ -137,10 +137,10 @@ integrates:
 - CLAIM-1454
 - CASE-430
 ---
-<!-- inactive-ok-file: CLAIM-670 SYNTHESIS-092 SYNTHESIS-093 — Proposed; components and citations added at version 6, with their standing -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-616 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-010 — Superseded; cited as the entry CLAIM-600 returned from -->
-<!-- inactive-ok-file: CLAIM-1364 CLAIM-1377 ARG-263 CLAIM-1352 CLAIM-1454 CASE-430 ARG-261 — Proposed, Open or Rejected; components and citations added at version 8, from the exchange "Alignment consequences brainstorm" of 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-670, SYNTHESIS-092, SYNTHESIS-093 — Proposed; components and citations added at version 6, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-603, CLAIM-616 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-010 — Superseded; cited as the entry CLAIM-600 returned from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1364, CLAIM-1377, ARG-263, CLAIM-1352, CLAIM-1454, CASE-430, ARG-261 — Proposed, Open or Rejected; components and citations added at version 8, from the exchange "Alignment consequences brainstorm" of 2026-11-26 -->
 
 # SYNTHESIS-032: Safe withdrawal of support: one joint claim
 

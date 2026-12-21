@@ -37,7 +37,7 @@ summary: >-
   that claim's grounds by a note on it. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-734 — Proposed or new; the reading and the claim it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-734 — Proposed or new; the reading and the claim it grounds -->
 
 # THEORY-1962: Law guards entitlements by three kinds of rule
 

@@ -28,7 +28,7 @@ advances:
 summary: >-
   Named in [CLAIM-262](../claims.d/CLAIM-262.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-262 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-262 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-024: Fit Twitch Plays Pokemon's anarchy-mode input logs with a drift process against a switching model
 

@@ -39,7 +39,7 @@ summary: >-
   Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-415 CLAIM-425 — Proposed; the claims the test would advance -->
+<!-- pattern-ok-file: retired-citations CLAIM-415, CLAIM-425 — Proposed; the claims the test would advance -->
 
 # LEAD-236: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds
 

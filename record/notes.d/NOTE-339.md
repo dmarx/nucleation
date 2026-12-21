@@ -37,8 +37,8 @@ summary: >-
   reasoning, blackboards, Cyc and Soar, and concludes that the theory has
   never been implemented. Its claims of lineage are asserted, not shown.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; the account that cites this reading, named in Bearing on the record, not leaned on -->
-<!-- inactive-ok-file: LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; the account that cites this reading, named in Bearing on the record, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->
 
 # NOTE-339: Examining the Society of Mind
 

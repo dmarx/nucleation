@@ -43,9 +43,9 @@ summary: >-
   framework imports. Silent on agency; the record uses it to say which
   groups the agency questions are about.
 ---
-<!-- inactive-ok-file: THEORY-549 — Proposed; the account this one extends, filed in the same batch -->
-<!-- inactive-ok-file: THEORY-667 THEORY-648 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; the group-agency accounts this distinction scopes, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-549 — Proposed; the account this one extends, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-667, THEORY-648 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; the group-agency accounts this distinction scopes, not leaned on -->
 
 # THEORY-575: Social groups are two kinds of thing
 

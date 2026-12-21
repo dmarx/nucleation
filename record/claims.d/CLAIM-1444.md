@@ -45,7 +45,7 @@ summary: >-
   ([LEAD-308](../leads.d/LEAD-308.md)) checks it. The mapping is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1419 — new; the question, the alternative, and the lead that checks the recollection -->
+<!-- pattern-ok-file: retired-citations CLAIM-1419 — new; the question, the alternative, and the lead that checks the recollection -->
 
 # CLAIM-1444: The model's narrative priors can be the dyad's attractor
 

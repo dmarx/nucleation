@@ -74,10 +74,10 @@ summary: >-
   does not say the governance is unreal, or that a network cannot come to
   hold some of it.
 ---
-<!-- inactive-ok-file: THEORY-995 — Proposed; the dropout account of IOI's backup heads, cited as a candidate case, untested -->
-<!-- inactive-ok-file: CLAIM-170 CLAIM-174 CLAIM-157 — Proposed; open claims and readings, cited as open -->
-<!-- inactive-ok-file: CASE-404 CLAIM-1030 CLAIM-1138 CLAIM-1199 CLAIM-1011 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: ARG-015 — Proposed; the argument CLAIM-288 undercuts, which holds the verdict on the sufficiency tests -->
+<!-- pattern-ok-file: retired-citations THEORY-995 — Proposed; the dropout account of IOI's backup heads, cited as a candidate case, untested -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-174, CLAIM-157 — Proposed; open claims and readings, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-404, CLAIM-1030, CLAIM-1138, CLAIM-1199, CLAIM-1011 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations ARG-015 — Proposed; the argument CLAIM-288 undercuts, which holds the verdict on the sufficiency tests -->
 
 # CLAIM-367: Training regulation belongs to the unit governed
 

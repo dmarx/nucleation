@@ -44,8 +44,8 @@ summary: >-
 bears_on:
 - QUESTION-069
 ---
-<!-- inactive-ok-file: LIT-676 — Proposed; one of the two readings this account rests on, which is why it is Proposed -->
-<!-- inactive-ok-file: THEORY-109 THEORY-115 THEORY-557 — Proposed; neighbouring connectivity accounts named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-676 — Proposed; one of the two readings this account rests on, which is why it is Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-109, THEORY-115, THEORY-557 — Proposed; neighbouring connectivity accounts named in Connections, not leaned on -->
 
 # THEORY-675: Linear barriers depend on data structure
 

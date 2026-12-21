@@ -44,7 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-222
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the account whose criterion this relates to memory, open -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the account whose criterion this relates to memory, open -->
 # CLAIM-389: Dynamical independence implies zero memory
 
 ## The claim

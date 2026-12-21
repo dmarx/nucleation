@@ -68,8 +68,8 @@ summary: >-
 bears_on:
 - QUESTION-036
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-994 CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-263 — Proposed; the general forms of this claim's premises, filed under ADR-040, open -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-994, CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-263 — Proposed; the general forms of this claim's premises, filed under ADR-040, open -->
 
 # CLAIM-187: Same computation tested by quotienting symmetry
 

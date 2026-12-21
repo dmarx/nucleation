@@ -42,8 +42,8 @@ summary: >-
   outliers of trained networks is measured, not derived, and stays
   Proposed in [THEORY-078](THEORY-078.md).
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: THEORY-078 — Proposed; the measured attribution this was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations THEORY-078 — Proposed; the measured attribution this was split from and that extends it, cited as open -->
 
 # THEORY-731: Class-centre term floors Gauss–Newton spectrum
 

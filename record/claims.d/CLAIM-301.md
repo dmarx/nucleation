@@ -63,7 +63,7 @@ summary: >-
 bears_on:
 - QUESTION-107
 ---
-<!-- inactive-ok-file: CLAIM-191 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-191 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-301: Retrieval can turn framings into premises
 

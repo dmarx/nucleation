@@ -46,7 +46,7 @@ summary: >-
   Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-986 — Proposed; the held criterion of a competent unrelated replacement this claim rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-986 — Proposed; the held criterion of a competent unrelated replacement this claim rests on -->
 
 # CLAIM-1680: A capability an organization can reproduce is distinct from one it presently realizes
 

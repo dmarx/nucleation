@@ -32,7 +32,7 @@ summary: >-
   independence condition are left open. Minds attach to (system, CSA)
   pairs, so the Chinese room holds two.
 ---
-<!-- inactive-ok-file: THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
 
 # NOTE-342: Chalmers — Does a rock implement every finite-state automaton?
 

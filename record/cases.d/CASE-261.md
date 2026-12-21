@@ -46,7 +46,7 @@ summary: >-
   cross-scale concordance relative to declared parties ([TERM-122](../terms.d/TERM-122.md)).
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations TERM-122 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CASE-261: The stipulated AI hospital network
 
@@ -116,8 +116,8 @@ public-law counterpart in Citron's benefit systems (no notice, no audit trail, r
 automation bias). Relation: none proposed; a cross-reference.
 
 ## Note of 2026-11-17: the economics of nominal oversight, a variant, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CLAIM-715 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- pattern-ok-file: retired-citations CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- pattern-ok-file: retired-citations CLAIM-715 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 A19 §2 of the exchange "Assess Depp Heard Abuse" (2026-11-15) gives a
 hospital AI variant of this case, with a deterioration-prediction tool and

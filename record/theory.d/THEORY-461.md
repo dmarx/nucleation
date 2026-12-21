@@ -42,7 +42,7 @@ summary: >-
   attitude permissible and apt, not required, and offers no evidence that
   users hold it. It is not a general denial that chatbots have minds.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-045 THEORY-490 THEORY-646 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-045, THEORY-490, THEORY-646 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-461: Chatbots' bodily self-reports are untrue
 

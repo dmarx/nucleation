@@ -43,7 +43,7 @@ summary: >-
   instruction, not the content, the source of the effect is the reading's.
   The value and the interval were recomputed from the paper's tables.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; the claim this account corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the claim this account corroborates -->
 
 # THEORY-2615: Instructed matching is CbD-contextual despite large signalling
 

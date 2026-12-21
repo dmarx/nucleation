@@ -53,9 +53,9 @@ corroborates:
 bounds:
 - CLAIM-279
 ---
-<!-- inactive-ok-file: THEORY-148 — Proposed; transient diversity, named for a parallel -->
-<!-- inactive-ok-file: THEORY-143 — Proposed; the Zollman effect, named for a parallel -->
-<!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for a contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; transient diversity, named for a parallel -->
+<!-- pattern-ok-file: retired-citations THEORY-143 — Proposed; the Zollman effect, named for a parallel -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; Rasmussen, named for a contrast -->
 
 # THEORY-142: Exploitation crowds out exploration
 

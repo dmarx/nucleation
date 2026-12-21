@@ -42,7 +42,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1358 CLAIM-1436 THEORY-1765 CLAIM-1434 — Proposed or new; the claims it rests on, the reading, and the claim on the withheld outside frame -->
+<!-- pattern-ok-file: retired-citations CLAIM-1358, CLAIM-1436, THEORY-1765, CLAIM-1434 — Proposed or new; the claims it rests on, the reading, and the claim on the withheld outside frame -->
 
 # CLAIM-1409: Defences against manipulation are mostly load interventions
 

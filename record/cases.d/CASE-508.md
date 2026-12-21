@@ -26,7 +26,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-2040 — Proposed; the claim the case illustrates -->
+<!-- pattern-ok-file: retired-citations CLAIM-2040 — Proposed; the claim the case illustrates -->
 
 # CASE-508: simple-substrate steps a blocking check down to advisory
 

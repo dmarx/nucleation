@@ -30,7 +30,7 @@ summary: >-
   relative to the receiver's decisions and states the choice of
   observables to be normative.
 ---
-<!-- inactive-ok-file: CLAIM-020 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-020 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CLAIM-051: Fidelity is always to a selected structure
 

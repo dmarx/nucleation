@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-007
 ---
-<!-- inactive-ok-file: CLAIM-016 QUESTION-007 — Deferred; set aside, and cited to say what was set aside with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, QUESTION-007 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CLAIM-104: Authenticity grounds normativity downward only
 

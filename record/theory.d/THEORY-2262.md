@@ -42,7 +42,7 @@ summary: >-
   failed check does not show that the program fails. Proposed until its
   theorems' proofs are checked and its inference reproduced.
 ---
-<!-- inactive-ok-file: CLAIM-949 ARG-214 ARG-213 CLAIM-975 THEORY-2259 CLAIM-965 — Proposed or Rejected; the claim this corroborates, the arguments and claim filed from this reading, and the entries it is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-949, ARG-214, ARG-213, CLAIM-975, THEORY-2259, CLAIM-965 — Proposed or Rejected; the claim this corroborates, the arguments and claim filed from this reading, and the entries it is read against -->
 
 # THEORY-2262: Liquid types make inference decidable
 

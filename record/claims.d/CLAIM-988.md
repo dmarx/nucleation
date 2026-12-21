@@ -49,8 +49,8 @@ summary: >-
   this session); adopting it, or one of the other readings, is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2268 CLAIM-987 CLAIM-989 — filed in the same batch, Proposed -->
-<!-- inactive-ok-file: CLAIM-648 — Proposed; the record's endogenous profile, which claims a norm and not its force -->
+<!-- pattern-ok-file: retired-citations THEORY-2268, CLAIM-987, CLAIM-989 — filed in the same batch, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-648 — Proposed; the record's endogenous profile, which claims a norm and not its force -->
 
 # CLAIM-988: Organizational account not exposed to choice point
 

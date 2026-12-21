@@ -54,7 +54,7 @@ bears_on:
 - QUESTION-271
 ---
 
-<!-- inactive-ok-file: THEORY-1234 — Proposed; the wide form this entry was narrowed from, which extends it -->
+<!-- pattern-ok-file: retired-citations THEORY-1234 — Proposed; the wide form this entry was narrowed from, which extends it -->
 
 # THEORY-932: Frequency-adjusted Q-learning follows replicator
 

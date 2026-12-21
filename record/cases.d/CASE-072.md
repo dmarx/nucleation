@@ -26,7 +26,7 @@ summary: >-
   decides what the source left open. The disagreement on the source is
   among translators and scholars; no reader agreement has been measured.
 ---
-<!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
 
 # CASE-072: Hafez's "Shirazi Turk" in English
 

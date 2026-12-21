@@ -48,9 +48,9 @@ summary: >-
   fact, and the eigenvalues coincide. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-005 — Proposed; the reading CLAIM-370 was split from, named, not leaned on -->
-<!-- inactive-ok-file: SYNTHESIS-030 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: NOTE-227 — Superseded; cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-005 — Proposed; the reading CLAIM-370 was split from, named, not leaned on -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-030 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations NOTE-227 — Superseded; cited with its standing -->
 
 # CLAIM-641: Contrastive kernel is L² iff χ² is finite
 

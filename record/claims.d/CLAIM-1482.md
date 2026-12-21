@@ -47,7 +47,7 @@ summary: >-
   appraisal". The assistant's [CLAIM-1481](CLAIM-1481.md) shows the weak form is met by any
   positive appraisal of an adequate encounter.
 ---
-<!-- inactive-ok-file: CLAIM-1489 TERM-194 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations CLAIM-1489, TERM-194 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1482: Forming a positive appraisal takes the capacity to impose a partial ordering
 

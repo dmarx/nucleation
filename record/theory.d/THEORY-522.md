@@ -30,8 +30,8 @@ summary: >-
   2024–25 generation is ranked by automatic judges validated on the older
   ones, so the ordering is not established for it.
 ---
-<!-- inactive-ok-file: CLAIM-013 — Proposed; the record's own claims that cite these readings, named in Connections -->
-<!-- inactive-ok-file: THEORY-250 THEORY-678 — Proposed; neighbouring accounts named in Connections and in what this does not say, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-013 — Proposed; the record's own claims that cite these readings, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-250, THEORY-678 — Proposed; neighbouring accounts named in Connections and in what this does not say, nothing here rests on them -->
 
 # THEORY-522: Diffusion models fail most on relative position
 

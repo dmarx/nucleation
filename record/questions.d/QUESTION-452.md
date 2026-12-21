@@ -28,7 +28,7 @@ summary: >-
   slowly. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
 
 # QUESTION-452: Does keeping a maintained organization precise cost dissipation in proportion to the precision, so that how exactly a self-maintaining structure holds its state is bounded by what it spends, and does that bound separate organizations that persist from structures that merely last?
 

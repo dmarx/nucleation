@@ -37,7 +37,7 @@ summary: >-
   a count without a stated sample, and one of the article's displayed
   "success cases" does not end in the injected word.
 ---
-<!-- inactive-ok-file: THEORY-982 — Proposed; the wider thesis, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-982 — Proposed; the wider thesis, cited as open -->
 # THEORY-1017: Haiku plans rhymes before writing the line
 
 ## Source

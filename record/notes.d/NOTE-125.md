@@ -29,7 +29,7 @@ summary: >-
   (226 relevant uses of 'disposed to', none ascribing a philosophers'
   disposition to an inanimate object).
 ---
-<!-- inactive-ok-file: THEORY-670 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-670 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-125: Dispositions without conditionals
 

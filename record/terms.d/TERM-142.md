@@ -42,10 +42,10 @@ summary: >-
   assistant's. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2172 — Proposed; the reading whose narrower usage this term is set against -->
-<!-- inactive-ok-file: CLAIM-846 CLAIM-841 CLAIM-850 CLAIM-810 — filed with this term on 2026-11-21, Proposed -->
-<!-- inactive-ok-file: THEORY-803 — Proposed; the record's one reading of statistical self-similarity, named as an instance -->
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2172 — Proposed; the reading whose narrower usage this term is set against -->
+<!-- pattern-ok-file: retired-citations CLAIM-846, CLAIM-841, CLAIM-850, CLAIM-810 — filed with this term on 2026-11-21, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-803 — Proposed; the record's one reading of statistical self-similarity, named as an instance -->
 
 # TERM-142: scale-free
 

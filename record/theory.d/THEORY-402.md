@@ -39,8 +39,8 @@ summary: >-
   "predictions" are research questions. Filed Proposed as the account the
   vocabulary states.
 ---
-<!-- inactive-ok-file: LIT-046 — Proposed; the source this account states, placed by its NOTE, whose verdict the account carries -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; a neighbouring account named for context, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations LIT-046 — Proposed; the source this account states, placed by its NOTE, whose verdict the account carries -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; a neighbouring account named for context, nothing here rests on its being settled -->
 
 # THEORY-402: Collective intelligence is modular bounded compute
 

@@ -45,7 +45,7 @@ summary: >-
   scratch/studies/lead-314/indecision.py. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-076 — Proposed; the definition this result extends -->
+<!-- pattern-ok-file: retired-citations TERM-076 — Proposed; the definition this result extends -->
 
 # CLAIM-1366: A would-prevail relation always has a potential over its cycles
 

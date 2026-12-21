@@ -39,7 +39,7 @@ summary: >-
   replace Cayley's reading ([THEORY-1862](THEORY-1862.md)), on which the burial case
   still rests.
 ---
-<!-- inactive-ok-file: THEORY-1862 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1862 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # THEORY-1861: Tools replacing labour enslave their users
 

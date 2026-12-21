@@ -75,7 +75,7 @@ RAF need not persist dynamically, a limit the later RAF literature itself
 raises.
 
 ## Note of 2026-12-08: Hordijk (2023), read in place of the work
-<!-- inactive-ok-block: THEORY-2612 CLAIM-1969 CLAIM-1972 — Proposed or new; the stand-in's account and the claims that use it -->
+<!-- pattern-ok-block: retired-citations THEORY-2612, CLAIM-1969, CLAIM-1972 — Proposed or new; the stand-in's account and the claims that use it -->
 
 The work itself is Unfetched (its one located copy is behind a Cloudflare
 challenge). Its author's 2023 restatement ([LIT-3862](../literature.d/LIT-3862.md), [NOTE-2520](../notes.d/NOTE-2520.md),

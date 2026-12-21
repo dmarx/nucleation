@@ -126,13 +126,13 @@ integrates:
 - CASE-375
 - QUESTION-455
 ---
-<!-- inactive-ok-file: ARG-125 CLAIM-829 — Proposed or new; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
-<!-- inactive-ok-file: ARG-015 CLAIM-155 CLAIM-157 CLAIM-158 CLAIM-165 CLAIM-166 CLAIM-167 CLAIM-168 CLAIM-170 CLAIM-174 CLAIM-367 CLAIM-393 CLAIM-396 TERM-063 — Proposed; components of this part, with their standing -->
-<!-- inactive-ok-file: CASE-163 CLAIM-161 CLAIM-286 CLAIM-327 CLAIM-417 CLAIM-425 CLAIM-544 CLAIM-616 — Proposed; components of sibling parts, cited for the links stated to them -->
-<!-- inactive-ok-file: SYNTHESIS-026 SYNTHESIS-036 SYNTHESIS-041 — Proposed; the audit this account follows and the other lines' accounts that also set out some of its components -->
-<!-- inactive-ok-file: CLAIM-173 — Rejected; a component, the objection CLAIM-167 answered -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; a component, the agent question set aside -->
-<!-- inactive-ok-file: TERM-053 — Superseded; named by QUESTION-084, cited for that link -->
+<!-- pattern-ok-file: retired-citations ARG-125, CLAIM-829 — Proposed or new; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
+<!-- pattern-ok-file: retired-citations ARG-015, CLAIM-155, CLAIM-157, CLAIM-158, CLAIM-165, CLAIM-166, CLAIM-167, CLAIM-168, CLAIM-170, CLAIM-174, CLAIM-367, CLAIM-393, CLAIM-396, TERM-063 — Proposed; components of this part, with their standing -->
+<!-- pattern-ok-file: retired-citations CASE-163, CLAIM-161, CLAIM-286, CLAIM-327, CLAIM-417, CLAIM-425, CLAIM-544, CLAIM-616 — Proposed; components of sibling parts, cited for the links stated to them -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-026, SYNTHESIS-036, SYNTHESIS-041 — Proposed; the audit this account follows and the other lines' accounts that also set out some of its components -->
+<!-- pattern-ok-file: retired-citations CLAIM-173 — Rejected; a component, the objection CLAIM-167 answered -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; a component, the agent question set aside -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded; named by QUESTION-084, cited for that link -->
 
 # SYNTHESIS-054: A gap-isolated block is proposed as one system
 

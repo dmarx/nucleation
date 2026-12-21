@@ -35,7 +35,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the account of dependency against division of labour -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the account of dependency against division of labour -->
 
 # CASE-470: Programmatic advertising and a publisher's sponsorship capability
 

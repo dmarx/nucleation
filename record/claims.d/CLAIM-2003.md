@@ -61,7 +61,7 @@ summary: >-
   together, in the closing note on [QUESTION-552](../questions.d/QUESTION-552.md). The wording is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1412 THEORY-2664 THEORY-2666 THEORY-2667 THEORY-2669 THEORY-2670 THEORY-2676 THEORY-2677 CLAIM-1361 CLAIM-1368 CLAIM-1395 ARG-339 ARG-333 ARG-334 ARG-330 THEORY-2671 THEORY-2665 THEORY-2675 THEORY-2672 — Proposed; the forgetting lead's readings and arguments, and the claims they bear on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1412, THEORY-2664, THEORY-2666, THEORY-2667, THEORY-2669, THEORY-2670, THEORY-2676, THEORY-2677, CLAIM-1361, CLAIM-1368, CLAIM-1395, ARG-339, ARG-333, ARG-334, ARG-330, THEORY-2671, THEORY-2665, THEORY-2675, THEORY-2672 — Proposed; the forgetting lead's readings and arguments, and the claims they bear on, cited with their standing -->
 
 # CLAIM-2003: A collector fixes what may go by a test and leaves only the timing to policy; a record has no such test, so its timing policy decides what goes
 

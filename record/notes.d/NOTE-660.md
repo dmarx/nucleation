@@ -35,10 +35,10 @@ summary: >-
   scores better than truncated PMI or PPMI. Its account of analogies is an
   empirical spiked-random-matrix fit.
 ---
-<!-- inactive-ok-file: THEORY-001 — Proposed; named for the bearing of this reading on its caveat -->
-<!-- inactive-ok-file: THEORY-002 — Proposed; named for a bearing, not as settled -->
-<!-- inactive-ok-file: LIT-208 — Proposed; named for a bearing on the distributional hypothesis -->
-<!-- inactive-ok-file: THEORY-182 — Proposed; the account this reading produced -->
+<!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; named for the bearing of this reading on its caveat -->
+<!-- pattern-ok-file: retired-citations THEORY-002 — Proposed; named for a bearing, not as settled -->
+<!-- pattern-ok-file: retired-citations LIT-208 — Proposed; named for a bearing on the distributional hypothesis -->
+<!-- pattern-ok-file: retired-citations THEORY-182 — Proposed; the account this reading produced -->
 
 # NOTE-660: Closed-Form Training Dynamics in Word2Vec-like Models
 

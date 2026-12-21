@@ -41,7 +41,7 @@ summary: >-
   judgement reaches the far future only when prompted. Which ground holds
   decides whether the owner's thesis has a counterexample here.
 ---
-<!-- inactive-ok-file: CLAIM-491 — Open, Proposed, Deferred or Unavailable; the questions, thesis and works the question is organised around, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-491 — Open, Proposed, Deferred or Unavailable; the questions, thesis and works the question is organised around, cited as open -->
 
 # QUESTION-299: What, if anything, do the living owe people who will live in the far future, and does that obligation rest on the good of those people, on an impersonal good, or on what the living themselves value?
 
@@ -204,7 +204,7 @@ and Syropoulos and Markowitz were read through other works, and Scheffler
   does not run the thesis's test.
 
 ## Note of 2026-11-22: the thesis's test, searched for
-<!-- inactive-ok-file: CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
 
 [LEAD-062](../leads.d/LEAD-062.md) searched Europe PMC and arXiv for a study of whether concern for
 future people varies with a measured continuity between the self and the
@@ -245,7 +245,7 @@ the living owe far-future people. Nothing is filed against this question.
 The run's results are in [QUESTION-297](QUESTION-297.md)'s note of today.
 
 ## Note of 2026-12-08: Law, Syropoulos, Young and O'Connor, read
-<!-- inactive-ok-file: THEORY-2637 THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2637, THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 **Evidence on the lay psychology this question records, not on the
 ground** ([LIT-3083](../literature.d/LIT-3083.md), [NOTE-2485](../notes.d/NOTE-2485.md); [THEORY-2637](../theory.d/THEORY-2637.md), which `bears_on` this

@@ -38,7 +38,7 @@ summary: >-
   popularity." Stage idea. The wording is A's (ChatGPT, in the exchange
   "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-148 TERM-149 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations TERM-148, TERM-149 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # LEAD-326: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network
 

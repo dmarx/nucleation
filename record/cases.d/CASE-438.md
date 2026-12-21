@@ -45,7 +45,7 @@ summary: >-
   ([CLAIM-571](../claims.d/CLAIM-571.md)'s B*) are the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-278 — Proposed; the thesis this illustrates and the route whose critical question 2 it answers in part -->
+<!-- pattern-ok-file: retired-citations ARG-278 — Proposed; the thesis this illustrates and the route whose critical question 2 it answers in part -->
 
 # CASE-438: A schema adequate for a user's requirements fails when they change, and keeping service while migrating needs a class of slack
 

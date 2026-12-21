@@ -47,7 +47,7 @@ summary: 'The assistant''s refinement of the owner''s thesis that physics
   call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1143 — Proposed; cited in this filing of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1143 — Proposed; cited in this filing of 2026-11-23 -->
 
 # CLAIM-1151: Physics as a quotient of mathematics
 

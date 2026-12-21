@@ -24,7 +24,7 @@ summary: >-
   owner's. A21 developed it and A24 sharpened it; the record's answers
   so far are the Proposed claims that bear on it.
 ---
-<!-- inactive-ok-file: CLAIM-1292 CLAIM-1224 CLAIM-1223 CLAIM-1323 CLAIM-1229 CLAIM-1200 — Proposed; the claims filed from the exchange as answers under test, and a supposition nearby -->
+<!-- pattern-ok-file: retired-citations CLAIM-1292, CLAIM-1224, CLAIM-1223, CLAIM-1323, CLAIM-1229, CLAIM-1200 — Proposed; the claims filed from the exchange as answers under test, and a supposition nearby -->
 
 # QUESTION-542: What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged?
 

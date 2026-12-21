@@ -41,8 +41,8 @@ summary: >-
   other. Proposed: the evidence is the author's own workshops, and the
   universality claim is asserted from earlier work.
 ---
-<!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for a contrast -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; Longino, named for a contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; Rasmussen, named for a contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; Longino, named for a contrast -->
 
 # THEORY-145: Defensive routines block double-loop learning
 

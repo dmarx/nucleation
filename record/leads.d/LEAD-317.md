@@ -28,7 +28,7 @@ summary: >-
   Filed with [CLAIM-1447](../claims.d/CLAIM-1447.md) on 2026-11-26, whose prediction [CLAIM-317](../claims.d/CLAIM-317.md) does not state. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1447 — new or Proposed; the entries this lead would advance and the works it names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1447 — new or Proposed; the entries this lead would advance and the works it names -->
 
 # LEAD-317: Test whether losing control of audience separation shifts repair onto the roles
 

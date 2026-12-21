@@ -41,7 +41,7 @@ summary: >-
   threshold is left undecided, and it fails when the candidates differ
   substantially. Supervaluation then does the work.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the record's answer whose duration clause this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the record's answer whose duration clause this reading bears on, open -->
 
 # NOTE-722: Lewis — Many, but almost one
 

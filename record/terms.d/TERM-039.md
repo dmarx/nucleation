@@ -21,7 +21,7 @@ summary: >-
   interpreter's state. It appears five times, so it gets a code. Its
   name collides with [TERM-031](TERM-031.md)'s.
 ---
-<!-- inactive-ok-file: CLAIM-127 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # TERM-039: measurement context
 

@@ -57,7 +57,7 @@ summary: >-
   of resources. The wording is A's (ChatGPT, at A3 of the exchange
   "Academic Research on Prisons").
 ---
-<!-- inactive-ok-file: CLAIM-1867 CLAIM-1778 CLAIM-1933 — Proposed; cited as neighbours, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1867, CLAIM-1778, CLAIM-1933 — Proposed; cited as neighbours, nothing here rests on their being settled -->
 
 # CLAIM-1987: Incarceration can weaken the capacity to contest incarceration
 

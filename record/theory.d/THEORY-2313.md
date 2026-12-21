@@ -55,7 +55,7 @@ summary: >-
   without answering it. The wording is the reader's, revised by the filer;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1748 THEORY-2440 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1748, THEORY-2440 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2313: Trained transformers bind tokens, then optimize in context
 

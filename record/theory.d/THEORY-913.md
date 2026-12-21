@@ -111,7 +111,7 @@ responses are.
 
 ## Note of 2026-10-30: the dropped clause
 
-<!-- inactive-ok-block: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the four kinds -->
+<!-- pattern-ok-block: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the four kinds -->
 The tenth status review's narrowing dropped one clause: that "the planned
 cues became more accessible (d = .80, k = 6)". It was imprecise. Table V's
 if-component pools detection, discrimination, accessibility, attention and

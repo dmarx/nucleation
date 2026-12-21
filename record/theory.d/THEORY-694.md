@@ -46,7 +46,7 @@ summary: >-
   Naturalistic dualism and the double-aspect theory of information are the
   proposals built on the gap, not part of it.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-091 THEORY-094 THEORY-507 THEORY-577 THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-091, THEORY-094, THEORY-507, THEORY-577, THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
 
 # THEORY-694: Experience resists any functional explanation
 

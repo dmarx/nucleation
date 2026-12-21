@@ -66,7 +66,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2191 THEORY-2193 ARG-191 — Proposed or Rejected; the readings of Lee et al. and of Yang filed 2026-11-22, and the argument that takes Lee et al. out of the grounds -->
+<!-- pattern-ok-file: retired-citations THEORY-2191, THEORY-2193, ARG-191 — Proposed or Rejected; the readings of Lee et al. and of Yang filed 2026-11-22, and the argument that takes Lee et al. out of the grounds -->
 
 # CLAIM-828: Gated features follow a partial order
 

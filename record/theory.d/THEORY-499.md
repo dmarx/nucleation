@@ -57,7 +57,7 @@ summary: >-
   shower happened is THEORY-1195, Proposed.
 ---
 
-<!-- inactive-ok-file: THEORY-1195 — Proposed; the thesis split from this entry, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1195 — Proposed; the thesis split from this entry, cited as open -->
 
 # THEORY-499: Eulalia breakup may have made 800 Ma craters
 

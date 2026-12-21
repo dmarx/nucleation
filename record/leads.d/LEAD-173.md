@@ -51,7 +51,7 @@ The full table of independences and entailments answers [QUESTION-252](../questi
 the class.
 
 ## Note of 2026-11-22: carried out for VAR(1) and VAR(2)
-<!-- inactive-ok-file: CASE-327 CLAIM-893 CLAIM-894 — new; the study and claims filed from this lead -->
+<!-- pattern-ok-file: retired-citations CASE-327, CLAIM-893, CLAIM-894 — new; the study and claims filed from this lead -->
 
 Done on the branch claude/lead-173-five-conditions (scratch/studies/lead-173/).
 The regime was declared as [CASE-327](../cases.d/CASE-327.md) states: an external linear target

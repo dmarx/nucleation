@@ -18,7 +18,7 @@ summary: >-
   it lies in N with Γ_q ⊆ M. Whether the linearities reported in trained
   models meet that condition has not been measured.
 ---
-<!-- inactive-ok-file: CASE-398 CLAIM-1027 CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CASE-398, CLAIM-1027, CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->
 
 # QUESTION-149: In released language models, do the relational linear properties reported so far lie in the subspaces that enter the logits, with Γ ⊆ N and Γ_q ⊆ M, so that they are properties of the distribution and not of one fitted model?
 

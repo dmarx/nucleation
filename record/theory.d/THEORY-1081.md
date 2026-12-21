@@ -76,8 +76,8 @@ summary: >-
 bears_on:
 - QUESTION-280
 ---
-<!-- inactive-ok-file: THEORY-1230 — Proposed; filed beside this reading by the twenty-fourth status review: the general consistency of relative facts -->
-<!-- inactive-ok-file: THEORY-621 — Proposed; the RQM rule this one shares its gap with, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1230 — Proposed; filed beside this reading by the twenty-fourth status review: the general consistency of relative facts -->
+<!-- pattern-ok-file: retired-citations THEORY-621 — Proposed; the RQM rule this one shares its gap with, cited as open -->
 
 # THEORY-1081: FR paradox misuses unstable relative facts
 

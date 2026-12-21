@@ -41,7 +41,7 @@ summary: >-
   without supplying dynamical tests. Proposed until the reading is
   confirmed.
 ---
-<!-- inactive-ok-file: CLAIM-803 — Proposed; the claim this reading grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-803 — Proposed; the claim this reading grounds -->
 
 # THEORY-2173: Log-log lines don't establish power laws
 

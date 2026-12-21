@@ -82,7 +82,7 @@ summary: >-
 bounds:
 - CLAIM-509
 ---
-<!-- inactive-ok-file: THEORY-1203 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1203 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 
 # THEORY-1099: Host complexity predates the mitochondrion
 

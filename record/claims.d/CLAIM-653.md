@@ -66,8 +66,8 @@ summary: >-
   what A reported for each. The owner then moved the test to loot boxes
   ([CASE-248](../cases.d/CASE-248.md)).
 ---
-<!-- inactive-ok-file: ARG-089 THEORY-1712 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: ARG-095 CASE-248 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-089, THEORY-1712 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations ARG-095, CASE-248 — filed from the same exchange, Proposed -->
 
 # CLAIM-653: Heaviest users set the content mainstream
 

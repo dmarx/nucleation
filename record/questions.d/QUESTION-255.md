@@ -47,8 +47,8 @@ summary: >-
   and correspondence fixed independently, can be part of one unified
   experience.
 ---
-<!-- inactive-ok-file: CLAIM-196 CLAIM-198 CLAIM-412 THEORY-063 — Proposed; claims, questions and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-959 — Proposed; a reading cited as material, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-196, CLAIM-198, CLAIM-412, THEORY-063 — Proposed; claims, questions and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-959 — Proposed; a reading cited as material, nothing here rests on its being settled -->
 # QUESTION-255: Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions?
 
 ## The question
@@ -237,7 +237,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-26: tautology, and where the content is
 
-<!-- inactive-ok-block: CLAIM-1435 — new; the claim this note points to -->
+<!-- pattern-ok-block: retired-citations CLAIM-1435 — new; the claim this note points to -->
 
 A concrete case. [CLAIM-1435](../claims.d/CLAIM-1435.md) gives a presented self that fails to glue
 around a cycle of three contexts while every pair is consistent. Whether

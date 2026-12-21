@@ -40,7 +40,7 @@ summary: >-
   priority under serious threat") and "take no stand on ponens vs.
   tollens" (§1, p. 6; §5).
 ---
-<!-- inactive-ok-file: LIT-126 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
 
 # NOTE-116: Schwitzgebel & Sinnott-Armstrong — Sacrificing humans
 

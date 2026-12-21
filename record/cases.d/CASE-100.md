@@ -33,7 +33,7 @@ reported_in:
 - NOTE-2412
 - NOTE-2411
 ---
-<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1022, CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-100: The "I'm the Juggernaut, bitch!" fan redub
 

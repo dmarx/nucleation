@@ -19,7 +19,7 @@ summary: >-
   filing as [LIT-4294](../literature.d/LIT-4294.md)). The wording is A's (ChatGPT, at A25 of the exchange "Wars of the
   Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1694 — Proposed; the provider's obligation, one case of the question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1694 — Proposed; the provider's obligation, one case of the question -->
 
 # QUESTION-634: Can normativity grounded in self-maintenance license an organization's endorsing its own supersession?
 

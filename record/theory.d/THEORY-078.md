@@ -65,7 +65,7 @@ corroborates:
 - CLAIM-164
 ---
 
-<!-- inactive-ok-file: THEORY-085 — Proposed; named in Connections, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-085 — Proposed; named in Connections, nothing here rests on them -->
 
 # THEORY-078: Top Fisher eigenvalues span the class means
 

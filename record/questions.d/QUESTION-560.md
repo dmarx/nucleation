@@ -32,7 +32,7 @@ summary: >-
   assistant from the owner's direction; an answer would give such an
   account, or show why none can be given.
 ---
-<!-- inactive-ok-file: CLAIM-1583 CLAIM-439 CLAIM-412 TERM-082 TERM-209 THEORY-101 CASE-434 — Open or Proposed; the question refined, and the held entries an answer would build on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1583, CLAIM-439, CLAIM-412, TERM-082, TERM-209, THEORY-101, CASE-434 — Open or Proposed; the question refined, and the held entries an answer would build on -->
 
 # QUESTION-560: Can phenomenal experience be given an organizational account
 

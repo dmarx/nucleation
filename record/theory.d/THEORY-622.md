@@ -40,8 +40,8 @@ summary: >-
   produced/imposed distinction, and it classifies the record's combined
   forms as fiat without choosing among them.
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the record's open claims this reading bears on, cited as open -->
-<!-- inactive-ok-file: THEORY-589 THEORY-452 — Proposed; neighbouring accounts named for comparison, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the record's open claims this reading bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-589, THEORY-452 — Proposed; neighbouring accounts named for comparison, not leaned on -->
 
 # THEORY-622: Wholes of separate bodies are fiat objects
 

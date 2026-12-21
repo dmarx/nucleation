@@ -34,7 +34,7 @@ summary: >-
   change in self-control: [ARG-206](../arguments.d/ARG-206.md) holds that it does not show
   [CLAIM-156](../claims.d/CLAIM-156.md)'s route.
 ---
-<!-- inactive-ok-file: CLAIM-156 ARG-206 — Proposed or new; the claim this reading bears on and the judgement filed from it -->
+<!-- pattern-ok-file: retired-citations CLAIM-156, ARG-206 — Proposed or new; the claim this reading bears on and the judgement filed from it -->
 
 # THEORY-2241: Brief mindfulness speeds responses briefly
 

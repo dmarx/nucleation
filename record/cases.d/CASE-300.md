@@ -55,10 +55,10 @@ summary: >-
   how often the grammar grew; this measures who changed it, how, and what
   the changes did.
 ---
-<!-- inactive-ok-file: CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: ADR-047 ADR-076 ADR-077 ADR-080 ADR-104 — Superseded; cited as decisions the census coded -->
-<!-- inactive-ok-file: ARG-028 — Proposed; cited in this filing of 2026-11-20 -->
+<!-- pattern-ok-file: retired-citations ADR-047, ADR-076, ADR-077, ADR-080, ADR-104 — Superseded; cited as decisions the census coded -->
+<!-- pattern-ok-file: retired-citations ARG-028 — Proposed; cited in this filing of 2026-11-20 -->
 
 # CASE-300: Who changes the record's grammar
 

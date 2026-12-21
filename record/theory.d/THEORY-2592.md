@@ -56,7 +56,7 @@ summary: >-
   themselves have intentions. Argued from examples; it measures nothing.
 ---
 
-<!-- inactive-ok-file: THEORY-2340 TERM-080 — Proposed; the rival account, unread at source, and the terms this one is set against, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2340, TERM-080 — Proposed; the rival account, unread at source, and the terms this one is set against, named and not leaned on -->
 
 # THEORY-2592: Institutional agency rests on role holders' we-mode intentions, not on planning agency
 

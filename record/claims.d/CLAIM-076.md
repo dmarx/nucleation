@@ -44,7 +44,7 @@ summary: >-
   drops the reason for it; C7 Appendix D keeps a related control
   (captioners blind to the source).
 ---
-<!-- inactive-ok-file: CLAIM-087 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-087 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-076: Cross-modal chains expose reconstruction
 

@@ -28,10 +28,10 @@ summary: >-
   assistant in the exchange "Rich Get Richer Power Laws", A19 and A21);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-084 — Proposed, cited as the open state of the RG–information correspondence and of rate-demarcated levels -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-084 — Proposed, cited as the open state of the RG–information correspondence and of rate-demarcated levels -->
 
-<!-- inactive-ok-file: THEORY-2167 CLAIM-820 — Proposed or new; the 2023 review's reading and the entries that hold the relativity it states -->
-<!-- inactive-ok-file: THEORY-2205 THEORY-2200 CLAIM-861 — Proposed or new; the readings of Shalizi and Moore and of Crutchfield and Feldman, 2026-11-22, and the claim and term filed from them -->
+<!-- pattern-ok-file: retired-citations THEORY-2167, CLAIM-820 — Proposed or new; the 2023 review's reading and the entries that hold the relativity it states -->
+<!-- pattern-ok-file: retired-citations THEORY-2205, THEORY-2200, CLAIM-861 — Proposed or new; the readings of Shalizi and Moore and of Crutchfield and Feldman, 2026-11-22, and the claim and term filed from them -->
 
 # QUESTION-517: Do the effective dimensions of one system, the number of its stiff Fisher directions at a given resolution, the dimension of its predictive states, the number of its relevant renormalization-group directions and its fractal dimension, agree, and when do they come apart?
 

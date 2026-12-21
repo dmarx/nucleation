@@ -117,9 +117,9 @@ bounds:
 - CLAIM-283
 - CLAIM-169
 ---
-<!-- inactive-ok-file: CLAIM-169 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-057 THEORY-055 — Proposed; the account's bearing on them is stated, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-067 THEORY-062 — Proposed; accounts filed since this one, placed against its clause about no regulator above, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-169 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-057, THEORY-055 — Proposed; the account's bearing on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-067, THEORY-062 — Proposed; accounts filed since this one, placed against its clause about no regulator above, nothing here rests on them -->
 
 # THEORY-056: Regulation is not separate from emotion generation
 

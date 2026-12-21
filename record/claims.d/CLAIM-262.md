@@ -70,7 +70,7 @@ summary: >-
   that it must be stated per constitution. A missing switch counts
   against coordination only in an agent built to switch.
 ---
-<!-- inactive-ok-file: CLAIM-163 — Proposed; the open objection whose test this claim bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Proposed; the open objection whose test this claim bears on -->
 
 # CLAIM-262: Discrete and continuous regime change both occur
 

@@ -71,8 +71,8 @@ complements:
 - CLAIM-195
 - CLAIM-182
 ---
-<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-1422, CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
 # CLAIM-185: Nucleation threshold is persistence
 
@@ -253,7 +253,7 @@ at is [CLAIM-184](CLAIM-184.md)'s question, and the readings do not answer it. N
 title or warrant changes.
 
 ## Note of 2026-11-01: the same shape in Griesemer and Shavit's entrenchment
-<!-- inactive-ok-block: LIT-188 — Deferred, unread; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
+<!-- pattern-ok-block: retired-citations LIT-188 — Deferred, unread; Proposed: read in full; cited from the re-reading of LIT-188, not leaned on -->
 
 Griesemer and Shavit ([LIT-188](../literature.d/LIT-188.md), §2; [NOTE-173](../notes.d/NOTE-173.md)) describe the step from a
 connected collection to a community in this claim's terms, for social

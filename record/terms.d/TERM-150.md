@@ -33,7 +33,7 @@ summary: >-
   [CLAIM-199](../claims.d/CLAIM-199.md) said it did not supply. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-944 CASE-361 — new, filed with this term -->
+<!-- pattern-ok-file: retired-citations CLAIM-944, CASE-361 — new, filed with this term -->
 
 # TERM-150: receiver-restricted informativeness order
 

@@ -45,7 +45,7 @@ summary: >-
   assistant's (Claude, in this session). The wording is A's (ChatGPT, at
   A26 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1838 — Proposed; the complementary caution -->
+<!-- pattern-ok-file: retired-citations CLAIM-1838 — Proposed; the complementary caution -->
 
 # CLAIM-2008: Sampling organizations conditional on survival over-represents persistence-compatible configurations, so compatibility is no evidence of self-maintenance
 

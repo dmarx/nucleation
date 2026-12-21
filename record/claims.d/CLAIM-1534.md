@@ -48,7 +48,7 @@ summary: >-
   at μ/λ; this claim is about what passes, not what is late. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1909 CLAIM-1921 — new; CLAIM-1528 — Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1909, CLAIM-1921 — new; CLAIM-1528 — Proposed -->
 
 
 # CLAIM-1534: Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together

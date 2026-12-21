@@ -38,7 +38,7 @@ summary: >-
   answered in the author's own voice (§5).
 ---
 
-<!-- inactive-ok-file: THEORY-036 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-036 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-038: Structural Realism (Stanford Encyclopedia of Philosophy)
 

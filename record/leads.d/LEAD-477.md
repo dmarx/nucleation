@@ -43,8 +43,8 @@ summary: >-
   (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's domination, compared with Vrousalis's -->
-<!-- inactive-ok-file: CLAIM-670 — Proposed; produced dependence, which van Donselaar's case may instance -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's domination, compared with Vrousalis's -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; produced dependence, which van Donselaar's case may instance -->
 
 # LEAD-477: Read Vrousalis, van Donselaar, Wertheimer and Sample on exploitation, for the standard the record's term must declare and whether exploitation persists within mutual benefit
 

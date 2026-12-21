@@ -68,7 +68,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-772 — Proposed; filed in the contribution of 2026-11-20 on an entry's life cycle -->
+<!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed; filed in the contribution of 2026-11-20 on an entry's life cycle -->
 
 # CLAIM-635: Conserved observables remember the start
 

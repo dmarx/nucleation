@@ -81,9 +81,9 @@ summary: >-
   manuscript's thesis; on the fidelity clause it is that thesis's rival
   (CLAIM-211).
 ---
-<!-- inactive-ok-file: CLAIM-133 CLAIM-017 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-142 — Proposed; open, and cited as open: the premises are under test, not settled -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; the manuscript's thesis, cited as it stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-133, CLAIM-017 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-142 — Proposed; open, and cited as open: the premises are under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; the manuscript's thesis, cited as it stood -->
 
 # CLAIM-139: Identity in relations; fidelity as what persists
 

@@ -79,9 +79,9 @@ complements:
 bears_on:
 - QUESTION-021
 ---
-<!-- inactive-ok-file: CLAIM-133 — Superseded; cited as a later restatement of this thesis, itself replaced -->
-<!-- inactive-ok-file: CLAIM-082 CLAIM-486 — Proposed; open, and cited as open: premises of this one, neither settled -->
-<!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; a later thesis of the exchange, cited as it stood -->
+<!-- pattern-ok-file: retired-citations CLAIM-133 — Superseded; cited as a later restatement of this thesis, itself replaced -->
+<!-- pattern-ok-file: retired-citations CLAIM-082, CLAIM-486 — Proposed; open, and cited as open: premises of this one, neither settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; a later thesis of the exchange, cited as it stood -->
 
 # CLAIM-115: What survives is reconstructible distinctions
 

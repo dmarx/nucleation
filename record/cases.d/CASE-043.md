@@ -23,7 +23,7 @@ summary: >-
   someone. Used to separate when a message's intended meaning is fixed
   from when its fidelity is measured.
 ---
-<!-- inactive-ok-file: CLAIM-160 — Proposed; the claims this case is used for, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-160 — Proposed; the claims this case is used for, open -->
 
 # CASE-043: Data written for a future reader, never read
 

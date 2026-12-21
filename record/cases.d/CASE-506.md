@@ -32,7 +32,7 @@ summary: >-
   the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-2042 — Proposed; the claim the case illustrates -->
+<!-- pattern-ok-file: retired-citations CLAIM-2042 — Proposed; the claim the case illustrates -->
 
 # CASE-506: simple-substrate converts its checks into native entries
 

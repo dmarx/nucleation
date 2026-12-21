@@ -27,7 +27,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1868 THEORY-1869 — Proposed or new; the readings that raise the question and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-1868, THEORY-1869 — Proposed or new; the readings that raise the question and the entries it bears on -->
 
 # QUESTION-469: When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern's identity then depend on the carrier's?
 
@@ -61,7 +61,7 @@ stated for one level at a time.
 
 ## Note of 2026-11-18: Holm and Stechmann (2004), read
 
-<!-- inactive-ok-file: THEORY-1995 — new; the reading's account -->
+<!-- pattern-ok-file: retired-citations THEORY-1995 — new; the reading's account -->
 
 Holm and Stechmann ([LIT-2778](../literature.d/LIT-2778.md), [NOTE-2079](../notes.d/NOTE-2079.md); [THEORY-1995](../theory.d/THEORY-1995.md)) take the
 filament as given, vorticity concentrated on a curve (eq. 2.1), and choose

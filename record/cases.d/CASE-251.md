@@ -31,8 +31,8 @@ summary: >-
   episodes; the study is stipulated and not run. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-318 CLAIM-881 — new; the curation-completeness pilot and the claim filed from it, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2293 — Superseded by LIT-1399; cited as the duplicate the episode's correction found -->
+<!-- pattern-ok-file: retired-citations CASE-318, CLAIM-881 — new; the curation-completeness pilot and the claim filed from it, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations LIT-2293 — Superseded by LIT-1399; cited as the duplicate the episode's correction found -->
 
 # CASE-251: Curation completeness study
 

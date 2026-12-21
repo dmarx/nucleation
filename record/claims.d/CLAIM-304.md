@@ -75,7 +75,7 @@ bears_on:
 - QUESTION-099
 - QUESTION-110
 ---
-<!-- inactive-ok-file: CLAIM-117 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-304: Recoverable in principle, infeasible in practice
 

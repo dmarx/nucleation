@@ -48,7 +48,7 @@ summary: >-
   [CLAIM-498](../claims.d/CLAIM-498.md)'s averaging step for soups, not SWA. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-498 THEORY-1892 THEORY-115 — new tmp codes, or Proposed; source, reading, the claim this corroborates and neighbouring accounts, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-498, THEORY-1892, THEORY-115 — new tmp codes, or Proposed; source, reading, the claim this corroborates and neighbouring accounts, named and not leaned on -->
 
 # THEORY-1890: Fine-tunes from one start interpolate features
 

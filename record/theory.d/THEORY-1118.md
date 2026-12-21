@@ -49,7 +49,7 @@ bears_on:
 - QUESTION-449
 - QUESTION-071
 ---
-<!-- inactive-ok-file: THEORY-040 — Proposed; the account this is split from, which holds the question whether any historical condition escapes -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; the account this is split from, which holds the question whether any historical condition escapes -->
 
 # THEORY-1118: Mesh accounts must accept manipulees or history
 

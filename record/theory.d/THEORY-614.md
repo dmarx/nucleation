@@ -68,7 +68,7 @@ bears_on:
 - QUESTION-161
 ---
 
-<!-- inactive-ok-file: CLAIM-029 — Proposed; named for the reading it uses, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-029 — Proposed; named for the reading it uses, not leaned on -->
 
 # THEORY-614: ICL can be Bayesian inference over concepts
 

@@ -24,9 +24,9 @@ summary: >-
   (higher FID) at endpoint-level training loss.
 ---
 
-<!-- inactive-ok-file: LIT-660 — Proposed by this reading; the note is the reading that placed it -->
-<!-- inactive-ok-file: LIT-676 — Proposed: named as a sibling test of connectivity outside image classifiers -->
-<!-- inactive-ok-file: LIT-677 — Proposed: named as a sibling test of connectivity outside image classifiers -->
+<!-- pattern-ok-file: retired-citations LIT-660 — Proposed by this reading; the note is the reading that placed it -->
+<!-- pattern-ok-file: retired-citations LIT-676 — Proposed: named as a sibling test of connectivity outside image classifiers -->
+<!-- pattern-ok-file: retired-citations LIT-677 — Proposed: named as a sibling test of connectivity outside image classifiers -->
 
 # NOTE-534: Mode Connectivity Beyond Classifiers: Evidence from Generative and Contrastive Models
 

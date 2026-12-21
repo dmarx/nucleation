@@ -45,7 +45,7 @@ summary: >-
 corroborates:
 - CLAIM-031
 ---
-<!-- inactive-ok-file: THEORY-199 THEORY-201 — Proposed or open; cited as the account this one extends, the ones it is set beside, and the question it does not answer -->
+<!-- pattern-ok-file: retired-citations THEORY-199, THEORY-201 — Proposed or open; cited as the account this one extends, the ones it is set beside, and the question it does not answer -->
 
 # THEORY-203: Change block size diverges at the noise threshold
 

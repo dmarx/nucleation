@@ -47,7 +47,7 @@ summary: >-
   the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1831 CLAIM-1770 — Proposed; the record's neighbouring claims on developmental achievements -->
+<!-- pattern-ok-file: retired-citations CLAIM-1831, CLAIM-1770 — Proposed; the record's neighbouring claims on developmental achievements -->
 
 # CLAIM-1852: Intelligence is in part the capacity to anticipate and coordinate the development of the resolutions through which later possibilities become accessible
 

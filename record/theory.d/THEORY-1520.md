@@ -62,7 +62,7 @@ corroborates:
 bears_on:
 - QUESTION-398
 ---
-<!-- inactive-ok-file: THEORY-1547 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
+<!-- pattern-ok-file: retired-citations THEORY-1547 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1520: Tutoring favours more help, not less
 

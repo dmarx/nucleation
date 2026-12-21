@@ -26,7 +26,7 @@ summary: >-
   that an artificially covariant theory escapes is hedged ("I think"). It is
   classical only. It diagnoses the problem and does not solve it.
 ---
-<!-- inactive-ok-file: THEORY-687 — Proposed; Le Bihan and Read on dualities, named for a parallel, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-687 — Proposed; Le Bihan and Read on dualities, named for a parallel, filed in the same batch -->
 
 # THEORY-441: Problem of time doesn't make change illusory
 

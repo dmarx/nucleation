@@ -18,7 +18,7 @@ summary: >-
   the owner's U17 "parameterized frame". Gone by outline v4, which
   returned to the tuple; absent from the manuscript.
 ---
-<!-- inactive-ok-file: CLAIM-029 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-029 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # TERM-025: frame (family of contexts)
 

@@ -43,10 +43,10 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-911 — Proposed; alternative reading (b), status reasons -->
-<!-- inactive-ok-file: CLAIM-913 — Proposed; alternative reading (a), protective reasons only -->
-<!-- inactive-ok-file: TERM-124 — Proposed; domination as a capacity, used or not -->
-<!-- inactive-ok-file: CLAIM-670 — Proposed; produced dependence, Porcher's bearing -->
+<!-- pattern-ok-file: retired-citations CLAIM-911 — Proposed; alternative reading (b), status reasons -->
+<!-- pattern-ok-file: retired-citations CLAIM-913 — Proposed; alternative reading (a), protective reasons only -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; domination as a capacity, used or not -->
+<!-- pattern-ok-file: retired-citations CLAIM-670 — Proposed; produced dependence, Porcher's bearing -->
 
 # LEAD-476: Read Francione, Cochrane and Porcher on domestication, for whether benevolent sole say over an animal is wrong by its status or only by its risks
 

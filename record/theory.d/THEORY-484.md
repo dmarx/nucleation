@@ -39,7 +39,7 @@ summary: >-
   subtask segments is "only indirect". The mapping assumes pseudo-reward;
   other frameworks (HAM, MAXQ) would predict differently.
 ---
-<!-- inactive-ok-file: THEORY-056 THEORY-062 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-056, THEORY-062 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-484: Brain implements options-based hierarchical RL
 

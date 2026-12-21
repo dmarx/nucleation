@@ -36,12 +36,12 @@ summary: >-
   [QUESTION-009](QUESTION-009.md) by making the answer relative to a level and a target, as
   the owner proposed on 2026-10-11, and asks for a test that can fail.
 ---
-<!-- inactive-ok-file: CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-168 CLAIM-170 CLAIM-174 — Proposed; the materials, answer and objection filed against this question, open -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the broader question this sharpens -->
-<!-- inactive-ok-file: THEORY-232 — Proposed; Watson's comparative criterion, named in a note and not leaned on -->
-<!-- inactive-ok-file: THEORY-249 — Proposed; the frame-relativity of agency, named in a note and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection any admission test must meet, not as standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-168, CLAIM-170, CLAIM-174 — Proposed; the materials, answer and objection filed against this question, open -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the broader question this sharpens -->
+<!-- pattern-ok-file: retired-citations THEORY-232 — Proposed; Watson's comparative criterion, named in a note and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-249 — Proposed; the frame-relativity of agency, named in a note and not leaned on -->
 
 # QUESTION-032: Relative to a level of description and a target, what makes a factor of a system an agent, and what further makes it a willed agent?
 

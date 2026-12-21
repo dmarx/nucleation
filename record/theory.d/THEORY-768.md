@@ -57,8 +57,8 @@ summary: >-
   claims are asserted, and the agency thesis rests on adults whose agency
   was intact.
 ---
-<!-- inactive-ok-file: THEORY-765 THEORY-769 THEORY-767 — Proposed; filed from the same batch, named -->
-<!-- inactive-ok-file: THEORY-458 — Proposed; accounts this one is compared with, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-765, THEORY-769, THEORY-767 — Proposed; filed from the same batch, named -->
+<!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; accounts this one is compared with, not leaned on -->
 
 # THEORY-768: Minimal self is whole-body identification
 

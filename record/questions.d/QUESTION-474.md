@@ -38,7 +38,7 @@ summary: >-
   default, and proposed a matched construction. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-553 — Proposed; the neighbouring entries, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-553 — Proposed; the neighbouring entries, cited with their standing -->
 
 # QUESTION-474: When automation changes a consequential action from proceeding only on affirmative approval to proceeding unless someone vetoes it, with the reviewer, information, authority and capacity held fixed, what changes in the capacity to prevent harm, in who bears the burden of preventing it, and in whether nonintervention may be read as authorization?
 

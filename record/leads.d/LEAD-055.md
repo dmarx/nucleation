@@ -36,7 +36,7 @@ summary: >-
   Named in [QUESTION-490](../questions.d/QUESTION-490.md) and [CASE-269](../cases.d/CASE-269.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-269 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-269 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-055: Build the common testbed of continuous fields (a kink, vortices, a nucleus making a diffusing mediator), beginning with a Dirac field coupled to the kink and the support withdrawn
 

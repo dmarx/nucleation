@@ -53,7 +53,7 @@ summary: >-
   to rule out swarms of bees. The argument against the brain-state view is
   comparative plausibility, not evidence.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-095 THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-095, THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-436: Pain is a functional state, not a brain state
 

@@ -48,7 +48,7 @@ summary: >-
 bounds:
 - CLAIM-387
 ---
-<!-- inactive-ok-file: THEORY-157 — Proposed; connections named for context, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-157 — Proposed; connections named for context, nothing here rests on them -->
 # THEORY-743: IB optima coarsen minimal sufficient partition
 
 ## Source

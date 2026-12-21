@@ -73,7 +73,7 @@ summary: >-
 bears_on:
 - QUESTION-034
 ---
-<!-- inactive-ok-file: THEORY-051 THEORY-050 THEORY-029 — Proposed; the clinical claim, the inflexibility account and the regress about the agent's standpoint, named as neighbours -->
+<!-- pattern-ok-file: retired-citations THEORY-051, THEORY-050, THEORY-029 — Proposed; the clinical claim, the inflexibility account and the regress about the agent's standpoint, named as neighbours -->
 
 # THEORY-044: Self as context is a learned deictic perspective
 

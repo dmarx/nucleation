@@ -65,7 +65,7 @@ summary: >-
   [CLAIM-1037](CLAIM-1037.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1037 — new; the symmetry rulings and the alternative filed with this claim for LEAD-195 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1094, CLAIM-1105, CLAIM-1037 — new; the symmetry rulings and the alternative filed with this claim for LEAD-195 -->
 
 # CLAIM-1161: Possibility facts are not a second defeater
 

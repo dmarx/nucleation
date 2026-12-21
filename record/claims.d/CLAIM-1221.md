@@ -65,7 +65,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 — Proposed; the term this is stated in and the held claims on control over terms, domination and produced dependence -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the term this is stated in and the held claims on control over terms, domination and produced dependence -->
 
 # CLAIM-1221: Unused fallbacks change the terms offered
 

@@ -54,9 +54,9 @@ summary: >-
   is [CLAIM-386](CLAIM-386.md)'s equal column sums. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-257 — Proposed; the account whose quantity this bounds, nothing here rests on its being settled -->
-<!-- inactive-ok-file: CASE-381 — new; the numerical study filed with this claim -->
-<!-- inactive-ok-file: CLAIM-925 — Proposed; the filter it describes is the one used here, nothing rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the account whose quantity this bounds, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations CASE-381 — new; the numerical study filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-925 — Proposed; the filter it describes is the one used here, nothing rests on it -->
 
 # CLAIM-980: VAR(1) aggregate dependence of order ε²
 

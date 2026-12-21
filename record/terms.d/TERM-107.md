@@ -50,8 +50,8 @@ draws_on:
 - THEORY-1421
 - THEORY-1416
 ---
-<!-- inactive-ok-file: TERM-113 — Proposed; terms of the same filing, cited as filed -->
-<!-- inactive-ok-file: THEORY-1421 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-113 — Proposed; terms of the same filing, cited as filed -->
+<!-- pattern-ok-file: retired-citations THEORY-1421 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
 
 # TERM-107: organizational slack
 

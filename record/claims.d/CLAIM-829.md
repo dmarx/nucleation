@@ -47,8 +47,8 @@ summary: >-
   disappears; as a ratio it diverges. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-840 CLAIM-845 CLAIM-832 — Proposed or new; the owner's conjecture, the other reading, the claims, case, argument and lead filed with it, and held entries cited as contrasts -->
-<!-- inactive-ok-file: THEORY-2176 — Proposed; the reading of Beck and Cohen, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-840, CLAIM-845, CLAIM-832 — Proposed or new; the owner's conjecture, the other reading, the claims, case, argument and lead filed with it, and held entries cited as contrasts -->
+<!-- pattern-ok-file: retired-citations THEORY-2176 — Proposed; the reading of Beck and Cohen, 2026-11-22 -->
 
 # CLAIM-829: Bulk-and-tail as vanishing separating scale
 

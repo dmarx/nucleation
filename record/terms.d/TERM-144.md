@@ -31,8 +31,8 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: TERM-145 — Proposed; the term filed with the reading of Merton -->
-<!-- inactive-ok-file: CLAIM-824 CLAIM-830 THEORY-2150 — Proposed; the claims that use the name and the readings its senses come from -->
+<!-- pattern-ok-file: retired-citations TERM-145 — Proposed; the term filed with the reading of Merton -->
+<!-- pattern-ok-file: retired-citations CLAIM-824, CLAIM-830, THEORY-2150 — Proposed; the claims that use the name and the readings its senses come from -->
 
 # TERM-144: Gibrat's law
 

@@ -51,7 +51,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CLAIM-1127 — new; the objection filed for LEAD-194, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1127 — new; the objection filed for LEAD-194, cited in the note of 2026-11-22 -->
 
 # CLAIM-517: Close-enough successors keep the viable set
 

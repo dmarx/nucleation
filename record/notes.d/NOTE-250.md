@@ -44,7 +44,7 @@ summary: >-
   Hardy model and on one strongly contextual Kochen–Specker cover (§8).
 ---
 
-<!-- inactive-ok-file: LIT-276 — Rejected: the Ghose paper whose garbled version of this construction this reading adjudicates; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-276 — Rejected: the Ghose paper whose garbled version of this construction this reading adjudicates; the directive lapses when its status changes -->
 
 # NOTE-250: The Cohomology of Non-Locality and Contextuality
 

@@ -43,9 +43,9 @@ summary: >-
   the unconstrained minimal-area problem. The SI says the implemented
   method yields surfaces that are only locally area-minimising (§5).
 ---
-<!-- inactive-ok-file: THEORY-660 — Proposed; the account now filed from this reading, named in a dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-660 — Proposed; the account now filed from this reading, named in a dated note -->
 
-<!-- inactive-ok-file: LIT-069 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
+<!-- pattern-ok-file: retired-citations LIT-069 — Proposed: the paper is placed by this reading; the directive lapses when its status changes -->
 
 # NOTE-075: Surface optimization in physical networks
 

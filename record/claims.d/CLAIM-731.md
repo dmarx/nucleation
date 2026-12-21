@@ -74,7 +74,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-124 — Proposed; the record's term for domination and a neighbouring claim -->
+<!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's term for domination and a neighbouring claim -->
 
 # CLAIM-731: Friction moves from power to contestation
 
@@ -153,7 +153,7 @@ just distribution of friction.**"
   errors."
 
 ## Note of 2026-11-17: Citron, read
-<!-- inactive-ok-file: THEORY-1947 — new theory of 2026-11-18, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1947 — new theory of 2026-11-18, Proposed -->
 
 Citron 2008, read ([NOTE-2003](../notes.d/NOTE-2003.md), [THEORY-1947](../theory.d/THEORY-1947.md)): it corroborates the claim independently ([THEORY-1947](../theory.d/THEORY-1947.md) carries `corroborates`). Automated systems make deciding cheap while challenging a decision comes to need "the high fixed cost of deciphering a computer system's logic" (abstract), and the procedural calculus undervalues the challenge: "any Mathews analysis that focuses on a single adjudication will capture all of the costs of improved process but only a tiny fraction of its benefits" (p. 1285). Review is weakened too: "encoded policy tends to receive even more powerful deference than that provided under Chevron" (p. 1299). US administrative law, 2008 rules engines. No status changes.
 
@@ -198,7 +198,7 @@ statement, which agrees with Senate Rule XXII as the assistant knows it).
 In SRE terms: "A lock whose holders cannot reliably resolve contention can
 produce starvation or deadlock."
 
-<!-- inactive-ok-block: CLAIM-711 — Proposed; cited for A36's gloss -->
+<!-- pattern-ok-block: retired-citations CLAIM-711 — Proposed; cited for A36's gloss -->
 Bearing: an extension. This claim separates the cost of imposing from the
 cost of questioning, suspending or reversing; A36 adds that a cheap power
 to suspend can coexist with a costly path to resolution, so that the

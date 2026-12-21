@@ -47,7 +47,7 @@ summary: >-
   session), filling the gap that A offered no case or test. The wording is
   A's (ChatGPT, at A23 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-1471 — Proposed; the premise this rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1471 — Proposed; the premise this rests on -->
 
 # CLAIM-2005: An organization's stability can depend on keeping some of its constituents in distress
 

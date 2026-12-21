@@ -77,7 +77,7 @@ bears_on:
 - QUESTION-061
 - QUESTION-351
 ---
-<!-- inactive-ok-file: THEORY-096 — Proposed; the workspace account whose broadcast and ignition clauses it tests -->
+<!-- pattern-ok-file: retired-citations THEORY-096 — Proposed; the workspace account whose broadcast and ignition clauses it tests -->
 
 # THEORY-245: Prefrontal cortex carries category, not identity
 

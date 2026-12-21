@@ -28,7 +28,7 @@ summary: >-
   psychological factors.
 ---
 
-<!-- inactive-ok-file: THEORY-002 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-002 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-503: Truncated SVD is the best rank-r approximation
 

@@ -52,7 +52,7 @@ summary: >-
   exchange "Wars of the Roses"); the condition under which it happens is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1962 CLAIM-1880 — Proposed; neighbouring claims cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1962, CLAIM-1880 — Proposed; neighbouring claims cited as open -->
 
 # CLAIM-2026: Individuation at one organizational level can come at the expense of individuation at another
 

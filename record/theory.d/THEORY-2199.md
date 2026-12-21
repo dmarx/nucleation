@@ -47,8 +47,8 @@ summary: >-
   Proposed until the order and the structure factor are confirmed
   independently.
 ---
-<!-- inactive-ok-file: ARG-197 CLAIM-862 — Skimmed or new; this reading and the entries it grounds -->
-<!-- inactive-ok-file: THEORY-1095 CLAIM-841 CLAIM-842 — Proposed; the 1995 reading this revises and the claims it bears on -->
+<!-- pattern-ok-file: retired-citations ARG-197, CLAIM-862 — Skimmed or new; this reading and the entries it grounds -->
+<!-- pattern-ok-file: retired-citations THEORY-1095, CLAIM-841, CLAIM-842 — Proposed; the 1995 reading this revises and the claims it bears on -->
 
 # THEORY-2199: Ordered flocks scale with new exponents
 

@@ -57,8 +57,8 @@ summary: >-
 bears_on:
 - QUESTION-195
 ---
-<!-- inactive-ok-file: THEORY-806 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-170 CLAIM-054 — Proposed; theories and claim this account bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-806 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-170, CLAIM-054 — Proposed; theories and claim this account bears on, open -->
 
 # THEORY-270: Shared nonsense enables unsupervised translation
 

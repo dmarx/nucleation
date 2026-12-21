@@ -37,7 +37,7 @@ summary: >-
   [QUESTION-132](../questions.d/QUESTION-132.md) names it as the natural first target. Named in
   [QUESTION-132](../questions.d/QUESTION-132.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-885 CLAIM-886 CASE-322 — Proposed, filed 2026-11-22 by this lead's work and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-885, CLAIM-886, CASE-322 — Proposed, filed 2026-11-22 by this lead's work and cited in the note of that date -->
 
 # LEAD-049: Prove a restricted theorem for a population of adaptive operators: sufficient conditions, for symmetric competitive interactions and bounded niche adaptation, for a locally stable differentiated equilibrium in which every specialist can reinvade
 

@@ -45,7 +45,7 @@ grounds:
 - LIT-613
 - LIT-622
 ---
-<!-- inactive-ok-file: THEORY-085 THEORY-005 — Proposed; the account this was filed from, which keeps the mechanism, the account it extends, and the precedent named in the history; none is leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-085, THEORY-005 — Proposed; the account this was filed from, which keeps the mechanism, the account it extends, and the precedent named in the history; none is leaned on -->
 
 # CLAIM-391: Class-wise Kronecker exceeds averaged product
 

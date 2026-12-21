@@ -33,8 +33,8 @@ summary: >-
   grows with the size of the operands. The construction is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-438 — Proposed; cited as the criteria applied, not relied on -->
-<!-- inactive-ok-file: CASE-409 CLAIM-1092 CLAIM-1059 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-438 — Proposed; cited as the criteria applied, not relied on -->
+<!-- pattern-ok-file: retired-citations CASE-409, CLAIM-1092, CLAIM-1059, CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CASE-394: Right function, noisy multiplier
 

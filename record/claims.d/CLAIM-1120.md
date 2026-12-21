@@ -84,7 +84,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-249 — Proposed; the design carried out and the route it instantiates -->
+<!-- pattern-ok-file: retired-citations CASE-249 — Proposed; the design carried out and the route it instantiates -->
 
 # CLAIM-1120: Penalty without discovery reward deters inquiry
 

@@ -35,7 +35,7 @@ summary: >-
   they are not: each inertial frame charts all of spacetime, and the
   frames are related by the Poincaré group.
 ---
-<!-- inactive-ok-file: ARG-010 — Rejected; cited as the inference this claim undercuts -->
+<!-- pattern-ok-file: retired-citations ARG-010 — Rejected; cited as the inference this claim undercuts -->
 
 # CLAIM-144: Frame-relative order is coordinates, not gluing
 

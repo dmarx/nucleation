@@ -59,7 +59,7 @@ summary: >-
 corroborates:
 - CLAIM-439
 ---
-<!-- inactive-ok-file: THEORY-633 THEORY-577 CLAIM-412 — Proposed; claims, terms and readings cited as open, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-633, THEORY-577, CLAIM-412 — Proposed; claims, terms and readings cited as open, nothing here rests on them -->
 
 # THEORY-873: Consciousness claims caricature attention
 

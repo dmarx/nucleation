@@ -61,7 +61,7 @@ summary: >-
   multiple folds, nor anything about hysteresis, kinetics or whole-origami
   yield.
 ---
-<!-- inactive-ok-file: THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
 
 # THEORY-1454: Anchored folds are stabler; distance costs
 

@@ -31,8 +31,8 @@ summary: >-
   separation of rates between a fast output and a slow parameter vector,
   readout included. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-212 THEORY-813 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-775 THEORY-2133 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations THEORY-212, THEORY-813 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-775, THEORY-2133 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2135: Lazy training is produced by output scale
 

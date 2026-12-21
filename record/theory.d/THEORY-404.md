@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-070
 ---
-<!-- inactive-ok-file: THEORY-414 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-414 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 
 # THEORY-404: Senders can persuade fully Bayesian receivers
 

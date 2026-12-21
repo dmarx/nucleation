@@ -59,7 +59,7 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the earlier statement this one completes, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-964 — Superseded by THEORY-963; the earlier statement this one completes, nothing here rests on it -->
 # THEORY-963: Partial-monitoring regret has four classes
 
 ## Source

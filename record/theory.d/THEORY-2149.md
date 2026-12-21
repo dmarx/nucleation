@@ -39,7 +39,7 @@ summary: >-
 bears_on:
 - QUESTION-510
 ---
-<!-- inactive-ok-file: ARG-151 THEORY-2148 — Proposed; the argument and the neighbouring reading of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations ARG-151, THEORY-2148 — Proposed; the argument and the neighbouring reading of 2026-11-21 -->
 
 # THEORY-2149: Spikes above 1+√c give own outlier eigenvalues
 

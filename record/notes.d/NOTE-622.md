@@ -31,8 +31,8 @@ summary: >-
   A speech act's significance is the change it makes to the scores,
   determined by its content's inferential role.
 ---
-<!-- inactive-ok-file: CLAIM-014 CLAIM-054 — Proposed; open, and cited as open: the claim is under test, not settled -->
-<!-- inactive-ok-file: THEORY-665 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-014, CLAIM-054 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-665 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-622: Making It Explicit
 

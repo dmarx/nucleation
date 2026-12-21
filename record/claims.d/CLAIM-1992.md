@@ -62,8 +62,8 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-320 CLAIM-1993 THEORY-2640 THEORY-2642 THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
-<!-- inactive-ok-file: ARG-322 THEORY-2645 THEORY-2646 THEORY-2647 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
+<!-- pattern-ok-file: retired-citations ARG-320, CLAIM-1993, THEORY-2640, THEORY-2642, THEORY-2643 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations ARG-322, THEORY-2645, THEORY-2646, THEORY-2647 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
 
 # CLAIM-1992: Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss
 

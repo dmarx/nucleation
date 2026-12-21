@@ -41,7 +41,7 @@ summary: >-
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-013 CLAIM-2042 — Proposed; the account of identity by code, and the companion claim on undecidable invariants -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-013, CLAIM-2042 — Proposed; the account of identity by code, and the companion claim on undecidable invariants -->
 
 # CLAIM-2041: Where identity is carried by an opaque token, a stale label is an error of presentation, not of identity
 

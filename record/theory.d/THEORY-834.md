@@ -50,7 +50,7 @@ summary: >-
 corroborates:
 - CLAIM-403
 ---
-<!-- inactive-ok-file: THEORY-151 — Proposed; an account this one bears on, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; an account this one bears on, nothing here rests on it -->
 # THEORY-834: Trained outsiders-within best spot anomalies
 
 ## Source
@@ -105,7 +105,7 @@ promote_when asks for.
   powerful community of insiders.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Structure ([THEORY-2094](THEORY-2094.md)) supports this account's Kuhnian premises:
 inventors of new paradigms are "either very young or very new to the

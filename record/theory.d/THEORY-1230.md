@@ -36,7 +36,7 @@ summary: >-
   status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1081](THEORY-1081.md), Active, holds what they argue; whether relative facts
   cohere in general is this entry's question, with [THEORY-1081](THEORY-1081.md)'s old condition.
 ---
-<!-- inactive-ok-file: THEORY-621 — Proposed; the sibling account from another source, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-621 — Proposed; the sibling account from another source, cited as open -->
 
 # THEORY-1230: RQM facts never conflict in Wigner's-friend cases
 

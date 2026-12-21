@@ -84,8 +84,8 @@ summary: >-
   §4.3's of 2026-10-13 and did not file it. It does not say what must be
   transmitted, or settle branching successors.
 ---
-<!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-418 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-418 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 <!-- ref::uses-file: TERM-084 — persistence "by causal transmission of the organization that produces it", as against being merely "any causal descendant" ("Causal descent ⇏ Perspectival inheritance"), is stated against TERM-084's causal descent -->
 <!-- ref::uses-file: TERM-100 — the transmission of "the processes responsible for producing the organization", not resemblance, turns on whose processes produce and keep the collective, TERM-100's formation and maintenance provenance -->
 
@@ -196,7 +196,7 @@ dormant form, close to [CLAIM-287](CLAIM-287.md)'s reinstatable capacity.
 
 ## Note of 2026-10-26: a case in which every successor is causally descended
 
-<!-- inactive-ok-file: CLAIM-263 — Proposed; the quotient protocol, cited as open, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-263 — Proposed; the quotient protocol, cited as open, nothing here rests on it -->
 
 T24 of the exchange "Experimental Infrastructure Review" cited this claim
 for "distinct forms of organizational persistence" of features across a
@@ -222,7 +222,7 @@ replacement, and matching features across checkpoints needs [CLAIM-263](CLAIM-26
 quotient by the architecture's full symmetry group before resemblance can
 count for anything.
 
-<!-- inactive-ok-file: THEORY-967 THEORY-997 — Proposed; readings of the same day, cited as reports of persistence by resemblance -->
+<!-- pattern-ok-file: retired-citations THEORY-967, THEORY-997 — Proposed; readings of the same day, cited as reports of persistence by resemblance -->
 
 The training-dynamics works T24 drew on, read the same day, judge
 persistence by resemblance throughout, so the cited prior art does not
@@ -312,7 +312,7 @@ persistence, not of what persistence is.
 
 ## Note of 2026-11-23 (later): the 2005 Nationals, as the league's count, the club and supporters count them
 
-<!-- inactive-ok-block: CASE-392 CLAIM-1047 — new, Proposed; the study and the verdict filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CASE-392, CLAIM-1047 — new, Proposed; the study and the verdict filed by the lead run of 2026-11-23 -->
 The note of 2026-11-20 left the Nationals' test to [LEAD-099](../leads.d/LEAD-099.md). Its run coded
 fourteen public statements ([CASE-392](../cases.d/CASE-392.md)). No statement found counts the
 Nationals the original Senators continued ([CLAIM-1047](CLAIM-1047.md)): the Hall of
@@ -324,7 +324,7 @@ Washington's baseball, honoured beside the Homestead Grays. So a shared
 name and city did not make participants count it a continuation, as this
 claim expects.
 
-<!-- inactive-ok-block: CLAIM-1129 CLAIM-1206 — new, Proposed; the two readings filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-block: retired-citations CLAIM-1129, CLAIM-1206 — new, Proposed; the two readings filed by the lead run of 2026-11-23 -->
 What that does to the defeater is filed two ways. [CLAIM-1129](CLAIM-1129.md), the
 run's lean: the defeater is not met, and the heritage claimed is a
 place's history whose carriers through the gap were the city's

@@ -54,7 +54,7 @@ summary: >-
 answers:
 - QUESTION-057
 ---
-<!-- inactive-ok-file: THEORY-054 THEORY-029 THEORY-077 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-054, THEORY-029, THEORY-077 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-074: Self-reports miss implicit true-self accessibility
 

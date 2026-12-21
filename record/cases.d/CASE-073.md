@@ -30,8 +30,8 @@ summary: >-
   taken up and acted on: the accidental, verbal variant of
   [CASE-064](CASE-064.md), illustrating [CLAIM-224](../claims.d/CLAIM-224.md).
 ---
-<!-- inactive-ok-file: CLAIM-224 CLAIM-221 — Proposed; the objection this case illustrates, and the intention-based objection whose reply it tests, open -->
-<!-- inactive-ok-file: CLAIM-151 — Proposed; the thesis the objection is to, and the do(S)/do(I) distinction, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-224, CLAIM-221 — Proposed; the objection this case illustrates, and the intention-based objection whose reply it tests, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-151 — Proposed; the thesis the objection is to, and the do(S)/do(I) distinction, cited as open -->
 
 # CASE-073: The Kia Provo name
 

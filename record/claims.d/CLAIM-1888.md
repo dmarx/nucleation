@@ -39,7 +39,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1502 — Proposed; neighbours cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1502 — Proposed; neighbours cited as open -->
 
 # CLAIM-1888: Targeted advertising can reach a community's members while bypassing the organization through which they exercise collective agency
 

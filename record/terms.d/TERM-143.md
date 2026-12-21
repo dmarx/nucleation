@@ -39,8 +39,8 @@ summary: >-
   total in the tail). The term's job is to make an entry say which it
   means. The distinction is the owner's; The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2161 — Proposed or new; the readings of 2026-11-22 that use the term, and the claim they qualify -->
-<!-- inactive-ok-file: CLAIM-832 — Proposed or new; the senses this term separates and the claim that uses it -->
+<!-- pattern-ok-file: retired-citations THEORY-2161 — Proposed or new; the readings of 2026-11-22 that use the term, and the claim they qualify -->
+<!-- pattern-ok-file: retired-citations CLAIM-832 — Proposed or new; the senses this term separates and the claim that uses it -->
 
 # TERM-143: bulk
 

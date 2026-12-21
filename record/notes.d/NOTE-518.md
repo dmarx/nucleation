@@ -28,7 +28,7 @@ summary: >-
   observed O(1/d) rate.
 ---
 
-<!-- inactive-ok-file: THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->
+<!-- pattern-ok-file: retired-citations THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->
 
 # NOTE-518: Exact expressions for double descent and implicit regularization via surrogate random design
 

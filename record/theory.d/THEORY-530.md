@@ -27,7 +27,7 @@ summary: >-
   verified. Whether the constant is 2 was open.
 ---
 
-<!-- inactive-ok-file: THEORY-325 — Proposed; named in Connections for contrast, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; named in Connections for contrast, not leaned on -->
 
 # THEORY-530: Numerical range bounds rational functions
 

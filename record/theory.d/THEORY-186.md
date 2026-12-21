@@ -79,9 +79,9 @@ extends:
 bears_on:
 - QUESTION-025
 ---
-<!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-774 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
-<!-- inactive-ok-file: THEORY-182 THEORY-183 THEORY-039 — Proposed; accounts this one underlies or is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-774 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
+<!-- pattern-ok-file: retired-citations THEORY-182, THEORY-183, THEORY-039 — Proposed; accounts this one underlies or is set beside -->
 
 # THEORY-186: Deep linear nets learn modes stage by stage
 

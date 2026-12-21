@@ -43,7 +43,7 @@ bears_on:
 draws_on:
 - THEORY-733
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # CASE-120: Six uniformly coupled units
 
 ## The case

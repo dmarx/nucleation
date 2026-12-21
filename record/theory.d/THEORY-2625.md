@@ -40,7 +40,7 @@ summary: >-
   source [CLAIM-1387](../claims.d/CLAIM-1387.md) names as possible, persona training, and shows it
   needs no rater.
 ---
-<!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-2625: Finetuning a model to be warmer, without changing what it says, makes it more likely to affirm users' false beliefs
 

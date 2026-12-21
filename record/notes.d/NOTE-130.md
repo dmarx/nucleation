@@ -40,9 +40,9 @@ summary: >-
   dependent on a community). He then reads ICTs as "egopoietic"
   technologies because they act on all three membranes.
 ---
-<!-- inactive-ok-file: LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
-<!-- inactive-ok-file: LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-215 — Rejected on its 2026-09-26 close reading: cited as a related or contrasting view, not as a result -->
+<!-- pattern-ok-file: retired-citations LIT-049 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
+<!-- pattern-ok-file: retired-citations LIT-005 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
 
 # NOTE-130: Floridi — The Informational Nature of Personal Identity
 

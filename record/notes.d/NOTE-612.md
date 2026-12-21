@@ -33,7 +33,7 @@ summary: >-
   causal switch spaces, including total orders, are always local.
 ---
 
-<!-- inactive-ok-file: LIT-813 — Superseded; the withdrawn predecessor whose construction this paper redoes -->
+<!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn predecessor whose construction this paper redoes -->
 
 # NOTE-612: The Topology of Causality
 

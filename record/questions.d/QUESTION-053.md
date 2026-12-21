@@ -27,8 +27,8 @@ summary: >-
   (CLAIM-039, Proposed since the line was reopened on 2026-10-23) needs
   to know which it is claiming.
 ---
-<!-- inactive-ok-file: CLAIM-1488 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: THEORY-1286 CLAIM-437 — Proposed; Massumi's differential attunement, and the record's perspective-relative valence set beside it -->
+<!-- pattern-ok-file: retired-citations CLAIM-1488 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- pattern-ok-file: retired-citations THEORY-1286, CLAIM-437 — Proposed; Massumi's differential attunement, and the record's perspective-relative valence set beside it -->
 
 # QUESTION-053: Does organizational affect need a group subject, a state of the group not reducible to its members' states, or only the synchronized convergence of members' affect?
 
@@ -130,7 +130,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U5–A9
 
-<!-- inactive-ok-file: CLAIM-1467 CLAIM-1474 TERM-192 THEORY-126 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed, and the two readings this question sets against each other -->
+<!-- pattern-ok-file: retired-citations CLAIM-1467, CLAIM-1474, TERM-192, THEORY-126 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed, and the two readings this question sets against each other -->
 
 The exchange (ChatGPT, 2026-11-28) bears on this question without citing it. Filed from it, A's, each Proposed or Open:
 
@@ -143,7 +143,7 @@ The question stays open.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A24 §8, A22 §16
 
-<!-- inactive-ok-file: CLAIM-1504 CLAIM-1511 — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1504, CLAIM-1511 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A24 §8, after the owner's U13, offers a third answer to set beside a group
 subject and convergence: collective affect constituted by the organized

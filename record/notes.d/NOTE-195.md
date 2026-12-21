@@ -35,7 +35,7 @@ summary: >-
   pointwise in bijection need not be isomorphic.
 ---
 
-<!-- inactive-ok-file: THEORY-038 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-038 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-195: Yoneda lemma
 

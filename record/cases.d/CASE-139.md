@@ -45,7 +45,7 @@ reported_in:
 bears_on:
 - QUESTION-257
 ---
-<!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-139: Chinese martial arts and the Cultural Revolution
 

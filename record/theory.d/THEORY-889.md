@@ -84,7 +84,7 @@ summary: >-
 corroborates:
 - CLAIM-420
 ---
-<!-- inactive-ok-file: THEORY-1225 — Proposed; the wide form kept beside this narrowed reading -->
+<!-- pattern-ok-file: retired-citations THEORY-1225 — Proposed; the wide form kept beside this narrowed reading -->
 
 # THEORY-889: Slavery's legacy shapes white Southern politics
 

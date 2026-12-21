@@ -35,8 +35,8 @@ summary: >-
   authority can be pathological by the organization's own standard. This names one
   mechanism by which it could become so.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-276 CLAIM-278 CLAIM-281 CLAIM-285 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations CLAIM-276, CLAIM-278, CLAIM-281, CLAIM-285 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-100: Beyond the linearization at symmetry, when does coupling interpretation-dependent retrieval to performance-dependent grants produce stable expertise, and when does it produce self-reinforcing interpretive capture?
 

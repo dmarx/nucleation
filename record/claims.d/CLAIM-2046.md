@@ -37,7 +37,7 @@ summary: >-
   (Claude, in this session) drew out.
 ---
 
-<!-- inactive-ok-file: CLAIM-1144 CLAIM-2047 DISTINCTION-038 — Proposed; the claim this reading is split from, the other reading and the distinction binding them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1144, CLAIM-2047, DISTINCTION-038 — Proposed; the claim this reading is split from, the other reading and the distinction binding them -->
 
 # CLAIM-2046: Identity stabilization and adaptability always bear on each other
 

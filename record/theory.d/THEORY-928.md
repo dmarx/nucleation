@@ -53,7 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-132
 ---
-<!-- inactive-ok-file: THEORY-938 — Proposed or new; the source and the accounts this bears on, named -->
+<!-- pattern-ok-file: retired-citations THEORY-938 — Proposed or new; the source and the accounts this bears on, named -->
 
 # THEORY-928: Memory decay makes softmax learning dissipative
 

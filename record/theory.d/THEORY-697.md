@@ -33,7 +33,7 @@ summary: >-
   addresses. The GPT-2 "confirmation" and the cerebellar implementation of
   attention are argument, not demonstration.
 ---
-<!-- inactive-ok-file: CLAIM-180 CLAIM-298 — Proposed; the record's own claims that use this reading, named in Connections -->
+<!-- pattern-ok-file: retired-citations CLAIM-180, CLAIM-298 — Proposed; the record's own claims that use this reading, named in Connections -->
 
 # THEORY-697: Attention approximates SDM reads only locally
 

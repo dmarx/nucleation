@@ -44,7 +44,7 @@ summary: >-
   available and soliciting; it says nothing about authorization or about
   organizations, and it leaves the grain of "form of life" open.
 ---
-<!-- inactive-ok-file: TERM-237 DISTINCTION-009 — Proposed; entries this reading bears on as parallels, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations TERM-237, DISTINCTION-009 — Proposed; entries this reading bears on as parallels, named and not leaned on -->
 
 # THEORY-2568: Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life
 

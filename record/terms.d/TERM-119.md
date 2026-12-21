@@ -39,7 +39,7 @@ summary: >-
   perspective from a collective agent. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1739 THEORY-1749 THEORY-1779 THEORY-1783 THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1739, THEORY-1749, THEORY-1779, THEORY-1783, THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-119: shared epistemic state
 
@@ -166,4 +166,4 @@ alternatives practice. Bearing: an application of the term, with
 questions about the record's own operational standing ([TERM-174](TERM-174.md)).
 The term is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->

@@ -54,9 +54,9 @@ summary: >-
   1/π, into Euclidean distance exactly. Truncation gives a lower bound. It
   says nothing about the continuum limit, which is [THEORY-565](THEORY-565.md).
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
-<!-- inactive-ok-file: THEORY-565 — Proposed; the analytic half this was split from and that extends it, cited as open -->
-<!-- inactive-ok-file: NOTE-784 — Superseded; the skim the construction was first filed from, named as such -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
+<!-- pattern-ok-file: retired-citations THEORY-565 — Proposed; the analytic half this was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations NOTE-784 — Superseded; the skim the construction was first filed from, named as such -->
 
 # THEORY-728: Finite diffusion maps preserve diffusion distance
 

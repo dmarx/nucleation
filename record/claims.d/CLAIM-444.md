@@ -83,7 +83,7 @@ summary: >-
   identification. Read as a reduction, it says what [CASE-124](../cases.d/CASE-124.md)'s extra
   states are for.
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 
 # CLAIM-444: Replicator dynamics as a special case
 

@@ -46,7 +46,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1502 — Proposed; the side and its neighbour -->
+<!-- pattern-ok-file: retired-citations CLAIM-1502 — Proposed; the side and its neighbour -->
 
 # DISTINCTION-024: A community is constituted by its relations and can negotiate as a unit; a target population is constituted by external classification and is addressed member by member
 

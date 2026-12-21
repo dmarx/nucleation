@@ -27,7 +27,7 @@ summary: >-
   activity is noise without physiological meaning; the paper calls it
   "a physiologically informative feature".
 ---
-<!-- inactive-ok-file: THEORY-1314 — Proposed; the reading of Jennings 2026 this bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-1314 — Proposed; the reading of Jennings 2026 this bears on -->
 
 # THEORY-1337: Band-power effects can be aperiodic 1/f artefacts
 

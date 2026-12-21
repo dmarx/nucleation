@@ -35,7 +35,7 @@ summary: >-
   correlating device; inertia is needed; and interior correlated equilibria
   that are not pure Nash cannot be the limit.
 ---
-<!-- inactive-ok-file: THEORY-414 — Proposed or new; the source and the accounts this bears on, named -->
+<!-- pattern-ok-file: retired-citations THEORY-414 — Proposed or new; the source and the accounts this bears on, named -->
 
 # THEORY-941: Regret matching reaches correlated equilibria
 

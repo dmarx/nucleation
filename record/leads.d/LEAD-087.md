@@ -33,7 +33,7 @@ operationalized_in:
 summary: >-
   Named in [CASE-145](../cases.d/CASE-145.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: TERM-149 TERM-148 — new, filed by LEAD-087's run -->
+<!-- pattern-ok-file: retired-citations TERM-149, TERM-148 — new, filed by LEAD-087's run -->
 
 # LEAD-087: Run the study of perspective without collective agency, after saying in advance what distinguishes a shared perspective from correlated responses
 

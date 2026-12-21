@@ -26,7 +26,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-066 — Proposed; the claims and terms it is stated against -->
+<!-- pattern-ok-file: retired-citations TERM-066 — Proposed; the claims and terms it is stated against -->
 
 # TERM-256: Dark curation
 

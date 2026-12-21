@@ -41,7 +41,7 @@ summary: >-
   construction is the filer's, from A's table of simultaneous, separate
   and sequential capability; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-113 — Proposed; A's proposals of 2026-11-04, a case filed beside this one, and a held term, cited as filed -->
+<!-- pattern-ok-file: retired-citations TERM-113 — Proposed; A's proposals of 2026-11-04, a case filed beside this one, and a held term, cited as filed -->
 
 # CASE-209: A repertoire broader than simultaneous capacity
 

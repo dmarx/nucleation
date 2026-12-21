@@ -46,7 +46,7 @@ complements:
 - CLAIM-088
 - CLAIM-146
 ---
-<!-- inactive-ok-file: CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-023: The contribution: a testable fidelity account
 

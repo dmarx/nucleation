@@ -54,7 +54,7 @@ draws_on:
 - THEORY-843
 - THEORY-820
 ---
-<!-- inactive-ok-file: CLAIM-336 — Proposed; named as the test this case cannot be, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-336 — Proposed; named as the test this case cannot be, open -->
 
 # CASE-125: A hidden governance bit
 

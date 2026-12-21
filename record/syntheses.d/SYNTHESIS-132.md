@@ -75,7 +75,7 @@ bears_on:
 - QUESTION-557
 - QUESTION-261
 ---
-<!-- inactive-ok-file: ARG-277 ARG-275 CASE-437 CLAIM-276 CLAIM-1554 CLAIM-1555 CLAIM-1556 CLAIM-1546 CLAIM-1560 CLAIM-1471 CLAIM-1563 CLAIM-1564 CLAIM-1568 CLAIM-1553 SYNTHESIS-021 SYNTHESIS-133 TERM-206 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- pattern-ok-file: retired-citations ARG-277, ARG-275, CASE-437, CLAIM-276, CLAIM-1554, CLAIM-1555, CLAIM-1556, CLAIM-1546, CLAIM-1560, CLAIM-1471, CLAIM-1563, CLAIM-1564, CLAIM-1568, CLAIM-1553, SYNTHESIS-021, SYNTHESIS-133, TERM-206 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-132: Affective selection shapes what a whole knows
 

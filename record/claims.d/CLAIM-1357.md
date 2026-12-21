@@ -56,7 +56,7 @@ summary: >-
   Interpretive. The wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — filed from the same exchange, Proposed -->
 
 # CLAIM-1357: Aligning each component does not align what they compose
 

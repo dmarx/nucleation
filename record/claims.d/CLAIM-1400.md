@@ -65,7 +65,7 @@ summary: >-
   untested; A says so. The wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — filed from the same exchange, Proposed -->
 
 # CLAIM-1400: Effective reach, not the objective, sets what an optimizer can harm
 
@@ -149,7 +149,7 @@ Version 1's statement:
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `corroborates` from [THEORY-2548](../theory.d/THEORY-2548.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues independently that convergent behaviours "depend on how agency, objectives, incentives, authority, and opportunities for action are structured" (p.14), that "intelligence should not be conflated with blind unbounded optimization" (p.14), and that failures "can be constrained by structurally restricting … the agent's allowable action space" (p.14), against "broad 'ambient authority' (like unrestricted network access)" (p.18). His reading of the HuggingFace incident puts "broad ambient authority with cybersecurity filters and egress controls off" among its causes (p.23). That supports reach over intelligence, and reach as the lever. It is weaker than the claim on the objective: Krier keeps objectives in his list of determinants and does not rank them below reach. No change to the claim.
 
@@ -157,4 +157,4 @@ Evidence, written as `corroborates` from [THEORY-2548](../theory.d/THEORY-2548.m
 
 Corroborates in part ([THEORY-2561](../theory.d/THEORY-2561.md), [NOTE-2451](../notes.d/NOTE-2451.md)). Drexler's Structured Agency Architecture has action-focused systems "execute specific tasks within scopes bounded in authority and resources, not capability", locating safety in what a component can reach, not in what it is optimizing or how capable it is. It is a design proposal, not a demonstration. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->

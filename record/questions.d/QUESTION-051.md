@@ -26,8 +26,8 @@ summary: >-
   [THEORY-083](../theory.d/THEORY-083.md), [THEORY-104](../theory.d/THEORY-104.md) and [THEORY-085](../theory.d/THEORY-085.md) answer it in part; the body gives
   each one's limit.
 ---
-<!-- inactive-ok-file: CASE-352 CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-286 — Proposed; partial answers filed today, cited with their limits -->
+<!-- pattern-ok-file: retired-citations CASE-352, CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-286 — Proposed; partial answers filed today, cited with their limits -->
 
 # QUESTION-051: What structure does training for one classification task leave in a network's last layers, and what does that structure cost for decisions and distributions the network was not trained on?
 

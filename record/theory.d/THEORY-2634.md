@@ -41,7 +41,7 @@ summary: >-
   cross-sectional and weak; and the test-size effect is partly built into
   the index ([CASE-475](../cases.d/CASE-475.md)).
 ---
-<!-- inactive-ok-file: CLAIM-1749 — Proposed; the claim this account is not a test of -->
+<!-- pattern-ok-file: retired-citations CLAIM-1749 — Proposed; the claim this account is not a test of -->
 
 # THEORY-2634: Measured as score compression among top models, saturation of language-model benchmarks goes with their age and small test sets, not with private test data
 

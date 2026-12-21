@@ -39,7 +39,7 @@ summary: >-
   rival diagnosis to TIES's sign conflicts, [THEORY-107](THEORY-107.md). The wording is
   the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-107 THEORY-1898 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1898 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 
 # THEORY-1874: Orthogonalising low-rank updates aids merging
 

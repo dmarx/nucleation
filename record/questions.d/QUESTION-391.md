@@ -28,10 +28,10 @@ summary: >-
   and whether they reduce to time-scale conditions. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2276 CLAIM-1058 CLAIM-1088 — Proposed; the reading of Ott and Antonsen 2009 and the verdict filed from it, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1399 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-207 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2276, CLAIM-1058, CLAIM-1088 — Proposed; the reading of Ott and Antonsen 2009 and the verdict filed from it, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1399 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CASE-207 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
 
 # QUESTION-391: When does an effective constraint cease to be a good approximation because previously suppressed degrees of freedom become dynamically important?
 

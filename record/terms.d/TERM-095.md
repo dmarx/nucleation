@@ -115,7 +115,7 @@ What would settle it:
   clause may need apart from Σ.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
+<!-- pattern-ok-block: retired-citations THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
 
 Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)) puts the permitted means of
 construction in the formulation of a problem (p. 59, n. 2), where this term

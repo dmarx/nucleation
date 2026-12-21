@@ -40,7 +40,7 @@ summary: >-
   segments of minima, to one a common centre can reach. No permutation
   symmetry is used, and nothing is claimed about trained networks.
 ---
-<!-- inactive-ok-file: THEORY-110 THEORY-109 — Proposed; the conjecture this was split from, and the precedent named in its history, neither leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-110, THEORY-109 — Proposed; the conjecture this was split from, and the precedent named in its history, neither leaned on -->
 
 # THEORY-741: Wide nets' global minima share a linked minimum
 

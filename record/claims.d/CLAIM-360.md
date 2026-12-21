@@ -68,7 +68,7 @@ bears_on:
 - QUESTION-039
 ---
 
-<!-- inactive-ok-file: THEORY-186 THEORY-200 THEORY-212 — Proposed; readings cited with their stated limits, and an open claim -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-200, THEORY-212 — Proposed; readings cited with their stated limits, and an open claim -->
 
 # CLAIM-360: Deep-vs-shallow results conflate three effects
 
@@ -175,6 +175,6 @@ learned capabilities are protected or revised. That is A38's third measure,
   budget it states.
 
 ## Note of 2026-11-19: Poole and colleagues, read
-<!-- inactive-ok-file: THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
 
 Poole and colleagues ([THEORY-2031](../theory.d/THEORY-2031.md), corroborates; [NOTE-2099](../notes.d/NOTE-2099.md)), read: evidence for the first effect, qualified. Theorem 1 bounds the curve length any one-hidden-layer network can reach, while typical deep random networks in the chaotic phase grow it exponentially with depth: a depth separation on one measure. The abstract's "cannot be efficiently computed by any shallow network" goes beyond the theorem; the link from length to approximation error is shown only numerically. It can stand beside [THEORY-206](../theory.d/THEORY-206.md) as a second ground. The claim is unchanged.

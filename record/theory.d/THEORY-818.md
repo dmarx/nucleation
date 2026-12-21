@@ -95,7 +95,7 @@ bears_on:
 bounds:
 - CLAIM-398
 ---
-<!-- inactive-ok-file: THEORY-747 — Proposed; the analogous empirical account from the turbulence reading -->
+<!-- pattern-ok-file: retired-citations THEORY-747 — Proposed; the analogous empirical account from the turbulence reading -->
 
 # THEORY-818: NARMAX closure doubles Lorenz 96 forecast lead
 

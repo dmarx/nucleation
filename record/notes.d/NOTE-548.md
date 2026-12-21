@@ -27,7 +27,7 @@ summary: >-
   asymmetry is noted in one sentence.
 ---
 
-<!-- inactive-ok-file: THEORY-040 — Proposed; named as the account of manipulation §3.9 bears on, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; named as the account of manipulation §3.9 bears on, nothing here rests on it -->
 
 # NOTE-548: Moral Responsibility
 

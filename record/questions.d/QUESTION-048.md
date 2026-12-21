@@ -26,9 +26,9 @@ summary: >-
   [THEORY-091](../theory.d/THEORY-091.md), [THEORY-094](../theory.d/THEORY-094.md), [THEORY-100](../theory.d/THEORY-100.md) and [THEORY-023](../theory.d/THEORY-023.md) answer it in part; the
   body gives each one's limit.
 ---
-<!-- inactive-ok-file: CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
-<!-- inactive-ok-file: THEORY-298 — Proposed; the COGITATE readings, cited for the kind of evidence they are -->
-<!-- inactive-ok-file: THEORY-091 THEORY-2229 THEORY-2227 THEORY-2228 — Proposed, Deferred or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-298 — Proposed; the COGITATE readings, cited for the kind of evidence they are -->
+<!-- pattern-ok-file: retired-citations THEORY-091, THEORY-2229, THEORY-2227, THEORY-2228 — Proposed, Deferred or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
 
 # QUESTION-048: What can report, no-report, deficit and architectural evidence each establish about experience as opposed to access, and does any of it survive in a system that lacks cortex or biology?
 

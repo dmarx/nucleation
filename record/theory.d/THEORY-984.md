@@ -37,7 +37,7 @@ summary: >-
   the replacement model. It does not say how often the model reasons in
   two steps, nor that the shortcut path is weak.
 ---
-<!-- inactive-ok-file: THEORY-982 — Proposed; the wider thesis, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-982 — Proposed; the wider thesis, cited as open -->
 # THEORY-984: Haiku composes Dallas→Texas→Austin in two hops
 
 ## Source

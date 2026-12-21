@@ -48,7 +48,7 @@ draws_on:
 - THEORY-1049
 - THEORY-418
 ---
-<!-- inactive-ok-file: THEORY-418 — Open or Proposed; the question and account the case is filed to test -->
+<!-- pattern-ok-file: retired-citations THEORY-418 — Open or Proposed; the question and account the case is filed to test -->
 
 # CASE-171: Mealybugs, Tremblaya and Moranella
 

@@ -89,10 +89,10 @@ summary: >-
   decline", and the proposed study is [CASE-262](../cases.d/CASE-262.md). The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1839 THEORY-1848 THEORY-1863 THEORY-1856 THEORY-343 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: ARG-105 THEORY-1841 THEORY-1844 THEORY-1845 THEORY-1850 THEORY-1852 THEORY-1857 THEORY-1860 THEORY-1866 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the record's claim on division of labour, cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1839, THEORY-1848, THEORY-1863, THEORY-1856, THEORY-343 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-105, THEORY-1841, THEORY-1844, THEORY-1845, THEORY-1850, THEORY-1852, THEORY-1857, THEORY-1860, THEORY-1866 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the record's claim on division of labour, cited with its standing -->
 
 # CLAIM-675: Assess support by capability trajectory
 
@@ -214,12 +214,12 @@ Springer and colleagues ([THEORY-2006](../theory.d/THEORY-2006.md)), read: past 
 No status change.
 
 ## Note of 2026-11-19: Anguita and colleagues, read
-<!-- inactive-ok-file: THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
 
 Anguita and colleagues ([THEORY-2077](../theory.d/THEORY-2077.md), corroborates; [NOTE-2159](../notes.d/NOTE-2159.md)): an analytical case of the same capabilities now with different later learning. With pretraining exact, networks differing only in the relative scale of their layers compute the same function and fine-tune differently. It supports the claim's evaluative consequence with independent evidence; it does not bear on the derivation, which rests on the model of learning by use and disuse.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: THEORY-2305 CLAIM-1043 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-2305, CLAIM-1043 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 A parallel in learning theory, not evidence for this claim's
 derivation ([THEORY-2305](../theory.d/THEORY-2305.md); [NOTE-2415](../notes.d/NOTE-2415.md)): a pretrained network and a

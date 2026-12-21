@@ -75,7 +75,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-437 CLAIM-1555 ARG-275 CLAIM-1564 — Proposed or Open; entries filed from the same exchange, and the held neighbour -->
+<!-- pattern-ok-file: retired-citations CASE-437, CLAIM-1555, ARG-275, CLAIM-1564 — Proposed or Open; entries filed from the same exchange, and the held neighbour -->
 
 # CLAIM-1561: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore
 

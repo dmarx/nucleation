@@ -33,7 +33,7 @@ summary: >-
   almost every start, and the DeGroot step's do not, is this entry's question. Re-runs on sparse networks of density 0.4 gave 93% and 96% single
   leaders; the DeGroot side rests on [THEORY-916](THEORY-916.md), Proposed.
 ---
-<!-- inactive-ok-file: THEORY-916 — Proposed; the DeGroot–Friedkin account the comparison rests on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-916 — Proposed; the DeGroot–Friedkin account the comparison rests on, cited as open -->
 
 # THEORY-1232: Anchoring, not DeGroot, concentrates power
 

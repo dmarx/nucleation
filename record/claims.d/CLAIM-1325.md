@@ -48,7 +48,7 @@ summary: >-
   not only from audiences' interests. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1323 CLAIM-1292 — Proposed; the claim this qualifies and the owner's claim it complements -->
+<!-- pattern-ok-file: retired-citations CLAIM-1323, CLAIM-1292 — Proposed; the claim this qualifies and the owner's claim it complements -->
 
 # CLAIM-1325: Sufficient views can be incomparable
 

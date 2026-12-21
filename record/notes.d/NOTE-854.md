@@ -26,7 +26,7 @@ summary: >-
   Radon–Nikodym theorem for finite positive measures by applying Riesz to
   f ↦ ∫ f dν on L²(ν + μ).
 ---
-<!-- inactive-ok-file: NOTE-206 — Superseded; the seeded skim this reading replaces -->
+<!-- pattern-ok-file: retired-citations NOTE-206 — Superseded; the seeded skim this reading replaces -->
 
 # NOTE-854: Adler — Hilbert spaces and the Riesz representation theorem
 

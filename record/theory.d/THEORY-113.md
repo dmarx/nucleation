@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-316
 ---
-<!-- inactive-ok-file: THEORY-116 THEORY-107 — Proposed; accounts named in Connections, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-116, THEORY-107 — Proposed; accounts named in Connections, nothing here rests on them -->
 
 # THEORY-113: Merging disjoint-task ResNets trails the ensemble
 

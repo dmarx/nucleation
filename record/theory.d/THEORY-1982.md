@@ -32,7 +32,7 @@ summary: >-
   nothing, and the paper does not carry the second-order wrong. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-708 — new or Proposed; the work, its reading and the claim it was registered for -->
+<!-- pattern-ok-file: retired-citations CLAIM-708 — new or Proposed; the work, its reading and the claim it was registered for -->
 
 # THEORY-1982: Overridden duties leave a moral remainder
 

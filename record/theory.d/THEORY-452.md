@@ -43,7 +43,7 @@ summary: >-
   threshold, so it is a precedent for counting by something weaker than
   identity, not evidence for any of the record's claims.
 ---
-<!-- inactive-ok-file: THEORY-622 — Proposed; a neighbouring account of boundaries filed in the same batch, named for comparison, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-622 — Proposed; a neighbouring account of boundaries filed in the same batch, named for comparison, not leaned on -->
 
 # THEORY-452: Supervaluation and near-identity count one cat
 

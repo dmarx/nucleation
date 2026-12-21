@@ -35,8 +35,8 @@ summary: >-
   apart. The wording is A's, made exact by the assistant (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1578 CLAIM-1716 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1776 — Proposed; the neighbouring term and the bound the definition uses -->
+<!-- pattern-ok-file: retired-citations CLAIM-1578, CLAIM-1716 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1776 — Proposed; the neighbouring term and the bound the definition uses -->
 
 # TERM-238: developmental causal resolution
 

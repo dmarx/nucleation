@@ -41,7 +41,7 @@ summary: >-
   [CLAIM-1387](../claims.d/CLAIM-1387.md)'s selection source in deployment, and [CLAIM-266](../claims.d/CLAIM-266.md): the approval
   that trained the model also passed it.
 ---
-<!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-2596: A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it
 

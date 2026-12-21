@@ -37,7 +37,7 @@ summary: >-
   That coincidence is offered as the reason deformation stability tracks
   performance on images, which is not tested on images.
 ---
-<!-- inactive-ok-file: THEORY-186 THEORY-200 — Proposed or open; cited as what this reading produced or bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-200 — Proposed or open; cited as what this reading produced or bears on -->
 
 # NOTE-684: The Sparse Random Hierarchy Model
 
@@ -230,6 +230,6 @@ acquires it from data.
 
 ## Note of 2026-11-15: Bruna and Mallat, now held
 
-<!-- inactive-ok-file: THEORY-1906 — Proposed; cited from the note of 2026-11-15 as the account of the newly held reading -->
+<!-- pattern-ok-file: retired-citations THEORY-1906 — Proposed; cited from the note of 2026-11-15 as the account of the newly held reading -->
 
 The Connections section above says Bruna and Mallat's scattering networks are not held in the record. They are now: "Invariant Scattering Convolution Networks" was registered and read on 2026-11-15 ([LIT-2632](../literature.d/LIT-2632.md), [NOTE-1957](NOTE-1957.md)). The reading supports this note's use of it as the deformation side of the sparse model: a cascade of fixed wavelets, modulus and averaging is translation invariant below a scale and, by a theorem stated from Mallat's "Group Invariant Scattering", Lipschitz-stable to small deformations ([THEORY-1906](../theory.d/THEORY-1906.md)). It qualifies it in two ways. The proof is in that later paper, which is unread. And the stability there is built into a designed architecture, where this paper asks when a network acquires it from data. Petrini et al.'s measurements are still not held. The reading above is unchanged. No status change.

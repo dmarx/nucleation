@@ -96,7 +96,7 @@ rests_on:
 - CLAIM-379
 - CLAIM-385
 ---
-<!-- inactive-ok-file: CLAIM-142 CLAIM-193 — Proposed; cited for what each holds or applies, open, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-142, CLAIM-193 — Proposed; cited for what each holds or applies, open, not settled -->
 
 # CLAIM-269: Linear readouts distinguish only up to kernels
 

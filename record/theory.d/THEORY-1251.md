@@ -39,7 +39,7 @@ summary: >-
   not say that closure is observed in every organism, nor that only
   organisms realize it.
 ---
-<!-- inactive-ok-file: THEORY-514 — Proposed; Baedke's demarcation, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-514 — Proposed; Baedke's demarcation, cited as open -->
 
 # THEORY-1251: Organization is posited a priori, not found
 

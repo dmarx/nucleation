@@ -40,7 +40,7 @@ summary: >-
   to infer general trends.
 ---
 
-<!-- inactive-ok-file: LIT-083 — Proposed; DISINFOX, named in Connections as the encoding the EEAS scheme could feed -->
+<!-- pattern-ok-file: retired-citations LIT-083 — Proposed; DISINFOX, named in Connections as the encoding the EEAS scheme could feed -->
 
 # NOTE-060: 3rd EEAS report on FIMI threats (2025)
 

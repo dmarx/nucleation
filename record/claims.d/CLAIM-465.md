@@ -78,7 +78,7 @@ summary: >-
   not announce when it was complete. [CLAIM-027](CLAIM-027.md)'s maintained relations and
   [TERM-017](../terms.d/TERM-017.md) name suspension, not release. The edge: one documented incident.
 ---
-<!-- inactive-ok-file: CLAIM-286 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-286 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
 # CLAIM-465: Flexibility needs release conditions
 

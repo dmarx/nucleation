@@ -97,7 +97,7 @@ outside the procedure.
   clause asserts.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 — Proposed; filed for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
 A later use proposed (no edge). Rondon, Kawaguchi and Jhala
 ([THEORY-2262](THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) cite this procedure as the route to

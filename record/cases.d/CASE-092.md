@@ -41,10 +41,10 @@ draws_on:
 - THEORY-257
 - THEORY-1161
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
-<!-- inactive-ok-file: THEORY-257 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-278 CLAIM-281 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-278, CLAIM-281 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CASE-092: A minimal coupled meaning–influence model
 

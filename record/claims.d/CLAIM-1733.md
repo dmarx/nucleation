@@ -43,8 +43,8 @@ summary: >-
   beliefs ([THEORY-2447](../theory.d/THEORY-2447.md)). The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-247 THEORY-2432 THEORY-2447 THEORY-2452 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1775 THEORY-2261 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations TERM-247, THEORY-2432, THEORY-2447, THEORY-2452, THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1775, THEORY-2261 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # CLAIM-1733: Active inquiry is a sequential decision problem over developmental states, in which an action can change how later information becomes useful
 

@@ -28,7 +28,7 @@ summary: >-
   forms. Causal direction is open. It recommends experience sampling and
   multi-informant measures over global self-report.
 ---
-<!-- inactive-ok-file: THEORY-050 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
+<!-- pattern-ok-file: retired-citations THEORY-050 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 
 
 # NOTE-436: Psychological Flexibility as a Fundamental Aspect of Health

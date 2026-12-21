@@ -66,7 +66,7 @@ corroborates:
 - CLAIM-491
 ---
 
-<!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the family and group-loyalty domains it credits to "Hamilton, 1964" -->
+<!-- pattern-ok-file: retired-citations LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the family and group-loyalty domains it credits to "Hamilton, 1964" -->
 
 # THEORY-655: Behaviour weighs kin fitness by relatedness
 

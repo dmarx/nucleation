@@ -32,7 +32,7 @@ summary: >-
   curation entry of 2026-11-13 (072318). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-166: Test dependency against division of labour by the capability trajectory under withdrawal, in a microbial co-culture whose supplied metabolite can be removed
 

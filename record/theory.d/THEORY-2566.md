@@ -65,7 +65,7 @@ summary: >-
   scheme" (p. 16) is argued, not proved; and the pragmatic alternative is
   sketched on one pair of models.
 ---
-<!-- inactive-ok-file: THEORY-1294 — Proposed; a parallel account named, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1294 — Proposed; a parallel account named, not leaned on -->
 
 # THEORY-2566: The extension of cognition cannot be settled experimentally
 

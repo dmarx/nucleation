@@ -45,7 +45,7 @@ summary: >-
   Kolmogorov keeps statements and problems apart. The wording is the
   filer's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-949 ARG-245 — Proposed or new; the claim this reading was done for, and the argument that weighs it -->
+<!-- pattern-ok-file: retired-citations CLAIM-949, ARG-245 — Proposed or new; the claim this reading was done for, and the argument that weighs it -->
 
 # THEORY-2308: Intuitionistic logic is a calculus of problems
 

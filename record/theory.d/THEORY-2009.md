@@ -34,7 +34,7 @@ summary: >-
   and colleagues cite for covers attracting SGD; it supports less than
   they cite it for. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2163 THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
+<!-- pattern-ok-file: retired-citations THEORY-2163, THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
 
 # THEORY-2009: SGD can be attracted to symmetry-induced sets
 

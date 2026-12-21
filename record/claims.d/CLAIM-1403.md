@@ -54,8 +54,8 @@ summary: >-
   accordingly. The wording is A's (ChatGPT, in the exchange of 2026-11-26);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-337 THEORY-2675 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-314 ARG-262 CLAIM-1368 — Proposed; the held claim it rests on, the argument filed beside it, and entries cited from the same exchange -->
+<!-- pattern-ok-file: retired-citations ARG-337, THEORY-2675 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-314, ARG-262, CLAIM-1368 — Proposed; the held claim it rests on, the argument filed beside it, and entries cited from the same exchange -->
 
 # CLAIM-1403: A tier is priced by retrieval noise and recovery
 

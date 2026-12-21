@@ -64,9 +64,9 @@ summary: >-
   essential to modeling internal conflict." It joins [THEORY-055](../theory.d/THEORY-055.md) to the
   grant scheme. It does not say which wins.
 ---
-<!-- inactive-ok-file: THEORY-2595 — new, filed by the lead's run of 2026-12-08 from the reading -->
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-055 THEORY-056 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-2595 — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-056 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-283: Claimed precedence is not granted authority
 

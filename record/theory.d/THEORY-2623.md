@@ -38,7 +38,7 @@ date: '2026-12-08'
 source:
 - LIT-3730
 ---
-<!-- inactive-ok-file: CLAIM-1961 CLAIM-430 CLAIM-417 TERM-237 — Proposed; entries this account bears on as parallels or background, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1961, CLAIM-430, CLAIM-417, TERM-237 — Proposed; entries this account bears on as parallels or background, named and not leaned on -->
 
 # THEORY-2623: Segundo-Ortin holds that norms shape affordance perception through a socially educated intention held as habit, not through represented norms
 

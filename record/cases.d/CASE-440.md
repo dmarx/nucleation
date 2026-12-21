@@ -42,7 +42,7 @@ summary: >-
   Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1397 CLAIM-1405 CLAIM-1534 — Proposed; the claim it supports and its neighbours -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393, CLAIM-1397, CLAIM-1405, CLAIM-1534 — Proposed; the claim it supports and its neighbours -->
 
 # CASE-440: Signal-only against substantive realization under detection
 

@@ -64,13 +64,13 @@ summary: >-
   worked on without reopening the set-aside authenticity line, where
   [CLAIM-016](../claims.d/CLAIM-016.md)'s manipulation defeater sits.
 ---
-<!-- inactive-ok-file: CLAIM-1705 THEORY-040 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-016 QUESTION-011 — Deferred; named as where the problem sits on the set-aside authenticity line, not leaned on -->
-<!-- inactive-ok-file: THEORY-328 — Proposed; the four-case argument filed 2026-10-14 from two surveys, named in a dated note -->
-<!-- inactive-ok-file: THEORY-316 — Proposed; the account filed from the partial reading of LIT-1006, named and not leaned on -->
-<!-- inactive-ok-file: QUESTION-057 — Deferred; cited in the note of 2026-10-21, nothing here rests on it -->
-<!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1705, THEORY-040 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-016, QUESTION-011 — Deferred; named as where the problem sits on the set-aside authenticity line, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-328 — Proposed; the four-case argument filed 2026-10-14 from two surveys, named in a dated note -->
+<!-- pattern-ok-file: retired-citations THEORY-316 — Proposed; the account filed from the partial reading of LIT-1006, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations QUESTION-057 — Deferred; cited in the note of 2026-10-21, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-174 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
 # QUESTION-071: Can a will-organization be manipulated without anything in its present structure showing it, and if so, what in its history would have to be recorded to tell a manipulated will from one that is merely effective?
 
@@ -320,7 +320,7 @@ The question stays Open.
 
 ## Note of 2026-11-22: a case pair, and an answer offered for each part
 
-<!-- inactive-ok-file: CASE-310 CASE-309 CLAIM-868 CLAIM-866 CLAIM-867 — new; filed for LEAD-038 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-310, CASE-309, CLAIM-868, CLAIM-866, CLAIM-867 — new; filed for LEAD-038 on 2026-11-22 -->
 
 [LEAD-038](../leads.d/LEAD-038.md) wrote the pair this question asks for: [CASE-310](../cases.d/CASE-310.md), a will
 whose precedence was installed by one outside input that lands on exactly

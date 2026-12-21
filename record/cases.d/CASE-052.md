@@ -29,7 +29,7 @@ summary: >-
 reported_in:
 - LIT-1001
 ---
-<!-- inactive-ok-file: CLAIM-196 — Proposed; the claim this case illustrates, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-196 — Proposed; the claim this case illustrates, open -->
 
 # CASE-052: Stokely Carmichael's two speaking styles
 

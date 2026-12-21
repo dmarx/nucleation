@@ -66,9 +66,9 @@ summary: >-
   newsroom, are A33 §§3 and 5. [ARG-091](../arguments.d/ARG-091.md) weighs the transfer from
   games to news.
 ---
-<!-- inactive-ok-file: THEORY-1839 — filed from the stand-ins of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: ARG-088 THEORY-1655 THEORY-1709 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: ARG-091 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1839 — filed from the stand-ins of 2026-11-13, Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-088, THEORY-1655, THEORY-1709 — Proposed; filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations ARG-091 — filed from the same exchange, Proposed -->
 
 # CLAIM-656: Attention revenue selects against investigation
 
@@ -299,7 +299,7 @@ Crawford's 2017 interview ([THEORY-1839](../theory.d/THEORY-1839.md)), a stand-i
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7, U5–A9
 
-<!-- inactive-ok-file: CLAIM-1525 CLAIM-1522 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1525, CLAIM-1522 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 A development and a narrowing, in A's voice, on the owner's U4, which
 calls this "a topic which has already been previously explored" and
@@ -317,7 +317,7 @@ test ([LEAD-328](../leads.d/LEAD-328.md)); it "complements rather than replaces"
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §3-4, A15 §2-3
 
-<!-- inactive-ok-file: CLAIM-1500 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- pattern-ok-file: retired-citations CLAIM-1500 — Proposed; the entries this note of 2026-12-06 names -->
 
 **A misattribution.** A13 §3 (A's voice) restates this claim's three
 steps without crediting the owner. It says investigative journalism

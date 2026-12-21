@@ -65,7 +65,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: THEORY-1927 CASE-484 CASE-478 CASE-491 CASE-487 CASE-488 CLAIM-1987 CASE-479 CLAIM-1986 CLAIM-1990 TERM-262 TERM-261 — Proposed entries this claim sorts or builds on, cited as such -->
+<!-- pattern-ok-file: retired-citations THEORY-1927, CASE-484, CASE-478, CASE-491, CASE-487, CASE-488, CLAIM-1987, CASE-479, CLAIM-1986, CLAIM-1990, TERM-262, TERM-261 — Proposed entries this claim sorts or builds on, cited as such -->
 
 # CLAIM-1980: The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on
 

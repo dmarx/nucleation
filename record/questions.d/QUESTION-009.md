@@ -37,8 +37,8 @@ summary: >-
   sets it aside by supposing its agent ([CLAIM-080](../claims.d/CLAIM-080.md)), which is what
   made the paper writable.
 ---
-<!-- inactive-ok-file: CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: THEORY-232 — Proposed; the comparative criterion filed today, which bears on this question without answering it -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations THEORY-232 — Proposed; the comparative criterion filed today, which bears on this question without answering it -->
 
 # QUESTION-009: When does a pattern of coordination constitute an additional agent?
 
@@ -68,7 +68,7 @@ answering it. The criterion is filed as [THEORY-232](../theory.d/THEORY-232.md),
 relation to this question for that reason.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
-<!-- inactive-ok-file: THEORY-2127 — Proposed; the readings' accounts -->
+<!-- pattern-ok-file: retired-citations THEORY-2127 — Proposed; the readings' accounts -->
 
 Two contrast cases: Schelling's tacit coordination on focal points
 ([LIT-2894](../literature.d/LIT-2894.md); account [THEORY-2120](../theory.d/THEORY-2120.md)) and Keller's invisible-hand
@@ -81,7 +81,7 @@ where the line falls; relations written: [THEORY-2120](../theory.d/THEORY-2120.m
 [THEORY-2127](../theory.d/THEORY-2127.md) bear_on this question.
 
 ## Note of 2026-11-20: Tomasello on markets and shared agents, an interview
-<!-- inactive-ok-file: THEORY-2128 — Proposed; the account -->
+<!-- pattern-ok-file: retired-citations THEORY-2128 — Proposed; the account -->
 
 In a 2026 interview ([LIT-2905](../literature.d/LIT-2905.md), read in [NOTE-2196](../notes.d/NOTE-2196.md); account
 [THEORY-2128](../theory.d/THEORY-2128.md)) Tomasello answers within his own view: markets and

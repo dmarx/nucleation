@@ -49,7 +49,7 @@ summary: >-
   One small network, full batch, twelve seeds. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-367 CLAIM-1030 CLAIM-1011 CLAIM-1138 CLAIM-1199 — Proposed or new; the claim the run tests, and the claims filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-367, CLAIM-1030, CLAIM-1011, CLAIM-1138, CLAIM-1199 — Proposed or new; the claim the run tests, and the claims filed by the lead run of 2026-11-23 -->
 
 # CASE-404: Crossed intervention on a small network
 

@@ -23,8 +23,8 @@ advances:
 summary: >-
   Named in [CLAIM-037](../claims.d/CLAIM-037.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-037 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-417 CLAIM-1176 CLAIM-1164 CLAIM-1166 CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-417, CLAIM-1176, CLAIM-1164, CLAIM-1166, CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
 
 # LEAD-191: Compare a sheaf route that allows signalling with Contextuality-by-Default 2.0 on one signalling data set, where their verdicts diverge
 

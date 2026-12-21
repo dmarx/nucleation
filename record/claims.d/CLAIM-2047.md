@@ -30,7 +30,7 @@ summary: >-
   this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1144 CLAIM-2046 DISTINCTION-038 — Proposed; the claim this reading is split from, the other reading and the distinction binding them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1144, CLAIM-2046, DISTINCTION-038 — Proposed; the claim this reading is split from, the other reading and the distinction binding them -->
 
 # CLAIM-2047: Stabilizing identity always costs adaptability
 

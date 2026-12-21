@@ -36,7 +36,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 CLAIM-1784 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1359, CLAIM-1784 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2430: In Markov decision processes with suitable symmetries, optimal policies for most reward functions tend to keep options open and avoid states that end them
 

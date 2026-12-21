@@ -36,7 +36,7 @@ summary: >-
   mechanism runs through attention, which the graphs do not show: the
   injection that produced a refusal needed attention left unfrozen.
 ---
-<!-- inactive-ok-file: THEORY-982 — Proposed; the wider thesis this case bears against, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-982 — Proposed; the wider thesis this case bears against, cited as open -->
 # THEORY-1018: Acrostic jailbreak isn't recognized until written
 
 ## Source

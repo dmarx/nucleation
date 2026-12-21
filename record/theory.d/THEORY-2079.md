@@ -47,7 +47,7 @@ GPT-2 at 124M on about 25M training words, three seeds, heavy
 repetition; RoBERTa global-order runs failed to converge.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2076 THEORY-2082 THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2076, THEORY-2082, THEORY-2083 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Opper and colleagues ([THEORY-2082](THEORY-2082.md)) agree: developmental or complexity
 order barely moves final syntactic scores in small models, and coherent

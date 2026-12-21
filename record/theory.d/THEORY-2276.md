@@ -40,7 +40,7 @@ summary: >-
   ([CLAIM-1058](../claims.d/CLAIM-1058.md), [CLAIM-1088](../claims.d/CLAIM-1088.md)). Proposed until the attraction is
   confirmed independently.
 ---
-<!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 — Proposed or new; the 2008 reading and the verdict filed from these -->
+<!-- pattern-ok-file: retired-citations CLAIM-1058, CLAIM-1088 — Proposed or new; the 2008 reading and the verdict filed from these -->
 
 # THEORY-2276: Ott–Antonsen manifold attracts when Δ > 0
 

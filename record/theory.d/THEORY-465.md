@@ -37,8 +37,8 @@ summary: >-
   premise shown only for retroviruses, and the conclusion's "necessarily"
   outruns it.
 ---
-<!-- inactive-ok-file: THEORY-413 — Proposed; Lloyd on units of selection, named for contrast, filed in the same batch -->
-<!-- inactive-ok-file: LIT-005 LIT-049 — Proposed: Bourrat's earlier papers, named for the weaknesses this one inherits, not as results -->
+<!-- pattern-ok-file: retired-citations THEORY-413 — Proposed; Lloyd on units of selection, named for contrast, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations LIT-005, LIT-049 — Proposed: Bourrat's earlier papers, named for the weaknesses this one inherits, not as results -->
 
 # THEORY-465: Being reproduced does not entail reproducing
 

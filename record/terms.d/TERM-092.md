@@ -61,7 +61,7 @@ summary: >-
   shape as well as size. The term separates askable from expressible and
   from answerable, which [CLAIM-474](../claims.d/CLAIM-474.md)'s last failure turns on.
 ---
-<!-- inactive-ok-file: THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-092: inquiry frontier (formulable questions)
 
@@ -138,7 +138,7 @@ A50 §2 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites t
 
 ## Note of 2026-11-23: the answer frontier, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: TERM-159 — Proposed; filed from the exchange -->
+<!-- pattern-ok-block: retired-citations TERM-159 — Proposed; filed from the exchange -->
 The owner, at U30 of the exchange "Explain First Contact RL" (2026-11-23):
 this term "is actually just the query frontier component of the boundary
 about the inquiry, which includes an answer frontier" ([CLAIM-1009](../claims.d/CLAIM-1009.md)). A58
@@ -154,7 +154,7 @@ What the term lacks is which answers, at what standard, are attainable for a
 question within that budget, and the pairs. Two alternatives are filed for
 the owner, both Proposed:
 
-<!-- inactive-ok-block: TERM-159 — Proposed; the two alternatives -->
+<!-- pattern-ok-block: retired-citations TERM-159 — Proposed; the two alternatives -->
 - (a) [TERM-159](TERM-159.md): this term revised to the joint object, the name going
   with it (A58's wording, with the assistant's note on what it drops);
 - (b) [TERM-160](TERM-160.md): this term kept, a joint inquiry frontier beside it whose
@@ -170,7 +170,7 @@ definition is unchanged; the choice is the owner's.
 
 ## Note of 2026-11-25: the joint term beside it
 
-<!-- inactive-ok-block: TERM-159 — the owner's thesis and the deferred alternative -->
+<!-- pattern-ok-block: retired-citations TERM-159 — the owner's thesis and the deferred alternative -->
 At the owner's ruling of 2026-11-25, "keep TERM-092 and add the joint term
 beside it for now", this term is kept as it stands and [TERM-160](TERM-160.md), the joint
 inquiry frontier, is Active beside it. [TERM-159](TERM-159.md), which would have revised

@@ -35,7 +35,7 @@ summary: >-
   experience is constituted by interpretive organization, is a parallel
   question in another domain. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-109 ARG-002 CLAIM-009 CLAIM-412 — Superseded, Rejected, Proposed or new; the history this question carries and its candidate answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-109, ARG-002, CLAIM-009, CLAIM-412 — Superseded, Rejected, Proposed or new; the history this question carries and its candidate answers -->
 
 # QUESTION-513: Does a pragmatic frame take part in determining which meaning becomes actual, or does it only select among descriptions of a meaning fixed without it?
 

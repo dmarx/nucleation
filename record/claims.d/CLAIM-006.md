@@ -30,9 +30,9 @@ summary: >-
   preservation is neither necessary nor sufficient.
 ---
 <!-- ref::uses-file: TERM-029 — stated in "frame, as the position a rendering is delivered from", the definition current when this claim was written; it has since been superseded -->
-<!-- inactive-ok-file: CLAIM-004 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: TERM-005 TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
-<!-- inactive-ok-file: TERM-029 until 2027-02-10 — Superseded; a premise this entry depends on (`uses`): replaced; this entry is stated in its earlier sense, so ask again whether it holds in the successor's -->
+<!-- pattern-ok-file: retired-citations CLAIM-004 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations TERM-005, TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
+<!-- pattern-ok-file: retired-premises, retired-citations TERM-029 until 2027-02-10 — Superseded; a premise this entry depends on (`uses`): replaced; this entry is stated in its earlier sense, so ask again whether it holds in the successor's -->
 
 # CLAIM-006: Translations differ by delivery frame
 

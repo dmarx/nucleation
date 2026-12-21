@@ -62,8 +62,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1746 TERM-226 THEORY-2428 THEORY-2432 THEORY-2436 THEORY-2448 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
+<!-- pattern-ok-file: retired-citations CLAIM-1746, TERM-226, THEORY-2428, THEORY-2432, THEORY-2436, THEORY-2448, THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
 
 # CLAIM-1575: A capability's utility is coverage under its own future
 

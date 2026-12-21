@@ -41,7 +41,7 @@ summary: >-
   assistant does not lean to, so the owner can choose. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1017 THEORY-2299 ARG-229 — filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1017, THEORY-2299, ARG-229 — filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1103: Syrian study isolates the germline route
 

@@ -59,8 +59,8 @@ summary: >-
 corroborates:
 - CLAIM-363
 ---
-<!-- inactive-ok-file: THEORY-162 THEORY-511 — Proposed; neighbouring accounts of context change, meaning and illocution, cited as open -->
-<!-- inactive-ok-file: CLAIM-014 CLAIM-054 — Proposed; open claims this model bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-162, THEORY-511 — Proposed; neighbouring accounts of context change, meaning and illocution, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-014, CLAIM-054 — Proposed; open claims this model bears on, cited as open -->
 
 # THEORY-665: Assertion is commitment in deontic scorekeeping
 

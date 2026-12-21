@@ -58,8 +58,8 @@ summary: >-
   0.15 and 0.81 in Adam-trained ones. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-404 — new; the study filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-367 — Proposed; the claim whose defeat condition the run tests -->
+<!-- pattern-ok-file: retired-citations CASE-404 — new; the study filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-367 — Proposed; the claim whose defeat condition the run tests -->
 
 # CLAIM-1030: Both crossed interventions move relearning
 

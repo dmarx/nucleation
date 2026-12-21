@@ -25,7 +25,7 @@ summary: >-
   knowledge decays to chance. Where only first place counts, variance beats
   reliability.
 ---
-<!-- inactive-ok-file: THEORY-148 — Proposed; transient diversity, named for a parallel -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; transient diversity, named for a parallel -->
 
 # NOTE-581: Exploration and Exploitation in Organizational Learning
 

@@ -52,7 +52,7 @@ summary: >-
   "recursive misalignment" (`record/workbench.d/2026/12/09/020421.md`, item 7). The wording is the assistant's
   (Claude, in this session).
 ---
-<!-- inactive-ok-file: TERM-261 TERM-066 CASE-488 — Proposed or new; the two sides and the case that witnesses them apart -->
+<!-- pattern-ok-file: retired-citations TERM-261, TERM-066, CASE-488 — Proposed or new; the two sides and the case that witnesses them apart -->
 
 # DISTINCTION-026: Recursive misalignment against interpretive capture
 

@@ -59,8 +59,8 @@ bears_on:
 rivals:
 - THEORY-1353
 ---
-<!-- inactive-ok-file: THEORY-809 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
-<!-- inactive-ok-file: THEORY-039 — Proposed; partial answers to the same question, compared, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-809 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; partial answers to the same question, compared, not leaned on -->
 
 # THEORY-293: Facts are learned past a capacity threshold
 
@@ -193,7 +193,7 @@ is recorded against it there. This entry is its evidence and is not changed
 by the filing.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
-<!-- inactive-ok-file: THEORY-2064 THEORY-2078 THEORY-2082 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2064, THEORY-2078, THEORY-2082 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Aryabumi and colleagues ([THEORY-2064](THEORY-2064.md)) and Petty and colleagues
 ([THEORY-2078](THEORY-2078.md)) find world-knowledge scores fall as the code share

@@ -38,8 +38,8 @@ summary: >-
   without a developmental state, the stronger formulation is not needed.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1746 CLAIM-1775 THEORY-2436 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1758 — Proposed, Unfetched or new; entries this one is set against or built from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1746, CLAIM-1775, THEORY-2436, THEORY-2444, THEORY-2447, THEORY-2452, THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1758 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # LEAD-367: Build a synthetic environment with informational and formative experiences under a shared budget, crossed by interaction, question distribution and representational organization, and test whether learners predict formative benefits that non-myopic design over beliefs does not
 

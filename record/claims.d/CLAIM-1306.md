@@ -51,7 +51,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1292 CLAIM-1224 — Proposed or new; the owner's thesis it sharpens, the claim it complements and the identity question -->
+<!-- pattern-ok-file: retired-citations CLAIM-1292, CLAIM-1224 — Proposed or new; the owner's thesis it sharpens, the claim it complements and the identity question -->
 
 # CLAIM-1306: Separate contributions need separate claims
 

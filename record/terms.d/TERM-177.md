@@ -43,7 +43,7 @@ superseded_by:
 - TERM-197
 ---
 
-<!-- inactive-ok-file: TERM-175 CLAIM-1344 CLAIM-1302 CLAIM-1321 — Proposed; the hyperarticle, the owner's journal, and A's and the assistant's claims on the memory -->
+<!-- pattern-ok-file: retired-citations TERM-175, CLAIM-1344, CLAIM-1302, CLAIM-1321 — Proposed; the hyperarticle, the owner's journal, and A's and the assistant's claims on the memory -->
 
 # TERM-177: feed
 

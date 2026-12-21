@@ -38,8 +38,8 @@ summary: >-
   The question asks what evaluation procedures resist capture, and in
   which of four senses.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-1730 THEORY-1754 THEORY-1772 THEORY-1785 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations THEORY-1730, THEORY-1754, THEORY-1772, THEORY-1785 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-271: How can an organization evaluate its own processes so that the evaluation decides authority without being captured by it: when wins among the processes cycle, when no common scale scores them all, when the processes in charge can add, filter or duplicate the tests, and when only the processes heeded are evaluated?
 
@@ -133,7 +133,7 @@ unchanged.
 
 ## Note of 2026-10-26: two failures run, in weakened form
 
-<!-- inactive-ok-file: CASE-163 — Proposed; the lab's runs filed 2026-10-26 and the reading on inverse-frequency weighting, cited as bearing on failures 3 and 4, not as answering them -->
+<!-- pattern-ok-file: retired-citations CASE-163 — Proposed; the lab's runs filed 2026-10-26 and the reading on inverse-frequency weighting, cited as bearing on failures 3 and 4, not as answering them -->
 
 - **Proxies in [CASE-158](../cases.d/CASE-158.md)'s design** (v1.1, [CASE-162](../cases.d/CASE-162.md),
   dmarx/PerspectiveLab@7e2edc2). An evaluator scored 80% on agreement
@@ -182,7 +182,7 @@ The question is unchanged.
 
 ## Note of 2026-11-22: an arm per failure run, with the router matched
 
-<!-- inactive-ok-file: CASE-338 CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338, CLAIM-906 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 [CASE-158](../cases.d/CASE-158.md)'s arms were run in numpy for [LEAD-077](../leads.d/LEAD-077.md) ([CASE-338](../cases.d/CASE-338.md)): one
 per failure, the router given the same audits, delay and cost.

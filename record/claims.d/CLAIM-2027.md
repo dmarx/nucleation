@@ -49,7 +49,7 @@ summary: >-
   assistant.
 ---
 
-<!-- inactive-ok-file: CLAIM-2016 — Proposed; claims of this filing on the two-level loop and the feud as an organization -->
+<!-- pattern-ok-file: retired-citations CLAIM-2016 — Proposed; claims of this filing on the two-level loop and the feud as an organization -->
 
 # CLAIM-2027: Competitive victimhood can reproduce both parties' identities and the conflict between them
 

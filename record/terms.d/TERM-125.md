@@ -63,7 +63,7 @@ summary: >-
   in this session); adopting it is the owner's call.
 
 ---
-<!-- inactive-ok-file: CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 
 # TERM-125: independent execution gate
 

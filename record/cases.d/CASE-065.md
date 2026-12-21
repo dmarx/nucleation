@@ -32,7 +32,7 @@ summary: >-
 illustrates:
 - CLAIM-231
 ---
-<!-- inactive-ok-file: CLAIM-228 — Proposed; the procedure-level measure that fixes the kernel across items, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-228 — Proposed; the procedure-level measure that fixes the kernel across items, cited as open -->
 
 # CASE-065: Two satisfaction questions across a rendering
 

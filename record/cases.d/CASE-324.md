@@ -54,7 +54,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-286 CLAIM-336 ARG-065 CLAIM-888 — Proposed or new; the claims and the argument this study tests, and the claim filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-286, CLAIM-336, ARG-065, CLAIM-888 — Proposed or new; the claims and the argument this study tests, and the claim filed with it -->
 
 # CASE-324: Coupled meaning–influence model vs cut models
 

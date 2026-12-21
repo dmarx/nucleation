@@ -69,9 +69,9 @@ summary: >-
   Laws", A39); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-808 — Proposed or new, or Deferred works not yet read; filed with this claim -->
+<!-- pattern-ok-file: retired-citations CLAIM-808 — Proposed or new, or Deferred works not yet read; filed with this claim -->
 
-<!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # CLAIM-813: Sloppiness is not singularity
 

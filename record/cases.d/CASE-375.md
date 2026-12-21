@@ -22,7 +22,7 @@ bears_on:
 illustrates:
 - CLAIM-970
 ---
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the block criterion, the joint-mode unit and the readings this study operationalizes -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion, the joint-mode unit and the readings this study operationalizes -->
 
 # CASE-375: Informative-across-buffer variable vs block
 

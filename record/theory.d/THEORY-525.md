@@ -41,8 +41,8 @@ summary: >-
   does not carry over to AI companions without an argument about their
   moral status.
 ---
-<!-- inactive-ok-file: THEORY-464 THEORY-590 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-126 — Rejected; cited for the position it states, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-464, THEORY-590 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected; cited for the position it states, not leaned on -->
 
 # THEORY-525: Refusing persona change denies recognition
 

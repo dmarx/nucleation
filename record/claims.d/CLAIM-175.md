@@ -65,8 +65,8 @@ summary: >-
   combined form and survives only as a question about selfhood. The name
   is not yet chosen.
 ---
-<!-- inactive-ok-file: THEORY-579 — Proposed; named in the history as the reading the grounds moved from -->
-<!-- inactive-ok-file: CLAIM-165 — Proposed; the objection this replies to, narrowed in answer -->
+<!-- pattern-ok-file: retired-citations THEORY-579 — Proposed; named in the history as the reading the grounds moved from -->
+<!-- pattern-ok-file: retired-citations CLAIM-165 — Proposed; the objection this replies to, narrowed in answer -->
 
 # CLAIM-175: A dancing couple is one combined cognitive form
 

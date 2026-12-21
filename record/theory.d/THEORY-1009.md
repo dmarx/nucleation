@@ -58,7 +58,7 @@ bears_on:
 corroborates:
 - CLAIM-367
 ---
-<!-- inactive-ok-file: THEORY-783 CLAIM-367 — Proposed; the account and claim this one is set beside, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-783, CLAIM-367 — Proposed; the account and claim this one is set beside, cited as open -->
 
 # THEORY-1009: In-weights circuit scales the induction gradient
 

@@ -32,7 +32,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-237 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations TERM-237 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2422: Attention is the activity of structuring the mind into a priority structure, what is central and what peripheral, rather than a spotlight or a resource
 

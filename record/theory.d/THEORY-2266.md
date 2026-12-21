@@ -42,7 +42,7 @@ summary: >-
   positive replication, [THEORY-2265](THEORY-2265.md), which it predates and does not
   discuss. Whether it corrects [THEORY-2264](THEORY-2264.md) is left to the owner.
 ---
-<!-- inactive-ok-file: THEORY-2264 THEORY-2265 — new in this filing and Proposed; the readings and the support verdict, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2264, THEORY-2265 — new in this filing and Proposed; the readings and the support verdict, cited as open -->
 
 # THEORY-2266: Frontal tDCS fails to raise mind-wandering
 

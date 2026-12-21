@@ -52,8 +52,8 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2660 — Proposed; filed by the lead's run of 2026-12-11 -->
-<!-- inactive-ok-file: CLAIM-1978 — Proposed; the insertion-only end this claim meets -->
+<!-- pattern-ok-file: retired-citations THEORY-2660 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1978 — Proposed; the insertion-only end this claim meets -->
 
 # CLAIM-2002: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost
 

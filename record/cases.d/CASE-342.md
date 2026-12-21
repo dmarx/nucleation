@@ -48,8 +48,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-917 CLAIM-915 — new, filed in this pull request for LEAD-053 -->
-<!-- inactive-ok-file: CASE-227 CLAIM-367 — Proposed; cases the rule is tested on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-917, CLAIM-915 — new, filed in this pull request for LEAD-053 -->
+<!-- pattern-ok-file: retired-citations CASE-227, CLAIM-367 — Proposed; cases the rule is tested on, cited as open -->
 
 # CASE-342: The dependence rule on the record's cases
 

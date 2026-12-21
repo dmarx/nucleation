@@ -65,7 +65,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-287 CLAIM-1915 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- pattern-ok-file: retired-citations ARG-287, CLAIM-1915 — Proposed or new; cited in the note of 2026-12-06 -->
 
 
 # CLAIM-1244: Regulatory surplus can be captured asymmetrically

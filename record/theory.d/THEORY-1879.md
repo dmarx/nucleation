@@ -39,8 +39,8 @@ summary: >-
   does not measure the term falling with the gain. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1897 — Proposed; filed with this entry -->
-<!-- inactive-ok-file: THEORY-107 — Proposed; the coordinate account this one is set beside -->
+<!-- pattern-ok-file: retired-citations THEORY-1897 — Proposed; filed with this entry -->
+<!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account this one is set beside -->
 
 # THEORY-1879: Low-variance LoRA projections reduce merge loss
 

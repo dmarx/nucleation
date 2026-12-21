@@ -55,7 +55,7 @@ summary: >-
 bears_on:
 - QUESTION-148
 ---
-<!-- inactive-ok-file: LIT-276 THEORY-024 — Rejected; named for contrast, not leaned on: LIT-276 for NOTE-249's finding that it has no connection to this paper, THEORY-024 as a neighbouring use of global sections -->
+<!-- pattern-ok-file: retired-citations LIT-276, THEORY-024 — Rejected; named for contrast, not leaned on: LIT-276 for NOTE-249's finding that it has no connection to this paper, THEORY-024 as a neighbouring use of global sections -->
 
 # THEORY-299: KG embeddings learn sheaf margins, not sections
 

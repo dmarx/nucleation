@@ -45,8 +45,8 @@ summary: >-
   distinct from [CLAIM-011](CLAIM-011.md), which is about collapse: this is about
   identification.
 ---
-<!-- inactive-ok-file: CLAIM-117 CLAIM-063 — Proposed; open, and cited as the claims this objection is to -->
-<!-- inactive-ok-file: CLAIM-127 — Proposed; the observational-equivalence claim this objection rests on and the causal layer it cites, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-117, CLAIM-063 — Proposed; open, and cited as the claims this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-127 — Proposed; the observational-equivalence claim this objection rests on and the causal layer it cites, open -->
 
 # CLAIM-253: Intertwining defects are unidentified
 

@@ -45,9 +45,9 @@ summary: >-
   absence is [LIT-264](../literature.d/LIT-264.md)'s working hypothesis, not a proof that such data
   cannot exist.
 ---
-<!-- inactive-ok-file: CASE-328 CASE-329 THEORY-2226 CLAIM-896 CLAIM-895 — new; filed by LEAD-182 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-105 CLAIM-201 — Proposed; the headline and its narrowing this premise bears on, open -->
-<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations CASE-328, CASE-329, THEORY-2226, CLAIM-896, CLAIM-895 — new; filed by LEAD-182 on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-105, CLAIM-201 — Proposed; the headline and its narrowing this premise bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-325: Behavioural data read show no contextuality
 

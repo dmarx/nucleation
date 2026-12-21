@@ -70,8 +70,8 @@ summary: >-
   matters. It does not say how the components are measured, nor that
   they are independent.
 ---
-<!-- inactive-ok-file: THEORY-170 — Proposed; Jakobson's point, CLAIM-033's prior statement -->
-<!-- inactive-ok-file: CLAIM-033 — Proposed; open, and cited as open: the claim is under test, not settled -->
+<!-- pattern-ok-file: retired-citations THEORY-170 — Proposed; Jakobson's point, CLAIM-033's prior statement -->
+<!-- pattern-ok-file: retired-citations CLAIM-033 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # CLAIM-128: No single ranking of translations across tasks
 

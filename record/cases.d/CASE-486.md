@@ -31,7 +31,7 @@ summary: >-
   relationships transforming their participants, and an instance of
   [TERM-230](../terms.d/TERM-230.md)'s engineering of susceptibility "across generations".
 ---
-<!-- inactive-ok-file: CLAIM-670 CLAIM-1744 TERM-230 — Proposed; the claims the case illustrates and the term A maps it to -->
+<!-- pattern-ok-file: retired-citations CLAIM-670, CLAIM-1744, TERM-230 — Proposed; the claims the case illustrates and the term A maps it to -->
 
 # CASE-486: Domestication transforms which capacities the domesticated have
 

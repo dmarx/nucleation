@@ -41,8 +41,8 @@ summary: >-
   ephemeron [CLAIM-1389](../claims.d/CLAIM-1389.md) cites ([ARG-336](../arguments.d/ARG-336.md)), and its non-enumerability
   condition is what a record lacks.
 ---
-<!-- inactive-ok-file: ARG-336 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim the reading bears on -->
+<!-- pattern-ok-file: retired-citations ARG-336 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1389 — Proposed; the claim the reading bears on -->
 
 # THEORY-2670: An ephemeron keeps its value only while its key is reachable by another route, which frees associations no query can reach where weak pairs cannot
 

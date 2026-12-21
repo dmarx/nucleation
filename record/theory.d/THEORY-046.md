@@ -44,7 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-066
 ---
-<!-- inactive-ok-file: THEORY-049 THEORY-154 — Proposed or Unavailable; named as neighbours, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-049, THEORY-154 — Proposed or Unavailable; named as neighbours, nothing here rests on them -->
 
 # THEORY-046: Expected engagement rewards lower later interest
 

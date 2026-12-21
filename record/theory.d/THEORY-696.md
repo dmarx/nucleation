@@ -45,7 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-453
 ---
-<!-- inactive-ok-file: THEORY-141 THEORY-468 — Proposed; accounts of cooperation named for contrast, nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-141, THEORY-468 — Proposed; accounts of cooperation named for contrast, nothing here rests on their being settled -->
 
 # THEORY-696: Pooling under multiplicative noise boosts growth
 

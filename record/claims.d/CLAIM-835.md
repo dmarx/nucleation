@@ -70,8 +70,8 @@ summary: >-
   Power Laws", A41); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-139 — Proposed or new -->
-<!-- inactive-ok-file: THEORY-2162 THEORY-2161 THEORY-2159 CLAIM-852 — Proposed or new; the readings of 2026-11-21 and a claim filed from them -->
+<!-- pattern-ok-file: retired-citations ARG-139 — Proposed or new -->
+<!-- pattern-ok-file: retired-citations THEORY-2162, THEORY-2161, THEORY-2159, CLAIM-852 — Proposed or new; the readings of 2026-11-21 and a claim filed from them -->
 
 # CLAIM-835: Smallness of a direction depends on the metric
 

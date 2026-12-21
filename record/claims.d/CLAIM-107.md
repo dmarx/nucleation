@@ -72,7 +72,7 @@ complements:
 bears_on:
 - QUESTION-006
 ---
-<!-- inactive-ok-file: CLAIM-059 — Proposed; cited as the open regimes claim that several closed classes would presuppose -->
+<!-- pattern-ok-file: retired-citations CLAIM-059 — Proposed; cited as the open regimes claim that several closed classes would presuppose -->
 
 # CLAIM-107: Harmonic observables keep their expectation
 

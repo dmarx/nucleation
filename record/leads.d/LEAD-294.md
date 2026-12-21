@@ -51,7 +51,7 @@ summary: >-
   A's; the comparison and criteria are the assistant's (Claude, in this
   session), and adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1361 — Proposed; section 4's entries of the same filing, cited on 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1361 — Proposed; section 4's entries of the same filing, cited on 2026-11-26 -->
 
 # LEAD-294: Replay forgetting policies over the record's history: at past dates, cool by age, standing, recent activity, structural reachability or a combination, using only what was known then, and measure which later-used entries each would have cooled and at what recovery cost
 

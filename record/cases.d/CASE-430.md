@@ -33,7 +33,7 @@ summary: >-
   [CLAIM-1454](../claims.d/CLAIM-1454.md) works out what that leaves for the support term. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-261 CLAIM-1352 CLAIM-1454 — Proposed, Rejected; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- pattern-ok-file: retired-citations ARG-261, CLAIM-1352, CLAIM-1454 — Proposed, Rejected; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CASE-430: Coupled competence and valuation model of interest
 

@@ -28,7 +28,7 @@ summary: >-
   cortex.
 ---
 
-<!-- inactive-ok-file: THEORY-023 — Proposed; named as an account this reading bears on, not tested -->
+<!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as an account this reading bears on, not tested -->
 
 # NOTE-499: Distinct ventral stream and prefrontal cortex representational dynamics
 

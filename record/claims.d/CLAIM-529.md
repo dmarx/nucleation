@@ -86,8 +86,8 @@ summary: >-
   attitudes. It does not say the paper argues this, and it leaves the
   presupposed lower-level units where the paper leaves them.
 ---
-<!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: LIT-188 — Proposed: read in full; the sketch whose parts this claim sorts -->
+<!-- pattern-ok-file: retired-citations THEORY-2270, THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations LIT-188 — Proposed: read in full; the sketch whose parts this claim sorts -->
 
 # CLAIM-529: Individuation without a declared candidate
 

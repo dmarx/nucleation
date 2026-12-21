@@ -137,7 +137,7 @@ and [THEORY-163](../theory.d/THEORY-163.md)'s colour hierarchy. [THEORY-751](../
 criterion, stays here, since its transfer to the bottleneck is unproved.
 
 ## Note of 2026-11-22: two-row sources and their independent products nest
-<!-- inactive-ok-file: CLAIM-939 CLAIM-940 CLAIM-941 CASE-360 — new; filed from LEAD-039 -->
+<!-- pattern-ok-file: retired-citations CLAIM-939, CLAIM-940, CLAIM-941, CASE-360 — new; filed from LEAD-039 -->
 
 [LEAD-039](../leads.d/LEAD-039.md) offers a structural condition beyond [THEORY-757](../theory.d/THEORY-757.md)'s special cases,
 with proofs (all Proposed):

@@ -58,8 +58,8 @@ bears_on:
 corroborates:
 - CLAIM-276
 ---
-<!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
-<!-- inactive-ok-file: THEORY-151 — Proposed; Longino's account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
+<!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; Longino's account filed in this batch -->
 
 # THEORY-143: Sparse networks find truth when evidence is scarce
 

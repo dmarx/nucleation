@@ -48,7 +48,7 @@ summary: >-
   wording is A's (ChatGPT, at A34 of the exchange "Propose Executive
   Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1476 — Proposed; the neighbours this claim complements or sits beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-1476 — Proposed; the neighbours this claim complements or sits beside -->
 
 # CLAIM-1608: Specification capture: a producer can acquire authority over developing the requirements it serves
 

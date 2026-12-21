@@ -46,9 +46,9 @@ summary: >-
   from A13.
 ---
 
-<!-- inactive-ok-file: ARG-319 ARG-320 CLAIM-1992 CLAIM-1993 THEORY-2640 THEORY-2641 THEORY-2642 THEORY-2643 THEORY-2644 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
-<!-- inactive-ok-file: ARG-321 ARG-322 THEORY-2645 THEORY-2646 THEORY-2647 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
-<!-- inactive-ok-file: CLAIM-1994 CLAIM-1996 CLAIM-1997 CLAIM-1998 THEORY-2648 THEORY-2650 THEORY-2652 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- pattern-ok-file: retired-citations ARG-319, ARG-320, CLAIM-1992, CLAIM-1993, THEORY-2640, THEORY-2641, THEORY-2642, THEORY-2643, THEORY-2644 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- pattern-ok-file: retired-citations ARG-321, ARG-322, THEORY-2645, THEORY-2646, THEORY-2647 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
+<!-- pattern-ok-file: retired-citations CLAIM-1994, CLAIM-1996, CLAIM-1997, CLAIM-1998, THEORY-2648, THEORY-2650, THEORY-2652 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # QUESTION-626: When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?
 

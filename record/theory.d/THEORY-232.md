@@ -66,10 +66,10 @@ summary: >-
   parts. That bottom-up learning produces such organization is reported
   from earlier models, not shown here.
 ---
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the question this bears on, on a set-aside line -->
-<!-- inactive-ok-file: CLAIM-170 CLAIM-174 CLAIM-168 THEORY-071 — Open or Proposed; the question, claims and account this reading bears on, named and not leaned on -->
-<!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection, not as standing -->
-<!-- inactive-ok-file: THEORY-249 — Proposed; named in Connections as the general form of this account's frame-dependence, not leaned on -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the question this bears on, on a set-aside line -->
+<!-- pattern-ok-file: retired-citations CLAIM-170, CLAIM-174, CLAIM-168, THEORY-071 — Open or Proposed; the question, claims and account this reading bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection, not as standing -->
+<!-- pattern-ok-file: retired-citations THEORY-249 — Proposed; named in Connections as the general form of this account's frame-dependence, not leaned on -->
 
 # THEORY-232: Agency grows when parts resolve constraints
 

@@ -46,7 +46,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1330 CLAIM-1242 CLAIM-1346 — Proposed; the owner's thesis, and the assistant's gap fills -->
+<!-- pattern-ok-file: retired-citations CLAIM-1330, CLAIM-1242, CLAIM-1346 — Proposed; the owner's thesis, and the assistant's gap fills -->
 
 # CLAIM-1291: Publishing is a set of separable guarantees
 

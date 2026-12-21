@@ -101,9 +101,9 @@ summary: >-
   sufficiency condition, for affect only, and it adopts [THEORY-662](../theory.d/THEORY-662.md)'s sense
   of "felt": attended and available, not a further phenomenal fact.
 ---
-<!-- inactive-ok-file: CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
-<!-- inactive-ok-file: THEORY-882 — Proposed; the beautiful-loop account, a rival on sufficiency, cited as open -->
-<!-- inactive-ok-file: CLAIM-440 THEORY-873 THEORY-090 — Proposed, Open or Deferred; the account this extends, the readings it is grounded in and the questions it bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
+<!-- pattern-ok-file: retired-citations THEORY-882 — Proposed; the beautiful-loop account, a rival on sufficiency, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-440, THEORY-873, THEORY-090 — Proposed, Open or Deferred; the account this extends, the readings it is grounded in and the questions it bears on, cited as open -->
 
 # CLAIM-439: Valence is felt when the system models it
 
@@ -292,7 +292,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-26: format, not content
 
-<!-- inactive-ok-block: CLAIM-1418 — new; the claim this note reports -->
+<!-- pattern-ok-block: retired-citations CLAIM-1418 — new; the claim this note reports -->
 
 An operational sense for "available to the system's other processes".
 On [CLAIM-1418](CLAIM-1418.md), it is that the content is in a format those processes
@@ -302,7 +302,7 @@ analogy across systems and gives no edge. No status change.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A7
 
-<!-- inactive-ok-file: THEORY-101 CLAIM-1472 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- pattern-ok-file: retired-citations THEORY-101, CLAIM-1472 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §6 (ChatGPT, 2026-11-28) cites this claim and [NOTE-330](../notes.d/NOTE-330.md) correctly, and reads feeling as "an additional mode through which affective information becomes available to other organizational processes", a regulatory function "without making it a prerequisite for affective regulation". That is this claim's account. Two further points, A's:
 

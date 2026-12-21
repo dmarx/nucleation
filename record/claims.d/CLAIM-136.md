@@ -65,7 +65,7 @@ summary: >-
   plurality without differentiation (A194 §5, A198 §3, A203 §2). The owner
   has not chosen between the two versions.
 ---
-<!-- inactive-ok-file: CLAIM-137 CLAIM-134 CLAIM-138 — Proposed; the companion thesis and the two objections to this one, all open -->
+<!-- pattern-ok-file: retired-citations CLAIM-137, CLAIM-134, CLAIM-138 — Proposed; the companion thesis and the two objections to this one, all open -->
 
 # CLAIM-136: Structural realism without primitive identity
 

@@ -44,8 +44,8 @@ bears_on:
 - QUESTION-067
 - QUESTION-001
 ---
-<!-- inactive-ok-file: CLAIM-044 CLAIM-142 — Proposed; premises this claim rests on, open and cited as open -->
-<!-- inactive-ok-file: CLAIM-009 CLAIM-037 — Proposed; the global-extension claims this one is the preparation counterpart to, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-044, CLAIM-142 — Proposed; premises this claim rests on, open and cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, CLAIM-037 — Proposed; the global-extension claims this one is the preparation counterpart to, open -->
 
 # CLAIM-964: Rendering equivalences imply a contextuality bound
 

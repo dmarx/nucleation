@@ -41,7 +41,7 @@ summary: >-
 bears_on:
 - QUESTION-246
 ---
-<!-- inactive-ok-file: THEORY-303 — Proposed; the companion account filed from the same reading, named in Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-303 — Proposed; the companion account filed from the same reading, named in Connections -->
 
 # THEORY-309: Joint measurability alone trivializes KS
 

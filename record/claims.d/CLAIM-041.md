@@ -63,8 +63,8 @@ summary: >-
   not a ground, is not cited in the manuscript. The claim is demonstrated
   by [CASE-001](../cases.d/CASE-001.md) and [THEORY-545](../theory.d/THEORY-545.md).
 ---
-<!-- inactive-ok-file: CLAIM-009 THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
+<!-- pattern-ok-file: retired-citations CLAIM-009, THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- pattern-ok-file: retired-citations CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
 
 # CLAIM-041: Order effects do not prove nonclassicality
 

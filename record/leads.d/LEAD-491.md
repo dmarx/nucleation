@@ -40,8 +40,8 @@ summary: >-
   the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-1988 — Proposed; its clause that local stability, basin robustness and recoverability come apart is what Boettiger and Hastings bear on -->
-<!-- inactive-ok-file: THEORY-144 — Proposed; the record's reading of drift to the boundary, which Morrison and Wears model -->
+<!-- pattern-ok-file: retired-citations CLAIM-1988 — Proposed; its clause that local stability, basin robustness and recoverability come apart is what Boettiger and Hastings bear on -->
+<!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; the record's reading of drift to the boundary, which Morrison and Wears model -->
 
 # LEAD-491: Read Greif and Laitin, Repenning and Sterman, Morrison and Wears, Sedlar and Boettiger and Hastings for how ordinary operation erodes its own evaluation, and what can warn of it
 

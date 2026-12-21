@@ -131,7 +131,7 @@ A cites this claim rightly in content (A14 §6; A18 §4, "a particularly clear e
 A's version adds the phase-locking arm only. The construction is the basis of the maintenance arm of [CLAIM-626](CLAIM-626.md), filed from the same exchange. No change.
 
 ## Note of 2026-11-07: the same shape by another mechanism, from "Individuation, Possibility, and Disposition"
-<!-- inactive-ok-block: CASE-227 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-block: retired-citations CASE-227 — filed from the same exchange, Proposed -->
 
 In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07; https://chatgpt.com/share/6aee7a9b-f13c-83e9-a865-6a29c2c3ff7e), A29 §2 cites this claim for its adaptive HKB system ([CASE-227](../cases.d/CASE-227.md)): "That's an explicit example of the distinction Nucleation develops in" this claim. The shape matches: a currently effective coordination pattern over an unsustained maintenance. The mechanism differs. Here the capacity declines from below an unstable maintenance threshold ([CLAIM-604](CLAIM-604.md)'s ignition threshold); in this claim the maintenance's recovery rate goes to zero at a saddle-node. The contrast also holds as a separation of time scales only for a slow maintenance rate, ε about 0.1 or less. No status changes.
 

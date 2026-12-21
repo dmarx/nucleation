@@ -35,7 +35,7 @@ summary: >-
   request to file works for the factorization's components. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1754 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1754 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-350: Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria
 
@@ -51,7 +51,7 @@ The wording is A's; adopting it is the owner's call.
 
 ## Note of 2026-12-09: the design pre-registered
 
-<!-- inactive-ok-block: CASE-499 ADR-195 — new; the pre-registration and the decision it applies -->
+<!-- pattern-ok-block: retired-citations CASE-499, ADR-195 — new; the pre-registration and the decision it applies -->
 Run on this date with [LEAD-077](LEAD-077.md) (pull request dmarx/nucleation#1085, not yet
 merged). That design tested the allocation rule a second time, not
 [CLAIM-1754](../claims.d/CLAIM-1754.md)'s governing organization, which any allocator can carry. Its

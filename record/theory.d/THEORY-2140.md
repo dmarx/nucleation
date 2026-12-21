@@ -35,8 +35,8 @@ summary: >-
   systematic row of [CLAIM-767](../claims.d/CLAIM-767.md). Proposed until its promote_when is
   met.
 ---
-<!-- inactive-ok-file: THEORY-104 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-767 CLAIM-771 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- pattern-ok-file: retired-citations THEORY-104 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations CLAIM-767, CLAIM-771 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2140: Tuned lens decodes every layer's prediction
 

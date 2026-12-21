@@ -52,7 +52,7 @@ summary: >-
   does. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2612 — Proposed; the reading of the RAF definition the claim applies -->
+<!-- pattern-ok-file: retired-citations THEORY-2612 — Proposed; the reading of the RAF definition the claim applies -->
 
 # CLAIM-1972: A reaction catalysed only by its own product is a RAF set, so catalytic closure does not bring organizational closure without a second constraint
 

@@ -28,7 +28,7 @@ summary: >-
   conscious. The return is judged by an access marker, which the authors
   concede, and the transfer to other species is by anatomical homology.
 ---
-<!-- inactive-ok-file: THEORY-091 THEORY-090 THEORY-023 THEORY-100 THEORY-096 — Proposed; the accounts of deficit, subcortical, architectural, comparative and workspace evidence this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-091, THEORY-090, THEORY-023, THEORY-100, THEORY-096 — Proposed; the accounts of deficit, subcortical, architectural, comparative and workspace evidence this reading bears on -->
 
 # NOTE-797: Mashour & Alkire — Evolution of consciousness and emergence from anesthesia
 

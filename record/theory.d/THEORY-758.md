@@ -49,8 +49,8 @@ bears_on:
 - QUESTION-218
 - QUESTION-217
 ---
-<!-- inactive-ok-file: THEORY-2306 — new, filed by the lead run of 2026-11-23 and cited in the note of that date -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
+<!-- pattern-ok-file: retired-citations THEORY-2306 — new, filed by the lead run of 2026-11-23 and cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
 
 # THEORY-758: Diffusion-wavelet levels are spectral bands
 
@@ -201,7 +201,7 @@ nesting could have needed the spectrum (it does not).
 
 ## Note of 2026-11-15: Bruna and Mallat, read
 
-<!-- inactive-ok-file: THEORY-1906 — Proposed; cited from the note of 2026-11-15 as a contrast -->
+<!-- pattern-ok-file: retired-citations THEORY-1906 — Proposed; cited from the note of 2026-11-15 as a contrast -->
 
 Bruna and Mallat ([LIT-2632](../literature.d/LIT-2632.md), [THEORY-1906](THEORY-1906.md)) give the contrast this account's linearity invites. Both are multiscale wavelet constructions of about an octave a scale. The levels here are exactly closed linear coarse-grainings of a diffusion operator. Bruna and Mallat show that a linear multiscale decomposition is only covariant to translation: the integral of x ⋆ ψλ is zero for every x (§2.2), so invariance needs a non-linearity, the modulus, which moves energy toward lower frequencies. The reading qualifies nothing here. It marks what a linear coarse-graining cannot give: linear multiscale structure gives covariance, and invariance needs more. It is a contrast, not a rival, since both accounts can be right. No status change.
 

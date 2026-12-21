@@ -38,7 +38,7 @@ summary: >-
   instruction, after the turns on susceptibility, in-context learning and
   thinking tokens. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-1705 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1036, CLAIM-1705 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1792: Governed self-formation is not self-optimization, because when the process changes the evaluator there is no neutral standpoint from which to rank the trajectories
 

@@ -27,7 +27,7 @@ summary: >-
   is a result about the model. That people or brains work this way is the
   separate, proposed account [THEORY-484](THEORY-484.md).
 ---
-<!-- inactive-ok-file: THEORY-062 THEORY-484 — Proposed; named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-062, THEORY-484 — Proposed; named in Connections, not leaned on -->
 
 # THEORY-688: Options help only with the right subgoals
 

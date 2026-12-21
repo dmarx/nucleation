@@ -54,7 +54,7 @@ summary: >-
   Active by the assistant.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-013 CLAIM-426 — Proposed; the distinction between classifying, constituting and producing, and the counter on self-fulfilling judgements -->
+<!-- pattern-ok-file: retired-citations DISTINCTION-013, CLAIM-426 — Proposed; the distinction between classifying, constituting and producing, and the counter on self-fulfilling judgements -->
 
 # CLAIM-2014: An authority's undifferentiated response to a crowd can produce the collective it responds to
 

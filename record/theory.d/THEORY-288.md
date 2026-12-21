@@ -61,7 +61,7 @@ bears_on:
 bounds:
 - CLAIM-382
 ---
-<!-- inactive-ok-file: THEORY-022 — Proposed; accounts this one bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-022 — Proposed; accounts this one bears on -->
 
 # THEORY-288: Activation symmetry makes latents discrete
 

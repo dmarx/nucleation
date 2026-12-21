@@ -53,7 +53,7 @@ summary: >-
   withdrawal) to the conversation as the seed. The mapping is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1339 — Proposed or Open; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1339 — Proposed or Open; cited with their standing -->
 
 # CLAIM-1391: A conversation can nucleate a delusion that outlasts it
 
@@ -112,6 +112,6 @@ A held entry the first search missed: [LIT-547](../literature.d/LIT-547.md) (Bor
 
 ## Note of 2026-11-27: need frustration as the window
 
-<!-- inactive-ok-block: CLAIM-1401 — new; the claim that specifies the window -->
+<!-- pattern-ok-block: retired-citations CLAIM-1401 — new; the claim that specifies the window -->
 
 [CLAIM-1401](CLAIM-1401.md) proposes that this claim's receptivity window is, at least in part, frustration of the basic psychological needs ([THEORY-052](../theory.d/THEORY-052.md)), with the delusion's themes as satisfactions of the frustrated needs.

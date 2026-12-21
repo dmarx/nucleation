@@ -76,7 +76,7 @@ summary: >-
   The authors also speculate that a larger transmitted population weakens
   bottlenecks and could feed further splitting.
 ---
-<!-- inactive-ok-file: THEORY-1214 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
+<!-- pattern-ok-file: retired-citations THEORY-1214 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
 # THEORY-1106: Hosts raise titre for fragmented Hodgkinia
 
 ## Source

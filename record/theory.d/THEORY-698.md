@@ -40,8 +40,8 @@ bears_on:
 bounds:
 - CLAIM-564
 ---
-<!-- inactive-ok-file: LIT-267 — Proposed; the paper whose theorem and measurements this account states; the account is about what they do and do not show -->
-<!-- inactive-ok-file: CLAIM-119 — Proposed; the lattice claim and neighbouring accounts, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations LIT-267 — Proposed; the paper whose theorem and measurements this account states; the account is about what they do and do not show -->
+<!-- pattern-ok-file: retired-citations CLAIM-119 — Proposed; the lattice claim and neighbouring accounts, named in Connections, not leaned on -->
 
 # THEORY-698: Probe lattices are guaranteed by construction
 

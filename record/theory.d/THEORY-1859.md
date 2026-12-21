@@ -34,7 +34,7 @@ summary: >-
   first kind. Corroborates [CLAIM-684](../claims.d/CLAIM-684.md) ([ARG-103](../arguments.d/ARG-103.md)) and
   [CLAIM-677](../claims.d/CLAIM-677.md).
 ---
-<!-- inactive-ok-file: THEORY-1841 ARG-103 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations THEORY-1841, ARG-103 — Proposed; cited with its standing -->
 
 # THEORY-1859: Artifacts can embody power and authority
 

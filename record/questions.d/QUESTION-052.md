@@ -36,8 +36,8 @@ summary: >-
   span the signature when other spans tie. The body gives each reading's
   limit.
 ---
-<!-- inactive-ok-file: CLAIM-193 CLAIM-209 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
-<!-- inactive-ok-file: CASE-379 CLAIM-976 CLAIM-977 — Proposed; the study and findings of 2026-11-22, cited in the note of that date -->
+<!-- pattern-ok-file: retired-citations CLAIM-193, CLAIM-209 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
+<!-- pattern-ok-file: retired-citations CASE-379, CLAIM-976, CLAIM-977 — Proposed; the study and findings of 2026-11-22, cited in the note of that date -->
 
 # QUESTION-052: Beyond linear decisions at the population level, if a kind's admissible transformations are given as a distribution over pairs of its realizations, is the top eigenspace of the pair operator, or the top left singular space when the transformations are directed, its stable, decision-sufficient signature, and what makes one span the signature when other spans tie?
 

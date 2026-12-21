@@ -40,7 +40,7 @@ summary: >-
   replacements that open the second article. The wording is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1352 CLAIM-1359 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1352, CLAIM-1359 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1765: Within one organization, the acquisition of intelligence, the maintenance of interests and the expansion of practical authority can come from different processes
 

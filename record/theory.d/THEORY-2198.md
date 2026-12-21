@@ -32,8 +32,8 @@ summary: >-
   ([ARG-195](../arguments.d/ARG-195.md)) and for [CLAIM-862](../claims.d/CLAIM-862.md)'s higher-dimensional case.
   Proposed until the cited literature is read.
 ---
-<!-- inactive-ok-file: ARG-195 CLAIM-862 — Skimmed or new; this reading and the entries it grounds -->
-<!-- inactive-ok-file: CLAIM-841 — Proposed -->
+<!-- pattern-ok-file: retired-citations ARG-195, CLAIM-862 — Skimmed or new; this reading and the entries it grounds -->
+<!-- pattern-ok-file: retired-citations CLAIM-841 — Proposed -->
 
 # THEORY-2198: KPZ exponents depend on dimension
 

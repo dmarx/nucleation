@@ -53,10 +53,10 @@ summary: >-
   field-theoretic instance of [CLAIM-593](CLAIM-593.md)'s "Structural isomorphism ⇏ token
   identity". The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2022 THEORY-2026 THEORY-2032 THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-266 — Proposed, Skimmed or new; the claim this narrows and the construction and readings it rests on -->
+<!-- pattern-ok-file: retired-citations THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2022, THEORY-2026, THEORY-2032, THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-266 — Proposed, Skimmed or new; the claim this narrows and the construction and readings it rests on -->
 
 # CLAIM-694: Topological charge individuates kinds, not tokens
 

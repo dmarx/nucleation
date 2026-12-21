@@ -22,7 +22,7 @@ summary: >-
   occur in trained networks, or are ruled out for some class up to a symmetry, was the old
   promote_when, and it moves here.
 ---
-<!-- inactive-ok-file: THEORY-802 — Proposed; the answer this question is set beside, cited for its dated note, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-802 — Proposed; the answer this question is set beside, cited for its dated note, not leaned on -->
 
 # QUESTION-234: Do interchange interventions leave the mediating direction underdetermined in trained networks: do two basis-related alignments in a trained model tie on every interchange drawn from the data, and for which networks are alignments that agree on all such interventions unique up to a stated symmetry?
 

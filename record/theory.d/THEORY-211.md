@@ -79,8 +79,8 @@ bears_on:
 - QUESTION-164
 - QUESTION-081
 ---
-<!-- inactive-ok-file: THEORY-790 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
-<!-- inactive-ok-file: THEORY-210 — Proposed or Open; the accounts and question this one is set beside, open -->
+<!-- pattern-ok-file: retired-citations THEORY-790 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-210 — Proposed or Open; the accounts and question this one is set beside, open -->
 
 # THEORY-211: SGD noise equalizes noise across symmetric groups
 

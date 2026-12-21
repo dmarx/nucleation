@@ -51,9 +51,9 @@ summary: >-
   ([CASE-404](../cases.d/CASE-404.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-242 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1739 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CASE-404 — new; the study filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations TERM-242 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1739 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CASE-404 — new; the study filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1011: ReLU rescaling equals step-size change
 
@@ -106,7 +106,7 @@ coordinates fixed in advance.
   belongs to neither alone.
 
 ## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- inactive-ok-file: CLAIM-1043 CLAIM-1089 THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1043, CLAIM-1089, THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
 
 Its identity applies exactly to Lippl and Lindsey's technique of
 rescaling the weights after pretraining ([THEORY-2305](../theory.d/THEORY-2305.md); [NOTE-2415](../notes.d/NOTE-2415.md)),

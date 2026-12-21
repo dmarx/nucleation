@@ -66,10 +66,10 @@ summary: >-
   objection is open; it does not say a contextual pragmatic data set
   cannot exist.
 ---
-<!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing of the headline this objection led to, cited in the history -->
-<!-- inactive-ok-file: CLAIM-105 — Proposed; open, and cited as the claim this objection is to -->
-<!-- inactive-ok-file: CLAIM-044 CLAIM-078 — Proposed; cited for the distinction from context dependence, as a non-citer of LIT-264, for the signalling counts and for the success criterion, not as settled -->
-<!-- inactive-ok-file: ARG-032 — Rejected; the argument this claim's support verdict moved to, which it undercuts -->
+<!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing of the headline this objection led to, cited in the history -->
+<!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; open, and cited as the claim this objection is to -->
+<!-- pattern-ok-file: retired-citations CLAIM-044, CLAIM-078 — Proposed; cited for the distinction from context dependence, as a non-citer of LIT-264, for the signalling counts and for the success criterion, not as settled -->
+<!-- pattern-ok-file: retired-citations ARG-032 — Rejected; the argument this claim's support verdict moved to, which it undercuts -->
 
 # CLAIM-219: Overlap consistency moves by at most 2ε
 

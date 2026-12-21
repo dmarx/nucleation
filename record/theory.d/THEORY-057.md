@@ -81,7 +81,7 @@ summary: >-
 answers:
 - QUESTION-044
 ---
-<!-- inactive-ok-file: THEORY-055 THEORY-045 THEORY-036 — Proposed; the rival and the neighbours, stated as such -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-045, THEORY-036 — Proposed; the rival and the neighbours, stated as such -->
 
 # THEORY-057: Emotion categories are not natural kinds
 

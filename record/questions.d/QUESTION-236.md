@@ -28,7 +28,7 @@ summary: >-
 refines:
 - QUESTION-051
 ---
-<!-- inactive-ok-file: THEORY-104 — Proposed; the same-class-shift account, named to say what cannot settle this -->
+<!-- pattern-ok-file: retired-citations THEORY-104 — Proposed; the same-class-shift account, named to say what cannot settle this -->
 
 # QUESTION-236: Does fixed-feature transfer to new classes fall as penultimate class separation rises outside ImageNet-trained ResNet-50s, and does it move with within-class spread when the loss is held fixed?
 

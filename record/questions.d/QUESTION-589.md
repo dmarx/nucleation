@@ -23,7 +23,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1896 CLAIM-1914 CLAIM-1867 — new; the shared entries that presuppose a community's maintained pursuit -->
+<!-- pattern-ok-file: retired-citations CLAIM-1896, CLAIM-1914, CLAIM-1867 — new; the shared entries that presuppose a community's maintained pursuit -->
 
 # QUESTION-589: What shows that a pursuit is maintained by a community rather than attributed to it by an observer?
 

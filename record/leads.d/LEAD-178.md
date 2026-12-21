@@ -44,7 +44,7 @@ Where the record names it:
 Either answers [QUESTION-221](../questions.d/QUESTION-221.md) for the class.
 
 ## Note of 2026-11-22: what was done
-<!-- inactive-ok-file: CASE-381 CLAIM-980 — new; filed from this lead -->
+<!-- pattern-ok-file: retired-citations CASE-381, CLAIM-980 — new; filed from this lead -->
 
 Worked on the branch claude/lead-178-var1-dependence
 (scratch/studies/lead-178/). For linear Gaussian VAR(1) at the one-step

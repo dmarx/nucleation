@@ -44,7 +44,7 @@ summary: >-
   assumption does not cover. It makes no claim about consciousness.
   Proposed, and a rival of Block's psychologism.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-092 THEORY-538 THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-092, THEORY-538, THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-433: Replace machine thought with the imitation game
 

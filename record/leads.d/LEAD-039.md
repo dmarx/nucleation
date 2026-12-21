@@ -49,7 +49,7 @@ no longer answers it, though "What would count" above says it does. The
 structural condition is not held. No status or stage is changed here.
 
 ## Note of 2026-11-22: a sufficient structural condition, a closure, and a bound on the loss
-<!-- inactive-ok-file: CLAIM-939 CLAIM-940 CLAIM-941 CASE-360 — new; filed from this lead -->
+<!-- pattern-ok-file: retired-citations CLAIM-939, CLAIM-940, CLAIM-941, CASE-360 — new; filed from this lead -->
 
 The lead was worked on the branch claude/lead-039-ib-nesting, formally,
 with numerical support under scratch/studies/lead-039/. Three claims and

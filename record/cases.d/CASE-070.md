@@ -35,8 +35,8 @@ summary: >-
   a standard probe family and different under an independently built
   one. An ML paper that neither record holds.
 ---
-<!-- inactive-ok-file: CLAIM-217 — Proposed; the competent-uptake standard, cited as open -->
-<!-- inactive-ok-file: CLAIM-142 — Proposed; the claim this case supports, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-217 — Proposed; the competent-uptake standard, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; the claim this case supports, open -->
 
 # CASE-070: BLEU-tied systems differing on ты and вы
 

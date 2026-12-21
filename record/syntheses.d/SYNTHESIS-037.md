@@ -69,8 +69,8 @@ summary: >-
   apart ([TERM-050](../terms.d/TERM-050.md), [TERM-061](../terms.d/TERM-061.md)). The account adds nothing of its own; its
   standing is its components'.
 ---
-<!-- inactive-ok-file: ARG-016 CLAIM-156 CLAIM-162 CLAIM-169 CLAIM-198 CLAIM-262 CLAIM-440 CLAIM-441 CLAIM-616 SYNTHESIS-020 THEORY-067 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: CLAIM-163 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
+<!-- pattern-ok-file: retired-citations ARG-016, CLAIM-156, CLAIM-162, CLAIM-169, CLAIM-198, CLAIM-262, CLAIM-440, CLAIM-441, CLAIM-616, SYNTHESIS-020, THEORY-067 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
 
 # SYNTHESIS-037: Divided interests can still act as one
 

@@ -43,7 +43,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1344 CLAIM-1291 CLAIM-1346 — Proposed; the owner's U4, A's development and the assistant's gap fill -->
+<!-- pattern-ok-file: retired-citations CLAIM-1344, CLAIM-1291, CLAIM-1346 — Proposed; the owner's U4, A's development and the assistant's gap fill -->
 
 # CLAIM-1330: Webhosts can do the publisher's job
 

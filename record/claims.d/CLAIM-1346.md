@@ -48,7 +48,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1330 CLAIM-1291 CLAIM-1344 CLAIM-1242 CLAIM-1304 — Proposed; the owner's U6 and U4, A's guarantees and tag, and the assistant's check on this record -->
+<!-- pattern-ok-file: retired-citations CLAIM-1330, CLAIM-1291, CLAIM-1344, CLAIM-1242, CLAIM-1304 — Proposed; the owner's U6 and U4, A's guarantees and tag, and the assistant's check on this record -->
 
 # CLAIM-1346: Hosting supplies only access
 

@@ -38,7 +38,7 @@ summary: >-
   boundaries align, diverge, and reorganize one another?", as a sharper
   focus for the manuscript than organizational perspective alone.
 ---
-<!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 
 # QUESTION-264: Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another?
 
@@ -80,7 +80,7 @@ explanatorily necessary."
 
 ## Note of 2026-11-22: what counts and what becomes effective, in a denoiser run
 
-<!-- inactive-ok-file: CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-338 — new; the run filed for LEAD-077 and its claim, cited in the note of 2026-11-22 -->
 
 In [LEAD-077](../leads.d/LEAD-077.md)'s run ([CASE-338](../cases.d/CASE-338.md)), the arm with incommensurable scores
 separates what counts (the units in which each specialist is scored) from

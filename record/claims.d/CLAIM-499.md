@@ -39,7 +39,7 @@ summary: >-
   al.'s unaligned depth curves with Ferbach et al.'s compounding width
   bound. Its defeater is the depth paragraph of the old promote_when.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-2 rule this entry is filed under -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded by ADR-057, which keeps its evidence rulings; cited for the kind-2 rule this entry is filed under -->
 
 # CLAIM-499: Post-alignment linear barrier rises with depth
 

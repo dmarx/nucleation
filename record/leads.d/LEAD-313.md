@@ -26,10 +26,10 @@ summary: >-
   accounts of emotion. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1437 — new; the claim this lead would test -->
-<!-- inactive-ok-file: CLAIM-1973 THEORY-2609 THEORY-2595 THEORY-2621 ARG-314 ARG-307 — new, filed by the run of 2026-12-08 from the readings -->
-<!-- inactive-ok-file: CLAIM-431 — Proposed; the expected readings confirmed and the claim the signalling note bears on -->
-<!-- inactive-ok-file: THEORY-055 THEORY-663 — Proposed; the claims it would test and the readings it would set beside them -->
+<!-- pattern-ok-file: retired-citations CLAIM-1437 — new; the claim this lead would test -->
+<!-- pattern-ok-file: retired-citations CLAIM-1973, THEORY-2609, THEORY-2595, THEORY-2621, ARG-314, ARG-307 — new, filed by the run of 2026-12-08 from the readings -->
+<!-- pattern-ok-file: retired-citations CLAIM-431 — Proposed; the expected readings confirmed and the claim the signalling note bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-055, THEORY-663 — Proposed; the claims it would test and the readings it would set beside them -->
 
 # LEAD-313: Read the communicative accounts of emotion against the claim reading
 

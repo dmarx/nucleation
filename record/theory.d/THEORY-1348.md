@@ -41,8 +41,8 @@ summary: >-
 corroborates:
 - CLAIM-533
 ---
-<!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-1321 — Proposed; the companion THEORY and the claim this bears on, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-1321 — Proposed; the companion THEORY and the claim this bears on, cited as open -->
 
 # THEORY-1348: Irruptions loosen behaviour but don't direct it
 

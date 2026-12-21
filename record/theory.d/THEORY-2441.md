@@ -36,7 +36,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1761 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1761 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2441: Curiosity approximates a strategy for making one's knowledge more useful, which reconciles accounts favouring novelty with accounts favouring intermediate complexity
 

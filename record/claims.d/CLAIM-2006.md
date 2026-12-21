@@ -51,7 +51,7 @@ summary: >-
   assistant's (Claude, in this session). The wording is A's (ChatGPT, at
   A8 of the exchange "Wars of the Roses").
 ---
-<!-- inactive-ok-file: CLAIM-425 CLAIM-1737 — Proposed; the self-governance claim this rests on, and the claim on governing the conditions of an influence -->
+<!-- pattern-ok-file: retired-citations CLAIM-425, CLAIM-1737 — Proposed; the self-governance claim this rests on, and the claim on governing the conditions of an influence -->
 
 # CLAIM-2006: A group that organizes its conduct around opposing another takes its ends from the other
 

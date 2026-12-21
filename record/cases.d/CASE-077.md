@@ -33,7 +33,7 @@ summary: >-
   Used to show that a ban on self-grants does not make authority
   independent of one's own grants.
 ---
-<!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
+<!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # CASE-077: The reciprocal pair under recursive delegation
 

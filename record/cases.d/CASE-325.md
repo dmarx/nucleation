@@ -51,10 +51,10 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-174 CLAIM-487 — Proposed; the test this prices and the gain it bears on, open -->
-<!-- inactive-ok-file: CLAIM-089 — Rejected; its surviving case is one of the worlds -->
-<!-- inactive-ok-file: ARG-025 — Proposed; its intervention grade is what the test is scored against -->
-<!-- inactive-ok-file: CLAIM-890 — new; the finding and the reading filed from this study -->
+<!-- pattern-ok-file: retired-citations CLAIM-174, CLAIM-487 — Proposed; the test this prices and the gain it bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-089 — Rejected; its surviving case is one of the worlds -->
+<!-- pattern-ok-file: retired-citations ARG-025 — Proposed; its intervention grade is what the test is scored against -->
+<!-- pattern-ok-file: retired-citations CLAIM-890 — new; the finding and the reading filed from this study -->
 
 # CASE-325: Northstar as a will-organization, simulated
 

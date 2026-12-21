@@ -19,7 +19,7 @@ Cut a branch from `staging`. Run
       --lint=<scratchpad>/lint.log
 
 which prints, for each Proposed ADR: age in days; the sites the lint lists
-as citing it unacknowledged (`unack`); files citing it; `inactive-ok`
+as citing it unacknowledged (`unack`); files citing it; `pattern-ok: retired-citations`
 directives excusing it, and how many say it is being applied; and citations
 from CLAUDE.md, skills, workflows and `luria.yaml`. Take the lint log from
 the latest Promote or Docs run on main (`gh api

@@ -53,7 +53,7 @@ summary: >-
   wins and so never pays. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1197 ARG-227 — new; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1197, ARG-227 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1130: Unbounded learnability leaves no optimal policy
 

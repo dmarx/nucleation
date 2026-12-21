@@ -60,7 +60,6 @@ dissent says when [CLAIM-359](../claims.d/CLAIM-359.md)'s trade-off can be moved
 none says it cannot in this class.
 
 ## Note of 2026-11-23: carried out in reduced form
-<!-- inactive-ok-block: CLAIM-1091 CLAIM-1018 — new; filed by the lead run of 2026-11-23 -->
 
 Done by the assistant as a delegated lead worker, in a small federated
 learner (scratch/studies/lead-180/, about 4 minutes of CPU, 19 tests).
@@ -92,5 +91,4 @@ rules and not only its parameters. Status and stage are the owner's.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-1018 CLAIM-1091 ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-415](../cases.d/CASE-415.md), [CLAIM-1194](../claims.d/CLAIM-1194.md), [CLAIM-1077](../claims.d/CLAIM-1077.md). What remains: Owner's choice [CLAIM-1091](../claims.d/CLAIM-1091.md) vs [CLAIM-1018](../claims.d/CLAIM-1018.md); real testbed. Further work on it would be a new lead.

@@ -48,7 +48,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1389 THEORY-1778 — Proposed; the claim this objects to, filed 2026-11-26 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1389, THEORY-1778 — Proposed; the claim this objects to, filed 2026-11-26 -->
 
 # CLAIM-1448: Alternative support has no least retention requirement
 

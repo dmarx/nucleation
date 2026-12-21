@@ -58,10 +58,10 @@ summary: >-
   owner's. The qualification is A's, tied to the record by the reader;
   the wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2630 THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-163 — Superseded; cited as the earlier objection this claim is distinguished from -->
-<!-- inactive-ok-file: ARG-016 — Proposed; cited as the argument that superseded CLAIM-163 -->
-<!-- inactive-ok-file: CLAIM-618 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-2630, THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- pattern-ok-file: retired-citations CLAIM-163 — Superseded; cited as the earlier objection this claim is distinguished from -->
+<!-- pattern-ok-file: retired-citations ARG-016 — Proposed; cited as the argument that superseded CLAIM-163 -->
+<!-- pattern-ok-file: retired-citations CLAIM-618 — filed from the same exchange, Proposed -->
 
 # CLAIM-616: Synchronization as organizational laboratory
 

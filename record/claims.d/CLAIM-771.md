@@ -78,8 +78,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2140 THEORY-2145 THEORY-2144 THEORY-2132 THEORY-2134 THEORY-1030 — Proposed; readings this claim now rests on -->
-<!-- inactive-ok-file: CLAIM-767 CLAIM-774 CLAIM-781 — Proposed or Deferred; the claims this rests on and the works read only by abstract -->
+<!-- pattern-ok-file: retired-citations THEORY-2140, THEORY-2145, THEORY-2144, THEORY-2132, THEORY-2134, THEORY-1030 — Proposed; readings this claim now rests on -->
+<!-- pattern-ok-file: retired-citations CLAIM-767, CLAIM-774, CLAIM-781 — Proposed or Deferred; the claims this rests on and the works read only by abstract -->
 
 # CLAIM-771: Transformer depth: coarse stages, robust middle
 

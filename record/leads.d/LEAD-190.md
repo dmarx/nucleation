@@ -32,7 +32,7 @@ summary: >-
   Two Proposed claims name this comparison as their test. Named in
   [CLAIM-281](../claims.d/CLAIM-281.md) and [CLAIM-285](../claims.d/CLAIM-285.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-281 CLAIM-285 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CLAIM-281, CLAIM-285 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-190: Simulate the population comparisons the authority-grant claims name: role-indexed against scalar grants, and operators bound by the two grant conditions
 

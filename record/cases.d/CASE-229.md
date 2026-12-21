@@ -48,7 +48,7 @@ summary: >-
   the case, not something it shows any organization has. Proposed. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-511 — Proposed; the unconditional duty the record disclaims, and the relational wrong's home, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-511 — Proposed; the unconditional duty the record disclaims, and the relational wrong's home, cited with their standing -->
 
 # CASE-229: Institutions A and B under a review duty
 

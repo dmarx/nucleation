@@ -33,7 +33,7 @@ summary: >-
   other assistant in the exchange "Rich Get Richer Power Laws", A8);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-806 CLAIM-817 — Proposed or new; the objection to this claim and the attachment claim, filed from the same exchange -->
+<!-- pattern-ok-file: retired-citations CLAIM-806, CLAIM-817 — Proposed or new; the objection to this claim and the attachment claim, filed from the same exchange -->
 
 # CLAIM-796: Rich-get-richer and criticality: opposite routes
 

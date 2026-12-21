@@ -54,9 +54,9 @@ summary: >-
   control (noted on [QUESTION-397](../questions.d/QUESTION-397.md)). Not run. Proposed because the design is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-266 CASE-267 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1869 CLAIM-694 CLAIM-618 — Proposed or new; the readings and claims the design draws on or maps to -->
+<!-- pattern-ok-file: retired-citations THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-266, CASE-267 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-1869, CLAIM-694, CLAIM-618 — Proposed or new; the readings and claims the design draws on or maps to -->
 
 # CASE-269: Field testbed: kink, vortices and mediator
 

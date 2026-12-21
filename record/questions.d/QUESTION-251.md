@@ -33,7 +33,7 @@ summary: >-
   [QUESTION-120](QUESTION-120.md).
 ---
 
-<!-- inactive-ok-file: THEORY-2696 — Proposed and new; filed 2026-12-18 from the reading of Nelson, Nguyễn and Woodruff -->
+<!-- pattern-ok-file: retired-citations THEORY-2696 — Proposed and new; filed 2026-12-18 from the reading of Nelson, Nguyễn and Woodruff -->
 
 # QUESTION-251: Do the Johnson–Lindenstrauss threshold for distances and the k log(N/k) threshold for sparse recovery rest on one concentration-of-measure argument, a tail bound for each fixed vector's norm with a union bound over a family, both for sufficiency and for necessity?
 

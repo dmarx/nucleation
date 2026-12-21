@@ -27,7 +27,7 @@ summary: >-
   robustness failures is a hypothesis, supported only by these
   experiments.
 ---
-<!-- inactive-ok-file: THEORY-035 — Rejected; the IB-and-generalisation account that names this paper in its Connections -->
+<!-- pattern-ok-file: retired-citations THEORY-035 — Rejected; the IB-and-generalisation account that names this paper in its Connections -->
 
 # NOTE-754: Fischer — The Conditional Entropy Bottleneck
 

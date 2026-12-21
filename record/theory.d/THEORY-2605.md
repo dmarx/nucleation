@@ -46,7 +46,7 @@ summary: >-
   ([ARG-313](../arguments.d/ARG-313.md)). It does not separate intrinsic pleasantness from
   goal-conduciveness valence.
 ---
-<!-- inactive-ok-file: CLAIM-872 CLAIM-441 ARG-313 — Proposed or new; the claims this reading bears on and the support judgement filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-872, CLAIM-441, ARG-313 — Proposed or new; the claims this reading bears on and the support judgement filed with it -->
 
 # THEORY-2605: Momentary flow goes with momentary happiness at work
 

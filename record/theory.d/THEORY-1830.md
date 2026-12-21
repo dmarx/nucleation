@@ -45,7 +45,7 @@ summary: >-
   the proposed law, Ẇ ≥ F(P₁, P₂, …) with F unspecified, is a schema whose
   content lies only in its instances.
 ---
-<!-- inactive-ok-file: THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
 
 # THEORY-1830: Biochemical function needs dissipation
 

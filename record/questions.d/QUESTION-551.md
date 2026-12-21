@@ -25,10 +25,10 @@ summary: >-
   model cannot weigh net empowerment ([CLAIM-1456](../claims.d/CLAIM-1456.md)), and reinvestment
   answers for capacity, not dependency ([CLAIM-1377](../claims.d/CLAIM-1377.md)).
 ---
-<!-- inactive-ok-file: CLAIM-1364 — Proposed or Open; cited in the note of 2026-12-02 -->
+<!-- pattern-ok-file: retired-citations CLAIM-1364 — Proposed or Open; cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the held claims the question tests -->
-<!-- inactive-ok-file: CLAIM-1377 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the held claims the question tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-1377 — filed from the same exchange, Proposed -->
 
 # QUESTION-551: Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose?
 

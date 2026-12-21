@@ -30,7 +30,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-237 CLAIM-1813 CLAIM-1706 CLAIM-1484 — Proposed; neighbouring entries -->
+<!-- pattern-ok-file: retired-citations TERM-237, CLAIM-1813, CLAIM-1706, CLAIM-1484 — Proposed; neighbouring entries -->
 
 # TERM-255: Asymmetric curatorial permeability
 

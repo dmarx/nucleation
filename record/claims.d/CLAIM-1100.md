@@ -52,8 +52,8 @@ summary: >-
 works:
 - atlas
 ---
-<!-- inactive-ok-file: TERM-079 CASE-371 — Proposed; cited as the premise, the criterion applied and a related case -->
-<!-- inactive-ok-file: CASE-408 CASE-413 CASE-414 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- pattern-ok-file: retired-citations TERM-079, CASE-371 — Proposed; cited as the premise, the criterion applied and a related case -->
+<!-- pattern-ok-file: retired-citations CASE-408, CASE-413, CASE-414 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1100: Decodable is stored, not known
 

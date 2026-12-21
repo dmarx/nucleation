@@ -44,7 +44,7 @@ summary: >-
   is wholly structural, which is assumed. Projective properties
   (cuteness) are allowed at one end of a continuum.
 ---
-<!-- inactive-ok-file: THEORY-095 THEORY-036 THEORY-872 — Proposed; claims and readings cited as open, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-095, THEORY-036, THEORY-872 — Proposed; claims and readings cited as open, nothing here rests on them -->
 
 # THEORY-877: Manifest image is structural; envatted alike
 

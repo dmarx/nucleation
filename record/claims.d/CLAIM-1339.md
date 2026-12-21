@@ -49,7 +49,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-426 — Proposed; the held claim this extends, and the gap fill filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-426 — Proposed; the held claim this extends, and the gap fill filed with it -->
 
 # CLAIM-1339: Hyperstition success is not memetic fitness
 

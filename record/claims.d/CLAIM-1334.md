@@ -63,7 +63,7 @@ summary: >-
   case A44 did not cite. The wording is A's (ChatGPT, in the exchange "Memes,
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-496 ARG-316 ARG-328 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CASE-496, ARG-316, ARG-328 — Proposed, Rejected or new; the case, readings and arguments filed or noted by the lead's run of 2026-12-11 -->
 
 
 # CLAIM-1334: A governing metric allocates two powers

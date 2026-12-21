@@ -54,7 +54,7 @@ summary: >-
   system is stable at every instant, with eigenvalues −0.1 ± 3i and
   −0.1 ± 0.5i, and has exponent 0.0955.
 ---
-<!-- inactive-ok-file: THEORY-325 — Proposed; the stochastic account, named as what this does not cover -->
+<!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; the stochastic account, named as what this does not cover -->
 
 # CLAIM-376: Instantaneously stable yet positive Lyapunov
 

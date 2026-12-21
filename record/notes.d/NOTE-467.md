@@ -27,7 +27,7 @@ summary: >-
   models groups. The same dynamics is reported within and between people
   and in brain activity. A first-person account, not a review.
 ---
-<!-- inactive-ok-file: THEORY-069 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 
 # NOTE-467: The Haken–Kelso–Bunz (HKB) model: from matter to movement to mind
 

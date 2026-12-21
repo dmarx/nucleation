@@ -37,7 +37,7 @@ summary: >-
   is the owner's. The second filling, from a shopping list, is the
   assistant's addition (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1797 CLAIM-442 — Proposed; the entries the case is read against -->
+<!-- pattern-ok-file: retired-citations CLAIM-1797, CLAIM-442 — Proposed; the entries the case is read against -->
 
 # CASE-473: The pantry as a cache of the food-acquisition process
 

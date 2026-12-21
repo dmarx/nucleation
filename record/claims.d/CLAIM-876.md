@@ -78,8 +78,8 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-877 — new; the rival reading, filed with this one for LEAD-131 -->
-<!-- inactive-ok-file: ARG-114 SYNTHESIS-092 TERM-124 TERM-063 SYNTHESIS-093 — Proposed; cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-877 — new; the rival reading, filed with this one for LEAD-131 -->
+<!-- pattern-ok-file: retired-citations ARG-114, SYNTHESIS-092, TERM-124, TERM-063, SYNTHESIS-093 — Proposed; cited with their standing -->
 
 # CLAIM-876: Answerability duty falls on controllers
 

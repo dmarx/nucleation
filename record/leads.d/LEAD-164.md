@@ -24,8 +24,8 @@ advances:
 summary: >-
   Named in [CLAIM-510](../claims.d/CLAIM-510.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-510 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-387 THEORY-2281 — Proposed, Skimmed or new; the cases this lead found and filed, and the reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-510 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-387, THEORY-2281 — Proposed, Skimmed or new; the cases this lead found and filed, and the reading -->
 
 # LEAD-164: Find a held case that checks a measured correspondence against evidence the measurement did not itself produce
 

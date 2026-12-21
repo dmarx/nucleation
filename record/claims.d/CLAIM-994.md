@@ -44,8 +44,8 @@ summary: >-
   inherits the failure through its `rests_on`. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-385 CLAIM-993 CLAIM-992 — new; the study, the finding this rests on, and the alternative reading -->
-<!-- inactive-ok-file: CLAIM-263 CLAIM-187 THEORY-116 CLAIM-142 — Proposed; the claims this objects to, the reading behind their step 2, and the probe caution, open -->
+<!-- pattern-ok-file: retired-citations CASE-385, CLAIM-993, CLAIM-992 — new; the study, the finding this rests on, and the alternative reading -->
+<!-- pattern-ok-file: retired-citations CLAIM-263, CLAIM-187, THEORY-116, CLAIM-142 — Proposed; the claims this objects to, the reading behind their step 2, and the probe caution, open -->
 
 # CLAIM-994: Cue grain meets both clauses of the defeater
 

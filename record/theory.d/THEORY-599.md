@@ -28,7 +28,7 @@ summary: >-
   it measured.
 ---
 
-<!-- inactive-ok-file: THEORY-277 — Proposed; named for the distinction they draw, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-277 — Proposed; named for the distinction they draw, nothing here rests on them -->
 
 # THEORY-599: Weight redundancy lies in the float exponent
 

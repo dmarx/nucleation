@@ -26,7 +26,7 @@ summary: >-
   (Claude, in this session), from its prior knowledge of the two works;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1393 — Proposed; the claim whose remedies the question tests -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393 — Proposed; the claim whose remedies the question tests -->
 
 # QUESTION-571: Do debate and amplification escape a bounded evaluator's drift toward cheap signals, or move it to the judge and the decomposition?
 

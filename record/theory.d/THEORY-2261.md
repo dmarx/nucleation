@@ -41,7 +41,7 @@ source:
 bears_on:
 - QUESTION-374
 ---
-<!-- inactive-ok-file: CLAIM-1733 CLAIM-1775 THEORY-2447 THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1733, CLAIM-1775, THEORY-2447, THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2261: Dual control trades performance for information
 

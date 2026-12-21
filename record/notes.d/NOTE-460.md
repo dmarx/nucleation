@@ -29,9 +29,9 @@ summary: >-
   intentionality relation, whose iteration gives introspective and social
   intelligence. A theory statement: no new evidence.
 ---
-<!-- inactive-ok-file: THEORY-063 — Proposed; named as the THEORY documents filed for this note's candidates, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-044 — Proposed; named in Bearing on the record as the account this reading bears on -->
-<!-- inactive-ok-file: THEORY-045 — Proposed; named in Bearing on the record as the account this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-063 — Proposed; named as the THEORY documents filed for this note's candidates, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; named in Bearing on the record as the account this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; named in Bearing on the record as the account this reading bears on -->
 
 # NOTE-460: Précis: Being No One
 

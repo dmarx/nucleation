@@ -36,7 +36,7 @@ summary: >-
   is about the exact rank-k factorization of a population graph, not
   about trained networks.
 ---
-<!-- inactive-ok-file: THEORY-320 — Proposed; the toy help-and-harm account this was split from and that extends it, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-320 — Proposed; the toy help-and-harm account this was split from and that extends it, cited as open -->
 
 # THEORY-737: Novel labels' residual is what known rows miss
 

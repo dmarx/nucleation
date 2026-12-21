@@ -29,7 +29,7 @@ summary: >-
   Moorean argument. Nothing is measured; the solution offered is an
   explanandum sketch.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 — Proposed; this note says how the paper bears on those accounts, and does not lean on them -->
+<!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043 — Proposed; this note says how the paper bears on those accounts, and does not lean on them -->
 
 # NOTE-354: Chalmers — The Meta-Problem of Consciousness
 

@@ -52,7 +52,7 @@ summary: >-
   have to reach. Its promote_when is [THEORY-073](THEORY-073.md)'s own, moved here
   unchanged.
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded; cited for its version 4 ruling, which ADR-057 keeps -->
+<!-- pattern-ok-file: retired-citations ADR-047 — Superseded; cited for its version 4 ruling, which ADR-057 keeps -->
 
 # THEORY-1097: No Markov blanket formulation individuates
 

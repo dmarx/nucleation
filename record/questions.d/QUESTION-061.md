@@ -55,10 +55,10 @@ summary: >-
   filing; Open since 2026-11-11, the owner having reopened the line on
   2026-10-23.
 ---
-<!-- inactive-ok-file: CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
-<!-- inactive-ok-file: THEORY-240 — Proposed; readings listed with their limits -->
-<!-- inactive-ok-file: THEORY-2229 THEORY-2228 — Proposed or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CASE-376 — the executed study of LEAD-134, cited in the note of 2026-11-22 on the third quantity (new) -->
+<!-- pattern-ok-file: retired-citations CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
+<!-- pattern-ok-file: retired-citations THEORY-240 — Proposed; readings listed with their limits -->
+<!-- pattern-ok-file: retired-citations THEORY-2229, THEORY-2228 — Proposed or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-376 — the executed study of LEAD-134, cited in the note of 2026-11-22 on the third quantity (new) -->
 
 # QUESTION-061: In a brain, is conscious access one exclusive broadcast that reaches every specialised processor at once, or can a content be accessed by some consumers and not others?
 
@@ -150,7 +150,7 @@ one exclusive broadcast. The question is unchanged.
 
 ## Note of 2026-11-26: format, not content
 
-<!-- inactive-ok-block: CLAIM-1418 — new; the claim this note reports -->
+<!-- pattern-ok-block: retired-citations CLAIM-1418 — new; the claim this note reports -->
 
 Bears on the question in language models. In [THEORY-865](../theory.d/THEORY-865.md) ([NOTE-1069](../notes.d/NOTE-1069.md)), a
 content can be read by some consumers (continuation, line wrapping)
@@ -161,7 +161,7 @@ status change.
 
 ## Note of 2026-12-08: blindsight's two responses read as one signal
 
-<!-- inactive-ok-block: THEORY-2594 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- pattern-ok-block: retired-citations THEORY-2594 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 From [LEAD-112](../leads.d/LEAD-112.md)'s second readings. Blindsight could be read as a case for
 this question: information available to forced choice and not to the

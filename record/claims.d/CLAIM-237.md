@@ -58,7 +58,7 @@ summary: >-
   simulation that does not depend on the situation. Granted, because the
   argument is elementary. It narrows what is open; it does not close it.
 ---
-<!-- inactive-ok-file: CLAIM-258 — Proposed; a companion objection from the same audit, cited for the state-dependent case -->
+<!-- pattern-ok-file: retired-citations CLAIM-258 — Proposed; a companion objection from the same audit, cited for the state-dependent case -->
 
 # CLAIM-237: First open problem of directed transport unposed
 

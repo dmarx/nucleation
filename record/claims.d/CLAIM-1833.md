@@ -42,7 +42,7 @@ summary: >-
   a broader/narrower relation is directional". The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1836 CASE-344 — Proposed or new; entries this entry cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1836, CASE-344 — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-1833: Where the declared topic hierarchy and topic co-occurrence disagree, the disagreement is evidence for revising the taxonomy or the tagging
 

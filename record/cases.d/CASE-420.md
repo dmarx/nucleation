@@ -44,7 +44,7 @@ summary: >-
   construction; the numbers are of this model. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-281 CLAIM-285 — Proposed; the built model this study extends and the claims it tests, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-281, CLAIM-285 — Proposed; the built model this study extends and the claims it tests, cited as open -->
 
 # CASE-420: Role-indexed vs scalar grants
 

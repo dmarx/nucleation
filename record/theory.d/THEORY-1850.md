@@ -29,8 +29,8 @@ summary: >-
   [LIT-2587](../literature.d/LIT-2587.md); it qualifies [CLAIM-675](../claims.d/CLAIM-675.md)'s framing through
   [ARG-105](../arguments.d/ARG-105.md).
 ---
-<!-- inactive-ok-file: THEORY-434 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: ARG-105 — filed with this reading, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-434 — Proposed; cited with its standing -->
+<!-- pattern-ok-file: retired-citations ARG-105 — filed with this reading, Proposed -->
 
 # THEORY-1850: Comparing injustices needs a standard of justice
 

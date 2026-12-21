@@ -48,8 +48,8 @@ summary: >-
   marker of unconsciousness"; the measure is pairwise, linear-Gaussian
   and content-free; and one mouse regimen fails the main analysis.
 ---
-<!-- inactive-ok-file: THEORY-240 THEORY-091 THEORY-063 THEORY-497 — Proposed; accounts this one is set beside, not leaned on -->
-<!-- inactive-ok-file: CLAIM-412 — Proposed; the batch's claims, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-240, THEORY-091, THEORY-063, THEORY-497 — Proposed; accounts this one is set beside, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-412 — Proposed; the batch's claims, cited as open -->
 
 # THEORY-881: Anaesthesia lowers integrated information ΦR
 

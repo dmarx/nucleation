@@ -48,7 +48,7 @@ A bound gives [QUESTION-217](../questions.d/QUESTION-217.md) a formal half besid
 
 ## Note of 2026-11-22: carried out
 
-<!-- inactive-ok-file: CASE-358 CLAIM-938 — new; the study and claim of this lead, filed 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-358, CLAIM-938 — new; the study and claim of this lead, filed 2026-11-22 -->
 
 The reading half was already done: Nadler and colleagues are [LIT-1250](../literature.d/LIT-1250.md),
 read in [NOTE-986](../notes.d/NOTE-986.md), which found no bound there (the gap-to-cluster link is
@@ -79,5 +79,4 @@ does not touch.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ADR-195 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
 Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-938](../claims.d/CLAIM-938.md) (demonstrated), [CASE-358](../cases.d/CASE-358.md). What remains: Moving-operator order; other losses and optimizers. Further work on it would be a new lead.

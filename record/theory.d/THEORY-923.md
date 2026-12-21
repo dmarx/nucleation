@@ -47,7 +47,7 @@ bears_on:
 corroborates:
 - CLAIM-443
 ---
-<!-- inactive-ok-file: THEORY-062 — Proposed; the claim and account this bears on, named, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-062 — Proposed; the claim and account this bears on, named, nothing here rests on them -->
 
 # THEORY-923: One T-maze run: habits persist after devaluation
 

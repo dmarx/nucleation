@@ -60,7 +60,7 @@ summary: >-
   on 2026-12-07.
 ---
 
-<!-- inactive-ok-file: CLAIM-1940 — Proposed; named in the note of 2026-12-08 as the source of A6's wording -->
+<!-- pattern-ok-file: retired-citations CLAIM-1940 — Proposed; named in the note of 2026-12-08 as the source of A6's wording -->
 
 # CLAIM-1942: A healthy endorsement cycle can sustain injustice toward those outside it
 

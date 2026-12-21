@@ -161,14 +161,14 @@ bears_on:
 - QUESTION-218
 - QUESTION-219
 ---
-<!-- inactive-ok-file: THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
-<!-- inactive-ok-file: CASE-334 CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
-<!-- inactive-ok-file: CASE-311 CLAIM-869 — new; LEAD-069's study and claims of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; the broader agent question this claim sets apart from its own -->
-<!-- inactive-ok-file: CLAIM-161 CLAIM-167 — Proposed; the neighbouring tests, the owner's claims and the reply that defends this criterion, open -->
-<!-- inactive-ok-file: THEORY-257 THEORY-268 THEORY-254 — Proposed; readings of 2026-10-14 set beside the criterion, open -->
-<!-- inactive-ok-file: CLAIM-173 — Rejected; cited as the answered objection, not as standing -->
+<!-- pattern-ok-file: retired-citations THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-334, CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-311, CLAIM-869 — new; LEAD-069's study and claims of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
+<!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the broader agent question this claim sets apart from its own -->
+<!-- pattern-ok-file: retired-citations CLAIM-161, CLAIM-167 — Proposed; the neighbouring tests, the owner's claims and the reply that defends this criterion, open -->
+<!-- pattern-ok-file: retired-citations THEORY-257, THEORY-268, THEORY-254 — Proposed; readings of 2026-10-14 set beside the criterion, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-173 — Rejected; cited as the answered objection, not as standing -->
 
 # CLAIM-157: A combined form is a gap-isolated block
 
@@ -467,7 +467,6 @@ criterion is unchanged.
 
 ## Note of 2026-12-09: split into necessity and sufficiency
 
-<!-- inactive-ok-block: CLAIM-2000 CLAIM-1999 — new; the split claims and the pre-registration that tests them -->
 The owner, 2026-12-09: "maybe the weakening we need is between whether gap
 isolated blocks are a necessary or sufficient condition ... a passive
 external witness can only make judgements about satisfaction of necessity

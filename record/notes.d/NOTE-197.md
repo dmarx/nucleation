@@ -36,7 +36,7 @@ summary: >-
   smoking–lung cancer case illustrates the theory; it does not test it.
 ---
 
-<!-- inactive-ok-file: THEORY-537 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
+<!-- pattern-ok-file: retired-citations THEORY-537 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-197: A Pragmatist Theory of Evidence
 

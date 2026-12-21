@@ -33,7 +33,7 @@ summary: >-
   idiosyncratically detected public properties. It is argument by example
   throughout, and the author says so.
 ---
-<!-- inactive-ok-file: THEORY-043 THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
+<!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 
 # NOTE-357: Dennett — Quining Qualia
 

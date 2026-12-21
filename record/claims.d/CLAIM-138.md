@@ -52,8 +52,8 @@ summary: >-
 complements:
 - CLAIM-249
 ---
-<!-- inactive-ok-file: CLAIM-136 CLAIM-151 — Proposed; the thesis this objection presses and the qualified claim it spares, both open -->
-<!-- inactive-ok-file: THEORY-880 — Proposed; Lyre's structuralism, cited for comparison, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-136, CLAIM-151 — Proposed; the thesis this objection presses and the qualified claim it spares, both open -->
+<!-- pattern-ok-file: retired-citations THEORY-880 — Proposed; Lyre's structuralism, cited for comparison, not leaned on -->
 
 # CLAIM-138: Newman objection is the collapse objection
 

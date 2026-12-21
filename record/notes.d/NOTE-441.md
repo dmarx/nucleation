@@ -29,7 +29,7 @@ summary: >-
   critiques. Autonomy lies not in being an uncaused cause but in the
   capacity to "reflectively endorse or reject prompted actions" (p. 1573).
 ---
-<!-- inactive-ok-file: THEORY-029 THEORY-040 — Proposed; this reading's bearing on them is stated, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040 — Proposed; this reading's bearing on them is stated, nothing here rests on them -->
 
 # NOTE-441: Self-Regulation and the Problem of Human Autonomy: Does Psychology Need Choice, Self-Determination, and Will?
 

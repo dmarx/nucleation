@@ -32,7 +32,7 @@ summary: >-
   their means, are maximally coupled (Theorem II.3).
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; named for the Contextuality-by-Default accounts this one sits beside, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; named for the Contextuality-by-Default accounts this one sits beside, nothing here rests on them -->
 
 # THEORY-559: KS contradictions refute measurement identity
 

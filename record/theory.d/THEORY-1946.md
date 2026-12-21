@@ -47,7 +47,7 @@ corroborates:
 bears_on:
 - QUESTION-070
 ---
-<!-- inactive-ok-file: CLAIM-472 CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-472, CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpwjlal — removed at the reconciliation of 2026-11-18; named for provenance -->
 # THEORY-1946: Agency laundering wrongs accountability
 

@@ -38,7 +38,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-1398 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2427: A superintelligence's motivations could be arbitrary, so one whose top goal is making paperclips could turn its surroundings into paperclip manufacturing; its initial goal should be set with care
 
@@ -61,7 +61,7 @@ That the work states it, until the work is read; whatever rests on it is as prov
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Contradicts the frame, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), does not cite this paper, but denies its premise: that advanced AI is an individual agent with a given top goal whose initial structure is decisive. On his account ([THEORY-2549](THEORY-2549.md)) intelligence is a resource organized into task-bounded services, and "Agent AIs do not necessarily unify into an unconstrainable optimization process" (p.24). That is the caveat this entry already flags. The promote_when, a reading of Bostrom's paper, is untouched.
 

@@ -41,8 +41,8 @@ summary: >-
   positive view is a four-page sketch with no persistence conditions. It
   says nothing about agency or minds.
 ---
-<!-- inactive-ok-file: THEORY-575 — Proposed; the account that extends this one, filed in the same batch -->
-<!-- inactive-ok-file: THEORY-043 — Proposed; uses this paper in its body, named to say its promote_when does not move -->
+<!-- pattern-ok-file: retired-citations THEORY-575 — Proposed; the account that extends this one, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; uses this paper in its body, named to say its promote_when does not move -->
 
 # THEORY-549: Groups with same members can still be two
 

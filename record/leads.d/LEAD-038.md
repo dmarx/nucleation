@@ -54,8 +54,8 @@ historical one.
 
 ## Note of 2026-11-22: the case pair written, and both outcomes filed
 
-<!-- inactive-ok-file: CASE-310 CASE-309 CLAIM-868 CLAIM-866 CLAIM-867 — new; filed for this lead on 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-054 — Proposed; named as where a defeater of the new claim would be looked for -->
+<!-- pattern-ok-file: retired-citations CASE-310, CASE-309, CLAIM-868, CLAIM-866, CLAIM-867 — new; filed for this lead on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-054 — Proposed; named as where a defeater of the new claim would be looked for -->
 
 Done on the conceptual route, with no computation:
 

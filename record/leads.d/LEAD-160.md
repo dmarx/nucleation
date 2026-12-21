@@ -32,8 +32,8 @@ operationalized_in:
 summary: >-
   Named in [CASE-187](../cases.d/CASE-187.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-384 CLAIM-991 CLAIM-990 CLAIM-519 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-514 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-384, CLAIM-991, CLAIM-990, CLAIM-519 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-514 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-160: Run the world-model achievements study under matched competence
 

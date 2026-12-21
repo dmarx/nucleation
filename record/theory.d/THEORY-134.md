@@ -41,7 +41,7 @@ summary: >-
 bounds:
 - CLAIM-571
 ---
-<!-- inactive-ok-file: THEORY-128 — Proposed; the reef-recovery account, named for a parallel -->
+<!-- pattern-ok-file: retired-citations THEORY-128 — Proposed; the reef-recovery account, named for a parallel -->
 
 # THEORY-134: Viability kernel is the part that can persist
 

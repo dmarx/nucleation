@@ -95,8 +95,8 @@ summary: >-
   realizations must share a symmetry group anchored on the situation
   (CLAIM-249).
 ---
-<!-- inactive-ok-file: CLAIM-151 CLAIM-136 — Proposed; the constitution claim this rests on and the individuation claim beside it, both open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as the manuscript's thesis this claim was filed beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-136 — Proposed; the constitution claim this rests on and the individuation claim beside it, both open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as the manuscript's thesis this claim was filed beside -->
 
 # CLAIM-137: Kinds identified by a realization-free invariant
 
@@ -228,4 +228,4 @@ which is still unmet; no change. The wording of this note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-417 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-417 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->

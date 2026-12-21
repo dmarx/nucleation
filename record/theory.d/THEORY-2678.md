@@ -45,9 +45,9 @@ summary: >-
   [CLAIM-1389](../claims.d/CLAIM-1389.md) proposes, exact only under distributivity ([ARG-338](../arguments.d/ARG-338.md)),
   and liveness as what licenses discarding a value.
 ---
-<!-- inactive-ok-file: ARG-338 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-338 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 
-<!-- inactive-ok-file: CLAIM-1389 — Proposed; the claim this reading corroborates and qualifies -->
+<!-- pattern-ok-file: retired-citations CLAIM-1389 — Proposed; the claim this reading corroborates and qualifies -->
 
 # THEORY-2678: A global program analysis is a local rule closed over all paths, exact when the rule distributes over the meet
 

@@ -37,7 +37,7 @@ summary: >-
   parts separated by constancies. New learning destroys old to the degree
   that it uses the same parts.
 ---
-<!-- inactive-ok-file: CLAIM-176 CLAIM-179 CLAIM-180 THEORY-217 THEORY-153 — Proposed; the claims and accounts this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-176, CLAIM-179, CLAIM-180, THEORY-217, THEORY-153 — Proposed; the claims and accounts this reading bears on, open -->
 
 # NOTE-851: Ashby — Design for a Brain
 

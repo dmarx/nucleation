@@ -44,7 +44,7 @@ summary: >-
 corroborates:
 - CLAIM-327
 ---
-<!-- inactive-ok-file: CLAIM-327 — Proposed; the claim this reading corroborates, nothing here rests on it -->
+<!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; the claim this reading corroborates, nothing here rests on it -->
 
 # THEORY-1061: Downward causation is tuning to aggregates
 

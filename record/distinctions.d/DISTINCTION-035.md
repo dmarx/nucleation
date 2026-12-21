@@ -71,7 +71,7 @@ summary: >-
   wording is A's (ChatGPT, at A29 of the exchange "Wars of the Roses").
 ---
 
-<!-- inactive-ok-file: TERM-222 TERM-124 — Proposed; the record's dependence and domination, the sides bound -->
+<!-- pattern-ok-file: retired-citations TERM-222, TERM-124 — Proposed; the record's dependence and domination, the sides bound -->
 
 # DISTINCTION-035: Mutual captivity and just interdependence can share a degree of integration and differ in the parties' effective recourse
 

@@ -42,8 +42,8 @@ summary: >-
   real case does. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-124 — filed with this case, Proposed -->
-<!-- inactive-ok-file: CLAIM-603 — Proposed; the record's entries this case is built against, cited with their standing -->
+<!-- pattern-ok-file: retired-citations TERM-124 — filed with this case, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the record's entries this case is built against, cited with their standing -->
 
 # CASE-264: Two workshops: withdrawal versus discretion
 

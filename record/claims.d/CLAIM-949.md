@@ -54,10 +54,10 @@ summary: >-
   assistant's knowledge and wait on [LEAD-215](../leads.d/LEAD-215.md). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- pattern-ok-file: retired-citations THEORY-2309, ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
-<!-- inactive-ok-file: THEORY-2310 ARG-247 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-943 TERM-152 — Proposed or Open; the claims, terms and lead this joins -->
+<!-- pattern-ok-file: retired-citations THEORY-2310, ARG-247, CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-943, TERM-152 — Proposed or Open; the claims, terms and lead this joins -->
 
 # CLAIM-949: Specification, model-theoretic and typed
 
@@ -125,7 +125,7 @@ types computed from other types.
 - Not that the record should adopt a type theory as its formalism.
 
 ## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- inactive-ok-file: THEORY-2259 ARG-209 ARG-208 CLAIM-965 — Proposed or Rejected; filed from the reading for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2259, ARG-209, ARG-208, CLAIM-965 — Proposed or Rejected; filed from the reading for LEAD-215 -->
 
 Freeman and Pfenning 1991 ([THEORY-2259](../theory.d/THEORY-2259.md), corroborates; [NOTE-2350](../notes.d/NOTE-2350.md); [LIT-3127](../literature.d/LIT-3127.md)), the
 first of [LEAD-215](../leads.d/LEAD-215.md)'s readings to bear on two of this claim's
@@ -153,7 +153,7 @@ correspondence that fails on its own terms: the first holds narrowed, and
 the second was not tested by this paper. No change to the claim's status.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 ARG-211 ARG-212 CLAIM-974 — Proposed or Rejected; filed from the reading for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2260, ARG-211, ARG-212, CLAIM-974 — Proposed or Rejected; filed from the reading for LEAD-215 -->
 
 Davies and Pfenning 2000 ([THEORY-2260](../theory.d/THEORY-2260.md), corroborates; [NOTE-2351](../notes.d/NOTE-2351.md);
 [LIT-3128](../literature.d/LIT-3128.md)), the paper that introduced bidirectional checking for
@@ -186,7 +186,7 @@ the elaboration clause names a mechanism this system lacks rather than one
 that fails. No change to the claim's status.
 
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
-<!-- inactive-ok-file: THEORY-2262 ARG-214 ARG-213 CLAIM-975 — Proposed or Rejected; filed from the reading for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2262, ARG-214, ARG-213, CLAIM-975 — Proposed or Rejected; filed from the reading for LEAD-215 -->
 
 Rondon, Kawaguchi and Jhala 2008 ([THEORY-2262](../theory.d/THEORY-2262.md), corroborates;
 [NOTE-2353](../notes.d/NOTE-2353.md); [LIT-3130](../literature.d/LIT-3130.md)), the predicate form of refinement types,
@@ -280,7 +280,7 @@ Defeat condition (b) is not met: the correspondence holds, more narrowly
 than stated. The status is the owner's.
 
 ## Note of 2026-11-22: Kolmogorov, read
-<!-- inactive-ok-block: THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
+<!-- pattern-ok-block: retired-citations THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
 
 Kolmogorov, "Zur Deutung der intuitionistischen Logik" (1932), read in full
 for [LEAD-215](../leads.d/LEAD-215.md) ([LIT-3229](../literature.d/LIT-3229.md), [NOTE-2422](../notes.d/NOTE-2422.md), [THEORY-2308](../theory.d/THEORY-2308.md)). It bears on the first
@@ -314,7 +314,7 @@ kept apart from statements, and their proofs as solutions". The text and
 status are unchanged; revising them is the owner's call.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 — Proposed or Skimmed; filed from the reading for LEAD-215 -->
+<!-- pattern-ok-file: retired-citations THEORY-2307, ARG-249, ARG-253, ARG-255, CLAIM-1208, CLAIM-1289 — Proposed or Skimmed; filed from the reading for LEAD-215 -->
 
 Martin-Löf 1984, Intuitionistic Type Theory ([THEORY-2307](../theory.d/THEORY-2307.md),
 corroborates; [NOTE-2419](../notes.d/NOTE-2419.md), Skimmed; [LIT-3232](../literature.d/LIT-3232.md)), the source this

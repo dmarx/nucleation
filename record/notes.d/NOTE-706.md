@@ -26,8 +26,8 @@ summary: >-
   durations. The authors say so. The framing is mutualist: no microbe
   "interest" in host eating is argued.
 ---
-<!-- inactive-ok-file: CLAIM-166 — Proposed; the owner's claim this reading bears on, open -->
-<!-- inactive-ok-file: THEORY-045 — Proposed; the felt-affect reading named as the bridge, untested -->
+<!-- pattern-ok-file: retired-citations CLAIM-166 — Proposed; the owner's claim this reading bears on, open -->
+<!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; the felt-affect reading named as the bridge, untested -->
 
 # NOTE-706: Han et al. — From gut microbiota to host appetite
 

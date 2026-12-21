@@ -22,7 +22,7 @@ summary: >-
   beside agreement by coinciding valuation (flow) and a change in which
   interest may act ([CLAIM-156](../claims.d/CLAIM-156.md)).
 ---
-<!-- inactive-ok-file: CLAIM-156 CLAIM-162 — Proposed; the record's open accounts of the two routes this question sets a third beside -->
+<!-- pattern-ok-file: retired-citations CLAIM-156, CLAIM-162 — Proposed; the record's open accounts of the two routes this question sets a third beside -->
 
 # QUESTION-077: Is agreement among an agent's interests produced by coupling, as when each sees and follows the current majority, a different kind of integration from agreement because their valuations coincide?
 

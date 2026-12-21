@@ -39,8 +39,8 @@ complements:
 corroborates:
 - CLAIM-193
 ---
-<!-- inactive-ok-file: CASE-379 CLAIM-976 — Proposed; the study that grounds this claim and the companion reduction claim, filed with it on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-209 CLAIM-193 — Proposed; the thesis this bounds and the linear-probe claim it corroborates, cited as open -->
+<!-- pattern-ok-file: retired-citations CASE-379, CLAIM-976 — Proposed; the study that grounds this claim and the companion reduction claim, filed with it on 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CLAIM-209, CLAIM-193 — Proposed; the thesis this bounds and the linear-probe claim it corroborates, cited as open -->
 
 # CLAIM-977: No single span is decision-sufficient
 

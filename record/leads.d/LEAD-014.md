@@ -32,8 +32,8 @@ summary: >-
   Named in [QUESTION-108](../questions.d/QUESTION-108.md) and [CASE-251](../cases.d/CASE-251.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-318 CLAIM-881 — new; the curation-completeness pilot and the claim filed from it, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CASE-251 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations CASE-318, CLAIM-881 — new; the curation-completeness pilot and the claim filed from it, cited in the note of 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations CASE-251 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-014: Run the curation-completeness study: an agent given a source and the record as it stood produces the filing's accounting, scored against the filing and its later corrections
 

@@ -48,8 +48,8 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2619 ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
-<!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2619, ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- pattern-ok-file: retired-citations CLAIM-1749, CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2420: On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting
 

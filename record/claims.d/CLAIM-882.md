@@ -61,7 +61,7 @@ summary: >-
   architecture, full batch, three seeds. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-319 CLAIM-883 THEORY-783 — new or Proposed; the study, the derivation beside it, and the wider reading it bears on -->
+<!-- pattern-ok-file: retired-citations CASE-319, CLAIM-883, THEORY-783 — new or Proposed; the study, the derivation beside it, and the wider reading it bears on -->
 
 # CLAIM-882: Optimizer changes skill timing in ReLU nets
 

@@ -32,7 +32,7 @@ summary: >-
   slope −1 (r = −0.82).
 ---
 
-<!-- inactive-ok-file: THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->
+<!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->
 
 # NOTE-604: Wang, Solloway, Shiffrin & Busemeyer, the QQ equality in 72 surveys
 

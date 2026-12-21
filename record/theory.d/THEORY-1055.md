@@ -44,7 +44,7 @@ summary: >-
   information alone does not guarantee independently accessible records,
   is not in the paper. Proposed for that step.
 ---
-<!-- inactive-ok-file: THEORY-621 — Proposed or new; neighbouring readings, cited as open -->
+<!-- pattern-ok-file: retired-citations THEORY-621 — Proposed or new; neighbouring readings, cited as open -->
 
 # THEORY-1055: Redundant pointer records mark objectivity
 

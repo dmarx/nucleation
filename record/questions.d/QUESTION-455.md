@@ -25,9 +25,9 @@ summary: >-
   the owner's probe; the cases are [CASE-244](../cases.d/CASE-244.md), and A19's answer is
   [CLAIM-660](../claims.d/CLAIM-660.md).
 ---
-<!-- inactive-ok-file: THEORY-2655 THEORY-2656 ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
-<!-- inactive-ok-file: CASE-244 CLAIM-660 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-166 — Proposed; the owner's gut-microbiome thesis this probe comes from -->
+<!-- pattern-ok-file: retired-citations THEORY-2655, THEORY-2656, ARG-327 — Proposed; filed by the lead's run of 2026-12-11 -->
+<!-- pattern-ok-file: retired-citations CASE-244, CLAIM-660 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations CLAIM-166 — Proposed; the owner's gut-microbiome thesis this probe comes from -->
 
 # QUESTION-455: Can one organism impose its goals on another: do parasites that redirect their hosts' behaviour, such as Toxoplasma gondii and the ant-manipulating fungi, show an organism setting the ends that another's own machinery pursues, and in what sense of goal?
 

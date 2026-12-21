@@ -25,9 +25,9 @@ summary: >-
   manuscript takes the second horn in practice ([CLAIM-115](../claims.d/CLAIM-115.md)) but
   never argues against the first.
 ---
-<!-- inactive-ok-file: CLAIM-220 — Proposed; the restatement that bears on this question, open -->
-<!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-151 CLAIM-137 — Proposed; answers proposed on 2026-10-10, cited as open -->
+<!-- pattern-ok-file: retired-citations CLAIM-220 — Proposed; the restatement that bears on this question, open -->
+<!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- pattern-ok-file: retired-citations CLAIM-151, CLAIM-137 — Proposed; answers proposed on 2026-10-10, cited as open -->
 
 # QUESTION-021: Is there a frame-independent communicative act that translations approximate, or is the act's identity constituted by a family of frame-relative realizations?
 

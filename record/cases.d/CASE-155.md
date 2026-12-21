@@ -66,7 +66,7 @@ draws_on:
 - THEORY-068
 - THEORY-951
 ---
-<!-- inactive-ok-file: THEORY-938 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-938 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
 
 # CASE-155: Authority as a replicator population
 

@@ -37,7 +37,7 @@ summary: >-
   [LIT-2815](../literature.d/LIT-2815.md). It agrees with [THEORY-564](THEORY-564.md)'s framing that reduction, not
   expansion, is the open half. Read in its NOTE (skimmed in part).
 ---
-<!-- inactive-ok-file: THEORY-564 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- pattern-ok-file: retired-citations THEORY-564 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2002: Structure learning's problem is generating models
 

@@ -31,7 +31,7 @@ draws_on:
 - THEORY-1112
 - THEORY-1115
 ---
-<!-- inactive-ok-file: THEORY-1112 THEORY-1115 CLAIM-490 — Proposed or Open; the accounts, claims and question the term would let the record state precisely -->
+<!-- pattern-ok-file: retired-citations THEORY-1112, THEORY-1115, CLAIM-490 — Proposed or Open; the accounts, claims and question the term would let the record state precisely -->
 
 # TERM-096: group entity
 

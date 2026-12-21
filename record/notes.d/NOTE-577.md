@@ -33,7 +33,7 @@ summary: >-
   chiefly the collapse of Three and Five when Four is missing. Evidence is
   the author's recollected consultancy.
 ---
-<!-- inactive-ok-file: THEORY-153 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- pattern-ok-file: retired-citations THEORY-153 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # NOTE-577: The Viable System Model: Its Provenance, Development, Methodology and Pathology
 

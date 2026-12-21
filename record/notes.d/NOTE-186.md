@@ -34,7 +34,7 @@ summary: >-
   is mitigated when the celebrity's self-presentation is misleading or
   ambiguous.
 ---
-<!-- inactive-ok-file: LIT-126 — Rejected since its reading in NOTE-128: a related work named by a 2026-09-26 close reading on the identity tag -->
+<!-- pattern-ok-file: retired-citations LIT-126 — Rejected since its reading in NOTE-128: a related work named by a 2026-09-26 close reading on the identity tag -->
 
 # NOTE-186: Ethics of Parasocial Relationships
 

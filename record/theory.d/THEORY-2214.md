@@ -35,7 +35,7 @@ summary: >-
   mediate it. The authors tentatively propose the category of basic
   wellness enhancer and call any conclusion about beneficence premature.
 ---
-<!-- inactive-ok-file: THEORY-2213 — Proposed; the same authors' experimental reading, filed in the same batch -->
+<!-- pattern-ok-file: retired-citations THEORY-2213 — Proposed; the same authors' experimental reading, filed in the same batch -->
 
 # THEORY-2214: Beneficence is an enhancer, not a need
 
