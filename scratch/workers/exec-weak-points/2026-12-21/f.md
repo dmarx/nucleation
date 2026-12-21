@@ -25,3 +25,29 @@ Directive codes: added CLAIM-1648, CLAIM-1635, CLAIM-1894; removed none.
 Not settled:
 - The prose of "Which objectives may govern" says what an optimizer can harm is set "by its jurisdiction" (CLAIM-1400); CLAIM-1400 is now titled and stated as effective reach, with authorization separated out (CLAIM-1702). Not a status correction, so left; the next refresh should restate it.
 - The brief says to excuse "questions that are not Open"; luria.yaml's QUESTION `citable` group is Open and Answered (and LEAD's Open and Done), and EXEC-006 excuses no Answered question. I followed luria.yaml: Answered QUESTION-478 and QUESTION-480 are not added.
+
+## EXEC-021
+
+Where it is weak (7 bullets):
+1. Foundations interpretive: CLAIM-075 (26, a disclaimer), CLAIM-363 (18, under CLAIM-989), CLAIM-518 (14); CLAIM-608 conditional on untried tests; QUESTION-129.
+2. Optimization part interpretive and drawn from failures: CLAIM-1287 (25), CLAIM-1443 (13) with ARG-265 rejected, CLAIM-1400 (17) under CLAIM-1648, CLAIM-1334 (16) on one case CASE-151; LEAD-306, LEAD-318.
+3. Wrong beyond harm argued, bearer undecided: CLAIM-614, CLAIM-624, CLAIM-1155; CLAIM-1184 superseded by CLAIM-1981 (interpretive); CLAIM-876 vs CLAIM-877.
+4. Failure norm under objection, test undecided: CLAIM-648 vs CLAIM-920; CLAIM-1149 from one simulation CASE-421; CLAIM-1110/1141; CLAIM-987/988/989; QUESTION-128; LEAD-268.
+5. Empirical claims on one run or case: CLAIM-997, CLAIM-1120 (CASE-396); CLAIM-1245 (CASE-422); CLAIM-905 (CASE-335); CLAIM-1669, CLAIM-685 with nothing on the record; LEAD-119, LEAD-346.
+6. Load-bearing Proposed: TERM-127 (20), TERM-261 (17), CLAIM-1398 (10, rival CLAIM-1635), CLAIM-1397 (9, LEAD-311); status review.
+7. Leads carried out awaiting a ruling: LEAD-177, LEAD-189, LEAD-097, LEAD-131, LEAD-033.
+
+Other corrections:
+- CLAIM-608 (now Active) "is offered, not held" -> "is argued as well".
+- CLAIM-1184 (now Superseded by CLAIM-1981) "is filed beside it" -> "is superseded by its negation (CLAIM-1981)".
+- What is open: QUESTION-480 (now Answered) "offered an answer (CLAIM-739)" -> "is answered (CLAIM-739)".
+- What would move it next: status review of fifteen promotion candidates and four derived claims -> the four load-bearing Proposed entries and the leads' ruling, pointing at the new section.
+- #920 "not yet merged" -> "merged on 2026-12-02".
+- version 2 -> 3, history item of 2026-12-21.
+
+Directive codes: added CLAIM-1648, TERM-261, CLAIM-1635; CLAIM-1184 moved from the Proposed directive to the Rejected one, relabelled "Rejected or Superseded"; removed none.
+
+Not settled:
+- "Optimization that erodes its own constraints" calls CLAIM-1287 "the line's most relied-on claim, twenty-one entries resting on it"; the data now count 25 for it and 26 for CLAIM-075, and the prose's "jurisdiction granted to it" for CLAIM-1400 predates its restatement as effective reach (CLAIM-1702). Neither is a status correction, so both are left.
+- Old standing called LEAD-018 and LEAD-158 Open; both are now Done. The section is replaced, so nothing else cites them as Open.
+
