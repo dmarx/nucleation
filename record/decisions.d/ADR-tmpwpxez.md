@@ -47,7 +47,8 @@ luria's mechanical migration.
    view that prints a line's label or blurb prints the same words. A code
    in a summary is written in backticks, a mention: luria prints a sourced
    term's blurb into views in other directories without rebasing its
-   links, so a linked code there would point nowhere. Its
+   links, so a linked code there would point nowhere. Until luria rebases
+   them, such a code shows unlinked in the views. Its
    body says what the line asks and leaves to its neighbours, where it
    stands, and where to read more (its EXEC and its map). The body was
    written from the blurb and the line's Current EXEC, adding nothing;
