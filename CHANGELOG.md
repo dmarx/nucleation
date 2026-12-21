@@ -13238,4 +13238,225 @@ Twelve leads whose own "What would count" was met, nine of them in a simulation 
   capture ([TERM-066](record/terms.d/TERM-066.md)). The first is a trajectory of authority, the second a
   condition of an evaluation. The F-35 case is a witness.
 
+### Added
+
+- [RETRO-020](record/retrospectives.d/RETRO-020.md), a retrospective of the luria 2.2.0 bump: what the how-to
+  covered, what it left uncovered, and what the owner's review caught.
+
+### Changed
+
+- luria 2.2.0. The record declares the citation and reliance checks luria
+  used to build in, as its own `retired-citations` and `retired-premises`
+  patterns, with luria's meanings unchanged, and declares the remaining
+  status meanings ([ADR-197](record/decisions.d/ADR-197.md)). Each `inactive-ok` directive is now
+  `pattern-ok: retired-citations`, and the briefs and skills say so.
+- The premise check is a baseline of 36 on `retired-premises` in place of a
+  failure on `unbounded-acknowledgements`: the pattern also reports
+  dependences on a retired premise that nobody had acknowledged.
+- The arXiv title check is the `luria-sources` extension, installed by
+  each lint step.
+
+### Removed
+
+- `.github/scripts/retired_citations.py` and its test. The gate on retired
+  rules cited from briefs, skills and view templates is the
+  `retired_in_working_document` pattern in `lint.fail_on`.
+
+### Changed
+
+- [RETRO-020](record/retrospectives.d/RETRO-020.md), version 2: the handoff from luria, slow because the
+  upgrade instructions were hard to find, with two recommendations.
+
+### Changed
+
+- [RETRO-020](record/retrospectives.d/RETRO-020.md), version 3: its recommendation 6 is filed upstream as
+  dmarx/luria#464.
+
+### Added
+
+- Peng, Kleinberg and Garg (2026), "A Testable Theory of Atomic Features",
+  read ([LIT-4348](record/literature.d/LIT-4348.md), [NOTE-2596](record/notes.d/NOTE-2596.md)): SAE directions persist across
+  width and data ([THEORY-2690](record/theory.d/THEORY-2690.md)); the recovery theorems for exact sparse
+  codes ([THEORY-2692](record/theory.d/THEORY-2692.md)); and the atomic and molecular account of
+  feature splitting ([THEORY-2691](record/theory.d/THEORY-2691.md)), filed as a rival of [THEORY-1016](record/theory.d/THEORY-1016.md).
+- Garg, Kleinberg and Peng (2026, COLT), the source of the paper's
+  postulate, read ([LIT-4347](record/literature.d/LIT-4347.md), [NOTE-2597](record/notes.d/NOTE-2597.md)): a linear readout of
+  k-sparse features needs about k² log m dimensions, against k log(m/k)
+  for a nonlinear decoder ([THEORY-2694](record/theory.d/THEORY-2694.md)), and a feature's write and
+  read vectors need not align unless norms are bounded ([THEORY-2693](record/theory.d/THEORY-2693.md)).
+  A possible prior statement of the upper bound registered Deferred
+  ([LIT-4349](record/literature.d/LIT-4349.md)).
+
+- Two claims of the record's own from that reading:
+  - [CLAIM-2044](record/claims.d/CLAIM-2044.md): the k² is a worst-case cost, and random-sign inputs
+    need about k log m;
+  - [CLAIM-2043](record/claims.d/CLAIM-2043.md): uniform recovery in the toy model of superposition
+    needs about k².
+
+  A lead on the typical case ([LEAD-524](record/leads.d/LEAD-524.md)).
+
+- Nelson, Nguyễn and Woodruff (2012) read ([LIT-4349](record/literature.d/LIT-4349.md), [NOTE-2598](record/notes.d/NOTE-2598.md)).
+  Incoherent matrices give a linear point-query readout
+  ([THEORY-2695](record/theory.d/THEORY-2695.md)), which is the COLT paper's upper bound, six years
+  earlier.
+
+- Deterministic ℓ2-norm sketches need Θ(ε⁻² log(ε²n)) rows, from Nelson,
+  Nguyễn and Woodruff ([THEORY-2696](record/theory.d/THEORY-2696.md)). CountMin ([LIT-4351](record/literature.d/LIT-4351.md)) and
+  CountSketch ([LIT-4350](record/literature.d/LIT-4350.md)) registered Deferred for [LEAD-524](record/leads.d/LEAD-524.md).
+
+### Changed
+
+- Dated notes on [THEORY-1016](record/theory.d/THEORY-1016.md), [QUESTION-274](record/questions.d/QUESTION-274.md), [THEORY-992](record/theory.d/THEORY-992.md), [THEORY-002](record/theory.d/THEORY-002.md), [CLAIM-148](record/claims.d/CLAIM-148.md) and [CLAIM-385](record/claims.d/CLAIM-385.md); the theorems' reading corroborates [CLAIM-148](record/claims.d/CLAIM-148.md), on gauge in nonnegative factorizations.
+- The paper's appendices read: the proofs (no gap found by the filer), the
+  fixed-sparsity figures (parents are not lost at fixed k), and the
+  manifold and cross-model appendices; a parallel note on [THEORY-163](record/theory.d/THEORY-163.md).
+- Dated notes on [QUESTION-120](record/questions.d/QUESTION-120.md), [THEORY-393](record/theory.d/THEORY-393.md), [THEORY-018](record/theory.d/THEORY-018.md) and [CLAIM-148](record/claims.d/CLAIM-148.md) from
+  the COLT paper. The atomic-features reading's attribution of Postulate 1
+  is corrected.
+- The COLT paper's upper bound is attributed to Nelson, Nguyễn and Woodruff
+  ([THEORY-2694](record/theory.d/THEORY-2694.md), [NOTE-2597](record/notes.d/NOTE-2597.md), [LIT-4347](record/literature.d/LIT-4347.md)).
+- A dated note on [QUESTION-251](record/questions.d/QUESTION-251.md): a further threshold of its log(ε²n)/ε² form.
+
+### Changed
+
+- The owner ruled that a site's 406 to curl, with another fetcher served
+  without a challenge, is not a refusal worked around: the three
+  Godfrey-Smith readings stand ([NOTE-2588](record/notes.d/NOTE-2588.md), [NOTE-2586](record/notes.d/NOTE-2586.md),
+  [NOTE-2584](record/notes.d/NOTE-2584.md)), and the shared routes list says so.
+
+### Changed
+
+- The dated-notes lead ([LEAD-502](record/leads.d/LEAD-502.md)) records six studies of how attention moves
+  over the record: citation follows linear preferential attachment, and
+  activity re-excites the entry it touched within hours; apparent contagion
+  between linked entries and communities is mostly the record's daily
+  rhythm, and a residual through links is not established.
+
+### Added
+
+- From simple-substrate's manuscript-record experiment, which rebuilt the
+  manuscript governance-of-possibility's argument as a native record:
+  [CLAIM-1144](record/claims.d/CLAIM-1144.md)'s two readings as entries, [CLAIM-2047](record/claims.d/CLAIM-2047.md) (supposed) and
+  [CLAIM-2046](record/claims.d/CLAIM-2046.md), bound by [DISTINCTION-038](record/distinctions.d/DISTINCTION-038.md) (all Proposed).
+- [TERM-167](record/terms.d/TERM-167.md)'s two kernels as terms refining it, [TERM-272](record/terms.d/TERM-272.md) (under the
+  policy followed) and [TERM-271](record/terms.d/TERM-271.md) (under admissible revisions), bound by
+  [DISTINCTION-039](record/distinctions.d/DISTINCTION-039.md), and [CLAIM-2045](record/claims.d/CLAIM-2045.md): what a change of governance can
+  save is their difference (all Proposed).
+- [LEAD-525](record/leads.d/LEAD-525.md): find a documented case for [CLAIM-1173](record/claims.d/CLAIM-1173.md)'s empirical premise.
+
+### Changed
+
+- Dated notes on [CLAIM-1144](record/claims.d/CLAIM-1144.md), [TERM-167](record/terms.d/TERM-167.md) and [CLAIM-1173](record/claims.d/CLAIM-1173.md) point to the new
+  entries. No status changes; the rulings on [CLAIM-1144](record/claims.d/CLAIM-1144.md) and [TERM-167](record/terms.d/TERM-167.md) stay
+  the owner's.
+
+### Added
+
+- OntoClean read: Guarino and Welty's Overview, CACM 2002, EKAW 2000 and
+  DKE 2001 ([THEORY-2686](record/theory.d/THEORY-2686.md), [THEORY-2688](record/theory.d/THEORY-2688.md)), and Guizzardi 2005
+  ([THEORY-2687](record/theory.d/THEORY-2687.md), [THEORY-2689](record/theory.d/THEORY-2689.md)).
+- Alternatives for the owner: two readings of the persistence-profile
+  hypothesis ([CLAIM-2038](record/claims.d/CLAIM-2038.md), [CLAIM-2035](record/claims.d/CLAIM-2035.md)) and four of what a feud is
+  ([CLAIM-2037](record/claims.d/CLAIM-2037.md), [CLAIM-2036](record/claims.d/CLAIM-2036.md), [CLAIM-2039](record/claims.d/CLAIM-2039.md), [CLAIM-2034](record/claims.d/CLAIM-2034.md)); three
+  ARGs on Godfrey-Smith's objection.
+
+### Changed
+
+- Dated notes on [TERM-071](record/terms.d/TERM-071.md) sense by sense: which kinds of persistence can
+  carry identity (historical), which cannot (reinstatable), and which
+  bears on unity (dynamical).
+
+### Added
+
+- [CLAIM-2031](record/claims.d/CLAIM-2031.md), the owner's hypothesis that kinds of individual
+  organization correspond to combinations of the kinds of persistence
+  ([TERM-071](record/terms.d/TERM-071.md)) an organization has, and [QUESTION-639](record/questions.d/QUESTION-639.md), its open form:
+  what an organization's persistence profile says about what kind of
+  organization it is.
+
+### Changed
+
+- [CLAIM-2017](record/claims.d/CLAIM-2017.md) (a sustained feud as an organization in its own right)
+  is judged by the feud's profile across the kinds of persistence, not
+  by a single test; its status note names the prior art in systems
+  sociology, and a dated note works the feud through the five senses.
+- A note on [TERM-071](record/terms.d/TERM-071.md) points to the new claim.
+
+### Added
+
+- Readings for the owner's persistence-profile hypothesis ([CLAIM-2031](record/claims.d/CLAIM-2031.md)):
+  Santelices 1999 ([THEORY-2684](record/theory.d/THEORY-2684.md)), prior art for its form, with
+  [ARG-346](record/arguments.d/ARG-346.md); Godfrey-Smith 2013 ([THEORY-2680](record/theory.d/THEORY-2680.md)) and his objection to
+  Santelices's scheme as [CLAIM-2032](record/claims.d/CLAIM-2032.md); chapter 4 of Godfrey-Smith 2009
+  from the author's sample.
+- Readings for the feud claim ([CLAIM-2017](record/claims.d/CLAIM-2017.md)): Pellis et al. 2018 on
+  Loisaba ([THEORY-2685](record/theory.d/THEORY-2685.md)), Gonnet 2018 as a stand-in for Luhmann's
+  chapter on conflict ([THEORY-2681](record/theory.d/THEORY-2681.md)), Bramsen 2023 ([THEORY-2682](record/theory.d/THEORY-2682.md)),
+  the Palio rivalries ([THEORY-2683](record/theory.d/THEORY-2683.md)), and Gould's findings at the depth
+  of abstracts; nine ARGs, and [CLAIM-2033](record/claims.d/CLAIM-2033.md), that a conflictual
+  interaction is a combined form while it lasts.
+
+### Changed
+
+- Godfrey-Smith 2009 Active; Luhmann's Social Systems and Bramsen and
+  Wæver 2025 Unfetched; Gould 1999, 2000 and 2003 Unavailable.
+- The shared routes list gains this run's routes and traps.
+
+### Added
+
+- [LEAD-523](record/leads.d/LEAD-523.md): read Godfrey-Smith's Darwinian space, for whether it already
+  states the owner's persistence-profile hypothesis ([CLAIM-2031](record/claims.d/CLAIM-2031.md)).
+- [LEAD-522](record/leads.d/LEAD-522.md): read Luhmann on conflict as a social system with the Loisaba
+  study, for the feud's persistence profile ([CLAIM-2017](record/claims.d/CLAIM-2017.md)).
+
+### Changed
+
+- The reading leads from "Wars of the Roses" re-ranked: the feud
+  ethnographies and Gould move ahead of the readings for the owner's
+  other claims.
+
+### Added
+
+- Three cases from the sibling record simple-substrate, relayed from
+  observations it tagged for this record: [CASE-506](record/cases.d/CASE-506.md) (its checks moved
+  into entries, keeping identity by identical query), [CASE-507](record/cases.d/CASE-507.md)
+  (verification CI with its stable-record rung missing, on [QUESTION-285](record/questions.d/QUESTION-285.md))
+  and [CASE-508](record/cases.d/CASE-508.md) (a blocking check stepped down to advisory).
+- [CLAIM-2041](record/claims.d/CLAIM-2041.md): where identity is carried by an opaque token, a stale
+  label is an error of presentation, not identity. [CLAIM-2042](record/claims.d/CLAIM-2042.md)
+  (Proposed): an undecidable identity invariant is replaced by a stronger
+  decidable condition. Both on [QUESTION-541](record/questions.d/QUESTION-541.md).
+- [CLAIM-2040](record/claims.d/CLAIM-2040.md) (Proposed): [DP-3](docs/design-principles.md#dp-3)'s ladder runs both ways, and repeated
+  workaround is the signal to come down.
+
+### Changed
+
+- Dated notes on [QUESTION-541](record/questions.d/QUESTION-541.md), [QUESTION-285](record/questions.d/QUESTION-285.md), [QUESTION-097](record/questions.d/QUESTION-097.md),
+  [DISTINCTION-003](record/distinctions.d/DISTINCTION-003.md), [TERM-173](record/terms.d/TERM-173.md) and [CLAIM-761](record/claims.d/CLAIM-761.md) point to the new entries.
+
+### Added
+
+- The exchange "Wars of the Roses" filed: feuds, shared hardship, crowds,
+  gangs, family business, Bowen theory, enactivism and security theory,
+  read as cases of organizations that nucleate and maintain themselves.
+  The owner's contributions are [CLAIM-2019](record/claims.d/CLAIM-2019.md) and [CASE-503](record/cases.d/CASE-503.md)
+  (opposition pursued for its own sake), [CLAIM-2017](record/claims.d/CLAIM-2017.md) (a sustained feud
+  as an organization in its own right), [CLAIM-2029](record/claims.d/CLAIM-2029.md) (shared hardship),
+  [CLAIM-2014](record/claims.d/CLAIM-2014.md) (an authority's response produces the crowd collective)
+  and [CLAIM-2021](record/claims.d/CLAIM-2021.md) (precariousness is definitional, like the anthropic
+  principle). ChatGPT's contributions fill 22 further claims, 10
+  distinctions, 8 terms, 11 questions, 3 cases, an argument and 6 leads,
+  among them [CLAIM-2012](record/claims.d/CLAIM-2012.md) (adversarial nucleation) and three models
+  rerun: [CLAIM-2018](record/claims.d/CLAIM-2018.md), [CLAIM-2008](record/claims.d/CLAIM-2008.md) and [CLAIM-2024](record/claims.d/CLAIM-2024.md).
+- 141 works the exchange names, registered Deferred, and 13 reading leads
+  ranking which to read first, led by [LEAD-505](record/leads.d/LEAD-505.md), [LEAD-514](record/leads.d/LEAD-514.md),
+  [LEAD-509](record/leads.d/LEAD-509.md), [LEAD-519](record/leads.d/LEAD-519.md) and [LEAD-512](record/leads.d/LEAD-512.md).
+
+### Changed
+
+- Dated notes on 36 held entries the exchange bears on.
+- The brief `register-works` (v7) says how to register a citation that
+  gives only a name: find the work that states the idea, and say why it
+  was chosen.
+
 <!-- luria-insert-here -->
