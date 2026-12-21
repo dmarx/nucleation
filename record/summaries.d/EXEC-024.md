@@ -167,55 +167,55 @@ the source ([CLAIM-881](../claims.d/CLAIM-881.md)).
 
 - **Its motivating observation is the record's own history, and no case
   on the record grounds it.** That memoryless collaboration loses the
-  argument (CLAIM-177, 38 entries resting on it) is empirical, scoped to
+  argument ([CLAIM-177](../claims.d/CLAIM-177.md), 38 entries resting on it) is empirical, scoped to
   this record's exchanges, from codings and reconstructions the record
   made of itself. A coding of exchanges outside the project, against a
   codebook fixed in advance and by a coder who is not an instance of the
   same model, would widen it.
 - **The retention part rests on an observation with no ground on the
-  record.** That keeping an entry costs its retrieval (CLAIM-1440, 18) is
+  record.** That keeping an entry costs its retrieval ([CLAIM-1440](../claims.d/CLAIM-1440.md), 18) is
   empirical, the owner's, prompted by the record's size, and nothing on
-  the record grounds it; the tier pricing (CLAIM-1403), availability
-  (TERM-186) and extraneous load (CLAIM-1408) rest on it. Replaying
-  forgetting policies over the record's history (LEAD-294), or comparing
-  retention policies on a frozen snapshot (LEAD-295), would measure it.
+  the record grounds it; the tier pricing ([CLAIM-1403](../claims.d/CLAIM-1403.md)), availability
+  ([TERM-186](../terms.d/TERM-186.md)) and extraneous load ([CLAIM-1408](../claims.d/CLAIM-1408.md)) rest on it. Replaying
+  forgetting policies over the record's history ([LEAD-294](../leads.d/LEAD-294.md)), or comparing
+  retention policies on a frozen snapshot ([LEAD-295](../leads.d/LEAD-295.md)), would measure it.
 - **The logical core is demonstrated on constructed cases, and what it
-  buys in practice is untested.** The four results (CLAIM-294, CLAIM-300,
-  CLAIM-293, CLAIM-299) are demonstrated on stipulated and fictional cases
-  (CASE-093, CASE-082, CASE-089, CASE-084). The synthesis drawn from them
-  (CLAIM-295) is interpretive, its computational clause has one
-  illustrative example, and CLAIM-293 objects to it. The memory ablation
-  (LEAD-091, specified as CASE-091) would tell retention from reachability
-  from operability (QUESTION-108).
+  buys in practice is untested.** The four results ([CLAIM-294](../claims.d/CLAIM-294.md), [CLAIM-300](../claims.d/CLAIM-300.md),
+  [CLAIM-293](../claims.d/CLAIM-293.md), [CLAIM-299](../claims.d/CLAIM-299.md)) are demonstrated on stipulated and fictional cases
+  ([CASE-093](../cases.d/CASE-093.md), [CASE-082](../cases.d/CASE-082.md), [CASE-089](../cases.d/CASE-089.md), [CASE-084](../cases.d/CASE-084.md)). The synthesis drawn from them
+  ([CLAIM-295](../claims.d/CLAIM-295.md)) is interpretive, its computational clause has one
+  illustrative example, and [CLAIM-293](../claims.d/CLAIM-293.md) objects to it. The memory ablation
+  ([LEAD-091](../leads.d/LEAD-091.md), specified as [CASE-091](../cases.d/CASE-091.md)) would tell retention from reachability
+  from operability ([QUESTION-108](../questions.d/QUESTION-108.md)).
 - **Traceability, the line's conclusion, is argued on fictional cases.**
-  Traceability (CLAIM-189) and accountability structure (CLAIM-250, 5)
+  Traceability ([CLAIM-189](../claims.d/CLAIM-189.md)) and accountability structure ([CLAIM-250](../claims.d/CLAIM-250.md), 5)
   are interpretive, and their cases, a retracted finding and a reopened
-  hypothesis, are fictional (CASE-086, CASE-090). The pilot
-  of the curation-completeness study (CASE-318) found that later
-  corrections read beyond the source (CLAIM-881, empirical), so a
+  hypothesis, are fictional ([CASE-086](../cases.d/CASE-086.md), [CASE-090](../cases.d/CASE-090.md)). The pilot
+  of the curation-completeness study ([CASE-318](../cases.d/CASE-318.md)) found that later
+  corrections read beyond the source ([CLAIM-881](../claims.d/CLAIM-881.md), empirical), so a
   source-only accounting cannot be scored against them; the full study
-  (LEAD-014) has to settle what it scores against.
+  ([LEAD-014](../leads.d/LEAD-014.md)) has to settle what it scores against.
 - **The manuscript as a view and its objection are both interpretive.**
-  That a manuscript is a view over the argument (CLAIM-178, 13) is
-  objected to by the record fixing the grammar (CLAIM-181, 11), and the
-  answer to that (CLAIM-419) is empirical on one documented case
-  (CASE-131) and says it is not shown that every such move is caught. A
-  rule for choosing a manuscript from the record (QUESTION-258) would
+  That a manuscript is a view over the argument ([CLAIM-178](../claims.d/CLAIM-178.md), 13) is
+  objected to by the record fixing the grammar ([CLAIM-181](../claims.d/CLAIM-181.md), 11), and the
+  answer to that ([CLAIM-419](../claims.d/CLAIM-419.md)) is empirical on one documented case
+  ([CASE-131](../cases.d/CASE-131.md)) and says it is not shown that every such move is caught. A
+  rule for choosing a manuscript from the record ([QUESTION-258](../questions.d/QUESTION-258.md)) would
   test the first.
 - **Gamed probes is under a demonstrated objection with no ruling.** That
-  optimization games the probes that train it (CLAIM-266, 16) is
-  interpretive, and a demonstrated result (CLAIM-1127) states when
-  training probes do certify a bounded property. Whether CLAIM-266
+  optimization games the probes that train it ([CLAIM-266](../claims.d/CLAIM-266.md), 16) is
+  interpretive, and a demonstrated result ([CLAIM-1127](../claims.d/CLAIM-1127.md)) states when
+  training probes do certify a bounded property. Whether [CLAIM-266](../claims.d/CLAIM-266.md)
   narrows to concede it or reads "certify" more strictly is the owner's
-  choice (LEAD-194).
+  choice ([LEAD-194](../leads.d/LEAD-194.md)).
 - **It leans on what the record does not yet hold.** Four Proposed
   members have five or more entries resting on them: availability
-  (TERM-186, 22), the tier pricing (CLAIM-1403, 18), extraneous load
-  (CLAIM-1408, 17) and one tangle not a flood of papers (CLAIM-1292, 8).
+  ([TERM-186](../terms.d/TERM-186.md), 22), the tier pricing ([CLAIM-1403](../claims.d/CLAIM-1403.md), 18), extraneous load
+  ([CLAIM-1408](../claims.d/CLAIM-1408.md), 17) and one tangle not a flood of papers ([CLAIM-1292](../claims.d/CLAIM-1292.md), 8).
   A status review would settle whether the record holds them. Within the
   retention part, joining retention requirements over an entry's uses
-  (CLAIM-1389) meets a demonstrated objection (CLAIM-1448), which
-  characterizing condensation under alternative grounds (LEAD-338) would
+  ([CLAIM-1389](../claims.d/CLAIM-1389.md)) meets a demonstrated objection ([CLAIM-1448](../claims.d/CLAIM-1448.md)), which
+  characterizing condensation under alternative grounds ([LEAD-338](../leads.d/LEAD-338.md)) would
   answer.
 
 ## What is open

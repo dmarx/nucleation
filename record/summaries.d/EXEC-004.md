@@ -167,47 +167,47 @@ reorganization kernel ([TERM-167](../terms.d/TERM-167.md)) it was meant to give.
 ## Where it is weak
 
 - **Its root is interpretive, and fictional cases carry it.** That keeping
-  a regime is not keeping the capacity to leave it (CLAIM-099,
-  interpretive, twenty-two entries resting on it) is concluded (ARG-007)
-  from the demonstrated CLAIM-079 and from CLAIM-025, that regime,
+  a regime is not keeping the capacity to leave it ([CLAIM-099](../claims.d/CLAIM-099.md),
+  interpretive, twenty-two entries resting on it) is concluded ([ARG-007](../arguments.d/ARG-007.md))
+  from the demonstrated [CLAIM-079](../claims.d/CLAIM-079.md) and from [CLAIM-025](../claims.d/CLAIM-025.md), that regime,
   governance and capacity fail separately, which is interpretive and
-  grounded on fictional cases only (CASE-036, CASE-111, CASE-112). A
+  grounded on fictional cases only ([CASE-036](../cases.d/CASE-036.md), [CASE-111](../cases.d/CASE-111.md), [CASE-112](../cases.d/CASE-112.md)). A
   documented case of a regime kept while the capacity to leave it was
   lost would strengthen it.
 - **Everything beyond reach is interpretive, from one exchange.**
-  Foreclosed valuing (CLAIM-1356), the unconstituted purpose (CLAIM-1350),
-  the two new frontiers (CLAIM-1432), jointly acquired capacities
-  (CLAIM-1370) and governance falling behind (CLAIM-1355), with the terms
-  TERM-185, TERM-180 and TERM-189, are a model's wording from the exchange
+  Foreclosed valuing ([CLAIM-1356](../claims.d/CLAIM-1356.md)), the unconstituted purpose ([CLAIM-1350](../claims.d/CLAIM-1350.md)),
+  the two new frontiers ([CLAIM-1432](../claims.d/CLAIM-1432.md)), jointly acquired capacities
+  ([CLAIM-1370](../claims.d/CLAIM-1370.md)) and governance falling behind ([CLAIM-1355](../claims.d/CLAIM-1355.md)), with the terms
+  [TERM-185](../terms.d/TERM-185.md), [TERM-180](../terms.d/TERM-180.md) and [TERM-189](../terms.d/TERM-189.md), are a model's wording from the exchange
   of 2026-11-26, and none has been tested. Developmental freedom
-  (TERM-189) says itself that purposive and constitutional reach lack an
+  ([TERM-189](../terms.d/TERM-189.md)) says itself that purposive and constitutional reach lack an
   operationalization. The separating cases for potential consequentiality
-  (LEAD-285), and a measure of developmental freedom, would strengthen
+  ([LEAD-285](../leads.d/LEAD-285.md)), and a measure of developmental freedom, would strengthen
   them.
 - **The framing and the tie between layers are argued, not shown.** That
-  regulation governs possibility (CLAIM-1173) is interpretive, in a
-  model's wording, and the claim joining the layers (CLAIM-1593),
+  regulation governs possibility ([CLAIM-1173](../claims.d/CLAIM-1173.md)) is interpretive, in a
+  model's wording, and the claim joining the layers ([CLAIM-1593](../claims.d/CLAIM-1593.md)),
   filed for this summary, is interpretive and reads its premises together.
   A case in which a regime keeps what a system can reach while narrowing
   what it can come to value would strengthen both.
 - **The budget ratchet is shown for the pure rule, in constructed
-  models.** CLAIM-577 is demonstrated for a rule without the floors,
+  models.** [CLAIM-577](../claims.d/CLAIM-577.md) is demonstrated for a rule without the floors,
   growth and discretion real budget rules have, which weaken it. Its two
-  models are the assistant's: one with invented rates (CASE-315), one with
-  output matched by construction (CASE-412). A traced real budget rule
+  models are the assistant's: one with invented rates ([CASE-315](../cases.d/CASE-315.md)), one with
+  output matched by construction ([CASE-412](../cases.d/CASE-412.md)). A traced real budget rule
   would strengthen it.
 - **The platform answer is interpretive and untested.** The fourteen
-  requirements (CLAIM-1453, interpretive, a model's wording) leave open
+  requirements ([CLAIM-1453](../claims.d/CLAIM-1453.md), interpretive, a model's wording) leave open
   how legibility to overseers fits with protected opacity, meet
-  answerability only through exit (CLAIM-1326), and give a formal
+  answerability only through exit ([CLAIM-1326](../claims.d/CLAIM-1326.md)), and give a formal
   criterion that is a constraint, not the reorganization kernel
-  (TERM-167). The battery of disturbances on matched institutions
-  (LEAD-304) would test them.
+  ([TERM-167](../terms.d/TERM-167.md)). The battery of disturbances on matched institutions
+  ([LEAD-304](../leads.d/LEAD-304.md)) would test them.
 - **The line's account is not yet reviewed.** The account this summary
-  follows (SYNTHESIS-127) is Proposed, its mapping not yet reviewed. A
+  follows ([SYNTHESIS-127](../syntheses.d/SYNTHESIS-127.md)) is Proposed, its mapping not yet reviewed. A
   review would settle whether the record holds it.
 - **Its open questions are the joins between its parts.** How the
-  geometries of possibility relate is open (QUESTION-546), and four joins
+  geometries of possibility relate is open ([QUESTION-546](../questions.d/QUESTION-546.md)), and four joins
   no entry states, the ratchet as a route to entrenchment first among
   them, would tie the formal part to the rest. Stating or denying the
   first would strengthen the line where it is most formal.

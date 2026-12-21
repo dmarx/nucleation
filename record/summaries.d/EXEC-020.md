@@ -141,47 +141,47 @@ both on other lines; no member of this line states that reading.
 ## Where it is weak
 
 - **Its most relied-on claim rests on stipulated cases and meets an
-  objection from its own test.** Persistence by transmission (CLAIM-329,
+  objection from its own test.** Persistence by transmission ([CLAIM-329](../claims.d/CLAIM-329.md),
   22 entries resting on it) is interpretive, grounded on two stipulated
-  cases (CASE-102, CASE-098) and one documented one (CASE-105). The lead
-  run on the Washington Nationals (LEAD-099) found that no one it read
-  counts them the Senators continued (CLAIM-1047, empirical), and left
-  two readings: that the defeater's test is not met (CLAIM-1129), or that
+  cases ([CASE-102](../cases.d/CASE-102.md), [CASE-098](../cases.d/CASE-098.md)) and one documented one ([CASE-105](../cases.d/CASE-105.md)). The lead
+  run on the Washington Nationals ([LEAD-099](../leads.d/LEAD-099.md)) found that no one it read
+  counts them the Senators continued ([CLAIM-1047](../claims.d/CLAIM-1047.md), empirical), and left
+  two readings: that the defeater's test is not met ([CLAIM-1129](../claims.d/CLAIM-1129.md)), or that
   the club continues a tradition of Washington's since 1901, which
-  objects to CLAIM-329 (CLAIM-1206). A ruling between them, and the
-  transplantation simulation (LEAD-113) and the open-source successions
-  (LEAD-185), would strengthen it.
+  objects to [CLAIM-329](../claims.d/CLAIM-329.md) ([CLAIM-1206](../claims.d/CLAIM-1206.md)). A ruling between them, and the
+  transplantation simulation ([LEAD-113](../leads.d/LEAD-113.md)) and the open-source successions
+  ([LEAD-185](../leads.d/LEAD-185.md)), would strengthen it.
 - **That a perspective is not an agent is a language model's answer,
-  untested.** CLAIM-418 (11) is interpretive, from a language model's
+  untested.** [CLAIM-418](../claims.d/CLAIM-418.md) (11) is interpretive, from a language model's
   answer to the owner's question in the exploratory dialogue of
   2026-10-22. The study of perspective without collective agency
-  (LEAD-087), with what tells a shared perspective from correlated
+  ([LEAD-087](../leads.d/LEAD-087.md)), with what tells a shared perspective from correlated
   responses said in advance, would test it.
-- **Reflexive governance as a capacity is defined, not shown.** CLAIM-424
+- **Reflexive governance as a capacity is defined, not shown.** [CLAIM-424](../claims.d/CLAIM-424.md)
   (13) is interpretive and rests on the will line's precarity thesis
-  (CLAIM-025), itself interpretive. Its defeater asks for interventions
+  ([CLAIM-025](../claims.d/CLAIM-025.md)), itself interpretive. Its defeater asks for interventions
   that challenge an organization's governing standards; interventions
   that tell influencing, enabling, reproducing and governing a perspective
-  apart (LEAD-449) would supply them.
+  apart ([LEAD-449](../leads.d/LEAD-449.md)) would supply them.
 - **The self thesis is argued from behaviour that matches and then comes
-  apart, which is not yet explanation.** The thesis (CLAIM-417) is
-  interpretive, and the argument for it (ARG-025), from a demonstrated
-  construction (CLAIM-414), reaches only the second of its three grades:
+  apart, which is not yet explanation.** The thesis ([CLAIM-417](../claims.d/CLAIM-417.md)) is
+  interpretive, and the argument for it ([ARG-025](../arguments.d/ARG-025.md)), from a demonstrated
+  construction ([CLAIM-414](../claims.d/CLAIM-414.md)), reaches only the second of its three grades:
   no model shows the perspective doing the explaining, and habitus and
   transposable schemas may explain the same transitions. A model that
   out-predicts them at matched complexity would strengthen it.
 - **Change of a perspective by governance is a reading with no test.**
-  Curation as constitutive (CLAIM-1527) and affective governance as
-  transformative (CLAIM-1564) are interpretive, a language model's, from
-  the exchange of 2026-11-28. No lead advances CLAIM-1564; the one that
-  advances CLAIM-1527 (LEAD-331) removes a biased selection regime after
+  Curation as constitutive ([CLAIM-1527](../claims.d/CLAIM-1527.md)) and affective governance as
+  transformative ([CLAIM-1564](../claims.d/CLAIM-1564.md)) are interpretive, a language model's, from
+  the exchange of 2026-11-28. No lead advances [CLAIM-1564](../claims.d/CLAIM-1564.md); the one that
+  advances [CLAIM-1527](../claims.d/CLAIM-1527.md) ([LEAD-331](../leads.d/LEAD-331.md)) removes a biased selection regime after
   varying periods to see whether capacities recover. An answer to when
-  governing selection becomes governing the perspective (QUESTION-562)
+  governing selection becomes governing the perspective ([QUESTION-562](../questions.d/QUESTION-562.md))
   would give the join.
 - **The line holds no empirical claim of its own.** Its three cases are
-  documented (CASE-137, CASE-133, CASE-138), each read for one point, and
-  what a perspective's persistence needs is open (QUESTION-118), as is
-  what survives when a perspective stops being enacted (QUESTION-257).
+  documented ([CASE-137](../cases.d/CASE-137.md), [CASE-133](../cases.d/CASE-133.md), [CASE-138](../cases.d/CASE-138.md)), each read for one point, and
+  what a perspective's persistence needs is open ([QUESTION-118](../questions.d/QUESTION-118.md)), as is
+  what survives when a perspective stops being enacted ([QUESTION-257](../questions.d/QUESTION-257.md)).
 
 ## What is open
 
@@ -202,10 +202,10 @@ both on other lines; no member of this line states that reading.
 - **Answers to the line's own questions**, named under where it is
   weak.
 - **The studies and the ruling where it is weak names**: the
-  transplantation simulation and the open-source successions (LEAD-113,
-  LEAD-185), a ruling on the Nationals run (LEAD-099), the study of
-  perspective without collective agency (LEAD-087), and the selection
-  regime removed (LEAD-331).
+  transplantation simulation and the open-source successions ([LEAD-113](../leads.d/LEAD-113.md),
+  [LEAD-185](../leads.d/LEAD-185.md)), a ruling on the Nationals run ([LEAD-099](../leads.d/LEAD-099.md)), the study of
+  perspective without collective agency ([LEAD-087](../leads.d/LEAD-087.md)), and the selection
+  regime removed ([LEAD-331](../leads.d/LEAD-331.md)).
 - **A status review of [CLAIM-417](../claims.d/CLAIM-417.md)**.
 
 ## Where to read more

@@ -158,43 +158,43 @@ interpretation alone.
 ## Where it is weak
 
 - **Its founding claim is argued, not shown.** The three achievements
-  (CLAIM-523, 56 entries resting on it) are interpretive: the owner's
+  ([CLAIM-523](../claims.d/CLAIM-523.md), 56 entries resting on it) are interpretive: the owner's
   synthesis of three terms, settled neither way by proof or by data, and
-  illustrated by one fictional case (CASE-132) and one documented one
-  (CASE-138). The five stages (CLAIM-403, seven) are interpretive too. A
+  illustrated by one fictional case ([CASE-132](../cases.d/CASE-132.md)) and one documented one
+  ([CASE-138](../cases.d/CASE-138.md)). The five stages ([CLAIM-403](../claims.d/CLAIM-403.md), seven) are interpretive too. A
   study that makes each achievement fail while the others hold, as the
-  Luria study under rising automation would (LEAD-291), would test it.
+  Luria study under rising automation would ([LEAD-291](../leads.d/LEAD-291.md)), would test it.
 - **Its strongest claim is contradicted by the record's own check.**
-  That capacity lost to suppression is not regained (CLAIM-1561,
+  That capacity lost to suppression is not regained ([CLAIM-1561](../claims.d/CLAIM-1561.md),
   interpretive, three resting on it) rests on interpretation alone: the
   model offered for it, run as its code implements it, shows voice
-  recovering after reform (CLAIM-1549, demonstrated, on the stipulated
-  CASE-437), and the argument from the model is rejected (ARG-275).
+  recovering after reform ([CLAIM-1549](../claims.d/CLAIM-1549.md), demonstrated, on the stipulated
+  [CASE-437](../cases.d/CASE-437.md)), and the argument from the model is rejected ([ARG-275](../arguments.d/ARG-275.md)).
   Removing a biased regime after varying periods and measuring recovery
-  (LEAD-331) is its test.
+  ([LEAD-331](../leads.d/LEAD-331.md)) is its test.
 - **The selection mechanism rests on an analogy.** That the consequences
   of speaking change what a whole knows with no member changing a belief
-  (CLAIM-1559, interpretive, seven) is argued from Holman and Bruner's
-  funding model (ARG-277), whose mechanism, more output, is not the
+  ([CLAIM-1559](../claims.d/CLAIM-1559.md), interpretive, seven) is argued from Holman and Bruner's
+  funding model ([ARG-277](../arguments.d/ARG-277.md)), whose mechanism, more output, is not the
   affective one, fewer contributions, and which carries no estimate of
   size. A model with the affective mechanism, or a measured comparison
-  of what accurate reporting costs the reporter (LEAD-439), would
+  of what accurate reporting costs the reporter ([LEAD-439](../leads.d/LEAD-439.md)), would
   strengthen it.
 - **Its empirical claims on safety rest on literature not read.** Fear
-  against futility (CLAIM-1545) is grounded on Morrison's review and a
-  second work (LIT-3344, LIT-3342), neither read, so its warrant is the
-  exchange's report of them; directed safety (CLAIM-1546) and the two
-  effects of a response (CLAIM-1553) are grounded the same way. Reading
+  against futility ([CLAIM-1545](../claims.d/CLAIM-1545.md)) is grounded on Morrison's review and a
+  second work ([LIT-3344](../literature.d/LIT-3344.md), [LIT-3342](../literature.d/LIT-3342.md)), neither read, so its warrant is the
+  exchange's report of them; directed safety ([CLAIM-1546](../claims.d/CLAIM-1546.md)) and the two
+  effects of a response ([CLAIM-1553](../claims.d/CLAIM-1553.md)) are grounded the same way. Reading
   the works, and testing directed safety against independent measures
-  (LEAD-330), would give them their own evidence.
+  ([LEAD-330](../leads.d/LEAD-330.md)), would give them their own evidence.
 - **Two empirical claims have one case or none.** That self-revision
-  beats monitoring when standards fail (CLAIM-685) has no evidence on
-  the record; the comparison of institutions it names (LEAD-129) would
+  beats monitoring when standards fail ([CLAIM-685](../claims.d/CLAIM-685.md)) has no evidence on
+  the record; the comparison of institutions it names ([LEAD-129](../leads.d/LEAD-129.md)) would
   supply it. That protecting a reporter's identity makes an operation
-  more transparent (CLAIM-1948) rests on one documented case (CASE-127),
+  more transparent ([CLAIM-1948](../claims.d/CLAIM-1948.md)) rests on one documented case ([CASE-127](../cases.d/CASE-127.md)),
   which does not test what caused the later fall in accidents.
 - **A purpose governing its own reconsideration is argued from one
-  example.** CLAIM-1371 (interpretive, five resting on it) is ChatGPT's,
+  example.** [CLAIM-1371](../claims.d/CLAIM-1371.md) (interpretive, five resting on it) is ChatGPT's,
   argued from shareholder primacy; documented cases of a purpose closing
   its own review would widen it.
 
@@ -219,10 +219,10 @@ interpretation alone.
   the test [CLAIM-1561](../claims.d/CLAIM-1561.md) needs; and compare four ways of coordinating at
   matched performance by cost, inquiry repertoire and recovery ([LEAD-332](../leads.d/LEAD-332.md)).
 - **Reading** (see "Where it is weak"). The employee-voice and
-  psychological-safety works the empirical claims cite (LIT-3344,
-  LIT-3342, LIT-3340, LIT-3333 and others) are Deferred; reading them
+  psychological-safety works the empirical claims cite ([LIT-3344](../literature.d/LIT-3344.md),
+  [LIT-3342](../literature.d/LIT-3342.md), [LIT-3340](../literature.d/LIT-3340.md), [LIT-3333](../literature.d/LIT-3333.md) and others) are Deferred; reading them
   would give those claims their own warrant or narrow them.
-- **A status review** of CLAIM-1571, which is derived.
+- **A status review** of [CLAIM-1571](../claims.d/CLAIM-1571.md), which is derived.
 
 ## Where to read more
 

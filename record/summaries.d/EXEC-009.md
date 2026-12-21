@@ -167,50 +167,50 @@ become someone who values what is not yet intelligible to them
 
 - **Its first result is interpretive, and the step it needs is a
   model's.** That satisfied preferences do not show better lives
-  (CLAIM-674, interpretive) takes its premise from Wolf (THEORY-1836), but
-  the step to arrangements is the other model's (ARG-106), and Wolf says
+  ([CLAIM-674](../claims.d/CLAIM-674.md), interpretive) takes its premise from Wolf ([THEORY-1836](../theory.d/THEORY-1836.md)), but
+  the step to arrangements is the other model's ([ARG-106](../arguments.d/ARG-106.md)), and Wolf says
   her account is of little practical use. Marcuse and Illich corroborate
-  only the separation of satisfaction from how lives go (ARG-102). An
+  only the separation of satisfaction from how lives go ([ARG-102](../arguments.d/ARG-102.md)). An
   argument for the step, or a study in which reported well-being rises
   while engagement with what is worthwhile narrows, would strengthen it.
 - **Its most relied-on claim is an interpretive mapping.** Sen's two
-  freedoms read as reach and organization (CLAIM-352, interpretive, twenty
+  freedoms read as reach and organization ([CLAIM-352](../claims.d/CLAIM-352.md), interpretive, twenty
   entries resting on it) is the owner's connection, and by its own edge
   reachable states are not capabilities until a map says which reachable
   trajectories are valued functionings. Stating that map would strengthen
-  it, and with it the line's one derived result (CLAIM-675), which rests on
+  it, and with it the line's one derived result ([CLAIM-675](../claims.d/CLAIM-675.md)), which rests on
   it.
 - **Its assessments of support are modelled, not observed.** The
-  capability trajectory (CLAIM-675) is demonstrated in an illustrative
+  capability trajectory ([CLAIM-675](../claims.d/CLAIM-675.md)) is demonstrated in an illustrative
   model that, by its source's own word, is no evidence that any technology
-  produces decline; participation displaced (CLAIM-676) is interpretive,
+  produces decline; participation displaced ([CLAIM-676](../claims.d/CLAIM-676.md)) is interpretive,
   corroborated by readings taken as stand-ins. The assisted-learning study
-  (LEAD-197) would test the first.
+  ([LEAD-197](../leads.d/LEAD-197.md)) would test the first.
 - **It leans on what the record does not yet hold.** The counterfeit of
-  the three needs (CLAIM-1382, fifteen entries resting on it) and the
-  coupled model of interest (CASE-430, stipulated, five) carry others.
+  the three needs ([CLAIM-1382](../claims.d/CLAIM-1382.md), fifteen entries resting on it) and the
+  coupled model of interest ([CASE-430](../cases.d/CASE-430.md), stipulated, five) carry others.
   A status review would settle whether the record holds them; for
-  CLAIM-1382 it is also the choice of the fork it belongs to.
+  [CLAIM-1382](../claims.d/CLAIM-1382.md) it is also the choice of the fork it belongs to.
 - **Objections and rivals stand against parts of it.** The demonstrated
-  counter that linear coupling leaves support no role (CLAIM-1454) stands
-  against competence and valuation sustaining an interest (CLAIM-1352);
+  counter that linear coupling leaves support no role ([CLAIM-1454](../claims.d/CLAIM-1454.md)) stands
+  against competence and valuation sustaining an interest ([CLAIM-1352](../claims.d/CLAIM-1352.md));
   self-determination theory's introjection is unanswered against
-  CLAIM-753; and Marcuse presses CLAIM-677's measure (ARG-108). An
+  [CLAIM-753](../claims.d/CLAIM-753.md); and Marcuse presses [CLAIM-677](../claims.d/CLAIM-677.md)'s measure ([ARG-108](../arguments.d/ARG-108.md)). An
   argument that formation under control bears on autonomy and not on a
   want's worth, and a model in which support decides the outcome, would
   answer the first two.
 - **A held step is asserted, not argued.** The step from fallibilism about
-  worth to a limit on what institutions may impose (CLAIM-680) is the
-  other model's, and its general form (CLAIM-737) is held; resting
-  CLAIM-680 on it would ground the step.
+  worth to a limit on what institutions may impose ([CLAIM-680](../claims.d/CLAIM-680.md)) is the
+  other model's, and its general form ([CLAIM-737](../claims.d/CLAIM-737.md)) is held; resting
+  [CLAIM-680](../claims.d/CLAIM-680.md) on it would ground the step.
 - **The standard has no statement that could fail.** It is filed only as
-  a question (QUESTION-465), and its one test is a stipulated pair
-  (CASE-263). Filing the standard as a claim, with CASE-263 as its first
+  a question ([QUESTION-465](../questions.d/QUESTION-465.md)), and its one test is a stipulated pair
+  ([CASE-263](../cases.d/CASE-263.md)). Filing the standard as a claim, with [CASE-263](../cases.d/CASE-263.md) as its first
   test, would give objections something to attach to.
 - **What a need is, is open.** The chatbot application turns on
-  QUESTION-369, whose two answers (CLAIM-1373, CLAIM-1382) the record files
+  [QUESTION-369](../questions.d/QUESTION-369.md), whose two answers ([CLAIM-1373](../claims.d/CLAIM-1373.md), [CLAIM-1382](../claims.d/CLAIM-1382.md)) the record files
   as a fork. A search for interventions that thwart a candidate need and
-  leave a functional deficit (LEAD-127) would bear on it.
+  leave a functional deficit ([LEAD-127](../leads.d/LEAD-127.md)) would bear on it.
 
 ## What is open
 

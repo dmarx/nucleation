@@ -182,68 +182,68 @@ current version, not the one cited ([CLAIM-1290](../claims.d/CLAIM-1290.md)).
 ## Where it is weak
 
 - **Its frame is interpretive, and most of what rests on the line rests
-  on it.** That inquiry is a form of specification (CLAIM-470, 103
+  on it.** That inquiry is a form of specification ([CLAIM-470](../claims.d/CLAIM-470.md), 103
   entries resting on it through the chain) and that specifying is
-  resource-bounded realization (CLAIM-475, 82) are the owner's theses,
+  resource-bounded realization ([CLAIM-475](../claims.d/CLAIM-475.md), 82) are the owner's theses,
   argued from predecessors and analogy. The study of investigators
-  starting from an equilibrium-only schema (LEAD-193), which would show
+  starting from an equilibrium-only schema ([LEAD-193](../leads.d/LEAD-193.md)), which would show
   whether a schema bounds what an inquiry can find, and the type-theoretic
-  reading of LEAD-215 would strengthen it.
+  reading of [LEAD-215](../leads.d/LEAD-215.md) would strengthen it.
 - **That misfits amend the grammar rests on one case and the record's
   coding of itself.** The answer to the record fixing an argument's
-  grammar (CLAIM-181, interpretive, eleven) is that ungrammatical moves
-  amend the grammar (CLAIM-419, empirical, eighteen), grounded on one
-  case (CASE-131), as is the inert distinction made consequential
-  (CLAIM-1451). The decision census (CASE-300; CLAIM-791, CLAIM-792) was
-  coded by an instance of the same model that files, and CLAIM-181's own
+  grammar ([CLAIM-181](../claims.d/CLAIM-181.md), interpretive, eleven) is that ungrammatical moves
+  amend the grammar ([CLAIM-419](../claims.d/CLAIM-419.md), empirical, eighteen), grounded on one
+  case ([CASE-131](../cases.d/CASE-131.md)), as is the inert distinction made consequential
+  ([CLAIM-1451](../claims.d/CLAIM-1451.md)). The decision census ([CASE-300](../cases.d/CASE-300.md); [CLAIM-791](../claims.d/CLAIM-791.md), [CLAIM-792](../claims.d/CLAIM-792.md)) was
+  coded by an instance of the same model that files, and [CLAIM-181](../claims.d/CLAIM-181.md)'s own
   test, a move the record still cannot hold, is one no reading can meet.
-  A human second coder for the census (LEAD-206), and cases of misfit
+  A human second coder for the census ([LEAD-206](../leads.d/LEAD-206.md)), and cases of misfit
   from records other than this one, would widen it.
 - **Three empirical claims have no evidence on the record.** That keeping
-  an entry costs its retrieval (CLAIM-1440, eighteen) is the owner's
+  an entry costs its retrieval ([CLAIM-1440](../claims.d/CLAIM-1440.md), eighteen) is the owner's
   observation with nothing grounding it, and that governed schema change
-  helps where inherited categories fail (CLAIM-667) and only adds cost on
-  routine tasks (CLAIM-665) are a language model's predictions for a
+  helps where inherited categories fail ([CLAIM-667](../claims.d/CLAIM-667.md)) and only adds cost on
+  routine tasks ([CLAIM-665](../claims.d/CLAIM-665.md)) are a language model's predictions for a
   study not yet run. The replay and comparison of retention policies
-  (LEAD-294, LEAD-295) and governed schema adaptation with a
-  performance-gated arm (LEAD-085, CASE-253) would supply it.
+  ([LEAD-294](../leads.d/LEAD-294.md), [LEAD-295](../leads.d/LEAD-295.md)) and governed schema adaptation with a
+  performance-gated arm ([LEAD-085](../leads.d/LEAD-085.md), [CASE-253](../cases.d/CASE-253.md)) would supply it.
 - **The settling account meets the record's own evidence against it.**
-  That an entry's local freedoms narrow like a prior (CLAIM-778,
+  That an entry's local freedoms narrow like a prior ([CLAIM-778](../claims.d/CLAIM-778.md),
   interpretive, six) and that each predicate constrains later revisions
-  (CLAIM-785, five) are objected to by the finding that cited claims are
-  revised more, not less (CLAIM-864, empirical, on CASE-307). CASE-307
+  ([CLAIM-785](../claims.d/CLAIM-785.md), five) are objected to by the finding that cited claims are
+  revised more, not less ([CLAIM-864](../claims.d/CLAIM-864.md), empirical, on [CASE-307](../cases.d/CASE-307.md)). [CASE-307](../cases.d/CASE-307.md)
   already leaves dated notes and history out of what it counts, but its
   hand-check found vocabulary sweeps counted as substantive. Measuring
-  the dated notes as events (LEAD-502) and an event log that keeps
-  mechanical edits apart from substantive ones (LEAD-305) would say how
+  the dated notes as events ([LEAD-502](../leads.d/LEAD-502.md)) and an event log that keeps
+  mechanical edits apart from substantive ones ([LEAD-305](../leads.d/LEAD-305.md)) would say how
   much of the excess is the workflow rather than the prose.
 - **The contraction reading stands under two objections.** That
-  forgetting and anchoring are one contraction (CLAIM-772, interpretive,
+  forgetting and anchoring are one contraction ([CLAIM-772](../claims.d/CLAIM-772.md), interpretive,
   nine) is objected to by the held finding that exact copying conserves
-  staleness (CLAIM-789) and by re-reading settling at a fixed offset
-  (CLAIM-793). An answer to them, and retention judged blind (LEAD-201,
-  LEAD-214, LEAD-213), would strengthen it.
+  staleness ([CLAIM-789](../claims.d/CLAIM-789.md)) and by re-reading settling at a fixed offset
+  ([CLAIM-793](../claims.d/CLAIM-793.md)). An answer to them, and retention judged blind ([LEAD-201](../leads.d/LEAD-201.md),
+  [LEAD-214](../leads.d/LEAD-214.md), [LEAD-213](../leads.d/LEAD-213.md)), would strengthen it.
 - **Distributing alignment across a governed organization meets an
-  objection not yet answered.** CLAIM-1390 (interpretive, eight) is
+  objection not yet answered.** [CLAIM-1390](../claims.d/CLAIM-1390.md) (interpretive, eight) is
   objected to by the reading that distribution only relocates the
-  alignment problem (CLAIM-1621). Experiments varying one governing
-  arrangement at a time (LEAD-316) would bear on it.
+  alignment problem ([CLAIM-1621](../claims.d/CLAIM-1621.md)). Experiments varying one governing
+  arrangement at a time ([LEAD-316](../leads.d/LEAD-316.md)) would bear on it.
 - **It leans on entries the record does not yet hold.** Availability
-  (TERM-186, twenty-two resting on it), the debugger's test (CASE-240,
-  nine), the contraction reading (CLAIM-772, nine), one tangle in place
-  of a flood of papers (CLAIM-1292, eight), will engineering (TERM-245,
-  seven), legible and productive form (CLAIM-1258, six), the settling
-  claims (CLAIM-778, CLAIM-785), certificate and witness (TERM-153,
-  TERM-154) and an absent response as evidence (CLAIM-649) each have
-  five or more resting on them. CASE-240, CLAIM-649 and CLAIM-1292 are
+  ([TERM-186](../terms.d/TERM-186.md), twenty-two resting on it), the debugger's test ([CASE-240](../cases.d/CASE-240.md),
+  nine), the contraction reading ([CLAIM-772](../claims.d/CLAIM-772.md), nine), one tangle in place
+  of a flood of papers ([CLAIM-1292](../claims.d/CLAIM-1292.md), eight), will engineering ([TERM-245](../terms.d/TERM-245.md),
+  seven), legible and productive form ([CLAIM-1258](../claims.d/CLAIM-1258.md), six), the settling
+  claims ([CLAIM-778](../claims.d/CLAIM-778.md), [CLAIM-785](../claims.d/CLAIM-785.md)), certificate and witness ([TERM-153](../terms.d/TERM-153.md),
+  [TERM-154](../terms.d/TERM-154.md)) and an absent response as evidence ([CLAIM-649](../claims.d/CLAIM-649.md)) each have
+  five or more resting on them. [CASE-240](../cases.d/CASE-240.md), [CLAIM-649](../claims.d/CLAIM-649.md) and [CLAIM-1292](../claims.d/CLAIM-1292.md) are
   among the members proposed off this line. A status review would settle
   whether the record holds the rest.
 - **Leads carried out wait on a ruling, and self-improvement is shown
-  only in simulation.** The census of filing by contributor (LEAD-122,
-  CASE-372) and the improver comparison (LEAD-140, CASE-348) are carried
+  only in simulation.** The census of filing by contributor ([LEAD-122](../leads.d/LEAD-122.md),
+  [CASE-372](../cases.d/CASE-372.md)) and the improver comparison ([LEAD-140](../leads.d/LEAD-140.md), [CASE-348](../cases.d/CASE-348.md)) are carried
   out and still Open; better improvement without losing failure
   detection is shown in a simulation, not a working collective
-  (QUESTION-457).
+  ([QUESTION-457](../questions.d/QUESTION-457.md)).
 
 ## What is open
 

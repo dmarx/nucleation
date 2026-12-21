@@ -156,22 +156,22 @@ never decides whether an interest lasts ([CLAIM-1454](../claims.d/CLAIM-1454.md)
 
 - **Its reach to people and institutions is interpretive, carried from
   toy models.** The chain from founder and feeder to the deadline
-  (CLAIM-597, CLAIM-604, CLAIM-602, CLAIM-605) is demonstrated, in models
+  ([CLAIM-597](../claims.d/CLAIM-597.md), [CLAIM-604](../claims.d/CLAIM-604.md), [CLAIM-602](../claims.d/CLAIM-602.md), [CLAIM-605](../claims.d/CLAIM-605.md)) is demonstrated, in models
   whose numbers are checked by script. That an arrangement can erode the
-  capacity to govern it (CLAIM-673, interpretive, seventeen entries
+  capacity to govern it ([CLAIM-673](../claims.d/CLAIM-673.md), interpretive, seventeen entries
   resting on it through the chain) and that competence restrictions
-  confirm themselves (CLAIM-721, modelled in CASE-364) carry those
+  confirm themselves ([CLAIM-721](../claims.d/CLAIM-721.md), modelled in [CASE-364](../cases.d/CASE-364.md)) carry those
   models to collectives on the premise that the capacities in question
   are kept by exercise, which nothing on the record observes. The
-  assisted-learning study for a human skill (CASE-262, LEAD-197) and a
+  assisted-learning study for a human skill ([CASE-262](../cases.d/CASE-262.md), [LEAD-197](../leads.d/LEAD-197.md)) and a
   comparison of capacities before and after different forms of
-  assistance (LEAD-410) would test it.
+  assistance ([LEAD-410](../leads.d/LEAD-410.md)) would test it.
 - **The integrating condition has no withdrawal on record to test it.**
-  The condition for safe withdrawal (CLAIM-600) is interpretive, a
+  The condition for safe withdrawal ([CLAIM-600](../claims.d/CLAIM-600.md)) is interpretive, a
   synthesis of three domains whose examples are readings, and it says
   itself that only persistence after withdrawal tells the cases apart. A
-  field case of withdrawal read from the primaries (LEAD-025), and a
-  microbial co-culture whose supplied metabolite is removed (LEAD-166),
+  field case of withdrawal read from the primaries ([LEAD-025](../leads.d/LEAD-025.md)), and a
+  microbial co-culture whose supplied metabolite is removed ([LEAD-166](../leads.d/LEAD-166.md)),
   would strengthen it.
 - **Its evidence is readings of single studies.** No empirical claim on
   the line is held; the cases from aid, ecology and medicine are
@@ -180,32 +180,32 @@ never decides whether an interest lasts ([CLAIM-1454](../claims.d/CLAIM-1454.md)
   replications, or the reviews those questions name, would widen it.
 - **The seeding strand leans on entries the record does not yet hold.**
   That a hyperstition's success is not its representation's memetic
-  fitness (CLAIM-1339, interpretive, six resting on it) carries the
+  fitness ([CLAIM-1339](../claims.d/CLAIM-1339.md), interpretive, six resting on it) carries the
   reading that a conversation can nucleate a delusion that outlasts it
-  (CLAIM-1391, interpretive, five), and affective nucleation (TERM-198,
-  five) and the coupled model of interest (CASE-430, five) are
+  ([CLAIM-1391](../claims.d/CLAIM-1391.md), interpretive, five), and affective nucleation ([TERM-198](../terms.d/TERM-198.md),
+  five) and the coupled model of interest ([CASE-430](../cases.d/CASE-430.md), five) are
   load-bearing too. A status review would settle whether the record
-  holds them; the clinical reports (LEAD-308) and a field case of
-  hyperstition with a withdrawal (LEAD-244) would test the first two.
+  holds them; the clinical reports ([LEAD-308](../leads.d/LEAD-308.md)) and a field case of
+  hyperstition with a withdrawal ([LEAD-244](../leads.d/LEAD-244.md)) would test the first two.
 - **The interest reading is objected to by its own check.** That
-  competence and valuation can sustain an interest (CLAIM-1352,
-  interpretive, on CASE-430) is objected to by the demonstrated finding
+  competence and valuation can sustain an interest ([CLAIM-1352](../claims.d/CLAIM-1352.md),
+  interpretive, on [CASE-430](../cases.d/CASE-430.md)) is objected to by the demonstrated finding
   that with linear coupling support never decides whether an interest
-  lasts (CLAIM-1454). A model with a finite-amplitude threshold, and the
-  longitudinal evidence CLAIM-1352's defeater names, would answer it.
+  lasts ([CLAIM-1454](../claims.d/CLAIM-1454.md)). A model with a finite-amplitude threshold, and the
+  longitudinal evidence [CLAIM-1352](../claims.d/CLAIM-1352.md)'s defeater names, would answer it.
 - **The Luddite answer rests on a claim not yet held.** That the supply,
-  not the loss, decides dependency (CLAIM-603, interpretive) is stated
+  not the loss, decides dependency ([CLAIM-603](../claims.d/CLAIM-603.md), interpretive) is stated
   generally, though the readings it records find no such loss in poor
-  households, and the answer built on it (CLAIM-1364) leaves the verdict
-  to reciprocity and control of terms. Narrowing CLAIM-603 to the
+  households, and the answer built on it ([CLAIM-1364](../claims.d/CLAIM-1364.md)) leaves the verdict
+  to reciprocity and control of terms. Narrowing [CLAIM-603](../claims.d/CLAIM-603.md) to the
   organizational case it concedes, and a status review, would settle it;
   for supplies whose terms are contested the objection stays open
-  (QUESTION-551).
+  ([QUESTION-551](../questions.d/QUESTION-551.md)).
 - **What the closing loop is stands as two readings.** Whether the loop
-  of CASE-365 is organizational closure (CLAIM-956) or autocatalysis
-  (CLAIM-958, an objection to it) decides how the construction bears on
-  the second root question (QUESTION-399), and whether catalytic closure
-  suffices for organizational closure is open (QUESTION-580). The
+  of [CASE-365](../cases.d/CASE-365.md) is organizational closure ([CLAIM-956](../claims.d/CLAIM-956.md)) or autocatalysis
+  ([CLAIM-958](../claims.d/CLAIM-958.md), an objection to it) decides how the construction bears on
+  the second root question ([QUESTION-399](../questions.d/QUESTION-399.md)), and whether catalytic closure
+  suffices for organizational closure is open ([QUESTION-580](../questions.d/QUESTION-580.md)). The
   owner's choice between them would settle it.
 
 ## What is open

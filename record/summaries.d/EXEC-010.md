@@ -83,9 +83,9 @@ derived). On these two results the line proposed its answer to
 [QUESTION-035](../questions.d/QUESTION-035.md): a combined form is one system while its joint dynamics are
 nearly decomposable with the form as a block, a "gap-isolated" block,
 and it lasts as long as that block does ([CLAIM-157](../claims.d/CLAIM-157.md)). On 2026-12-09 the
-owner split it: the block is not sufficient for one system (CLAIM-1999),
+owner split it: the block is not sufficient for one system ([CLAIM-1999](../claims.d/CLAIM-1999.md)),
 and relative separation on realized interaction, not the absolute gap,
-is proposed as necessary (CLAIM-2000). A dancing couple
+is proposed as necessary ([CLAIM-2000](../claims.d/CLAIM-2000.md)). A dancing couple
 while dancing is the line's model case, held as one combined cognitive
 form ([CLAIM-175](../claims.d/CLAIM-175.md)), and mutual entrainment is held as a mark of a combined
 form of peers ([CLAIM-172](../claims.d/CLAIM-172.md)). The line proposes that one-way drive also
@@ -209,91 +209,91 @@ candidate claim, not reported as the record's.
 
 - **The opening thesis is argued, and the link it needs is not filed.**
   That a whole's operative intention is not the expectation of its
-  members' (CLAIM-030) is interpretive, anchored by an aggregation result
-  (THEORY-725) and one documented case (CASE-138). The objection that
+  members' ([CLAIM-030](../claims.d/CLAIM-030.md)) is interpretive, anchored by an aggregation result
+  ([THEORY-725](../theory.d/THEORY-725.md)) and one documented case ([CASE-138](../cases.d/CASE-138.md)). The objection that
   agents who reach the same outcomes individually leave a collective
-  agent no work to do (CLAIM-1965) is offered from a source that, read,
-  does not argue it; the matched-outcome contrast it points to (LEAD-448)
+  agent no work to do ([CLAIM-1965](../claims.d/CLAIM-1965.md)) is offered from a source that, read,
+  does not argue it; the matched-outcome contrast it points to ([LEAD-448](../leads.d/LEAD-448.md))
   would test the thesis there. And no entry states what joins the strands
   to the thesis, this summary's reading that grant loops let a whole's
   course move apart from its members' without being corrected. Filing it
   as a claim, with a model, would.
 - **Its most relied-on claims, on authority, are interpretive.** That the
-  precedence a motive claims is not the authority granted it (CLAIM-283),
+  precedence a motive claims is not the authority granted it ([CLAIM-283](../claims.d/CLAIM-283.md)),
   a reading of Frijda, has 161 entries resting on it through the chain;
-  trust as a regularity of earned grants (CLAIM-277, 54) and unselected
-  evidence as what stops lock-in (CLAIM-342, 36) are interpretive too.
+  trust as a regularity of earned grants ([CLAIM-277](../claims.d/CLAIM-277.md), 54) and unselected
+  evidence as what stops lock-in ([CLAIM-342](../claims.d/CLAIM-342.md), 36) are interpretive too.
   The demonstrated results beside them hold for delegation rules
-  (CLAIM-282) and a linearized model (CLAIM-330). A population model with
-  endogenous grants and no authority primitive, which CLAIM-277's own
+  ([CLAIM-282](../claims.d/CLAIM-282.md)) and a linearized model ([CLAIM-330](../claims.d/CLAIM-330.md)). A population model with
+  endogenous grants and no authority primitive, which [CLAIM-277](../claims.d/CLAIM-277.md)'s own
   defeater names, would test the strand.
 - **The frustration strand is interpretive at its root.** Frustration as
-  the primitive of regulatory difficulty (CLAIM-368, 122 resting on it
-  through the chain), its ordinal form (CLAIM-347, 119) and relief judged
-  against fixed original demands (CLAIM-361, 25) are interpretive, though
-  CLAIM-347's definitional facts are shown in its body: filed apart, they
+  the primitive of regulatory difficulty ([CLAIM-368](../claims.d/CLAIM-368.md), 122 resting on it
+  through the chain), its ordinal form ([CLAIM-347](../claims.d/CLAIM-347.md), 119) and relief judged
+  against fixed original demands ([CLAIM-361](../claims.d/CLAIM-361.md), 25) are interpretive, though
+  [CLAIM-347](../claims.d/CLAIM-347.md)'s definitional facts are shown in its body: filed apart, they
   would be a demonstrated claim. The experiment on governance-induced
   frustration that intervenes on the allocation of influence with search
-  and information fixed (LEAD-081), and separating structural frustration
-  from operative thwarting (LEAD-076), would put evidence under it.
+  and information fixed ([LEAD-081](../leads.d/LEAD-081.md)), and separating structural frustration
+  from operative thwarting ([LEAD-076](../leads.d/LEAD-076.md)), would put evidence under it.
 - **Correction is argued from three recent episodes.** That a discrepancy
   needs legibility, efficacy and correctability to move action
-  (CLAIM-523, 56 resting on it through the chain) is the owner's
+  ([CLAIM-523](../claims.d/CLAIM-523.md), 56 resting on it through the chain) is the owner's
   synthesis, interpretive. That effectiveness can grow as correctability
-  decays (CLAIM-462) and that an intervention can raise the cost of
-  correcting it (CLAIM-464) are interpretive and grounded on the same
-  three documented episodes of 2025 and 2026 (CASE-176, CASE-175,
-  CASE-170). What keeps a whole correctable by its members (QUESTION-041)
+  decays ([CLAIM-462](../claims.d/CLAIM-462.md)) and that an intervention can raise the cost of
+  correcting it ([CLAIM-464](../claims.d/CLAIM-464.md)) are interpretive and grounded on the same
+  three documented episodes of 2025 and 2026 ([CASE-176](../cases.d/CASE-176.md), [CASE-175](../cases.d/CASE-175.md),
+  [CASE-170](../cases.d/CASE-170.md)). What keeps a whole correctable by its members ([QUESTION-041](../questions.d/QUESTION-041.md))
   has no answer offered. Measuring the three achievements apart in one
-  organization (LEAD-022), and comparing arrangements that differ only in
-  how fast the acting institution can act (LEAD-068), would strengthen it.
+  organization ([LEAD-022](../leads.d/LEAD-022.md)), and comparing arrangements that differ only in
+  how fast the acting institution can act ([LEAD-068](../leads.d/LEAD-068.md)), would strengthen it.
 - **Persistence rests on readings of a few cases, one of them contested.**
-  Persistence as the capacity to reinstate an organization (CLAIM-287,
+  Persistence as the capacity to reinstate an organization ([CLAIM-287](../claims.d/CLAIM-287.md),
   40) and a self as governing the conditions of its persistence
-  (CLAIM-284, 34) are interpretive; so is persistence by transmission
-  (CLAIM-329, 22), whose test case, the Washington club, an objection the
-  record offers reads as one tradition by place and name (CLAIM-1206),
-  against the reading the lead run leaned to (CLAIM-1129). That product
-  and producer persist separately (CLAIM-280) and that equal action
-  budgets do not equalize influence (CLAIM-272, empirical, with a
-  stipulated case beside r/place, CASE-074) are read off r/place, whose
+  ([CLAIM-284](../claims.d/CLAIM-284.md), 34) are interpretive; so is persistence by transmission
+  ([CLAIM-329](../claims.d/CLAIM-329.md), 22), whose test case, the Washington club, an objection the
+  record offers reads as one tradition by place and name ([CLAIM-1206](../claims.d/CLAIM-1206.md)),
+  against the reading the lead run leaned to ([CLAIM-1129](../claims.d/CLAIM-1129.md)). That product
+  and producer persist separately ([CLAIM-280](../claims.d/CLAIM-280.md)) and that equal action
+  budgets do not equalize influence ([CLAIM-272](../claims.d/CLAIM-272.md), empirical, with a
+  stipulated case beside r/place, [CASE-074](../cases.d/CASE-074.md)) are read off r/place, whose
   released placement logs the record has not analysed. That reanalysis
-  (LEAD-086), and a ruling between the two readings of the club, would
+  ([LEAD-086](../leads.d/LEAD-086.md)), and a ruling between the two readings of the club, would
   strengthen it.
 - **Rate differences meet objections offered from physics.** That rate
-  differences make structure (CLAIM-478, 29 resting on it through the
-  chain) rests on the relata–realization frame (CLAIM-477, 31), both
+  differences make structure ([CLAIM-478](../claims.d/CLAIM-478.md), 29 resting on it through the
+  chain) rests on the relata–realization frame ([CLAIM-477](../claims.d/CLAIM-477.md), 31), both
   interpretive. The record offers three objections that would narrow them,
   not reject them: Ott and Antonsen's reduction closes without a rate
-  difference (CLAIM-1088), and fundamental symmetries (CLAIM-1105) and
-  constructor theory (CLAIM-1037) meet CLAIM-477's second defeater. Each
+  difference ([CLAIM-1088](../claims.d/CLAIM-1088.md)), and fundamental symmetries ([CLAIM-1105](../claims.d/CLAIM-1105.md)) and
+  constructor theory ([CLAIM-1037](../claims.d/CLAIM-1037.md)) meet [CLAIM-477](../claims.d/CLAIM-477.md)'s second defeater. Each
   turns on how the owner reads a defeater, and that reading would settle
   it.
 - **The answers to the sharpened questions are not in hand.** The line's
-  answer to QUESTION-035, the gap-isolated block (CLAIM-157), was
+  answer to [QUESTION-035](../questions.d/QUESTION-035.md), the gap-isolated block ([CLAIM-157](../claims.d/CLAIM-157.md)), was
   superseded at the owner's word on 2026-12-09 and split into two
   interpretive claims: the block is not sufficient for a combined form
-  (CLAIM-1999), and relative separation on realized interaction is
-  necessary (CLAIM-2000). The tests for agency (CLAIM-174) rest on
-  CLAIM-157 and need another route, and the objection the record holds,
+  ([CLAIM-1999](../claims.d/CLAIM-1999.md)), and relative separation on realized interaction is
+  necessary ([CLAIM-2000](../claims.d/CLAIM-2000.md)). The tests for agency ([CLAIM-174](../claims.d/CLAIM-174.md)) rest on
+  [CLAIM-157](../claims.d/CLAIM-157.md) and need another route, and the objection the record holds,
   that a gap test cannot tell a boundary the system makes from one imposed
-  on it (CLAIM-194), objects to it and to CLAIM-157 alike. Agents as factorizations
-  (CLAIM-170) meet the circularity objection (CLAIM-168), whose open part
-  LEAD-109 carried out: the factorizations differ only in grain
-  (CLAIM-963, demonstrated), a result awaiting a ruling. No system's
+  on it ([CLAIM-194](../claims.d/CLAIM-194.md)), objects to it and to [CLAIM-157](../claims.d/CLAIM-157.md) alike. Agents as factorizations
+  ([CLAIM-170](../claims.d/CLAIM-170.md)) meet the circularity objection ([CLAIM-168](../claims.d/CLAIM-168.md)), whose open part
+  [LEAD-109](../leads.d/LEAD-109.md) carried out: the factorizations differ only in grain
+  ([CLAIM-963](../claims.d/CLAIM-963.md), demonstrated), a result awaiting a ruling. No system's
   drive profile has been estimated for the spectrum of "who drives?"
-  (CLAIM-158). The pre-registered test of the split (CASE-500), the
-  dancing couple measured (LEAD-037) and a closed mode that is not a
-  block (LEAD-083) would strengthen them.
+  ([CLAIM-158](../claims.d/CLAIM-158.md)). The pre-registered test of the split ([CASE-500](../cases.d/CASE-500.md)), the
+  dancing couple measured ([LEAD-037](../leads.d/LEAD-037.md)) and a closed mode that is not a
+  block ([LEAD-083](../leads.d/LEAD-083.md)) would strengthen them.
 - **It leans on what the record does not yet hold.** Sixteen Proposed
   members have five or more entries resting on them through the chain,
-  among them appraisal as negotiation among perspectives (CLAIM-440, 28),
-  which two held entries object to (CLAIM-448, CLAIM-438); responsibility
-  (TERM-127, 20); cognitive load as legibility to a bounded observer
-  (CLAIM-1424, 16); the sycophantic chatbot's counterfeit of basic needs
-  (CLAIM-1382, 15); influence that depends on the target's load
-  (CLAIM-1358, 12); curation as resharing (CLAIM-1512, 11); and stable
-  interpretation as no evidence of truth (CLAIM-276, 10). A status review
+  among them appraisal as negotiation among perspectives ([CLAIM-440](../claims.d/CLAIM-440.md), 28),
+  which two held entries object to ([CLAIM-448](../claims.d/CLAIM-448.md), [CLAIM-438](../claims.d/CLAIM-438.md)); responsibility
+  ([TERM-127](../terms.d/TERM-127.md), 20); cognitive load as legibility to a bounded observer
+  ([CLAIM-1424](../claims.d/CLAIM-1424.md), 16); the sycophantic chatbot's counterfeit of basic needs
+  ([CLAIM-1382](../claims.d/CLAIM-1382.md), 15); influence that depends on the target's load
+  ([CLAIM-1358](../claims.d/CLAIM-1358.md), 12); curation as resharing ([CLAIM-1512](../claims.d/CLAIM-1512.md), 11); and stable
+  interpretation as no evidence of truth ([CLAIM-276](../claims.d/CLAIM-276.md), 10). A status review
   would settle whether the record holds them.
 
 ## What is open

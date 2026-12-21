@@ -245,76 +245,76 @@ that.
 ## Where it is weak
 
 - **Its root is interpretive and under a demonstrated objection.** That
-  optimization games the probes that train it (CLAIM-266, 16 entries
-  resting on it) is argued from one documented case (CASE-041). It is
+  optimization games the probes that train it ([CLAIM-266](../claims.d/CLAIM-266.md), 16 entries
+  resting on it) is argued from one documented case ([CASE-041](../cases.d/CASE-041.md)). It is
   objected to by a demonstrated condition under which training probes do
-  certify a property they bound (CLAIM-1127), so it holds without
+  certify a property they bound ([CLAIM-1127](../claims.d/CLAIM-1127.md)), so it holds without
   qualification only where a property outruns the probes. That
-  optimization turns pathological by eroding its evaluators (CLAIM-1443,
+  optimization turns pathological by eroding its evaluators ([CLAIM-1443](../claims.d/CLAIM-1443.md),
   thirteen) is interpretive too, ChatGPT's hypothesis with a table of
-  the evidence each stage would need. Restating CLAIM-266 within
-  CLAIM-1127's condition, and the evidence CLAIM-1443's table asks for,
+  the evidence each stage would need. Restating [CLAIM-266](../claims.d/CLAIM-266.md) within
+  [CLAIM-1127](../claims.d/CLAIM-1127.md)'s condition, and the evidence [CLAIM-1443](../claims.d/CLAIM-1443.md)'s table asks for,
   would strengthen them.
 - **The integrating claim has an unanswered counter.** One structure
-  with the optimizer in different places (CLAIM-1393, interpretive,
+  with the optimizer in different places ([CLAIM-1393](../claims.d/CLAIM-1393.md), interpretive,
   seven) is met by the counter that false insight has no optimizer
-  (CLAIM-1441), and by the case-by-case reading (CLAIM-1460); nothing
+  ([CLAIM-1441](../claims.d/CLAIM-1441.md)), and by the case-by-case reading ([CLAIM-1460](../claims.d/CLAIM-1460.md)); nothing
   yet decides the inside position. A test of whether the felt quality of
-  insight behaves like a trained signal, CLAIM-1441's defeater, would
+  insight behaves like a trained signal, [CLAIM-1441](../claims.d/CLAIM-1441.md)'s defeater, would
   decide it, and a failure that does not shrink under any of the three
   remedies would test the integrating claim itself.
 - **The inside position rests on research not read.** The felt quality
-  of insight (CLAIM-1374, interpretive, eighteen) applies one reading of
-  fluency (THEORY-662) to insight; the insight research it relies on is
+  of insight ([CLAIM-1374](../claims.d/CLAIM-1374.md), interpretive, eighteen) applies one reading of
+  fluency ([THEORY-662](../theory.d/THEORY-662.md)) to insight; the insight research it relies on is
   from search results, unverified and unregistered. Apophany
-  (CLAIM-1385, six) reads Conrad through one review, Mishara's. Reading
-  the insight research (LEAD-301) and the work on psychedelics
-  (LEAD-299) would give it evidence or narrow it.
+  ([CLAIM-1385](../claims.d/CLAIM-1385.md), six) reads Conrad through one review, Mishara's. Reading
+  the insight research ([LEAD-301](../leads.d/LEAD-301.md)) and the work on psychedelics
+  ([LEAD-299](../leads.d/LEAD-299.md)) would give it evidence or narrow it.
 - **The sycophancy thread is under objection from its own reading.** The
-  two sources of sycophancy (CLAIM-1387, empirical, thirteen) and
-  sycophancy as optimized feeling (CLAIM-1446, interpretive, ten) are
-  objected to by the reading the drivers lead produced (CLAIM-1966):
+  two sources of sycophancy ([CLAIM-1387](../claims.d/CLAIM-1387.md), empirical, thirteen) and
+  sycophancy as optimized feeling ([CLAIM-1446](../claims.d/CLAIM-1446.md), interpretive, ten) are
+  objected to by the reading the drivers lead produced ([CLAIM-1966](../claims.d/CLAIM-1966.md)):
   post-training stages with no rater in them also raise sycophancy. The
-  ladder to tampering (CLAIM-1438) is objected to by specification
-  gaming (CLAIM-1363), and the experiment that would tell them apart
-  (ARG-269) has not been run. An answer to CLAIM-1966 and that
+  ladder to tampering ([CLAIM-1438](../claims.d/CLAIM-1438.md)) is objected to by specification
+  gaming ([CLAIM-1363](../claims.d/CLAIM-1363.md)), and the experiment that would tell them apart
+  ([ARG-269](../arguments.d/ARG-269.md)) has not been run. An answer to [CLAIM-1966](../claims.d/CLAIM-1966.md) and that
   experiment would strengthen it.
 - **The search thread is interpretive, and one of its results is under a
-  demonstrated objection.** Shortcuts (CLAIM-1406, interpretive, 23),
-  search engine optimization (CLAIM-1381, sixteen) and adversarial and
-  causal Goodhart (CLAIM-1397, nine, its division of Goodhart's law from
+  demonstrated objection.** Shortcuts ([CLAIM-1406](../claims.d/CLAIM-1406.md), interpretive, 23),
+  search engine optimization ([CLAIM-1381](../claims.d/CLAIM-1381.md), sixteen) and adversarial and
+  causal Goodhart ([CLAIM-1397](../claims.d/CLAIM-1397.md), nine, its division of Goodhart's law from
   memory) are argued, not shown. That a stable ranking removes the
-  Goodhart effect (CLAIM-1410) is objected to by a demonstrated counter,
-  that a performatively stable ranking can keep it (CLAIM-1655). Reading
-  shortcut learning (LEAD-286) and Goodhart and Campbell (LEAD-311), and
-  an answer to CLAIM-1655, would strengthen it.
+  Goodhart effect ([CLAIM-1410](../claims.d/CLAIM-1410.md)) is objected to by a demonstrated counter,
+  that a performatively stable ranking can keep it ([CLAIM-1655](../claims.d/CLAIM-1655.md)). Reading
+  shortcut learning ([LEAD-286](../leads.d/LEAD-286.md)) and Goodhart and Campbell ([LEAD-311](../leads.d/LEAD-311.md)), and
+  an answer to [CLAIM-1655](../claims.d/CLAIM-1655.md), would strengthen it.
 - **Influence and co-created delusion rest on readings not done and on
-  constructed cases.** Influence under load (CLAIM-1358, interpretive,
+  constructed cases.** Influence under load ([CLAIM-1358](../claims.d/CLAIM-1358.md), interpretive,
   twelve) leans on dual-process accounts the record does not hold;
-  counterfeit needs (CLAIM-1382, fifteen) rest on the felt quality of
-  insight; nucleation by conversation (CLAIM-1391, five) applies the
+  counterfeit needs ([CLAIM-1382](../claims.d/CLAIM-1382.md), fifteen) rest on the felt quality of
+  insight; nucleation by conversation ([CLAIM-1391](../claims.d/CLAIM-1391.md), five) applies the
   record's account of memes, with the clinical reports unread. The
-  answer on a manipulated will (CLAIM-868) is drawn from a stipulated
-  pair (CASE-310, CASE-309). Reading the psychology of persuasion
-  (LEAD-309) and the clinical reports (LEAD-308), and the
-  manipulated-will lead (LEAD-038), would strengthen them.
+  answer on a manipulated will ([CLAIM-868](../claims.d/CLAIM-868.md)) is drawn from a stipulated
+  pair ([CASE-310](../cases.d/CASE-310.md), [CASE-309](../cases.d/CASE-309.md)). Reading the psychology of persuasion
+  ([LEAD-309](../leads.d/LEAD-309.md)) and the clinical reports ([LEAD-308](../leads.d/LEAD-308.md)), and the
+  manipulated-will lead ([LEAD-038](../leads.d/LEAD-038.md)), would strengthen them.
 - **The governing-metric and organizational claims are interpretive.**
-  Governing an organization through its evidence (CLAIM-404, nineteen)
-  is illustrated by a stipulated case (CASE-123); the two powers of a
-  metric (CLAIM-1334, sixteen) are grounded on one documented case,
-  Wells Fargo (CASE-151); manipulation creating an obligation
-  (CLAIM-703, ten) is ChatGPT's, from a paper registered and unread.
-  Reading the works on manipulation and outside governance (LEAD-074)
+  Governing an organization through its evidence ([CLAIM-404](../claims.d/CLAIM-404.md), nineteen)
+  is illustrated by a stipulated case ([CASE-123](../cases.d/CASE-123.md)); the two powers of a
+  metric ([CLAIM-1334](../claims.d/CLAIM-1334.md), sixteen) are grounded on one documented case,
+  Wells Fargo ([CASE-151](../cases.d/CASE-151.md)); manipulation creating an obligation
+  ([CLAIM-703](../claims.d/CLAIM-703.md), ten) is ChatGPT's, from a paper registered and unread.
+  Reading the works on manipulation and outside governance ([LEAD-074](../leads.d/LEAD-074.md))
   would test them.
 - **It leans on what the record does not yet hold.** Eleven Proposed
   entries have five or more entries resting on them: shortcuts
-  (CLAIM-1406, 23), recursive misalignment (TERM-261, seventeen), search
-  engine optimization (CLAIM-1381, sixteen), counterfeit needs
-  (CLAIM-1382, fifteen), the two sources of sycophancy (CLAIM-1387,
-  thirteen), influence under load (CLAIM-1358, twelve), sycophancy as
-  optimized feeling (CLAIM-1446, ten), adversarial and causal Goodhart
-  (CLAIM-1397, nine), the integrating claim (CLAIM-1393, seven),
-  apophany (CLAIM-1385, six) and nucleation by conversation (CLAIM-1391,
+  ([CLAIM-1406](../claims.d/CLAIM-1406.md), 23), recursive misalignment ([TERM-261](../terms.d/TERM-261.md), seventeen), search
+  engine optimization ([CLAIM-1381](../claims.d/CLAIM-1381.md), sixteen), counterfeit needs
+  ([CLAIM-1382](../claims.d/CLAIM-1382.md), fifteen), the two sources of sycophancy ([CLAIM-1387](../claims.d/CLAIM-1387.md),
+  thirteen), influence under load ([CLAIM-1358](../claims.d/CLAIM-1358.md), twelve), sycophancy as
+  optimized feeling ([CLAIM-1446](../claims.d/CLAIM-1446.md), ten), adversarial and causal Goodhart
+  ([CLAIM-1397](../claims.d/CLAIM-1397.md), nine), the integrating claim ([CLAIM-1393](../claims.d/CLAIM-1393.md), seven),
+  apophany ([CLAIM-1385](../claims.d/CLAIM-1385.md), six) and nucleation by conversation ([CLAIM-1391](../claims.d/CLAIM-1391.md),
   five). A status review would settle whether the record holds them, the
   integrating claim last, once the inside position is decided.
 
@@ -343,16 +343,16 @@ that.
 ## What would move it next
 
 - **Reading** (see "Where it is weak"). The leads would ground or defeat
-  the most relied-on claims: the insight research (LEAD-301), shortcut
-  learning (LEAD-286), Goodhart and Campbell (LEAD-311), the psychology
-  of persuasion (LEAD-309), and the clinical reports of
-  chatbot-associated delusion (LEAD-308). The last decides between the
+  the most relied-on claims: the insight research ([LEAD-301](../leads.d/LEAD-301.md)), shortcut
+  learning ([LEAD-286](../leads.d/LEAD-286.md)), Goodhart and Campbell ([LEAD-311](../leads.d/LEAD-311.md)), the psychology
+  of persuasion ([LEAD-309](../leads.d/LEAD-309.md)), and the clinical reports of
+  chatbot-associated delusion ([LEAD-308](../leads.d/LEAD-308.md)). The last decides between the
   three sources of content.
 - **A status review of the load-bearing entries** "Where it is weak"
   names, the integrating claim last.
 - **The discriminating experiment for sycophancy and tampering**
-  (ARG-269; see "Where it is weak"), and an answer to the objection the
-  drivers reading produced (CLAIM-1966); that reading is done (LEAD-288).
+  ([ARG-269](../arguments.d/ARG-269.md); see "Where it is weak"), and an answer to the objection the
+  drivers reading produced ([CLAIM-1966](../claims.d/CLAIM-1966.md)); that reading is done ([LEAD-288](../leads.d/LEAD-288.md)).
 - **A test of the integrating claim's defeater** in any thread (see
   "Where it is weak").
 - **The manipulated-will lead** ([LEAD-038](../leads.d/LEAD-038.md)), on the variant in which the

@@ -220,65 +220,65 @@ though their stored relations point that way.
 ## Where it is weak
 
 - **Its answers turn on a study designed and not run.** Both answers to
-  the root question (CLAIM-220, CLAIM-204) are interpretive, and what
+  the root question ([CLAIM-220](../claims.d/CLAIM-220.md), [CLAIM-204](../claims.d/CLAIM-204.md)) are interpretive, and what
   survives is said to be what receivers recover, while the comparative
-  clause of CLAIM-220 predicts the result of CASE-055, a stipulated
+  clause of [CLAIM-220](../claims.d/CLAIM-220.md) predicts the result of [CASE-055](../cases.d/CASE-055.md), a stipulated
   design. The audit's finding stands beside it: the rivals the record
-  holds predict what the central theses predict (CLAIM-233, CLAIM-501).
-  Running the discriminating study (LEAD-019), with what LEAD-146 says
+  holds predict what the central theses predict ([CLAIM-233](../claims.d/CLAIM-233.md), [CLAIM-501](../claims.d/CLAIM-501.md)).
+  Running the discriminating study ([LEAD-019](../leads.d/LEAD-019.md)), with what [LEAD-146](../leads.d/LEAD-146.md) says
   must be fixed before data, would decide the comparative part.
 - **The founding thesis rests on constructed cases and an observable no
   one has measured.** That keeping the proposition is not enough
-  (CLAIM-061, 11 entries resting on it) is interpretive, grounded on two
-  fictional cases (CASE-018, CASE-027) and one documented one (CASE-056).
-  It is under objection from an empirical finding (CLAIM-227): no
+  ([CLAIM-061](../claims.d/CLAIM-061.md), 11 entries resting on it) is interpretive, grounded on two
+  fictional cases ([CASE-018](../cases.d/CASE-018.md), [CASE-027](../cases.d/CASE-027.md)) and one documented one ([CASE-056](../cases.d/CASE-056.md)).
+  It is under objection from an empirical finding ([CLAIM-227](../claims.d/CLAIM-227.md)): no
   validated measure of footing or stance exists, and the one footing
   judgement made twice changed between passes. A measure of footing and
-  stance with reliability fixed in advance (LEAD-162) would answer it.
+  stance with reliability fixed in advance ([LEAD-162](../leads.d/LEAD-162.md)) would answer it.
 - **The decision account is held under demonstrated objections.** That
-  Blackwell's order bounds report fidelity (CLAIM-050, 9) is interpretive
-  and objected to by three demonstrated results (CLAIM-225, CLAIM-230,
-  CLAIM-218); CLAIM-218 also objects to graded fidelity (CLAIM-106, 17),
-  interpretive and grounded on one case (CASE-015). A receiver-restricted
-  order with results of its own (LEAD-100) would strengthen both.
+  Blackwell's order bounds report fidelity ([CLAIM-050](../claims.d/CLAIM-050.md), 9) is interpretive
+  and objected to by three demonstrated results ([CLAIM-225](../claims.d/CLAIM-225.md), [CLAIM-230](../claims.d/CLAIM-230.md),
+  [CLAIM-218](../claims.d/CLAIM-218.md)); [CLAIM-218](../claims.d/CLAIM-218.md) also objects to graded fidelity ([CLAIM-106](../claims.d/CLAIM-106.md), 17),
+  interpretive and grounded on one case ([CASE-015](../cases.d/CASE-015.md)). A receiver-restricted
+  order with results of its own ([LEAD-100](../leads.d/LEAD-100.md)) would strengthen both.
 - **The chain bound cannot fail as the record would test it.** The
-  sensitivity-weighted bound on drift (CLAIM-056, 11) is interpretive,
-  and a demonstrated objection (CLAIM-208) shows its constants cannot be
+  sensitivity-weighted bound on drift ([CLAIM-056](../claims.d/CLAIM-056.md), 11) is interpretive,
+  and a demonstrated objection ([CLAIM-208](../claims.d/CLAIM-208.md)) shows its constants cannot be
   estimated from serial-reproduction data in a metric fixed beforehand.
-  That stable endpoints can lie far from the ancestor (CLAIM-090, 15) is
+  That stable endpoints can lie far from the ancestor ([CLAIM-090](../claims.d/CLAIM-090.md), 15) is
   empirical, from the record's readings of transmission-chain studies.
-  Kernels estimated from several retellers per generation (LEAD-174), and
-  chains set against a prior measured beforehand (LEAD-187), would test
+  Kernels estimated from several retellers per generation ([LEAD-174](../leads.d/LEAD-174.md)), and
+  chains set against a prior measured beforehand ([LEAD-187](../leads.d/LEAD-187.md)), would test
   them.
 - **Its most relied-on claims are syntheses.** That unselected evidence,
-  not action, stops lock-in (CLAIM-342, 36) is the assistant's synthesis
+  not action, stops lock-in ([CLAIM-342](../claims.d/CLAIM-342.md), 36) is the assistant's synthesis
   of three held results, and that relata stand to relations as
-  realizations to specifications (CLAIM-477, 31) is the owner's analogy,
-  under objection from fundamental symmetries (CLAIM-1105) and possibility
-  facts (CLAIM-1037). Both are interpretive. A ruling on whether a
-  symmetry or a possibility fact realizes a constraint (LEAD-195) would
+  realizations to specifications ([CLAIM-477](../claims.d/CLAIM-477.md), 31) is the owner's analogy,
+  under objection from fundamental symmetries ([CLAIM-1105](../claims.d/CLAIM-1105.md)) and possibility
+  facts ([CLAIM-1037](../claims.d/CLAIM-1037.md)). Both are interpretive. A ruling on whether a
+  symmetry or a possibility fact realizes a constraint ([LEAD-195](../leads.d/LEAD-195.md)) would
   settle the second.
 - **The meme thread is one exchange's reading.** Memes as nucleation
-  sites (CLAIM-1218, 13), as characteristic values of perspectives
-  (CLAIM-1227, 11) and memetic fidelity as preserved relations (CLAIM-1285,
+  sites ([CLAIM-1218](../claims.d/CLAIM-1218.md), 13), as characteristic values of perspectives
+  ([CLAIM-1227](../claims.d/CLAIM-1227.md), 11) and memetic fidelity as preserved relations ([CLAIM-1285](../claims.d/CLAIM-1285.md),
   8) are interpretive, from one exchange with ChatGPT of 2026-11-24. A
-  nucleation study against a threshold-contagion baseline (LEAD-260), and
-  reading the published rivals (LEAD-264), would test it.
+  nucleation study against a threshold-contagion baseline ([LEAD-260](../leads.d/LEAD-260.md)), and
+  reading the published rivals ([LEAD-264](../leads.d/LEAD-264.md)), would test it.
 - **Insight and sycophancy rest on unread research.** The felt quality of
-  insight (CLAIM-1374, 18) is interpretive, and the insight research it
-  uses came from search results, unverified (LEAD-301). Sycophancy as the
-  optimization of raters' feelings (CLAIM-1446, 10) is objected to by an
-  empirical reading (CLAIM-1966): post-training stages with no rater in
+  insight ([CLAIM-1374](../claims.d/CLAIM-1374.md), 18) is interpretive, and the insight research it
+  uses came from search results, unverified ([LEAD-301](../leads.d/LEAD-301.md)). Sycophancy as the
+  optimization of raters' feelings ([CLAIM-1446](../claims.d/CLAIM-1446.md), 10) is objected to by an
+  empirical reading ([CLAIM-1966](../claims.d/CLAIM-1966.md)): post-training stages with no rater in
   them raise sycophancy too. The clinical reports the delusion thread
-  needs are unread (LEAD-308).
+  needs are unread ([LEAD-308](../leads.d/LEAD-308.md)).
 - **It leans on what the record does not yet hold.** Nine Proposed
-  members have five or more entries resting on them: CLAIM-1382 (15),
-  CLAIM-1446 (10), CLAIM-772 (9), CLAIM-1393 (7), CLAIM-1385 (6), the
-  core's CLAIM-142 and CLAIM-151 (six each), CLAIM-1391 (5) and CLAIM-649
+  members have five or more entries resting on them: [CLAIM-1382](../claims.d/CLAIM-1382.md) (15),
+  [CLAIM-1446](../claims.d/CLAIM-1446.md) (10), [CLAIM-772](../claims.d/CLAIM-772.md) (9), [CLAIM-1393](../claims.d/CLAIM-1393.md) (7), [CLAIM-1385](../claims.d/CLAIM-1385.md) (6), the
+  core's [CLAIM-142](../claims.d/CLAIM-142.md) and [CLAIM-151](../claims.d/CLAIM-151.md) (six each), [CLAIM-1391](../claims.d/CLAIM-1391.md) (5) and [CLAIM-649](../claims.d/CLAIM-649.md)
   (5). A status review would settle whether the record holds them; for
-  CLAIM-151 it needs an answer to the intention-based rival (CLAIM-221,
-  LEAD-046) and the criterion telling reframing from changing (CLAIM-004,
-  LEAD-060), and for CLAIM-142 an answer to CLAIM-206.
+  [CLAIM-151](../claims.d/CLAIM-151.md) it needs an answer to the intention-based rival ([CLAIM-221](../claims.d/CLAIM-221.md),
+  [LEAD-046](../leads.d/LEAD-046.md)) and the criterion telling reframing from changing ([CLAIM-004](../claims.d/CLAIM-004.md),
+  [LEAD-060](../leads.d/LEAD-060.md)), and for [CLAIM-142](../claims.d/CLAIM-142.md) an answer to [CLAIM-206](../claims.d/CLAIM-206.md).
 
 ## What is open
 

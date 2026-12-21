@@ -128,47 +128,47 @@ that set the line aside.
 ## Where it is weak
 
 - **Its answer to whose a will is stands set aside on an unanswered
-  objection.** The ownership claim (CLAIM-016) is interpretive and was set
+  objection.** The ownership claim ([CLAIM-016](../claims.d/CLAIM-016.md)) is interpretive and was set
   aside because a skilled manipulator could engineer every one of its
   conditions; no historical condition is yet shown to escape that
-  objection (THEORY-040), and its general form is open (QUESTION-071). An
+  objection ([THEORY-040](../theory.d/THEORY-040.md)), and its general form is open ([QUESTION-071](../questions.d/QUESTION-071.md)). An
   answer to manipulation, a condition of integration or answerability a
   manipulator cannot install, would strengthen it. No entry yet asks
   whether the condition the delegation case relies on, who authorized the
   arrangement, is open to the same objection.
 - **The candidate content for "integrated" has no mark the objection
   leaves standing.** Non-domination as a constituent of authenticity
-  (CLAIM-362) is the owner's, interpretive, and nothing rests on it. The
-  objection the record holds (CLAIM-364) says supervisory cost cannot
+  ([CLAIM-362](../claims.d/CLAIM-362.md)) is the owner's, interpretive, and nothing rests on it. The
+  objection the record holds ([CLAIM-364](../claims.d/CLAIM-364.md)) says supervisory cost cannot
   certify it, and leaves only intervention, dissent or history to tell
   the silenced from the negotiating; integration has no measure apart
   from avowal, and the one reading toward one is a single study
-  (THEORY-074). A measure of integration that does not rely on
+  ([THEORY-074](../theory.d/THEORY-074.md)). A measure of integration that does not rely on
   self-report, predicts what avowal does not and survives a
-  multitrait-multimethod design (QUESTION-057), and the study that brings
-  differently governed organizations to matched performance (LEAD-332),
+  multitrait-multimethod design ([QUESTION-057](../questions.d/QUESTION-057.md)), and the study that brings
+  differently governed organizations to matched performance ([LEAD-332](../leads.d/LEAD-332.md)),
   would strengthen it.
 - **The argument from cost is undercut and not ruled on.** Reading low
-  supervisory cost as non-domination (ARG-030) rests on an interpretive
-  claim of the owner's (CLAIM-358) and is undercut by CLAIM-364. A
+  supervisory cost as non-domination ([ARG-030](../arguments.d/ARG-030.md)) rests on an interpretive
+  claim of the owner's ([CLAIM-358](../claims.d/CLAIM-358.md)) and is undercut by [CLAIM-364](../claims.d/CLAIM-364.md). A
   narrower wording of the objection, that the two kinds of process "can
   coordinate" alike and "need not part except" under intervention or in
   history, is drafted and held back, since promoting it would decide the
   argument on a line that is set aside. The owner's decision on
   reopening would let a review take it up.
-- **Its two cases are fictional.** The quiet alarms (CASE-129) and the
-  password given to a friend (CASE-128) are thought experiments from one
+- **Its two cases are fictional.** The quiet alarms ([CASE-129](../cases.d/CASE-129.md)) and the
+  password given to a friend ([CASE-128](../cases.d/CASE-128.md)) are thought experiments from one
   dialogue. Documented cases on each side, quiet that hid domination and
   consented override that was not domination, would strengthen what they
   fix.
 - **What ownership would ground leans on entries mapped elsewhere.** That
-  blame and accountability are not the same (CLAIM-742) is interpretive,
+  blame and accountability are not the same ([CLAIM-742](../claims.d/CLAIM-742.md)) is interpretive,
   from an exchange on another subject, and uses the remedial sense of
-  responsibility (TERM-127), whose list of senses has readings that
+  responsibility ([TERM-127](../terms.d/TERM-127.md)), whose list of senses has readings that
   question it and none answered. Concordance, set aside as
   underspecified, has a rival definition relative to declared parties and
-  horizons (TERM-122) that waits on the owner. Settling TERM-127's senses,
-  and the owner's call on TERM-122, would strengthen these.
+  horizons ([TERM-122](../terms.d/TERM-122.md)) that waits on the owner. Settling [TERM-127](../terms.d/TERM-127.md)'s senses,
+  and the owner's call on [TERM-122](../terms.d/TERM-122.md), would strengthen these.
 
 ## What is open
 

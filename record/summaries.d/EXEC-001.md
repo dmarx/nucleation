@@ -105,53 +105,53 @@ Three further parts hang off this chain without feeding it:
 ## Where it is weak
 
 - **Its root is argued, and one objection to it stands.** That affect can
-  be a functional property of an organized system (CLAIM-039), which
+  be a functional property of an organized system ([CLAIM-039](../claims.d/CLAIM-039.md)), which
   everything else in the line assumes, is interpretive, with 34 entries
   resting on it through the chain. Veit's identity of hedonic valence
-  with a felt state (THEORY-101) is answered for action readiness from
+  with a felt state ([THEORY-101](../theory.d/THEORY-101.md)) is answered for action readiness from
   his own text, not for hedonic valence, and the thesis itself is argued
   in a work the record has not read. An organizational account of being
-  felt (QUESTION-560) would answer it; reading Veit first-hand on whether
-  action readiness can be had without hedonic valence (LEAD-148) would
+  felt ([QUESTION-560](../questions.d/QUESTION-560.md)) would answer it; reading Veit first-hand on whether
+  action readiness can be had without hedonic valence ([LEAD-148](../leads.d/LEAD-148.md)) would
   narrow it.
 - **The valence account it argues from most is not yet held.**
-  Goal-conduciveness valence (TERM-076, 50 resting on it through the
-  chain), appraisal as negotiation among perspectives (CLAIM-440, 28) and
-  wanting and liking as perspective-relative (CLAIM-437, 21) are
-  load-bearing and Proposed, and the level account (CLAIM-1471, 9) rests
-  on them. Two objections are unanswered: the flow case (CLAIM-441),
-  whose exits need in-episode reports (LEAD-054), and the intensity
-  clause (CLAIM-468), pressed by Carver's satisficing reading (CLAIM-505).
-  The owner's correction (CLAIM-1411) is written into both. Answers to the
+  Goal-conduciveness valence ([TERM-076](../terms.d/TERM-076.md), 50 resting on it through the
+  chain), appraisal as negotiation among perspectives ([CLAIM-440](../claims.d/CLAIM-440.md), 28) and
+  wanting and liking as perspective-relative ([CLAIM-437](../claims.d/CLAIM-437.md), 21) are
+  load-bearing and Proposed, and the level account ([CLAIM-1471](../claims.d/CLAIM-1471.md), 9) rests
+  on them. Two objections are unanswered: the flow case ([CLAIM-441](../claims.d/CLAIM-441.md)),
+  whose exits need in-episode reports ([LEAD-054](../leads.d/LEAD-054.md)), and the intensity
+  clause ([CLAIM-468](../claims.d/CLAIM-468.md)), pressed by Carver's satisficing reading ([CLAIM-505](../claims.d/CLAIM-505.md)).
+  The owner's correction ([CLAIM-1411](../claims.d/CLAIM-1411.md)) is written into both. Answers to the
   two, and then a status review, would settle them.
 - **Two objections to it are held.** An acyclic record can be the
   artifact of a legibility regime that selects which contests are
-  recorded (CLAIM-448), and the potential tracks wanting, not liking
-  (CLAIM-438), both objecting to CLAIM-440. The agenda model in which a
+  recorded ([CLAIM-448](../claims.d/CLAIM-448.md)), and the potential tracks wanting, not liking
+  ([CLAIM-438](../claims.d/CLAIM-438.md)), both objecting to [CLAIM-440](../claims.d/CLAIM-440.md). The agenda model in which a
   chair or a legibility regime controls which contests enter the record
-  (LEAD-123) would show what the first costs the account.
+  ([LEAD-123](../leads.d/LEAD-123.md)) would show what the first costs the account.
 - **The wanting–liking evidence comes through its authors' reviews.** The
-  held empirical claim the valence account turns on (CLAIM-438) is grounded on
-  two reviews by the theory's own authors (THEORY-893, THEORY-895), the
+  held empirical claim the valence account turns on ([CLAIM-438](../claims.d/CLAIM-438.md)) is grounded on
+  two reviews by the theory's own authors ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), the
   second of which calls the evidence weak for behavioural addictions, and
-  on one model of valence (LIT-1468). A primary dissociation study and an
-  outside replication (LEAD-336) would strengthen it, and with it the
+  on one model of valence ([LIT-1468](../literature.d/LIT-1468.md)). A primary dissociation study and an
+  outside replication ([LEAD-336](../leads.d/LEAD-336.md)) would strengthen it, and with it the
   addiction part that builds on it.
 - **Action readiness and anxiety are readings.** Action readiness as
-  subthreshold potentiation (CLAIM-1386, 21) is the owner's reading of
-  Frijda, and governance-maintained anxiety (CLAIM-446, 15) a candidate
+  subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md), 21) is the owner's reading of
+  Frijda, and governance-maintained anxiety ([CLAIM-446](../claims.d/CLAIM-446.md), 15) a candidate
   account of avoidance; both are interpretive. Running the self-protecting
-  sentry in full, with hidden state and evidence restriction (LEAD-076),
+  sentry in full, with hidden state and evidence restriction ([LEAD-076](../leads.d/LEAD-076.md)),
   would test the second.
 - **Curation and addiction are the newest parts, from two exchanges.**
-  Curation as resharing (CLAIM-1512, 11) and the feed as an affective
-  environment (CLAIM-1518, 12) are load-bearing and Proposed, and they
+  Curation as resharing ([CLAIM-1512](../claims.d/CLAIM-1512.md), 11) and the feed as an affective
+  environment ([CLAIM-1518](../claims.d/CLAIM-1518.md), 12) are load-bearing and Proposed, and they
   stand against each other on what the owner meant by "the affect of this
   network". Addiction as a regime that reproduces its precedence
-  (CLAIM-1566) rests on the same two reviews. The owner's reading of that
-  turn, the minimal feed model (LEAD-325), and the hyper-palatability
-  studies (LEAD-322) would strengthen them.
-- **What affect is, as a kind, is open** (QUESTION-544): five candidate
+  ([CLAIM-1566](../claims.d/CLAIM-1566.md)) rests on the same two reviews. The owner's reading of that
+  turn, the minimal feed model ([LEAD-325](../leads.d/LEAD-325.md)), and the hyper-palatability
+  studies ([LEAD-322](../leads.d/LEAD-322.md)) would strengthen them.
+- **What affect is, as a kind, is open** ([QUESTION-544](../questions.d/QUESTION-544.md)): five candidate
   answers, none chosen. The chain is written to hold on any answer, but
   the line cannot say it has answered its question until one is.
 

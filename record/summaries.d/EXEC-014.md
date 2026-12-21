@@ -185,65 +185,65 @@ branch.
 ## Where it is weak
 
 - **Its most relied-on claim is argued, not shown.** The narrow optimizer
-  that values weakening the constraints on it (CLAIM-1287, interpretive,
+  that values weakening the constraints on it ([CLAIM-1287](../claims.d/CLAIM-1287.md), interpretive,
   twenty-five entries resting on it) is a model's reading of Doctorow's
-  constraints (THEORY-470), which are argued from examples chosen after
-  the fact. Its conditional core is demonstrated apart (CLAIM-1598), but no
-  relation makes CLAIM-1287 rest on it. The pathology built on it
-  (CLAIM-1443, interpretive, thirteen) has six failure cases that
-  illustrate it and cannot ground it (ARG-265). Resting CLAIM-1287 on
-  CLAIM-1598, and comparing regimes that eroded their evaluators with
-  matched ones that did not (LEAD-306), would strengthen it.
+  constraints ([THEORY-470](../theory.d/THEORY-470.md)), which are argued from examples chosen after
+  the fact. Its conditional core is demonstrated apart ([CLAIM-1598](../claims.d/CLAIM-1598.md)), but no
+  relation makes [CLAIM-1287](../claims.d/CLAIM-1287.md) rest on it. The pathology built on it
+  ([CLAIM-1443](../claims.d/CLAIM-1443.md), interpretive, thirteen) has six failure cases that
+  illustrate it and cannot ground it ([ARG-265](../arguments.d/ARG-265.md)). Resting [CLAIM-1287](../claims.d/CLAIM-1287.md) on
+  [CLAIM-1598](../claims.d/CLAIM-1598.md), and comparing regimes that eroded their evaluators with
+  matched ones that did not ([LEAD-306](../leads.d/LEAD-306.md)), would strengthen it.
 - **Its central claim is argued from a fictional pair.** Control of the
-  terms, not the size of a dependence (CLAIM-690, interpretive, eight), is
-  grounded on one fictional contrast in a toy bargaining model (CASE-264,
-  ARG-110), and the three-condition test (CLAIM-682) is interpretive. The
-  demonstrated lowering of terms (CLAIM-1237) is derived in the same
+  terms, not the size of a dependence ([CLAIM-690](../claims.d/CLAIM-690.md), interpretive, eight), is
+  grounded on one fictional contrast in a toy bargaining model ([CASE-264](../cases.d/CASE-264.md),
+  [ARG-110](../arguments.d/ARG-110.md)), and the three-condition test ([CLAIM-682](../claims.d/CLAIM-682.md)) is interpretive. The
+  demonstrated lowering of terms ([CLAIM-1237](../claims.d/CLAIM-1237.md)) is derived in the same
   model. A documented comparison, two theatres with similar art and
-  different labour (LEAD-153), or matched systems probed for implicit
-  contracts (LEAD-262), would strengthen it.
+  different labour ([LEAD-153](../leads.d/LEAD-153.md)), or matched systems probed for implicit
+  contracts ([LEAD-262](../leads.d/LEAD-262.md)), would strengthen it.
 - **The controllers' side rests on an assumed premise.** That an
-  arrangement can erode the capacity to govern it (CLAIM-673,
+  arrangement can erode the capacity to govern it ([CLAIM-673](../claims.d/CLAIM-673.md),
   interpretive, seventeen) assumes that governing capacities decay under
-  substitutive supply as CLAIM-605's do. The two powers of a governing
-  metric (CLAIM-1334, sixteen) and authority over a decision that is not
-  authority over its challenge (CLAIM-727, fourteen) are interpretive, in
-  a model's wording; the first has one documented case (CASE-151).
+  substitutive supply as [CLAIM-605](../claims.d/CLAIM-605.md)'s do. The two powers of a governing
+  metric ([CLAIM-1334](../claims.d/CLAIM-1334.md), sixteen) and authority over a decision that is not
+  authority over its challenge ([CLAIM-727](../claims.d/CLAIM-727.md), fourteen) are interpretive, in
+  a model's wording; the first has one documented case ([CASE-151](../cases.d/CASE-151.md)).
   Measuring competence and governance alternatives before and after
-  assistance (LEAD-410) would test the premise.
+  assistance ([LEAD-410](../leads.d/LEAD-410.md)) would test the premise.
 - **The commitment route rests on one exchange.** A genuine obligation
-  wrongfully created (CLAIM-703, interpretive, ten) and moral commitment as
-  an exploitable resource (CLAIM-713, seven) are a model's wording from the
+  wrongfully created ([CLAIM-703](../claims.d/CLAIM-703.md), interpretive, ten) and moral commitment as
+  an exploitable resource ([CLAIM-713](../claims.d/CLAIM-713.md), seven) are a model's wording from the
   Depp–Heard exchange, the first attributed to a work registered unread.
-  Reading the works on exploited commitment (LEAD-133) would strengthen
+  Reading the works on exploited commitment ([LEAD-133](../leads.d/LEAD-133.md)) would strengthen
   it.
 - **It leans on what the record does not yet hold.** Six Proposed entries
-  have five or more entries resting on them: domination (TERM-124,
-  twenty-six), recursive misalignment (TERM-261, seventeen), influence that
-  depends on the target's load (CLAIM-1358, twelve), paperclip maximizing
-  already here (CLAIM-1398, ten), the bounded evaluator (CLAIM-1393, seven)
-  and the creator's standing over advertisers (CLAIM-1894, five). TERM-124
-  waits on CLAIM-730 naming the holder of a slow rule. A status review
+  have five or more entries resting on them: domination ([TERM-124](../terms.d/TERM-124.md),
+  twenty-six), recursive misalignment ([TERM-261](../terms.d/TERM-261.md), seventeen), influence that
+  depends on the target's load ([CLAIM-1358](../claims.d/CLAIM-1358.md), twelve), paperclip maximizing
+  already here ([CLAIM-1398](../claims.d/CLAIM-1398.md), ten), the bounded evaluator ([CLAIM-1393](../claims.d/CLAIM-1393.md), seven)
+  and the creator's standing over advertisers ([CLAIM-1894](../claims.d/CLAIM-1894.md), five). [TERM-124](../terms.d/TERM-124.md)
+  waits on [CLAIM-730](../claims.d/CLAIM-730.md) naming the holder of a slow rule. A status review
   would settle whether the record holds them.
 - **Objections stand against held claims.** Reliance stabilizing a norm
-  (CLAIM-1284, interpretive, six) is objected to by the empirical
-  CLAIM-1245, whose case (CASE-422) is recalled, not checked against
-  sources; bare arrangements adding no constituent duties (CLAIM-960) by
-  thick membership (CLAIM-959); rising accountability (CLAIM-687) by
-  influence that grounds no duty (CLAIM-749); and CLAIM-1398 by the rival
-  that some alignment risks are distinctively artificial (CLAIM-1635),
-  which no entry answers (QUESTION-568). Reading the historiography
-  (LEAD-277) and associative obligation (LEAD-259), and a reply to the
+  ([CLAIM-1284](../claims.d/CLAIM-1284.md), interpretive, six) is objected to by the empirical
+  [CLAIM-1245](../claims.d/CLAIM-1245.md), whose case ([CASE-422](../cases.d/CASE-422.md)) is recalled, not checked against
+  sources; bare arrangements adding no constituent duties ([CLAIM-960](../claims.d/CLAIM-960.md)) by
+  thick membership ([CLAIM-959](../claims.d/CLAIM-959.md)); rising accountability ([CLAIM-687](../claims.d/CLAIM-687.md)) by
+  influence that grounds no duty ([CLAIM-749](../claims.d/CLAIM-749.md)); and [CLAIM-1398](../claims.d/CLAIM-1398.md) by the rival
+  that some alignment risks are distinctively artificial ([CLAIM-1635](../claims.d/CLAIM-1635.md)),
+  which no entry answers ([QUESTION-568](../questions.d/QUESTION-568.md)). Reading the historiography
+  ([LEAD-277](../leads.d/LEAD-277.md)) and associative obligation ([LEAD-259](../leads.d/LEAD-259.md)), and a reply to the
   rival, would strengthen them.
 - **Its empirical claims have little evidence.** Self-revision beating
-  monitoring when standards fail (CLAIM-685) is empirical with nothing on
+  monitoring when standards fail ([CLAIM-685](../claims.d/CLAIM-685.md)) is empirical with nothing on
   the record grounding it; the matched comparison of institutions
-  (LEAD-129) would test it. Norms outlasting their justification
-  (CLAIM-1245) rests on that one recalled case.
+  ([LEAD-129](../leads.d/LEAD-129.md)) would test it. Norms outlasting their justification
+  ([CLAIM-1245](../claims.d/CLAIM-1245.md)) rests on that one recalled case.
 - **Exploitation has no standard.** The record tells dependence from
-  domination, not either from exploitation (QUESTION-468, QUESTION-463),
-  and every verdict of exploitation (TERM-123) needs a declared standard
-  the record does not supply. Reading the work on exploitation (LEAD-477)
+  domination, not either from exploitation ([QUESTION-468](../questions.d/QUESTION-468.md), [QUESTION-463](../questions.d/QUESTION-463.md)),
+  and every verdict of exploitation ([TERM-123](../terms.d/TERM-123.md)) needs a declared standard
+  the record does not supply. Reading the work on exploitation ([LEAD-477](../leads.d/LEAD-477.md))
   would offer one.
 
 ## What is open
@@ -274,7 +274,7 @@ branch.
   entries, the comparisons of theatres and of optimization regimes, the
   readings on exploited commitment, associative obligation and race-based
   power, and answers to the objections; and the owner's choice between
-  CLAIM-876 and CLAIM-877.
+  [CLAIM-876](../claims.d/CLAIM-876.md) and [CLAIM-877](../claims.d/CLAIM-877.md).
 - **Reading.** Bidirectional violence ([LEAD-150](../leads.d/LEAD-150.md)).
 - **Models.** Put a claimant's runway and a capacity learned by doing in
   one model ([LEAD-241](../leads.d/LEAD-241.md)), and price the provider's side of a decaying

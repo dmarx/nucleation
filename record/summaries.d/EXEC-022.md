@@ -145,52 +145,52 @@ disconnected and only cheapens it where it is connected ([CLAIM-922](../claims.d
 
 - **Its most relied-on readings beyond budgets are interpretive.** The
   readings of cognitive load theory, intrinsic load as a least-peak
-  threshold (CLAIM-1360, twenty entries resting on it through the chain)
-  and germane load as stored work (CLAIM-1450, seventeen), carry the
-  demonstrated root (CLAIM-571) to cognition by argument, and the second
+  threshold ([CLAIM-1360](../claims.d/CLAIM-1360.md), twenty entries resting on it through the chain)
+  and germane load as stored work ([CLAIM-1450](../claims.d/CLAIM-1450.md), seventeen), carry the
+  demonstrated root ([CLAIM-571](../claims.d/CLAIM-571.md)) to cognition by argument, and the second
   takes the expertise reversal literature from the assistant's memory,
-  unregistered. Overconsolidation (CLAIM-758, ten) is interpretive too.
-  The experiment CLAIM-1360's defeater names, a task reordered to lower
+  unregistered. Overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md), ten) is interpretive too.
+  The experiment [CLAIM-1360](../claims.d/CLAIM-1360.md)'s defeater names, a task reordered to lower
   its peak with its total work fixed, would test the first.
 - **The funding loop is demonstrated only in models with invented
-  rates.** The budget results (CLAIM-878, CLAIM-921) are demonstrated
-  within simulations (CASE-315, CASE-343) whose rates are the
+  rates.** The budget results ([CLAIM-878](../claims.d/CLAIM-878.md), [CLAIM-921](../claims.d/CLAIM-921.md)) are demonstrated
+  within simulations ([CASE-315](../cases.d/CASE-315.md), [CASE-343](../cases.d/CASE-343.md)) whose rates are the
   assistant's invention, and no organizational history shows the loop
-  (QUESTION-386). That rarer capabilities are lost sooner (CLAIM-1259) is
+  ([QUESTION-386](../questions.d/QUESTION-386.md)). That rarer capabilities are lost sooner ([CLAIM-1259](../claims.d/CLAIM-1259.md)) is
   interpretive: observed at one horizon and five rarities, with only a
   lower bound derived. A derivation of the ordering or a sweep of
-  CASE-343's model, and the organizational-history route LEAD-036 left
+  [CASE-343](../cases.d/CASE-343.md)'s model, and the organizational-history route [LEAD-036](../leads.d/LEAD-036.md) left
   undone, would strengthen it.
 - **Nothing yet identifies readiness.** Records kept of each capacity
-  bound it (CLAIM-632), but no observation tells a warranted reserve from
-  waste (QUESTION-395). A model of the query-induced trap against
-  independent stress tests (LEAD-218), and populations matched on
-  present outcomes under a common disturbance (LEAD-283), would give the
+  bound it ([CLAIM-632](../claims.d/CLAIM-632.md)), but no observation tells a warranted reserve from
+  waste ([QUESTION-395](../questions.d/QUESTION-395.md)). A model of the query-induced trap against
+  independent stress tests ([LEAD-218](../leads.d/LEAD-218.md)), and populations matched on
+  present outcomes under a common disturbance ([LEAD-283](../leads.d/LEAD-283.md)), would give the
   line its first identifying evidence.
 - **The account of failed transitions is interpretive and may be
-  incomplete.** The four obstructions (CLAIM-568), the failures of
-  compatibility and regeneration around them (CLAIM-556) and slack
-  counting only at the bottleneck (CLAIM-579) are argued from the root,
+  incomplete.** The four obstructions ([CLAIM-568](../claims.d/CLAIM-568.md)), the failures of
+  compatibility and regeneration around them ([CLAIM-556](../claims.d/CLAIM-556.md)) and slack
+  counting only at the bottleneck ([CLAIM-579](../claims.d/CLAIM-579.md)) are argued from the root,
   not derived from it, and whether a failure of information is a fifth
-  is open (QUESTION-404). A derivation, or a set of cases each failure
+  is open ([QUESTION-404](../questions.d/QUESTION-404.md)). A derivation, or a set of cases each failure
   sorts into, would strengthen it.
 - **The skill-decay premise rests on one meta-analysis.** That practice
-  keeps rare skills (CLAIM-558) takes its decay rates from one source
-  (THEORY-1424), which no independent study has yet checked
-  (QUESTION-433). Reading for that check (LEAD-124) would settle it.
+  keeps rare skills ([CLAIM-558](../claims.d/CLAIM-558.md)) takes its decay rates from one source
+  ([THEORY-1424](../theory.d/THEORY-1424.md)), which no independent study has yet checked
+  ([QUESTION-433](../questions.d/QUESTION-433.md)). Reading for that check ([LEAD-124](../leads.d/LEAD-124.md)) would settle it.
 - **The mechanism's reach beyond the spine is interpretive.** Quiet
-  compensation read as adequacy (CLAIM-700), reactive work consuming the
-  capacity to transform (CLAIM-1288), over-reliable providers (CLAIM-1256),
-  the fallback that lets a party refuse (CLAIM-1221), the routine-query
-  trap (CLAIM-1054, CLAIM-1003), and persisted perspectives as nucleation
-  sites (CLAIM-1004, six) with maintained nuclei (CLAIM-1148, five) carry
+  compensation read as adequacy ([CLAIM-700](../claims.d/CLAIM-700.md)), reactive work consuming the
+  capacity to transform ([CLAIM-1288](../claims.d/CLAIM-1288.md)), over-reliable providers ([CLAIM-1256](../claims.d/CLAIM-1256.md)),
+  the fallback that lets a party refuse ([CLAIM-1221](../claims.d/CLAIM-1221.md)), the routine-query
+  trap ([CLAIM-1054](../claims.d/CLAIM-1054.md), [CLAIM-1003](../claims.d/CLAIM-1003.md)), and persisted perspectives as nucleation
+  sites ([CLAIM-1004](../claims.d/CLAIM-1004.md), six) with maintained nuclei ([CLAIM-1148](../claims.d/CLAIM-1148.md), five) carry
   the budget results to other settings by argument alone. A documented
   case in any one of them would test the transfer.
 - **It leans on one entry the record does not yet hold.** Developmental
-  preconditioning (TERM-242) has five entries resting on it; a status
+  preconditioning ([TERM-242](../terms.d/TERM-242.md)) has five entries resting on it; a status
   review would settle whether the record holds it.
 - **A lead carried out waits on a ruling:** the simulator's redesign arm
-  (LEAD-226), run as CASE-412 and CASE-397.
+  ([LEAD-226](../leads.d/LEAD-226.md)), run as [CASE-412](../cases.d/CASE-412.md) and [CASE-397](../cases.d/CASE-397.md).
 
 ## What is open
 

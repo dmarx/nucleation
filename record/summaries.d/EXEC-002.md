@@ -163,60 +163,60 @@ terms.
 ## Where it is weak
 
 - **Inquiry as specification, its most relied-on claim, is argued, not
-  shown.** That inquiry is a form of specification (CLAIM-470), the
+  shown.** That inquiry is a form of specification ([CLAIM-470](../claims.d/CLAIM-470.md)), the
   owner's, has 103 entries resting on it through the chain, and that
-  specifying is a resource-bounded realization (CLAIM-475), which extends
+  specifying is a resource-bounded realization ([CLAIM-475](../claims.d/CLAIM-475.md)), which extends
   it, has 82; both are interpretive. The demonstrated results on asking
-  and answering (CLAIM-1157, CLAIM-1190, CLAIM-1025) rest on the analogy
+  and answering ([CLAIM-1157](../claims.d/CLAIM-1157.md), [CLAIM-1190](../claims.d/CLAIM-1190.md), [CLAIM-1025](../claims.d/CLAIM-1025.md)) rest on the analogy
   and price budgets within it; they do not establish it. A formal statement of the analogy
   from which those results follow would strengthen the line where most
   rests.
 - **The intelligence thesis is interpretive on a demonstrated premise,
-  with its rival unchosen.** The owner's thesis (CLAIM-1580, 23) rests on
-  a demonstrated result (CLAIM-1575) but is itself interpretive. The
+  with its rival unchosen.** The owner's thesis ([CLAIM-1580](../claims.d/CLAIM-1580.md), 23) rests on
+  a demonstrated result ([CLAIM-1575](../claims.d/CLAIM-1575.md)) but is itself interpretive. The
   rival reading, that intelligence varies inversely with how far an
-  inquiry's direction can be foreseen (CLAIM-1577), is not withdrawn, and
-  what "low error" measures (CLAIM-1579) and whether intelligence is an
-  inquirer's on a trajectory (CLAIM-1578) are not settled. The owner's
+  inquiry's direction can be foreseen ([CLAIM-1577](../claims.d/CLAIM-1577.md)), is not withdrawn, and
+  what "low error" measures ([CLAIM-1579](../claims.d/CLAIM-1579.md)) and whether intelligence is an
+  inquirer's on a trajectory ([CLAIM-1578](../claims.d/CLAIM-1578.md)) are not settled. The owner's
   choice between the readings, the arguments that future knowledge cannot
-  be predicted (LEAD-335), and stating or denying that the distribution of
-  questions is the joint inquiry frontier's (TERM-160) would strengthen it.
+  be predicted ([LEAD-335](../leads.d/LEAD-335.md)), and stating or denying that the distribution of
+  questions is the joint inquiry frontier's ([TERM-160](../terms.d/TERM-160.md)) would strengthen it.
 - **The bounded-cognition thread rests on recollection.** Intrinsic load
-  as a least-peak threshold (CLAIM-1360, 20) and germane load as stored
-  inquiry (CLAIM-1450, 17) are interpretive and were filed from the
+  as a least-peak threshold ([CLAIM-1360](../claims.d/CLAIM-1360.md), 20) and germane load as stored
+  inquiry ([CLAIM-1450](../claims.d/CLAIM-1450.md), 17) are interpretive and were filed from the
   record's recollection of cognitive load theory, not a reading of it.
-  The one study read beside them (THEORY-2316) is one benchmark of
-  synthetic tasks on open models. Reading the theory itself (LEAD-297)
+  The one study read beside them ([THEORY-2316](../theory.d/THEORY-2316.md)) is one benchmark of
+  synthetic tasks on open models. Reading the theory itself ([LEAD-297](../leads.d/LEAD-297.md))
   would test the thread.
 - **It leans on what the record does not yet hold.** Five Proposed
   members have five or more entries resting on them through the chain,
   four of them in that thread: extraneous load as a context's cost in
-  attention (CLAIM-1408, 17), cognitive load as legibility to a bounded
-  observer (CLAIM-1424, 16), influence that depends on the target's load
-  (CLAIM-1358, 12) and who pays the load of legibility (CLAIM-1405, 5);
-  and developmental preconditioning (TERM-242, 5). A status review would
+  attention ([CLAIM-1408](../claims.d/CLAIM-1408.md), 17), cognitive load as legibility to a bounded
+  observer ([CLAIM-1424](../claims.d/CLAIM-1424.md), 16), influence that depends on the target's load
+  ([CLAIM-1358](../claims.d/CLAIM-1358.md), 12) and who pays the load of legibility ([CLAIM-1405](../claims.d/CLAIM-1405.md), 5);
+  and developmental preconditioning ([TERM-242](../terms.d/TERM-242.md), 5). A status review would
   settle whether the record holds them, and the claim filed for this
-  summary (CLAIM-1592) with them.
+  summary ([CLAIM-1592](../claims.d/CLAIM-1592.md)) with them.
 - **What the parts share is stated by one claim, filed for this summary.**
   That the formal results index achievements by a budget's form
-  (CLAIM-1592) is interpretive and is the only entry that joins them; no
-  entry ties self-formation (TERM-099) or the definition of learning
-  (TERM-131) to inquiry as specification, and the parts on transmission
-  (CLAIM-081) and on a collective's correction (CLAIM-349, CLAIM-523) are
-  interpretive and not budget results. A review of CLAIM-1592, and an
+  ([CLAIM-1592](../claims.d/CLAIM-1592.md)) is interpretive and is the only entry that joins them; no
+  entry ties self-formation ([TERM-099](../terms.d/TERM-099.md)) or the definition of learning
+  ([TERM-131](../terms.d/TERM-131.md)) to inquiry as specification, and the parts on transmission
+  ([CLAIM-081](../claims.d/CLAIM-081.md)) and on a collective's correction ([CLAIM-349](../claims.d/CLAIM-349.md), [CLAIM-523](../claims.d/CLAIM-523.md)) are
+  interpretive and not budget results. A review of [CLAIM-1592](../claims.d/CLAIM-1592.md), and an
   entry relating learning to inquiry, would strengthen the account as one.
 - **Its kinds and its one empirical claim rest on thin grounds.** That
   predictive success not passing through a category's own use warrants a
-  kind (CLAIM-402) is interpretive, grounded on a stipulated case
-  (CASE-103). The line's only held empirical claim, that refining a
-  category exposes misfits (CLAIM-794), is scoped to the record's own
-  grammar and grounded on a reading through a stand-in (THEORY-2096). The
-  recode of the decision census (CASE-300) and coding the owner's
-  corrections in one exchange (LEAD-255) would test it.
+  kind ([CLAIM-402](../claims.d/CLAIM-402.md)) is interpretive, grounded on a stipulated case
+  ([CASE-103](../cases.d/CASE-103.md)). The line's only held empirical claim, that refining a
+  category exposes misfits ([CLAIM-794](../claims.d/CLAIM-794.md)), is scoped to the record's own
+  grammar and grounded on a reading through a stand-in ([THEORY-2096](../theory.d/THEORY-2096.md)). The
+  recode of the decision census ([CASE-300](../cases.d/CASE-300.md)) and coding the owner's
+  corrections in one exchange ([LEAD-255](../leads.d/LEAD-255.md)) would test it.
 - **Production and consumption meet an objection the record holds.** That
-  they may be relatives of asking and answering (CLAIM-1520) is objected
+  they may be relatives of asking and answering ([CLAIM-1520](../claims.d/CLAIM-1520.md)) is objected
   to by the claim that these relations compose rather than reduce
-  (CLAIM-1529), and QUESTION-555 is open. An answer to CLAIM-1529 would
+  ([CLAIM-1529](../claims.d/CLAIM-1529.md)), and [QUESTION-555](../questions.d/QUESTION-555.md) is open. An answer to [CLAIM-1529](../claims.d/CLAIM-1529.md) would
   settle how far the extension reaches.
 
 ## What is open

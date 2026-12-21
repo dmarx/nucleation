@@ -233,67 +233,67 @@ crossed intervention turn out to be the same operation on a ReLU network
 ## Where it is weak
 
 - **Its most relied-on claims are interpretive.** That a stabilized
-  constraint can be stored work (CLAIM-761, 28 entries resting on it),
-  overconsolidation (CLAIM-758, ten) and the three learner frontiers
-  (CLAIM-754, five) are argued, settled neither way by proof or by data,
+  constraint can be stored work ([CLAIM-761](../claims.d/CLAIM-761.md), 28 entries resting on it),
+  overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md), ten) and the three learner frontiers
+  ([CLAIM-754](../claims.d/CLAIM-754.md), five) are argued, settled neither way by proof or by data,
   and the account of what learning changes rests on them. The Pythia
-  studies (LEAD-010, LEAD-012) are CLAIM-758's test; a bounded write-up
-  of stored work with its precursors (LEAD-380) would expose CLAIM-761
+  studies ([LEAD-010](../leads.d/LEAD-010.md), [LEAD-012](../leads.d/LEAD-012.md)) are [CLAIM-758](../claims.d/CLAIM-758.md)'s test; a bounded write-up
+  of stored work with its precursors ([LEAD-380](../leads.d/LEAD-380.md)) would expose [CLAIM-761](../claims.d/CLAIM-761.md)
   to a demonstration or a counterexample.
 - **The account of knowing and of shortcuts rests on constructed
-  cases.** The shortcut account (CLAIM-1406, interpretive, 23 resting on
-  it) joins a reading of grounding (CLAIM-1086) that is under objection
-  from its alternative (CLAIM-1028); both are interpretive and both are
+  cases.** The shortcut account ([CLAIM-1406](../claims.d/CLAIM-1406.md), interpretive, 23 resting on
+  it) joins a reading of grounding ([CLAIM-1086](../claims.d/CLAIM-1086.md)) that is under objection
+  from its alternative ([CLAIM-1028](../claims.d/CLAIM-1028.md)); both are interpretive and both are
   grounded on fictional cases, the watermark-reading classifier
-  (CASE-416) and the reappointed chief executive (CASE-399), which show
+  ([CASE-416](../cases.d/CASE-416.md)) and the reappointed chief executive ([CASE-399](../cases.d/CASE-399.md)), which show
   what is coherent, not what is common. Reading Geirhos and colleagues
   and testing whether shortcuts are the earliest-learnable reliable
-  correlates (LEAD-286) would give it evidence, and a case that
+  correlates ([LEAD-286](../leads.d/LEAD-286.md)) would give it evidence, and a case that
   separates the two readings would let the owner choose.
 - **The sycophancy and search-ranking material rests on sources not
   read, and is under objection.** The two-source account of sycophancy
-  (CLAIM-1387, empirical, thirteen resting on it) is grounded on studies
+  ([CLAIM-1387](../claims.d/CLAIM-1387.md), empirical, thirteen resting on it) is grounded on studies
   found in search results and unread, and the feelings account
-  (CLAIM-1446, interpretive, ten) on separable kinds from the same
-  search. Both are objected to by CLAIM-1966: post-training stages with
+  ([CLAIM-1446](../claims.d/CLAIM-1446.md), interpretive, ten) on separable kinds from the same
+  search. Both are objected to by [CLAIM-1966](../claims.d/CLAIM-1966.md): post-training stages with
   no rater in them also raise sycophancy. The search-ranking claims
-  (CLAIM-1381, sixteen; CLAIM-1397, nine) are interpretive, and
-  CLAIM-1397's division of Goodhart's law is from memory, unregistered
-  (LEAD-311). Reading the sources and an answer to CLAIM-1966 would
+  ([CLAIM-1381](../claims.d/CLAIM-1381.md), sixteen; [CLAIM-1397](../claims.d/CLAIM-1397.md), nine) are interpretive, and
+  [CLAIM-1397](../claims.d/CLAIM-1397.md)'s division of Goodhart's law is from memory, unregistered
+  ([LEAD-311](../leads.d/LEAD-311.md)). Reading the sources and an answer to [CLAIM-1966](../claims.d/CLAIM-1966.md) would
   strengthen it.
 - **Its empirical results are each from one small model.** The
-  superposition results (CLAIM-1057, CLAIM-1162) rest on one numpy run
-  of one toy model (CASE-402); readdressing as forgetting (CLAIM-966,
-  CLAIM-967) on one two-layer transformer (CASE-371); the ReLU
-  acquisition order (CLAIM-930) on one small sweep (CASE-351); the
-  barrier result (CLAIM-993) on small MLPs (CASE-385). The leads that
-  ran the first and third (LEAD-175, LEAD-052) were closed as work done,
+  superposition results ([CLAIM-1057](../claims.d/CLAIM-1057.md), [CLAIM-1162](../claims.d/CLAIM-1162.md)) rest on one numpy run
+  of one toy model ([CASE-402](../cases.d/CASE-402.md)); readdressing as forgetting ([CLAIM-966](../claims.d/CLAIM-966.md),
+  [CLAIM-967](../claims.d/CLAIM-967.md)) on one two-layer transformer ([CASE-371](../cases.d/CASE-371.md)); the ReLU
+  acquisition order ([CLAIM-930](../claims.d/CLAIM-930.md)) on one small sweep ([CASE-351](../cases.d/CASE-351.md)); the
+  barrier result ([CLAIM-993](../claims.d/CLAIM-993.md)) on small MLPs ([CASE-385](../cases.d/CASE-385.md)). The leads that
+  ran the first and third ([LEAD-175](../leads.d/LEAD-175.md), [LEAD-052](../leads.d/LEAD-052.md)) were closed as work done,
   promoting nothing. A second model or a larger one, run under a stated
   decision rule, would widen each; the forgetting study in small
-  transformers (LEAD-043) is the next for CLAIM-966.
+  transformers ([LEAD-043](../leads.d/LEAD-043.md)) is the next for [CLAIM-966](../claims.d/CLAIM-966.md).
 - **The test of whether two networks compute the same way is under
-  objection from the record's own toy.** The alignment test (CLAIM-263,
+  objection from the record's own toy.** The alignment test ([CLAIM-263](../claims.d/CLAIM-263.md),
   interpretive) reads a barrier that survives alignment as a different
   mechanism, a direction no held source tests on deep networks; in small
   MLPs the barrier is set by width, group and path family instead
-  (CLAIM-993), which one reading takes to meet its defeater (CLAIM-994).
+  ([CLAIM-993](../claims.d/CLAIM-993.md)), which one reading takes to meet its defeater ([CLAIM-994](../claims.d/CLAIM-994.md)).
   The barrier over several path families and the barrier against depth
-  at fixed width (LEAD-157, LEAD-143) would decide it.
+  at fixed width ([LEAD-157](../leads.d/LEAD-157.md), [LEAD-143](../leads.d/LEAD-143.md)) would decide it.
 - **What fixes learnability is two readings, unchosen.** That current
-  function does not fix what a network can come to learn (CLAIM-1013,
+  function does not fix what a network can come to learn ([CLAIM-1013](../claims.d/CLAIM-1013.md),
   interpretive, four resting on it) is objected to by the reading that
-  the rescaling changes the procedure, not the learner (CLAIM-1089). The
-  demonstrated result under both (CLAIM-1043) and its run (CASE-407) do
+  the rescaling changes the procedure, not the learner ([CLAIM-1089](../claims.d/CLAIM-1089.md)). The
+  demonstrated result under both ([CLAIM-1043](../claims.d/CLAIM-1043.md)) and its run ([CASE-407](../cases.d/CASE-407.md)) do
   not separate them; a case where the two readings predict differently
   would. The other pairs in "What is open" are of the same kind.
 - **It leans on what the record does not yet hold.** Eleven Proposed
   entries have five or more entries resting on them: the shortcut
-  account (CLAIM-1406, 23), the search-ranking claims (CLAIM-1381,
-  sixteen; CLAIM-1397, nine), the sycophancy claims (CLAIM-1387,
-  thirteen; CLAIM-1446, ten), the bounded evaluator (CLAIM-1393, seven),
-  the rescaling result and its run (CLAIM-1043, six; CASE-407, seven),
-  the crossed intervention (CASE-404, five), evaluative capability
-  (TERM-194, six) and developmental preconditioning (TERM-242, five). A
+  account ([CLAIM-1406](../claims.d/CLAIM-1406.md), 23), the search-ranking claims ([CLAIM-1381](../claims.d/CLAIM-1381.md),
+  sixteen; [CLAIM-1397](../claims.d/CLAIM-1397.md), nine), the sycophancy claims ([CLAIM-1387](../claims.d/CLAIM-1387.md),
+  thirteen; [CLAIM-1446](../claims.d/CLAIM-1446.md), ten), the bounded evaluator ([CLAIM-1393](../claims.d/CLAIM-1393.md), seven),
+  the rescaling result and its run ([CLAIM-1043](../claims.d/CLAIM-1043.md), six; [CASE-407](../cases.d/CASE-407.md), seven),
+  the crossed intervention ([CASE-404](../cases.d/CASE-404.md), five), evaluative capability
+  ([TERM-194](../terms.d/TERM-194.md), six) and developmental preconditioning ([TERM-242](../terms.d/TERM-242.md), five). A
   status review would settle whether the record holds them.
 
 ## What is open
@@ -324,18 +324,18 @@ crossed intervention turn out to be the same operation on a ReLU network
 ## What would move it next
 
 - **The acquisition-order studies.** The synthetic tree has been run
-  (LEAD-052); the same skills under two optimizers
-  (LEAD-045) and dating each distinction's onset by decodability,
+  ([LEAD-052](../leads.d/LEAD-052.md)); the same skills under two optimizers
+  ([LEAD-045](../leads.d/LEAD-045.md)) and dating each distinction's onset by decodability,
   stability, fit and learning coefficient in one small network
-  (LEAD-207) would test the feature-birth and partial-order results
+  ([LEAD-207](../leads.d/LEAD-207.md)) would test the feature-birth and partial-order results
   together.
 - **The superposition results on a second model**, now that the re-run
-  is done (LEAD-175; see "Where it is weak").
-- **The Pythia studies** (LEAD-010, LEAD-012), CLAIM-758's test (see
+  is done ([LEAD-175](../leads.d/LEAD-175.md); see "Where it is weak").
+- **The Pythia studies** ([LEAD-010](../leads.d/LEAD-010.md), [LEAD-012](../leads.d/LEAD-012.md)), [CLAIM-758](../claims.d/CLAIM-758.md)'s test (see
   "Where it is weak").
-- **Representations across checkpoints against nulls** (LEAD-210), to
+- **Representations across checkpoints against nulls** ([LEAD-210](../leads.d/LEAD-210.md)), to
   separate concentration, detectability and collective organization.
-- **Mode connectivity beyond toys** (LEAD-143, LEAD-157; see "Where it is
+- **Mode connectivity beyond toys** ([LEAD-143](../leads.d/LEAD-143.md), [LEAD-157](../leads.d/LEAD-157.md); see "Where it is
   weak").
 - **A status review** of the load-bearing Proposed entries "Where it is
   weak" names.

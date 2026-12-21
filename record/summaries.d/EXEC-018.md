@@ -185,55 +185,55 @@ says so.
 
 - **Its most relied-on claims are interpretive and untested.** That
   effective reach, not the objective, sets what an optimizer can harm
-  (CLAIM-1400, seventeen entries resting on it through the chain) and the
-  authorization claim beneath it (CLAIM-1702, eighteen) are argued, not
-  shown; A says so. CLAIM-1400 is under the objection that an adequately
+  ([CLAIM-1400](../claims.d/CLAIM-1400.md), seventeen entries resting on it through the chain) and the
+  authorization claim beneath it ([CLAIM-1702](../claims.d/CLAIM-1702.md), eighteen) are argued, not
+  shown; A says so. [CLAIM-1400](../claims.d/CLAIM-1400.md) is under the objection that an adequately
   specified objective could carry every requirement the organization
-  must meet (CLAIM-1648), met only by A's own reply (CLAIM-1622).
+  must meet ([CLAIM-1648](../claims.d/CLAIM-1648.md)), met only by A's own reply ([CLAIM-1622](../claims.d/CLAIM-1622.md)).
   Measuring reach apart from harm, against incentive and capture
-  accounts (LEAD-318), would test it.
+  accounts ([LEAD-318](../leads.d/LEAD-318.md)), would test it.
 - **The line's centre is interpretive and comes from one exchange.**
   Authority over a decision not carrying authority over its challenge
-  (CLAIM-727, fourteen), satisfaction conditions not carrying warrant
-  (CLAIM-725, thirteen) and manipulation creating a genuine obligation
-  (CLAIM-703, ten) are A's, from "Assess Depp Heard Abuse", as are the
-  answers to both root questions (CLAIM-737, CLAIM-739); A calls the
+  ([CLAIM-727](../claims.d/CLAIM-727.md), fourteen), satisfaction conditions not carrying warrant
+  ([CLAIM-725](../claims.d/CLAIM-725.md), thirteen) and manipulation creating a genuine obligation
+  ([CLAIM-703](../claims.d/CLAIM-703.md), ten) are A's, from "Assess Depp Heard Abuse", as are the
+  answers to both root questions ([CLAIM-737](../claims.d/CLAIM-737.md), [CLAIM-739](../claims.d/CLAIM-739.md)); A calls the
   second "a schema, not an independent derivation". A documented case of
   an actor controlling the terms of its own review, set against
-  CLAIM-727's defeater, would give the centre evidence it lacks.
+  [CLAIM-727](../claims.d/CLAIM-727.md)'s defeater, would give the centre evidence it lacks.
 - **Its tests of contractualism and of rights are stipulated cases.**
-  The line's most relied-on case (CASE-336) is a set of stipulated
-  constructions, and the readings drawn from it (CLAIM-908, CLAIM-909)
-  are interpretive; the three readings of the residual wrong (CLAIM-911,
-  CLAIM-912, CLAIM-913) object to one another, unresolved. Inalienability
-  (CLAIM-720) rests on one stipulated case (CASE-286). Working the
-  constructions through (LEAD-033) and the owner's choice on QUESTION-483
+  The line's most relied-on case ([CASE-336](../cases.d/CASE-336.md)) is a set of stipulated
+  constructions, and the readings drawn from it ([CLAIM-908](../claims.d/CLAIM-908.md), [CLAIM-909](../claims.d/CLAIM-909.md))
+  are interpretive; the three readings of the residual wrong ([CLAIM-911](../claims.d/CLAIM-911.md),
+  [CLAIM-912](../claims.d/CLAIM-912.md), [CLAIM-913](../claims.d/CLAIM-913.md)) object to one another, unresolved. Inalienability
+  ([CLAIM-720](../claims.d/CLAIM-720.md)) rests on one stipulated case ([CASE-286](../cases.d/CASE-286.md)). Working the
+  constructions through ([LEAD-033](../leads.d/LEAD-033.md)) and the owner's choice on [QUESTION-483](../questions.d/QUESTION-483.md)
   would settle the first.
 - **The evidence on blame is one pilot and one incident.** That
-  postmortems rarely trace causes above the team (CLAIM-905, empirical)
-  rests on one pilot coding (CASE-335) by one coder of the same model
+  postmortems rarely trace causes above the team ([CLAIM-905](../claims.d/CLAIM-905.md), empirical)
+  rests on one pilot coding ([CASE-335](../cases.d/CASE-335.md)) by one coder of the same model
   family as the claim it tests, with domain and severity not held fixed.
-  The hypothesis it fits (CLAIM-750) is objected to as testing the wrong
-  unit (CLAIM-1062), and the Tempe contrast (CLAIM-1005, one documented
-  case, CASE-292) as a contrast with the criminal law, not with blame
-  (CLAIM-1033). A corpus coding, internal against independent (LEAD-119),
-  and what reviews across incidents produce (LEAD-457) would strengthen it.
+  The hypothesis it fits ([CLAIM-750](../claims.d/CLAIM-750.md)) is objected to as testing the wrong
+  unit ([CLAIM-1062](../claims.d/CLAIM-1062.md)), and the Tempe contrast ([CLAIM-1005](../claims.d/CLAIM-1005.md), one documented
+  case, [CASE-292](../cases.d/CASE-292.md)) as a contrast with the criminal law, not with blame
+  ([CLAIM-1033](../claims.d/CLAIM-1033.md)). A corpus coding, internal against independent ([LEAD-119](../leads.d/LEAD-119.md)),
+  and what reviews across incidents produce ([LEAD-457](../leads.d/LEAD-457.md)) would strengthen it.
 - **The constitutional objections are unread.** Each application
-  (CLAIM-1315, CLAIM-1295, CLAIM-1294) is met by an objection stating the
-  defenders' position (CLAIM-1301, CLAIM-1313, CLAIM-1266) from the
+  ([CLAIM-1315](../claims.d/CLAIM-1315.md), [CLAIM-1295](../claims.d/CLAIM-1295.md), [CLAIM-1294](../claims.d/CLAIM-1294.md)) is met by an objection stating the
+  defenders' position ([CLAIM-1301](../claims.d/CLAIM-1301.md), [CLAIM-1313](../claims.d/CLAIM-1313.md), [CLAIM-1266](../claims.d/CLAIM-1266.md)) from the
   assistant's knowledge, grounded on works the record has not read.
-  Reading the defenders in their own words (LEAD-253) would decide both.
+  Reading the defenders in their own words ([LEAD-253](../leads.d/LEAD-253.md)) would decide both.
 - **It leans on what the record does not yet hold.** Two Proposed
   entries have five or more entries resting on them: paperclip
-  maximizing already here (CLAIM-1398, ten), which faces the rival that
-  some alignment risks are distinctively artificial (CLAIM-1635) with no
-  reply on the record (QUESTION-568), and display advertising ignoring the
-  creator's standing (CLAIM-1894, five). A reply to the rival, and a status
+  maximizing already here ([CLAIM-1398](../claims.d/CLAIM-1398.md), ten), which faces the rival that
+  some alignment risks are distinctively artificial ([CLAIM-1635](../claims.d/CLAIM-1635.md)) with no
+  reply on the record ([QUESTION-568](../questions.d/QUESTION-568.md)), and display advertising ignoring the
+  creator's standing ([CLAIM-1894](../claims.d/CLAIM-1894.md), five). A reply to the rival, and a status
   review, would settle whether the record holds them.
 - **Its account of rights and of contest has no answer yet.** Where
-  legitimacy and adequacy come from (QUESTION-485), whether
-  institution-independent rights can serve as criteria (QUESTION-486),
-  and the limits on raising the cost of a constraint (QUESTION-479) are
+  legitimacy and adequacy come from ([QUESTION-485](../questions.d/QUESTION-485.md)), whether
+  institution-independent rights can serve as criteria ([QUESTION-486](../questions.d/QUESTION-486.md)),
+  and the limits on raising the cost of a constraint ([QUESTION-479](../questions.d/QUESTION-479.md)) are
   open; the line has mechanisms for the last and no rule.
 
 ## What is open
@@ -253,7 +253,7 @@ says so.
 ## What would move it next
 
 - **A status review** of the two load-bearing Proposed entries named
-  under "Where it is weak", and the owner's choice on QUESTION-483.
+  under "Where it is weak", and the owner's choice on [QUESTION-483](../questions.d/QUESTION-483.md).
 - **Studies.** Code a corpus of postmortems, internal against
   independent ([LEAD-119](../leads.d/LEAD-119.md)); test whether corrective processes stay
   effective against the authority that funds them ([LEAD-280](../leads.d/LEAD-280.md));

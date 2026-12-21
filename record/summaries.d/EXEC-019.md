@@ -223,66 +223,66 @@ at all ([CLAIM-1459](../claims.d/CLAIM-1459.md)).
 
 ## Where it is weak
 
-- **Its founding thesis is argued, not shown.** The thesis (CLAIM-027,
-  200 entries resting on it), the distinction it rests on (CLAIM-047,
-  202) and the supposition that scopes the account (CLAIM-080, 202) are
+- **Its founding thesis is argued, not shown.** The thesis ([CLAIM-027](../claims.d/CLAIM-027.md),
+  200 entries resting on it), the distinction it rests on ([CLAIM-047](../claims.d/CLAIM-047.md),
+  202) and the supposition that scopes the account ([CLAIM-080](../claims.d/CLAIM-080.md), 202) are
   interpretive. The thesis names its own defeater, an intervention on the
   maintained relations with the competing regimes held fixed, and its
-  worked case is fictional (CASE-023, CASE-003). Interventions on a
-  realizer that is not constructed (LEAD-141) would test it.
+  worked case is fictional ([CASE-023](../cases.d/CASE-023.md), [CASE-003](../cases.d/CASE-003.md)). Interventions on a
+  realizer that is not constructed ([LEAD-141](../leads.d/LEAD-141.md)) would test it.
 - **Its one demonstrated gain is in a stipulated world.** The Northstar
-  model (CLAIM-889, CASE-325) is demonstrated for the world Northstar's
+  model ([CLAIM-889](../claims.d/CLAIM-889.md), [CASE-325](../cases.d/CASE-325.md)) is demonstrated for the world Northstar's
   variants stipulate, and priced on the training arrangements alone it
   also passes a will-organization whose relations compose otherwise. The
-  gain claim (CLAIM-487, interpretive) is under objection (CLAIM-024),
-  and the reading that sets the fields beside the model (CLAIM-890)
+  gain claim ([CLAIM-487](../claims.d/CLAIM-487.md), interpretive) is under objection ([CLAIM-024](../claims.d/CLAIM-024.md)),
+  and the reading that sets the fields beside the model ([CLAIM-890](../claims.d/CLAIM-890.md))
   leaves of the gain only that one description serves across realizers,
   which a model of one realizer cannot test. A second realizer modelled
-  with Northstar's variables and priced against its own field (LEAD-249)
+  with Northstar's variables and priced against its own field ([LEAD-249](../leads.d/LEAD-249.md))
   would.
 - **The frustration account is interpretive at its root.** The primitive
-  (CLAIM-368, 122 resting on it) and its ordinal form (CLAIM-347, 119)
-  are interpretive, so the demonstrated results drawn from them (CLAIM-549,
-  CLAIM-550) hold under them. Separating structural frustration from
-  operative thwarting (LEAD-076), and telling a settlement that drops a
-  demand from one that only quiets it (LEAD-247), would test the
+  ([CLAIM-368](../claims.d/CLAIM-368.md), 122 resting on it) and its ordinal form ([CLAIM-347](../claims.d/CLAIM-347.md), 119)
+  are interpretive, so the demonstrated results drawn from them ([CLAIM-549](../claims.d/CLAIM-549.md),
+  [CLAIM-550](../claims.d/CLAIM-550.md)) hold under them. Separating structural frustration from
+  operative thwarting ([LEAD-076](../leads.d/LEAD-076.md)), and telling a settlement that drops a
+  demand from one that only quiets it ([LEAD-247](../leads.d/LEAD-247.md)), would test the
   distinction the ordinal form turns on.
 - **Precarity rests on constructed cases, and lock-in in a person on
   adjacent evidence.** That regime, governance and capacity fail
-  separately (CLAIM-025, 121 resting on it) is interpretive and grounded
-  on fictional cases (CASE-036, CASE-111, CASE-112). Governance-maintained
-  anxiety (CLAIM-446, 15) has evidence that is model-level and adjacent,
+  separately ([CLAIM-025](../claims.d/CLAIM-025.md), 121 resting on it) is interpretive and grounded
+  on fictional cases ([CASE-036](../cases.d/CASE-036.md), [CASE-111](../cases.d/CASE-111.md), [CASE-112](../cases.d/CASE-112.md)). Governance-maintained
+  anxiety ([CLAIM-446](../claims.d/CLAIM-446.md), 15) has evidence that is model-level and adjacent,
   with nothing measuring authority in patients, and self-maintaining
-  protective regimes (CLAIM-445, 14) rest on it, the literatures
+  protective regimes ([CLAIM-445](../claims.d/CLAIM-445.md), 14) rest on it, the literatures
   supporting components of the mechanism only. A measure of protective
-  authority apart from threat belief (LEAD-047, LEAD-151), dismantling
-  trials (LEAD-032) and the evidence-layer questions on avoidance
-  (QUESTION-325 to QUESTION-331) would strengthen it.
+  authority apart from threat belief ([LEAD-047](../leads.d/LEAD-047.md), [LEAD-151](../leads.d/LEAD-151.md)), dismantling
+  trials ([LEAD-032](../leads.d/LEAD-032.md)) and the evidence-layer questions on avoidance
+  ([QUESTION-325](../questions.d/QUESTION-325.md) to [QUESTION-331](../questions.d/QUESTION-331.md)) would strengthen it.
 - **Its documented cases are one or two apiece.** That a constraint may
-  not govern its own authority (CLAIM-086, 23 resting on it) is drawn from
-  the dual state (CASE-016) beside Northstar, and that a recorded
-  correction is not a maintained one (CLAIM-422) from NASA (CASE-138) and
-  one fireground (CASE-135). Both are interpretive. A prospective trace
-  of deviance outside NASA (QUESTION-334) would widen the second.
+  not govern its own authority ([CLAIM-086](../claims.d/CLAIM-086.md), 23 resting on it) is drawn from
+  the dual state ([CASE-016](../cases.d/CASE-016.md)) beside Northstar, and that a recorded
+  correction is not a maintained one ([CLAIM-422](../claims.d/CLAIM-422.md)) from NASA ([CASE-138](../cases.d/CASE-138.md)) and
+  one fireground ([CASE-135](../cases.d/CASE-135.md)). Both are interpretive. A prospective trace
+  of deviance outside NASA ([QUESTION-334](../questions.d/QUESTION-334.md)) would widen the second.
 - **Whose will rests on stipulated cases and an unruled choice.** That
-  only a record of formation reveals a withdrawn manipulation (CLAIM-868)
-  is interpretive, from a stipulated pair (CASE-310, CASE-309), and the
-  two readings of a kept channel (CLAIM-866, CLAIM-867) object to each
+  only a record of formation reveals a withdrawn manipulation ([CLAIM-868](../claims.d/CLAIM-868.md))
+  is interpretive, from a stipulated pair ([CASE-310](../cases.d/CASE-310.md), [CASE-309](../cases.d/CASE-309.md)), and the
+  two readings of a kept channel ([CLAIM-866](../claims.d/CLAIM-866.md), [CLAIM-867](../claims.d/CLAIM-867.md)) object to each
   other. The owner's ruling between them, and a test of provenance in
-  artificial agents (LEAD-276), would settle it.
-- **The addiction thread is one day's reading.** Its claims (CLAIM-1566,
-  CLAIM-1555, CLAIM-1570) are interpretive, from exchanges of 2026-11-28;
-  the one the record holds (CLAIM-1567) is grounded on a source it has
-  not read (LIT-3352), and the check of the exchange's model (CLAIM-1569)
+  artificial agents ([LEAD-276](../leads.d/LEAD-276.md)), would settle it.
+- **The addiction thread is one day's reading.** Its claims ([CLAIM-1566](../claims.d/CLAIM-1566.md),
+  [CLAIM-1555](../claims.d/CLAIM-1555.md), [CLAIM-1570](../claims.d/CLAIM-1570.md)) are interpretive, from exchanges of 2026-11-28;
+  the one the record holds ([CLAIM-1567](../claims.d/CLAIM-1567.md)) is grounded on a source it has
+  not read ([LIT-3352](../literature.d/LIT-3352.md)), and the check of the exchange's model ([CLAIM-1569](../claims.d/CLAIM-1569.md))
   found the rising distress to be stipulated drift. Telling governance
-  learning from action learning (LEAD-333) and reading the
-  hyper-palatability studies (LEAD-322, LEAD-334) would test it.
+  learning from action learning ([LEAD-333](../leads.d/LEAD-333.md)) and reading the
+  hyper-palatability studies ([LEAD-322](../leads.d/LEAD-322.md), [LEAD-334](../leads.d/LEAD-334.md)) would test it.
 - **It leans on what the record does not yet hold.** Six Proposed members
-  have five or more entries resting on them: disposition (TERM-118, 16),
-  will engineering (TERM-245, 7), model-based wanting (CLAIM-447, 7),
-  desynchronized valuation producing interests (CLAIM-169, 7), an
+  have five or more entries resting on them: disposition ([TERM-118](../terms.d/TERM-118.md), 16),
+  will engineering ([TERM-245](../terms.d/TERM-245.md), 7), model-based wanting ([CLAIM-447](../claims.d/CLAIM-447.md), 7),
+  desynchronized valuation producing interests ([CLAIM-169](../claims.d/CLAIM-169.md), 7), an
   environment of immediate options short-circuiting an endorsed pursuit
-  (CLAIM-1896, 6) and the coupled model of interest (CASE-430, 5). A
+  ([CLAIM-1896](../claims.d/CLAIM-1896.md), 6) and the coupled model of interest ([CASE-430](../cases.d/CASE-430.md), 5). A
   status review would settle whether the record holds them.
 
 ## What is open
@@ -316,9 +316,9 @@ at all ([CLAIM-1459](../claims.d/CLAIM-1459.md)).
 - **A status review** of the six load-bearing Proposed members named
   under where it is weak, and of the eight demonstrated Proposed members.
 - **The steps where it is weak names**: the owner's choice between
-  CLAIM-866 and CLAIM-867, a second realizer and interventions across
-  realizers (LEAD-249, LEAD-141), and the lock-in tests (LEAD-032,
-  LEAD-047, LEAD-151, LEAD-076).
+  [CLAIM-866](../claims.d/CLAIM-866.md) and [CLAIM-867](../claims.d/CLAIM-867.md), a second realizer and interventions across
+  realizers ([LEAD-249](../leads.d/LEAD-249.md), [LEAD-141](../leads.d/LEAD-141.md)), and the lock-in tests ([LEAD-032](../leads.d/LEAD-032.md),
+  [LEAD-047](../leads.d/LEAD-047.md), [LEAD-151](../leads.d/LEAD-151.md), [LEAD-076](../leads.d/LEAD-076.md)).
 - **The interest thread**: bundling by self-prediction ([LEAD-078](../leads.d/LEAD-078.md)) and an
   effort-cost fit ([LEAD-128](../leads.d/LEAD-128.md)).
 - **Contracts and heuristics**: a contract-governed agent ([LEAD-250](../leads.d/LEAD-250.md)),

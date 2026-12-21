@@ -185,52 +185,52 @@ answers the access side of them.
 
 - **Its standing point is a synthesis of readings, and no case tests
   it.** That no evidence held separates experience from access
-  (CLAIM-643, interpretive) states what seven readings' limits come to
+  ([CLAIM-643](../claims.d/CLAIM-643.md), interpretive) states what seven readings' limits come to
   together. The bounded search of 2026-11-22 found no case of access and
   experience apart, and left unread the works it registered: relative
   blindsight and its patient version, two intracranial rivalry studies and
-  a paper on validating tests for consciousness. Reading them (LEAD-112) is
+  a paper on validating tests for consciousness. Reading them ([LEAD-112](../leads.d/LEAD-112.md)) is
   the cheapest step that could strengthen or overturn it.
 - **The constitutive thesis lacks its sufficiency condition.** That
-  experience is constituted by interpretation (CLAIM-412, interpretive)
+  experience is constituted by interpretation ([CLAIM-412](../claims.d/CLAIM-412.md), interpretive)
   meets a held objection, that broad interpretation admits unconscious
-  processing (CLAIM-411), and two the record names and has not answered,
-  eliminativism by another name (THEORY-868) and circularity. A statement
+  processing ([CLAIM-411](../claims.d/CLAIM-411.md)), and two the record names and has not answered,
+  eliminativism by another name ([THEORY-868](../theory.d/THEORY-868.md)) and circularity. A statement
   of the qualifying organization that does not lean on report, as
-  QUESTION-254 asks, would answer the first; replies to the other two
+  [QUESTION-254](../questions.d/QUESTION-254.md) asks, would answer the first; replies to the other two
   would strengthen it.
 - **Its held bounds are interpretive, from one dialogue or one case.** The
-  grounding relation (CLAIM-413) and the objection (CLAIM-411) come from
-  the exchange of 2026-10-21; the locked-in limit (CLAIM-460) is argued
-  from one documented case (CASE-107). An argued derivation of the
+  grounding relation ([CLAIM-413](../claims.d/CLAIM-413.md)) and the objection ([CLAIM-411](../claims.d/CLAIM-411.md)) come from
+  the exchange of 2026-10-21; the locked-in limit ([CLAIM-460](../claims.d/CLAIM-460.md)) is argued
+  from one documented case ([CASE-107](../cases.d/CASE-107.md)). An argued derivation of the
   locked-in asymmetry, or a second case, would strengthen the last.
 - **The constructed owner is shown in a model whose modeller writes both
-  self-models.** The single owner of a response (CLAIM-355, interpretive)
-  rests on organizational affect (CLAIM-039, interpretive), and its
-  support is one built model (CASE-376, CLAIM-971): it shows what a
+  self-models.** The single owner of a response ([CLAIM-355](../claims.d/CLAIM-355.md), interpretive)
+  rests on organizational affect ([CLAIM-039](../claims.d/CLAIM-039.md), interpretive), and its
+  support is one built model ([CASE-376](../cases.d/CASE-376.md), [CLAIM-971](../claims.d/CLAIM-971.md)): it shows what a
   centralized self-model does once present, not that a distributed agent
-  would come to hold one. The run is carried out and its lead (LEAD-134)
+  would come to hold one. The run is carried out and its lead ([LEAD-134](../leads.d/LEAD-134.md))
   awaits a ruling. A case in which a distributed agent forms such a model
   would strengthen it.
 - **The group case rests on one measure, in one model.** The integration
-  result (CLAIM-927, demonstrated, on CASE-350) separates tightly from
+  result ([CLAIM-927](../claims.d/CLAIM-927.md), demonstrated, on [CASE-350](../cases.d/CASE-350.md)) separates tightly from
   loosely coupled wholes, not minds from groups, so it fails half of
-  QUESTION-046's test, for that measure only; the lead that ran it
-  (LEAD-063) is carried out. A second measure, IIT's own Phi, a
+  [QUESTION-046](../questions.d/QUESTION-046.md)'s test, for that measure only; the lead that ran it
+  ([LEAD-063](../leads.d/LEAD-063.md)) is carried out. A second measure, IIT's own Phi, a
   dynamic-core measure or a justified anti-nesting rule, and estimates of
   seam coupling in real brains and groups, would strengthen it.
 - **The machine result is interpretive and untested.** Unconscious access
-  as content in a format flexible consumers cannot read (CLAIM-1418,
-  interpretive) joins one interpretability reading (THEORY-865) to an
-  invariance result (THEORY-227). The J-space test (LEAD-290) would test
+  as content in a format flexible consumers cannot read ([CLAIM-1418](../claims.d/CLAIM-1418.md),
+  interpretive) joins one interpretability reading ([THEORY-865](../theory.d/THEORY-865.md)) to an
+  invariance result ([THEORY-227](../theory.d/THEORY-227.md)). The J-space test ([LEAD-290](../leads.d/LEAD-290.md)) would test
   its content half.
 - **The felt half answers only the access side.** Every "felt" the line
-  holds is functional: valence modelled by the system (CLAIM-439,
+  holds is functional: valence modelled by the system ([CLAIM-439](../claims.d/CLAIM-439.md),
   interpretive), and affective communication without experience
-  (CLAIM-1472), which the reflexes support only by analogy, granted that
-  affect can be functional without experience (ARG-271). What it is for a
-  state to be felt (QUESTION-559) and whether that has an organizational
-  account (QUESTION-560) are open; an answer to either would reach the
+  ([CLAIM-1472](../claims.d/CLAIM-1472.md)), which the reflexes support only by analogy, granted that
+  affect can be functional without experience ([ARG-271](../arguments.d/ARG-271.md)). What it is for a
+  state to be felt ([QUESTION-559](../questions.d/QUESTION-559.md)) and whether that has an organizational
+  account ([QUESTION-560](../questions.d/QUESTION-560.md)) are open; an answer to either would reach the
   phenomenal side.
 
 ## What is open

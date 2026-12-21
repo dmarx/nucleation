@@ -213,66 +213,66 @@ writer's, offered to the owner as a candidate claim.
 
 - **Its most relied-on claim is interpretive and grounded on fictional
   cases.** That a regime, its governing organization and the capacity to
-  transform it fail separately (CLAIM-025, 121 entries resting on it
-  through the chain) is grounded on three constructions (CASE-036,
-  CASE-111, CASE-112), none documented. A documented case of
+  transform it fail separately ([CLAIM-025](../claims.d/CLAIM-025.md), 121 entries resting on it
+  through the chain) is grounded on three constructions ([CASE-036](../cases.d/CASE-036.md),
+  [CASE-111](../cases.d/CASE-111.md), [CASE-112](../cases.d/CASE-112.md)), none documented. A documented case of
   transformation capacity degrading apart from the regime and its
   governance would strengthen it.
 - **That rate differences make structure meets an objection not yet
-  answered.** CLAIM-478 (interpretive, 29 resting on it) is objected to
+  answered.** [CLAIM-478](../claims.d/CLAIM-478.md) (interpretive, 29 resting on it) is objected to
   by the reading that Ott and Antonsen's reduction closes an effective
-  constraint without a rate difference (CLAIM-1088); the reading that it
-  does not (CLAIM-1058) is the other alternative. The owner's choice
-  between them, and the rest of the reading LEAD-094 names, would settle
+  constraint without a rate difference ([CLAIM-1088](../claims.d/CLAIM-1088.md)); the reading that it
+  does not ([CLAIM-1058](../claims.d/CLAIM-1058.md)) is the other alternative. The owner's choice
+  between them, and the rest of the reading [LEAD-094](../leads.d/LEAD-094.md) names, would settle
   it.
 - **Stored work is a thesis without a computed witness.** That a
-  stabilized constraint can be stored work (CLAIM-761, interpretive, 28
-  resting on it) and that cheaper is not work saved (CLAIM-760) are
+  stabilized constraint can be stored work ([CLAIM-761](../claims.d/CLAIM-761.md), interpretive, 28
+  resting on it) and that cheaper is not work saved ([CLAIM-760](../claims.d/CLAIM-760.md)) are
   argued. A witness whose saving is computed against a stated cost of
   forming the constraint, the stored-work model extended to a store its
-  own use updates (LEAD-237) and the precursor search of LEAD-380 would
+  own use updates ([LEAD-237](../leads.d/LEAD-237.md)) and the precursor search of [LEAD-380](../leads.d/LEAD-380.md) would
   strengthen it.
 - **The diagnostic account is interpretive above a demonstrated core.**
   The three properties, the threshold and the complexity and
   individuation results are demonstrated, but the classifications built
   on them are interpretive: assembly, persistence and regeneration as
-  separate (CLAIM-566, fourteen), the four ways a transition fails
-  (CLAIM-568) and the six-level hierarchy (CLAIM-556), which leaves open
-  whether a failure of information is a fifth way (QUESTION-404). A
+  separate ([CLAIM-566](../claims.d/CLAIM-566.md), fourteen), the four ways a transition fails
+  ([CLAIM-568](../claims.d/CLAIM-568.md)) and the six-level hierarchy ([CLAIM-556](../claims.d/CLAIM-556.md)), which leaves open
+  whether a failure of information is a fifth way ([QUESTION-404](../questions.d/QUESTION-404.md)). A
   declared model in which each class's remedy is tried against the
-  others, and the assembly studies scored by committor (LEAD-116), would
+  others, and the assembly studies scored by committor ([LEAD-116](../leads.d/LEAD-116.md)), would
   test them.
 - **The general object and the persistence theses are not yet shown to
-  do work.** The repertoire as the system's object (CLAIM-576, nine) has
+  do work.** The repertoire as the system's object ([CLAIM-576](../claims.d/CLAIM-576.md), nine) has
   no comparison on file that it makes and a costed configuration space
-  with its moves does not (LEAD-440, LEAD-246). What persists (CLAIM-611,
-  eight) and identity by causal transmission (CLAIM-615, five) are
+  with its moves does not ([LEAD-440](../leads.d/LEAD-440.md), [LEAD-246](../leads.d/LEAD-246.md)). What persists ([CLAIM-611](../claims.d/CLAIM-611.md),
+  eight) and identity by causal transmission ([CLAIM-615](../claims.d/CLAIM-615.md), five) are
   interpretive, and whether an outside maintainer is part of what is
   transmitted stands as two readings, each objecting to the other
-  (CLAIM-983, CLAIM-986).
+  ([CLAIM-983](../claims.d/CLAIM-983.md), [CLAIM-986](../claims.d/CLAIM-986.md)).
 - **Its empirical evidence is one simulation study and the record's own
-  model.** Where an intervention acts (CLAIM-562) is grounded on Stern,
+  model.** Where an intervention acts ([CLAIM-562](../claims.d/CLAIM-562.md)) is grounded on Stern,
   Pinson and Murugan's simulations, read from the preprint, with
-  actuation statistics from one 4 × 4 pattern (THEORY-1418). Its
+  actuation statistics from one 4 × 4 pattern ([THEORY-1418](../theory.d/THEORY-1418.md)). Its
   out-of-sample corroboration is one kinetic model the record built
-  (CASE-389; CLAIM-1085, CLAIM-1204, transferring across architectures
+  ([CASE-389](../cases.d/CASE-389.md); [CLAIM-1085](../claims.d/CLAIM-1085.md), [CLAIM-1204](../claims.d/CLAIM-1204.md), transferring across architectures
   of one system, not across systems), and its organizational instance is
   one school system in which place and kind of instrument vary together
-  (CLAIM-1160, objected to by CLAIM-1107). A predictor tested in another
-  system (LEAD-183), equal-budget comparisons at different places in one
-  organization (LEAD-044) and independent replication of the readings
+  ([CLAIM-1160](../claims.d/CLAIM-1160.md), objected to by [CLAIM-1107](../claims.d/CLAIM-1107.md)). A predictor tested in another
+  system ([LEAD-183](../leads.d/LEAD-183.md)), equal-budget comparisons at different places in one
+  organization ([LEAD-044](../leads.d/LEAD-044.md)) and independent replication of the readings
   (the eight questions under "Whether the readings replicate") would
   widen it.
 - **The learning strand leans on what the record does not yet hold.** A
   function-preserving rescaling that changes what fine-tuning learns
-  (CLAIM-1043, demonstrated, six resting on it; run as CASE-407, seven)
+  ([CLAIM-1043](../claims.d/CLAIM-1043.md), demonstrated, six resting on it; run as [CASE-407](../cases.d/CASE-407.md), seven)
   carries the reading that present function does not fix learnability
-  (CLAIM-1013), which corroborates the three frontiers (CLAIM-754) and is
+  ([CLAIM-1013](../claims.d/CLAIM-1013.md)), which corroborates the three frontiers ([CLAIM-754](../claims.d/CLAIM-754.md)) and is
   objected to by the reading that the rescaling changes the procedure,
-  not the learner (CLAIM-1089). A status review would settle whether the
+  not the learner ([CLAIM-1089](../claims.d/CLAIM-1089.md)). A status review would settle whether the
   record holds the first two, and an answer to the objection the third.
 - **A lead carried out waits on a ruling:** the suppressed-against-removed
-  study (LEAD-082), run at toy scale as CASE-357.
+  study ([LEAD-082](../leads.d/LEAD-082.md)), run at toy scale as [CASE-357](../cases.d/CASE-357.md).
 
 ## What is open
 
@@ -309,7 +309,7 @@ writer's, offered to the owner as a candidate claim.
 
 - **The rulings and the status review "Where it is weak" names**, with
   the owner's choice between [CLAIM-1090](../claims.d/CLAIM-1090.md) and [CLAIM-1078](../claims.d/CLAIM-1078.md).
-- **The comparison [CLAIM-576](../claims.d/CLAIM-576.md)'s test asks for** (LEAD-440), and [LEAD-246](../leads.d/LEAD-246.md): profiles of two
+- **The comparison [CLAIM-576](../claims.d/CLAIM-576.md)'s test asks for** ([LEAD-440](../leads.d/LEAD-440.md)), and [LEAD-246](../leads.d/LEAD-246.md): profiles of two
   organizations matched on their ordinary behaviour, probed at rising
   observing and acting budgets, to see whether the two-budget account
   tells them apart.
@@ -322,8 +322,8 @@ writer's, offered to the owner as a candidate claim.
   ([LEAD-263](../leads.d/LEAD-263.md)), and extending that model to a store its own use updates
   ([LEAD-237](../leads.d/LEAD-237.md)).
 - **Closing what was done.** Four of the leads carried out in November
-  2026 are now Done (LEAD-075, LEAD-080, LEAD-095, LEAD-135); the others
-  still marked Open, LEAD-082 among them, wait on a ruling.
+  2026 are now Done ([LEAD-075](../leads.d/LEAD-075.md), [LEAD-080](../leads.d/LEAD-080.md), [LEAD-095](../leads.d/LEAD-095.md), [LEAD-135](../leads.d/LEAD-135.md)); the others
+  still marked Open, [LEAD-082](../leads.d/LEAD-082.md) among them, wait on a ruling.
 
 ## Where to read more
 

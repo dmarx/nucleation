@@ -223,51 +223,51 @@ record's own checks are its chief application.
 
 - **Its rule against certifying by training probes meets a demonstrated
   objection.** That optimization games the probes that train it
-  (CLAIM-266, sixteen entries resting on it through the chain) is the
+  ([CLAIM-266](../claims.d/CLAIM-266.md), sixteen entries resting on it through the chain) is the
   line's most relied-on interpretive claim, with one documented instance
-  (CASE-041). It is objected to by the demonstrated condition under which
+  ([CASE-041](../cases.d/CASE-041.md)). It is objected to by the demonstrated condition under which
   training probes do certify, a property they bound by a stated
-  inequality (CLAIM-1127). Narrowing CLAIM-266 to concede it, or the
+  inequality ([CLAIM-1127](../claims.d/CLAIM-1127.md)). Narrowing [CLAIM-266](../claims.d/CLAIM-266.md) to concede it, or the
   owner's reading of "certify" that answers it, would settle it.
 - **Its rules for reading results as evidence are argued, not proved.**
   Probe agreement counts only if the probes were chosen independently
-  (CLAIM-322, seven), Blackwell's order as the ceiling on what a receiver
-  can use (CLAIM-199) and the kinds of effective-description condition
-  (CLAIM-401) are interpretive bridges between the theorems and their
+  ([CLAIM-322](../claims.d/CLAIM-322.md), seven), Blackwell's order as the ceiling on what a receiver
+  can use ([CLAIM-199](../claims.d/CLAIM-199.md)) and the kinds of effective-description condition
+  ([CLAIM-401](../claims.d/CLAIM-401.md)) are interpretive bridges between the theorems and their
   use. A test of receivers on garbled renderings, in a sample fixed in
-  advance as CLAIM-199's defeater sets out, would strengthen the second.
+  advance as [CLAIM-199](../claims.d/CLAIM-199.md)'s defeater sets out, would strengthen the second.
 - **Part of its interpretive weight is in members it proposes to drop.**
-  Memes as characteristic values of perspectives (CLAIM-1227,
+  Memes as characteristic values of perspectives ([CLAIM-1227](../claims.d/CLAIM-1227.md),
   interpretive, eleven) and memetic fidelity as preserved relations
-  (CLAIM-1285, eight) borrow formal words while their truth turns on
+  ([CLAIM-1285](../claims.d/CLAIM-1285.md), eight) borrow formal words while their truth turns on
   another line's subject. The owner's ruling on the drops in
   "Membership" would settle where that weight belongs.
 - **Contextuality as failure of extension stands under objection, with a
-  lead carried out and not ruled on.** The reading (CLAIM-037,
+  lead carried out and not ruled on.** The reading ([CLAIM-037](../claims.d/CLAIM-037.md),
   interpretive) is objected to by the reading that the sheaf test's
-  figure is the defensible one for signalling data (CLAIM-1207), and the
-  run of LEAD-191 on the BERT anaphora data (CASE-417) left three
-  alternative verdicts (CLAIM-1164, CLAIM-1166, CLAIM-1207). The owner's
+  figure is the defensible one for signalling data ([CLAIM-1207](../claims.d/CLAIM-1207.md)), and the
+  run of [LEAD-191](../leads.d/LEAD-191.md) on the BERT anaphora data ([CASE-417](../cases.d/CASE-417.md)) left three
+  alternative verdicts ([CLAIM-1164](../claims.d/CLAIM-1164.md), [CLAIM-1166](../claims.d/CLAIM-1166.md), [CLAIM-1207](../claims.d/CLAIM-1207.md)). The owner's
   choice among them would settle it.
 - **Its empirical results come from one simulation the record ran.** That
-  only randomized exposure separates the roles of classes (CLAIM-954) and
-  that fit and stability favour clusters exposure made (CLAIM-955) are
-  grounded on one engagement laboratory, four seeds per arm (CASE-367).
-  The bulk-and-tail conjecture (CLAIM-840, empirical) has two readings,
-  one holding (CLAIM-829) and one failing (CLAIM-845). Reruns at the
-  changed scales CLAIM-954's defeater names, and the Ising computation
-  of LEAD-208, would widen it.
+  only randomized exposure separates the roles of classes ([CLAIM-954](../claims.d/CLAIM-954.md)) and
+  that fit and stability favour clusters exposure made ([CLAIM-955](../claims.d/CLAIM-955.md)) are
+  grounded on one engagement laboratory, four seeds per arm ([CASE-367](../cases.d/CASE-367.md)).
+  The bulk-and-tail conjecture ([CLAIM-840](../claims.d/CLAIM-840.md), empirical) has two readings,
+  one holding ([CLAIM-829](../claims.d/CLAIM-829.md)) and one failing ([CLAIM-845](../claims.d/CLAIM-845.md)). Reruns at the
+  changed scales [CLAIM-954](../claims.d/CLAIM-954.md)'s defeater names, and the Ising computation
+  of [LEAD-208](../leads.d/LEAD-208.md), would widen it.
 - **It leans on entries the record does not yet hold.** The debugger's
-  test (CASE-240, nine resting on it), evaluative capability (TERM-194,
-  six), and certificate and witness (TERM-153, TERM-154, five each) are
-  load-bearing, and the whole scaling strand (CLAIM-803, CLAIM-841,
-  CLAIM-795, CLAIM-817, CLAIM-830, CLAIM-850) and the answer offered to
-  QUESTION-252 (CLAIM-893) are not yet held either. A status review
+  test ([CASE-240](../cases.d/CASE-240.md), nine resting on it), evaluative capability ([TERM-194](../terms.d/TERM-194.md),
+  six), and certificate and witness ([TERM-153](../terms.d/TERM-153.md), [TERM-154](../terms.d/TERM-154.md), five each) are
+  load-bearing, and the whole scaling strand ([CLAIM-803](../claims.d/CLAIM-803.md), [CLAIM-841](../claims.d/CLAIM-841.md),
+  [CLAIM-795](../claims.d/CLAIM-795.md), [CLAIM-817](../claims.d/CLAIM-817.md), [CLAIM-830](../claims.d/CLAIM-830.md), [CLAIM-850](../claims.d/CLAIM-850.md)) and the answer offered to
+  [QUESTION-252](../questions.d/QUESTION-252.md) ([CLAIM-893](../claims.d/CLAIM-893.md)) are not yet held either. A status review
   would settle whether the record holds them.
 - **The theme's own questions are open.** When probe-restricted profiles
-  agree with bisimulation (QUESTION-384) and how the cost of recovering a
-  distinction is defined (QUESTION-110) are what the line's relativity of
-  comparison to declared tests turns on. The proofs LEAD-192 and LEAD-142
+  agree with bisimulation ([QUESTION-384](../questions.d/QUESTION-384.md)) and how the cost of recovering a
+  distinction is defined ([QUESTION-110](../questions.d/QUESTION-110.md)) are what the line's relativity of
+  comparison to declared tests turns on. The proofs [LEAD-192](../leads.d/LEAD-192.md) and [LEAD-142](../leads.d/LEAD-142.md)
   name would advance it.
 
 ## What is open

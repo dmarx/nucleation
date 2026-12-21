@@ -144,7 +144,7 @@ those harmed: it is directed at the conditions under which their claims
 can count, and so holds even where contesting would not have changed the
 harm ([CLAIM-1155](../claims.d/CLAIM-1155.md)). Its strongest objection, that standing matters only
 as a means against harm ([CLAIM-1184](../claims.d/CLAIM-1184.md)), is superseded by its negation
-(CLAIM-1981). Who bears the
+([CLAIM-1981](../claims.d/CLAIM-1981.md)). Who bears the
 duty has two readings for the owner: the agents who control the
 reproduction ([CLAIM-876](../claims.d/CLAIM-876.md), the assistant's lean), or the institution as an
 agent ([CLAIM-877](../claims.d/CLAIM-877.md)).
@@ -213,67 +213,67 @@ harm seen from the optimizer's side. The line's blurb does not yet say so.
 
 ## Where it is weak
 
-- **Its foundations are interpretive.** The limit (CLAIM-075,
+- **Its foundations are interpretive.** The limit ([CLAIM-075](../claims.d/CLAIM-075.md),
   twenty-six entries resting on it through the chain) is a disclaimer
-  the record files, not a result it argues, and fixed relata (CLAIM-363,
-  eighteen) and histories (CLAIM-518, fourteen) are argued, not shown.
-  CLAIM-363 is under the reading that Leffler's test leaves a standard's
-  force relative (CLAIM-989); history as a further relatum (CLAIM-608)
+  the record files, not a result it argues, and fixed relata ([CLAIM-363](../claims.d/CLAIM-363.md),
+  eighteen) and histories ([CLAIM-518](../claims.d/CLAIM-518.md), fourteen) are argued, not shown.
+  [CLAIM-363](../claims.d/CLAIM-363.md) is under the reading that Leffler's test leaves a standard's
+  force relative ([CLAIM-989](../claims.d/CLAIM-989.md)); history as a further relatum ([CLAIM-608](../claims.d/CLAIM-608.md))
   is conditional on three tests none of which has been carried out; and
   the objectivity of standpoints, the second half of relational
-  normative realism, is unestablished (QUESTION-129). Carrying out one of
-  CLAIM-608's tests, and an answer to CLAIM-989, would strengthen them.
+  normative realism, is unestablished ([QUESTION-129](../questions.d/QUESTION-129.md)). Carrying out one of
+  [CLAIM-608](../claims.d/CLAIM-608.md)'s tests, and an answer to [CLAIM-989](../claims.d/CLAIM-989.md), would strengthen them.
 - **The optimization part is interpretive and drawn from failures.**
-  Narrow optimizers valuing weaker constraints (CLAIM-1287, twenty-five)
+  Narrow optimizers valuing weaker constraints ([CLAIM-1287](../claims.d/CLAIM-1287.md), twenty-five)
   is A's reading of four constraints made stateful; optimization turning
-  pathological (CLAIM-1443, thirteen) rests on it and on CLAIM-1400
+  pathological ([CLAIM-1443](../claims.d/CLAIM-1443.md), thirteen) rests on it and on [CLAIM-1400](../claims.d/CLAIM-1400.md)
   (seventeen), and its argument by generalization from six failure cases
-  is rejected (ARG-265), the cases having been chosen because they went
-  wrong. CLAIM-1400 is under the objection that an adequately specified
-  objective could carry every requirement (CLAIM-1648), and the metric
-  claim (CLAIM-1334, sixteen) is grounded on one case (CASE-151). A
-  comparison with matched regimes that stayed constrained (LEAD-306) and
-  a test of reach against incentive and capture accounts (LEAD-318)
+  is rejected ([ARG-265](../arguments.d/ARG-265.md)), the cases having been chosen because they went
+  wrong. [CLAIM-1400](../claims.d/CLAIM-1400.md) is under the objection that an adequately specified
+  objective could carry every requirement ([CLAIM-1648](../claims.d/CLAIM-1648.md)), and the metric
+  claim ([CLAIM-1334](../claims.d/CLAIM-1334.md), sixteen) is grounded on one case ([CASE-151](../cases.d/CASE-151.md)). A
+  comparison with matched regimes that stayed constrained ([LEAD-306](../leads.d/LEAD-306.md)) and
+  a test of reach against incentive and capture accounts ([LEAD-318](../leads.d/LEAD-318.md))
   would strengthen it.
 - **The wrong beyond harm is argued, and its bearer undecided.** The
-  wrong (CLAIM-614) and the duty of answerability (CLAIM-624) are
-  interpretive. The argument locating the wrong in standing (CLAIM-1155)
-  met its strongest objection (CLAIM-1184) with a matched-outcome
+  wrong ([CLAIM-614](../claims.d/CLAIM-614.md)) and the duty of answerability ([CLAIM-624](../claims.d/CLAIM-624.md)) are
+  interpretive. The argument locating the wrong in standing ([CLAIM-1155](../claims.d/CLAIM-1155.md))
+  met its strongest objection ([CLAIM-1184](../claims.d/CLAIM-1184.md)) with a matched-outcome
   construction, and the negation that supersedes the objection
-  (CLAIM-1981) is interpretive too. Who bears the duty has two readings
-  that object to each other (CLAIM-876, CLAIM-877); the owner's choice
+  ([CLAIM-1981](../claims.d/CLAIM-1981.md)) is interpretive too. Who bears the duty has two readings
+  that object to each other ([CLAIM-876](../claims.d/CLAIM-876.md), [CLAIM-877](../claims.d/CLAIM-877.md)); the owner's choice
   between them would settle it.
 - **The failure norm is under objection and its test undecided.**
-  Bickhard's endogenous norm (CLAIM-648) is under the objection from
-  selection-based theories (CLAIM-920). The forager result (CLAIM-1149,
-  demonstrated) comes from one simulation (CASE-421), and its
-  matched-score loss has two rival readings (CLAIM-1110, CLAIM-1141), as
-  Leffler's test has three (CLAIM-987, CLAIM-988, CLAIM-989); the root
-  (QUESTION-128) is open. The owner's choice among the readings, and
-  learned tolerances in the forager (LEAD-268), would move the lower
+  Bickhard's endogenous norm ([CLAIM-648](../claims.d/CLAIM-648.md)) is under the objection from
+  selection-based theories ([CLAIM-920](../claims.d/CLAIM-920.md)). The forager result ([CLAIM-1149](../claims.d/CLAIM-1149.md),
+  demonstrated) comes from one simulation ([CASE-421](../cases.d/CASE-421.md)), and its
+  matched-score loss has two rival readings ([CLAIM-1110](../claims.d/CLAIM-1110.md), [CLAIM-1141](../claims.d/CLAIM-1141.md)), as
+  Leffler's test has three ([CLAIM-987](../claims.d/CLAIM-987.md), [CLAIM-988](../claims.d/CLAIM-988.md), [CLAIM-989](../claims.d/CLAIM-989.md)); the root
+  ([QUESTION-128](../questions.d/QUESTION-128.md)) is open. The owner's choice among the readings, and
+  learned tolerances in the forager ([LEAD-268](../leads.d/LEAD-268.md)), would move the lower
   rungs.
 - **Its empirical claims rest on one run or one case.** The two readings
-  of the discovery penalty (CLAIM-997, CLAIM-1120) rest on one
-  simulation (CASE-396); norms outlasting their justification (CLAIM-1245)
-  on one case (CASE-422); the postmortem finding (CLAIM-905) on one pilot
-  by one coder (CASE-335). Two held empirical claims have no evidence on
+  of the discovery penalty ([CLAIM-997](../claims.d/CLAIM-997.md), [CLAIM-1120](../claims.d/CLAIM-1120.md)) rest on one
+  simulation ([CASE-396](../cases.d/CASE-396.md)); norms outlasting their justification ([CLAIM-1245](../claims.d/CLAIM-1245.md))
+  on one case ([CASE-422](../cases.d/CASE-422.md)); the postmortem finding ([CLAIM-905](../claims.d/CLAIM-905.md)) on one pilot
+  by one coder ([CASE-335](../cases.d/CASE-335.md)). Two held empirical claims have no evidence on
   the record: that technical and justificatory significance do not
-  correlate (CLAIM-1669) and that self-revision beats monitoring
-  (CLAIM-685). A corpus coding of postmortems (LEAD-119) and a
-  measurement in a change history (LEAD-346) would widen it.
+  correlate ([CLAIM-1669](../claims.d/CLAIM-1669.md)) and that self-revision beats monitoring
+  ([CLAIM-685](../claims.d/CLAIM-685.md)). A corpus coding of postmortems ([LEAD-119](../leads.d/LEAD-119.md)) and a
+  measurement in a change history ([LEAD-346](../leads.d/LEAD-346.md)) would widen it.
 - **It leans on what the record does not yet hold.** Four Proposed
   entries have five or more entries resting on them: the senses of
-  responsibility (TERM-127, twenty), recursive misalignment (TERM-261,
-  seventeen), paperclip maximizing already here (CLAIM-1398, ten), which
+  responsibility ([TERM-127](../terms.d/TERM-127.md), twenty), recursive misalignment ([TERM-261](../terms.d/TERM-261.md),
+  seventeen), paperclip maximizing already here ([CLAIM-1398](../claims.d/CLAIM-1398.md), ten), which
   faces the rival that some alignment risks are distinctively artificial
-  (CLAIM-1635), and search engine optimization as adversarial and causal
-  Goodhart (CLAIM-1397, nine), whose division of Goodhart's variants is
-  from memory and unread (LEAD-311). A status review would settle whether
+  ([CLAIM-1635](../claims.d/CLAIM-1635.md)), and search engine optimization as adversarial and causal
+  Goodhart ([CLAIM-1397](../claims.d/CLAIM-1397.md), nine), whose division of Goodhart's variants is
+  from memory and unread ([LEAD-311](../leads.d/LEAD-311.md)). A status review would settle whether
   the record holds them.
 - **Leads carried out wait on a ruling:** the forager built and run
-  (LEAD-177, CASE-421), Tempe checked (LEAD-189), the wrong argued and
-  its bearer's readings filed (LEAD-097, LEAD-131), and the contractualist
-  constructions narrowed (LEAD-033).
+  ([LEAD-177](../leads.d/LEAD-177.md), [CASE-421](../cases.d/CASE-421.md)), Tempe checked ([LEAD-189](../leads.d/LEAD-189.md)), the wrong argued and
+  its bearer's readings filed ([LEAD-097](../leads.d/LEAD-097.md), [LEAD-131](../leads.d/LEAD-131.md)), and the contractualist
+  constructions narrowed ([LEAD-033](../leads.d/LEAD-033.md)).
 
 ## What is open
 

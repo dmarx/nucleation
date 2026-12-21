@@ -163,50 +163,50 @@ is the writer's, not the record's.
 
 - **Its starting claim generalizes from one exchange, and is under
   objection.** That a manuscript should be a view over the argument
-  (CLAIM-178, interpretive, 13 entries resting on it) rests on one
-  exchange's manuscript (CLAIM-324, empirical, fourteen), reconstructed
+  ([CLAIM-178](../claims.d/CLAIM-178.md), interpretive, 13 entries resting on it) rests on one
+  exchange's manuscript ([CLAIM-324](../claims.d/CLAIM-324.md), empirical, fourteen), reconstructed
   by the record's own readers, with no source on the record beyond that
   reconstruction. It is objected to by the claim that the record fixes
-  the grammar an argument is expressed in (CLAIM-181). The comparison
+  the grammar an argument is expressed in ([CLAIM-181](../claims.d/CLAIM-181.md)). The comparison
   its defeat condition names, a draft written against the record beside
   one written straight from an exchange, would test it, and an answer to
-  CLAIM-181 would strengthen it.
+  [CLAIM-181](../claims.d/CLAIM-181.md) would strengthen it.
 - **Its publishing design is argued, not tested, and its novelty is
-  unchecked.** The hyperarticle (TERM-175, CLAIM-1283), the journal as a
-  feed over editors (CLAIM-1344, CLAIM-1304), hosts as the rest of the
-  publisher (CLAIM-1330, CLAIM-1291) and the check against the four
-  functions (CLAIM-1346) are interpretive, and the record has read none
+  unchecked.** The hyperarticle ([TERM-175](../terms.d/TERM-175.md), [CLAIM-1283](../claims.d/CLAIM-1283.md)), the journal as a
+  feed over editors ([CLAIM-1344](../claims.d/CLAIM-1344.md), [CLAIM-1304](../claims.d/CLAIM-1304.md)), hosts as the rest of the
+  publisher ([CLAIM-1330](../claims.d/CLAIM-1330.md), [CLAIM-1291](../claims.d/CLAIM-1291.md)) and the check against the four
+  functions ([CLAIM-1346](../claims.d/CLAIM-1346.md)) are interpretive, and the record has read none
   of the prior art they rebuild. Reading Octopus, DORA and CoARA
-  (LEAD-266) and the accounts of the functions and the overlay journals
-  (LEAD-282) would say what the design adds.
+  ([LEAD-266](../leads.d/LEAD-266.md)) and the accounts of the functions and the overlay journals
+  ([LEAD-282](../leads.d/LEAD-282.md)) would say what the design adds.
 - **The review-displacement account is the owner's reading, with toy
   models under it.** That cheap generation moves the work of showing a
-  problem solved to the reviewer (CLAIM-1530, interpretive, six), that
-  assurance is shared capital (CLAIM-1528) and that review, code review
-  and journalism are one curatorial problem (CLAIM-1540) are
-  interpretive. The models under them (CLAIM-1534, CLAIM-1483) are
+  problem solved to the reviewer ([CLAIM-1530](../claims.d/CLAIM-1530.md), interpretive, six), that
+  assurance is shared capital ([CLAIM-1528](../claims.d/CLAIM-1528.md)) and that review, code review
+  and journalism are one curatorial problem ([CLAIM-1540](../claims.d/CLAIM-1540.md)) are
+  interpretive. The models under them ([CLAIM-1534](../claims.d/CLAIM-1534.md), [CLAIM-1483](../claims.d/CLAIM-1483.md)) are
   demonstrated for a stipulated budget, and the reinforcing loop
-  (CLAIM-1539) is labelled a hypothesis by the model that offered it,
+  ([CLAIM-1539](../claims.d/CLAIM-1539.md)) is labelled a hypothesis by the model that offered it,
   which reported two studies finding no fall in effort. The matched-task
-  experiment (LEAD-327) would test all three.
+  experiment ([LEAD-327](../leads.d/LEAD-327.md)) would test all three.
 - **The credit and evaluation step is interpretive throughout.** Credit
-  at the level of the contribution (CLAIM-1273), contributions as
-  changes of knowledge (CLAIM-1224), the proxy problem (CLAIM-1223) and
-  the reward for maintained capacity (CLAIM-1229) are argued, and the
-  root questions they bear on have no answer offered (QUESTION-542, and
-  QUESTION-534, which only CLAIM-1228 bears on). A study of what an
+  at the level of the contribution ([CLAIM-1273](../claims.d/CLAIM-1273.md)), contributions as
+  changes of knowledge ([CLAIM-1224](../claims.d/CLAIM-1224.md)), the proxy problem ([CLAIM-1223](../claims.d/CLAIM-1223.md)) and
+  the reward for maintained capacity ([CLAIM-1229](../claims.d/CLAIM-1229.md)) are argued, and the
+  root questions they bear on have no answer offered ([QUESTION-542](../questions.d/QUESTION-542.md), and
+  [QUESTION-534](../questions.d/QUESTION-534.md), which only [CLAIM-1228](../claims.d/CLAIM-1228.md) bears on). A study of what an
   evaluator decides from a record against a paper count, of the kind
-  LEAD-258 proposes for instructors, would give it evidence.
+  [LEAD-258](../leads.d/LEAD-258.md) proposes for instructors, would give it evidence.
 - **The test against this record is one checkout.** That git passes
-  migration for sources but not for host data (CLAIM-1242, empirical) is
+  migration for sources but not for host data ([CLAIM-1242](../claims.d/CLAIM-1242.md), empirical) is
   counted from the record's own checkout on one day; that Nucleation is
-  a reference implementation of a governed record (CLAIM-1226) is
-  interpretive. A version-pinned citation in luria (LEAD-340) would meet
-  the demonstrated citation result (CLAIM-1290) and narrow the gap.
+  a reference implementation of a governed record ([CLAIM-1226](../claims.d/CLAIM-1226.md)) is
+  interpretive. A version-pinned citation in luria ([LEAD-340](../leads.d/LEAD-340.md)) would meet
+  the demonstrated citation result ([CLAIM-1290](../claims.d/CLAIM-1290.md)) and narrow the gap.
 - **It leans on what the record does not yet hold.** Two Proposed
   entries have five or more entries resting on them: one tangle need not
-  be a flood of papers (CLAIM-1292, eight) and legible form split from
-  productive form (CLAIM-1258, six), both resting on CLAIM-178. A status
+  be a flood of papers ([CLAIM-1292](../claims.d/CLAIM-1292.md), eight) and legible form split from
+  productive form ([CLAIM-1258](../claims.d/CLAIM-1258.md), six), both resting on [CLAIM-178](../claims.d/CLAIM-178.md). A status
   review would settle whether the record holds them.
 
 ## What is open
@@ -228,14 +228,14 @@ is the writer's, not the record's.
 
 ## What would move it next
 
-- **A comparison for CLAIM-178** (see "Where it is weak"). The record now
-  writes manuscripts from its argument, under a decision (ADR-143), so
+- **A comparison for [CLAIM-178](../claims.d/CLAIM-178.md)** (see "Where it is weak"). The record now
+  writes manuscripts from its argument, under a decision ([ADR-143](../decisions.d/ADR-143.md)), so
   the material exists; no lead asks for it yet.
-- **Reading** the prior art (LEAD-266, LEAD-282; see "Where it is weak").
-- **An experiment** on a shared review budget (LEAD-327; see "Where it is
+- **Reading** the prior art ([LEAD-266](../leads.d/LEAD-266.md), [LEAD-282](../leads.d/LEAD-282.md); see "Where it is weak").
+- **An experiment** on a shared review budget ([LEAD-327](../leads.d/LEAD-327.md); see "Where it is
   weak").
-- **A status review** of the derived claims CLAIM-1483, CLAIM-1534 and
-  CLAIM-1573, and of the load-bearing entries "Where it is weak" names.
+- **A status review** of the derived claims [CLAIM-1483](../claims.d/CLAIM-1483.md), [CLAIM-1534](../claims.d/CLAIM-1534.md) and
+  [CLAIM-1573](../claims.d/CLAIM-1573.md), and of the load-bearing entries "Where it is weak" names.
 
 ## Where to read more
 
