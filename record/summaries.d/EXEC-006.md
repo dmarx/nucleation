@@ -165,51 +165,51 @@ fed back into an exchange, become instruments of the argument
 
 ## Where it is weak
 
-- **Its founding claim is argued, not shown.** The threshold (CLAIM-185)
+- **Its founding claim is argued, not shown.** The threshold ([CLAIM-185](../claims.d/CLAIM-185.md))
   is interpretive: neither a proof nor data settles it. A reading this
   summary proposes is that persistence and nucleating productivity vary
-  independently (CLAIM-595), which the threshold equates (see
+  independently ([CLAIM-595](../claims.d/CLAIM-595.md)), which the threshold equates (see
   Membership). A measure of productivity taken apart from persistence
   would test it.
 - **The account of how drift works is interpretive past its
-  derivations.** The derivations are demonstrated (CLAIM-779, CLAIM-773,
-  CLAIM-777), but for a linear model of restatement. What applies them to
-  the record is interpretive: recurrence as the trigger (CLAIM-176),
-  drift toward the collaborators' framings (CLAIM-191, twelve entries
-  resting on it) and the contraction reading (CLAIM-772, nine).
-  Tracing ideas restated before they were coded (LEAD-204) would show
+  derivations.** The derivations are demonstrated ([CLAIM-779](../claims.d/CLAIM-779.md), [CLAIM-773](../claims.d/CLAIM-773.md),
+  [CLAIM-777](../claims.d/CLAIM-777.md)), but for a linear model of restatement. What applies them to
+  the record is interpretive: recurrence as the trigger ([CLAIM-176](../claims.d/CLAIM-176.md)),
+  drift toward the collaborators' framings ([CLAIM-191](../claims.d/CLAIM-191.md), twelve entries
+  resting on it) and the contraction reading ([CLAIM-772](../claims.d/CLAIM-772.md), nine).
+  Tracing ideas restated before they were coded ([LEAD-204](../leads.d/LEAD-204.md)) would show
   which kind of drift they follow.
 - **Its evidence is the record's own history.** The motivating
-  observation (CLAIM-177) is an observation of this record's exchanges,
-  and both the identity failure (CLAIM-483) and addressability (CLAIM-182)
+  observation ([CLAIM-177](../claims.d/CLAIM-177.md)) is an observation of this record's exchanges,
+  and both the identity failure ([CLAIM-483](../claims.d/CLAIM-483.md)) and addressability ([CLAIM-182](../claims.d/CLAIM-182.md))
   rest on it alone; addressability was argued from two exchanges. The one
-  coding under a codebook fixed in advance (CASE-306) is of one more.
-  Exchanges outside the project, rated blind (LEAD-201, LEAD-214,
-  LEAD-213), would widen it.
+  coding under a codebook fixed in advance ([CASE-306](../cases.d/CASE-306.md)) is of one more.
+  Exchanges outside the project, rated blind ([LEAD-201](../leads.d/LEAD-201.md), [LEAD-214](../leads.d/LEAD-214.md),
+  [LEAD-213](../leads.d/LEAD-213.md)), would widen it.
 - **Settling meets its own evidence against it.** Claims others rest on
-  are revised more often, not less (CASE-307, CLAIM-864, empirical), and
-  reliance and revision arrive together (CLAIM-1362). The settling claims
-  that predict the opposite are interpretive (CLAIM-778, CLAIM-785,
-  CLAIM-768), and the per-audit reading that could reconcile them
-  (CLAIM-863) is interpretive and untested. A revision count per audit
+  are revised more often, not less ([CASE-307](../cases.d/CASE-307.md), [CLAIM-864](../claims.d/CLAIM-864.md), empirical), and
+  reliance and revision arrive together ([CLAIM-1362](../claims.d/CLAIM-1362.md)). The settling claims
+  that predict the opposite are interpretive ([CLAIM-778](../claims.d/CLAIM-778.md), [CLAIM-785](../claims.d/CLAIM-785.md),
+  [CLAIM-768](../claims.d/CLAIM-768.md)), and the per-audit reading that could reconcile them
+  ([CLAIM-863](../claims.d/CLAIM-863.md)) is interpretive and untested. A revision count per audit
   rather than per day would decide it.
 - **The cost account is under objection at its root.** The filing rule
-  (CLAIM-303, interpretive, seven entries resting on it directly) is
-  objected to by the demonstrated cost-weighted rule (CLAIM-308), which
-  meets the recognition cost of reuse (CLAIM-314, interpretive, twenty
-  resting on it). The one cost model (CLAIM-891) is interpretive across
-  three cases (CASE-326), and its check is open (LEAD-108). The
-  manuscript as a view (CLAIM-178, interpretive, six) is objected to by
-  the record fixing the grammar (CLAIM-181).
+  ([CLAIM-303](../claims.d/CLAIM-303.md), interpretive, seven entries resting on it directly) is
+  objected to by the demonstrated cost-weighted rule ([CLAIM-308](../claims.d/CLAIM-308.md)), which
+  meets the recognition cost of reuse ([CLAIM-314](../claims.d/CLAIM-314.md), interpretive, twenty
+  resting on it). The one cost model ([CLAIM-891](../claims.d/CLAIM-891.md)) is interpretive across
+  three cases ([CASE-326](../cases.d/CASE-326.md)), and its check is open ([LEAD-108](../leads.d/LEAD-108.md)). The
+  manuscript as a view ([CLAIM-178](../claims.d/CLAIM-178.md), interpretive, six) is objected to by
+  the record fixing the grammar ([CLAIM-181](../claims.d/CLAIM-181.md)).
 - **It leans on what the record does not yet hold.** Six Proposed entries
   have five or more entries resting on them: the recognition cost of
-  reuse (CLAIM-314, twenty), the priced tier (CLAIM-1403, eighteen),
-  drift toward framings (CLAIM-191, twelve), the contraction reading
-  (CLAIM-772, nine) and the settling claims CLAIM-778 (six) and CLAIM-785
+  reuse ([CLAIM-314](../claims.d/CLAIM-314.md), twenty), the priced tier ([CLAIM-1403](../claims.d/CLAIM-1403.md), eighteen),
+  drift toward framings ([CLAIM-191](../claims.d/CLAIM-191.md), twelve), the contraction reading
+  ([CLAIM-772](../claims.d/CLAIM-772.md), nine) and the settling claims [CLAIM-778](../claims.d/CLAIM-778.md) (six) and [CLAIM-785](../claims.d/CLAIM-785.md)
   (five). A status review would settle whether the record holds them.
 - **Leads carried out wait on a ruling:** the move-by-move coding
-  (LEAD-079, CASE-306), the restatement coding (LEAD-107, CASE-393) and a
-  reading on scaffolding (LEAD-176).
+  ([LEAD-079](../leads.d/LEAD-079.md), [CASE-306](../cases.d/CASE-306.md)), the restatement coding ([LEAD-107](../leads.d/LEAD-107.md), [CASE-393](../cases.d/CASE-393.md)) and a
+  reading on scaffolding ([LEAD-176](../leads.d/LEAD-176.md)).
 
 ## What is open
 
