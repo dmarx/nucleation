@@ -1,6 +1,12 @@
 ---
 number: 53
 status: Open
+status_note: >-
+  On 2026-12-09: reopened at the owner's word, after the check of that
+  date found the closing premature. The rule, CLAIM-916, meets ARG-007's
+  weakest step only if it is adopted, up to the choice of the agent's
+  boundary, CLAIM-917 (narrow) or CLAIM-915 (wide), and neither is ruled;
+  the lead waits on that ruling.
 formerly:
 - LEAD-tmp92u7x
 title: 'Find a non-arbitrary way to choose the constraint set for an agent''s regulatory capacities'
@@ -77,11 +83,3 @@ documented case whose dependencies are measured, not stated ([CASE-135](../cases
 [CASE-176](../cases.d/CASE-176.md) are candidates). [ARG-007](../arguments.d/ARG-007.md)'s "What would count" is met if the rule
 is adopted, up to the boundary choice. The status and stage are the
 owner's.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-916](../claims.d/CLAIM-916.md) rule, [CASE-342](../cases.d/CASE-342.md) test. What remains: Owner's boundary choice ([CLAIM-915](../claims.d/CLAIM-915.md) vs [CLAIM-917](../claims.d/CLAIM-917.md)); a measured case. Further work on it would be a new lead.
-
-## Note of 2026-12-09: reopened
-
-Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The rule, [CLAIM-916](../claims.d/CLAIM-916.md), meets [ARG-007](../arguments.d/ARG-007.md)'s weakest step only if it is adopted, up to the choice of the agent's boundary: [CLAIM-917](../claims.d/CLAIM-917.md) (narrow) or [CLAIM-915](../claims.d/CLAIM-915.md) (wide). Neither is ruled. The lead waits on that ruling. The closing note above stands as the record of the work done.

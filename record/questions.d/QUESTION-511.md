@@ -23,7 +23,6 @@ summary: >-
   question it raises. The ordering of the three events and the sorting of
   "weak" by spectrum are A41's, set out in the body as A's.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2193, THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
 
 <!-- pattern-ok-file: retired-citations TERM-143 — Proposed; filed 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations THEORY-2161, THEORY-2162, THEORY-2159 — Proposed or Deferred; the readings of 2026-11-21, and works registered from them -->
@@ -157,15 +156,3 @@ change.
 An earlier note here says Song, Ahn and Yun "measure only training-loss descent", and the relay behind it treated that as less than learning. The owner corrected both: "training loss falling is evidence that learning is happening. the capabilities are being measurably developed. … that's a measure of the learning that is happening, which is concretely the changes that are happening within the organization of the model's representational space". The relay also read the paper's "bulk subspace" in the owner's sense of "bulk". It is the paper's term for the many low-curvature directions, the bulk by count, where the owner's "bulk" is the dominant directions, the bulk by weight ([TERM-143](../terms.d/TERM-143.md)).
 
 Read so, Song et al. bear on the owner's question more than the earlier note said. Projecting each update onto the dominant directions, the bulk by weight, stops training. Projecting onto the rest, the low-curvature directions that carry little of the operator's activity, trains as fast as SGD. So capability develops through the non-dominant directions. What the paper still does not do is follow one direction through training or say which distinctions it comes to carry. The note is the assistant's (Claude, in this session).
-
-## Note of 2026-11-22: Yang, and Lee, Smith, Adam and Hoogland, read
-
-- **Yang ([THEORY-2193](../theory.d/THEORY-2193.md)): a contrast.** The direction that becomes
-  unstable is the *largest* covariance direction, at β = 1/λmax(Cov z),
-  not a weak one becoming informative.
-- **Lee et al. ([THEORY-2191](../theory.d/THEORY-2191.md)): a parallel.** The between-phase part of
-  their influence, πUπV(µi,U − µi,V)(µj,U − µj,V), picks out the samples
-  on which two phases disagree, which may be samples a weak direction
-  carries; the paper does not connect it to small eigenvalues.
-
-Neither answers the question; no edge.

@@ -1,6 +1,11 @@
 ---
 number: 313
 status: Active
+status_note: >-
+  On 2026-10-19: the record is persuaded. CLAIM-310 now states the
+  one-copy condition in its title and in its arrangement clause, the first
+  of the two answers under "How CLAIM-310 could answer"; its description
+  clause and its LEGO case are unchanged.
 formerly:
 - CLAIM-tmpie11s
 title: 'With copies, overlapping partitions coexist'
@@ -88,9 +93,3 @@ is not touched.
 It could state the one-copy condition in its title and defeat condition.
 Or it could count copies as bins, so that k copies of each item across
 k bins realize k partitions, and the budget becomes a budget on storage.
-
-## Note of 2026-10-19: Active, and [CLAIM-310](CLAIM-310.md) answers
-
-The record is persuaded. [CLAIM-310](CLAIM-310.md) now states the one-copy condition in its
-title and in its arrangement clause, which is the first of the two answers
-above. Its description clause and its LEGO case are unchanged.

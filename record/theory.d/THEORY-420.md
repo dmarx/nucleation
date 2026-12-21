@@ -109,19 +109,6 @@ treats it. In rectangular matrices it was not.
   low-rank-plus-quantisation practice. [NOTE-659](../notes.d/NOTE-659.md) reports that its key
   results state the lower-end overlap more broadly than the paper finds.
 
-## Note of 2026-11-21: Xu, and Acharya, Rimal & Dhakal, read
-
-A parallel and a contrast ([NOTE-2249](../notes.d/NOTE-2249.md), [NOTE-2251](../notes.d/NOTE-2251.md)). Xu cites this
-account's source for the same divergence of magnitude and consequence
-"inside the network", and both measure damage under removal without
-refitting against a ranking by magnitude. But Xu replaces a component of
-the final hidden state along the unembedding's least-amplified
-directions, not weight singular values inside blocks, and its bottom
-singular values "decline smoothly" with no gap below a bulk, so its effect
-does not rest on an outlier mechanism. Acharya, Rimal and Dhakal also cite
-this account's source, and LASER ([LIT-3012](../literature.d/LIT-3012.md)), which removes small
-singular components to improve a model. No relation written.
-
 ## Note of 2026-11-22: Dandi and colleagues, read
 
 Dandi and colleagues ([LIT-2983](../literature.d/LIT-2983.md), [NOTE-2258](../notes.d/NOTE-2258.md), [THEORY-2170](THEORY-2170.md)): **a
@@ -129,11 +116,3 @@ contrast.** Against a random-matrix null, one large step reshapes the
 feature covariance's bulk ("a wider support and longer tails") and adds
 outliers from the feature means; the paper says nothing about the bottom
 of the spectrum. No relation.
-
-## Note of 2026-11-22: Wang, Wu and Fan, read
-
-Wang, Wu and Fan ([LIT-2984](../literature.d/LIT-2984.md), [NOTE-2274](../notes.d/NOTE-2274.md), [THEORY-2186](THEORY-2186.md)): **background.** Their Theorems 2 and 9 are "no outliers" results for
-random-weight conjugate kernels whose input has no spikes, a random-matrix
-null for feature spectra beside this one for weight spectra. Proposition 35
-is the weights' version after a few gradient steps: one outlier, only
-above a threshold. A note, no relation.

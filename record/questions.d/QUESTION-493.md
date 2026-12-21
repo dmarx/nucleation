@@ -90,9 +90,6 @@ the weights or to the declared system.
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
 ChatGPT (A84) ranks this question foundational and the first to pursue, as "what constitutes learning, knowledge, and understanding in a historically organized system". Its candidate: "Could knowledge be characterized by the organization of an epistemic capacity, rather than by a particular representation or isolated judgment?", with the questions "Can knowledge be latent but practically inaccessible? Can knowing reside in a distributed system? When does reliable success cease to be accidental? Does understanding necessarily entail greater future learnability?" A next advance without an experiment: "Construct cases that distinguish reliable performance from non-accidental epistemic competence".
 
-## Note of 2026-11-19: Brown and colleagues, read
-Background ([NOTE-2160](../notes.d/NOTE-2160.md)): Brown and colleagues read closed-book answers as knowledge absorbed in the parameters and few-shot gains on those tasks as adapting to format, so zero-shot performance understates what the system has: possession apart from accessibility, an analogy for the question's distinction, not evidence.
-
 ## Note of 2026-11-23: cases that separate the four things, and understanding
 
 [LEAD-001](../leads.d/LEAD-001.md) filed nine cases and their verdicts against A73's candidate

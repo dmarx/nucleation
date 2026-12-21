@@ -240,6 +240,3 @@ against the bound of 192. As a control, the chooser at p/8 lost 83 of
 the planted string still unfilled when the adversary stopped, in all 300
 plays. The script checks only the combinatorics; complexity is not
 computable.
-
-## Note of 2026-11-19: Carnap, read
-Background ([NOTE-2110](../notes.d/NOTE-2110.md)): the choice of measure this account fixes by complexity is the choice Carnap 1950 leaves to adequacy and consequences, after showing that the common axioms leave every value open (§§47, 59, 110A).

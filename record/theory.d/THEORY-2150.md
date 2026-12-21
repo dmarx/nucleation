@@ -91,6 +91,10 @@ against 2^(−(k−1)); and the stopped-lognormal integral at λ = ½ gives
   apart.
 - Not a method for telling the two laws apart from data.
 
+## Parallels
+
+- [THEORY-2131](THEORY-2131.md): in §7, a lognormal of variance t averaged over an exponential distribution of t gives a power law ∝ x^(−1−√(2λ)). That is the account's structure with the roles moved, where Sozou averages exponentials over an exponential spread of hazards to get a hyperbola. Neither work draws the connection. A parallel, no edge.
+
 ## Note of 2026-11-22: Newman; Broido and Clauset, read
 
 **Parallels.** Newman ([LIT-2976](../literature.d/LIT-2976.md), [NOTE-2261](../notes.d/NOTE-2261.md), [THEORY-2169](THEORY-2169.md)) cites

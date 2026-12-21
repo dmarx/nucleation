@@ -160,10 +160,6 @@ reading settles three things it left open:
 The other sides keep their roles for the questions of competence and
 justification. The wording is the assistant's (Claude, in this session).
 
-## Note of 2026-12-05: Krier (2026), read
-
-A parallel, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), works with two of these four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18) against "ambient authority". His HuggingFace reading names "broad ambient authority" (p.23) as a cause, a case of effective reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction.
-
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §16
 
 A's (ChatGPT), at A20 §16 of the exchange "Wars of the Roses" (2026-12-14),

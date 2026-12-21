@@ -85,17 +85,6 @@ Kiverstein (2020, [LIT-3729](../literature.d/LIT-3729.md)), which A3 described; 
 paper keeps the concession is unread. [THEORY-2574](../theory.d/THEORY-2574.md) carries `bears_on`
 to this question. The wording is the reader's (Claude, in this session).
 
-## Note of 2026-12-08: Rust (2025), read
-
-A parallel, no relation. On the retentive account of Rust
-(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), the norms a system is
-sensitive to "are a function of what it has done in the past under similar
-circumstances" (p. 42). For a group, an earlier accepted attitude settles a
-present conflict (p. 48). That is a history that works on the present as
-precedent, not only as a past cause. Rust asserts it and gives no
-observation that would tell constitution from production, so it does not
-answer the question.
-
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
 [LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](../theory.d/THEORY-2571.md).
@@ -143,21 +132,6 @@ authors' thesis is filed as [CLAIM-1971](../claims.d/CLAIM-1971.md) (a counter, 
 case does not show it. The question stays open. The wording is the
 reader's (Claude, in this session).
 
-## Note of 2026-12-08: Hurley (1994), read
-
-From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-3869](../literature.d/LIT-3869.md),
-[NOTE-2515](../notes.d/NOTE-2515.md)). **A parallel, no relation.** Footnote 14 (p.71) is a
-hypothetical in which history decides what present integration does.
-External mechanisms of integration might support a unified consciousness
-"for an acallosal who has depended on them since infancy even though they
-would suggest communication between separate centres of consciousness in
-the case of a recently operated commissurotomy patient". Hurley says the
-difference "would need to be understood in objective terms" and "broadly
-functional terms". She does not say whether the history constitutes the
-unity or only produced a present functional organization that does. So
-the case poses this question and does not answer it. The question stays
-open.
-
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
 [LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md), account [THEORY-2581](../theory.d/THEORY-2581.md)
@@ -175,16 +149,3 @@ that the verdict is resolution-relative, is not closed either; and it says
 "What exact role (if any) an element plays in X depends on how one chooses
 to describe and observe X" (p. 443). The question stays open. The wording
 is the reader's (Claude, in this session).
-
-## Note of 2026-12-08: Hurley and Noë (2003), read
-
-[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-2530](../notes.d/NOTE-2530.md). A parallel, on the production
-horn, for qualities rather than perspectives. The character of an
-experience depends on sensorimotor know-how acquired by active exploration
-(p. 158), but the authors hold that the rerouting which changes it "may
-well also induce changes in neural properties at a given locus" (p. 161),
-so present neural traces carry the history and screen it off. Their goggle
-wearer with no aftereffect (n. 22, p. 163), whose one area varies between
-"looks rightward" and "looks leftward", is a case of two learned patterns
-held at once, not of a history that no present trace carries. No
-observation of the kind the question asks for. The question is unchanged.

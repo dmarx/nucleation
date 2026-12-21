@@ -41,6 +41,7 @@ summary: >-
   against a claim the record holds.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-441 — Proposed; the claim this reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-162 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2590: Flow at work raises end-of-day positive affect, partly through felt competence
 
@@ -72,3 +73,7 @@ measure affect during it, so it cannot show the positivity is only after.
 On the first exit: the part of the effect carried by felt success at the
 task is a goal-conduciveness route, which leans against flow's positivity
 being intrinsic pleasantness alone ([NOTE-2526](../notes.d/NOTE-2526.md), "Bearing on the record").
+
+## Parallels
+
+- [CLAIM-162](../claims.d/CLAIM-162.md): background: flow taken as the challenge-skill quadrant, "the conditions that facilitate flow, rather than the actual experience of flow"; it does not measure whether any interest is overridden.

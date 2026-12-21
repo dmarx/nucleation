@@ -171,20 +171,6 @@ account's `promote_when`? No.** The `promote_when` asks for three things.
 
 The status is unchanged; the lead and the owner decide.
 
-## Note of 2026-12-14: Guizzardi (2005), read
-
-From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **A parallel that agrees in part.**
-Guizzardi's Beatles case: a Group with "an extensional principle of
-identity, i.e. two groups are the same iff they have the same members" is
-"generally incompatible with a principle supplied by Social Being: we can
-change the members of a company, football team or music band and still
-have the same social being"; band and member group are modeled as
-"distinct individuals" (p. 108). That is Ritchie's point that a group is
-not its members. His remedy differs: two individuals of two kinds, not
-two groups of one kind, which is what Ritchie's Coincidence needs. His
-collectives may have "non-extensional principles of identity" (p. 183),
-which leaves room for Coincidence without arguing it. No change.
-
 ## Note of 2026-12-14: OntoClean, read
 
 From [NOTE-2593](../notes.d/NOTE-2593.md) ([LIT-4343](../literature.d/LIT-4343.md)). **A closer parallel than the

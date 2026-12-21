@@ -90,7 +90,6 @@ complements:
 <!-- pattern-ok-file: retired-citations THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations THEORY-1813 — Proposed, filed 2026-11-12 -->
 <!-- pattern-ok-file: retired-citations CASE-228 — filed from the same exchange, Proposed -->
-<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 # CLAIM-348: No coarse-graining is normatively adequate per se
 
@@ -284,15 +283,6 @@ optimized may fail to preserve distinctions necessary for evaluating the
 lives of those affected." That is this claim restated for an institution's
 targets. A's account of [CASE-110](../cases.d/CASE-110.md) is accurate: policies (6, 6) and (10, 2),
 one total, a cap of eight hours that tells them apart. No change.
-
-## Note of 2026-11-22: Shalizi and Moore, read
-
-**A parallel, descriptive not normative**, no edge ([LIT-2996](../literature.d/LIT-2996.md),
-[NOTE-2294](../notes.d/NOTE-2294.md), [THEORY-2205](../theory.d/THEORY-2205.md)). Shalizi and Moore hold that coexisting
-levels of description "are intended to answer different questions" and
-that no coarse-graining is preferred by nature (§VI): adequacy fixed by
-the target, for prediction. This claim's target is evaluative; the
-reading says nothing about that kind of target. Status unchanged.
 
 ## Note of 2026-11-22: Monnier et al., read
 

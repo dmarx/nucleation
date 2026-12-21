@@ -41,6 +41,7 @@ summary: >-
   checked independently and its checker implemented as described.
 ---
 <!-- pattern-ok-file: retired-citations ARG-211, ARG-212, CLAIM-974, CLAIM-949, CLAIM-965, TERM-154, THEORY-2259 — Proposed or Rejected; the arguments and counter filed from this reading, and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations TERM-153 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2260: Intersection types need a value restriction
 
@@ -95,3 +96,8 @@ bidirectional system. Its value restriction gives [TERM-154](../terms.d/TERM-154
 that a witness is a value, a second reason beside Freeman and Pfenning's
 ([THEORY-2259](THEORY-2259.md)): effects, not only divergence; and it marks where
 [CLAIM-783](../claims.d/CLAIM-783.md)'s witness argument would stop.
+
+## Parallels
+
+- [TERM-134](../terms.d/TERM-134.md): once refinements are open to any intersection, inference becomes "most likely undecidable" (p. 2) and properties must be stated and checked. Read across: a predicate from a closed vocabulary can be read off an entry, while one from an open vocabulary has to be written. A parallel, no edge.
+- [TERM-153](../terms.d/TERM-153.md): types "may, but need not be carried at runtime" (p. 2) and ascriptions are erased (p. 7): the checking derivation is found and then discarded, a witness kept without its certificate.

@@ -55,3 +55,7 @@ rather a continuum between them" (p. 141).
 - **That intermediate positions exist.** No participant is placed between
   the poles.
 - **That the stages occur in sequence.** No individual's path is traced.
+
+## Parallels
+
+- [TERM-099](../terms.d/TERM-099.md): a parallel, with a caution: participants describe testing preferences and overcoming limits, which look like self-formation, but frame the path as discovery ("we are what we are", p. 130); the paper cannot tell formation from a disposition held all along, the term's exclusion of mere installation.

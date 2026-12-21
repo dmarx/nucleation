@@ -71,3 +71,8 @@ Singularities in Layered Networks", Neural Computation 20, 813–843
 - **Elimination singularities away from overlaps**, which "still remains
   unknown" (§5).
 - **Learning coefficients or resolution.**
+
+## Parallels
+
+- [QUESTION-166](../questions.d/QUESTION-166.md): Background, by contrast: off the decoupled set in a two-layer nonlinear network, plateaus of a kind the depth law does not describe, a noise-driven walk along a line of models with coinciding hidden units, with no derived duration. Nothing on depth.
+- [THEORY-740](THEORY-740.md): a contrast: the long plateau is a noise-driven random walk along a line of equivalent models, an attracting set with a basin of positive measure left only by fluctuation, not [THEORY-740](THEORY-740.md)'s singular-point plateau.

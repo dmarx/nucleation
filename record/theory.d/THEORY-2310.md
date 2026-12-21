@@ -38,6 +38,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-949 — Proposed; the claim this reading bears on -->
 <!-- pattern-ok-file: retired-citations ARG-247 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1327, CLAIM-942, TERM-152, THEORY-162 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2310: Bidirectional typing splits checking and synthesis
 
@@ -63,3 +64,11 @@ literature.
   them and does not treat them.
 - Not that the recipe is the only design: the survey shows mixed,
   combined and reversed modes (§6).
+
+## Parallels
+
+- [CLAIM-783](../claims.d/CLAIM-783.md): a term that has A₁ and A₂ has A₁ ∧ A₂ and synthesizes all three (§4.6), as an entry witnesses its descriptors (part 6). Subtyping read as implication (§4.6) is part 1's shrinking seen from the other side. A parallel, no edge.
+- [TERM-152](../terms.d/TERM-152.md): Polikarpova's strengthening returns {b | ν = x}, a description read off one realization (§6.4). Subsumption tests one specification against another by containment, "A <: B becomes A ⊃ B" (§4.6). Parallels, no edge.
+- [TERM-134](../terms.d/TERM-134.md): a type checker is a test in the term's sense. Coquand's checkExp returns a boolean (§9.1) on an input the judgment does not change (§1), and the checked type, "a requirement" (§4.4), is passed or failed without moving anything ([CLAIM-1327](../claims.d/CLAIM-1327.md)). A parallel, no edge.
+- [CLAIM-942](../claims.d/CLAIM-942.md): SML-CIDRE chose bidirectional typing over inference because "type inference finds all behaviours, not only the intended behaviours", while annotations "force programmers to write down the behaviours they intend" (§9.1): the claim's inquiry and engineering inside one type checker. Rewriting a requirement into a description has no counterpart there.
+- [THEORY-162](THEORY-162.md): a parallel. The checking judgment is a test in Veltman's sense, passing or failing against the term it meets and changing nothing (§1, §9.1); for [CLAIM-949](../claims.d/CLAIM-949.md)'s joining of performative update to typing the nearest counterpart is the programmer's annotation (§3.2).

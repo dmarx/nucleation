@@ -171,19 +171,3 @@ peak.
 - **Anthology.** The double-descent curve itself is held there as Belkin
   et al. ([ANTH-LIT-297](https://github.com/dmarx/anthology-of-the-sota/blob/main/record/literature.d/LIT-297.md)), the empirical signature that Liao et al. cite and
   explain for one model.
-
-## Note of 2026-11-22: Dandi and colleagues, read
-
-Dandi and colleagues ([LIT-2983](../literature.d/LIT-2983.md), [NOTE-2258](../notes.d/NOTE-2258.md), [THEORY-2170](THEORY-2170.md)):
-**background.** Their baseline is this random-features ridge model, the
-dashed initialization spectrum of their Fig. 1; one maximal-update step
-turns it into a spiked random-features model whose bulk "is modified from
-the unspiked RF spectrum". No relation.
-
-## Note of 2026-11-22: Wang, Wu and Fan, read
-
-Wang, Wu and Fan ([LIT-2984](../literature.d/LIT-2984.md), [NOTE-2274](../notes.d/NOTE-2274.md), [THEORY-2186](THEORY-2186.md)): **background.** At random weights the conjugate kernel is the
-random-features baseline, and the paper gives its outliers when the input
-has spikes; after a few gradient steps at η of order one the trained
-kernel adds one label-aligned outlier beside the untrained bulk law. A
-note, no relation.

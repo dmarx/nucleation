@@ -33,7 +33,6 @@ summary: >-
   hazard rates, read through Fedus and colleagues because Sozou could not
   be fetched. Proposed until Sozou is read.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2150 — Proposed; the reading of Mitzenmacher, 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations THEORY-067, CLAIM-198 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 <!-- pattern-ok-file: retired-citations THEORY-2176, CLAIM-857 — Proposed; the reading of Beck and Cohen and the assistant's condition on the spread, 2026-11-22 -->
 
@@ -54,16 +53,6 @@ Not Sozou's own treatment of preference reversal or updating; not that every spr
 ## Connections
 
 [THEORY-1117](THEORY-1117.md) and [THEORY-067](THEORY-067.md) (Ainslie); [CLAIM-198](../claims.d/CLAIM-198.md) (preference reversal); [CLAIM-777](../claims.d/CLAIM-777.md) (the same integral with rate and time swapped); [CLAIM-769](../claims.d/CLAIM-769.md).
-
-## Note of 2026-11-21: Mitzenmacher, read
-
-A **parallel**, with no edge. Mitzenmacher's §7 ([LIT-3003](../literature.d/LIT-3003.md), read in
-[NOTE-2237](../notes.d/NOTE-2237.md); [THEORY-2150](THEORY-2150.md)) has this account's structure with the roles
-moved: a family indexed by time, here a lognormal of variance t, averaged
-over an exponential distribution of the time, gives a power law,
-∫ λe^(−λt)·lognormal_t dt ∝ x^(−1−√(2λ)) for x above 1. Sozou averages
-exponentials over an exponential spread of hazards and gets a hyperbola.
-Neither work draws the connection. The account is unchanged.
 
 ## Note of 2026-11-22: Beck and Cohen, read
 

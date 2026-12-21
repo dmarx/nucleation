@@ -109,7 +109,6 @@ bears_on:
 - QUESTION-510
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2194, THEORY-2203, THEORY-2199, ARG-200 — Unavailable, Deferred, Proposed or new; the Mermin–Wagner neighbours and their argument, 2026-11-22 -->
-<!-- pattern-ok-file: retired-citations ARG-169, THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- pattern-ok-file: retired-citations CLAIM-802, CLAIM-823, CLAIM-833, ARG-126, ARG-137, ARG-130, ARG-142 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
 <!-- pattern-ok-file: retired-citations CLAIM-798, CLAIM-842, CLAIM-847, CLAIM-848, CLAIM-804, CLAIM-816, ARG-153, CLAIM-808, ARG-138, CLAIM-843, CLAIM-844, ARG-139 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations SYNTHESIS-034, SYNTHESIS-030, SYNTHESIS-029 — Proposed or new; accounts this one sits beside -->
@@ -214,15 +213,6 @@ Integrating sentences of A's syntheses that no entry states, tested at the audit
 - That any trained network has been shown to pass these thresholds in any order. The components are toy models, constructions and proposed studies. [LEAD-210](../leads.d/LEAD-210.md) and [LEAD-207](../leads.d/LEAD-207.md) have not been run.
 - Which of the owner's suggestions the record adopts. Each is Proposed or Open.
 - Anything with standing of its own.
-
-## Note of 2026-11-22: Stringer and colleagues, read
-
-Stringer and colleagues ([LIT-2972](../literature.d/LIT-2972.md), [NOTE-2257](../notes.d/NOTE-2257.md), [THEORY-2174](../theory.d/THEORY-2174.md)):
-**background.** The measured spectrum (exponent 1.04 over ranks 11 to 500)
-and the smoothness bound behind [CLAIM-848](../claims.d/CLAIM-848.md)'s participation-ratio table are
-now read; the bound is strict and on the tail only, and [CLAIM-848](../claims.d/CLAIM-848.md) and
-[ARG-130](../arguments.d/ARG-130.md) are corrected in place ([ARG-169](../arguments.d/ARG-169.md)). The synthesis's use of the
-participation ratio is unaffected.
 
 ## Note of 2026-11-22: Ansuini and colleagues, read
 

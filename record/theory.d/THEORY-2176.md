@@ -44,6 +44,7 @@ summary: >-
   source confirms it.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-795, CLAIM-857 — Proposed or new; this account's reading and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-781 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2176: Gamma superstatistics gives Tsallis statistics
 
@@ -84,3 +85,7 @@ depends on the function f(β))" (p. 7).
 [THEORY-2131](THEORY-2131.md) has the same integral as discounting under an unknown hazard,
 with the same gamma and uniform results; [CLAIM-769](../claims.d/CLAIM-769.md) and [CLAIM-795](../claims.d/CLAIM-795.md) (item 4)
 use it. It `corroborates` [CLAIM-769](../claims.d/CLAIM-769.md); [CLAIM-795](../claims.d/CLAIM-795.md)'s item 4 grounds on it.
+
+## Parallels
+
+- [CLAIM-781](../claims.d/CLAIM-781.md): superstatistics rests on a separation of time scales, the inverse temperature changing on a scale "much larger than the relaxation time that the single cells need to reach local equilibrium" (p. 2). That is the claim's separation of rates between levels, in physics, with two levels and no tree. A parallel, no edge.

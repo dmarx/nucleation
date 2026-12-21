@@ -402,16 +402,6 @@ leaves open whether such self-representations constitute, enable or only
 accompany control. That is A26's reply to plain fictionalism, now
 [QUESTION-367](../questions.d/QUESTION-367.md). No status, title or warrant changes.
 
-## Note of 2026-11-22: Metzinger, read
-
-An **earlier, design-oriented use of the same concepts**, no edge
-([LIT-1947](../literature.d/LIT-1947.md), [NOTE-2312](../notes.d/NOTE-2312.md)). Metzinger's "unit of identification" (pp. 56–57)
-is what a system identifies with, and he proposes building conscious
-systems with none, or with only a non-egoic one, so that suffering cannot
-be attributed to a self. That treats the self-model as a construction that
-can be designed away, as this claim does, and takes it to matter for
-whether there is suffering at all, which this claim leaves open.
-
 ## Note of 2026-11-22: [CASE-114](../cases.d/CASE-114.md)'s test, run
 
 The note of 2026-11-06 says Drayson's objection ([THEORY-646](../theory.d/THEORY-646.md)) is answered

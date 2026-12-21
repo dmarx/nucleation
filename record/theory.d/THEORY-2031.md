@@ -35,6 +35,7 @@ summary: >-
   Schoenholz and colleagues build on. Proposed until its promote_when is
   met.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-080 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2031: Chaotic deep nets grow curvature exponentially
 
@@ -58,3 +59,11 @@ length linearly in its width (Theorem 1).
 Derivations in the large-width limit, simulations of tanh networks, and
 a theorem for shallow networks. At initialization only; the link from
 curve length to approximation is numerical.
+
+## Parallels
+
+- [THEORY-080](THEORY-080.md): Poole and colleagues' covariance maps are, in substance, the layerwise Gaussian-process kernel recursion. The identification is the reader's. A parallel (no page in the note).
+- [QUESTION-125](../questions.d/QUESTION-125.md): background: in the mean-field maps χ1 = 1 is a bifurcation of the layer map, where the fixed point at correlation 1 loses stability and one below 1 appears (§3); there is no block or gap in the setting, so it supplies only the bifurcation half.
+- [THEORY-206](THEORY-206.md): Poole and colleagues separate depth from width for generic random networks, by geometry (Theorem 1, against exponential growth of curve length), where this account does it for monomials at fixed neuron count.
+- [THEORY-407](THEORY-407.md): a parallel. The log of χ1 is related to the Lyapunov exponent of a mean-field average over products of random Jacobians at initialization, the i.i.d. random-product setting this account fits.
+- [THEORY-086](THEORY-086.md): a parallel: the mean-field covariance recursion is the layerwise kernel recursion behind [THEORY-086](THEORY-086.md), at initialization; the identification is the reader's, not the paper's.

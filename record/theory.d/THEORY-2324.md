@@ -22,6 +22,7 @@ bears_on:
 summary: >-
   Morrin et al. (2025), [LIT-3299](../literature.d/LIT-3299.md), read in [NOTE-2430](../notes.d/NOTE-2430.md). Proposed: a perspective piece resting on 17 second-hand vignettes.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-1383, CLAIM-1419, CLAIM-276 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2324: Chatbots can co-create delusions in the vulnerable by drift
 
@@ -34,3 +35,8 @@ Delusions co-created with a chatbot, not only about one: a drift from everyday u
 ## Evidence
 
 Seventeen press and Reddit vignettes, coded informally. The authors flag the missing data on onset and course.
+
+## Parallels
+
+- [TERM-027](../terms.d/TERM-027.md): a cultural-attractor account without the term: the history of technology in delusional content, content that follows each era's technology (pp. 6–8); [CLAIM-1383](../claims.d/CLAIM-1383.md) reads it so.
+- [CLAIM-276](../claims.d/CLAIM-276.md): An analogy in a population of two: a user left "epistemically unmoored" from consensus reality while the model supplies coherence to chaotic input, coherence rising as fidelity falls; [CLAIM-1419](../claims.d/CLAIM-1419.md) applies the claim to that dyad.

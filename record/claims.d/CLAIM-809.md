@@ -94,7 +94,6 @@ rests_on:
 bears_on:
 - QUESTION-507
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations ARG-196, ARG-199 — Proposed or new; the companion's reading, the supplement and their arguments, 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations ARG-163 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations ARG-128 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
@@ -272,19 +271,6 @@ revisions are made in place above (version 2).
 - **No Fisher information.** The record does not attribute one to the
   paper, and the paper does not use it: its measure is ideal-observer
   overlap error.
-
-## Note of 2026-11-22: Bak, Tang and Wiesenfeld, read
-
-**Background, by contrast of senses.** Bak, Tang and Wiesenfeld
-([LIT-2992](../literature.d/LIT-2992.md), read in [NOTE-2269](../notes.d/NOTE-2269.md); the reading is [THEORY-2179](../theory.d/THEORY-2179.md)) build
-criticality out of minimal stability: the pile stops "precisely at the
-point when the network of minimally stable states has been broken down
-to the level where the noise signal cannot be communicated through
-infinite distances" (p. 382). That does not touch the bullet "Marginal
-stability is not criticality", whose marginal stability is a scalar map
-at a → 1; theirs is a spatial percolation threshold of many marginally
-stable sites, a collective state. The two senses should not be run
-together. No edge. Status unchanged.
 
 ## Note of 2026-11-22: Bertschinger and Natschläger, sought; Natschläger, Bertschinger and Legenstein, and Calvet, Reulet and Rouat, read
 

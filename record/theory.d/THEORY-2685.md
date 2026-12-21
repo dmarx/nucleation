@@ -83,3 +83,9 @@ researchers identified the conflicts and their links by interpretation.
   with Zimbabwe, which is resemblance ([CLAIM-329](../claims.d/CLAIM-329.md)'s line, not drawn).
 - That coupled conflicts form one system: coupling here is coupling, not
   constitution.
+
+## Parallels
+
+- [CLAIM-428](../claims.d/CLAIM-428.md): Koija's herds depended on Loisaba's grasslands. That dependence was organized first as a partnership, then, as the partnership's income went into cattle, as conflict: "its resolution formed a basis for the development of further conflict" (Results, "Grazing Conflict in Loisaba and Koija"). Payoff coupling did not settle the organization, though the paper neither frames nor measures it so. A parallel case.
+- [CASE-098](../cases.d/CASE-098.md): a parallel. Claims grounded in the Anglo-Maasai treaties of 1904 and 1911 carried into the 2015-2017 invasions ("the Anglo-Maasai treaties had expired"; Results, "Conflicts that 'Resonate'"): an antagonism outliving its founding parties; the carrying is not traced.
+- [QUESTION-284](../questions.d/QUESTION-284.md): a parallel: in conflict discourses "Actors in this regard are likewise constituted in discourses; one does not pre-exist the other" (Theorising), relations constituting the entities they relate, asserted from Foucault, not shown.

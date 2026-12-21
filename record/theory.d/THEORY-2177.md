@@ -40,6 +40,7 @@ summary: >-
   derived independently.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-795, THEORY-2150, CLAIM-824 — Proposed or new; this account's reading and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-815, CLAIM-817 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2177: Exponential growth killed at random is Pareto
 
@@ -76,3 +77,9 @@ Item 6 of [CLAIM-795](../claims.d/CLAIM-795.md); [SYNTHESIS-119](../syntheses.d/
 Gibrat-plus-random-time route (filer A's file). Mitzenmacher ([THEORY-2150](THEORY-2150.md))
 reports it and derives the zero-drift case. It `bears_on` [QUESTION-505](../questions.d/QUESTION-505.md). It
 is not in `corroborates` on [CLAIM-795](../claims.d/CLAIM-795.md): the claim's item 6 grounds on it.
+
+## Parallels
+
+- [CLAIM-817](../claims.d/CLAIM-817.md): Yule's genera are killed pure-birth processes with new genera entering, so entry, the claim's second ingredient, is built in, in a non-network setting. Preferential attachment is never mentioned. A parallel, no edge (no page in the note).
+- [CLAIM-815](../claims.d/CLAIM-815.md): a contrast: a supercritical Galton–Watson process killed at a geometric generation gives P(X̄ = m) ∼ R(m)m^(−1−κ), κ = ln[(1 − p)^(−1)]/ln μ, with log-periodic R(m) (pp. 3–4); the exponent is a ratio of log-rates, unrelated to the critical 3/2 or the hitting-time identity the claim holds.
+- [CASE-303](../cases.d/CASE-303.md): a contrast: a power law from a supercritical branching process killed at a geometric generation, exponent 1 + κ with κ = ln[1/(1 − p)]/ln μ, where the case's s^(−3/2) needs the process exactly critical.

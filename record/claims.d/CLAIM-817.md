@@ -67,7 +67,7 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A1 and A3); adopting it is
   the owner's call.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2172, THEORY-2181, THEORY-2180, THEORY-2184, THEORY-2178, TERM-145, ARG-184, ARG-179, ARG-180 — Proposed or Rejected; the readings of 2026-11-22 cited in the notes, the term and the arguments filed with them -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2181, THEORY-2180, THEORY-2184, THEORY-2178, TERM-145, ARG-184, ARG-179, ARG-180 — Proposed or Rejected; the readings of 2026-11-22 cited in the notes, the term and the arguments filed with them -->
 <!-- pattern-ok-file: retired-citations CLAIM-830, CLAIM-806, CLAIM-803, THEORY-1927, THEORY-188 — Proposed or new; claims filed from the same exchange and held entries cited as neighbours -->
 <!-- pattern-ok-file: retired-citations ARG-127, ARG-149, THEORY-2150 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 
@@ -220,16 +220,6 @@ unit each step and attaches in proportion to k, or k + c, giving
 (p. 19). It **leaves open** the sublinear and superlinear kernels.
 [THEORY-2169](../theory.d/THEORY-2169.md) `corroborates` the claim.
 
-## Note of 2026-11-22: Broido and Clauset, read
-
-Broido and Clauset ([LIT-2963](../literature.d/LIT-2963.md), read in [NOTE-2263](../notes.d/NOTE-2263.md); the reading is [THEORY-2172](../theory.d/THEORY-2172.md)): **a parallel**. The claim's "Not that any real system's heavy tail
-comes from cumulative advantage" agrees with the paper's "generally
-limited role for any mechanism that necessarily produces power-law degree
-distributions", and its "some variations of preferential attachment do
-not produce power-law degree distributions" is the empirical side of the
-claim's sublinear and superlinear cases. The paper keeps attachment for
-citation networks. No edge. Status unchanged.
-
 ## Note of 2026-11-22: Krapivsky, Redner and Leyvraz, read
 
 Krapivsky, Redner and Leyvraz ([LIT-2974](../literature.d/LIT-2974.md), read in [NOTE-2267](../notes.d/NOTE-2267.md); the
@@ -262,11 +252,3 @@ Merton ([LIT-3002](../literature.d/LIT-3002.md), [NOTE-2268](../notes.d/NOTE-226
 clause**, corrected in place above; it grounds the name only, which takes
 no edge, and it leaves the grounds ([ARG-180](../arguments.d/ARG-180.md)). It leaves open
 everything the claim asserts formally.
-
-## Note of 2026-11-22: Reed and Hughes, read
-
-Reed and Hughes ([LIT-3007](../literature.d/LIT-3007.md)), as read in this round by another filer:
-**a parallel**. Yule's genera, killed pure-birth processes with new genera
-entering, have entry built in, the claim's second ingredient in a
-non-network setting. They never mention preferential attachment. No edge.
-

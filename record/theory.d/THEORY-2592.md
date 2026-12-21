@@ -126,3 +126,7 @@ commitment incurred by taking on a formal role, as against Rust's
 precedent ([THEORY-2573](THEORY-2573.md)) and Lewis-Martin's operational closure
 ([THEORY-2567](THEORY-2567.md)). A rival filling of [TERM-080](../terms.d/TERM-080.md)'s sense 2. Its support for
 [CLAIM-030](../claims.d/CLAIM-030.md) is weighed, and found partial, in [ARG-310](../arguments.d/ARG-310.md).
+
+## Parallels
+
+- [CLAIM-418](../claims.d/CLAIM-418.md): a parallel for part 1, background for part 2: an ethos gives no group action until members accept it and act for the group's reason (p. 16; formal roles, p. 17), so it is not by itself an agent; the agent's boundary in its cases is the formal one (p. 14), not argued in general.

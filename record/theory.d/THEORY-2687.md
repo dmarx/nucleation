@@ -48,6 +48,7 @@ summary: >-
   classifiers, not individuals, and it does not say which universal is a
   thing's kind: that is "left to the model designer" (p. 108).
 ---
+<!-- pattern-ok-file: retired-citations THEORY-575 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2687: Only a kind, a rigid sortal, supplies identity: phases and roles restrict a kind, and mixins span kinds without supplying it
 
@@ -103,3 +104,8 @@ do not (pp. 115-118).
 - **OntoClean as such.** Guizzardi departs from OntoClean on dependence,
   mixins, roles and phases (pp. 134-135), and chapter 4 does not take up
   OntoClean's unity meta-property.
+
+## Parallels
+
+- [THEORY-575](THEORY-575.md): Social Being, whose identity survives a change of members, set against a Group of members with extensional identity (p. 108), is a version of the account's organized social group; the «collective», whose members "play the same role type" (p. 183), is nearer a group of members, an organized group with distinct nodes being a functional complex (p. 183).
+- [CLAIM-287](../claims.d/CLAIM-287.md): a parallel from another tradition: identity cannot split or merge (p. 124, the separation requirement taken from Gupta), the claim's reason run the other way: continuity that "can branch and merge" is "not an identity relation".

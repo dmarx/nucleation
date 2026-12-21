@@ -89,3 +89,7 @@ A review; what it reports, with its sources:
   caution against equating the two in the record is A19 §5's.
 - **That neural networks are sloppy in their weights.** The autoencoder's
   "parameters" are its code, and the evidence is unpublished.
+
+## Parallels
+
+- [THEORY-742](THEORY-742.md): background: the review names "parameter space compression" under coarse-graining as the reason continuum and renormalizable theories succeed (§V), which the account makes exact for Boltzmann families as a conditional covariance; the review gives no computation and does not treat the information a coarse-graining loses.

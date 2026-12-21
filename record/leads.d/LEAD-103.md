@@ -3,6 +3,11 @@ number: 103
 status: Done
 formerly:
 - LEAD-tmphutjc
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, its own "What would
+  count" met by derivation: CLAIM-964 and CASE-370 derive the inequality
+  and verify it. A noise-robust version and a reading of Kunjwal and
+  Spekkens remain, for a new lead.
 title: 'State the operational equivalences among renderings a pragmatic experiment assumes and derive the noncontextual inequality they imply'
 version: 3
 history:
@@ -86,7 +91,3 @@ What remains, and was not attempted here:
 - A noise-robust version (OE1, OE2 are imposed exactly).
 
 The lead's status and stage are left for the owner.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-964](../claims.d/CLAIM-964.md), [CASE-370](../cases.d/CASE-370.md): inequality derived and verified. What remains: Noise-robust version; Kunjwal-Spekkens unread. Further work on it would be a new lead.

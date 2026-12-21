@@ -46,6 +46,7 @@ summary: >-
   constitute it. The wording is the reader's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-591 — Proposed; the internalist account the paper answers, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2572 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2633: Institutions at least enable, and may constitute, the cognition that engages them
 
@@ -100,8 +101,8 @@ look for such a case.
 
 ## Connections
 
-- **[QUESTION-259](../questions.d/QUESTION-259.md)**, **[QUESTION-264](../questions.d/QUESTION-264.md)**: background and a parallel, in dated
-  notes there; no relation, since the paper offers no evidence on either.
+- **[QUESTION-259](../questions.d/QUESTION-259.md)**, **[QUESTION-264](../questions.d/QUESTION-264.md)**: background and a parallel (under
+  Parallels); no relation, since the paper offers no evidence on either.
 - **[THEORY-582](THEORY-582.md)**: the paper grants the coupling-constitution point (p. 8)
   and replies with a modal test, declining a theory of the cognitive
   (p. 12).
@@ -113,3 +114,9 @@ look for such a case.
   criteria as a test for cognition in general (p. 3).
 - **[THEORY-2565](THEORY-2565.md)** and **[THEORY-2572](THEORY-2572.md)**: the same author's later
   accounts of cognitive institutions, which build on this one.
+
+## Parallels
+
+- [THEORY-2572](THEORY-2572.md): background, a contrast in emphasis. In 2013 the legal system's answer types and rules are "part of a system – stored in a system – ... maintained in textual, technological, institutional procedures or cultural practices" (manuscript p. 5), stored rules and texts beside practices; the 2025 account places norms in practices, not stored content. The 2013 paper already credits "local custom/practice" with cognitive work (p. 11).
+- [QUESTION-259](../questions.d/QUESTION-259.md): Mental institutions are reproduced through use, the judgments made through them contributing "to the continued working of the system in the form of precedents" (p. 5), described and not explained; on part 2 the paper only asks critical theory to "turn its critical reflective eye" on "the instituted practices of such reflections" (p. 13).
+- [CLAIM-418](../claims.d/CLAIM-418.md): a parallel for part 2: one legal judgment is distributed across a lay judge, experts and the institution's rules (manuscript p. 5), so the boundary of the cognitive process and that of the judging agent differ; nothing on agency.

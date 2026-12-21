@@ -125,3 +125,9 @@ experience.
 - **[THEORY-512](THEORY-512.md)**: its "absence of any working twin case" meets one here,
   weak (note of 2026-12-08 on [THEORY-512](THEORY-512.md)).
 - **[THEORY-582](THEORY-582.md)**: answered by a difference-making criterion, not refuted.
+
+## Parallels
+
+- [THEORY-1288](THEORY-1288.md): background, outside the account's scope: the paper rejects for processes non-causal synchronic constitution, quoting Bennett (2011) and Shapiro (2011) as the standard view (pp. 7–8), and puts constitution among causes (p. 8); it does not discuss mutual manipulability, and the account is limited to simultaneous whole–part dependence.
+- [QUESTION-118](../questions.d/QUESTION-118.md): background. Patterns of practice "form out of the interactions of individuals over time" (p. 7), with no criterion of a practice's or collective's persistence.
+- [CLAIM-329](../claims.d/CLAIM-329.md): background: it rejects modelling cultural transmission as "transmission of information among individuals" (p. 6), consonant with transmission of an organization, but says nothing of what keeps a collective the same through turnover.

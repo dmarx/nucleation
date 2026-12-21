@@ -55,3 +55,11 @@ harm, and the journal and conference counts on p. 4 do not sum to 72.
 
 On [CASE-248](../cases.d/CASE-248.md), as the list of design variables its study must record,
 including odds and prices that vary by player.
+
+## Parallels
+
+- [LIT-1465](../literature.d/LIT-1465.md): sorts 136 loot-box features by the problem they cause players, as the literature reports it, where that work sorts addictive design features by the learning mechanism they engage. The review does not cite it. A rival taxonomy, no edge (no page in the note).
+- [LIT-2418](../literature.d/LIT-2418.md): background: [CASE-248](../cases.d/CASE-248.md) pairs this work's spending concentration with Ivern and Carbonell's feature checklist; the review reports no spending data, and lists features, such as personalized offers and bulk-purchase odds, that would target high spenders (no page in the note).
+- [LIT-2381](../literature.d/LIT-2381.md): Background: the review lists "Dynamic LB odds, pricing, or offers based on player behavior" among the problematic features (Table 2); this work's algorithms for loot-box design may be one source of such features.
+- [LIT-2421](../literature.d/LIT-2421.md): a parallel taxonomy. Its categories overlap the work's monetary and temporal dark patterns (fear of missing out, in-game currency, time-limited offers) but are restricted to loot boxes and drawn from the literature, not from games.
+- [LIT-2401](../literature.d/LIT-2401.md): background: the review catalogues the design features whose demand effects [LIT-2401](../literature.d/LIT-2401.md) estimates and reports none of their effects, which it names as the field's gap.

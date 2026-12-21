@@ -82,3 +82,7 @@ optimisation "lead to linear preferential attachment" (§5.9).
   *generates* linear attachment, a framing, not a derivation for each.
 - Not that real networks have γ = 3: "the degree exponent of real networks
   varies between 2 and 5".
+
+## Parallels
+
+- [NOTE-678](../notes.d/NOTE-678.md): frames geometric and optimisation models as generating linear preferential attachment, a rival framing of the record's hyperbolic route, which is recorded on [THEORY-188](THEORY-188.md). Background, no edge (no page in the note).

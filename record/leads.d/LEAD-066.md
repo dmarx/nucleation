@@ -1,6 +1,12 @@
 ---
 number: 66
 status: Done
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, its criterion met in a
+  simulation run before ADR-195 required a pre-registration, so closing it
+  records that the work was done and promotes nothing. Evidence: CLAIM-938
+  (demonstrated) and CASE-358. The order under a moving operator, and other
+  losses and optimizers, remain for a new lead if wanted.
 formerly:
 - LEAD-tmpazs93
 title: 'Bound the commutator of Conjecture A''s kind for the hierarchy question, reading Nadler and colleagues first'
@@ -76,7 +82,3 @@ What remains: the order of the decoupled flow under a moving operator
 squared loss and plain gradient descent, deviations from the tree that are
 structured rather than Gaussian, and the relevance order, which this bound
 does not touch.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-938](../claims.d/CLAIM-938.md) (demonstrated), [CASE-358](../cases.d/CASE-358.md). What remains: Moving-operator order; other losses and optimizers. Further work on it would be a new lead.

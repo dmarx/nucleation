@@ -113,14 +113,6 @@ no per-entry join expresses. The structures differ (no roots and no edges
 in, against at least one of two kept), and the derivation here is
 untouched.
 
-## Note of 2026-12-13: Weiser (1984), read
-
-Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. "statement-minimal
-slices are not unique" (p. 353): two minimal ways of meeting one
-observation and no least, the shape of this claim. Dataflow slicing
-resolves it by this claim's first horn, keeping every definition that may
-reach.
-
 ## Note of 2026-12-13: Hayes (1997), read
 
 Supports, by contrast; an analogy, so no edge. The one conditional

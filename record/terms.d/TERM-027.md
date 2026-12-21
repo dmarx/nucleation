@@ -50,10 +50,3 @@ ecology of competing regimes." The contrast is recorded as sense 2 of
 works stay unregistered, A2 naming no title. The wording of this note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
-
-
-## Note of 2026-11-27: Morrin et al. 2025, read
-
-<!-- pattern-ok-block: retired-citations CLAIM-1383 — the readings and accounts filed on 2026-11-27, Proposed or new -->
-
-A parallel. Morrin et al.'s history of technology in delusional content ([NOTE-2430](../notes.d/NOTE-2430.md), pp. 6-8) is a cultural-attractor account without the term: content that follows each era's technology. [CLAIM-1383](../claims.d/CLAIM-1383.md) reads it so. No change to this term.

@@ -3,6 +3,12 @@ number: 1098
 status: Active
 formerly:
 - THEORY-tmp247k7
+status_note: >-
+  On 2026-10-30: promoted by the twenty-second status review under
+  ADR-065: it reports what Karnkowska and colleagues' genome analysis
+  finds and infers, and NOTE-1243 read the paper in full. Whether
+  Monocercomonoides lost its mitochondrion in this way is the question of
+  THEORY-1223, which keeps this entry's old promote_when.
 title: 'Mitochondrion lost only after functions moved'
 statement: >-
   On Karnkowska and colleagues' genome analysis, the oxymonad
@@ -145,7 +151,3 @@ exilis*, making it the single trigger.
 - **[THEORY-1049](THEORY-1049.md).** McCutcheon et al. find the host supplying what a
   shrinking symbiont lacks. Here the host supplies everything the
   organelle once did, and the organelle goes.
-
-## Note of 2026-10-30: promoted, and the wider thesis filed beside it
-
-The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Karnkowska and colleagues' genome analysis finds and infers, and [NOTE-1243](../notes.d/NOTE-1243.md) read the paper in full. Whether Monocercomonoides lost its mitochondrion in this way is [THEORY-1223](THEORY-1223.md)'s question, Proposed, which keeps this entry's old promote_when.

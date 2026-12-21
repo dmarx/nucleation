@@ -42,6 +42,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-803 — Proposed; the claim that holds the shape-only inference insufficient -->
 <!-- pattern-ok-file: retired-citations CLAIM-841, CLAIM-858, ARG-178, ARG-181 — Proposed or new; the claim this reading corroborates, the reproduction and the arguments filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-850 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2179: Threshold systems self-organize to criticality
 
@@ -84,6 +85,13 @@ well inside the lattice size.
   relaxed pile, from 50 × 50 lattices, coarse-grained, with no error
   estimate. The record's reproduction ([CLAIM-858](../claims.d/CLAIM-858.md)) finds an apparent
   τ near 1.05–1.1 for the toppling count under slow drive.
+
+## Parallels
+
+- [THEORY-1348](THEORY-1348.md): self-organized criticality is one of that paper's candidate amplifiers of irruptions (§5.2.2), and it amplifies without direction: "A perturbation can lead to anything from a shift of a single pendulum to an avalanche" (p. 382), which fits that account's §5.2.3. Background, no edge.
+- [CLAIM-850](../claims.d/CLAIM-850.md): background. The critical state of "minimally stable" clusters that have stopped percolating (p. 382) is spatially extended and critical, not the marginal stability of one fixed point; the conjecture that SOC underlies turbulence (p. 381) runs criticality and cascade together without argument.
+- [CLAIM-809](../claims.d/CLAIM-809.md): background, by contrast of senses. The pile stops when "the network of minimally stable states has been broken down" (p. 382): a spatial percolation threshold of many marginally stable sites, not the scalar map's marginal stability at a → 1 in the bullet "Marginal stability is not criticality".
+- [CLAIM-692](../claims.d/CLAIM-692.md): a contrast and background: 1/f spectra read as the signature of "a self-organized critical state of minimally stable clusters of all length scales" (p. 384), the inference from 1/f structure to mechanism that [CLAIM-692](../claims.d/CLAIM-692.md) denies for field recordings; the sandpile's own spectra are ω^(−1.58) in 2D and ω^(−1.1) in 3D (p. 384), and it concerns sandpiles, not neural data.
 
 ## Note of 2026-11-22: the record's reproduction
 

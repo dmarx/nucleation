@@ -152,13 +152,3 @@ linear network reverses and compresses the staged hierarchy of learning
   business ([ADR-048](../decisions.d/ADR-048.md)).
 - The readings of 2026-11-21 do not meet defeaters (a) or (b); both are
   stated for trained networks at width-independent times.
-
-## Note of 2026-11-22: Dandi and colleagues, read
-
-Dandi and colleagues ([LIT-2983](../literature.d/LIT-2983.md), [NOTE-2258](../notes.d/NOTE-2258.md), [THEORY-2170](../theory.d/THEORY-2170.md)):
-**background.** The paper's regime is the maximal-update parametrization's
-step size, η = Θ(d), against Moniri and colleagues' smaller steps
-([LIT-3032](../literature.d/LIT-3032.md)), and the difference shows in the spectrum: finitely many
-spikes beside the random-features bulk at smaller steps, a reshaped bulk at
-the maximal one. A parametrization allocating rates thus also sets what
-the learned spectrum looks like. A note, no relation.

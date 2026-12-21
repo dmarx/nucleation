@@ -3,6 +3,11 @@ number: 109
 status: Done
 formerly:
 - LEAD-tmpiq281
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, the triage of that date
+  finding its "What would count" met by CASE-369 and CLAIM-963: nested,
+  never crosscutting. The grain, left to the owner, and directed coupling
+  remain; further work on them would be a new lead.
 title: 'Settle whether a fixed level and target can have several self-consistent factorizations into agents'
 version: 3
 history:
@@ -73,7 +78,3 @@ in [CLAIM-963](../claims.d/CLAIM-963.md). Not covered: directed or time-lagged c
 (a demonstration there would strengthen or qualify the result), and a
 faithful computation of tests 2–3 on dynamics rather than stipulated
 per-block verdicts. Status and stage left for the owner.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-369](../cases.d/CASE-369.md), [CLAIM-963](../claims.d/CLAIM-963.md): nested, never crosscutting. What remains: Grain is owner's; directed coupling. Further work on it would be a new lead.

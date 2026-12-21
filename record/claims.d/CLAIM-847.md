@@ -57,7 +57,6 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-848 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations THEORY-2174, ARG-169 — Proposed or new; the reading of Stringer and colleagues and the argument on its bound, 2026-11-22 -->
-<!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-847: Concentration set by participation ratio
 
@@ -139,14 +138,3 @@ tail-sum device of the supplement's Theorem 4. **Adds** the restriction
 above: Corollary 3.1 rules out α ≤ 1 asymptotically for codes keeping
 finite variance with a continuous kernel. [CLAIM-848](CLAIM-848.md)'s use of the bound is
 corrected in place to its strict, tail-only form ([ARG-169](../arguments.d/ARG-169.md)).
-
-## Note of 2026-11-22: Ansuini and colleagues, read
-
-Ansuini, Laio, Macke and Zoccolan ([LIT-2998](../literature.d/LIT-2998.md), [NOTE-2278](../notes.d/NOTE-2278.md), [THEORY-2189](../theory.d/THEORY-2189.md)): **background, with
-a pointed control.** The paper does not treat norms. Its covariance-matched
-Gaussian, with "the same second-order moments" as the representations, has
-an intrinsic dimension "two orders of magnitude larger", growing with N:
-second moments, which fix D_PR and with it this claim's norm spread, do not
-fix nearest-neighbour geometry. Consistent with this claim's scope, a
-Gaussian representation, and a warning against carrying it to real
-representations' local geometry. No relation.

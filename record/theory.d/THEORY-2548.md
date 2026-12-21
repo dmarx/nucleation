@@ -126,8 +126,6 @@ Krier (2026), [LIT-3580](../literature.d/LIT-3580.md), §4 (pp.14–19), read in
   replaces with structural limits. [THEORY-1978](THEORY-1978.md)'s substitute instruments
   are the ones it uses.
 
-## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+## Parallels
 
-Parallel, no edge ([THEORY-2561](THEORY-2561.md)). Drexler states the condition this account develops: convergence arguments assume a system that acts on final goals, and "Without that condition, convergence arguments don't follow". He does not recast the remainder as a principal-agent problem; Krier does. The wording is the assistant's (Claude, in this session).
-
-<!-- pattern-ok-file: retired-citations THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+- [DISTINCTION-015](../distinctions.d/DISTINCTION-015.md): Krier works with two of the four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18). His "broad ambient authority" (p.23) is a case of reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction. A parallel, no edge.

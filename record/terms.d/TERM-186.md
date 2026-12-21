@@ -148,15 +148,6 @@ strength but not storage strength "are relearnable at an accelerated rate
 should they become pertinent again" (p. 49). The note is the assistant's
 (Claude, in this session).
 
-## Note of 2026-12-13: Anderson and Schooler (1991), read
-
-A parallel ([LIT-4191](../literature.d/LIT-4191.md), [NOTE-2580](../notes.d/NOTE-2580.md)); no relation. Availability graded
-continuously by estimated need, with one threshold set by the ratio of the
-cost of considering an item to the gain of retrieving it (p. 400), and
-resources allocated "according to their need probability" (p. 400): closer
-to a ranking than to discrete tiers. The note is the assistant's (Claude,
-in this session).
-
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Hayes (1997), read
 
 Parallels. Lieberman and Hewitt ([NOTE-2568](../notes.d/NOTE-2568.md), §10, p. 20) describe

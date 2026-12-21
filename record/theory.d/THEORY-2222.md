@@ -39,6 +39,7 @@ summary: >-
   condition. The conditions are stipulated from the author's self-model
   theory, not shown.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-1299, THEORY-554 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2222: Risk of artificial suffering warrants a ban
 
@@ -65,3 +66,10 @@ self-model theory; precaution is applied in one direction only.
 On [QUESTION-368](../questions.d/QUESTION-368.md): the paper treats the question's case as a system that
 cannot suffer, and so as a solution, and on its pathocentric ethics gives
 the question's first position.
+
+## Parallels
+
+- [CLAIM-355](../claims.d/CLAIM-355.md): Metzinger's "unit of identification" (pp. 56–57) and his proposal to build systems with none, or with only a non-egoic one, treat the self-model as something that can be designed away, as the claim does. He also takes it to matter for whether there is suffering at all, which the claim leaves open. An earlier, design-oriented use, no edge.
+- [THEORY-1299](THEORY-1299.md): a precursor: the 2021 paper gives the same placeholder account of consciousness in brief (pp. 48–49) and builds on it a design, systems identifying only with minimal phenomenal experience being conscious and unable to suffer (p. 57); it offers no more evidence for the account than the book does.
+- [NOTE-093](../notes.d/NOTE-093.md): A contrast of grounds: against Bruckner's teleological organisation, Metzinger takes sentience as necessary, by his "Principle of Pathocentrism" (p. 44), and cites Basl for leaving open whether suffering-capable machines are "genuine moral patients" (p. 55).
+- [THEORY-554](THEORY-554.md): Consonant: Metzinger expects that self-conscious machines "may also exceed the overall number of humans by far" (p. 44), the premise that lets AI interests outweigh human ones there, but argues from it to prevention, a moratorium until 2050, not to weighing.

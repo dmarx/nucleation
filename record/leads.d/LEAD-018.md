@@ -1,6 +1,11 @@
 ---
 number: 18
 status: Done
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, its criterion met by
+  derivation, construction or reading. Evidence: [ARG-204](../arguments.d/ARG-204.md) (for [CLAIM-650](../claims.d/CLAIM-650.md)) and
+  [CLAIM-920](../claims.d/CLAIM-920.md), an objection to [CLAIM-648](../claims.d/CLAIM-648.md). Neander 2017 and derived proper
+  functions for artefacts remain unread, for a new lead if wanted.
 formerly:
 - LEAD-tmp0imlo
 title: 'Read Millikan''s teleosemantics, owed by two claims'
@@ -69,7 +74,3 @@ What remains: Neander's own theory (2017) and Millikan's account of
 derived proper functions for artefacts were not read; the second is what
 would say whether a designed alarm's content comes from its designer.
 The status and stage are the owner's to change.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [ARG-204](../arguments.d/ARG-204.md) (for [CLAIM-650](../claims.d/CLAIM-650.md)); [CLAIM-920](../claims.d/CLAIM-920.md) objection to [CLAIM-648](../claims.d/CLAIM-648.md). What remains: Neander 2017 and derived proper functions for artefacts unread. Further work on it would be a new lead.

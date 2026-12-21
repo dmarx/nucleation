@@ -55,7 +55,6 @@ summary: >-
   A33 and A35); adopting it is the owner's call.
 ---
 <!-- pattern-ok-file: retired-citations ARG-153 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-838: Directional bias acts at three scales
 
@@ -139,11 +138,3 @@ Computed in this session (python3 -I, scipy):
   thresholds to entailment anyway. What carries over is argued in [ARG-153](../arguments.d/ARG-153.md).
 - How these scales relate to the BBP threshold and to an alignment
   bifurcation is the assistant's [CLAIM-827](CLAIM-827.md).
-
-## Note of 2026-11-22: Cai and colleagues, read
-
-Cai, Zhang, Liu and Shi ([LIT-2975](../literature.d/LIT-2975.md), [NOTE-2277](../notes.d/NOTE-2277.md), [THEORY-2188](../theory.d/THEORY-2188.md)): **background.** The
-unimodal optimum is a Gibbs law of directional bias of order 1/τ, which is
-this claim's κ; this claim's three scales say when such a bias matters in
-high dimension, which the paper, with experiments on S¹ and S², does not
-address. No relation.

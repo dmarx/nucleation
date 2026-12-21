@@ -75,7 +75,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2301 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations THEORY-747 — Proposed; the measured memory length cited for the graded ordering, open -->
 <!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-571 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # CLAIM-331: Levels have a temporal facet
@@ -270,14 +269,6 @@ the environment sets. That is a reason, beyond [CASE-116](../cases.d/CASE-116.md
 slowness define a level.
 
 The claim is unchanged.
-
-## Note of 2026-11-22: Kaur, Jain and Berman, read
-
-A parallel, no edge. Kaur, Jain and Berman ([THEORY-2301](../theory.d/THEORY-2301.md)) find slow
-behavioral states, which bias fast movement, as metastable basins in a
-transfer operator's slow eigenvectors: slowness as an operational mark of
-a behavioral level. They add a caution: where the gap between fast and
-slow rates is wide, a single-resolution analysis misses the slow level.
 
 ## Note of 2026-12-14: Bramsen (2023), read
 

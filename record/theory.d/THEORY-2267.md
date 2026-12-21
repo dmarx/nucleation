@@ -40,6 +40,7 @@ bears_on:
 - QUESTION-471
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-715, THEORY-1937 — Proposed; the entries this account bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-711 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2267: Mandated digital friction can pass scrutiny
 
@@ -86,3 +87,7 @@ state would impose is imposed on users' deliberation. Bears on
 [QUESTION-471](../questions.d/QUESTION-471.md) through the seam distinction. Bears without a relation on
 [CLAIM-710](../claims.d/CLAIM-710.md) and [TERM-125](../terms.d/TERM-125.md), and on [THEORY-1937](THEORY-1937.md) as the same programme given a
 regulator; see the NOTE.
+
+## Parallels
+
+- [CLAIM-711](../claims.d/CLAIM-711.md): the content-neutral regulations are standing rules set in advance, with triggers that delay what they catch and leave the rest alone (pp. 437–42), the shape the claim describes. They are justified by the deliberation they allow, not by interruptibility, and no test is reported. Background, not evidence.

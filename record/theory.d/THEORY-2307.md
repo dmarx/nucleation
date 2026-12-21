@@ -45,6 +45,7 @@ summary: >-
   Proposed until a model shows the meaning explanations consistent.
 ---
 <!-- pattern-ok-file: retired-citations ARG-249, ARG-253, ARG-255, CLAIM-1208, CLAIM-1289, CLAIM-949, TERM-152, TERM-153, TERM-154 — Proposed or Skimmed; the reading, the arguments and claims filed from it, and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-984 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2307: Assertion is of judgements; propositions are sets
 
@@ -114,3 +115,9 @@ revisions a universe already codes ([ARG-255](../arguments.d/ARG-255.md)). It qu
 ([CLAIM-1289](../claims.d/CLAIM-1289.md)) and gives [CLAIM-949](../claims.d/CLAIM-949.md)'s defeater (a) a test
 ([CLAIM-1208](../claims.d/CLAIM-1208.md)). It sharpens [TERM-153](../terms.d/TERM-153.md) and [TERM-154](../terms.d/TERM-154.md), and parallels
 [CLAIM-783](../claims.d/CLAIM-783.md)'s witness argument with the certificate carried.
+
+## Parallels
+
+- [CLAIM-984](../claims.d/CLAIM-984.md): a parallel on another axis. The book separates a set, given by rules that form its elements, from a category, "grasped" without "exhaustive rules for forming its objects" (p. 21); [CLAIM-984](../claims.d/CLAIM-984.md) asks whether the vocabulary of tests is closed, [CLAIM-1289](../claims.d/CLAIM-1289.md) whether the candidates come from a set already given, each marking where something must be stated rather than generated. The book bears on neither inference nor annotation, so it does not test the prediction.
+- [THEORY-1142](THEORY-1142.md): draws the line [CLAIM-949](../claims.d/CLAIM-949.md) draws between model-theoretic and proof-relevant specification, from the other side: "We will avoid keeping form and meaning (content) apart" (p. 3). A contrast, no edge.
+- [TERM-151](../terms.d/TERM-151.md): a parallel: one form of judgement, a ∈ A, read both as "a is an element of the set A" and as "a is a method of fulfilling (realizing) the intention (expectation) A" (p. 5), so the direction of fit belongs to the reading of the judgement, not its form, as the term's criterion has it.

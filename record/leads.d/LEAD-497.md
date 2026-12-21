@@ -3,6 +3,11 @@ number: 497
 status: Done
 formerly:
 - LEAD-tmphpys4
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, its own "What would
+  count" met by reading: all five works read, with CLAIM-1992 and
+  CLAIM-1993 filed as alternatives. The choice between the two claims
+  remains open.
 title: 'Read Wienhues et al.''s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one'
 version: 4
 history:
@@ -191,7 +196,3 @@ article ([LIT-4169](../literature.d/LIT-4169.md)). The outcome is in the dated n
 turns on whether a species has a good of its own beyond its members'
 aggregate, which Smith's chapter 8 and Sandler's chapter 2, unread, argue
 on opposite sides.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: All five read; [CLAIM-1992](../claims.d/CLAIM-1992.md) / [CLAIM-1993](../claims.d/CLAIM-1993.md) alternatives. What remains: Owner's choice between the claims. Further work on it would be a new lead.

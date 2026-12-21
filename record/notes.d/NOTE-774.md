@@ -221,10 +221,3 @@ reported by Tirer & Bruna, Rangamani et al. and He & Su.
   rescaling.
 - Should collapse be reported relative to the inputs' own NC1?
   Appendix F shows the raw number can mislead.
-
-## Note of 2026-11-22: Yang, Steinhardt and Hu, read
-
-Yang, Steinhardt and Hu ([LIT-2957](../literature.d/LIT-2957.md), [NOTE-2276](NOTE-2276.md), [THEORY-2185](../theory.d/THEORY-2185.md)): **a parallel.** The
-empirical, feature-learning counterpart of this reading's question of how
-the data affects collapse: under coarse labels the input's fine structure
-survives collapse in ResNet and DenseNet, not in VGG. No relation.

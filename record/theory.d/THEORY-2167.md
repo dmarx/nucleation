@@ -92,3 +92,9 @@ Grounds [CLAIM-820](../claims.d/CLAIM-820.md), with the precision qualification 
 Corroborates [CLAIM-813](../claims.d/CLAIM-813.md) (practical vs structural identifiability). Bears on
 [QUESTION-517](../questions.d/QUESTION-517.md). Drawn on by [TERM-135](../terms.d/TERM-135.md) and [TERM-140](../terms.d/TERM-140.md). Restates [LIT-1299](../literature.d/LIT-1299.md),
 [THEORY-742](THEORY-742.md), [THEORY-774](THEORY-774.md) and [THEORY-777](THEORY-777.md) in §6.
+
+## Parallels
+
+- [CLAIM-812](../claims.d/CLAIM-812.md): For the mutual-information-maximizing prior, "Along a short dimension (say ≲1 standard deviations) the atoms will lie only at the boundaries" (§5.1), so a direction too sloppy for the data is a choice among edge models: the claim's "counts like a flat one at finite n" seen through the prior, not the learning coefficient. The review does not mention singular learning theory.
+- [THEORY-087](THEORY-087.md): a parallel. BIC and AIC are derived "in the limit of abundant, informative data" (§1), and the §5 case against the Jeffreys prior in sloppy models ("Scaling the metric g → M g has no effect at all") is that limit failing; no mention of singular learning theory.
+- [THEORY-081](THEORY-081.md): a parallel: priors for sloppy models put point masses on nested boundary models, the optimal prior's atoms "lie only at the boundaries" (§5), prior changes of the kind [THEORY-081](THEORY-081.md) treats, the Savage–Dickey point mass among them; the review does not compute evidences this way.

@@ -165,15 +165,3 @@ optimum is then subcritical and approaches the transition only as
 T → ∞. The two cases move the optimum in opposite directions for
 different reasons; [CLAIM-809](CLAIM-809.md) now says so (version 2). No relation is
 written. The note is the assistant's (Claude, in this session).
-
-## Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read
-
-**A contrast**, no edge ([LIT-3058](../literature.d/LIT-3058.md), read in [NOTE-2288](../notes.d/NOTE-2288.md) in place of
-Bertschinger and Natschläger, [LIT-2991](../literature.d/LIT-2991.md); [THEORY-2204](../theory.d/THEORY-2204.md)). The system is
-nonlinear, high-dimensional and binary, and its edge is damage spreading,
-not the marginal linear stability of a scalar map. In this claim's model
-there is no chaotic side; there, what is lost past the edge is fading
-memory, the state carrying "spurious" information about initial
-conditions, a cost a linear model cannot show. Nothing in the reading
-bears on the scalar derivation. [CLAIM-809](CLAIM-809.md) now sets the three cases side by
-side (version 3). The note is the assistant's (Claude, in this session).

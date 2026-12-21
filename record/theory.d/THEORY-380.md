@@ -57,7 +57,6 @@ summary: >-
 bears_on:
 - QUESTION-105
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-1389 — Proposed; cited in the note of 2026-12-13 -->
 
 # THEORY-380: Datalog provenance is formal power series
 
@@ -168,17 +167,3 @@ finitely many IDB tuples N and finitely many rules.
    ∞ coefficient. The Monomial-Coefficient algorithm (Figure 9) marks a
    tree infinite when any child pair is, which is the corrected
    condition, so the algorithms are unaffected.
-
-## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
-
-A parallel. Bacon, Cheng and Rajan ([LIT-4176](../literature.d/LIT-4176.md), [NOTE-2574](../notes.d/NOTE-2574.md), §3.2)
-write garbage collection as a fixed point of a monotone system over the
-object graph, of which tracing computes the least solution and reference
-counting the greatest; this account's provenance is a least fixed point of
-the same kind, and [CLAIM-1389](../claims.d/CLAIM-1389.md)'s retention join is a third.
-
-## Note of 2026-12-13: Pfenning and Platzer (2013), read
-
-Parallel ([NOTE-2567](../notes.d/NOTE-2567.md)); no relation. The notes state liveness as
-Datalog-style rules saturated to their least model (L4 §3), and cite
-Datalog implementations of program analysis.

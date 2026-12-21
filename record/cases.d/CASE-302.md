@@ -44,7 +44,6 @@ summary: >-
   additions are the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 
 <!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
@@ -157,10 +156,3 @@ at equal rates, a boundary at finite parameter values, and the review
 counts such folds among the "fold lines, corners, and other singularites"
 that make the model manifold "not strictly a manifold" (§2). It does not
 compute how the eigenvalue goes to zero there. No relation is written.
-
-## Note of 2026-11-22: Yang, read
-
-Background. Yang's merged prototypes ([THEORY-2193](../theory.d/THEORY-2193.md)) are where the
-anti-symmetric directions go soft at βc, a merge of mechanisms of a kind,
-but the paper computes no local coefficient, so the 3/4 at this case's
-merge stratum has no counterpart there.

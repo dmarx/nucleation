@@ -116,3 +116,7 @@ readout whose capacity that paper bounds ([THEORY-2694](THEORY-2694.md)).
   the measured shares are not predictions of the bound.
 - That directions are unique under hierarchy: Eq. 12 mixes a parent
   into a child's direction freely while preserving when each is active.
+
+## Parallels
+
+- [THEORY-992](THEORY-992.md): a parallel, not evidence for its measurement. On SAEs over two text embedding models "more prevalent features are more likely to be persistent"; Theorem 2 recovers an atom once its prevalence exceeds a constant times the prevalence mass beyond the m-th atom, which for power-law prevalences of exponent α scales as m^(1−α), and Templeton et al.'s rescaling by one over the number of live features is that form at α = 2. The bound is not tight and its constant unspecified, so the agreement tests nothing.

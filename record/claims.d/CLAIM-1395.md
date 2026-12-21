@@ -128,12 +128,6 @@ when collection overlaps mutation: the barrier this claim proposes on every
 new relation is of the same kind, and some such check is unavoidable if
 review runs while filing continues.
 
-## Note of 2026-12-13: Chaitin (1982), read
-
-Parallel ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md)); no relation. A spilled value must
-still be stored "at each definition point" and reloaded "at each use"
-(§5, p. 100): a demoted item stays wired to everything that uses it.
-
 ## Note of 2026-12-13: Lieberman and Hewitt (1981) and Ungar (1984), read
 
 Bears against the mechanism's cost, with [ARG-332](../arguments.d/ARG-332.md). Lieberman and

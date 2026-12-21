@@ -60,11 +60,3 @@ acquires distinctions, is open.
 ## Bearing on it
 
 The thresholds the exchange relates to cones are compared in [CLAIM-827](../claims.d/CLAIM-827.md).
-
-## Note of 2026-11-22: Yang, Steinhardt and Hu, read
-
-Yang, Steinhardt and Hu ([LIT-2957](../literature.d/LIT-2957.md), [NOTE-2276](../notes.d/NOTE-2276.md), [THEORY-2185](../theory.d/THEORY-2185.md)): **background,
-through [CLAIM-800](../claims.d/CLAIM-800.md).** No cones; its coarse-label experiments show a collapse
-measure saturating while finer distinctions stay decodable, which is why a
-cone measure needs an independent decodability check ([CLAIM-800](../claims.d/CLAIM-800.md)'s note).
-No relation.

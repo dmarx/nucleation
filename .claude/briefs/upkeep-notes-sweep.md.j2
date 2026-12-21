@@ -1,0 +1,92 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/upkeep-notes-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/upkeep-notes-sweep.md (ADR-189) -#}
+---
+name: upkeep-notes-sweep
+version: 1
+status: current
+purpose: >-
+  Take the two kinds of dated note that are upkeep off the entries they
+  are written on: a note reporting the entry's own status change, whose
+  reason goes to status_note, and a note recording that a reading has no
+  relation to the entry, whose judgement goes to the reading
+  (ADR-tmpupk01).
+used: []
+---
+
+# Brief: take upkeep notes off their entries
+
+{{ standing("writer") }}
+
+## Parameters
+
+- `{TREE}`: the working tree. Edit only the host files on your list.
+- `{LIST}`: your notes, one per line: `kind | host file | note heading`.
+  The kind is the lead's classifier's guess, `status` or `no-relation`;
+  about one in four guesses is wrong, so judge each note yourself.
+- `{OUT}`: the file to write your THEORY bullets and your log to.
+
+## What each note becomes
+
+**A `status` note** reports the host's own status change or the close of
+its work (done, superseded, promoted, answered, split off, carried out).
+Take it off when, read whole, it says only that and why:
+
+- If the reason it gives is not already the host's `status_note`, and
+  the host still has the status the note reports, write the reason as the
+  host's `status_note`, in one to three sentences, beginning
+  `On YYYY-MM-DD:` with the note's date. Name the codes it names (the
+  entry that supersedes or answers it, the evidence). Keep an existing
+  `status_note` that says more; append only what it lacks.
+- If the host's status has since changed, the note's reason is stale: drop
+  it with the note.
+- Then delete the note: its `## Note of …` heading and its body, up to the
+  next `## ` heading or the end of the file.
+
+Leave a status note in place when it also carries argument the host's
+prose needs (evidence weighed, a correction made, why what remains is
+unchecked). Leave a lead's run report in place: on a LEAD, what the run
+found is the lead's content.
+
+**A `no-relation` note** records that a reading is a parallel, or
+background, with no relation to the host. Take it off when, read whole,
+it argues no bearing: it says the work runs alongside the host's point,
+gives a passage or two, and draws nothing the host's argument uses.
+
+- Find the reading's THEORY (or its NOTE when it has no THEORY), named in
+  the note. If that entry already names the host with the same judgement,
+  nothing moves. Otherwise write, in `{OUT}`, one bullet for the lead to
+  add to the reading's "## Parallels" section: `THEORY-NNN | - HOST-CODE:
+  <the parallel, in one or two sentences, with its page>`.
+- Then delete the note.
+
+Leave a no-relation note in place when its body argues a bearing despite
+its heading ("no edge" often means only that no relation field was
+written), or when it raises an objection or an open question about the
+host.
+
+## After each host
+
+1. **The directive.** If deleting a note leaves a code in the host's
+   `pattern-ok-file: retired-citations` directive that the host no longer
+   cites, remove it; if the directive then lists nothing, remove the
+   line. A code counts as cited if it appears anywhere in the host
+   outside the directive.
+2. **Nothing else.** No `version` bump and no `history` item: neither a
+   status reason nor a dated note is the entry's content (ADR-191).
+
+## Never
+
+- Never edit a file not on your list, never change a status, never edit
+  prose outside the notes you delete and the `status_note`.
+- Never delete a note you have not read whole.
+
+## Your report
+
+Counts per kind: taken off, left (with the reason in a few words), and
+status notes whose reason went to `status_note`. The THEORY bullets are in
+`{OUT}`. Then `FILES`: every host file you edited.
+
+## Changes
+
+- v1: first version, 2026-12-21, for the sweep that first applies
+  ADR-tmpupk01.

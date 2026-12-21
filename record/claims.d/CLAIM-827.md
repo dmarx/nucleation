@@ -218,10 +218,3 @@ from the first step while the weight spectrum's outlier appears only at a
 critical time: one more case of learning preceding spectral detection,
 with the weight matrix as the estimator. No relation; [CLAIM-799](CLAIM-799.md) carries
 the support ([ARG-171](../arguments.d/ARG-171.md)).
-
-## Note of 2026-11-22: Wang, Wu and Fan, read
-
-Wang, Wu and Fan ([LIT-2984](../literature.d/LIT-2984.md), [NOTE-2274](../notes.d/NOTE-2274.md), [THEORY-2186](../theory.d/THEORY-2186.md)): **background.** No new threshold on this claim's scale of alignment
-strength, but the BBP threshold compounds with depth: at random weights an
-input spike must pass a BBP-type test at every layer to give an outlier in
-a later one. A note, no relation.

@@ -146,13 +146,6 @@ the lead's "Review, not reclaim" has the reason Wilson's guarantee names:
 reclaiming is safe only where garbage cannot be reached again (§1.2;
 [ARG-339](../arguments.d/ARG-339.md)).
 
-## Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read
-
-Background. The prototype traces a fixed tree and changes nothing, so the
-problem Dijkstra et al. solve ([LIT-4187](../literature.d/LIT-4187.md), [NOTE-2578](../notes.d/NOTE-2578.md)), collecting
-while the graph changes, does not arise; it would once a worklist is acted
-on while filing continues ([LEAD-315](LEAD-315.md)).
-
 ## Note of 2026-12-13: Weiser (1984), read
 
 Supports ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)). Weiser's "Useless" count (Table

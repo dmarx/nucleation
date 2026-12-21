@@ -338,22 +338,6 @@ survive, as the claim's statement says a feud can. But a Palio rivalry is a
 ritual rivalry ([TERM-269](../terms.d/TERM-269.md)), not a feud, so this is an analogy and no
 relation is written.
 
-## Note of 2026-12-14: Godfrey-Smith (2011, 2013), read
-
-A parallel from biology. Godfrey-Smith places the squid-Vibrio symbiosis
-as perhaps an organism that is not a Darwinian individual: the
-combinations do not form parent-offspring lineages, "The parent-offspring
-lines connect only the parts", and "They are a metabolic knotting of
-reproductive lineages that remain distinct" ([LIT-4334](../literature.d/LIT-4334.md), [NOTE-2586](../notes.d/NOTE-2586.md),
-pp. 17-18). His ant-acacia combination is "an adapted unit that was not
-produced by a Darwinian process acting on those units" ([LIT-4336](../literature.d/LIT-4336.md),
-[NOTE-2584](../notes.d/NOTE-2584.md), p. 54). A feud has the same shape: a unit made of two
-lineages that stay distinct, with a persistence of its own and no
-lineage of its own, ending "while both parties survive". The difference
-is the bond, metabolic and mutualist there, antagonistic here, so this is
-an analogy and no relation is written. The note is the assistant's
-(Claude, in this session).
-
 ## Note of 2026-12-14: Guizzardi (2005), read
 
 From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **Three alternative placements of

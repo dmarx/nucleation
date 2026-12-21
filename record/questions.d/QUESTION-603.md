@@ -63,16 +63,6 @@ rational to become one; Browne (as A describes her, unread) denies that
 the second needs a collective agent. The question is put so that it covers
 both: rational given membership, and rational to take up membership. The wording is the assistant's (Claude, in this session).
 
-## Note of 2026-12-08: Rust (2025), read
-
-Background, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
-[NOTE-2461](../notes.d/NOTE-2461.md), reports (fn 11, p. 40) that Petersson (2007), [LIT-3814](../literature.d/LIT-3814.md),
-bases his causal agency on Hurley's unit of activity and departs from it.
-Hurley's units carry goals; Petersson's causal agents need not: "All
-causal agents are not units of activity in Hurley's sense". Rust's
-Petersson is the 2007 paper, not the 2017 one ([LIT-3727](../literature.d/LIT-3727.md)). Rust says
-nothing on when taking part is rational for a constituent.
-
 ## Note of 2026-12-08: Hurley (2005), not reached
 
 A partial answer, no relation. The chapter, [LIT-3728](../literature.d/LIT-3728.md), was not reached

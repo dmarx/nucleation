@@ -754,6 +754,9 @@ vocabularies:
       motivating-draft-audit:
         label: Audit one chunk of a motivating draft
         blurb: auditing one chunk of a manuscript's motivating draft against the record and the outline (write-manuscript step 2)
+      note-kinds-check:
+        label: Label a sample of dated notes by what they do
+        blurb: labelling a sample of the record's dated notes by what each does for its entry, blind to the lead's classifier (LEAD-502)
       owner-choice-lean:
         label: Where the owner stands on a set of alternatives
         blurb: inferring from the record's neighbourhood which of a set of alternatives the owner's views favour
@@ -775,6 +778,9 @@ vocabularies:
       summary-from-view:
         label: Write an executive summary from its line's view
         blurb: writing a line's executive summary from its line view
+      upkeep-notes-sweep:
+        label: Take upkeep notes off their entries
+        blurb: taking status-change notes and no-relation reading notes off the entries they are written on, their reason to status_note and their judgement to the reading (ADR-tmpupk01)
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).

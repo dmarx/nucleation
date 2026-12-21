@@ -225,16 +225,6 @@ future, apart from caring. None was found.
   a group the giver belongs to. Future people in general are a further
   step, which it names as a limit.
 
-## Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read
-
-**Descriptive only**, no edge ([LIT-3082](../literature.d/LIT-3082.md), [NOTE-2315](../notes.d/NOTE-2315.md)). Its
-responsibility items measure felt obligation ("People living today have an
-obligation to protect future generations, even if it means tightening our
-belts now") and impartial valuation of far-future lives, not what grounds
-the obligation. Its link of future-self continuity to that felt obligation
-is correlational (r = .21), and two pre-registered experiments did not
-reliably move it.
-
 ## Note of 2026-11-23: [LEAD-156](../leads.d/LEAD-156.md)'s run, no bearing found
 
 [LEAD-156](../leads.d/LEAD-156.md) advances this question through its last work, Ord's *The

@@ -145,11 +145,3 @@ system that relaxes to a state with no length scale, with avalanches of
 all sizes cut off by the system size (pp. 382–383). The PCA cascade has
 none of these: no spatial extent, no avalanches, no relaxation to an
 attractor. The contrast stands. No edge. Status unchanged.
-
-## Note of 2026-11-22: Wang, Wu and Fan, read
-
-Wang, Wu and Fan ([LIT-2984](../literature.d/LIT-2984.md), [NOTE-2274](../notes.d/NOTE-2274.md), [THEORY-2186](../theory.d/THEORY-2186.md)): **a parallel.** A cascade of detectability thresholds, run in depth
-rather than in rank: at random weights the set of spikes that still give
-outliers shrinks layer by layer, Iℓ ⊆ Iℓ−1, each layer adding a BBP-type
-test. No power law in rank, so it does not bear on this claim's count. A
-note, no relation.

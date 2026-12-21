@@ -53,6 +53,7 @@ summary: >-
   is.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; an account this reading is consistent with, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2103 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2598: Layered control, mirroring and simulation could enable imitation, deliberation and mindreading
 
@@ -120,3 +121,8 @@ listed layer by layer (pp. 13-19); none is tested in the paper.
   (n. 14).
 - **[QUESTION-608](../questions.d/QUESTION-608.md)**, **[CLAIM-424](../claims.d/CLAIM-424.md)**, **[LIT-571](../literature.d/LIT-571.md)**: a parallel, a contrast and
   a contrast, in dated notes on each; no relation.
+
+## Parallels
+
+- [QUESTION-259](../questions.d/QUESTION-259.md): Background. The shared circuits model is one individual's subpersonal architecture, not a population generating or reproducing a perspective (part 1); its only self-directed operation is monitoring whether its own output is inhibited, and its deliberation seeks "the closest match to a target" (p. 16) with the target given (p. 12), so nothing in it revises its targets (part 2). The exchange "Susan Hurley Themes" tied the model to part 2; the paper does not.
+- [THEORY-2103](THEORY-2103.md): a rival route that need not conflict: understanding of others' actions built from motor control circuits run in reverse reaches goals and means and leaves false belief to "language-based theorizing" (p. 18), the later end of [THEORY-2103](THEORY-2103.md)'s sequence; it discusses Meltzoff's "like me" stages (p. 10), not joint attention.

@@ -96,3 +96,7 @@ the identity criteria, not the constraints, expose the error (p. 164).
 - Anything about how an entity's existence ends: "Rigidity is also
   intuitively tied to existence, however we leave this philosophical
   discussion for future work" ([LIT-4342](../literature.d/LIT-4342.md), p. 58).
+
+## Parallels
+
+- [CLAIM-195](../claims.d/CLAIM-195.md): a parallel. "Our identity judgements ultimately depend on our conceptualization of the world" (§2.2), and the method makes such choices "explicit" and checks their "logical consequences" without claiming them non-arbitrary, as the claim says of a claim's sameness.

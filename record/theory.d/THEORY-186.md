@@ -178,9 +178,6 @@ attraction acts over the long run, at stationarity. It does not supply
 balance during the stage-like transitions this account describes, which
 still need the balanced start, or something close to it.
 
-## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-Background ([NOTE-2127](../notes.d/NOTE-2127.md)): Chen and colleagues extend this line of deep linear analysis to stochastic gradient flow, where collapse keeps weak noisy singular modes from being learned (§6).
-
 ## Note of 2026-11-20: the order depends on the update rule
 
 [CLAIM-774](../claims.d/CLAIM-774.md) grounds on this reading. Gradient descent learns modes

@@ -30,6 +30,7 @@ summary: >-
   count, which does not tell trained from random networks apart. [TERM-136](../terms.d/TERM-136.md)
   takes its intrinsic sense from this reading.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-847, THEORY-251 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2189: CNN representations have low intrinsic dimension
 
@@ -62,3 +63,10 @@ or the profile could have been the same in random networks.
 - Not a causal link from low ID to accuracy, and none within an
   architecture.
 - IDs above about 20 are lower bounds, so the peak values are floors.
+
+## Parallels
+
+- [CLAIM-847](../claims.d/CLAIM-847.md): background, with a pointed control. The paper does not treat norms; its covariance-matched Gaussian, with "the same second-order moments", has an intrinsic dimension "two orders of magnitude larger", growing with N, so second moments (which fix D_PR and the claim's norm spread) do not fix nearest-neighbour geometry. Consistent with the claim's Gaussian scope, and a warning against carrying it to real representations' local geometry.
+- [THEORY-083](THEORY-083.md): a last-hidden-layer intrinsic dimension of about 12 to 25 is compatible with collapse toward class means, but the paper does not measure collapse. A parallel, no relation (no page in the note).
+- [NOTE-789](../notes.d/NOTE-789.md): §4 links the result to Chung, Lee and Sompolinsky's manifold capacity, the apparatus the note applies to language models. Dimension there is measured by TwoNN, not by participation ratio ([TERM-136](../terms.d/TERM-136.md) keeps the two apart). A parallel, no relation.
+- [THEORY-251](THEORY-251.md): Ansuini and colleagues tie their falling last-layer intrinsic dimension to manifold capacity (§4), the apparatus this account holds; its dimension is a participation ratio, theirs a TwoNN estimate, two of [TERM-136](../terms.d/TERM-136.md)'s senses.
