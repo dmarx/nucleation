@@ -34,6 +34,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-167 — Deferred, Proposed; cited in the backlog audit of 2026-11-19 -->
 
+<!-- pattern-ok-file: retired-citations THEORY-2247 — the reading whose Parallels now carries the bullet this lead pointed at -->
 # LEAD-023: Read the rest of the dynamics batch: synchrony, sheaves and time-varying data
 
 ## What it would do

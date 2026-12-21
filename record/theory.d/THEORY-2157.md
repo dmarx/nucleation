@@ -84,6 +84,10 @@ did not.
   15% and a wrong order between phases of equal coefficient in a model
   with known values.
 
+## Parallels
+
+- CLAIM-188: a parallel. App. E contrasts the Laplace penalty (d/2) log n + ½ log det H, "ill-defined for neural networks", with the singular λ log n, and grants the Laplace form "For a very benign type of degeneracy": the claim's point that a Gaussian Occam term overcharges singular candidates, for the local coefficient. No new case.
+
 ## Note of 2026-11-21: Hoogland, Wang, Farrugia-Roberts, Carroll, Wei & Murfet, read
 
 An application that departs from this account's settings

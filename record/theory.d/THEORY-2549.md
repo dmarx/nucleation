@@ -76,6 +76,7 @@ summary: >-
 
 <!-- pattern-ok-file: retired-citations CLAIM-1664, CLAIM-1630, CLAIM-1701, CLAIM-1635, CLAIM-1621, THEORY-2398, THEORY-2419, THEORY-2548, THEORY-2550 — Proposed; the claims it corroborates or opposes, the readings it denies the premises of, and its sibling readings -->
 
+<!-- pattern-ok-file: retired-citations THEORY-1735, THEORY-1793, THEORY-1938, THEORY-1978 — not in force; entries this reading runs parallel to, added in the review of the upkeep sweep of 2026-12-21 -->
 # THEORY-2549: Advanced AI is better understood as a resource harnessed into ecosystems of task-bounded services than as a creature or a unitary rational agent
 
 ## Source
@@ -181,6 +182,7 @@ Limitations).
 - THEORY-1793: background Krier sets aside: he contrasts his ecosystem account with Yampolskiy's "Recursive Source-Code Improvement" in a single self-modifying agent (p. 19); the account's agent rewriting its own code, improvement routine included, is a small instance of that agent-internal loop, and bears not at all on whether such loops close at scale, which Krier doubts.
 - THEORY-1735: Krier cites CooperBench only as one bottleneck of recursive improvement, "coordination (Khatua et al., 2026)" (p. 20). Its result, two coding agents doing worse than one, is a cost of the multi-agent division of labour he prescribes, and he lists "coordination costs" (p. 10) as a reason for multiplicity without weighing them against its safety benefits. Qualifies Krier, no edge.
 - THEORY-1938: Krier holds that as implementation is automated humans "climb the ladder of abstraction upwards, just as CEOs do in companies" (p. 21), keeping guidance and monitoring, and treats this as preserving human agency. The account finds that when routine decisions are automated, discretion passes to the system designers, and the problems become controlling the designers and rigidity in hard cases, which his ladder leaves open. Qualifies Krier, no edge.
+- QUESTION-487: background, not an answer. Krier recasts AI risk as "principal-agent problems" (p. 18) but runs the analysis downward only, how principals bound agents' discretion; the one gesture upward, incentives "aimed at the human principals" (p. 17), concerns principals' accountability to law and markets, not to their agents, so the question's inverse direction is not taken up.
 
 ## Note of 2026-12-05: the owner's direction
 

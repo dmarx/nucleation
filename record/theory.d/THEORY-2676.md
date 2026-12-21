@@ -46,6 +46,7 @@ summary: >-
 
 <!-- pattern-ok-file: retired-citations CLAIM-1412 — Proposed; the claim this reading corroborates -->
 
+<!-- pattern-ok-file: retired-citations CLAIM-1448 — not in force; an entry this reading runs parallel to, added in the review of the upkeep sweep of 2026-12-21 -->
 # THEORY-2676: What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable
 
 ## The account

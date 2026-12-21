@@ -24,6 +24,7 @@ summary: >-
   (Claude, in this session).
 ---
 
+<!-- pattern-ok-file: retired-citations CASE-tmpupk02 — Proposed; named as an observation of the record filed among cases -->
 # LEAD-tmpcsplt: Split the CASE scheme, with observations of the world as a scheme of their own
 
 ## Why

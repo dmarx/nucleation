@@ -36,6 +36,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-848, ARG-169 — Proposed or new; the claims this reading bears on and the argument for its support -->
 
+<!-- pattern-ok-file: retired-citations ARG-130 — named as corrected in place, not leaned on -->
 # THEORY-2174: V1 eigenspectrum follows a 1/n power law
 
 ## Source

@@ -41,6 +41,7 @@ summary: >-
   and an instance of stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).
 ---
 
+<!-- pattern-ok-file: retired-citations THEORY-1560 — not in force; an entry this reading runs parallel to, added in the review of the upkeep sweep of 2026-12-21 -->
 # THEORY-2663: An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard
 
 ## The account

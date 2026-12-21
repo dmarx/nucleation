@@ -120,7 +120,8 @@ listed layer by layer (pp. 13-19); none is tested in the paper.
 - **[THEORY-458](THEORY-458.md)**: consistent; layer 2 is the comparator of Frith's account
   (n. 14).
 - **[QUESTION-608](../questions.d/QUESTION-608.md)**, **[CLAIM-424](../claims.d/CLAIM-424.md)**, **[LIT-571](../literature.d/LIT-571.md)**: a parallel, a contrast and
-  a contrast, in dated notes on each; no relation.
+  a contrast, the first two in the Parallels below and the third in a dated
+  note on LIT-571; no relation.
 
 ## Parallels
 
