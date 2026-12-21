@@ -28,3 +28,24 @@ Directive: added CASE-351, CASE-371, CASE-385, CASE-407, CLAIM-1966, TERM-242; r
 Not settled:
 - "The record also holds the objection ... (CLAIM-1089)" in Where it has got to: CLAIM-1089 is Proposed, so "holds" overstates; outside the brief's corrections (not an entry made Active), left.
 - "The line is large: 375 entries" — the data counts 454 members now; not a status correction, left.
+
+## EXEC-007: How an organization can know and fail to correct (v2 → v3)
+
+Where it is weak (6 bullets):
+1. Founding claim argued, not shown: CLAIM-523 (56), CLAIM-403 (7), illustrated by fictional CASE-132 and documented CASE-138; LEAD-291 would test it.
+2. Strongest claim contradicted by the record's own check: CLAIM-1561 (3) vs CLAIM-1549 on stipulated CASE-437, ARG-275 rejected; LEAD-331.
+3. Selection mechanism rests on an analogy: CLAIM-1559 (7) via ARG-277, mechanism mismatch, no size; an affective model or LEAD-439.
+4. Safety claims rest on unread literature: CLAIM-1545 (LIT-3344, LIT-3342), CLAIM-1546, CLAIM-1553; reading, LEAD-330.
+5. Two empirical claims with one case or none: CLAIM-685 (nothing on record; LEAD-129), CLAIM-1948 (CASE-127 alone).
+6. CLAIM-1371 (5) argued from one example (shareholder primacy).
+No objections and no load-bearing Proposed members in the data, so no status-review bullet.
+
+Other corrections:
+- What would move it next: status review of CLAIM-1544, CLAIM-1571, CLAIM-1549, CLAIM-1559 → CLAIM-1571 only (the others are Active).
+- What would move it next: Reading item points at the new section.
+- Membership: dmarx/nucleation#920 "not yet merged" → merged on 2026-12-02.
+- The two retired-citations directives merged into one.
+
+Directive: added none; removed none (same eleven codes, ARG-275 now in the one list).
+
+Not settled: nothing.
