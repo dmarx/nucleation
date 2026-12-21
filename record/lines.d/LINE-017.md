@@ -10,7 +10,7 @@ summary: >-
   supplied upkeep that never becomes optional, supply that does the party's work and lowers the
   capacity it keeps, a savings buffer as a stock of time, dependency against division of labour
   by who supplies, and independence from what founded an organization against independence from
-  what feeds it; split from readiness ([ADR-087](../decisions.d/ADR-087.md))
+  what feeds it; split from readiness (`ADR-087`)
 ---
 
 # LINE-017: Withdrawing transient support

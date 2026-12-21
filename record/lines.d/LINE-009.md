@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   how an argument developed across stateless sessions settles into stable, addressable structure
   — what drifts, what anchors it, and what anchoring costs. What a record of it keeps, and the
-  record as its own apparatus, are lines of their own ([ADR-082](../decisions.d/ADR-082.md))
+  record as its own apparatus, are lines of their own (`ADR-082`)
 ---
 
 # LINE-009: Nucleating an argument

@@ -7,7 +7,7 @@ version: 1
 date: '2026-12-21'
 summary: >-
   what organizes practical efficacy in an agent, and how that organization becomes precarious.
-  Normative judgment about organizations is a line of its own ([ADR-089](../decisions.d/ADR-089.md))
+  Normative judgment about organizations is a line of its own (`ADR-089`)
 ---
 
 # LINE-002: Will-organization

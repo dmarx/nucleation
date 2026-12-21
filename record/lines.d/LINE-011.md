@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   what an apparatus of record-keeping makes determinate and how its grammar is fixed and revised
   through use — the record itself as the case; inquiry as specification in general is
-  learning-and-inquiry's; split from nucleating-argument ([ADR-082](../decisions.d/ADR-082.md))
+  learning-and-inquiry's; split from nucleating-argument (`ADR-082`)
 ---
 
 # LINE-011: The record as its own apparatus

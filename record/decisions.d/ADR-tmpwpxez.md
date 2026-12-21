@@ -44,7 +44,10 @@ luria's mechanical migration.
 1. **A scheme, LINE, in `record/lines.d`, one document per line.** Its
    `slug` is the value entries carry in `line`, unchanged; its title is the
    line's label and its summary the line's blurb, kept verbatim, so every
-   view that prints a line's label or blurb prints the same words. Its
+   view that prints a line's label or blurb prints the same words. A code
+   in a summary is written in backticks, a mention: luria prints a sourced
+   term's blurb into views in other directories without rebasing its
+   links, so a linked code there would point nowhere. Its
    body says what the line asks and leaves to its neighbours, where it
    stands, and where to read more (its EXEC and its map). The body was
    written from the blurb and the line's Current EXEC, adding nothing;

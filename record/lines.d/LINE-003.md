@@ -11,8 +11,8 @@ summary: >-
   that does not establish what ought to persist, histories a present state does not show, a
   failure norm set by a system's own upkeep, and a bounded duty of answerability for the wrong
   beyond harm, with the routes by which an organization becomes normatively less informed; split
-  from will-organization ([ADR-089](../decisions.d/ADR-089.md)). What wholes and parts owe each other, and what those who
-  govern an arrangement others depend on owe, is a line of its own ([ADR-100](../decisions.d/ADR-100.md))
+  from will-organization (`ADR-089`). What wholes and parts owe each other, and what those who
+  govern an arrangement others depend on owe, is a line of its own (`ADR-100`)
 ---
 
 # LINE-003: Normative judgment about organizations

@@ -7,7 +7,7 @@ version: 1
 date: '2026-12-21'
 summary: >-
   how a perspective is organized, held and changed by an individual or a collective, and how an
-  organization of perspectives keeps or loses its identity; atlas scope 09 ([ADR-146](../decisions.d/ADR-146.md)). What an
+  organization of perspectives keeps or loses its identity; atlas scope 09 (`ADR-146`). What an
   organized whole is stays with distributed-agency
 ---
 

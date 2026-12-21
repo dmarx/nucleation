@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   what a record of a developing argument or inquiry can secure through revision — traceable
   change, accountability structure, decision sufficiency — and what keeping it buys beyond
-  current conclusions; split from nucleating-argument ([ADR-082](../decisions.d/ADR-082.md))
+  current conclusions; split from nucleating-argument (`ADR-082`)
 ---
 
 # LINE-010: What a record of inquiry keeps

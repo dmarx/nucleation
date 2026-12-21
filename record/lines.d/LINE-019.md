@@ -13,7 +13,7 @@ summary: >-
   around a proxy for its good, and how arrangements and technologies widen or narrow the lives
   open to people. Whose a will is stays with authenticity, what organizes efficacy with
   will-organization, judging an organization with organizational-normativity, and a whole's
-  success against its members' good with distributed-agency ([ADR-099](../decisions.d/ADR-099.md))
+  success against its members' good with distributed-agency (`ADR-099`)
 ---
 
 # LINE-019: Flourishing and meaning in life

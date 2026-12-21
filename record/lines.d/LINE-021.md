@@ -8,7 +8,7 @@ date: '2026-12-21'
 summary: >-
   the separable achievements of recognizing, making legible, acting on and correcting an error,
   and how the coupling of evidence, evaluation and authority decides whether a system can
-  correct itself; atlas scope 10 ([ADR-146](../decisions.d/ADR-146.md)), first named as a candidate line at the synthesis
+  correct itself; atlas scope 10 (`ADR-146`), first named as a candidate line at the synthesis
   review of 2026-11-23
 ---
 
