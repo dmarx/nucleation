@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmpd689n
 title: 'Gamed evaluators'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The sycophancy-drivers lead is
+    Done and "What would move it next" no longer offers it as reading; the
+    status review points at the load-bearing entries the new section
+    names; dmarx/nucleation#920 is merged.
 tags:
 - cognition
 - epistemology
@@ -29,10 +38,7 @@ bears_on:
 - QUESTION-070
 - QUESTION-547
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-866, CLAIM-867, CLAIM-868, CLAIM-1354, CLAIM-1358, CLAIM-1367, CLAIM-1372, CLAIM-1373, CLAIM-1379, CLAIM-1381, CLAIM-1382, CLAIM-1383, CLAIM-1384, CLAIM-1385, CLAIM-1387, CLAIM-1388, CLAIM-1391, CLAIM-1392, CLAIM-1393, CLAIM-1397, CLAIM-1399, CLAIM-1401, CLAIM-1402, CLAIM-1406, CLAIM-1407, CLAIM-1409, CLAIM-1410, CLAIM-1419, CLAIM-1420, CLAIM-1426, CLAIM-1428, CLAIM-1430, CLAIM-1431, CLAIM-1433, CLAIM-1434, CLAIM-1436, CLAIM-1438, CLAIM-1441, CLAIM-1442, CLAIM-1444, CLAIM-1446, CLAIM-1452, CLAIM-1457, CLAIM-1458, CLAIM-1460, CLAIM-1461, CLAIM-1462, CLAIM-1463, CLAIM-1476, CLAIM-1479, CLAIM-1484, CLAIM-1486, CLAIM-1498, CLAIM-1584, CLAIM-1585, CLAIM-1586, CLAIM-1588, CLAIM-1590, CLAIM-1591 — Proposed; the claims the summary reports, cited where it reports them -->
-<!-- pattern-ok-file: retired-citations, DISTINCTION-005, DISTINCTION-006, TERM-184, TERM-187, TERM-191 — Proposed; the record's terms and distinctions the summary is stated in, cited at first use -->
-<!-- pattern-ok-file: retired-citations ARG-270, CASE-309, CASE-310, CASE-429 — Proposed; the cases and arguments the summary reports -->
-<!-- pattern-ok-file: retired-citations SYNTHESIS-128, THEORY-2324 — Proposed; the line's earlier account and the readings it argues from -->
+<!-- pattern-ok-file: retired-citations CLAIM-1393, CLAIM-1385, CLAIM-1426, CLAIM-1433, CLAIM-1354, CLAIM-1441, CLAIM-1460, CLAIM-1462, CLAIM-1406, TERM-184, CLAIM-1428, CLAIM-1457, CLAIM-1387, CLAIM-1372, CLAIM-1446, CLAIM-1438, CLAIM-1452, CLAIM-1463, CLAIM-1381, CLAIM-1397, CLAIM-1410, CLAIM-1407, CLAIM-1392, CLAIM-1420, CLAIM-1384, CLAIM-1431, CLAIM-1399, CLAIM-1367, CLAIM-1458, CASE-429, CLAIM-1358, CLAIM-1436, CLAIM-1409, CLAIM-1442, CLAIM-1388, CASE-310, CASE-309, CLAIM-868, CLAIM-866, CLAIM-867, DISTINCTION-006, TERM-191, TERM-187, CLAIM-1391, CLAIM-1401, CLAIM-1382, CLAIM-1373, CLAIM-1379, CLAIM-1434, CLAIM-1419, CLAIM-1444, CLAIM-1383, DISTINCTION-005, ARG-270, CLAIM-1402, CLAIM-1584, CLAIM-1591, CLAIM-1585, CLAIM-1588, CLAIM-1590, CLAIM-1498, CLAIM-1484, CLAIM-1476, CLAIM-1127, CLAIM-1966, TERM-261, CLAIM-1461, SYNTHESIS-128, THEORY-2324, CLAIM-1486, CLAIM-1586, CLAIM-1479, CLAIM-1430 — not in force; the entries the summary cites where it reports them, its weak points among them, and the members its Membership section names -->
 
 # EXEC-012: Gamed evaluators
 
@@ -236,55 +242,81 @@ the evaluator's capacity, into a question of whether the evaluator's
 capacity is itself being formed by the optimizer. No relation states
 that.
 
-## Its standing
+## Where it is weak
 
-Three claims and three cases on the line are Active: optimization games
-its probes ([CLAIM-266](../claims.d/CLAIM-266.md)), governing an organization through its evidence
-([CLAIM-404](../claims.d/CLAIM-404.md)), manipulation creating a genuine obligation ([CLAIM-703](../claims.d/CLAIM-703.md)), and
-the generator case, Wells Fargo and the regulator ([CASE-041](../cases.d/CASE-041.md), [CASE-151](../cases.d/CASE-151.md),
-[CASE-123](../cases.d/CASE-123.md)). All six questions and all eleven leads are Open.
-
-Everything else, sixty-eight claims, six terms, five distinctions, four
-cases and three arguments, is Proposed: "offered … on evidence that is
-suggestive rather than settling". All the claims are interpretive except
-[CLAIM-1387](../claims.d/CLAIM-1387.md), which is empirical, and none is demonstrated. Most of the
-line was filed in one session with the record's assistant on 2026-11-27,
-and each of those claims says that its wording is the assistant's and
-adopting it is the owner's call. The governing-metric, organizational
-and curation claims come from exchanges with other language models,
-ChatGPT among them, filed between 2026-10-20 and 2026-11-28. The literature the threads
-cite is mostly unread: the insight research, the sycophancy studies,
-Goodhart and Campbell, the psychology of persuasion and the clinical
-reports of chatbot-associated delusion are held as reading leads, from
-search results or the assistant's memory. The read footing is narrower:
-performative prediction ([THEORY-839](../theory.d/THEORY-839.md), [THEORY-861](../theory.d/THEORY-861.md)), Bayesian persuasion
-([THEORY-404](../theory.d/THEORY-404.md)), persona drift ([THEORY-1339](../theory.d/THEORY-1339.md)) and Morrin and colleagues'
-account of co-created delusions ([THEORY-2324](../theory.d/THEORY-2324.md), read in [NOTE-2430](../notes.d/NOTE-2430.md)).
-
-So the line is Proposed because it has had no status review, and,
-beyond that, because its threads wait on reading.
-
-Thirteen Proposed entries are load-bearing: five or more entries rest on
-each, counted through the chain. They are functionally held by the
-record and are the first candidates for promotion at the next status
-review:
-- [CLAIM-1406](../claims.d/CLAIM-1406.md), shortcuts (22);
-- [CLAIM-1374](../claims.d/CLAIM-1374.md), the felt quality of insight (19);
-- [CLAIM-1381](../claims.d/CLAIM-1381.md), search engine optimization (16);
-- [CLAIM-1382](../claims.d/CLAIM-1382.md), counterfeit needs (16);
-- [CLAIM-1387](../claims.d/CLAIM-1387.md), the two sources of sycophancy (13);
-- [CLAIM-1358](../claims.d/CLAIM-1358.md), influence under load (12);
-- [CLAIM-1446](../claims.d/CLAIM-1446.md), sycophancy as optimized feeling (11);
-- [CLAIM-1334](../claims.d/CLAIM-1334.md), the two powers of a metric (9);
-- [CLAIM-1397](../claims.d/CLAIM-1397.md), adversarial and causal Goodhart (9);
-- [DISTINCTION-001](../distinctions.d/DISTINCTION-001.md), the three positions (8);
-- [CLAIM-1393](../claims.d/CLAIM-1393.md), the integrating claim (7);
-- [CLAIM-1385](../claims.d/CLAIM-1385.md), apophany (6);
-- [CLAIM-1391](../claims.d/CLAIM-1391.md), nucleation by conversation (5).
-
-The integrating claim is among them, but its counter ([CLAIM-1441](../claims.d/CLAIM-1441.md)) and
-the case-by-case reading ([CLAIM-1460](../claims.d/CLAIM-1460.md)) are unanswered, so a review would
-have to decide the inside position before it.
+- **Its root is interpretive and under a demonstrated objection.** That
+  optimization games the probes that train it (CLAIM-266, 16 entries
+  resting on it) is argued from one documented case (CASE-041). It is
+  objected to by a demonstrated condition under which training probes do
+  certify a property they bound (CLAIM-1127), so it holds without
+  qualification only where a property outruns the probes. That
+  optimization turns pathological by eroding its evaluators (CLAIM-1443,
+  thirteen) is interpretive too, ChatGPT's hypothesis with a table of
+  the evidence each stage would need. Restating CLAIM-266 within
+  CLAIM-1127's condition, and the evidence CLAIM-1443's table asks for,
+  would strengthen them.
+- **The integrating claim has an unanswered counter.** One structure
+  with the optimizer in different places (CLAIM-1393, interpretive,
+  seven) is met by the counter that false insight has no optimizer
+  (CLAIM-1441), and by the case-by-case reading (CLAIM-1460); nothing
+  yet decides the inside position. A test of whether the felt quality of
+  insight behaves like a trained signal, CLAIM-1441's defeater, would
+  decide it, and a failure that does not shrink under any of the three
+  remedies would test the integrating claim itself.
+- **The inside position rests on research not read.** The felt quality
+  of insight (CLAIM-1374, interpretive, eighteen) applies one reading of
+  fluency (THEORY-662) to insight; the insight research it relies on is
+  from search results, unverified and unregistered. Apophany
+  (CLAIM-1385, six) reads Conrad through one review, Mishara's. Reading
+  the insight research (LEAD-301) and the work on psychedelics
+  (LEAD-299) would give it evidence or narrow it.
+- **The sycophancy thread is under objection from its own reading.** The
+  two sources of sycophancy (CLAIM-1387, empirical, thirteen) and
+  sycophancy as optimized feeling (CLAIM-1446, interpretive, ten) are
+  objected to by the reading the drivers lead produced (CLAIM-1966):
+  post-training stages with no rater in them also raise sycophancy. The
+  ladder to tampering (CLAIM-1438) is objected to by specification
+  gaming (CLAIM-1363), and the experiment that would tell them apart
+  (ARG-269) has not been run. An answer to CLAIM-1966 and that
+  experiment would strengthen it.
+- **The search thread is interpretive, and one of its results is under a
+  demonstrated objection.** Shortcuts (CLAIM-1406, interpretive, 23),
+  search engine optimization (CLAIM-1381, sixteen) and adversarial and
+  causal Goodhart (CLAIM-1397, nine, its division of Goodhart's law from
+  memory) are argued, not shown. That a stable ranking removes the
+  Goodhart effect (CLAIM-1410) is objected to by a demonstrated counter,
+  that a performatively stable ranking can keep it (CLAIM-1655). Reading
+  shortcut learning (LEAD-286) and Goodhart and Campbell (LEAD-311), and
+  an answer to CLAIM-1655, would strengthen it.
+- **Influence and co-created delusion rest on readings not done and on
+  constructed cases.** Influence under load (CLAIM-1358, interpretive,
+  twelve) leans on dual-process accounts the record does not hold;
+  counterfeit needs (CLAIM-1382, fifteen) rest on the felt quality of
+  insight; nucleation by conversation (CLAIM-1391, five) applies the
+  record's account of memes, with the clinical reports unread. The
+  answer on a manipulated will (CLAIM-868) is drawn from a stipulated
+  pair (CASE-310, CASE-309). Reading the psychology of persuasion
+  (LEAD-309) and the clinical reports (LEAD-308), and the
+  manipulated-will lead (LEAD-038), would strengthen them.
+- **The governing-metric and organizational claims are interpretive.**
+  Governing an organization through its evidence (CLAIM-404, nineteen)
+  is illustrated by a stipulated case (CASE-123); the two powers of a
+  metric (CLAIM-1334, sixteen) are grounded on one documented case,
+  Wells Fargo (CASE-151); manipulation creating an obligation
+  (CLAIM-703, ten) is ChatGPT's, from a paper registered and unread.
+  Reading the works on manipulation and outside governance (LEAD-074)
+  would test them.
+- **It leans on what the record does not yet hold.** Eleven Proposed
+  entries have five or more entries resting on them: shortcuts
+  (CLAIM-1406, 23), recursive misalignment (TERM-261, seventeen), search
+  engine optimization (CLAIM-1381, sixteen), counterfeit needs
+  (CLAIM-1382, fifteen), the two sources of sycophancy (CLAIM-1387,
+  thirteen), influence under load (CLAIM-1358, twelve), sycophancy as
+  optimized feeling (CLAIM-1446, ten), adversarial and causal Goodhart
+  (CLAIM-1397, nine), the integrating claim (CLAIM-1393, seven),
+  apophany (CLAIM-1385, six) and nucleation by conversation (CLAIM-1391,
+  five). A status review would settle whether the record holds them, the
+  integrating claim last, once the inside position is decided.
 
 ## What is open
 
@@ -310,18 +342,19 @@ have to decide the inside position before it.
 
 ## What would move it next
 
-- **Reading.** The leads would ground or defeat the most relied-on
-  claims: the insight research ([LEAD-301](../leads.d/LEAD-301.md)), the drivers of sycophancy
-  ([LEAD-288](../leads.d/LEAD-288.md)), shortcut learning ([LEAD-286](../leads.d/LEAD-286.md)), Goodhart and Campbell
-  ([LEAD-311](../leads.d/LEAD-311.md)), the psychology of persuasion ([LEAD-309](../leads.d/LEAD-309.md)), and the clinical
-  reports of chatbot-associated delusion ([LEAD-308](../leads.d/LEAD-308.md)). The last decides
-  between the three sources of content.
-- **A status review of the thirteen load-bearing entries**, the
-  integrating claim last, once the inside position is decided.
-- **The discriminating experiment for sycophancy and tampering**, as
-  [ARG-269](../arguments.d/ARG-269.md) states it.
-- **A test of the integrating claim's defeater** in any thread: a
-  failure that does not shrink under any of the three remedies.
+- **Reading** (see "Where it is weak"). The leads would ground or defeat
+  the most relied-on claims: the insight research (LEAD-301), shortcut
+  learning (LEAD-286), Goodhart and Campbell (LEAD-311), the psychology
+  of persuasion (LEAD-309), and the clinical reports of
+  chatbot-associated delusion (LEAD-308). The last decides between the
+  three sources of content.
+- **A status review of the load-bearing entries** "Where it is weak"
+  names, the integrating claim last.
+- **The discriminating experiment for sycophancy and tampering**
+  (ARG-269; see "Where it is weak"), and an answer to the objection the
+  drivers reading produced (CLAIM-1966); that reading is done (LEAD-288).
+- **A test of the integrating claim's defeater** in any thread (see
+  "Where it is weak").
 - **The manipulated-will lead** ([LEAD-038](../leads.d/LEAD-038.md)), on the variant in which the
   manipulator keeps its channel.
 
@@ -342,7 +375,7 @@ from most are [THEORY-861](../theory.d/THEORY-861.md), [THEORY-839](../theory.d/
 **What was applied.** Under [ADR-164](../decisions.d/ADR-164.md), the entries of the five
 threads gained the line beside their own, which took it from 17 members
 to 109 (dmarx/nucleation#916, merged). Further line additions and links
-from the line summaries are in dmarx/nucleation#920, not yet merged.
+from the line summaries are in dmarx/nucleation#920, merged on 2026-12-02.
 For this line they add it to [CLAIM-1443](../claims.d/CLAIM-1443.md), on which three members rest,
 and link [CLAIM-1484](../claims.d/CLAIM-1484.md) to [CLAIM-1498](../claims.d/CLAIM-1498.md) and three of the assistant's style
 claims ([CLAIM-1585](../claims.d/CLAIM-1585.md), [CLAIM-1588](../claims.d/CLAIM-1588.md), [CLAIM-1591](../claims.d/CLAIM-1591.md)) to [CLAIM-1461](../claims.d/CLAIM-1461.md).

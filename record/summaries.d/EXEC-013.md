@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmpepxbr
 title: 'Withdrawing transient support'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The status review in "What
+    would move it next" no longer names CASE-365, now held, and points at
+    the new section; dmarx/nucleation#920 is merged.
 tags:
 - society-and-governance
 - complex-systems
@@ -25,7 +33,7 @@ bears_on:
 - QUESTION-462
 - QUESTION-490
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-956, CLAIM-958, CLAIM-603, CLAIM-1364, CLAIM-1377, CLAIM-1391, CLAIM-1454, CLAIM-1195, CLAIM-1339, CASE-269, CLAIM-1379, TERM-198 — Proposed; the line's members and a reading the summary reports, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-956, CLAIM-958, CLAIM-603, CLAIM-1364, CLAIM-1377, CLAIM-1391, CLAIM-1454, CLAIM-1339, CASE-269, CLAIM-1379, TERM-198, CASE-430, CLAIM-1352 — Proposed; the line's members and readings the summary reports or names where its line is weak -->
 
 # EXEC-013: Withdrawing transient support
 
@@ -144,41 +152,61 @@ addictive regime outlasting unfavourable appraisal ([CLAIM-1513](../claims.d/CLA
 what a coupled model of interest lacks: with linear coupling, support
 never decides whether an interest lasts ([CLAIM-1454](../claims.d/CLAIM-1454.md)).
 
-## Its standing
+## Where it is weak
 
-Twelve of the line's 45 claims are Active, that is, held. The chain from
-founder and feeder to the deadline is held and was derived in toy models
-whose numbers are checked by script: [CLAIM-597](../claims.d/CLAIM-597.md), [CLAIM-604](../claims.d/CLAIM-604.md), [CLAIM-602](../claims.d/CLAIM-602.md),
-[CLAIM-605](../claims.d/CLAIM-605.md) and [CLAIM-601](../claims.d/CLAIM-601.md) (demonstrated). So are [CLAIM-675](../claims.d/CLAIM-675.md), [CLAIM-1310](../claims.d/CLAIM-1310.md),
-[CLAIM-1305](../claims.d/CLAIM-1305.md), [CLAIM-1503](../claims.d/CLAIM-1503.md) and [CLAIM-1513](../claims.d/CLAIM-1513.md) (demonstrated). [CLAIM-600](../claims.d/CLAIM-600.md) and
-[CLAIM-673](../claims.d/CLAIM-673.md) are held as interpretive. Almost all of the core was the
-assistant's (Claude's), filed at the owner's requests of 2026-11-05;
-[CLAIM-673](../claims.d/CLAIM-673.md) and [CLAIM-675](../claims.d/CLAIM-675.md) are another model's, from an exchange of
-2026-11-13, and [CLAIM-675](../claims.d/CLAIM-675.md)'s derivation was checked in [CLAIM-605](../claims.d/CLAIM-605.md)'s model.
-
-Much of the rest is derived but not yet adopted: [CLAIM-865](../claims.d/CLAIM-865.md), [CLAIM-951](../claims.d/CLAIM-951.md),
-[CLAIM-952](../claims.d/CLAIM-952.md), [CLAIM-953](../claims.d/CLAIM-953.md), [CLAIM-957](../claims.d/CLAIM-957.md), [CLAIM-693](../claims.d/CLAIM-693.md), [CLAIM-950](../claims.d/CLAIM-950.md), [CLAIM-1195](../claims.d/CLAIM-1195.md),
-[CLAIM-1237](../claims.d/CLAIM-1237.md), [CLAIM-1377](../claims.d/CLAIM-1377.md) and [CLAIM-1454](../claims.d/CLAIM-1454.md) are demonstrated and Proposed, waiting on the owner. The
-applications to belief, interest and curation are Proposed, most of
-them interpretive and filed in the last days of November 2026.
-
-Three entries are load-bearing and Proposed: [CASE-365](../cases.d/CASE-365.md) and [CLAIM-1339](../claims.d/CLAIM-1339.md),
-on each of which six entries rest, and [CLAIM-1391](../claims.d/CLAIM-1391.md), on which five rest.
-They are functionally held and are the first candidates for promotion
-at the next status review. What holds [CASE-365](../cases.d/CASE-365.md) back is one misstated
-figure found when it was rerun on 2026-11-25; every other figure
-reproduced. [CLAIM-1339](../claims.d/CLAIM-1339.md), that a hyperstition's success is not its
-representation's memetic fitness and is told apart by withdrawing the
-circulation, is interpretive and worded in an exploratory dialogue with
-a language model (ChatGPT) of 2026-11-24. [CLAIM-1391](../claims.d/CLAIM-1391.md), that a
-conversation can nucleate a delusion that outlasts it, is interpretive,
-the assistant's mapping of 2026-11-26. Adopting each is the owner's
-call.
-
-[CLAIM-603](../claims.d/CLAIM-603.md), which the Luddite answer rests on, is Proposed on two stated
-holds: its statement is general, though readings it records find no
-such loss in poor households, and a reading it uses ([THEORY-1459](../theory.d/THEORY-1459.md)) is not
-held.
+- **Its reach to people and institutions is interpretive, carried from
+  toy models.** The chain from founder and feeder to the deadline
+  (CLAIM-597, CLAIM-604, CLAIM-602, CLAIM-605) is demonstrated, in models
+  whose numbers are checked by script. That an arrangement can erode the
+  capacity to govern it (CLAIM-673, interpretive, seventeen entries
+  resting on it through the chain) and that competence restrictions
+  confirm themselves (CLAIM-721, modelled in CASE-364) carry those
+  models to collectives on the premise that the capacities in question
+  are kept by exercise, which nothing on the record observes. The
+  assisted-learning study for a human skill (CASE-262, LEAD-197) and a
+  comparison of capacities before and after different forms of
+  assistance (LEAD-410) would test it.
+- **The integrating condition has no withdrawal on record to test it.**
+  The condition for safe withdrawal (CLAIM-600) is interpretive, a
+  synthesis of three domains whose examples are readings, and it says
+  itself that only persistence after withdrawal tells the cases apart. A
+  field case of withdrawal read from the primaries (LEAD-025), and a
+  microbial co-culture whose supplied metabolite is removed (LEAD-166),
+  would strengthen it.
+- **Its evidence is readings of single studies.** No empirical claim on
+  the line is held; the cases from aid, ecology and medicine are
+  readings, and twenty-four questions ask whether the studies they come
+  from replicate (see "Whether the readings hold up"). Independent
+  replications, or the reviews those questions name, would widen it.
+- **The seeding strand leans on entries the record does not yet hold.**
+  That a hyperstition's success is not its representation's memetic
+  fitness (CLAIM-1339, interpretive, six resting on it) carries the
+  reading that a conversation can nucleate a delusion that outlasts it
+  (CLAIM-1391, interpretive, five), and affective nucleation (TERM-198,
+  five) and the coupled model of interest (CASE-430, five) are
+  load-bearing too. A status review would settle whether the record
+  holds them; the clinical reports (LEAD-308) and a field case of
+  hyperstition with a withdrawal (LEAD-244) would test the first two.
+- **The interest reading is objected to by its own check.** That
+  competence and valuation can sustain an interest (CLAIM-1352,
+  interpretive, on CASE-430) is objected to by the demonstrated finding
+  that with linear coupling support never decides whether an interest
+  lasts (CLAIM-1454). A model with a finite-amplitude threshold, and the
+  longitudinal evidence CLAIM-1352's defeater names, would answer it.
+- **The Luddite answer rests on a claim not yet held.** That the supply,
+  not the loss, decides dependency (CLAIM-603, interpretive) is stated
+  generally, though the readings it records find no such loss in poor
+  households, and the answer built on it (CLAIM-1364) leaves the verdict
+  to reciprocity and control of terms. Narrowing CLAIM-603 to the
+  organizational case it concedes, and a status review, would settle it;
+  for supplies whose terms are contested the objection stays open
+  (QUESTION-551).
+- **What the closing loop is stands as two readings.** Whether the loop
+  of CASE-365 is organizational closure (CLAIM-956) or autocatalysis
+  (CLAIM-958, an objection to it) decides how the construction bears on
+  the second root question (QUESTION-399), and whether catalytic closure
+  suffices for organizational closure is open (QUESTION-580). The
+  owner's choice between them would settle it.
 
 ## What is open
 
@@ -217,8 +245,8 @@ held.
 - **Two models.** The provider's side of the decaying fallback
   ([LEAD-257](../leads.d/LEAD-257.md)), and the common field testbed of a kink, vortices and a
   nucleus making a mediator ([LEAD-055](../leads.d/LEAD-055.md), [CASE-269](../cases.d/CASE-269.md)).
-- **A status review** of [CASE-365](../cases.d/CASE-365.md) and the demonstrated Proposed claims,
-  and the owner's choice between [CLAIM-956](../claims.d/CLAIM-956.md) and [CLAIM-958](../claims.d/CLAIM-958.md).
+- **The status review and the owner's choice** that "Where it is weak"
+  names, between [CLAIM-956](../claims.d/CLAIM-956.md) and [CLAIM-958](../claims.d/CLAIM-958.md).
 
 ## Where to read more
 
@@ -236,7 +264,7 @@ support that establishes or sustains a party can be withdrawn without
 its decline.
 
 **What was applied.** The line additions and links went into
-dmarx/nucleation#920, not yet merged: [CLAIM-1379](../claims.d/CLAIM-1379.md), on why the
+dmarx/nucleation#920, since merged: [CLAIM-1379](../claims.d/CLAIM-1379.md), on why the
 conversations that seed a delusion run long enough, gained the
 gamed-evaluators line and the topic sycophancy; and five links tie
 members to the story that lacked an edge ([QUESTION-490](../questions.d/QUESTION-490.md) refines

@@ -4,12 +4,22 @@ status: Current
 formerly:
 - EXEC-tmpzjjds
 title: 'Governing possibility'
-version: 2
+version: 3
 date: '2026-11-30'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: the framing claim is no longer
+    called Proposed, the platform question is recorded as answered and its
+    requirements no longer called offered, and "What would move it next"
+    points at the new section, keeping a status review only for the two
+    demonstrated results not yet held.
 tags:
 - society-and-governance
 - control-theory
@@ -22,7 +32,7 @@ bears_on:
 - QUESTION-546
 - QUESTION-545
 ---
-<!-- pattern-ok-file: retired-citations SYNTHESIS-127 — Proposed; the account this summarizes, the exchange account that maps the framing claim, and the claim filed for this summary -->
+<!-- pattern-ok-file: retired-citations SYNTHESIS-127 — Proposed; the account this summarizes -->
 <!-- pattern-ok-file: retired-citations CLAIM-1414, CLAIM-1416 — Proposed; the claims the summary reports, cited where it reports them -->
 
 # EXEC-004: Governing possibility
@@ -33,7 +43,7 @@ What does it take to govern a system's future, as distinct from its
 present conduct? The line takes regulation to be the governance of which
 organizations a system can attain, sustain and revise, not only of how it
 behaves within the organization it has. The record states that framing
-as a Proposed claim: regulation shapes which actions, capabilities and
+as a claim: regulation shapes which actions, capabilities and
 forms of coexistence are admissible, attainable, sustainable and
 revisable, and there is no choice between governed and ungoverned
 possibility, only between organizations of it ([CLAIM-1173](../claims.d/CLAIM-1173.md)). The line
@@ -154,42 +164,53 @@ through the possibility of exit, so through the governance of dependence
 developmental possibilities is a constraint rather than the
 reorganization kernel ([TERM-167](../terms.d/TERM-167.md)) it was meant to give.
 
-## Its standing
+## Where it is weak
 
-The line's account ([SYNTHESIS-127](../syntheses.d/SYNTHESIS-127.md)) is Proposed: "drafted and offered;
-its mapping not yet reviewed". It integrates every in-force entry
-carrying the line.
-
-The formal part is held, and most of it is demonstrated, by proof or
-construction. The root ([CLAIM-099](../claims.d/CLAIM-099.md)) is Active and interpretive. The
-transition threshold ([CLAIM-571](../claims.d/CLAIM-571.md)), the budget ratchet ([CLAIM-577](../claims.d/CLAIM-577.md)) and the
-monotonicity of hard constraints ([CLAIM-582](../claims.d/CLAIM-582.md)) are Active and demonstrated.
-The constructed barrier ([CASE-233](../cases.d/CASE-233.md)), its argument ([ARG-077](../arguments.d/ARG-077.md)), the two
-simulations ([CASE-315](../cases.d/CASE-315.md), [CASE-412](../cases.d/CASE-412.md)) and the definition of readiness
-([TERM-115](../terms.d/TERM-115.md)) are Active; a status review on 2026-11-24 ruled the
-six-regime model demonstrated. These results come partly from the
-propositions, constructions and models of the record's assistant
-(Claude) and partly from exploratory dialogues with a language model
-(ChatGPT), checked on the record, and the models were run there.
-
-The two modal results ([CLAIM-1439](../claims.d/CLAIM-1439.md), [CLAIM-1414](../claims.d/CLAIM-1414.md)) are demonstrated and
-Proposed: "stated and plausible, not yet held". So is everything the
-line gained beyond reach: potential consequentiality and its joint
-capacities, the forming of valuing and purpose, the two new frontiers,
-constitutional capability, developmental freedom, the rate hypothesis
-and the platform. Almost all of it comes from one exploratory dialogue
-with a language model (ChatGPT) on 2026-11-26. It is interpretive, has
-had no status review, and none of it has been tested. The claim filed
-for this summary ([CLAIM-1593](../claims.d/CLAIM-1593.md)) is Proposed and interpretive, and
-awaits review.
-
-No Proposed entry of the line is load-bearing yet: none has five or more
-entries resting on it. The nearest are the terms potential
-consequentiality ([TERM-185](../terms.d/TERM-185.md)) and constitutional capability ([TERM-180](../terms.d/TERM-180.md)),
-which four entries each name in their relations. So what is Proposed in
-the line is Proposed because it has had no status review and, beyond
-the two modal results, waits on evidence; nothing in it is yet relied
-on widely enough to make it a candidate for promotion on that ground.
+- **Its root is interpretive, and fictional cases carry it.** That keeping
+  a regime is not keeping the capacity to leave it (CLAIM-099,
+  interpretive, twenty-two entries resting on it) is concluded (ARG-007)
+  from the demonstrated CLAIM-079 and from CLAIM-025, that regime,
+  governance and capacity fail separately, which is interpretive and
+  grounded on fictional cases only (CASE-036, CASE-111, CASE-112). A
+  documented case of a regime kept while the capacity to leave it was
+  lost would strengthen it.
+- **Everything beyond reach is interpretive, from one exchange.**
+  Foreclosed valuing (CLAIM-1356), the unconstituted purpose (CLAIM-1350),
+  the two new frontiers (CLAIM-1432), jointly acquired capacities
+  (CLAIM-1370) and governance falling behind (CLAIM-1355), with the terms
+  TERM-185, TERM-180 and TERM-189, are a model's wording from the exchange
+  of 2026-11-26, and none has been tested. Developmental freedom
+  (TERM-189) says itself that purposive and constitutional reach lack an
+  operationalization. The separating cases for potential consequentiality
+  (LEAD-285), and a measure of developmental freedom, would strengthen
+  them.
+- **The framing and the tie between layers are argued, not shown.** That
+  regulation governs possibility (CLAIM-1173) is interpretive, in a
+  model's wording, and the claim joining the layers (CLAIM-1593),
+  filed for this summary, is interpretive and reads its premises together.
+  A case in which a regime keeps what a system can reach while narrowing
+  what it can come to value would strengthen both.
+- **The budget ratchet is shown for the pure rule, in constructed
+  models.** CLAIM-577 is demonstrated for a rule without the floors,
+  growth and discretion real budget rules have, which weaken it. Its two
+  models are the assistant's: one with invented rates (CASE-315), one with
+  output matched by construction (CASE-412). A traced real budget rule
+  would strengthen it.
+- **The platform answer is interpretive and untested.** The fourteen
+  requirements (CLAIM-1453, interpretive, a model's wording) leave open
+  how legibility to overseers fits with protected opacity, meet
+  answerability only through exit (CLAIM-1326), and give a formal
+  criterion that is a constraint, not the reorganization kernel
+  (TERM-167). The battery of disturbances on matched institutions
+  (LEAD-304) would test them.
+- **The line's account is not yet reviewed.** The account this summary
+  follows (SYNTHESIS-127) is Proposed, its mapping not yet reviewed. A
+  review would settle whether the record holds it.
+- **Its open questions are the joins between its parts.** How the
+  geometries of possibility relate is open (QUESTION-546), and four joins
+  no entry states, the ratchet as a route to entrenchment first among
+  them, would tie the formal part to the rest. Stating or denying the
+  first would strengthen the line where it is most formal.
 
 ## What is open
 
@@ -204,8 +225,10 @@ on widely enough to make it a candidate for promotion on that ground.
 - **How developmental freedom is measured.** The distinction between
   purposive and constitutional reach has no operationalization on the
   record.
-- **What a platform for governing development requires** ([QUESTION-545](../questions.d/QUESTION-545.md)),
-  beyond the requirements offered, and how their two tensions resolve.
+- **How the platform's two tensions resolve.** The question of what a
+  platform for governing development requires is answered
+  ([QUESTION-545](../questions.d/QUESTION-545.md), by [CLAIM-1453](../claims.d/CLAIM-1453.md)); how its requirements' two tensions
+  resolve is not.
 - **Four joins no entry states.** The account lists them: whether a
   budget rule that drops the budget unchosen thereby entrenches whatever
   it leaves reachable; whether the separating budget of potential
@@ -216,20 +239,13 @@ on widely enough to make it a candidate for promotion on that ground.
 
 ## What would move it next
 
-- **A status review of the line's newer parts.** It would decide the
-  two modal results, the claims from the dialogue of 2026-11-26 and the
-  claim filed here.
-- **Tests of the platform's requirements.** The study proposed is
-  interventionist: a battery of deliberate disturbances applied to two
-  institutions matched on ordinary performance and differing in how they
-  are governed ([LEAD-304](../leads.d/LEAD-304.md)).
-- **The separating cases for potential consequentiality** ([LEAD-285](../leads.d/LEAD-285.md)),
-  which would show whether the concept earns a place beside reach.
-- **An operational measure of developmental freedom**, which the term
-  itself says it lacks.
-- **One of the four joins, stated or denied.** The first, the budget
-  ratchet as a route to entrenchment, sits between two demonstrated
-  results and is the nearest to the line's formal part.
+- **What "Where it is weak" names:** the tests of the platform's
+  requirements, the separating cases for potential consequentiality, a
+  measure of developmental freedom, a review of the line's account, and
+  the first of the four joins, stated or denied.
+- **A status review** of the two demonstrated results not yet held, on
+  entrenchment and on the separating budget ([CLAIM-1414](../claims.d/CLAIM-1414.md),
+  [CLAIM-1416](../claims.d/CLAIM-1416.md)).
 
 ## Where to read more
 

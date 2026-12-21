@@ -4,12 +4,22 @@ status: Current
 formerly:
 - EXEC-tmpsdty9
 title: 'The organization of perspective'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: dmarx/nucleation#920 is
+    merged, so the self thesis is on this line and no decision on that is
+    left; the line now has questions of its own; and the next steps no
+    longer say that none of the persistence studies has run, since the
+    Nationals run has.
 tags:
 - social-ontology
 - individuation
@@ -21,7 +31,7 @@ bears_on:
 - QUESTION-118
 - QUESTION-259
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-417, ARG-025, TERM-121, CLAIM-1527, CLAIM-1564 — Proposed; the self thesis and its argument, and the line's offered members, reported with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-417, ARG-025, TERM-121, CLAIM-1527, CLAIM-1564, CLAIM-1047, CLAIM-1129, CLAIM-1206 — Proposed; the self thesis and its argument, the line's offered members, and the Nationals run's verdict and its two readings -->
 
 # EXEC-020: The organization of perspective
 
@@ -59,8 +69,8 @@ three it distinguishes ([TERM-072](../terms.d/TERM-072.md)). This separation is 
 of the line speak of a perspective persisting or changing without first
 deciding whose it is.
 
-Behind it stands a larger thesis, filed on distributed agency and not on
-this line: that what the record had explained by "self", in its
+Behind it stands a larger thesis, filed first on distributed agency:
+that what the record had explained by "self", in its
 dispositional, persisting, self-governing and integrated senses, is better
 explained by organizational perspectives ([CLAIM-417](../claims.d/CLAIM-417.md)). The owner proposed
 it in an exchange of 2026-10-22. An argument offers it from matched
@@ -128,37 +138,50 @@ illustrates stages of epistemic inclusion ([CLAIM-403](../claims.d/CLAIM-403.md)
 claim that a recorded correction is not a maintained one ([CLAIM-422](../claims.d/CLAIM-422.md)),
 both on other lines; no member of this line states that reading.
 
-## Its standing
+## Where it is weak
 
-The core is held (Active), all on interpretive warrant: a perspective is
-not an agent ([CLAIM-418](../claims.d/CLAIM-418.md)), persistence by transmission ([CLAIM-329](../claims.d/CLAIM-329.md)) and
-reflexive governance as a capacity ([CLAIM-424](../claims.d/CLAIM-424.md)), with the term persistence
-([TERM-071](../terms.d/TERM-071.md)) and the three cases. [CLAIM-418](../claims.d/CLAIM-418.md) and [CLAIM-424](../claims.d/CLAIM-424.md) come from a
-language model's answers to the owner's questions in an exploratory
-dialogue of 2026-10-22; [CLAIM-329](../claims.d/CLAIM-329.md) from an exchange of 2026-10-16; the
-three cases are the owner's. Nothing on the line
-is demonstrated or empirical.
-
-The rest is offered (Proposed): curation as constitutive ([CLAIM-1527](../claims.d/CLAIM-1527.md)) and
-affective governance as transformative ([CLAIM-1564](../claims.d/CLAIM-1564.md)), both a language
-model's, from the exchange of 2026-11-28; cultural reflexivity ([TERM-121](../terms.d/TERM-121.md));
-and the argument from matched behaviour ([ARG-025](../arguments.d/ARG-025.md)). No Proposed entry has
-five or more entries resting on it, so the line has no candidates for
-promotion. The self thesis it presupposes ([CLAIM-417](../claims.d/CLAIM-417.md)) is Proposed on
-another line.
-
-The line is small, twelve members, and was drawn on 2026-11-25 around
-entries first filed on distributed agency, to match one scope of the
-owner's manuscript plan. The eleven drawn then all still carry
-distributed agency as well. The twelfth is the line's first question of
-its own, filed on 2026-12-02 from an exchange with a language model
-(ChatGPT) and Open: when governing what a collective selects becomes
-governing the perspective it is ([QUESTION-562](../questions.d/QUESTION-562.md)). It asks for the
-join between [CLAIM-1527](../claims.d/CLAIM-1527.md) and [CLAIM-1564](../claims.d/CLAIM-1564.md) that this summary reads above as
-the meeting of the line's halves. The most relied-on members are
-[CLAIM-329](../claims.d/CLAIM-329.md) (16 entries rest on it, counted through the chain), [TERM-071](../terms.d/TERM-071.md)
-(13), [CLAIM-418](../claims.d/CLAIM-418.md) and [CASE-138](../cases.d/CASE-138.md) (eleven each) and [CLAIM-424](../claims.d/CLAIM-424.md) (seven), all
-held.
+- **Its most relied-on claim rests on stipulated cases and meets an
+  objection from its own test.** Persistence by transmission (CLAIM-329,
+  22 entries resting on it) is interpretive, grounded on two stipulated
+  cases (CASE-102, CASE-098) and one documented one (CASE-105). The lead
+  run on the Washington Nationals (LEAD-099) found that no one it read
+  counts them the Senators continued (CLAIM-1047, empirical), and left
+  two readings: that the defeater's test is not met (CLAIM-1129), or that
+  the club continues a tradition of Washington's since 1901, which
+  objects to CLAIM-329 (CLAIM-1206). A ruling between them, and the
+  transplantation simulation (LEAD-113) and the open-source successions
+  (LEAD-185), would strengthen it.
+- **That a perspective is not an agent is a language model's answer,
+  untested.** CLAIM-418 (11) is interpretive, from a language model's
+  answer to the owner's question in the exploratory dialogue of
+  2026-10-22. The study of perspective without collective agency
+  (LEAD-087), with what tells a shared perspective from correlated
+  responses said in advance, would test it.
+- **Reflexive governance as a capacity is defined, not shown.** CLAIM-424
+  (13) is interpretive and rests on the will line's precarity thesis
+  (CLAIM-025), itself interpretive. Its defeater asks for interventions
+  that challenge an organization's governing standards; interventions
+  that tell influencing, enabling, reproducing and governing a perspective
+  apart (LEAD-449) would supply them.
+- **The self thesis is argued from behaviour that matches and then comes
+  apart, which is not yet explanation.** The thesis (CLAIM-417) is
+  interpretive, and the argument for it (ARG-025), from a demonstrated
+  construction (CLAIM-414), reaches only the second of its three grades:
+  no model shows the perspective doing the explaining, and habitus and
+  transposable schemas may explain the same transitions. A model that
+  out-predicts them at matched complexity would strengthen it.
+- **Change of a perspective by governance is a reading with no test.**
+  Curation as constitutive (CLAIM-1527) and affective governance as
+  transformative (CLAIM-1564) are interpretive, a language model's, from
+  the exchange of 2026-11-28. No lead advances CLAIM-1564; the one that
+  advances CLAIM-1527 (LEAD-331) removes a biased selection regime after
+  varying periods to see whether capacities recover. An answer to when
+  governing selection becomes governing the perspective (QUESTION-562)
+  would give the join.
+- **The line holds no empirical claim of its own.** Its three cases are
+  documented (CASE-137, CASE-133, CASE-138), each read for one point, and
+  what a perspective's persistence needs is open (QUESTION-118), as is
+  what survives when a perspective stops being enacted (QUESTION-257).
 
 ## What is open
 
@@ -176,22 +199,14 @@ held.
 
 ## What would move it next
 
-- **A question of the line's own**, so that its members answer to
-  something on it.
-- **Studies of persistence already specified** on distributed agency,
-  none run: a perspective-transplantation simulation to tell
-  continuation, branching descent and reconstitution apart ([LEAD-113](../leads.d/LEAD-113.md));
-  contested and accepted open-source successions, timed against the
-  community's verdicts ([LEAD-185](../leads.d/LEAD-185.md)); whether the 2005 Washington Nationals
-  count as the Senators' continuation ([LEAD-099](../leads.d/LEAD-099.md)); and a study of
-  perspective without collective agency ([LEAD-087](../leads.d/LEAD-087.md)), which tests
-  [CLAIM-418](../claims.d/CLAIM-418.md).
-- **A test of transformation against selection.** No lead advances
-  [CLAIM-1564](../claims.d/CLAIM-1564.md) or [CLAIM-1527](../claims.d/CLAIM-1527.md). The nearest is [LEAD-331](../leads.d/LEAD-331.md), on self-correction:
-  remove a biased selection regime after varying periods and see whether
-  capacities recover.
-- **A status review of [CLAIM-417](../claims.d/CLAIM-417.md)**, and a decision whether it belongs on
-  this line.
+- **Answers to the line's own questions**, named under where it is
+  weak.
+- **The studies and the ruling where it is weak names**: the
+  transplantation simulation and the open-source successions (LEAD-113,
+  LEAD-185), a ruling on the Nationals run (LEAD-099), the study of
+  perspective without collective agency (LEAD-087), and the selection
+  regime removed (LEAD-331).
+- **A status review of [CLAIM-417](../claims.d/CLAIM-417.md)**.
 
 ## Where to read more
 
@@ -210,7 +225,7 @@ perspectives keeps or loses its identity. All eleven pass; being on
 distributed-agency as well is no conflict.
 
 **What was applied.** The line additions and links went into
-dmarx/nucleation#920, not yet merged. [CLAIM-417](../claims.d/CLAIM-417.md), the self thesis, gained
+dmarx/nucleation#920, merged on 2026-12-02. [CLAIM-417](../claims.d/CLAIM-417.md), the self thesis, gained
 this line, so the argument that concludes it ([ARG-025](../arguments.d/ARG-025.md)) no longer hangs
 from nothing here. The four leads that advance the line's members
 ([LEAD-113](../leads.d/LEAD-113.md), [LEAD-087](../leads.d/LEAD-087.md), [LEAD-099](../leads.d/LEAD-099.md), [LEAD-185](../leads.d/LEAD-185.md)) and two of the questions its

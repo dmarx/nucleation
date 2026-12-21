@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmpwwlgh
 title: 'Readiness and slack'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: the status review asked for in
+    what would move it next no longer names CLAIM-922 and CLAIM-1259 or
+    four leads, three of which are Done, and points at the new section.
 tags:
 - operations-research
 - society-and-governance
@@ -23,7 +31,7 @@ bears_on:
 - QUESTION-392
 - QUESTION-404
 ---
-<!-- pattern-ok-file: retired-citations ARG-053, CLAIM-584, CASE-201, CLAIM-1195, CLAIM-1378, CLAIM-1541, CASE-203, CLAIM-1576, CLAIM-1577, CLAIM-1578, CLAIM-1050, CLAIM-1534, CLAIM-1523, CASE-205, CASE-432 — Proposed, except ARG-053 (Rejected, the argument the line rejects) and QUESTION-498 (Answered); the entries the summary reports, counts as promotion candidates, or names in its membership proposals -->
+<!-- pattern-ok-file: retired-citations ARG-053, CLAIM-584, CASE-201, CLAIM-1195, CLAIM-1378, CLAIM-1541, CASE-203, CLAIM-1576, CLAIM-1577, CLAIM-1578, CLAIM-1050, CLAIM-1534, CLAIM-1523, CASE-205, CASE-432, TERM-242 — Proposed, except ARG-053 (Rejected, the argument the line rejects); the entries the summary reports, names where its line is weak, or names in its membership proposals -->
 
 # EXEC-022: Readiness and slack
 
@@ -133,48 +141,56 @@ period deadline ranging from 0.147 to 0.894 ([CASE-412](../cases.d/CASE-412.md))
 staging architecture creates reachability where the home space is
 disconnected and only cheapens it where it is connected ([CLAIM-922](../claims.d/CLAIM-922.md)).
 
-## Its standing
+## Where it is weak
 
-The line's spine is held (Active). The root ([CLAIM-571](../claims.d/CLAIM-571.md)) was narrowed to
-one resource and promoted at a status review on 2026-11-06; the readiness
-term, reconfiguration slack, provisional commitment, the budget-rule
-results ([CLAIM-577](../claims.d/CLAIM-577.md), [CLAIM-679](../claims.d/CLAIM-679.md), [CLAIM-878](../claims.d/CLAIM-878.md), [CLAIM-921](../claims.d/CLAIM-921.md)) and the redesign
-results ([CLAIM-1099](../claims.d/CLAIM-1099.md), [CLAIM-1180](../claims.d/CLAIM-1180.md)) are Active, nearly all with demonstrated
-warrant, by construction or checked model. Four Active claims are
-interpretive: the four obstructions ([CLAIM-568](../claims.d/CLAIM-568.md)), practice keeping rare
-skills ([CLAIM-558](../claims.d/CLAIM-558.md)), slack where applicable ([CLAIM-579](../claims.d/CLAIM-579.md)) and the conceded
-reserve-and-redesign claim ([CLAIM-1093](../claims.d/CLAIM-1093.md)). The framework's terms and its
-founding claims are a language model's, from an exchange on emergency
-readiness pasted on 2026-11-04 and a synthesis on constraint
-architectures; the budget-rule results and the objection on redesign are
-the assistant's own.
-
-One demonstrated claim on the spine is derived but not yet adopted:
-staging ([CLAIM-922](../claims.d/CLAIM-922.md)). That rarer capabilities are lost sooner is offered
-on interpretive warrant: the simulation observed it at the rates it ran,
-and the derivation gives only a lower bound ([CLAIM-1259](../claims.d/CLAIM-1259.md)). Eight Proposed
-entries have five or more entries resting on them, counted through the
-chain of support, and are functionally held and the line's first
-candidates for promotion: the reading of intrinsic cognitive load as a
-transition threshold ([CLAIM-1360](../claims.d/CLAIM-1360.md), nineteen) and of germane load as stored
-work ([CLAIM-1450](../claims.d/CLAIM-1450.md), sixteen); proxy objective ([TERM-108](../terms.d/TERM-108.md), eleven);
-overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md), eight); persisted perspectives as
-nucleation sites ([CLAIM-1004](../claims.d/CLAIM-1004.md), six); the co-adapting standard ([CLAIM-1087](../claims.d/CLAIM-1087.md),
-five, demonstrated); maintained nuclei shortening time to response
-([CLAIM-1148](../claims.d/CLAIM-1148.md), five); and the planned outage of Google's Chubby lock
-service ([CASE-424](../cases.d/CASE-424.md), five). [CLAIM-1087](../claims.d/CLAIM-1087.md) is among the members proposed off
-this line. Four leads whose studies have been run ([LEAD-036](../leads.d/LEAD-036.md), [LEAD-075](../leads.d/LEAD-075.md),
-[LEAD-080](../leads.d/LEAD-080.md), [LEAD-226](../leads.d/LEAD-226.md)) are still Open, their status left to the owner.
-
-Around the spine, a ring of Proposed claims carries the mechanism into
-other settings, each interpretive and offered rather than held: members'
-quiet compensation read as adequacy ([CLAIM-700](../claims.d/CLAIM-700.md)), reactive work consuming
-the capacity to transform ([CLAIM-1288](../claims.d/CLAIM-1288.md)), an over-reliable provider whose
-users stop keeping fallbacks ([CLAIM-1256](../claims.d/CLAIM-1256.md)), a fallback that matters
-unused because it lets a party refuse ([CLAIM-1221](../claims.d/CLAIM-1221.md)), and a routine family
-of questions that rewards losing what only an unasked question would
-need ([CLAIM-1054](../claims.d/CLAIM-1054.md)), the harder-to-detect loss of the ability to ask
-([CLAIM-1003](../claims.d/CLAIM-1003.md)).
+- **Its most relied-on readings beyond budgets are interpretive.** The
+  readings of cognitive load theory, intrinsic load as a least-peak
+  threshold (CLAIM-1360, twenty entries resting on it through the chain)
+  and germane load as stored work (CLAIM-1450, seventeen), carry the
+  demonstrated root (CLAIM-571) to cognition by argument, and the second
+  takes the expertise reversal literature from the assistant's memory,
+  unregistered. Overconsolidation (CLAIM-758, ten) is interpretive too.
+  The experiment CLAIM-1360's defeater names, a task reordered to lower
+  its peak with its total work fixed, would test the first.
+- **The funding loop is demonstrated only in models with invented
+  rates.** The budget results (CLAIM-878, CLAIM-921) are demonstrated
+  within simulations (CASE-315, CASE-343) whose rates are the
+  assistant's invention, and no organizational history shows the loop
+  (QUESTION-386). That rarer capabilities are lost sooner (CLAIM-1259) is
+  interpretive: observed at one horizon and five rarities, with only a
+  lower bound derived. A derivation of the ordering or a sweep of
+  CASE-343's model, and the organizational-history route LEAD-036 left
+  undone, would strengthen it.
+- **Nothing yet identifies readiness.** Records kept of each capacity
+  bound it (CLAIM-632), but no observation tells a warranted reserve from
+  waste (QUESTION-395). A model of the query-induced trap against
+  independent stress tests (LEAD-218), and populations matched on
+  present outcomes under a common disturbance (LEAD-283), would give the
+  line its first identifying evidence.
+- **The account of failed transitions is interpretive and may be
+  incomplete.** The four obstructions (CLAIM-568), the failures of
+  compatibility and regeneration around them (CLAIM-556) and slack
+  counting only at the bottleneck (CLAIM-579) are argued from the root,
+  not derived from it, and whether a failure of information is a fifth
+  is open (QUESTION-404). A derivation, or a set of cases each failure
+  sorts into, would strengthen it.
+- **The skill-decay premise rests on one meta-analysis.** That practice
+  keeps rare skills (CLAIM-558) takes its decay rates from one source
+  (THEORY-1424), which no independent study has yet checked
+  (QUESTION-433). Reading for that check (LEAD-124) would settle it.
+- **The mechanism's reach beyond the spine is interpretive.** Quiet
+  compensation read as adequacy (CLAIM-700), reactive work consuming the
+  capacity to transform (CLAIM-1288), over-reliable providers (CLAIM-1256),
+  the fallback that lets a party refuse (CLAIM-1221), the routine-query
+  trap (CLAIM-1054, CLAIM-1003), and persisted perspectives as nucleation
+  sites (CLAIM-1004, six) with maintained nuclei (CLAIM-1148, five) carry
+  the budget results to other settings by argument alone. A documented
+  case in any one of them would test the transfer.
+- **It leans on one entry the record does not yet hold.** Developmental
+  preconditioning (TERM-242) has five entries resting on it; a status
+  review would settle whether the record holds it.
+- **A lead carried out waits on a ruling:** the simulator's redesign arm
+  (LEAD-226), run as CASE-412 and CASE-397.
 
 ## What is open
 
@@ -208,8 +224,8 @@ need ([CLAIM-1054](../claims.d/CLAIM-1054.md)), the harder-to-detect loss of the
   [QUESTION-394](../questions.d/QUESTION-394.md) asks for, which [LEAD-080](../leads.d/LEAD-080.md) did not run.
 - **Reading.** An independent check of the skill-decay rates practice
   is meant to offset ([QUESTION-433](../questions.d/QUESTION-433.md), [LEAD-124](../leads.d/LEAD-124.md)).
-- **A status review** of [CLAIM-922](../claims.d/CLAIM-922.md) and [CLAIM-1259](../claims.d/CLAIM-1259.md), and the owner's ruling
-  on the four leads already carried out.
+- **A status review** of the load-bearing Proposed entry, and the
+  owner's ruling on the lead carried out, both under "Where it is weak".
 
 ## Where to read more
 

@@ -4,12 +4,22 @@ status: Current
 formerly:
 - EXEC-tmpspkbn
 title: 'Normative judgment about organizations'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: CLAIM-608 is no longer called
+    offered; CLAIM-1184 is superseded by its negation, CLAIM-1981;
+    QUESTION-480 is answered; dmarx/nucleation#920 is merged; and the
+    status review asked for in what would move it next is narrowed to the
+    four load-bearing Proposed entries.
 tags:
 - ethics
 - society-and-governance
@@ -27,8 +37,8 @@ bears_on:
 - QUESTION-476
 - QUESTION-480
 ---
-<!-- pattern-ok-file: retired-citations THEORY-220, CLAIM-648, CLAIM-920, CLAIM-1141, CLAIM-1110, THEORY-2268, CLAIM-987, CLAIM-989, CLAIM-988, CLAIM-1184, CLAIM-876, CLAIM-877, CASE-248, TERM-127, CLAIM-708, CLAIM-707, CLAIM-1397, CLAIM-1398, CLAIM-1428, CLAIM-1452, CASE-436, TERM-203, DISTINCTION-010 — Proposed; entries the summary reports, cited where it reports them -->
-<!-- pattern-ok-file: retired-citations ARG-265 — Rejected; arguments the summary reports as rejected -->
+<!-- pattern-ok-file: retired-citations THEORY-220, CLAIM-648, CLAIM-920, CLAIM-1141, CLAIM-1110, THEORY-2268, CLAIM-987, CLAIM-989, CLAIM-988, CLAIM-876, CLAIM-877, CASE-248, TERM-127, CLAIM-708, CLAIM-707, CLAIM-1397, CLAIM-1398, CLAIM-1428, CLAIM-1452, CASE-436, TERM-203, DISTINCTION-010, CLAIM-1648, TERM-261, CLAIM-1635 — Proposed; entries the summary reports, cited where it reports them -->
+<!-- pattern-ok-file: retired-citations ARG-265, CLAIM-1184 — Rejected or Superseded; entries the summary reports as rejected or superseded -->
 
 # EXEC-021: Normative judgment about organizations
 
@@ -68,8 +78,8 @@ admissible is itself constrained, is not established. A judgment about
 an organization's continuity, reform or obligations can also depend on
 histories its present state does not show ([CLAIM-518](../claims.d/CLAIM-518.md), held, narrowed by
 an objection the record accepted, [CLAIM-512](../claims.d/CLAIM-512.md): evaluating a history is not
-prescribing its continuation). Whether history is a further relatum
-beside the four is offered, not held ([CLAIM-608](../claims.d/CLAIM-608.md)). A method goes with the
+prescribing its continuation). That history is a further relatum
+beside the four is argued as well ([CLAIM-608](../claims.d/CLAIM-608.md)). A method goes with the
 form: take an agreed verdict as a premise, hold behaviour and outcome
 fixed across cases judged differently, and look for the organizational
 difference that makes the verdict true ([CLAIM-718](../claims.d/CLAIM-718.md), held).
@@ -133,7 +143,8 @@ assistant's argument for the wrong itself locates it in the standing of
 those harmed: it is directed at the conditions under which their claims
 can count, and so holds even where contesting would not have changed the
 harm ([CLAIM-1155](../claims.d/CLAIM-1155.md)). Its strongest objection, that standing matters only
-as a means against harm, is filed beside it ([CLAIM-1184](../claims.d/CLAIM-1184.md)). Who bears the
+as a means against harm ([CLAIM-1184](../claims.d/CLAIM-1184.md)), is superseded by its negation
+(CLAIM-1981). Who bears the
 duty has two readings for the owner: the agents who control the
 reproduction ([CLAIM-876](../claims.d/CLAIM-876.md), the assistant's lean), or the institution as an
 agent ([CLAIM-877](../claims.d/CLAIM-877.md)).
@@ -200,57 +211,69 @@ summary's reading: [CLAIM-1287](../claims.d/CLAIM-1287.md) complements the answe
 ([CLAIM-619](../claims.d/CLAIM-619.md), [CLAIM-624](../claims.d/CLAIM-624.md)), and constitutional capture is the wrong beyond
 harm seen from the optimizer's side. The line's blurb does not yet say so.
 
-## Its standing
+## Where it is weak
 
-The line's foundations are held. The limit ([CLAIM-075](../claims.d/CLAIM-075.md)), fixed relata
-([CLAIM-363](../claims.d/CLAIM-363.md)), histories ([CLAIM-518](../claims.d/CLAIM-518.md)) and the accepted objection to them
-([CLAIM-512](../claims.d/CLAIM-512.md)), the verdicts-as-premises method ([CLAIM-718](../claims.d/CLAIM-718.md)), relational
-normative realism ([TERM-059](../terms.d/TERM-059.md)) and the record's senses of "organization"
-([TERM-074](../terms.d/TERM-074.md), eight entries resting on it) are Active, all on interpretive
-warrant. So is a language model's claim that manipulation can create a
-genuine obligation ([CLAIM-703](../claims.d/CLAIM-703.md)), on which the responsibility strand
-draws. So are two derivations about discovery ([CLAIM-662](../claims.d/CLAIM-662.md), [CLAIM-1064](../claims.d/CLAIM-1064.md))
-and the forager result ([CLAIM-1149](../claims.d/CLAIM-1149.md)), each demonstrated, with their
-simulations ([CASE-396](../cases.d/CASE-396.md), [CASE-421](../cases.d/CASE-421.md)), and a formal result on what a
-perspective's character detects ([CLAIM-1311](../claims.d/CLAIM-1311.md)). Authority over decision and over
-challenge ([CLAIM-727](../claims.d/CLAIM-727.md)) and rights, demands and commitments as distinct
-([CLAIM-738](../claims.d/CLAIM-738.md)) are held too.
-
-Neither root question is answered, and nearly everything that answers
-parts of them is Proposed. The wrong beyond harm ([CLAIM-614](../claims.d/CLAIM-614.md)) and the duty
-of answerability ([CLAIM-624](../claims.d/CLAIM-624.md)) are offered, not held: each waits on a
-choice the owner has not made, between the two bearers of the duty and
-between the claimant-side argument and its objection. The lower rungs
-wait on the owner's choice between the two readings of the forager run
-and among the three readings of Leffler's test.
-
-Fifteen Proposed entries have five or more resting on them, counted
-through the chain, and are, on [ADR-156](../decisions.d/ADR-156.md)'s rule, functionally held and the
-first candidates for promotion: greedy agency ([TERM-179](../terms.d/TERM-179.md), twenty-three);
-narrow optimizers value weakening constraints ([CLAIM-1287](../claims.d/CLAIM-1287.md), twenty-one);
-optimization jurisdiction ([TERM-181](../terms.d/TERM-181.md), eighteen); the senses of
-responsibility ([TERM-127](../terms.d/TERM-127.md), sixteen); jurisdiction, not the objective,
-sets what an optimizer can harm ([CLAIM-1400](../claims.d/CLAIM-1400.md), ten); agnotological
-character ([TERM-171](../terms.d/TERM-171.md), ten); a governing metric allocates two powers
-([CLAIM-1334](../claims.d/CLAIM-1334.md), nine); optimization turns pathological by eroding its
-evaluators ([CLAIM-1443](../claims.d/CLAIM-1443.md), nine); search engine optimization as adversarial
-and causal Goodhart ([CLAIM-1397](../claims.d/CLAIM-1397.md), nine); a responsive minority can set a
-revenue design ([CLAIM-658](../claims.d/CLAIM-658.md), six); the matched courier-platform
-constructions ([CASE-336](../cases.d/CASE-336.md), six), which are also on the record's line on
-rightful power; reliance can stabilize a norm ([CLAIM-1284](../claims.d/CLAIM-1284.md), five);
-contracts can form between processes ([CLAIM-1293](../claims.d/CLAIM-1293.md), five); paperclip
-maximizing is already here ([CLAIM-1398](../claims.d/CLAIM-1398.md), five); and the dependence rule
-tested on the record's cases ([CASE-342](../cases.d/CASE-342.md), five). Four claims are derived but not yet
-adopted: the three demand results ([CLAIM-652](../claims.d/CLAIM-652.md), [CLAIM-655](../claims.d/CLAIM-655.md), [CLAIM-658](../claims.d/CLAIM-658.md)) and
-that respecting a right is a property of policy ([CLAIM-741](../claims.d/CLAIM-741.md)).
-
-Much of the line is in a language model's wording, from pasted exchanges,
-with the owner's theses at its joints ([CLAIM-363](../claims.d/CLAIM-363.md), [CLAIM-614](../claims.d/CLAIM-614.md), [CLAIM-657](../claims.d/CLAIM-657.md),
-[CLAIM-742](../claims.d/CLAIM-742.md), [CLAIM-733](../claims.d/CLAIM-733.md)) and the assistant's arguments and alternatives where
-studies were run. Several leads whose work has been done are still Open:
-[LEAD-018](../leads.d/LEAD-018.md) (Millikan read), [LEAD-097](../leads.d/LEAD-097.md) and [LEAD-131](../leads.d/LEAD-131.md) (argued, readings filed),
-[LEAD-177](../leads.d/LEAD-177.md) (forager built and run), [LEAD-189](../leads.d/LEAD-189.md) (Tempe checked) and [LEAD-033](../leads.d/LEAD-033.md)
-(narrowed). Their status is the owner's.
+- **Its foundations are interpretive.** The limit (CLAIM-075,
+  twenty-six entries resting on it through the chain) is a disclaimer
+  the record files, not a result it argues, and fixed relata (CLAIM-363,
+  eighteen) and histories (CLAIM-518, fourteen) are argued, not shown.
+  CLAIM-363 is under the reading that Leffler's test leaves a standard's
+  force relative (CLAIM-989); history as a further relatum (CLAIM-608)
+  is conditional on three tests none of which has been carried out; and
+  the objectivity of standpoints, the second half of relational
+  normative realism, is unestablished (QUESTION-129). Carrying out one of
+  CLAIM-608's tests, and an answer to CLAIM-989, would strengthen them.
+- **The optimization part is interpretive and drawn from failures.**
+  Narrow optimizers valuing weaker constraints (CLAIM-1287, twenty-five)
+  is A's reading of four constraints made stateful; optimization turning
+  pathological (CLAIM-1443, thirteen) rests on it and on CLAIM-1400
+  (seventeen), and its argument by generalization from six failure cases
+  is rejected (ARG-265), the cases having been chosen because they went
+  wrong. CLAIM-1400 is under the objection that an adequately specified
+  objective could carry every requirement (CLAIM-1648), and the metric
+  claim (CLAIM-1334, sixteen) is grounded on one case (CASE-151). A
+  comparison with matched regimes that stayed constrained (LEAD-306) and
+  a test of reach against incentive and capture accounts (LEAD-318)
+  would strengthen it.
+- **The wrong beyond harm is argued, and its bearer undecided.** The
+  wrong (CLAIM-614) and the duty of answerability (CLAIM-624) are
+  interpretive. The argument locating the wrong in standing (CLAIM-1155)
+  met its strongest objection (CLAIM-1184) with a matched-outcome
+  construction, and the negation that supersedes the objection
+  (CLAIM-1981) is interpretive too. Who bears the duty has two readings
+  that object to each other (CLAIM-876, CLAIM-877); the owner's choice
+  between them would settle it.
+- **The failure norm is under objection and its test undecided.**
+  Bickhard's endogenous norm (CLAIM-648) is under the objection from
+  selection-based theories (CLAIM-920). The forager result (CLAIM-1149,
+  demonstrated) comes from one simulation (CASE-421), and its
+  matched-score loss has two rival readings (CLAIM-1110, CLAIM-1141), as
+  Leffler's test has three (CLAIM-987, CLAIM-988, CLAIM-989); the root
+  (QUESTION-128) is open. The owner's choice among the readings, and
+  learned tolerances in the forager (LEAD-268), would move the lower
+  rungs.
+- **Its empirical claims rest on one run or one case.** The two readings
+  of the discovery penalty (CLAIM-997, CLAIM-1120) rest on one
+  simulation (CASE-396); norms outlasting their justification (CLAIM-1245)
+  on one case (CASE-422); the postmortem finding (CLAIM-905) on one pilot
+  by one coder (CASE-335). Two held empirical claims have no evidence on
+  the record: that technical and justificatory significance do not
+  correlate (CLAIM-1669) and that self-revision beats monitoring
+  (CLAIM-685). A corpus coding of postmortems (LEAD-119) and a
+  measurement in a change history (LEAD-346) would widen it.
+- **It leans on what the record does not yet hold.** Four Proposed
+  entries have five or more entries resting on them: the senses of
+  responsibility (TERM-127, twenty), recursive misalignment (TERM-261,
+  seventeen), paperclip maximizing already here (CLAIM-1398, ten), which
+  faces the rival that some alignment risks are distinctively artificial
+  (CLAIM-1635), and search engine optimization as adversarial and causal
+  Goodhart (CLAIM-1397, nine), whose division of Goodhart's variants is
+  from memory and unread (LEAD-311). A status review would settle whether
+  the record holds them.
+- **Leads carried out wait on a ruling:** the forager built and run
+  (LEAD-177, CASE-421), Tempe checked (LEAD-189), the wrong argued and
+  its bearer's readings filed (LEAD-097, LEAD-131), and the contractualist
+  constructions narrowed (LEAD-033).
 
 ## What is open
 
@@ -268,7 +291,7 @@ studies were run. Several leads whose work has been done are still Open:
   counts as a claimant.
 - **Repair without blame** ([QUESTION-470](../questions.d/QUESTION-470.md)) and whether blameless
   post-incident practice keeps upstream provenance ([QUESTION-476](../questions.d/QUESTION-476.md)).
-- **When answerability is owed** ([QUESTION-480](../questions.d/QUESTION-480.md)), offered an answer
+- **When answerability is owed** ([QUESTION-480](../questions.d/QUESTION-480.md)) is answered
   ([CLAIM-739](../claims.d/CLAIM-739.md)).
 - **Unlinked questions**: an organization's standing to blame an agent it
   helped make ([QUESTION-473](../questions.d/QUESTION-473.md)), how its classification of signal against
@@ -293,8 +316,9 @@ studies were run. Several leads whose work has been done are still Open:
 - **Reading.** The objectivity of relational norms ([LEAD-158](../leads.d/LEAD-158.md)), epistemic
   governance and oppression ([LEAD-050](../leads.d/LEAD-050.md), [LEAD-130](../leads.d/LEAD-130.md)), and obligation and
   repair ([LEAD-031](../leads.d/LEAD-031.md)).
-- **A status review** of the fifteen promotion candidates and the four
-  derived claims.
+- **A status review** of the four load-bearing Proposed entries, and
+  the owner's ruling on the leads carried out, both under "Where it is
+  weak".
 
 ## Where to read more
 
@@ -315,7 +339,7 @@ description and questions state it. Lines hold several values, so a
 member about another line's subject as well keeps this one.
 
 **What was applied.** The line additions and links proposed were applied
-to Proposed and held entries in pull request [#920](https://github.com/dmarx/nucleation/issues/920), not yet merged:
+to Proposed and held entries in pull request [#920](https://github.com/dmarx/nucleation/issues/920), merged on 2026-12-02:
 
 - 15 lines added to members that keep this one: gamed-evaluators on
   eleven entries on search, ranking and governing by indicators;

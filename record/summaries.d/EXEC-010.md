@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmpc3y9u
 title: 'Distributed agency'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The line's answer to
+    QUESTION-035 (CLAIM-157) is reported as superseded and split into
+    CLAIM-1999 and CLAIM-2000; LEAD-090, LEAD-049, LEAD-109 and LEAD-180
+    are reported Done; dmarx/nucleation#920 is merged.
 tags:
 - agency
 - social-ontology
@@ -31,7 +40,7 @@ bears_on:
 - QUESTION-521
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the line's first question, set aside so the essay could be written -->
-<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167, CLAIM-165, CLAIM-170, CLAIM-174, CLAIM-158, CLAIM-1206, CLAIM-332, CLAIM-490, CLAIM-660, CLAIM-661, CLAIM-1019, CLAIM-1153, CLAIM-168, CLAIM-440, CLAIM-1471, CLAIM-1382, CLAIM-1358, CLAIM-276, CASE-240, CLAIM-649, CLAIM-1391, TERM-066, CASE-404, CLAIM-869, CLAIM-963, TERM-080, CLAIM-1419, CLAIM-1467, CLAIM-644, CLAIM-1017, CLAIM-1103, CLAIM-1182, ARG-229, CLAIM-491 — Proposed; the line's members the summary reports with their standing, its promotion candidates, and members named in its membership -->
+<!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-167, CLAIM-165, CLAIM-170, CLAIM-174, CLAIM-158, CLAIM-1206, CLAIM-332, CLAIM-490, CLAIM-660, CLAIM-661, CLAIM-1019, CLAIM-1153, CLAIM-168, CLAIM-440, CLAIM-1382, CLAIM-1358, CLAIM-276, CLAIM-963, TERM-080, CLAIM-1419, CLAIM-1467, CLAIM-644, CLAIM-1017, CLAIM-1103, CLAIM-1182, ARG-229, CLAIM-491, CLAIM-1999, CLAIM-2000, CASE-500, CLAIM-1965, CLAIM-1129, CLAIM-1088, CLAIM-1105, CLAIM-1037, TERM-127, CLAIM-1424, CLAIM-1512 — Proposed or Superseded; the line's members the summary reports, the objections and load-bearing entries it names where it says the line is weak, and members named in its membership -->
 
 # EXEC-010: Distributed agency
 
@@ -70,10 +79,13 @@ drawn by what suffices to predict an outcome is relative to that outcome:
 fix a different target and a different partition wins ([CLAIM-152](../claims.d/CLAIM-152.md),
 derived). A candidate unit is worth naming when its effect stands out
 from noise by more than the cost of the extra structure ([CLAIM-154](../claims.d/CLAIM-154.md),
-derived). On these two results the line proposes its answer to
+derived). On these two results the line proposed its answer to
 [QUESTION-035](../questions.d/QUESTION-035.md): a combined form is one system while its joint dynamics are
 nearly decomposable with the form as a block, a "gap-isolated" block,
-and it lasts as long as that block does ([CLAIM-157](../claims.d/CLAIM-157.md)). A dancing couple
+and it lasts as long as that block does ([CLAIM-157](../claims.d/CLAIM-157.md)). On 2026-12-09 the
+owner split it: the block is not sufficient for one system (CLAIM-1999),
+and relative separation on realized interaction, not the absolute gap,
+is proposed as necessary (CLAIM-2000). A dancing couple
 while dancing is the line's model case, held as one combined cognitive
 form ([CLAIM-175](../claims.d/CLAIM-175.md)), and mutual entrainment is held as a mark of a combined
 form of peers ([CLAIM-172](../claims.d/CLAIM-172.md)). The line proposes that one-way drive also
@@ -193,67 +205,103 @@ inside a whole are what let its course move apart from its members'
 without being corrected. That reading is offered to the owner as a
 candidate claim, not reported as the record's.
 
-## Its standing
+## Where it is weak
 
-The line is the record's largest: 1,168 members. Of its 552 claims, 180
-are Active, that is, held, and 365 are Proposed. The held core is the
-opening thesis and the chain above it: [CLAIM-030](../claims.d/CLAIM-030.md), [CLAIM-060](../claims.d/CLAIM-060.md), [CLAIM-045](../claims.d/CLAIM-045.md),
-[CLAIM-474](../claims.d/CLAIM-474.md), [CLAIM-280](../claims.d/CLAIM-280.md), [CLAIM-329](../claims.d/CLAIM-329.md), [CLAIM-328](../claims.d/CLAIM-328.md), [CLAIM-287](../claims.d/CLAIM-287.md), [CLAIM-284](../claims.d/CLAIM-284.md),
-[CLAIM-283](../claims.d/CLAIM-283.md), [CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [CLAIM-342](../claims.d/CLAIM-342.md), [CLAIM-368](../claims.d/CLAIM-368.md), [CLAIM-347](../claims.d/CLAIM-347.md),
-[CLAIM-361](../claims.d/CLAIM-361.md), [CLAIM-554](../claims.d/CLAIM-554.md), [CLAIM-532](../claims.d/CLAIM-532.md), [CLAIM-523](../claims.d/CLAIM-523.md), [CLAIM-462](../claims.d/CLAIM-462.md), [CLAIM-464](../claims.d/CLAIM-464.md) and
-[CLAIM-404](../claims.d/CLAIM-404.md), held as interpretive; and [CLAIM-152](../claims.d/CLAIM-152.md), [CLAIM-154](../claims.d/CLAIM-154.md), [CLAIM-516](../claims.d/CLAIM-516.md),
-[CLAIM-282](../claims.d/CLAIM-282.md), [CLAIM-330](../claims.d/CLAIM-330.md), [CLAIM-1029](../claims.d/CLAIM-1029.md), [CLAIM-538](../claims.d/CLAIM-538.md), [CLAIM-535](../claims.d/CLAIM-535.md), [CLAIM-466](../claims.d/CLAIM-466.md) and
-[CLAIM-463](../claims.d/CLAIM-463.md), held as demonstrated. The terms the line is stated in, legibility,
-frustration, correctability, organizational closure, combined form,
-individuation, grant and conferral, are Active.
-
-The answers to the three sharpened questions are not held. [CLAIM-157](../claims.d/CLAIM-157.md),
-the gap-isolated block, is Proposed because the half of it that makes
-clearing the threshold necessary for one system, not only sufficient, is
-unanswered ([QUESTION-218](../questions.d/QUESTION-218.md)), and its duration clause has no window.
-[CLAIM-170](../claims.d/CLAIM-170.md) is Proposed because the objection that identifying a
-will-organization is circular ([CLAIM-168](../claims.d/CLAIM-168.md)) is unanswered in the part that
-bears on it, and [CLAIM-174](../claims.d/CLAIM-174.md) rests on [CLAIM-157](../claims.d/CLAIM-157.md). [CLAIM-158](../claims.d/CLAIM-158.md) and the
-pseudo-self strand are Proposed; [TERM-166](../terms.d/TERM-166.md) is held back because
-"integrated" has no measure.
-
-Forty-one Proposed members are load-bearing, with five or more entries
-resting on them, counted through the chain of reliance; they are
-functionally held and candidates for promotion at the next status
-review. Six are in the line's own story and are the first candidates:
-[CLAIM-478](../claims.d/CLAIM-478.md) (23), [TERM-166](../terms.d/TERM-166.md) (ten) and [CLAIM-157](../claims.d/CLAIM-157.md) (seven), and three the line
-shares with others, [CLAIM-440](../claims.d/CLAIM-440.md) (20) and [CLAIM-1471](../claims.d/CLAIM-1471.md) (eight) from
-organizational affect and [CASE-365](../cases.d/CASE-365.md) (six) from withdrawing transient
-support. Twenty more carry the line and are not told in this summary:
-[CLAIM-477](../claims.d/CLAIM-477.md) (25), [CLAIM-1382](../claims.d/CLAIM-1382.md) (16), [CLAIM-1218](../claims.d/CLAIM-1218.md) (13), [CLAIM-1358](../claims.d/CLAIM-1358.md) (12),
-[CLAIM-276](../claims.d/CLAIM-276.md) (ten), [CASE-357](../cases.d/CASE-357.md) (ten), [CASE-231](../cases.d/CASE-231.md) (nine), [CASE-240](../cases.d/CASE-240.md) (nine),
-[CLAIM-445](../claims.d/CLAIM-445.md) (seven), [CLAIM-612](../claims.d/CLAIM-612.md) (seven), [CLAIM-658](../claims.d/CLAIM-658.md) (six), [CLAIM-1119](../claims.d/CLAIM-1119.md) (six),
-and [CLAIM-611](../claims.d/CLAIM-611.md), [CLAIM-649](../claims.d/CLAIM-649.md), [CLAIM-1148](../claims.d/CLAIM-1148.md), [CLAIM-1285](../claims.d/CLAIM-1285.md), [CLAIM-1293](../claims.d/CLAIM-1293.md), [CLAIM-1391](../claims.d/CLAIM-1391.md),
-[TERM-066](../terms.d/TERM-066.md) and [CASE-404](../cases.d/CASE-404.md) (five each). The other fifteen are among the
-members whose drop from this line is proposed below, and are
-load-bearing for the lines they keep.
-
-Fifty-eight Proposed members are demonstrated, that is, derived but not
-yet adopted. Those in the story are mostly results of 2026-11-22 on the
-block test and the agent factorization: the block test misses the Game
-of Life block ([CLAIM-869](../claims.d/CLAIM-869.md)), a lagged block test cannot see a common drive
-it does not observe ([CLAIM-926](../claims.d/CLAIM-926.md)), and at a fixed level and target the
-self-consistent factorizations into agents differ only in grain
-([CLAIM-963](../claims.d/CLAIM-963.md)), which bears on [CLAIM-170](../claims.d/CLAIM-170.md)'s hold. Frustration and operative
-thwarting are independent ([CLAIM-923](../claims.d/CLAIM-923.md)).
-
-The opening thesis ([CLAIM-030](../claims.d/CLAIM-030.md)) and the complementarity of accounts
-([CLAIM-045](../claims.d/CLAIM-045.md)) are the owner's own, from the first exchange of 2026-10-04.
-The line was filed between that date and 2026-11-29; its newest strands,
-the pseudo-self and the applications to affect and curation, are the
-least reviewed.
+- **The opening thesis is argued, and the link it needs is not filed.**
+  That a whole's operative intention is not the expectation of its
+  members' (CLAIM-030) is interpretive, anchored by an aggregation result
+  (THEORY-725) and one documented case (CASE-138). The objection that
+  agents who reach the same outcomes individually leave a collective
+  agent no work to do (CLAIM-1965) is offered from a source that, read,
+  does not argue it; the matched-outcome contrast it points to (LEAD-448)
+  would test the thesis there. And no entry states what joins the strands
+  to the thesis, this summary's reading that grant loops let a whole's
+  course move apart from its members' without being corrected. Filing it
+  as a claim, with a model, would.
+- **Its most relied-on claims, on authority, are interpretive.** That the
+  precedence a motive claims is not the authority granted it (CLAIM-283),
+  a reading of Frijda, has 161 entries resting on it through the chain;
+  trust as a regularity of earned grants (CLAIM-277, 54) and unselected
+  evidence as what stops lock-in (CLAIM-342, 36) are interpretive too.
+  The demonstrated results beside them hold for delegation rules
+  (CLAIM-282) and a linearized model (CLAIM-330). A population model with
+  endogenous grants and no authority primitive, which CLAIM-277's own
+  defeater names, would test the strand.
+- **The frustration strand is interpretive at its root.** Frustration as
+  the primitive of regulatory difficulty (CLAIM-368, 122 resting on it
+  through the chain), its ordinal form (CLAIM-347, 119) and relief judged
+  against fixed original demands (CLAIM-361, 25) are interpretive, though
+  CLAIM-347's definitional facts are shown in its body: filed apart, they
+  would be a demonstrated claim. The experiment on governance-induced
+  frustration that intervenes on the allocation of influence with search
+  and information fixed (LEAD-081), and separating structural frustration
+  from operative thwarting (LEAD-076), would put evidence under it.
+- **Correction is argued from three recent episodes.** That a discrepancy
+  needs legibility, efficacy and correctability to move action
+  (CLAIM-523, 56 resting on it through the chain) is the owner's
+  synthesis, interpretive. That effectiveness can grow as correctability
+  decays (CLAIM-462) and that an intervention can raise the cost of
+  correcting it (CLAIM-464) are interpretive and grounded on the same
+  three documented episodes of 2025 and 2026 (CASE-176, CASE-175,
+  CASE-170). What keeps a whole correctable by its members (QUESTION-041)
+  has no answer offered. Measuring the three achievements apart in one
+  organization (LEAD-022), and comparing arrangements that differ only in
+  how fast the acting institution can act (LEAD-068), would strengthen it.
+- **Persistence rests on readings of a few cases, one of them contested.**
+  Persistence as the capacity to reinstate an organization (CLAIM-287,
+  40) and a self as governing the conditions of its persistence
+  (CLAIM-284, 34) are interpretive; so is persistence by transmission
+  (CLAIM-329, 22), whose test case, the Washington club, an objection the
+  record offers reads as one tradition by place and name (CLAIM-1206),
+  against the reading the lead run leaned to (CLAIM-1129). That product
+  and producer persist separately (CLAIM-280) and that equal action
+  budgets do not equalize influence (CLAIM-272, empirical, with a
+  stipulated case beside r/place, CASE-074) are read off r/place, whose
+  released placement logs the record has not analysed. That reanalysis
+  (LEAD-086), and a ruling between the two readings of the club, would
+  strengthen it.
+- **Rate differences meet objections offered from physics.** That rate
+  differences make structure (CLAIM-478, 29 resting on it through the
+  chain) rests on the relata–realization frame (CLAIM-477, 31), both
+  interpretive. The record offers three objections that would narrow them,
+  not reject them: Ott and Antonsen's reduction closes without a rate
+  difference (CLAIM-1088), and fundamental symmetries (CLAIM-1105) and
+  constructor theory (CLAIM-1037) meet CLAIM-477's second defeater. Each
+  turns on how the owner reads a defeater, and that reading would settle
+  it.
+- **The answers to the sharpened questions are not in hand.** The line's
+  answer to QUESTION-035, the gap-isolated block (CLAIM-157), was
+  superseded at the owner's word on 2026-12-09 and split into two
+  interpretive claims: the block is not sufficient for a combined form
+  (CLAIM-1999), and relative separation on realized interaction is
+  necessary (CLAIM-2000). The tests for agency (CLAIM-174) rest on
+  CLAIM-157 and need another route, and the objection the record holds,
+  that a gap test cannot tell a boundary the system makes from one imposed
+  on it (CLAIM-194), objects to it and to CLAIM-157 alike. Agents as factorizations
+  (CLAIM-170) meet the circularity objection (CLAIM-168), whose open part
+  LEAD-109 carried out: the factorizations differ only in grain
+  (CLAIM-963, demonstrated), a result awaiting a ruling. No system's
+  drive profile has been estimated for the spectrum of "who drives?"
+  (CLAIM-158). The pre-registered test of the split (CASE-500), the
+  dancing couple measured (LEAD-037) and a closed mode that is not a
+  block (LEAD-083) would strengthen them.
+- **It leans on what the record does not yet hold.** Sixteen Proposed
+  members have five or more entries resting on them through the chain,
+  among them appraisal as negotiation among perspectives (CLAIM-440, 28),
+  which two held entries object to (CLAIM-448, CLAIM-438); responsibility
+  (TERM-127, 20); cognitive load as legibility to a bounded observer
+  (CLAIM-1424, 16); the sycophantic chatbot's counterfeit of basic needs
+  (CLAIM-1382, 15); influence that depends on the target's load
+  (CLAIM-1358, 12); curation as resharing (CLAIM-1512, 11); and stable
+  interpretation as no evidence of truth (CLAIM-276, 10). A status review
+  would settle whether the record holds them.
 
 ## What is open
 
 - **When coordination is an additional agent** ([QUESTION-009](../questions.d/QUESTION-009.md)), Deferred,
-  and its three sharpenings, each with a Proposed answer: one system
-  ([QUESTION-035](../questions.d/QUESTION-035.md)), who drives ([QUESTION-033](../questions.d/QUESTION-033.md)), agent and willed agent
-  ([QUESTION-032](../questions.d/QUESTION-032.md)).
+  and its three sharpenings: one system ([QUESTION-035](../questions.d/QUESTION-035.md)), whose answer was
+  superseded and split, and who drives ([QUESTION-033](../questions.d/QUESTION-033.md)) and agent and
+  willed agent ([QUESTION-032](../questions.d/QUESTION-032.md)), each with a Proposed answer.
 - **Whether a closed collective mode that is not a block is one system**
   ([QUESTION-218](../questions.d/QUESTION-218.md)), which would meet [CLAIM-157](../claims.d/CLAIM-157.md)'s defeater, and which of
   predictive and interventional autonomy, closure and self-individuation
@@ -282,18 +330,19 @@ least reviewed.
   [LEAD-083](../leads.d/LEAD-083.md) would test a closed mode that is not a block, which is
   [QUESTION-218](../questions.d/QUESTION-218.md); [LEAD-069](../leads.d/LEAD-069.md) asks the record to decide whether it
   individuates the Game of Life block and eater.
-- **The factorization question.** [LEAD-109](../leads.d/LEAD-109.md) would settle whether a fixed
-  level and target admit several self-consistent factorizations, which,
-  with [CLAIM-963](../claims.d/CLAIM-963.md), decides [CLAIM-170](../claims.d/CLAIM-170.md)'s hold.
-- **Running the authority models.** [LEAD-090](../leads.d/LEAD-090.md) builds the coupled
-  meaning-influence model; [LEAD-016](../leads.d/LEAD-016.md) and [LEAD-049](../leads.d/LEAD-049.md) study and prove the
-  emergence of specialists; [LEAD-180](../leads.d/LEAD-180.md) runs four governance architectures
-  against adversarial specialists.
+- **The factorization question.** [LEAD-109](../leads.d/LEAD-109.md) is done: a fixed level and
+  target admit several self-consistent factorizations, differing only in
+  grain ([CLAIM-963](../claims.d/CLAIM-963.md)); a ruling on it decides [CLAIM-170](../claims.d/CLAIM-170.md)'s hold.
+- **Running the authority models.** [LEAD-090](../leads.d/LEAD-090.md) (the coupled
+  meaning-influence model), [LEAD-049](../leads.d/LEAD-049.md) (a theorem on the emergence of
+  specialists) and [LEAD-180](../leads.d/LEAD-180.md) (four governance architectures against
+  adversarial specialists) are done; [LEAD-016](../leads.d/LEAD-016.md) would study the emergence
+  of specialists in a population.
 - **Field data on persistence.** [LEAD-086](../leads.d/LEAD-086.md) would reanalyse the r/place
   logs; [LEAD-185](../leads.d/LEAD-185.md) would time verdicts on open-source successions;
   [LEAD-138](../leads.d/LEAD-138.md) reads the endosymbiosis primaries.
-- **A status review** of the six load-bearing Proposed entries and of the
-  demonstrated Proposed claims, after [LEAD-252](../leads.d/LEAD-252.md)'s recomputation of the
+- **A status review** of the load-bearing entries "Where it is weak"
+  names and of the demonstrated Proposed claims, after [LEAD-252](../leads.d/LEAD-252.md)'s recomputation of the
   demonstrated claims that only their filer ran.
 
 ## Where to read more
@@ -317,7 +366,7 @@ direction relates to its members'. Lines hold several values, so a
 member also about another line's subject keeps this one.
 
 **What was applied.** The line additions and links went into
-dmarx/nucleation#920, not yet merged. Twenty members kept this line and
+dmarx/nucleation#920, since merged. Twenty members kept this line and
 gained another they are also about: dependence-and-domination (five, on
 friction, interruptibility and an overloaded right to challenge),
 organizational-normativity (three), readiness (two, on availability as a

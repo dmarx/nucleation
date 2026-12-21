@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmpczqyn
 title: 'Scholarly publishing over governed records'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The manuscript protocol
+    (ADR-143) is no longer called Proposed, the status review names only
+    the derived claims still Proposed, and dmarx/nucleation#920 is merged.
 tags:
 - epistemology
 - society-and-governance
@@ -21,7 +29,7 @@ bears_on:
 - QUESTION-542
 - QUESTION-534
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-1228, ARG-272, CLAIM-1215, CLAIM-1223, CLAIM-1224, CLAIM-1226, CLAIM-1229, CLAIM-1242, CLAIM-1258, CLAIM-1273, CLAIM-1283, CLAIM-1291, CLAIM-1292, CLAIM-1304, CLAIM-1306, CLAIM-1323, CLAIM-1325, CLAIM-1330, CLAIM-1344, CLAIM-1346, CLAIM-1483, CLAIM-1485, CLAIM-1534, CLAIM-1539, CLAIM-1542, CLAIM-1572, CLAIM-1573, DISTINCTION-009, TERM-175 — Proposed; cited where the summary reports it or proposes a change to it -->
+<!-- pattern-ok-file: retired-citations TERM-175, CLAIM-1283, CLAIM-1292, CLAIM-1306, CLAIM-1258, CLAIM-1344, CLAIM-1304, CLAIM-1330, CLAIM-1291, CLAIM-1346, CLAIM-1572, CLAIM-1573, CLAIM-1273, CLAIM-1224, CLAIM-1223, CLAIM-1323, CLAIM-1325, CLAIM-1229, CLAIM-1215, CLAIM-1534, DISTINCTION-009, CLAIM-1542, CLAIM-1483, ARG-272, CLAIM-1485, CLAIM-1539, CLAIM-1226, CLAIM-1242, CLAIM-1228 — not in force; the entries the summary cites where it reports them, its weak points among them, and the members its Membership section names -->
 
 # EXEC-011: Scholarly publishing over governed records
 
@@ -151,31 +159,55 @@ no longer gates availability and survives only as editors' attributable
 judgements, which then meet the same bounded review budget. That reading
 is the writer's, not the record's.
 
-## Its standing
+## Where it is weak
 
-None of the line's own argument is held. Its four Active claims are
-premises it borrows from other lines: the apparatus claim ([CLAIM-469](../claims.d/CLAIM-469.md),
-demonstrated), the documented manuscript case ([CLAIM-324](../claims.d/CLAIM-324.md), empirical), and
-two that nothing in the line yet uses ([CLAIM-523](../claims.d/CLAIM-523.md), [CLAIM-299](../claims.d/CLAIM-299.md)). The rest
-was filed in two days of November 2026, 2026-11-25 and 2026-11-28, from
-the two exchanges above, and is Proposed, that is, offered on evidence
-that is suggestive rather than settling. Most of it is interpretive.
-
-Four Proposed entries have five or more entries resting on them,
-counted through the chain. They are functionally held and the first
-candidates for promotion at the next status review: [CLAIM-178](../claims.d/CLAIM-178.md), on which
-twelve rest; [CLAIM-1292](../claims.d/CLAIM-1292.md), the owner's, seven; [CLAIM-1258](../claims.d/CLAIM-1258.md), five; and
-[CLAIM-1530](../claims.d/CLAIM-1530.md), the owner's, five. What holds [CLAIM-178](../claims.d/CLAIM-178.md) back, in its notes
-of 2026-10-29 and 2026-11-18, is that it generalizes from one exchange,
-and the comparison its defeat condition names, a draft written against
-the record checked beside one written straight from an exchange, has not
-been made.
-
-Four claims are derived but not yet adopted, demonstrated and Proposed:
-the two review-budget models ([CLAIM-1483](../claims.d/CLAIM-1483.md), [CLAIM-1534](../claims.d/CLAIM-1534.md)), the citation
-result ([CLAIM-1290](../claims.d/CLAIM-1290.md)) and the record-of-a-feed decomposition ([CLAIM-1573](../claims.d/CLAIM-1573.md)).
-The essay-level proposals, the hyperarticle and the journal as a feed,
-are the owner's and are argued, not tested.
+- **Its starting claim generalizes from one exchange, and is under
+  objection.** That a manuscript should be a view over the argument
+  (CLAIM-178, interpretive, 13 entries resting on it) rests on one
+  exchange's manuscript (CLAIM-324, empirical, fourteen), reconstructed
+  by the record's own readers, with no source on the record beyond that
+  reconstruction. It is objected to by the claim that the record fixes
+  the grammar an argument is expressed in (CLAIM-181). The comparison
+  its defeat condition names, a draft written against the record beside
+  one written straight from an exchange, would test it, and an answer to
+  CLAIM-181 would strengthen it.
+- **Its publishing design is argued, not tested, and its novelty is
+  unchecked.** The hyperarticle (TERM-175, CLAIM-1283), the journal as a
+  feed over editors (CLAIM-1344, CLAIM-1304), hosts as the rest of the
+  publisher (CLAIM-1330, CLAIM-1291) and the check against the four
+  functions (CLAIM-1346) are interpretive, and the record has read none
+  of the prior art they rebuild. Reading Octopus, DORA and CoARA
+  (LEAD-266) and the accounts of the functions and the overlay journals
+  (LEAD-282) would say what the design adds.
+- **The review-displacement account is the owner's reading, with toy
+  models under it.** That cheap generation moves the work of showing a
+  problem solved to the reviewer (CLAIM-1530, interpretive, six), that
+  assurance is shared capital (CLAIM-1528) and that review, code review
+  and journalism are one curatorial problem (CLAIM-1540) are
+  interpretive. The models under them (CLAIM-1534, CLAIM-1483) are
+  demonstrated for a stipulated budget, and the reinforcing loop
+  (CLAIM-1539) is labelled a hypothesis by the model that offered it,
+  which reported two studies finding no fall in effort. The matched-task
+  experiment (LEAD-327) would test all three.
+- **The credit and evaluation step is interpretive throughout.** Credit
+  at the level of the contribution (CLAIM-1273), contributions as
+  changes of knowledge (CLAIM-1224), the proxy problem (CLAIM-1223) and
+  the reward for maintained capacity (CLAIM-1229) are argued, and the
+  root questions they bear on have no answer offered (QUESTION-542, and
+  QUESTION-534, which only CLAIM-1228 bears on). A study of what an
+  evaluator decides from a record against a paper count, of the kind
+  LEAD-258 proposes for instructors, would give it evidence.
+- **The test against this record is one checkout.** That git passes
+  migration for sources but not for host data (CLAIM-1242, empirical) is
+  counted from the record's own checkout on one day; that Nucleation is
+  a reference implementation of a governed record (CLAIM-1226) is
+  interpretive. A version-pinned citation in luria (LEAD-340) would meet
+  the demonstrated citation result (CLAIM-1290) and narrow the gap.
+- **It leans on what the record does not yet hold.** Two Proposed
+  entries have five or more entries resting on them: one tangle need not
+  be a flood of papers (CLAIM-1292, eight) and legible form split from
+  productive form (CLAIM-1258, six), both resting on CLAIM-178. A status
+  review would settle whether the record holds them.
 
 ## What is open
 
@@ -196,19 +228,14 @@ are the owner's and are argued, not tested.
 
 ## What would move it next
 
-- **A comparison for [CLAIM-178](../claims.d/CLAIM-178.md)**: a manuscript drafted against the record
-  set beside one drafted straight from an exchange, counting dropped
-  commitments and unannounced changes of thesis. The record now writes
-  manuscripts from its argument, under a decision still Proposed
-  ([ADR-143](../decisions.d/ADR-143.md)), so the material exists; no lead asks for it yet.
-- **Reading.** [LEAD-266](../leads.d/LEAD-266.md) reads Octopus and the research-assessment
-  statements DORA and CoARA as prior art for [QUESTION-542](../questions.d/QUESTION-542.md); [LEAD-282](../leads.d/LEAD-282.md) reads
-  the accounts of scholarly communication's functions and the overlay
-  journals against [CLAIM-1344](../claims.d/CLAIM-1344.md), [CLAIM-1330](../claims.d/CLAIM-1330.md) and [CLAIM-1346](../claims.d/CLAIM-1346.md).
-- **An experiment.** [LEAD-327](../leads.d/LEAD-327.md) would run matched software tasks under a
-  shared review budget with displaced, retained and automated assurance,
-  testing [CLAIM-1530](../claims.d/CLAIM-1530.md), [CLAIM-1534](../claims.d/CLAIM-1534.md) and [CLAIM-1539](../claims.d/CLAIM-1539.md).
-- **A status review** of [CLAIM-178](../claims.d/CLAIM-178.md) and the four derived claims.
+- **A comparison for CLAIM-178** (see "Where it is weak"). The record now
+  writes manuscripts from its argument, under a decision (ADR-143), so
+  the material exists; no lead asks for it yet.
+- **Reading** the prior art (LEAD-266, LEAD-282; see "Where it is weak").
+- **An experiment** on a shared review budget (LEAD-327; see "Where it is
+  weak").
+- **A status review** of the derived claims CLAIM-1483, CLAIM-1534 and
+  CLAIM-1573, and of the load-bearing entries "Where it is weak" names.
 
 ## Where to read more
 
@@ -223,8 +250,8 @@ are [LEAD-266](../leads.d/LEAD-266.md), [LEAD-282](../leads.d/LEAD-282.md) and [
 ## Membership
 
 **Applied.** The four links this summary's review of the line's members
-proposed were made in dmarx/nucleation#920, not yet merged when this was
-written: `CLAIM-1524 complements CLAIM-1530`, `CLAIM-1215 bears_on
+proposed were made in dmarx/nucleation#920, merged on 2026-12-02:
+`CLAIM-1524 complements CLAIM-1530`, `CLAIM-1215 bears_on
 QUESTION-534`, `CLAIM-1572 complements CLAIM-1344` and `CLAIM-1323 uses
 TERM-064`. No line was added.
 

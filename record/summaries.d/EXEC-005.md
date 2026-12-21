@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmp42nwl
 title: 'How training finds structure'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The synthetic-tree and
+    superposition re-run leads are Done, and "What would move it next" no
+    longer offers them; dmarx/nucleation#920 is merged.
 tags:
 - learning-theory
 - representation-learning
@@ -33,9 +41,7 @@ bears_on:
 - QUESTION-493
 - QUESTION-360
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-263, CLAIM-993, CLAIM-994, CLAIM-992, CLAIM-696, CLAIM-972, CLAIM-929, CLAIM-930, CLAIM-774, CLAIM-883, CLAIM-882, CLAIM-844, CLAIM-843, CLAIM-802, CLAIM-823, CLAIM-820, CLAIM-798, CLAIM-939, CLAIM-940, CLAIM-941, CLAIM-1043, CLAIM-1013, CLAIM-1089, CLAIM-1197, CLAIM-1130, CLAIM-1036, CLAIM-966, CLAIM-967, CLAIM-1142, CLAIM-1100, CLAIM-1109, CLAIM-1028, CLAIM-1086, CLAIM-1092, CLAIM-1059, TERM-184, CLAIM-1406, CLAIM-1457, CLAIM-367, CLAIM-1030, CLAIM-1011, CLAIM-1138, CLAIM-1199 — Proposed; the line's results, readings and terms the summary reports, cited with their standing -->
-<!-- pattern-ok-file: retired-citations CASE-399, CASE-404, CLAIM-1381, CLAIM-1397, CLAIM-1387, CLAIM-1446, CLAIM-1393, CLAIM-765, TERM-118, CLAIM-938, CLAIM-854, CLAIM-855, CLAIM-856 — Proposed; the promotion candidates, holds and open pairs the summary reports -->
-<!-- pattern-ok-file: retired-citations CASE-226, CASE-193, CLAIM-1423, TERM-194, TERM-195, CLAIM-1035, CLAIM-1174, CLAIM-1384, CLAIM-1399, CLAIM-1407, CLAIM-1420 — Proposed; members linked, or proposed to leave the line, in Membership -->
+<!-- pattern-ok-file: retired-citations CLAIM-263, CLAIM-993, CLAIM-994, CLAIM-992, CLAIM-696, CLAIM-972, CLAIM-929, CLAIM-930, CLAIM-774, CLAIM-883, CLAIM-882, CLAIM-844, CLAIM-843, CLAIM-802, CLAIM-823, CLAIM-820, CLAIM-798, CLAIM-939, CLAIM-940, CLAIM-941, CLAIM-1043, CLAIM-1013, CLAIM-1089, CLAIM-1197, CLAIM-1130, CLAIM-1036, CLAIM-966, CLAIM-967, CLAIM-1142, CLAIM-1100, CLAIM-1109, CLAIM-1028, CLAIM-1086, CLAIM-1092, CLAIM-1059, TERM-184, CLAIM-1406, CLAIM-1457, CLAIM-367, CLAIM-1030, CLAIM-1011, CLAIM-1138, CLAIM-1199, CASE-399, CLAIM-1387, CLAIM-1446, CLAIM-1966, CLAIM-1381, CLAIM-1397, CASE-371, CASE-351, CASE-385, CASE-407, CLAIM-1393, CASE-404, TERM-194, TERM-242, CLAIM-938, CLAIM-854, CLAIM-855, CLAIM-856, CASE-226, CASE-193, CLAIM-1423, TERM-195, CLAIM-1035, CLAIM-1174, CLAIM-1384, CLAIM-1399, CLAIM-1407, CLAIM-1420 — not in force; the entries the summary cites where it reports them, its weak points among them, and the members its Membership section names -->
 
 # EXEC-005: How training finds structure
 
@@ -224,67 +230,71 @@ crossed intervention turn out to be the same operation on a ReLU network
 ([CLAIM-1011](../claims.d/CLAIM-1011.md)), and two readings of the result are filed ([CLAIM-1138](../claims.d/CLAIM-1138.md),
 [CLAIM-1199](../claims.d/CLAIM-1199.md)).
 
-## Its standing
+## Where it is weak
 
-Twenty-two of the line's 157 claims are Active, that is, held. Most are
-the line's oldest formal results, derived and checked:
-- the path-relative connectedness and symmetry results ([CLAIM-524](../claims.d/CLAIM-524.md),
-  [CLAIM-633](../claims.d/CLAIM-633.md), [CLAIM-366](../claims.d/CLAIM-366.md), [CLAIM-629](../claims.d/CLAIM-629.md), [CLAIM-759](../claims.d/CLAIM-759.md), [CLAIM-382](../claims.d/CLAIM-382.md));
-- the information-bottleneck counterexamples ([CLAIM-387](../claims.d/CLAIM-387.md), [CLAIM-392](../claims.d/CLAIM-392.md)) and
-  slow features ([CLAIM-394](../claims.d/CLAIM-394.md));
-- the linear-test and lattice results ([CLAIM-1163](../claims.d/CLAIM-1163.md), [CLAIM-1096](../claims.d/CLAIM-1096.md),
-  [CLAIM-1101](../claims.d/CLAIM-1101.md)) and two kernel identities ([CLAIM-290](../claims.d/CLAIM-290.md), [CLAIM-291](../claims.d/CLAIM-291.md));
-- the superposition runs: [CLAIM-1057](../claims.d/CLAIM-1057.md) and [CLAIM-1162](../claims.d/CLAIM-1162.md) empirical,
-  [CLAIM-1098](../claims.d/CLAIM-1098.md) demonstrated, with [CASE-402](../cases.d/CASE-402.md).
-
-[CLAIM-360](../claims.d/CLAIM-360.md), [CLAIM-356](../claims.d/CLAIM-356.md), [CLAIM-543](../claims.d/CLAIM-543.md) and [CLAIM-761](../claims.d/CLAIM-761.md) are held as interpretive.
-
-Almost everything filed since mid-November is Proposed, that is,
-offered on evidence that is suggestive rather than settling; the
-superposition runs and the linear-test results of 2026-11-22 are the
-exceptions. Much of it is derived but not yet adopted: forty-three
-Proposed claims are demonstrated. They include
-the acquisition-order and feature-birth results ([CLAIM-929](../claims.d/CLAIM-929.md), [CLAIM-807](../claims.d/CLAIM-807.md),
-[CLAIM-828](../claims.d/CLAIM-828.md), [CLAIM-811](../claims.d/CLAIM-811.md), [CLAIM-774](../claims.d/CLAIM-774.md), [CLAIM-883](../claims.d/CLAIM-883.md)), the representation results
-([CLAIM-799](../claims.d/CLAIM-799.md), [CLAIM-797](../claims.d/CLAIM-797.md), [CLAIM-813](../claims.d/CLAIM-813.md), [CLAIM-825](../claims.d/CLAIM-825.md)), the nesting conditions
-([CLAIM-939](../claims.d/CLAIM-939.md) to [CLAIM-941](../claims.d/CLAIM-941.md)), the learning-policy results ([CLAIM-756](../claims.d/CLAIM-756.md),
-[CLAIM-1197](../claims.d/CLAIM-1197.md), [CLAIM-1130](../claims.d/CLAIM-1130.md), [CLAIM-1036](../claims.d/CLAIM-1036.md), [CLAIM-1043](../claims.d/CLAIM-1043.md)) and the separation table
-([CLAIM-1142](../claims.d/CLAIM-1142.md)). Each waits on the owner. The line's interpretive extensions
-were mostly filed in the exchanges of 2026-11-19 to 2026-11-23, and
-several stand as unresolved pairs of readings.
-
-Many Proposed entries are load-bearing, counting everything that rests
-on them as the record does. They are functionally held, and the first
-candidates for promotion at the next status review:
-- the definitions: learning ([TERM-131](../terms.d/TERM-131.md), 19), hyperribbon ([TERM-135](../terms.d/TERM-135.md), 15),
-  dimension ([TERM-136](../terms.d/TERM-136.md), 12), sloppy ([TERM-140](../terms.d/TERM-140.md), 6) and concept
-  ([TERM-098](../terms.d/TERM-098.md), 6);
-- the cases behind the account of knowing: the watermark-reading
-  classifier ([CASE-416](../cases.d/CASE-416.md), 26) and the reappointed chief executive
-  ([CASE-399](../cases.d/CASE-399.md), 26);
-- [CLAIM-1086](../claims.d/CLAIM-1086.md) (23), [CLAIM-1406](../claims.d/CLAIM-1406.md) (22), [CLAIM-697](../claims.d/CLAIM-697.md) (8), [CLAIM-758](../claims.d/CLAIM-758.md) (8) and
-  [CLAIM-811](../claims.d/CLAIM-811.md) (6);
-- two cases from the runs, [CASE-357](../cases.d/CASE-357.md) (10) and [CASE-404](../cases.d/CASE-404.md) (5);
-- the search-ranking and sycophancy material the line shares with
-  gamed-evaluators, filed on 2026-11-27 in the assistant's (Claude's)
-  wording: search engine optimization as a population breaking the
-  correlates a ranking reads ([CLAIM-1381](../claims.d/CLAIM-1381.md), 16) and as adversarial and
-  causal Goodhart ([CLAIM-1397](../claims.d/CLAIM-1397.md), 9); sycophancy imitated in pretraining
-  and selected for in post-training ([CLAIM-1387](../claims.d/CLAIM-1387.md), 13, empirical, from
-  studies found in search results and not yet read) and as optimization
-  of the feelings by which raters approve ([CLAIM-1446](../claims.d/CLAIM-1446.md), 11); a bounded
-  evaluator's cheap signals ([CLAIM-1393](../claims.d/CLAIM-1393.md), 7); and the three positions
-  from which an evaluator is gamed ([DISTINCTION-001](../distinctions.d/DISTINCTION-001.md), 8);
-- potential consequentiality ([TERM-185](../terms.d/TERM-185.md), 5), which is proposed to leave
-  this line (see Membership).
-
-Some are held back by name. [TERM-131](../terms.d/TERM-131.md) waits on the owner's ruling on a
-third version, which would ask each claim using it whether the
-retention it means is localized or only identifiable ([CLAIM-765](../claims.d/CLAIM-765.md)). That
-holds [CLAIM-758](../claims.d/CLAIM-758.md) with it. [CLAIM-697](../claims.d/CLAIM-697.md) uses a term, [TERM-118](../terms.d/TERM-118.md), not yet
-adopted. [CLAIM-263](../claims.d/CLAIM-263.md)'s alignment test rests on a reading no held source
-tests on deep networks. Many of the newer entries say nothing about what
-holds them back; they await a status review.
+- **Its most relied-on claims are interpretive.** That a stabilized
+  constraint can be stored work (CLAIM-761, 28 entries resting on it),
+  overconsolidation (CLAIM-758, ten) and the three learner frontiers
+  (CLAIM-754, five) are argued, settled neither way by proof or by data,
+  and the account of what learning changes rests on them. The Pythia
+  studies (LEAD-010, LEAD-012) are CLAIM-758's test; a bounded write-up
+  of stored work with its precursors (LEAD-380) would expose CLAIM-761
+  to a demonstration or a counterexample.
+- **The account of knowing and of shortcuts rests on constructed
+  cases.** The shortcut account (CLAIM-1406, interpretive, 23 resting on
+  it) joins a reading of grounding (CLAIM-1086) that is under objection
+  from its alternative (CLAIM-1028); both are interpretive and both are
+  grounded on fictional cases, the watermark-reading classifier
+  (CASE-416) and the reappointed chief executive (CASE-399), which show
+  what is coherent, not what is common. Reading Geirhos and colleagues
+  and testing whether shortcuts are the earliest-learnable reliable
+  correlates (LEAD-286) would give it evidence, and a case that
+  separates the two readings would let the owner choose.
+- **The sycophancy and search-ranking material rests on sources not
+  read, and is under objection.** The two-source account of sycophancy
+  (CLAIM-1387, empirical, thirteen resting on it) is grounded on studies
+  found in search results and unread, and the feelings account
+  (CLAIM-1446, interpretive, ten) on separable kinds from the same
+  search. Both are objected to by CLAIM-1966: post-training stages with
+  no rater in them also raise sycophancy. The search-ranking claims
+  (CLAIM-1381, sixteen; CLAIM-1397, nine) are interpretive, and
+  CLAIM-1397's division of Goodhart's law is from memory, unregistered
+  (LEAD-311). Reading the sources and an answer to CLAIM-1966 would
+  strengthen it.
+- **Its empirical results are each from one small model.** The
+  superposition results (CLAIM-1057, CLAIM-1162) rest on one numpy run
+  of one toy model (CASE-402); readdressing as forgetting (CLAIM-966,
+  CLAIM-967) on one two-layer transformer (CASE-371); the ReLU
+  acquisition order (CLAIM-930) on one small sweep (CASE-351); the
+  barrier result (CLAIM-993) on small MLPs (CASE-385). The leads that
+  ran the first and third (LEAD-175, LEAD-052) were closed as work done,
+  promoting nothing. A second model or a larger one, run under a stated
+  decision rule, would widen each; the forgetting study in small
+  transformers (LEAD-043) is the next for CLAIM-966.
+- **The test of whether two networks compute the same way is under
+  objection from the record's own toy.** The alignment test (CLAIM-263,
+  interpretive) reads a barrier that survives alignment as a different
+  mechanism, a direction no held source tests on deep networks; in small
+  MLPs the barrier is set by width, group and path family instead
+  (CLAIM-993), which one reading takes to meet its defeater (CLAIM-994).
+  The barrier over several path families and the barrier against depth
+  at fixed width (LEAD-157, LEAD-143) would decide it.
+- **What fixes learnability is two readings, unchosen.** That current
+  function does not fix what a network can come to learn (CLAIM-1013,
+  interpretive, four resting on it) is objected to by the reading that
+  the rescaling changes the procedure, not the learner (CLAIM-1089). The
+  demonstrated result under both (CLAIM-1043) and its run (CASE-407) do
+  not separate them; a case where the two readings predict differently
+  would. The other pairs in "What is open" are of the same kind.
+- **It leans on what the record does not yet hold.** Eleven Proposed
+  entries have five or more entries resting on them: the shortcut
+  account (CLAIM-1406, 23), the search-ranking claims (CLAIM-1381,
+  sixteen; CLAIM-1397, nine), the sycophancy claims (CLAIM-1387,
+  thirteen; CLAIM-1446, ten), the bounded evaluator (CLAIM-1393, seven),
+  the rescaling result and its run (CLAIM-1043, six; CASE-407, seven),
+  the crossed intervention (CASE-404, five), evaluative capability
+  (TERM-194, six) and developmental preconditioning (TERM-242, five). A
+  status review would settle whether the record holds them.
 
 ## What is open
 
@@ -313,21 +323,22 @@ holds them back; they await a status review.
 
 ## What would move it next
 
-- **The acquisition-order studies.** A synthetic tree with level
-  strengths varied ([LEAD-052](../leads.d/LEAD-052.md)), the same skills under two optimizers
-  ([LEAD-045](../leads.d/LEAD-045.md)), and dating each distinction's onset by decodability,
+- **The acquisition-order studies.** The synthetic tree has been run
+  (LEAD-052); the same skills under two optimizers
+  (LEAD-045) and dating each distinction's onset by decodability,
   stability, fit and learning coefficient in one small network
-  ([LEAD-207](../leads.d/LEAD-207.md)) would test the feature-birth and partial-order results
+  (LEAD-207) would test the feature-birth and partial-order results
   together.
-- **The superposition re-run** ([LEAD-175](../leads.d/LEAD-175.md)) on both sides of the
-  predicted critical size.
-- **The Pythia studies** ([LEAD-010](../leads.d/LEAD-010.md), [LEAD-012](../leads.d/LEAD-012.md)): whether later checkpoints
-  are better now but costlier to teach, which is [CLAIM-758](../claims.d/CLAIM-758.md)'s test.
-- **Representations across checkpoints against nulls** ([LEAD-210](../leads.d/LEAD-210.md)), to
+- **The superposition results on a second model**, now that the re-run
+  is done (LEAD-175; see "Where it is weak").
+- **The Pythia studies** (LEAD-010, LEAD-012), CLAIM-758's test (see
+  "Where it is weak").
+- **Representations across checkpoints against nulls** (LEAD-210), to
   separate concentration, detectability and collective organization.
-- **Mode connectivity beyond toys** ([LEAD-143](../leads.d/LEAD-143.md), [LEAD-157](../leads.d/LEAD-157.md)).
-- **A status review** of the load-bearing definitions and cases, and of
-  the demonstrated Proposed claims, with the owner's ruling on [TERM-131](../terms.d/TERM-131.md).
+- **Mode connectivity beyond toys** (LEAD-143, LEAD-157; see "Where it is
+  weak").
+- **A status review** of the load-bearing Proposed entries "Where it is
+  weak" names.
 
 ## Where to read more
 
@@ -346,7 +357,7 @@ judged out of place only if it is not about why trained networks come to
 have the structure they have, or about one of the line's questions.
 
 **What was applied.** The line additions and links went into
-dmarx/nucleation#920, not yet merged:
+dmarx/nucleation#920, merged on 2026-12-02:
 - gamed-evaluators was added to the eighteen search-ranking and
   sycophancy members filed with this line first, which keep it;
 - distributed-agency was added to [QUESTION-122](../questions.d/QUESTION-122.md), [QUESTION-370](../questions.d/QUESTION-370.md),

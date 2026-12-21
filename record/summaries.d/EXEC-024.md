@@ -4,12 +4,22 @@ status: Current
 formerly:
 - EXEC-tmpyox87
 title: 'What a record of inquiry keeps'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: the synthesis of the core and
+    the conclusions drawn from it are no longer called offered, the status
+    review of the next steps names the load-bearing Proposed members and
+    the feed result rather than entries now held, and
+    dmarx/nucleation#920 is merged.
 tags:
 - epistemology
 - design-rationale
@@ -72,7 +82,7 @@ odds of 20:1 or 1.1:1 ([CLAIM-293](../claims.d/CLAIM-293.md), on [CASE-089](../c
 historical accountability and correctness are three properties of a
 record, each able to hold while the other two fail; a community can trace
 every commitment and still leave the right explanation out of its
-vocabulary ([CLAIM-299](../claims.d/CLAIM-299.md), on [CASE-084](../cases.d/CASE-084.md)). The line's offered synthesis of
+vocabulary ([CLAIM-299](../claims.d/CLAIM-299.md), on [CASE-084](../cases.d/CASE-084.md)). The line's synthesis of
 these is that a record of justifications adds nothing for decisions the
 current state already suffices for, and earns its keep by widening the
 family of decisions for which what is kept suffices ([CLAIM-295](../claims.d/CLAIM-295.md)).
@@ -153,36 +163,60 @@ recovered about two-thirds of what each filing held and none of what
 later corrections added ([CASE-318](../cases.d/CASE-318.md)), because those corrections read beyond
 the source ([CLAIM-881](../claims.d/CLAIM-881.md)).
 
-## Its standing
+## Where it is weak
 
-The logical core is held (Active) and demonstrated: [CLAIM-294](../claims.d/CLAIM-294.md), [CLAIM-300](../claims.d/CLAIM-300.md),
-[CLAIM-293](../claims.d/CLAIM-293.md), [CLAIM-299](../claims.d/CLAIM-299.md) and [CLAIM-664](../claims.d/CLAIM-664.md), with their constructed cases. The first four
-come from an exchange of mid-October 2026 in which a language model built
-the counterexamples; [CLAIM-664](../claims.d/CLAIM-664.md) from an exchange on the record's own
-experiment design in November. The motivating observation ([CLAIM-177](../claims.d/CLAIM-177.md)) is held on
-empirical warrant, from the record's reconstructions of its own
-exchanges, and so is the owner's point on integration ([CLAIM-1582](../claims.d/CLAIM-1582.md)), on
-interpretive warrant.
-
-What the line concludes from them is offered (Proposed), on interpretive
-warrant: traceability ([CLAIM-189](../claims.d/CLAIM-189.md)), accountability structure ([CLAIM-250](../claims.d/CLAIM-250.md)),
-wider sufficiency ([CLAIM-295](../claims.d/CLAIM-295.md)) and the manuscript as a view ([CLAIM-178](../claims.d/CLAIM-178.md)).
-Eight Proposed entries have five or more entries resting on them, so the
-record already argues from them, and they are the line's candidates for
-promotion at the next status review:
-- availability ([TERM-186](../terms.d/TERM-186.md), twenty-one);
-- the retention part's pricing, [CLAIM-1403](../claims.d/CLAIM-1403.md) and [CLAIM-1440](../claims.d/CLAIM-1440.md) (seventeen
-  each);
-- extraneous load as what a context costs a reader, minds, models and
-  records alike ([CLAIM-1408](../claims.d/CLAIM-1408.md), sixteen);
-- the manuscript as a view ([CLAIM-178](../claims.d/CLAIM-178.md), twelve), and its objection, that
-  the record fixes the grammar ([CLAIM-181](../claims.d/CLAIM-181.md), eight);
-- one tangle need not be a flood of papers ([CLAIM-1292](../claims.d/CLAIM-1292.md), seven);
-- accountability structure ([CLAIM-250](../claims.d/CLAIM-250.md), five).
-
-The retention part is Proposed throughout and a language model's, filed
-together on 2026-11-26; within it, correction-safe condensation ([CLAIM-1427](../claims.d/CLAIM-1427.md)) is derived but not yet
-adopted, as is the feed result ([CLAIM-1573](../claims.d/CLAIM-1573.md)).
+- **Its motivating observation is the record's own history, and no case
+  on the record grounds it.** That memoryless collaboration loses the
+  argument (CLAIM-177, 38 entries resting on it) is empirical, scoped to
+  this record's exchanges, from codings and reconstructions the record
+  made of itself. A coding of exchanges outside the project, against a
+  codebook fixed in advance and by a coder who is not an instance of the
+  same model, would widen it.
+- **The retention part rests on an observation with no ground on the
+  record.** That keeping an entry costs its retrieval (CLAIM-1440, 18) is
+  empirical, the owner's, prompted by the record's size, and nothing on
+  the record grounds it; the tier pricing (CLAIM-1403), availability
+  (TERM-186) and extraneous load (CLAIM-1408) rest on it. Replaying
+  forgetting policies over the record's history (LEAD-294), or comparing
+  retention policies on a frozen snapshot (LEAD-295), would measure it.
+- **The logical core is demonstrated on constructed cases, and what it
+  buys in practice is untested.** The four results (CLAIM-294, CLAIM-300,
+  CLAIM-293, CLAIM-299) are demonstrated on stipulated and fictional cases
+  (CASE-093, CASE-082, CASE-089, CASE-084). The synthesis drawn from them
+  (CLAIM-295) is interpretive, its computational clause has one
+  illustrative example, and CLAIM-293 objects to it. The memory ablation
+  (LEAD-091, specified as CASE-091) would tell retention from reachability
+  from operability (QUESTION-108).
+- **Traceability, the line's conclusion, is argued on fictional cases.**
+  Traceability (CLAIM-189) and accountability structure (CLAIM-250, 5)
+  are interpretive, and their cases, a retracted finding and a reopened
+  hypothesis, are fictional (CASE-086, CASE-090). The pilot
+  of the curation-completeness study (CASE-318) found that later
+  corrections read beyond the source (CLAIM-881, empirical), so a
+  source-only accounting cannot be scored against them; the full study
+  (LEAD-014) has to settle what it scores against.
+- **The manuscript as a view and its objection are both interpretive.**
+  That a manuscript is a view over the argument (CLAIM-178, 13) is
+  objected to by the record fixing the grammar (CLAIM-181, 11), and the
+  answer to that (CLAIM-419) is empirical on one documented case
+  (CASE-131) and says it is not shown that every such move is caught. A
+  rule for choosing a manuscript from the record (QUESTION-258) would
+  test the first.
+- **Gamed probes is under a demonstrated objection with no ruling.** That
+  optimization games the probes that train it (CLAIM-266, 16) is
+  interpretive, and a demonstrated result (CLAIM-1127) states when
+  training probes do certify a bounded property. Whether CLAIM-266
+  narrows to concede it or reads "certify" more strictly is the owner's
+  choice (LEAD-194).
+- **It leans on what the record does not yet hold.** Four Proposed
+  members have five or more entries resting on them: availability
+  (TERM-186, 22), the tier pricing (CLAIM-1403, 18), extraneous load
+  (CLAIM-1408, 17) and one tangle not a flood of papers (CLAIM-1292, 8).
+  A status review would settle whether the record holds them. Within the
+  retention part, joining retention requirements over an entry's uses
+  (CLAIM-1389) meets a demonstrated objection (CLAIM-1448), which
+  characterizing condensation under alternative grounds (LEAD-338) would
+  answer.
 
 ## What is open
 
@@ -205,13 +239,14 @@ adopted, as is the feed result ([CLAIM-1573](../claims.d/CLAIM-1573.md)).
 - **Retention policies compared on a frozen snapshot** of this record
   ([LEAD-295](../leads.d/LEAD-295.md)), and a dry-run retention diagnostic for luria built from
   declared roots ([LEAD-315](../leads.d/LEAD-315.md)).
-- **A status review** of [CLAIM-178](../claims.d/CLAIM-178.md), [CLAIM-1427](../claims.d/CLAIM-1427.md) and [CLAIM-1573](../claims.d/CLAIM-1573.md).
+- **A status review** of the load-bearing Proposed members named under
+  where it is weak, and of the feed result ([CLAIM-1573](../claims.d/CLAIM-1573.md)).
 
 ## Where to read more
 
 The root questions are [QUESTION-105](../questions.d/QUESTION-105.md), [QUESTION-108](../questions.d/QUESTION-108.md), [QUESTION-112](../questions.d/QUESTION-112.md) and
 [QUESTION-552](../questions.d/QUESTION-552.md). The held results are [CLAIM-294](../claims.d/CLAIM-294.md), [CLAIM-300](../claims.d/CLAIM-300.md), [CLAIM-293](../claims.d/CLAIM-293.md),
-[CLAIM-299](../claims.d/CLAIM-299.md) and [CLAIM-664](../claims.d/CLAIM-664.md); the offered conclusions [CLAIM-189](../claims.d/CLAIM-189.md), [CLAIM-250](../claims.d/CLAIM-250.md),
+[CLAIM-299](../claims.d/CLAIM-299.md) and [CLAIM-664](../claims.d/CLAIM-664.md); the conclusions drawn from them [CLAIM-189](../claims.d/CLAIM-189.md), [CLAIM-250](../claims.d/CLAIM-250.md),
 [CLAIM-295](../claims.d/CLAIM-295.md) and [CLAIM-178](../claims.d/CLAIM-178.md). The record–feed distinction is [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md).
 The retention part is [CLAIM-1365](../claims.d/CLAIM-1365.md), [CLAIM-1403](../claims.d/CLAIM-1403.md), [CLAIM-1427](../claims.d/CLAIM-1427.md) and [CLAIM-1395](../claims.d/CLAIM-1395.md).
 The studies are [CASE-091](../cases.d/CASE-091.md), [CASE-251](../cases.d/CASE-251.md) and [CASE-318](../cases.d/CASE-318.md), and the leads [LEAD-091](../leads.d/LEAD-091.md),
@@ -227,7 +262,7 @@ revision and what keeping it buys beyond current conclusions, judged by
 the line's blurb and its questions.
 
 **Applied.** The line additions and links the summary proposed were
-applied in dmarx/nucleation#920, not yet merged:
+applied in dmarx/nucleation#920, merged on 2026-12-02:
 - gamed-evaluators on [CLAIM-266](../claims.d/CLAIM-266.md) and [CLAIM-1127](../claims.d/CLAIM-1127.md);
 - learning-and-inquiry on [QUESTION-496](../questions.d/QUESTION-496.md), [CLAIM-763](../claims.d/CLAIM-763.md) and [CLAIM-764](../claims.d/CLAIM-764.md);
 - scholarly-publishing on [LEAD-258](../leads.d/LEAD-258.md), [CLAIM-1338](../claims.d/CLAIM-1338.md) and [CLAIM-1536](../claims.d/CLAIM-1536.md);

@@ -4,12 +4,22 @@ status: Current
 formerly:
 - EXEC-tmpfmxfc
 title: 'Wholes, parts and dependence'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: CLAIM-671 is no longer called
+    offered, the part-whole readings are no longer called alternatives
+    for the owner, CLAIM-1284 and DISTINCTION-001 are no longer called
+    promotion candidates, and "What would move it next" points at the new
+    section. Pull request #920 is recorded as merged.
 tags:
 - society-and-governance
 - ethics
@@ -25,8 +35,8 @@ bears_on:
 - QUESTION-538
 - QUESTION-532
 ---
-<!-- pattern-ok-file: retired-citations TERM-124, CLAIM-728, CLAIM-670, CLAIM-747, CLAIM-707, CLAIM-959, CLAIM-876, CLAIM-877, CASE-436, CLAIM-1398, CLAIM-1331, CLAIM-1358, CLAIM-1393, CLAIM-730, CLAIM-978, CLAIM-979, CLAIM-1377, CLAIM-1364, TERM-122, CLAIM-1436, CLAIM-1409, CLAIM-1438, CLAIM-1476, CLAIM-1570, CLAIM-1449 — Proposed; entries the summary reports, cited where it reports them -->
-<!-- pattern-ok-file: retired-citations ARG-099 — Rejected; arguments the summary reports as rejected -->
+<!-- pattern-ok-file: retired-citations TERM-124, TERM-261, TERM-122, CLAIM-728, CLAIM-670, CLAIM-747, CLAIM-707, CLAIM-959, CLAIM-876, CLAIM-877, CASE-436, CLAIM-1398, CLAIM-1331, CLAIM-1358, CLAIM-1393, CLAIM-1894, CLAIM-1635, CLAIM-730, CLAIM-978, CLAIM-979, CLAIM-1364, CLAIM-1436, CLAIM-1409, CLAIM-1438, CLAIM-1476, CLAIM-1570, CLAIM-1449 — Proposed; entries the summary reports, cited where it reports them or names them as weak points -->
+<!-- pattern-ok-file: retired-citations ARG-099, ARG-265 — Rejected; arguments the summary reports as rejected -->
 
 # EXEC-014: Wholes, parts and dependence
 
@@ -123,8 +133,8 @@ merits ([CLAIM-1565](../claims.d/CLAIM-1565.md)).
 **What a whole owes its parts, and who bears it.** On [QUESTION-460](../questions.d/QUESTION-460.md) the
 owner set a test. Hold vulnerability and power fixed, and vary only
 whether the person is a member ([CASE-256](../cases.d/CASE-256.md)). The assistant worked it
-through ([LEAD-110](../leads.d/LEAD-110.md), Done), and two readings are on the record as
-alternatives for the owner. For a bare relational arrangement,
+through ([LEAD-110](../leads.d/LEAD-110.md), Done), and two readings are on the record, the
+second an objection to the first. For a bare relational arrangement,
 membership adds no obligation beyond vulnerability, interests, rights
 and exposure to power, and the duty falls on those who maintain or
 control it ([CLAIM-960](../claims.d/CLAIM-960.md), the assistant's lean). Where membership is thick,
@@ -132,7 +142,7 @@ an associative principle could ground a duty the whole itself owes
 ([CLAIM-959](../claims.d/CLAIM-959.md)). A parallel pair asks who bears a duty of answerability: the
 controllers ([CLAIM-876](../claims.d/CLAIM-876.md)) or the institution as an agent ([CLAIM-877](../claims.d/CLAIM-877.md)). The
 route from Fineman's vulnerability account was Rejected ([ARG-099](../arguments.d/ARG-099.md)); its
-conclusion stands as an offered supposition ([CLAIM-671](../claims.d/CLAIM-671.md)). A third result
+conclusion stands as a supposition ([CLAIM-671](../claims.d/CLAIM-671.md)). A third result
 separates three ways a part is integrated into a whole: constitutively,
 affectively and normatively. What is owed to a part does not depend on
 whether the whole has come to care about it ([CLAIM-1548](../claims.d/CLAIM-1548.md), [CASE-436](../cases.d/CASE-436.md)).
@@ -172,43 +182,69 @@ reading of how the newest part joins the rest. [CLAIM-1287](../claims.d/CLAIM-12
 [CLAIM-670](../claims.d/CLAIM-670.md), but no relation says that it answers [QUESTION-461](../questions.d/QUESTION-461.md)'s second
 branch.
 
-## Its standing
+## Where it is weak
 
-Twelve claims are held (Active), eleven theses and one objection,
-promoted at status reviews in November 2026, all interpretive but one: [CLAIM-703](../claims.d/CLAIM-703.md),
-[CLAIM-727](../claims.d/CLAIM-727.md), [CLAIM-760](../claims.d/CLAIM-760.md), [CLAIM-673](../claims.d/CLAIM-673.md), [CLAIM-678](../claims.d/CLAIM-678.md), [CLAIM-686](../claims.d/CLAIM-686.md) (demonstrated),
-[CLAIM-687](../claims.d/CLAIM-687.md), [CLAIM-688](../claims.d/CLAIM-688.md), [CLAIM-716](../claims.d/CLAIM-716.md), [CLAIM-718](../claims.d/CLAIM-718.md), [CLAIM-740](../claims.d/CLAIM-740.md) and the objection
-[CLAIM-749](../claims.d/CLAIM-749.md). The line's centre is not among them. The control-of-terms
-claim, the domination threshold, both terms and every route into
-exploitation are Proposed: offered, on evidence that is suggestive
-rather than settling. Most were filed from exchanges with language
-models, in the model's wording, and their adoption is the owner's call.
-
-Fifteen Proposed entries carry five or more others, counted through the
-chain, and so are functionally held and the first candidates for
-promotion: narrow optimizers ([CLAIM-1287](../claims.d/CLAIM-1287.md), twenty-one), optimization
-jurisdiction ([TERM-181](../terms.d/TERM-181.md), eighteen), influence that depends on the
-target's load ([CLAIM-1358](../claims.d/CLAIM-1358.md), twelve), domination ([TERM-124](../terms.d/TERM-124.md), twelve), a
-governing metric's two powers ([CLAIM-1334](../claims.d/CLAIM-1334.md), nine), optimization that
-erodes its evaluators ([CLAIM-1443](../claims.d/CLAIM-1443.md), nine), the three places an evaluator
-is gamed from ([DISTINCTION-001](../distinctions.d/DISTINCTION-001.md), eight), the bounded evaluator
-([CLAIM-1393](../claims.d/CLAIM-1393.md), seven), legibility cost steering inquiry ([CLAIM-1117](../claims.d/CLAIM-1117.md), six),
-the courier constructions ([CASE-336](../cases.d/CASE-336.md), six), reliance stabilizing a norm
-([CLAIM-1284](../claims.d/CLAIM-1284.md), five), paperclip maximizing already here ([CLAIM-1398](../claims.d/CLAIM-1398.md),
-five), exploitation ([TERM-123](../terms.d/TERM-123.md), five), capability ([TERM-129](../terms.d/TERM-129.md), five) and
-the Chubby outage ([CASE-424](../cases.d/CASE-424.md), five). Four of them, [CLAIM-1358](../claims.d/CLAIM-1358.md),
-[DISTINCTION-001](../distinctions.d/DISTINCTION-001.md), [CLAIM-1393](../claims.d/CLAIM-1393.md) and [CLAIM-1284](../claims.d/CLAIM-1284.md), are proposed to leave this
-line (see "Membership"); they would stay candidates on their other
-lines. [TERM-124](../terms.d/TERM-124.md) is held back for one reason, stated on it: [CLAIM-730](../claims.d/CLAIM-730.md) says a
-slow rule "dominates", making a rule the holder where the term requires
-an agent or role. Eight members are derived but not yet adopted, each
-Proposed with demonstrated warrant: [CLAIM-1237](../claims.d/CLAIM-1237.md) (supply lowers terms),
-[CLAIM-748](../claims.d/CLAIM-748.md) (litigation as siege), [CLAIM-879](../claims.d/CLAIM-879.md) (earlier irreversibility
-erodes oversight), [CLAIM-950](../claims.d/CLAIM-950.md) (the competence-restriction loop),
-[CLAIM-978](../claims.d/CLAIM-978.md) and [CLAIM-979](../claims.d/CLAIM-979.md) (when two enforcement arrangements first differ),
-[CLAIM-1377](../claims.d/CLAIM-1377.md) (reinvested effort leaves withdrawal costs unchanged) and
-[CLAIM-1598](../claims.d/CLAIM-1598.md) (a monotone continuation value makes weakening a
-constraint instrumentally valuable).
+- **Its most relied-on claim is argued, not shown.** The narrow optimizer
+  that values weakening the constraints on it (CLAIM-1287, interpretive,
+  twenty-five entries resting on it) is a model's reading of Doctorow's
+  constraints (THEORY-470), which are argued from examples chosen after
+  the fact. Its conditional core is demonstrated apart (CLAIM-1598), but no
+  relation makes CLAIM-1287 rest on it. The pathology built on it
+  (CLAIM-1443, interpretive, thirteen) has six failure cases that
+  illustrate it and cannot ground it (ARG-265). Resting CLAIM-1287 on
+  CLAIM-1598, and comparing regimes that eroded their evaluators with
+  matched ones that did not (LEAD-306), would strengthen it.
+- **Its central claim is argued from a fictional pair.** Control of the
+  terms, not the size of a dependence (CLAIM-690, interpretive, eight), is
+  grounded on one fictional contrast in a toy bargaining model (CASE-264,
+  ARG-110), and the three-condition test (CLAIM-682) is interpretive. The
+  demonstrated lowering of terms (CLAIM-1237) is derived in the same
+  model. A documented comparison, two theatres with similar art and
+  different labour (LEAD-153), or matched systems probed for implicit
+  contracts (LEAD-262), would strengthen it.
+- **The controllers' side rests on an assumed premise.** That an
+  arrangement can erode the capacity to govern it (CLAIM-673,
+  interpretive, seventeen) assumes that governing capacities decay under
+  substitutive supply as CLAIM-605's do. The two powers of a governing
+  metric (CLAIM-1334, sixteen) and authority over a decision that is not
+  authority over its challenge (CLAIM-727, fourteen) are interpretive, in
+  a model's wording; the first has one documented case (CASE-151).
+  Measuring competence and governance alternatives before and after
+  assistance (LEAD-410) would test the premise.
+- **The commitment route rests on one exchange.** A genuine obligation
+  wrongfully created (CLAIM-703, interpretive, ten) and moral commitment as
+  an exploitable resource (CLAIM-713, seven) are a model's wording from the
+  Depp–Heard exchange, the first attributed to a work registered unread.
+  Reading the works on exploited commitment (LEAD-133) would strengthen
+  it.
+- **It leans on what the record does not yet hold.** Six Proposed entries
+  have five or more entries resting on them: domination (TERM-124,
+  twenty-six), recursive misalignment (TERM-261, seventeen), influence that
+  depends on the target's load (CLAIM-1358, twelve), paperclip maximizing
+  already here (CLAIM-1398, ten), the bounded evaluator (CLAIM-1393, seven)
+  and the creator's standing over advertisers (CLAIM-1894, five). TERM-124
+  waits on CLAIM-730 naming the holder of a slow rule. A status review
+  would settle whether the record holds them.
+- **Objections stand against held claims.** Reliance stabilizing a norm
+  (CLAIM-1284, interpretive, six) is objected to by the empirical
+  CLAIM-1245, whose case (CASE-422) is recalled, not checked against
+  sources; bare arrangements adding no constituent duties (CLAIM-960) by
+  thick membership (CLAIM-959); rising accountability (CLAIM-687) by
+  influence that grounds no duty (CLAIM-749); and CLAIM-1398 by the rival
+  that some alignment risks are distinctively artificial (CLAIM-1635),
+  which no entry answers (QUESTION-568). Reading the historiography
+  (LEAD-277) and associative obligation (LEAD-259), and a reply to the
+  rival, would strengthen them.
+- **Its empirical claims have little evidence.** Self-revision beating
+  monitoring when standards fail (CLAIM-685) is empirical with nothing on
+  the record grounding it; the matched comparison of institutions
+  (LEAD-129) would test it. Norms outlasting their justification
+  (CLAIM-1245) rests on that one recalled case.
+- **Exploitation has no standard.** The record tells dependence from
+  domination, not either from exploitation (QUESTION-468, QUESTION-463),
+  and every verdict of exploitation (TERM-123) needs a declared standard
+  the record does not supply. Reading the work on exploitation (LEAD-477)
+  would offer one.
 
 ## What is open
 
@@ -234,23 +270,19 @@ constraint instrumentally valuable).
 
 ## What would move it next
 
-- **A status review** of [TERM-124](../terms.d/TERM-124.md) (after [CLAIM-730](../claims.d/CLAIM-730.md) names its holder),
-  [CLAIM-1287](../claims.d/CLAIM-1287.md), [TERM-181](../terms.d/TERM-181.md) and the eight derived claims; and the owner's
-  choice between [CLAIM-960](../claims.d/CLAIM-960.md) and [CLAIM-959](../claims.d/CLAIM-959.md), and between [CLAIM-876](../claims.d/CLAIM-876.md) and
-  [CLAIM-877](../claims.d/CLAIM-877.md).
-- **Reading.** The works on exploited commitment and Hart and Moore on
-  control rights ([LEAD-133](../leads.d/LEAD-133.md)); associative obligation and fair play
-  ([LEAD-259](../leads.d/LEAD-259.md)); bidirectional violence ([LEAD-150](../leads.d/LEAD-150.md)); the persistence of
-  race-based power after abolition, for the owner's case ([LEAD-277](../leads.d/LEAD-277.md)).
+- **What "Where it is weak" names:** a status review of the load-bearing
+  entries, the comparisons of theatres and of optimization regimes, the
+  readings on exploited commitment, associative obligation and race-based
+  power, and answers to the objections; and the owner's choice between
+  CLAIM-876 and CLAIM-877.
+- **Reading.** Bidirectional violence ([LEAD-150](../leads.d/LEAD-150.md)).
 - **Models.** Put a claimant's runway and a capacity learned by doing in
   one model ([LEAD-241](../leads.d/LEAD-241.md)), and price the provider's side of a decaying
   fallback ([LEAD-257](../leads.d/LEAD-257.md)), the step from produced dependence to a provider
   that gains by it. Probe implicit contracts on matched systems
   ([LEAD-262](../leads.d/LEAD-262.md), [LEAD-243](../leads.d/LEAD-243.md)).
-- **Comparisons.** Two theatres with similar art and different labour
-  ([LEAD-153](../leads.d/LEAD-153.md)); optimization regimes that eroded their evaluators against
-  ones that did not ([LEAD-306](../leads.d/LEAD-306.md)); optimization jurisdiction tested against
-  incentive and capture accounts ([LEAD-318](../leads.d/LEAD-318.md)).
+- **Comparisons.** Optimization jurisdiction tested against incentive and
+  capture accounts ([LEAD-318](../leads.d/LEAD-318.md)).
 
 ## Where to read more
 
@@ -270,7 +302,7 @@ description and questions state it. Lines hold several values, so a
 member about another line's subject as well keeps this one.
 
 **What was applied.** The line additions and links proposed were applied
-to Proposed and held entries in pull request [#920](https://github.com/dmarx/nucleation/issues/920), not yet merged:
+to Proposed and held entries in pull request [#920](https://github.com/dmarx/nucleation/issues/920), merged on 2026-12-02:
 
 - 24 lines added: gamed-evaluators on eleven entries on persuasion,
   sycophancy and search; rightful-power on ten that tell that line's
@@ -286,8 +318,9 @@ this line, each keeping another:
 
 - *Gamed evaluators* ([CLAIM-1393](../claims.d/CLAIM-1393.md), [DISTINCTION-001](../distinctions.d/DISTINCTION-001.md), [CLAIM-1358](../claims.d/CLAIM-1358.md),
   [CLAIM-1436](../claims.d/CLAIM-1436.md), [CLAIM-1409](../claims.d/CLAIM-1409.md), [CLAIM-1438](../claims.d/CLAIM-1438.md)): about an evaluator and the
-  influence on it, with no dependence and no terms controlled. Three
-  are promotion candidates and stay candidates on gamed-evaluators.
+  influence on it, with no dependence and no terms controlled. Two,
+  [CLAIM-1358](../claims.d/CLAIM-1358.md) and [CLAIM-1393](../claims.d/CLAIM-1393.md), are load-bearing, and stay so on
+  gamed-evaluators.
 - *Appraisal and its capture* ([CLAIM-1476](../claims.d/CLAIM-1476.md), [CLAIM-1570](../claims.d/CLAIM-1570.md)).
 - *Invoking, pricing and modelling contracts* ([CLAIM-1243](../claims.d/CLAIM-1243.md), [CLAIM-1276](../claims.d/CLAIM-1276.md),
   [CLAIM-1319](../claims.d/CLAIM-1319.md), [QUESTION-531](../questions.d/QUESTION-531.md), [QUESTION-536](../questions.d/QUESTION-536.md), [QUESTION-537](../questions.d/QUESTION-537.md), [LEAD-237](../leads.d/LEAD-237.md),
@@ -300,7 +333,7 @@ this line, each keeping another:
   subject.
 - *Influence on how an organization forms* ([CLAIM-1307](../claims.d/CLAIM-1307.md), [LEAD-278](../leads.d/LEAD-278.md)).
 - *Norm stability in general* ([CLAIM-1284](../claims.d/CLAIM-1284.md), [CLAIM-1318](../claims.d/CLAIM-1318.md)): about norms, not
-  dependence; [CLAIM-1284](../claims.d/CLAIM-1284.md) is a promotion candidate.
+  dependence.
 
 One member, [CASE-426](../cases.d/CASE-426.md) (the cap on operational load in Google's site
 reliability practice), is left where it is. It is stored as illustrating

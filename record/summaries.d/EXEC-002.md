@@ -4,12 +4,19 @@ status: Current
 formerly:
 - EXEC-tmpo3pjh
 title: 'Learning and inquiry'
-version: 2
+version: 3
 date: '2026-11-30'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: the two further extensions are
+    no longer said to be Proposed.
 tags:
 - learning-theory
 - epistemology
@@ -29,7 +36,7 @@ bears_on:
 - QUESTION-488
 ---
 <!-- pattern-ok-file: retired-citations SYNTHESIS-118, SYNTHESIS-109, SYNTHESIS-110, SYNTHESIS-111, SYNTHESIS-112, SYNTHESIS-113, SYNTHESIS-114, SYNTHESIS-115, SYNTHESIS-116, SYNTHESIS-125 — Proposed; the account this summarizes, its parts, and the exchange accounts that map the newer threads -->
-<!-- pattern-ok-file: retired-citations CLAIM-1592, CLAIM-1424 — Proposed; the claim filed for this summary, and the load-bearing entries it names as candidates for promotion -->
+<!-- pattern-ok-file: retired-citations CLAIM-1592, CLAIM-1424, CLAIM-1408, CLAIM-1358, CLAIM-1405, TERM-242 — Proposed; the claim filed for this summary, and the load-bearing entries it names where it says the line is weak -->
 <!-- pattern-ok-file: retired-citations CLAIM-1228, CLAIM-1404, CLAIM-1577, CLAIM-1578, CLAIM-1579, CLAIM-189 — Proposed; the claims the summary reports, cited where it reports them -->
 
 # EXEC-002: Learning and inquiry
@@ -143,7 +150,7 @@ terms.
   new questions can be worth nothing under the present distribution and
   a great deal under its own ([CLAIM-1575](../claims.d/CLAIM-1575.md)).
 
-**Two further extensions.** Both are Proposed.
+**Two further extensions.**
 - *Bounded cognition.* On the record's reading of cognitive load theory,
   working memory is a peak budget, and intrinsic load is the transition
   threshold in a mind ([CLAIM-1360](../claims.d/CLAIM-1360.md)). Resource-rational analysis prices a
@@ -153,40 +160,64 @@ terms.
   record also holds the objection that these relations are better
   composed than reduced to one another ([CLAIM-1529](../claims.d/CLAIM-1529.md)).
 
-## Its standing
+## Where it is weak
 
-The line's earlier parts rest mostly on claims the record holds
-(Active):
-- On distinctions and capacity, most of these are demonstrated, by proof
-  or construction.
-- The founding claims on acting ([CLAIM-535](../claims.d/CLAIM-535.md)), kinds ([CLAIM-402](../claims.d/CLAIM-402.md)),
-  self-formation ([CLAIM-532](../claims.d/CLAIM-532.md)) and inquiry ([CLAIM-470](../claims.d/CLAIM-470.md), [CLAIM-475](../claims.d/CLAIM-475.md)) are all
-  held.
-
-Its accounts are Proposed: "drafted and offered; its mapping not yet
-reviewed". That includes the line's account ([SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md)) and its
-eight part accounts.
-
-The asking-and-answering results are held and demonstrated. Two claims
-on intelligence were promoted at a status review on 2026-11-30:
-- the owner's thesis ([CLAIM-1580](../claims.d/CLAIM-1580.md)), which is interpretive;
-- its premise ([CLAIM-1575](../claims.d/CLAIM-1575.md)), which is demonstrated.
-
-Most of what the line gained after 2026-11-21 is Proposed: "stated and
-plausible, not yet held". Most of it comes
-from three exploratory dialogues with a language model (ChatGPT), on
-2026-11-22 to 28, and has had no status review. The claims on cognitive load rest on the record's
-recollection of that literature, not on a reading of it. The claim
-filed for this summary ([CLAIM-1592](../claims.d/CLAIM-1592.md)) is Proposed and awaits review.
-
-Three Proposed entries are already load-bearing: other entries argue
-from them. They are the first candidates for promotion when the line is
-next reviewed:
-- the definition of learning ([TERM-131](../terms.d/TERM-131.md)), which seven entries use;
-- permission to inquire as a question in its own right ([CLAIM-996](../claims.d/CLAIM-996.md)),
-  which five entries rest on;
-- cognitive load as the resource side of legibility ([CLAIM-1424](../claims.d/CLAIM-1424.md)), which
-  five entries rest on.
+- **Inquiry as specification, its most relied-on claim, is argued, not
+  shown.** That inquiry is a form of specification (CLAIM-470), the
+  owner's, has 103 entries resting on it through the chain, and that
+  specifying is a resource-bounded realization (CLAIM-475), which extends
+  it, has 82; both are interpretive. The demonstrated results on asking
+  and answering (CLAIM-1157, CLAIM-1190, CLAIM-1025) rest on the analogy
+  and price budgets within it; they do not establish it. A formal statement of the analogy
+  from which those results follow would strengthen the line where most
+  rests.
+- **The intelligence thesis is interpretive on a demonstrated premise,
+  with its rival unchosen.** The owner's thesis (CLAIM-1580, 23) rests on
+  a demonstrated result (CLAIM-1575) but is itself interpretive. The
+  rival reading, that intelligence varies inversely with how far an
+  inquiry's direction can be foreseen (CLAIM-1577), is not withdrawn, and
+  what "low error" measures (CLAIM-1579) and whether intelligence is an
+  inquirer's on a trajectory (CLAIM-1578) are not settled. The owner's
+  choice between the readings, the arguments that future knowledge cannot
+  be predicted (LEAD-335), and stating or denying that the distribution of
+  questions is the joint inquiry frontier's (TERM-160) would strengthen it.
+- **The bounded-cognition thread rests on recollection.** Intrinsic load
+  as a least-peak threshold (CLAIM-1360, 20) and germane load as stored
+  inquiry (CLAIM-1450, 17) are interpretive and were filed from the
+  record's recollection of cognitive load theory, not a reading of it.
+  The one study read beside them (THEORY-2316) is one benchmark of
+  synthetic tasks on open models. Reading the theory itself (LEAD-297)
+  would test the thread.
+- **It leans on what the record does not yet hold.** Five Proposed
+  members have five or more entries resting on them through the chain,
+  four of them in that thread: extraneous load as a context's cost in
+  attention (CLAIM-1408, 17), cognitive load as legibility to a bounded
+  observer (CLAIM-1424, 16), influence that depends on the target's load
+  (CLAIM-1358, 12) and who pays the load of legibility (CLAIM-1405, 5);
+  and developmental preconditioning (TERM-242, 5). A status review would
+  settle whether the record holds them, and the claim filed for this
+  summary (CLAIM-1592) with them.
+- **What the parts share is stated by one claim, filed for this summary.**
+  That the formal results index achievements by a budget's form
+  (CLAIM-1592) is interpretive and is the only entry that joins them; no
+  entry ties self-formation (TERM-099) or the definition of learning
+  (TERM-131) to inquiry as specification, and the parts on transmission
+  (CLAIM-081) and on a collective's correction (CLAIM-349, CLAIM-523) are
+  interpretive and not budget results. A review of CLAIM-1592, and an
+  entry relating learning to inquiry, would strengthen the account as one.
+- **Its kinds and its one empirical claim rest on thin grounds.** That
+  predictive success not passing through a category's own use warrants a
+  kind (CLAIM-402) is interpretive, grounded on a stipulated case
+  (CASE-103). The line's only held empirical claim, that refining a
+  category exposes misfits (CLAIM-794), is scoped to the record's own
+  grammar and grounded on a reading through a stand-in (THEORY-2096). The
+  recode of the decision census (CASE-300) and coding the owner's
+  corrections in one exchange (LEAD-255) would test it.
+- **Production and consumption meet an objection the record holds.** That
+  they may be relatives of asking and answering (CLAIM-1520) is objected
+  to by the claim that these relations compose rather than reduce
+  (CLAIM-1529), and QUESTION-555 is open. An answer to CLAIM-1529 would
+  settle how far the extension reaches.
 
 ## What is open
 
@@ -215,14 +246,12 @@ next reviewed:
 
 ## What would move it next
 
-- **A status review of the line.** It would decide the three
-  load-bearing entries, the integrating claim filed here, and the
-  threads filed since 2026-11-21.
-- **Reading.**
-  - Cognitive load theory itself ([LEAD-297](../leads.d/LEAD-297.md)), which would test the bounded
-    cognition thread.
-  - The arguments that future knowledge cannot be predicted ([LEAD-335](../leads.d/LEAD-335.md)),
-    which bear on the rival reading of intelligence.
+- **A status review of the line**, of the load-bearing entries and the
+  integrating claim "Where it is weak" names, and of the threads filed
+  since 2026-11-21.
+- **Reading** cognitive load theory ([LEAD-297](../leads.d/LEAD-297.md)) and the arguments that
+  future knowledge cannot be predicted ([LEAD-335](../leads.d/LEAD-335.md)), as "Where it is weak"
+  says.
 - **Studies already specified.**
   - Research organizations matched on familiar inquiry and differing in
     how inquiry is authorized ([LEAD-248](../leads.d/LEAD-248.md)).

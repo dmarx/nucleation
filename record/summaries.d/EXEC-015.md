@@ -4,12 +4,22 @@ status: Current
 formerly:
 - EXEC-tmphs0uo
 title: 'Formal apparatus'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The drift results, CLAIM-612
+    and CLAIM-1439 are no longer said to be offered or not yet adopted;
+    QUESTION-507 is answered; LEAD-135 and LEAD-173 are done; the status
+    review in "What would move it next" points at the new section; and
+    dmarx/nucleation#920 is merged.
 tags:
 - mathematics
 - complex-systems
@@ -30,7 +40,7 @@ bears_on:
 - QUESTION-517
 - QUESTION-494
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-944, CLAIM-1127, CLAIM-1143, CLAIM-037, CLAIM-623, CASE-327, CLAIM-893, CLAIM-803, CLAIM-841, CLAIM-795, CLAIM-817, CLAIM-830, CLAIM-850, CLAIM-840, CLAIM-829, CLAIM-845, CLAIM-820, CLAIM-1366, CLAIM-943, TERM-153, TERM-154, CASE-240, CASE-417, CLAIM-1176, CLAIM-1164, CLAIM-1166, CLAIM-1207, CLAIM-1124, CLAIM-1116, CLAIM-1050, CLAIM-1118, CLAIM-1519, CLAIM-1482, CLAIM-698, CLAIM-1112 — Proposed; the entries the summary reports, cited where it reports them, and the members its Membership section names -->
+<!-- pattern-ok-file: retired-citations CLAIM-944, CLAIM-1127, CLAIM-1143, CLAIM-037, CLAIM-623, CASE-327, CLAIM-893, CLAIM-803, CLAIM-841, CLAIM-795, CLAIM-817, CLAIM-830, CLAIM-850, CLAIM-840, CLAIM-829, CLAIM-845, CLAIM-820, CLAIM-1366, CLAIM-943, TERM-153, TERM-154, CASE-240, CASE-417, CLAIM-1164, CLAIM-1166, CLAIM-1207, CLAIM-1124, CLAIM-1116, CLAIM-1050, CLAIM-1118, CLAIM-1519, CLAIM-1482, CLAIM-698, CLAIM-1112, TERM-194 — Proposed; the entries the summary reports, cited where it reports them or says where its line is weak, and the members its Membership section names -->
 
 # EXEC-015: Formal apparatus
 
@@ -125,11 +135,10 @@ a Noether law ([CLAIM-093](../claims.d/CLAIM-093.md)). The newer results built o
 restatement: in a linear model of an idea restated again and again,
 only exactly copied features keep their start ([CLAIM-779](../claims.d/CLAIM-779.md)). Drift splits
 by how each feature is copied ([CLAIM-773](../claims.d/CLAIM-773.md)), and predicates enforced at
-each restatement bound drift by their intersection ([CLAIM-783](../claims.d/CLAIM-783.md)). These
-three are derived but not yet adopted, and the record's own account of
-how its entries drift leans on them. A stable regime need not be a
+each restatement bound drift by their intersection ([CLAIM-783](../claims.d/CLAIM-783.md)). The record's
+own account of how its entries drift leans on these three. A stable regime need not be a
 viable one ([CLAIM-079](../claims.d/CLAIM-079.md)), and statistics conditioned on survival can
-settle while failure is certain ([CLAIM-612](../claims.d/CLAIM-612.md), offered). Restoring the
+settle while failure is certain ([CLAIM-612](../claims.d/CLAIM-612.md)). Restoring the
 conditions under which a capacity was lost need not restore it
 ([CLAIM-463](../claims.d/CLAIM-463.md)). A transient seed leaves a maintained organization only by
 carrying the state past an unstable threshold ([CLAIM-1310](../claims.d/CLAIM-1310.md)).
@@ -175,7 +184,7 @@ of the probe costs ([CLAIM-592](../claims.d/CLAIM-592.md)). When observing and a
 budget the cheapest readiness buys a prefix of the probes ([CLAIM-572](../claims.d/CLAIM-572.md)).
 Read as a modal logic, "reachable within a budget" validates a logic
 fixed by how the resource composes and whether moves reverse
-([CLAIM-1439](../claims.d/CLAIM-1439.md), derived but not yet adopted). That is the first step
+([CLAIM-1439](../claims.d/CLAIM-1439.md)). That is the first step
 toward [QUESTION-546](../questions.d/QUESTION-546.md).
 
 **Naming a unit, and reading a scaling law.** A structure is worth naming
@@ -210,51 +219,56 @@ direction of fit). A descriptor informs and an imposition performs
 ([TERM-153](../terms.d/TERM-153.md), [TERM-154](../terms.d/TERM-154.md)). This strand comes from type theory, and the
 record's own checks are its chief application.
 
-## Its standing
+## Where it is weak
 
-The line is large (576 members) and mostly held. Of its 350 claims, 190
-are in force: 181 on demonstrated warrant, by proof or exact
-construction, and 9 interpretive. Among the interpretive ones are the
-Blackwell reading ([CLAIM-199](../claims.d/CLAIM-199.md)), optimization gaming its probes
-([CLAIM-266](../claims.d/CLAIM-266.md)), probe independence ([CLAIM-322](../claims.d/CLAIM-322.md)) and the kinds of
-effective-description condition ([CLAIM-401](../claims.d/CLAIM-401.md)). Most were promoted at the
-owner's promotion audits and status reviews from October 2026 on. Many began as statements by
-a language model in exchanges the owner pasted: the Yoneda results
-([CLAIM-574](../claims.d/CLAIM-574.md)) and the root transition result ([CLAIM-571](../claims.d/CLAIM-571.md)) quote it. Others
-are the assistant's proofs, or results carried over from the companion
-record on the mathematics of meaning. Held results here are theorems
-under stated assumptions. What they do not show is in each entry's
-"What it does not say".
-
-Of the 159 Proposed claims, 99 are derived but not yet adopted. They
-have demonstrated warrant and await a status review. Six of them
-already carry five or more entries each, so the record argues from
-them, and they are the first candidates for promotion:
-- the drift results [CLAIM-779](../claims.d/CLAIM-779.md) (nineteen resting), [CLAIM-773](../claims.d/CLAIM-773.md) (fourteen)
-  and [CLAIM-783](../claims.d/CLAIM-783.md) (eight);
-- survivor statistics settling while failure is certain ([CLAIM-612](../claims.d/CLAIM-612.md),
-  seven);
-- a relaxation rate the learning coefficient does not fix ([CLAIM-811](../claims.d/CLAIM-811.md),
-  six);
-- the co-adapting standard ([CLAIM-1087](../claims.d/CLAIM-1087.md), five).
-
-The other promotion candidates are:
-- the terms direction of fit ([TERM-151](../terms.d/TERM-151.md), sixteen resting), hyperribbon
-  ([TERM-135](../terms.d/TERM-135.md), fifteen), dimension of a representation ([TERM-136](../terms.d/TERM-136.md), twelve),
-  sloppy ([TERM-140](../terms.d/TERM-140.md), six), relevant and irrelevant ([TERM-139](../terms.d/TERM-139.md), five), and
-  certificate and witness ([TERM-153](../terms.d/TERM-153.md), [TERM-154](../terms.d/TERM-154.md), five each);
-- three cases, each with nine resting: the branching-process case
-  ([CASE-303](../cases.d/CASE-303.md)), two viable regimes with an absorbing failure ([CASE-231](../cases.d/CASE-231.md)),
-  and the debugger's test with test smoke ([CASE-240](../cases.d/CASE-240.md));
-- two interpretive claims on memes, [CLAIM-1227](../claims.d/CLAIM-1227.md) (eight) and [CLAIM-1285](../claims.d/CLAIM-1285.md)
-  (five), which this summary proposes to take off the line (see
-  "Membership").
-
-Fifty-three Proposed claims are interpretive and seven empirical
-(simulation results). Contextuality as failure of extension ([CLAIM-037](../claims.d/CLAIM-037.md))
-is Proposed because its handling of signalling data is unsettled. The reanalysis of a BERT anaphora study
-([CASE-417](../cases.d/CASE-417.md), [CLAIM-1176](../claims.d/CLAIM-1176.md), [CLAIM-1164](../claims.d/CLAIM-1164.md), [CLAIM-1166](../claims.d/CLAIM-1166.md), [CLAIM-1207](../claims.d/CLAIM-1207.md)) left two
-verdicts standing.
+- **Its rule against certifying by training probes meets a demonstrated
+  objection.** That optimization games the probes that train it
+  (CLAIM-266, sixteen entries resting on it through the chain) is the
+  line's most relied-on interpretive claim, with one documented instance
+  (CASE-041). It is objected to by the demonstrated condition under which
+  training probes do certify, a property they bound by a stated
+  inequality (CLAIM-1127). Narrowing CLAIM-266 to concede it, or the
+  owner's reading of "certify" that answers it, would settle it.
+- **Its rules for reading results as evidence are argued, not proved.**
+  Probe agreement counts only if the probes were chosen independently
+  (CLAIM-322, seven), Blackwell's order as the ceiling on what a receiver
+  can use (CLAIM-199) and the kinds of effective-description condition
+  (CLAIM-401) are interpretive bridges between the theorems and their
+  use. A test of receivers on garbled renderings, in a sample fixed in
+  advance as CLAIM-199's defeater sets out, would strengthen the second.
+- **Part of its interpretive weight is in members it proposes to drop.**
+  Memes as characteristic values of perspectives (CLAIM-1227,
+  interpretive, eleven) and memetic fidelity as preserved relations
+  (CLAIM-1285, eight) borrow formal words while their truth turns on
+  another line's subject. The owner's ruling on the drops in
+  "Membership" would settle where that weight belongs.
+- **Contextuality as failure of extension stands under objection, with a
+  lead carried out and not ruled on.** The reading (CLAIM-037,
+  interpretive) is objected to by the reading that the sheaf test's
+  figure is the defensible one for signalling data (CLAIM-1207), and the
+  run of LEAD-191 on the BERT anaphora data (CASE-417) left three
+  alternative verdicts (CLAIM-1164, CLAIM-1166, CLAIM-1207). The owner's
+  choice among them would settle it.
+- **Its empirical results come from one simulation the record ran.** That
+  only randomized exposure separates the roles of classes (CLAIM-954) and
+  that fit and stability favour clusters exposure made (CLAIM-955) are
+  grounded on one engagement laboratory, four seeds per arm (CASE-367).
+  The bulk-and-tail conjecture (CLAIM-840, empirical) has two readings,
+  one holding (CLAIM-829) and one failing (CLAIM-845). Reruns at the
+  changed scales CLAIM-954's defeater names, and the Ising computation
+  of LEAD-208, would widen it.
+- **It leans on entries the record does not yet hold.** The debugger's
+  test (CASE-240, nine resting on it), evaluative capability (TERM-194,
+  six), and certificate and witness (TERM-153, TERM-154, five each) are
+  load-bearing, and the whole scaling strand (CLAIM-803, CLAIM-841,
+  CLAIM-795, CLAIM-817, CLAIM-830, CLAIM-850) and the answer offered to
+  QUESTION-252 (CLAIM-893) are not yet held either. A status review
+  would settle whether the record holds them.
+- **The theme's own questions are open.** When probe-restricted profiles
+  agree with bisimulation (QUESTION-384) and how the cost of recovering a
+  distinction is defined (QUESTION-110) are what the line's relativity of
+  comparison to declared tests turns on. The proofs LEAD-192 and LEAD-142
+  name would advance it.
 
 ## What is open
 
@@ -278,7 +292,7 @@ verdicts standing.
   ([QUESTION-505](../questions.d/QUESTION-505.md)); why some systems are scale-free without tuning
   ([QUESTION-508](../questions.d/QUESTION-508.md)); whether a system's several effective dimensions agree
   ([QUESTION-517](../questions.d/QUESTION-517.md)); whether nearness to a transition gives distinctive
-  computation ([QUESTION-507](../questions.d/QUESTION-507.md), an answer offered).
+  computation ([QUESTION-507](../questions.d/QUESTION-507.md), answered).
 - **The bulk-and-tail conjecture** ([CLAIM-840](../claims.d/CLAIM-840.md)): which of its two
   readings, [CLAIM-829](../claims.d/CLAIM-829.md) or [CLAIM-845](../claims.d/CLAIM-845.md), the record keeps waits on the owner.
 - **Memory and dissipation** ([QUESTION-494](../questions.d/QUESTION-494.md)): with feedback, the cheapest
@@ -291,16 +305,13 @@ verdicts standing.
 
 ## What would move it next
 
-- **A status review** of the derived-but-not-adopted claims, starting
-  with the load-bearing [CLAIM-783](../claims.d/CLAIM-783.md) and [CLAIM-773](../claims.d/CLAIM-773.md) and the terms listed
-  above.
+- **The status review and the rulings** "Where it is weak" names.
 - **Experiments the leads specify.** Compute the effective dimensions of
   the two-dimensional Ising model at and away from criticality
   ([LEAD-208](../leads.d/LEAD-208.md)). Write a protocol that reads a power law's mechanism from
   its cutoff and scaling ([LEAD-209](../leads.d/LEAD-209.md)), and track the cutoff as an early
-  warning ([LEAD-211](../leads.d/LEAD-211.md)). Probe individuation at rising budgets ([LEAD-135](../leads.d/LEAD-135.md)).
-  Construct, in a linear VAR, a case for each closure condition that
-  meets the other four and fails it ([LEAD-173](../leads.d/LEAD-173.md)).
+  warning ([LEAD-211](../leads.d/LEAD-211.md)). Probing individuation at rising budgets ([LEAD-135](../leads.d/LEAD-135.md))
+  and the closure-condition cases in a linear VAR ([LEAD-173](../leads.d/LEAD-173.md)) are done.
 - **Reading.** Signalling-allowing contextuality against
   Contextuality-by-Default 2.0 on one data set ([LEAD-191](../leads.d/LEAD-191.md)). The type
   theory behind direction of fit ([LEAD-215](../leads.d/LEAD-215.md), [LEAD-245](../leads.d/LEAD-245.md)). Metastability, for
@@ -327,7 +338,7 @@ judged by the line's blurb and its questions. A demonstrated result
 about one line's model is such a result, and stays.
 
 **Applied.** The line additions and links the summary proposed were
-applied in dmarx/nucleation#920, not yet merged:
+applied in dmarx/nucleation#920, since merged:
 - gamed-evaluators on [CLAIM-1087](../claims.d/CLAIM-1087.md) and [CLAIM-1050](../claims.d/CLAIM-1050.md), the co-adapting
   standard;
 - seven `complements` links: [CLAIM-1118](../claims.d/CLAIM-1118.md) to [CLAIM-1186](../claims.d/CLAIM-1186.md), [CLAIM-378](../claims.d/CLAIM-378.md) to

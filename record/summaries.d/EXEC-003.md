@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmppi4hm
 title: 'Authenticity'
-version: 2
+version: 3
 date: '2026-11-30'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: CLAIM-742 is no longer said to
+    be Proposed, and reopening is no longer said to decide the
+    non-domination claim, which is held.
 tags:
 - self-governance
 - agency
@@ -27,7 +35,7 @@ bears_on:
 - QUESTION-071
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-016, CLAIM-096, CLAIM-104, TERM-006, TERM-012, QUESTION-007, QUESTION-011, QUESTION-057, QUESTION-068 — Deferred; the line set aside on 2026-10-05, cited with its standing -->
-<!-- pattern-ok-file: retired-citations ARG-030 — Proposed; the claims and the argument the summary reports, cited where it reports them -->
+<!-- pattern-ok-file: retired-citations ARG-030 — Proposed; the argument the summary reports, cited where it reports it -->
 <!-- pattern-ok-file: retired-citations TERM-122, TERM-127, THEORY-029, THEORY-040, THEORY-054, THEORY-074 — Proposed; the terms and readings the summary names beside the line's entries -->
 
 # EXEC-003: Authenticity
@@ -117,40 +125,50 @@ for its middle condition, and an objection that says how, and how not, that
 content could be checked. None of it answers the manipulation objection
 that set the line aside.
 
-## Its standing
+## Where it is weak
 
-The line was set aside by an audit carried out in an exploratory dialogue
-with a language model on 2026-10-04 and 05, with the owner's agreement. Its
-founding entries were proposed in that dialogue, the ownership claim by
-the assistant at the owner's request. All seven entries from that time,
-and two questions filed on 2026-10-12, are Deferred:
-- the claims ([CLAIM-016](../claims.d/CLAIM-016.md), [CLAIM-104](../claims.d/CLAIM-104.md), [CLAIM-096](../claims.d/CLAIM-096.md)): "filed because the question
-  is real; no position taken on the answer";
-- the terms ([TERM-006](../terms.d/TERM-006.md), [TERM-012](../terms.d/TERM-012.md)): "not in force and not being worked on;
-  the question is real and the answer is waiting on something";
-- the questions ([QUESTION-011](../questions.d/QUESTION-011.md), [QUESTION-007](../questions.d/QUESTION-007.md), [QUESTION-057](../questions.d/QUESTION-057.md), [QUESTION-068](../questions.d/QUESTION-068.md)): set
-  aside, "real, and left for future work".
-
-What the line gained later came from a second dialogue with a language
-model, of 2026-10-17, and was filed without reopening the line. The
-owner's non-domination claim ([CLAIM-362](../claims.d/CLAIM-362.md)), the assistant's objection
-([CLAIM-364](../claims.d/CLAIM-364.md)) and the argument it undercuts ([ARG-030](../arguments.d/ARG-030.md)) are Proposed: "stated
-and plausible, not yet held". Every claim on the line is interpretive. The two
-cases are the only entries in force (Active). The line's account
-([SYNTHESIS-023](../syntheses.d/SYNTHESIS-023.md)) is Proposed: "drafted and offered; its mapping not yet
-reviewed".
-
-The line is not held for one reason, and it is the owner's to remove.
-Whether it reopens is the owner's call, as the non-domination claim, the
-objection and the argument each say. A status review has already drafted
-a narrower objection, saying that the two kinds of process "can
-coordinate" alike and "need not part except" under intervention or in
-history. It is held back because promoting it would decide the argument on
-a line that is set aside.
-
-No Proposed entry on the line is load-bearing: none has five or more
-entries resting on it, so the line has no candidates for promotion on that
-ground.
+- **Its answer to whose a will is stands set aside on an unanswered
+  objection.** The ownership claim (CLAIM-016) is interpretive and was set
+  aside because a skilled manipulator could engineer every one of its
+  conditions; no historical condition is yet shown to escape that
+  objection (THEORY-040), and its general form is open (QUESTION-071). An
+  answer to manipulation, a condition of integration or answerability a
+  manipulator cannot install, would strengthen it. No entry yet asks
+  whether the condition the delegation case relies on, who authorized the
+  arrangement, is open to the same objection.
+- **The candidate content for "integrated" has no mark the objection
+  leaves standing.** Non-domination as a constituent of authenticity
+  (CLAIM-362) is the owner's, interpretive, and nothing rests on it. The
+  objection the record holds (CLAIM-364) says supervisory cost cannot
+  certify it, and leaves only intervention, dissent or history to tell
+  the silenced from the negotiating; integration has no measure apart
+  from avowal, and the one reading toward one is a single study
+  (THEORY-074). A measure of integration that does not rely on
+  self-report, predicts what avowal does not and survives a
+  multitrait-multimethod design (QUESTION-057), and the study that brings
+  differently governed organizations to matched performance (LEAD-332),
+  would strengthen it.
+- **The argument from cost is undercut and not ruled on.** Reading low
+  supervisory cost as non-domination (ARG-030) rests on an interpretive
+  claim of the owner's (CLAIM-358) and is undercut by CLAIM-364. A
+  narrower wording of the objection, that the two kinds of process "can
+  coordinate" alike and "need not part except" under intervention or in
+  history, is drafted and held back, since promoting it would decide the
+  argument on a line that is set aside. The owner's decision on
+  reopening would let a review take it up.
+- **Its two cases are fictional.** The quiet alarms (CASE-129) and the
+  password given to a friend (CASE-128) are thought experiments from one
+  dialogue. Documented cases on each side, quiet that hid domination and
+  consented override that was not domination, would strengthen what they
+  fix.
+- **What ownership would ground leans on entries mapped elsewhere.** That
+  blame and accountability are not the same (CLAIM-742) is interpretive,
+  from an exchange on another subject, and uses the remedial sense of
+  responsibility (TERM-127), whose list of senses has readings that
+  question it and none answered. Concordance, set aside as
+  underspecified, has a rival definition relative to declared parties and
+  horizons (TERM-122) that waits on the owner. Settling TERM-127's senses,
+  and the owner's call on TERM-122, would strengthen these.
 
 ## What is open
 
@@ -172,7 +190,7 @@ ground.
   leaves the wrong, the claims of those harmed and the need for correction
   where they were ([CLAIM-742](../claims.d/CLAIM-742.md)). In the remedial sense of responsibility it
   uses ([TERM-127](../terms.d/TERM-127.md)) it answers that accountability does not wait on competence.
-  It is Proposed, came from a dialogue with a language model on another
+  It came from a dialogue with a language model on another
   subject, and is mapped by that exchange's account, not by this line's.
 - **What grounds norms between agents at one level** ([QUESTION-007](../questions.d/QUESTION-007.md)), and
   what the downward ground would require. The account finds that no entry
@@ -188,24 +206,11 @@ ground.
 ## What would move it next
 
 - **The owner's decision on reopening.** It would let a status review take
-  up the drafted narrowing of the objection, and decide the non-domination
-  claim and the argument from cost with it.
-- **An answer to manipulation.** The ownership claim is given up by a
-  manipulation case that meets every condition of integration and
-  answerability while the will is plainly not the agent's own. The account
-  notes that no entry yet asks a sharper version: whether the condition the
-  delegation case relies on, who authorized the arrangement, is open to
-  the same objection.
-- **A measure.** The integration question names what would answer it: a
-  measure of integration that does not rely on self-report, predicts
-  something avowal does not, and survives a multitrait-multimethod design.
-- **A study.** A lead on other lines would bring organizations governed
-  by recurrent arbitration, negotiated accommodation, affective
-  suppression and protected reflexive coordination to matched
-  performance, and compare them by cost per constituent, the inquiry they
-  can still do, and recovery after perturbation ([LEAD-332](../leads.d/LEAD-332.md)). It would separate the
-  silenced from the negotiating, which is the objection's test. It is at
-  the stage of an idea.
+  up the drafted narrowing of the objection, and decide the argument from
+  cost with it.
+- **An answer to manipulation, a measure of integration and a study**
+  separating the silenced from the negotiating ([LEAD-332](../leads.d/LEAD-332.md), a lead on other
+  lines, at the stage of an idea), as "Where it is weak" names them.
 
 ## Where to read more
 
