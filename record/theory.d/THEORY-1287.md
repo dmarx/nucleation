@@ -125,14 +125,3 @@ for identifying constituents, given that it is clear what the boundaries
 of the relevant mechanism are" (p. 7 n. 2). That is their report of
 Craver, not Craver's text, so the reading stays checked only at one
 remove. No relation is written: both are readings. The wording is the reader's (Claude, in this session).
-
-## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
-
-A parallel. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-2452](../notes.d/NOTE-2452.md)) defines a boundary by its
-components, "under the reasonable assumption that a mechanism or system's
-boundaries fall in such a way as to include all its components"
-("Original formulation of mutual manipulability"), and makes parthood a
-separate condition (fn 1). Its recast experiments therefore leave the same
-gap: they show causal relevance, and what is a part is given, not found.
-Its report of Craver, Glennan and Povich ([LIT-1931](../literature.d/LIT-1931.md)), which this entry
-names as unreached, is secondhand.

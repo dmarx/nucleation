@@ -46,6 +46,7 @@ summary: >-
   explication form's critical questions ([ADR-107](../decisions.d/ADR-107.md)). Active since the full reading
   confirmed it.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-433, THEORY-600 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2017: Explications are judged satisfactory, not true
 
@@ -68,3 +69,9 @@ practice a tiebreaker).
 Stated as requirements, with the zoologists' replacement of Fish by
 Piscis as the worked example of a departure from similarity justified by
 fruitfulness. It is a methodological proposal, not a finding.
+
+## Parallels
+
+- THEORY-259: Carnap states the problem a universal prior answers. What holds for every admissible measure leaves every value open (§59), there is "an overabundance" of functions (§47), and he chooses among them by adequacy and consequences (§110A), not by a universal measure. Background.
+- THEORY-433: Background: the replacement of an inexact question by an exact one is what Carnap calls explication (§2), judged more or less satisfactory rather than right. Carnap does not cite Turing.
+- THEORY-600: background. Defining health is explication in Carnap's sense, and his requirements (clarity of the explicandum, similarity, exactness, fruitfulness, simplicity) are a ready set of criteria for this account's comparison; Carnap does not discuss health.

@@ -3,6 +3,14 @@ number: 126
 status: Active
 formerly:
 - CLAIM-tmpkx2sz
+status_note: >-
+  On 2026-10-29: promoted by the eleventh status review (ADR-057) on the
+  owner's assent: CLAIM-050, which the note of 2026-10-19 said this claim
+  waited on, has been Active since 2026-10-28, and CLAIM-268 and every
+  ground are Active. CLAIM-230 no longer objects, citing this
+  claim's certificate as a parallel and holding that for stitching the
+  label comes with the data set; nothing in the record meets the defeat
+  condition, whose formal failures CLAIM-268 holds.
 title: 'Only reconstruction stitching tests sufficiency'
 statement: >-
   Model stitching tests whether a transport preserves decision-relevant
@@ -148,14 +156,3 @@ garbling never helps a decision-maker free to choose any rule. Both hold
 on any outcome spaces, with the proof written out there. [THEORY-156](../theory.d/THEORY-156.md)'s
 general converse, which stays Proposed, is not used. Quotations of
 [THEORY-156](../theory.d/THEORY-156.md) above are of the definitions it states.
-
-## Note of 2026-10-29: promoted
-
-The eleventh status review ([ADR-057](../decisions.d/ADR-057.md)) promoted this claim on the owner's
-assent. The note of 2026-10-19 said it stays Proposed while [CLAIM-050](CLAIM-050.md) is,
-and [CLAIM-050](CLAIM-050.md) has been Active since 2026-10-28; [CLAIM-268](CLAIM-268.md), its other
-premise, is Active, and so is every ground. [CLAIM-230](CLAIM-230.md) no longer objects to
-it: that claim cites this one's certificate, for decisions about the label
-used to define the experiment, as a parallel, and says that for stitching
-the label comes with the data set. Nothing in the record meets the defeat
-condition, whose formal failures [CLAIM-268](CLAIM-268.md) holds.

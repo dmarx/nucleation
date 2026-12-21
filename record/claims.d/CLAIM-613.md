@@ -144,9 +144,6 @@ The paper's "entrepreneurial exit" (Gofen), forking a community or codebase, is 
 construction of a new organization; with Eghbal's caution that "Forking is a technical right. Socially,
 it’s much harder to execute". Relation: bears_on.
 
-## Note of 2026-11-19: Hessel, Tan and Lee, read
-A parallel ([NOTE-2164](../notes.d/NOTE-2164.md)): Hessel, Tan and Lee's "better" and schism pairs are fork-like ("Politic was created because some users" disliked the rules of politics), yet users who try a "true" community become more active in the original, so such a fork is not exit there. Nothing on efficacy.
-
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §3
 
 A14 §3, "Repair as an alternative to exit" (exchange l.4163-4179), after Hirschman ([LIT-748](../literature.d/LIT-748.md)): "The right to repair permits a different response: **Retain the artifact while changing the terms of dependence upon its original producer.** This suggests an additional category alongside Hirschman's exit and voice: transformative intervention within an existing relationship." A does not cite this claim, the record's nearest: a fork as exit by constructing a new organization. The assistant's (Claude, in this session) qualification: repair is exit at a finer grain, exit from the maintenance supplier while the good is kept, as a fork is exit from a governance while the codebase is kept; neither needs a third category beside exit and voice, if exit can be partial. Whether partial exit is a kind of exit or a different response is left open; nothing is filed for it. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

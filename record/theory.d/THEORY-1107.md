@@ -1,6 +1,11 @@
 ---
 number: 1107
 status: Active
+status_note: >-
+  On 2026-10-30: promoted by the twenty-second status review under ADR-065,
+  as a report of the scenario Sørensen and colleagues propose, read in full
+  in NOTE-1241. Whether endosymbionts become organelles by these steps is
+  THEORY-1211's question, which keeps this entry's old promote_when.
 formerly:
 - THEORY-tmpkvjih
 title: 'Organelles arise stepwise via protein import'
@@ -149,10 +154,6 @@ symbiont, or replaced functions with no effector stage anywhere.
   is the formal counterpart of R as a precondition.
 - **[CASE-167](../cases.d/CASE-167.md).** The nitroplast's host can lose UCYN-A when given nitrogen,
   so the host's dependence stays conditional even at the hundreds stage.
-
-## Note of 2026-10-30: promoted, and the wider thesis filed beside it
-
-The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports the scenario Sørensen and colleagues propose, and [NOTE-1241](../notes.d/NOTE-1241.md) read the paper in full. Whether endosymbionts become organelles by these steps is [THEORY-1211](THEORY-1211.md)'s question, Proposed, which keeps this entry's old promote_when.
 
 ## Note of 2026-11-12: Nakhal et al. (2026), read
 

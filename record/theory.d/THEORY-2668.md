@@ -93,3 +93,7 @@ counterexample against a collector that observes one node at a time.
 Anything about cost or practice ("no practical significance is claimed");
 anything about a mutator that can revive garbage, which its proof
 excludes.
+
+## Parallels
+
+- LEAD-289: background. Collecting while the graph changes does not arise for a prototype that traces a fixed tree; it would once a worklist is acted on while filing continues (LEAD-315).

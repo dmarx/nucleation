@@ -33,7 +33,6 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2309, CLAIM-487 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
-<!-- pattern-ok-file: retired-citations THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 <!-- pattern-ok-file: retired-citations CLAIM-942, SYNTHESIS-114 — Proposed; the term filed with this, and the entries it is stated against -->
 
 # TERM-152: specification
@@ -73,19 +72,6 @@ specification of requirements of the second ([CLAIM-942](../claims.d/CLAIM-942.m
   specifications are themselves realized and maintained by something; that
   maintaining apparatus ([TERM-089](TERM-089.md)) is not the specification.
 
-## Note of 2026-11-22: Freeman and Pfenning, read
-<!-- pattern-ok-file: retired-citations THEORY-2259 — Proposed; filed for LEAD-215 -->
-
-A parallel, from Freeman and Pfenning's refinement types ([THEORY-2259](../theory.d/THEORY-2259.md);
-[NOTE-2350](../notes.d/NOTE-2350.md)). An ML type with its declared refinements is a specification in
-this term's sense, layered: the ML type admits a set of values, each
-refinement a subset, and a term's principal refinement is the narrowest
-the declarations can say of it. The declarations are stored
-specification: written once, they constrain every later program, and
-their finiteness is what keeps checking decidable ("Finiteness is
-important, since it is necessary for the decidability of refinement type
-inference", p. 2). No change.
-
 ## Note of 2026-11-22: Kleene, read through van Oosten
 
 An analogy and a word collision, no edge. Kleene's "realizer" (as van
@@ -99,27 +85,6 @@ The record uses "realizer" in a third, functionalist sense as well (a
 system that realizes a function, as in [CLAIM-487](../claims.d/CLAIM-487.md)), and has a
 `realizability` line on resource-bounded realization. A reader meeting
 "realization" here should take this term's sense. No status changes.
-
-## Note of 2026-11-22: Dunfield and Krishnaswami, read
-
-Two parallels from their survey of bidirectional typing ([THEORY-2310](../theory.d/THEORY-2310.md), read
-in [NOTE-2421](../notes.d/NOTE-2421.md)); analogies, no relation written. Polikarpova's strengthening
-checks a variable against a required type and returns the refinement
-{b | ν = x}, a type written from the variable itself and stronger than the
-requirement (§6.4): a **description** in this term's sense, read off one
-realization, that passes every test it implies. And subsumption tests a
-synthesized type against a required one as implication, "A <: B becomes
-A ⊃ B" (§4.6): one specification tested against another by containment,
-not by a realization.
-
-## Note of 2026-11-22: Kolmogorov, read
-<!-- pattern-ok-block: retired-citations THEORY-2308, ARG-245 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
-
-Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)): a parallel, no edge. A problem
-with many solutions is a partial specification of them, and a problem
-whose supposition is impossible, "inhaltslos" (p. 59), is one no
-realization passes; Kolmogorov counts the proof of that as its solution.
-How far a question is such a problem is weighed in [ARG-245](../arguments.d/ARG-245.md). Unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
 <!-- pattern-ok-file: retired-citations THEORY-2307, CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->

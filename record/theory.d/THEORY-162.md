@@ -68,7 +68,6 @@ corroborates:
 - CLAIM-061
 - CLAIM-363
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2310, CLAIM-949 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 
 # THEORY-162: Context change is part of meaning
 
@@ -131,12 +130,3 @@ falls short.
 - **Not a measurement.** No source gives an observable or an experiment
   that separates the effects. The evidence is intuitive judgement and
   formal construction.
-
-## Note of 2026-11-22: Dunfield and Krishnaswami, read
-
-A parallel, no relation written, and nothing toward promote_when. The
-checking judgment of bidirectional typing ([THEORY-2310](THEORY-2310.md), read in [NOTE-2421](../notes.d/NOTE-2421.md)) is a
-test in Veltman's sense: it passes or fails against the term it meets and
-changes nothing (§1, §9.1). Where the record joins Krifka's performative
-update to typing ([CLAIM-949](../claims.d/CLAIM-949.md)), the survey supplies no index-changing
-counterpart; the nearest is the programmer's annotation (§3.2).

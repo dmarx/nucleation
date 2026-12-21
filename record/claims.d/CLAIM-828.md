@@ -66,7 +66,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- pattern-ok-file: retired-citations THEORY-2191, THEORY-2193, ARG-191 — Proposed or Rejected; the readings of Lee et al. and of Yang filed 2026-11-22, and the argument that takes Lee et al. out of the grounds -->
+<!-- pattern-ok-file: retired-citations THEORY-2191, ARG-191 — Proposed or Rejected; the readings of Lee et al. and of Yang filed 2026-11-22, and the argument that takes Lee et al. out of the grounds -->
 
 # CLAIM-828: Gated features follow a partial order
 
@@ -172,11 +172,3 @@ model that order is by strength. The influence paragraph above is
 revised accordingly, and [LIT-3001](../literature.d/LIT-3001.md) leaves the grounds ([ARG-191](../arguments.d/ARG-191.md),
 Rejected). The claim's gating, partial order and three times stand on
 its own derivation; the order by dependency awaits [LEAD-207](../leads.d/LEAD-207.md).
-
-## Note of 2026-11-22: Yang, read
-
-A parallel. Yang's probe ([THEORY-2193](../theory.d/THEORY-2193.md), [NOTE-2280](../notes.d/NOTE-2280.md)) has a
-secondary threshold βc⁽²⁾ = 1/λmax(Σwithin) inside each supercluster, so
-a child split comes only after its parent's: a gating of the same kind,
-on a detached probe, ordered by covariance. The paper leaves
-"verification at the secondary scale" to future work. No edge.

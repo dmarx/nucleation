@@ -1,6 +1,12 @@
 ---
 number: 84
 status: Done
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, in the closing of the
+  leads whose own "What would count" the triage of that date found met by
+  derivation, construction or reading. Evidence: CLAIM-925 (demonstrated)
+  and CASE-349, for the VAR(1) class. What remains, the owner's ruling on
+  levels, the Hankel-rank proof and wider classes, would be a new lead.
 formerly:
 - LEAD-tmpein2j
 title: 'Find conditions under which a reduced process has a finite-dimensional Markovian augmentation beyond the scalar linear Gaussian case'
@@ -77,7 +83,3 @@ What remains:
 - **A proof that k_min equals the Mori–Zwanzig Hankel rank,** which
   [NOTE-989](../notes.d/NOTE-989.md) states and the study found on 16 models.
 - **Beyond the class:** observation noise, VAR(p), and nonlinear classes.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-925](../claims.d/CLAIM-925.md) (demonstrated), [CASE-349](../cases.d/CASE-349.md), VAR(1). What remains: Owner ruling on levels; Hankel-rank proof; wider classes. Further work on it would be a new lead.

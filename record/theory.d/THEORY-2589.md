@@ -62,6 +62,7 @@ summary: >-
   after the fact, and synaesthesia is unexplained (p. 160).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-507, THEORY-095, THEORY-512 — Proposed; accounts set beside this one in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-2115 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2589: Which modality or quality an experience has follows the sensorimotor pattern its neural activity takes part in, not the cortical area active
 
@@ -130,3 +131,9 @@ proposed tests (n. 28) could each go against them; none is reported run.
   experience differs.
 - Hurley (1998, [LIT-3739](../literature.d/LIT-3739.md)), ch. 9, is the earlier statement the paper
   draws on.
+
+## Parallels
+
+- TERM-072: a cortical area's qualitative expression depends on its place in "higher-order ... relations between mappings" (p. 146), a parallel to sense 1's mutual conditioning, but about which character an experience has, not about a perspective. The paper uses "perspective" only as a visual effect (p. 144). A parallel, no relation.
+- THEORY-2115: Role against realizer for which character an experience has: tactile vision substitution gives visual-like experience from somatosensory cortex (p. 145), and Braille readers' visual cortex gives tactile experience (p. 139), so the cortical realizer does not fix the modality. The role is sensorimotor, not computational, supervenience on neural properties is kept (p. 161), and nothing is said of AI or simple animals.
+- QUESTION-607: a parallel on the production horn, for qualities. The rerouting that changes an experience's character "may well also induce changes in neural properties at a given locus" (p. 161), so present traces carry the history; the goggle wearer with no aftereffect (n. 22, p. 163) holds two learned patterns at once.

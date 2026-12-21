@@ -161,6 +161,3 @@ per-example terms. The hidden state carries across delimiters, so the
 likelihood is a sum over delimiter states, not a product. Bounding it by
 the per-example factors and the c₁–c₄ ratios is [LIT-797](../literature.d/LIT-797.md)'s Appendix B,
 which [NOTE-633](../notes.d/NOTE-633.md) did not follow. That step is the promote_when.
-
-## Note of 2026-11-19: Brown and colleagues, read
-A parallel ([NOTE-2160](../notes.d/NOTE-2160.md)): a theory of the recognition end of Brown and colleagues' spectrum, with GPT-3's few-shot behaviour the phenomenon explained.

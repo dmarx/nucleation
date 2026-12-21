@@ -43,6 +43,7 @@ summary: >-
   made by noise and cubic terms on a shared unstable subspace, not by
   small initial advantages compounding. Proposed until reproduced.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-802, THEORY-1370, THEORY-2086, THEORY-782 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2193: Features split by pitchfork long before seen
 
@@ -79,3 +80,20 @@ Emergence", arXiv 2605.24057, [LIT-2961](../literature.d/LIT-2961.md), read in [
 - That early advantages compound. The direction each atom takes is chosen
   by "initialization noise and the cubic terms" and persists for a finite
   window (Prop. 2).
+
+## Parallels
+
+- LIT-858: background. Another dynamical account of grokking, by a probe's bifurcation on the encoder's features rather than an effective theory of the representation.
+- THEORY-2086: background. Another account of grokking in modular arithmetic, timed by a probe's crossing and a weight-decay-driven escape, with no transfer or pre-training.
+- CASE-302: merged prototypes are where the anti-symmetric directions go soft at βc, a merge of mechanisms of a kind. The paper computes no local coefficient, so the case's 3/4 at its merge stratum has no counterpart. Background (no page in the note).
+- LIT-2037: the paper cites the review for the Kramers form of escape time and fits that form against a power law in weight decay. The Kramers fit loses (ΔAIC = +19.3), and the escape is read as drift-dominated rather than activated (App. C). Background.
+- THEORY-1370: the paper rejects an Eyring–Kramers form for grokking's escape on six points (App. C) and reads the escape as drift-dominated, a tilt added by hand, so it never enters the small-noise regime that reading is about. Background.
+- QUESTION-511: a contrast: the direction that becomes unstable is the largest covariance direction, at β = 1/λmax(Cov z), not a weak one becoming informative (no page in the note).
+- LIT-618: background: this work's NC1 is the order parameter in which the bifurcation arcs and grokking plateaus are read, against the probe's coordinate log(β/βc) (no page in the note).
+- CASE-112: To make its pitchfork escape at all, Yang adds to the normal form a tilt −γU′(ε) "from the encoder's upstream loss component that favors the memorization basin" (App. C), the case's h, and finds escape times that grow without bound as the tilt's weight decay goes to zero.
+- CLAIM-828: Yang's probe has a secondary threshold βc⁽²⁾ = 1/λmax(Σwithin) inside each supercluster, so a child split comes only after its parent's: a gating of the same kind, on a detached probe, ordered by covariance. "Verification at the secondary scale" is left to future work.
+- LIT-345: Background: Yang (§4) uses this work's modular-addition grokking setup and its mechanistic reading of the solution, and adds only a probe coordinate: a crossing near step 40 in all runs, then an escape whose time falls with weight decay.
+- CLAIM-408: a parallel in another domain. The probe obeys the same pitchfork normal form, ε̇ = (β − βc)ε − αε³ plus noise, the symmetric state losing stability as β crosses βc.
+- LIT-864: background. Yang cites the work's saddle-to-saddle plateaus as "reminiscent" of the lag between the probe's crossing and the visible split; no link is derived.
+- CLAIM-802: a contrast: the transition is a dynamical instability of a detached probe's loss at a saddle, nothing like training carrying out a blow-up.
+- THEORY-782: background: modular-addition grokking read as a probe's crossing near step 40, a plateau, and an escape driven by weight decay (τ ∝ WD^−1.23, six points); nothing of a critical training fraction.

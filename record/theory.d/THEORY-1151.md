@@ -1,6 +1,10 @@
 ---
 number: 1151
 status: Active
+status_note: >-
+  On 2026-10-30: Promoted as a report of what the paper measured
+  (ADR-065). Whether its robustness holds on real errors in pairs and
+  kinds its training did not synthesise is QUESTION-345.
 formerly:
 - THEORY-tmpt1otv
 title: 'Hallucination-trained metric flags critical errors'
@@ -95,9 +99,3 @@ earlier COMET metrics (p. 988); xCOMET could have kept them.
   predicted spans, severities differ only about 35% of the time (p. 987).
 - **Anything about omissions** or partial hallucinations beyond the
   benchmark's aggregate.
-
-## Note of 2026-10-30: promoted
-
-Promoted as a report of what the paper measured ([ADR-065](../decisions.d/ADR-065.md)). Whether its
-robustness holds on real errors in pairs and kinds its training did not
-synthesise is [QUESTION-345](../questions.d/QUESTION-345.md).

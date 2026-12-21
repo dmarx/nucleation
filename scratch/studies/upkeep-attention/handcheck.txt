@@ -1,0 +1,13 @@
+labelled 154
+agreement 89 / 154
+access-attempt           hand={'reading-bearing': 7, 'reading-no-relation': 2, 'status-lifecycle': 1, 'access': 3, 'lead-run': 1} upkeep={'no': 8, 'yes': 6} elsewhere={'unsure': 6, 'yes': 3, 'no': 5}
+derivation-or-test       hand={'development': 10, 'exchange-relay': 2, 'access': 1, 'lead-run': 1} upkeep={'no': 12, 'yes': 2} elsewhere={'no': 10, 'unsure': 2, 'yes': 2}
+development              hand={'exchange-relay': 3, 'reading-bearing': 2, 'status-lifecycle': 2, 'owner-ruling': 1, 'pointer': 3, 'development': 3} upkeep={'no': 7, 'yes': 7} elsewhere={'no': 4, 'unsure': 7, 'yes': 3}
+exchange:citation-check  hand={'exchange-relay': 14} upkeep={'yes': 9, 'no': 5} elsewhere={'unsure': 8, 'no': 5, 'yes': 1}
+exchange:content         hand={'exchange-relay': 10, 'development': 1, 'owner-ruling': 2, 'lead-run': 1} upkeep={'yes': 7, 'no': 7} elsewhere={'unsure': 6, 'no': 7, 'yes': 1}
+lead-run                 hand={'development': 2, 'lead-run': 11, 'reading-bearing': 1} upkeep={'no': 12, 'yes': 2} elsewhere={'unsure': 7, 'yes': 5, 'no': 2}
+owner                    hand={'owner-ruling': 6, 'exchange-relay': 2, 'development': 5, 'pointer': 1} upkeep={'yes': 7, 'no': 7} elsewhere={'unsure': 9, 'no': 3, 'yes': 2}
+pointer                  hand={'lead-run': 3, 'exchange-relay': 3, 'reading-bearing': 3, 'development': 1, 'status-lifecycle': 1, 'pointer': 3} upkeep={'yes': 7, 'no': 7} elsewhere={'yes': 6, 'unsure': 6, 'no': 2}
+reading:bearing          hand={'reading-bearing': 9, 'development': 2, 'reading-no-relation': 2, 'pointer': 1} upkeep={'no': 11, 'yes': 3} elsewhere={'unsure': 6, 'no': 7, 'yes': 1}
+reading:no-relation      hand={'reading-no-relation': 10, 'reading-bearing': 4} upkeep={'yes': 11, 'no': 3} elsewhere={'no': 3, 'unsure': 6, 'yes': 5}
+status-or-review         hand={'status-lifecycle': 10, 'lead-run': 4} upkeep={'yes': 13, 'no': 1} elsewhere={'unsure': 8, 'no': 6}

@@ -101,18 +101,6 @@ environment also lets an item's desirability rise and fall for reasons
 outside its use history (p. 407), the case this claim's exploration budget
 is for. The note is the assistant's (Claude, in this session).
 
-## Note of 2026-12-13: Bjork and Bjork (1992), read
-
-A parallel to the loop ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md)); no relation.
-Retrieval strengthens what is retrieved and weakens its competitors under
-the same cue: "The information retrieved becomes more retrievable in the
-future, and other information can become less retrievable" (p. 37). Use
-then reinforces access within a cued set. The chapter calls this adaptive
-on the assumption that disuse tracks replacement or a context left behind,
-and has no guard for an item disused because of the loop itself. In the
-theory the loop costs access, not content. The note is the assistant's
-(Claude, in this session).
-
 ## Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read
 
 Qualifies, by analogy ([LIT-4180](../literature.d/LIT-4180.md), [NOTE-2576](../notes.d/NOTE-2576.md)); no relation. Forgetting

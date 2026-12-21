@@ -3,6 +3,11 @@ number: 347
 status: Active
 formerly:
 - CLAIM-tmp55mls
+status_note: >-
+  On 2026-10-29: promoted on CLAIM-368 and TERM-060, both Active, with no
+  objection filed. Watson's comparison, THEORY-232, is cited as
+  corroboration, not as a ground, and CLAIM-449 objects to CLAIM-440's use
+  of the complex, not to this construction.
 title: 'Frustration is ordinal before quantitative'
 statement: >-
   Frustration among an organization's demands is an ordinal fact before it
@@ -293,13 +298,6 @@ partial.
 - **That every revision of a demand is a failure.** Constitutive revision
   may be legitimate transformation (A38). It is simply not relief of the
   original demands.
-
-## Note of 2026-10-29: promoted
-
-Promoted on [CLAIM-368](CLAIM-368.md) and [TERM-060](../terms.d/TERM-060.md), both Active, with no objection filed.
-Watson's comparison ([THEORY-232](../theory.d/THEORY-232.md)) is the measure this claim refines, cited
-as corroboration, not as a ground. [CLAIM-449](CLAIM-449.md) objects to [CLAIM-440](CLAIM-440.md)'s use of
-the complex, not to this construction.
 
 ## Note of 2026-11-04: a horizon example, and the nerve-theorem reading, from "Organizational Nucleation and SLT"
 

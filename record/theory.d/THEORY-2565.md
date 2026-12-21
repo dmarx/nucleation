@@ -50,6 +50,7 @@ summary: >-
   is asserted, not shown. The wording is the reader's (Claude, in this
   session).
 ---
+<!-- pattern-ok-file: retired-citations TERM-066 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2565: Reliance alone cannot sustain cognitive institutions; relational trust is their glue
 
@@ -120,13 +121,8 @@ the extended-mind model; the authors show they do not.
   [THEORY-2572](THEORY-2572.md); the two share the SEM frame and neither depends on the
   other.
 
-## Note of 2026-12-08: Gallagher (2013), read
+## Parallels
 
-[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-2470](../notes.d/NOTE-2470.md) from the author's submitted version, is the
-paper this account's authors cite as the source of the socially extended
-mind. **Background: the trust distinction is absent there.** In 2013
-Gallagher calls Clark's automatic-endorsement criterion "suspect" and says
-institutional processes may be "even more trustworthy or reliable, than
-biological memory" (manuscript p. 3), using the two words together. The
-line between reliability and trust that carries this account is the 2022
-paper's own. No change.
+- QUESTION-259: Background. Socially extended institutions are "built upon (constituted by) social interactions" and organized by task dependency, after Slors (p. 6); the paper says how such an institution is sustained, not how it comes to govern itself.
+- LIT-1721: a parallel. Both set interpersonal, non-substitutable relations against an impersonal model, León's mutual individualization against Gallagher and Petracca's relational trust (Nelson quoted, p. 14); neither cites the other.
+- TERM-066: background. The rating agencies' high ratings came from "organizational imbalances" and "an inadequate evaluation model" (p. 18): misplaced reliance on an evaluator, not evaluation driven by the party evaluated; no sense of capture is said to apply.

@@ -45,7 +45,6 @@ summary: >-
   [CLAIM-797](CLAIM-797.md), [CLAIM-838](CLAIM-838.md), [CLAIM-847](CLAIM-847.md) and [CLAIM-799](CLAIM-799.md).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-847, CLAIM-848 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-822: High-D concentration matters for active matter
 
@@ -82,10 +81,3 @@ The other assistant's development (A30–A35), filed as A's:
   departure from it.
 - Not that concentration is the only consideration, or that it settles
   whether the active-matter model holds ([QUESTION-515](../questions.d/QUESTION-515.md)).
-
-## Note of 2026-11-22: Cai and colleagues, read
-
-Cai, Zhang, Liu and Shi ([LIT-2975](../literature.d/LIT-2975.md), [NOTE-2277](../notes.d/NOTE-2277.md), [THEORY-2188](../theory.d/THEORY-2188.md)): **background.**
-A population energy for contrastive representations on a compact manifold,
-with experiments in two and three dimensions; it does not treat
-concentration of measure in high dimension. No relation.

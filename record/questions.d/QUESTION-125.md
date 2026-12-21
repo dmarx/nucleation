@@ -97,9 +97,6 @@ A12 §5 proposed measuring an order parameter, a defect density or persistence s
 
 The question stays open. No status change.
 
-## Note of 2026-11-19: Poole and colleagues, read
-Background ([NOTE-2099](../notes.d/NOTE-2099.md)): in Poole and colleagues' mean-field maps, χ1 = 1 is a bifurcation of the layer map, where the fixed point at correlation 1 loses stability and one below 1 appears (§3). There is no block or gap in their setting, so it supplies only the bifurcation half.
-
 ## Note of 2026-11-22: not reached by [LEAD-016](../leads.d/LEAD-016.md)'s run
 
 [LEAD-016](../leads.d/LEAD-016.md) lists this question. Its reduced run of [CASE-117](../cases.d/CASE-117.md) ([CASE-341](../cases.d/CASE-341.md)) ran

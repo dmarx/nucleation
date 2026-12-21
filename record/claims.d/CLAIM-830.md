@@ -59,8 +59,8 @@ summary: >-
 bears_on:
 - QUESTION-505
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173, THEORY-2172, TERM-144 — Proposed; the readings of 2026-11-22 and the term filed as the other alternative -->
-<!-- pattern-ok-file: retired-citations THEORY-2180, THEORY-2184, THEORY-2181, THEORY-2178, TERM-145, ARG-182 — Proposed; the readings of 2026-11-22, the term and the argument filed with them -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173, TERM-144 — Proposed; the readings of 2026-11-22 and the term filed as the other alternative -->
+<!-- pattern-ok-file: retired-citations THEORY-2180, THEORY-2184, THEORY-2181, ARG-182 — Proposed; the readings of 2026-11-22, the term and the argument filed with them -->
 <!-- pattern-ok-file: retired-citations CLAIM-795, CLAIM-824, CLAIM-817, CLAIM-806, THEORY-2150, ARG-144 — Proposed or new; claims and the question filed with this one from the same exchange -->
 
 # CLAIM-830: New entry, not proportionality, makes BA's law
@@ -204,15 +204,6 @@ sample sizes a lognormal and a power-law tail are "very closely equal"
 (p. 26), so whether entry is at work cannot be read from a fitted
 cross-section; it has to be read from the dynamics. No edge.
 
-## Note of 2026-11-22: Broido and Clauset, read
-
-**A parallel** ([LIT-2963](../literature.d/LIT-2963.md), [NOTE-2263](../notes.d/NOTE-2263.md), [THEORY-2172](../theory.d/THEORY-2172.md)). Lognormal-like
-degree tails are common (at least as good a fit as the power law for
-88%), and the paper calls for "mechanisms that produce non-scale-free
-structural patterns, e.g., those with degree distributions better fitted
-by a log-normal". It names neither Gibrat nor multiplicative growth. No
-edge. Status unchanged.
-
 ## Note of 2026-11-22: Barabási and Albert, and Barabási's chapter, read
 
 **Support for the premise and the age half; the identification left
@@ -235,14 +226,6 @@ source term is "the continuous introduction of new sites with no incoming
 links", and their joint age and degree solution says "old sites are better
 connected". They never remove entry. No edge.
 
-## Note of 2026-11-22: Merton, read
-
-**Background** ([LIT-3002](../literature.d/LIT-3002.md), [NOTE-2268](../notes.d/NOTE-2268.md), [THEORY-2178](../theory.d/THEORY-2178.md)). The claim uses
-"cumulative advantage" in the formal sense, growth in proportion to size;
-Merton's Matthew effect is credit allotted by rank, with cumulative
-advantage "one institutional version" of it. [TERM-145](../terms.d/TERM-145.md) keeps the
-senses apart. No edge.
-
 ## Note of 2026-11-22: Reed and Hughes, read
 
 Reed and Hughes ([LIT-3007](../literature.d/LIT-3007.md)), as read in this round by another filer,
@@ -254,4 +237,3 @@ mention preferential attachment, Barabási–Albert or logarithmic time, so
 the identification stays this claim's own. [LIT-3007](../literature.d/LIT-3007.md) stays in the grounds
 for Reed's formula; the reading's own THEORY, filed by the other filer,
 may replace it there.
-

@@ -56,7 +56,6 @@ bears_on:
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-795 — Proposed or new; the case and catalogue claim filed with this one from the same exchange -->
 <!-- pattern-ok-file: retired-citations THEORY-2169, ARG-165 — Proposed; Newman's reading and the argument that it does not carry this claim -->
-<!-- pattern-ok-file: retired-citations THEORY-2177 — Proposed; the reading of Reed and Hughes, 2026-11-22 -->
 
 # CLAIM-815: Exponent 3/2 from the hitting-time theorem
 
@@ -125,27 +124,3 @@ cutoff", and both the power and the cutoff.
 
 The line "Newman's review ... is unread" now says what the review has;
 [LIT-2976](../literature.d/LIT-2976.md) leaves `grounds` ([ARG-165](../arguments.d/ARG-165.md)). Version 2.
-
-## Note of 2026-11-22: Newman, read
-
-Newman's review ([LIT-2976](../literature.d/LIT-2976.md), read in [NOTE-2261](../notes.d/NOTE-2261.md); the reading is
-[THEORY-2169](../theory.d/THEORY-2169.md)) **leaves the claim open; a parallel**. §IV.C
-(pp. 15–16) derives the first return of a symmetric ±1 walk to the origin
-by generating functions, f_2n ∝ n^(−3/2): "So the distribution of return
-times follows a power law with exponent α = 3/2." It never mentions a
-branching process, the cycle lemma or Dwass's formula. So it gives one
-half of the coincidence by another route and nothing on the identity,
-which rests on this claim's own derivation and [CASE-303](../cases.d/CASE-303.md).
-[THEORY-2169](../theory.d/THEORY-2169.md) `corroborates` the walk's exponent; it is not a ground.
-Status unchanged.
-
-## Note of 2026-11-22: Reed and Hughes, read
-
-A **contrast**, with no edge. Reed and Hughes ([LIT-3007](../literature.d/LIT-3007.md), read in
-[NOTE-2264](../notes.d/NOTE-2264.md); [THEORY-2177](../theory.d/THEORY-2177.md)) give a second branching route to a power
-law: a supercritical Galton–Watson process (mean offspring μ > 1) killed
-at a geometric generation, with P(X̄ = m) ∼ R(m)m^(−1−κ),
-κ = ln[(1 − p)^(−1)]/ln μ, and log-periodic oscillations in R(m) (pp. 3–4).
-Its exponent is a ratio of log-rates and has nothing to do with the
-critical 3/2 or the hitting-time identity this claim holds. The claim is
-unchanged.

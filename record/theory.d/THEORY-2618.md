@@ -55,6 +55,7 @@ summary: >-
   withdrawal of production is a side effect of a batch reaction depleting,
   not a designed removal, and the final decay of flow is not plotted.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-603, CLAIM-616 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 # THEORY-2618: Gene circuits make an active material's motor supply a programmed internal variable
 
 ## Source
@@ -88,3 +89,9 @@ stopped with synthesis.
   decay or restore the resources. Hysteresis or an outage is untested.
 - **The model is fitted.** Its parameters and mapping functions rest on
   Supplementary material not read here.
+
+## Parallels
+
+- CLAIM-616: A material whose activity a gene circuit governs from within, a parallel to the claim's "a drive fixes where control lies".
+- CLAIM-597: A parallel, not a molecular instance: the active material becomes independent of its founding production, the gene expression that made the motors, but not of what feeds it; flow runs on a supplied energy stock and ends once it is spent, as the claim's decay on withdrawal predicts (no decay curve is plotted), and filaments and energy are never replaced from within. The authors frame it as programmable active matter.
+- CLAIM-603: a parallel, not evidence (the connection is the reader's). The material's energy and filaments are a one-way supply set at assembly, and when spent the activity ends with no turn to another source: the one-way supply the claim contrasts with reciprocity.

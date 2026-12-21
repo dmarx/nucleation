@@ -40,6 +40,7 @@ summary: >-
   it is the owner's call.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- pattern-ok-file: retired-citations THEORY-2305 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2318: Meta-learned questions can build a representation alone
 
@@ -64,6 +65,11 @@ optimal".
   inspected.
 - **A general data-efficiency gain in joint training.** Over all 57 games
   the median is not above IMPALA's.
+
+## Parallels
+
+- CLAIM-754: an agent learns which targets to predict, 128 cumulants and discounts chosen only for their effect on one fixed main task, never pursued and never used to act. What a learner predicts can be learned, but this is not formulation of questions in the claim's inquiry-frontier sense. A parallel only (no page in the note).
+- THEORY-2305: empirical evidence that the choice of auxiliary target decides whether useful shared features form at all, in the multi-task setting the account treats; no account of which features are reused (no page in the note; NOTE-2427).
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 

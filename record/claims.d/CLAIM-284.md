@@ -1,6 +1,10 @@
 ---
 number: 284
 status: Active
+status_note: >-
+  On 2026-10-29: promoted by the thirteenth status review, at the status
+  review's ruling (the owner delegated these rulings): every premise is held
+  and no objection is live.
 formerly:
 - CLAIM-tmpspyay
 title: 'A self governs the conditions of its persistence'
@@ -214,13 +218,6 @@ revise the governing standards, [CLAIM-025](CLAIM-025.md)'s third capacity and t
 "conditions of its own transformation", and not the allocation of authority
 among processes. The two complement each other, and both answer
 [QUESTION-092](../questions.d/QUESTION-092.md).
-
-## Note of 2026-10-29: promoted
-
-The thirteenth status review decided the question the note above left
-to this pass, at the status review's ruling (the owner delegated these
-rulings). Every premise is held, no objection is live, and the claim is
-Active.
 
 ## Note of 2026-11-22: A15's closing question, which this claim answers
 

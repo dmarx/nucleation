@@ -50,6 +50,7 @@ summary: >-
   assurance makes team reasoning idle. It says nothing on whether groups
   are agents.
 ---
+<!-- pattern-ok-file: retired-citations ARG-308, CLAIM-1965 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2576: Browne argues that the assurance making team reasoning rational makes it unnecessary
 
@@ -86,3 +87,9 @@ reasoning given assurance: only that it is not the only route (p. 196).
 It bears on [QUESTION-603](../questions.d/QUESTION-603.md), whether it is rational for a constituent to take
 up membership, and on [QUESTION-604](../questions.d/QUESTION-604.md), where its second objection is a case of
 a transformation's effects matched by a revised individual disposition.
+
+## Parallels
+
+- CLAIM-030: not an objection, though the exchange "Susan Hurley Themes" (A3) offered it as one. Browne's "team" is each member's reasoning from the team's payoffs (pp. 188-189), and the paper says nothing of organized wholes or of what fixes a whole's operative intention; ARG-308 files the route as Rejected and CLAIM-1965 holds A's objection.
+- QUESTION-260: background: identifying as a team member is "an agency transformation from an individual agent to a team (or group) agent" (p. 189), assumed rather than given conditions; QUESTION-603 and QUESTION-604 carry what it bears on.
+- THEORY-1605: a parallel: team membership split in two, "an agency transformation from an individual agent to a team (or group) agent" and adopting "the team's preferences as her own" (p. 189), identification against preference adoption rather than perspective-taking against self-transformation; what the transformation buys can be had without it (p. 196).

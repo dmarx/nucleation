@@ -42,7 +42,6 @@ bears_on:
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-412, THEORY-671 — Proposed; named as accounts these theorems are background to or contrasted with, not leaned on -->
-<!-- pattern-ok-file: retired-citations THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
 
 # THEORY-431: Crooks symmetry holds for entropy production
 
@@ -151,11 +150,3 @@ noise that is "not affected by the presence of a time-dependent force"
   p(σ) = e^{τσ/k_B} p(−σ), from an inferred path measure, not from a
   dynamics. It explains the theorem if real path statistics are
   maximum-entropy, and does not show that they are ([NOTE-426](../notes.d/NOTE-426.md)).
-
-## Note of 2026-11-22: Gingrich, Horowitz, Perunov and England, read
-
-**A parallel**, no edge ([LIT-2981](../literature.d/LIT-2981.md), [NOTE-2291](../notes.d/NOTE-2291.md), [THEORY-2196](THEORY-2196.md)). The
-proof's quadratic bound on the current rate function is saturated at
-j = −j^π as well as at j^π, "as our bound also satisfies the fluctuation
-theorem for currents": the bound respects the symmetry these theorems
-state. Status unchanged.

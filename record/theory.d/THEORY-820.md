@@ -46,7 +46,6 @@ bears_on:
 ---
 <!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- pattern-ok-file: retired-citations THEORY-257 — Proposed; the interpretive reading of dynamical independence this bears on, cited as open -->
-<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 # THEORY-820: Informational closure equals causal closure
 
 ## Source
@@ -210,12 +209,3 @@ this entry by the entry's own "Not interventional causation"; that is
 
 A13 writes the common refinement A ∨ B, where this entry calls it a meet.
 [TERM-068](../terms.d/TERM-068.md) fixes the convention as this entry's.
-
-## Note of 2026-11-22: Shalizi and Moore, read
-
-**A contrast**, no edge ([LIT-2996](../literature.d/LIT-2996.md), [NOTE-2294](../notes.d/NOTE-2294.md), [THEORY-2205](THEORY-2205.md)).
-Shalizi and Moore's macrostates are the observed process's ε-machine
-only: "closure" for them is the macro process being Markov in its own
-past. Informational closure here is relative to the micro past (the
-ε-machine coinciding with the υ-machine), a comparison the paper never
-makes. Status unchanged.

@@ -74,7 +74,6 @@ bears_on:
 - QUESTION-080
 - QUESTION-202
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 <!-- pattern-ok-file: retired-citations THEORY-788 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
 <!-- pattern-ok-file: retired-citations THEORY-078, THEORY-039 — Proposed; named in Connections, nothing here rests on them -->
@@ -201,18 +200,3 @@ training reaches it, is [QUESTION-202](../questions.d/QUESTION-202.md).
 The promotion audit narrowed this entry to what was shown. The claim the narrowing dropped, neural collapse as a general law of training past zero error, beyond Papyan, Han and Donoho's protocol, is now filed as
 [THEORY-788](THEORY-788.md), Proposed, which extends this entry and takes it as
 evidence. This entry's title and status are unchanged.
-
-## Note of 2026-11-22: Yang, Steinhardt and Hu, read
-
-Yang, Steinhardt and Hu ([LIT-2957](../literature.d/LIT-2957.md), [NOTE-2276](../notes.d/NOTE-2276.md), [THEORY-2185](THEORY-2185.md)): **background,
-consistent.** NC1 and NC2 are reproduced with ResNet-18 on relabelled
-CIFAR-10 (§4, Fig. 3), on the coarse labels. What collapses is the variance
-ratio; the residual keeps finer structure ([THEORY-788](THEORY-788.md)'s note). A note, no
-relation.
-
-## Note of 2026-11-22: Ansuini and colleagues, read
-
-Ansuini, Laio, Macke and Zoccolan ([LIT-2998](../literature.d/LIT-2998.md), [NOTE-2278](../notes.d/NOTE-2278.md), [THEORY-2189](THEORY-2189.md)): **a parallel.** A
-last-hidden-layer intrinsic dimension of about 12 to 25 is compatible with
-collapse toward class means, but the paper does not measure collapse. No
-relation.

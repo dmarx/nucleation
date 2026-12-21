@@ -46,7 +46,6 @@ extends:
 answers:
 - QUESTION-199
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # THEORY-782: Grokking onset: pairs fix the representation
 
@@ -89,10 +88,3 @@ The promote_when above, [QUESTION-199](../questions.d/QUESTION-199.md)'s test ac
 Filed on 2026-10-20 by the narrowing-loss sweep (batch 068),
 from the critical-fraction clause [THEORY-181](THEORY-181.md)'s title carried before it was
 narrowed on 2026-10-19.
-
-## Note of 2026-11-22: Yang, read
-
-Background. Yang ([THEORY-2193](THEORY-2193.md)) reads modular-addition grokking as a
-probe's crossing near step 40, a plateau, and an escape driven by weight
-decay (τ ∝ WD^−1.23, six points); it says nothing of a critical training
-fraction.

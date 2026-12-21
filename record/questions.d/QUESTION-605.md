@@ -48,18 +48,6 @@ share them from the start. An answer says which reading it addresses.
 [CLAIM-528](../claims.d/CLAIM-528.md) bears on the constitutive reading: interventions can show that
 the mechanism is used, not that the capacity consists in it. The wording is the assistant's (Claude, in this session).
 
-## Note of 2026-12-08: Schönherr and Westra (2017), read
-
-[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md). Background, reported
-second-hand. It reports Level-2 perspective-taking arising spontaneously
-when a co-present partner with a similar goal sees a numeral differently,
-though "the actions of the other agent were always irrelevant" (p. 13,
-Elekes et al. 2016), and Pickering and Garrod's account of alignment by
-forward models "repurposed for the covert imitation and prediction of
-observed actions" (p. 18). Both concern mechanisms the constitutive
-reading of this question is about; neither addresses development. No
-relation written. The wording is the reader's (Claude, in this session).
-
 ## Note of 2026-12-08: Hurley (2008), read
 
 [LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md) (the target article; the commentaries were
@@ -83,12 +71,3 @@ perspective in [TERM-072](../terms.d/TERM-072.md)'s second sense: "mature mindre
 understanding false beliefs) requires both simulation and language-based
 theorizing" (p. 18). An answer built on SCM would answer a narrower
 question, about action understanding. The question is unchanged. The wording is the reader's (Claude, in this session).
-
-## Note of 2026-12-08: Hurley (2003), read
-
-Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-2484](../notes.d/NOTE-2484.md)) ties the formation of collective
-units of agency to mind-reading: since "cooperation must be conditioned on
-the methods of choice, not the choices, of others", "Collective action
-would require mindreading, not just smart behavior-reading" (p. 165). It
-asks what mind-reading is needed for, not where it comes from, so it
-leaves the question as it was. No relation; no status change.

@@ -100,22 +100,6 @@ largest accessible scales" is this.
 - The complement on the scale side is [CLAIM-829](CLAIM-829.md): the bulk stays put
   while the tail lengthens.
 
-## Note of 2026-11-22: Dandi and colleagues, read
-
-Dandi and colleagues ([LIT-2983](../literature.d/LIT-2983.md), [NOTE-2258](../notes.d/NOTE-2258.md), [THEORY-2170](../theory.d/THEORY-2170.md)):
-**background.** After one large step the feature covariance's bulk grows
-"longer tails", which the authors tie to "previous empirical observations
-... that heavier tails can emerge after feature learning", citing Martin
-and Mahoney and Wang, Engel and colleagues ([LIT-3035](../literature.d/LIT-3035.md), registered),
-shown "in this particular instance" only. No relation.
-
-## Note of 2026-11-22: Park and colleagues, read
-
-Park and colleagues ([LIT-2990](../literature.d/LIT-2990.md), [NOTE-2260](../notes.d/NOTE-2260.md), [THEORY-2171](../theory.d/THEORY-2171.md)):
-**background.** Their route to heavy-tailed weight spectra under SGD,
-Σ = H⁻¹FH⁻¹ with a power-law Hessian density near zero, is by their account
-"purely schematic" and "highly heuristic". No relation.
-
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §7
 
 A18 §7 (ChatGPT, 2026-11-30): the claim "states in its front matter that

@@ -1,6 +1,12 @@
 ---
 number: 61
 status: Done
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, in the closing of the
+  leads whose own "What would count" the triage of that date found met, here
+  by derivation, construction or reading. Evidence: CASE-340 and CLAIM-914,
+  on which Proposition 2's "only if" holds and its "if" fails. The Theorem 4
+  extension and an erratum check remain, for a new lead if wanted.
 formerly:
 - LEAD-tmpang8w
 title: 'Read Golub and Jackson''s Proposition 2 and Theorem 3 with their definitions of influence and wisdom for several closed groups'
@@ -58,7 +64,3 @@ whether Theorem 4's hypotheses (balance with minimal in-dispersion) can
 hold with unboundedly many closed groups, which would carry the gap into
 it; and whether an erratum exists (the AEA page and the authors' pages
 were not checked). Status and stage are the owner's to set.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-340](../cases.d/CASE-340.md), [CLAIM-914](../claims.d/CLAIM-914.md): "only if" holds, "if" fails. What remains: Theorem 4 extension; erratum check. Further work on it would be a new lead.

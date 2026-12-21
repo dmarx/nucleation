@@ -45,6 +45,7 @@ summary: >-
   "Type-B" transition, equal loss with a falling LLC, without testing it.
   Proposed until reproduced.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-774, CLAIM-802 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2191: Bayesian influence flips sign during training
 
@@ -79,3 +80,13 @@ Data Attribution", ICLR 2026, arXiv 2510.12071, [LIT-3001](../literature.d/LIT-3
   strengths, the order of [THEORY-740](THEORY-740.md).
 - Anything measured about the LLC over training; Type-B transitions are
   named in A.2, not shown.
+
+## Parallels
+
+- NOTE-1188: background. Lee et al. cite Wang et al. among the works on stagewise development and use the same SGLD machinery for a per-sample, second-moment observable, the Bayesian influence, in place of a (refined) learning coefficient.
+- CLAIM-774: analytic influence is computed in the same two-layer linear network under gradient flow, through each mode's time-dependent strength. Under the claim's spectral-norm descent the modes' timing would change, and so would the timing of their influence peaks, but the paper considers no other optimizer. Background (no page in the note).
+- LIT-862: background, extended: the toy model (§3, C.1, C.6) is this work's hierarchical dataset and dynamics, and adds the influence of one item on another, which flips sign and peaks as each level is learned ("the time point of the branching node matches the peaks in influence").
+- QUESTION-511: the between-phase part of the influence, πUπV(µi,U − µi,V)(µj,U − µj,V), picks out the samples on which two phases disagree, which may be samples a weak direction carries; the paper does not connect it to small eigenvalues (no page in the note).
+- THEORY-2160: The same group extends the method: the same localized SGLD at checkpoints, with a per-sample covariance for the LLC, matching language-model stages to the same structures. They cite this work, with Carroll et al. 2025 (LIT-3049), for Type-B transitions, equal-loss transitions with a falling LLC, a name for the decreases the reading reports (QUESTION-518). Neither supports nor contradicts the reading.
+- THEORY-1275: background: the authors place themselves in the line reading training's stages as the Bayesian posterior's transitions and name the link to SGD as their main gap, as THEORY-1275's comparison of SGD's chain with critical sample sizes does.
+- CLAIM-802: background: its transitions are posterior mass moving between two regions U and V; no resolution appears.

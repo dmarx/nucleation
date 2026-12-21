@@ -1,6 +1,9 @@
 ---
 number: 74
 status: Active
+status_note: >-
+  On 2026-10-29: Promoted once its one premise, CLAIM-118, was stated
+  the same way and went Active.
 formerly:
 - CLAIM-tmpk2ltq
 title: 'Fidelity is relative to learning history'
@@ -107,14 +110,6 @@ the task or the sequence. So "transient means context, persistent means
 adaptation" does not hold as a dichotomy, and the claim needs stating in terms of what the change carries, not of where it sits. The
 title now says so (2026-10-29). A parameter change computed from the
 current task and discarded after it is part of the contextual history.
-
-## Note of 2026-10-29: promoted
-
-[CLAIM-118](CLAIM-118.md) is now stated the same way and is Active, so the premise the note
-above waited on is held.
-
-## Note of 2026-11-19: Brown and colleagues, read
-A parallel ([NOTE-2160](../notes.d/NOTE-2160.md)): in Brown and colleagues' few-shot setting the context carries signal and the weights carry the interpreter, which changes only in pretraining.
 
 ## Note of 2026-11-26: von Oswald et al. (2023), read
 

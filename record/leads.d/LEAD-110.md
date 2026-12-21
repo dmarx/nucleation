@@ -3,6 +3,11 @@ number: 110
 status: Done
 formerly:
 - LEAD-tmpiwm65
+status_note: >-
+  On 2026-11-25: closed as Done in the recomputation pass of LEAD-252: the
+  case was worked through to a result under each of its two readings, so
+  the lead's work is done whichever is adopted. The choice between
+  CLAIM-960 and CLAIM-959, and QUESTION-460's prior part, stay open.
 title: 'Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation'
 version: 2
 history:
@@ -81,7 +86,3 @@ an associative-obligation principle (and so whether to hold [CLAIM-959](../claim
 the usual status/stage calls. [QUESTION-460](../questions.d/QUESTION-460.md)'s prior part, whether a non-agent
 whole can owe anything beyond the functional, is untouched and stays open;
 neither reading needs it settled. The stage is unchanged.
-
-## Note of 2026-11-25: closed
-
-Closed as Done in the recomputation pass of [LEAD-252](LEAD-252.md) (history, version 2): the case was worked through to a result under each of its two readings, so the lead's work is done whichever the owner adopts. The choice between [CLAIM-960](../claims.d/CLAIM-960.md) and [CLAIM-959](../claims.d/CLAIM-959.md), and [QUESTION-460](../questions.d/QUESTION-460.md)'s prior part, stay open. The note is the assistant's (Claude, in this session).

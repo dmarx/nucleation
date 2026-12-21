@@ -44,7 +44,6 @@ extends:
 answers:
 - QUESTION-233
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # THEORY-784: Data-limited loss falls as context horizon grows
 
@@ -92,15 +91,3 @@ class.
 Filed on 2026-10-20 by the narrowing-loss sweep (batch 068),
 from the "because" clause [THEORY-204](THEORY-204.md)'s title carried before it was
 narrowed on 2026-10-20.
-
-## Note of 2026-11-22: Crutchfield and Feldman, read
-
-**A parallel** ([LIT-3010](../literature.d/LIT-3010.md), [NOTE-2286](../notes.d/NOTE-2286.md), [THEORY-2200](THEORY-2200.md)). The account's
-corpus statistic γ is the exponent of power-law entropy convergence in
-Crutchfield and Feldman's sense; with γ < 1 the token process is
-infinitary, its excess entropy diverging as n^(1−γ) (the note of the same
-date on [NOTE-689](../notes.d/NOTE-689.md) gives the step). The account's data-limited exponent
-γ/(2β) is a statement about how fast that unbounded memory is learned.
-Crutchfield and Feldman's reported text exponents (0.4 to 0.6) are fits
-of others and do not test the account. No relation is written. Status
-unchanged.

@@ -67,3 +67,7 @@ stationary.
 [QUESTION-552](../questions.d/QUESTION-552.md), its first item, by analogy: a recency rule worked where the
 demand on the store came from a task it did not shape, and where the kept
 entries could answer for the forgotten ones.
+
+## Parallels
+
+- CLAIM-1440: An agent with unbounded episodic memory did worse than one whose memory was capped and forgot its least recently accessed entries, when states were stored with structure; the authors put it down to "the influence of outdated information and states which are not frequently visited".

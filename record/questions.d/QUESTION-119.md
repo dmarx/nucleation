@@ -83,15 +83,6 @@ rejects. For effects, A7: whether modelling the propagation network adds
 "a causally meaningful and explanatorily economical structure" over a
 list of the identifiable creators, distributors and deciders.
 
-## Note of 2026-11-22: Čater, Čater and Ivašković, read
-
-An **instance, indirect**, no edge ([LIT-1138](../literature.d/LIT-1138.md), [NOTE-2305](../notes.d/NOTE-2305.md)). Its two
-surveys of football fans were recruited through 395 fan clubs and club
-representatives (p. 7), which reaches the more organised fans, the biased
-sample of a diffuse population this question worries about. The paper
-does not discuss it, and it credits no stance to a fanbase, so it is not
-evidence on when the credit is due.
-
 ## Note of 2026-11-23: the Juggernaut route, testified and modelled
 
 The run of [LEAD-188](../leads.d/LEAD-188.md) ([CASE-410](../cases.d/CASE-410.md)) found that the effect in [CASE-100](../cases.d/CASE-100.md)

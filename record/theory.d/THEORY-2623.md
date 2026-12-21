@@ -120,4 +120,9 @@ at second hand.
   differs on where a norm is: here in individuals' habits, there in the
   relation and practice. Not rivals; dated note.
 - **[TERM-072](../terms.d/TERM-072.md)**, **[TERM-237](../terms.d/TERM-237.md)**, **[CLAIM-430](../claims.d/CLAIM-430.md)**, **[CLAIM-417](../claims.d/CLAIM-417.md)**: parallels or
-  background, noted on each, no edge.
+  background, no edge (under Parallels for TERM-072 and CLAIM-430).
+
+## Parallels
+
+- TERM-072: for an individual, significance (educated intention) conditions what becomes perceptually available with the information held fixed (pp. 7–8), a parallel to sense 1's mutual conditioning. "Perspective" is not a term of the paper (p. 2). A parallel, no relation.
+- CLAIM-430: guided participation is taking on a role before holding its norms (p. 12). Ember's Luo boys, a case known only through Rogoff, show an assigned role changing a disposition (pp. 11–12), but in individuals, not in an interaction between perspectives. A parallel, no relation.

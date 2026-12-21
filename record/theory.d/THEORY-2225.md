@@ -65,6 +65,14 @@ continuity with one's own future self goes with concern for future people
 at r = .21, and manipulating it does not reliably raise that concern.
 Legacy itself is not measured.
 
+## Parallels
+
+- LIT-1702: future self-continuity, measured first by six items and then by the overlapping-circles item for one's self 25 years on, correlates with responsibility for future generations at r = .21 across ten studies, and manipulating it does not reliably raise that responsibility. The source of a construct used there, no edge (no page in the note).
+- QUESTION-300: no direct bearing: identification with future generations is one route to concern, but the paper cannot say whether that concern is self-interested; efficacy toward future generations, a route with no self in it, predicts responsibility as strongly (r = .58) as identification (.54) (Table 5).
+- LIT-1713: not this work: the responsibility-for-future-generations scale the paper uses is Syropoulos et al. 2020, the gratitude and stewardship paper in the Journal of Environmental Psychology, which the record does not hold; it is neither LIT-1713 nor LIT-1741 (no page in the note).
+- THEORY-1579: Consonant: the paper's samples also endorse responsibility to future generations widely; it adds that the felt responsibility goes with one's own prospection, and that writing tasks raising prospection do not reliably raise it.
+- NOTE-1293: a parallel: the same group's measure of felt responsibility to future generations, there correlating with consideration of future consequences (r = .54) and future-self continuity (r = .21) as the outcome of self-oriented prospection, in NOTE-1293 the frame a moral reframing appeals to.
+
 ## Note of 2026-12-08: the same group's longitudinal follow-up, read
 <!-- pattern-ok-file: retired-citations THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 

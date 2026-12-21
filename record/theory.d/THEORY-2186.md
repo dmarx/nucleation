@@ -40,6 +40,7 @@ summary: >-
   outlier ([ARG-188](../arguments.d/ARG-188.md)).
 ---
 <!-- pattern-ok-file: retired-citations ARG-188 — Proposed or new; the claim this reading grounds and the argument for it -->
+<!-- pattern-ok-file: retired-citations CLAIM-804, THEORY-106 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2186: Spike outliers can't increase with depth
 
@@ -76,3 +77,11 @@ could have appeared whenever the weights' did.
   eigenvectors below threshold, so nothing on decodability.
 - Nothing for non-odd activations, whose "uninformative spike eigenvalues"
   it assumes away, or beyond a few steps at η of order one.
+
+## Parallels
+
+- THEORY-106: background. At random weights the conjugate kernel is the random-features baseline, with outliers when the input has spikes; after a few gradient steps at η of order one the trained kernel adds one label-aligned outlier beside the untrained bulk law.
+- CLAIM-837: Proposition 35 and Theorem 5 give the same order for a gradient-trained two-layer network: a rank-one weight update for any step size, an outlier in the weights' singular values only if θ1 > γ0^(1/4), and one in the test-data conjugate kernel only if also z′(−1/λ1) > 0, the claim's switch-on before detection with the two detections in series; another model, so a parallel, while CLAIM-799 takes it as evidence (ARG-188).
+- CLAIM-827: Background: no new threshold on the claim's scale of alignment strength, but the BBP threshold compounds with depth: at random weights an input spike must pass a BBP-type test at every layer to give an outlier in a later one.
+- CLAIM-804: a parallel. A cascade of detectability thresholds run in depth rather than rank (the outlier-giving spikes shrink layer by layer, Iℓ ⊆ Iℓ−1); no power law in rank, so nothing on the claim's count.
+- THEORY-420: background: Theorems 2 and 9 are "no outliers" results for random-weight conjugate kernels whose input has no spikes, a random-matrix null for feature spectra beside THEORY-420's for weight spectra; Proposition 35 gives one outlier after a few gradient steps, only above a threshold.

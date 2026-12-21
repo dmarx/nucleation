@@ -100,12 +100,3 @@ according to their corresponding formal roles" (Th1, p. 14), and sets
 aside whether the institution itself has an intention (p. 8). Members
 need not share an intention for there to be one institutional action
 (p. 18), which separates his sense 2 from sense 1. No change to the term.
-
-## Note of 2026-12-08: Petersson (2017), read
-
-Background. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-2524](../notes.d/NOTE-2524.md), is a
-secondary reading of two of the rival criteria listed above. It quotes
-Bratman's Intention condition (2014, p. 103) and Tuomela's analyses of
-we-mode we-intention, (WI) from 2007, pp. 93-94 ([LIT-3827](../literature.d/LIT-3827.md)) and (WMI)
-from 2013, p. 68 ([LIT-3807](../literature.d/LIT-3807.md)), verbatim (§3-4, pp. 204-209), and argues
-that both state the group in the content of the member's attitudes.

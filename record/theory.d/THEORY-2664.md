@@ -47,6 +47,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations ARG-332, ARG-339 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- pattern-ok-file: retired-citations CLAIM-1412, CLAIM-1395 — Proposed; the claims the reading bears on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1403 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2664: A garbage collector frees what no legal future action can reach, and every strategy trades space for detection work
 
@@ -89,3 +90,8 @@ That reachability is the right notion of liveness for anything but a
 running program with a complete root set; when the premise fails, as when
 new roots can appear around unreachable objects, the guarantee does not
 follow.
+
+## Parallels
+
+- CLAIM-1403: every collection strategy trades space for detection work, "garbage collections are postponed so that garbage detection work is done less often" (§2.7, p. 16); deferring review trades detection work against carrying cost, which for the claim is attention in contexts that do not need the entry.
+- CLAIM-1440: Wilson puts the cost of unreclaimed garbage in locality rather than space, since by the time space is reclaimed "it's likely to have been paged out" (§2.7, p. 16); the record's counterpart is the owner's point that retired and idle content "still impacts retrieval cost and discoverability": what is kept crowds the working set.

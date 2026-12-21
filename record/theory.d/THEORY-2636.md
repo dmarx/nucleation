@@ -81,3 +81,7 @@ On [QUESTION-301](../questions.d/QUESTION-301.md), as evidence against the bridg
 posterity: continuity with one's own future self does not lead concern for
 future people over a year; concern leads it, slightly. Legacy is not
 measured.
+
+## Parallels
+
+- QUESTION-300: no direct bearing: continuity with one's own future self does not lead concern for future people over a year of panel waves, which says nothing on whether the concern is aimed at a self (no page in the note; NOTE-2494).

@@ -3,6 +3,12 @@ number: 1106
 status: Active
 formerly:
 - THEORY-tmpjel7l
+status_note: >-
+  On 2026-10-30: promoted by the twenty-second status review under ADR-065,
+  as reporting what Campbell and colleagues measured and how they read it,
+  NOTE-1235 having read the paper in full. Whether cicada hosts compensate
+  for Hodgkinia's splitting in general is THEORY-1214's question, which
+  keeps this entry's old promote_when.
 title: 'Hosts raise titre for fragmented Hodgkinia'
 statement: >-
   Campbell and colleagues report, from four cicada species with five or six
@@ -144,7 +150,3 @@ change in the host's transmission. Neither was found.
 - **[THEORY-1049](THEORY-1049.md).** The authors note that *Hodgkinia* cannot make its own
   membranes, so "the host must define Hodgkinia's envelope". That makes
   active sorting by the host conceivable. It is not shown.
-
-## Note of 2026-10-30: promoted, and the wider thesis filed beside it
-
-The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Campbell and colleagues measured and how they read it, and [NOTE-1235](../notes.d/NOTE-1235.md) read the paper in full. Whether cicada hosts compensate for Hodgkinia's splitting in general is [THEORY-1214](THEORY-1214.md)'s question, Proposed, which keeps this entry's old promote_when.

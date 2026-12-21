@@ -59,7 +59,6 @@ draws_on:
 - THEORY-712
 - THEORY-701
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # TERM-057: transfer entropy
 
@@ -117,12 +116,3 @@ to both conditionals. Stated with it, always:
   Geweke's Granger causality is twice the transfer entropy
   ([THEORY-700](../theory.d/THEORY-700.md)). What [CLAIM-333](../claims.d/CLAIM-333.md) says of Granger causality and
   interventions holds for transfer entropy too.
-
-## Note of 2026-11-22: Martínez-Sánchez and colleagues, read
-
-Martínez-Sánchez, Arranz and Lozano-Durán ([LIT-2965](../literature.d/LIT-2965.md), [NOTE-2275](../notes.d/NOTE-2275.md), [THEORY-2187](../theory.d/THEORY-2187.md)): **background.**
-SURD's unique and synergistic terms decompose the same kind of conditional
-predictive information this term measures, and the paper benchmarks
-against conditional transfer entropy, which it says "may yield negative
-values" in its multivariate form. Its "leak" measures what the
-conditioning set misses. No relation.

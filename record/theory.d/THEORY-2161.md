@@ -78,6 +78,10 @@ sense 3. [THEORY-731](THEORY-731.md) and [THEORY-078](THEORY-078.md) say what sp
 [THEORY-082](THEORY-082.md): momentum and Adam raising the bulk step is a change of the
 metric of descent.
 
+## Parallels
+
+- THEORY-209: a parallel. SGD noise kicks iterates up a steep valley's walls, aligning the gradient with the Hessian's top subspace while the loss falls along the floor, gone under full-batch descent: noise shaping motion across curvature, before convergence and with no claim about diffusion.
+
 ## Note of 2026-11-22: Park and colleagues, read
 
 Park and colleagues ([LIT-2990](../literature.d/LIT-2990.md), [NOTE-2260](../notes.d/NOTE-2260.md), [THEORY-2171](THEORY-2171.md)): **a

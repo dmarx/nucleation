@@ -63,6 +63,7 @@ summary: >-
   It does not say what is owed when the expectation must be frustrated, nor
   what deeper principle grounds the obligation.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-1963 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2627: Legitimate expectations rest on the expected party's responsibility for creating them
 
@@ -98,3 +99,7 @@ counterexamples to their necessary or sufficient conditions.
   principle (fairness as not letting down is a hunch, §IV).
 - Not that vulnerability grounds the obligation; the relier's lack of
   options enters only as the reason the role element matters.
+
+## Parallels
+
+- CLAIM-690: a parallel, not evidence for the claim's sorting: the expected party's "role responsibility, competence, or discretion" over the matter is half of what makes an expectation legitimate, the relier then having "no real option but to rely" (AM p. 21); but the party's responsibility for creating the expectation is needed too, so control without inducement grounds nothing. The obligation runs through control of the terms, as in the claim's last clause, not through vulnerability; CLAIM-1963 files the conjunction as one route.

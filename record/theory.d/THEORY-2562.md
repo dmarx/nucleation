@@ -54,6 +54,7 @@ summary: >-
   condition.
 ---
 <!-- pattern-ok-file: retired-citations TERM-066 — Proposed; entries this account bears on, named and not leaned on -->
+<!-- pattern-ok-file: retired-citations THEORY-1948 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2562: Affect-intensive social domains invade rather than extend their members' minds
 
@@ -126,3 +127,10 @@ devices "buzzing with customized heteronomy".
   domain, with prior orientations as the independent concerns.
 - **[CLAIM-1628](../claims.d/CLAIM-1628.md)**, **[CLAIM-424](../claims.d/CLAIM-424.md)**, **[QUESTION-071](../questions.d/QUESTION-071.md)**, **[TERM-066](../terms.d/TERM-066.md)**: the
   formed evaluator; see [NOTE-2454](../notes.d/NOTE-2454.md).
+
+## Parallels
+
+- THEORY-1837: of the workplace, niches habituated into identity, so that "self-exploitation might then unfold smoothly and with a smile" (The socially invaded mind I). Slaby locates the mechanism in a domain's designed affective arrangement, where Han locates it in the absence of an external instance. A parallel, no relation.
+- CASE-288: a parallel to the conscience arm: Gregg's presence bleed, "the sense of responsibility workers feel in making themselves ready and willing to work beyond paid hours", carried by networked devices rather than an appeal to professional duty (The socially invaded mind II).
+- THEORY-1948: a parallel on satisfaction masking exploitation: "a pleasurable, joyful, or otherwise affectively rewarding experience is generated as part of routines that also work in draining, exploitative, anxiety-evoking ways" (The socially invaded mind II), of white-collar work, not care.
+- CLAIM-602: background, at most a contrast. The harm runs through habituated affect, not capacity lost to substituted work; access that "quickly exceeds what an individual employee can reliably process" (The socially invaded mind II) is overload, not erosion.

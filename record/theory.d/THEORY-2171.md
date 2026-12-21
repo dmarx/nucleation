@@ -42,6 +42,7 @@ summary: >-
   reading [CLAIM-855](../claims.d/CLAIM-855.md) ([ARG-174](../arguments.d/ARG-174.md)).
 ---
 <!-- pattern-ok-file: retired-citations ARG-171, CLAIM-855, ARG-174 — Proposed or new; the claims this reading bears on and the arguments for its support -->
+<!-- pattern-ok-file: retired-citations CLAIM-832 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2171: Teacher spike detaches by a BBP transition
 
@@ -77,3 +78,7 @@ phase structure.
   unclear", and the phase names are borrowed.
 - The nonlinear, multilayer, finite-data and SGD results are first-step,
   first-layer or heuristic; the empirics are one dataset with MLPs.
+
+## Parallels
+
+- CLAIM-832: a route to heavy-tailed weight spectra under SGD, Σ = H⁻¹FH⁻¹ with a power-law Hessian density near zero, which the authors call "purely schematic" and "highly heuristic". Background, no relation (no page in the note).

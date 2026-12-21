@@ -217,13 +217,3 @@ No status change.
 <!-- pattern-ok-file: retired-citations THEORY-2077 — Proposed; cited from the readings of 2026-11-19 -->
 
 Anguita and colleagues ([THEORY-2077](../theory.d/THEORY-2077.md), corroborates; [NOTE-2159](../notes.d/NOTE-2159.md)): an analytical case of the same capabilities now with different later learning. With pretraining exact, networks differing only in the relative scale of their layers compute the same function and fine-tune differently. It supports the claim's evaluative consequence with independent evidence; it does not bear on the derivation, which rests on the model of learning by use and disuse.
-
-## Note of 2026-11-23: Lippl and Lindsey, read
-<!-- pattern-ok-file: retired-citations THEORY-2305, CLAIM-1043 — Proposed or new; filed by the lead run of 2026-11-23 -->
-
-A parallel in learning theory, not evidence for this claim's
-derivation ([THEORY-2305](../theory.d/THEORY-2305.md); [NOTE-2415](../notes.d/NOTE-2415.md)): a pretrained network and a
-function-preserving rescaling of it give the same capabilities now and
-different later learning under fine-tuning ([CLAIM-1043](CLAIM-1043.md)). It concerns
-a learner's own training, not support given to a party, so no edge is
-written. No status change.

@@ -73,3 +73,7 @@ risen as d fell. None did.
 - Not why V1 sits near the bound; the bound is one-sided.
 - Nothing about artificial networks; the record's use of it for learned
   representations ([CLAIM-848](../claims.d/CLAIM-848.md)) is an application.
+
+## Parallels
+
+- SYNTHESIS-120: the measured spectrum (exponent 1.04 over ranks 11 to 500) and the smoothness bound, strict and on the tail only, behind CLAIM-848's table leave the synthesis's use of the participation ratio unaffected. Background (no page in the note).

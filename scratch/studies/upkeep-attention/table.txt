@@ -1,0 +1,4 @@
+early base claims=1062 exposed=384 events=873 MH(age)=1.44 [1.18,1.75] MH(age x week)=1.43 [1.18,1.73] matched=1.54 [1.26,1.88]
+early note claims=1062 exposed=384 events=326 MH(age)=1.17 [0.72,1.72] MH(age x week)=1.17 [0.72,1.74] matched=1.3 [0.81,1.92]
+full  base claims=2047 exposed=765 events=969 MH(age)=1.5 [1.23,1.83] MH(age x week)=1.4 [1.18,1.69] matched=1.48 [1.21,1.8]
+full  note claims=2047 exposed=765 events=379 MH(age)=1.17 [0.76,1.65] MH(age x week)=1.1 [0.73,1.55] matched=1.22 [0.83,1.78]

@@ -35,6 +35,7 @@ summary: >-
   they cite it for. Proposed until its promote_when is met.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2163, THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
+<!-- pattern-ok-file: retired-citations THEORY-186, THEORY-790 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2009: SGD can be attracted to symmetry-induced sets
 
@@ -59,6 +60,16 @@ Propositions and theorems with proofs for the continuous model; toy
 models where thresholds are computed; deep-network experiments at a 10%
 tolerance, with GELU, momentum and weight decay fixed. Not shown: a
 threshold tested in a deep network, necessity, or the discrete SGD case.
+
+## Parallels
+
+- THEORY-981: learned structure is located in the architecture's symmetry plus noise, not in the data's, and "the interplay between symmetries in data and invariant sets" is left open (p. 10). A parallel.
+- THEORY-211: the same mechanism class, position-dependent gradient noise pulling dynamics toward low-noise sets, for permutation and sign symmetries rather than rescaling (no page in the note; NOTE-2127).
+- THEORY-209: a parallel. Stochastic collapse is defined as the divergence of the partition function of this account's modified loss (fn. 11).
+- QUESTION-164: a parallel. Noise-driven attraction toward symmetry-induced sets is shown for permutation and sign symmetries; the rescaling case the question asks about is not theirs.
+- THEORY-186: background. Extends deep linear analysis to stochastic gradient flow, where collapse keeps weak noisy singular modes from being learned (§6).
+- QUESTION-058: a parallel: one answer to where learned structure comes from is the parameterization's own symmetry plus gradient noise, which pulls units toward exact copies with no data symmetry; the sets are redundancies, not structure of the data.
+- THEORY-790: a parallel: the same mechanism class as stochastic collapse, applied to a different symmetry.
 
 ## Note of 2026-11-21: Amari, Park & Ozeki (2006) and Wei et al. (2008), read
 

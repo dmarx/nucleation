@@ -53,6 +53,7 @@ summary: >-
   second is its defeater's direction.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1961 — Proposed; the claim this account corroborates for one pair of its sets -->
+<!-- pattern-ok-file: retired-citations CLAIM-1814 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2635: Opportunities are a commons; institutions govern them only by allocating their specification
 
@@ -126,3 +127,8 @@ car convertible to a drone, the personal computer); nothing is measured.
 - **[QUESTION-264](../questions.d/QUESTION-264.md)**, **[QUESTION-562](../questions.d/QUESTION-562.md)**: background and parallel; no edge.
 - **[THEORY-2572](THEORY-2572.md)**: a source of the paper's social affordances (p. 9),
   not a rival.
+
+## Parallels
+
+- CLAIM-1814: a parallel, not evidence: "institutionalizing the pursuit of problem-solution/opportunity specification within collective realizations allows for a more organized form of chance" (p. 15), and without it recognition could not become "organized collective efforts" (p. 14), a stated hypothesis, as the claim holds that a protected allocation of exploration maintains an organization's intelligence.
+- CLAIM-1132: A parallel, not evidence: institutions reach untried possibilities through "a subset dedicated to problem-solution specification, thus constraining the capability for reaching beyond the existing realizations" (p. 14), as the claim's possibility space is shaped by what members can make intelligible to those empowered to let them act.

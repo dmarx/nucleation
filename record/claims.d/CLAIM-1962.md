@@ -123,15 +123,3 @@ Slaby's mind invasion is set against extension, it shapes dispositions and
 identity rather than capacities, and its criterion is prior orientations and
 flourishing, not autonomy. Relation: [THEORY-2562](../theory.d/THEORY-2562.md) `corroborates`, for the
 shape only. The attribution is corrected in version 2.
-
-## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
-
-From [NOTE-2457](../notes.d/NOTE-2457.md) ([LIT-3743](../literature.d/LIT-3743.md)). **Background.** The paper does not state
-the claim and has no measure of a capacity gained against governance lost.
-The nearest passages: a team coheres through "affective roles which are
-thus always to some extent self-alienating and group dependent" (p. 7), and
-an arrangement's "overall organization and strategy ... might remain
-largely opaque to those in its sway" (p. 9). One qualification: members are
-not passive; they "develop their own 'working arrangements' in order to
-better cope" (p. 9). No relation. The mind-invasion argument the claim
-comes from is Slaby (2016), noted above.

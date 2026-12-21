@@ -113,9 +113,6 @@ A29 §3 also gives a two-line case for the closure side. Under ż = aξ, ξ̇ = 
 
 No status change.
 
-## Note of 2026-11-19: Wang and Slotine, read
-A parallel ([NOTE-2096](../notes.d/NOTE-2096.md)): in Wang and Slotine's networks the synchronized mode is a closed collective mode, with its own dynamics, reached from any initial condition above a threshold. Whether such a mode acts as a unit is not their question.
-
 ## Note of 2026-11-22: the independent marks measured in two closed modes
 
 [CASE-334](../cases.d/CASE-334.md) measured compensation and entrainment in two

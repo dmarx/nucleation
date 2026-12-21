@@ -48,7 +48,6 @@ summary: >-
 <!-- pattern-ok-file: retired-citations THEORY-2193, THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations CLAIM-774 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
 <!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; the account this core was split from and that extends it, and the depth account set beside it, cited as open -->
-<!-- pattern-ok-file: retired-citations THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
 
 # THEORY-740: Deep linear nets learn modes one at a time
 
@@ -108,17 +107,6 @@ when each layer's update is the polar factor of its gradient: from the same
 decoupled, balanced start, a mode reaches half its strength at √(s/2)/lr, so
 the order of arrival reverses. Checked by simulation from a random small
 start. A bearing of use; this reading's derivation is not affected.
-
-## Note of 2026-11-21: Amari, Park & Ozeki (2006) and Wei et al. (2008), read
-
-A parallel and a contrast. The plateaus here wait at the origin of a
-product parameterization, a singular point of the kind Amari, Park and
-Ozeki treat (w = 0, v = 0; [NOTE-2255](../notes.d/NOTE-2255.md)), and end in an escape whose time
-is of order the log of the inverse initial scale. Wei and colleagues'
-long plateau is of another kind: a noise-driven random walk along a line
-of equivalent models, an attracting set with a basin of positive measure,
-left only by fluctuation ([NOTE-2254](../notes.d/NOTE-2254.md), [THEORY-2164](THEORY-2164.md)). Different
-models; no relation is written.
 
 ## Note of 2026-11-22: Yang, and Lee, Smith, Adam and Hoogland, read
 

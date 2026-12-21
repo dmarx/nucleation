@@ -85,16 +85,6 @@ one correspondence and whose consumer for another (p. 8). Background,
 with no edge: it confirms the source's sense of the term this account
 uses. The status is unchanged.
 
-## Note of 2026-12-08: Browne (2018), read
-
-A parallel. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-2537](../notes.d/NOTE-2537.md), also splits
-team membership in two: "an agency transformation from an individual
-agent to a team (or group) agent", then the member adopting "the team's
-preferences as her own" (p. 189). Her cut is identification against
-preference adoption, not perspective-taking against self-transformation,
-and she argues that what the transformation buys can be had without it
-(p. 196). No relation.
-
 ## Note of 2026-12-08: Petersson (2017), read
 
 A close neighbour, and a contrast. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in

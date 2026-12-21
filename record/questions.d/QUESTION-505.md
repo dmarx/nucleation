@@ -23,7 +23,7 @@ summary: >-
   (the other assistant in the exchange "Rich Get Richer Power Laws", A5);
   adopting it is the owner's call.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2169 — Proposed; the readings of 2026-11-22 cited in the notes -->
 <!-- pattern-ok-file: retired-citations CLAIM-795, CLAIM-830, CLAIM-824, CLAIM-815, CLAIM-803, THEORY-2150 — Proposed or new; claims filed from the same exchange and held claims and readings that give exponents -->
 <!-- pattern-ok-file: retired-citations THEORY-2176, THEORY-2175, THEORY-2177, CLAIM-857 — Proposed or Unfetched; the readings of 2026-11-22, the assistant's condition on the spread, and Kesten's work, read through neighbours -->
 
@@ -107,13 +107,6 @@ the Yule process "can produce a wide range of exponents to match the
 observations by suitable adjustments of the parameters" (p. 19), so a
 fitted exponent alone does not pin the mechanism's parameters.
 [THEORY-2169](../theory.d/THEORY-2169.md) `bears_on` this question.
-
-## Note of 2026-11-22: Broido and Clauset, read
-
-Broido and Clauset ([LIT-2963](../literature.d/LIT-2963.md), read in [NOTE-2263](../notes.d/NOTE-2263.md); the reading is [THEORY-2172](../theory.d/THEORY-2172.md)): **background data**. Across 928 network data sets the median α̂ is
-"concentrated around a value of α̂ = 2", with 32% at α̂ ≥ 3, 39% in (2, 3)
-and 34% below 2, against the Barabási–Albert 3. [THEORY-2172](../theory.d/THEORY-2172.md)
-`bears_on` this question.
 
 ## Note of 2026-11-22: Beck and Cohen; Corominas-Murtra, Hanel and Thurner; Reed and Hughes, read
 

@@ -1,6 +1,10 @@
 ---
 number: 171
 status: Done
+status_note: >-
+  On 2026-11-25: closed as Done in the recomputation pass of LEAD-252. The
+  lead's model is CLAIM-605, Active, as the audit of 2026-11-22 found, and
+  nothing of the lead remains.
 formerly:
 - LEAD-tmpurgpv
 title: 'Write a threshold version of the crowding-out model'
@@ -63,7 +67,3 @@ capacity does not regrow. It calls this "the capability trap that
 scratch/formal/capability_trap_toy.py. What the lead asks is held;
 whether to mark it Done is the owner's. No status or stage is changed
 here.
-
-## Note of 2026-11-25: closed
-
-Closed as Done in the recomputation pass of [LEAD-252](LEAD-252.md) (history, version 2). The lead's model is [CLAIM-605](../claims.d/CLAIM-605.md), Active, as the audit of 2026-11-22 found; nothing remains of the lead. The note is the assistant's (Claude, in this session).

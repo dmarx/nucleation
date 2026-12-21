@@ -150,20 +150,9 @@ out otherwise is only each case's verdict, and these are informal.
   does not deny that corporations are agents, only that their agency
   consists in having attitudes. It is a dated-note matter, not `rivals`.
 
-## Note of 2026-12-08: García-Godínez (2024), read
+## Parallels
 
-A contrast on what individuates the group; no relation. García-Godínez
-(2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-2500](../notes.d/NOTE-2500.md), his account
-[THEORY-2592](THEORY-2592.md), individuates an institutional group by its formal
-structure, "formal roles associated to deontic powers" entered by
-"formal processes (e.g. elections, appointments)" (p. 14), and says
-nothing of closure or precariousness. The nearest he comes is
-maintenance by design: institutions are built "to endure over time", with
-"mechanisms to ensure that people keep acting on their roles" (p. 17).
-Both draw on Tuomela, and both count a university among the cases that
-qualify (his researcher, p. 16). They differ on why: for this account a
-university passes because its processes sustain one another, for his
-because its members are committed to their roles.
+- NOTE-458: a parallel reading. The chapter reads NOTE-458's individuality condition the same way, observer-independent, after Jonas, the agent "defining its environment for itself" (p. 40), and is a worked attempt at the social application NOTE-458 records Varela-style autonomy as allowing ("social habits"). (NOTE-2453 already says this.)
 
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A25 §2
 

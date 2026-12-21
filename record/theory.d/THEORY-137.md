@@ -144,18 +144,3 @@ Tollefsen ([LIT-736](../literature.d/LIT-736.md)) argues it in a short paper, in
   hope to "take control of the intentional spiral" (p. 9) is close to the
   essay's recursive self-governance (§8.3), though Tollefsen gives no
   mechanism for it.
-
-## Note of 2026-11-22: Mulgan, read
-
-A **parallel**, no edge ([LIT-1874](../literature.d/LIT-1874.md), [NOTE-2306](../notes.d/NOTE-2306.md)). Mulgan's pragmatist
-method, on which recognising a corporate group as a moral agent is decided
-by what the recognition does (pp. 906–907), and his requirement that a new
-corporate group "must first demonstrate that it will be morally reliable"
-(p. 910), are a normative version of this account's regulative
-attribution: recognition held back until the institution builds what
-earns it. He offers it as a proposal for future practice, not as a
-description of how attributions now work.
-
-## Note of 2026-12-05: Krier (2026), read
-
-An analogy, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues after Lakoff and Johnson that "our 'ontological metaphors' … end up significantly shaping our perceptions, and as a result, our actions" (p.2), so that creature and singleton frames push policy toward centralization (p.3). This reading has attributions of mind shaping the institutions they are made of. Both make a description's effect on what is built part of its assessment; Krier's concerns the describers' policies, this reading the described institution.

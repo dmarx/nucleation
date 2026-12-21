@@ -175,11 +175,3 @@ dormant group would be the same group, numerically, when realized again.
 This claim holds that reinstatement can branch and so is not identity;
 Pham does not discuss two realizations of one structure at once except as
 a defect (p. 108). No relation. The claim is unchanged.
-
-## Note of 2026-12-14: Guizzardi (2005), read
-
-From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **A parallel from another
-tradition.** Guizzardi's rule that identity cannot split or merge
-(p. 124, the separation requirement he takes from Gupta) is this claim's
-reason, run the other way: continuity that "can branch and merge" is "not
-an identity relation". No change.

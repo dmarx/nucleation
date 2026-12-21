@@ -54,6 +54,7 @@ summary: >-
   constitution.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-520 — Proposed; the same programme's account, named in Connections, not leaned on -->
+<!-- pattern-ok-file: retired-citations CLAIM-1971 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2581: Social interaction can be constitutive of social cognition, not only its context or enabling condition
 
@@ -119,3 +120,9 @@ the paper's.
   outline.
 - **[THEORY-2574](THEORY-2574.md)**: Jurgens and Kirchhoff build on this paper and depart
   from its time condition.
+
+## Parallels
+
+- LIT-571: the paper restates that paper's definition of social interaction, citing it ("see [11], p. 493", p. 443), and adds three explanatory roles for interaction: contextual, enabling and constitutive. Background.
+- THEORY-582: background, a case of the inference the account says needs a further premise: from coupling in perceptual crossing they conclude the interaction "plays a constitutive role" (p. 445), constitution being "part of the processes that produce X" (p. 443), without saying what makes it part of a cognitive process rather than its cause, or mentioning the objection.
+- CLAIM-1971: a contrast in definition, from the programme the claim's authors build on: the role scheme puts historical necessity under enabling, "necessary (either contemporaneously or historically) for X to occur", while a constitutive element "must be present in the same time frame as the phenomenon" (p. 443); it does not argue against diachronic constitution, which postdates it, and leaves "the same time frame" unspecified, so it is not an objection.

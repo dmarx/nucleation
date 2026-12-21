@@ -71,14 +71,6 @@ version.
 - **NP's certificate**: there a synonym for the witness string; here the
   accepting check of it. See [TERM-154](TERM-154.md).
 
-## Note of 2026-11-22: Davies and Pfenning, read
-<!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->
-
-A parallel. In Davies and Pfenning's checker ([THEORY-2260](../theory.d/THEORY-2260.md);
-[NOTE-2351](../notes.d/NOTE-2351.md)) types "may, but need not be carried at runtime" (p. 2), and
-ascriptions are erased (p. 7): the checking derivation is found and then
-discarded, a witness kept without its certificate. No change.
-
 ## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
 <!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
 
@@ -109,16 +101,6 @@ sentences, a realizer kept with the fact of provability (p. 6), and the
 proof-to-realizer translation behind soundness. The proof-relevant pair
 (x, p) the definition cites comes from typed realizability and type
 theory, not Kleene 1945. No edge; no status changes.
-
-## Note of 2026-11-22: Kolmogorov, read
-<!-- pattern-ok-block: retired-citations THEORY-2308 — Proposed; the reading of 2026-11-22, its argument and the claim it was read for -->
-
-Kolmogorov 1932 ([THEORY-2308](../theory.d/THEORY-2308.md), read in [NOTE-2422](../notes.d/NOTE-2422.md)): a parallel, no edge. Logical
-and mathematical problems have "die spezielle Eigenschaft der
-Allgemeingültigkeit ihrer Lösungen" (p. 61): a solution can be presented
-so that it must be recognized as correct by any able hearer. That is what a
-certificate is for, but Kolmogorov makes it a property of the domain, of "einigermaßen idealen Charakter",
-not a record kept with the solution. Unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
 <!-- pattern-ok-file: retired-citations THEORY-2307, ARG-253, CLAIM-1208 — Proposed or Skimmed; filed for LEAD-215 -->

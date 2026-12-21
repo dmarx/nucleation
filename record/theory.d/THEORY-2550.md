@@ -55,6 +55,7 @@ summary: >-
   [CLAIM-1359](../claims.d/CLAIM-1359.md) without contradicting it. The speed of the process is out of
   its scope.
 ---
+<!-- pattern-ok-file: retired-citations CASE-432, CLAIM-1430 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 <!-- pattern-ok-file: retired-citations CLAIM-1359, CLAIM-1815, THEORY-1784, THEORY-1789, THEORY-1793, THEORY-1938 — Proposed; the claims and readings it is set beside -->
 
@@ -119,6 +120,11 @@ in [NOTE-2450](../notes.d/NOTE-2450.md).
 - **[THEORY-1784](THEORY-1784.md), [THEORY-1789](THEORY-1789.md), [THEORY-1793](THEORY-1793.md)**: the record's evidence on
   self-improving agents is consistent with Krier's scepticism that the loop
   is closing, and does not test his account of where it sits.
+
+## Parallels
+
+- CASE-428: a contrast. Krier's reassurance that fitness criteria are "mediated by many layers of human approval, consumer demand, and legal liability" (p. 17) meets a case, as A reports it and unverified, of demand engineered (CLAIM-1430's third rung): a question for the premise, not a finding against it.
+- CASE-432: a contrast: Krier relies on "human approval, consumer demand, and legal liability" to set the direction of selection (p. 17) and on iterative correction (p. 23); the case, as A reports it and unverified, is a regulated sector where dependence made correction too costly to come in time, which bears on the assumption that correction stays affordable as dependence grows.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 

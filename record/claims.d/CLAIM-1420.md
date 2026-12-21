@@ -88,10 +88,6 @@ and tastes, so content optimized for one is optimized for most.
 That rankings must differ arbitrarily. They must read different *correlates*
 of quality, so that only the quality itself is common to all of them.
 
-## Note of 2026-12-05: Krier (2026), read
-
-A parallel, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues for model diversity on the same ground in another domain: "a monoculture (Bommasani et al., 2022) of base models will share correlated blind spots and biases that adversaries can easily leverage" (p.12), and multiple lineages can "cross-examine outputs" (p.13). The claim's mechanism, that gaming pays against one target, supports his argument; his gives no evidence on rankings.
-
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §4, §9 and A8 §7
 
 A7 (ChatGPT) applies the claim's correlated failure to ad screening,

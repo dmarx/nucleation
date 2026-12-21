@@ -47,6 +47,7 @@ summary: >-
   goal-conduciveness valence.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-872, CLAIM-441, ARG-313 — Proposed or new; the claims this reading bears on and the support judgement filed with it -->
+<!-- pattern-ok-file: retired-citations CLAIM-162 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2605: Momentary flow goes with momentary happiness at work
 
@@ -82,3 +83,7 @@ in-episode report against it, from a sample independent of the Potsdam one.
 It is weak evidence for the reasons [ARG-313](../arguments.d/ARG-313.md) gives: the enjoyment item
 in the flow score, the fixed item order, and no later measure. On exit 1 it
 is silent.
+
+## Parallels
+
+- CLAIM-162: background: flow sampled at work, where the longer-run stake is present by design; it does not measure whether any interest is overridden, so it does not test the conjecture.

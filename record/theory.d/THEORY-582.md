@@ -144,20 +144,6 @@ extended cognition needs. Mutual manipulability with parthood separates
 components from background conditions; it does not say what makes a
 component's process cognitive.
 
-## Note of 2026-12-08: Schönherr and Westra (2017), read
-
-[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](THEORY-2571.md).
-A parallel by citation, not evidence. The paper reports the
-interactionist claim that interactions "literally constitute social
-cognition" and says "a number of authors have argued that this claim
-amounts to a confusion of constitution and causation (Herschbach [2012];
-Carruthers [2015])" (p. 6): the social-cognition counterpart of the
-coupling-constitution fallacy. The definition it quotes takes coupling to
-occur "when one autonomous system causally impacts the functioning of
-another" (p. 6). It does not argue the point, does not cite Adams and
-Aizawa, and declines "a final stand" (p. 19). No relation written; the
-account stands as it was. The wording is the reader's (Claude, in this session).
-
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
 [LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](THEORY-2585.md). Answered, not
@@ -169,18 +155,6 @@ expectations changes the experience, while oxygen is "at best an indirect
 (i.e., background) cause" (p. 12). That separates causes by how directly
 they act, not what makes a process conscious or cognitive, so the further
 premise this account asks for is not supplied. No relation written.
-
-## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
-
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md). **Background: a case of the
-inference this account says needs a further premise; no relation.** De
-Jaegher, Di Paolo and Gallagher conclude from the dynamics of coupling in
-perceptual crossing that "the interaction process is not only enabling but
-plays a constitutive role" (p. 445), with constitution defined as being
-"part of the processes that produce X" (p. 443). They do not say what makes
-the interaction part of a cognitive process rather than its cause, and do
-not mention the objection. The wording is the reader's (Claude, in this
-session).
 
 ## Note of 2026-12-08: Downey (2016), read
 

@@ -1,0 +1,77 @@
+S078 | reading-bearing | no | no | Ziyin's mirror-symmetry result read as consistent with host's bound; THEORY-213 dropped the SGD half and holds no bearing
+S079 | exchange-relay | yes | unsure | Shows the objection was already stated in A30; attribution of the objection, host argument unchanged
+S080 | exchange-relay | no | no | A69 extends the design; note says which conditions the case tests and what extra arms would separate
+S081 | lead-run | no | unsure | LEAD-073's measurement bearing on the in-probe form; results in CASE-398 and CLAIM-1027, not opened
+S082 | reading-bearing | yes | yes | Reader's relation of the paper to host and THEORY-045; NOTE-1765 holds it verbatim; note text is truncated
+S083 | reading-bearing | no | no | Two readings pressing and confirming against defeater (b) and non-eliminativism; bearing held only here
+S084 | exchange-relay | no | no | Owner's niche idea returns; A46 sharpens the question's experiment with criteria and baselines
+S085 | access | yes | no | Rerun attempted, scripts not in this repository; nothing rerun, figures stand; no status change
+S086 | development | no | unsure | Derivation that slow modes make change last and cheap, not fast; owner's thesis is CLAIM-533
+S087 | pointer | yes | yes | Bond registered as LIT-1830; corrected citation is in LIT-1830's history, opened
+S088 | exchange-relay | yes | unsure | A9 cites host correctly twice; mechanism said held in CLAIM-361's note; no change
+S089 | development | no | unsure | Owner's tolerance-bounds step gives the clause a formal object; three moves distinguished; CLAIM-534 not opened
+S090 | access | yes | no | Crawford's book not reached, op-ed read to paywall; nothing registered, no relation
+S091 | owner-ruling | yes | unsure | Owner's "yeah, exactly" recorded for a later status decision; CLAIM-1580 builds on it
+S092 | exchange-relay | yes | yes | A5 cites host as analogy; the question it raises is CLAIM-1465, opened; no change
+S093 | owner-ruling | yes | unsure | Owner's ruling keeps the term and adds TERM-160 beside it; TERM-159 Deferred
+S094 | lead-run | yes | unsure | Lead run's predictor results filed as CASE-389 and claims; origami-search shortfall may be only here
+S095 | lead-run | no | unsure | LEAD-077 run results for host's test; CLAIM-906 holds the router finding, not the seed counts
+S096 | reading-bearing | no | no | Craver and Bechtel's discriminator is a coupling notion, so inherits host's point; argued here only
+S097 | pointer | yes | yes | Wider claim filed as THEORY-815, opened; host unchanged
+S098 | exchange-relay | no | no | A18 shows the statement's first clause reads general; proposed narrowing waits on owner
+S099 | status-lifecycle | yes | no | Marked Done at owner's word in the triage closing
+S100 | lead-run | no | yes | LEAD-063 result for one measure; CLAIM-927's statement holds it, opened; question stays Open
+S101 | access | yes | no | Second search for a copy, PhilArchive 403; stays Unfetched, needs owner
+S102 | exchange-relay | yes | no | A41 applies host beyond its stated scope; nothing changes the host; scope check only
+S103 | exchange-relay | yes | unsure | A27/A29 cite and generalize host to use-relative fidelity; application, no edge
+S104 | exchange-relay | yes | unsure | A3 relays host's natural/intended split accurately; owner's usage analysed against it; no status change
+S105 | reading-bearing | no | unsure | Kane first-hand states the historical condition host's disclaimer leaves open
+S106 | exchange-relay | no | no | A9 extends host across levels as affective invisibility; explicitly held here, not filed separately
+S107 | reading-bearing | no | no | Gould objects to first path, bounds second; Palio parallel; defeat condition pressed, not met
+S108 | lead-run | no | unsure | LEAD-182 search update plus correction of the 650 figure via CLAIM-896 and CASE-328
+S109 | development | no | no | Deferred proofs read; two corrections to the body's bound and its conditions
+S110 | reading-bearing | no | no | Two readings bear on the question, neither answers; evidence partial and a candidate architecture
+S111 | reading-bearing | no | no | Rust runs the lead's contrast in one case; says where a matched design would bite; "no relation"
+S112 | pointer | yes | yes | Works registered and sought; outcome said to be in CLAIM-1992's note (S122 holds it)
+S113 | owner-ruling | no | unsure | Owner's motivation statement and how it bears on the question's halves; CLAIM-1611 holds the thesis only
+S114 | reading-bearing | no | unsure | Baumgartner and Wilutzky support and check second-hand the parthood reading; THEORY-2566 not opened
+S115 | lead-run | yes | unsure | Lead carried out; derivation in CLAIM-964/CASE-370; what remains listed here
+S116 | development | no | unsure | Cases answer "by what intervention" within an assigned catalog; narrowed by v2.5 result
+S117 | exchange-relay | yes | unsure | A6 gives host's form in the attention economy; parallel, claim unchanged
+S118 | owner-ruling | yes | unsure | Owner declines restatement: journal is a feed; statement restated as version 4
+S119 | status-lifecycle | yes | no | Lead reopened at owner's word; waits on ruling between CLAIM-1058 and CLAIM-1088
+S120 | exchange-relay | yes | unsure | A6 cites host accurately as agnotological selection; application and contrast, no edge
+S121 | development | no | no | States the warrant is interpretive and proves the one mechanical step
+S122 | reading-bearing | no | no | Smith and Sandler bear on the unargued step and defeasibility; "Status." bullet left empty
+S123 | pointer | yes | unsure | Nothing cites this reading; ties via CLAIM-1736 and CLAIM-1711; companions registered
+S124 | status-lifecycle | no | no | Promoted, with an assessment of the readings and defeated_if held only here
+S125 | exchange-relay | yes | unsure | Owner's U4 filed in two readings; A5 cites host accurately and builds on it; no change
+S126 | exchange-relay | yes | unsure | A4 cites the question accurately for memetic nucleation; application, no change
+S127 | reading-bearing | no | no | Nagel's resultant luck qualifies host's tally; note says "Relation: none" yet bears
+S128 | development | no | unsure | Recursion over several periods corrects the one-period condition; checked in LEAD-080's CASE-315
+S129 | lead-run | yes | unsure | Kleene item done through van Oosten; finding in CLAIM-949 and ARG-244; status the owner's
+S130 | status-lifecycle | yes | unsure | Promoted under ADR-065; wider thesis and critique moved to THEORY-1201 and CLAIM-509
+S131 | reading-bearing | no | no | Nine readings on merge loss, evidence on magnitude side, none settles promote_when; truncated
+S132 | reading-no-relation | yes | unsure | Background citations now read or registered; rival framing recorded on THEORY-188; no edge
+S133 | exchange-relay | yes | no | A45 cites host less than precisely; CLAIM-1400 the nearer support; no change
+S134 | reading-no-relation | yes | unsure | Later liquid-types account compared; not rival, not correction; no edge
+S135 | exchange-relay | no | unsure | A67's proposition gives host's first link a formal floor; proposed rests_on CLAIM-1661
+S136 | development | no | yes | Audit finds CLAIM-1064 left out; SYNTHESIS-094's note of same date holds it, opened
+S137 | development | no | no | Proposes the cheapest organizational test of CLAIM-577 with A's simulator
+S138 | reading-no-relation | yes | unsure | Carnap's comparative confirmation a structural parallel, not evidence; claim unchanged
+S139 | exchange-relay | yes | unsure | A41 cites host twice, once for a case not its thesis; no change
+S140 | lead-run | no | unsure | LEAD-029 derived joint prediction and ran defeater's comparison; CLAIM-888 holds prediction, not the clause verdict
+S141 | lead-run | yes | unsure | Lead found its corollary already held as CLAIM-629; checks re-run; done is owner's call
+S142 | development | no | no | Corrects the history's reason for the meta-analysis result from the paper's text
+S143 | pointer | yes | yes | Neighbour paper stands in for one claim of the review; THEORY-1907 holds it, opened
+S144 | status-lifecycle | yes | no | Re-ranked urgency and priority after CLAIM-2031 reframed CLAIM-2017
+S145 | owner-ruling | yes | yes | Owner's cache gloss filed as TERM-197; TERM-197 now supersedes this term, so note's "unchanged" is stale
+S146 | exchange-relay | yes | no | A12/A13 offer affect as candidate mechanism, no evidence; claim unchanged
+S147 | reading-no-relation | yes | unsure | Moles a contrast, not evidence, no relation; cost point relates to host's last clause
+S148 | owner-ruling | no | unsure | Owner's objection (CLAIM-1320) narrows host to the effective-weight reading
+S149 | lead-run | yes | unsure | Lead carried out on one model; CASE-321 and CLAIM-887 hold it; what remains listed
+S150 | pointer | yes | yes | Owner's restated hypothesis filed as CLAIM-453, which corroborates host; opened
+S151 | lead-run | no | yes | LEAD-020 simulation of host's thesis; CLAIM-931 states the finding, opened
+S152 | pointer | yes | yes | CASE-411 now documents the successions earlier taken unverified from A36; opened
+S153 | lead-run | yes | unsure | Lead carried out: readings, prosecution finding, blameless practice; claims filed; truncated
+S154 | reading-no-relation | yes | unsure | Kildall a parallel, no relation; one-line gloss

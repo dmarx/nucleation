@@ -51,6 +51,7 @@ summary: >-
   it never switches a coupling off in time, and its models have no slow
   variable through which a long quench could become a lasting loss.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-616 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 # THEORY-2630: Amplitude death and oscillation death are distinct quenchings, both held by coupling
 
 ## Source
@@ -87,3 +88,7 @@ did not coexist with oscillation.
 - **Nothing about control or legitimacy.** "Stabilization control" (p.
   175) is the review's engineering word; which unit or party governs is
   not its question.
+
+## Parallels
+
+- CLAIM-616: Coupling that quenches oscillation is a control held by the relation, not by either unit, which fits the claim's driven and suppressed oscillator; the review frames amplitude death as "stabilization control" and says nothing of legitimacy.

@@ -44,6 +44,7 @@ summary: >-
   to a relational one ([ARG-337](../arguments.d/ARG-337.md)).
 ---
 <!-- pattern-ok-file: retired-citations ARG-337 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-1395 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 <!-- pattern-ok-file: retired-citations CLAIM-1403, CLAIM-1365 — Proposed; the claims this reading corroborates -->
 
@@ -73,3 +74,9 @@ comparison of heuristics. Read in [NOTE-2572](../notes.d/NOTE-2572.md).
 [QUESTION-552](../questions.d/QUESTION-552.md) (what to cool under a limit), [CLAIM-1365](../claims.d/CLAIM-1365.md) (cooling is not
 retiring) and [CLAIM-1403](../claims.d/CLAIM-1403.md) (recovery over frequency; narrowed in
 [ARG-337](../arguments.d/ARG-337.md)).
+
+## Parallels
+
+- CLAIM-1427: coalescing merges a copy's source and target "only if these nodes do not interfere with each other" (§2, p. 99), a merge safe because no use tells the two apart.
+- CLAIM-1594: Chaitin's spill cost, uses "weighted by its estimated execution frequency" (§5, p. 100), prices the first ground, recurring economy; recomputation, where possible, is the reconstruction the other grounds are priced against.
+- CLAIM-1395: a parallel: a spilled value must still be stored "at each definition point" and reloaded "at each use" (§5, p. 100), so a demoted item stays wired to everything that uses it.

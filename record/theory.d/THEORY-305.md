@@ -36,7 +36,6 @@ summary: >-
   InfoNCE nor the density-ratio optimum of [THEORY-001](THEORY-001.md).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; accounts this one is contrasted with, not leaned on -->
-<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # THEORY-305: InfoNCE isn't spectral clustering proper
 
@@ -156,11 +155,3 @@ the unit circle have no solution (least-squares residual 1.24). So the
 minimizer is near an eigenvector embedding but is not one, which is what
 the second clause says. The counterexample is numerical: global
 optimality rests on the restarts, not on a certificate.
-
-## Note of 2026-11-22: Cai and colleagues, read
-
-Cai, Zhang, Liu and Shi ([LIT-2975](../literature.d/LIT-2975.md), [NOTE-2277](../notes.d/NOTE-2277.md), [THEORY-2188](THEORY-2188.md)): **a parallel.**
-Both rewrite InfoNCE's log-normalizer as a functional of the
-representation's law: here a finite-n log-sum, there a cross-entropy
-against a kernel-smoothed density in the large-batch limit. A note, no
-relation.

@@ -102,3 +102,8 @@ the argon numbers they are more efficient.
 Supports [TERM-062](../terms.d/TERM-062.md)'s target-relativity and [THEORY-756](THEORY-756.md). Contrast with
 [THEORY-257](THEORY-257.md) and [THEORY-820](THEORY-820.md). Grounds [TERM-146](../terms.d/TERM-146.md) and, with Quinn and
 colleagues ([THEORY-2167](THEORY-2167.md)), [CLAIM-861](../claims.d/CLAIM-861.md). Bears on [QUESTION-517](../questions.d/QUESTION-517.md).
+
+## Parallels
+
+- TERM-140: background, with a parallel. Shalizi and Moore reduce states by prediction, not parameters by sensitivity, and use no Fisher information; their macrostate is relative to the observables chosen, as sloppiness is relative to a design. CLAIM-861 (alternative a) states the shared shape.
+- CLAIM-348: descriptive, not normative: coexisting levels of description "are intended to answer different questions" and no coarse-graining is preferred by nature (§VI), adequacy fixed by the target, for prediction; the claim's target is evaluative, which the reading does not reach.

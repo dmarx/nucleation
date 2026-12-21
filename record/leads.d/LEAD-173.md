@@ -3,6 +3,11 @@ number: 173
 status: Done
 formerly:
 - LEAD-tmpuylfq
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, its own "What would
+  count" met by derivation and construction for VAR(1) and VAR(2)
+  (CLAIM-893, CLAIM-894). Approximate versions and wider classes remain,
+  for a new lead.
 title: 'For each closure condition, in a linear Gaussian VAR, construct a case that meets the other four and fails it, or prove that the other four entail it'
 version: 3
 history:
@@ -69,7 +74,3 @@ What remains: approximate versions with tolerances on P, D and M as well;
 classes beyond VAR(2) (state-space with observation noise, nonlinear);
 and A5's restricted-access form of the question. The stage and status are
 the owner's to change.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-893](../claims.d/CLAIM-893.md), [CLAIM-894](../claims.d/CLAIM-894.md) for VAR(1), VAR(2). What remains: Approximate versions; wider classes. Further work on it would be a new lead.

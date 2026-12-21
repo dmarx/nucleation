@@ -208,19 +208,6 @@ question is not filed separately. No status changes.
 
 An analogy from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md), result 13), not evidence: a confirmation function's own estimates of its reliability "cannot be used as a method for obtaining an external, objective judg- ment on the goodness of a system of inductive logic" (§103). Evidence for a concept's adequacy that passes through the concept's own use is the case this claim excludes. [ADR-107](../decisions.d/ADR-107.md) now asks the same of an explication. The claim is unchanged.
 
-## Note of 2026-11-19: Krohn and Weninger, read
-A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): a link to a subreddit that does not yet exist is a name whose use can bring about its referent, and links to existing subreddits are as often reactive as proactive, so any measure built from links is endogenous in the way this claim warns of.
-
-## Note of 2026-11-22: Merton's Matthew effect, read
-
-**A parallel** ([LIT-3002](../literature.d/LIT-3002.md), [NOTE-2268](../notes.d/NOTE-2268.md)). Merton reads the Matthew effect
-as "a special application of the self-fulfilling prophecy" (p. 61, citing
-[LIT-1398](../literature.d/LIT-1398.md) in note 42): a scientist's standing, a category institutions act
-on, draws the attention and credit that then confirm the standing, "a
-self-confirming process" (p. 62). It is a further instance of this
-claim's category whose use produces the regularities that confirm it, in
-recognition rather than in kinds. Status unchanged; no edge.
-
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11
 
 <!-- pattern-ok-file: retired-citations CLAIM-426 — Proposed; cited as A11 cites it -->
