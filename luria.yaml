@@ -781,6 +781,12 @@ vocabularies:
       upkeep-notes-sweep:
         label: Take upkeep notes off their entries
         blurb: taking status-change notes and no-relation reading notes off the entries they are written on, their reason to status_note and their judgement to the reading (ADR-tmpupk01)
+      upkeep-notes-review:
+        label: Review the notes the upkeep sweep removed
+        blurb: reviewing each dated note the upkeep sweep took off an entry, so that its content is accounted for, folded into the entry's prose, or rightly dropped (ADR-tmpupk01)
+      dead-note-pointers:
+        label: Repoint prose at removed dated notes
+        blurb: repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content (ADR-tmpupk01)
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).

@@ -78,3 +78,8 @@ is disposable. [CLAIM-761](../claims.d/CLAIM-761.md): settling once what would b
 use is stored work, with the costs the claim's guards name (the coupling
 between resolver and interpreter, the restriction that keeps copy-down
 valid).
+
+## Parallels
+
+- THEORY-1560: background: the book defines bootstrapping, after which "you can discard the original one compiled from the other compiler" (§1.3), which is what leaves a binary descended only from earlier binaries of itself, and clox's VM runs bytecode unchecked because "The VM trusts its own compiler" (ch. 28); the JVM's load-time verification guards against crafted bytecode, not a subverted compiler. Nothing on trusting binaries.
+

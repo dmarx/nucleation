@@ -173,9 +173,9 @@ The status is unchanged; the lead and the owner decide.
 
 ## Note of 2026-12-14: OntoClean, read
 
-From [NOTE-2593](../notes.d/NOTE-2593.md) ([LIT-4343](../literature.d/LIT-4343.md)). **A closer parallel than the
-Guizzardi note's Beatles.** The Beatles case of the note of 2026-12-14 on
-Guizzardi (2005) is a change of members. OntoClean's is this reading's
+From [NOTE-2593](../notes.d/NOTE-2593.md) ([LIT-4343](../literature.d/LIT-4343.md)). **A closer parallel than
+Guizzardi's Beatles.** The Beatles case of Guizzardi (2005), now in
+NOTE-2592's Parallels, is a change of members. OntoClean's is this reading's
 synchronic case: "a bridge club and a poker club. These are clearly two
 separate entities, even though precisely the same people may participate
 in both" (p. 164); its remedy is constitution, "a club is constituted of

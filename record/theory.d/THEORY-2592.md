@@ -130,3 +130,4 @@ precedent ([THEORY-2573](THEORY-2573.md)) and Lewis-Martin's operational closure
 ## Parallels
 
 - [CLAIM-418](../claims.d/CLAIM-418.md): a parallel for part 1, background for part 2: an ethos gives no group action until members accept it and act for the group's reason (p. 16; formal roles, p. 17), so it is not by itself an agent; the agent's boundary in its cases is the formal one (p. 14), not argued in general.
+- THEORY-2567: a contrast on what individuates the group. García-Godínez individuates an institutional group by formal roles with deontic powers, entered by formal processes (p. 14), and says nothing of closure or precariousness; the nearest is maintenance by design, "mechanisms to ensure that people keep acting on their roles" (p. 17). Both draw on Tuomela and both count a university (p. 16), for that account because its processes sustain one another, for this one because its members are committed to their roles.

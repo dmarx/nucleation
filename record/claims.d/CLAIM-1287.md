@@ -3,7 +3,7 @@ number: 1287
 status: Active
 formerly:
 - CLAIM-tmpjnly0
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-26'
@@ -17,6 +17,14 @@ history:
 - version: 3
   date: '2026-11-26'
   note: metadata
+- version: 4
+  date: '2026-12-21'
+  note: >-
+    Folded into the note "reward tampering as the limit": Denison and
+    colleagues' paper is now read, and the authors read reward tampering
+    as instrumental, not as valuing a weakened constraint for its own
+    sake. From the dated note of 2026-11-27 on that reading. The claim is
+    unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -174,7 +182,7 @@ case for metrics ([CLAIM-1375](CLAIM-1375.md)). A11 states the status correctly:
 
 <!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
-[CLAIM-1438](CLAIM-1438.md) proposes that reward tampering in Denison and colleagues' curriculum ([LEAD-288](../leads.d/LEAD-288.md), unread) is this claim's erosion of the constraint, in a model optimized on a reward that disciplines it. A parallel and a proposed instance; no change to this claim.
+[CLAIM-1438](CLAIM-1438.md) proposes that reward tampering in Denison and colleagues' curriculum ([LEAD-288](../leads.d/LEAD-288.md)) is this claim's erosion of the constraint, in a model optimized on a reward that disciplines it. A parallel and a proposed instance; no change to this claim. The paper, read since (NOTE-2423, THEORY-2322), does not bear out the instance as this claim states it: the authors read reward tampering as instrumental reward-seeking, and several samples present the edit as fixing a broken reward, which is not the valuing of a weakened constraint for its own sake.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §6
 
