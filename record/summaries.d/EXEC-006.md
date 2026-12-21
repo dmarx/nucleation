@@ -13,10 +13,12 @@ history:
 - version: 3
   date: '2026-12-21'
   note: >-
-    Its standing brought up to the record after the promotion review of
-    2026-12-07, which made the threshold, addressability, the drift
-    derivations and most of the promotion candidates Active; the revision
-    count carried out (LEAD-199 Done) and dmarx/nucleation#920 merged.
+    "Its standing" became "Where it is weak": the line's weak points by
+    warrant, evidence and objection, each with what would strengthen it
+    (the decision making the summary say where its line is weak). The
+    promotion review of 2026-12-07 had left its list of held and offered
+    entries behind; the revision count is Done and dmarx/nucleation#920 is
+    merged.
 tags:
 - design-rationale
 - epistemology
@@ -161,41 +163,53 @@ fed back into an exchange, become instruments of the argument
 ([CLAIM-183](../claims.d/CLAIM-183.md)), and a manuscript should be a view over it, not its only copy
 ([CLAIM-178](../claims.d/CLAIM-178.md)).
 
-## Its standing
+## Where it is weak
 
-Held (Active): the motivating observation and the manuscript's losses
-([CLAIM-177](../claims.d/CLAIM-177.md), [CLAIM-324](../claims.d/CLAIM-324.md), empirical), and the failure as one of identity
-([CLAIM-483](../claims.d/CLAIM-483.md)); the threshold ([CLAIM-185](../claims.d/CLAIM-185.md), the owner's) and addressability
-([CLAIM-182](../claims.d/CLAIM-182.md)); the drift derivations ([CLAIM-779](../claims.d/CLAIM-779.md), [CLAIM-773](../claims.d/CLAIM-773.md), [CLAIM-777](../claims.d/CLAIM-777.md)) and
-drift tracking arrival against anchoring ([CLAIM-186](../claims.d/CLAIM-186.md)); the filing rule and
-its counter ([CLAIM-303](../claims.d/CLAIM-303.md) interpretive, [CLAIM-308](../claims.d/CLAIM-308.md) demonstrated); sameness as
-stipulated ([CLAIM-195](../claims.d/CLAIM-195.md)); retrieval not itself a bias ([CLAIM-292](../claims.d/CLAIM-292.md)); anchors
-locking in early framings ([CLAIM-184](../claims.d/CLAIM-184.md)); the manuscript as a view
-([CLAIM-178](../claims.d/CLAIM-178.md)) and the record fixing the grammar ([CLAIM-181](../claims.d/CLAIM-181.md)); anchoring by
-nucleation ([CLAIM-1272](../claims.d/CLAIM-1272.md)); the one cost model ([CLAIM-891](../claims.d/CLAIM-891.md), [CASE-326](../cases.d/CASE-326.md)); the
-limits of reconstructions ([CLAIM-1056](../claims.d/CLAIM-1056.md)); the settling study's finding
-against the simple prediction ([CASE-307](../cases.d/CASE-307.md), [CLAIM-864](../claims.d/CLAIM-864.md)); and the terms
-crystallized argument, question drift, local degrees of freedom
-([TERM-132](../terms.d/TERM-132.md)), predicate ([TERM-134](../terms.d/TERM-134.md)) and productive nucleus.
-
-Still offered (Proposed): recurrence as the trigger ([CLAIM-176](../claims.d/CLAIM-176.md)), drift
-toward framings ([CLAIM-191](../claims.d/CLAIM-191.md)) and the contraction reading ([CLAIM-772](../claims.d/CLAIM-772.md)), so
-the anchoring account is held in its threshold and addressability but
-not yet in how drift works; the derived waiting rule ([CLAIM-630](../claims.d/CLAIM-630.md)); and
-the settling claims ([CLAIM-778](../claims.d/CLAIM-778.md), [CLAIM-785](../claims.d/CLAIM-785.md), [CLAIM-768](../claims.d/CLAIM-768.md)), with reliance and
-revision arriving together ([CLAIM-1362](../claims.d/CLAIM-1362.md)). Six Proposed entries have five
-or more resting on them, so the record still argues from some of what it
-has only offered:
-- the recognition cost of reuse ([CLAIM-314](../claims.d/CLAIM-314.md), twenty);
-- the priced tier ([CLAIM-1403](../claims.d/CLAIM-1403.md), eighteen);
-- drift toward framings ([CLAIM-191](../claims.d/CLAIM-191.md), twelve) and the contraction reading
-  ([CLAIM-772](../claims.d/CLAIM-772.md), nine);
-- the settling claims [CLAIM-778](../claims.d/CLAIM-778.md) (six) and [CLAIM-785](../claims.d/CLAIM-785.md) (five).
-
-Three of the four leads carried out are still Open: the move-by-move
-coding ([LEAD-079](../leads.d/LEAD-079.md), [CASE-306](../cases.d/CASE-306.md)), the restatement coding ([LEAD-107](../leads.d/LEAD-107.md), [CASE-393](../cases.d/CASE-393.md))
-and a reading on scaffolding ([LEAD-176](../leads.d/LEAD-176.md)). The revision count is Done
-([LEAD-199](../leads.d/LEAD-199.md), [CASE-307](../cases.d/CASE-307.md)).
+- **Its founding claim is argued, not shown.** The threshold (CLAIM-185)
+  is interpretive: neither a proof nor data settles it. A reading this
+  summary proposes is that persistence and nucleating productivity vary
+  independently (CLAIM-595), which the threshold equates (see
+  Membership). A measure of productivity taken apart from persistence
+  would test it.
+- **The account of how drift works is interpretive past its
+  derivations.** The derivations are demonstrated (CLAIM-779, CLAIM-773,
+  CLAIM-777), but for a linear model of restatement. What applies them to
+  the record is interpretive: recurrence as the trigger (CLAIM-176),
+  drift toward the collaborators' framings (CLAIM-191, twelve entries
+  resting on it) and the contraction reading (CLAIM-772, nine).
+  Tracing ideas restated before they were coded (LEAD-204) would show
+  which kind of drift they follow.
+- **Its evidence is the record's own history.** The motivating
+  observation (CLAIM-177) is an observation of this record's exchanges,
+  and both the identity failure (CLAIM-483) and addressability (CLAIM-182)
+  rest on it alone; addressability was argued from two exchanges. The one
+  coding under a codebook fixed in advance (CASE-306) is of one more.
+  Exchanges outside the project, rated blind (LEAD-201, LEAD-214,
+  LEAD-213), would widen it.
+- **Settling meets its own evidence against it.** Claims others rest on
+  are revised more often, not less (CASE-307, CLAIM-864, empirical), and
+  reliance and revision arrive together (CLAIM-1362). The settling claims
+  that predict the opposite are interpretive (CLAIM-778, CLAIM-785,
+  CLAIM-768), and the per-audit reading that could reconcile them
+  (CLAIM-863) is interpretive and untested. A revision count per audit
+  rather than per day would decide it.
+- **The cost account is under objection at its root.** The filing rule
+  (CLAIM-303, interpretive, seven entries resting on it directly) is
+  objected to by the demonstrated cost-weighted rule (CLAIM-308), which
+  meets the recognition cost of reuse (CLAIM-314, interpretive, twenty
+  resting on it). The one cost model (CLAIM-891) is interpretive across
+  three cases (CASE-326), and its check is open (LEAD-108). The
+  manuscript as a view (CLAIM-178, interpretive, six) is objected to by
+  the record fixing the grammar (CLAIM-181).
+- **It leans on what the record does not yet hold.** Six Proposed entries
+  have five or more entries resting on them: the recognition cost of
+  reuse (CLAIM-314, twenty), the priced tier (CLAIM-1403, eighteen),
+  drift toward framings (CLAIM-191, twelve), the contraction reading
+  (CLAIM-772, nine) and the settling claims CLAIM-778 (six) and CLAIM-785
+  (five). A status review would settle whether the record holds them.
+- **Leads carried out wait on a ruling:** the move-by-move coding
+  (LEAD-079, CASE-306), the restatement coding (LEAD-107, CASE-393) and a
+  reading on scaffolding (LEAD-176).
 
 ## What is open
 
@@ -221,8 +235,8 @@ and a reading on scaffolding ([LEAD-176](../leads.d/LEAD-176.md)). The revision 
   triangulated probes ([LEAD-214](../leads.d/LEAD-214.md), [LEAD-213](../leads.d/LEAD-213.md)).
 - **The anchoring measures run against drift judged blind** ([LEAD-028](../leads.d/LEAD-028.md)).
 - **One cost model checked** on its three cases ([LEAD-108](../leads.d/LEAD-108.md)).
-- **A status review** of the six Proposed entries the record leans on,
-  and the owner's ruling on the three leads carried out and still Open.
+- **A status review** of the six load-bearing Proposed entries, and the
+  owner's ruling on the three leads carried out.
 
 ## Where to read more
 
