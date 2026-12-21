@@ -50,3 +50,23 @@ Other corrections:
 - version 3, history item added.
 
 Directive: added CLAIM-1966; removed CLAIM-005, CLAIM-1176, CLAIM-1373, CLAIM-637, CLAIM-937, CLAIM-944, CLAIM-976, CLAIM-977, TERM-150 (cited only in the old standing section).
+
+## EXEC-020: The organization of perspective (version 2 → 3)
+
+Where it is weak (6):
+1. Most relied-on claim on stipulated cases, objected to from its own test: CLAIM-329 (22) on CASE-102, CASE-098 (stipulated), CASE-105; Nationals run (LEAD-099, CLAIM-1047) left CLAIM-1129 vs CLAIM-1206; LEAD-113, LEAD-185.
+2. Perspective-not-agent is a language model's answer, untested: CLAIM-418 (11); LEAD-087.
+3. Reflexive governance defined, not shown: CLAIM-424 (13) rests on CLAIM-025; LEAD-449.
+4. Self thesis argued from matched-then-diverging behaviour: CLAIM-417, ARG-025 from CLAIM-414, second of three grades; habitus and schemas may explain the same.
+5. Change by governance a reading with no test: CLAIM-1527, CLAIM-1564; no lead advances CLAIM-1564; LEAD-331 advances CLAIM-1527; QUESTION-562.
+6. No empirical claim of its own: CASE-137, CASE-133, CASE-138 each read for one point; QUESTION-118, QUESTION-257 open.
+
+Other corrections:
+- "a larger thesis, filed on distributed agency and not on this line" → "filed first on distributed agency" (CLAIM-417 carries this line since #920).
+- Membership: #920 "not yet merged" → merged on 2026-12-02.
+- What would move it next: "A question of the line's own" → points at the line's questions under the new section (QUESTION-562 and others are now on the line); the persistence-studies item said "none run", false since the Nationals run of 2026-11-23, and is now a pointer at the new section; the status review of CLAIM-417 no longer asks whether it belongs on the line.
+- version 3, history item added.
+
+Directive: added CLAIM-1047, CLAIM-1129, CLAIM-1206; removed none. Gloss extended to name them.
+
+Unsettled: LEAD-099 is Open though its run is filed (CLAIM-1047); left to the owner. The line now has 58 members against the twelve the old standing section counted; Membership's "all eleven" describes the review of the day and was left.
