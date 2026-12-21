@@ -49,3 +49,23 @@ Other corrections:
 Directive: added none; removed none (same eleven codes, ARG-275 now in the one list).
 
 Not settled: nothing.
+
+## EXEC-011: Scholarly publishing over governed records (v2 → v3)
+
+Where it is weak (6 bullets):
+1. Starting claim generalizes from one exchange, under objection: CLAIM-178 (13) on CLAIM-324 (14, one reconstructed exchange), objected to by CLAIM-181; the defeat-condition comparison, an answer to CLAIM-181.
+2. Publishing design argued, untested, novelty unchecked: TERM-175, CLAIM-1283, CLAIM-1344, CLAIM-1304, CLAIM-1330, CLAIM-1291, CLAIM-1346; LEAD-266, LEAD-282.
+3. Review displacement the owner's reading over toy models: CLAIM-1530 (6), CLAIM-1528, CLAIM-1540 interpretive; CLAIM-1534, CLAIM-1483 demonstrated on a stipulated budget; CLAIM-1539 a hypothesis; LEAD-327.
+4. Credit and evaluation interpretive throughout: CLAIM-1273, 1224, 1223, 1229; QUESTION-542, QUESTION-534 (CLAIM-1228) unanswered; a study like LEAD-258's.
+5. Test against this record is one checkout: CLAIM-1242 (empirical), CLAIM-1226; LEAD-340 against CLAIM-1290.
+6. Load-bearing Proposed (status review): CLAIM-1292 (8), CLAIM-1258 (6).
+
+Other corrections:
+- What would move it next: "under a decision still Proposed (ADR-143)" → "under a decision (ADR-143)"; ADR-143 is Active.
+- What would move it next: status review of CLAIM-178 and four derived claims → the three derived claims still Proposed (CLAIM-1483, CLAIM-1534, CLAIM-1573) and the load-bearing entries the new section names (CLAIM-178 and CLAIM-1290 are Active).
+- What would move it next: comparison, reading and experiment items cut to pointers at the new section.
+- Membership: dmarx/nucleation#920 "not yet merged when this was written" → merged on 2026-12-02.
+
+Directive: added none; removed none.
+
+Not settled: the six proposed drops in Membership are all still on the line, so left as they are.
