@@ -51,3 +51,39 @@ Not settled:
 - "Optimization that erodes its own constraints" calls CLAIM-1287 "the line's most relied-on claim, twenty-one entries resting on it"; the data now count 25 for it and 26 for CLAIM-075, and the prose's "jurisdiction granted to it" for CLAIM-1400 predates its restatement as effective reach (CLAIM-1702). Neither is a status correction, so both are left.
 - Old standing called LEAD-018 and LEAD-158 Open; both are now Done. The section is replaced, so nothing else cites them as Open.
 
+## EXEC-022
+
+Where it is weak (8 bullets):
+1. Most relied-on readings beyond budgets interpretive: CLAIM-1360 (20), CLAIM-1450 (17, expertise reversal from memory, unregistered), CLAIM-758 (10); the reordering experiment CLAIM-1360's defeater names.
+2. Funding loop demonstrated only in models with invented rates: CLAIM-878, CLAIM-921 in CASE-315, CASE-343; QUESTION-386; CLAIM-1259 interpretive (one horizon, five rarities, lower bound only); LEAD-036's undone route.
+3. Nothing identifies readiness: CLAIM-632 bounds it; QUESTION-395; LEAD-218, LEAD-283.
+4. Failed-transition account interpretive, maybe incomplete: CLAIM-568, CLAIM-556, CLAIM-579; QUESTION-404.
+5. Skill-decay premise on one meta-analysis: CLAIM-558 on THEORY-1424; QUESTION-433; LEAD-124.
+6. The mechanism's reach beyond the spine interpretive: CLAIM-700, CLAIM-1288, CLAIM-1256, CLAIM-1221, CLAIM-1054, CLAIM-1003, CLAIM-1004 (6), CLAIM-1148 (5).
+7. Load-bearing Proposed: TERM-242 (5); status review.
+8. Lead carried out awaiting a ruling: LEAD-226 (CASE-412, CASE-397).
+
+Other corrections:
+- What would move it next: "A status review of CLAIM-922 and CLAIM-1259 (both now Active), and the owner's ruling on the four leads already carried out" (LEAD-036, 075, 080 now Done) -> the load-bearing Proposed entry and the lead carried out, pointing at the new section.
+- Directive's reason text no longer says "counts as promotion candidates" or names QUESTION-498 (Answered, citable, and never in the list).
+- version 2 -> 3, history item of 2026-12-21.
+
+Directive codes: added TERM-242; removed none.
+
+Not settled:
+- CLAIM-1580 (Active, interpretive) has the most entries resting on it in the data (23), but the Membership section proposes it off the line, so "Where it is weak" leaves it out.
+- "Reaching costs more than holding" gives CLAIM-571 "seventy-five entries, counted through the chain"; not recounted (not a status correction).
+
+## FILES
+
+- /home/user/nucleation/record/summaries.d/EXEC-018.md
+- /home/user/nucleation/record/summaries.d/EXEC-021.md
+- /home/user/nucleation/record/summaries.d/EXEC-022.md
+- scratch/workers/exec-weak-points/2026-12-21/f.md (this file, on claude/workers/exec-weak-f)
+
+## For the retro
+
+- Went right: the lead's data files made the ranking quick, and a small script (status per cited code against luria.yaml's `citable` groups) computed each directive's additions and removals exactly, so I didn't have to work them out by eye. Why: the brief said what not-in-force means, and the config defines it mechanically.
+- Went wrong: in EXEC-018 I first wrote the new section with link targets, copying the file's surrounding linked prose, and then converted them to bare codes. The rendered file sets the wrong example: next to linked prose, a writer reaches for links. Worth adding to the brief: "new text is bare codes even where the surrounding prose is linked".
+- Theory that turned out wrong: I took the brief's "questions that are not Open" to mean Answered questions need the acknowledgement. luria.yaml's QUESTION `citable` group includes Answered (and LEAD's includes Done), and EXEC-006 excuses none, so I did not add them. The brief's wording should follow the config: "entries whose status is outside their scheme's citable group".
+- Data and summary disagree on counts the brief doesn't let a writer touch (EXEC-021's "most relied-on" CLAIM-1287 at 21 against data's 25, beside CLAIM-075 at 26; EXEC-018/021's "jurisdiction" wording for CLAIM-1400, which has since been restated as effective reach). Counts and restated claims go stale in prose for the same reason statuses do.
