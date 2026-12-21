@@ -6,6 +6,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [21 Dec 01:40 — A mantle build of this record, pushed to gh-pages beside the Quartz site](2026-12.md#a-mantle-build-of-this-record-pushed-to-gh-pages-beside-the-quartz-site)
+- [20 Dec 04:27 — Earmarked for the retro: the handoff from luria went badly, because finding the upgrade instructions took a while](2026-12.md#earmarked-for-the-retro-the-handoff-from-luria-went-badly-because-finding-the-upgrade-instructions-took-a-while)
+- [20 Dec 03:15 — Following luria 2.2's upgrade how-to left three things it does not name: the comments it drops, a script it breaks and the briefs that teach the old directive](2026-12.md#following-luria-22s-upgrade-how-to-left-three-things-it-does-not-name-the-comments-it-drops-a-script-it-breaks-and-the-briefs-that-teach-the-old-directive)
 - [18 Dec 05:31 — Searching a capacity paper by its proof tools as well as its subject found the record's JL line and the write-and-read-vector match](2026-12.md#searching-a-capacity-paper-by-its-proof-tools-as-well-as-its-subject-found-the-records-jl-line-and-the-write-and-read-vector-match)
 - [18 Dec 04:49 — A reading of an SAE paper searched the record in the paper's own vocabulary and missed the identifiability results it bears on most](2026-12.md#a-reading-of-an-sae-paper-searched-the-record-in-the-papers-own-vocabulary-and-missed-the-identifiability-results-it-bears-on-most)
 - [14 Dec 21:55 — Covering OntoClean in two phases: one filer files the alternatives, the other notes or extends them](2026-12.md#covering-ontoclean-in-two-phases-one-filer-files-the-alternatives-the-other-notes-or-extends-them)
@@ -53,9 +56,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-87 entries across 2 books, newest first.
+90 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 44 | 2026-12-02 | 2026-12-18 |
+| [2026-12](2026-12.md) | 47 | 2026-12-02 | 2026-12-21 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

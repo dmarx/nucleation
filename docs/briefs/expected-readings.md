@@ -159,7 +159,7 @@ Model it on [THEORY-2312](../../record/theory.d/THEORY-2312.md):
   `## Bearing on the record` (which entries, and how), `## What it does not
   show` (that the work states it, until read; any known limit or
   well-known criticism of the account, named as such).
-- An `<!-- inactive-ok-file: ... -->` directive below the frontmatter
+- An `<!-- pattern-ok-file: retired-citations ... -->` directive below the frontmatter
   naming the Deferred LIT and every code cited in prose that is not in
   force (Proposed claims, terms, cases; temporary codes need none).
 

@@ -145,7 +145,7 @@ Workers that create or edit record entries in a tree the lead commits
 
    Keep it short. The detail stays in the workshop.
 5. **Excuse what is not in force.** Below the frontmatter, add an
-   `<!-- inactive-ok-file: CODE CODE — reason -->` directive. It lists
+   `<!-- pattern-ok-file: retired-citations CODE CODE — reason -->` directive. It lists
    each code cited in prose whose entry is not in force (Proposed,
    Deferred, Superseded or Rejected claims, terms and others; questions
    that are not Open). Bare codes only. Write no link target. Put no code
