@@ -14,6 +14,8 @@ date: '2026-12-21'
 line:
 - records-of-inquiry
 - record-as-apparatus
+advances:
+- QUESTION-503
 summary: >-
   The owner, on 2026-12-21: "we should probably split the CASE scheme, and
   at least one of the resultant splits should probably be in the vein of
@@ -101,6 +103,8 @@ A survey of how the 509 cases are cited would tell whether the families
 are cited differently. If claims ground on constructions as often as on
 observations, the record is using constructions as evidence, which is
 itself a finding.
+
+The split is also a case of QUESTION-503 in the record's own design. That question asks whether knowledge of a made thing differs in kind from knowledge of a given one. A construction is made, with its facts fixed by its definition, while an observation is given and checked against a source.
 
 ## Where it came from
 
