@@ -1,7 +1,15 @@
 ---
 status: Proposed
 title: 'Lines of inquiry are LINE documents, and the lines vocabulary is read off them'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-21'
+  note: >-
+    The `lines` vocabulary no longer declares its own label and blurb
+    beside `source`: they were a second description of the set the LINE
+    scheme describes. Its purpose moved into the scheme's blurb, which
+    luria 2.3.0 reads as the vocabulary's.
 tags:
 - record
 - taxonomy
@@ -12,7 +20,8 @@ summary: >-
   title and summary are the line's label and blurb, kept verbatim. Its body,
   synthesized from the blurb and the line's executive summary, says what the
   line asks, where it stands and where to read more. The `lines` vocabulary
-  is now read off these documents (`source: LINE`), so no entry changes. A
+  is now read off these documents (`source: LINE`) and described by the
+  scheme, so no entry changes. A
   new line is a new LINE, filed by decision, and a line set aside is
   Deferred. Rejected: luria's mechanical migration, pointing a line at its
   EXEC, and longer blurbs. The reasons beyond the owner's request are the
@@ -57,8 +66,11 @@ luria's mechanical migration.
    reads its terms in number order, which is the order every view lists
    lines in, so [LINE-001](../lines.d/LINE-001.md) to [LINE-027](../lines.d/LINE-027.md) keep the vocabulary's old order.
 2. **The `lines` vocabulary is read off the LINE documents** (`source:
-   LINE`, luria's [LU-ADR-156](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-156.md)). Its label, blurb and alert stay; its
-   terms move into the documents. No entry changes: `line` still holds
+   LINE`, luria's [LU-ADR-156](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-156.md)). Its terms move into the documents,
+   and the LINE scheme describes the set: the scheme's title and blurb
+   are the vocabulary's label and blurb, which the entry does not
+   declare again. Only its alert stays, which explains a refusal rather
+   than describing the set. No entry changes: `line` still holds
    slugs, and every check and view that read the vocabulary reads the
    same terms.
 3. **A new line is a new LINE document, filed by decision**, as a new

@@ -597,11 +597,9 @@ vocabularies:
         label: Reframed
         blurb: replaced by a better-framed question, named in `superseded_by`
   lines:
-    label: Lines of inquiry
-    blurb: A named line of the record's own argument, so that a line can be set aside as a whole and what depends on it can be found. Retracting a line is a status change on its members, never a deletion (ADR-032).
     alert: Closed, so that a line is one somebody named.
-    # Read off the LINE documents, one per line: a line's slug is the value entries carry, its title
-    # and summary the label and blurb every view prints (the decision making lines documents).
+    # Read off the LINE documents, one per line, and described by the LINE scheme: its title and
+    # blurb are this vocabulary's label and blurb (the decision making lines documents).
     source: LINE
   works:
     label: Works
@@ -1238,7 +1236,6 @@ schemes:
       the two records (ADR-001).
     dir: record/literature.d
     output: docs/literature
-    active: Active
     render: index
     allocate: merge
     alias: LIT-{first_author}-{published:.4}-{number:03d}
@@ -1321,11 +1318,6 @@ schemes:
             require: any
             tags: [anthology-candidate, publishable, untried, novelty-unchecked]
     axis: tags
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Deferred, Unavailable, Unfetched]
     successor: superseded_by
   NOTE:
     title: Readings
@@ -1335,7 +1327,6 @@ schemes:
       which is the LIT's, and the two may disagree. No NOTE means the work is unread.
     dir: record/notes.d
     output: docs/notes
-    active: Read
     render: index
     allocate: merge
     uniform_ok: absence of a NOTE means unread (ADR-025), so every filed note is a finished reading; `Unread` is reserved for a paper deliberately set aside
@@ -1379,11 +1370,6 @@ schemes:
         from: paper
         many: true
     axis: tags
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Skimmed]
     successor: superseded_by
   THEORY:
     title: Accounts
@@ -1395,7 +1381,6 @@ schemes:
       would make the record give it up.
     dir: record/theory.d
     output: docs/theory
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1481,7 +1466,6 @@ schemes:
             - Active
             blurb: in force — what a view naming this group renders
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   ADR:
     title: Decisions
@@ -1491,11 +1475,9 @@ schemes:
       reason was wrong.
     dir: record/decisions.d
     output: docs/decisions
-    active: Active
     render: index
     allocate: merge
     successor: superseded_by
-    retires_on: Superseded
     fields:
       status:
         vocabulary: statuses
@@ -1538,11 +1520,9 @@ schemes:
       A standing value that decisions cite by number, stated as a claim someone could disagree
       with. Read as one page.
     dir: record/principles.d
-    active: Active
     render: document
     output: docs/design-principles.md
     successor: superseded_by
-    retires_on: Superseded
     fields:
       status:
         vocabulary: statuses
@@ -1582,7 +1562,6 @@ schemes:
       and a narrowed Open parent (ADR-049).
     dir: record/questions.d
     output: docs/questions
-    active: Open
     render: index
     allocate: merge
     references:
@@ -1627,11 +1606,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: line
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Answered]
     successor: superseded_by
   CLAIM:
     title: Claims
@@ -1643,7 +1617,6 @@ schemes:
       chains.
     dir: record/claims.d
     output: docs/claims
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1710,7 +1683,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: line
-    retires_on: Superseded
     successor: superseded_by
   CASE:
     title: Cases
@@ -1720,7 +1692,6 @@ schemes:
       much of it is fact, and reported_in says where the record got it (ADR-051).
     dir: record/cases.d
     output: docs/cases
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1766,7 +1737,6 @@ schemes:
         vocabulary: case-kinds
         required: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   TERM:
     title: Terms
@@ -1778,7 +1748,6 @@ schemes:
       the DISTINCTION scheme).
     dir: record/terms.d
     output: docs/terms
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1832,7 +1801,6 @@ schemes:
         vocabulary: lines
         many: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   ARG:
     title: Arguments
@@ -1843,7 +1811,6 @@ schemes:
       critical questions answered in its body.
     dir: record/arguments.d
     output: docs/arguments
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1895,7 +1862,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   LEAD:
     title: Leads
@@ -1907,7 +1873,6 @@ schemes:
       claims and cases (ADR-109).
     dir: record/leads.d
     output: docs/leads
-    active: Open
     render: index
     allocate: merge
     references:
@@ -1966,11 +1931,6 @@ schemes:
         many: true
         required: true
     axis: line
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Done]
     successor: superseded_by
 
   DISTINCTION:
@@ -1986,7 +1946,6 @@ schemes:
       scheme).
     dir: record/distinctions.d
     output: docs/distinctions
-    active: Active
     render: index
     allocate: merge
     references:
@@ -2039,7 +1998,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: line
-    retires_on: Superseded
     successor: superseded_by
 
   POSTMORTEM:
@@ -2055,7 +2013,6 @@ schemes:
       RETRO scheme).
     dir: record/postmortems.d
     output: docs/postmortems
-    active: Accepted
     render: index
     allocate: merge
     references:
@@ -2098,7 +2055,6 @@ schemes:
         many: true
         required: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
 
   RETRO:
@@ -2114,7 +2070,6 @@ schemes:
       POSTMORTEM (the decision adding the RETRO scheme).
     dir: record/retrospectives.d
     output: docs/retrospectives
-    active: Accepted
     render: index
     allocate: merge
     references:
@@ -2158,7 +2113,6 @@ schemes:
         many: true
         required: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
 
   SYNTHESIS:
@@ -2171,7 +2125,6 @@ schemes:
       `integrates` and the generated views give, and its body does not restate them (ADR-151).
     dir: record/syntheses.d
     output: docs/syntheses
-    active: Current
     render: index
     allocate: merge
     use:
@@ -2197,7 +2150,6 @@ schemes:
         required: true
         blurb: what would show the account unfaithful - a component misstated or misattributed, an in-force component of its scope left out, or a link stated that no component states
     axis: line
-    retires_on: Superseded
     successor: superseded_by
     references:
       bears_on:
@@ -2213,14 +2165,15 @@ schemes:
   LINE:
     title: Line of Inquiry
     blurb: >-
-      One per line of the record's own argument: what the line asks, what it holds and leaves to
-      its neighbours, and where it stands. Its slug is the value entries carry in `line`; its title
-      and summary are the line's label and blurb wherever a view names it, since the `lines`
-      vocabulary is read off these documents. A new line is a new LINE, filed by decision; a line
-      set aside is Deferred, never deleted (the decision making lines documents; ADR-032).
+      A named line of the record's own argument, one document per line: what the line asks, what
+      it holds and leaves to its neighbours, and where it stands. Entries carry its slug in `line`,
+      so that a line can be set aside as a whole and what depends on it can be found; its title and
+      summary are the line's label and blurb wherever a view names it, and this title and blurb
+      describe the `lines` vocabulary, which is read off these documents. A new line is a new LINE,
+      filed by decision. A line set aside is Deferred, never deleted: retracting a line is a status
+      change on its members (the decision making lines documents; ADR-032).
     dir: record/lines.d
     output: docs/lines
-    active: Active
     render: index
     # Numbered when filed, not at promotion: the vocabulary reads its terms in number order, which is
     # the order every view lists lines in, so a line keeps its place from the moment it is filed.
@@ -2263,7 +2216,6 @@ schemes:
       the map of a line).
     dir: record/summaries.d
     output: docs/summaries
-    active: Current
     render: index
     allocate: merge
     use:
@@ -2290,7 +2242,6 @@ schemes:
         many: true
         required: false
     axis: line
-    retires_on: Superseded
     successor: superseded_by
     references:
       bears_on:
