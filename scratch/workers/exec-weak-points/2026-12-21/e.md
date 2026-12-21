@@ -25,3 +25,23 @@ Other corrections:
 Directive: added CASE-407, CLAIM-1013, CLAIM-1043, CLAIM-1089; removed TERM-118, CLAIM-969, CLAIM-968 (cited only in the old section).
 
 Not settled: "The line holds 44 open questions" — the line now has 48 Open questions (none answered); the count drift is not a status change, so left as the brief's "nothing more" requires. dmarx/nucleation#918 and #920 are merged; the Membership wording ("are in") was already true.
+
+## EXEC-013 (transient-support), v2 → v3
+
+Where it is weak (7 bullets):
+1. Reach to people and institutions interpretive, carried from toy models: CLAIM-673 (17), CLAIM-721 (CASE-364) on the demonstrated chain CLAIM-597/604/602/605; CASE-262, LEAD-197, LEAD-410.
+2. Integrating condition has no withdrawal on record: CLAIM-600 interpretive; LEAD-025, LEAD-166.
+3. Evidence is readings of single studies: no held empirical claim on the line; the twenty-four replication questions.
+4. Seeding strand leans on Proposed entries: CLAIM-1339 (6), CLAIM-1391 (5), TERM-198 (5), CASE-430 (5); status review, LEAD-308, LEAD-244.
+5. Interest reading objected to by its own check: CLAIM-1352 objected to by CLAIM-1454 (demonstrated).
+6. Luddite answer rests on a claim not yet held: CLAIM-603 (general statement vs its readings), CLAIM-1364; QUESTION-551.
+7. Closing loop as two readings: CLAIM-956 vs CLAIM-958 on CASE-365; QUESTION-399, QUESTION-580.
+
+Other corrections:
+- What would move it next: "A status review of CASE-365 and the demonstrated Proposed claims" (CASE-365 now Active) → points at the new section, keeps the CLAIM-956/CLAIM-958 choice.
+- Membership: dmarx/nucleation#920 "not yet merged" → "since merged" (merged 2026-12-02).
+- Directive reason text: "cited with their standing" → "names where its line is weak".
+
+Directive: added CASE-430, CLAIM-1352; removed CLAIM-1195 (cited only in the old section).
+
+Not settled: CLAIM-603's status_note says THEORY-1459 is not held, but THEORY-1459 is now Active; the summary no longer repeats that hold. The entry's note is stale (not mine to edit). The summary says "Twenty-four" replication questions in "What is open" and "twenty-one" in Membership; left as is (not a status change).
