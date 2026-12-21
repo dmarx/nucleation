@@ -45,3 +45,28 @@ Other corrections:
 Directive: added CASE-430, CLAIM-1352; removed CLAIM-1195 (cited only in the old section).
 
 Not settled: CLAIM-603's status_note says THEORY-1459 is not held, but THEORY-1459 is now Active; the summary no longer repeats that hold. The entry's note is stale (not mine to edit). The summary says "Twenty-four" replication questions in "What is open" and "twenty-one" in Membership; left as is (not a status change).
+
+## EXEC-015 (formal-apparatus), v2 → v3
+
+Where it is weak (7 bullets):
+1. Rule against certifying by training probes under a demonstrated objection: CLAIM-266 (16; CASE-041) objected to by CLAIM-1127; narrowing or the owner's reading of "certify".
+2. Evidential rules argued, not proved: CLAIM-322 (7), CLAIM-199, CLAIM-401; CLAIM-199's defeater test.
+3. Interpretive weight in members proposed off the line: CLAIM-1227 (11), CLAIM-1285 (8); owner's ruling on the drops.
+4. Contextuality under objection, lead carried out and not ruled on: CLAIM-037 objected to by CLAIM-1207; LEAD-191's run on CASE-417 left CLAIM-1164, CLAIM-1166, CLAIM-1207.
+5. Empirical results from one simulation the record ran: CLAIM-954, CLAIM-955 on CASE-367 (four seeds per arm); CLAIM-840 with readings CLAIM-829/CLAIM-845; reruns, LEAD-208.
+6. Leans on Proposed entries: CASE-240 (9), TERM-194 (6), TERM-153, TERM-154 (5 each); the scaling strand (CLAIM-803, 841, 795, 817, 830, 850) and CLAIM-893; status review.
+7. Theme's own questions open: QUESTION-384, QUESTION-110; proofs LEAD-192, LEAD-142.
+
+Other corrections:
+- Where it has got to: CLAIM-779/773/783 "derived but not yet adopted" dropped (now Active).
+- Where it has got to: CLAIM-612 "offered" dropped (now Active).
+- Where it has got to: CLAIM-1439 "derived but not yet adopted" dropped (now Active).
+- What is open: QUESTION-507 "an answer offered" → "answered" (now Answered).
+- What would move it next: status review of CLAIM-783/CLAIM-773 and "the terms listed above" (now Active; list removed) → points at the new section.
+- What would move it next: LEAD-135 and LEAD-173 listed as experiments to do → said to be done (both Done).
+- Membership: dmarx/nucleation#920 "not yet merged" → "since merged".
+- Directive reason text updated to include "says where its line is weak".
+
+Directive: added TERM-194; removed CLAIM-1176 (cited only in the old section).
+
+Not settled: QUESTION-507 is now Answered. The brief says to list "questions that are not Open", but luria.yaml's QUESTION `citable` group (ADR-192) includes Answered, and EXEC-006 does not list its answered QUESTION-489. I followed the configuration and left QUESTION-507 out. If the lead reads the brief literally, add QUESTION-507 to EXEC-015's directive.
