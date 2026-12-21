@@ -70,3 +70,38 @@ Other corrections:
 Directive: added TERM-194; removed CLAIM-1176 (cited only in the old section).
 
 Not settled: QUESTION-507 is now Answered. The brief says to list "questions that are not Open", but luria.yaml's QUESTION `citable` group (ADR-192) includes Answered, and EXEC-006 does not list its answered QUESTION-489. I followed the configuration and left QUESTION-507 out. If the lead reads the brief literally, add QUESTION-507 to EXEC-015's directive.
+
+## EXEC-023 (record-as-apparatus), v2 → v3
+
+Where it is weak (8 bullets):
+1. Frame interpretive and most-relied-on: CLAIM-470 (103), CLAIM-475 (82); LEAD-193, LEAD-215.
+2. Misfits amend the grammar rests on one case and self-coding: CLAIM-181 (11) answered by CLAIM-419 (empirical, 18) on CASE-131 alone, CLAIM-1451; census CASE-300, CLAIM-791, CLAIM-792 coded by the same model; LEAD-206.
+3. Three empirical claims with nothing on the record: CLAIM-1440 (18), CLAIM-667, CLAIM-665; LEAD-294, LEAD-295, LEAD-085, CASE-253.
+4. Settling account meets the record's own evidence: CLAIM-778 (6), CLAIM-785 (5) objected to by CLAIM-864 (CASE-307); CASE-307 already leaves dated notes and history out, but its hand-check counted vocabulary sweeps as substantive; LEAD-502, LEAD-305.
+5. Contraction reading under two objections: CLAIM-772 (9) by CLAIM-789 (held, empirical) and CLAIM-793; LEAD-201, LEAD-214, LEAD-213.
+6. Distributed alignment under an unanswered objection: CLAIM-1390 (8) by CLAIM-1621; LEAD-316.
+7. Leans on Proposed entries: TERM-186 (22), CASE-240 (9), CLAIM-772 (9), CLAIM-1292 (8), TERM-245 (7), CLAIM-1258 (6), CLAIM-778, CLAIM-785, TERM-153, TERM-154, CLAIM-649; three of them proposed off the line; status review.
+8. Leads carried out awaiting a ruling, self-improvement only in simulation: LEAD-122 (CASE-372), LEAD-140 (CASE-348), QUESTION-457.
+
+Other corrections:
+- What would move it next: "status review of the fifteen promotion candidates and seven derived claims" plus ruling on LEAD-122, LEAD-140, LEAD-199 → points at the new section; LEAD-199 (now Done) said to be done.
+- Directive reason text: dropped "except ARG-098 and ARG-266 (Rejected…)" and "counts as promotion candidates".
+
+Directive: added CLAIM-1621, CLAIM-778, CLAIM-785, TERM-245; removed CLAIM-1448, CLAIM-1573, CLAIM-1449, ARG-098, ARG-266 (cited only in the old section).
+
+Not settled: "Where it has got to" still says CLAIM-476 "is offered and not held". It is still Proposed, so the sentence is true, and I left it because it is the argument's account. The owner's dated-notes suspicion (2026-12-21): CASE-307's definition already excludes `## Note of …` sections and history from "substantive". What it does count is convention rewrites such as ADR-070's vocabulary sweep (2 of 10 in its hand-check), and the bullet says so. A remeasure that excludes sweep commits by message, or LEAD-305's event log, would test whether those concentrate on cited claims.
+
+## FILES
+
+- /home/user/nucleation/record/summaries.d/EXEC-008.md
+- /home/user/nucleation/record/summaries.d/EXEC-013.md
+- /home/user/nucleation/record/summaries.d/EXEC-015.md
+- /home/user/nucleation/record/summaries.d/EXEC-023.md
+
+## For the retro
+
+- Went right: a small script computing the retired-citations list from the prose and the entries' current statuses made step 5 mechanical and checkable. It caught codes that dropped out with the old section (TERM-118, CLAIM-969, CLAIM-968 in EXEC-008; CLAIM-1176 in EXEC-015; five in EXEC-023).
+- Went wrong: my first version of that script stripped the directive only up to its em dash. In EXEC-023, the reason text names ARG-098 and ARG-266, so the script counted them as cited in prose. I found it because both stayed in "want" after I had removed their only sentence, and a grep showed they appeared only in the comment.
+- A theory that turned out wrong: I expected Answered questions to need the acknowledgement, as the brief says ("questions that are not Open"). luria.yaml's QUESTION `citable` group includes Answered (ADR-192), and EXEC-006 leaves its answered QUESTION-489 out. The brief's step 5 wording should say "questions neither Open nor Answered", or the lead should rule on it.
+- A gap in the data: the {DATA} files list Done leads but cannot show which Open leads were "carried out". That needs `operationalized_in` cases or a run note. EXEC-008's "eleven carried out" could not be reconstructed, so the correction names only the four now Done and LEAD-082.
+- The brief's "fix only" list has no item for counts that drift as members are added (EXEC-008's "44 open questions" is now 48). I left such counts alone and reported them.
