@@ -155,8 +155,8 @@ From here on, a stop at any moment must lose at most the step in hand.
   every apostrophe (`''`). The H1 is `# <CODE>: <title>`, with the title
   exactly as written but with single apostrophes. Use bare codes in
   prose, and never hand-write link targets.
-- **Vocabularies.** Tags and lines come only from luria.yaml's
-  vocabularies.
+- **Vocabularies.** Tags come only from luria.yaml's vocabularies, and
+  lines only from the LINE documents in `record/lines.d/` (their `slug`).
 - **Relations take the kinds docs/record.md names.** Check each field
   you write there. Most often missed: `bears_on` on a CLAIM or a CASE
   takes QUESTION codes only. A claim relates to other claims by

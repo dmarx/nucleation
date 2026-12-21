@@ -126,7 +126,7 @@ out, and it does not ask for strictness or leniency. Then:
   run it with the part accounts as arguments. If two or more parts are
   mostly closed (most of their relations inside, little pointing in),
   report the line as a candidate to split. The split is a decision about
-  the lines vocabulary, for the owner (ADR-082 is the first). Do not
+  the lines, a new LINE document, for the owner (ADR-082 is the first). Do not
   force one account over parts that do not hang together.
 - **Arm A: the claim adds nothing.** It fails ADR-072's rule as a claim.
   Fold its mapping into its scope's account, and set the claim to
@@ -174,7 +174,7 @@ cross-line account, new or held, and ask three questions:
 
 Three yeses make the theme a **candidate line**. Put it to the owner with a
 name, a blurb, the accounts and claims it would gather, and what it would
-take from existing lines. It is a decision about the `lines` vocabulary
+take from existing lines. It is a decision adding a LINE document
 (ADR-082), so do not make it. Fewer make it a **bridge**: the account stays
 cross-line, and the entry says which question failed. Count the lines each
 account's components come from by script, not by eye.
