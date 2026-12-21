@@ -5,6 +5,8 @@
 # from luria.yaml, not set here. Read by .github/workflows/mantle-site.yml.
 # Storage: each sort is a copy of the view's rows, and each filter a
 # further copy per sort, so a filter is declared where it is worth that.
+# `terms`: a term index per field, a page per value listing every document
+# that carries it, whatever its scheme (mantle's mantle/terms.py).
 default:
   columns: [code, title, summary, status]
   sorts: [number, title, status]
@@ -33,3 +35,4 @@ schemes:
     columns: [code, title, urgency, priority, stage, status]
     sorts: [number, title, urgency, priority, stage, status]
     filters: [status, urgency, stage, delegation]
+terms: [tags, line, works]
