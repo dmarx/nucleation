@@ -55,7 +55,7 @@ an unknown stage does not discriminate". Article 7's table marks
 hyperstition's condition and outlasting "done, for the model", and leaves
 open "Measurement; a field case with withdrawal". Krohn and Weninger
 ([THEORY-2070](../theory.d/THEORY-2070.md)) "report all of it as correlation, not cause", and
-[CLAIM-426](../claims.d/CLAIM-426.md)'s note of 2026-11-19 says its links are proposals or jokes, not
+its Parallels bullet for [CLAIM-426](../claims.d/CLAIM-426.md) says the links are proposals or jokes, not
 judgements.
 
 ## What it would take

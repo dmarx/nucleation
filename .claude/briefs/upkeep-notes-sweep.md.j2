@@ -2,7 +2,7 @@
 {#- .claude/briefs/upkeep-notes-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/upkeep-notes-sweep.md (ADR-189) -#}
 ---
 name: upkeep-notes-sweep
-version: 1
+version: 2
 status: current
 purpose: >-
   Take the two kinds of dated note that are upkeep off the entries they
@@ -10,7 +10,13 @@ purpose: >-
   reason goes to status_note, and a note recording that a reading has no
   relation to the entry, whose judgement goes to the reading
   (ADR-tmpupk01).
-used: []
+used:
+- date: '2026-12-21'
+  pr: https://github.com/dmarx/nucleation/pull/1137
+  outcome: >-
+    v1, six shards: 515 of 776 candidate notes taken off, 70 status
+    notes, 380 bullets. Its review found 8 folds, 2 restores and 28
+    bullet fixes needed, and pointers left dangling, which v2 answers.
 ---
 
 # Brief: take upkeep notes off their entries
@@ -64,6 +70,23 @@ its heading ("no edge" often means only that no relation field was
 written), or when it raises an objection or an open question about the
 host.
 
+## Before a note comes off
+
+Its kind makes it a candidate, not a verdict (ADR-tmpupk01, point 5).
+Read the whole host, and the reading's NOTE and THEORY, then:
+
+- **Fold** into the host's prose what the prose should state and does
+  not. That can be a qualification, a scope limit, a correction, or a
+  point the body still calls open or unread. A fold is a revision: add a
+  `history` item with the next `version`.
+- **Keep the caution** in the bullet: the respect in which the parallel
+  fails, the qualification, the page. A bullet that keeps only the
+  parallel has lost the judgement.
+- **Repoint** prose elsewhere that points at the note ("dated notes on
+  each entry below", "notes there", "its note of DATE"). `grep -rn` the
+  host's code with "note", and repoint each hit at what now carries the
+  content. List those files too.
+
 ## After each host
 
 1. **The directive.** If deleting a note leaves a code in the host's
@@ -76,8 +99,9 @@ host.
 
 ## Never
 
-- Never edit a file not on your list, never change a status, never edit
-  prose outside the notes you delete and the `status_note`.
+- Never edit a file not on your list, except a file a pointer you
+  repoint is in, and never change a status. Edit prose outside the
+  notes only to fold or to repoint.
 - Never delete a note you have not read whole.
 
 ## Your report
@@ -90,3 +114,8 @@ status notes whose reason went to `status_note`. The THEORY bullets are in
 
 - v1: first version, 2026-12-21, for the sweep that first applies
   ADR-tmpupk01.
+- v2: 2026-12-21, after the review of the first sweep. A note is a
+  candidate. Fold what the host's prose needs, keep the bullet's caution,
+  and repoint prose that points at the removed note. The first sweep
+  needed 8 folds, 2 restores, 28 bullet fixes and a pass over 182
+  pointers afterwards.

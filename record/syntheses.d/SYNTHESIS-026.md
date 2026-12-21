@@ -161,8 +161,7 @@ at T24 of the exchange "Experimental Infrastructure Review", from which
   formal-apparatus); answers [QUESTION-127](../questions.d/QUESTION-127.md).
 - [CLAIM-555](../claims.d/CLAIM-555.md), the owner's thesis (U5), A5's construction with the
   reader's qualifications, thesis, interpretive, Proposed; second line
-  will-organization. Rests on [CLAIM-347](../claims.d/CLAIM-347.md) (distributed-agency); its note of
-  2026-11-06 says it waits on the owner's assent to [CASE-197](../cases.d/CASE-197.md).
+  will-organization. Rests on [CLAIM-347](../claims.d/CLAIM-347.md) (distributed-agency).
 - [CLAIM-263](../claims.d/CLAIM-263.md), the assistant's restatement of [CLAIM-187](../claims.d/CLAIM-187.md)'s protocol for
   trained networks, thesis, interpretive, Proposed; this line only.
 - [CLAIM-367](../claims.d/CLAIM-367.md), the owner's correction (U31) granted by A31, thesis,
