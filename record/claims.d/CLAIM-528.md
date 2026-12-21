@@ -16,11 +16,18 @@ statement: >-
   settled parthood; and which of the two a given dependence is depends on
   the time resolution at which a description treats the parts' response as
   instantaneous
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-06'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "What it does not say" now states that the diachronic constitution of
+    Jurgens and Kirchhoff (2019) and Kirchhoff and Kiverstein (2020) is
+    causal by their own statements and so falls on reading 1. Folded in
+    from the dated notes of 2026-12-08 on those two readings.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -149,7 +156,18 @@ between two readings.
   constitution is relative to it. Krickel 2018 ([LIT-1925](../literature.d/LIT-1925.md), unread)
   reportedly reads mutual manipulability causally, between a component
   and temporal parts of the phenomenon, which would be the same move from
-  the other side. Nothing here rests on that report.
+  the other side. Nothing here rests on that report. The diachronic
+  constitution the record has read is causal by its authors' own
+  statements: "a species of causation, i.e., constitutive causation"
+  (Jurgens and Kirchhoff 2019, [LIT-3733](../literature.d/LIT-3733.md), n. 9), and "between mere causes
+  and constituent causes", with a constituent identified by an
+  intervention that changes the experience (Kirchhoff and Kiverstein
+  2020, [LIT-3729](../literature.d/LIT-3729.md), pp. 8, 12). So it falls on reading 1 and is consistent
+  with this claim, the concession [QUESTION-607](../questions.d/QUESTION-607.md) records; read
+  synchronically, Jurgens and Kirchhoff's bet that mutual manipulation
+  settles the constitutive relation (n. 12) is the view this claim
+  denies. Neither concludes from its pairing of scale with time scale
+  that a verdict of constitution is relative to resolution.
 
 ## Note of 2026-12-08: the exchange "Susan Hurley Themes", A3 and A4 §6
 

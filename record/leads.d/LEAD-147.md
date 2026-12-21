@@ -2,9 +2,9 @@
 number: 147
 status: Done
 status_note: >-
-  On 2026-12-09: Its "What would count" was met in a simulation run
-  before ADR-195 required a pre-registration, so closing it records that
-  the work was done and promotes nothing; the evidence is CLAIM-902
+  On 2026-12-09: marked Done at the owner's word, its "What would count"
+  met by a derivation and by a measurement on a corpus, not by a
+  simulation, so closing it promotes nothing; the evidence is CLAIM-902
   (demonstrated) and CASE-344. The intervention arm of QUESTION-178 and
   a frequency control remain, for a new lead.
 formerly:
@@ -16,7 +16,7 @@ urgency: high
 method:
 - formal
 - empirical
-version: 4
+version: 5
 history:
 - version: 3
   date: '2026-12-05'
@@ -25,6 +25,13 @@ history:
   date: '2026-12-09'
   note: >-
     Done at the owner's word of 2026-12-09: its criterion was met by a derivation and by a measurement on a corpus, not by a simulation; closing it promotes nothing.
+- version: 5
+  date: '2026-12-21'
+  note: >-
+    The status note, carried from the dated note of 2026-12-09 (done),
+    said the criterion was met in a simulation; version 4 had already
+    corrected that to a derivation and a corpus measurement, and the
+    status note now says so. No other change.
 tags:
 - representation-learning
 - mathematics

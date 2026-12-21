@@ -46,6 +46,7 @@ summary: >-
 
 <!-- pattern-ok-file: retired-citations CLAIM-1412 — Proposed; the claim this reading corroborates -->
 
+<!-- pattern-ok-file: retired-citations CLAIM-1448 — not in force; an entry this reading runs parallel to, added in the review of the upkeep sweep of 2026-12-21 -->
 # THEORY-2676: What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable
 
 ## The account
@@ -77,3 +78,4 @@ declared outputs, and the original is kept.
 - [CLAIM-1403](../claims.d/CLAIM-1403.md): Weiser weighs reusing earlier slicing work "at the expense of remembering the value of R for all slices" (p. 355): retention against reconstruction, named but not priced.
 - [CLAIM-1427](../claims.d/CLAIM-1427.md): a slice is a condensation exact for one declared family of observations and no other, "there is no way to guarantee that a slice will fail to halt whenever the original program fails to halt" (footnote 1, p. 353), safety relative to a declared family as in the claim; the merging of slices within 30 statements (p. 356) is a lossy condensation with no such condition.
 - [CLAIM-1365](../claims.d/CLAIM-1365.md): a parallel: a slice is a view for one purpose, and the original program keeps its standing.
+- [CLAIM-1448](../claims.d/CLAIM-1448.md): "statement-minimal slices are not unique" (p. 353): two minimal ways of meeting one observation and no least, the shape of the claim; dataflow slicing resolves it by the claim's first horn, keeping every definition that may reach. A parallel, no relation.

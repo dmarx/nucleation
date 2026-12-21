@@ -22,11 +22,18 @@ promote_when: >-
   record's own linear-Gaussian computation (CLAIM-849, NOTE-2243)
   gives the exponent for one family and shows the annealed coefficient too
   large; it is the filer's and does not by itself meet this.
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    Folded into "What this does not say", from the dated note of
+    2026-11-22 (Crutchfield and Feldman, read): logarithmic growth also
+    comes from the parameter-free Thue–Morse sequence, and their reading
+    of the parameter-count result's context. No other change.
 tags:
 - information-theory
 - learning-theory
@@ -48,6 +55,7 @@ summary: >-
   derived for one prior; the statements about criticality are asserted,
   not shown.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, cited for a scope limit -->
 
 # THEORY-2151: Predictive information grows as (K/2) log N
 
@@ -92,6 +100,11 @@ or the basis; it does not, in the annealed calculation.
   of the system" is stated with details "to be worked out" (§6, fn. 9).
 - **That a growing I_pred implies criticality.** Logarithmic growth comes
   from learning with no transition.
+- **That logarithmic growth implies parameters.** Crutchfield and Feldman
+  ([THEORY-2200](THEORY-2200.md)) find it also in the Thue–Morse sequence, which has no
+  parameter at all ([TERM-141](../terms.d/TERM-141.md), version 2), and place the parameter-count
+  result in "a slightly different context than ours": an observer
+  learning a distribution by successive sampling.
 - **Its value for a finite future.** I_pred(T, T) is a case of Eq. 6, not
   the headline quantity; for S₁ = cT^μ it is (2 − 2^μ)cT^μ.
 

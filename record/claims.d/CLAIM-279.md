@@ -14,7 +14,7 @@ statement: >-
   Whether an intervention stabilizes or destabilizes a pattern is relative
   to a policy and a frame, so denoiser, critic and re-noiser are regimes an
   operator falls into, not kinds of operator
-version: 8
+version: 9
 history:
 - version: 3
   date: '2026-10-29'
@@ -32,6 +32,13 @@ history:
 - version: 8
   date: '2026-11-22'
   note: note
+- version: 9
+  date: '2026-12-21'
+  note: >-
+    Folded into the body, from the dated note of 2026-10-29 (promoted):
+    THEORY-214's attack-or-innovation ambiguity on r/place is the claim's
+    relativity observed, which is why the status note says it
+    corroborates. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -99,7 +106,8 @@ opposite direction is also denoising relative to *its* preferred pattern.
 And a third group might deliberately introduce apparently random pixels to
 disrupt both." So: "the classification of an intervention as denoising,
 re-noising, stabilizing, or destructive is **relative to a policy and a
-representational frame**."
+representational frame**." [THEORY-214](../theory.d/THEORY-214.md)'s attack-or-innovation ambiguity
+on r/place is this relativity observed, and corroborates the claim.
 
 The structure is [CLAIM-152](CLAIM-152.md)'s. An individuation built on sufficiency is
 relative to its target. A classification of acts as signal-restoring or

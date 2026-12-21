@@ -121,9 +121,7 @@ some groups.
 
 ## What this does not say
 
-- **Not that such groups are morally responsible.** Minimal agency does
-  not preclude moral agency and is "insuﬃcient for moral agency" (p. 31).
-  This is not [THEORY-139](THEORY-139.md)'s claim.
+- **Not that such groups are morally responsible.** Minimal agency does not preclude moral agency and is "insuﬃcient for moral agency" (p. 31). This is not [THEORY-139](THEORY-139.md)'s claim. Pettit's corporations, correcting inconsistency by authorised avowal, would be "reasoning agents" in Rust's terms, and Rust doubts a purely reasoning corporation could exist without retentive norms (p. 54).
 - **Not that closure in groups has been shown.** No production graph is
   given. Membership robustness is the dynamical sense of individuation
   ([TERM-088](../terms.d/TERM-088.md)), and it cannot tell a closed group from one supplied from
@@ -143,9 +141,7 @@ some groups.
 
 - **[THEORY-1119](THEORY-1119.md) / [THEORY-071](THEORY-071.md).** Extends the proposal to groups, and reads
   two conditions differently from it (dated note on [THEORY-071](THEORY-071.md)).
-- **[THEORY-1165](THEORY-1165.md).** A contrast at a different level. Kahl denies attributive
-  agency to rule-driven revision. Rust grants minimal agency on a standing
-  temporal priority rule. Both can be right.
+- **[THEORY-1165](THEORY-1165.md).** A contrast at a different level. Kahl denies attributive agency to rule-driven revision. Rust grants minimal agency on a standing temporal priority rule. Both can be right. Rust's "capacity to bind itself to a novel policy by exemplarizing an initially random response" (p. 52) parallels [THEORY-1165](THEORY-1165.md)'s authorship at the minimal level, with no condition of breakdown.
 - **[CLAIM-174](../claims.d/CLAIM-174.md).** A contrast. The paper calls intentional-stance
   attributions "extrinsic" (p. 42).
 - **[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-602](../questions.d/QUESTION-602.md).** Bears on both; see the dated

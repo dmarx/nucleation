@@ -19,7 +19,14 @@ statement: >-
   that the proposals they examine, including making the agent indifferent
   to whether the button is pressed, each fail at least one desideratum,
   leaving corrigibility an open problem
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-21'
+  note: >-
+    "What it does not show" now names Krier (2026) as one side of the
+    dispute over whether the results bear on trained systems. Folded in
+    from the dated note of 2026-12-05 on Krier's reading.
 tags:
 - agency
 - philosophy-of-technology
@@ -76,7 +83,14 @@ That the work states it, until the work is read; whatever rests on it is as
 provisional as it is. The `promote_when` asks only that a reading confirm
 the work states this account. The paper treats the shutdown problem for
 idealized expected-utility maximizers; whether its impossibility results
-bear on trained systems that are not such maximizers is disputed.
+bear on trained systems that are not such maximizers is disputed. Krier
+(2026, [NOTE-2450](../notes.d/NOTE-2450.md)) is one side: he meets shutdown structurally, with goals
+scoped to a session, models that "defer to the user when re-prompted" and
+harnesses that "enforce hard conditions like interrupts, inference caps,
+model re-routing, and session resets" (pp. 14–15), and calls the Palisade
+shutdown-resistance setup "actively primed for these behaviours" (p. 16).
+That presumes the incentive to resist does not arise without persistent
+goals, and does not engage the problem for agents that have them.
 
 ## Note of 2026-12-08: Soares et al. (2015), read
 

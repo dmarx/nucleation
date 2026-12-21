@@ -36,6 +36,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-848, ARG-169 — Proposed or new; the claims this reading bears on and the argument for its support -->
 
+<!-- pattern-ok-file: retired-citations ARG-130 — named as corrected in place, not leaned on -->
 # THEORY-2174: V1 eigenspectrum follows a 1/n power law
 
 ## Source
@@ -76,4 +77,4 @@ risen as d fell. None did.
 
 ## Parallels
 
-- [SYNTHESIS-120](../syntheses.d/SYNTHESIS-120.md): the measured spectrum (exponent 1.04 over ranks 11 to 500) and the smoothness bound, strict and on the tail only, behind [CLAIM-848](../claims.d/CLAIM-848.md)'s table leave the synthesis's use of the participation ratio unaffected. Background (no page in the note).
+- [SYNTHESIS-120](../syntheses.d/SYNTHESIS-120.md): the measured spectrum (exponent 1.04 over ranks 11 to 500) and the smoothness bound, strict and on the tail only, behind [CLAIM-848](../claims.d/CLAIM-848.md)'s table leave the synthesis's use of the participation ratio unaffected; [CLAIM-848](../claims.d/CLAIM-848.md) and [ARG-130](../arguments.d/ARG-130.md) are corrected in place ([ARG-169](../arguments.d/ARG-169.md)). Background (no page in the note).

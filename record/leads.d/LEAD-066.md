@@ -2,20 +2,27 @@
 number: 66
 status: Done
 status_note: >-
-  On 2026-12-09: marked Done at the owner's word, its criterion met in a
-  simulation run before ADR-195 required a pre-registration, so closing it
-  records that the work was done and promotes nothing. Evidence: CLAIM-938
-  (demonstrated) and CASE-358. The order under a moving operator, and other
+  On 2026-12-09: marked Done at the owner's word, its criterion met by a
+  derivation (a demonstrated bound), checked numerically in a study run
+  before ADR-195 required a pre-registration, so closing it promotes
+  nothing. Evidence: CLAIM-938 (demonstrated) and CASE-358. The order under a moving operator, and other
   losses and optimizers, remain for a new lead if wanted.
 formerly:
 - LEAD-tmpazs93
 title: 'Bound the commutator of Conjecture A''s kind for the hierarchy question, reading Nadler and colleagues first'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-09'
   note: >-
     Done at the owner's word of 2026-12-09: its criterion was met by a derivation (a demonstrated bound), checked numerically in a study run before ADR-195 required a pre-registration; closing it promotes nothing.
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    The status note, carried from the dated note of 2026-12-09 (done),
+    said the criterion was met in a simulation; it was met by the
+    derivation CLAIM-938, checked numerically in CASE-358, as version 2
+    says, and the status note now says so. No other change.
 stage: idea
 delegation: agent
 urgency: medium

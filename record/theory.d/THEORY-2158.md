@@ -91,6 +91,6 @@ grows, linear memory gives way to nonlinear capacity.
 
 ## Parallels
 
-- [THEORY-1431](THEORY-1431.md): The capacity measure applies to any driven system with a linear readout, this origami reservoir included: for i.i.d. input its capacities sum to at most the number of observed variables, so it would say how that fixed total divides between memory and nonlinearity, not whether it computes more. The record holds no capacity figure for it.
+- [THEORY-1431](THEORY-1431.md): The capacity measure applies to any driven system with a linear readout, this origami reservoir included: for i.i.d. input its capacities sum to at most the number of observed variables, and to exactly that number if it has fading memory, so it would say how that fixed total divides between memory and nonlinearity, not whether it computes more. The record holds no capacity figure for it.
 - [CLAIM-850](../claims.d/CLAIM-850.md): a contrast. The reservoirs' "edge of stability", the loss of linear stability of a fixed point (spectral radius 1), is marginal stability, neither chaos nor criticality in the claim's senses; the reading's bearing on computation is filed on [CLAIM-809](../claims.d/CLAIM-809.md).
 - [NOTE-1907](../notes.d/NOTE-1907.md): background: the capacity bound is met with equality only under fading memory, a state that forgets its initial condition, for which the contraction and the echo state property discussed in [NOTE-1907](../notes.d/NOTE-1907.md) are the usual sufficient conditions.

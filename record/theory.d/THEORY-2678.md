@@ -79,6 +79,6 @@ point, and qualifies what it computes ([ARG-338](../arguments.d/ARG-338.md)).
 ## Parallels
 
 - [CLAIM-1412](../claims.d/CLAIM-1412.md): liveness is relative to declared entries and exits and conservative by construction: "A variable v is live at a node N if v could possibly be referenced in an expression subsequent to node N" (§6, p. 200). The only deletion the paper licenses is of a node that no entry reaches. Background.
-- [CLAIM-1403](../claims.d/CLAIM-1403.md): Kildall displaces "the register containing the live expression with the largest distance to its occurrence" (§6, p. 201), a rule by when an item is next needed with every reload costing the same: the claim's case with constant recovery cost.
+- [CLAIM-1403](../claims.d/CLAIM-1403.md): Kildall displaces "the register containing the live expression with the largest distance to its occurrence" (§6, p. 201), a rule by when an item is next needed, not how often, with every reload costing the same: the claim's case with constant recovery cost. The record's paging readings ([THEORY-338](THEORY-338.md)) hold the bound such rules are measured against.
 - [CLAIM-1427](../claims.d/CLAIM-1427.md): common-subexpression pools are partitions into classes "known to have equivalent values" (§4, p. 198), and the meet keeps two expressions merged only if they agree on every path; no minimality result is stated.
 - [CLAIM-1365](../claims.d/CLAIM-1365.md): a parallel: a displaced register's value stays live and correct in memory, its availability changed and its standing not.
