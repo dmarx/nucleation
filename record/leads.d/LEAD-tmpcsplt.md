@@ -104,7 +104,7 @@ are cited differently. If claims ground on constructions as often as on
 observations, the record is using constructions as evidence, which is
 itself a finding.
 
-The split is also a case of QUESTION-503 in the record's own design. That question asks whether knowledge of a made thing differs in kind from knowledge of a given one. A construction is made, with its facts fixed by its definition, while an observation is given and checked against a source.
+The split is also a case of [QUESTION-503](../questions.d/QUESTION-503.md) in the record's own design. That question asks whether knowledge of a made thing differs in kind from knowledge of a given one. A construction is made, with its facts fixed by its definition, while an observation is given and checked against a source.
 
 ## Where it came from
 
