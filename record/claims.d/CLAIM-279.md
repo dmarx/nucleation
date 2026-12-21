@@ -106,7 +106,7 @@ opposite direction is also denoising relative to *its* preferred pattern.
 And a third group might deliberately introduce apparently random pixels to
 disrupt both." So: "the classification of an intervention as denoising,
 re-noising, stabilizing, or destructive is **relative to a policy and a
-representational frame**." THEORY-214's attack-or-innovation ambiguity
+representational frame**." [THEORY-214](../theory.d/THEORY-214.md)'s attack-or-innovation ambiguity
 on r/place is this relativity observed, and corroborates the claim.
 
 The structure is [CLAIM-152](CLAIM-152.md)'s. An individuation built on sufficiency is

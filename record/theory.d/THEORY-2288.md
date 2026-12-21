@@ -65,4 +65,4 @@ coupling, and bidirectional influence across scales.
 On [CLAIM-526](../claims.d/CLAIM-526.md), its sixth prediction would test whether social order
 parameters have dynamics of their own, but only by intervention, not by
 bidirectional dependence ([CLAIM-334](../claims.d/CLAIM-334.md)). On [CLAIM-327](../claims.d/CLAIM-327.md), its order parameters
-constrain only if read and acted on. No edges; a note on CLAIM-526.
+constrain only if read and acted on. No edges; a note on [CLAIM-526](../claims.d/CLAIM-526.md).

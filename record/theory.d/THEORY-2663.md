@@ -82,5 +82,5 @@ valid).
 
 ## Parallels
 
-- THEORY-1560: background: the book defines bootstrapping, after which "you can discard the original one compiled from the other compiler" (§1.3), which is what leaves a binary descended only from earlier binaries of itself, and clox's VM runs bytecode unchecked because "The VM trusts its own compiler" (ch. 28); the JVM's load-time verification guards against crafted bytecode, not a subverted compiler. Nothing on trusting binaries.
+- [THEORY-1560](THEORY-1560.md): background: the book defines bootstrapping, after which "you can discard the original one compiled from the other compiler" (§1.3), which is what leaves a binary descended only from earlier binaries of itself, and clox's VM runs bytecode unchecked because "The VM trusts its own compiler" (ch. 28); the JVM's load-time verification guards against crafted bytecode, not a subverted compiler. Nothing on trusting binaries.
 

@@ -101,8 +101,8 @@ or the basis; it does not, in the annealed calculation.
 - **That a growing I_pred implies criticality.** Logarithmic growth comes
   from learning with no transition.
 - **That logarithmic growth implies parameters.** Crutchfield and Feldman
-  (THEORY-2200) find it also in the Thue–Morse sequence, which has no
-  parameter at all (TERM-141, version 2), and place the parameter-count
+  ([THEORY-2200](THEORY-2200.md)) find it also in the Thue–Morse sequence, which has no
+  parameter at all ([TERM-141](../terms.d/TERM-141.md), version 2), and place the parameter-count
   result in "a slightly different context than ours": an observer
   learning a distribution by successive sampling.
 - **Its value for a finite future.** I_pred(T, T) is a case of Eq. 6, not
