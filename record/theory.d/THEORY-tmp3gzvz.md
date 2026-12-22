@@ -29,7 +29,7 @@ date: '2026-12-22'
 source:
 - LIT-tmpxfjpx
 summary: >-
-  Weinberger (2021), LIT-tmpxfjpx, read in NOTE-tmp61mug. Argued from a gas
+  Weinberger (2021), [LIT-tmpxfjpx](../literature.d/LIT-tmpxfjpx.md), read in [NOTE-tmp61mug](../notes.d/NOTE-tmp61mug.md). Argued from a gas
   under a piston, against Dash and Druzdzel. The sharp edge: it does not say
   a model may be wrong about interventions within the system it applies to.
   An intervention that stops the system settling makes another system. The
@@ -41,7 +41,7 @@ summary: >-
 
 ## Source
 
-Weinberger (2021), LIT-tmpxfjpx, read in NOTE-tmp61mug.
+Weinberger (2021), [LIT-tmpxfjpx](../literature.d/LIT-tmpxfjpx.md), read in [NOTE-tmp61mug](../notes.d/NOTE-tmp61mug.md).
 
 ## What was actually shown
 
@@ -66,11 +66,11 @@ It would fail if there were a neutral ground for preferring one.
 - **That equilibrium data suffice.** They do not show which variables must
   be left free.
 - **That every self-regulating system settles.** The paper's own equations,
-  without friction, do not (NOTE-tmp61mug).
+  without friction, do not ([NOTE-tmp61mug](../notes.d/NOTE-tmp61mug.md)).
 
 ## Connections
 
-- **THEORY-tmp8pl4u.** Presupposes this account: it treats the governor's
+- **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** Presupposes this account: it treats the governor's
   equilibrium model as causal although fixing engine speed breaks it.
-- **THEORY-138.** Consistent. The paper takes over the interventionist
+- **[THEORY-138](THEORY-138.md).** Consistent. The paper takes over the interventionist
   notion of a cause and denies a further demand on models.

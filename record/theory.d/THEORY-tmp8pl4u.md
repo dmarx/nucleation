@@ -83,7 +83,7 @@ description of the governor would have been right.
 
 ## Connections
 
-- **THEORY-tmp3gzvz (presupposed).** The governor's equilibrium model fails
+- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (presupposed).** The governor's equilibrium model fails
   when engine speed is fixed. Reading it as causal all the same needs that
   account's argument.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's

@@ -31,7 +31,7 @@ summary: >-
   it is let go, and each fails to say what the other action would do. So a
   causal model that makes false predictions about interventions on some of
   its variables can be as adequate as one that makes none, against Dash and
-  Druzdzel's manipulation postulate (THEORY-tmp3gzvz). The reading finds that
+  Druzdzel's manipulation postulate ([THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md)). The reading finds that
   the paper's dynamic model has no friction, so as written it never
   reaches the equilibrium that letting go is defined by.
 ---
@@ -43,5 +43,5 @@ Open access.
 
 ## Standing in the record
 
-Read in NOTE-tmp61mug; its account is THEORY-tmp3gzvz. It holds the
-argument that LIT-tmptacb5 reports and builds on.
+Read in [NOTE-tmp61mug](../notes.d/NOTE-tmp61mug.md); its account is [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md). It holds the
+argument that [LIT-tmptacb5](LIT-tmptacb5.md) reports and builds on.

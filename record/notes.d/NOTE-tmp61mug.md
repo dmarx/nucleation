@@ -28,7 +28,7 @@ bears_on:
 - THEORY-138
 - THEORY-1289
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp3gzvz, THEORY-tmp8pl4u — Proposed; this reading's own filing and the account filed the same day that it bears on -->
+<!-- pattern-ok-file: retired-citations, THEORY-tmp8pl4u — Proposed; this reading's own filing and the account filed the same day that it bears on -->
 
 # NOTE-tmp61mug: Weinberger — Intervening and Letting Go
 
@@ -49,7 +49,7 @@ just as much an action, and the do-operator has no way to write it down.
 
 ## Assumptions
 
-- **Causal ordering** (Simon; Iwasaki and Simon), as in LIT-tmptacb5. Which
+- **Causal ordering** (Simon; Iwasaki and Simon), as in [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md). Which
   variables are exogenous is an input.
 - **Interventions as clamps.** They "fix the variable indefinitely and
   determine a new equilibrium", and are not passing shocks.
@@ -103,13 +103,13 @@ just as much an action, and the do-operator has no way to write it down.
 ## Connections
 
 It answers Dash (2003) and Dash and Druzdzel (2001), neither held. The
-framework is Iwasaki and Simon's (LIT-tmpeeq0a, unread). It notes that Blom
+framework is Iwasaki and Simon's ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread). It notes that Blom
 and colleagues deny a causal reading to both kinds of model, and leaves the
 dispute open.
 
 ## Bearing on the record
 
-- **THEORY-tmp8pl4u (its premise, and a second worked system).** That account
+- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (its premise, and a second worked system).** That account
   uses the equilibrium model of the governor as a causal model although it
   fails when engine speed is fixed. This paper is the argument that it may.
   The piston is also a second system with the structure the account
@@ -117,16 +117,16 @@ dispute open.
   meets the letter of the account's `promote_when`, which accepts a second
   worked system. It is the same author's, and earlier, so whether it should
   count is the owner's call.
-- **CLAIM-tmp0x046 (supports its third step, and shows a condition at work).** The
+- **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (supports its third step, and shows a condition at work).** The
   pinned piston is another loop that a clamp cuts. The claim's first step
   is conditional on the loop bringing the variable to rest, and the piston
   without friction shows why that condition is needed.
-- **THEORY-138 (a limit it draws out, not an objection).** Woodward's
+- **[THEORY-138](../theory.d/THEORY-138.md) (a limit it draws out, not an objection).** Woodward's
   account defines a cause by some intervention on it. This paper denies only
   the stronger demand, that a model be right about interventions on every
   variable in it, and calls itself "compatible with explicating causal
   relationships in terms of interventions".
-- **THEORY-1289 (a caution on how a clamp test is read).** That account
+- **[THEORY-1289](../theory.d/THEORY-1289.md) (a caution on how a clamp test is read).** That account
   infers from a clamp whether a part is needed for a phenomenon. Here a
   clamp on a self-regulating variable leaves a system with a different
   causal order. So relations seen under the clamp need not hold in the
@@ -145,7 +145,7 @@ The first two are the filer's findings, not the author's.
   for a load of 2, as the free-piston model says. The derivation sets the
   derivatives to zero and so assumes the settling. The paper notes that
   self-regulation is needed for a steady state; it does not say that it is
-  not enough. The governor model of LIT-tmptacb5 does include resistance. The
+  not enough. The governor model of [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md) does include resistance. The
   argument survives with friction added. Even without it, pressure matched
   the load on average over time.
 - **A false prediction and a silence may not be on a par.** The symmetry
