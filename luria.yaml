@@ -732,7 +732,7 @@ vocabularies:
         blurb: promoting a workshop summary to an EXEC entry, refreshed against the current view
       exec-weak-points:
         label: Say where a summary's line is weak
-        blurb: refreshing an executive summary so its third section says where its line is weak and what would strengthen it (ADR-tmpgui9x)
+        blurb: refreshing an executive summary so its third section says where its line is weak and what would strengthen it (ADR-199)
       expected-readings:
         label: File the readings the record expects from unread works
         blurb: filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected
@@ -780,13 +780,13 @@ vocabularies:
         blurb: writing a line's executive summary from its line view
       upkeep-notes-sweep:
         label: Take upkeep notes off their entries
-        blurb: taking status-change notes and no-relation reading notes off the entries they are written on, their reason to status_note and their judgement to the reading (ADR-tmpupk01)
+        blurb: taking status-change notes and no-relation reading notes off the entries they are written on, their reason to status_note and their judgement to the reading (ADR-200)
       upkeep-notes-review:
         label: Review the notes the upkeep sweep removed
-        blurb: reviewing each dated note the upkeep sweep took off an entry, so that its content is accounted for, folded into the entry's prose, or rightly dropped (ADR-tmpupk01)
+        blurb: reviewing each dated note the upkeep sweep took off an entry, so that its content is accounted for, folded into the entry's prose, or rightly dropped (ADR-200)
       dead-note-pointers:
         label: Repoint prose at removed dated notes
-        blurb: repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content (ADR-tmpupk01)
+        blurb: repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content (ADR-200)
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).

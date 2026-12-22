@@ -4,7 +4,7 @@
 
 ---
 name: black-sheep-recheck
-version: 4
+version: 5
 status: current
 purpose: >-
   Re-check an existing summary's black-sheep section under the corrected
@@ -118,7 +118,8 @@ questions. Lines are many-valued.
    subject** ([ADR-085](../../record/decisions.d/ADR-085.md)). Never drop such a member.
    Read [ADR-162](../../record/decisions.d/ADR-162.md)'s black-sheep test (at `{DECISION}`, or in
    `record/decisions.d/`), the
-   line's blurb in `luria.yaml` under `lines:` → `{LINE}`, and the line's
+   line's LINE document (`record/lines.d/`, the one whose `slug` is
+   `{LINE}`; its summary is the blurb), and the line's
    open questions in `{VIEW}`.
 2. For **each** member or group the current section proposes to move,
    drop, re-line or retire, ask one question: **is it about this line's
@@ -180,6 +181,9 @@ Under 30 lines:
 
 ## Changes
 
+- v5 (2026-12-21): a line's label and blurb are its LINE document's
+  title and summary, in `record/lines.d/`, not a term in luria.yaml
+  ([ADR-201](../../record/decisions.d/ADR-201.md)).
 - v4 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../../record/decisions.d/ADR-190.md)).
 - v3 (2026-12-02): [ADR-085](../../record/decisions.d/ADR-085.md)'s rule stated as part of the test; drops wait

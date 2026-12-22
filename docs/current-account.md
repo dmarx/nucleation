@@ -960,7 +960,7 @@ The account of the exchange 'Memes, Contracts, and Systemic Normativity' (the ow
 
 ## Will-organization
 
-what organizes practical efficacy in an agent, and how that organization becomes precarious. Normative judgment about organizations is a line of its own ([ADR-089](../record/decisions.d/ADR-089.md))
+what organizes practical efficacy in an agent, and how that organization becomes precarious. Normative judgment about organizations is a line of its own (`ADR-089`)
 
 - [SYNTHESIS-121](../record/syntheses.d/SYNTHESIS-121.md), set out under its first line: Correcting a regulator: separate achievements
 - [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), set out under its first line: First Contact RL exchange: the self thesis mapped
@@ -1281,7 +1281,7 @@ A part account of the will-organization line: freedom of will and whose the will
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Normative judgment about organizations
 
-whether an organization's own dynamics ground norms of function and failure, and what judging an organization needs beyond them — fixed relata before a judgment is well-defined, viability that does not establish what ought to persist, histories a present state does not show, a failure norm set by a system's own upkeep, and a bounded duty of answerability for the wrong beyond harm, with the routes by which an organization becomes normatively less informed; split from will-organization ([ADR-089](../record/decisions.d/ADR-089.md)). What wholes and parts owe each other, and what those who govern an arrangement others depend on owe, is a line of its own ([ADR-100](../record/decisions.d/ADR-100.md))
+whether an organization's own dynamics ground norms of function and failure, and what judging an organization needs beyond them — fixed relata before a judgment is well-defined, viability that does not establish what ought to persist, histories a present state does not show, a failure norm set by a system's own upkeep, and a bounded duty of answerability for the wrong beyond harm, with the routes by which an organization becomes normatively less informed; split from will-organization (`ADR-089`). What wholes and parts owe each other, and what those who govern an arrangement others depend on owe, is a line of its own (`ADR-100`)
 
 - [SYNTHESIS-121](../record/syntheses.d/SYNTHESIS-121.md), set out under its first line: Correcting a regulator: separate achievements
 ### [SYNTHESIS-038](../record/syntheses.d/SYNTHESIS-038.md): Organizational normativity: four accounts mapped
@@ -1458,7 +1458,7 @@ A part account of the organizational-normativity line: the part on accountabilit
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Wholes, parts and dependence
 
-what wholes and their parts owe and can claim of each other, and when a dependence becomes domination or exploitation — control over the terms on which a dependence is met, not the size of the dependence, decides which way it runs and whether a whole's need of a part is the part's hold; exploitation and domination are judged against a standard declared with the judgment; and those who control an arrangement others depend on owe accountability and justification that rise with how indispensable it has become and how durably their choices narrow what is later open. "Organization" here is [TERM-074](../record/terms.d/TERM-074.md)'s sense 1, a relational arrangement, unless an entry says otherwise, and the bearers of obligations, agents or roles, are kept apart from the ground of the obligation; split from organizational-normativity ([ADR-100](../record/decisions.d/ADR-100.md))
+what wholes and their parts owe and can claim of each other, and when a dependence becomes domination or exploitation — control over the terms on which a dependence is met, not the size of the dependence, decides which way it runs and whether a whole's need of a part is the part's hold; exploitation and domination are judged against a standard declared with the judgment; and those who control an arrangement others depend on owe accountability and justification that rise with how indispensable it has become and how durably their choices narrow what is later open. "Organization" here is `TERM-074`'s sense 1, a relational arrangement, unless an entry says otherwise, and the bearers of obligations, agents or roles, are kept apart from the ground of the obligation; split from organizational-normativity (`ADR-100`)
 
 - [SYNTHESIS-121](../record/syntheses.d/SYNTHESIS-121.md), set out under its first line: Correcting a regulator: separate achievements
 ### [SYNTHESIS-095](../record/syntheses.d/SYNTHESIS-095.md): Dependence-and-domination: six parts and a bridge
@@ -2698,7 +2698,7 @@ A part account of the pragmatic-transport line: the part on frames as operations
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Nucleating an argument
 
-how an argument developed across stateless sessions settles into stable, addressable structure — what drifts, what anchors it, and what anchoring costs. What a record of it keeps, and the record as its own apparatus, are lines of their own ([ADR-082](../record/decisions.d/ADR-082.md))
+how an argument developed across stateless sessions settles into stable, addressable structure — what drifts, what anchors it, and what anchoring costs. What a record of it keeps, and the record as its own apparatus, are lines of their own (`ADR-082`)
 
 ### [SYNTHESIS-016](../record/syntheses.d/SYNTHESIS-016.md): Nucleating-argument: three accounts, one rule
 
@@ -2803,7 +2803,7 @@ The account of the nucleating-argument line, over the accounts of its three part
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## What a record of inquiry keeps
 
-what a record of a developing argument or inquiry can secure through revision — traceable change, accountability structure, decision sufficiency — and what keeping it buys beyond current conclusions; split from nucleating-argument ([ADR-082](../record/decisions.d/ADR-082.md))
+what a record of a developing argument or inquiry can secure through revision — traceable change, accountability structure, decision sufficiency — and what keeping it buys beyond current conclusions; split from nucleating-argument (`ADR-082`)
 
 ### [SYNTHESIS-017](../record/syntheses.d/SYNTHESIS-017.md): Records secure traceability, not correctness
 
@@ -2864,7 +2864,7 @@ what a record of a developing argument or inquiry can secure through revision �
 
 ## The record as its own apparatus
 
-what an apparatus of record-keeping makes determinate and how its grammar is fixed and revised through use — the record itself as the case; inquiry as specification in general is learning-and-inquiry's; split from nucleating-argument ([ADR-082](../record/decisions.d/ADR-082.md))
+what an apparatus of record-keeping makes determinate and how its grammar is fixed and revised through use — the record itself as the case; inquiry as specification in general is learning-and-inquiry's; split from nucleating-argument (`ADR-082`)
 
 - [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), set out under its first line: First Contact RL exchange: the self thesis mapped
 ### [SYNTHESIS-012](../record/syntheses.d/SYNTHESIS-012.md): The record's grammar is an amendable apparatus
@@ -3497,7 +3497,7 @@ The account of the latent-capability part of the learned-structure line, filed a
 - [SYNTHESIS-124](../record/syntheses.d/SYNTHESIS-124.md), set out under its first line: Use-based budgets keep routes only if drilled
 ## Formal apparatus
 
-results that hold whatever any substantive line concludes — gluing and contextuality, comparison of experiments and probes, identifiability, conservation, and thresholds for naming a unit; held as a second line by the general results other lines borrow, so that setting a substantive line aside does not retire them ([ADR-040](../record/decisions.d/ADR-040.md))
+results that hold whatever any substantive line concludes — gluing and contextuality, comparison of experiments and probes, identifiability, conservation, and thresholds for naming a unit; held as a second line by the general results other lines borrow, so that setting a substantive line aside does not retire them (`ADR-040`)
 
 ### [SYNTHESIS-119](../record/syntheses.d/SYNTHESIS-119.md): A power law does not identify its mechanism
 
@@ -4125,7 +4125,7 @@ The account of the part of the learned-structure line that the exchange "Topolog
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Readiness and slack
 
-what it takes to keep, reach and pay for capacities whose value lies in rare circumstances — readiness as response capability, slack and reconfiguration slack as different reserves, the resource threshold of a transition and its obstructions, and budget rules that remove options no one chose to give up ([ADR-073](../record/decisions.d/ADR-073.md)). When transient support can be withdrawn is a line of its own ([ADR-087](../record/decisions.d/ADR-087.md))
+what it takes to keep, reach and pay for capacities whose value lies in rare circumstances — readiness as response capability, slack and reconfiguration slack as different reserves, the resource threshold of a transition and its obstructions, and budget rules that remove options no one chose to give up (`ADR-073`). When transient support can be withdrawn is a line of its own (`ADR-087`)
 
 - [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), set out under its first line: First Contact RL exchange: the self thesis mapped
 ### [SYNTHESIS-031](../record/syntheses.d/SYNTHESIS-031.md): Readiness: two accounts meeting at budget rules
@@ -4246,7 +4246,7 @@ A thematic account, across lines, of the joins the manuscript governance-of-poss
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Withdrawing transient support
 
-when support that establishes or sustains a party can be withdrawn without its decline — supplied upkeep that never becomes optional, supply that does the party's work and lowers the capacity it keeps, a savings buffer as a stock of time, dependency against division of labour by who supplies, and independence from what founded an organization against independence from what feeds it; split from readiness ([ADR-087](../record/decisions.d/ADR-087.md))
+when support that establishes or sustains a party can be withdrawn without its decline — supplied upkeep that never becomes optional, supply that does the party's work and lowers the capacity it keeps, a savings buffer as a stock of time, dependency against division of labour by who supplies, and independence from what founded an organization against independence from what feeds it; split from readiness (`ADR-087`)
 
 ### [SYNTHESIS-032](../record/syntheses.d/SYNTHESIS-032.md): Safe withdrawal of support: one joint claim
 
@@ -4307,7 +4307,7 @@ when support that establishes or sustains a party can be withdrawn without its d
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Resource-bounded realizability and individuation
 
-what a constrained system can realize, reach, tell apart and become under computational and physical bounds — compatibility against reachability, budgeted composition of processes, finding against navigating, restricted and enriched Yoneda profiles, isomorphism against persistence, with origami as the laboratory ([ADR-073](../record/decisions.d/ADR-073.md))
+what a constrained system can realize, reach, tell apart and become under computational and physical bounds — compatibility against reachability, budgeted composition of processes, finding against navigating, restricted and enriched Yoneda profiles, isomorphism against persistence, with origami as the laboratory (`ADR-073`)
 
 - [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), set out under its first line: First Contact RL exchange: the self thesis mapped
 ### [SYNTHESIS-123](../record/syntheses.d/SYNTHESIS-123.md): Response speed is set by chains, not slow parts
@@ -4547,7 +4547,7 @@ The account of the part of the realizability line on stored work, which the exch
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Flourishing and meaning in life
 
-what makes a life go well for the one living it and what makes it meaningful — meaning in life as subjective attraction to what is objectively worthwhile (Wolf), capability and agency freedom against functionings achieved and well-being freedom (Sen), basic needs against what only raises reported well-being, self-realization and its distortions when a life is organized around a proxy for its good, and how arrangements and technologies widen or narrow the lives open to people. Whose a will is stays with authenticity, what organizes efficacy with will-organization, judging an organization with organizational-normativity, and a whole's success against its members' good with distributed-agency ([ADR-099](../record/decisions.d/ADR-099.md))
+what makes a life go well for the one living it and what makes it meaningful — meaning in life as subjective attraction to what is objectively worthwhile (Wolf), capability and agency freedom against functionings achieved and well-being freedom (Sen), basic needs against what only raises reported well-being, self-realization and its distortions when a life is organized around a proxy for its good, and how arrangements and technologies widen or narrow the lives open to people. Whose a will is stays with authenticity, what organizes efficacy with will-organization, judging an organization with organizational-normativity, and a whole's success against its members' good with distributed-agency (`ADR-099`)
 
 ### [SYNTHESIS-117](../record/syntheses.d/SYNTHESIS-117.md): No present measure shows how open lives will go
 
@@ -4581,7 +4581,7 @@ The first account of the line flourishing-and-meaning ([ADR-099](../record/decis
 
 ## The organization of perspective
 
-how a perspective is organized, held and changed by an individual or a collective, and how an organization of perspectives keeps or loses its identity; atlas scope 09 ([ADR-146](../record/decisions.d/ADR-146.md)). What an organized whole is stays with distributed-agency
+how a perspective is organized, held and changed by an individual or a collective, and how an organization of perspectives keeps or loses its identity; atlas scope 09 (`ADR-146`). What an organized whole is stays with distributed-agency
 
 ### [SYNTHESIS-135](../record/syntheses.d/SYNTHESIS-135.md): Perspectives persist, transform and may govern their own reproduction
 
@@ -4607,7 +4607,7 @@ The line's first synthesis. Its argument follows the draft A wrote at A16 §1 of
 
 ## How an organization can know and fail to correct
 
-the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 ([ADR-146](../record/decisions.d/ADR-146.md)), first named as a candidate line at the synthesis review of 2026-11-23
+the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 (`ADR-146`), first named as a candidate line at the synthesis review of 2026-11-23
 
 ### [SYNTHESIS-134](../record/syntheses.d/SYNTHESIS-134.md): Knowing, acting and remaining correctable
 
@@ -4664,7 +4664,7 @@ The line's synthesis over its part synthesis [SYNTHESIS-132](../record/syntheses
 
 ## Governing possibility
 
-regulation as the governance of which organizations a system can attain, sustain and revise, not only of conduct within one; readiness under matched present performance, and identity stabilization as filtering indexed to the timescales of demands; atlas scope 14 ([ADR-146](../record/decisions.d/ADR-146.md)). The cost structure of what is realizable stays with realizability, slack with readiness
+regulation as the governance of which organizations a system can attain, sustain and revise, not only of conduct within one; readiness under matched present performance, and identity stabilization as filtering indexed to the timescales of demands; atlas scope 14 (`ADR-146`). The cost structure of what is realizable stays with realizability, slack with readiness
 
 ### [SYNTHESIS-127](../record/syntheses.d/SYNTHESIS-127.md): Governing possibility: what a system can still become
 
@@ -4697,7 +4697,7 @@ regulation as the governance of which organizations a system can attain, sustain
 
 ## Scholarly publishing over governed records
 
-what a research record keeps when publishing separates communication, attribution, preservation, assessment and evaluation — articles as views over a maintained record, editorial assessments as attributable judgements, journals as feeds over editors, and what a host does not supply; atlas scope 15 ([ADR-146](../record/decisions.d/ADR-146.md)). What a record of inquiry keeps stays with records-of-inquiry, the record's own machinery with record-as-apparatus
+what a research record keeps when publishing separates communication, attribution, preservation, assessment and evaluation — articles as views over a maintained record, editorial assessments as attributable judgements, journals as feeds over editors, and what a host does not supply; atlas scope 15 (`ADR-146`). What a record of inquiry keeps stays with records-of-inquiry, the record's own machinery with record-as-apparatus
 
 ### [SYNTHESIS-126](../record/syntheses.d/SYNTHESIS-126.md): Publishing over a record unbundles the paper
 
@@ -4759,7 +4759,7 @@ what a research record keeps when publishing separates communication, attributio
 
 ## Gamed evaluators
 
-what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence, and the super-line over them, whose entries carry this line beside their own ([ADR-155](../record/decisions.d/ADR-155.md), as amended)
+what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence, and the super-line over them, whose entries carry this line beside their own (`ADR-155`, as amended)
 
 ### [SYNTHESIS-128](../record/syntheses.d/SYNTHESIS-128.md): Gamed evaluators: the account
 

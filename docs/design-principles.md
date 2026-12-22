@@ -39,7 +39,7 @@ Let each contribution own a file nobody else writes, and *generate* the shared
 artifact from those. When the shared file's content is derivable, generate it
 outright — then there is no collection step to forget.
 
-*v1 · origin: Seeded from Luria. Replace this note with your own first instance*
+*v1 · **Active** · origin: Seeded from Luria. Replace this note with your own first instance*
 
 <a id="dp-2"></a>
 
@@ -54,7 +54,7 @@ list in a costume); or, if a hand list must remain, **choose its failure
 polarity** and say so in a comment. Fail-stale — the miss ships as silently
 wrong behavior — is never acceptable, and is the naive default.
 
-*v1 · origin: Seeded from Luria. Replace this note with your own first instance*
+*v1 · **Active** · origin: Seeded from Luria. Replace this note with your own first instance*
 
 <a id="dp-3"></a>
 
@@ -65,7 +65,7 @@ prose is followed probabilistically. Norms that matter get walked up the ladder
 *prose → convention → mechanism → guarantee*. When you find yourself repeating a
 correction, that is the signal to walk the norm up a rung.
 
-*v1 · origin: Seeded from Luria. Replace this note with your own first instance*
+*v1 · **Active** · origin: Seeded from Luria. Replace this note with your own first instance*
 
 <a id="dp-4"></a>
 
@@ -95,7 +95,7 @@ its wording without its purpose, and the check that excludes it. "An
 integration, not an inventory" was met by inventories written as prose,
 because the rule named no check that prose inventories fail.
 
-*v2 · origin: Seeded from Luria. Widened by the owner's go on 2026-11-30, after the syntheses and toy models of 2026-11-28 to 29 passed checks that their counterfeits would also have passed*
+*v2 · **Active** · origin: Seeded from Luria. Widened by the owner's go on 2026-11-30, after the syntheses and toy models of 2026-11-28 to 29 passed checks that their counterfeits would also have passed*
 
 <a id="dp-5"></a>
 
@@ -119,7 +119,7 @@ The test, now two-sided: *would a new human hire need this?* Then it
 belongs in the shared docs. *Could a new human hire read it?* If not, it
 is not yet shared.
 
-*v2 · origin: Seeded from Luria. Widened by the owner on 2026-11-29: "no private brains doesn't just mean the human needs to accommodate their thinking to be external and public. the llm also needs to keep in mind that its outputs should presume a human audience (in most cases, obviously there will be some exceptions). That includes recognizing that sometimes I (the human user) will struggle to precisely articulate my intention, and I need you to read between the lines sometimes." First application: executive summaries ([ADR-156](../record/decisions.d/ADR-156.md))*
+*v2 · **Active** · origin: Seeded from Luria. Widened by the owner on 2026-11-29: "no private brains doesn't just mean the human needs to accommodate their thinking to be external and public. the llm also needs to keep in mind that its outputs should presume a human audience (in most cases, obviously there will be some exceptions). That includes recognizing that sometimes I (the human user) will struggle to precisely articulate my intention, and I need you to read between the lines sometimes." First application: executive summaries ([ADR-156](../record/decisions.d/ADR-156.md))*
 
 <a id="dp-6"></a>
 
@@ -152,7 +152,7 @@ Two rules keep it from becoming license to sprawl:
   noise, or worse as a mistake. One line in the commit message turns it into a
   gift.
 
-*v1 · origin: Seeded from Luria. Replace this note with your own first instance*
+*v1 · **Active** · origin: Seeded from Luria. Replace this note with your own first instance*
 
 <a id="dp-7"></a>
 
@@ -186,4 +186,4 @@ The sweep waits for that review, even when the rule itself has already been
 accepted. Accepting a rule approves what it says; the sample is how anyone
 sees what it does.
 
-*v1 · origin: Applied four times before it was stated: [ADR-043](../record/decisions.d/ADR-043.md)'s warrant field, [ADR-044](../record/decisions.d/ADR-044.md)'s corroborates relation, [ADR-056](../record/decisions.d/ADR-056.md)'s term kinds, and [ADR-148](../record/decisions.d/ADR-148.md)'s retitling. It was missed once, when a sweep of 115 syntheses nearly launched unpiloted ([RETRO-010](../record/retrospectives.d/RETRO-010.md), which recommends "pilot, then sweep"). The owner, on 2026-11-25: "this reflects a good generalizable policy"*
+*v1 · **Active** · origin: Applied four times before it was stated: [ADR-043](../record/decisions.d/ADR-043.md)'s warrant field, [ADR-044](../record/decisions.d/ADR-044.md)'s corroborates relation, [ADR-056](../record/decisions.d/ADR-056.md)'s term kinds, and [ADR-148](../record/decisions.d/ADR-148.md)'s retitling. It was missed once, when a sweep of 115 syntheses nearly launched unpiloted ([RETRO-010](../record/retrospectives.d/RETRO-010.md), which recommends "pilot, then sweep"). The owner, on 2026-11-25: "this reflects a good generalizable policy"*

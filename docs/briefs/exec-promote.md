@@ -4,7 +4,7 @@
 
 ---
 name: exec-promote
-version: 3
+version: 4
 status: current
 purpose: >-
   Promote a line's executive summary, written from its line view in a
@@ -103,7 +103,8 @@ Workers that create or edit record entries in a tree the lead commits
 ## What to do
 
 1. **Create the entry.** Run `luria new exec --title "<the line's label>"`,
-   with the label from `luria.yaml` under `lines:` → `{LINE}` → `label`. It
+   with the line's label, the title of its LINE document (`record/lines.d/`,
+   the one whose `slug` is `{LINE}`). It
    prints a path with a temporary code. Fill in the frontmatter:
    - status Proposed;
    - title, the label;
@@ -174,6 +175,9 @@ Under 30 lines per entry:
 
 ## Changes
 
+- v4 (2026-12-21): a line's label and blurb are its LINE document's
+  title and summary, in `record/lines.d/`, not a term in luria.yaml
+  ([ADR-201](../../record/decisions.d/ADR-201.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../../record/decisions.d/ADR-190.md)).
 - v2 (2026-12-02): the refresh may correct what it makes false outside

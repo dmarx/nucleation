@@ -253,7 +253,7 @@ not a finding.
   - A parallel, an analogy or background that bears on nothing the entry
     says gets no note on the entry. It is a bullet in the THEORY's
     `## Parallels` section, with the entry's code, the parallel in a
-    sentence or two and its page (ADR-tmpupk01).
+    sentence or two and its page (ADR-200).
   - Leave a bearing out only when it is too loose to say anything, or the
     entry is retired; the curation entry lists each one left, and why.
   - When a reading meets a THEORY's `promote_when`, say so; promote it

@@ -1,6 +1,6 @@
 ### Changed
 
-- Before a sweep takes a note off an entry, the note's content is checked against the whole entry. What the entry's prose should state is folded into that prose. The reading's bullet keeps the note's caution. Prose elsewhere that points at the note is repointed ([ADR-tmpupk01](record/decisions.d/ADR-tmpupk01.md), point 5; `upkeep-notes-sweep` brief v2).
+- Before a sweep takes a note off an entry, the note's content is checked against the whole entry. What the entry's prose should state is folded into that prose. The reading's bullet keeps the note's caution. Prose elsewhere that points at the note is repointed ([ADR-200](record/decisions.d/ADR-200.md), point 5; `upkeep-notes-sweep` brief v2).
 
 ### Fixed
 
@@ -14,4 +14,4 @@
 
 ### Added
 
-- [LEAD-tmpcsplt](record/leads.d/LEAD-tmpcsplt.md): split the CASE scheme, with observations of the world as a scheme of their own (dmarx/nucleation#1138).
+- [LEAD-526](record/leads.d/LEAD-526.md): split the CASE scheme, with observations of the world as a scheme of their own (dmarx/nucleation#1138).

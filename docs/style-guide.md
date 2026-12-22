@@ -319,3 +319,34 @@ restates its status is corrected when it is next revised. A sweep of the
 5. **Nothing already written is changed.** Existing history items and
    dated notes are true history and stay. Whether to sweep them is the
    owner's.
+
+---
+
+# Proposed rules
+
+*Not yet in force: offered, awaiting the owner.*
+
+## An executive summary says where its line is weak and what would strengthen it, not its standing ([ADR-199](../record/decisions.d/ADR-199.md))
+
+1. **The third section is "Where it is weak".** It names the line's weak points, most consequential first, and says for each what would strengthen it: a proof, a study, an answer to an objection, a review. It reads them off the record's structure:
+   - held entries whose warrant is interpretive only, ranked by how much rests on them, which a demonstration or evidence would strengthen;
+   - empirical claims scoped to the record's own history or to one case, or grounded on stipulated cases, which evidence from outside would strengthen;
+   - claims under an objection the record holds or offers, which an answer would strengthen;
+   - load-bearing Proposed entries ([ADR-156](../record/decisions.d/ADR-156.md)'s rule, kept): an argument leaning on what the record does not yet hold, which a status review would strengthen;
+   - open questions the line's account depends on, and leads carried out but not ruled on.
+2. **It describes weakness by warrant, evidence and relation, not by status.** It does not inventory which entries are Active and which Proposed; the entries and the line's view carry that. Where a status is the weakness (a load-bearing entry not yet held), it says so as a weakness, and that sentence is the one a promotion review can make stale.
+3. **[ADR-156](../record/decisions.d/ADR-156.md)'s "Standing, in the record's words" becomes "Weakness, in the record's words":** the warrant vocabulary (demonstrated, empirical, interpretive), a case's standing, and load-bearing as [ADR-057](../record/decisions.d/ADR-057.md) uses it, not words of the writer's own such as "shaky".
+4. **First applied to [EXEC-006](../record/summaries.d/EXEC-006.md).** Each other summary takes the new section when it is next refreshed (the `exec-promote` brief's refresh step). On adoption, [ADR-156](../record/decisions.d/ADR-156.md)'s section list reads "3. where it is weak", and the `summary-from-view` and `exec-promote` briefs and the EXEC scheme's blurb follow.
+
+## Upkeep is written on the entry that does it: a status reason goes in the status note, and a reading with no relation to an entry is recorded on the reading ([ADR-200](../record/decisions.d/ADR-200.md))
+
+1. **A status reason is the status note, for notes already written as well.** A dated note that reports only its entry's own status change, or the close of its work, is taken off the entry. Where the entry still has the status the note reports, and its `status_note` lacks the reason, the reason becomes the `status_note`, dated with the note's date. A note that also carries argument stays, and so does a lead's run report on the lead.
+2. **A reading with no relation to an entry is recorded on the reading.** The reading's THEORY carries a section `## Parallels`, after the account and before its dated notes, with one bullet per entry: the entry's code, the parallel in a sentence or two, and its page. A reading with no THEORY records it in its NOTE. No dated note goes on the entry. The file-reading brief's step 4 writes a dated note only on entries the reading bears on. A note headed "no relation" whose body argues a bearing is a bearing and stays.
+3. **Neither move is a revision** (a fold under point 5 is). No `version` and no `history` item on either side ([ADR-191](../record/decisions.d/ADR-191.md)). The entry's `retired-citations` directive loses the codes only the moved note cited.
+4. **The sweep that first applies this** takes the existing notes of both kinds off their entries, judged one by one by workers on the `upkeep-notes-sweep` brief.
+5. **A note's kind makes it a candidate for removal, not a verdict.** Before a note comes off, its content is checked against the whole entry and against where it is going:
+   - content the entry's own prose should state is folded into that prose. A qualification, a scope limit, a correction, or a fact the body states as still open counts. The fold is a revision, with a `version` and a `history` item;
+   - the reading's bullet keeps the note's caution or qualification, not only its parallel;
+   - prose elsewhere that points at the note is repointed, in the same contribution, at what now carries its content.
+
+   The first sweep skipped these checks, and the review of 2026-12-21 made them afterwards (the `upkeep-notes-review` and `dead-note-pointers` briefs). The owner, on 2026-12-21: "Being isolated to a dated note doesn't preclude the content from being more tightly integrated: it signals that it's a candidate to be dropped. We still need to review those candidates".

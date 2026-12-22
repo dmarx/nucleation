@@ -1,5 +1,8 @@
 ---
+number: 526
 status: Open
+formerly:
+- LEAD-tmpcsplt
 title: 'Split the CASE scheme, with observations of the world as a scheme of their own'
 stage: idea
 delegation: agent
@@ -26,8 +29,8 @@ summary: >-
   (Claude, in this session).
 ---
 
-<!-- pattern-ok-file: retired-citations CASE-tmpupk02 — Proposed; named as an observation of the record filed among cases -->
-# LEAD-tmpcsplt: Split the CASE scheme, with observations of the world as a scheme of their own
+<!-- pattern-ok-file: retired-citations CASE-509 — Proposed; named as an observation of the record filed among cases -->
+# LEAD-526: Split the CASE scheme, with observations of the world as a scheme of their own
 
 ## Why
 
@@ -55,7 +58,7 @@ Two families do different work under one scheme:
   and reported studies, 216 cases. Each says what was found, and a
   reader can check it against its sources. They are the record's
   evidence about the world, including about the record itself:
-  [CASE-tmpupk02](../cases.d/CASE-tmpupk02.md) counts the record's own history. Their relations are
+  [CASE-509](../cases.d/CASE-509.md) counts the record's own history. Their relations are
   evidential (`grounds`, `bears_on`, `reported_in`). They are corrected
   when a measurement is wrong, not when an argument changes.
 - **Constructions.** These are thought experiments, formal
@@ -111,6 +114,6 @@ The split is also a case of [QUESTION-503](../questions.d/QUESTION-503.md) in th
 Tracked in dmarx/nucleation#1138.
 
 From the owner's turn of 2026-12-21, after the upkeep study
-([CASE-tmpupk02](../cases.d/CASE-tmpupk02.md)) and while reviewing the notes the upkeep sweep took off
+([CASE-509](../cases.d/CASE-509.md)) and while reviewing the notes the upkeep sweep took off
 its entries. That study is itself an observation of the record, filed
 as an "executed study" case beside thought experiments.

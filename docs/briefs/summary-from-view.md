@@ -4,7 +4,7 @@
 
 ---
 name: summary-from-view
-version: 3
+version: 4
 status: current
 purpose: >-
   Write a line's executive summary from its generated line view and the
@@ -93,8 +93,9 @@ entries, with a "Black sheep" section. A line needs no synthesis.
   [ADR-156](../../record/decisions.d/ADR-156.md) for the sections and voice: The question; Where it has got to;
   Its standing; What is open; What would move it next; Where to read
   more. Also `docs/style-guide.md` and [DP-5](../design-principles.md#dp-5) in
-  `docs/design-principles.md`. The line's label and blurb are in
-  `luria.yaml` under `lines:`.
+  `docs/design-principles.md`. The line's label and blurb are its LINE
+  document's title and summary (`record/lines.d/`, the one whose `slug` is
+  the line).
 
 ## What to do
 
@@ -172,6 +173,9 @@ Under 50 lines:
 
 ## Changes
 
+- v4 (2026-12-21): a line's label and blurb are its LINE document's
+  title and summary, in `record/lines.d/`, not a term in luria.yaml
+  ([ADR-201](../../record/decisions.d/ADR-201.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../../record/decisions.d/ADR-190.md)).
 - v2 (2026-12-02): the membership test is the line's subject, not the

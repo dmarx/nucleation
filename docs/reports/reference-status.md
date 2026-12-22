@@ -14,10 +14,11 @@ A reference the reader cannot follow: the code names no document in this record.
 **5 codes unaccounted for.** Not listed: 5 mentions marked deliberate with an `unresolved-ok:` comment, which covers its own line and the line below it, `unresolved-ok-block:` its paragraph and `unresolved-ok-file:` the whole page.
 
 
-### DP-016 — resolves to nothing (4 unmarked sites)
+### DP-016 — resolves to nothing (5 unmarked sites)
 
 - [`record/claims.d/CLAIM-470.md:163`](../../record/claims.d/CLAIM-470.md)
 - [`record/claims.d/CLAIM-476.md:350`](../../record/claims.d/CLAIM-476.md)
+- [`record/leads.d/LEAD-526.md:77`](../../record/leads.d/LEAD-526.md)
 - [`record/literature.d/LIT-1652.md:90`](../../record/literature.d/LIT-1652.md)
 - [`record/notes.d/NOTE-1231.md:355`](../../record/notes.d/NOTE-1231.md)
 
