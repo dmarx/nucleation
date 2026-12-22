@@ -14,6 +14,9 @@ statement: >-
   meta-regularization
 version: 3
 history:
+- version: 2
+  date: '2026-12-07'
+  note: status
 - version: 3
   date: '2026-12-22'
   note: >-
@@ -22,9 +25,6 @@ history:
     sweep). The second reader was unsure, since the claim calls this its
     first defeater; it is written to match THEORY-2056, cited for the
     same exclusion in the same sentence.
-- version: 2
-  date: '2026-12-07'
-  note: status
 source:
 - LIT-2817
 tags:

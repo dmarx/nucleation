@@ -14,15 +14,15 @@ statement: >-
   for adaptation does
 version: 3
 history:
+- version: 2
+  date: '2026-12-07'
+  note: status
 - version: 3
   date: '2026-12-22'
   note: >-
     bounds CLAIM-758: the finding marks a limit of the claim with nothing added, and
     the claim's own text cites it (ADR-tmpfindg point 3; the bearing
     sweep, two readers agreeing).
-- version: 2
-  date: '2026-12-07'
-  note: status
 source:
 - LIT-2838
 tags:
