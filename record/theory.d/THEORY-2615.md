@@ -17,7 +17,7 @@ statement: >-
   cyclic system that signals heavily and is still contextual by the
   Contextuality-by-Default criterion, because the instruction makes the
   within-context correlations near perfect with an odd sign pattern
-version: 1
+version: 2
 warrant: empirical
 defeated_if: >-
   A reanalysis of the same data, or a replication of the same design at a
@@ -42,6 +42,15 @@ summary: >-
   marginals alone is their own expression 4, and that this makes the
   instruction, not the content, the source of the effect is the reading's.
   The value and the interval were recomputed from the paper's tables.
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-325: the claim's "What it does not say" and defeated_if
+    cite the work as a limit (ADR-tmpfindg point 3; the bearing sweep,
+    two readers agreeing).
+bounds:
+- CLAIM-325
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-037 — Proposed; the claim this account corroborates -->
 
