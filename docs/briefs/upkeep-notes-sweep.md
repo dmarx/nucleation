@@ -11,7 +11,8 @@ purpose: >-
   are written on: a note reporting the entry's own status change, whose
   reason goes to status_note, and a note recording that a reading has no
   relation to the entry, whose judgement goes to the reading
-  ([ADR-200](../../record/decisions.d/ADR-200.md)).
+  ([ADR-200](../../record/decisions.d/ADR-200.md)). Not for a bulk pass: the sweep it ran was rolled back on
+  2026-12-22, and the notes now come off document by document.
 used:
 - date: '2026-12-21'
   pr: https://github.com/dmarx/nucleation/pull/1137
@@ -167,4 +168,7 @@ status notes whose reason went to `status_note`. The THEORY bullets are in
   and repoint prose that points at the removed note. The first sweep
   needed 8 folds, 2 restores, 28 bullet fixes and a pass over 182
   pointers afterwards.
+- 2026-12-22: the sweep v1 ran was rolled back at the owner's turn. The
+  notes now come off document by document ([ADR-200](../../record/decisions.d/ADR-200.md), point 4), and
+  this brief is not for a bulk pass until those cases settle the rule.
 

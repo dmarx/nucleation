@@ -6,6 +6,7 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [22 Dec 04:00 — The upkeep sweep rolled back: what a dated note leaves out is found one document at a time](2026-12.md#the-upkeep-sweep-rolled-back-what-a-dated-note-leaves-out-is-found-one-document-at-a-time)
 - [21 Dec 20:00 — A note being removable is a candidate, not a verdict: the review of the upkeep sweep](2026-12.md#a-note-being-removable-is-a-candidate-not-a-verdict-the-review-of-the-upkeep-sweep)
 - [21 Dec 15:00 — Settled entries look revised because the record writes onto them; the upkeep notes come off](2026-12.md#settled-entries-look-revised-because-the-record-writes-onto-them-the-upkeep-notes-come-off)
 - [21 Dec 13:00 — The other twenty-three summaries say where their lines are weak](2026-12.md#the-other-twenty-three-summaries-say-where-their-lines-are-weak)
@@ -63,9 +64,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-97 entries across 2 books, newest first.
+98 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 54 | 2026-12-02 | 2026-12-21 |
+| [2026-12](2026-12.md) | 55 | 2026-12-02 | 2026-12-22 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |
