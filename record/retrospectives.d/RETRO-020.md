@@ -5,13 +5,6 @@ formerly:
 - RETRO-tmpwi9fq
 version: 3
 history:
-- version: 3
-  date: '2026-12-20'
-  note: >-
-    Recommendation 6 carried out at the owner's word ("File the luria
-    issue"): https://github.com/dmarx/luria/issues/464. Adds what luria's
-    release notes for 2.1.0 and 2.2.0 say, read once the session had API
-    access to luria.
 - version: 2
   date: '2026-12-20'
   note: >-
@@ -21,6 +14,13 @@ history:
     with recommendations 5 to 7, and answers the note. Corrected the same
     day at the owner's word: the assistant had given up looking for the
     instructions until the owner interjected.
+- version: 3
+  date: '2026-12-20'
+  note: >-
+    Recommendation 6 carried out at the owner's word ("File the luria
+    issue"): https://github.com/dmarx/luria/issues/464. Adds what luria's
+    release notes for 2.1.0 and 2.2.0 say, read once the session had API
+    access to luria.
 title: 'The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught'
 tags:
 - record
