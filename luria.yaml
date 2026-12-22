@@ -835,18 +835,6 @@ relations:
     between:
       CLAIM: QUESTION
       THEORY: QUESTION
-  assesses:
-    field: assesses
-    converse: assessed_in
-    derived: converse
-    many: true
-    required: false
-    label: Assesses
-    converse_label: Assessed in
-    blurb: the entries this reading weighs itself against, one per bullet of its "Bearing on the record"; what it found, support, qualification, objection, parallel or nothing, is that bullet's text, not this field (ADR-tmpassmt)
-    converse_blurb: the readings (NOTE) that weigh themselves against this entry, each in a bullet of its "Bearing on the record"; derived from their `assesses`, so a reading reaches this list without a note written here (ADR-tmpassmt)
-    between:
-      NOTE: [CLAIM, QUESTION, THEORY, TERM, CASE, ARG, SYNTHESIS, DISTINCTION, LEAD, ADR]
   bears_on:
     field: bears_on
     converse: bearing
@@ -855,12 +843,14 @@ relations:
     required: false
     label: Bears on
     converse_label: Bearing on it
-    converse_blurb: the claims, accounts and cases that bear on this question without answering it, written by `luria link --fix` from their `bears_on` (ADR-060, ADR-092)
+    blurb: the entries this one bears on. From a claim, account, case, distinction or synthesis it reaches a question it bears on without answering it (ADR-060, ADR-092); from a reading (NOTE), each entry a bullet of its "Bearing on the record" leads with, whose text says what the reading found, support, qualification, objection, parallel or nothing (ADR-tmpassmt)
+    converse_blurb: the entries that bear on this one, derived from their `bears_on`; a reading reaches this list from its bearing section, without a note written here (ADR-060, ADR-092, ADR-tmpassmt)
     between:
       CASE: QUESTION
       CLAIM: QUESTION
       DISTINCTION: QUESTION
       EXEC: QUESTION
+      NOTE: [CLAIM, QUESTION, THEORY, TERM, CASE, ARG, SYNTHESIS, DISTINCTION, LEAD, ADR]
       SYNTHESIS: QUESTION
       THEORY: QUESTION
   between:

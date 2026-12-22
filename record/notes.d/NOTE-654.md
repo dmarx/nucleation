@@ -39,7 +39,7 @@ summary: >-
   70% of it against about 50% for polysemous verbs. That difference rests
   on 14 systems from six verbs and is marginal by a recomputed test (p ≈
   0.06 two-sided). No system is tested for contextuality.
-assesses:
+bears_on:
 - THEORY-177
 - CLAIM-125
 - CLAIM-037

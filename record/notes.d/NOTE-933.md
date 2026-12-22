@@ -34,7 +34,7 @@ summary: >-
   same curves, but exact finite-N agreement is rejected: the differences
   from the Gaussian decay as N^(-1/2), so the paper supports only an
   asymptotic ("weak") universality, as an observation, not a theorem.
-assesses:
+bears_on:
 - QUESTION-120
 ---
 

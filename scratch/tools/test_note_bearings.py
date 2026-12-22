@@ -1,10 +1,10 @@
-# scratch/tools/test_note_assesses.py: tests for deriving a NOTE's `assesses` from its bearing section
-# run, from the repository root: python3 -m pytest scratch/tools/test_note_assesses.py
+# scratch/tools/test_note_bearings.py: tests for deriving a NOTE's `bears_on` from its bearing section
+# run, from the repository root: python3 -m pytest scratch/tools/test_note_bearings.py
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import note_assesses as na  # noqa: E402
+import note_bearings as na  # noqa: E402
 
 NOTE = """---
 status: Read
@@ -20,7 +20,7 @@ summary: >-
   - **QUESTION-111** a sub-bullet, not a bearing of its own.
 - **[LIT-0002](../literature.d/LIT-0002.md) and [THEORY-282](../theory.d/THEORY-282.md).** Context and a reading.
 - **CLAIM-581, CLAIM-591: none.**
-- **NOTE-0009 itself.** Never assesses itself.
+- **NOTE-0009 itself.** Never bears on itself.
 
 ## Open questions
 
@@ -29,12 +29,12 @@ summary: >-
 
 
 def test_codes_lead_each_bullet_of_the_bearing_section():
-    assert na.assessed(NOTE, "NOTE-0009") == ["CLAIM-478", "THEORY-282", "CLAIM-581", "CLAIM-591"]
+    assert na.bearings(NOTE, "NOTE-0009") == ["CLAIM-478", "THEORY-282", "CLAIM-581", "CLAIM-591"]
 
 
 def test_missing_field_is_written_once_at_the_end_of_the_frontmatter():
     out = na.with_field(NOTE, ["CLAIM-478", "THEORY-282"])
-    assert "  A reading.\nassesses:\n- CLAIM-478\n- THEORY-282\n---\n" in out
+    assert "  A reading.\nbears_on:\n- CLAIM-478\n- THEORY-282\n---\n" in out
     assert na.with_field(out, ["CLAIM-478"]) == out
 
 

@@ -36,7 +36,7 @@ summary: >-
   longer-range, many-spin and disorder-correlation terms shrink as more
   information is kept. Explains decimation in 1D and majority rule in 2D
   by the cost of encoding into one binary spin.
-assesses:
+bears_on:
 - THEORY-198
 - THEORY-194
 - THEORY-073

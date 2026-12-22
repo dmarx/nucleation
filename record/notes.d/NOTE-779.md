@@ -27,7 +27,7 @@ summary: >-
   signal pM against noise pM[1 + pT(1 + p²M)], best at p = (2MT)^−1/3, and
   capacity tends to 1/[Φ⁻¹(φ)]² of the hard locations, about 0.1 at
   fidelity 0.999. An ordinary RAM is the special case of radius zero.
-assesses:
+bears_on:
 - CLAIM-180
 - CLAIM-182
 ---

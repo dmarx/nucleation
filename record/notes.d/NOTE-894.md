@@ -46,7 +46,7 @@ summary: >-
   The evaluator is in general incomplete (non-ground negation, a single evaluation
   tree, no case analysis); it is complete for allowed queries on hierarchical data
   bases (Theorem 4).
-assesses:
+bears_on:
 - CASE-085
 - CLAIM-306
 ---

@@ -36,7 +36,7 @@ summary: >-
   large-scale structural layer. Effects are small (prediction–outcome
   correlations of about 0.04–0.10), and no learning in the participants
   was measured.
-assesses:
+bears_on:
 - THEORY-057
 - CLAIM-341
 - CLAIM-336

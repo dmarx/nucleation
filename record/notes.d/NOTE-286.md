@@ -40,7 +40,7 @@ summary: >-
   and that kernel is representable as an inner product under a sufficient
   smoothness condition (Prop. F.1). So every such modality shares one
   kernel, up to an additive constant.
-assesses:
+bears_on:
 - THEORY-002
 - THEORY-004
 ---

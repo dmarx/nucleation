@@ -39,7 +39,7 @@ summary: >-
   normalization separates geometry from sampling density, recovering the
   Laplace–Beltrami operator at α = 1. The symmetry of the kernel is what
   yields the spectral decomposition; non-symmetric kernels are not treated.
-assesses:
+bears_on:
 - QUESTION-052
 - THEORY-009
 - QUESTION-027

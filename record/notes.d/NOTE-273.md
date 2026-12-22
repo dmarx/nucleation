@@ -41,7 +41,7 @@ summary: >-
   layer. The models' task accuracy is modest on weekdays (29/49 Llama,
   31/49 Mistral), high on months (143/144, 125/144), and near-trivial for
   GPT-2 despite its circles.
-assesses:
+bears_on:
 - THEORY-017
 ---
 

@@ -29,7 +29,7 @@ summary: >-
   is the disintegrated PAC-Bayes bound. A new trajectory bound is
   data-dependent except for a coupling term, and its experiment drops
   that term.
-assesses:
+bears_on:
 - THEORY-028
 - THEORY-238
 ---

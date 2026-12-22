@@ -41,7 +41,7 @@ summary: >-
   regulation of coupling with the environment, not coupling itself. The
   argument is conceptual, with one footnoted model (the Chemoton), and the
   closing section on non-metabolic values is declared speculative.
-assesses:
+bears_on:
 - ARG-007
 ---
 <!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; the reading of the later paper that takes its agency definition from this one -->

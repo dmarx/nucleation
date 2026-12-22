@@ -31,7 +31,7 @@ summary: >-
   against v1; it places all of the mapping's content at the trace
   condition, and says nothing to the later point that the trace condition
   does not select the coarse variables.
-assesses:
+bears_on:
 - THEORY-197
 - THEORY-202
 - THEORY-194

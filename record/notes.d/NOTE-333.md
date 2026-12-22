@@ -41,7 +41,7 @@ summary: >-
   a global element 1 → Ω in Set^B, so the logic of "all consistent sets at
   once" is the distributive but non-Boolean Heyting algebra of sieves on
   B.
-assesses:
+bears_on:
 - THEORY-024
 - THEORY-020
 - THEORY-037

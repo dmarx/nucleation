@@ -27,7 +27,7 @@ summary: >-
   read off the pseudospectra. That transition to turbulence then follows
   from linear growth plus energy-neutral nonlinear mixing is a conjecture,
   from a 2 × 2 model.
-assesses:
+bears_on:
 - CLAIM-186
 ---
 <!-- pattern-ok-file: retired-citations THEORY-323 — Proposed; the accounts this reading files -->

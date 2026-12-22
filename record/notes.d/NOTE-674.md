@@ -32,7 +32,7 @@ summary: >-
   and, iterated, gives the Ising flow and ν ≈ 1.0 ± 0.15, while a
   distribution-fitting RBM keeps the noise. The equivalence with a
   short-ranged effective Hamiltonian is shown only for 1D and quasi-1D.
-assesses:
+bears_on:
 - THEORY-194
 - THEORY-036
 - THEORY-017

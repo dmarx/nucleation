@@ -29,7 +29,7 @@ summary: >-
   it is non-normal. Random variation of the operator destabilizes
   generically, with less variation needed the more non-normal and the
   less damped the mean operator.
-assesses:
+bears_on:
 - CLAIM-186
 ---
 <!-- pattern-ok-file: retired-citations THEORY-325 — Proposed; the account this reading files -->

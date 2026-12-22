@@ -35,7 +35,7 @@ summary: >-
   noncontextual models among them. Spekkens's generalized contextuality
   is covered only to mark the difference, and the review nowhere derives
   the relation between the two notions.
-assesses:
+bears_on:
 - THEORY-011
 - QUESTION-067
 ---

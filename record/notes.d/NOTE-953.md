@@ -37,7 +37,7 @@ summary: >-
   uncertainty separability does not. Unfitted model-free agents show a
   flexibility–stability trade-off that model-based agents and humans do
   not.
-assesses:
+bears_on:
 - CLAIM-340
 ---
 

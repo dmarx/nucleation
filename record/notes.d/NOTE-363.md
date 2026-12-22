@@ -23,7 +23,7 @@ summary: >-
   that how and when memory is updated is a difference below the level that
   matters. He closes on brains as open-ended controllers and persons as
   forensic, not biological, items.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->

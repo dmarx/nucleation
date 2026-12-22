@@ -25,7 +25,7 @@ summary: >-
   al.'s inconspicuous rivalry, whose switches subjects detected at chance,
   found no prefrontal difference by fMRI, which Block counts as some
   support for non-cognitive theories while warning fMRI may be too coarse.
-assesses:
+bears_on:
 - THEORY-102
 - THEORY-100
 ---

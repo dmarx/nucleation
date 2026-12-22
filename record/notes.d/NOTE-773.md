@@ -35,7 +35,7 @@ summary: >-
   Global synchrony does not do this. Synchrony works by silencing the
   module's internal pull at a shared moment, not by any signal passed
   inside it.
-assesses:
+bears_on:
 - CLAIM-172
 - CLAIM-157
 - QUESTION-035

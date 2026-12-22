@@ -27,7 +27,7 @@ summary: >-
   cases and the literature: meeting schedulers, voice annotation, project
   management, an abandoned issue-based system. Email succeeds because the
   sender who does the work is also the one who wants the message read.
-assesses:
+bears_on:
 - CLAIM-179
 - ADR-030
 - CLAIM-176

@@ -45,7 +45,7 @@ summary: >-
   predictor W Σ̂_x [((N+1)/N)Σ_x + (Tr Σ_x/N)I]⁻¹. A scaling symmetry
   conserves ‖p₂‖² − ‖q₁‖². The transfer to non-linear transformers and
   grokking is a set of timing coincidences in spectral measures.
-assesses:
+bears_on:
 - THEORY-169
 - THEORY-039
 ---

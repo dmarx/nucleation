@@ -28,7 +28,7 @@ summary: >-
   and organizational invariance as nonbasic psychophysical principles,
   with a double-aspect theory of information as a speculative basic one.
   Nothing is measured; the invariance argument is a one-page sketch.
-assesses:
+bears_on:
 - THEORY-043
 - THEORY-023
 ---

@@ -31,7 +31,7 @@ summary: >-
   without prior onset. Samples of 9 to 13, single leading questions, no
   ownership item, no expectation measure, and a 0.13 °C cooling of the
   real hand in one comparison of four, significant only one-tailed.
-assesses:
+bears_on:
 - THEORY-769
 - THEORY-768
 - THEORY-766

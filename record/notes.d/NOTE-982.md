@@ -34,7 +34,7 @@ summary: >-
   vanishes. This is the positive half of Onsager's conjecture only. It
   does not show that rougher solutions dissipate. Two printed formulas in
   the manuscript are wrong as typeset, without effect on the result.
-assesses:
+bears_on:
 - THEORY-749
 - QUESTION-219
 - THEORY-754

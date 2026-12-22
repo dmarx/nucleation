@@ -38,7 +38,7 @@ summary: >-
   so the plateau is when the attention extraction circuit forms. Nothing
   in the three phases is a compression of input information: the last
   phase adds individual-specific information.'
-assesses:
+bears_on:
 - THEORY-035
 ---
 

@@ -38,7 +38,7 @@ summary: >-
   much weaker and dataset-dependent, and there is no agreed threshold for
   calling a network collapsed. It also reports that networks more collapsed
   on ImageNet transfer worse.
-assesses:
+bears_on:
 - QUESTION-051
 - THEORY-083
 - THEORY-104

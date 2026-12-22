@@ -47,7 +47,7 @@ summary: >-
   than the coarser. The whole result is asymptotic, for block codes. The
   paper's own Fig. 1 shows that single-shot optimal quantizers of a
   Gaussian do not nest even though the Gaussian is refinable.
-assesses:
+bears_on:
 - QUESTION-220
 - THEORY-163
 - QUESTION-217

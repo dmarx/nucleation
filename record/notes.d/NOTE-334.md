@@ -40,7 +40,7 @@ summary: >-
   = Hom(W_A, {0,1}) on the operator category O has no global sections (dim
   H > 2), and every state ψ gives a FUNC-obeying sieve-valued valuation
   ν^ψ(A ∈ Δ) = {f_O : Â → B̂ | Ê[B ∈ f(Δ)]ψ = ψ}.
-assesses:
+bears_on:
 - THEORY-024
 - THEORY-020
 - THEORY-037

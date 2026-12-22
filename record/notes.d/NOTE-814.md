@@ -32,7 +32,7 @@ summary: >-
   distinguish regions, some hold only one to three vertices. On images, lines one pixel wide cannot
   be distinguished. The author concludes the tangle notion of cohesion
   "is not as compelling as I had hoped".
-assesses:
+bears_on:
 - QUESTION-035
 - CLAIM-157
 - CLAIM-172

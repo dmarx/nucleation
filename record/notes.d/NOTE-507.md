@@ -32,7 +32,7 @@ summary: >-
   its own map. Evidence is cited clinical contrast: posterior brainstem
   lesions cause coma, extensive cortical lesions may not; anaesthetics act
   at membrane-level sensing below feeling.
-assesses:
+bears_on:
 - THEORY-045
 - THEORY-090
 - THEORY-093

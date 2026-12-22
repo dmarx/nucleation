@@ -26,7 +26,7 @@ summary: >-
   unintended prejudice: testimonial injustice. The corrective virtue,
   reflexive critical openness, is available only where the critical
   concepts of the time allow it.
-assesses:
+bears_on:
 - THEORY-317
 - QUESTION-072
 ---

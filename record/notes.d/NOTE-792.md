@@ -30,7 +30,7 @@ summary: >-
   change the transition matrix, so reproducibility cannot cause
   convergence. A population with all four strategies equally represented
   is never the worst and has low variance.
-assesses:
+bears_on:
 - QUESTION-047
 - THEORY-148
 - CLAIM-192

@@ -27,7 +27,7 @@ summary: >-
   linear in C, so matching reduces to a least-squares solve with a
   100-eigenfunction basis, which beat Blended Intrinsic Maps on SCAPE and
   TOSCA.
-assesses:
+bears_on:
 - QUESTION-052
 - THEORY-009
 - THEORY-239

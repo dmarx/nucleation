@@ -31,7 +31,7 @@ summary: >-
   test. Because the schema fixes the support, both verdicts depend only
   on how uncertain BERT is in the three sentences; the tie to embedding
   distance is a softmax identity with weak correlations.
-assesses:
+bears_on:
 - THEORY-013
 - CLAIM-009
 - CLAIM-037

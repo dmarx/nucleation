@@ -35,7 +35,7 @@ summary: >-
   operator (α = 1). The truncation is claimed accurate to relative
   precision δ, which is wrong: the bound is absolute. Several displays
   carry errors, and the heat-kernel proof has a gap.
-assesses:
+bears_on:
 - QUESTION-217
 - CLAIM-164
 - CLAIM-331

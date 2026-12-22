@@ -28,7 +28,7 @@ summary: >-
   extrinsic aspirations) of goals affect well-being, and explain need
   substitutes and rigid defences when needs are thwarted. Autonomy is
   self-organization, defended as an evolved, domain-general design feature.
-assesses:
+bears_on:
 - THEORY-029
 - THEORY-040
 - THEORY-050

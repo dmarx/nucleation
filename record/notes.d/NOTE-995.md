@@ -31,7 +31,7 @@ summary: >-
   not from learned ideas about the brain. The judgement is about where
   another, drawn person is; the step to the self, and on to a
   "phenomenological sense" of where we reside, is assumed and not tested.
-assesses:
+bears_on:
 - THEORY-766
 - THEORY-769
 - THEORY-767

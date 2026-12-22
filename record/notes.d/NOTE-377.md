@@ -30,7 +30,7 @@ summary: >-
   imitation and a momentary one in Strawson and in Tani's robot, and
   proposes, against Dennett, that the narrative self is the sum of its
   narratives. Evidence is cited, not shown.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the question the robot self does not bear on, not leaned on -->

@@ -34,7 +34,7 @@ summary: >-
   "Euclidean cube, uniform"; it does not separate a hyperbolic metric from
   an exponential distribution of field sizes, and the hierarchy it
   describes is nesting of field scales, not a recovered tree.
-assesses:
+bears_on:
 - QUESTION-025
 ---
 

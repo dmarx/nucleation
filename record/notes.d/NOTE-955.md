@@ -29,7 +29,7 @@ summary: >-
   own private experience". Locality follows because one agent's
   experiences are time-like separated; the Bell parameter λ is set outside
   physical science. No theorem or model: an interpretive essay.
-assesses:
+bears_on:
 - CLAIM-341
 - CLAIM-337
 - CLAIM-339

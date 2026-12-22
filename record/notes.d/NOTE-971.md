@@ -40,7 +40,7 @@ summary: >-
   proved; everything about invariance, generalization and hierarchy is
   demonstrated on synthetic signals. The premise that slower means more
   abstract is assumed, not shown, and no generative model is used.
-assesses:
+bears_on:
 - THEORY-746
 - CLAIM-331
 - CLAIM-327

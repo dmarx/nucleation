@@ -28,7 +28,7 @@ summary: >-
   artificial, and embodiment comes in three orders. The central claim is
   stated with a prediction, not argued; the examples are cited. The online
   text has editing slips and reference gaps.
-assesses:
+bears_on:
 - THEORY-023
 - THEORY-043
 ---

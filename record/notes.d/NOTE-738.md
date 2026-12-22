@@ -29,7 +29,7 @@ summary: >-
   dissimilarity, d_LLV ≤ ε ⇒ d_f,g ≤ 2Mε. Whether closeness in
   distribution implies similar representations depends on which distance
   is used.
-assesses:
+bears_on:
 - THEORY-018
 - QUESTION-027
 - CLAIM-193

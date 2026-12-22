@@ -33,7 +33,7 @@ summary: >-
   the same communicative success and convergence. Input variability,
   greater in larger groups, predicted gains in structure; small groups
   differed more from each other on every measure.
-assesses:
+bears_on:
 - THEORY-155
 ---
 

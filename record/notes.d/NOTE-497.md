@@ -26,7 +26,7 @@ summary: >-
   phenomenology overflows a working memory of about four. If workspace
   activation is not part of phenomenology, losing recurrent sensory
   coalitions explain the overflow.
-assesses:
+bears_on:
 - THEORY-100
 - THEORY-102
 - THEORY-103

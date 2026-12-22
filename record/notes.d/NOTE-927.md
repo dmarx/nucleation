@@ -41,7 +41,7 @@ summary: >-
   Johnson–Lindenstrauss lemma, eₙ(L₂, Z) ≤ C√(log n). For maps into
   Hilbert space it does not improve Johnson and Lindenstrauss's
   K√(log n), and it leaves √(log n) open.
-assesses:
+bears_on:
 - THEORY-392
 - THEORY-398
 - QUESTION-120

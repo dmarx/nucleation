@@ -28,7 +28,7 @@ summary: >-
   spanning 2n − 1 dimensions, k = 2 suffices for a linear classifier to be
   correct on all (n − k)·n unseen pairs. DINO, DINOv2, CLIP: partly
   factored, above chance, not perfect.
-assesses:
+bears_on:
 - THEORY-004
 - THEORY-008
 - THEORY-002

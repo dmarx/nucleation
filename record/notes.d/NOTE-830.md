@@ -26,7 +26,7 @@ summary: >-
   and for a bounded kernel it bounds −HSIC(Z,Y) + γHSIC(Z,Z) up to a
   remainder of second order in the critic's variance (Thm B.1, whose
   printed remainder has the wrong sign).
-assesses:
+bears_on:
 - THEORY-003
 - THEORY-312
 - THEORY-006

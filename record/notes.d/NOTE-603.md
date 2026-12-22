@@ -25,7 +25,7 @@ summary: >-
   The paper's own argument shows the guided field is in general not the
   score of any density, so the Bayes-tilted target that motivates it is
   not what is shown to be sampled.
-assesses:
+bears_on:
 - CLAIM-123
 ---
 

@@ -33,7 +33,7 @@ summary: >-
   collapsed, and with ReLU less. A data-aware kernel lowers NC1 for
   separable data but tracks finite networks poorly when the classes
   overlap or are imbalanced. Erf collapses more than ReLU.
-assesses:
+bears_on:
 - QUESTION-051
 - THEORY-083
 - THEORY-212

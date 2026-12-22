@@ -35,7 +35,7 @@ summary: >-
   linear regression are CKA of re-weighted Gram matrices. Linear CKA alone
   finds corresponding layers across CNN initialisations (99.3%, against
   at most 45.4% for the other linear indexes).
-assesses:
+bears_on:
 - THEORY-004
 - THEORY-008
 ---

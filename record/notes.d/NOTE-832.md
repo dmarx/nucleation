@@ -30,7 +30,7 @@ summary: >-
   powerlessness of the subject's group, that keeps her from making sense
   of a social experience. Each has a corrective virtue, and each virtue is
   at once intellectual and ethical.
-assesses:
+bears_on:
 - QUESTION-072
 ---
 <!-- pattern-ok-file: retired-citations THEORY-317 — Proposed; the account filed from this reading -->

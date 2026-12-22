@@ -26,7 +26,7 @@ summary: >-
   detectable difference, and when duplicate and brain drift out of step
   there are two persons in one body. Intuition pumps, no thesis defended
   to the end.
-assesses:
+bears_on:
 - THEORY-043
 - THEORY-023
 ---

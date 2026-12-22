@@ -25,7 +25,7 @@ summary: >-
   round. Small language models and a diffusion model on accumulated data
   hold their test loss over five to eight rounds; a VAE's still rises,
   more slowly.
-assesses:
+bears_on:
 - QUESTION-016
 - CLAIM-267
 - CLAIM-081

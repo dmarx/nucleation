@@ -27,7 +27,7 @@ summary: >-
   P(+ω)/P(−ω) = e^{ω} for any whole number of cycles. At long times it
   gives a heat fluctuation theorem and Gaussians with variance twice the
   mean.
-assesses:
+bears_on:
 - THEORY-026
 ---
 

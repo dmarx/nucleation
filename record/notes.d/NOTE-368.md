@@ -23,7 +23,7 @@ summary: >-
   not, and coupling a process to its surroundings does not extend it. So
   cognition is brain-bound as a contingent fact, and human-plus-tool systems
   are too motley for a science.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->

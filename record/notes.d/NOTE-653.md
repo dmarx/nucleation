@@ -36,7 +36,7 @@ summary: >-
   that a bottom trained on more data improves a weaker top. The ordering
   it gives is by one task's loss through a fixed head and a restricted map
   class, which is not an ordering by information.
-assesses:
+bears_on:
 - THEORY-176
 - CLAIM-125
 - CLAIM-050

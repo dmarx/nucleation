@@ -28,7 +28,7 @@ summary: >-
   extensive entropy, would satisfy; the case for three dimensions leans on
   Mostow rigidity, which does not bear on noisy embeddings; and the only
   data shown are the olfactory embedding of Zhou, Smith & Sharpee (2018).
-assesses:
+bears_on:
 - QUESTION-025
 - CLAIM-119
 ---

@@ -29,7 +29,7 @@ summary: >-
   in cited models that unsupervised, bottom-up learning can produce such
   organization. It gives no threshold for an additional agent and no
   formula beyond comparing total frustration.
-assesses:
+bears_on:
 - QUESTION-009
 - QUESTION-032
 - CLAIM-170

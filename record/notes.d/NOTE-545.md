@@ -28,7 +28,7 @@ summary: >-
   arbitrarily" (p. 16). Responsibility needs neither a free will nor
   alternatives: the willing addict acts of his own free will. The view is
   neutral on determinism, and on how the will came to be (n. 10).
-assesses:
+bears_on:
 - THEORY-120
 - THEORY-029
 - THEORY-040

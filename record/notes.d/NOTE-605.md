@@ -26,7 +26,7 @@ summary: >-
   States a rate region (proof sketched) and a binary closed form, showing
   that perfect recovery of X does not recover S and that side information
   alone can meet loose constraints at zero rate.
-assesses:
+bears_on:
 - CLAIM-088
 - CLAIM-050
 ---

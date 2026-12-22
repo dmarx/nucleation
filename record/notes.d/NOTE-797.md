@@ -27,7 +27,7 @@ summary: >-
   cingulate, infers that early mammals and birds are phenomenally
   conscious. The return is judged by an access marker, which the authors
   concede, and the transfer to other species is by anatomical homology.
-assesses:
+bears_on:
 - QUESTION-048
 - THEORY-090
 - THEORY-096

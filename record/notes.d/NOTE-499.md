@@ -26,7 +26,7 @@ summary: >-
   decoding (peak AUC 84–86%) was confined to about 150–600 ms and ignored
   duration. Exemplar geometry was sustained only in ventral temporal
   cortex.
-assesses:
+bears_on:
 - THEORY-023
 ---
 

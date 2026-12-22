@@ -31,7 +31,7 @@ summary: >-
   model and Erdős–Rényi graphs are its limits with the angular, metric part
   of the distance removed. Greedy routing by the coordinates is
   near-optimal and robust in its networks. No real network is embedded.
-assesses:
+bears_on:
 - QUESTION-025
 - CLAIM-119
 - CLAIM-042

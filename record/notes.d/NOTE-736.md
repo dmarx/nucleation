@@ -25,7 +25,7 @@ summary: >-
   with uptake as the audience's grasp of it. The scheme strains on orders
   and fails on institutional acts. What all illocutions share is an
   overt intention meant to be understood.
-assesses:
+bears_on:
 - CLAIM-221
 - CLAIM-151
 - QUESTION-073

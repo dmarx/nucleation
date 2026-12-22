@@ -37,7 +37,7 @@ summary: >-
   normalized augmentation graph up to row scaling and a right rotation. A
   linear probe on them has error Õ(α/ρ²_⌊k/2⌋), where α is the label
   noise of augmentations and ρ the sparsest-partition conductance.
-assesses:
+bears_on:
 - THEORY-001
 - THEORY-007
 - THEORY-005

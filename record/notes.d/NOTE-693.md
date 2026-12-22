@@ -33,7 +33,7 @@ summary: >-
   2^(n^(1/k)). Its uniform-approximation lower bounds rest on an unproved
   step, the depth-k tightness is a conjecture, and the gap is set by
   degree, so bounded-degree polynomials show none.
-assesses:
+bears_on:
 - THEORY-206
 - THEORY-195
 - THEORY-200

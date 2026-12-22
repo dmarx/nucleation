@@ -31,7 +31,7 @@ summary: >-
   proposes that cognitive decline in Alzheimer's disease may be an
   allostatic trade-off. The authors say they do not claim the hypothesis
   is correct.
-assesses:
+bears_on:
 - QUESTION-059
 - THEORY-045
 - THEORY-057

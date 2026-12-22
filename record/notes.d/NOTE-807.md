@@ -24,7 +24,7 @@ summary: >-
   is derived from an assumed trap model of activated hops. The
   percolation is asserted, not shown, and the scaling laws rest on
   chosen assumptions.
-assesses:
+bears_on:
 - QUESTION-039
 - THEORY-181
 - THEORY-039

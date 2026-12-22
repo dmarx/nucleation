@@ -33,7 +33,7 @@ summary: >-
   √(B·ln(m/β))/τ}) to accuracy τ with probability 1 − β, where B budgets
   the times the training estimate is found to overfit. The main text was
   not read.
-assesses:
+bears_on:
 - QUESTION-040
 - THEORY-028
 - THEORY-318

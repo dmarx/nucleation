@@ -31,7 +31,7 @@ summary: >-
   phase diagrams over decoder learning rate and weight decay put grokking
   between comprehension and memorization, in the toy and, qualitatively, in
   a transformer and on MNIST.
-assesses:
+bears_on:
 - THEORY-181
 - THEORY-022
 - THEORY-039

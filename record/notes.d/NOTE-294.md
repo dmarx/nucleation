@@ -44,7 +44,7 @@ summary: >-
   lattice is not shown to be non-distributive or orthomodular, and the
   paper contains no Hilbert-space model and no treatment of combination;
   both are deferred to Part II.
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-013
 ---

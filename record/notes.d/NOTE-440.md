@@ -29,7 +29,7 @@ summary: >-
   ("output side") while the practices that satisfy them vary ("input
   side"). Novelty, morality and beneficence are weighed as fourth needs and
   not yet admitted.
-assesses:
+bears_on:
 - THEORY-050
 - THEORY-029
 ---

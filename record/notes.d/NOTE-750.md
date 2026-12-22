@@ -30,7 +30,7 @@ summary: >-
   ICLR 2026 reviews named clarity and relevance less often. "Meaning" is
   measured by embedding position and by an LLM judge, never by the
   writers.
-assesses:
+bears_on:
 - QUESTION-002
 - CLAIM-115
 - CLAIM-147

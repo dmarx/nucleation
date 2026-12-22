@@ -32,7 +32,7 @@ summary: >-
   numerically over the Grassmannian. Generically no coarse-graining is
   exactly independent for VAR order above 1. The minima are many, and the
   authors treat them all as the "emergence portrait".
-assesses:
+bears_on:
 - QUESTION-065
 - CLAIM-152
 - CLAIM-157

@@ -29,7 +29,7 @@ summary: >-
   Savage's density ratio and credits the proof to Dickey & Lientz. He
   then applies it to normal means, the Model-I F test and the univariate
   and multivariate Behrens–Fisher problems with conjugate priors.
-assesses:
+bears_on:
 - THEORY-081
 ---
 

@@ -25,7 +25,7 @@ summary: >-
   Thompsonian deformation between given forms (myth, where the analyst
   cuts the continuum); Descola's four ontologies are a Goethean group, and
   structural comparison the fairest symmetrization anthropology has.
-assesses:
+bears_on:
 - THEORY-159
 ---
 

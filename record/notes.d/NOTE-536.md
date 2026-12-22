@@ -28,7 +28,7 @@ summary: >-
   (93.17%). Middle residual updates add most; OOD-fitted residual scales
   downweight the last layers. The profile's shape persists over 50 decoding
   steps.
-assesses:
+bears_on:
 - THEORY-035
 - THEORY-039
 ---

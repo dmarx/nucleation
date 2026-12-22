@@ -37,7 +37,7 @@ summary: >-
   effect vanishes once the disconnected component is removed. A residual
   stream direction passes the same test. One-dimensional fact patches and
   rank-1 edits are shown to be nearly interchangeable.
-assesses:
+bears_on:
 - QUESTION-030
 - CLAIM-130
 - CLAIM-150

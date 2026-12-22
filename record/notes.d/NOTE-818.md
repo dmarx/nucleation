@@ -27,7 +27,7 @@ summary: >-
   happen, the clamp changes the computation and so the experience while
   changing no activity and no actual causal interaction. The authors
   read this as a challenge to functionalism, not a refutation.
-assesses:
+bears_on:
 - QUESTION-059
 - THEORY-045
 - THEORY-093

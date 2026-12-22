@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
 ---
 name: file-reading
-version: 5
+version: 6
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -113,12 +113,12 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    summary rewritten from the reading. Correct the citation from the text,
    and correct what the record said of the work before it was read where
    the reading shows it wrong.
-4. **`assesses` on the NOTE**: the code of every entry a bullet of its
+4. **`bears_on` on the NOTE**: the code of every entry a bullet of its
    "Bearing on the record" leads with, in bold, one bullet per entry
-   (ADR-tmpassmt). `python3 scratch/tools/note_assesses.py check` names
+   (ADR-tmpassmt). `python3 scratch/tools/note_bearings.py check` names
    any it lacks. The bullet is the bearing: say there which kind it is
    (supports, qualifies, objects, parallel, none) and on what page. The
-   entry lists the reading through the field's converse, `assessed_in`,
+   entry lists the reading through the field's converse, `bearing`,
    so **write no dated note on the entry** for a bearing. Write one only
    when the reading shows the entry's own text should change, headed
    `## Note of {DATE}: <Authors> (<year>), read`, saying what should
@@ -153,6 +153,9 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v6 (2026-12-22): the field is `bears_on`, extended to NOTE, not a
+  relation of its own (ADR-tmpassmt v3).
 
 - v5 (2026-12-22): no dated note on an assessed entry for its bearing;
   the NOTE's bullet and `assesses` carry it, and the entry lists the

@@ -23,7 +23,7 @@ summary: >-
   On a σ-finite measure space, [O, exp(tH)] = 0 for all t iff the means of
   O and O² are constant, by way of a one-step Markov-chain version proved
   with Chebyshev's inequality.
-assesses:
+bears_on:
 - THEORY-158
 ---
 

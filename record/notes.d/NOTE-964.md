@@ -35,7 +35,7 @@ summary: >-
   was not one of the two behaviourally unresponsive patients: retesting
   found inconsistent signs of a minimally conscious state, but no bedside
   communication.
-assesses:
+bears_on:
 - CASE-107
 - CLAIM-341
 - CLAIM-337

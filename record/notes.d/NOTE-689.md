@@ -33,7 +33,7 @@ summary: >-
   scaling forms and a fast-learning condition; on TinyStories and
   WikiText-103 transformers match the predicted exponents up to about 10^8
   tokens and horizons of a few tens of tokens.
-assesses:
+bears_on:
 - THEORY-201
 - THEORY-195
 - QUESTION-025

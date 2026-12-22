@@ -33,7 +33,7 @@ summary: >-
   objectives; one temperature knob moves both). The losses differ only in
   the last few blocks, and full fine-tuning erases the difference. For the
   pretraining classes themselves, more separation helps.
-assesses:
+bears_on:
 - QUESTION-051
 - THEORY-083
 - THEORY-104

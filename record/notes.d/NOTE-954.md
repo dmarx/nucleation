@@ -39,7 +39,7 @@ summary: >-
   variables, reorganizes the network at random, forming new input
   functions as well as new outputs; an organization persists when the
   behaviour it produces lessens intrinsic error.
-assesses:
+bears_on:
 - CLAIM-341
 - CLAIM-339
 - CASE-107

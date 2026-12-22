@@ -30,7 +30,7 @@ summary: >-
   commitments and entitlements, so scorekeeping is doubly perspectival.
   A speech act's significance is the change it makes to the scores,
   determined by its content's inferential role.
-assesses:
+bears_on:
 - CLAIM-014
 - CLAIM-054
 ---

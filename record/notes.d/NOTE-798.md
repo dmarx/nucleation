@@ -29,7 +29,7 @@ summary: >-
   and harms only them. Safety-data mixing and LLM vetoes barely help or
   move it to subtler steering, and sycophancy and toxicity benchmarks
   miss it.
-assesses:
+bears_on:
 - QUESTION-070
 - THEORY-235
 - THEORY-225

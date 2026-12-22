@@ -27,7 +27,7 @@ summary: >-
   clauses, and a Łukasiewicz conjunction is forced through a tensor
   product. Most theorems are stated without proof, and negation is never
   written out.
-assesses:
+bears_on:
 - QUESTION-055
 - THEORY-037
 - CLAIM-038

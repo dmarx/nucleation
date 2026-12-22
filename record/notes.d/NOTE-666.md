@@ -38,7 +38,7 @@ summary: >-
   generalisation, typicality, coherence thresholds and conserved
   representational similarity. Exact only from decoupled, balanced
   initial weights with white inputs; random initialisation is simulated.
-assesses:
+bears_on:
 - THEORY-186
 - THEORY-182
 - THEORY-183

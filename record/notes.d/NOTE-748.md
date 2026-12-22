@@ -27,7 +27,7 @@ summary: >-
   measurements, so the old Kochen–Specker proofs refute universal
   noncontextuality. Measurement noncontextuality alone is consistent with
   quantum theory.
-assesses:
+bears_on:
 - THEORY-015
 - QUESTION-067
 ---

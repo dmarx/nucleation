@@ -25,7 +25,7 @@ summary: >-
   is linear attention and that a Nadaraya–Watson inner learner is softmax
   attention; shows TTT-Linear and TTT-MLP use long context better than
   Mamba at up to 1.3B parameters.
-assesses:
+bears_on:
 - THEORY-169
 ---
 

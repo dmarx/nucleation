@@ -32,7 +32,7 @@ summary: >-
   power (S does A))", a formula from later in the book, is now ranked as
   the more general form. Collective
   intentionality is assumed, not argued for.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named for an indirect bearing, which this NOTE says is the reader's inference -->

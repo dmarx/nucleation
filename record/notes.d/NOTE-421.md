@@ -32,7 +32,7 @@ summary: >-
   free energy is variational, not thermodynamic. The candle flame is
   excluded by a one-sentence assertion. The paper's own reported p-value is
   not reproduced by the null it describes.
-assesses:
+bears_on:
 - THEORY-043
 ---
 

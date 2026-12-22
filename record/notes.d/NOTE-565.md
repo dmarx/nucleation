@@ -22,7 +22,7 @@ summary: >-
   accountability may need nothing metaphysically robust. What makes a self
   a fit target of reactive attitudes is offered as a hunch: an intelligent
   self that perceives, understands and appreciates the world as we do.
-assesses:
+bears_on:
 - THEORY-122
 - THEORY-118
 - THEORY-121

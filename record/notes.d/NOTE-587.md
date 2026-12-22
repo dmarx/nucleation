@@ -33,7 +33,7 @@ summary: >-
   only for expected tangible rewards loosely tied to performance, or
   earned at less than the maximum; neutral or positive effects for rewards
   tied to a standard or to beating others. All of it is small.
-assesses:
+bears_on:
 - THEORY-046
 - THEORY-049
 - THEORY-154

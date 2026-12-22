@@ -43,7 +43,7 @@ summary: >-
   author grades it so. The paper also argues that near the spinodal the
   barrier is negligible, so heterogeneous substrates must act on the
   prefactor, not the barrier.
-assesses:
+bears_on:
 - CLAIM-176
 - QUESTION-037
 - CLAIM-186

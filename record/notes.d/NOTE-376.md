@@ -24,7 +24,7 @@ summary: >-
   copied, edited and merged, and spread over branching simulacra. No
   candidate site survives scrutiny, which is read as Buddhist emptiness and
   applied back to human selves. Examples are invented usages, not data.
-assesses:
+bears_on:
 - THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->

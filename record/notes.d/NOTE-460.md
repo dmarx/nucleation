@@ -28,7 +28,7 @@ summary: >-
   functional cluster. The first-person perspective is a model of the
   intentionality relation, whose iteration gives introspective and social
   intelligence. A theory statement: no new evidence.
-assesses:
+bears_on:
 - THEORY-044
 - THEORY-045
 ---

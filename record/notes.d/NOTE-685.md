@@ -31,7 +31,7 @@ summary: >-
   same top-versus-bottom crossing appears in classifier layers under
   forward–backward runs of an ImageNet diffusion model, and not for a
   Gaussian mixture.
-assesses:
+bears_on:
 - THEORY-195
 - THEORY-186
 - QUESTION-025

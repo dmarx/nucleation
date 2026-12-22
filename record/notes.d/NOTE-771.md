@@ -28,7 +28,7 @@ summary: >-
   holds in a PCA basis, along random weight directions, and in ReLU
   networks. The evidence is qualitative and curated; the attribution to
   open-ended search is conjecture.
-assesses:
+bears_on:
 - QUESTION-060
 - THEORY-197
 - THEORY-206

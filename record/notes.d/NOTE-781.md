@@ -28,7 +28,7 @@ summary: >-
   parallelepiped exactly when, for each object, its four sentences are
   equally probable. The attributes are independent, so the concept
   lattice is Boolean.
-assesses:
+bears_on:
 - QUESTION-025
 - THEORY-183
 ---

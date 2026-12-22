@@ -28,7 +28,7 @@ summary: >-
   a turn to pluralist, cluster and epistemology-first accounts, against
   which a purely epistemic criterion is said not to separate natural from
   conventional kinds.
-assesses:
+bears_on:
 - QUESTION-028
 - THEORY-036
 - THEORY-057

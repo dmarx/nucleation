@@ -29,7 +29,7 @@ summary: >-
   vascular accident, a median of 8 years earlier; 55% had recovered some
   speech and 70% some limb movement, and answers were given with a proxy's
   help.
-assesses:
+bears_on:
 - CASE-107
 - CLAIM-341
 - CLAIM-339

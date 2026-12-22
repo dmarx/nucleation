@@ -41,7 +41,7 @@ summary: >-
   relevant direction is kept and that irrelevant ones contract at
   b^−(d−2λ) rest on a scaling argument. On the paper's own scalings the
   dividing line is λ = d/2, not 0.
-assesses:
+bears_on:
 - THEORY-742
 - QUESTION-217
 - THEORY-202

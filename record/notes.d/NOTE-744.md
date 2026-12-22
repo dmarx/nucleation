@@ -28,7 +28,7 @@ summary: >-
   wrong (harm, autonomy, using a person as a thing, rights) as open. It
   names the question of manipulation without intent, including by a
   selecting algorithm, as open and lists five possible answers.
-assesses:
+bears_on:
 - QUESTION-070
 - QUESTION-071
 - THEORY-040

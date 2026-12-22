@@ -26,7 +26,7 @@ summary: >-
   correlated attributes keep linear separating directions in these
   CNNs, and the alignment comes from the separate fits. Steering with the
   orthogonal directions changes correlated concepts less.
-assesses:
+bears_on:
 - QUESTION-025
 - THEORY-185
 - THEORY-117

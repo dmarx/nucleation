@@ -35,7 +35,7 @@ summary: >-
   Lebesgue densities, with a uniform deviation bound of order d log d/ε²
   in the parameter count d. The mini-batch gradient is biased; a moving
   average is offered as a heuristic fix without proof.
-assesses:
+bears_on:
 - THEORY-006
 - THEORY-237
 - THEORY-001

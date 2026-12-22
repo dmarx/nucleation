@@ -35,7 +35,7 @@ summary: >-
   holds a weak signal below the bulk. Overlap and ablation importance
   disagree for several matrix types, so "departs from the null" and
   "carries information" are not shown to coincide in general.
-assesses:
+bears_on:
 - THEORY-078
 ---
 <!-- pattern-ok-file: retired-citations LIT-369 — Proposed; named as a neighbour in the random-matrix reading of trained weights, not leaned on -->

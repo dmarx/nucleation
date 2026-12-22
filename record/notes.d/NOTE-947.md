@@ -34,7 +34,7 @@ summary: >-
   measure is a lagged regression on one-dimensional projections, so the
   result is correlational, within a trial, and does not separate the
   decision from the motor response.
-assesses:
+bears_on:
 - CLAIM-341
 - CLAIM-337
 - CLAIM-342

@@ -30,7 +30,7 @@ summary: >-
   reduces to one felicity condition (new card versus familiar card), from
   which binding, presupposition projection and, with accommodation,
   narrow-scope definites follow.
-assesses:
+bears_on:
 - CLAIM-061
 - CLAIM-054
 ---

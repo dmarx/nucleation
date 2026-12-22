@@ -35,7 +35,7 @@ summary: >-
   perceived. The paper fixes the model and re-samples the data, and
   answers the worry that this confirms a wrong model by appeal to
   existence: agents without the right priors cannot exist.
-assesses:
+bears_on:
 - CLAIM-341
 - CLAIM-339
 - CLAIM-342

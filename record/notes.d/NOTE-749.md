@@ -29,7 +29,7 @@ summary: >-
   proves that InfoNCE is neither a lower nor an upper bound on MI when
   batch pairs are dependent, and recasts it as a multi-class K-pair metric
   learning loss.
-assesses:
+bears_on:
 - THEORY-006
 - THEORY-001
 ---

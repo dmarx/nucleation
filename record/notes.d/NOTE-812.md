@@ -29,7 +29,7 @@ summary: >-
   site showed the predicted offset ignition. Sustained gamma
   synchronization within posterior cortex, IIT's distinctive prediction,
   was not found. Each theory passed some predictions and failed others.
-assesses:
+bears_on:
 - THEORY-102
 - THEORY-096
 - THEORY-098

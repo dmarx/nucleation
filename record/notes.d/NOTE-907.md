@@ -42,7 +42,7 @@ summary: >-
   does not state a containment theorem or the NP-completeness of containment or
   equivalence as such; both are standard corollaries of Lemma 13's proof and Theorem
   11's construction, and later papers cite them to it.
-assesses:
+bears_on:
 - CLAIM-308
 ---
 

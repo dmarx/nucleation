@@ -26,7 +26,7 @@ summary: >-
   living, settled or latent, and three manual systems are reported in
   use with "eager acceptance". It says nothing about what keeping one
   costs.
-assesses:
+bears_on:
 - ADR-032
 - CLAIM-180
 - CLAIM-182

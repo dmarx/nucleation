@@ -1,14 +1,14 @@
-# scratch/tools/note_assesses.py: write or check each NOTE's `assesses` from its bearing section
+# scratch/tools/note_bearings.py: write or check each NOTE's `bears_on` from its bearing section
 """A reading records its bearings once, in the bullets of its "Bearing on the
-record" section, and its `assesses` field names the entry each bullet leads
-with (ADR-tmpassmt). The field is what a page can derive "assessed in"
+record" section, and its `bears_on` field names the entry each bullet leads
+with (ADR-tmpassmt). The field is what a page derives "Bearing on it"
 from; the bullet's text is what the reading found.
 
-    python3 scratch/tools/note_assesses.py write   # add the field where it is missing
-    python3 scratch/tools/note_assesses.py check   # exit 1 naming bearings the field lacks
+    python3 scratch/tools/note_bearings.py write   # add the field where it is missing
+    python3 scratch/tools/note_bearings.py check   # exit 1 naming bearings the field lacks
 
 Run it from the repository root. Only codes in the bold lead of a top-level
-bullet count, only of the schemes `assesses` reaches, and only codes that
+bullet count, only of the schemes `bears_on` reaches from a NOTE, and only codes that
 name a document. LIT and NOTE codes in a lead are the works a bearing is
 read through, not what it bears on.
 """
@@ -23,7 +23,7 @@ TARGETS = {"CLAIM", "QUESTION", "THEORY", "TERM", "CASE", "ARG", "SYNTHESIS", "D
 CODE = re.compile(r"\b([A-Z]+-(?:\d{3,4}|tmp[a-z0-9]{5}))\b")
 
 
-def assessed(text: str, me: str) -> list[str]:
+def bearings(text: str, me: str) -> list[str]:
     """The codes leading the bullets of the bearing section, in order, once each."""
     codes: list[str] = []
     for h in HEADS:
@@ -41,29 +41,29 @@ def _split(text: str) -> tuple[str, str]:
 
 
 def field(text: str) -> list[str]:
-    """The codes the frontmatter's `assesses` already names."""
+    """The codes the frontmatter's `bears_on` already names."""
     fm, _ = _split(text)
-    m = re.search(r"^assesses:\n((?:- .*\n?)*)", fm + "\n", re.M)
+    m = re.search(r"^bears_on:\n((?:- .*\n?)*)", fm + "\n", re.M)
     return re.findall(r"^- (\S+)", m.group(1), re.M) if m else []
 
 
 def with_field(text: str, codes: list[str]) -> str:
-    """The text with `assesses` added at the end of the frontmatter, if it has none."""
+    """The text with `bears_on` added at the end of the frontmatter, if it has none."""
     fm, rest = _split(text)
-    if not codes or re.search(r"^assesses:", fm, re.M):
+    if not codes or re.search(r"^bears_on:", fm, re.M):
         return text
-    return "---\n" + fm.rstrip("\n") + "\nassesses:\n" + "\n".join(f"- {c}" for c in codes) + rest
+    return "---\n" + fm.rstrip("\n") + "\nbears_on:\n" + "\n".join(f"- {c}" for c in codes) + rest
 
 
 def _notes(root: Path):
     exists = {p.stem for p in (root / "record").rglob("*.md")}
     for p in sorted((root / "record" / "notes.d").glob("NOTE-*.md")):
         text = p.read_text()
-        yield p, text, [c for c in assessed(text, p.stem) if c in exists]
+        yield p, text, [c for c in bearings(text, p.stem) if c in exists]
 
 
 def check(root: Path = Path(".")) -> dict[str, list[str]]:
-    """Each NOTE whose bearing section leads with a code its `assesses` lacks."""
+    """Each NOTE whose bearing section leads with a code its `bears_on` lacks."""
     out = {}
     for p, text, codes in _notes(Path(root)):
         have = set(field(text))
@@ -74,7 +74,7 @@ def check(root: Path = Path(".")) -> dict[str, list[str]]:
 
 
 def write(root: Path = Path(".")) -> int:
-    """Add `assesses` to every NOTE that has bearings and no field; return how many."""
+    """Add `bears_on` to every NOTE that has bearings and no field; return how many."""
     n = 0
     for p, text, codes in _notes(Path(root)):
         new = with_field(text, codes)
@@ -86,12 +86,12 @@ def write(root: Path = Path(".")) -> int:
 
 class CLI:
     def write(self, root: str = "."):
-        print(f"{write(Path(root))} notes given `assesses`")
+        print(f"{write(Path(root))} notes given `bears_on`")
 
     def check(self, root: str = "."):
         missing = check(Path(root))
         for note, codes in missing.items():
-            print(f"{note}: bearing section names {', '.join(codes)}, which `assesses` lacks")
+            print(f"{note}: bearing section names {', '.join(codes)}, which `bears_on` lacks")
         if missing:
             sys.exit(1)
 

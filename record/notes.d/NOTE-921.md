@@ -49,7 +49,7 @@ summary: >-
   with union in the views or ≠ in the query. Choosing which views to store is left
   as the next problem; cost-based choice among rewritings is described for practical
   optimizers, without guarantees.
-assesses:
+bears_on:
 - CLAIM-308
 ---
 

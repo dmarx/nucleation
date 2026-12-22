@@ -28,7 +28,7 @@ summary: >-
   given that estimator as its first layer, with a ridge readout, attains
   them in excess risk. The cascade is in sample size. The link to
   gradient descent is a remark.
-assesses:
+bears_on:
 - QUESTION-039
 - THEORY-229
 - THEORY-204

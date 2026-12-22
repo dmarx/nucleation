@@ -38,7 +38,7 @@ summary: >-
   source of dynamical sufficiency among several, distinct from symmetry
   (equitable partitions) and from linkage-equilibrium character
   aggregation.
-assesses:
+bears_on:
 - THEORY-661
 - QUESTION-221
 - CLAIM-388

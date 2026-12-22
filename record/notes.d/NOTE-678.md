@@ -31,7 +31,7 @@ summary: >-
   The hyperbolicity is that drawing, which the authors say depends on the
   equal-length assumption; it is not measured or proved. A fitness on faces
   gives a simulated transition to growth in one direction.
-assesses:
+bears_on:
 - THEORY-188
 - THEORY-196
 - QUESTION-025

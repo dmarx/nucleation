@@ -26,7 +26,7 @@ summary: >-
   were combined; low-agreement reversed images mostly had the wrong
   relation or swapped roles. Five VLMs learned relational concepts
   few-shot below human level, and four were at chance with six objects.
-assesses:
+bears_on:
 - QUESTION-018
 - CLAIM-013
 - CLAIM-097

@@ -26,7 +26,7 @@ summary: >-
   solution for large α, so ε falls discontinuously to 0 at αc (Eqs. 9–13).
   Rigorous bound: error ≤ ε* + ε_τ, ε* the rightmost crossing of s(ε) and
   −α log(1 − ε) (Eqs. 14–18). No new theorem, no experiment.
-assesses:
+bears_on:
 - THEORY-028
 - THEORY-087
 ---

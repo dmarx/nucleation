@@ -27,7 +27,7 @@ summary: >-
   the feature path it images (Theorem 1). The hypotheses are assumed, not
   derived; the tests supply a candidate metric and find homeomorphism for
   GPT-2's years but isometry only after a log rescaling.
-assesses:
+bears_on:
 - QUESTION-058
 - THEORY-022
 - THEORY-018

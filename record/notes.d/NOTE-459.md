@@ -26,7 +26,7 @@ summary: >-
   computational noise per step. Task complexity and proximity to reward keep
   the tree in control. It also predicts that incentive learning should
   become unnecessary when the caching system is lesioned.
-assesses:
+bears_on:
 - THEORY-056
 ---
 <!-- pattern-ok-file: retired-citations THEORY-062 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->

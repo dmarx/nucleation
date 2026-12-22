@@ -31,7 +31,7 @@ summary: >-
   the belief sustains itself. Shown only in illustrative simulations,
   which also contrast exposure that restores context sensitivity with a
   precision-lowering drug that removes symptoms until it stops.
-assesses:
+bears_on:
 - QUESTION-045
 - THEORY-058
 - THEORY-053
