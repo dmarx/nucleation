@@ -175,7 +175,7 @@ A mechanical check then found 60 sections whose quotations now appear nowhere in
 
 The owner, on 2026-12-22: "I'm increasingly worried that the better approach might be to just rollback the whole removal exercise and do it document-by-document starting with the documents with the most notes first, and then we can do programmatic removals after we have a better idea what we might be leaving on the table by not being more hands on."
 
-**What was done.** The sweep is rolled back (dmarx/nucleation#1141):
+**What was done.** The sweep is rolled back (dmarx/nucleation#1142):
 - **Undone:** every deleted section is back verbatim, and the status notes, Parallels bullets, acknowledgements and repointed lines the sweep and its review wrote are gone.
 - **Kept:** the review's 8 folds, and two pointer fixes in SYNTHESIS-026 and SYNTHESIS-052 that were dead before the sweep. The study (CASE-tmpupk02, CLAIM-tmpupk03), ADR-tmpupk01 (Proposed, its point 4 rewritten) and the briefs are also kept.
 
