@@ -68,3 +68,10 @@ instability of synchrony, is kept through bifurcations of one group's
 dynamics, and passes away in jumps. Keeping and making come apart here:
 the membership persists while the dynamics changes, and changes only at
 crises.
+
+## Parallels
+
+- [CLAIM-478](../claims.d/CLAIM-478.md): slowly adapting weights carry the split, and the fast phases
+  keep to it through changes of their own dynamics, which has the claim's
+  shape. The separation is imposed (ε fixed at 0.01), not made or varied,
+  so it is no test of the mechanism.

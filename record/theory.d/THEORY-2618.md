@@ -88,3 +88,11 @@ stopped with synthesis.
   decay or restore the resources. Hysteresis or an outage is untested.
 - **The model is fitted.** Its parameters and mapping functions rest on
   Supplementary material not read here.
+
+## Parallels
+
+- [CLAIM-478](../claims.d/CLAIM-478.md): the material separates a fast mechanical rate from a slow
+  gene-expression rate by construction, and the slow layer carries a
+  further regulatory layer (CI repression, PRC1 cross-linking) that governs
+  the motor supply. The claim's "hierarchies of rates and constraints can
+  produce one another" is illustrated, not tested.

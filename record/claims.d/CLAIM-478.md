@@ -13,7 +13,7 @@ statement: >-
   differences in turn, as when modes slow near an instability and become
   order parameters, so hierarchies of rates and constraints can produce one
   another
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-11-11'
@@ -43,6 +43,21 @@ history:
 - version: 7
   date: '2026-12-07'
   note: status
+- version: 8
+  date: '2026-12-22'
+  note: >-
+    The first document of the note-by-note pass (ADR-200, point 4). Its 31
+    dated notes were read beside the whole entry. 14 come off: what they
+    argued about the claim is now in "What version 5 changes" and "What it
+    does not say" (a sixth route by broken symmetry, a constraint by
+    inaccessibility, the cautions of Scheffer, Ashwin, Flack and
+    Schmietendorf, Juarrero as prior art), and the rest is held by the
+    readings and cases they reported on. Two readings that bear on the
+    claim and that no note named are folded too: a slowed reaction channel
+    (NOTE-1476) and a second separation, of abundance (NOTE-1468). Three parallels went to their readings. 17 stay. The
+    statement, the defeaters and the relations are unchanged. Each
+    decision and its reason is in
+    scratch/studies/upkeep-attention/by-document/CLAIM-478.md.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -105,8 +120,8 @@ summary: >-
 bears_on:
 - QUESTION-391
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
-<!-- pattern-ok-file: retired-citations THEORY-2291, THEORY-2300, THEORY-2301, THEORY-2292, THEORY-2298, THEORY-2279 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations ADR-200 — Proposed; the decision whose point 4 the note-by-note pass of 2026-12-22 applies, cited in the history -->
+<!-- pattern-ok-file: retired-citations THEORY-2292 — Proposed; Schmietendorf's caution on wording, folded into the body on 2026-12-22 -->
 <!-- pattern-ok-file: retired-citations CLAIM-1058, CLAIM-1088, THEORY-2276, ARG-220 — Proposed or new; the reading of Ott and Antonsen for LEAD-094 and the verdict filed from it -->
 <!-- pattern-ok-file: retired-citations THEORY-2199 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
@@ -114,7 +129,6 @@ bears_on:
 <!-- pattern-ok-file: retired-citations CLAIM-473 — Proposed, Open, Rejected, Deferred or new; cited in the note of U15–U23, as open -->
 <!-- pattern-ok-file: retired-citations CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
 <!-- pattern-ok-file: retired-citations THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
-<!-- pattern-ok-file: retired-citations CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 <!-- pattern-ok-file: retired-citations CLAIM-805 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
 <!-- pattern-ok-file: retired-citations ARG-125 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations CLAIM-1094 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
@@ -131,7 +145,13 @@ change.
 - **No limit is needed.** [CLAIM-780](CLAIM-780.md)'s bound holds at every ε: a level
   shows in a chain's log commute-time geometry once the rate ratio across it
   exceeds a finite factor. "Scale separation" suggests an asymptotic regime
-  the mechanism does not require.
+  the mechanism does not require. The geometry is tree-like, Gromov-hyperbolic
+  with a defect that does not grow as the rates separate, and the tree is
+  the nesting of windows between rates; [CLAIM-781](CLAIM-781.md) argues that the gap that
+  makes each level, by closure of its slow variable, is the gap that spaces
+  it in the tree. That supports the claim's form in a model. It does not
+  test defeater (a), which asks about the systems the record's
+  individuation claims treat.
 - **Any rate difference orders a tree; its size decides whether the
   dynamics shows it.** The tree of budgeted classes depends only on the
   order of the rates ([CLAIM-770](CLAIM-770.md)), so rate differences alone always give
@@ -221,6 +241,50 @@ reflect a disparity in characteristic rates of change".
   slaving, metastability, conservation and transport (slow long-wavelength
   modes, τ_k = 1/(Dk²)), and renormalization. They differ in what becomes
   structural, and "none reduces straightforwardly to the others".
+  The readings add a sixth route to the second half, broken continuous
+  symmetry. In a flock the transverse velocity is slow because rotational
+  symmetry is broken, the authors' "Goldstone modes", which mix with the
+  conserved density to make sound, and the speed fluctuation, slaved to
+  the density gradient, is the first half in the same system (Toner and Tu
+  1995 and 1998, [NOTE-1228](../notes.d/NOTE-1228.md), [NOTE-2285](../notes.d/NOTE-2285.md); [THEORY-1085](../theory.d/THEORY-1085.md), [THEORY-2199](../theory.d/THEORY-2199.md)). The
+  scaling there is hyperdiffusive (z = 6/5 in two dimensions), not
+  τ_k = 1/(Dk²). Two chemical readings add more, which the claim had not
+  taken in. A slowed reaction channel makes an approximate conservation
+  law: suppressing a cocycle's reactions by a factor ε conserves the
+  island total over the window the suppression opens, with the slow
+  reaction, not a slow variable, making the constraint (Dal Cengio, Lecomte
+  and Polettini, [NOTE-1476](../notes.d/NOTE-1476.md)). And a rate difference can need a second
+  separation to make a constraint: in Remlein, Esposito and Avanzini
+  ([NOTE-1468](../notes.d/NOTE-1468.md), [THEORY-1250](../theory.d/THEORY-1250.md)) exchange equilibria fix the slow dynamics only
+  when abundance is separated as well as rate, with the limits taken in
+  order, and the window has three time scales, its upper end set by
+  capacity, not by a slow mode.
+- **Not the only way an effective constraint is made.** In Di Biagio and
+  Rovelli 2021 ([NOTE-1226](../notes.d/NOTE-1226.md)) a classical sum rule holds for a third system
+  because the information that would break it is out of that system's
+  reach, not because anything is slow: a constraint by inaccessibility,
+  with a graded error.
+- **Not that slowing shows new organization forming.** Scheffer et al.
+  2009 ([NOTE-1536](../notes.d/NOTE-1536.md), [THEORY-1315](../theory.d/THEORY-1315.md)) give the generic slowing near an
+  instability that the second half uses, and warn that the same signals,
+  "less pronounced", come before thresholds that are not bifurcations
+  (p. 31).
+- **Not that a separation, once made, holds.** Ashwin et al. 2012
+  ([NOTE-1215](../notes.d/NOTE-1215.md), [THEORY-1052](../theory.d/THEORY-1052.md)): "only when the parameter variation is very slow
+  with respect to the slow variable and there are three timescales is
+  tracking guaranteed" (p. 16). The drift that counts is the attractor's in
+  state space, not the parameter's, and a separation can be lost because
+  the input speeds up, with no mode slowing.
+- **Not that a constraint so made is a good one.** Flack 2017 ([NOTE-1216](../notes.d/NOTE-1216.md);
+  [THEORY-1073](../theory.d/THEORY-1073.md)): components tune to a much slower aggregate "regardless of
+  whether it actually does a good job of summarizing the regularities"
+  (§6). One that summarizes poorly will likely fail, and "failure may just
+  take longer if the time scale separation is very large".
+- **Not that slaving is causal by itself.** Schmietendorf 2026 ([NOTE-2394](../notes.d/NOTE-2394.md),
+  [THEORY-2292](../theory.d/THEORY-2292.md)): the slaving principle supports by itself only a descriptive
+  reading. This claim's "constraint" is Montévil and Mossio's, relative to a
+  time scale, and should not be read as the causal reading Stephan warns
+  against.
 - **Not that a constraint so made is an individual.** A12: "It doesn't follow
   that y is necessarily a higher-level entity". Individuation needs more: the
   record's block criterion ([CLAIM-157](CLAIM-157.md)), closure ([CLAIM-395](CLAIM-395.md)), persistence.
@@ -231,66 +295,16 @@ reflect a disparity in characteristic rates of change".
   the theory"; it is [CLAIM-395](CLAIM-395.md)'s, not this claim's.
 - **Not new as mathematics.** Every step is a known result. The claim is the
   interpretation: that these results are one way structure is made, and that
-  the making can run both ways.
-
-## Note of 2026-10-27 (later): three readings
-
-- **Flack 2017** ([NOTE-1216](../notes.d/NOTE-1216.md); [THEORY-1073](../theory.d/THEORY-1073.md)) states the first half for
-  social systems. A much slower aggregate "effectively becomes the 'social'
-  environment" that components tune to "regardless of whether it actually
-  does a good job of summarizing the regularities" (§6). And a limit the
-  claim lacks: an aggregate that summarizes poorly will likely fail, and
-  "failure may just take longer if the time scale separation is very large".
-  The second half appears in her paper only as an open question (§5).
-- **Ashwin et al. 2012** ([NOTE-1215](../notes.d/NOTE-1215.md); [THEORY-1052](../theory.d/THEORY-1052.md)) state the window
-  outright: "only when the parameter variation is very slow with respect to
-  the slow variable and there are three timescales is tracking guaranteed"
-  (p. 16). Two sharpenings. The drift that counts is the attractor's in state
-  space, not the parameter's. And separation can be lost because the input
-  speeds up, with no mode slowing, a route the second half does not list.
-- **Toner and Tu 1995** ([NOTE-1228](../notes.d/NOTE-1228.md); [THEORY-1085](../theory.d/THEORY-1085.md)) give a flock's case.
-  Speed fluctuations relax in a time of order 1/α and are dropped, and the
-  fixed speed then constrains the slow dynamics, which is the first half. The
-  slow modes left are the transverse velocity of a broken continuous symmetry
-  and the conserved density. Broken symmetry as a source of slowness is not
-  among A13's five mechanisms (the paper does not use the word "Goldstone";
-  that is the reading's). It is a sixth route to the second half: the ordered
-  phase makes its own slow modes. The scaling is hyperdiffusive (z = 6/5 in
-  two dimensions), not τ_k = 1/(Dk²).
-
-## Note of 2026-10-27 (latest): the record's own layers
-
-[CASE-180](../cases.d/CASE-180.md) measured whether the record shows the claim's first half in
-itself. It shows a hierarchy of rates in the settled record: prose revised
-about once in 22 days, status and relation instances about once in 130,
-relation instances retracted about once in 600, relation types not at all in
-fifty days. The ordering holds only after an entry's first day, and during that day
-every layer moves. That resembles "over the window between the two time scales",
-with drafting as the fast process that settles, but only as rates: nothing
-shows a relaxation ([CASE-180](../cases.d/CASE-180.md), "What the rates are evidence of"). It does not test the claim's direction, that the slow
-layers constrain because they are slow. In the record the slow layers are
-also the ones the lint enforces, so slowness and enforcement are not
-separated by this measurement.
-
-## Note of 2026-10-27 (last): how the record's grammar grows
-
-At the owner's direction, [CASE-178](../cases.d/CASE-178.md) measured the rates of the record's
-own refinement. Documents were filed on all 32 days, vocabulary terms added on
-18, scheme fields and relations on 8, schemes on 1 and a remote project on 1.
-So the record has a hierarchy of event rates. (Corrected at the owner's
-review: this note first said the record has "the hierarchy of time scales this
-claim is about"; event rates are not shown to be relaxation times.) It does
-not have even that by the claim's mechanism of separate fast and slow dynamics. Each
-rarer refinement came in the same pull request as the documents that needed
-it, with the commoner refinements and, nine times in ten, an ADR. The slow
-levels are rarer outcomes of one loop, not slower processes. The hierarchy
-also widened as the record grew: term additions per document fell about
-fourfold from the first half of the month to the second. A hierarchy of rates
-made by thresholds in one process, and not by slow modes, bears on (a) of the
-defeater only weakly, since the record is not a system the claim's
-individuation results treat. It is at most a case in which a separation of
-rates is produced by organization, in a form the claim's second half does not
-name.
+  the making can run both ways. Nor is it new as philosophy. Juarrero 2023
+  ([NOTE-1532](../notes.d/NOTE-1532.md), ch. 12; [THEORY-1306](../theory.d/THEORY-1306.md)) holds both directions from hierarchy
+  theory, coherence making slower wholes and a separation of cycling rates
+  as a condition of control between levels, with no mechanism and a
+  constraint that is not relative to a time scale. For the book a rate
+  separation is a condition of control, not what makes a relation a
+  constraint: control is "muted or lost" by an enabling constraint with no
+  change of rates (p. 188). Its swing-timing example (p. 46), a phase
+  relation that is not a slower variable, is a candidate for defeater (a)
+  not yet checked.
 
 ## Note of 2026-10-27 (U15–U23): coupling, spectra and evolving gluing
 
@@ -322,17 +336,6 @@ Two further points.
   the grammar slowly. A23 §XII listed other sources of separation that are
   not coupling: conservation, metastability, critical slowing and imposed
   time scales.
-
-## Note of 2026-10-27 (evening): the readings of the U15–U23 works
-
-Two readings bear on this claim, and both run past its mechanism. Di Biagio
-and Rovelli 2021 ([NOTE-1226](../notes.d/NOTE-1226.md)) make an effective constraint, the classical
-sum rule for a third system, out of inaccessibility, not slowness: another
-route to an effective constraint, with a graded error. It belongs on the
-claim's list of mechanisms. Zurek ([NOTE-1229](../notes.d/NOTE-1229.md)) has the shape of the first
-half, since superpositions decay at decoherence rates while pointer states
-persist, but he gives no time scales; the ratio he states is of fragment
-sizes, not times.
 
 ## Note of 2026-11-02: Yang and Abanin, read
 
@@ -372,41 +375,11 @@ cheap to hold, not faster to make. The owner's thesis is [CLAIM-533](CLAIM-533.m
 
 The claim is unchanged.
 
-## Note of 2026-11-03: slowing is not a sign of new organization
-
-Scheffer et al. 2009 ([NOTE-1536](../notes.d/NOTE-1536.md), [THEORY-1315](../theory.d/THEORY-1315.md)) give the generic slowing
-down the second half uses near an instability. They also warn that the same
-signals, weaker, come before thresholds that are not bifurcations, so slowness
-alone does not show new organization forming. And Anastassiou et al.
-([NOTE-1516](../notes.d/NOTE-1516.md)) are a neural case of the first half: a slow field constrains
-fast spike timing without setting spike counts, most effectively when slow,
-though there the slowness is imposed.
-
-The claim is unchanged.
-
-## Note of 2026-11-03 (later): Juarrero 2023, prior art for both directions
-
-Juarrero's *Context Changes Everything* ([LIT-1995](../literature.d/LIT-1995.md), [NOTE-1532](../notes.d/NOTE-1532.md), ch. 12)
-holds both directions as philosophy, from hierarchy theory: coherence makes
-slower wholes (entrained pendulums "longer and slower", p. 68; higher levels
-"usually slower", p. 183), and a separation of rates is a condition of control
-between levels ("Lack of asymmetry in cycling rates … reflects the absence of
-control constraint", p. 190; [THEORY-1306](../theory.d/THEORY-1306.md)). It gives no mechanism, no slow
-manifold or critical slowing, and its constraint is not relative to a time
-scale (p. 40). Its swing-timing example (p. 46), a phase relation that is not a
-slower variable, is a candidate for defeater (a) worth checking.
-
-The claim is unchanged.
-
 ## Note of 2026-11-05: the constraint-architecture readings
 
 Four readings from the pasted synthesis on constraint architectures bear on the claim. Silverberg et al. ([NOTE-1554](../notes.d/NOTE-1554.md)) support its form with an energetic rather than a temporal separation: the number of degrees of freedom is "a variable quantity that changes with the experimental energy scale", facet planarity acting as a constraint below the bending scale and as a freedom above it. The mapping onto time scales holds only where stiffer modes also relax faster, which the paper does not discuss. Li and Choi ([NOTE-1564](../notes.d/NOTE-1564.md)) treat planarity as an on-off constraint, the idealized end of that picture. In Deng et al. ([NOTE-1565](../notes.d/NOTE-1565.md)) particle orientations constrain a film's response below the polymer's melting point and are degrees of freedom above it. DeLuca et al.'s simulated DNA origami ([NOTE-1561](../notes.d/NOTE-1561.md)) "establishes local order before it establishes global order", loose support. None tests the claim's second direction, that organization makes new separations.
 
 Silverberg et al.'s separation by energy scale is the form [QUESTION-391](../questions.d/QUESTION-391.md) asks about; whether it reduces to a separation by time scale is open. No status changes.
-
-## Note of 2026-11-05: A's resource models and further distinctions
-
-[CASE-207](../cases.d/CASE-207.md), filed from the square-twist reading, illustrates the claim with a separation by energy rather than by time; the caveat in [NOTE-1554](../notes.d/NOTE-1554.md) stands. No status changes.
 
 ## Note of 2026-11-05: the DNA origami readings
 
@@ -457,18 +430,6 @@ Read at the owner's invitation to add readings to the DNA origami filing; the wo
 
 No status changes.
 
-## Note of 2026-11-06: Juarrero read in full
-
-The thirtieth status review read chapter 12 of Juarrero 2023 in full
-([LIT-1995](../literature.d/LIT-1995.md), [NOTE-1532](../notes.d/NOTE-1532.md), now Read). Its account of rate-demarcated levels is
-now held, Active, as what the book holds ([THEORY-1306](../theory.d/THEORY-1306.md)); the thesis itself
-stays Proposed in [THEORY-1558](../theory.d/THEORY-1558.md), which extends it. One addition to the note
-of 2026-11-03: the book has inter-level control "muted or lost" by an
-enabling constraint with no change of rates (p. 188), so for it rate
-separation is a condition of control, not what makes a relation a
-constraint. That fits this claim's reading of the book as prior art
-without the mechanism. The claim is unchanged.
-
 ## Note of 2026-11-07: individuation and the synchronization lens, from "Individuation, Possibility, and Disposition"
 
 The owner returned to this claim's topic at U6 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07; https://chatgpt.com/share/6aee7a9b-f13c-83e9-a865-6a29c2c3ff7e): "I wonder if this perspective might also be informative regarding the role of (time)scale separation in structural emergence and individuation". "This perspective" is the synchronization lens of the exchange's earlier turns. What U6 adds is individuation, and synchronization as the setting where separation is made. Both are already held: individuation in this claim's "What it does not say" (a constraint so made is not thereby an individual), synchronization in [CLAIM-481](CLAIM-481.md) and its notes. The addition is the owner's; the rest of this note is A's (A14 to A20), which the owner did not endorse.
@@ -488,21 +449,6 @@ At U14 the owner tied A's "selective contraction" to "Nucleation's inquiry into 
 A32 §5, from [CLAIM-626](CLAIM-626.md), adds that "There isn't one relevant separation": collective activity, restoration, maintenance and reproduction may each have a time scale, and their hierarchy may say more than one fast–slow ratio. A32 §12 asks whether an emergent organization can change the timescale hierarchy and intervention-equivalence structure it was identified by, which is this claim's second half widened to the equivalence structure. The owner's U10 hypothesis carries this claim from constraints to units: [CLAIM-762](CLAIM-762.md) rests on it. [CLAIM-755](CLAIM-755.md) separates the dynamical separation this claim names from the economic separation of costly formation and cheap reuse.
 
 No status change.
-
-## Note of 2026-11-19: Wang and Slotine, read
-An analogy from Wang and Slotine ([NOTE-2096](../notes.d/NOTE-2096.md)): relative degrees of freedom contract quickly and the synchronous relation then holds as a constraint, a set that is "both an invariant set and a linear constraint" (Ex. 4.2). A worked case of the shape the claim describes, in a deterministic network; not evidence for the claim's general form.
-
-## Note of 2026-11-20: the structure is a tree
-
-This claim holds that scale separation "helps make structure and not only
-marks it". [CLAIM-780](CLAIM-780.md) gives that structure a shape in one model: with
-rates ε^U, separating the time scales makes the log commute-time geometry of
-the state space tree-like, Gromov-hyperbolic with a defect that does not
-grow as the scales separate, and the tree is the nesting of windows between
-scales. [CLAIM-781](CLAIM-781.md) argues that the gap that makes each level, by closure
-of its slow variable, is the gap that spaces it in the tree. Support for the
-claim's form in a model; it does not test the claim's defeater (a), which
-asks about the systems the record's individuation claims treat.
 
 ## Note of 2026-11-21: the exchange "Rich Get Richer Power Laws"
 
@@ -532,19 +478,6 @@ point here, that criticality is not the maximum of complexity, is
 [CLAIM-805](CLAIM-805.md). A17 §5's companion point, that at
 criticality a system becomes harder to separate into levels and easier to
 classify, is [CLAIM-826](CLAIM-826.md). No status change.
-
-## Note of 2026-11-22: Toner and Tu (1998), read
-
-The long paper ([LIT-2970](../literature.d/LIT-2970.md), [NOTE-2285](../notes.d/NOTE-2285.md); the reading is [THEORY-2199](../theory.d/THEORY-2199.md))
-**supports the claim's first half for a flock, as the 1995 letter did**
-([NOTE-1228](../notes.d/NOTE-1228.md)): the speed fluctuation is slaved to the density gradient,
-δv∥ = −Dρ∂∥δρ, by neglecting ∂tδv∥ "relative to αδv∥" (eqs. 3.1–3.2,
-p. 19), so the fast variable settles into a relation that constrains the
-slow ones. It adds the authors' own word for the slow transverse modes,
-"Goldstone modes" (abstract), which mix with the conserved density to
-make sound: the claim's "organization can make new rate differences",
-by symmetry breaking. [THEORY-2199](../theory.d/THEORY-2199.md) `corroborates` the claim. No status
-change.
 
 ## Note of 2026-11-22: Ott and Antonsen, read
 
@@ -577,38 +510,6 @@ half: the collective mode's damping rate Δ − K/2 goes to zero while the
 approach to the manifold stays at least Δ, so the instability makes the
 separation. No status change; choosing between the readings is the
 owner's.
-
-## Note of 2026-11-22 (later): the rest of [LEAD-094](../leads.d/LEAD-094.md)'s batch, read
-
-Six more of the batch's works were read or skimmed for [LEAD-094](../leads.d/LEAD-094.md).
-
-- **Caprioglio and Berthouze 2024** ([THEORY-2291](../theory.d/THEORY-2291.md), corroborates). In
-  simulations of identical phase-frustrated oscillators on hierarchically
-  modular networks, a module stays coherent, "a single macro-oscillator",
-  only while the spectral gap between the lowest two layers is large; below
-  a threshold the slower modes break it up. That is this claim's first half
-  with its version-5 condition, a gap between levels large against the
-  spread within. Their reduction of the network to an Ott–Antonsen-solvable
-  model held only with a large gap, which supports [CLAIM-1058](CLAIM-1058.md).
-- **Augustsson and colleagues 2026** ([THEORY-2300](../theory.d/THEORY-2300.md), a parallel). Slowly
-  adapting weights carry a self-organized split of identical oscillators,
-  and the fast phases keep to it through changes of their own dynamics;
-  the separation is imposed, not varied, so it is no test.
-- **Kaur, Jain and Berman 2026** ([THEORY-2301](../theory.d/THEORY-2301.md), a parallel). Slow
-  behavioral states that organize fast movement are found as metastable
-  basins; a wide gap between rates hides them from a single-resolution
-  analysis. The separation that makes a level can hide it from a
-  single-scale observer.
-- **Schmietendorf 2026** ([THEORY-2292](../theory.d/THEORY-2292.md), a caution on wording). The
-  slaving principle supports by itself only a descriptive reading; this
-  claim's "constraint" is Montévil and Mossio's, time-scale relative, and
-  should not be read as the causal reading Stephan warns against.
-- **Lee and colleagues 2025** and **Hancock and colleagues 2024**
-  ([THEORY-2298](../theory.d/THEORY-2298.md), [THEORY-2279](../theory.d/THEORY-2279.md)) bear on [QUESTION-281](../questions.d/QUESTION-281.md) rather than here.
-
-Haken 1975 and Yadav and colleagues 2026 have no lawful copy (both
-Unavailable); Fenichel 1979 and Knobloch 2015 stay Unfetched. No status
-change.
 
 ## Note of 2026-11-22: the same conservation law, under [CLAIM-477](CLAIM-477.md)'s definition
 
@@ -725,23 +626,3 @@ The assistant would propose that this claim rest on [CLAIM-1633](CLAIM-1633.md),
 that the new entry stay as `corroborates`; the change of relations waits
 on the owner. The quotations are A's; the note is the assistant's (Claude,
 in this session). No status change.
-
-## Note of 2026-12-02: grounded on an expected reading
-
-Added `grounds: THEORY-2408`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first step names Fenichel's theorem as giving the conditions; the reading was filed as corroborating, and the relation is moved here, since the claim borrows the theorem. Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
-
-
-## Note of 2026-12-08: the gene-driven active-matter platform A offered, read
-
-Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-2618](../theory.d/THEORY-2618.md)),
-which A offered at A20 section 7 of the exchange "Individuation,
-Possibility, and Disposition" as a platform where control parameters become
-internal variables, was read in the transient-support lead's run
-([LEAD-025](../leads.d/LEAD-025.md)). A's reading is borne out and sharpened: the material separates
-a fast mechanical rate from a slow gene-expression rate by construction,
-and the slow layer carries a further regulatory layer (CI repression, PRC1
-cross-linking) that governs the motor supply. The motor concentration,
-externally prescribed in conventional active matter, here becomes a state
-variable set by the circuit. The claim's "hierarchies of rates and
-constraints can produce one another" is illustrated, not tested. No status
-changes.
