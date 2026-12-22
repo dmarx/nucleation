@@ -13,13 +13,24 @@ statement: >-
   between values to implementers, and vagueness that lets incompatible
   meanings coexist), and that these failures originate with those who state
   values, not only with those who implement them.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `corroborates` CLAIM-621. The statement's fifth disconnect, vagueness
+    that lets incompatible meanings coexist (projection, result 8), is an
+    instance of an expression reproduced apart from agreement on its
+    concept, as NOTE-1760's bullet on the claim says. Filed at the first
+    use of ADR-tmpfindg, point 3; until then the bearing was held only in
+    a copied dated note on the claim. No other change.
 source:
 - LIT-2361
 bears_on:
 - QUESTION-456
 corroborates:
 - CLAIM-361
+- CLAIM-621
 tags:
 - social-science
 - society-and-governance

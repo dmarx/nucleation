@@ -235,8 +235,13 @@ not a finding.
   - the sections Contribution, Key results (with section or page, and
     short verbatim quotes), Assumptions, Concepts, Bearing on the record,
     and Limitations.
-- **A THEORY** (`luria new theory`), `Proposed`:
-  - the work's central account, attributed to its authors;
+- **A THEORY** (`luria new theory`), `Proposed`, for each finding of the
+  work that bears on the record (ADR-tmpfindg):
+  - the finding, attributed to its authors;
+  - its verdict on a claim as an edge (`corroborates`, `objects_to`,
+    `bounds`) only where the finding bears on the claim with nothing
+    added; where it needs another premise, an ARG names that premise
+    (step 9) and the THEORY carries no edge;
   - `source:` the LIT;
   - a `promote_when` that asks only for what the title asserts (ADR-065).
 - **The LIT**: status `Active` if it is worth reading, a new history

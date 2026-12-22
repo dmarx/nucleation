@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
 ---
 name: file-reading
-version: 7
+version: 8
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -103,7 +103,7 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
 1. **A NOTE** on the LIT (`paper:`), status `Read` or `Skimmed`, chosen
    honestly; its history names the exact copy (address, kind, licence),
    what was read and skipped, and each copy that was stopped and why.
-2. **A THEORY**, `Proposed`, the work's central account attributed to
+2. **A THEORY**, `Proposed`, for each finding of the work that bears on the record (below), attributed to
    its authors, with `source:`, a `promote_when` asking only for what the
    title asserts (ADR-065), `warrant` and `defeated_if`, and its relations
    where the report names the reading as evidence (`corroborates`,
@@ -113,6 +113,21 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    miss (it meets the claim's `defeated_if`, or the claim's text would
    mislead without it), write it into the claim's body too, in the same
    contribution, with the reading's code.
+
+   **A THEORY per finding that bears on the record** (ADR-tmpfindg), not
+   one for the work as a whole. For each bearing on a claim, ask whether
+   the work's finding bears on it with nothing added:
+   - **Alone**: the verdict is an edge on the THEORY that states that
+     finding: `corroborates`, `objects_to` or `bounds`. Use an existing
+     THEORY of the work where its statement already holds the finding;
+     otherwise file a THEORY of that finding.
+   - **Only with another premise** (an analogy, a move across scale or
+     domain, a model's assumption, another claim of the record's): the
+     bearing is an ARG with that premise named (step 6), and the THEORY
+     carries no edge to the claim. The inference is the record's, not the
+     authors'.
+   - **Not at all** (a parallel, a mapping, a test "not as evidence"):
+     no relation; a Parallels bullet if it is worth keeping.
 3. **The LIT**: status (`Active` once read, whatever the lead's
    shorthand; `Read` is the NOTE's status, not the LIT's), `status_note`, a new history version and the
    summary rewritten from the reading. Correct the citation from the text,
@@ -160,6 +175,10 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v8 (2026-12-22): a THEORY per finding that bears on the record; a
+  bearing that needs another premise is an ARG, not an edge on the THEORY
+  (ADR-tmpfindg).
 
 - v7 (2026-12-22): `objects_to` from the THEORY to a claim the work
   tells against, and the objection in the claim's body where a reader must
