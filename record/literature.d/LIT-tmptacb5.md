@@ -29,7 +29,7 @@ summary: >-
   Its feedback loop makes a longer-term causal relation, workload to steam
   supply, and clamping a variable on the loop would destroy it. So control
   and intervention can exclude each other, and homeostasis is closer to
-  allostasis than to holding a setpoint (THEORY-tmp8pl4u). The reading finds that
+  allostasis than to holding a setpoint ([THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md)). The reading finds that
   matching supply to load does not need the lack of a setpoint, as the
   paper says it does: integral control does both.
 ---
@@ -52,6 +52,6 @@ Open access.
 
 ## Standing in the record
 
-Read in NOTE-tmpws0w9; its account is THEORY-tmp8pl4u. The record held interventionism
-(THEORY-138) and time-scale separation (THEORY-661, CLAIM-478), and no
+Read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md); its account is [THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md). The record held interventionism
+([THEORY-138](../theory.d/THEORY-138.md)) and time-scale separation ([THEORY-661](../theory.d/THEORY-661.md), [CLAIM-478](../claims.d/CLAIM-478.md)), and no
 work joining them on when a causal model survives an intervention.

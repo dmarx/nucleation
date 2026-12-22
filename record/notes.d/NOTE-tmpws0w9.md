@@ -31,7 +31,7 @@ bears_on:
 - THEORY-2221
 - CLAIM-528
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp8pl4u, THEORY-1706, THEORY-2473 — Proposed; this reading's own filing and accounts it bears on or names, nothing here rests on them -->
+<!-- pattern-ok-file: retired-citations, THEORY-1706, THEORY-2473 — Proposed; this reading's own filing and accounts it bears on or names, nothing here rests on them -->
 
 # NOTE-tmpws0w9: Weinberger — Homeostasis and causal control
 
@@ -120,44 +120,44 @@ as necessary to yield the higher-scale relationship."
 It applies Weinberger (2021), on when an equilibrium model applies, and Weinberger (2020) on
 near-decomposability, neither of them held here. It takes its history of
 homeostasis from Bechtel and Bich (2024), not held, and its call to look at
-a mechanism within its organism from Bich and Bechtel (2022), LIT-3535,
-registered and unread, whose expected account is THEORY-2473. Simon's
-architecture (LIT-905) is the ancestor of both the ordering method and the
+a mechanism within its organism from Bich and Bechtel (2022), [LIT-3535](../literature.d/LIT-3535.md),
+registered and unread, whose expected account is [THEORY-2473](../theory.d/THEORY-2473.md). Simon's
+architecture ([LIT-905](../literature.d/LIT-905.md)) is the ancestor of both the ordering method and the
 time-scale argument.
 
 ## Bearing on the record
 
-- **THEORY-138 (a limit it draws out, not an objection).** On Woodward's
+- **[THEORY-138](../theory.d/THEORY-138.md) (a limit it draws out, not an objection).** On Woodward's
   account X causes Y if some intervention on X would change Y. The paper
   adds that a true causal model can fail under interventions on its own
   variables, and that a model of the shorter time scale says which. It says
   the discussion "does not rebut any interventionist commitment", since the
   account already restricts itself to a range of interventions.
-- **CLAIM-478 (an instance, not independent evidence).** The governor is a
+- **[CLAIM-478](../claims.d/CLAIM-478.md) (an instance, not independent evidence).** The governor is a
   worked case of a fast loop whose settled relation, P₁ = P, constrains the
   system at the longer scale. The mechanism is the same reduction the claim
   already rests on, so nothing is written as support. What it adds is a
   condition: the relation lasts only while the fast variables stay free to
   move.
-- **QUESTION-440 (bears on what gives a slow relation its direction).** The
+- **[QUESTION-440](../questions.d/QUESTION-440.md) (bears on what gives a slow relation its direction).** The
   settled relation P₁ = P is symmetric. On this paper it runs from load to
   steam because load is exogenous, not because load is slow. That is a
   reason to look for authority in what a process is independent of, and not
   in its rate. The paper leaves open what fixes the direction: the
   conditions "call for future research".
-- **THEORY-1706 (a condition on its proposal).** Levin would have medicine
+- **[THEORY-1706](../theory.d/THEORY-1706.md) (a condition on its proposal).** Levin would have medicine
   rewrite the setpoints tissues pursue. On this paper only a controller that
   tracks its error, as integral control does, has a setpoint to rewrite. A
   proportional one settles where load and gain put it, and one changes that
   by changing the mechanism. Which kind a tissue is becomes a prior
   question. Applying it to tissues is the filer's step.
-- **THEORY-2221 (a contrast).** Bich and colleagues put feedback in the
+- **[THEORY-2221](../theory.d/THEORY-2221.md) (a contrast).** Bich and colleagues put feedback in the
   constitutive regime and keep "regulation" for a decoupled second-order
   subsystem. This paper finds in plain feedback part of what allostasis is
   meant to add. The two agree that negative feedback is not the whole of
   regulation and draw the line in different places. The governor has no
-  second-order subsystem, so on THEORY-2221 it does not regulate.
-- **CLAIM-528 (a neighbour, consistent).** That claim makes the line between
+  second-order subsystem, so on [THEORY-2221](../theory.d/THEORY-2221.md) it does not regulate.
+- **[CLAIM-528](../claims.d/CLAIM-528.md) (a neighbour, consistent).** That claim makes the line between
   causation and constitution depend on time resolution. Here the causal
   order itself depends on it: K causes outflow at one minute and not at ten.
   The paper says its scales do not raise the overlap of variables that

@@ -32,7 +32,7 @@ source:
 bears_on:
 - QUESTION-440
 summary: >-
-  Weinberger (2026), LIT-tmptacb5, read in NOTE-tmpws0w9. Argued from causal models of
+  Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md). Argued from causal models of
   a bathtub and the Watt governor, and carried to homeostasis by analogy.
   The sharp edge: what destroys the relation is a clamp from outside, not
   constancy. An integral controller holds its variable at a setpoint and
@@ -44,7 +44,7 @@ summary: >-
 
 ## Source
 
-Weinberger (2026), LIT-tmptacb5, read in NOTE-tmpws0w9.
+Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md).
 
 ## What was actually shown
 
@@ -68,7 +68,7 @@ description of the governor would have been right.
 
 - **That regulated quantities must vary at equilibrium.** With integral
   control the speed returns to its setpoint at every load and steam still
-  matches load (the filer's check, in NOTE-tmpws0w9). The variable must be free to
+  matches load (the filer's check, in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md)). The variable must be free to
   move during the transient.
 - **That interventions are not a means of control.** Changing the load is an
   intervention, and it works through the loop.
@@ -79,9 +79,9 @@ description of the governor would have been right.
 
 ## Parallels
 
-- **THEORY-661.** Simon's near-decomposability also sets a fast interior
+- **[THEORY-661](THEORY-661.md).** Simon's near-decomposability also sets a fast interior
   against slow relations between parts. The causal ordering method used
   here is Simon's too. This account adds what happens under intervention.
-- **CLAIM-130.** That claim also turns on two interventions that look alike,
+- **[CLAIM-130](../claims.d/CLAIM-130.md).** That claim also turns on two interventions that look alike,
   telling an interpreter about a situation and changing it. Here the pair is
   regulating a variable and clamping it.
