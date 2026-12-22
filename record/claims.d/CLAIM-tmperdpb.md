@@ -1,9 +1,9 @@
 ---
 status: Proposed
 status_note: >-
-  It rests on CLAIM-728, which is Proposed. That claim's third clause is
-  contested by the readings ARG-210 weighs, and this claim's domination
-  step uses TERM-124, which is not adopted. The normative step is also the
+  It rests on [CLAIM-728](CLAIM-728.md), which is Proposed. That claim's third clause is
+  contested by the readings [ARG-210](../arguments.d/ARG-210.md) weighs, and this claim's domination
+  step uses [TERM-124](../terms.d/TERM-124.md), which is not adopted. The normative step is also the
   assistant's alone: A73 assumes the provider holds the control and does
   not say who should.
 title: "Where a user's memory schema must keep changing, residual control over its changes belongs in part with the user"
@@ -44,14 +44,14 @@ rests_on:
 uses:
 - TERM-124
 summary: >-
-  CLAIM-728's note of 2026-12-02 reads A73 §5 C6 of the exchange "Branch ·
+  [CLAIM-728](CLAIM-728.md)'s note of 2026-12-02 reads A73 §5 C6 of the exchange "Branch ·
   Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30 to
   2026-12-01), which carries residual control to an assistant's memory
   schema ("Who determines whether the memory schema should be
   transformed?") and assumes the provider holds it. The note joins this to
-  the owner's CLAIM-1611 and says that a claim that the control belongs in
+  the owner's [CLAIM-1611](CLAIM-1611.md) and says that a claim that the control belongs in
   part with the user would be a new entry. This is that claim, filed under
-  ADR-179 and read-and-file step 9a as a gap fill. The wording is the
+  [ADR-179](../decisions.d/ADR-179.md) and read-and-file step 9a as a gap fill. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-728, TERM-124, ARG-210 — Proposed or Rejected; the claim this rests on, the term it is stated in, and the argument that contests that claim's third clause -->
@@ -61,7 +61,7 @@ summary: >-
 ## The claim
 
 A73 §5 C6, "Residual control becomes constitutionally significant", cites
-CLAIM-728 and carries it to intelligent assistance: "When an unforeseen
+[CLAIM-728](CLAIM-728.md) and carries it to intelligent assistance: "When an unforeseen
 circumstance occurs, residual control determines who can decide what
 happens." Among its questions is "Who determines whether the memory schema
 should be transformed?" A adds: "The connection also explains why the
@@ -70,21 +70,21 @@ significant even when its ordinary assistance is excellent." A takes the
 bearer of the control to be the provider and does not ask who should bear
 it.
 
-The argument, in the assistant's voice, follows CLAIM-728's note of
+The argument, in the assistant's voice, follows [CLAIM-728](CLAIM-728.md)'s note of
 2026-12-02.
 
-1. **The contingency recurs.** The owner's CLAIM-1611 holds that no memory
+1. **The contingency recurs.** The owner's [CLAIM-1611](CLAIM-1611.md) holds that no memory
    schema is right for every user, and that the right one should change
    with the user's needs and with the system's capabilities. So the
    question of when and how to transform a user's schema comes up
    throughout ordinary use, not once in a rare case.
-2. **Residual control over it is held in ordinary use.** CLAIM-728 holds
+2. **Residual control over it is held in ordinary use.** [CLAIM-728](CLAIM-728.md) holds
    that whoever has residual control decides the contingencies a contract
    left open, so a relationship fair in every specified term can still
    leave one party's terms at the other's discretion. If the contingency
-   recurs, so does the discretion. CLAIM-728's note of 2026-12-02 calls
+   recurs, so does the discretion. [CLAIM-728](CLAIM-728.md)'s note of 2026-12-02 calls
    this the reading on which the allocation matters most.
-3. **Unanswerable, it is domination.** Under TERM-124, a capacity to set
+3. **Unanswerable, it is domination.** Under [TERM-124](../terms.d/TERM-124.md), a capacity to set
    the terms on which a party can act is domination when it is not
    answerable to that party under a declared standard. A provider that
    alone decides how a user's memory is reorganized, and answers to no
@@ -102,13 +102,13 @@ The argument, in the assistant's voice, follows CLAIM-728's note of
   says "in part": the provider can keep the initiative and still answer to
   the user.
 - It does not say how much discretion the user should have. A declared
-  standard of answerability, which CLAIM-728 also names as what keeps
+  standard of answerability, which [CLAIM-728](CLAIM-728.md) also names as what keeps
   residual control from being domination, is the minimum, not the whole.
 - It does not say the provider's control waits on a schema change to have
-  effect. Grossman and Hart, and Hart's lecture, as ARG-210 weighs them,
+  effect. Grossman and Hart, and Hart's lecture, as [ARG-210](../arguments.d/ARG-210.md) weighs them,
   place the effect ex ante, in the user's anticipation of who will decide.
-  That bears on CLAIM-728's third clause and leaves this claim's
+  That bears on [CLAIM-728](CLAIM-728.md)'s third clause and leaves this claim's
   allocation question unchanged.
-- It does not say how a schema should evolve. CLAIM-1662 judges a memory
+- It does not say how a schema should evolve. [CLAIM-1662](CLAIM-1662.md) judges a memory
   by the user's later capacity to govern it, and is a neighbour. This
   claim asks who decides, not what makes the decision good.

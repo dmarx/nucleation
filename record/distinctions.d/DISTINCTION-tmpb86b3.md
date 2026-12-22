@@ -47,19 +47,19 @@ line:
 - rightful-power
 - organizational-normativity
 status_note: >-
-  One side is held only through CLAIM-1940, which is Proposed, and A6's
+  One side is held only through [CLAIM-1940](../claims.d/CLAIM-1940.md), which is Proposed, and A6's
   sense of institutional health has no entry of its own; the observation
   that tells the sides apart is a hypothetical, not a case the record has
   documented.
 summary: >-
-  CLAIM-1942's note of 2026-12-08 finds that A6 §5 of the exchange
+  [CLAIM-1942](../claims.d/CLAIM-1942.md)'s note of 2026-12-08 finds that A6 §5 of the exchange
   "Academic Research on Prisons" (ChatGPT, 2026-12-08) uses "institutional
   health" for health and justice together, its "relational adequacy"
-  counting those affected, where CLAIM-1942 and CLAIM-1943 use health for
+  counting those affected, where [CLAIM-1942](../claims.d/CLAIM-1942.md) and [CLAIM-1943](../claims.d/CLAIM-1943.md) use health for
   the answerability of a cycle's authority. A6's relational adequacy
-  repeats CLAIM-1940's statement of what justice requires. This
+  repeats [CLAIM-1940](../claims.d/CLAIM-1940.md)'s statement of what justice requires. This
   distinction keeps the two senses apart, as the note proposes, in the
-  form ADR-153 gives. The wording is the assistant's (Claude, in this
+  form [ADR-153](../decisions.d/ADR-153.md) gives. The wording is the assistant's (Claude, in this
   session), from that note.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1940 — Proposed; the claim whose statement A6's relational adequacy repeats, bound as the justice side -->
@@ -68,31 +68,31 @@ summary: >-
 
 ## The sides
 
-- **Cycle health** (CLAIM-1943): an endorsement cycle is healthy when its
+- **Cycle health** ([CLAIM-1943](../claims.d/CLAIM-1943.md)): an endorsement cycle is healthy when its
   accumulated authority "remains appropriately answerable to the
   processes from which it derives" (A55 §2 of the exchange "Contemporary
-  Advertising Ecosystem"), read through the three powers CLAIM-1943's "Gap
+  Advertising Ecosystem"), read through the three powers [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "Gap
   filled" section names. Those processes are the evaluations of the
   cycle's members.
 - **Institutional health including justice** (A6 §5 of the exchange
   "Academic Research on Prisons"): "substantive adequacy", "relational
   adequacy" ("Does its organization recognize the legitimate standing of
   those who constitute, sustain and are affected by it?") and
-  "developmental adequacy" together. Its relational part is CLAIM-1940's
+  "developmental adequacy" together. Its relational part is [CLAIM-1940](../claims.d/CLAIM-1940.md)'s
   requirement that the developing organization "recognize the
   independently justified standing of those who constitute, sustain and
-  are affected by it", which CLAIM-1940 makes a demand of justice, not a
-  part of health. CLAIM-1940 is bound here as that side.
+  are affected by it", which [CLAIM-1940](../claims.d/CLAIM-1940.md) makes a demand of justice, not a
+  part of health. [CLAIM-1940](../claims.d/CLAIM-1940.md) is bound here as that side.
 
 ## Telling them apart
 
-CLAIM-1942 holds that a cycle's health and the justice of what it
+[CLAIM-1942](../claims.d/CLAIM-1942.md) holds that a cycle's health and the justice of what it
 sustains vary independently, and gives the cartel: healthy among its
 members, unjust toward outsiders. On the first sense the cartel is
 healthy; on A6's it is not, since relational adequacy counts those
 affected. A6 does not say that it departs from the record's use of the
 word. Without the distinction, a claim that a cycle is healthy can be
-read as a claim that it is just, which is what CLAIM-1942 denies.
+read as a claim that it is just, which is what [CLAIM-1942](../claims.d/CLAIM-1942.md) denies.
 
 ## What it does not say
 
@@ -100,9 +100,9 @@ That A6's sense is wrong. It is a broader notion, health and justice
 together, and the record may need it; the distinction only keeps a claim
 in one sense from being read in the other. Nor does it decide whether
 A6's developmental adequacy, which concerns the capability to recognize
-and correct failures, falls on the health side; CLAIM-1943's note of
+and correct failures, falls on the health side; [CLAIM-1943](../claims.d/CLAIM-1943.md)'s note of
 2026-12-08 puts a capability criterion beside answerability, and that is
 left to it.
 
-The source is CLAIM-1942's section "Note of 2026-12-08: the exchange
+The source is [CLAIM-1942](../claims.d/CLAIM-1942.md)'s section "Note of 2026-12-08: the exchange
 "Academic Research on Prisons", A6 §5".

@@ -188,7 +188,7 @@ ladder's top rung, removes the evaluator ([CLAIM-1438](../claims.d/CLAIM-1438.md
 endpoint at two scales, a single learner and an institution: both rest on
 a narrow optimizer's valuing the weakening of its constraints, and at that
 endpoint the ratio is unbounded, since the evaluator's capacity to check
-has fallen to nothing (CLAIM-1463).
+has fallen to nothing ([CLAIM-1463](../claims.d/CLAIM-1463.md)).
 
 **Three remedies follow.** Each thread's defence is one of three moves
 ([CLAIM-1393](../claims.d/CLAIM-1393.md)).
@@ -211,7 +211,7 @@ Against an outside agent the signals must also be made costly to forge,
 and many independent evaluators raise its cost of fitting them all.
 Against the inside position neither works without the third remedy, an
 evaluator the motive was not selected against, such as another person's
-judgment (CLAIM-1461, from DISTINCTION-001's interventions).
+judgment ([CLAIM-1461](../claims.d/CLAIM-1461.md), from [DISTINCTION-001](../distinctions.d/DISTINCTION-001.md)'s interventions).
 
 Who pays for each remedy is an allocation. An authority with bounded
 attention admits what is cheap for it to read, and so selects for forms

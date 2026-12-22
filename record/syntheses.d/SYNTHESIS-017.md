@@ -187,11 +187,11 @@ and then restated the difference. A feed is a view on a record that
 manages the availability of the record's content to the consumers
 downstream of it, and so works as a cache from their side; the
 persistence and provenance of the items are the record's, not the feed's,
-and a feed may or may not publish provenance to its consumers (TERM-197,
+and a feed may or may not publish provenance to its consumers ([TERM-197](../terms.d/TERM-197.md),
 the owner's, as restated on 2026-11-29). That replaces the owner's own
 earlier definition of a feed as a view with a memory, whose gloss, A's,
 had the memory keep what the view contained and why ([TERM-177](../terms.d/TERM-177.md), which
-TERM-197 supersedes), and it replaces TERM-197's first statement, which
+[TERM-197](../terms.d/TERM-197.md) supersedes), and it replaces [TERM-197](../terms.d/TERM-197.md)'s first statement, which
 made a feed a memory of its own with no account of why anything entered
 it. The structure that keeps the why the owner named a record, to match
 the record's own usage: on A's definition, a maintained memory structured
@@ -200,14 +200,14 @@ relationships, with provenance a property it can have to varying degrees,
 in [TERM-100](../terms.d/TERM-100.md)'s senses ([TERM-196](../terms.d/TERM-196.md)). So the two are not two kinds of memory
 but a view and what it is a view on, told apart by what each is
 responsible for: the record for persistence and provenance, the feed for
-availability to its consumers (DISTINCTION-007, the owner's ruling at its
+availability to its consumers ([DISTINCTION-007](../distinctions.d/DISTINCTION-007.md), the owner's ruling at its
 version 2). A's slogan still marks the difference: a feed lets the past
 condition the future, a record lets an organization interrogate how the
 past came to condition it. Two feeds with the same contents, one over a
 record formed by many independent evaluations and the other over one
 formed by recirculating one node's selection, give their consumers the
 same availability and are told apart only by their records, which respond
-differently when the influential node is withdrawn (DISTINCTION-007). The
+differently when the influential node is withdrawn ([DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)). The
 same holds at the level of a collection: artifacts each correct do not
 make an adequate collection, since quality assurance works artifact by
 artifact and curation on the whole ([CLAIM-1536](../claims.d/CLAIM-1536.md), A's, on the owner's split

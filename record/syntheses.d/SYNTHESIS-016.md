@@ -114,33 +114,33 @@ Three claims give the drift part its formal account, in the order they
 depend on each other. In a linear Gaussian restatement step, a feature the
 step contracts forgets its start geometrically, a feature copied with error
 forgets it only as 1/n, and only a feature copied exactly keeps it
-(CLAIM-779). In the same model drift splits four ways by how a feature is
+([CLAIM-779](../claims.d/CLAIM-779.md)). In the same model drift splits four ways by how a feature is
 copied: a contracted feature drifts to the convention and stops, one copied
 with random error drifts undirected as √n, one copied with a bias drifts
 directed without bound, and a conserved one does not drift; drift and
 retention vary independently, and the number of restatements before a
-feature passes a given distance follows from the kind (CLAIM-773). Read as
+feature passes a given distance follows from the kind ([CLAIM-773](../claims.d/CLAIM-773.md)). Read as
 one phenomenon, forgetting a source and anchoring to it are one
 contraction, told apart by what each step copies exactly, and the record
 puts content in the conserved part, by code and verbatim reading, and
-leaves form to contract onto its schema (CLAIM-772). That is the mechanism
-CLAIM-772 offers for CLAIM-180's finding that a restatement drifted far
-enough is taken for new, and for CLAIM-191's that a code restores
+leaves form to contract onto its schema ([CLAIM-772](../claims.d/CLAIM-772.md)). That is the mechanism
+[CLAIM-772](../claims.d/CLAIM-772.md) offers for [CLAIM-180](../claims.d/CLAIM-180.md)'s finding that a restatement drifted far
+enough is taken for new, and for [CLAIM-191](../claims.d/CLAIM-191.md)'s that a code restores
 continuity: a paraphrase is a copy with error, and a code read with its
 file verbatim is the record's exact copy.
 
-The first two are derivations within their model. CLAIM-772 is
+The first two are derivations within their model. [CLAIM-772](../claims.d/CLAIM-772.md) is
 interpretive and open where it matters: its audit found that the general
-half adds nothing to CLAIM-779 and the result it rests on, that the
+half adds nothing to [CLAIM-779](../claims.d/CLAIM-779.md) and the result it rests on, that the
 record-design half is separated from its premises by the case of
-restatements of coded entries that still erred (CLAIM-793), and that its
+restatements of coded entries that still erred ([CLAIM-793](../claims.d/CLAIM-793.md)), and that its
 title overstates what exact copying keeps (its note of 2026-11-21).
 
 ## Where they meet
 
-The record's rule for its own arguments is now ADR-072's: an argument
+The record's rule for its own arguments is now [ADR-072](../decisions.d/ADR-072.md)'s: an argument
 is filed when it has content of its own and the record does not already
-hold it, even at its first occurrence. ADR-032's second-occurrence rule
+hold it, even at its first occurrence. [ADR-032](../decisions.d/ADR-032.md)'s second-occurrence rule
 governs ADRs and DPs only. The line holds two rules for when to code an
 argument, and the results below stand as results about those rules; what
 lapses is reading either as the rule the record follows.

@@ -151,7 +151,7 @@ added predicate can only shrink it; a prose convention and a lint rule are
 the same predicate enforced at different strengths. A predicate the entry
 already passes when it is added holds that dimension at the entry's own
 value from then on; one it fails moves the entry, to a convention that
-keeps nothing of it there or back to its source (CLAIM-783, the formal
+keeps nothing of it there or back to its source ([CLAIM-783](../claims.d/CLAIM-783.md), the formal
 half of the owner's reframe of 2026-11-21 that adding predicates is adding
 constraints). It is a model, proved under its convexity and error
 assumptions, not a measurement of the record's restatements.
@@ -167,8 +167,8 @@ self-correcting. What the apparatus enforces stops short of judgment:
 retiring an entry reports what rests on it and leaves whether each
 dependant falls to a judgment, and since the record's relations record
 support of unrecorded strength, no rule reading only the support graph and
-the entries' statuses could make that judgment correctly (CLAIM-664, A's
-boundary, with the derivation from CLAIM-293 that makes it a reason
+the entries' statuses could make that judgment correctly ([CLAIM-664](../claims.d/CLAIM-664.md), A's
+boundary, with the derivation from [CLAIM-293](../claims.d/CLAIM-293.md) that makes it a reason
 for the boundary). That the record's objects are constituted in Barad's
 sense, [TERM-087](../terms.d/TERM-087.md)'s agential cut, is the owner's further thesis
 ([CLAIM-476](../claims.d/CLAIM-476.md)); its first defeater, that "constituted" adds nothing to the
@@ -272,7 +272,7 @@ governing-possibility's ([SYNTHESIS-127](SYNTHESIS-127.md)).
 
 The operational part is firm: [CLAIM-469](../claims.d/CLAIM-469.md), [CLAIM-419](../claims.d/CLAIM-419.md), [CLAIM-479](../claims.d/CLAIM-479.md) and
 [CLAIM-470](../claims.d/CLAIM-470.md) are in force on documented cases and studies ([CASE-131](../cases.d/CASE-131.md),
-[CASE-178](../cases.d/CASE-178.md), [CASE-180](../cases.d/CASE-180.md), [CASE-300](../cases.d/CASE-300.md)), and so are CLAIM-664 and CLAIM-783, each
+[CASE-178](../cases.d/CASE-178.md), [CASE-180](../cases.d/CASE-180.md), [CASE-300](../cases.d/CASE-300.md)), and so are [CLAIM-664](../claims.d/CLAIM-664.md) and [CLAIM-783](../claims.d/CLAIM-783.md), each
 demonstrated. The constitutive reading and its normative
 consequence ([CLAIM-476](../claims.d/CLAIM-476.md), [CLAIM-472](../claims.d/CLAIM-472.md)) are Proposed. Everything the exchange
 added is Proposed and A's, except the narrowing of the consequentiality
@@ -283,10 +283,10 @@ report by perturbation ([LEAD-300](../leads.d/LEAD-300.md)), the owner's own not
 collectives ([LEAD-316](../leads.d/LEAD-316.md)).
 
 Two entries on the line are left to another account, for a reason.
-CLAIM-1440, that keeping an entry costs its retrieval and not only its
-storage, and TERM-186, availability, are about what a record keeps and
+[CLAIM-1440](../claims.d/CLAIM-1440.md), that keeping an entry costs its retrieval and not only its
+storage, and [TERM-186](../terms.d/TERM-186.md), availability, are about what a record keeps and
 how present it keeps it, not about what its grammar is or does; they are
-integrated by SYNTHESIS-017, the account of what records secure.
+integrated by [SYNTHESIS-017](SYNTHESIS-017.md), the account of what records secure.
 
 ## Not stated on the record
 
