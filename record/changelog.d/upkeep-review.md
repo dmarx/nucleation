@@ -13,4 +13,4 @@
 
 ### Added
 
-- [LEAD-tmpcsplt](record/leads.d/LEAD-tmpcsplt.md): split the CASE scheme, with observations of the world as a scheme of their own (dmarx/nucleation#1138).
+- [LEAD-526](record/leads.d/LEAD-526.md): split the CASE scheme, with observations of the world as a scheme of their own (dmarx/nucleation#1138).

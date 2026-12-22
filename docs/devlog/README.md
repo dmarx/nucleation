@@ -6,6 +6,16 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [21 Dec 20:00 — A note being removable is a candidate, not a verdict: the review of the upkeep sweep](2026-12.md#a-note-being-removable-is-a-candidate-not-a-verdict-the-review-of-the-upkeep-sweep)
+- [21 Dec 15:00 — Settled entries look revised because the record writes onto them; the upkeep notes come off](2026-12.md#settled-entries-look-revised-because-the-record-writes-onto-them-the-upkeep-notes-come-off)
+- [21 Dec 13:00 — The other twenty-three summaries say where their lines are weak](2026-12.md#the-other-twenty-three-summaries-say-where-their-lines-are-weak)
+- [21 Dec 12:00 — mantle builds the record site; Quartz retired](2026-12.md#mantle-builds-the-record-site-quartz-retired)
+- [21 Dec 11:00 — EXEC-006 says where its line is weak, and the other summaries lag the promotion review](2026-12.md#exec-006-says-where-its-line-is-weak-and-the-other-summaries-lag-the-promotion-review)
+- [21 Dec 09:00 — On luria 2.3.0: the status keys go, and the lines vocabulary is described by its scheme](2026-12.md#on-luria-230-the-status-keys-go-and-the-lines-vocabulary-is-described-by-its-scheme)
+- [21 Dec 06:30 — Lines became LINE documents, written from their blurbs and executive summaries](2026-12.md#lines-became-line-documents-written-from-their-blurbs-and-executive-summaries)
+- [21 Dec 01:40 — A mantle build of this record, pushed to gh-pages beside the Quartz site](2026-12.md#a-mantle-build-of-this-record-pushed-to-gh-pages-beside-the-quartz-site)
+- [20 Dec 04:27 — Earmarked for the retro: the handoff from luria went badly, because finding the upgrade instructions took a while](2026-12.md#earmarked-for-the-retro-the-handoff-from-luria-went-badly-because-finding-the-upgrade-instructions-took-a-while)
+- [20 Dec 03:15 — Following luria 2.2's upgrade how-to left three things it does not name: the comments it drops, a script it breaks and the briefs that teach the old directive](2026-12.md#following-luria-22s-upgrade-how-to-left-three-things-it-does-not-name-the-comments-it-drops-a-script-it-breaks-and-the-briefs-that-teach-the-old-directive)
 - [18 Dec 05:31 — Searching a capacity paper by its proof tools as well as its subject found the record's JL line and the write-and-read-vector match](2026-12.md#searching-a-capacity-paper-by-its-proof-tools-as-well-as-its-subject-found-the-records-jl-line-and-the-write-and-read-vector-match)
 - [18 Dec 04:49 — A reading of an SAE paper searched the record in the paper's own vocabulary and missed the identifiability results it bears on most](2026-12.md#a-reading-of-an-sae-paper-searched-the-record-in-the-papers-own-vocabulary-and-missed-the-identifiability-results-it-bears-on-most)
 - [14 Dec 21:55 — Covering OntoClean in two phases: one filer files the alternatives, the other notes or extends them](2026-12.md#covering-ontoclean-in-two-phases-one-filer-files-the-alternatives-the-other-notes-or-extends-them)
@@ -53,9 +63,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-87 entries across 2 books, newest first.
+97 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 44 | 2026-12-02 | 2026-12-18 |
+| [2026-12](2026-12.md) | 54 | 2026-12-02 | 2026-12-21 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |
