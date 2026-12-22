@@ -1,0 +1,87 @@
+---
+status: Proposed
+promote_when: >-
+  An independent author, or a second worked system, derives a longer-scale
+  causal relation by equilibrating a feedback loop, and shows that it holds
+  under changes to the exogenous input and fails when a variable on the loop
+  is held fixed. A measured system counts, and so does a proof for a stated
+  class of models. More examples of feedback that omit the clamped case do
+  not.
+title: 'Control exploits feedback loops, not clamped variables'
+statement: >-
+  Weinberger (2026) holds that a control system uses a feedback loop at a
+  shorter time scale to make a causal relation at a longer one, as the Watt
+  governor makes steam supply follow workload; the longer-scale relation
+  holds only while the loop's own variables are free to adjust, so holding
+  one of them fixed by intervention destroys the control it was meant to
+  secure
+version: 1
+warrant: interpretive
+defeated_if: >-
+  A control system in which a variable on the stabilizing loop is held fixed
+  from outside, the loop thereby cut, and the longer-scale relation the loop
+  produced still holds with no other mechanism supplying it.
+tags:
+- causality
+- control-theory
+- philosophy-of-biology
+- philosophy-of-science
+date: '2026-12-22'
+source:
+- LIT-tmptacb5
+bears_on:
+- QUESTION-440
+summary: >-
+  Weinberger (2026), LIT-tmptacb5, read in NOTE-tmpws0w9. Argued from causal models of
+  a bathtub and the Watt governor, and carried to homeostasis by analogy.
+  The sharp edge: what destroys the relation is a clamp from outside, not
+  constancy. An integral controller holds its variable at a setpoint and
+  makes the same longer-scale relation, so the paper's further claim, that
+  this role requires the lack of a setpoint, is left out of the statement.
+---
+
+# THEORY-tmp8pl4u: Control exploits feedback loops, not clamped variables
+
+## Source
+
+Weinberger (2026), LIT-tmptacb5, read in NOTE-tmpws0w9.
+
+## What was actually shown
+
+- **Two models of one system.** Away from equilibrium the governor's engine
+  speed changes with the difference between steam torque and load torque,
+  and steam torque depends on speed through the arms. With the loop
+  equilibrated, load causes steam torque.
+- **What breaks the second model.** Holding speed fixed cuts the loop, so
+  steam no longer follows load. The first model shows which variables these
+  are; the second alone does not.
+- **What follows.** "[D]ynamical causal control requires one not to
+  intervene on certain variables." The author treats this as consistent
+  with interventionism, which already limits a model to a range of
+  interventions.
+
+The derivation is from textbook equations and nothing was measured. It
+could have failed: had equilibrium speed not depended on load, the usual
+description of the governor would have been right.
+
+## What this does not say
+
+- **That regulated quantities must vary at equilibrium.** With integral
+  control the speed returns to its setpoint at every load and steam still
+  matches load (the filer's check, in NOTE-tmpws0w9). The variable must be free to
+  move during the transient.
+- **That interventions are not a means of control.** Changing the load is an
+  intervention, and it works through the loop.
+- **That any organism works like the governor.** No physiological system is
+  modelled.
+- **That a slow variable has authority because it is slow.** The relation's
+  direction comes from which variable is exogenous.
+
+## Parallels
+
+- **THEORY-661.** Simon's near-decomposability also sets a fast interior
+  against slow relations between parts. The causal ordering method used
+  here is Simon's too. This account adds what happens under intervention.
+- **CLAIM-130.** That claim also turns on two interventions that look alike,
+  telling an interpreter about a situation and changing it. Here the pair is
+  regulating a variable and clamping it.
