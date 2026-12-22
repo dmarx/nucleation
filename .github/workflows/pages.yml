@@ -22,8 +22,8 @@
 # gate, so a skipped merge is published by the next one. A manual run
 # (workflow_dispatch) always builds.
 #
-# mantle is pinned by commit: its action is not yet on mantle's default
-# branch. Move the pin to a tag once mantle cuts one.
+# mantle is pinned by commit, on mantle's main (the merge of
+# dmarx/mantle#41). Move the pin to a tag once mantle cuts one.
 name: Pages
 
 on:
@@ -98,7 +98,7 @@ jobs:
         with:
           node-version: "22"
       - id: mantle
-        uses: dmarx/mantle@59917d268a20860e55dc0796123ddcf760032b10
+        uses: dmarx/mantle@38adb2cbe37fc52267e742b6965c9e13cfd30bd9
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
