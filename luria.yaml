@@ -790,6 +790,9 @@ vocabularies:
       owner-waits-to-leads:
         label: Put the owner's open choices into leads
         blurb: reading each dated note that puts a choice to the owner, and drafting the lead that holds the choice where none does
+      bearing-routes:
+        label: Sort a reading's bearings on claims into their routes
+        blurb: reading each bearing a reading wrote on a claim with no edge to carry it, and sorting it into an edge on a THEORY, a new THEORY of a finding, an ARG, or nothing (ADR-tmpfindg)
       lead-to-filing:
         label: Do the filing a lead names
         blurb: doing the filing work a lead names, a claim, distinction, question or study to file or an entry to revise or integrate, so that the lead is deleted rather than kept

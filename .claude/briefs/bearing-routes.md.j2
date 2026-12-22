@@ -1,0 +1,75 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/bearing-routes.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/bearing-routes.md (ADR-189) -#}
+---
+name: bearing-routes
+version: 1
+status: current
+purpose: >-
+  Read each bearing a reading wrote on a claim, with no edge to carry it,
+  and sort it by ADR-tmpfindg: an edge on an existing THEORY of the work, a
+  new THEORY of a finding, an ARG because it needs another premise, or
+  nothing.
+used:
+- date: '2026-12-22'
+  pr: workstream/bearing-routes
+  outcome: >-
+    v1, four readers over the 170 bullets a keyword sort flagged as
+    objections or qualifications: 112 none, 27 edge, 26 arg, 5 theory;
+    16 owed, 8 damaging (all already in the body), 49 already carried.
+    A spot-check of 6 edges found 2 clearly right and 1 wrong (an
+    analogy read as an instance), so no edge is written before a second
+    check. The readers shared one scratch folder and overwrote each
+    other's helper script; give each its own.
+---
+
+# Brief: sort a reading's bearings on claims into their routes
+
+{{ standing("reader") }}
+
+## Parameters
+
+- `{TREE}`: a read-only tree at staging. Edit nothing in it.
+- `{BUNDLE}`: your items. Each has an id (`B000`…), the NOTE and the claim, the claim's statement, the THEORYs of the same work with their statements, and the bullet the NOTE wrote on the claim.
+- `{OUT}`: the file you write your report to.
+
+## The rule (ADR-tmpfindg)
+
+A bearing gets structure only through an item that can be cited. For each bullet, ask whether **the work's finding bears on the claim with nothing added**.
+
+- **edge**: it does, and an existing THEORY's statement already holds that finding. Name the THEORY and the relation:
+  - `corroborates`: the finding tells for what the claim states;
+  - `objects_to`: it tells against what the claim states (ADR-tmpobjth);
+  - `bounds`: it marks a limit of scope that the claim's own text cites as a limit (ADR-094). Use this only if the claim's body cites the work for that limit, and quote the claim's sentence.
+- **theory**: it does, but no existing THEORY's statement holds the finding. Give the finding in one sentence, attributed to the authors, with the page or section from the NOTE, and the relation it would carry.
+- **arg**: it bears only together with another premise, such as an analogy (persons to organizations), a move across scale or domain, a model's assumption, or another claim of the record's. Name that premise, and say whether the ARG would conclude the claim or a claim objecting to it.
+- **none**: it bears on nothing the claim says. This covers a parallel, an analogy nobody leans on, a mapping, a test "not as evidence for or against", background, or a bullet about a different claim.
+
+Before you choose, **read the THEORY's statement and the claim's statement in full, in the tree**, not only the bullet. The keyword that put the item in your bundle ("against", "object", "qualif") is often someone else's objection, or the claim's own subject. Check whether the claim was narrowed since: read its history, and whether its body already cites the work. A bearing the claim's current statement already concedes is `none`, not an objection.
+
+Also note, where you see it:
+- **owed**: the claim's text is now wrong or incomplete because of this finding, and an agent could fix it. Say what should change.
+- **damaging**: an objection a reader of the claim must not miss, because it meets the claim's `defeated_if` or the text would mislead without it. Say whether the claim's body already states it.
+- **done**: the bearing is already structured some other way, for example an ARG concluding the claim, or a claim that objects to it. Name it.
+
+## Your report
+
+Write `{OUT}` with one block per item, in bundle order:
+
+```
+### B000
+route: edge | theory | arg | none
+relation: corroborates | objects_to | bounds | -
+theory: THEORY-123 | new | -
+finding: <one sentence, authors', with page>   (theory only)
+premise: <the further premise>                 (arg only)
+owed: <what the claim's text should change> | -
+damaging: yes, in body | yes, not in body | -
+done: <the entry that already structures it> | -
+why: <two sentences at most, quoting the statement you relied on>
+```
+
+Do not write to the tree. Reply with the path of `{OUT}` and the count per route.
+
+## Changes
+
+- v1 (2026-12-22): first version, for the sweep ADR-tmpfindg calls for, objections and qualifications first.
