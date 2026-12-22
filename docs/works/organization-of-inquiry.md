@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 104 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -52,6 +52,9 @@ through it.
 - [THEORY-1094](../../record/theory.d/THEORY-1094.md) — CEGAR revises the model, never the property *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [THEORY-2382](../../record/theory.d/THEORY-2382.md) — An explanation answers a why-question fixed by its context *(Proposed)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [LIT-988](../../record/literature.d/LIT-988.md) — Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-1824](../../record/notes.d/NOTE-1824.md) — Majumder et al. — DiscoveryBench: Towards Data-Driven Discovery with Large Language Models *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-1875](../../record/notes.d/NOTE-1875.md) — Bao et al. — Contemporary AI lacks the imagination to diverge or negate in science *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-2422](../../record/notes.d/NOTE-2422.md) — Kolmogorov — Zur Deutung der intuitionistischen Logik *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 
 ## Possible black sheep
 
@@ -69,7 +72,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 104 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
 
 ## Retired, bearing on members
 

@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 88 rest on it, demonstrated
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 90 rest on it, demonstrated
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -48,13 +48,16 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-2072](../../record/theory.d/THEORY-2072.md) — Pretraining helps as its structure fits the task *(Proposed)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1032](../../record/notes.d/NOTE-1032.md) — Beckers and Halpern — Abstracting causal models *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1037](../../record/notes.d/NOTE-1037.md) — Rubenstein et al. — Causal consistency of structural equation models *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1091](../../record/notes.d/NOTE-1091.md) — Aevyra — The Ledger of Will *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-2138](../../record/notes.d/NOTE-2138.md) — McDermott, Yap, Szolovits and Zitnik — Structure-inducing pre-training *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md): 1 relation(s) inside, 9 outside; also on pragmatic-transport, formal-apparatus: Judgment preserved iff constant on fibres
 - [CLAIM-1627](../../record/claims.d/CLAIM-1627.md): 0 relation(s) inside, 5 outside; also on distributed-agency, formal-apparatus: A cycle class is an individuated obstruction while its offsets persist
 
 ## All members
@@ -66,7 +69,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 88 rest on it: Judgment preserved iff constant on fibres
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 90 rest on it: Judgment preserved iff constant on fibres
 - [CLAIM-1627](../../record/claims.d/CLAIM-1627.md), Active (interpretive, thesis), 0 rest on it: A cycle class is an individuated obstruction while its offsets persist
 
 ## Retired, bearing on members

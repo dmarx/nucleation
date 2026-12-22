@@ -74,8 +74,12 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [LIT-783](../../record/literature.d/LIT-783.md) — T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation *(Active)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-097](../../record/claims.d/CLAIM-097.md), [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
+- [NOTE-610](../../record/notes.d/NOTE-610.md) — T2I-CompBench++ *(Read)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-097](../../record/claims.d/CLAIM-097.md), [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
+- [NOTE-645](../../record/notes.d/NOTE-645.md) — On the Quantum-like Contextuality of Ambiguous Phrases *(Read)* ← [CLAIM-009](../../record/claims.d/CLAIM-009.md), [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-038](../../record/claims.d/CLAIM-038.md), [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [THEORY-522](../../record/theory.d/THEORY-522.md) — Diffusion models fail most on relative position *(Active)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-097](../../record/claims.d/CLAIM-097.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
 - [LIT-782](../../record/literature.d/LIT-782.md) — GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment *(Active)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
+- [NOTE-651](../../record/notes.d/NOTE-651.md) — Categories of Empirical Models *(Read)* ← [CLAIM-070](../../record/claims.d/CLAIM-070.md), [CLAIM-105](../../record/claims.d/CLAIM-105.md), [CLAIM-121](../../record/claims.d/CLAIM-121.md)
+- [NOTE-813](../../record/notes.d/NOTE-813.md) — Fu et al. — Evaluating Compositional Scene Understanding in Multimodal Generative Models *(Read)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-097](../../record/claims.d/CLAIM-097.md), [CLAIM-123](../../record/claims.d/CLAIM-123.md)
 - [THEORY-012](../../record/theory.d/THEORY-012.md) — Negative probability does not mark contextuality *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [THEORY-155](../../record/theory.d/THEORY-155.md) — Bayesian iterated learning converges to the prior *(Active)* ← [CLAIM-090](../../record/claims.d/CLAIM-090.md), [ARG-035](../../record/arguments.d/ARG-035.md)
 - [THEORY-159](../../record/theory.d/THEORY-159.md) — A term's value is set by its coexisting terms *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md), [ARG-033](../../record/arguments.d/ARG-033.md)
@@ -87,6 +91,15 @@ through it.
 - [LIT-770](../../record/literature.d/LIT-770.md) — Compositional Visual Generation with Composable Diffusion Models *(Active)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
 - [LIT-771](../../record/literature.d/LIT-771.md) — Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language *(Active)* ← [CLAIM-090](../../record/claims.d/CLAIM-090.md), [ARG-035](../../record/arguments.d/ARG-035.md)
 - [LIT-846](../../record/literature.d/LIT-846.md) — Categories of Empirical Models *(Active)* ← [CLAIM-070](../../record/claims.d/CLAIM-070.md), [CLAIM-121](../../record/claims.d/CLAIM-121.md)
+- [NOTE-602](../../record/notes.d/NOTE-602.md) — Performative updates *(Read)* ← [CLAIM-023](../../record/claims.d/CLAIM-023.md), [CLAIM-061](../../record/claims.d/CLAIM-061.md)
+- [NOTE-639](../../record/notes.d/NOTE-639.md) — Attend-and-Excite *(Read)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
+- [NOTE-646](../../record/notes.d/NOTE-646.md) — Combining contextuality and causality *(Read)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-038](../../record/claims.d/CLAIM-038.md)
+- [NOTE-648](../../record/notes.d/NOTE-648.md) — Quantum-Like Contextuality in Large Language Models *(Read)* ← [CLAIM-009](../../record/claims.d/CLAIM-009.md), [CLAIM-037](../../record/claims.d/CLAIM-037.md)
+- [NOTE-653](../../record/notes.d/NOTE-653.md) — Revisiting Model Stitching to Compare Neural Representations *(Read)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-106](../../record/claims.d/CLAIM-106.md)
+- [NOTE-825](../../record/notes.d/NOTE-825.md) — Catani et al. — What is nonclassical about uncertainty relations? *(Read)* ← [CLAIM-009](../../record/claims.d/CLAIM-009.md), [CLAIM-037](../../record/claims.d/CLAIM-037.md)
+- [NOTE-1017](../../record/notes.d/NOTE-1017.md) — Balganesh — The Immanent Rationality of Copyright Law *(Read)* ← [CLAIM-061](../../record/claims.d/CLAIM-061.md), [CLAIM-220](../../record/claims.d/CLAIM-220.md)
+- [NOTE-1336](../../record/notes.d/NOTE-1336.md) — Alvarez-Melis & Jaakkola — Gromov-Wasserstein word alignment *(Read)* ← [CLAIM-046](../../record/claims.d/CLAIM-046.md), [CLAIM-113](../../record/claims.d/CLAIM-113.md)
+- [NOTE-2522](../../record/notes.d/NOTE-2522.md) — Causality and signalling of garden-path sentences *(Read)* ← [CLAIM-009](../../record/claims.d/CLAIM-009.md), [CLAIM-037](../../record/claims.d/CLAIM-037.md)
 - [THEORY-010](../../record/theory.d/THEORY-010.md) — Contextual objectivity is not formal contextuality *(Proposed)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [THEORY-013](../../record/theory.d/THEORY-013.md) — Published behavioural contextuality data show none *(Proposed)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [THEORY-014](../../record/theory.d/THEORY-014.md) — Only unavoidable negativity is nonclassical *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
@@ -133,6 +146,61 @@ through it.
 - [LIT-842](../../record/literature.d/LIT-842.md) — On the Quantum-like Contextuality of Ambiguous Phrases *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
 - [LIT-843](../../record/literature.d/LIT-843.md) — Combining contextuality and causality: a game semantics approach *(Active)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [LIT-844](../../record/literature.d/LIT-844.md) — Quantum-Like Contextuality in Large Language Models *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
+- [NOTE-236](../../record/notes.d/NOTE-236.md) — Abramsky, Barbosa & Mansfield, contextual fraction *(Read)* ← [CLAIM-105](../../record/claims.d/CLAIM-105.md)
+- [NOTE-603](../../record/notes.d/NOTE-603.md) — Classifier-Free Diffusion Guidance *(Read)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md)
+- [NOTE-605](../../record/notes.d/NOTE-605.md) — Rate-Distortion-Perception Theory for Semantic Communication *(Read)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
+- [NOTE-608](../../record/notes.d/NOTE-608.md) — The Semantics of Definite and Indefinite Noun Phrases *(Read)* ← [CLAIM-061](../../record/claims.d/CLAIM-061.md)
+- [NOTE-617](../../record/notes.d/NOTE-617.md) — Defaults in Update Semantics *(Read)* ← [CLAIM-061](../../record/claims.d/CLAIM-061.md)
+- [NOTE-630](../../record/notes.d/NOTE-630.md) — Getting to the Bottom of Noether's Theorem *(Read)* ← [CLAIM-107](../../record/claims.d/CLAIM-107.md)
+- [NOTE-638](../../record/notes.d/NOTE-638.md) — Semantic Rate-Distortion Theory with Applications *(Read)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
+- [NOTE-650](../../record/notes.d/NOTE-650.md) — Closing Bell *(Read)* ← [CLAIM-105](../../record/claims.d/CLAIM-105.md)
+- [NOTE-654](../../record/notes.d/NOTE-654.md) — Analysing Ambiguous Nouns and Verbs with Quantum Contextuality Tools *(Read)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
+- [NOTE-664](../../record/notes.d/NOTE-664.md) — Symmetry in Language Statistics and Representation Geometry *(Read)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
+- [NOTE-665](../../record/notes.d/NOTE-665.md) — On the Emergence of Linear Analogies in Word Embeddings *(Read)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
+- [NOTE-680](../../record/notes.d/NOTE-680.md) — Hyperbolic Geometry of Complex Networks *(Read)* ← [CLAIM-042](../../record/claims.d/CLAIM-042.md)
+- [NOTE-687](../../record/notes.d/NOTE-687.md) — How the structure of language is acquired *(Read)* ← [CLAIM-046](../../record/claims.d/CLAIM-046.md)
+- [NOTE-789](../../record/notes.d/NOTE-789.md) — Kirsanov et al. — The Geometry of Prompting *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-803](../../record/notes.d/NOTE-803.md) — Davidson et al. — Do different prompting methods yield a common task representation? *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-808](../../record/notes.d/NOTE-808.md) — Aerts — Quantum structure in cognition *(Read)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
+- [NOTE-815](../../record/notes.d/NOTE-815.md) — Gerstgrasser et al. — Is Model Collapse Inevitable? *(Read)* ← [CLAIM-081](../../record/claims.d/CLAIM-081.md)
+- [NOTE-817](../../record/notes.d/NOTE-817.md) — Sayed Ahmed — Back and forth between algebraic geometry, algebraic logic, sheaves and forcing *(Read)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
+- [NOTE-822](../../record/notes.d/NOTE-822.md) — Ovsjanikov et al. — Functional maps *(Read)* ← [CLAIM-098](../../record/claims.d/CLAIM-098.md)
+- [NOTE-1016](../../record/notes.d/NOTE-1016.md) — Tushnet — Worth a Thousand Words: The Images of Copyright *(Read)* ← [CLAIM-220](../../record/claims.d/CLAIM-220.md)
+- [NOTE-1024](../../record/notes.d/NOTE-1024.md) — U.S. Copyright Office — Copyright and Artificial Intelligence, Part 3: Generative AI Training *(Read)* ← [CLAIM-220](../../record/claims.d/CLAIM-220.md)
+- [NOTE-1048](../../record/notes.d/NOTE-1048.md) — Xu, Zhao, Song, Stewart and Ermon — A theory of usable information under computational constraints *(Read)* ← [CLAIM-081](../../record/claims.d/CLAIM-081.md)
+- [NOTE-1050](../../record/notes.d/NOTE-1050.md) — Espeland and Sauder — Rankings and reactivity *(Read)* ← [CLAIM-081](../../record/claims.d/CLAIM-081.md)
+- [NOTE-1158](../../record/notes.d/NOTE-1158.md) — Bar-Tal, Yariv, Lipman and Dekel — MultiDiffusion *(Read)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md)
+- [NOTE-1160](../../record/notes.d/NOTE-1160.md) — Zhong et al. — Multi-LoRA composition for image generation *(Read)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md)
+- [NOTE-1326](../../record/notes.d/NOTE-1326.md) — Sarkar, Mukherjee and Sato — Relational composition as parallel transport *(Skimmed)* ← [CLAIM-098](../../record/claims.d/CLAIM-098.md)
+- [NOTE-1328](../../record/notes.d/NOTE-1328.md) — Vayer et al. — Fused Gromov–Wasserstein *(Read)* ← [CLAIM-098](../../record/claims.d/CLAIM-098.md)
+- [NOTE-1329](../../record/notes.d/NOTE-1329.md) — Hashimoto et al. — Word embeddings as metric recovery *(Read)* ← [CLAIM-046](../../record/claims.d/CLAIM-046.md)
+- [NOTE-1333](../../record/notes.d/NOTE-1333.md) — Alvarez-Melis et al. — OT with global invariances *(Read)* ← [CLAIM-113](../../record/claims.d/CLAIM-113.md)
+- [NOTE-1335](../../record/notes.d/NOTE-1335.md) — Redko et al. — CO-Optimal Transport *(Read)* ← [CLAIM-098](../../record/claims.d/CLAIM-098.md)
+- [NOTE-1337](../../record/notes.d/NOTE-1337.md) — Søgaard et al. — Limits of unsupervised dictionary induction *(Read)* ← [CLAIM-046](../../record/claims.d/CLAIM-046.md)
+- [NOTE-1341](../../record/notes.d/NOTE-1341.md) — Guerreiro et al. — xCOMET *(Read)* ← [CLAIM-496](../../record/claims.d/CLAIM-496.md)
+- [NOTE-1346](../../record/notes.d/NOTE-1346.md) — Chu, Zhmoginov and Sandler — CycleGAN as steganographer *(Read)* ← [CLAIM-496](../../record/claims.d/CLAIM-496.md)
+- [NOTE-1349](../../record/notes.d/NOTE-1349.md) — Gentner — Structure-mapping *(Read)* ← [CLAIM-113](../../record/claims.d/CLAIM-113.md)
+- [NOTE-1426](../../record/notes.d/NOTE-1426.md) — Han — Model distance and equivalence (EE378C Lecture 4) *(Read)* ← [CLAIM-488](../../record/claims.d/CLAIM-488.md)
+- [NOTE-1430](../../record/notes.d/NOTE-1430.md) — van Rooyen — On Experiments *(Skimmed)* ← [CLAIM-488](../../record/claims.d/CLAIM-488.md)
+- [NOTE-1471](../../record/notes.d/NOTE-1471.md) — Wu, Yang & Sun — Self-training: denoising vs. signal forgetting *(Read)* ← [CLAIM-081](../../record/claims.d/CLAIM-081.md)
+- [NOTE-1478](../../record/notes.d/NOTE-1478.md) — Mobahi, Farajtabar & Bartlett — Self-distillation amplifies regularization *(Read)* ← [CLAIM-090](../../record/claims.d/CLAIM-090.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-496](../../record/claims.d/CLAIM-496.md)
+- [NOTE-1486](../../record/notes.d/NOTE-1486.md) — Massumi — The Principle of Unrest *(Skimmed)* ← [CLAIM-496](../../record/claims.d/CLAIM-496.md)
+- [NOTE-1953](../../record/notes.d/NOTE-1953.md) — Yao et al. — ReAct, for one use *(Skimmed)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-1966](../../record/notes.d/NOTE-1966.md) — Meng et al. — Sparse but Critical *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2084](../../record/notes.d/NOTE-2084.md) — Lu and Kankanhalli 2026 — Agentic-TTT: Training Test-time Policy for Test-time Training *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2087](../../record/notes.d/NOTE-2087.md) — Tandon and others 2025 — End-to-End Test-Time Training for Long Context *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2093](../../record/notes.d/NOTE-2093.md) — Pan and others 2023 — What In-Context Learning "Learns" In-Context: Disentangling Task Recognition and Task Learning *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2094](../../record/notes.d/NOTE-2094.md) — Li and Webb 2026 — What drives the emergence of symbolic mechanisms in large language models? *(Read)* ← [CLAIM-113](../../record/claims.d/CLAIM-113.md)
+- [NOTE-2100](../../record/notes.d/NOTE-2100.md) — Yin and Steinhardt 2025 — Which Attention Heads Matter for In-Context Learning? *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2103](../../record/notes.d/NOTE-2103.md) — Garg and others 2022 — What Can Transformers Learn In-Context? A Case Study of Simple Function Classes *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2104](../../record/notes.d/NOTE-2104.md) — Min and others 2022 — MetaICL: Learning to Learn In Context *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2121](../../record/notes.d/NOTE-2121.md) — Akyürek and others 2023 — What learning algorithm is in-context learning? Investigations with linear models *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2128](../../record/notes.d/NOTE-2128.md) — Sun and others 2020 — Test-Time Training with Self-Supervision for Generalization under Distribution Shifts *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [NOTE-2328](../../record/notes.d/NOTE-2328.md) — Karjus, Blythe, Kirby and Smith 2020 — Communicative need modulates competition in language change *(Read)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
+- [NOTE-2329](../../record/notes.d/NOTE-2329.md) — Zaslavsky, Garvin, Kemp, Tishby and Regier 2019 — Evolution and efficiency in color naming: the case of Nafaanra *(Read)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
+- [NOTE-2330](../../record/notes.d/NOTE-2330.md) — Malik-Moraleda, Mahowald, Conway and Gibson 2023 — Concepts restructured during language contact *(Read)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
+- [NOTE-2426](../../record/notes.d/NOTE-2426.md) — Uncovering mesa-optimization algorithms in Transformers *(Read)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
 
 ## Possible black sheep
 
@@ -140,14 +208,6 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
 - [CLAIM-005](../../record/claims.d/CLAIM-005.md): 0 relation(s) inside, 14 outside; also on pragmatic-transport: Fidelity as matched judgement distributions
-- [CLAIM-106](../../record/claims.d/CLAIM-106.md): 1 relation(s) inside, 13 outside; also on pragmatic-transport: Pragmatic fidelity is graded, not equivalence
-- [CLAIM-046](../../record/claims.d/CLAIM-046.md): 0 relation(s) inside, 10 outside; also on pragmatic-transport: Define fidelity on observable responses
-- [CLAIM-113](../../record/claims.d/CLAIM-113.md): 0 relation(s) inside, 10 outside; also on pragmatic-transport: Transformations and invariants define each other
-- [CLAIM-081](../../record/claims.d/CLAIM-081.md): 1 relation(s) inside, 7 outside; also on pragmatic-transport: Convergence is not preservation
-- [CLAIM-098](../../record/claims.d/CLAIM-098.md): 0 relation(s) inside, 7 outside; also on pragmatic-transport: Translations need not be group actions
-- [CLAIM-023](../../record/claims.d/CLAIM-023.md): 1 relation(s) inside, 6 outside; also on pragmatic-transport: The contribution: a testable fidelity account
-- [CLAIM-042](../../record/claims.d/CLAIM-042.md): 1 relation(s) inside, 5 outside; also on pragmatic-transport: Levels organize observables, not objects
-- [CLAIM-009](../../record/claims.d/CLAIM-009.md): 0 relation(s) inside, 4 outside; also on pragmatic-transport: Pragmatic judgements may be contextual
 - [CLAIM-112](../../record/claims.d/CLAIM-112.md): 0 relation(s) inside, 2 outside; also on pragmatic-transport: Operational account is not behaviourism
 - [CLAIM-071](../../record/claims.d/CLAIM-071.md): 0 relation(s) inside, 1 outside; also on pragmatic-transport: Generation shares vocabulary, not mechanism
 

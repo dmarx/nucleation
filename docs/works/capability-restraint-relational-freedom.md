@@ -50,7 +50,7 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
-- [CLAIM-363](../../record/claims.d/CLAIM-363.md) — Fixed relata make judgments definite, not relative *(Active)*: 18 rest on it, interpretive
+- [CLAIM-363](../../record/claims.d/CLAIM-363.md) — Fixed relata make judgments definite, not relative *(Active)*: 19 rest on it, interpretive
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 18 rest on it, demonstrated
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md) — Free will and autonomy come in degrees *(Active)*: 16 rest on it, interpretive
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*: 14 rest on it, interpretive
@@ -78,12 +78,40 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-1917](../../record/theory.d/THEORY-1917.md) — Fiduciaries are exposed to moral blackmail *(Active)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2005](../../record/notes.d/NOTE-2005.md) — Keller (2016) — Fiduciary Duties and Moral Blackmail *(Read)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2010](../../record/notes.d/NOTE-2010.md) — Tronto (2018) — Higher education for citizens of caring democracies *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2022](../../record/notes.d/NOTE-2022.md) — Cameron (2022) — "Making Out" While Driving: Relational and Efficiency Games in the Gig Economy *(Read)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2070](../../record/notes.d/NOTE-2070.md) — Calabresi and Melamed — Property rules, liability rules, and inalienability *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md), [CLAIM-716](../../record/claims.d/CLAIM-716.md), [CLAIM-734](../../record/claims.d/CLAIM-734.md)
+- [NOTE-2072](../../record/notes.d/NOTE-2072.md) — Fuentes v. Shevin — a hearing before the deprivation *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md), [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-734](../../record/claims.d/CLAIM-734.md)
 - [THEORY-1847](../../record/theory.d/THEORY-1847.md) — Automated warfare risks moral deskilling *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md)
 - [THEORY-1914](../../record/theory.d/THEORY-1914.md) — Unmeetable moral requirements still bind *(Active)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md)
 - [THEORY-1939](../../record/theory.d/THEORY-1939.md) — Meaningful control needs tracking and tracing *(Proposed)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md)
 - [THEORY-1946](../../record/theory.d/THEORY-1946.md) — Agency laundering wrongs accountability *(Proposed)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md)
 - [THEORY-1968](../../record/theory.d/THEORY-1968.md) — Participation is meaningful as it shifts power *(Proposed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-736](../../record/claims.d/CLAIM-736.md)
 - [THEORY-1972](../../record/theory.d/THEORY-1972.md) — Seizure without prior hearing denies due process *(Active)* ← [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-734](../../record/claims.d/CLAIM-734.md)
+- [NOTE-1384](../../record/notes.d/NOTE-1384.md) — Cover — Violence and the word *(Read)* ← [CLAIM-462](../../record/claims.d/CLAIM-462.md), [CLAIM-464](../../record/claims.d/CLAIM-464.md)
+- [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1913](../../record/notes.d/NOTE-1913.md) — Illich (1974) — Energy and Equity *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1921](../../record/notes.d/NOTE-1921.md) — Illich (1973) — Tools for Conviviality, a two-page excerpt *(Skimmed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1924](../../record/notes.d/NOTE-1924.md) — Marcuse (1964) — One-Dimensional Man *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1926](../../record/notes.d/NOTE-1926.md) — Vallor (2013) — The Future of Military Virtue *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1932](../../record/notes.d/NOTE-1932.md) — Crawford (2006) — Shop Class as Soulcraft (essay) *(Read)* ← [CLAIM-670](../../record/claims.d/CLAIM-670.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1934](../../record/notes.d/NOTE-1934.md) — Vallor (2024) — The Danger Of Superhuman AI Is Not What You Think *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1938](../../record/notes.d/NOTE-1938.md) — Crawford (2017) — Smart cities and technologies, an interview *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1941](../../record/notes.d/NOTE-1941.md) — Winner (1980) — Do Artifacts Have Politics? *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1948](../../record/notes.d/NOTE-1948.md) — Lanier (2010) — You Are Not a Gadget, the publisher's excerpt *(Skimmed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2002](../../record/notes.d/NOTE-2002.md) — Tessman (2016) — Moral Failure: Response to Critics *(Read)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2011](../../record/notes.d/NOTE-2011.md) — Liedo, Van Grunsven and Marin (2024) — Emotional Labor and the Problem of Exploitation in Roboticized Care Practices *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-711](../../record/claims.d/CLAIM-711.md)
+- [NOTE-2018](../../record/notes.d/NOTE-2018.md) — Hong Kong Monetary Authority (2026) — Discussion Paper on Agentic A.I. Governance in the Banking Sector *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md), [CLAIM-711](../../record/claims.d/CLAIM-711.md)
+- [NOTE-2019](../../record/notes.d/NOTE-2019.md) — Elish (2019) — Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2024](../../record/notes.d/NOTE-2024.md) — Santoni de Sio and van den Hoven (2018) — Meaningful Human Control over Autonomous Systems: A Philosophical Account *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2029](../../record/notes.d/NOTE-2029.md) — Cuéllar (2026) — The New Presidential Adjudication *(Read)* ← [CLAIM-462](../../record/claims.d/CLAIM-462.md), [CLAIM-464](../../record/claims.d/CLAIM-464.md)
+- [NOTE-2031](../../record/notes.d/NOTE-2031.md) — Rubel, Castro and Pham (2021) — Agency Laundering and Information Technologies *(Read)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-736](../../record/claims.d/CLAIM-736.md)
+- [NOTE-2040](../../record/notes.d/NOTE-2040.md) — Eggert — Dirty Hands Defended *(Read)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2063](../../record/notes.d/NOTE-2063.md) — Grossman and Hart — The Costs and Benefits of Ownership *(Read)* ← [CLAIM-670](../../record/claims.d/CLAIM-670.md), [CLAIM-744](../../record/claims.d/CLAIM-744.md)
 - [THEORY-054](../../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-162](../../record/theory.d/THEORY-162.md) — Context change is part of meaning *(Proposed)* ← [CLAIM-363](../../record/claims.d/CLAIM-363.md)
@@ -128,14 +156,88 @@ through it.
 - [THEORY-2077](../../record/theory.d/THEORY-2077.md) — Init scales set four fine-tuning regimes *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-2366](../../record/theory.d/THEORY-2366.md) — The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
 - [THEORY-2413](../../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md)
+- [NOTE-1364](../../record/notes.d/NOTE-1364.md) — Fiss — The forms of justice *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md)
+- [NOTE-1376](../../record/notes.d/NOTE-1376.md) — Supreme Court — Noem v. Abrego Garcia *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md)
+- [NOTE-1390](../../record/notes.d/NOTE-1390.md) — Scheppele — Autocratic legalism *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1489](../../record/notes.d/NOTE-1489.md) — Tsoukas & Chia — On organizational becoming *(Read)* ← [CLAIM-363](../../record/claims.d/CLAIM-363.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1503](../../record/notes.d/NOTE-1503.md) — Ben-Tal, Goryashko, Guslitzer & Nemirovski — Adjustable robust solutions *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1511](../../record/notes.d/NOTE-1511.md) — Klyubin, Polani & Nehaniv — Empowerment (2005) *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1514](../../record/notes.d/NOTE-1514.md) — Klyubin, Polani & Nehaniv — Keep your options open *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1521](../../record/notes.d/NOTE-1521.md) — Froese — Irruption Theory *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1558](../../record/notes.d/NOTE-1558.md) — Liu, Zhang and Fang — Origami spring structures fitted to 3D curves *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1559](../../record/notes.d/NOTE-1559.md) — Chen, Tan and Yan — General-purpose mechanical computing by origami circuit reconfiguration *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1564](../../record/notes.d/NOTE-1564.md) — Li & Choi — Rigidity control of general origami structures by facet planarity *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1574](../../record/notes.d/NOTE-1574.md) — Chen, Choi & Mahadevan — Deterministic and stochastic control of kirigami topology *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1575](../../record/notes.d/NOTE-1575.md) — Dollar and Howe — The highly adaptive SDM hand *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1597](../../record/notes.d/NOTE-1597.md) — Kinoshita and Ohsaki — Bistable compliant frames converted from truss mechanisms *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1605](../../record/notes.d/NOTE-1605.md) — Berry, Lee-Trimble and Santangelo — Vertex curvature and the topology of origami configuration space *(Read)* ← [CLAIM-464](../../record/claims.d/CLAIM-464.md)
+- [NOTE-1619](../../record/notes.d/NOTE-1619.md) — Kang, Kim, Yang and Ryu — Physics-informed neural networks for programmable origami *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1622](../../record/notes.d/NOTE-1622.md) — Murray and Sastry — Steering nonholonomic systems with sinusoids *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1786](../../record/notes.d/NOTE-1786.md) — Brenninger, Zug & Kokko (2025) — Infection dynamics of endosymbionts that manipulate arthropod reproduction *(Skimmed)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1899](../../record/notes.d/NOTE-1899.md) — Fineman (2010) — The Vulnerable Subject and the Responsive State *(Read)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md)
+- [NOTE-1901](../../record/notes.d/NOTE-1901.md) — Ahmed (2021) — Complaint! *(Skimmed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1902](../../record/notes.d/NOTE-1902.md) — Seamster and Charron-Chénier (2017) — Predatory Inclusion and Education Debt: Rethinking the Racial Wealth Gap *(Read)* ← [CLAIM-669](../../record/claims.d/CLAIM-669.md)
+- [NOTE-1914](../../record/notes.d/NOTE-1914.md) — Moen (2019) — The Unabomber's Ethics *(Read)* ← [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1915](../../record/notes.d/NOTE-1915.md) — Torres and Rosa (2021) — Acceleration theory, temporal regimes, and politics today *(Read)* ← [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1923](../../record/notes.d/NOTE-1923.md) — Benjamin (2024) — Imagination: A Manifesto (publisher-licensed excerpt) *(Skimmed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1925](../../record/notes.d/NOTE-1925.md) — Sen (1985) — The Standard of Living (Tanner Lectures I and II) *(Skimmed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1927](../../record/notes.d/NOTE-1927.md) — Feenberg (2002) — Transforming Technology (Preface and Chapter 6) *(Skimmed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1929](../../record/notes.d/NOTE-1929.md) — Han (2014) — Why revolution is no longer possible *(Read)* ← [CLAIM-670](../../record/claims.d/CLAIM-670.md)
+- [NOTE-1930](../../record/notes.d/NOTE-1930.md) — Adewuyi (2026) — review of Vallor, The AI Mirror *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1935](../../record/notes.d/NOTE-1935.md) — Sen (1999) — Development as Freedom (Introduction and Chapter 1) *(Skimmed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1937](../../record/notes.d/NOTE-1937.md) — Susen (2020) — The Resonance of Resonance *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1939](../../record/notes.d/NOTE-1939.md) — Dijkema (2015) — The Ethics of Attention in an Age of Distraction *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1942](../../record/notes.d/NOTE-1942.md) — Gardner (2012) — The Idea of Justice (critical notice of Sen) *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-1945](../../record/notes.d/NOTE-1945.md) — Postman (1998) — Five Things We Need to Know About Technological Change *(Read)* ← [CLAIM-684](../../record/claims.d/CLAIM-684.md)
+- [NOTE-1949](../../record/notes.d/NOTE-1949.md) — Wolf (2007) — Meaning in Life and Why It Matters (Tanner Lectures I and II) *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-2001](../../record/notes.d/NOTE-2001.md) — Ozer, Waggoner and Kennedy (2024) — The Paradox of Algorithms and Blame on Public Decision-makers *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2003](../../record/notes.d/NOTE-2003.md) — Citron (2008) — Technological Due Process *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2006](../../record/notes.d/NOTE-2006.md) — Bell (2006) — Review of Tessman, Burdened Virtues *(Read)* ← [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2007](../../record/notes.d/NOTE-2007.md) — Zeiser (2024) — Owning Decisions: AI Decision-Support and the Attributability-Gap *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2013](../../record/notes.d/NOTE-2013.md) — Gaboriaud et al. (2024): Wrongness and Blame Judgments and Their Dynamics *(Read)* ← [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2017](../../record/notes.d/NOTE-2017.md) — Umpleby (2016) — Vladimir Lefebvre's Theory of Two Systems of Ethical Cognition *(Read)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md)
+- [NOTE-2025](../../record/notes.d/NOTE-2025.md) — Ensign, Friedler, Neville, Scheidegger and Venkatasubramanian (2018) — Runaway Feedback Loops in Predictive Policing *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2027](../../record/notes.d/NOTE-2027.md) — Parra Jounou and Tronto (2024) — Care ethics in theory and practice: Joan C. Tronto in conversation with Iris Parra Jounou *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2032](../../record/notes.d/NOTE-2032.md) — Choroszewicz (2026) — Positioning public sector practitioners as 'moral crumple zones': Mechanisms in the early use of generative AI work support tools *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2034](../../record/notes.d/NOTE-2034.md) — NTSB (2019) — Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona (HAR-19/03) *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2036](../../record/notes.d/NOTE-2036.md) — Kidd, Palmeri and Aslin — Rational snacking *(Read)* ← [CLAIM-744](../../record/claims.d/CLAIM-744.md)
+- [NOTE-2041](../../record/notes.d/NOTE-2041.md) — Watts, Duncan and Quan — Revisiting the Marshmallow Test *(Read)* ← [CLAIM-744](../../record/claims.d/CLAIM-744.md)
+- [NOTE-2045](../../record/notes.d/NOTE-2045.md) — Moynihan, Herd and Harvey — Administrative Burden *(Skimmed)* ← [CLAIM-669](../../record/claims.d/CLAIM-669.md)
+- [NOTE-2049](../../record/notes.d/NOTE-2049.md) — Tronto — Against Good Caring *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2052](../../record/notes.d/NOTE-2052.md) — Hart — Incomplete Contracts and Control *(Skimmed)* ← [CLAIM-744](../../record/claims.d/CLAIM-744.md)
+- [NOTE-2053](../../record/notes.d/NOTE-2053.md) — King — Two Faces of Desert *(Read)* ← [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2055](../../record/notes.d/NOTE-2055.md) — The Ninth Amendment *(Read)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [NOTE-2056](../../record/notes.d/NOTE-2056.md) — Szakonyi — Opposition rule under autocracy: Evidence from Russia *(Read)* ← [CLAIM-736](../../record/claims.d/CLAIM-736.md)
+- [NOTE-2058](../../record/notes.d/NOTE-2058.md) — Strawson — Freedom and Resentment *(Read)* ← [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2062](../../record/notes.d/NOTE-2062.md) — Schlager and Ostrom — Property-rights regimes and natural resources *(Read)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [NOTE-2064](../../record/notes.d/NOTE-2064.md) — Shaw-Young — Global Institutions and Human Rights (on Miller's connection theory) *(Skimmed)* ← [CLAIM-708](../../record/claims.d/CLAIM-708.md)
+- [NOTE-2071](../../record/notes.d/NOTE-2071.md) — Hohfeld — Some fundamental legal conceptions *(Read)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [NOTE-2073](../../record/notes.d/NOTE-2073.md) — Mischel, Ebbesen and Zeiss — Cognitive and attentional mechanisms in delay of gratification *(Read)* ← [CLAIM-744](../../record/claims.d/CLAIM-744.md)
+- [NOTE-2074](../../record/notes.d/NOTE-2074.md) — Sperber, Vandell, Duncan and Watts — Delay of gratification and adult outcomes *(Read)* ← [CLAIM-744](../../record/claims.d/CLAIM-744.md)
+- [NOTE-2077](../../record/notes.d/NOTE-2077.md) — Locke — Second Treatise, on slavery, the legislative and trust *(Skimmed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [NOTE-2080](../../record/notes.d/NOTE-2080.md) — Dekker and Nyce — Just culture: "Evidence", power and algorithms *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2083](../../record/notes.d/NOTE-2083.md) — Cook — How Complex Systems Fail *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2159](../../record/notes.d/NOTE-2159.md) — Anguita, Locatello, Saxe, Mondelli, Mancini, Lippl and Dominé — A Theory of How Pretraining Shapes Inductive Bias in Fine-Tuning *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-2359](../../record/notes.d/NOTE-2359.md) — Frischmann and Benesch (2023) — Friction-In-Design Regulation as 21st Century Time, Place, and Manner Restriction *(Read)* ← [CLAIM-711](../../record/claims.d/CLAIM-711.md)
+- [NOTE-2360](../../record/notes.d/NOTE-2360.md) — Leffler (2024) — Constitutivism's plight: inescapability, normativity, and relativism *(Read)* ← [CLAIM-363](../../record/claims.d/CLAIM-363.md)
+- [NOTE-2366](../../record/notes.d/NOTE-2366.md) — Massimi (2023) — Perspectival realism, a primer *(Read)* ← [CLAIM-363](../../record/claims.d/CLAIM-363.md)
+- [NOTE-2389](../../record/notes.d/NOTE-2389.md) — The Associated Press — Backup driver of an autonomous Uber pleads guilty to endangerment in pedestrian death *(Read)* ← [CLAIM-707](../../record/claims.d/CLAIM-707.md)
+- [NOTE-2415](../../record/notes.d/NOTE-2415.md) — Lippl and Lindsey — Inductive biases of multi-task learning and finetuning: multiple regimes of feature reuse *(Read)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [NOTE-2472](../../record/notes.d/NOTE-2472.md) — Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance *(Read)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md)
+- [NOTE-2479](../../record/notes.d/NOTE-2479.md) — Brown — A Theory of Legitimate Expectations *(Read)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md)
+- [NOTE-2481](../../record/notes.d/NOTE-2481.md) — Faggion — In Defense of an Assurance Account of Promissory Obligations *(Read)* ← [CLAIM-713](../../record/claims.d/CLAIM-713.md)
+- [NOTE-2505](../../record/notes.d/NOTE-2505.md) — Colla — Elements for a General Theory of Legitimate Expectations *(Read)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md)
+- [NOTE-2506](../../record/notes.d/NOTE-2506.md) — Adobor — Vulnerability, Moral responsibility, and Moral Obligations *(Read)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-711](../../record/claims.d/CLAIM-711.md): 0 relation(s) inside, 19 outside; also on distributed-agency, dependence-and-domination: Frictionless processes can be interruptible
-- [CLAIM-744](../../record/claims.d/CLAIM-744.md): 1 relation(s) inside, 8 outside; also on dependence-and-domination, will-organization: Delivery discretion controls others' patience
 - [CLAIM-718](../../record/claims.d/CLAIM-718.md): 1 relation(s) inside, 3 outside; also on organizational-normativity, dependence-and-domination: Verdicts as premises find organizational marks
 
 ## All members
@@ -148,7 +250,7 @@ lines.
 ### CLAIM
 
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 56 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-464](../../record/claims.d/CLAIM-464.md)]
-- [CLAIM-363](../../record/claims.d/CLAIM-363.md), Active (interpretive, thesis), 18 rest on it: Fixed relata make judgments definite, not relative
+- [CLAIM-363](../../record/claims.d/CLAIM-363.md), Active (interpretive, thesis), 19 rest on it: Fixed relata make judgments definite, not relative
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 18 rest on it: Assess support by capability trajectory [complements [CLAIM-676](../../record/claims.d/CLAIM-676.md), [CLAIM-721](../../record/claims.d/CLAIM-721.md)]
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md), Active (interpretive, thesis), 16 rest on it: Free will and autonomy come in degrees [grounds [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-654](../../record/theory.d/THEORY-654.md)]
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md), Active (interpretive, thesis), 14 rest on it: Authority over decision is not over challenge [complements [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-737](../../record/claims.d/CLAIM-737.md)]

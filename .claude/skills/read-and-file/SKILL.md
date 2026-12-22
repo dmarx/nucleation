@@ -242,7 +242,7 @@ not a finding.
 - **The LIT**: status `Active` if it is worth reading, a new history
   version, and a summary rewritten from the reading.
 - **The NOTE's `bears_on`** names every entry a bullet of its "Bearing on
-  the record" leads with, in bold (ADR-tmpassmt). The bullet is the
+  the record" leads with, in bold (ADR-202). The bullet is the
   bearing: it says what the reading supports, qualifies, objects to or
   leaves open, which kind of bearing it is, and the page. The entry lists
   the reading through the converse, `bearing`;

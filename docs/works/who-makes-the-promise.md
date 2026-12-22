@@ -47,14 +47,21 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
-- None.
+- [NOTE-1076](../../record/notes.d/NOTE-1076.md) — Pierson — Increasing returns, path dependence and the study of politics (working paper) *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1077](../../record/notes.d/NOTE-1077.md) — Abbott — Linked ecologies (through its French precursor) *(Skimmed)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1078](../../record/notes.d/NOTE-1078.md) — Sewell — A theory of structure *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1089](../../record/notes.d/NOTE-1089.md) — Acharya, Blackwell & Sen — The political legacy of American slavery *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1148](../../record/notes.d/NOTE-1148.md) — Yang et al. — Mean field multi-agent reinforcement learning *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1151](../../record/notes.d/NOTE-1151.md) — Leibo et al. — Multi-agent reinforcement learning in sequential social dilemmas *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1436](../../record/notes.d/NOTE-1436.md) — Putnam — Diplomacy and domestic politics: the logic of two-level games *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
+- [NOTE-1678](../../record/notes.d/NOTE-1678.md) — Pritchett, Woolcock & Andrews — Looking like a state: isomorphic mimicry and premature load bearing *(Read)* ← [CLAIM-423](../../record/claims.d/CLAIM-423.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-423](../../record/claims.d/CLAIM-423.md): 0 relation(s) inside, 6 outside; also on distributed-agency, will-organization: Political timescales are not merely nested
+- None.
 
 ## All members
 

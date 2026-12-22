@@ -48,15 +48,29 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-1086](../../record/notes.d/NOTE-1086.md) — NTSB — United Airlines Flight 173, Portland, 1978 *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1087](../../record/notes.d/NOTE-1087.md) — Helmreich, Merritt & Wilhelm — The evolution of Crew Resource Management training *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1090](../../record/notes.d/NOTE-1090.md) — Rogers Commission — Report on the Space Shuttle Challenger accident *(Skimmed)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
 - [THEORY-140](../../record/theory.d/THEORY-140.md) — Columbia repeated Challenger's causes *(Active)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
 - [THEORY-2211](../../record/theory.d/THEORY-2211.md) — Lab motor skills decay faster than real ones *(Proposed)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-1072](../../record/notes.d/NOTE-1072.md) — FEMA — National Incident Management System, third edition *(Skimmed)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1073](../../record/notes.d/NOTE-1073.md) — Jensen Hughes — Post-incident analysis of the Brookhollow Apartment fire *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-1088](../../record/notes.d/NOTE-1088.md) — GAO — NASA: better mechanisms needed for sharing lessons learned *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-1560](../../record/notes.d/NOTE-1560.md) — Tatel — A meta-analysis of procedural skill retention and decay *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-1610](../../record/notes.d/NOTE-1610.md) — Martinengo et al. — Spaced digital education for health professionals *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-2034](../../record/notes.d/NOTE-2034.md) — NTSB (2019) — Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona (HAR-19/03) *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-2301](../../record/notes.d/NOTE-2301.md) — Tatel and Ackerman's posted data and analysis script for the meta-analysis of procedural skill decay *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2466](../../record/notes.d/NOTE-2466.md) — Hurley — The shared circuits model (SCM) *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2491](../../record/notes.d/NOTE-2491.md) — Nave — Every body’s gotta eat: why autonomous systems can’t live on prediction-error minimization alone *(Skimmed)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
+- None.
 
 ## All members
 

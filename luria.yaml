@@ -843,8 +843,8 @@ relations:
     required: false
     label: Bears on
     converse_label: Bearing on it
-    blurb: the entries this one bears on. From a claim, account, case, distinction or synthesis it reaches a question it bears on without answering it (ADR-060, ADR-092); from a reading (NOTE), each entry a bullet of its "Bearing on the record" leads with, whose text says what the reading found, support, qualification, objection, parallel or nothing (ADR-tmpassmt)
-    converse_blurb: the entries that bear on this one, derived from their `bears_on`; a reading reaches this list from its bearing section, without a note written here (ADR-060, ADR-092, ADR-tmpassmt)
+    blurb: the entries this one bears on. From a claim, account, case, distinction or synthesis it reaches a question it bears on without answering it (ADR-060, ADR-092); from a reading (NOTE), each entry a bullet of its "Bearing on the record" leads with, whose text says what the reading found, support, qualification, objection, parallel or nothing (ADR-202)
+    converse_blurb: the entries that bear on this one, derived from their `bears_on`; a reading reaches this list from its bearing section, without a note written here (ADR-060, ADR-092, ADR-202)
     between:
       CASE: QUESTION
       CLAIM: QUESTION
