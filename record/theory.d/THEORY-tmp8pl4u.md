@@ -29,6 +29,8 @@ tags:
 date: '2026-12-22'
 source:
 - LIT-tmptacb5
+presupposes:
+- THEORY-tmp3gzvz
 bears_on:
 - QUESTION-440
 corroborates:
@@ -81,6 +83,9 @@ description of the governor would have been right.
 
 ## Connections
 
+- **THEORY-tmp3gzvz (presupposed).** The governor's equilibrium model fails
+  when engine speed is fixed. Reading it as causal all the same needs that
+  account's argument.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's
   third step, that a clamp ends the matching, by causal ordering. The claim
   derives it without this account. Its second step limits what the paper
