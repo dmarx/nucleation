@@ -2,7 +2,7 @@
 {#- .claude/briefs/bearing-routes.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/bearing-routes.md (ADR-189) -#}
 ---
 name: bearing-routes
-version: 1
+version: 2
 status: current
 purpose: >-
   Read each bearing a reading wrote on a claim, with no edge to carry it,
@@ -44,6 +44,12 @@ A bearing gets structure only through an item that can be cited. For each bullet
 - **arg**: it bears only together with another premise, such as an analogy (persons to organizations), a move across scale or domain, a model's assumption, or another claim of the record's. Name that premise, and say whether the ARG would conclude the claim or a claim objecting to it.
 - **none**: it bears on nothing the claim says. This covers a parallel, an analogy nobody leans on, a mapping, a test "not as evidence for or against", background, or a bullet about a different claim.
 
+**The four ways a first reading went wrong** (v1, 21 of 27 edges failed a second check). Test each call against them before you write it:
+1. **`bounds` from a dated note.** "The claim's text" means its statement, its `defeated_if` and its "What it does not say" section. A `## Note of …` section is not the claim's text, even when it calls the work a limit. If the limit is only in a dated note, the route is `none`, and you add an **owed** line: move the limit into "What it does not say".
+2. **Already structured.** If the THEORY is in the claim's `grounds`, the claim rests on it, and a `corroborates` edge would contradict ADR-058: write `done`. Do the same if an ARG grounds on it and concludes the claim, or if another claim grounds on it and `objects_to` this one.
+3. **A move across domain or scale.** Scientific communities are not learners, a game's difficulty is not a content market, and organisms are not institutions. If the claim's subject is not the finding's subject, the route is `arg` or `none`, never an edge.
+4. **A fit read as support.** `corroborates` means the finding is evidence for what the statement asserts. "Is consistent with", "illustrates" and "is an instance of a looser sense" are `none`. When in doubt, choose `none`: an edge left unwritten costs little, and a wrong one misleads.
+
 Before you choose, **read the THEORY's statement and the claim's statement in full, in the tree**, not only the bullet. The keyword that put the item in your bundle ("against", "object", "qualif") is often someone else's objection, or the claim's own subject. Check whether the claim was narrowed since: read its history, and whether its body already cites the work. A bearing the claim's current statement already concedes is `none`, not an objection.
 
 Also note, where you see it:
@@ -72,4 +78,5 @@ Do not write to the tree. Reply with the path of `{OUT}` and the count per route
 
 ## Changes
 
+- v2 (2026-12-22): the four ways v1's first readings went wrong, from the second check; default to `none` when in doubt.
 - v1 (2026-12-22): first version, for the sweep ADR-tmpfindg calls for, objections and qualifications first.

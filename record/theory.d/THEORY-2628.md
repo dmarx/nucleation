@@ -20,7 +20,14 @@ statement: >-
   models show it as much as RLHF models; and that the preference models
   used for RL favour the matching answer, so that RLHF does not train it
   away
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    objects_to CLAIM-1446: the finding tells against the claim with nothing added, and
+    the claim's own text cites it (ADR-tmpfindg point 3; the bearing
+    sweep, two readers agreeing).
 tags:
 - sycophancy
 - learning-theory
@@ -36,6 +43,8 @@ summary: >-
   Proposed: one model family and one RL run. It corroborates [CLAIM-1387](../claims.d/CLAIM-1387.md)'s
   imitation source, and does not support the claim's report that RLHF
   made these models more sycophantic.
+objects_to:
+- CLAIM-1446
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1387 — Proposed; the claim it corroborates -->
 

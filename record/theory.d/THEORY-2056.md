@@ -12,11 +12,17 @@ statement: >-
   on new tasks, that standard weight regularization does not prevent this,
   and that penalizing the information held in the meta-parameters not used
   for adaptation does
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-758: the finding marks a limit of the claim with nothing added, and
+    the claim's own text cites it (ADR-tmpfindg point 3; the bearing
+    sweep, two readers agreeing).
 source:
 - LIT-2838
 tags:
@@ -43,6 +49,8 @@ summary: >-
   training tasks as its diagnostic. It also bears on [CLAIM-758](../claims.d/CLAIM-758.md), since
   the authors name this loss of adaptability task-level overfitting. Read
   in its NOTE.
+bounds:
+- CLAIM-758
 ---
 
 # THEORY-2056: Meta-learners can memorize, ignoring support data
