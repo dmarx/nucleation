@@ -22,9 +22,9 @@ source:
 corroborates:
 - CLAIM-803
 summary: >-
-  Krapivsky, Redner & Leyvraz (2000), LIT-2974, p. 2, read in NOTE-2267.
-  A second finding of the work beside THEORY-2181, filed per finding
-  (ADR-tmpfindg). The sharp edge: it is a remark on the solved model over
+  Krapivsky, Redner & Leyvraz (2000), [LIT-2974](../literature.d/LIT-2974.md), p. 2, read in [NOTE-2267](../notes.d/NOTE-2267.md).
+  A second finding of the work beside [THEORY-2181](THEORY-2181.md), filed per finding
+  ([ADR-tmpfindg](../decisions.d/ADR-tmpfindg.md)). The sharp edge: it is a remark on the solved model over
   a finite range, not a test on data, and it says nothing of mechanisms
   other than the attachment kernel.
 ---
@@ -33,11 +33,11 @@ summary: >-
 
 ## Source
 
-Krapivsky, Redner and Leyvraz (2000), LIT-2974, p. 2, read in NOTE-2267.
+Krapivsky, Redner and Leyvraz (2000), [LIT-2974](../literature.d/LIT-2974.md), p. 2, read in [NOTE-2267](../notes.d/NOTE-2267.md).
 
 ## What was actually shown
 
-Solving the rate equations for a growing tree with kernel A_k = k^γ, the authors find a power law only at γ = 1 (THEORY-2181). They remark that for 0.8 ≲ γ ≲ 1 the distribution "depends weakly on γ for 1 ≤ k ≤ 1000", so that "it is difficult to discriminate between different γ's and even to distinguish a power law from a stretched exponential". The exact solution could have shown the sublinear cases separating visibly within that range; it did not.
+Solving the rate equations for a growing tree with kernel A_k = k^γ, the authors find a power law only at γ = 1 ([THEORY-2181](THEORY-2181.md)). They remark that for 0.8 ≲ γ ≲ 1 the distribution "depends weakly on γ for 1 ≤ k ≤ 1000", so that "it is difficult to discriminate between different γ's and even to distinguish a power law from a stretched exponential". The exact solution could have shown the sublinear cases separating visibly within that range; it did not.
 
 ## What this does not say
 
