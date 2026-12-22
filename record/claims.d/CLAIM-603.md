@@ -29,6 +29,12 @@ statement: >-
   framed as reciprocity
 version: 10
 history:
+- version: 9
+  date: '2026-11-26'
+  note: >-
+    Dated note of 2026-11-26 from the exchange "Alignment consequences
+    brainstorm" (ChatGPT, 2026-11-26): A4 §7's citation, with one misreading
+    corrected; an application filed resting on it. No other change.
 - version: 10
   date: '2026-12-22'
   note: >-
@@ -41,12 +47,6 @@ history:
     receiver to give is added; and "What it does not say" credits Burning
     Man's self-provided core to practice, not to the principles. The
     statement and status are unchanged.
-- version: 9
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A4 §7's citation, with one misreading
-    corrected; an application filed resting on it. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
