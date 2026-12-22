@@ -13,7 +13,7 @@ statement: >-
   intervening on the capacities changes the activity of either, so what puts
   one inside and the other outside is parthood, a boundary the experiments
   presuppose and do not find
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-11-01'
@@ -34,6 +34,12 @@ history:
     current, beside version 2's. It now says version 1 took the
     criterion that way and that since version 2 the record cites
     it as Baumgartner and Gebharter state it. No other change.
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    The note of 2026-11-12 no longer says the Immunity paper LIT-2462 is
+    Unfetched and its reading owed: it was read in NOTE-2337, as the note
+    of 2026-11-22 says. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -176,7 +182,8 @@ constitutive relevance itself needs.
 
 A pointer, filed with the proposed test in the note of the same date on
 [QUESTION-086](../questions.d/QUESTION-086.md). Tolerogenic maternal cells in offspring ([THEORY-1658](../theory.d/THEORY-1658.md); the
-Immunity paper [LIT-2462](../literature.d/LIT-2462.md) is Unfetched, and its reading is owed) are a
+Immunity paper [LIT-2462](../literature.d/LIT-2462.md), read since in NOTE-2337: see the note of
+2026-11-22) are a
 natural case in which this claim's parthood clause is exactly what is
 contested. The cells satisfy both manipulability conditions for the
 tolerance, and they are another organism's cells inside the host. So the

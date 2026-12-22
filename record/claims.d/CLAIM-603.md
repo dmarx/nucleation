@@ -27,8 +27,20 @@ statement: >-
   while reciprocal loss, each partner supplying what the other gave up,
   leaves interdependence, so the aim framed as self-sufficiency is better
   framed as reciprocity
-version: 9
+version: 10
 history:
+- version: 10
+  date: '2026-12-22'
+  note: >-
+    The reading of Burning Man's 10 Principles (LIT-2175, NOTE-2314,
+    THEORY-2224) is brought into the text, moved from the dated note of
+    2026-11-22, which is removed. The "Generalized" bullet no longer calls
+    LIT-2175 Unavailable; "Gifts sit beside self-reliance" no longer reads
+    Radical Self-reliance as self-provision, and credits the self-provided
+    core to St John's report of practice; the principles' path for the
+    receiver to give is added; and "What it does not say" credits Burning
+    Man's self-provided core to practice, not to the principles. The
+    statement and status are unchanged.
 - version: 9
   date: '2026-11-26'
   note: >-
@@ -188,7 +200,8 @@ the "gift economy" of Burning Man and adjacent communities.
     reciprocity "circular, not antagonistic" and its returns "indirect and
     delayed".
   - **Generalized.** Burning Man's own statement of its Gifting principle
-    ([LIT-2175](../literature.d/LIT-2175.md), Unavailable, read through St John, [NOTE-1662](../notes.d/NOTE-1662.md)) is
+    ([LIT-2175](../literature.d/LIT-2175.md), read from the organization's own page in NOTE-2314,
+    THEORY-2224, and quoted verbatim by St John, [NOTE-1662](../notes.d/NOTE-1662.md)) is
     that "The value of a gift is unconditional. Gifting does not
     contemplate a return or an exchange for something of equal value." St
     John reads this as Sahlins's "generalized reciprocity", with "an
@@ -196,15 +209,26 @@ the "gift economy" of Burning Man and adjacent communities.
     The gratitude it inspires "keeps the gift in motion", and the return
     goes to the community through later work, not back to the giver.
   What separates these from aid is not reciprocity with the giver. It is
-  whether the receiver has any path by which to give.
-- **Gifts sit beside self-reliance.** Burning Man's principles put Radical
-  Self-reliance beside Gifting, and St John notes that participants bring
-  their own supplies. Mauss's conclusion says the same of modern societies:
+  whether the receiver has any path by which to give. Burning Man's
+  principles build that path in: Participation ("Everyone is invited to
+  work. Everyone is invited to play.") and Radical Self-expression ("It is
+  offered as a gift to others") make every participant a potential giver,
+  and Decommodification is grounded in gifting ("In order to preserve the
+  spirit of gifting").
+- **Gifts sit beside self-reliance, in practice.** Burning Man's principles
+  put Radical Self-reliance beside Gifting, but the principle's whole text
+  concerns inner resources, not material provision: "Burning Man encourages
+  the individual to discover, exercise and rely on their inner resources."
+  It sets no limit on what may be gifted, and the principles draw no line
+  between what is self-provided and what circulates (THEORY-2224). That
+  participants bring their own supplies is St John's report of practice.
+  Mauss's conclusion says the same of modern societies, as a principle:
   "Il faut qu'il soit forcé de compter sur soi plutôt que sur les autres",
   the individual must be made to count on himself rather than on others.
-  For him, too much generosity harms as much as egoism. Both keep some
-  capabilities self-provided and let the rest circulate. That is the line
-  this claim left open: which capabilities can safely be given up.
+  For him, too much generosity harms as much as egoism. Mauss, and Burning
+  Man's practice, keep some capabilities self-provided and let the rest
+  circulate. That is the line this claim left open: which capabilities can
+  safely be given up.
 - **Free riding is limited by the community.** St John's free riders are
   spectators, tourists and camps that sell turnkey participation. The
   organization answered in part by reforming how theme camps are
@@ -247,8 +271,10 @@ Read after the owner asked for a counterpoint, "e.g. the myth of the lazy poor".
   the dependence each produces, not about mechanism.
 - **That a state can trade what it gave up.** Some capabilities, such as
   raising its own revenue, may be ones no partner can supply without
-  taking over what the state is for. Mauss and Burning Man both keep a
-  self-provided core, but neither says how to decide what belongs in it.
+  taking over what the state is for. Mauss keeps a self-provided core, and
+  so does Burning Man's practice on St John's report, though its
+  principles draw no such line (THEORY-2224). Neither says how to decide
+  what belongs in it.
 - **That generalized reciprocity is secure.** It holds only while enough
   members keep giving, and St John's account is interpretive, with no
   measure of how many return gifts or free-ride. Mauss's own circuits close
@@ -353,38 +379,6 @@ has read none of that literature; an organizational version needs matched
 programmes with and without counterpart contributions. No status changes.
 The note is the assistant's (Claude, in this session); adopting it is the
 owner's call.
-
-## Note of 2026-11-22: Harvey, the 10 Principles, read
-
-[LIT-2175](../literature.d/LIT-2175.md) is now read from the organization's own page ([NOTE-2314](../notes.d/NOTE-2314.md);
-[THEORY-2224](../theory.d/THEORY-2224.md)). Two things above change, recorded here rather than in the
-text.
-
-- **"Unavailable" is stale.** The "Generalized" bullet cites [LIT-2175](../literature.d/LIT-2175.md) as
-  "Unavailable, read through St John". It was Unfetched, and is now read and
-  Active. The Gifting wording St John quotes is confirmed verbatim: "The
-  value of a gift is unconditional. Gifting does not contemplate a return or
-  an exchange for something of equal value."
-- **A correction to "Gifts sit beside self-reliance".** That bullet reads
-  Radical Self-reliance as self-provision. The principle's whole text is:
-  "Burning Man encourages the individual to discover, exercise and rely on
-  their inner resources." It concerns inner resources, not which material
-  capabilities stay self-provided, and it sets no limit on what may be
-  gifted. Bringing one's own supplies is St John's report of practice, not
-  the principle's wording, and the page's "Leaving No Trace" does not say it
-  either. So the principles themselves draw no line between what is
-  self-provided and what circulates, and the parallel with Mauss's "compter
-  sur soi" is weaker than the bullet states: it rests on practice, not on
-  the principle.
-- **Support for "whether the receiver has any path by which to give".**
-  Participation ("Everyone is invited to work. Everyone is invited to
-  play.") and Radical Self-expression ("It is offered as a gift to others")
-  make every participant a potential giver: the ethos builds in the
-  receiver's path to give. And Decommodification is grounded in gifting
-  ("In order to preserve the spirit of gifting").
-
-The status is unchanged; whether to revise the bullet in a new version is
-the owner's call.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §2
 

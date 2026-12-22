@@ -10,7 +10,7 @@ statement: >-
   parameter space dominates, as the sample size grows, between regions that
   fit differently and have different learning coefficients, and resolution
   of singularities is the tool that computes those coefficients
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-21'
@@ -19,11 +19,24 @@ history:
     sentence calling the work unread updated, its ground changed from the
     work to the reading (THEORY-2160), and a dated note added
     (ARG-156). Title and thesis unchanged.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    After the reading of Lau et al. (NOTE-2239, THEORY-2157), moved from
+    the dated note of 2026-11-21, which is removed. `defeated_if` now
+    requires the local learning coefficients to be estimated with the
+    sampler settings fixed across checkpoints, settling checked, and β and
+    γ varied, so that an artefact of the estimator cannot meet it; "What it
+    does not say" carries the estimator's limits. Title and thesis
+    unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
   A study of a network that passes through representational stages, with
-  local learning coefficients measured across them, in which the stages
+  local learning coefficients estimated across them with the sampler
+  settings fixed across checkpoints, the sampler's settling checked, and
+  the inverse temperature β and localizer precision γ varied, in which the
+  stages
   coincide with no change in the dominant singular region or its
   coefficient and are fully accounted for by an account that uses no
   singular geometry, such as the order of the data's spectral modes
@@ -113,20 +126,19 @@ coefficient in two small transformers; see the note below.
 - Not that it is the owner's meaning. It is A's reframing of the owner's
   words; reading (a) keeps them literal. [ARG-132](../arguments.d/ARG-132.md) gives the
   assistant's reason to prefer (b), which the owner may not share.
-
-## Note of 2026-11-21: Lau et al., read
-
-A caution from the estimator's source ([NOTE-2239](../notes.d/NOTE-2239.md), [THEORY-2157](../theory.d/THEORY-2157.md)) on
-reading a change in local learning-coefficient estimates as a transition:
-the estimate is made at one inverse temperature, β* = 1/log n, with a
-localizer of precision γ, and both set which directions count (on a
-quadratic loss, Σ ½·te_i/(te_i + γ), t = n/log n); consistency is a
-conjecture; and an unsettled sampler underestimates ("If the step size is
-too low, the sampler may not equilibriate, leading to underestimation",
-App. H). A change in the estimate over training is evidence of a change of
-stratum only with the sampler settings fixed across checkpoints, settling
-checked, and β and γ varied ([LEAD-207](../leads.d/LEAD-207.md), [CLAIM-812](CLAIM-812.md)). The paper
-itself has no dynamical content beyond its Outlook.
+- Not that a change in the estimated coefficient is by itself a change of
+  stratum. Lau and colleagues' estimator (NOTE-2239, THEORY-2157) is made
+  at one inverse temperature, β* = 1/log n, with a localizer of precision
+  γ, and both set which directions count (on a quadratic loss,
+  Σ ½·te_i/(te_i + γ), t = n/log n). Its consistency is a conjecture, it is
+  calibrated only in deep linear networks, and an unsettled sampler
+  underestimates ("If the step size is too low, the sampler may not
+  equilibriate, leading to underestimation", App. H). Only relative
+  comparisons at fixed settings are claimed. So a change in the estimate
+  over training is evidence of a change of stratum only with the sampler
+  settings fixed across checkpoints, settling checked, and β and γ varied
+  (LEAD-207, CLAIM-812). The paper itself has no dynamical content beyond
+  its Outlook.
 
 ## Note of 2026-11-21: Hoogland, Wang, Farrugia-Roberts, Carroll, Wei & Murfet, read
 
