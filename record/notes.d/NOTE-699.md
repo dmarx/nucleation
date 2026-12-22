@@ -41,7 +41,7 @@ summary: >-
   The paper never addresses that distinction, and in one of its own two
   examples the default is overridden by ease of rectification, which is
   a control criterion, not a causal one.
-assesses:
+bears_on:
 - QUESTION-009
 - CLAIM-030
 - THEORY-149

@@ -30,7 +30,7 @@ summary: >-
   about the action cannot excuse it (§V). The replacement principle
   excuses only an agent who acted "only because he could not have done
   otherwise", and Frankfurt says it is compatible with determinism.
-assesses:
+bears_on:
 - THEORY-119
 - THEORY-121
 - THEORY-118

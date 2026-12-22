@@ -27,7 +27,7 @@ summary: >-
   (retrieval) over load 1. Encoding co-firing recurs at retrieval in 0.29%
   of cell-pair trials in co-ripples versus 0.14% outside them, 0.36%
   versus 0.23% for fast versus slow load 3 responses.
-assesses:
+bears_on:
 - THEORY-063
 ---
 

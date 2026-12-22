@@ -44,7 +44,7 @@ summary: >-
   noun–verb pairs read in both grammatical orders are contextual (1/30
   and 7/30). The paper's own bootstrap leaves both plausibly
   noncontextual (probabilities above .56 and .08), on very small counts.
-assesses:
+bears_on:
 - THEORY-013
 - CLAIM-044
 - CLAIM-037

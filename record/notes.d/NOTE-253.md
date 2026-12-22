@@ -44,7 +44,7 @@ summary: >-
   Kochen–Specker cover of Abramsky–Mansfield–Barbosa, is never detected at
   any level under the paper's definitions (my proof and computation). That
   refutes the paper's closing Conjecture 9.1.
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-014
 - THEORY-013

@@ -32,7 +32,7 @@ summary: >-
   conditional measurement, with an equational theory and normal forms;
   the non-contextual fraction is monotone and contextual models cannot be
   cloned.
-assesses:
+bears_on:
 - CLAIM-100
 ---
 

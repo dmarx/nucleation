@@ -1,12 +1,23 @@
 ---
 status: Proposed
-title: 'A reading names what it assesses in a relation on its NOTE, and the assessed entry is not written to'
-version: 2
+title: 'A reading names the entries it bears on in its NOTE''s `bears_on`, and the entry it bears on is not written to'
+version: 3
 tags:
 - record
 - schema
 date: '2026-12-22'
 history:
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    The field is `bears_on`, extended to NOTE, not a relation of its own.
+    The owner, on 2026-12-22: "rather than adding a new relation kind here,
+    it would make more sense to just extend the bears_on relation ... if
+    the issue with bears_on is that it's too ambiguous, I don't think
+    'assesses' solves that." The 1,857 NOTEs' `assesses` became
+    `bears_on`; the script is note_bearings.py. Former title: "A reading
+    names what it assesses in a relation on its NOTE, and the assessed
+    entry is not written to".
 - version: 2
   date: '2026-12-22'
   note: >-
@@ -17,19 +28,21 @@ history:
     not needed. Point 5 is decided: a reading that shows an entry's text
     should change still gets a dated note saying what and why.
 summary: >-
-  A NOTE's `assesses` names each entry its "Bearing on the record" leads a
-  bullet with. The entry's list of the readings that assess it is the
-  derived converse, `assessed_in`, and what each reading found is that
-  bullet's text. The filing briefs stop writing a dated note on each
-  assessed entry; they write one only where the reading shows the entry's
-  text should change. dmarx/mantle#46 asks for the bullet beside each
-  reading on the entry's page. The owner, on 2026-12-22: "we should push
-  this up into a relation field on the NOTEs", and "let's just change the
-  briefs now and let mantle catch up later".
+  A NOTE's `bears_on` names each entry its "Bearing on the record" leads a
+  bullet with; `bears_on`, which reached only questions, now reaches every
+  scheme a reading weighs itself against from a NOTE. The entry's list of
+  the readings that bear on it is the derived converse, `bearing`, and
+  what each reading found is that bullet's text. The filing briefs stop
+  writing a dated note on each such entry; they write one only where the
+  reading shows the entry's text should change. dmarx/mantle#46 asks for
+  the bullet beside each reading on the entry's page. The owner, on
+  2026-12-22: "we should push this up into a relation field on the
+  NOTEs", "let's just change the briefs now and let mantle catch up
+  later", and "just extend the bears_on relation".
 ---
 <!-- pattern-ok-file: retired-citations ADR-200 — Proposed; the decision on upkeep this one extends -->
 
-# ADR-tmpassmt: A reading names what it assesses in a relation on its NOTE, and the assessed entry is not written to
+# ADR-tmpassmt: A reading names the entries it bears on in its NOTE's `bears_on`, and the entry it bears on is not written to
 
 ## Context
 
@@ -43,19 +56,19 @@ Most bearing sections already have the shape a relation needs. Each bullet leads
 
 ## Decision
 
-1. **NOTE gets the relation `assesses`**, to CLAIM, QUESTION, THEORY, TERM, CASE, ARG, SYNTHESIS, DISTINCTION, LEAD and ADR. Its derived converse is `assessed_in`.
-   - It names each entry that a top-level bullet of the bearing section leads with.
+1. **`bears_on` reaches from NOTE** to CLAIM, QUESTION, THEORY, TERM, CASE, ARG, SYNTHESIS, DISTINCTION, LEAD and ADR. Its derived converse is `bearing` ("Bearing on it"). From the other schemes it still reaches questions only.
+   - From a NOTE it names each entry that a top-level bullet of the bearing section leads with.
    - It says that the reading weighed itself against the entry, not what it found. A bullet that says "none" still counts. What the reading found stays in the bullet's text.
    - LIT and NOTE codes in a lead are the works the bearing is read through, and are not named.
-2. **Backfilled mechanically** by `scratch/tools/note_assesses.py write`: 7,533 edges from 1,857 of the 2,600 NOTEs. The script reads the structure the filers chose (the bold lead of each bullet) and makes no judgement.
-3. **Kept in step by CI.** docs-check runs `note_assesses.py check`, which fails, naming them, on bearings the field lacks. `write` fills them. A NOTE filed by a brief lists the field itself.
-4. **The copied note stops now.** The entry already lists its readings through `assessed_in`, the converse luria derives and the site renders among the entry's in-links. dmarx/mantle#46 asks for the page to group in-links by relation and to show each reading's own bullet beside it. That improves the page, but nothing waits on it.
+2. **Backfilled mechanically** by `scratch/tools/note_bearings.py write`: 7,533 edges from 1,857 of the 2,600 NOTEs. The script reads the structure the filers chose (the bold lead of each bullet) and makes no judgement.
+3. **Kept in step by CI.** docs-check runs `note_bearings.py check`, which fails, naming them, on bearings the field lacks. `write` fills them. A NOTE filed by a brief lists the field itself.
+4. **The copied note stops now.** The entry already lists its readings through `bearing`, the converse luria derives and the site renders among the entry's in-links. dmarx/mantle#46 asks for the page to group in-links by relation and to show each reading's own bullet beside it. That improves the page, but nothing waits on it.
    - The existing copies become candidates for removal under [ADR-200](ADR-200.md)'s point 4. Each is removed only where the reading's bullet carries what the copy says.
 5. **A reading that shows an entry's text should change still gets a dated note on the entry**, saying what should change and why. That is a proposal to the entry, not a copy of the bearing. Writing the change into the entry is a separate matter.
 
 ## Alternatives considered
 
-- **Extend `bears_on` to NOTE.** On CLAIM, CASE and THEORY that relation reaches QUESTIONs only, and means "bears on it without answering it" ([ADR-060](ADR-060.md), [ADR-092](ADR-092.md)). Many bearing bullets say "none", so on NOTE the name would be false for many edges.
+- **A relation of its own, `assesses`** (version 1 and 2). It was chosen because `bears_on` from a claim means "bears on this question without answering it" (ADR-060, ADR-092), and many bullets say "none". But "assesses" is no less ambiguous: it, too, says only that the reading weighed itself against the entry, and leaves what it found to the bullet. A second name for the same edge would make readers and tools learn two. Rejected at the owner's turn.
 - **A relation per kind of verdict** (supports, qualifies, objects, parallels, none), as THEORY has `corroborates`, `bounds` and `objects_to`. That would be more useful, but the kind is a judgement on each of 7,533 bullets, and only a person or a careful worker can make it. The bulk sweep of 2026-12-21 showed what sorting by script costs. Kinds can be added later on top of this field, which is structure only.
 - **Make the relation luria's own**, derived from a section's bullet leads. That might be right for luria's users generally, but this record has one such section. The script and a CI step are enough until another record needs the same.
 

@@ -26,7 +26,7 @@ summary: >-
   so the n-th skill takes time ∝ n. A one-parameter Resource ODE fits
   these curves and has exact conserved quantities u_i^(1/p_i). A small MLP
   also shows the effect when one parity is the XOR of two others.
-assesses:
+bears_on:
 - QUESTION-039
 - THEORY-229
 - THEORY-186

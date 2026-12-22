@@ -31,7 +31,7 @@ summary: >-
   ownership and drift and kept agency. The double dissociation is on
   questionnaires; agency was stronger, and tied to ownership, only when the
   hand was owned.
-assesses:
+bears_on:
 - THEORY-458
 - THEORY-765
 - THEORY-769

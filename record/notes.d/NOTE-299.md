@@ -36,7 +36,7 @@ summary: >-
   space in quantum notation, which the authors half-concede (a
   "quantization … of this set theoretical model", §3.3). Two of the chosen
   counts are infeasible: parrot and guppy.
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-013
 - THEORY-017

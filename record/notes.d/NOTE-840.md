@@ -38,7 +38,7 @@ summary: >-
   everyone attends to blocks it; balance plus minimal out- or
   in-dispersion guarantee it. How fast consensus is reached is unrelated
   to whether it is right.
-assesses:
+bears_on:
 - QUESTION-047
 - CLAIM-030
 - CLAIM-060

@@ -26,7 +26,7 @@ summary: >-
   truth guarantee by the speaker plus a negotiable informative update; the
   same declarative sentence can be either. Argued from linguistic evidence,
   not tested.
-assesses:
+bears_on:
 - CLAIM-061
 - CLAIM-054
 - CLAIM-014

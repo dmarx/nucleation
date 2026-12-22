@@ -26,7 +26,7 @@ summary: >-
   with eight essentials: ecological respect for protectors, Self-leadership,
   unblending, attention to polarizations, non-pathologizing burdens,
   movement between system levels, and innate self-healing.
-assesses:
+bears_on:
 - THEORY-051
 - THEORY-050
 - THEORY-053

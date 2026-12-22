@@ -29,7 +29,7 @@ summary: >-
   non-conscious (§5), and functional kinds are defended against homology
   (§6). Gilbert's plural-subject account is rejected as reducible to
   individual commitments.
-assesses:
+bears_on:
 - THEORY-043
 ---
 

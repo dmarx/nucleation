@@ -27,7 +27,7 @@ summary: >-
   non-contextual fraction becomes a functor (contextuality cannot grow
   along a simulation), strong contextuality is reflected, Graham
   reductions are simulations, and contextual models cannot be cloned.
-assesses:
+bears_on:
 - CLAIM-100
 - CLAIM-121
 - CLAIM-070

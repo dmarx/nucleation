@@ -37,7 +37,7 @@ summary: >-
   and conclude for a psychological criterion conditionally. The
   results describe a concept under framing; they do not show what
   persistence is, and the Pain item may test bare sentience, not identity.
-assesses:
+bears_on:
 - THEORY-531
 - THEORY-417
 - TERM-045

@@ -30,7 +30,7 @@ summary: >-
   experiments it reviews are read to show. "Felt" here means attended and
   reportable; the paper does not separate felt from unfelt in any further
   sense.
-assesses:
+bears_on:
 - QUESTION-059
 - THEORY-045
 - THEORY-093

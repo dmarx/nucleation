@@ -29,7 +29,7 @@ summary: >-
   speaker bet on novel-word meanings as predicted (r = .93); speakers'
   free descriptions follow informativeness only weakly (r = .19), and
   colour terms not at all.
-assesses:
+bears_on:
 - THEORY-172
 ---
 

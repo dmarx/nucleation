@@ -30,7 +30,7 @@ summary: >-
   self-organized-criticality corollary is a mean-field divergence. As
   Grinstein and Linsker showed, it does not survive keeping the quartic
   term.
-assesses:
+bears_on:
 - THEORY-026
 ---
 

@@ -42,7 +42,7 @@ summary: >-
   différences sans termes positifs", though the sign as a whole is
   positive. Terms relate syntagmatically and associatively, and relative
   motivation limits arbitrariness.
-assesses:
+bears_on:
 - THEORY-159
 ---
 

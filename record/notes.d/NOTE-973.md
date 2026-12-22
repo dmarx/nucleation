@@ -33,7 +33,7 @@ summary: >-
   on isotropic turbulence and channel flow, beats Smagorinsky and the
   t-model on the Taylor–Green vortex, and puts the subgrid drain at the
   cutoff, as DNS does.
-assesses:
+bears_on:
 - QUESTION-222
 - CLAIM-331
 - QUESTION-219

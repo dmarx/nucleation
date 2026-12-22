@@ -30,7 +30,7 @@ summary: >-
   outcome as a model-based source of apparent habit. It argues dopamine can
   carry model-based evaluations. A kappa-transformation model fits the data
   but is described as phenomenological, and no algorithm is offered.
-assesses:
+bears_on:
 - THEORY-045
 - THEORY-056
 ---

@@ -26,7 +26,7 @@ summary: >-
   simulations at N = 30 and 100, recall degrades severely near 0.15N
   patterns, memories closer than about a tenth of N fuse, and overload
   makes every memory irretrievable unless old ones are forgotten.
-assesses:
+bears_on:
 - CLAIM-179
 - CLAIM-182
 ---

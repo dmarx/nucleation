@@ -29,7 +29,7 @@ summary: >-
   observables (a Jordan algebra) to generators (a Lie algebra): i in
   complex quantum mechanics, none in the real or quaternionic case, and
   Alfsen–Shultz's dynamical correspondence for JB-algebras.
-assesses:
+bears_on:
 - THEORY-158
 - CLAIM-107
 ---

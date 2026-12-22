@@ -28,7 +28,7 @@ summary: >-
   common-nonsense model err = O(log|Θ| / (α·min(m,|T|))), tight up to a
   constant; in the knowledge-graph model more knowledge per node needs less
   agreement. Information-theoretic only, lossless, uniform languages.
-assesses:
+bears_on:
 - QUESTION-020
 - THEORY-170
 - CLAIM-199

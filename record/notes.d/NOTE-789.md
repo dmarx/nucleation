@@ -26,7 +26,7 @@ summary: >-
   on late layers: matched accuracy, different mechanisms. Few-shot failures
   from the choice of examples or from relabelled categories leave the class
   manifolds separable and fail at the readout.
-assesses:
+bears_on:
 - QUESTION-024
 - CLAIM-029
 - CLAIM-118

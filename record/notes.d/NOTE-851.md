@@ -36,7 +36,7 @@ summary: >-
   are kept, and keeping them needs a system that is not fully joined, its
   parts separated by constancies. New learning destroys old to the degree
   that it uses the same parts.
-assesses:
+bears_on:
 - CLAIM-185
 - QUESTION-038
 - CLAIM-176

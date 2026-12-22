@@ -31,7 +31,7 @@ summary: >-
   dictatorial authority. The Orwell/Stalin indeterminacy is rebuilt
   without verificationism: the two readings compress and predict equally,
   so neither better describes the pattern.
-assesses:
+bears_on:
 - THEORY-043
 - THEORY-023
 ---

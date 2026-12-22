@@ -27,7 +27,7 @@ summary: >-
   The total-function, computable-distribution and finite-set classes agree
   to within logarithmic terms. Some strings of every length are almost all
   structure, and sophistication is not computable.
-assesses:
+bears_on:
 - THEORY-036
 ---
 <!-- pattern-ok-file: retired-citations THEORY-036 — Proposed or Deferred; the real-patterns account this reading bears on, and the structure-function paper it names as its sequel, read in parallel -->

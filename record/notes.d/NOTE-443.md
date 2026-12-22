@@ -30,7 +30,7 @@ summary: >-
   districts", motivated misperception and compulsive over-control, and
   premature satiation of appetite limits what will can do for emotional
   reward.
-assesses:
+bears_on:
 - THEORY-056
 - THEORY-029
 ---

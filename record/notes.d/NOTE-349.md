@@ -28,7 +28,7 @@ summary: >-
   brain's causal powers. The argument concerns intentionality, and its
   answer to the systems reply rests on treating the internalised system
   as a part of the man, which is the point in dispute.
-assesses:
+bears_on:
 - THEORY-043
 - THEORY-023
 ---

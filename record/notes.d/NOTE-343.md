@@ -27,7 +27,7 @@ summary: >-
   privileged. Memory research (conversation, negative transfer, the
   generation effect, power laws) shows external stores are a different
   kind, and a generic kind spanning both does no explanatory work.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->

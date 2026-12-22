@@ -45,7 +45,7 @@ summary: >-
   continuously to a sheaf, which is asserted, not modelled. Its one worked
   formula, v2's Čech "obstruction class" [δs], is a coboundary and so is
   zero by construction.
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-014
 - THEORY-010

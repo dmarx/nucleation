@@ -52,7 +52,7 @@ summary: >-
   dropping, the reverse orientation of building a bin. Costs are fixed constants,
   the guarantees are worst case only, and the authors call the practical significance
   "unclear".
-assesses:
+bears_on:
 - ADR-032
 ---
 

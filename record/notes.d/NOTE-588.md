@@ -40,7 +40,7 @@ summary: >-
   strict positivity, which existence of conditionals implies but which
   Stoch has without them. The abstract Fisher–Neyman is checked against the
   classical one only in FinStoch.
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-017
 - THEORY-157

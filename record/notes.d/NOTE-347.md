@@ -28,7 +28,7 @@ summary: >-
   record-keeping homunculus. The conclusion is natural, not metaphysical,
   supervenience of experience on organisation, and it says nothing about
   systems that are not isomorphs.
-assesses:
+bears_on:
 - THEORY-043
 - THEORY-023
 ---

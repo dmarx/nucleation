@@ -25,7 +25,7 @@ summary: >-
   any binding of dynamics, including complementary roles, not convergence
   on one state. Group synchronization may come from mutual influence or
   from a common external signal, and the paper treats both alike.
-assesses:
+bears_on:
 - QUESTION-053
 - CASE-050
 - QUESTION-063

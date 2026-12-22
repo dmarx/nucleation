@@ -30,7 +30,7 @@ summary: >-
   difference between pre- and post-experiential revision is said to be
   only verbal. It is a conceptual argument over published data; no
   experiment is run.
-assesses:
+bears_on:
 - THEORY-043
 - THEORY-023
 ---

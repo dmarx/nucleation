@@ -31,7 +31,7 @@ summary: >-
   about the IB solutions at finite β, nor whether they nest. The record
   supplies the proof of the limit and shows that every finite-β optimum is
   a stochastic coarsening of the causal partition ([THEORY-743](../theory.d/THEORY-743.md)).
-assesses:
+bears_on:
 - QUESTION-220
 - CLAIM-152
 - THEORY-157

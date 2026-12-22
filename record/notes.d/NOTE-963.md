@@ -37,7 +37,7 @@ summary: >-
   its top is a set of inherited intrinsic reference levels whose error drives
   reorganization. The paper says nothing about imagination: every loop it
   describes closes through the environment.
-assesses:
+bears_on:
 - CLAIM-341
 - CLAIM-342
 - QUESTION-121

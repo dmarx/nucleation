@@ -35,7 +35,7 @@ summary: >-
   principle. There are no formal definitions, and the paper says itself
   that "much clarificatory work needs to be done", above all on what it is
   for one theory's structure to approximate another's (p. 121).
-assesses:
+bears_on:
 - THEORY-017
 ---
 

@@ -37,7 +37,7 @@ summary: >-
   on moral evaluation, a parameter the paper leaves unspecified. No
   criterion of agency is applied to the supra-agent, and responsibility for
   DM, which Floridi & Sanders 2004 promised, is still not given.
-assesses:
+bears_on:
 - QUESTION-009
 - CLAIM-030
 - CLAIM-045

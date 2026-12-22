@@ -44,7 +44,7 @@ summary: >-
   stated target, and its early appendix shows that neither a matched
   partition function nor the exact trace condition supplies one; it is
   wrong that the target must come from supervision.
-assesses:
+bears_on:
 - THEORY-202
 - THEORY-197
 - THEORY-194

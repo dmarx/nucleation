@@ -241,12 +241,12 @@ not a finding.
   - a `promote_when` that asks only for what the title asserts (ADR-065).
 - **The LIT**: status `Active` if it is worth reading, a new history
   version, and a summary rewritten from the reading.
-- **The NOTE's `assesses`** names every entry a bullet of its "Bearing on
+- **The NOTE's `bears_on`** names every entry a bullet of its "Bearing on
   the record" leads with, in bold (ADR-tmpassmt). The bullet is the
   bearing: it says what the reading supports, qualifies, objects to or
   leaves open, which kind of bearing it is, and the page. The entry lists
-  the reading through the converse, `assessed_in`;
-  `python3 scratch/tools/note_assesses.py check` names any the field lacks.
+  the reading through the converse, `bearing`;
+  `python3 scratch/tools/note_bearings.py check` names any the field lacks.
   - **No dated note on the entry for a bearing.** Write one only when the
     reading shows the entry's own text should change, saying what and why.
     Change a status there only if the note says why.

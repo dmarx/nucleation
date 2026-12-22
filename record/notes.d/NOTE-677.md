@@ -32,7 +32,7 @@ summary: >-
   with the size at which the class statistics of input patches, equal for
   synonyms, exceed sampling noise; removing those statistics makes deep
   networks fail as well.
-assesses:
+bears_on:
 - QUESTION-025
 - THEORY-186
 - CLAIM-119

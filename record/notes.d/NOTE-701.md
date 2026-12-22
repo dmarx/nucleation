@@ -35,7 +35,7 @@ summary: >-
   only that "for most entities there is no LoA at which they can be
   considered an agent" (p. 26), and promises a payoff for distributed
   morality that it does not deliver.
-assesses:
+bears_on:
 - QUESTION-009
 - CLAIM-010
 - ADR-024

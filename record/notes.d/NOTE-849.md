@@ -31,7 +31,7 @@ summary: >-
   needs anterior activity, and no marker of consciousness has a
   validation that rests neither on introspection nor on a contested
   theory.
-assesses:
+bears_on:
 - QUESTION-048
 - THEORY-094
 - THEORY-023

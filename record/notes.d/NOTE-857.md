@@ -25,7 +25,7 @@ summary: >-
   cyclic vectors reproducing the same state are unitarily equivalent, by
   the unitary π(a)ξ ↦ π′(a)ξ′. The representation is irreducible exactly
   when the state is pure. The article says nothing about kernels.
-assesses:
+bears_on:
 - THEORY-004
 - THEORY-017
 ---

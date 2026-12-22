@@ -30,7 +30,7 @@ summary: >-
   which the paper arranges only in contrived one-particle landscapes; the
   many-body claim and the "adaptive resonance" simulation are argued and
   reported, not shown.
-assesses:
+bears_on:
 - THEORY-030
 ---
 

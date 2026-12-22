@@ -46,7 +46,7 @@ summary: >-
   form depends on whether it is labile with respect to it; if it is merely
   metastable it stays until seeded (p. 308). The word "Stufenregel" does
   not appear in the paper.
-assesses:
+bears_on:
 - CLAIM-181
 - CLAIM-176
 - CLAIM-017

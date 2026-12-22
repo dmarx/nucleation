@@ -32,7 +32,7 @@ summary: >-
   the illusion reappeared. The authors conclude drift is not a cause of
   ownership; the null is from small samples within the illusion's known
   spatial range.
-assesses:
+bears_on:
 - THEORY-765
 - THEORY-769
 - THEORY-767

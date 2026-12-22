@@ -35,7 +35,7 @@ summary: >-
   squared-error objectives reach that span at their optimum. The claims
   about scaling and about moderate association are argued and measured,
   not proved.
-assesses:
+bears_on:
 - QUESTION-052
 - THEORY-239
 - THEORY-009

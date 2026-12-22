@@ -31,7 +31,7 @@ summary: >-
   exponentially. Logically possible false implementations and an overstrict
   independence condition are left open. Minds attach to (system, CSA)
   pairs, so the Chinese room holds two.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->

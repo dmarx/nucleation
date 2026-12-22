@@ -55,7 +55,7 @@ summary: >-
   SGD, and the drift→diffusion gradient-SNR transition occurs in networks
   that cannot compress (ReLU, MNIST, a 1-1-1 linear net), so it is real
   but unrelated to compression.
-assesses:
+bears_on:
 - THEORY-035
 ---
 

@@ -34,7 +34,7 @@ summary: >-
   landscapes exactly, and fail for three or more peaks unless the classes
   are refined to overlap classes. Simon–Ando aggregation is treated as the
   approximate limiting case, without error bounds.
-assesses:
+bears_on:
 - THEORY-733
 - CLAIM-388
 - QUESTION-218

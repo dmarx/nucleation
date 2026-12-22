@@ -21,7 +21,7 @@ summary: >-
   That produces self-sealing individual and organizational defensive
   routines. A CEO workshop transcript shows the pattern, and a
   quasi-experimental design to test it is proposed but not run.
-assesses:
+bears_on:
 - THEORY-144
 ---
 <!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; Rasmussen, named for a contrast -->

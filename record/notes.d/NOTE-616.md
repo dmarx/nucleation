@@ -28,7 +28,7 @@ summary: >-
   from earlier studies, three families settled on the negative linear
   function, and the authors do not claim the chains reached
   stationarity.
-assesses:
+bears_on:
 - THEORY-155
 ---
 

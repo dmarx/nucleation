@@ -30,7 +30,7 @@ summary: >-
   direct product, a cluster moved by one factor can lose synchrony while
   the others keep it. An 11-node electro-optic network showed this as
   predicted.
-assesses:
+bears_on:
 - QUESTION-063
 - CLAIM-172
 - CLAIM-167

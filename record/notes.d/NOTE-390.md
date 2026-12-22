@@ -26,7 +26,7 @@ summary: >-
   functional relations; it exists while every node is occupied, members
   are the occupiers, and two groups are identical at a time only with the
   same members in the same relations. A sketch of a view, silent on agency.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour that also makes structure what a group is, not leaned on -->

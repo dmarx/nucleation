@@ -31,7 +31,7 @@ summary: >-
   "solipsistic contextuality" (always when tight). Empirical models are
   compatible families on any open cover; standard empirical models on
   causal switch spaces, including total orders, are always local.
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-165
 ---

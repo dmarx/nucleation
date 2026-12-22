@@ -41,7 +41,7 @@ summary: >-
   and recovers after anaesthesia, while the original whole-minus-sum Φ
   shows no common decrease. The increases, near the broadcasters, are not
   robust.
-assesses:
+bears_on:
 - QUESTION-061
 - THEORY-096
 - THEORY-098

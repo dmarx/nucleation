@@ -28,7 +28,7 @@ summary: >-
   clustering under a definition that admits any regularizer. It does not
   show that the minimizer is a set of Laplacian eigenvectors, and it names
   no population optimum.
-assesses:
+bears_on:
 - THEORY-007
 - THEORY-009
 ---

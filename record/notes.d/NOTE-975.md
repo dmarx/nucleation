@@ -38,7 +38,7 @@ summary: >-
   mean that the Markovian truncation misses, the Volterra scheme to about
   t ≈ 8. No error bound for any approximation, and no Markovian
   augmentation.
-assesses:
+bears_on:
 - QUESTION-222
 - THEORY-257
 - THEORY-733

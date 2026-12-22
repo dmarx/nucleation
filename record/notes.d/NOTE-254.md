@@ -58,7 +58,7 @@ summary: >-
   disagreement" with inference algorithms (Ch V, bound O(k^n·l^{k(n−1)+1})
   on (n,k,l) scenarios), and the AvN-triple characterisation of stabiliser
   states (Ch VI).
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-014
 ---

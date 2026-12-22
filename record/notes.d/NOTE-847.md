@@ -27,7 +27,7 @@ summary: >-
   calibrated to what makes blaming effective, so it can be applied only
   once we know whether blaming such agents is good policy: given the
   model, freedom follows blameworthiness and does no work.
-assesses:
+bears_on:
 - QUESTION-068
 - THEORY-122
 - THEORY-147

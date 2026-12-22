@@ -32,7 +32,7 @@ summary: >-
   geometry seen in Gemma 2 by PCA, and its robustness to deleting the
   words' mutual co-occurrences explained by a latent variable shared by
   many words.
-assesses:
+bears_on:
 - THEORY-183
 - THEORY-022
 - THEORY-019

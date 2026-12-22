@@ -53,7 +53,7 @@ summary: >-
   of G (Theorem 4.1). (3) An informal argument, explicitly "not a genuine
   deduction" (§5.2), that if partial truth is fixed by which weakenings of
   a proposition are totally true, the truth value is a sieve.
-assesses:
+bears_on:
 - THEORY-024
 - THEORY-020
 - THEORY-037

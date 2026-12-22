@@ -29,7 +29,7 @@ summary: >-
   and reviews evidence that these predict reference-game judgements,
   cost and knowledge effects, scalar and embedded implicature, hyperbole,
   irony, metaphor and vague adjectives.
-assesses:
+bears_on:
 - THEORY-172
 - THEORY-155
 ---

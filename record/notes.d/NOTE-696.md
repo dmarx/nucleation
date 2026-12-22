@@ -49,7 +49,7 @@ summary: >-
   three rules of the do-calculus without their derivation. The excerpts
   have no three-level hierarchy of association, intervention and
   counterfactual.
-assesses:
+bears_on:
 - CLAIM-127
 ---
 

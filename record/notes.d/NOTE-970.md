@@ -36,7 +36,7 @@ summary: >-
   which the paper reads as proof of the energy cascade. That inference
   fails: one-point skewness alone produces the inequality. No information
   quantity is tied to the energy balance, and none is transferred.
-assesses:
+bears_on:
 - QUESTION-219
 - THEORY-754
 - THEORY-661

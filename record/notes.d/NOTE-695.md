@@ -40,7 +40,7 @@ summary: >-
   The case is interpretive. It shows fit, not entailment, and the one
   concrete construction of structural identity it cites works only for
   space-times without symmetries.
-assesses:
+bears_on:
 - THEORY-034
 - CLAIM-136
 - CLAIM-134

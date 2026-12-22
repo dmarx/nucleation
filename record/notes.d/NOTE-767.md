@@ -27,7 +27,7 @@ summary: >-
   when the two coexist. In simulated cortex, patchy grouped connectivity
   gives higher C_N than the same connections spread randomly. One number
   for a whole system, with no partition, threshold or penalty.
-assesses:
+bears_on:
 - QUESTION-042
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-097, THEORY-063, THEORY-262 — Proposed; the block criterion this measure is compared with, a finding on block duration, two Tononi-line accounts named for lineage, and the account filed from this reading -->

@@ -31,7 +31,7 @@ summary: >-
   nearly sufficient in expectation, one way only. The expected structure
   function brackets the distortion-rate function with a K(f, d, m, R) shift
   in rate. Each link holds only up to the complexity of the distribution.
-assesses:
+bears_on:
 - THEORY-238
 - THEORY-157
 - CLAIM-152

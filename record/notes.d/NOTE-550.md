@@ -29,7 +29,7 @@ summary: >-
   The group's judgment on a conclusion can be fixed by members' judgments
   on premises alone. Emergent agency without members' conception of the
   group is judged unintelligible (§6).
-assesses:
+bears_on:
 - THEORY-043
 ---
 

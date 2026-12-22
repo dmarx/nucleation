@@ -35,7 +35,7 @@ summary: >-
   that we are morally responsible. Frankfurt-style cases defeat
   alternative-possibilities conditions but not the core incompatibilist
   condition, which concerns an action's causal history.
-assesses:
+bears_on:
 - THEORY-040
 - THEORY-119
 - THEORY-121

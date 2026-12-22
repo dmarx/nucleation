@@ -32,7 +32,7 @@ summary: >-
   goal-directed thinking, while "passive sensory information processing is
   intact", and predict that a contingency learned before CLIS and carried
   into it should prevent extinction.
-assesses:
+bears_on:
 - CLAIM-339
 - CLAIM-341
 - CLAIM-342

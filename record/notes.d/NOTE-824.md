@@ -28,7 +28,7 @@ summary: >-
   graph-Laplacian case. The ordering argument is informal by the authors'
   own statement, and the paper never considers contrastive kernels or
   positive pairs.
-assesses:
+bears_on:
 - THEORY-009
 ---
 <!-- pattern-ok-file: retired-citations NOTE-231 — Superseded; the seeded skim this reading replaces, named for a wording it corrects -->

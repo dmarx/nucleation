@@ -35,7 +35,7 @@ summary: >-
   stimuli are fixed by the generative process, so mental action changes
   only how strongly they update belief; the likelihoods themselves are not
   learned.
-assesses:
+bears_on:
 - CLAIM-337
 - CLAIM-341
 ---

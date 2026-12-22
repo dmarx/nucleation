@@ -48,7 +48,7 @@ summary: >-
   projectors inf{P̂ ∈ L(V) | ρ(P̂) = 1}. These form a global element of G
   and hence an "interval valuation", a subobject of Σ (§§4.2–4.4). The
   probability-r valuations give subobjects of G but not global elements.
-assesses:
+bears_on:
 - THEORY-037
 - THEORY-020
 - THEORY-024

@@ -32,7 +32,7 @@ summary: >-
   one toy institution and asserted in general. The reply adds that
   normativity needs no constitutive rules, because a right is a bundle of
   other people's regulative obligations.
-assesses:
+bears_on:
 - THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->

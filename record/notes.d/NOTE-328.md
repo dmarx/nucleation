@@ -49,7 +49,7 @@ summary: >-
   (§4). The review §2.4 also supplies the proof, via state extension, that
   G ≅ CloΣ: restricting the clopen set of P̂ to V₂ gives the clopen set of
   its coarse-graining. Part III had only asserted this.
-assesses:
+bears_on:
 - THEORY-037
 - THEORY-020
 - THEORY-024

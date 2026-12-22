@@ -29,7 +29,7 @@ summary: >-
   of mixed equilibria, raising the weight on truth lowers collective
   accuracy. A two-person model, n = 3 propositions, and every result is
   numerical.
-assesses:
+bears_on:
 - QUESTION-047
 - CLAIM-192
 ---

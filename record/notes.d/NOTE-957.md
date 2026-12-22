@@ -33,7 +33,7 @@ summary: >-
   later one if it is accessible and more diagnostic than other accessible
   inputs. Expertise, direct experience and trait involvement reduce the
   effects, because they supply judgements already formed and rehearsed.
-assesses:
+bears_on:
 - CLAIM-341
 - TERM-039
 - CLAIM-127

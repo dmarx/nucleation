@@ -31,7 +31,7 @@ summary: >-
   contextuality. The test is linear-programming feasibility (Theorem 4.1).
   Signed quasi-couplings always exist (Theorem 6.1), and the minimal total
   variation minus 1 measures the degree of contextuality.
-assesses:
+bears_on:
 - THEORY-014
 - THEORY-013
 ---

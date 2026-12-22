@@ -27,7 +27,7 @@ summary: >-
   holding a conditional, reflexive end of diachronic self-governance. The
   model makes some willpower and resistance to shuffling self-governed and
   excludes the toxin case. Argued by cases, not tested.
-assesses:
+bears_on:
 - THEORY-029
 - THEORY-040
 - THEORY-076

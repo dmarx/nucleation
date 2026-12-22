@@ -30,7 +30,7 @@ summary: >-
   which specificity and other priorities follow from coherence and
   applicability conditions, with predictions that differ from Reiter's,
   Delgrande's, Asher and Morreau's and inheritance-net theories.
-assesses:
+bears_on:
 - CLAIM-061
 ---
 <!-- pattern-ok-file: retired-citations THEORY-162 — Proposed; filed from this reading with two others -->

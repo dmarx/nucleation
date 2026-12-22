@@ -23,7 +23,7 @@ summary: >-
   Signal-detection readings of the exclusion task and of Supèr et al.'s V1
   figure–ground modulation, which persists when low salience or many catch
   trials uncouple it from detection, are offered as evidence.
-assesses:
+bears_on:
 - THEORY-102
 - THEORY-100
 ---

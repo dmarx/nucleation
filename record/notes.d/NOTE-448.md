@@ -31,7 +31,7 @@ summary: >-
   relatedness partly mediate attainment's effect on well-being (Study 3).
   Three correlational student samples; SEM fits reached after adding
   paths the modification indices suggested.
-assesses:
+bears_on:
 - THEORY-054
 ---
 <!-- pattern-ok-file: retired-citations THEORY-077 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->

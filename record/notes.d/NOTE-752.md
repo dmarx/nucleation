@@ -33,7 +33,7 @@ summary: >-
   Z with those of G. SimCLR and Barlow Twins force rank(Z) = rank(G),
   while VICReg can stay full rank. Several proofs are sketches, and the
   experiments are small and synthetic.
-assesses:
+bears_on:
 - THEORY-007
 - THEORY-009
 - QUESTION-052

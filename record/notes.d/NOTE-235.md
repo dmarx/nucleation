@@ -33,7 +33,7 @@ summary: >-
   model's QQ equality implies noncontextuality, so a quantum model here
   predicts its absence. The worked Rose–Jackson example mislabels two
   marginals; its conclusion stands.
-assesses:
+bears_on:
 - THEORY-013
 - THEORY-166
 ---

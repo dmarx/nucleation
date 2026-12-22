@@ -28,7 +28,7 @@ summary: >-
   A system with every mode damped can amplify a perturbation a
   hundredfold, and its forced and stochastic responses exceed those of
   the normal system with the same spectrum.
-assesses:
+bears_on:
 - CLAIM-186
 ---
 <!-- pattern-ok-file: retired-citations THEORY-323 — Proposed; the account this reading files -->

@@ -41,7 +41,7 @@ summary: >-
   slow eigenfunction is recovered well and the slow eigenvalue is not. That
   slow eigenfunctions are closed in mean, and in law only under a condition,
   is the record's addition.
-assesses:
+bears_on:
 - THEORY-762
 - QUESTION-222
 - CLAIM-164

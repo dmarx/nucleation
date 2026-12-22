@@ -34,7 +34,7 @@ summary: >-
   monotone function of angle, so a sphere in flat space, which was not
   tested, would be a close rival, and the hierarchy that motivates the
   model is not recovered from the data.
-assesses:
+bears_on:
 - QUESTION-025
 ---
 

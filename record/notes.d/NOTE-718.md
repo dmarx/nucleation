@@ -34,7 +34,7 @@ summary: >-
   averaging step that turns this into a claim about languages is
   asserted, and nothing is tested on data. Syntax only: semantics and
   context are set aside by the authors.
-assesses:
+bears_on:
 - CLAIM-152
 - QUESTION-060
 ---

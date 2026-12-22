@@ -48,7 +48,7 @@ summary: >-
   coarse-grained energy flux can survive the limit of vanishing scale for
   rough fields; it does not show a one-way dissipative cascade, since these
   solutions gain energy and then lose it.
-assesses:
+bears_on:
 - THEORY-763
 - QUESTION-219
 - THEORY-749

@@ -32,7 +32,7 @@ summary: >-
   pruning and deletion of a relation's own pairs is argued from eigenvalue
   bounds and simulated; Wikipedia agrees in shape. Every embedding is an
   eigendecomposition, none is trained.
-assesses:
+bears_on:
 - THEORY-185
 - THEORY-182
 - THEORY-183

@@ -36,7 +36,7 @@ summary: >-
   N-system action. Conflict freezes a lower system at a virtual reference,
   and a system switched "entirely to the imagination-connection" is one of
   the ego's defences.
-assesses:
+bears_on:
 - CLAIM-341
 - CLAIM-339
 - QUESTION-121

@@ -26,7 +26,7 @@ summary: >-
   role-based member acceptance. To Briggs: group agents are fit to be
   held responsible in their own right, with rights restricted by
   normative individualism.
-assesses:
+bears_on:
 - THEORY-127
 - THEORY-139
 ---

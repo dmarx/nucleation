@@ -29,7 +29,7 @@ summary: >-
   large as K(H), and outside the admissible set the two can pick different
   hypotheses. For finite-set models, MAP, ideal MDL and Kolmogorov's
   minimal sufficient statistic coincide.
-assesses:
+bears_on:
 - THEORY-087
 - CLAIM-154
 - THEORY-036

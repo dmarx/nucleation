@@ -40,7 +40,7 @@ summary: >-
   Almost-identity is overlap, not similarity. It is not transitive, its
   threshold is left undecided, and it fails when the candidates differ
   substantially. Supervaluation then does the work.
-assesses:
+bears_on:
 - CLAIM-164
 - CLAIM-157
 ---

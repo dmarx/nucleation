@@ -26,7 +26,7 @@ summary: >-
   natural-force cases defeat manipulator-focused views. Hard-line replies,
   parallel indeterministic cases, three dilemmas against the argument,
   and Todd's mitigation version are set out.
-assesses:
+bears_on:
 - THEORY-040
 - THEORY-121
 - QUESTION-071

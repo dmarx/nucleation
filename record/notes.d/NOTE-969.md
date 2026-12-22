@@ -33,7 +33,7 @@ summary: >-
   checks on one 512³ simulation, that sign cancellations give Kraichnan's
   faster 4/3 decay. Locality here is in scale, for one field. Nothing in
   it bears on units.
-assesses:
+bears_on:
 - THEORY-754
 - QUESTION-219
 - CLAIM-331

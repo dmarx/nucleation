@@ -34,7 +34,7 @@ summary: >-
   critic when the K pairs are i.i.d.; it is capped at log K. An interpolated
   family I_α trades InfoNCE's bias against NWJ's variance, and none of them
   gives low bias and low variance when MI is large and the batch small.
-assesses:
+bears_on:
 - THEORY-006
 - THEORY-001
 ---

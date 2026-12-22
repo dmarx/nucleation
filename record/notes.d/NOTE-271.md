@@ -41,7 +41,7 @@ summary: >-
   Heyting algebra of sieves: ν^ρ(A ∈ Δ) = {f: B̂ → Â | tr(ρ Ê[B ∈ f(Δ)]) =
   1}. For every density matrix these satisfy functional composition, null,
   monotonicity, exclusivity and unit conditions (§4.4, §5.3, Theorem 5.1).
-assesses:
+bears_on:
 - THEORY-012
 - THEORY-013
 ---

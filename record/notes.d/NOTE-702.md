@@ -30,7 +30,7 @@ summary: >-
   criteria do not separate AI from other artefacts. Origin, mechanism,
   where the goals come from, and asserted absences (no intelligence, no
   mental states) do that. No level of abstraction is ever specified.
-assesses:
+bears_on:
 - CLAIM-010
 - QUESTION-009
 - CLAIM-030

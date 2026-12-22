@@ -40,7 +40,7 @@ summary: >-
   hand-chosen time recovers the decay of the conditional mean that the
   Markovian scheme misses. The paper states no fluctuation–dissipation
   relation and no criterion for when the Markovian term suffices.
-assesses:
+bears_on:
 - QUESTION-222
 - QUESTION-221
 - CLAIM-327

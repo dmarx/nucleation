@@ -28,7 +28,7 @@ summary: >-
   symmetry, so costlier signals go to less likely meanings in one-shot
   games without equilibrium refinements, and two online games with novel
   symbols show people drawing both implicatures without prior conventions.
-assesses:
+bears_on:
 - THEORY-172
 ---
 

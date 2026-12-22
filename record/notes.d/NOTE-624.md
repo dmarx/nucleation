@@ -42,7 +42,7 @@ summary: >-
   contextually controlled quantum switches, that the causally separable
   fraction is bounded below by the separable local fraction and can
   equal it.
-assesses:
+bears_on:
 - THEORY-171
 - THEORY-165
 ---

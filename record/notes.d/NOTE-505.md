@@ -24,7 +24,7 @@ summary: >-
   mismatch problem and implausibility for infants. Goldberg et al.'s data
   suggest self-related activity is inhibited in intense perception. The
   biological theory is the least friendly to machine consciousness.
-assesses:
+bears_on:
 - THEORY-023
 ---
 

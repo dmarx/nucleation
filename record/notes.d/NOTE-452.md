@@ -25,7 +25,7 @@ summary: >-
   cost, visibility, damage function and self-aggravation. It refuses a
   general answer to which self is authentic. It estimates the stakes at
   "on the order of a trillion dollars" for the current population.
-assesses:
+bears_on:
 - THEORY-029
 ---
 <!-- pattern-ok-file: retired-citations THEORY-029, THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->
