@@ -50,7 +50,7 @@ Most bearing sections already have the shape a relation needs. Each bullet leads
 2. **Backfilled mechanically** by `scratch/tools/note_assesses.py write`: 7,533 edges from 1,857 of the 2,600 NOTEs. The script reads the structure the filers chose (the bold lead of each bullet) and makes no judgement.
 3. **Kept in step by CI.** docs-check runs `note_assesses.py check`, which fails, naming them, on bearings the field lacks. `write` fills them. A NOTE filed by a brief lists the field itself.
 4. **The copied note stops now.** The entry already lists its readings through `assessed_in`, the converse luria derives and the site renders among the entry's in-links. dmarx/mantle#46 asks for the page to group in-links by relation and to show each reading's own bullet beside it. That improves the page, but nothing waits on it.
-   - The existing copies become candidates for removal under ADR-200's point 4. Each is removed only where the reading's bullet carries what the copy says.
+   - The existing copies become candidates for removal under [ADR-200](ADR-200.md)'s point 4. Each is removed only where the reading's bullet carries what the copy says.
 5. **A reading that shows an entry's text should change still gets a dated note on the entry**, saying what should change and why. That is a proposal to the entry, not a copy of the bearing. Writing the change into the entry is a separate matter.
 
 ## Alternatives considered
