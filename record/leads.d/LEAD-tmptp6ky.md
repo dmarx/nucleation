@@ -33,14 +33,14 @@ summary: CLAIM-044's statement, that an ambiguous utterance admits several
 
 ## Why
 
-CLAIM-044's statement reads: "an ambiguous utterance admits several
+[CLAIM-044](../claims.d/CLAIM-044.md)'s statement reads: "an ambiguous utterance admits several
 compatible global assignments, a contextual one admits none". Its body
 reads "admits none" two ways, and a case fails the statement under each
 (the status_note of 2026-10-30; "A qualification from the language data";
 the note of 2026-10-10):
 
 - **Over supports**, Wang, Sadrzadeh, Abramsky and Cervantes's tap/box
-  model (LIT-842, NOTE-645, THEORY-623) is contextual of Hardy type and
+  model ([LIT-842](../literature.d/LIT-842.md), [NOTE-645](../notes.d/NOTE-645.md), [THEORY-623](../theory.d/THEORY-623.md)) is contextual of Hardy type and
   still has two global assignments, so a contextual utterance can admit
   some. "A contextual one admits none" then holds only for strong
   contextuality.
@@ -52,13 +52,13 @@ model is a mixture of several global assignments, a contextual one a
 mixture of none, and one utterance can be both". It also notes that by
 Fine's theorem a model with no global extension is never a mixture of
 global assignments over the same observables, so the defeated_if, which
-asks for such a redescription, cannot be met (CLAIM-238 lists "Every
+asks for such a redescription, cannot be met ([CLAIM-238](../claims.d/CLAIM-238.md) lists "Every
 pattern" as an unmeetable universal negative). The owner has not been
 asked.
 
 ## What it would do
 
-The owner restates CLAIM-044, adopting the status_note's wording or
+The owner restates [CLAIM-044](../claims.d/CLAIM-044.md), adopting the status_note's wording or
 another, and the defeated_if is restated to match, so that some case
 could meet it. The change is
 written on the claim as a revision with a history item and the old
@@ -66,7 +66,7 @@ statement, and the status_note is updated. The lead is then Done.
 
 ## Where it came from
 
-The bearing sweep's owed list of 2026-12-22 (O486, from NOTE-645), which
-judged nothing further owed by an agent. Under ADR-tmpdjgbj a statement
+The bearing sweep's owed list of 2026-12-22 (O486, from [NOTE-645](../notes.d/NOTE-645.md)), which
+judged nothing further owed by an agent. Under [ADR-tmpdjgbj](../decisions.d/ADR-tmpdjgbj.md) a statement
 change the owner has not been asked for goes into a LEAD that advances the
 claim, so this lead files it.

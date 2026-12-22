@@ -127,7 +127,7 @@ coefficient in two small transformers; see the note below.
   words; reading (a) keeps them literal. [ARG-132](../arguments.d/ARG-132.md) gives the
   assistant's reason to prefer (b), which the owner may not share.
 - Not that a change in the estimated coefficient is by itself a change of
-  stratum. Lau and colleagues' estimator (NOTE-2239, THEORY-2157) is made
+  stratum. Lau and colleagues' estimator ([NOTE-2239](../notes.d/NOTE-2239.md), [THEORY-2157](../theory.d/THEORY-2157.md)) is made
   at one inverse temperature, β* = 1/log n, with a localizer of precision
   γ, and both set which directions count (on a quadratic loss,
   Σ ½·te_i/(te_i + γ), t = n/log n). Its consistency is a conjecture, it is
@@ -137,7 +137,7 @@ coefficient in two small transformers; see the note below.
   comparisons at fixed settings are claimed. So a change in the estimate
   over training is evidence of a change of stratum only with the sampler
   settings fixed across checkpoints, settling checked, and β and γ varied
-  (LEAD-207, CLAIM-812). The paper itself has no dynamical content beyond
+  ([LEAD-207](../leads.d/LEAD-207.md), [CLAIM-812](CLAIM-812.md)). The paper itself has no dynamical content beyond
   its Outlook.
 
 ## Note of 2026-11-21: Hoogland, Wang, Farrugia-Roberts, Carroll, Wei & Murfet, read

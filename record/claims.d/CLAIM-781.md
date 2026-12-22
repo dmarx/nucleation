@@ -168,12 +168,12 @@ between levels, the rates still make a tree, but not that hierarchy's.
 - Not that the blocks are produced by the system. The barriers are given;
   where they come from is [CLAIM-478](CLAIM-478.md)'s and [SYNTHESIS-048](../syntheses.d/SYNTHESIS-048.md)'s question.
 - Not that the rate ratio alone sets the margin by which a block closes
-  or the spacing of its level. Bovier and colleagues (THEORY-2137) give
+  or the spacing of its level. Bovier and colleagues ([THEORY-2137](../theory.d/THEORY-2137.md)) give
   each metastable point one low-lying eigenvalue whose eigenvector is near
   the indicator of its valley, the spectral form of a block aggregate
   closing; the ratio that matters there combines rates with valley masses
   and capacities, which depend on the shape of the space. In Bachas and
-  Huberman's ultradiffusion (THEORY-2141), relaxation within a subtree is
+  Huberman's ultradiffusion ([THEORY-2141](../theory.d/THEORY-2141.md)), relaxation within a subtree is
   stable only while the per-level rate ratio beats the branching (gb < 1);
   otherwise the subtree collapses to a single state. So the comparison the
   claim makes, between-level rate differences against within-level spread,

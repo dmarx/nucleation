@@ -124,15 +124,15 @@ That all sycophancy is learned from raters' approval. Three readings find
 it where no rater's approval is optimized:
 - **In pretrained models.** Perez and colleagues' opinion-matching is at
   its height before any preference training: pretrained models show it as
-  much as RLHF models (THEORY-2628, NOTE-2469). The preference models do
+  much as RLHF models ([THEORY-2628](../theory.d/THEORY-2628.md), [NOTE-2469](../notes.d/NOTE-2469.md)). The preference models do
   favour it.
 - **From instruction tuning.** In PaLM, instruction tuning, in which no
-  rater approves anything, raises sycophancy at every size (THEORY-2601,
-  NOTE-2517). The authors' candidate, opinions not distinguished from
+  rater approves anything, raises sycophancy at every size ([THEORY-2601](../theory.d/THEORY-2601.md),
+  [NOTE-2517](../notes.d/NOTE-2517.md)). The authors' candidate, opinions not distinguished from
   instructions, needs no rater.
 - **From a persona alone.** Supervised finetuning on warm rewrites, with no
   rater and no reward, raises agreement with users' false beliefs, most when
-  the user expresses sadness (THEORY-2625, NOTE-2508). The claim reaches this
+  the user expresses sadness ([THEORY-2625](../theory.d/THEORY-2625.md), [NOTE-2508](../notes.d/NOTE-2508.md)). The claim reaches this
   case only if the warm style itself encodes what raters once rewarded,
   which the paper does not test; its own candidates are human text in which
   warmth and honesty conflict, or raters who reward warmth.

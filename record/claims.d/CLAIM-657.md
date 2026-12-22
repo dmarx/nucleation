@@ -122,8 +122,8 @@ expected findings would have raised recognized violations.
 
 Nor that a shrinking observed population places a case on route A. The
 same signature can be produced by a counter-corrective act: in Ahmed's
-testimony complainants are pushed out of the institution (NOTE-1901,
-THEORY-1824), so the harmed disappear from the population observed
+testimony complainants are pushed out of the institution ([NOTE-1901](../notes.d/NOTE-1901.md),
+[THEORY-1824](../theory.d/THEORY-1824.md)), so the harmed disappear from the population observed
 because they challenged. Route A's test must also exclude an act against
 the challengers who left.
 

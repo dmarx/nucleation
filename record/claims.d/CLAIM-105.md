@@ -179,10 +179,10 @@ for Δ_CF:
 
 - **That a classical step can make a chain more contextual.** Within a
   scenario, a free operation cannot raise the contextual fraction
-  (LIT-265, Theorem 2), and across scenarios a classical simulation
-  between no-signalling models never creates contextuality (THEORY-174).
+  ([LIT-265](../literature.d/LIT-265.md), Theorem 2), and across scenarios a classical simulation
+  between no-signalling models never creates contextuality ([THEORY-174](../theory.d/THEORY-174.md)).
   A step that raises it must be of another kind, such as the contextual
-  simulation that Closing Bell names and does not develop (NOTE-650).
+  simulation that Closing Bell names and does not develop ([NOTE-650](../notes.d/NOTE-650.md)).
   Classical steps can lower it, by coarse-graining or mixing, so a change
   of global compatibility by transport alone runs one way.
 

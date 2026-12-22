@@ -180,7 +180,7 @@ The model's three signatures are therefore what to test for, not what to expect.
   the deterministic ones.
 - **That the thresholds are common in the field.** The model's three
   signatures are what to test for, not what to expect. Schröder, Persson
-  and De Roos (NOTE-1666, THEORY-1485) find alternative stable states in
+  and De Roos ([NOTE-1666](../notes.d/NOTE-1666.md), [THEORY-1485](../theory.d/THEORY-1485.md)) find alternative stable states in
   most conclusive laboratory experiments and in few field experiments,
   and of 15 tests in which a pressure was removed, 3 showed the system
   failing to return.

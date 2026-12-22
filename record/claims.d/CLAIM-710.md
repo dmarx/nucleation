@@ -226,8 +226,8 @@ rule over a fast process ([CLAIM-730](CLAIM-730.md)); and the timing study
   friction is procedural, the handoffs, reviews and approvals between
   parties, not the "deliberate inefficiencies" placed "at critical points"
   of one user's interaction with an AI against automation bias (Natali,
-  Naiseh, Cabitza and Frischmann, LIT-2687, read in NOTE-2033;
-  THEORY-1937), which A23 §7 classes as cognitive.
+  Naiseh, Cabitza and Frischmann, [LIT-2687](../literature.d/LIT-2687.md), read in [NOTE-2033](../notes.d/NOTE-2033.md);
+  [THEORY-1937](../theory.d/THEORY-1937.md)), which A23 §7 classes as cognitive.
 - **Whether a designed pause exposes a decision, without saying who
   executes it.** The gloss of "exposes" (visible "to someone other than
   whoever is making it") turns on who counts as the executor. If the

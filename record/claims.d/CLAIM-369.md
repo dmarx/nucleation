@@ -184,7 +184,7 @@ directly, so it is not wrong where a resource dies out; but read as the
 fast-resource reduction of a consumer–resource model, A = UᵀU and
 r = Uᵀb − c hold only while every resource is present. Once a resource is
 driven extinct its row drops out, and the effective objective is
-MacArthur's piecewise Q (Marsland, Cui and Mehta, LIT-1230, NOTE-1352,
+MacArthur's piecewise Q (Marsland, Cui and Mehta, [LIT-1230](../literature.d/LIT-1230.md), [NOTE-1352](../notes.d/NOTE-1352.md),
 Appendix A). The same reading gives the objective a physical meaning: the
 perturbation the active components impose on the supply.
 

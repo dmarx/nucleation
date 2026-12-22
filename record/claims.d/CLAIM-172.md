@@ -225,7 +225,7 @@ mechanism.
 - **That matching collective variables mark a combined form.** Two groups
   with no coupling between them come to have synchronized collective
   variables, their complex order parameters, under a shared common noise
-  alone (Ko, THEORY-2245, NOTE-2335). No member of either group shifts
+  alone (Ko, [THEORY-2245](../theory.d/THEORY-2245.md), [NOTE-2335](../notes.d/NOTE-2335.md)). No member of either group shifts
   the other's timing, so co-variation of collective variables is not the
   mark either, and mutuality again has to be read by intervening on one
   member.

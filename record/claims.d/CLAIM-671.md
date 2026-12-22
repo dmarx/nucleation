@@ -202,7 +202,7 @@ predicts it.
   cell, enzyme, or organizational subprocess does not possess in the same
   sense."
 - **Whether the principle binds an agent a third party placed in the
-  position.** Tessman (THEORY-1914, pp. 12-15) reports Kittay's view that
+  position.** Tessman ([THEORY-1914](../theory.d/THEORY-1914.md), pp. 12-15) reports Kittay's view that
   "a vulnerability-responsive moral requirement simply does not arise in
   cases where the moral agent has been coerced into being in a position
   where someone is dependent on her", and contests it where the dependent

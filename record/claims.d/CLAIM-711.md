@@ -103,8 +103,8 @@ execution, and draws the condition: "The slow authority must have fast
 enough *actuators*, even if its deliberative processes remain slow."
 
 The architecture's documentary source is the Hong Kong Monetary
-Authority's discussion paper on agentic AI in banking (LIT-2696,
-NOTE-2018), which A23 §3 cites and A33 and A35 develop. The paper
+Authority's discussion paper on agentic AI in banking ([LIT-2696](../literature.d/LIT-2696.md),
+[NOTE-2018](../notes.d/NOTE-2018.md)), which A23 §3 cites and A33 and A35 develop. The paper
 specifies limits set beforehand and technically enforced, fast stopping,
 and revision held by slow authority; it does not draw the objection's
 conclusion, and keeps approval gates before consequential actions.

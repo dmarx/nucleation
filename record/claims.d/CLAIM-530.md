@@ -182,7 +182,7 @@ constitutive relevance itself needs.
 
 A pointer, filed with the proposed test in the note of the same date on
 [QUESTION-086](../questions.d/QUESTION-086.md). Tolerogenic maternal cells in offspring ([THEORY-1658](../theory.d/THEORY-1658.md); the
-Immunity paper [LIT-2462](../literature.d/LIT-2462.md), read since in NOTE-2337: see the note of
+Immunity paper [LIT-2462](../literature.d/LIT-2462.md), read since in [NOTE-2337](../notes.d/NOTE-2337.md): see the note of
 2026-11-22) are a
 natural case in which this claim's parthood clause is exactly what is
 contested. The cells satisfy both manipulability conditions for the

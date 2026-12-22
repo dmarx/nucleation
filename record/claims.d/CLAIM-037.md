@@ -115,19 +115,19 @@ inference, not the paper's.
 
 Nor does it say that Contextuality-by-Default is the only tool when
 marginals shift. Where the shift can be attributed to a declared causal
-order, Abramsky, Barbosa and Searle's causal-past route (LIT-843,
-THEORY-171) makes signalling from the causal past part of the classical
+order, Abramsky, Barbosa and Searle's causal-past route ([LIT-843](../literature.d/LIT-843.md),
+[THEORY-171](../theory.d/THEORY-171.md)) makes signalling from the causal past part of the classical
 model, and the sheaf criterion applies to the relaxed no-signalling
 conditions. CbD is needed where the signalling cannot be so attributed,
 which is the paper's own account of the difference. The subject-to-verb
 influence that makes Wang et al.'s corpus models signal is the kind of
-thing a declared order could absorb (NOTE-646). So "needs" holds, as stated,
+thing a declared order could absorb ([NOTE-646](../notes.d/NOTE-646.md)). So "needs" holds, as stated,
 for shifts no declared causal order accounts for; whether it concedes to
-"can handle" beyond them is open (CLAIM-1164, CLAIM-1166, CLAIM-1207).
+"can handle" beyond them is open ([CLAIM-1164](CLAIM-1164.md), [CLAIM-1166](CLAIM-1166.md), [CLAIM-1207](CLAIM-1207.md)).
 
 ## Language data are signalling
 
-In Wang et al. ([LIT-842](../literature.d/LIT-842.md), read in THEORY-623), every model estimated from the corpora is signalling.
+In Wang et al. ([LIT-842](../literature.d/LIT-842.md), read in [THEORY-623](../theory.d/THEORY-623.md)), every model estimated from the corpora is signalling.
 The sheaf criterion could not be applied to any of them, and only
 Contextuality-by-Default could. That is direct support for this claim.
 

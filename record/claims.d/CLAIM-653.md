@@ -114,16 +114,16 @@ A27 §3 notes the decisive structural point for testing: "escalation or
 desensitization is not necessary for this loop to operate". A27 §3 also
 adds the supply side the owner's mechanism needs, that ranking makes the
 recommender part of "the production environment, not merely the
-consumption environment". Of its sources, Adler (LIT-2392, read in
-NOTE-1776) supports the premise that platform-read demand shapes
+consumption environment". Of its sources, Adler ([LIT-2392](../literature.d/LIT-2392.md), read in
+[NOTE-1776](../notes.d/NOTE-1776.md)) supports the premise that platform-read demand shapes
 production, but weights the mainstream, not the heaviest users. Hu and
-colleagues (LIT-2407, read in NOTE-1774) give a formal supply-side
+colleagues ([LIT-2407](../literature.d/LIT-2407.md), read in [NOTE-1774](../notes.d/NOTE-1774.md)) give a formal supply-side
 mechanism of quality decline: a platform's learning dynamics change what
 producers make, and quality can fall with no change in anyone's taste,
 which matches A27 §3's point that escalation is unnecessary. Their model
 has no activity-weighted demand, heavy users or extremity, so it is not
 evidence of minority capture, and gives nothing to the structural premise,
-which is CLAIM-658's, or to the escalation half. Qian and Jain (LIT-2469) are unread.
+which is [CLAIM-658](CLAIM-658.md)'s, or to the escalation half. Qian and Jain ([LIT-2469](../literature.d/LIT-2469.md)) are unread.
 
 ## Evidence, as A reports it
 

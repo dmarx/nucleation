@@ -137,7 +137,7 @@ entry of 2026-11-20, 234553). Steps to half-learn each mode:
 - Not that it is the exact steepest step. The derivation uses the
   fixed-rate update −lr·polar(G) of Bernstein and Newhouse's eq. 2, not the
   steepest step of their Proposition 1, which scales the update by the
-  gradient's dual norm (THEORY-2136, NOTE-2232). The weakest-first order
+  gradient's dual norm ([THEORY-2136](../theory.d/THEORY-2136.md), [NOTE-2232](../notes.d/NOTE-2232.md)). The weakest-first order
   should survive, since every mode still gets the same step, but the
   times √(s/2)/lr were not derived for it.
 - Not that it holds for the updates used in practice. These approximate

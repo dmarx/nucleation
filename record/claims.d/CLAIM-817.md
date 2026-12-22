@@ -192,7 +192,7 @@ points, γ = (m+1)/m with m = 2.
   necessarily exhibit a pure power-law distribution". On cities, see the
   note of 2026-11-21 on [THEORY-1499](../theory.d/THEORY-1499.md), and [ARG-127](../arguments.d/ARG-127.md) for why the
   cities example does not support this claim. Broido and Clauset's fits
-  to 928 network data sets (THEORY-2172) find a "generally limited role
+  to 928 network data sets ([THEORY-2172](../theory.d/THEORY-2172.md)) find a "generally limited role
   for any mechanism that necessarily produces power-law degree
   distributions", while keeping attachment for citation networks.
 - Not the opposition A later draws between rich-get-richer and

@@ -156,7 +156,7 @@ relieves, and higher agency the relief. Self-determination theory
 ([THEORY-052](../theory.d/THEORY-052.md)) keeps need frustration apart from low satisfaction, as a
 matter of the theory; its main measure does not establish the separation,
 since the measure's split coincides with item keying (Murphy et al.,
-NOTE-1530; Chen et al., NOTE-1527, THEORY-1338). Levine et al. (NOTE-1510)
+[NOTE-1530](../notes.d/NOTE-1530.md); Chen et al., [NOTE-1527](../notes.d/NOTE-1527.md), [THEORY-1338](../theory.d/THEORY-1338.md)). Levine et al. ([NOTE-1510](../notes.d/NOTE-1510.md))
 separate frustration from negative affect in individuals, a parallel to
 "frustration, not distress", not evidence about organizations.
 Barandiaran ([THEORY-217](../theory.d/THEORY-217.md)) states malfunction against the minimum change an

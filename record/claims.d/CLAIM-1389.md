@@ -121,11 +121,11 @@ no join computes it.
   gives what a relation requires of its target when its source is itself
   required. A `rests_on` from an entry nothing needs imposes nothing, as
   neededness passes a requirement through a use only when the user is
-  needed (Pfenning and Platzer, NOTE-2567) and a slice makes an operand
-  relevant only if what it defines is (Weiser, NOTE-2571). Read
+  needed (Pfenning and Platzer, [NOTE-2567](../notes.d/NOTE-2567.md)) and a slice makes an operand
+  relevant only if what it defines is (Weiser, [NOTE-2571](../notes.d/NOTE-2571.md)). Read
   unconditionally, the propagation computes a greater fixed point and
   keeps clusters of entries that require one another, which is reference
-  counting (NOTE-2574).
+  counting ([NOTE-2574](../notes.d/NOTE-2574.md)).
 - **That relations are the only channel.** Weiser's slices keep a branch
   because it decides whether a kept statement runs. The record's analogue,
   an entry kept because it decides whether another is in force, is in no

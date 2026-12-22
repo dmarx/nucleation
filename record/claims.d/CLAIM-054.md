@@ -80,7 +80,7 @@ there or in the record.
   and the uptake of the content as separate updates, which succeed or fail
   separately. But his "performative" is commitment or a change in the world,
   not the speaker–audience relation this claim's case turns on.
-- **In tension, on a condition.** Brandom ([LIT-794](../literature.d/LIT-794.md), skimmed in NOTE-622)
+- **In tension, on a condition.** Brandom ([LIT-794](../literature.d/LIT-794.md), skimmed in [NOTE-622](../notes.d/NOTE-622.md))
   separates what is claimed from what is undertaken and licensed, but
   derives the second from the first "according to a uniform pattern" plus
   force, so that the same content with the same force gives the same

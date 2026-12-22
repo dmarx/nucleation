@@ -91,7 +91,7 @@ works:
 
 ## The claim
 
-A9 §3, after Flack's macaque work ([LIT-1122](../literature.d/LIT-1122.md), read in NOTE-1351, which
+A9 §3, after Flack's macaque work ([LIT-1122](../literature.d/LIT-1122.md), read in [NOTE-1351](../notes.d/NOTE-1351.md), which
 shows the first stage below and asserts the second without showing it): "The critical step
 isn't simply that an observer can compute a long-term average. The
 animals themselves appear to use information encoded in these more stable

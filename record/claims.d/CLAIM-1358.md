@@ -119,8 +119,8 @@ person's decision-making vulnerabilities. Working memory is one.
 ## What it does not say
 
 - **That the load-dependent class is all influence that routes around
-  evaluation.** Moles Velázquez's thesis (LIT-3837, skimmed in NOTE-2525;
-  THEORY-2604) also marks off speech that "bypasses" the audience's ability
+  evaluation.** Moles Velázquez's thesis ([LIT-3837](../literature.d/LIT-3837.md), skimmed in [NOTE-2525](../notes.d/NOTE-2525.md);
+  [THEORY-2604](../theory.d/THEORY-2604.md)) also marks off speech that "bypasses" the audience's ability
   to judge it (p. 132), and part of its story is about cost: correcting the
   bias "might prove just too costly; lots of mental resources are required
   for 'policing'" (p. 80). But the bypass it leans on most, the chameleon

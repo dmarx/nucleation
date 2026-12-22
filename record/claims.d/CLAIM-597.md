@@ -181,7 +181,7 @@ Read at the owner's suggestion to look to reintroduction and ecological recovery
 - **Qualified in three ways.**
   - Prairie chickens breed their own replacements. Their reliance comes from a persisting threat, not from every part being supplied (Mussmann et al., [NOTE-1670](../notes.d/NOTE-1670.md)).
   - A partial cut of the Kirtland's Warbler's supplied habitat gives a lower plateau, not decay to zero (Brown et al., [NOTE-1674](../notes.d/NOTE-1674.md)).
-  - A restored wetland stays restored only with continued prescribed fire (Kadowaki et al., NOTE-1677). It fits the claim only if fire counts as the supply, and the wetland makes its own parts: its herbaceous plants replace themselves, and the fire spreads only through the ground cover they keep, which is CLAIM-604's upkeep drawn in by the structure's own state. A system that makes its own parts is a case the claim excludes.
+  - A restored wetland stays restored only with continued prescribed fire (Kadowaki et al., [NOTE-1677](../notes.d/NOTE-1677.md)). It fits the claim only if fire counts as the supply, and the wetland makes its own parts: its herbaceous plants replace themselves, and the fire spreads only through the ground cover they keep, which is [CLAIM-604](CLAIM-604.md)'s upkeep drawn in by the structure's own state. A system that makes its own parts is a case the claim excludes.
 - **The independence the claim allows.** Tree islands become independent of whoever planted them and stay dependent on the landscape's seed rain ([NOTE-1660](../notes.d/NOTE-1660.md)). That is independence from a founder, not from a feed.
 
 No status changes.

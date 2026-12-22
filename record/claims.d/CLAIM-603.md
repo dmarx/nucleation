@@ -200,8 +200,8 @@ the "gift economy" of Burning Man and adjacent communities.
     reciprocity "circular, not antagonistic" and its returns "indirect and
     delayed".
   - **Generalized.** Burning Man's own statement of its Gifting principle
-    ([LIT-2175](../literature.d/LIT-2175.md), read from the organization's own page in NOTE-2314,
-    THEORY-2224, and quoted verbatim by St John, [NOTE-1662](../notes.d/NOTE-1662.md)) is
+    ([LIT-2175](../literature.d/LIT-2175.md), read from the organization's own page in [NOTE-2314](../notes.d/NOTE-2314.md),
+    [THEORY-2224](../theory.d/THEORY-2224.md), and quoted verbatim by St John, [NOTE-1662](../notes.d/NOTE-1662.md)) is
     that "The value of a gift is unconditional. Gifting does not
     contemplate a return or an exchange for something of equal value." St
     John reads this as Sahlins's "generalized reciprocity", with "an
@@ -220,7 +220,7 @@ the "gift economy" of Burning Man and adjacent communities.
   concerns inner resources, not material provision: "Burning Man encourages
   the individual to discover, exercise and rely on their inner resources."
   It sets no limit on what may be gifted, and the principles draw no line
-  between what is self-provided and what circulates (THEORY-2224). That
+  between what is self-provided and what circulates ([THEORY-2224](../theory.d/THEORY-2224.md)). That
   participants bring their own supplies is St John's report of practice.
   Mauss's conclusion says the same of modern societies, as a principle:
   "Il faut qu'il soit forcé de compter sur soi plutôt que sur les autres",
@@ -273,7 +273,7 @@ Read after the owner asked for a counterpoint, "e.g. the myth of the lazy poor".
   raising its own revenue, may be ones no partner can supply without
   taking over what the state is for. Mauss keeps a self-provided core, and
   so does Burning Man's practice on St John's report, though its
-  principles draw no such line (THEORY-2224). Neither says how to decide
+  principles draw no such line ([THEORY-2224](../theory.d/THEORY-2224.md)). Neither says how to decide
   what belongs in it.
 - **That generalized reciprocity is secure.** It holds only while enough
   members keep giving, and St John's account is interpretive, with no

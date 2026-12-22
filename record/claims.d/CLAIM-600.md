@@ -503,11 +503,11 @@ The case could plainly occur: community water schemes that fail after the foundi
 
 ## What it does not say
 
-- **Not that the party can use the flux.** The first condition asks only that the flux stay available. Griffith et al. (NOTE-1709, THEORY-1523) find an outside flux that stays available used only in proportion to the party's own capacity to use it, so a flux that stays available is not enough without the party's own work. The statement does not yet say so of the flux; that it should is the owner's call.
+- **Not that the party can use the flux.** The first condition asks only that the flux stay available. Griffith et al. ([NOTE-1709](../notes.d/NOTE-1709.md), [THEORY-1523](../theory.d/THEORY-1523.md)) find an outside flux that stays available used only in proportion to the party's own capacity to use it, so a flux that stays available is not enough without the party's own work. The statement does not yet say so of the flux; that it should is the owner's call.
 
-- **Not when, or in what steps, help may be withheld.** Early withholding of help is not safe by default, and tutors withdraw help in steps as competence is shown, not in one event (Koedinger and Aleven, NOTE-1708, THEORY-1520). The conditions say what must hold when support ends, not how soon or how gradually it may end.
+- **Not when, or in what steps, help may be withheld.** Early withholding of help is not safe by default, and tutors withdraw help in steps as competence is shown, not in one event (Koedinger and Aleven, [NOTE-1708](../notes.d/NOTE-1708.md), [THEORY-1520](../theory.d/THEORY-1520.md)). The conditions say what must hold when support ends, not how soon or how gradually it may end.
 
-- **Not that a unit's persistence shows withdrawal was safe for another.** The conditions apply to a stated unit, and it must be the one the support was for. A place can persist after support while the community it was meant to serve is dispersed (Collins and Shester, NOTE-1683; LaVoice, NOTE-1680), and in Moving to Opportunity the gain went to children who moved young while their parents gained nothing (Chetty, Hendren and Katz, NOTE-1695).
+- **Not that a unit's persistence shows withdrawal was safe for another.** The conditions apply to a stated unit, and it must be the one the support was for. A place can persist after support while the community it was meant to serve is dispersed (Collins and Shester, [NOTE-1683](../notes.d/NOTE-1683.md); LaVoice, [NOTE-1680](../notes.d/NOTE-1680.md)), and in Moving to Opportunity the gain went to children who moved young while their parents gained nothing (Chetty, Hendren and Katz, [NOTE-1695](../notes.d/NOTE-1695.md)).
 
 - **Added at the move:** how support is withdrawn, taper or cut
   ([CLAIM-605](CLAIM-605.md)); withdrawal at failure, the hardest case (Bainbridge, read

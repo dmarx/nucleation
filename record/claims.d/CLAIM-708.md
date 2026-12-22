@@ -250,7 +250,7 @@ accepted philosophical taxonomy". Three further parts:
   there is good reason to regard it as qualitatively different."
 - **That the actor answers whatever the structuring.** The claim's "still
   answers for committing it" holds short of Strawson's two kinds of plea
-  (THEORY-1973). An excuse such as coercion ("He was pushed", "They left
+  ([THEORY-1973](../theory.d/THEORY-1973.md)). An excuse such as coercion ("He was pushed", "They left
   him no alternative") can leave the injury one for which the actor was
   "not fully, or at all, responsible" (p. 193), so responsibility for the
   act can go, not only lessen. An exemption ("His mind has been

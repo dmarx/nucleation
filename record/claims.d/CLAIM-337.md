@@ -139,7 +139,7 @@ what crosses it judgement.
   higher-level cognitive states" holds there for one level only: the
   attentional level has policies, two of them, "stay" and "switch", while
   meta-awareness is not acted on, its state being set by the generative
-  process of the simulation (NOTE-958). Nothing in that model is learned, so the
+  process of the simulation ([NOTE-958](../notes.d/NOTE-958.md)). Nothing in that model is learned, so the
   structure-learning strand rests on [THEORY-564](../theory.d/THEORY-564.md) alone. Parr and
   Friston give attention no power to change content short of an overt
   saccade, which is action on the world.

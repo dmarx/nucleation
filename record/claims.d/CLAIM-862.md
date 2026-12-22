@@ -114,8 +114,8 @@ the one candidate perturbation irrelevant.
 - **That the protection is all a laboratory case needs.** In experiment
   the untuned KPZ reach also needs strictly local growth, intrinsic noise
   and no quenched disorder: Takeuchi and Sano's three factors for their
-  turbulent liquid-crystal fronts (THEORY-2201, read in NOTE-2284), which
-  most experiments lack. ARG-195 draws the same line for CLAIM-841's
+  turbulent liquid-crystal fronts ([THEORY-2201](../theory.d/THEORY-2201.md), read in [NOTE-2284](../notes.d/NOTE-2284.md)), which
+  most experiments lack. [ARG-195](../arguments.d/ARG-195.md) draws the same line for [CLAIM-841](CLAIM-841.md)'s
   "generically": it holds for theory and simulation, not for experiment.
 
 ## How it bears on [QUESTION-508](../questions.d/QUESTION-508.md)

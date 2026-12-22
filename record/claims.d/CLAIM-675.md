@@ -101,7 +101,6 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1839, THEORY-1848, THEORY-1863, THEORY-1856, THEORY-343 — Proposed; cited with its standing -->
 <!-- pattern-ok-file: retired-citations ARG-105, THEORY-1841, THEORY-1844, THEORY-1845, THEORY-1850, THEORY-1852, THEORY-1857, THEORY-1860, THEORY-1866 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- pattern-ok-file: retired-citations LIT-2583 — Unavailable; Sen's work that would settle the open point, cited as unread -->
 <!-- pattern-ok-file: retired-citations THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
 <!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the record's claim on division of labour, cited with its standing -->
 
@@ -161,10 +160,10 @@ support, so the opportunity aspect has to be read along the trajectory.
   capability given up for reliable supply can be a division of labour.
   The claim is about what an evaluation must look at, not its verdict.
 - Not that Sen ignores time. Sen's Tanner Lectures, now skimmed
-  (NOTE-1925, THEORY-1845), evaluate the capability set at a time, and
+  ([NOTE-1925](../notes.d/NOTE-1925.md), [THEORY-1845](../theory.d/THEORY-1845.md)), evaluate the capability set at a time, and
   nothing read argues that the set includes later sets, the claim's named
   defeater. Whether his framework evaluates capability over a life
-  elsewhere is open for Commodities and Capabilities (LIT-2583), which is
+  elsewhere is open for Commodities and Capabilities ([LIT-2583](../literature.d/LIT-2583.md)), which is
   unread.
 
 ## Note of 2026-11-13: the readings of 2026-11-13

@@ -166,8 +166,8 @@ control over that dependency." That formulation was mapped to [CLAIM-428](CLAIM-
   the ground of an obligation be kept apart from its bearer. This claim
   says nothing about the ground: whether vulnerability grounds special
   obligations is Goodin's principle, unread ([LIT-2531](../literature.d/LIT-2531.md), Unavailable) and held
-  only at second hand, as Adobor restates it (THEORY-2582), the reading
-  CLAIM-671 and CLAIM-1963 cite for it. It says where,
+  only at second hand, as Adobor restates it ([THEORY-2582](../theory.d/THEORY-2582.md)), the reading
+  [CLAIM-671](CLAIM-671.md) and [CLAIM-1963](CLAIM-1963.md) cite for it. It says where,
   given the principle, the strengthened responsibility falls: on the agent
   who controls the terms. That is why it is filed as a thesis with a
   conditional clause, and not as a supposition like [CLAIM-671](CLAIM-671.md).

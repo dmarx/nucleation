@@ -134,7 +134,7 @@ without viable trajectories when regeneration is what viability needs.
   model. The record has measured none of them.
 - **Whether the effects persist.** The persistence the claim counts is
   the form's, not that of what it produced. Ostrom and colleagues
-  (NOTE-1647) separate the persistence of a project's effects from that of
+  ([NOTE-1647](../notes.d/NOTE-1647.md)) separate the persistence of a project's effects from that of
   the project: results can outlast an organization, and a form can outlast
   its function. The claim does not draw that line.
 
