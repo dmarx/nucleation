@@ -13,7 +13,7 @@ statement: >-
   time geometry becomes; so dynamical hyperbolicity at every level makes the
   whole geometrically hyperbolic, which is how rate differences make
   hierarchical structure and not only mark it
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-20'
@@ -27,6 +27,16 @@ history:
 - version: 4
   date: '2026-11-23'
   note: metadata
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    The limits from the readings of Bovier and colleagues (NOTE-2225) and
+    of Bachas and Huberman (NOTE-2218), that the closure margin and the
+    level's spacing depend on valley masses, capacities and the number of
+    states in a block and not on rate ratios alone, moved from the dated
+    note of 2026-11-21 ("the eigenvector side, and the branching") into
+    "What it does not say"; that note is removed. The restatement it left
+    to the next revision is the owner's, filed as a lead.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -157,11 +167,18 @@ between levels, the rates still make a tree, but not that hierarchy's.
   tree of time scales.
 - Not that the blocks are produced by the system. The barriers are given;
   where they come from is [CLAIM-478](CLAIM-478.md)'s and [SYNTHESIS-048](../syntheses.d/SYNTHESIS-048.md)'s question.
-
-## Note of 2026-11-21: the eigenvector side, and the branching
-
-- **Closure, spectrally.** Bovier and colleagues ([THEORY-2137](../theory.d/THEORY-2137.md)) give each metastable point one low-lying eigenvalue whose eigenvector is near the indicator of its valley: the spectral form of a block aggregate closing. The ratio that matters there combines rates with valley masses and capacities, which depend on the shape of the space, not on rates alone.
-- **The branching counts.** In Bachas and Huberman's ultradiffusion ([THEORY-2141](../theory.d/THEORY-2141.md)), relaxation within a subtree is stable only while the per-level rate ratio beats the branching (gb < 1); otherwise the subtree collapses to a single state. So the comparison this claim makes, between-level rate differences against within-level spread, needs a third term: the number of states in a block. This qualifies the claim; whether to restate it is left to its next revision.
+- Not that the rate ratio alone sets the margin by which a block closes
+  or the spacing of its level. Bovier and colleagues (THEORY-2137) give
+  each metastable point one low-lying eigenvalue whose eigenvector is near
+  the indicator of its valley, the spectral form of a block aggregate
+  closing; the ratio that matters there combines rates with valley masses
+  and capacities, which depend on the shape of the space. In Bachas and
+  Huberman's ultradiffusion (THEORY-2141), relaxation within a subtree is
+  stable only while the per-level rate ratio beats the branching (gb < 1);
+  otherwise the subtree collapses to a single state. So the comparison the
+  claim makes, between-level rate differences against within-level spread,
+  needs a third term, the number of states in a block. Whether the
+  statement is restated to carry it is the owner's, in a lead.
 
 ## Note of 2026-11-21: defeater (b) at finite rates
 

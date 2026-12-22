@@ -12,15 +12,19 @@ statement: >-
   authorized external regulation, parasitic capture, cancer arising from the
   host's own cells and foreign-origin cells serving the host realize the
   combinations
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
   One of the three questions is shown to be answered by another across
   the kinds of case the claim lists, for example a criterion of origin
   that fixes whose interests an influence serves; or one of the four
-  combinations is shown not to occur (the cancer and microchimerism
-  instances rest on reviews registered unread). Defeated as a
+  combinations is shown not to occur (the cancer instance rests on a
+  review, LIT-2412, skimmed in NOTE-1758; the foreign-origin instance rests
+  on primary studies in mice, THEORY-1658, THEORY-1718 and THEORY-1699,
+  read in NOTE-2337, NOTE-1759 and NOTE-1727, which show the cells at work
+  in the host but leave untested the authors' attribution of the host's
+  interest). Defeated as a
   contribution if it adds nothing to TERM-100's senses of provenance,
   CLAIM-060 and CLAIM-404 taken together, that is, if no case separates
   the three questions that those entries do not already separate.
@@ -32,6 +36,16 @@ history:
     #918): bears on QUESTION-071, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    The parenthesis in `defeated_if` no longer says the cancer and
+    microchimerism instances rest on reviews registered unread: the
+    microchimerism cell is now held by primary readings, Peng et al.
+    (NOTE-2337), Schepanski et al. (NOTE-1759) and Kara et al.
+    (NOTE-1727), in mice and with the interest attribution untested, and
+    the cancer review has been skimmed (NOTE-1758). From the bearings of
+    NOTE-1759 and NOTE-1727 and the dated notes of 2026-11-12 on them.
 tags:
 - agency
 - individuation
@@ -64,6 +78,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-660 — Proposed; filed from the same exchange -->
 <!-- pattern-ok-file: retired-citations CASE-244, THEORY-1658 — filed from the same exchange, Proposed -->
+<!-- pattern-ok-file: retired-citations THEORY-1718, THEORY-1699 — Proposed; the primary readings that hold the foreign-origin instance -->
 <!-- pattern-ok-file: retired-citations THEORY-2233 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
 
 # CLAIM-661: Origin does not settle self-governance

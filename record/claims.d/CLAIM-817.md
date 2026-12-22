@@ -10,7 +10,7 @@ statement: >-
   units; with no preference the tail is exponential, with sublinear
   preference stretched-exponential, and with superlinear preference one unit
   takes almost every new link
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -27,6 +27,14 @@ history:
     the source of A3's "both ingredients" sentence; the chapter's rival
     framing of the aside on hyperbolic geometry, as a contrast. Title and
     status unchanged.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    The reading of Broido and Clauset (NOTE-2263, THEORY-2172) is cited in
+    the first "What it does not say" bullet, whose disclaimer it gives the
+    empirical reason for; the dated note of 2026-11-22 on it had called it a
+    parallel agreeing with that bullet. The note stays for the paper's
+    sublinear and superlinear side.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -183,7 +191,10 @@ points, γ = (m+1)/m with m = 2.
   platforms, language) lists plausible feedbacks, "but they don't all
   necessarily exhibit a pure power-law distribution". On cities, see the
   note of 2026-11-21 on [THEORY-1499](../theory.d/THEORY-1499.md), and [ARG-127](../arguments.d/ARG-127.md) for why the
-  cities example does not support this claim.
+  cities example does not support this claim. Broido and Clauset's fits
+  to 928 network data sets (THEORY-2172) find a "generally limited role
+  for any mechanism that necessarily produces power-law degree
+  distributions", while keeping attachment for citation networks.
 - Not the opposition A later draws between rich-get-richer and
   criticality ([CLAIM-806](CLAIM-806.md)).
 

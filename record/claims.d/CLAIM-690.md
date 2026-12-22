@@ -15,7 +15,7 @@ statement: >-
   part none, and the part's own dependence becomes vulnerability to that
   agent, on whom, under a principle grounding obligations in such
   vulnerability, the strengthened responsibility falls
-version: 7
+version: 8
 history:
 - version: 7
   date: '2026-12-07'
@@ -24,6 +24,13 @@ history:
     the four premises"): one of the four premises that held entries of the
     filing of 2026-12-07 at Proposed under ADR-179. Status Proposed →
     Active.
+- version: 8
+  date: '2026-12-22'
+  note: >-
+    From the reading of Adobor (NOTE-2506, THEORY-2582): "What it adds"
+    says Goodin's principle is held at second hand through Adobor's
+    restatement, as CLAIM-671 and CLAIM-1963 already cite it, not only that
+    it is unread.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -89,6 +96,7 @@ summary: >-
 <!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- pattern-ok-file: retired-citations TERM-124 — filed with this claim, Proposed -->
 <!-- pattern-ok-file: retired-citations THEORY-2627, THEORY-2620, CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- pattern-ok-file: retired-citations THEORY-2582 — Proposed; the second-hand restatement of Goodin -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
 
@@ -157,7 +165,9 @@ control over that dependency." That formulation was mapped to [CLAIM-428](CLAIM-
 - **The bearer, not the ground.** The owner's review of [#488](https://github.com/dmarx/nucleation/issues/488) asked that
   the ground of an obligation be kept apart from its bearer. This claim
   says nothing about the ground: whether vulnerability grounds special
-  obligations is Goodin's principle, unread ([LIT-2531](../literature.d/LIT-2531.md)). It says where,
+  obligations is Goodin's principle, unread ([LIT-2531](../literature.d/LIT-2531.md), Unavailable) and held
+  only at second hand, as Adobor restates it (THEORY-2582), the reading
+  CLAIM-671 and CLAIM-1963 cite for it. It says where,
   given the principle, the strengthened responsibility falls: on the agent
   who controls the terms. That is why it is filed as a thesis with a
   conditional clause, and not as a supposition like [CLAIM-671](CLAIM-671.md).
