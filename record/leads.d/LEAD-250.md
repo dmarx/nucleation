@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpbqj9u
 title: 'Build a contract-governed distributed agent under matched architectures, from fixed priority to a reflexive contract ecology, and test whether revising contracts enlarges the set of jointly realizable demands and the joint inquiry frontier or only suppresses the demands that interfere'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, narrowed to the reflexive arm and the contract schema's composition
 method:
 - formal
 - empirical

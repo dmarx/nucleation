@@ -6,14 +6,21 @@ formerly:
 title: Extend the readiness simulator with a redesign arm, a sweep of reserve sizes
   between holding cost and threshold, and a harm absent from the demand specification
   introduced mid-run
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on whether the lead is done, with its arms filed as CASE-412 and CASE-397
 method:
 - empirical
 tags:

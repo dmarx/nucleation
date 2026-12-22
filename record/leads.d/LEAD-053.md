@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp92u7x
 title: 'Find a non-arbitrary way to choose the constraint set for an agent''s regulatory capacities'
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-12-05'
@@ -17,9 +17,16 @@ history:
   date: '2026-12-09'
   note: >-
     Reopened at the owner's word of 2026-12-09: its criterion is met only if the rule is adopted, and the boundary choice between CLAIM-915 and CLAIM-917 is the owner's, not yet made.
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on the agent's boundary, CLAIM-917 (narrow) or CLAIM-915 (wide)
 method:
 - conceptual
 - formal

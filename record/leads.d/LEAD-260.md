@@ -4,14 +4,22 @@ status: Open
 formerly:
 - LEAD-tmpiktom
 title: 'Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: low
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, with formal precedents held and the empirical study open
+- the owner's ruling on adopting model retirements (CLAIM-1402, CLAIM-1391) as a site of natural seed withdrawal
 method:
 - empirical
 - operationalization

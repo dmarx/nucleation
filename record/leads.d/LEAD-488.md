@@ -4,14 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpmmql8
 title: 'Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: human
-blocked_on: >-
-  Copies of Weaver and Lerman (2010, American Political Science Review),
-  Lerman and Weaver (2014, University of Chicago Press) and Campbell (2003,
-  Princeton University Press): OpenAlex lists no open copy of any of them;
-  the owner to supply them or say they cannot be had.
+blocked_on:
+- 'Copies of Weaver and Lerman (2010, American Political Science Review), Lerman and Weaver (2014, University of Chicago Press) and Campbell (2003, Princeton University Press): OpenAlex lists no open copy of any of them; the owner to supply them or say they cannot be had.'
+- the owner's ruling on whether the constituents'-capability criterion joins CLAIM-1943's statement or is filed as a claim that complements it (CLAIM-1943, note of 2026-12-08)
 urgency: high
 priority: 15
 method:

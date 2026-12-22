@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmptxwpx
 title: 'Compute Bourrat''s individuality measures on a model of an evolutionary transition'
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: high
+blocked_on:
+- the owner's rulings on adopting CASE-320 and CLAIM-884, on whether LIT-005's and LIT-049's Proposed standing changes, and on whether the cost-priced variant meets THEORY-607's promote_when (LIT-049, note of 2026-11-22)
 method:
 - formal
 tags:

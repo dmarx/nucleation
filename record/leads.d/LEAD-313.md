@@ -4,9 +4,18 @@ status: Open
 formerly:
 - LEAD-tmptupsj
 title: 'Read the communicative accounts of emotion against the claim reading'
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- 'the owner''s ruling on which naming to adopt, CLAIM-1437''s (the act is the emotion) or CLAIM-1973''s (Scarantino''s: the state is the emotion, the act its expression); Fridlund''s book (LIT-3301) is still Deferred.'
 method:
 - reading
 tags:

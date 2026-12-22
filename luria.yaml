@@ -787,6 +787,9 @@ vocabularies:
       dead-note-pointers:
         label: Repoint prose at removed dated notes
         blurb: repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content (ADR-200)
+      owner-waits-to-leads:
+        label: Put the owner's open choices into leads
+        blurb: reading each dated note that puts a choice to the owner, and drafting the lead that holds the choice where none does
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).

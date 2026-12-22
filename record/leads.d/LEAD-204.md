@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpexvp6
 title: 'From the record''s exchange history, trace ideas restated across sessions before they were coded, to tell which kind of drift they show (saturating at the collaborators'' framings, linear, or undirected), whether ideas further from those framings are lost sooner, and whether drift accrues per restatement or per unit of time'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's choice between LEAD-214 (CLAIM-217's side of ARG-028) and LEAD-213 (CLAIM-206's side) as the protocol for its judgement
 method:
 - empirical
 - operationalization

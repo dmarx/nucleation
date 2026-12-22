@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpt1z9t
 title: 'Test corrigible resolve against entrenchment: perturb or ablate a learner''s slow influence structure with task information and capacity held fixed'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: agent
 urgency: medium
+blocked_on:
+- 'the owner''s ruling on which reading of "returns under corrigible conditions" the lead means: recovery after the structure re-forms, or revision under a defeater beside persistence'
 method:
 - empirical
 tags:

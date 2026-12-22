@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpj0f0f
 title: 'Construct the operational cover as a family of contexts with restriction maps, or give the operational notion its own name'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling between CLAIM-961 and CLAIM-962, on adopting TERM-155, and on renaming "cover" across CLAIM-201, CLAIM-257, CLAIM-256 and CLAIM-125
 method:
 - formal
 - conceptual
