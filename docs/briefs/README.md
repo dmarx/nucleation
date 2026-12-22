@@ -15,6 +15,7 @@ brief's parameters. To change a brief, edit its template; how is in
 | [File the entries of one segment you read](exchange-filing.md) | filing one segment's entries, by the worker who read it |
 | [Idea ledger for one segment of a long exchange](exchange-ledger.md) | reading one segment of a long exchange into an idea ledger |
 | [Promote a workshop summary to an EXEC entry](exec-promote.md) | promoting a workshop summary to an EXEC entry, refreshed against the current view |
+| [Say where a summary's line is weak](exec-weak-points.md) | refreshing an executive summary so its third section says where its line is weak and what would strengthen it ([ADR-199](../../record/decisions.d/ADR-199.md)) |
 | [File the readings the record expects from unread works](expected-readings.md) | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
 | [File a reading in a shared tree](file-reading.md) | filing a reading just made, as a drafter in a shared tree - its NOTE, THEORY, LIT update, dated notes, quoted works and support judgements (read-and-file steps 8 and 9) |
 | [Judge whether a lead can be delegated to an agent](judge-delegation.md) | judging, for each of a list of LEADs, whether an agent could carry it out alone, and writing the `delegation` field |
@@ -22,6 +23,7 @@ brief's parameters. To change a brief, edit its template; how is in
 | [Draft a manuscript's outline](manuscript-outline.md) | drafting a manuscript's outline for the owner to workshop before any prose (write-manuscript step 2a) |
 | [A membership sweep of one work](membership-sweep.md) | applying [ADR-178](../../record/decisions.d/ADR-178.md) (a citation is membership) to one work's manuscript: members added (claims filed for it included), mispairings noted, a curation entry |
 | [Audit one chunk of a motivating draft](motivating-draft-audit.md) | auditing one chunk of a manuscript's motivating draft against the record and the outline (write-manuscript step 2) |
+| [Label a sample of dated notes by what they do](note-kinds-check.md) | labelling a sample of the record's dated notes by what each does for its entry, blind to the lead's classifier ([LEAD-502](../../record/leads.d/LEAD-502.md)) |
 | [Where the owner stands on a set of alternatives](owner-choice-lean.md) | inferring from the record's neighbourhood which of a set of alternatives the owner's views favour |
 | [A promotion review, one shard](promotion-look.md) | reading one shard of a promotion review ([ADR-187](../../record/decisions.d/ADR-187.md)): a verdict, promote or leave, on each Proposed entry a manuscript cites |
 | [Repair missing provenance edges](provenance-repair.md) | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
@@ -29,3 +31,6 @@ brief's parameters. To change a brief, edit its template; how is in
 | [Register the works a source names, Deferred](register-works.md) | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
 | [Restatement proposals](restatement-proposals.md) | drafting rewordings, for the owner to choose, of entries a note found overstated |
 | [Write an executive summary from its line's view](summary-from-view.md) | writing a line's executive summary from its line view |
+| [Take upkeep notes off their entries](upkeep-notes-sweep.md) | taking status-change notes and no-relation reading notes off the entries they are written on, their reason to status_note and their judgement to the reading ([ADR-200](../../record/decisions.d/ADR-200.md)) |
+| [Review the notes the upkeep sweep removed](upkeep-notes-review.md) | reviewing each dated note the upkeep sweep took off an entry, so that its content is accounted for, folded into the entry's prose, or rightly dropped ([ADR-200](../../record/decisions.d/ADR-200.md)) |
+| [Repoint prose at removed dated notes](dead-note-pointers.md) | repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content ([ADR-200](../../record/decisions.d/ADR-200.md)) |

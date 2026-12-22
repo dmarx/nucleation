@@ -4,7 +4,7 @@
 
 ---
 name: file-reading
-version: 2
+version: 3
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -140,7 +140,7 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
   carry no codes.
 - Every code you cite in prose whose entry is not in force (a Proposed
   CLAIM, THEORY, TERM, DISTINCTION or ARG; a Deferred QUESTION) gets an
-  `<!-- inactive-ok-file: CODE — reason -->` directive below the
+  `<!-- pattern-ok-file: retired-citations CODE — reason -->` directive below the
   frontmatter. Temporary codes of entries filed in this run, Open
   questions, Active or Read entries, and Unfetched, Unavailable or
   Deferred LITs need none. An unused directive is dead weight; leave none.
@@ -163,7 +163,10 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    the reading shows it wrong.
 4. **A dated note on every entry the reading bears on**, headed
    `## Note of {DATE}: <Authors> (<year>), read`, naming the kind of
-   bearing. No version bumps.
+   bearing. No version bumps. An entry the reading runs parallel to, or is
+   background for, without bearing on it gets no note: write it in the
+   THEORY's `## Parallels` section, one bullet per entry with its code,
+   the parallel in a sentence or two and its page ([ADR-200](../../record/decisions.d/ADR-200.md)).
 5. **Every other work the NOTE quotes or relies on**, at second hand
    included, gets its own LIT, Deferred if you did not read it ([ADR-114](../../record/decisions.d/ADR-114.md),
    points 1 and 5). Search the tree and every remote head for it first,
@@ -191,6 +194,10 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v3 (2026-12-21): a reading with no relation to an entry is a bullet in
+  its THEORY's "Parallels" section, not a dated note on the entry
+  ([ADR-200](../../record/decisions.d/ADR-200.md)).
 
 - v2 (2026-12-08): a read LIT is `Active`, not `Read`. An ARG concludes
   only a CLAIM or a TERM; a judgement about a QUESTION or THEORY is a

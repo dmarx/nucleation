@@ -510,6 +510,7 @@ to the readings count as inside.
 - [CLAIM-719](../../record/claims.d/CLAIM-719.md): 0 relation(s) inside, 2 outside; also on organizational-normativity: First-order responsiveness is not second-order
 - [CLAIM-777](../../record/claims.d/CLAIM-777.md): 1 relation(s) inside, 2 outside; also on formal-apparatus, nucleating-argument: Drift grows hyperbolically with arrival/anchoring
 - [CLAIM-791](../../record/claims.d/CLAIM-791.md): 0 relation(s) inside, 2 outside; also on record-as-apparatus, records-of-inquiry: No vocabulary term changed meaning in place
+- [CLAIM-864](../../record/claims.d/CLAIM-864.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, record-as-apparatus: Cited claims are revised more, not less
 - [CLAIM-802](../../record/claims.d/CLAIM-802.md): 0 relation(s) inside, 1 outside; also on learned-structure: Phase transition as singularity resolution
 - [CLAIM-822](../../record/claims.d/CLAIM-822.md): 0 relation(s) inside, 1 outside; also on learned-structure: High-D concentration matters for active matter
 

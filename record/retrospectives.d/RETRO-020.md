@@ -1,14 +1,10 @@
 ---
+number: 20
 status: Draft
+formerly:
+- RETRO-tmpwi9fq
 version: 3
 history:
-- version: 3
-  date: '2026-12-20'
-  note: >-
-    Recommendation 6 carried out at the owner's word ("File the luria
-    issue"): https://github.com/dmarx/luria/issues/464. Adds what luria's
-    release notes for 2.1.0 and 2.2.0 say, read once the session had API
-    access to luria.
 - version: 2
   date: '2026-12-20'
   note: >-
@@ -18,13 +14,20 @@ history:
     with recommendations 5 to 7, and answers the note. Corrected the same
     day at the owner's word: the assistant had given up looking for the
     instructions until the owner interjected.
+- version: 3
+  date: '2026-12-20'
+  note: >-
+    Recommendation 6 carried out at the owner's word ("File the luria
+    issue"): https://github.com/dmarx/luria/issues/464. Adds what luria's
+    release notes for 2.1.0 and 2.2.0 say, read once the session had API
+    access to luria.
 title: 'The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught'
 tags:
 - record
 - mechanism
 date: '2026-12-20'
 reviews:
-- ADR-tmp8xr8x
+- ADR-197
 - ADR-054
 - ADR-184
 - ADR-183
@@ -38,7 +41,7 @@ discussions:
 summary: >-
   At the owner's word of 2026-12-20 ("add a retrospective to this PR as
   well"). It reviews one change: the bump of luria from 2.0.0 to 2.2.0, done
-  by luria's how-to on declared status meanings ([ADR-tmp8xr8x](../decisions.d/ADR-tmp8xr8x.md)). The upgrades
+  by luria's how-to on declared status meanings ([ADR-197](../decisions.d/ADR-197.md)). The upgrades
   ran as documented, and their dry runs reproduced the how-to's numbers,
   which made them a check as well as a scope. What the how-to could not
   cover was found by reading around it: the comments the upgrades drop, a
@@ -62,16 +65,16 @@ summary: >-
   release; and trust the owner's account of a conversation over a
   summary of it.
 ---
-<!-- pattern-ok-file: retired-citations ADR-tmp8xr8x, RETRO-019 — Proposed and Draft; the decision this reviews, and the last retrospective, whose period this one does not cover -->
+<!-- pattern-ok-file: retired-citations ADR-197, RETRO-019 — Proposed and Draft; the decision this reviews, and the last retrospective, whose period this one does not cover -->
 
-# RETRO-tmpwi9fq: The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught
+# RETRO-020: The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught
 
 ## What it covers
 
 One pull request, https://github.com/dmarx/nucleation/pull/1125, from the
 owner's request of 2026-12-20, "bump luria to 2.2.0 and follow the upgrade
 instructions", through the owner's review on the pull request and the
-revision it prompted. The decision is [ADR-tmp8xr8x](../decisions.d/ADR-tmp8xr8x.md). The devlog note it
+revision it prompted. The decision is [ADR-197](../decisions.d/ADR-197.md). The devlog note it
 answers is the one filed in the same pull request (below). The devlog notes
 filed since [RETRO-019](RETRO-019.md) by other work are left to a session retrospective.
 

@@ -1,7 +1,7 @@
-<!-- scratch/studies/upkeep-attention/README.md: the materials of CASE-tmpupk02 -->
+<!-- scratch/studies/upkeep-attention/README.md: the materials of CASE-509 -->
 # Touches, upkeep and revisions of claims with inbound edges
 
-The study filed as CASE-tmpupk02 (2026-12-21), for the owner's question of
+The study filed as CASE-509 (2026-12-21), for the owner's question of
 whether the workflow's notes make settled claims look revised, and for
 LEAD-502's hand-checked sample of note kinds. `classify.py`, `extract.py` and
 `analyze.py` are LEAD-199's (`scratch/studies/lead-199/`), extended.
@@ -35,7 +35,7 @@ tree into eleven kinds.
 
 ## Findings
 
-See CASE-tmpupk02. In short:
+See CASE-509. In short:
 - Cited claims are touched 1.65 times as often.
 - A touch is no likelier to revise them (OR 0.93 [0.77, 1.10]).
 - The touches that concentrate most are converse relations, dated notes and membership.

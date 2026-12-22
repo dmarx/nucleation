@@ -1,5 +1,8 @@
 ---
+number: 509
 status: Proposed
+formerly:
+- CASE-tmpupk02
 title: 'Touches, upkeep and revisions of claims with inbound edges'
 statement: >-
   Over the record's history to 2026-12-21, claims with inbound rests_on or
@@ -53,7 +56,7 @@ summary: >-
   bearings and developments rarely.
 ---
 
-# CASE-tmpupk02: Touches, upkeep and revisions of claims with inbound edges
+# CASE-509: Touches, upkeep and revisions of claims with inbound edges
 
 ## What was counted
 

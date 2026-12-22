@@ -589,6 +589,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 - [CLAIM-778](../record/claims.d/CLAIM-778.md) — An entry's local freedoms narrow like a prior *(thesis, Proposed)*
   - [CLAIM-864](../record/claims.d/CLAIM-864.md) — Cited claims are revised more, not less *(counter, Active)*
+    - [CLAIM-2048](../record/claims.d/CLAIM-2048.md) — Cited claims are touched more, not revised more per touch *(counter, Proposed)*
 
 ## From Rich-get-richer and criticality: opposite routes
 

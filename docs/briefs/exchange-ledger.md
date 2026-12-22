@@ -4,7 +4,7 @@
 
 ---
 name: exchange-ledger
-version: 3
+version: 4
 status: current
 purpose: >-
   Read one segment of a long exchange in full and return an idea ledger with a gaps column, a fidelity audit of the codes it leans on, and the owner's ideas quoted.
@@ -136,7 +136,7 @@ The whole exchange, for orientation: {ORIENTATION}
 3. List the **owner's ideas** in your segment separately and completely,
    quoted verbatim, with what each adds beyond what A said before it.
 4. If your segment contains **drafts of executive summaries**, then for each
-   line drafted: the line's name (the `line:` vocabulary in luria.yaml),
+   line drafted: the line's name (its LINE document's `slug`, in record/lines.d),
    the line's account (a SYNTHESIS in record/syntheses.d with that line;
    name the line-level one), whether an EXEC already exists for it
    (record/summaries.d), the draft's line range, and an audit of the draft:
@@ -166,6 +166,9 @@ you should not need the network at all.
 
 ## Changes
 
+- v4 (2026-12-21): a line's label and blurb are its LINE document's
+  title and summary, in `record/lines.d/`, not a term in luria.yaml
+  ([ADR-201](../../record/decisions.d/ADR-201.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../../record/decisions.d/ADR-190.md)).
 - v2 (2026-12-05): step 6, a WORKS section, so the lead can brief

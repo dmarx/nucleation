@@ -1,5 +1,8 @@
 ---
+number: 2048
 status: Proposed
+formerly:
+- CLAIM-tmpupk03
 title: 'Cited claims are touched more, not revised more per touch'
 statement: >-
   The excess of substantive revision on claims with inbound rests_on or
@@ -12,7 +15,7 @@ history:
 - version: 1
   date: '2026-12-21'
   note: >-
-    Filed 2026-12-21 by the assistant from CASE-tmpupk02, at the owner's
+    Filed 2026-12-21 by the assistant from CASE-509, at the owner's
     "File the result". The owner's suspicion, that the workflow's notes on
     settled entries make settled prose look revised, prompted the count.
 role: counter
@@ -27,13 +30,13 @@ line:
 objects_to:
 - CLAIM-864
 grounds:
-- CASE-tmpupk02
+- CASE-509
 corroborates:
 - CLAIM-863
 defeated_if: >-
   At matched age, the share of touches of a claim that are substantive
   revisions is reliably higher for claims with inbound rests_on or grounds
-  edges than for claims without, under CASE-tmpupk02's definitions or a
+  edges than for claims without, under CASE-509's definitions or a
   stricter definition of a touch.
 summary: >-
   An undercutter of [CLAIM-864](CLAIM-864.md)'s inference, not a denial of its count.
@@ -44,7 +47,7 @@ summary: >-
   likelier on them (odds ratio 0.93, interval 0.77 to 1.10). Most of the
   extra touches are upkeep that the record writes onto the cited entry
   itself: converse relations, dated notes from readings and exchanges, and
-  membership in the works and lines that cite it ([CASE-tmpupk02](../cases.d/CASE-tmpupk02.md)). A rate
+  membership in the works and lines that cite it ([CASE-509](../cases.d/CASE-509.md)). A rate
   per unit of time therefore measures attention, and attention follows
   citation by construction. It bears on [CLAIM-863](CLAIM-863.md), which speaks of revision
   per audit, only in part: a touch is not an audit, since a written-back
@@ -52,13 +55,13 @@ summary: >-
   attachment that makes settled prose look constantly revised. The wording
   is the assistant's (Claude, in this session).
 ---
-<!-- pattern-ok-file: retired-citations CASE-tmpupk02, CLAIM-778 — new or Proposed; the study this claim rests on, and the claim CLAIM-864 read as false -->
+<!-- pattern-ok-file: retired-citations CASE-509, CLAIM-778 — new or Proposed; the study this claim rests on, and the claim CLAIM-864 read as false -->
 
-# CLAIM-tmpupk03: Cited claims are touched more, not revised more per touch
+# CLAIM-2048: Cited claims are touched more, not revised more per touch
 
 ## The claim
 
-[CLAIM-864](CLAIM-864.md) takes [CASE-307](../cases.d/CASE-307.md)'s rate of substantive revision per unit of time as the measure of how open a claim's text is. That rate is a product: touches per unit of time, times the chance that a touch revises. [CASE-tmpupk02](../cases.d/CASE-tmpupk02.md) separates the two. The first factor carries the whole excess: cited claims are touched 1.65 [1.57, 1.76] times as often at matched age. The second does not differ: a substantive revision is 5.3 % of touches on cited claims and 8.6 % on uncited ones, with an age-stratified odds ratio of 0.93 [0.77, 1.10]. So the count is what a record would show in which edges change nothing about a claim's openness and only draw more hands to it. It is also what one would show in which edges narrow openness a little and draw many more hands. It does not settle between them, and it does not show [CLAIM-778](CLAIM-778.md)'s last clause false.
+[CLAIM-864](CLAIM-864.md) takes [CASE-307](../cases.d/CASE-307.md)'s rate of substantive revision per unit of time as the measure of how open a claim's text is. That rate is a product: touches per unit of time, times the chance that a touch revises. [CASE-509](../cases.d/CASE-509.md) separates the two. The first factor carries the whole excess: cited claims are touched 1.65 [1.57, 1.76] times as often at matched age. The second does not differ: a substantive revision is 5.3 % of touches on cited claims and 8.6 % on uncited ones, with an age-stratified odds ratio of 0.93 [0.77, 1.10]. So the count is what a record would show in which edges change nothing about a claim's openness and only draw more hands to it. It is also what one would show in which edges narrow openness a little and draw many more hands. It does not settle between them, and it does not show [CLAIM-778](CLAIM-778.md)'s last clause false.
 
 ## Why the touches follow citation
 

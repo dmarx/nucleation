@@ -12,7 +12,7 @@ purpose: >-
   Read-only: proposes, never edits.
 used: []
 ---
-<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057; named as the rule ADR-057 replaced -->
+<!-- pattern-ok-file: retired_in_working_document, retired-citations ADR-047 — Superseded by ADR-057; named as the rule ADR-057 replaced -->
 
 # Brief: restatement proposals
 
