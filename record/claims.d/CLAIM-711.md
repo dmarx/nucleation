@@ -18,7 +18,7 @@ statement: >-
   the process can foreclose alternatives keep it open to intervention
   without delaying it, so an opportunity to intervene does not consist in
   friction
-version: 10
+version: 11
 history:
 - version: 6
   date: '2026-11-18'
@@ -33,6 +33,14 @@ history:
 - version: 10
   date: '2026-12-02'
   note: metadata
+- version: 11
+  date: '2026-12-22'
+  note: >-
+    From the bearing sweep's owed list (ADR-tmpdjgbj): "The claim" now
+    names the Hong Kong Monetary Authority's paper (LIT-2696, NOTE-2018)
+    as the documentary source of the architecture, as the dated note of
+    2026-11-16 on that reading said the filer may. No change of status or
+    statement.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -93,6 +101,13 @@ A35 §7 restates it as two architectures, reactive oversight (fast action,
 then consequences, then slow review) against prospectively constrained
 execution, and draws the condition: "The slow authority must have fast
 enough *actuators*, even if its deliberative processes remain slow."
+
+The architecture's documentary source is the Hong Kong Monetary
+Authority's discussion paper on agentic AI in banking (LIT-2696,
+NOTE-2018), which A23 §3 cites and A33 and A35 develop. The paper
+specifies limits set beforehand and technically enforced, fast stopping,
+and revision held by slow authority; it does not draw the objection's
+conclusion, and keeps approval gates before consequential actions.
 
 ## Why it objects
 

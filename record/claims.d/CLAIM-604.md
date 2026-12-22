@@ -12,11 +12,19 @@ statement: >-
   and an outage after which restoring the supply does not relight it; repair
   supplied at a rate set by the supply alone, whatever the structure's
   state, has none of the three
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-11-11'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    Limit moved into the text from the bearing sweep's owed list
+    (ADR-tmpdjgbj): "What it does not say" now says the claim does not
+    hold its thresholds common in the field (Schröder, Persson and De
+    Roos, NOTE-1666), as the body's "What the ecological readings add"
+    already reported. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -170,6 +178,12 @@ The model's three signatures are therefore what to test for, not what to expect.
   after a time exponential in size ([THEORY-1273](../theory.d/THEORY-1273.md)). Entropy production does
   not decide which kept state wins ([THEORY-1270](../theory.d/THEORY-1270.md)). The thresholds here are
   the deterministic ones.
+- **That the thresholds are common in the field.** The model's three
+  signatures are what to test for, not what to expect. Schröder, Persson
+  and De Roos (NOTE-1666, THEORY-1485) find alternative stable states in
+  most conclusive laboratory experiments and in few field experiments,
+  and of 15 tests in which a pressure was removed, 3 showed the system
+  failing to return.
 - **That a flame-like organization is better.** It is cheaper to keep
   once lit and harder to light and to restore. Which is preferable depends
   on how often the flux fails and for how long.

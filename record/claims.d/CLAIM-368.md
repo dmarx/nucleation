@@ -11,7 +11,7 @@ statement: >-
   their realization, independent of strain, the burden of sustaining
   activity, and distinct from distress, a possible integrated response to
   either
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-18'
@@ -36,6 +36,17 @@ history:
 - version: 7
   date: '2026-11-24'
   note: metadata
+- version: 8
+  date: '2026-12-22'
+  note: >-
+    Correction moved into the text from the bearing sweep's owed list
+    (ADR-tmpdjgbj), from the reading of Chen et al. (NOTE-1527): the
+    body's sentence that self-determination theory keeps need
+    frustration apart from low satisfaction now says this is true of
+    the theory and not established by its main measure, whose split
+    coincides with item keying, and adds Levine et al.'s parallel. Both
+    moved from the dated note of 2026-11-03, which is removed: its
+    content is now in the text. The claim does not rest on either.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -142,7 +153,12 @@ reasons.
 The record's readings already do it this way. Watson ([THEORY-232](../theory.d/THEORY-232.md)) makes
 the frustration of parts' mutual constraints the quantity an organization
 relieves, and higher agency the relief. Self-determination theory
-([THEORY-052](../theory.d/THEORY-052.md)) keeps need frustration apart from low satisfaction.
+([THEORY-052](../theory.d/THEORY-052.md)) keeps need frustration apart from low satisfaction, as a
+matter of the theory; its main measure does not establish the separation,
+since the measure's split coincides with item keying (Murphy et al.,
+NOTE-1530; Chen et al., NOTE-1527, THEORY-1338). Levine et al. (NOTE-1510)
+separate frustration from negative affect in individuals, a parallel to
+"frustration, not distress", not evidence about organizations.
 Barandiaran ([THEORY-217](../theory.d/THEORY-217.md)) states malfunction against the minimum change an
 organization's viability requires, a requirement on admissible change, not
 a feeling. [CLAIM-153](CLAIM-153.md) has a frustration with the same shape, pairs fine and
@@ -214,15 +230,3 @@ Watson ([THEORY-232](../theory.d/THEORY-232.md)), self-determination theory ([TH
 it this way", as parallels; their contested theses do no work here, so they
 corroborate it and are not its grounds ([ADR-058](../decisions.d/ADR-058.md)). [CLAIM-347](CLAIM-347.md) and [CLAIM-357](CLAIM-357.md),
 cited in the body, rest on this claim; they are not its premises.
-
-## Note of 2026-11-03: the measure it cites in parallel
-
-Its sentence that self-determination theory ([THEORY-052](../theory.d/THEORY-052.md)) keeps need
-frustration apart from low satisfaction is true of the theory and not
-established of its main measure, whose split is organized by item keying
-(Murphy et al., [NOTE-1530](../notes.d/NOTE-1530.md); Chen et al., [NOTE-1527](../notes.d/NOTE-1527.md)). The claim does not
-rest on it. Levine et al. ([NOTE-1510](../notes.d/NOTE-1510.md)) separate frustration from negative
-affect in individuals, a parallel to "frustration, not distress", not evidence
-about organizations.
-
-The claim is unchanged.
