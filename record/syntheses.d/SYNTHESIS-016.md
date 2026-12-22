@@ -5,12 +5,15 @@ formerly:
 - SYNTHESIS-tmpllsy7
 title: 'Nucleating-argument: three accounts, one rule'
 statement: >-
-  The nucleating-argument line is three accounts that meet at the rule for
-  when to code an argument: what fails when an argument is restated, how
-  coding at the second occurrence stops it, and when filing pays; the one
-  claim the line makes beyond its parts is that the rule's drift-catching
-  and cost-competitive justifications part when filing is dear
-version: 3
+  The nucleating-argument line is three accounts that meet at the question
+  of when to code an argument: what fails when an argument is restated, and
+  what restatement keeps of a feature by how the feature is copied; how a
+  code stops the loss; and when filing pays. The record now codes an
+  argument on its content, not on its recurrence, so the line's
+  second-occurrence and cost-weighted rules are results about rules the
+  record does not follow for its arguments; the one claim the line makes
+  beyond its parts is that those two rules part when filing is dear
+version: 4
 history:
 - version: 2
   date: '2026-11-07'
@@ -30,11 +33,31 @@ history:
     over its three part accounts and that claim: it maps them and adds
     nothing. Role, warrant, admission, route and premises leave with the
     scheme's fields; the title and defeater are an account's.
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    From the note of 2026-12-02 on this entry (A8 §1 of the exchange
+    "Propose Executive Summaries"), at the lead-to-filing pass. The parts now meet at
+    the question of when to code an argument, not at ADR-032's rule:
+    ADR-072 (2026-11-04) confines the second-occurrence rule to ADRs and
+    DPs and files an argument when it has content of its own, so CLAIM-176,
+    CLAIM-308 and CLAIM-630 are stated as results about the
+    second-occurrence and cost-weighted rules rather than as the record's
+    rule. It integrates CLAIM-772, CLAIM-779 and CLAIM-773, the line's
+    account of what restatement keeps, in a new section. The defeater's
+    coverage clause now counts a component this account integrates
+    directly, as it already did CLAIM-176 and the rest. Version 3's
+    statement: "The nucleating-argument line is three accounts that meet at
+    the rule for when to code an argument: what fails when an argument is
+    restated, how coding at the second occurrence stops it, and when filing
+    pays; the one claim the line makes beyond its parts is that the rule's
+    drift-catching and cost-competitive justifications part when filing is
+    dear".
 defeated_if: >-
   A part account or component misstated or misattributed here; an
-  in-force component of the line that no part account integrates; or a
-  link stated here that neither a part account, a component nor CLAIM-630
-  states.
+  in-force component of the line that neither this account nor a part
+  account integrates; or a link stated here that neither a part account, a
+  component nor CLAIM-630 states.
 tags:
 - design-rationale
 - epistemology
@@ -52,20 +75,25 @@ integrates:
 - CLAIM-186
 - CLAIM-303
 - CLAIM-308
+- CLAIM-779
+- CLAIM-773
+- CLAIM-772
 bears_on:
 - QUESTION-037
 - QUESTION-098
 summary: >-
   The account of the nucleating-argument line, over the accounts of its
   three parts: drift ([SYNTHESIS-014](SYNTHESIS-014.md)), anchors ([SYNTHESIS-013](SYNTHESIS-013.md))
-  and the costs of anchoring ([SYNTHESIS-015](SYNTHESIS-015.md)). They meet at
-  [ADR-032](../decisions.d/ADR-032.md)'s rule for when to code an argument, which the anchors part
-  justifies by drift ([CLAIM-176](../claims.d/CLAIM-176.md)) and the costs part by effort
-  ([CLAIM-308](../claims.d/CLAIM-308.md)). Where the two justifications part is [CLAIM-630](../claims.d/CLAIM-630.md)'s, a
-  derivation in the assistant's voice. The account adds nothing of its
-  own; its standing is its components'.
+  and the costs of anchoring ([SYNTHESIS-015](SYNTHESIS-015.md)), with the line's formal
+  account of what restatement keeps (CLAIM-779, CLAIM-773, CLAIM-772).
+  They meet at the question of when to code an argument. The record codes
+  one on its content (ADR-072); the line holds two rules it compared, a
+  second-occurrence rule justified by drift (CLAIM-176) and a
+  cost-weighted one by effort (CLAIM-308). Where the two part is
+  CLAIM-630's, a derivation in the assistant's voice. The account adds
+  nothing of its own; its standing is its components'.
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-176, CLAIM-191, CLAIM-192, CLAIM-301, CLAIM-630, SYNTHESIS-012, SYNTHESIS-013, SYNTHESIS-014, SYNTHESIS-015, SYNTHESIS-017 — Proposed; components and citations, with their standing -->
+<!-- pattern-ok-file: retired-citations CLAIM-176, CLAIM-180, CLAIM-191, CLAIM-192, CLAIM-301, CLAIM-630, CLAIM-772, CLAIM-793, SYNTHESIS-012, SYNTHESIS-013, SYNTHESIS-014, SYNTHESIS-015, SYNTHESIS-017 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-016: Nucleating-argument: three accounts, one rule
 
@@ -76,22 +104,55 @@ summary: >-
 The three part accounts state the rest of the line. Drift
 ([SYNTHESIS-014](SYNTHESIS-014.md)) says what fails at a restatement. Anchors
 ([SYNTHESIS-013](SYNTHESIS-013.md)) says that coding at the second occurrence stops it. Costs
-([SYNTHESIS-015](SYNTHESIS-015.md)) says when filing pays. They meet at [ADR-032](../decisions.d/ADR-032.md)'s rule for when to code an argument.
+([SYNTHESIS-015](SYNTHESIS-015.md)) says when filing pays. They meet at the question of when to code an argument.
 The line's other two former parts are now lines of their own, with accounts
 [SYNTHESIS-017](SYNTHESIS-017.md) and [SYNTHESIS-012](SYNTHESIS-012.md).
 
+## What restatement keeps
+
+Three claims give the drift part its formal account, in the order they
+depend on each other. In a linear Gaussian restatement step, a feature the
+step contracts forgets its start geometrically, a feature copied with error
+forgets it only as 1/n, and only a feature copied exactly keeps it
+(CLAIM-779). In the same model drift splits four ways by how a feature is
+copied: a contracted feature drifts to the convention and stops, one copied
+with random error drifts undirected as √n, one copied with a bias drifts
+directed without bound, and a conserved one does not drift; drift and
+retention vary independently, and the number of restatements before a
+feature passes a given distance follows from the kind (CLAIM-773). Read as
+one phenomenon, forgetting a source and anchoring to it are one
+contraction, told apart by what each step copies exactly, and the record
+puts content in the conserved part, by code and verbatim reading, and
+leaves form to contract onto its schema (CLAIM-772). That is the mechanism
+CLAIM-772 offers for CLAIM-180's finding that a restatement drifted far
+enough is taken for new, and for CLAIM-191's that a code restores
+continuity: a paraphrase is a copy with error, and a code read with its
+file verbatim is the record's exact copy.
+
+The first two are derivations within their model. CLAIM-772 is
+interpretive and open where it matters: its audit found that the general
+half adds nothing to CLAIM-779 and the result it rests on, that the
+record-design half is separated from its premises by the case of
+restatements of coded entries that still erred (CLAIM-793), and that its
+title overstates what exact copying keeps (its note of 2026-11-21).
+
 ## Where they meet
 
-The rule has two justifications on the record, one from each side.
+The record's rule for its own arguments is now ADR-072's: an argument
+is filed when it has content of its own and the record does not already
+hold it, even at its first occurrence. ADR-032's second-occurrence rule
+governs ADRs and DPs only. The line holds two rules for when to code an
+argument, and the results below stand as results about those rules; what
+lapses is reading either as the rule the record follows.
 
 - **Drift, from the anchors part.** [CLAIM-176](../claims.d/CLAIM-176.md) (Proposed): coding at the
   second occurrence catches each failure [CLAIM-177](../claims.d/CLAIM-177.md) (Active) lists the first
   time it could happen. The mechanism is [CLAIM-186](../claims.d/CLAIM-186.md)'s and [CLAIM-185](../claims.d/CLAIM-185.md)'s: a
   claim that is never coded is restated, and restating is where
   redefinition creeps in.
-- **Effort, from the costs part.** [CLAIM-308](../claims.d/CLAIM-308.md) (Proposed): the break-even
-  rule files at use ⌊F/d⌋ + 1, and is [ADR-032](../decisions.d/ADR-032.md)'s rule when filing costs
-  about one reconstruction's overpayment. [CLAIM-303](../claims.d/CLAIM-303.md) prices reusing a stale
+- **Effort, from the costs part.** [CLAIM-308](../claims.d/CLAIM-308.md): the break-even
+  rule files at use ⌊F/d⌋ + 1, and is the second-occurrence rule when
+  filing costs about one reconstruction's overpayment. [CLAIM-303](../claims.d/CLAIM-303.md) prices reusing a stale
   filed argument.
 - **Where they part, [CLAIM-630](../claims.d/CLAIM-630.md)** (Proposed, the assistant's derivation): the two
   coincide for d ≤ F < 2d and part from F ≥ 2d, and [CLAIM-308](../claims.d/CLAIM-308.md)'s guarantee

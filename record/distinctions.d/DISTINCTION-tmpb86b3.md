@@ -1,0 +1,108 @@
+---
+status: Proposed
+title: "An endorsement cycle's health is not institutional health that includes justice to those affected"
+between:
+- CLAIM-1943
+- CLAIM-1940
+rests_on:
+- CLAIM-1942
+statement: >-
+  An endorsement cycle's health, the answerability of its accumulated
+  authority to the evaluations it derives from (CLAIM-1943), is distinct
+  from institutional health in the sense of A6 §5 of the exchange
+  "Academic Research on Prisons", which counts among its parts
+  "relational adequacy", recognition of the legitimate standing of those
+  who constitute, sustain and are affected by the organization, the
+  demand CLAIM-1940 makes of justice; the first can hold where the second
+  fails, as in a cartel healthy among its members and unjust to
+  outsiders (CLAIM-1942).
+criterion: >-
+  Whose relation to the authority is assessed: only the members whose
+  evaluations the authority derives from and must stay answerable to
+  (cycle health), or also those outside the cycle who are affected by it
+  and whose standing must be recognized (A6's institutional health, which
+  includes relational adequacy).
+tells_apart: >-
+  A cycle whose authority stays answerable among its members, by
+  CLAIM-1943's three powers (it does not control its scoring rule, the
+  entry of rival evaluators or the adjudication of challenges against it),
+  while it excludes or burdens outsiders whose standing it does not
+  recognize: CLAIM-1942's cartel, with transparent internal relationships,
+  reliable evaluations and productive cooperation. It is healthy in the
+  first sense and not in the second. The record has the cartel as A55 §4's
+  example, not as a documented case.
+defeated_if: >-
+  A showing that an endorsement cycle cannot keep its authority answerable
+  among its members while failing to recognize the standing of those it
+  affects, so that every cycle healthy in the first sense is healthy in
+  the second; or an argument that answerability, rightly specified,
+  already includes answerability to those affected, so that the two
+  senses coincide.
+version: 1
+tags:
+- ethics
+- society-and-governance
+date: '2026-12-22'
+line:
+- rightful-power
+- organizational-normativity
+status_note: >-
+  One side is held only through CLAIM-1940, which is Proposed, and A6's
+  sense of institutional health has no entry of its own; the observation
+  that tells the sides apart is a hypothetical, not a case the record has
+  documented.
+summary: >-
+  CLAIM-1942's note of 2026-12-08 finds that A6 §5 of the exchange
+  "Academic Research on Prisons" (ChatGPT, 2026-12-08) uses "institutional
+  health" for health and justice together, its "relational adequacy"
+  counting those affected, where CLAIM-1942 and CLAIM-1943 use health for
+  the answerability of a cycle's authority. A6's relational adequacy
+  repeats CLAIM-1940's statement of what justice requires. This
+  distinction keeps the two senses apart, as the note proposes, in the
+  form ADR-153 gives. The wording is the assistant's (Claude, in this
+  session), from that note.
+---
+<!-- pattern-ok-file: retired-citations CLAIM-1940 — Proposed; the claim whose statement A6's relational adequacy repeats, bound as the justice side -->
+
+# DISTINCTION-tmpb86b3: An endorsement cycle's health is not institutional health that includes justice to those affected
+
+## The sides
+
+- **Cycle health** (CLAIM-1943): an endorsement cycle is healthy when its
+  accumulated authority "remains appropriately answerable to the
+  processes from which it derives" (A55 §2 of the exchange "Contemporary
+  Advertising Ecosystem"), read through the three powers CLAIM-1943's "Gap
+  filled" section names. Those processes are the evaluations of the
+  cycle's members.
+- **Institutional health including justice** (A6 §5 of the exchange
+  "Academic Research on Prisons"): "substantive adequacy", "relational
+  adequacy" ("Does its organization recognize the legitimate standing of
+  those who constitute, sustain and are affected by it?") and
+  "developmental adequacy" together. Its relational part is CLAIM-1940's
+  requirement that the developing organization "recognize the
+  independently justified standing of those who constitute, sustain and
+  are affected by it", which CLAIM-1940 makes a demand of justice, not a
+  part of health. CLAIM-1940 is bound here as that side.
+
+## Telling them apart
+
+CLAIM-1942 holds that a cycle's health and the justice of what it
+sustains vary independently, and gives the cartel: healthy among its
+members, unjust toward outsiders. On the first sense the cartel is
+healthy; on A6's it is not, since relational adequacy counts those
+affected. A6 does not say that it departs from the record's use of the
+word. Without the distinction, a claim that a cycle is healthy can be
+read as a claim that it is just, which is what CLAIM-1942 denies.
+
+## What it does not say
+
+That A6's sense is wrong. It is a broader notion, health and justice
+together, and the record may need it; the distinction only keeps a claim
+in one sense from being read in the other. Nor does it decide whether
+A6's developmental adequacy, which concerns the capability to recognize
+and correct failures, falls on the health side; CLAIM-1943's note of
+2026-12-08 puts a capability criterion beside answerability, and that is
+left to it.
+
+The source is CLAIM-1942's section "Note of 2026-12-08: the exchange
+"Academic Research on Prisons", A6 §5".

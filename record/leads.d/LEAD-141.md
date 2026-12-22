@@ -4,11 +4,16 @@ status: Open
 formerly:
 - LEAD-tmppaeon
 title: 'Test the will-organization claim across realizers: interventions that block or restore the epistemic agent model with competing thoughts held fixed, reading Axelrod and colleagues first'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `operationalized_in` names the proposed study filed from the
+    note of 2026-11-22 (the lead-to-filing pass)
 stage: idea
 delegation: human
 urgency: medium
@@ -22,6 +27,8 @@ tags:
 date: '2026-11-19'
 line:
 - will-organization
+operationalized_in:
+- CASE-tmpwtcqm
 advances:
 - CLAIM-027
 summary: >-

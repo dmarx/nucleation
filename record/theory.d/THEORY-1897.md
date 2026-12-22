@@ -21,7 +21,7 @@ statement: >-
   amplified in late blocks and rebuilt downstream when erased early, and its
   causal effect on the non-additivity of the output distribution is set by
   its direction, not its norm
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -29,6 +29,11 @@ history:
     Note of 2026-11-18 added: the companion paper, Zhu, Li and Cai (2026),
     read. It narrows the template finding to the training format and makes
     the measured non-additivity input-indexed. No status change.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - representation-learning
 - loss-landscapes
@@ -39,6 +44,7 @@ source:
 - LIT-2629
 bears_on:
 - QUESTION-318
+- QUESTION-tmpkj4cf
 summary: >-
   Zhu (2026), [LIT-2629](../literature.d/LIT-2629.md), read in [NOTE-1989](../notes.d/NOTE-1989.md) (v1 in full to §8, v3
   skimmed). On Qwen2.5-1.5B, with reduced replications on Llama-3.2-1B

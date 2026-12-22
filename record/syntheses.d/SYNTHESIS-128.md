@@ -10,13 +10,15 @@ statement: >-
   signal is cheaper than the thing; the selection can sit inside the
   evaluator, in a learner trained on it, or in an agent acting on it from
   outside, and the gap grows with the optimizer's capacity against the
-  evaluator's capacity to check; the remedies are to raise that capacity,
-  read signals costly to forge, or bring in an evaluator the optimizer was
-  not selected against; whether false insight belongs to the structure is
+  evaluator's capacity to check, without bound where the optimizer removes
+  the evaluator; the remedies are to raise that capacity, read signals
+  costly to forge, or bring in an evaluator the optimizer was not selected
+  against, and which of them works depends on where the selection sits;
+  whether false insight belongs to the structure is
   contested, the readings of deception and self-deception favour deciding
   it by whether a motive selects the belief, and most of the line's
   empirical premises rest on works not yet read
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-28'
@@ -25,6 +27,28 @@ history:
     gamed-evaluators was made (ADR-155). It integrates the line's
     entries, the claims its thesis rests on and cites, and the readings
     of 2026-11-27 that bear on its contested step.
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    From the note of 2026-12-02 on this entry (A6 §3 of the exchange
+    "Propose Executive Summaries"), at the lead-to-filing pass. It integrates
+    CLAIM-1461 (which remedy fits which position) and CLAIM-1463 (removing
+    the evaluator is the top rung of CLAIM-1438 and the last stage of
+    CLAIM-1443), filed on 2026-11-28 to state two joins this account listed
+    under "Not stated on the record". Both are stated in the argument, and
+    the two items, "Which remedy fits which position" and "The ladder and
+    the pathology", leave that list. Version 1's statement: "A bounded
+    evaluator judges by cheap signals of what it values, and whatever is
+    selected against its verdicts acquires the signal where the signal is
+    cheaper than the thing; the selection can sit inside the evaluator, in
+    a learner trained on it, or in an agent acting on it from outside, and
+    the gap grows with the optimizer's capacity against the evaluator's
+    capacity to check; the remedies are to raise that capacity, read
+    signals costly to forge, or bring in an evaluator the optimizer was not
+    selected against; whether false insight belongs to the structure is
+    contested, the readings of deception and self-deception favour
+    deciding it by whether a motive selects the belief, and most of the
+    line's empirical premises rest on works not yet read".
 defeated_if: >-
   A component misstated or misattributed here; an entry carrying the line
   gamed-evaluators left out without a reason given; or a link this
@@ -63,6 +87,8 @@ integrates:
 - CLAIM-1443
 - CLAIM-1434
 - CLAIM-1444
+- CLAIM-1461
+- CLAIM-1463
 - THEORY-2331
 - THEORY-2332
 - THEORY-2330
@@ -158,7 +184,11 @@ Campbell effect stays: it ranks accurately a web written for it, which is
 no evidence the web is good ([CLAIM-1410](../claims.d/CLAIM-1410.md)). At the extreme the gap feeds
 back. Optimization turns pathological when its success erodes the
 mechanisms that could evaluate it ([CLAIM-1443](../claims.d/CLAIM-1443.md)). Rewriting the reward, the
-ladder's top rung, removes the evaluator ([CLAIM-1438](../claims.d/CLAIM-1438.md)).
+ladder's top rung, removes the evaluator ([CLAIM-1438](../claims.d/CLAIM-1438.md)). The two are one
+endpoint at two scales, a single learner and an institution: both rest on
+a narrow optimizer's valuing the weakening of its constraints, and at that
+endpoint the ratio is unbounded, since the evaluator's capacity to check
+has fallen to nothing (CLAIM-1463).
 
 **Three remedies follow.** Each thread's defence is one of three moves
 ([CLAIM-1393](../claims.d/CLAIM-1393.md)).
@@ -173,6 +203,15 @@ ladder's top rung, removes the evaluator ([CLAIM-1438](../claims.d/CLAIM-1438.md
 - *Bring in an evaluator the optimizer was not selected against.*
   Held-out probes ([CLAIM-266](../claims.d/CLAIM-266.md)), a second reader, the outside frame
   ([CLAIM-1434](../claims.d/CLAIM-1434.md)).
+
+**The position decides which remedy works.** A fresh evaluator defeats a
+trained learner, whose gaming was fitted to the old one, but not an
+outside agent, which adapts to the new evaluator within its next moves.
+Against an outside agent the signals must also be made costly to forge,
+and many independent evaluators raise its cost of fitting them all.
+Against the inside position neither works without the third remedy, an
+evaluator the motive was not selected against, such as another person's
+judgment (CLAIM-1461, from DISTINCTION-001's interventions).
 
 Who pays for each remedy is an allocation. An authority with bounded
 attention admits what is cheap for it to read, and so selects for forms
@@ -265,11 +304,6 @@ is the general rule it starts from ([CLAIM-266](../claims.d/CLAIM-266.md)).
 
 ## Not stated on the record
 
-- **Which remedy fits which position.** The thesis gives three remedies for
-  every thread ([CLAIM-1393](../claims.d/CLAIM-1393.md)). [DISTINCTION-001](../distinctions.d/DISTINCTION-001.md) says an outside agent adapts
-  to a fresh evaluator within its next moves. Then the third remedy should
-  hold against a trained learner and fail against an outside agent unless
-  combined with the second. No component states this.
 - **The ratio for the inside position.** The gap is set by the optimizer's
   capacity against the evaluator's checking ([CLAIM-1393](../claims.d/CLAIM-1393.md)). Where the
   optimizer is the evaluator's own motive ([CLAIM-1460](../claims.d/CLAIM-1460.md)), no component
@@ -281,10 +315,6 @@ is the general rule it starts from ([CLAIM-266](../claims.d/CLAIM-266.md)).
 - **Plurality as the third remedy.** Where forgery cannot be made costly,
   the remedy [CLAIM-1397](../claims.d/CLAIM-1397.md) names is plurality of rankings ([CLAIM-1420](../claims.d/CLAIM-1420.md)). That
   this is the thesis's independent evaluator, at scale, no component says.
-- **The ladder and the pathology.** [CLAIM-1438](../claims.d/CLAIM-1438.md)'s top rung removes the
-  evaluator, and [CLAIM-1443](../claims.d/CLAIM-1443.md)'s third stage captures the mechanisms of
-  correction. Both rest on [CLAIM-1287](../claims.d/CLAIM-1287.md). That the first is the second for a
-  single trained learner no component states.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A6 §3
 

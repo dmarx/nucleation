@@ -21,7 +21,13 @@ statement: >-
   only on its own task's inputs; pretraining supplies it, and fine-tuning
   the model's linearisation strengthens it and improves task addition and
   negation
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - learning-theory
@@ -32,6 +38,7 @@ source:
 bears_on:
 - QUESTION-069
 - QUESTION-318
+- QUESTION-tmpkj4cf
 summary: >-
   Ortiz-Jimenez, Favero & Frossard (2023), [LIT-2634](../literature.d/LIT-2634.md), read in
   [NOTE-1979](../notes.d/NOTE-1979.md). Post-hoc linearised CLIP models lose single-task

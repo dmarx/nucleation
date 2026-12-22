@@ -14,10 +14,11 @@ statement: >-
   keeping also costs retrieval, what a record may cool or condense is
   governed apart from what it endorses, and a condensation is safe for a
   declared family of corrections exactly when no correction separates what
-  it merges; and what makes a memory a record rather than a feed is that
-  it keeps distinctions about how its contents came to be there, to some
-  degree of provenance, where a feed keeps only the contents
-version: 6
+  it merges; and a record is what keeps distinctions about how its
+  contents came to be there, to some degree of provenance, while a feed is
+  not a second kind of memory but a view on a record, responsible only for
+  which of its contents downstream consumers can reach, and when
+version: 7
 history:
 - version: 2
   date: '2026-11-10'
@@ -70,6 +71,21 @@ history:
     the recommendation; TERM-177 leaves the components, and the clauses
     that said the change waited on the owner now say it is made. The title
     is unchanged.
+- version: 7
+  date: '2026-12-22'
+  note: >-
+    From the note of 2026-12-02 on this entry (A6 §4 of the exchange
+    "Propose Executive Summaries"), at the lead-to-filing pass, a fidelity fix. The
+    statement's last clause and the paragraph "A record keeps how its
+    contents came to be there" are restated to follow the owner's ruling
+    of 2026-11-29 at DISTINCTION-007 version 2, which TERM-197 version 3
+    states: a feed and a record are a view and what it is a view on,
+    distinguished by responsibility, availability against persistence and
+    provenance. The two-feeds example stays, as the case that tells them
+    apart. Version 6's last clause read: "and what makes a memory a record
+    rather than a feed is that it keeps distinctions about how its
+    contents came to be there, to some degree of provenance, where a feed
+    keeps only the contents". The title is unchanged.
 defeated_if: >-
   A component misstated or misattributed
   here; an in-force component whose line is records-of-inquiry left out
@@ -165,29 +181,37 @@ interlocutor's reading gives traceability its object, the accountability
 structure of what was asserted, why, how it was challenged and what
 justified its revision ([CLAIM-250](../claims.d/CLAIM-250.md)).
 
-**A record keeps how its contents came to be there.** The owner drew the
-line's object apart from its nearest neighbour. A feed is just a cache,
-whose main property is its memory: it keeps content made available by an
-ongoing process of encounter, and need not know why anything entered it
-([TERM-197](../terms.d/TERM-197.md), the owner's, in A's wording). That narrows the owner's own
+**A record keeps how its contents came to be there; a feed is a view on
+it.** The owner drew the line's object apart from its nearest neighbour,
+and then restated the difference. A feed is a view on a record that
+manages the availability of the record's content to the consumers
+downstream of it, and so works as a cache from their side; the
+persistence and provenance of the items are the record's, not the feed's,
+and a feed may or may not publish provenance to its consumers (TERM-197,
+the owner's, as restated on 2026-11-29). That replaces the owner's own
 earlier definition of a feed as a view with a memory, whose gloss, A's,
-had the memory keep what the view contained and why ([TERM-177](../terms.d/TERM-177.md), which the
-new term supersedes). The structure
-that keeps the why the owner named a record, to match the record's own
-usage: on A's definition, a maintained memory structured to preserve
-distinctions about past objects, events, judgements and relationships,
-with provenance a property it can have to varying degrees, in [TERM-100](../terms.d/TERM-100.md)'s
-senses ([TERM-196](../terms.d/TERM-196.md)). The distinction is the owner's, and its criterion
-A's: a feed lets the past condition the future, a record lets an
-organization interrogate how the past came to condition it; two feeds with
-the same contents, one formed by many independent evaluations and the
-other by recirculating one node's selection, have the same value as feeds
-and are told apart only as records, and respond differently when the
-influential node is withdrawn ([DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)). The same holds at the
-level of a collection: artifacts each correct do not make an adequate
-collection, since quality assurance works artifact by artifact and
-curation on the whole ([CLAIM-1536](../claims.d/CLAIM-1536.md), A's, on the owner's split between
-the two).
+had the memory keep what the view contained and why ([TERM-177](../terms.d/TERM-177.md), which
+TERM-197 supersedes), and it replaces TERM-197's first statement, which
+made a feed a memory of its own with no account of why anything entered
+it. The structure that keeps the why the owner named a record, to match
+the record's own usage: on A's definition, a maintained memory structured
+to preserve distinctions about past objects, events, judgements and
+relationships, with provenance a property it can have to varying degrees,
+in [TERM-100](../terms.d/TERM-100.md)'s senses ([TERM-196](../terms.d/TERM-196.md)). So the two are not two kinds of memory
+but a view and what it is a view on, told apart by what each is
+responsible for: the record for persistence and provenance, the feed for
+availability to its consumers (DISTINCTION-007, the owner's ruling at its
+version 2). A's slogan still marks the difference: a feed lets the past
+condition the future, a record lets an organization interrogate how the
+past came to condition it. Two feeds with the same contents, one over a
+record formed by many independent evaluations and the other over one
+formed by recirculating one node's selection, give their consumers the
+same availability and are told apart only by their records, which respond
+differently when the influential node is withdrawn (DISTINCTION-007). The
+same holds at the level of a collection: artifacts each correct do not
+make an adequate collection, since quality assurance works artifact by
+artifact and curation on the whole ([CLAIM-1536](../claims.d/CLAIM-1536.md), A's, on the owner's split
+between the two).
 
 **Neither conclusions nor support topology fix revision, and sufficiency
 is relative.** The exchange of 2026-10-14 fixed by construction what such

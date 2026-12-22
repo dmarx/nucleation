@@ -24,7 +24,13 @@ statement: >-
   frequencies, that difference goes with lower merged accuracy, and removing
   the low frequencies from each update before adding them improves data-free
   merging over task arithmetic and TIES
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - mathematics
@@ -42,6 +48,8 @@ summary: >-
   under a function-preserving permutation of hidden units, which the
   paper does not test. The wording is the reader's; adopting it is the
   owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1874, THEORY-1898 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 

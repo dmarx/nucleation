@@ -21,7 +21,13 @@ statement: >-
   truncating each update to its top singular components and orthogonalising
   them across tasks raises merged accuracy by about 15 points over task
   arithmetic on ViT-B/32
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - mathematics
@@ -38,6 +44,8 @@ summary: >-
   overlap is the cause rests on an association over three task sets. A
   rival diagnosis to TIES's sign conflicts, [THEORY-107](THEORY-107.md). The wording is
   the reader's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1898 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 
