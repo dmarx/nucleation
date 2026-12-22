@@ -31,6 +31,8 @@ source:
 - LIT-tmptacb5
 bears_on:
 - QUESTION-440
+corroborates:
+- CLAIM-tmp0x046
 summary: >-
   Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md). Argued from causal models of
   a bathtub and the Watt governor, and carried to homeostasis by analogy.
@@ -76,6 +78,13 @@ description of the governor would have been right.
   modelled.
 - **That a slow variable has authority because it is slow.** The relation's
   direction comes from which variable is exogenous.
+
+## Connections
+
+- **CLAIM-tmp0x046 (corroborated in part).** This account reaches that claim's
+  third step, that a clamp ends the matching, by causal ordering. The claim
+  derives it without this account. Its second step limits what the paper
+  says of setpoints.
 
 ## Parallels
 

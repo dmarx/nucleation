@@ -22,6 +22,9 @@ doi: '10.1007/s10539-026-10018-8'
 first_author: 'Weinberger'
 keywords: []
 implementations: []
+extends:
+- LIT-tmpxfjpx
+- LIT-tmpeeq0a
 summary: >-
   Weinberger (2026), Biology & Philosophy 41(2). Models the Watt governor
   with Iwasaki and Simon's dynamic causal models. The governor does not
