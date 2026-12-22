@@ -62,3 +62,11 @@ and show no collective structure.
 [QUESTION-281](../questions.d/QUESTION-281.md): measured behavioral states as metastable basins with
 heavy-tailed residences, a case of distinctions that persist and give way;
 the transitions themselves are not identified.
+
+## Parallels
+
+- CLAIM-478: slow behavioural states that organize fast movement are found
+  as metastable basins, and a wide gap between rates hides them from an
+  analysis at one resolution (key result 3). The separation that makes a
+  level can hide it from a single-scale observer. The paper assumes the
+  direction of constraint and does not test it.
