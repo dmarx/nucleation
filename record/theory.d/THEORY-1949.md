@@ -9,7 +9,7 @@ statement: >-
   measured mostly by the Conflict Tactics Scale and one partner's report,
   with prevalence from 2% to 98.4%, by an instrument that cannot tell
   self-defence or retaliation from unprovoked violence
-version: 1
+version: 2
 tags:
 - social-science
 - moral-psychology
@@ -19,9 +19,13 @@ promote_when: >-
   that only five assessed interpartner agreement, and the authors' finding
   that the CTS cannot distinguish who initiates violence or why
 source:
-- LIT-2668 (the neighbour's new LIT)
+- LIT-2668
 corroborates:
 - CLAIM-709
+history:
+- version: 2
+  date: '2026-12-22'
+  note: the source field held a filer's note after the code; now the bare code
 ---
 # THEORY-1949: CTS can't tell self-defence in bidirectional IPV
 

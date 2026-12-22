@@ -11,7 +11,7 @@ statement: >-
   circuit maturation and early behavior, and that restoring them rescues
   these functions, so the cells are a functional mechanism of
   neurodevelopment rather than an inert by-product
-version: 1
+version: 2
 source:
 - LIT-2436
 tags:
@@ -28,6 +28,14 @@ summary: >-
   microchimeric cells, MMc) transfer to the fetus and seed the fetal brain,
   concentrating in prefrontal cortex and hippocampus. By scRNA-seq, brain
   MMc are mostly microglia, plus T, B, endothelial and neuron-like cells.
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    corroborates CLAIM-661: the finding is an instance of what the claim states, with nothing added (ADR-tmpfindg point 3; the bearing sweep, two
+    readers agreeing).
+corroborates:
+- CLAIM-661
 ---
 
 # THEORY-1718: Maternal cells in fetal brain aid development

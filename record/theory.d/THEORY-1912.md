@@ -10,7 +10,7 @@ statement: >-
   whether blaming is appropriate depends not only on whether its target is
   blameworthy but on the blaming interaction and on the blamer, whose
   standing hypocrisy, complicity in the wrong and meddling can undermine
-version: 1
+version: 2
 tags:
 - ethics
 - moral-psychology
@@ -22,11 +22,15 @@ promote_when: >-
   depends on the blamer's relation to the wrong as well as on the target's
   blameworthiness
 source:
-- LIT-2720 (the new LIT for SEP "Blame")
+- LIT-2720
 corroborates:
 - CLAIM-708
 bears_on:
 - QUESTION-468
+history:
+- version: 2
+  date: '2026-12-22'
+  note: the source field held a filer's note after the code; now the bare code
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1912: Blame's fittingness depends on the blamer too

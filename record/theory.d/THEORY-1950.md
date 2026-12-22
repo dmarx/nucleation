@@ -10,7 +10,7 @@ statement: >-
   accountability is answerability where a specific obligation to others has
   been violated, and differences in warranted response belong to the ethics
   of blame, not to distinct conceptions of responsibility
-version: 1
+version: 2
 tags:
 - ethics
 - moral-psychology
@@ -20,9 +20,13 @@ promote_when: >-
   in the warranted response, are checked against Shoemaker 2011 and found
   to engage his cases as he states them
 source:
-- LIT-2658 (the new LIT for Smith 2012)
+- LIT-2658
 rivals:
 - THEORY-147
+history:
+- version: 2
+  date: '2026-12-22'
+  note: the source field held a filer's note after the code; now the bare code
 ---
 <!-- pattern-ok-file: retired-citations THEORY-147 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1950: Answerability is the only moral responsibility

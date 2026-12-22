@@ -12,7 +12,7 @@ statement: >-
   and, as his own remedies for medical education, he proposes building core
   skills in phases free of AI before AI is introduced, and simulations in
   which AI failures are injected
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-06'
@@ -48,6 +48,11 @@ history:
     what Ahn reports Bainbridge as holding ("degraded from disuse"); the
     claim does not rest on it. Found at the recheck of 2026-11-13; the
     note on the claim says so (ADR-093). No other change.
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-600: the claim's "What it does not say" cites the work for this limit (ADR-tmpfindg point 3; the bearing sweep, two
+    readers agreeing).
 tags:
 - cognition
 - learning-and-conditioning
@@ -65,6 +70,8 @@ bears_on:
 - QUESTION-398
 corroborates:
 - CLAIM-675
+bounds:
+- CLAIM-600
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1551 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 

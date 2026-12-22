@@ -12,7 +12,7 @@ statement: >-
   game tracked with their own tools and sometimes by manipulating the
   algorithm, in which it appears as an opponent, and that both games produce
   engagement
-version: 1
+version: 2
 tags:
 - philosophy-of-technology
 - ethics
@@ -22,9 +22,13 @@ promote_when: >-
   two games, their relation to the app's tracking (facilitator and
   opponent), and that both are reported to produce engagement
 source:
-- LIT-2707 (the new LIT for Cameron 2022)
+- LIT-2707
 bears_on:
 - QUESTION-461
+history:
+- version: 2
+  date: '2026-12-22'
+  note: the source field held a filer's note after the code; now the bare code
 ---
 # THEORY-1930: Ride-hail drivers make meaning through games
 
