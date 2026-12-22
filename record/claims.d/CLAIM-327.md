@@ -29,7 +29,7 @@ statement: >-
   a standing, is part of a collective's dynamics and not only an observer's
   average when its members read it, condition what they do on it, and by
   doing so regenerate it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-04'
@@ -40,6 +40,14 @@ history:
 - version: 3
   date: '2026-11-23'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    The summary and the body's attribution to A9 §3 no longer call Flack
+    2012 (LIT-1122) unread: it was read in NOTE-1351, and shows the first
+    stage only, as the dated note of 2026-10-29 says. The last sentence of
+    the note of 2026-10-27, which said it stays unread, is pointed to that
+    reading. The claim is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -65,7 +73,8 @@ complements:
 - CLAIM-478
 summary: >-
   A9 §3 and §10 of the exchange of 2026-10-16, after Flack 2012
-  (LIT-1122, unread). Three stages: an observer finds a stable
+  (LIT-1122, read in NOTE-1351, which shows the first stage only). Three
+  stages: an observer finds a stable
   statistic of fast interactions; members recognize it and use it; their
   use preserves or regenerates it. Only the third makes the variable an
   endogenous level. It is the general form of [CLAIM-277](CLAIM-277.md), where trust is
@@ -82,7 +91,8 @@ works:
 
 ## The claim
 
-A9 §3, after Flack's macaque work ([LIT-1122](../literature.d/LIT-1122.md), unread): "The critical step
+A9 §3, after Flack's macaque work ([LIT-1122](../literature.d/LIT-1122.md), read in [NOTE-1351](../notes.d/NOTE-1351.md), which
+shows the first stage below and asserts the second without showing it): "The critical step
 isn't simply that an observer can compute a long-term average. The
 animals themselves appear to use information encoded in these more stable
 relationships to guide subsequent interactions." A9 separated three
@@ -169,7 +179,7 @@ used nearly universally, agreed on, with rising micro–macro mutual
 information (§1). So the three stages are the exchange's synthesis of 2026-10-16,
 with regeneration where Flack has convergence. The claim's content may still
 be right; it is not Flack's. Flack 2012 ([LIT-1122](../literature.d/LIT-1122.md)), which this paper defers
-to, stays unread.
+to, was read on 2026-10-29 (below).
 
 ## Note of 2026-10-29: Flack 2012 and computational mechanics, read
 

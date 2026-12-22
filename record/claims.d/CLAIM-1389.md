@@ -14,7 +14,16 @@ statement: >-
   pins as lower bounds and unclassified relations defaulting to
   conservative retention; the result states the least the declared
   organization obliges the record to keep and prescribes no deletion
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    A "What it does not say" section added, from the readings of Weiser
+    (NOTE-2571) and of Pfenning and Platzer (NOTE-2567), moved from their
+    dated notes of 2026-12-13: a use imposes its relation's requirement
+    only when its user is itself required, and the table carries no
+    control channel. The statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -105,6 +114,23 @@ A29 §16: "An argument may depend on two premises jointly, or it may have
 two independently sufficient grounds. Those structures are not
 equivalent." [CLAIM-1448](CLAIM-1448.md) shows the second has no least requirement, so
 no join computes it.
+
+## What it does not say
+
+- **That a use imposes its requirement whatever its user's.** The table
+  gives what a relation requires of its target when its source is itself
+  required. A `rests_on` from an entry nothing needs imposes nothing, as
+  neededness passes a requirement through a use only when the user is
+  needed (Pfenning and Platzer, [NOTE-2567](../notes.d/NOTE-2567.md)) and a slice makes an operand
+  relevant only if what it defines is (Weiser, [NOTE-2571](../notes.d/NOTE-2571.md)). Read
+  unconditionally, the propagation computes a greater fixed point and
+  keeps clusters of entries that require one another, which is reference
+  counting ([NOTE-2574](../notes.d/NOTE-2574.md)).
+- **That relations are the only channel.** Weiser's slices keep a branch
+  because it decides whether a kept statement runs. The record's analogue,
+  an entry kept because it decides whether another is in force, is in no
+  row of the table, so the join does not compute what that channel
+  requires.
 
 ## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
 

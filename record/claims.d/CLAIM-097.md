@@ -8,7 +8,7 @@ statement: >-
   T2I-CompBench is not purely object-centered: its non-spatial relation
   category already probes interactions, but scores them with CLIPScore and
   near human ceiling
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-28'
@@ -18,6 +18,14 @@ history:
     ADR-061 a claim that reads a source and finds its target partly
     false stays an objecting claim, grounded in the THEORY. The
     claim is unchanged.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    After the reading of T2I-CompBench++ (NOTE-610): the body's account of
+    the scoring, which said the interaction category "is scored by
+    CLIPScore", now says so of the conference version only, as "Since the
+    journal version" already did. Restating the statement to match is the
+    owner's, and is filed as a LEAD. The statement is unchanged.
 role: granted
 warrant: empirical
 tags:
@@ -43,10 +51,11 @@ summary: >-
 ## The claim
 
 T2I-CompBench has a non-spatial relation category (interactions such as
-holding, wearing, looking at). Unlike its attribute and spatial categories, it
-is scored by CLIPScore, which the same paper shows tracks human judgement
-poorly, and human scores on it are near ceiling (0.95–0.99 for five of six
-models). So an interaction benchmark exists, but one that cannot separate a
+holding, wearing, looking at). In the conference version, unlike its
+attribute and spatial categories, it is scored by CLIPScore, which the same
+paper shows tracks human judgement poorly; T2I-CompBench++ judges it by
+GPT-4V instead (below). Under either, human scores on it are near ceiling
+(0.95–0.99 for five of six models). So an interaction benchmark exists, but one that cannot separate a
 complicit exchange from a reprimand.
 
 ## What it does not say

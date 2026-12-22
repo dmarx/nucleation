@@ -12,11 +12,21 @@ statement: >-
   needs deliberate suppression, and both differ from the counter-corrective
   weakening of the channels through which challenge succeeds, so that they
   should not be conflated in attributing responsibility
-version: 4
+version: 5
 history:
 - version: 4
   date: '2026-12-07'
   note: status
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    Limit added to "What it does not say" from the bearing sweep's owed
+    list (ADR-tmpdjgbj), from the reading of Ahmed's Complaint!
+    (NOTE-1901): a shrinking observed population does not by itself
+    place a case on route A, since complainants pushed out by a
+    counter-corrective act produce the same signature, so route A's test
+    must exclude an act against the challengers. No change to the
+    statement.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -59,6 +69,7 @@ summary: >-
   session) in the owner's terms; the claim is the owner's.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1813 — Proposed, filed 2026-11-12 -->
+<!-- pattern-ok-file: retired-citations THEORY-1824 — Proposed; Ahmed's account, cited as a limit on route A's test -->
 
 # CLAIM-657: Two non-censoring routes to normative ignorance
 
@@ -108,6 +119,13 @@ decline an audit at once. The claim is that they are different mechanisms,
 with different tests: for A, the composition of the observed population
 over time against the harmed who left; for B, inquiry not undertaken whose
 expected findings would have raised recognized violations.
+
+Nor that a shrinking observed population places a case on route A. The
+same signature can be produced by a counter-corrective act: in Ahmed's
+testimony complainants are pushed out of the institution ([NOTE-1901](../notes.d/NOTE-1901.md),
+[THEORY-1824](../theory.d/THEORY-1824.md)), so the harmed disappear from the population observed
+because they challenged. Route A's test must also exclude an act against
+the challengers who left.
 
 ## Note of 2026-11-12: Fuentes, skimmed
 

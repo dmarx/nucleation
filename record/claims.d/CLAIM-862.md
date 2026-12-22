@@ -12,7 +12,16 @@ statement: >-
   explicit preferred direction, a finite interaction range or, for KPZ, more
   than two dimensions at weak coupling, restores a characteristic scale or
   puts a tuned point back
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    From the reading of Takeuchi and Sano (NOTE-2284, THEORY-2201) and
+    ARG-195: a limit in "What it does not say", that in experiment the
+    untuned KPZ reach also needs strictly local growth, intrinsic noise and
+    no quenched disorder, so the protection is not the only condition a
+    laboratory case must meet.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,6 +65,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2202, THEORY-2198, THEORY-2199, THEORY-2206, THEORY-2197 — Proposed; the readings of 2026-11-22 this claim rests on -->
 <!-- pattern-ok-file: retired-citations CLAIM-841, THEORY-1095 — Proposed; the claim this complements and the entries it uses -->
+<!-- pattern-ok-file: retired-citations THEORY-2201, ARG-195 — Proposed; the laboratory reading and the argument cited for the experimental conditions -->
 
 # CLAIM-862: Protected couplings give scale-free phases
 
@@ -101,6 +111,12 @@ the one candidate perturbation irrelevant.
   the penetration depth and d > 2 are; a pinning term breaking KPZ's
   shift symmetry, which would give a restoring term ∝ h and a finite
   correlation length, is the assistant's inference, not read.
+- **That the protection is all a laboratory case needs.** In experiment
+  the untuned KPZ reach also needs strictly local growth, intrinsic noise
+  and no quenched disorder: Takeuchi and Sano's three factors for their
+  turbulent liquid-crystal fronts ([THEORY-2201](../theory.d/THEORY-2201.md), read in [NOTE-2284](../notes.d/NOTE-2284.md)), which
+  most experiments lack. [ARG-195](../arguments.d/ARG-195.md) draws the same line for [CLAIM-841](CLAIM-841.md)'s
+  "generically": it holds for theory and simulation, not for experiment.
 
 ## How it bears on [QUESTION-508](../questions.d/QUESTION-508.md)
 

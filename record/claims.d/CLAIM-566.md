@@ -10,11 +10,19 @@ statement: >-
   separate probabilities, and a structure that assembles and persists
   without producing the constraints that would regenerate it does not show
   organizational closure
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-06'
   note: status
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    From the reading of Ostrom and colleagues (NOTE-1647): a limit in "What
+    it does not say", that the claim's persistence is the form's and not
+    that of its effects. Moved from the bullet "A distinction the claim
+    lacks" in the dated note of 2026-11-05 on aid dependency, which stays
+    for its other readings.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -124,6 +132,11 @@ without viable trajectories when regeneration is what viability needs.
   without them is not closure.
 - **Anything measured for organizations.** The probabilities are A's
   model. The record has measured none of them.
+- **Whether the effects persist.** The persistence the claim counts is
+  the form's, not that of what it produced. Ostrom and colleagues
+  ([NOTE-1647](../notes.d/NOTE-1647.md)) separate the persistence of a project's effects from that of
+  the project: results can outlast an organization, and a form can outlast
+  its function. The claim does not draw that line.
 
 ## Note of 2026-11-05: the DNA origami readings
 

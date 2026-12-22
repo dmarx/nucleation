@@ -14,7 +14,7 @@ statement: >-
   In documented reconstruction chains, steps that keep most local judgements
   commonly change their global compatibility: translation preserves local
   meanings while changing the global structure of meaning
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-10'
@@ -65,6 +65,16 @@ history:
 - version: 6
   date: '2026-11-22'
   note: note
+- version: 7
+  date: '2026-12-22'
+  note: >-
+    A "What it does not say" section added, after the reading of Closing
+    Bell (NOTE-650): the limit the claim already concedes, that transport
+    by free or classical operations cannot raise contextuality, stated
+    there in THEORY-174's form across scenarios, beside LIT-265's
+    Theorem 2 within one, where before it stood in "What the reading of
+    the contextual fraction implies" and the dated note of 2026-10-10.
+    The claim is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -164,6 +174,17 @@ for Δ_CF:
   fraction is discontinuous, does not hold within a fixed scenario: it is
   Lipschitz in the probability table ([THEORY-165](../theory.d/THEORY-165.md), a derivation from the
   paper's linear programme). Only a change of scenario can make it jump.
+
+## What it does not say
+
+- **That a classical step can make a chain more contextual.** Within a
+  scenario, a free operation cannot raise the contextual fraction
+  ([LIT-265](../literature.d/LIT-265.md), Theorem 2), and across scenarios a classical simulation
+  between no-signalling models never creates contextuality ([THEORY-174](../theory.d/THEORY-174.md)).
+  A step that raises it must be of another kind, such as the contextual
+  simulation that Closing Bell names and does not develop ([NOTE-650](../notes.d/NOTE-650.md)).
+  Classical steps can lower it, by coarse-graining or mixing, so a change
+  of global compatibility by transport alone runs one way.
 
 ## Note of 2026-10-10: A173's request, and the lost pair recovered
 

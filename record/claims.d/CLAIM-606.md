@@ -28,7 +28,7 @@ statement: >-
   ends; because thresholds and abrupt ends appear in all of them, even with
   no supply at all, only withdrawing the supply and measuring the outflow
   tells which route a structure is on
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-06'
@@ -44,6 +44,19 @@ history:
 - version: 5
   date: '2026-11-15'
   note: note
+- version: 6
+  date: '2026-12-22'
+  note: >-
+    Corrections moved into the text from the bearing sweep's owed list
+    (ADR-tmpdjgbj). The table's topological row now ends "or when a
+    standing constraint that makes the states degenerate is lifted", and
+    "What it does not say" gains that withdrawing the supply is not
+    enough to tell the routes apart, both from Zhang et al. (NOTE-1992),
+    moved from the dated note of 2026-11-15, which proposed the row's
+    wording. It also gains that a quantity held by neutral stability is
+    not sorted by the routes (Righetti, Buchli and Ijspeert, NOTE-2538),
+    moved from the dated note of 2026-12-08, which called it "a route not
+    on the claim's list of three".
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -122,7 +135,7 @@ summary: >-
 |---|---|---|---|---|
 | Integrable soliton | dispersion balanced by nonlinearity; no supply | its initial data: one of "a family comprising an infinity of soliton solutions" | from an initial pulse above a minimum size, the rest radiated away | under loss it shrinks while keeping its shape |
 | Dissipative soliton | gain balanced by loss on a standing supply | the conditions: "a fixed localised solution" | by a sweep or a writing pulse inside an existence window | when the supply stops or leaves the window |
-| Topological soliton | a charge fixed by the field at its boundary | the charge | as a defect between distinct states | by meeting an opposite charge, or at a boundary |
+| Topological soliton | a charge fixed by the field at its boundary | the charge | as a defect between distinct states | by meeting an opposite charge, at a boundary, or when a standing constraint that makes the states degenerate is lifted |
 | Oscillon | nothing; it leaks slowly | the common state it settles to | from a window of initial sizes | abruptly, after a long plateau (in three dimensions) |
 
 - **Integrable.** A collision leaves each soliton "unchanged except possibly for a phase shift" (Zabusky and Porter, [NOTE-1689](../notes.d/NOTE-1689.md)). That holds for integrable equations, not for conservative ones in general (Grelu and Akhmediev, [NOTE-1688](../notes.d/NOTE-1688.md)). Under damping "the basic structure of the solitary wave remains the same" while its amplitude runs down, at a rate fixed by the kind of loss (Grimshaw, Smyth and Stepanyants, [NOTE-1687](../notes.d/NOTE-1687.md)). An initial pulse too small forms no soliton. The record has that threshold only as a reader's derivation from a quoted formula ([NOTE-1693](../notes.d/NOTE-1693.md)).
@@ -163,6 +176,8 @@ summary: >-
 ## What it does not say
 
 - **That organizations are solitons.** The routes are structural analogies. Real organizations lose energy, so the integrable route is an idealization for them. Topological protection's social analogue, if any, is not argued here.
+- **That withdrawing the supply is enough to tell the routes apart.** The statement says only that withdrawal is needed. A topological route can depend on a standing constraint that is not a supply: in Zhang et al.'s metamaterial ([NOTE-1992](../notes.d/NOTE-1992.md), [THEORY-1893](../theory.d/THEORY-1893.md)) the kink walls exist only while a compression holds the double well, nothing is consumed, and no outflow is replenished. Withdrawing a supply would class them with the internal-balance route; lifting the constraint ends them.
+- **That a quantity held by neutral stability is on one of the routes.** The routes are for localized structures held by a balance or a charge. The learned frequency of Righetti, Buchli and Ijspeert's adaptive oscillator ([NOTE-2538](../notes.d/NOTE-2538.md), [THEORY-2580](../theory.d/THEORY-2580.md)) persists after its input stops because nothing restores or erodes it, and the claim does not sort such a quantity or take it as a fourth route.
 - **That the physics is settled where the readings are thin.** Hysteresis is not named in Herr et al., and no reverse sweep is shown. The formation threshold for integrable solitons rests on a reader's derivation. Whether fine-tuned oscillons live forever is unresolved between Fodor and Gleiser and Krackow. Kivshar and Malomed, Zabusky and Kruskal, Satsuma and Yajima and the dissipative-soliton reviews by Purwins et al. and Akhmediev and Ankiewicz were not read.
 
 ## Note of 2026-11-06: the Kerr case and [CLAIM-604](CLAIM-604.md)'s scoped clause

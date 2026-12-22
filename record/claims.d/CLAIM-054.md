@@ -16,7 +16,15 @@ title: 'Interpretive and performative fidelity come apart'
 statement: >-
   A translation can preserve interpretive content while failing as a social
   act: interpretive and performative fidelity come apart
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    The "In tension" bullet carries the proviso of the reading of Brandom
+    (NOTE-622): the tension holds only if the relational dimensions the
+    claim names lie inside the doxastic score, which the parts read do not
+    address, and the reading was of parts only. The claim is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -72,5 +80,10 @@ there or in the record.
   and the uptake of the content as separate updates, which succeed or fail
   separately. But his "performative" is commitment or a change in the world,
   not the speaker–audience relation this claim's case turns on.
-- **In tension.** Brandom ([LIT-794](../literature.d/LIT-794.md), skimmed) holds that the same content
-  with the same force gives the same deontic significance.
+- **In tension, on a condition.** Brandom ([LIT-794](../literature.d/LIT-794.md), skimmed in [NOTE-622](../notes.d/NOTE-622.md))
+  separates what is claimed from what is undertaken and licensed, but
+  derives the second from the first "according to a uniform pattern" plus
+  force, so that the same content with the same force gives the same
+  deontic significance. That is in tension with this claim only if the
+  relational dimensions it names (complicity, solidarity, reproach) lie
+  inside the deontic score. The parts read do not say whether they do.

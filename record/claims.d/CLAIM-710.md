@@ -9,7 +9,7 @@ statement: >-
   an opportunity to intervene in a process is exposed and perhaps what such
   an opportunity consists in, so removing friction can remove the points at
   which an unfolding decision can still be interrupted
-version: 15
+version: 16
 history:
 - version: 11
   date: '2026-11-18'
@@ -34,6 +34,16 @@ history:
 - version: 15
   date: '2026-12-02'
   note: metadata
+- version: 16
+  date: '2026-12-22'
+  note: >-
+    From the reading of Natali and colleagues (NOTE-2033, THEORY-1937): two
+    limits in "What it does not say", that the claim's friction is
+    procedural friction between parties, not cognitive friction inside one
+    user's interaction, and that whether a designed pause exposes a
+    decision depends on who counts as the executor, the AI pipeline or the
+    human. Moved from the dated note of 2026-11-16 ("Natali, read"), which
+    said the claim may want to say so; that note is removed.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -79,6 +89,7 @@ summary: >-
 <!-- unresolved-ok-file: CLAIM-tmp11xvc — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- pattern-ok-file: retired-citations CLAIM-715, CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- pattern-ok-file: retired-citations CASE-250 — Proposed; a case that uses "friction" in another sense -->
+<!-- pattern-ok-file: retired-citations THEORY-1937 — Proposed; the reading of designed cognitive friction cited as a limit -->
 # CLAIM-710: Removing friction can remove interruptibility
 
 ## The claim
@@ -211,6 +222,20 @@ rule over a fast process ([CLAIM-730](CLAIM-730.md)); and the timing study
   the speed of executive action is recorded on
   [CLAIM-464](CLAIM-464.md), which already held it, and in the cases filed
   with this claim.
+- **Cognitive friction inside one user's interaction.** The claim's
+  friction is procedural, the handoffs, reviews and approvals between
+  parties, not the "deliberate inefficiencies" placed "at critical points"
+  of one user's interaction with an AI against automation bias (Natali,
+  Naiseh, Cabitza and Frischmann, [LIT-2687](../literature.d/LIT-2687.md), read in [NOTE-2033](../notes.d/NOTE-2033.md);
+  [THEORY-1937](../theory.d/THEORY-1937.md)), which A23 §7 classes as cognitive.
+- **Whether a designed pause exposes a decision, without saying who
+  executes it.** The gloss of "exposes" (visible "to someone other than
+  whoever is making it") turns on who counts as the executor. If the
+  executor is the AI pipeline, a pause before its output shows a human the
+  machine's proposal before it becomes the decision, which is exposure in
+  the claim's sense. If the executor is the human user, the pause exposes
+  the decision to no one but its maker, and what it opens is the maker's
+  own correction.
 
 ## Note of 2026-11-16: Hong Kong Monetary Authority, read
 
@@ -222,10 +247,6 @@ several steps before harm is visible (p. 18). Against an overly strong
 "characterizes" reading, it also shows friction without opportunity: an
 approval step that remains in place but is perfunctory under volume (§4.4,
 p. 20). Relation: none.
-
-## Note of 2026-11-16: Natali, read
-
-Natali, Naiseh, Cabitza and Frischmann ([LIT-2687](../literature.d/LIT-2687.md)) were registered against this claim from A21 §2 of the exchange. Their poster is about a different friction: "deliberate inefﬁciencies" placed "at critical points" of one user's interaction with an AI, against automation bias. That is cognitive friction, as A23 §7 itself classes it, not the procedural friction of handoffs, reviews and approvals between parties that this claim is about. It gives the claim no support and reports no evidence. It does show a case the claim's gloss of "exposes" (visible "to someone other than whoever is making it") does not settle. If the executor is the AI pipeline, a pause before its output shows a human the machine's proposal before it becomes the decision, which is exposure in the owner's sense. If the executor is the human user, the friction exposes the decision to no one but its maker, and what it opens is the executor's own correction. Whether such friction counts depends on who executes the process. The claim may want to say so.
 
 ## Note of 2026-11-16: Alfrink, read
 

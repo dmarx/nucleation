@@ -11,7 +11,7 @@ statement: >-
   − Un‖² + cᵀn over the nonnegative orthant: the invasion fitness of an
   absent component is the negative partial derivative of that objective, and
   the uninvadable equilibria are its KKT points
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-04'
@@ -30,6 +30,16 @@ history:
 - version: 5
   date: '2026-11-22'
   note: note
+- version: 6
+  date: '2026-12-22'
+  note: >-
+    Correction moved into the text from the bearing sweep's owed list
+    (ADR-tmpdjgbj). The reduction from resources (Marsland, Cui and
+    Mehta, NOTE-1352) is now the third of the boundaries of application,
+    and the section is retitled from "Two boundaries of application";
+    it moved from the dated note of 2026-10-29 on the cited duality,
+    which said it "belongs beside the two boundaries above". No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -132,7 +142,7 @@ components is the same mathematics as sparse feature selection, and the
 recovery test of [QUESTION-083](../questions.d/QUESTION-083.md) is a marginal-value test. It also marks
 exactly where the bridge ends (below).
 
-## Two boundaries of application
+## Three boundaries of application
 
 **Abundance is not a normalized share of authority.** The theorem is about
 nonnegative, unconstrained abundances. Influence in an organization is
@@ -167,6 +177,16 @@ of A are negative, and the corresponding Lotka–Volterra interaction is
 facilitative, not competitive. Reading A as a matrix of competitive niche
 overlaps also needs nonnegative off-diagonal interactions, as in models
 whose resource-use vectors are nonnegative.
+
+**Read as a reduction from resources, the form holds only while every
+resource stays positive.** The claim states the Lotka–Volterra form
+directly, so it is not wrong where a resource dies out; but read as the
+fast-resource reduction of a consumer–resource model, A = UᵀU and
+r = Uᵀb − c hold only while every resource is present. Once a resource is
+driven extinct its row drops out, and the effective objective is
+MacArthur's piecewise Q (Marsland, Cui and Mehta, [LIT-1230](../literature.d/LIT-1230.md), [NOTE-1352](../notes.d/NOTE-1352.md),
+Appendix A). The same reading gives the objective a physical meaning: the
+perturbation the active components impose on the supply.
 
 ## What it does not say
 

@@ -11,7 +11,7 @@ statement: >-
   reach unaided while support that covers only its shortfall does not, so
   support, or a technology, cannot be ranked by present capability sets and
   has to be assessed by the capability trajectory it produces
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-13'
@@ -37,6 +37,16 @@ history:
 - version: 6
   date: '2026-11-23'
   note: metadata
+- version: 7
+  date: '2026-12-22'
+  note: >-
+    Stale sentence rewritten from the bearing sweep's owed list
+    (ADR-tmpdjgbj), from the reading of Sen's Tanner Lectures
+    (NOTE-1925): "What it does not say" called Sen's own works
+    "registered unread from this exchange", but the lectures have been
+    skimmed, and the bullet now says what they show, as the dated note of
+    2026-11-13 on the readings of that date had it, keeping open only
+    Commodities and Capabilities (LIT-2583), still unread.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -149,9 +159,12 @@ support, so the opportunity aspect has to be read along the trajectory.
   work may be overwhelmingly beneficial", and [CLAIM-603](CLAIM-603.md) holds that a
   capability given up for reliable supply can be a division of labour.
   The claim is about what an evaluation must look at, not its verdict.
-- Not that Sen ignores time. Whether his framework already evaluates
-  capability over a life is a question for a reading of Sen's own works
-  (registered unread from this exchange), not settled here.
+- Not that Sen ignores time. Sen's Tanner Lectures, now skimmed
+  ([NOTE-1925](../notes.d/NOTE-1925.md), [THEORY-1845](../theory.d/THEORY-1845.md)), evaluate the capability set at a time, and
+  nothing read argues that the set includes later sets, the claim's named
+  defeater. Whether his framework evaluates capability over a life
+  elsewhere is open for Commodities and Capabilities ([LIT-2583](../literature.d/LIT-2583.md)), which is
+  unread.
 
 ## Note of 2026-11-13: the readings of 2026-11-13
 
