@@ -10,11 +10,16 @@ statement: >-
   following Karnein, that a duty to an innocent dependent created by a third
   party's wrongdoing binds the person left to meet it though it is unfair,
   while a dependent who is himself the wrongdoer may forfeit the care
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-671, on a second reading by two readers:
+    its "What it does not say" leaves open whether the principle binds an agent a third party placed in the position, the condition Tessman contests with Kittay.
 tags:
 - ethics
 - moral-psychology
@@ -30,6 +35,8 @@ corroborates:
 - CLAIM-708
 bears_on:
 - QUESTION-472
+bounds:
+- CLAIM-671
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-708 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1914: Unmeetable moral requirements still bind

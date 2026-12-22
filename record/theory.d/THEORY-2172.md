@@ -23,7 +23,13 @@ statement: >-
   conclude that a mechanism which necessarily yields power-law degrees has a
   limited role and that the degree distribution weakly discriminates between
   mechanisms
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-817, on a second reading by two readers:
+    Broido and Clauset are the empirical reason for its disclaimer that no real heavy tail is shown to come from cumulative advantage.
 tags:
 - network-science
 - mathematical-statistics
@@ -39,6 +45,8 @@ summary: >-
   above k_min; the verdict is disputed by Voitalov and others
   ([LIT-3041](../literature.d/LIT-3041.md), unread), who define a power law as a regularly varying
   tail, [TERM-142](../terms.d/TERM-142.md)'s sense 1. Proposed until the reading is confirmed.
+bounds:
+- CLAIM-817
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-803, TERM-142 — Proposed; the claim this reading grounds and the term whose sense the dispute turns on -->
 

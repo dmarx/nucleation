@@ -17,11 +17,16 @@ statement: >-
   factor g per level the autocorrelation decays as a power of time with
   exponent ln b/(ln(1/g) − ln b) when gb < 1, while on any finite tree it
   ends in exponential decay
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    objects to CLAIM-781, on a second reading by two readers:
+    the uniform-tree collapse at gb >= 1 is a case inside the statement where its condition fails; the claim concedes it needs a third term, and the restatement waits on the owner (LEAD-tmpo9cow).
 tags:
 - complex-systems
 - probabilistic-modeling
@@ -34,6 +39,8 @@ summary: >-
   a tree of rate differences ([CLAIM-780](../claims.d/CLAIM-780.md)'s limit) looks like from one
   state over time: a power law, not an exponential. Proposed until its
   promote_when is met.
+objects_to:
+- CLAIM-781
 ---
 
 # THEORY-2141: Ultrametric diffusion decays as a power law

@@ -10,7 +10,7 @@ statement: >-
   scenarios' model sets is induced by a classical non-adaptive procedure
   exactly when some non-contextual model of the hom scenario that satisfies
   its predicate induces it
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-19'
@@ -55,6 +55,11 @@ history:
     no-signalling models in the sheaf framework. The first source
     signals". First application of the bounds relation (ADR-094).
     No other change.
+- version: 6
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-105, on a second reading by two readers:
+    its "What it does not say" holds that a classical step between no-signalling models never creates contextuality.
 tags:
 - contextuality
 - mathematics
@@ -81,6 +86,7 @@ bears_on:
 - QUESTION-012
 bounds:
 - CLAIM-245
+- CLAIM-105
 ---
 
 <!-- pattern-ok-file: retired-citations CLAIM-100 — Superseded; open, and cited as open: the claim this theory bears on -->

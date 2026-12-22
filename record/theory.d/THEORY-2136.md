@@ -17,7 +17,13 @@ statement: >-
   sends a gradient UΣVᵀ to √(d_out/d_in)·UVᵀ, an update whose singular
   values all have the same magnitude, approximated by a Newton–Schulz
   iteration that converges to UVᵀ
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-774, on a second reading by two readers:
+    its "What it does not say" names the fixed-rate step, Newton-Schulz exact only in the limit, and the non-square scaling.
 tags:
 - learning-theory
 - representation-learning
@@ -29,6 +35,8 @@ summary: >-
   The reading behind [CLAIM-774](../claims.d/CLAIM-774.md)'s update rule: modular dualization of
   a linear layer is the scaled polar factor, every singular direction
   moved by the same amount. Proposed until its promote_when is met.
+bounds:
+- CLAIM-774
 ---
 <!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; cited in the readings of 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations CLAIM-774, THEORY-2138, THEORY-2139 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
