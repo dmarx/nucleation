@@ -116,3 +116,6 @@ checkable line by line, and the Fig. 3.1 example by multiplying out two
   conditions for bounded and compact coboundaries; where δ is compact on an
   infinite-dimensional space the eigenvalues accumulate at zero, so "there
   will be no smallest nontrivial eigenvalue" (p. 14).
+
+## Note of 2026-11-19: Wang and Slotine, read
+A parallel ([NOTE-2096](../notes.d/NOTE-2096.md)): with no uncoupled dynamics, Wang and Slotine's coupled system converges to the initial average (Ex. 4.7), the Laplacian consensus this account generalizes to sheaves.

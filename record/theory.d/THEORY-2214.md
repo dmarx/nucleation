@@ -62,7 +62,3 @@ On [QUESTION-369](../questions.d/QUESTION-369.md), as the record's worked case o
 the frustration criterion: evidence that the criterion can exclude a
 candidate, and an instance of the question's circularity, since the test
 runs on the same self-reported well-being.
-
-## Parallels
-
-- [NOTE-1515](../notes.d/NOTE-1515.md): a parallel. Beneficence frustration correlates .81 with competence frustration, "noteworthy given that the items … don't have much content overlap" (p. 124): need measures that do not separate.

@@ -43,7 +43,6 @@ summary: >-
   theorems' proofs are checked and its inference reproduced.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-949, ARG-214, ARG-213, CLAIM-975, THEORY-2259, CLAIM-965 — Proposed or Rejected; the claim this corroborates, the arguments and claim filed from this reading, and the entries it is read against -->
-<!-- pattern-ok-file: retired-citations TERM-154 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2262: Liquid types make inference decidable
 
@@ -99,11 +98,3 @@ informative update and gives no support to checking as requirement
 from Freeman and Pfenning's system ([THEORY-2259](THEORY-2259.md)) to this one. It
 cites Freeman and Pfenning as the origin of refinements, "limited to
 restrictions on the structure of algebraic datatypes" (p. 169).
-
-## Parallels
-
-- [CLAIM-783](../claims.d/CLAIM-783.md): liquid-type constraints with a solution have a unique minimum solution (p. 166), because qualifiers true of every value reaching a point can be conjoined. That is part 6 said of types, and adding a qualifier only shrinks what a conjunction admits (p. 160), as in part 1. A parallel, no edge.
-- [TERM-134](../terms.d/TERM-134.md): the descriptors that can be inferred are conjunctions from a finite qualifier set, closed under conjunction but not disjunction (p. 164). The remedy for a property the set cannot state is "to manually add more qualifiers" (p. 160), as the record adds a missing topic by decision. A parallel, no edge.
-- [TERM-154](../terms.d/TERM-154.md): with no calls, the neg example gets the strongest description the qualifiers can state, true of no argument ever given, "useless but sound" (p. 167). A description with nothing to witness it can be as strong as the vocabulary allows, which the term's witness rules out. A parallel from the other side, no edge.
-- [CLAIM-181](../claims.d/CLAIM-181.md): In liquid types the vocabulary of inferable types is a fixed qualifier set; a property it cannot state is lost, as a weaker type or a failure, until the programmer adds a qualifier (p. 160). The paper names the claim's difficulty: a failure does not say whether the program is wrong or the vocabulary too small, which is left to future work (p. 169).
-- [THEORY-1094](THEORY-1094.md): a later use proposed. Cites this procedure as the route to better errors: "devise a notion of type counterexample" and, if infeasible, "lazily extract new qualifiers from the counterexample" (p. 169); proposed, not done.

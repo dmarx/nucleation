@@ -42,3 +42,7 @@ prove that when an improver changes deterministically with the system it
 acts on, its effect is not identified from the improvement trajectory, so
 only off-diagonal comparisons such as this swap test can establish an
 improver gain.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Background, consistent, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), doubts that "the loop is, in fact, closing" (p.20) and sets aside the speed of the process (p.21). This reading's finding, that few self-improvement studies compare improvers at matched budgets, is consistent with that caution and does not test his account of where improvement sits.

@@ -82,7 +82,3 @@ gap-isolated block; on [QUESTION-391](../questions.d/QUESTION-391.md), the slow 
 fast modes come back as the gap closes. Its reduction to an Ott–Antonsen
 model held only with a large gap, which bears on the verdict of [LEAD-094](../leads.d/LEAD-094.md)
 ([CLAIM-1058](../claims.d/CLAIM-1058.md)).
-
-## Parallels
-
-- [CLAIM-481](../claims.d/CLAIM-481.md): in hierarchically modular networks the gaps between time scales come from the Laplacian spectrum of the modular structure, which is the claim's mechanism for a Laplacian flow, and they explain which states appear in which layer. A parallel, no edge (no page in the note).

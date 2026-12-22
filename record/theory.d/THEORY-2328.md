@@ -32,7 +32,6 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
 <!-- pattern-ok-file: retired-citations ARG-307 — new, filed by the lead's run of 2026-12-08; the support judgement for the corroboration -->
-<!-- pattern-ok-file: retired-citations THEORY-663 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2328: Expressed emotions inform observers by inference and by reaction
 
@@ -53,10 +52,6 @@ Its inferential route is the observer-side counterpart of [CLAIM-1437](../claims
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account.
-
-## Parallels
-
-- [THEORY-663](THEORY-663.md): a parallel: people use displays of emotion strategically, "such as expressing sadness to solicit help" (p. 185).
 
 ## Note of 2026-12-08: Van Kleef (2009), read
 

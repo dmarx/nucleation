@@ -43,7 +43,3 @@ The reading in [NOTE-1946](../notes.d/NOTE-1946.md), results 1–5.
 ## What it does not say
 
 Anything about business models, which the LIT for the book had attributed; the book's later themes are not in the essay.
-
-## Parallels
-
-- [CLAIM-030](../claims.d/CLAIM-030.md): Lanier's treatment of that attribution to technology as dogma is an objection to the application to technology, not to the claim.

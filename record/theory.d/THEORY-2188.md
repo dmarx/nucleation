@@ -74,12 +74,3 @@ independent unimodal ones.
 - No collapse regime: singular measures are set aside.
 - Its "bifurcation" is a difference between two objectives, not a
   transition in a control parameter.
-
-## Parallels
-
-- [CLAIM-821](../claims.d/CLAIM-821.md): a parallel. The paper's "uniformity" is a property of the objective's optimum, a Gibbs density; measuring uniformity in a trained network would still need [CLAIM-821](../claims.d/CLAIM-821.md)'s null, since near-equal distances arise in high dimension with no learning.
-- [CLAIM-838](../claims.d/CLAIM-838.md): background. The unimodal optimum is a Gibbs law of directional bias of order 1/τ, which is the claim's κ; the claim's three scales say when such a bias matters in high dimension, which the paper, with experiments on S¹ and S², does not address.
-- [CLAIM-797](../claims.d/CLAIM-797.md): the Gibbs density with a cosine alignment potential is a von Mises–Fisher-like law of concentration of order 1/τ, on S¹ and S² in the experiments. The claim's concentration null is what such a bias has to beat in high dimension, which the paper does not address. Background, no relation (no page in the note).
-- [THEORY-305](THEORY-305.md): both rewrite InfoNCE's log-normalizer as a functional of the representation's law, here a cross-entropy against a kernel-smoothed density in the large-batch limit, there a finite-n log-sum (no page in the note).
-- [QUESTION-515](../questions.d/QUESTION-515.md): background, leaves it open: an explicit population form for the "forces" half of A29 §2's particle picture, an alignment field and a partition field that is a mean field through the representation's density; nothing on activity or criticality, and it places any irreversibility outside the objective, which is a joint energy even for two modalities ([CLAIM-798](../claims.d/CLAIM-798.md)'s note).
-- [CLAIM-822](../claims.d/CLAIM-822.md): background: a population energy for contrastive representations on a compact manifold, with experiments in two and three dimensions; nothing on concentration of measure in high dimension.

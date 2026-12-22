@@ -167,6 +167,9 @@ as evidence about the future.
 
 The title and status are unchanged.
 
+## Note of 2026-11-19: Krohn and Weninger, read
+A parallel, close to evidence in form ([NOTE-2140](../notes.d/NOTE-2140.md)): the chance that a proposed subreddit is created rises with how often it is linked, saturating near a third at about twenty links. The links are proposals or jokes, not judgements, and the result is correlational.
+
 ## Note of 2026-11-24: the exchange "Memes, Contracts, and Systemic Normativity", A8 §8 and U9/A10
 
 <!-- pattern-ok-file: retired-citations CLAIM-1339 — Proposed; filed from the exchange of 2026-11-24 -->

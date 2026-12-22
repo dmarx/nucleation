@@ -206,6 +206,15 @@ the channel between them with each side's transmission intact. In
 fixed. No change proposed. This note is the assistant's (Claude, in this
 session), relaying A's text.
 
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **A parallel.** Claims to Laikipia
+grounded in the Anglo-Maasai treaties of 1904 and 1911 were carried into
+the 2015–2017 invasions, an MP arguing "the Anglo-Maasai treaties had
+expired" (Results, "Conflicts that 'Resonate'"): an antagonism outliving
+every party to its founding, carried by terms between the sides. The
+paper does not trace the carrying. No change.
+
 ## Note of 2026-12-14: Operti, Lampronti and Sgourev (2019), read
 
 An actual instance of the case's "institutionalized rivalry", from Operti,

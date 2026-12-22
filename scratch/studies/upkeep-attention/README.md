@@ -71,3 +71,8 @@ A section's full text is
 sweep by how many it had: 2,966 documents and 6,677 notes. Its other
 columns are the count now and the number the sweep deleted. It is the
 order for a pass document by document, most notes first.
+
+On 2026-12-22 the sweep was rolled back at the owner's turn: every
+deleted section is back in place. `state_now` in `deleted-sections.tsv`
+records the state before the rollback, which is the state the review
+left. The ids still name the same sections.

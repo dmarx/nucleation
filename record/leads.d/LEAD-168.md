@@ -1,11 +1,6 @@
 ---
 number: 168
 status: Done
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, its criterion met by
-  derivation, construction or reading. Evidence: CASE-380, CLAIM-978 and
-  CLAIM-979. The owner's choice of reading and a calibration remain, for a
-  new lead if wanted.
 formerly:
 - LEAD-tmpu9xa3
 title: 'Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it'
@@ -74,3 +69,7 @@ bind. What remains: whether either reading, or a model of another kind,
 does better than a conventional game-theoretic account, which A9 doubted
 the construction would settle; and calibration to any case. No status or
 stage changed.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-380](../cases.d/CASE-380.md), [CLAIM-978](../claims.d/CLAIM-978.md), [CLAIM-979](../claims.d/CLAIM-979.md). What remains: Owner's choice of reading; calibration. Further work on it would be a new lead.

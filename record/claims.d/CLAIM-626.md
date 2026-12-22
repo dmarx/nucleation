@@ -137,6 +137,16 @@ signature does not by itself indicate a tuned transition. A24 §7 adds
 that conservation also changes a critical point's dynamic universality
 class (Hohenberg and Halperin's classification, named and not held).
 
+## Note of 2026-11-22: Azizpour, Priesemann, Zierenberg and Levina, read
+
+A parallel ([NOTE-2259](../notes.d/NOTE-2259.md), [THEORY-2168](../theory.d/THEORY-2168.md)). In a branching network read
+out over a finite window, critical slowing is the loss term: slowed
+population fluctuations outlast the readout's window and blur the
+discrimination of inputs, so the optimum sits below the transition. One
+more organizational meaning of slowing, in which it neither helps nor
+breaks a reduction but costs a finite-time observer confidence. No
+relation is written.
+
 ## Note of 2026-11-22: Ott and Antonsen, read
 
 A parallel in an exact model, no edge. Near the Kuramoto threshold the

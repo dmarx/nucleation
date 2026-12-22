@@ -51,7 +51,3 @@ and simplices are worked, the bound of five checked against them.
 Anything about couplings with phase offsets (frustration), noise, or which
 state a trajectory reaches. Five cells are necessary for multistability,
 not sufficient.
-
-## Parallels
-
-- [THEORY-1082](THEORY-1082.md): a parallel. The account's compatibility condition, phase around every cycle 0 mod 2π, is the linear, frustrated form of the nonlinear voltage law derived for the Kuramoto model on cell complexes, cycle sums of inverse sines equal to 2πz.

@@ -31,7 +31,6 @@ summary: >-
   the owner's Reddit case; it supports less than the citation said.
   Proposed until its promote_when is met.
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-613 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2080: Newer affix subreddits are usually far smaller
 
@@ -52,7 +51,3 @@ authors read exploration as a signal of interest, not a cause.
 
 Observational analysis of all of Reddit to 2014, with matched controls
 on prior activity. No causal design.
-
-## Parallels
-
-- [CLAIM-613](../claims.d/CLAIM-613.md): the "better" and schism pairs are fork-like ("Politic was created because some users" disliked the rules of politics), yet users who try a "true" community become more active in the original, so such a fork is not exit there; nothing on efficacy (no page in the note; [NOTE-2164](../notes.d/NOTE-2164.md)).

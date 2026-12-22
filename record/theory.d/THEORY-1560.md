@@ -56,3 +56,14 @@ critique of Multics.
 [QUESTION-449](../questions.d/QUESTION-449.md): the mechanism is formed by one party and reproduced by
 the host's process; the lecture places responsibility with "the people who
 wrote the software".
+
+## Note of 2026-12-13: Nystrom, Crafting Interpreters, read
+
+Crafting Interpreters ([LIT-4172](../literature.d/LIT-4172.md), [NOTE-2566](../notes.d/NOTE-2566.md)) is background. It
+defines bootstrapping, after which "you can discard the original one
+compiled from the other compiler", which is what leaves a binary descended
+only from earlier binaries of itself. And clox's VM runs bytecode
+unchecked because "The VM trusts its own compiler", justified only because
+nothing reaches it otherwise; the JVM verifies bytecode at load time, which
+guards against crafted bytecode, not a subverted compiler. The book says
+nothing on trusting binaries.

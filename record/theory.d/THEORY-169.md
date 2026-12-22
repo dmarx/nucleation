@@ -163,6 +163,10 @@ Garg and colleagues ([THEORY-2052](THEORY-2052.md)), read: supports the same cau
 
 No status change.
 
+## Note of 2026-11-19: Brown and colleagues, read
+
+Background for [TERM-131](../terms.d/TERM-131.md) ([NOTE-2160](../notes.d/NOTE-2160.md)): Brown and colleagues' in-context learning keeps no state beyond the sequence; on this account conditioning and per-sequence weight updates differ in what is kept, not in kind, so retention is the test for whether it is learning.
+
 ## Note of 2026-11-26: von Oswald et al. (2023), read
 
 <!-- pattern-ok-block: retired-citations THEORY-2313 — new; the reading this note reports -->

@@ -57,9 +57,3 @@ locations. The "change" is a same-sitting difference between actual and
 imagined answers. The moderation's direction is reported, not endorsed
 here: the simple slopes as the paper codes them run the other way from its
 reading, and the paper does not say whether the outcome was recoded.
-
-## Parallels
-
-- [QUESTION-119](../questions.d/QUESTION-119.md): an instance, indirect: the two surveys of football fans were recruited through 395 fan clubs and club representatives (p. 7), which reaches the more organised fans, the biased sample of a diffuse population the question worries about; the paper does not discuss it and credits no stance to a fanbase, so it is not evidence on when the credit is due.
-- [NOTE-566](../notes.d/NOTE-566.md): a parallel. Asks how much fan commitment survives a club decision fans oppose, Hirschman's loyalty question uncited, and measures no voice, so cannot say whether opposing fans would stay and object.
-- [NOTE-1262](../notes.d/NOTE-1262.md): a contrast: identification decomposed into cognitive, affective and evaluative dimensions after Wang (2017), without [NOTE-1262](../notes.d/NOTE-1262.md)'s better-validated hierarchy of self-definition and self-investment; its "evaluative" items sit closest to centrality and satisfaction, so its finding that evaluative identity works through commitment may be a self-investment finding.

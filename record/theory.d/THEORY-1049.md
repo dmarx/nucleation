@@ -3,13 +3,6 @@ number: 1049
 status: Active
 formerly:
 - THEORY-tmpf67xs
-status_note: >-
-  On 2026-10-30: promoted by the twenty-second status review under
-  ADR-065: it reports what McCutcheon and colleagues' survey shows and
-  what they infer from it, and NOTE-1213 read the paper in full. Whether
-  endosymbionts lose these genes at these thresholds and the host supplies
-  what they lack is THEORY-1208's question, Proposed, which keeps this
-  entry's old promote_when.
 title: 'Tiny symbionts lose envelope, then translation'
 statement: >-
   On McCutcheon and colleagues' survey, bacterial endosymbionts lose their
@@ -158,3 +151,7 @@ Two readings sharpen what this account rests on.
   read in [NOTE-1236](../notes.d/NOTE-1236.md)) has already lost phospholipid and LPS synthesis
   at 641 kb. That is consistent with this account's remark that envelope
   erosion begins in larger genomes, and that 400 kb marks complete loss.
+
+## Note of 2026-10-30: promoted, and the wider thesis filed beside it
+
+The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what McCutcheon and colleagues' survey shows and what they infer from it, and [NOTE-1213](../notes.d/NOTE-1213.md) read the paper in full. Whether endosymbionts lose these genes at these thresholds and the host supplies what they lack is [THEORY-1208](THEORY-1208.md)'s question, Proposed, which keeps this entry's old promote_when.

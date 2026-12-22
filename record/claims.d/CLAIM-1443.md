@@ -156,6 +156,10 @@ doing, which illustrates the stages but not A's further thought that "No
 unitary agent needed to want" the result; only the cod fishery and, by
 the board's report, Wells Fargo come close to that.
 
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), prescribes independent evaluators, "monitoring or adversarial auditor agents" and "independent auditing bodies" (pp.11, 22), but does not consider that the optimizing process might erode them, which is this claim's third stage. His HuggingFace incident includes "monitors not running during the incident" (p.23), which he reads as a prescription not followed; and he relies on "commercial and normative incentives" to contain such failures (p.23). The paper gives no evidence on the claim either way. No change to the claim.
+
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §13, A13 §7
 
 

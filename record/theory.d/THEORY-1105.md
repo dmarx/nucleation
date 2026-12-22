@@ -3,12 +3,6 @@ number: 1105
 status: Active
 formerly:
 - THEORY-tmphywi5
-status_note: >-
-  On 2026-10-30: promoted by the twenty-second status review under
-  ADR-065: it reports what Bernabeu and colleagues' reconstruction finds
-  and how the authors read it, and NOTE-1237 read the paper in full.
-  Whether Myxococcota and Planctomycetota were major donors in waves is
-  the question of THEORY-1215, which keeps this entry's old promote_when.
 title: 'LECA acquired partners in serial waves'
 statement: >-
   In Bernabeu, Manzano-Morales, Marcet-Houben and Gabaldón's reconstruction
@@ -178,3 +172,7 @@ in dispute.
   disagreement. The distribution shown is of gene donors, so it bears on G.
   It bears on the question's routes to dependence only if the donors were
   partners, and the paper leaves that open.
+
+## Note of 2026-10-30: promoted, and the wider thesis filed beside it
+
+The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Bernabeu and colleagues' reconstruction finds and how the authors read it, and [NOTE-1237](../notes.d/NOTE-1237.md) read the paper in full. Whether Myxococcota and Planctomycetota were major donors in waves is [THEORY-1215](THEORY-1215.md)'s question, Proposed, which keeps this entry's old promote_when.

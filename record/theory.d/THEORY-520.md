@@ -116,6 +116,18 @@ object. The reported result is that it depends on both partners searching.
 - The enactive autonomy it applies to social encounters is the same group's
   ([LIT-566](../literature.d/LIT-566.md)).
 
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md). A parallel from the same
+programme, not evidence toward promote_when. It restates the interaction's
+autonomy as engagement "starting to acquire a momentum of its own" (ms.
+p. 7, after De Jaegher et al. 2010) and dyadic emotion regulation as "a
+process of the ensemble" (p. 14). Its cases are reported (the still-face
+experiment; matched affect "30% of the time", Fuchs and De Jaegher 2009,
+p. 14) and none holds the individuals' capacities fixed. It does not cite
+De Jaegher and Di Paolo (2007). The wording is the reader's (Claude, in
+this session).
+
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
 [LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](THEORY-2571.md).

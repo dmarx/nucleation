@@ -199,3 +199,11 @@ transformation is learned by use; the deadline's length depends on η and
 the hostility level, chosen for illustration. Nor does it model a feud
 ending by itself: in the bistable window hostility past the threshold
 stays, so the truce here is exogenous. [LEAD-517](../leads.d/LEAD-517.md) holds what is open.
+
+## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
+
+From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **A parallel only.** The 2015–2017
+invasions were read along the lines of those of 2004 and of the treaties
+of 1904 and 1911 (Results, "Conflicts that 'Resonate'"), reignition along
+old lines; the paper gives no measure of capacity or threshold, so it
+neither tests nor illustrates the model. No change.

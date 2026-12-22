@@ -3,15 +3,6 @@ number: 30
 status: Done
 formerly:
 - LEAD-tmp3983g
-status_note: >-
-  On 2026-11-25: closed as Done in LEAD-252's recomputation pass: CASE-367
-  was regenerated from nothing by a session other than the filer's, all 40
-  runs identical but timings, so what would count, classes that reshape
-  preferences only when used, is what the run found, and it reproduces.
-  CASE-367 stays Proposed for one misstated sentence about the closure
-  defect, which does not touch this lead's test. Re-inference during the
-  run, the choice of K, A27 §5's self-supervised arm, a longer creation
-  run and real data remain, for a new lead.
 title: 'Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences'
 version: 2
 history:
@@ -86,3 +77,7 @@ registered use, not reshaping, and favoured the exposure-made clusters.
 What remains: re-inference of the classes during the run, the choice of
 K, A27 §5's self-supervised arm, a longer run of the creation outcome,
 and any run on real engagement data, which this lead does not reach.
+
+## Note of 2026-11-25: closed
+
+Closed as Done in the recomputation pass of [LEAD-252](LEAD-252.md) (history, version 2). [CASE-367](../cases.d/CASE-367.md) was regenerated from nothing by a session other than the filer's: all 40 runs identical but timings, `results.md` byte for byte. What would count, classes that reshape preferences only when used, is what the run found, and it reproduces. [CASE-367](../cases.d/CASE-367.md) itself stays Proposed for one misstated sentence about the closure defect (its note of this date), which does not touch this lead's test. The remaining items (re-inference during the run, the choice of K, A27 §5's self-supervised arm, a longer creation run, real data) are open for a new lead if wanted. The note is the assistant's (Claude, in this session).

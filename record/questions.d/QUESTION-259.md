@@ -108,6 +108,26 @@ management and partly self-arranging, "always going beyond what was
 planned" (p. 7). No data, and part 2, reflexive governance, is not
 addressed. Relation: [THEORY-2570](../theory.d/THEORY-2570.md) `bears_on`. The question is unchanged.
 
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From [NOTE-2462](../notes.d/NOTE-2462.md) ([LIT-3745](../literature.d/LIT-3745.md)). **Background, no relation.** The paper's
+socially extended institutions are "built upon (constituted by) social
+interactions" (p. 6) and organized by task dependency, after Slors (p. 6).
+It says how such an institution is sustained, not how it comes to govern
+itself.
+
+## Note of 2026-12-08: Hurley (2008), read
+
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md). **Background, no relation.** The shared
+circuits model is one individual's subpersonal architecture, not a
+population generating or reproducing a perspective (part 1). On part 2, its
+only self-directed operation is monitoring whether one's own output is
+inhibited, and its deliberation compares simulated results "for the
+closest match to a target" (p. 16), with the target given (p. 12); nothing
+in it examines or revises its targets. The exchange "Susan Hurley Themes"
+tied the model to how a perspective becomes the object of its own
+governance; the paper does not. The question is unchanged. The wording is the reader's (Claude, in this session).
+
 ## Note of 2026-12-08: Hurley (1994), read
 
 From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-3869](../literature.d/LIT-3869.md),
@@ -139,3 +159,16 @@ the "field of promoted action" (p. 11). On part 2 it has only a hint:
 explicit norms are made "in situ as we reflect upon our habits" (p. 15), and
 making one explicit is "a way to negotiate the situation itself" (fn 13,
 p. 16). That is not developed. The question is unchanged.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+From [NOTE-2470](../notes.d/NOTE-2470.md) ([LIT-3761](../literature.d/LIT-3761.md)); its account is [THEORY-2633](../theory.d/THEORY-2633.md). **Background,
+part 1, no relation.** Mental institutions are made "via our own (shared)
+mental processes, or we inherit them as products constituted in mental
+processes already accomplished by others" (manuscript p. 6), and the
+judgments made through them "contribute to the continued working of the
+system in the form of precedents" (p. 5): reproduction through use,
+described and not explained. On part 2 the paper only asks critical theory
+to "turn its critical reflective eye" on "the instituted practices of such
+reflections" (p. 13), a call for reflexive scrutiny, not conditions for
+it. The question is unchanged.

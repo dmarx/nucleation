@@ -41,7 +41,6 @@ summary: >-
   tail, [TERM-142](../terms.d/TERM-142.md)'s sense 1. Proposed until the reading is confirmed.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-803, TERM-142 — Proposed; the claim this reading grounds and the term whose sense the dispute turns on -->
-<!-- pattern-ok-file: retired-citations CLAIM-806, CLAIM-817, CLAIM-824, CLAIM-830, THEORY-188, THEORY-803 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2172: Power-law degrees are rare in real networks
 
@@ -87,15 +86,6 @@ under its own definition, and stand or fall as a measurement under it.
 - Not anything about criticality.
 - Not a dynamical test of mechanism; it asks for one "that goes beyond
   static degree distributions" and names none.
-
-## Parallels
-
-- [CLAIM-830](../claims.d/CLAIM-830.md): a parallel. Lognormal-like degree tails are common (at least as good a fit as the power law for 88%), and the paper calls for "mechanisms that produce non-scale-free structural patterns, e.g., those with degree distributions better fitted by a log-normal"; it names neither Gibrat nor multiplicative growth.
-- [THEORY-803](THEORY-803.md): background. The test is of the degree distribution alone, "a weak discriminator between mechanisms"; [THEORY-803](THEORY-803.md)'s self-similarity under renormalization concerns clustering and degree–degree correlations too, a richer test of the kind the paper asks for, "beyond static degree distributions". Half the CAIDA Internet graphs are Strong in its test.
-- [CLAIM-817](../claims.d/CLAIM-817.md): the paper's "generally limited role for any mechanism that necessarily produces power-law degree distributions" agrees with the claim's not saying that real heavy tails come from cumulative advantage, though the paper keeps attachment for citation networks. Its variations of attachment that produce no power law are the empirical side of the sublinear and superlinear cases. A parallel, no edge (no page in the note).
-- [THEORY-188](THEORY-188.md): background: the CAIDA autonomous-system graphs are among the few networks with strong evidence of a power-law degree distribution (half Strong, half Weakest), so the Internet degree law this account's source fits is one of the better-supported cases; the verdict on networks in general is disputed ([LIT-3041](../literature.d/LIT-3041.md)) (no page in the note).
-- [CLAIM-806](../claims.d/CLAIM-806.md): background. The stretched exponential is favoured over the power law for 47% of network data sets (Table 1), not tied to sublinear attachment.
-- [CLAIM-824](../claims.d/CLAIM-824.md): a parallel: lognormal-like degree tails are common, and the paper names neither Gibrat nor multiplicative growth.
 
 ## Note of 2026-11-22: Barabási and Albert, and Barabási's chapter, read
 

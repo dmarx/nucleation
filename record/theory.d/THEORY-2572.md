@@ -118,10 +118,6 @@ The authors argue they do not; they offer no observation that tests it.
 - **[CLAIM-1284](../claims.d/CLAIM-1284.md)**: a different stability mechanism (habit, sedimentation),
   not evidence for the reliance loop; no edge.
 
-## Parallels
-
-- [LIT-1721](../literature.d/LIT-1721.md): a parallel. Both use the socially extended mind against an internalist account, León through second-wave integrationist criteria, Petracca and Gallagher through the third wave (Sutton quoted, p. 5); neither cites the other.
-
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
 From [NOTE-2501](../notes.d/NOTE-2501.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-2623](THEORY-2623.md). **A parallel,
@@ -139,3 +135,16 @@ reading's first gap, how a practice fixes correctness, he offers a little
 more: correction by others in guided participation, with novices supervised
 by "others who will intervene if correction is needed" (p. 11). He does not
 work it out. They are not rivals. The status is unchanged.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-2470](../notes.d/NOTE-2470.md), is the earlier statement of the socially
+extended mind this account builds on ([THEORY-2633](THEORY-2633.md)). **Background, a
+contrast in emphasis.** In 2013 the legal system's answer types and rules
+are "part of a system – stored in a system – a system previously
+established in cognitive processes, and maintained in textual,
+technological, institutional procedures or cultural practices" (manuscript
+p. 5): stored rules and texts carry the institution beside practices. The
+2025 account places norms in practices and not in stored content. The
+earlier paper already credits "local custom/practice" with cognitive work
+(p. 11). No change.

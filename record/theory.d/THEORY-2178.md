@@ -40,7 +40,6 @@ summary: >-
   that holds contribution fixed confirms the effect.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-817, TERM-145 — Proposed; the claim that uses the name and the term that separates its senses -->
-<!-- pattern-ok-file: retired-citations CLAIM-830 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2178: Credit accrues to already eminent scientists
 
@@ -78,12 +77,3 @@ not run.
   the result of a halo effect" (p. 60).
 - Not that the effect is wholly dysfunctional: it may serve the
   communication system while it wrongs careers.
-
-## Parallels
-
-- [CLAIM-830](../claims.d/CLAIM-830.md): background. The claim's "cumulative advantage" is the formal sense, growth in proportion to size; Merton's Matthew effect is credit allotted by rank, with cumulative advantage "one institutional version" of it. [TERM-145](../terms.d/TERM-145.md) keeps the senses apart.
-- [NOTE-1409](../notes.d/NOTE-1409.md): Merton applies the essay's mechanism to science's reward system: work by an eminent scientist "may have greater stimulus value", "a special application of the self-fulfilling prophecy (42)" (p. 61), note 42 citing the essay; the self-confirming belief is the audience's, about the author's standing, and confirmation runs through others' attention, as in the essay's strikebreaker case and [CASE-141](../cases.d/CASE-141.md).
-- [CASE-141](../cases.d/CASE-141.md): A positive mirror of the case's mechanism, a label confirmed through others' treatment: an eminent scientist's work gets more attention and so more recognition, "a special application of the self-fulfilling prophecy" (p. 61), citing the 1948 essay ([LIT-1398](../literature.d/LIT-1398.md)) in note 42. The label is eminence, not disruptiveness.
-- [CLAIM-402](../claims.d/CLAIM-402.md): a parallel. The Matthew effect as "a special application of the self-fulfilling prophecy" (p. 61), standing drawing the credit that confirms it, "a self-confirming process" (p. 62): a category whose use produces its confirming regularities, in recognition.
-- [CLAIM-702](../claims.d/CLAIM-702.md): a parallel. Credit allocated by standing rather than contribution (p. 58), most of all in collaborations, is the misallocation the claim gives in organizational form; Merton's evidence is laureates' testimony.
-- [LIT-1330](../literature.d/LIT-1330.md): a parallel: the Matthew effect is a status-confirming loop in science's reward system, recognition that "can be converted into an instrumental asset" (p. 57), "a special application of the self-fulfilling prophecy" (p. 61); [LIT-1330](../literature.d/LIT-1330.md)'s rankings are a measured, public loop of the same kind.

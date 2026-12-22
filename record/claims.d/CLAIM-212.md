@@ -199,3 +199,6 @@ garbling never helps a decision-maker free to choose any rule. Both hold
 on any outcome spaces, with the proof written out there. [THEORY-156](../theory.d/THEORY-156.md)'s
 general converse, which stays Proposed, is not used. Quotations of
 [THEORY-156](../theory.d/THEORY-156.md) above are of the definitions it states.
+
+## Note of 2026-11-19: Carnap, read
+A parallel from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md)), not evidence: an order defined by agreement across every admissible measure, with incomparability where they disagree (§§81–82), as Blackwell's is across decision problems. The claim is unchanged.

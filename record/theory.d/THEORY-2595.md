@@ -52,7 +52,6 @@ summary: >-
   says how far it bears there.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-055, CLAIM-1437 — Proposed; Frijda's account, which this reading uses, and the claim it bears on -->
-<!-- pattern-ok-file: retired-citations THEORY-663 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2595: Emotional expressions commit the expresser because the emotion's action tendency has control precedence
 
@@ -93,7 +92,3 @@ That control precedence is granted rather than merely claimed inside the
 expresser: Scarantino speaks of surrender of control as if the emotion's
 precedence were effective, and does not separate the two. Nor anything
 about expressions inside an organization.
-
-## Parallels
-
-- [THEORY-663](THEORY-663.md): a parallel for [LEAD-313](../leads.d/LEAD-313.md)'s question of honest and dishonest emotional signalling: a feigned anger display "naturally mean[s] anger and consequently express[es] it, whether or not anger is actually instantiated" (p. 177), and credibility rests on control precedence and reputational costs (pp. 180-181), a mechanism by which sham versions can be discounted.

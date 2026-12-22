@@ -40,7 +40,6 @@ summary: >-
   implementation.
 ---
 <!-- pattern-ok-file: retired-citations ARG-209, ARG-208, CLAIM-965, CLAIM-949 — Proposed or Rejected; the arguments and counter filed from this reading, and the claims it bears on -->
-<!-- pattern-ok-file: retired-citations TERM-152 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2259: Refinement types keep ML inference decidable
 
@@ -89,10 +88,6 @@ grounds the counter that checking an annotation moves nothing ([CLAIM-965](../cl
 It parallels [CLAIM-783](../claims.d/CLAIM-783.md)'s result that descriptors cannot conflict: a term
 with σ and τ has σ ∧ τ, inhabited by its value.
 
-## Parallels
-
-- [TERM-152](../terms.d/TERM-152.md): an ML type with its declared refinements is a layered specification in the term's sense. The declarations are stored specification, and their finiteness is what keeps checking decidable (p. 2). A parallel, no edge.
-
 ## Note of 2026-11-22: Davies and Pfenning, read
 <!-- pattern-ok-file: retired-citations THEORY-2260 — Proposed; filed for LEAD-215 -->
 
@@ -106,3 +101,18 @@ the programmer's ascriptions. So the decidability this account credits to
 the finite declared lattice and the same-type restriction is what the
 later system gives up, and the programmer states per function what this
 one read off. No change.
+
+## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
+
+The later account (no edge). Rondon, Kawaguchi and Jhala 2008
+([THEORY-2262](THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) cite this paper as where "The notion of
+type refinements was introduced", "with refinements limited to
+restrictions on the structure of algebraic datatypes, for which inference
+is decidable" (p. 169). Their liquid types keep what made inference
+decidable here, a finite vocabulary fixed in advance and refinements only
+of programs already well-typed in ML. They change the vocabulary from
+declared datatype refinements to logical qualifiers, conjoined, over base
+types and functions, checked in a decidable logic. They also lack what
+this account has: refinements of recursive datatypes. Not a rival and not
+a correction; each is right of its own system.

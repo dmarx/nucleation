@@ -1,11 +1,6 @@
 ---
 number: 156
 status: Done
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, its criterion met by
-  derivation, construction or reading. Evidence: CLAIM-1017 and CLAIM-1182,
-  with CLAIM-1103 the alternative. The owner's choice and three unfetched
-  works remain, for a new lead if wanted.
 formerly:
 - LEAD-tmpshbxp
 title: 'Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants'' distress against group identification'
@@ -124,3 +119,7 @@ Carried out by a delegated lead run on branch
   the publishers' checks; the identity test, for which no study exists to
   read; and the owner's choice between the two readings. The status and
   stage of this lead are the owner's.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-1017](../claims.d/CLAIM-1017.md), [CLAIM-1182](../claims.d/CLAIM-1182.md); alternative [CLAIM-1103](../claims.d/CLAIM-1103.md). What remains: Owner's choice; three works unfetched. Further work on it would be a new lead.

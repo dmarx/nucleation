@@ -39,7 +39,6 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2202, ARG-195 — new; this reading, its companion and the argument on the claim it grounds -->
 <!-- pattern-ok-file: retired-citations CLAIM-841 — Proposed or Open; the claim and lead it bears on -->
-<!-- pattern-ok-file: retired-citations THEORY-2148 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2201: Turbulent liquid-crystal fronts follow GUE TW
 
@@ -81,7 +80,3 @@ fluctuations. Each was open, and the data excluded it.
   not.
 - Anything about tails: the universal object is a distribution
   characterized by its cumulants, not a power law.
-
-## Parallels
-
-- [THEORY-2148](THEORY-2148.md): background: the GUE Tracy–Widom law the theorem gives at the edge of a sample covariance spectrum turns up in a growing interface, the local radius of a curved turbulent front distributed as GUE TW (skewness about 0.2241, kurtosis about 0.09345), with GOE for flat fronts (p. 3); the same distribution from a different object, nothing on the threshold or the outlier.

@@ -3,13 +3,6 @@ number: 1102
 status: Active
 formerly:
 - THEORY-tmpckv2l
-status_note: >-
-  On 2026-10-30: promoted by the twenty-second status review under ADR-065,
-  as reporting what Pittis and Gabaldón's analysis finds and how the authors
-  read it, NOTE-1240 having read the paper in full. Whether the
-  mitochondrion was acquired late by an already chimaeric host is
-  THEORY-1206's question, which keeps this entry's old promote_when, and the
-  record's own critique, once in the title, is CLAIM-509.
 title: 'Mitochondria arrived late to a chimaeric host'
 statement: >-
   On Pittis and Gabaldón's stem-length analysis of the LECA proteome,
@@ -159,3 +152,7 @@ narrow.
   mitochondrion and argue against serial endosymbiosis. Duplication is
   not acquisition, so this is a tension, not a contradiction. The
   comparison is mine.
+
+## Note of 2026-10-30: promoted, and the wider thesis filed beside it
+
+The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Pittis and Gabaldón's analysis finds and how the authors read it, and [NOTE-1240](../notes.d/NOTE-1240.md) read the paper in full. Whether the mitochondrion was acquired late by an already chimaeric host is [THEORY-1206](THEORY-1206.md)'s question, Proposed, which keeps this entry's old promote_when. The record's own critique, once in the title, is now [CLAIM-509](../claims.d/CLAIM-509.md), Proposed.

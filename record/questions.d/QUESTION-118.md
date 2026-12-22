@@ -330,6 +330,13 @@ schism half bears on the branching part, was not reached; Sani and Reicher
 indicates the existence of different groups", in its abstract), is
 registered Deferred. No relation. The question stays Open.
 
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md). Background only: patterns of practice
+"form out of the interactions of individuals over time" (p. 7), but the
+paper gives no criterion of a practice's or a collective's persistence.
+No relation. The question stays Open.
+
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A20 §14
 
 A's (ChatGPT), at A20 §14 of the exchange "Wars of the Roses" (2026-12-14),

@@ -40,7 +40,6 @@ summary: >-
   information persists ([ARG-186](../arguments.d/ARG-186.md)), and qualifies [THEORY-788](THEORY-788.md).
 ---
 <!-- pattern-ok-file: retired-citations ARG-186, THEORY-788 — Proposed or new; the claim this reading grounds, the argument for it and the reading it qualifies -->
-<!-- pattern-ok-file: retired-citations THEORY-813 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2185: Neural collapse hides fine-class sub-clusters
 
@@ -72,11 +71,3 @@ probe at chance within each super-class.
 - Not a decodability order in time: the early fine structure is seen in
   distances, not in a probe run per epoch.
 - Nothing beyond CIFAR-scale vision, single runs.
-
-## Parallels
-
-- [THEORY-813](THEORY-813.md): a parallel; both concern the data's role in collapse. The paper is the feature-learning side: residual variation is structured by the input, against the unconstrained-feature model that "completely ignores the role of the input data". No kernel-regime comparison.
-- [THEORY-246](THEORY-246.md): a parallel and a contrast. The residual fine structure under coarse labels is the kind of information transfer to other classes would need, and it survives collapse in ResNet; but the paper does not test transfer, and [THEORY-246](THEORY-246.md)'s finding is about separation on the training classes.
-- [THEORY-083](THEORY-083.md): NC1 and NC2 are reproduced with ResNet-18 on relabelled CIFAR-10, on the coarse labels (§4, Fig. 3). What collapses is the variance ratio, and the residual keeps finer structure. Background, consistent, no relation.
-- [NOTE-774](../notes.d/NOTE-774.md): under coarse labels the input's fine structure survives collapse in ResNet and DenseNet but not in VGG: the empirical, feature-learning counterpart of the note's question of how the data affects collapse. A parallel, no relation (no page in the note).
-- [QUESTION-512](../questions.d/QUESTION-512.md): background, through [CLAIM-800](../claims.d/CLAIM-800.md). No cones; its coarse-label experiments show a collapse measure saturating while finer distinctions stay decodable, which is why a cone measure needs an independent decodability check.

@@ -3,12 +3,6 @@ number: 279
 status: Active
 formerly:
 - CLAIM-tmpgfyls
-status_note: >-
-  On 2026-10-29: promoted by the fourteenth status review, at its ruling
-  (the owner delegated these rulings): its ground [CASE-079](../cases.d/CASE-079.md) is Active, no
-  objection is filed, nothing meets its defeated_if, and [THEORY-214](../theory.d/THEORY-214.md)
-  corroborates it. The niche-emergence test it disclaims ([QUESTION-083](../questions.d/QUESTION-083.md)) is
-  unrun; the claim does not depend on it.
 title: 'Denoiser, critic, re-noiser are regimes'
 statement: >-
   Whether an intervention stabilizes or destabilizes a pattern is relative
@@ -206,6 +200,16 @@ stable equilibrium.
 
 The claim is unchanged and stays Proposed.
 
+## Note of 2026-10-29: promoted
+
+The fourteenth status review promoted the claim, at the status review's
+ruling (the owner delegated these rulings). Its ground [CASE-079](../cases.d/CASE-079.md) is
+Active, no objection is filed, and nothing meets its defeated_if.
+[THEORY-214](../theory.d/THEORY-214.md)'s attack-or-innovation ambiguity on r/place is this claim's
+relativity, observed, and now corroborates it. The niche-emergence test
+it disclaims ([QUESTION-083](../questions.d/QUESTION-083.md)) is still unrun; the claim does not depend on
+it.
+
 ## Note of 2026-11-22: a role refilled by other units
 
 [NOTE-1414](../notes.d/NOTE-1414.md) offered Ito and Kaneko's core and periphery as a small case for
@@ -215,5 +219,20 @@ this by removing the core. Former periphery units fall into the core role
 and re-form it at its size and structure, so the role is a regime units
 fall into, not a kind of unit. This is one model at one parameter point,
 and the case illustrates the claim without grounding it.
+
+The claim is unchanged.
+
+## Note of 2026-11-22: Chesson (2011), read
+
+A parallel only, not evidence for the claim. The note of 2026-10-18
+gives A46's point that "two operators with different overall success can
+stay complementary because they do well in different circumstances".
+Chesson's 2011 chapter, [LIT-3154](../literature.d/LIT-3154.md) ([NOTE-2380](../notes.d/NOTE-2380.md)), says the same of
+species: "Differences in performance under specific conditions lead to
+tolerance of average performance differences" (p. 48). In MacArthur's
+model the specific differences lower the overlap ρ, and the tolerated
+fitness ratio is then any value between ρ and 1/ρ. That concerns
+coexistence of differentiated components, not whether a role is a
+regime or a kind, which is this claim's thesis.
 
 The claim is unchanged.

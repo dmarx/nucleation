@@ -3,11 +3,6 @@ number: 158
 status: Done
 formerly:
 - LEAD-tmpt1nhh
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, its own "What would
-  count" met by reading: ARG-217 carries the adversarial test, with
-  CLAIM-987, CLAIM-988 and CLAIM-989 filed as alternatives. Massimi's book
-  (LIT-1228) remains Unfetched, for a new lead.
 title: 'Read the works on the objectivity of relational norms, with Leffler on constitutivism as the adversarial test'
 version: 2
 history:
@@ -96,3 +91,8 @@ unread.
 What remains: Massimi's book. The Edinburgh, OAPEN and Oxford Academic
 copies stopped at bot checks on 2026-10-29; a browser fetch or a copy
 the owner supplies would let it be read.
+
+## Note of 2026-12-09: done
+
+<!-- pattern-ok-block: retired-citations ARG-217, CLAIM-987, CLAIM-988, CLAIM-989 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [ARG-217](../arguments.d/ARG-217.md); [CLAIM-987](../claims.d/CLAIM-987.md), [CLAIM-988](../claims.d/CLAIM-988.md), [CLAIM-989](../claims.d/CLAIM-989.md) alternatives. What remains: Massimi's book ([LIT-1228](../literature.d/LIT-1228.md)) unfetched; owner's choice. Further work on it would be a new lead.
