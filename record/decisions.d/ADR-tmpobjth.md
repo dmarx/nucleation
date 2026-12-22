@@ -24,7 +24,7 @@ summary: >-
 
 A reading can tell for a claim of the record's own, through `corroborates` (608 THEORYs carry it), or mark the edge of its scope, through `bounds` (98, [ADR-094](ADR-094.md)). It could not tell against one. The record can hold a reading false: a claim `denies` a THEORY ([ADR-175](ADR-175.md)). But the converse direction had no edge, where a work's finding is evidence against what the record claims.
 
-So an objection from the literature lived only in prose. It sat in a NOTE's bullet, a THEORY's "What this does not say", or a dated note on the claim. A claim with only `corroborates` among its in-links looked unopposed, whatever its readings said ([DP-015](../../docs/design-principles.md#dp-15)). A crude count of the NOTEs' bearing bullets finds about as many that object or qualify as that support.
+So an objection from the literature lived only in prose. It sat in a NOTE's bullet, a THEORY's "What this does not say", or a dated note on the claim. A claim with only `corroborates` among its in-links looked unopposed, whatever its readings said ([LU-DP-015](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-15)). A crude count of the NOTEs' bearing bullets finds about as many that object or qualify as that support.
 
 The owner, on 2026-12-22: a verdict on the evidence "should probably be mostly carried by a relation, but I could see this potentially meriting adding content to the target in certain circumstances e.g. a particularly damaging objection should probably be on the CLAIM object itself to be sure people who read that claim are aware of the objection."
 
