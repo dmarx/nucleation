@@ -68,7 +68,7 @@ Most bearing sections already have the shape a relation needs. Each bullet leads
 
 ## Alternatives considered
 
-- **A relation of its own, `assesses`** (version 1 and 2). It was chosen because `bears_on` from a claim means "bears on this question without answering it" (ADR-060, ADR-092), and many bullets say "none". But "assesses" is no less ambiguous: it, too, says only that the reading weighed itself against the entry, and leaves what it found to the bullet. A second name for the same edge would make readers and tools learn two. Rejected at the owner's turn.
+- **A relation of its own, `assesses`** (version 1 and 2). It was chosen because `bears_on` from a claim means "bears on this question without answering it" ([ADR-060](ADR-060.md), [ADR-092](ADR-092.md)), and many bullets say "none". But "assesses" is no less ambiguous: it, too, says only that the reading weighed itself against the entry, and leaves what it found to the bullet. A second name for the same edge would make readers and tools learn two. Rejected at the owner's turn.
 - **A relation per kind of verdict** (supports, qualifies, objects, parallels, none), as THEORY has `corroborates`, `bounds` and `objects_to`. That would be more useful, but the kind is a judgement on each of 7,533 bullets, and only a person or a careful worker can make it. The bulk sweep of 2026-12-21 showed what sorting by script costs. Kinds can be added later on top of this field, which is structure only.
 - **Make the relation luria's own**, derived from a section's bullet leads. That might be right for luria's users generally, but this record has one such section. The script and a CI step are enough until another record needs the same.
 
