@@ -186,6 +186,10 @@ jobs:
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
           pip-spec: luria==2.3.0 git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources
+      # A reading's `assesses` names each entry its "Bearing on the record"
+      # leads a bullet with (the decision giving NOTE `assesses`). Fails naming the gaps;
+      # `python3 scratch/tools/note_assesses.py write` fills them.
+      - run: python3 scratch/tools/note_assesses.py check
 
   collect:
     # After docs-generate, from the branch tip, so the two bot pushes do not

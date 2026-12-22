@@ -33,6 +33,13 @@ summary: >-
   hurt drew mind-centred answers. The authors propose that the folk
   concept is "polyeidic": several framing-sensitive dimensions, of which
   mental/bodily is one.
+assesses:
+- THEORY-767
+- QUESTION-059
+- QUESTION-048
+- TERM-045
+- THEORY-417
+- ADR-024
 ---
 <!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-768, THEORY-458, THEORY-045 — Proposed; named to say this reading does not bear on them, not leaned on -->
 

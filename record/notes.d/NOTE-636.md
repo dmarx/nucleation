@@ -31,6 +31,9 @@ summary: >-
   state before the second. It holds in five of six data sets and fails, as
   the authors predicted, in the sixth, where new information came between
   the questions. The argument that classical models fail it is informal.
+assesses:
+- THEORY-166
+- THEORY-013
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->

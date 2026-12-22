@@ -27,6 +27,9 @@ summary: >-
   sound. The E. coli and RNA numbers rest on an upper bound on the reverse
   probability that is argued from biology, not derived, and one printed
   logarithm has its argument inverted.
+assesses:
+- THEORY-030
+- THEORY-026
 ---
 
 

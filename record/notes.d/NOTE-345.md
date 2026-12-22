@@ -30,6 +30,9 @@ summary: >-
   for conscious LLM+ systems within a decade. The numbers are illustrative,
   biology is set aside rather than answered, and the twelve "challenges"
   are offered as roadmap or red flags.
+assesses:
+- THEORY-023
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043 — Proposed; this reading says how the paper bears on those accounts, and does not lean on them -->
 

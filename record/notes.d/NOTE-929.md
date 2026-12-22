@@ -31,6 +31,9 @@ summary: >-
   for every ε ≥ 2/√n. A bipartite version of the Johnson–Lindenstrauss
   lemma reaches O(log(2 + ε²n)/ε²) dimensions; the one-family version at
   that size is left open.
+assesses:
+- THEORY-395
+- QUESTION-120
 ---
 
 # NOTE-929: Alon & Klartag — optimal compression of approximate inner products

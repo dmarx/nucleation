@@ -31,6 +31,8 @@ summary: >-
   none is shown to work. James's argument at its origin is an argument
   against group minds, and a footnote objects to IIT's exclusion postulate
   that it makes consciousness extrinsic.
+assesses:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; this reading says how the paper bears on that account, and does not lean on it -->
 

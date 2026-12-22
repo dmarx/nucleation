@@ -43,6 +43,14 @@ summary: >-
   primary, with β_c = (λ0/λ1)^(2L_B); checked on a three-site Ising
   cylinder. It does not cover the planar block-in-a-shell geometry or
   the fixed-alphabet β → ∞ limit that RSMI uses, which [LIT-878](../literature.d/LIT-878.md) relies on.
+assesses:
+- THEORY-194
+- THEORY-198
+- THEORY-197
+- THEORY-161
+- CLAIM-092
+- THEORY-017
+- QUESTION-025
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-092 — Proposed or open; cited as accounts this reading underpins or is set beside, the account it produced, and the question and claim it does not answer -->
 

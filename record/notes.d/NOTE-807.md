@@ -24,6 +24,10 @@ summary: >-
   is derived from an assumed trap model of activated hops. The
   percolation is asserted, not shown, and the scaling laws rest on
   chosen assumptions.
+assesses:
+- QUESTION-039
+- THEORY-181
+- THEORY-039
 ---
 <!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the record's account of a critical training fraction and its caution about phases, compared, not leaned on -->
 

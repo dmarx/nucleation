@@ -58,6 +58,9 @@ summary: >-
   disagreement" with inference algorithms (Ch V, bound O(k^n·l^{k(n−1)+1})
   on (n,k,l) scenarios), and the AvN-triple characterisation of stabiliser
   states (Ch VI).
+assesses:
+- THEORY-012
+- THEORY-014
 ---
 
 # NOTE-254: Logical and Topological Contextuality in Quantum Mechanics and Beyond

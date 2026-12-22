@@ -23,6 +23,9 @@ summary: >-
   et al., just above 55% at 5 s) is too weak. Fragile VSTM holds 7, 6 and 5
   of 8 items at 1, 2.5 and 4 s, is cortical, and is spared by inattention
   and right dlPFC TMS that impair working memory.
+assesses:
+- THEORY-103
+- THEORY-102
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-103 — Proposed; named as an account this reading bears on, not leaned on -->

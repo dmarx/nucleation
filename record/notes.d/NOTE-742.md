@@ -28,6 +28,8 @@ summary: >-
   decoder, stays finite for deterministic continuous encoders under lossy
   compression, and is never evaluated numerically. A VIB variant with
   label-dependent learned priors gains about 2.5 points on CIFAR-10.
+assesses:
+- THEORY-035
 ---
 <!-- pattern-ok-file: retired-citations THEORY-035 — Rejected; the account whose Connections names this paper -->
 

@@ -241,7 +241,12 @@ not a finding.
   - a `promote_when` that asks only for what the title asserts (ADR-065).
 - **The LIT**: status `Active` if it is worth reading, a new history
   version, and a summary rewritten from the reading.
-- **Every entry the reading bears on** gets a dated section, "Note of DATE:
+- **The NOTE's `assesses`** names every entry a bullet of its "Bearing on
+  the record" leads with, in bold (ADR-tmpassmt). The entry's page derives
+  the readings that assess it from this field;
+  `python3 scratch/tools/note_assesses.py check` names any the field lacks.
+- **Every entry the reading bears on**, until dmarx/mantle#46 shows the
+  reading's bullet on the entry's page, gets a dated section, "Note of DATE:
   AUTHOR, read", saying what the reading supports, qualifies or leaves
   open. Change a status there only if the note says why.
   - This includes the weaker bearings a reader reports, such as a

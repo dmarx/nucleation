@@ -40,6 +40,11 @@ summary: >-
   closure edges better than Poincaré and order embeddings once some
   closure edges are in training. Trained on the transitive reduction
   alone, every method fails.
+assesses:
+- QUESTION-025
+- CLAIM-119
+- THEORY-189
+- THEORY-186
 ---
 <!-- pattern-ok-file: retired-citations THEORY-196, THEORY-186, CLAIM-119 — Proposed or open; cited as what this reading produced and the accounts and question it bears on -->
 

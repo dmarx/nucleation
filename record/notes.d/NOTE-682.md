@@ -36,6 +36,12 @@ summary: >-
   longer-range, many-spin and disorder-correlation terms shrink as more
   information is kept. Explains decimation in 1D and majority rule in 2D
   by the cost of encoding into one binary spin.
+assesses:
+- THEORY-198
+- THEORY-194
+- THEORY-073
+- THEORY-017
+- QUESTION-025
 ---
 
 # NOTE-682: Optimal Renormalization Group Transformation from Information Theory

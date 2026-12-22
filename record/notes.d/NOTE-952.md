@@ -28,6 +28,13 @@ summary: >-
   (non-holonomic) constraints. The cut is epistemic, not ontological, and
   in life it arises first at the genotype–phenotype control interface: in
   Pattee's account control of construction came first, not measurement.
+assesses:
+- CLAIM-341
+- CLAIM-342
+- CLAIM-337
+- CLAIM-339
+- QUESTION-121
+- CASE-107
 ---
 
 <!-- pattern-ok-file: retired-citations CLAIM-337 — Proposed; the record's own claims this reading bears on, cited as open -->

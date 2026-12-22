@@ -30,6 +30,10 @@ summary: >-
   an informal derivation for generic small initialization. ResNets trained
   with Barlow Twins, SimCLR and VICReg show the same stepwise rank growth,
   which is an empirical finding, not a consequence of the theory.
+assesses:
+- THEORY-007
+- THEORY-009
+- QUESTION-052
 ---
 
 # NOTE-741: Simon et al. — On the Stepwise Nature of Self-Supervised Learning

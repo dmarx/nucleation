@@ -31,6 +31,11 @@ summary: >-
   expresses adaptive MBQC by Experimenter strategies. The strategy
   presheaf is not a sheaf: compatible deterministic local strategies can
   have no gluing or several.
+assesses:
+- THEORY-171
+- CLAIM-038
+- CLAIM-037
+- CLAIM-100
 ---
 
 <!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn causal sheaf paper this one builds on and claims to recover -->

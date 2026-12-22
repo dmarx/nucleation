@@ -24,6 +24,8 @@ summary: >-
   to split H = ker φ ⊕ (ker φ)^⊥. The article then defines the adjoint of
   a bounded operator between Hilbert spaces through this bijection, and
   shows it is the transpose read through the two Riesz maps.
+assesses:
+- THEORY-009
 ---
 <!-- pattern-ok-file: retired-citations NOTE-214 — Superseded; the seeded skim this reading replaces -->
 

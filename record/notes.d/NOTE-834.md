@@ -31,6 +31,12 @@ summary: >-
   participation ratio of K_X − K_Y. The population limit (App. A.3) is an
   outline that requires b > 0 and a trace-class task covariance, and it
   does not reach the K_z = I case.
+assesses:
+- THEORY-008
+- THEORY-004
+- THEORY-233
+- CLAIM-193
+- CLAIM-269
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-193, NOTE-225 — Proposed or Superseded; the accounts and claims this reading bears on, and the skim it replaces -->
 

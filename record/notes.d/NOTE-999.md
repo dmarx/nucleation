@@ -34,6 +34,11 @@ summary: >-
   modest and partly inconsistent, and critics argued they may be
   self-recognition in a video system rather than an illusion of
   ownership.
+assesses:
+- THEORY-064
+- THEORY-458
+- QUESTION-048
+- THEORY-768
 ---
 <!-- pattern-ok-file: retired-citations THEORY-768 — Proposed; filed from this reading, named -->
 <!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; accounts this reading bears on, not leaned on -->

@@ -33,6 +33,12 @@ summary: >-
   objectives; one temperature knob moves both). The losses differ only in
   the last few blocks, and full fine-tuning erases the difference. For the
   pretraining classes themselves, more separation helps.
+assesses:
+- QUESTION-051
+- THEORY-083
+- THEORY-104
+- THEORY-278
+- THEORY-286
 ---
 <!-- pattern-ok-file: retired-citations THEORY-104, THEORY-286 — Proposed; the statement of collapse, the layer-wise account, and the two derivations of collapse filed today -->
 

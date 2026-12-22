@@ -25,6 +25,8 @@ summary: >-
   measured salience prior, predicts mean listener bets in simple
   three-object reference games at r = .99 with no fitted parameters, and
   the speaker model predicts speaker bets at r = .98.
+assesses:
+- THEORY-172
 ---
 
 # NOTE-634: Predicting pragmatic reasoning in language games

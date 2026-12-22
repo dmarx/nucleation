@@ -28,6 +28,9 @@ summary: >-
   strong illusionism dissolves the hard problem, and rejects it by a
   Moorean argument. Nothing is measured; the solution offered is an
   explanandum sketch.
+assesses:
+- THEORY-023
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023, THEORY-043 — Proposed; this note says how the paper bears on those accounts, and does not lean on them -->
 

@@ -48,6 +48,10 @@ summary: >-
   projectors inf{P̂ ∈ L(V) | ρ(P̂) = 1}. These form a global element of G
   and hence an "interval valuation", a subobject of Σ (§§4.2–4.4). The
   probability-r valuations give subobjects of G but not global elements.
+assesses:
+- THEORY-037
+- THEORY-020
+- THEORY-024
 ---
 
 # NOTE-327: A Topos Perspective on the Kochen-Specker Theorem: III. Von Neumann Algebras as the Base Category

@@ -32,6 +32,9 @@ summary: >-
   happened. In place of qualia the paper offers practically ineffable,
   idiosyncratically detected public properties. It is argument by example
   throughout, and the author says so.
+assesses:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 

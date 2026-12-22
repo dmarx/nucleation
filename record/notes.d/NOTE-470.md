@@ -27,6 +27,10 @@ summary: >-
   autobiographical reasoning. Story features predict well-being and
   generativity. Culture supplies master narratives. Claims are cited, not
   shown.
+assesses:
+- THEORY-060
+- THEORY-044
+- THEORY-051
 ---
 <!-- pattern-ok-file: retired-citations THEORY-060 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 <!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; named in Bearing on the record -->

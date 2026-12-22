@@ -49,6 +49,8 @@ summary: >-
   with union in the views or ≠ in the query. Choosing which views to store is left
   as the next problem; cost-based choice among rewritings is described for practical
   optimizers, without guarantees.
+assesses:
+- CLAIM-308
 ---
 
 # NOTE-921: Halevy — Answering queries using views: a survey

@@ -30,6 +30,8 @@ summary: >-
   which the paper arranges only in contrived one-particle landscapes; the
   many-body claim and the "adaptive resonance" simulation are argued and
   reported, not shown.
+assesses:
+- THEORY-030
 ---
 
 # NOTE-416: Statistical Physics of Adaptation

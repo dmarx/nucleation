@@ -32,6 +32,9 @@ summary: >-
   epiphenomenalism, covert illusionism in reductive theories, a debunking
   argument and an abductive one from anomalousness. Objections are
   answered by agreeing to weakened versions of their intuitions.
+assesses:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts the reading may bear on, not leaned on -->
 

@@ -29,6 +29,9 @@ summary: >-
   and reviews evidence that these predict reference-game judgements,
   cost and knowledge effects, scalar and embedded implicature, hyperbole,
   irony, metaphor and vague adjectives.
+assesses:
+- THEORY-172
+- THEORY-155
 ---
 
 # NOTE-606: Pragmatic language interpretation as probabilistic inference

@@ -39,6 +39,10 @@ summary: >-
   models context dependence and ambiguity, not contextuality in the
   Abramsky–Brandenburger sense. Its probabilistic section ranks covers by
   summed corpus counts, not by gluing distributions.
+assesses:
+- THEORY-012
+- THEORY-013
+- THEORY-162
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for the distinction it draws, not as settled -->

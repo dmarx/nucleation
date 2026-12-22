@@ -25,6 +25,11 @@ summary: >-
   that dimension, about 10 against 242, in approximately orthogonal
   subspaces. With token noise that makes factoring lossy they collapse to
   it first and expand only later. RNNs and LSTMs show it less sharply.
+assesses:
+- QUESTION-060
+- THEORY-256
+- THEORY-206
+- THEORY-197
 ---
 
 # NOTE-758: Shai et al. — Transformers learn factored representations

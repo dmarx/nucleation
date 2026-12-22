@@ -29,6 +29,10 @@ summary: >-
   memory" that primes cross-protection against lethal peroxide and
   antimicrobial peptides and is required for virulence in mice and
   hypervirulence in a clinical isolate.
+assesses:
+- THEORY-136
+- THEORY-058
+- THEORY-130
 ---
 
 

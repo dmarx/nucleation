@@ -32,6 +32,9 @@ summary: >-
   efficiency at maximum power follow from a cycle decomposition. The
   integral theorems are not proofs of the second law, because the dynamics
   build irreversibility in.
+assesses:
+- THEORY-026
+- THEORY-030
 ---
 
 # NOTE-420: Stochastic thermodynamics, fluctuation theorems and molecular machines

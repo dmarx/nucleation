@@ -43,6 +43,12 @@ summary: >-
   strongly contextual support tables, one exact case (the length-4 Liar
   cycle is the PR box), and the cohomology of paradox deferred to future
   work.
+assesses:
+- THEORY-012
+- THEORY-014
+- THEORY-015
+- THEORY-016
+- THEORY-013
 ---
 
 # NOTE-251: Contextuality, Cohomology and Paradox

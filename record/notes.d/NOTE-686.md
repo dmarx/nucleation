@@ -40,6 +40,9 @@ summary: >-
   curvature acts only through biases and output distances. Gains over
   Euclidean models are confined to a synthetic tree-like task and to
   separating WordNet subtrees in low-dimensional Poincaré embeddings.
+assesses:
+- QUESTION-025
+- THEORY-186
 ---
 <!-- pattern-ok-file: retired-citations THEORY-196, THEORY-186, CLAIM-119 — Proposed or open; cited as the accounts and question this reading bears on -->
 

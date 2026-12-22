@@ -29,6 +29,11 @@ summary: >-
   vascular accident, a median of 8 years earlier; 55% had recovered some
   speech and 70% some limb movement, and answers were given with a proxy's
   help.
+assesses:
+- CASE-107
+- CLAIM-341
+- CLAIM-339
+- QUESTION-121
 ---
 
 # NOTE-961: Bruno et al. — self-assessed well-being in chronic locked-in syndrome

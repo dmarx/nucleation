@@ -28,6 +28,8 @@ summary: >-
   training needs negative triples and a margin. A multi-hop query is
   scored by harmonic extension, a Schur complement of the query graph's
   Laplacian, which beats summing TransE vectors on ip and pi queries.
+assesses:
+- QUESTION-026
 ---
 <!-- pattern-ok-file: retired-citations NOTE-211 — Superseded; the skim this reading replaces -->
 <!-- pattern-ok-file: retired-citations LIT-276 — Rejected; the measurement-as-sheafification paper, named for NOTE-249's comparison, not leaned on -->

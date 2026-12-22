@@ -29,6 +29,8 @@ summary: >-
   says the bound is out of reach otherwise. That holds only for
   deterministic maps: a stochastic quantile coupling reaches it for any
   finite distributions with disjoint supports.
+assesses:
+- QUESTION-010
 ---
 <!-- pattern-ok-file: retired-citations THEORY-199 — Proposed; the theory filed from this reading, the partial answer of the same shape, and an unrelated theory named to set it aside, open -->
 

@@ -34,6 +34,9 @@ summary: >-
   averaging step that turns this into a claim about languages is
   asserted, and nothing is tested on data. Syntax only: semantics and
   context are set aside by the authors.
+assesses:
+- CLAIM-152
+- QUESTION-060
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-163 — Proposed; open claims this reading tests or compares, cited as open -->
 <!-- pattern-ok-file: retired-citations THEORY-036 — Proposed; readings this one is set beside, not leaned on -->

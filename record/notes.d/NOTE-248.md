@@ -46,6 +46,8 @@ summary: >-
   of relations and of nonnegative ℓ²-matrices, Frobenius algebras
   decompose as disjoint unions of abelian groups and do satisfy (H)
   (Theorems 30–38).
+assesses:
+- THEORY-017
 ---
 
 

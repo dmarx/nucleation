@@ -39,6 +39,11 @@ summary: >-
   variables, reorganizes the network at random, forming new input
   functions as well as new outputs; an organization persists when the
   behaviour it produces lessens intrinsic error.
+assesses:
+- CLAIM-341
+- CLAIM-339
+- CASE-107
+- QUESTION-121
 ---
 
 # NOTE-954: Powers, Clark & McFarland — General Feedback Theory, Part I

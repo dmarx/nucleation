@@ -28,6 +28,8 @@ summary: >-
   Zwanzig formula are its limits, ⟨W⟩ ≥ ΔF follows by Jensen, and Gaussian
   work gives W_diss = βσ²/2. Its practical reach is work fluctuations of
   order k_BT.
+assesses:
+- THEORY-026
 ---
 
 # NOTE-417: Nonequilibrium Equality for Free Energy Differences

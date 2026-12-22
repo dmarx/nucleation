@@ -29,6 +29,10 @@ summary: >-
   finds the optimal tree with fewest leaves exactly, in linear time, where
   greedy splitting can miss everything. The tree solving IB with side
   information is always a pruning of the plain IB tree for the same β.
+assesses:
+- QUESTION-025
+- CLAIM-092
+- THEORY-163
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-119, CLAIM-092, THEORY-186 — Open or Proposed; cited as the question this batch was filed for and the accounts this reading bears on -->
 

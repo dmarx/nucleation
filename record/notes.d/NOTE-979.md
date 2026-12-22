@@ -34,6 +34,14 @@ summary: >-
   landscapes exactly, and fail for three or more peaks unless the classes
   are refined to overlap classes. Simon–Ando aggregation is treated as the
   approximate limiting case, without error bounds.
+assesses:
+- THEORY-733
+- CLAIM-388
+- QUESTION-218
+- QUESTION-221
+- THEORY-661
+- THEORY-607
+- CLAIM-157
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-607 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-979: Shpak, Stadler, Wagner and Hermisson — Aggregation of variables and system decomposition

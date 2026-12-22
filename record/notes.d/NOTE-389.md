@@ -28,6 +28,8 @@ summary: >-
   structures, which can be intersectional. A restriction to structures
   that intuitively exist or figure in explanations keeps arbitrary
   collections out. Motivated, not proved; nothing on agency or minds.
+assesses:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour, not leaned on -->
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this paper does not move it -->

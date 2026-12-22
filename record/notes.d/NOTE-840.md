@@ -38,6 +38,13 @@ summary: >-
   everyone attends to blocks it; balance plus minimal out- or
   in-dispersion guarantee it. How fast consensus is reached is unrelated
   to whether it is right.
+assesses:
+- QUESTION-047
+- CLAIM-030
+- CLAIM-060
+- THEORY-143
+- THEORY-148
+- THEORY-321
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-914, CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
 <!-- pattern-ok-file: retired-citations THEORY-143, THEORY-148 — Proposed; the bandit-model accounts this reading sits beside, open -->

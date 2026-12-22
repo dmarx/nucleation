@@ -829,6 +829,18 @@ relations:
     between:
       CLAIM: QUESTION
       THEORY: QUESTION
+  assesses:
+    field: assesses
+    converse: assessed_in
+    derived: converse
+    many: true
+    required: false
+    label: Assesses
+    converse_label: Assessed in
+    blurb: the entries this reading weighs itself against, one per bullet of its "Bearing on the record"; what it found, support, qualification, objection, parallel or nothing, is that bullet's text, not this field (ADR-tmpassmt)
+    converse_blurb: the readings (NOTE) that weigh themselves against this entry, each in a bullet of its "Bearing on the record"; derived from their `assesses`, so a reading reaches this list without a note written here (ADR-tmpassmt)
+    between:
+      NOTE: [CLAIM, QUESTION, THEORY, TERM, CASE, ARG, SYNTHESIS, DISTINCTION, LEAD, ADR]
   bears_on:
     field: bears_on
     converse: bearing

@@ -42,6 +42,13 @@ summary: >-
   every section of the PR box, GHZ, the triangle, the 18-vector
   Kochen–Specker set and the Peres–Mermin square, but it vanishes on the
   Hardy model and on one strongly contextual Kochen–Specker cover (§8).
+assesses:
+- THEORY-012
+- THEORY-014
+- THEORY-013
+- THEORY-015
+- THEORY-016
+- THEORY-017
 ---
 
 <!-- pattern-ok-file: retired-citations LIT-276 — Rejected: the Ghose paper whose garbled version of this construction this reading adjudicates; the directive lapses when its status changes -->

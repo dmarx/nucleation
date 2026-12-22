@@ -31,6 +31,11 @@ summary: >-
   prospective part. Frontal–parietal connectivity, not a single
   comparator site, is proposed as its correlate. Coercive instruction
   reduces it.
+assesses:
+- QUESTION-048
+- CLAIM-062
+- QUESTION-070
+- QUESTION-071
 ---
 <!-- pattern-ok-file: retired-citations THEORY-322, THEORY-300 — Proposed; the accounts filed from this reading -->
 <!-- pattern-ok-file: retired-citations THEORY-040 — Proposed; manipulation accounts this reading is compared with, not leaned on -->

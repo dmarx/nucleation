@@ -30,6 +30,12 @@ summary: >-
   says why soft-line replies are fragile. It also reports Levy's argument
   that historical compatibilism cannot let agents take responsibility for
   their constitutive luck.
+assesses:
+- THEORY-040
+- THEORY-121
+- QUESTION-071
+- THEORY-316
+- THEORY-119
 ---
 <!-- pattern-ok-file: retired-citations THEORY-040, THEORY-119, THEORY-316, THEORY-328 — Proposed; the accounts this reading bears on, and the account filed from it -->
 

@@ -35,6 +35,12 @@ summary: >-
   shape occurs for some x. h_x and λ_x are upper semicomputable but not
   computable; β_x is not even semicomputable. Finite sets only; the
   extension to computable distributions costs O(log n).
+assesses:
+- CLAIM-152
+- QUESTION-040
+- CLAIM-188
+- THEORY-036
+- THEORY-087
 ---
 <!-- pattern-ok-file: retired-citations THEORY-277, THEORY-036 — Proposed; the theory filed from this reading and the entries it bears on, open -->
 

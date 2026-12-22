@@ -28,6 +28,11 @@ summary: >-
   the habitual invisibility of technology make it easy, and that its
   harm is to autonomy, which it always carries even when beneficent,
   without being wrong in every case.
+assesses:
+- QUESTION-070
+- CLAIM-022
+- THEORY-047
+- THEORY-139
 ---
 <!-- pattern-ok-file: retired-citations THEORY-040, CLAIM-016 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
 

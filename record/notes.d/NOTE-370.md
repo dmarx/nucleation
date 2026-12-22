@@ -26,6 +26,8 @@ summary: >-
   does not answer, the question of which self a dialogue agent would act to
   preserve: hardware, process or instance. The denial of a self follows from
   the framing; no argument rules out a conscious actor behind the roles.
+assesses:
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
 <!-- pattern-ok-file: retired-citations THEORY-490 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->

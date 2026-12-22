@@ -33,6 +33,10 @@ summary: >-
   Z with those of G. SimCLR and Barlow Twins force rank(Z) = rank(G),
   while VICReg can stay full rank. Several proofs are sketches, and the
   experiments are small and synthetic.
+assesses:
+- THEORY-007
+- THEORY-009
+- QUESTION-052
 ---
 
 # NOTE-752: Balestriero & LeCun — SSL Recovers Global and Local Spectral Embedding Methods

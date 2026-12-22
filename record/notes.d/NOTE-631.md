@@ -30,6 +30,9 @@ summary: >-
   distributions much better than a deterministic efficiency model; IB
   optima are soft, and the path of optima through β has phase transitions
   that roughly follow Berlin and Kay's sequence.
+assesses:
+- THEORY-155
+- THEORY-163
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed or Deferred; the reading of Yang filed 2026-11-22, and Rose, Gurewitz and Fox, registered from it and unread -->
 

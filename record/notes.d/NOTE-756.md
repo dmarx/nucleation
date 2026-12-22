@@ -31,6 +31,12 @@ summary: >-
   edges fall mostly between communities. The paper argues the possibility
   is general to any excess-entropy measure; it shows instances, not a
   theorem.
+assesses:
+- QUESTION-035
+- CLAIM-157
+- CLAIM-161
+- THEORY-222
+- THEORY-036
 ---
 <!-- pattern-ok-file: retired-citations THEORY-268 — Proposed; the theory filed from this reading -->
 <!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-161, THEORY-036 — Proposed; the answer, persistence test and accounts this reading bears on, open -->

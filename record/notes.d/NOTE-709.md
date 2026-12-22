@@ -46,6 +46,14 @@ summary: >-
   form depends on whether it is labile with respect to it; if it is merely
   metastable it stays until seeded (p. 308). The word "Stufenregel" does
   not appear in the paper.
+assesses:
+- CLAIM-181
+- CLAIM-176
+- CLAIM-017
+- CLAIM-115
+- CLAIM-133
+- CLAIM-139
+- CLAIM-186
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-108 — Superseded; cited as the earlier thesis whose wording CLAIM-133 brings back -->
 <!-- pattern-ok-file: retired-citations CLAIM-017, CLAIM-133 — Superseded; cited as the history of a thesis, whose change is the point -->

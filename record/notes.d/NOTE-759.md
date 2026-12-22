@@ -31,6 +31,13 @@ summary: >-
   them spread. The beams appear even in the first latent layer, which no
   activation precedes. The evidence is visual, five seeds a condition,
   with no statistic.
+assesses:
+- QUESTION-058
+- THEORY-184
+- THEORY-017
+- THEORY-022
+- THEORY-210
+- THEORY-083
 ---
 <!-- pattern-ok-file: retired-citations THEORY-022, THEORY-210, THEORY-288 — Proposed; the accounts this reading bears on, and the one filed from it -->
 
