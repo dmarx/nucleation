@@ -9,7 +9,7 @@ statement: >-
   as one of peers: when each side adjusts the other's timing the pair
   carries a collective variable neither has alone; one-way drive also makes
   a combined form, with a hierarchical architecture
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-10-11'
@@ -94,6 +94,16 @@ history:
     bears_on (ADR-060): the claim gives a sufficient mark of a combined
     form and leaves open whether that form is an agent. The blocker note
     of 2026-10-29 is removed. The claim is unchanged.
+- version: 11
+  date: '2026-12-22'
+  note: >-
+    The limit from the reading of Ko (NOTE-2335, THEORY-2245) moves from
+    the dated note of 2026-11-22 into "What it does not say", beside the
+    bullet on reading direction: synchronized collective variables can
+    arise from common noise with no coupling between the groups, so
+    matching collective variables is not the claim's mark. The dated
+    note, whose content is now in that bullet, is removed. The claim is
+    unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -135,6 +145,7 @@ complements:
 - CLAIM-616
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2300 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2245 — Proposed; Ko's reading, filed by LEAD-023, cited in What it does not say -->
 <!-- pattern-ok-file: retired-citations CLAIM-616 — filed from the same exchange, Proposed -->
 <!-- pattern-ok-file: retired-citations CLAIM-167 — Proposed; the owner's challenge that occasioned version 3, open -->
 <!-- pattern-ok-file: retired-citations CLAIM-163, CLAIM-165 — Proposed; the earlier objection this bears on and the open objection to this claim -->
@@ -211,6 +222,13 @@ mechanism.
   ([THEORY-275](../theory.d/THEORY-275.md), [LIT-947](../literature.d/LIT-947.md), [NOTE-788](../notes.d/NOTE-788.md)). The criterion "each side's
   timing shifts with the other's" therefore needs an intervention on one
   member ([QUESTION-063](../questions.d/QUESTION-063.md)), not observed flow, to tell peers from a hierarchy.
+- **That matching collective variables mark a combined form.** Two groups
+  with no coupling between them come to have synchronized collective
+  variables, their complex order parameters, under a shared common noise
+  alone (Ko, THEORY-2245, NOTE-2335). No member of either group shifts
+  the other's timing, so co-variation of collective variables is not the
+  mark either, and mutuality again has to be read by intervening on one
+  member.
 
 ## Note of 2026-11-07: selective synchronization, from "Individuation, Possibility, and Disposition"
 
@@ -222,11 +240,6 @@ From the reading in [NOTE-1728](../notes.d/NOTE-1728.md) ([LIT-2348](../literatu
 checked by the filer: - Main's **[CLAIM-165](CLAIM-165.md)**, **CLAIM-172** and others use
 "extended self" in a different (cognitive/agential) sense: a homonym the
 filer should not conflate.
-
-## Note of 2026-11-22: Ko, read
-<!-- pattern-ok-file: retired-citations THEORY-2245 — Proposed; filed by LEAD-023 -->
-
-A contrast, from Ko ([THEORY-2245](../theory.d/THEORY-2245.md); [NOTE-2335](../notes.d/NOTE-2335.md)). Two groups with no coupling between them come to have synchronized collective variables (their complex order parameters) under a shared common noise alone. Matching collective variables are therefore not this claim's mark: no member of either group shifts the other's timing. That is what the claim's last bullet already says, that mutuality has to be read by intervening on one member, not from observed co-variation. Supports that bullet; no status change.
 
 ## Note of 2026-11-22: Ocampo-Espindola, Singhal, Li and Kiss, read
 <!-- pattern-ok-file: retired-citations THEORY-2246 — Proposed; filed by LEAD-023 -->

@@ -24,7 +24,7 @@ statement: >-
   observations, structure learning reshapes the generative model without
   action, and a judgement is behaviour, so a judgement–observation loop may
   be action and perception one Markov blanket inward
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -33,6 +33,13 @@ history:
     body argues against throughout, written into objects_to, since a
     body citation doing an objection's work goes in the field. The claim
     is unchanged.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    "What it does not say" narrows the mental-action strand to one level,
+    after the reading of Sandved-Smith et al. (NOTE-958): only the
+    attentional level has policies, "stay" and "switch", and
+    meta-awareness is not acted on. The statement is unchanged.
 role: counter
 warrant: interpretive
 tags:
@@ -128,7 +135,11 @@ what crosses it judgement.
   little.
 - The readings narrow the objection. In Sandved-Smith et al., mental
   action changes perceptual precision, not perceptual content, which is
-  the line [CLAIM-341](CLAIM-341.md) draws. Nothing in that model is learned, so the
+  the line [CLAIM-341](CLAIM-341.md) draws. And "mental action selects among
+  higher-level cognitive states" holds there for one level only: the
+  attentional level has policies, two of them, "stay" and "switch", while
+  meta-awareness is not acted on, its state being set by the generative
+  process of the simulation (NOTE-958). Nothing in that model is learned, so the
   structure-learning strand rests on [THEORY-564](../theory.d/THEORY-564.md) alone. Parr and
   Friston give attention no power to change content short of an overt
   saccade, which is action on the world.
