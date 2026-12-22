@@ -28,7 +28,7 @@ bears_on:
 - THEORY-tmp8pl4u
 - CLAIM-478
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmpvvxcf, THEORY-tmp3gzvz, THEORY-tmp8pl4u — Proposed; this reading's own filing and the accounts of the same pull request it bears on -->
+<!-- pattern-ok-file: retired-citations, THEORY-tmp3gzvz, THEORY-tmp8pl4u — Proposed; this reading's own filing and the accounts of the same pull request it bears on -->
 
 # NOTE-tmpyvtvx: Dash — Restructuring Dynamic Causal Systems in Equilibrium
 
@@ -98,15 +98,15 @@ settled data takes path A.
 
 ## Connections
 
-It is extracted from the thesis, LIT-tmpxqxgz, and uses Iwasaki and Simon's
-operator and bathtub (LIT-tmpeeq0a, unread). Weinberger (2021), LIT-tmpxfjpx, answers
+It is extracted from the thesis, [LIT-tmpxqxgz](../literature.d/LIT-tmpxqxgz.md), and uses Iwasaki and Simon's
+operator and bathtub ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread). Weinberger (2021), [LIT-tmpxfjpx](../literature.d/LIT-tmpxfjpx.md), answers
 the thesis, not this paper. It carries the thesis's central result and its
 two conditions, and not the proofs or the further physical examples that
 Weinberger reports.
 
 ## Bearing on the record
 
-- **THEORY-tmp3gzvz (the opposing side, and closer than reported).** Dash
+- **[THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md) (the opposing side, and closer than reported).** Dash
   and Weinberger agree on the result. Weinberger has Dash conclude that for
   some systems only the dynamic model is adequate. In this paper Dash calls
   the settled structure "correct" at its time scale, asks "why treat an
@@ -115,7 +115,7 @@ Weinberger reports.
   denies is that such a model may be used to predict every manipulation, and
   Weinberger grants that. What is left between them is which failing counts
   against a model's adequacy. Whether the thesis is stricter was not checked.
-- **THEORY-tmp8pl4u (an independent author's case; meets its promote_when).**
+- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (an independent author's case; meets its promote_when).**
   By equilibrating the depth, Dash derives a longer-scale relation, inflow
   to outflow, that the feedback loop produces. It appears in data in which
   inflow varies independently, and it is gone when the depth is fixed. The
@@ -124,7 +124,7 @@ Weinberger reports.
   pressure. With the depth clamped, inflow made no difference and outflow
   followed the drain. Dash says nothing of control. Whether to promote is
   the owner's call.
-- **CLAIM-478 (an instance, with a caution on rates).** Settling at one rate
+- **[CLAIM-478](../claims.d/CLAIM-478.md) (an instance, with a caution on rates).** Settling at one rate
   leaves a relation that constrains the next, and the causal order changes
   at each step. But with rates only two to five times apart, no structure
   was recovered over a long middle range. The rates have to differ by enough

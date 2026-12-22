@@ -72,7 +72,7 @@ It would fail if there were a neutral ground for preferring one.
 
 ## Connections
 
-- **THEORY-tmpvvxcf (presupposed).** Dash's result, which this account keeps, is
+- **[THEORY-tmpvvxcf](THEORY-tmpvvxcf.md) (presupposed).** Dash's result, which this account keeps, is
   what gives the settled model its false predictions. In the paper read for
   it Dash calls the settled order correct at its time scale, so the dispute
   is narrower than this paper's account of his thesis suggests.

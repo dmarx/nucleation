@@ -28,7 +28,7 @@ summary: >-
   can give a different causal model from letting it settle and then fixing
   the variable. In a simulated bathtub, a discovery algorithm run on settled
   data finds the settled causal order, which mispredicts what fixing the
-  depth does (THEORY-tmpvvxcf). The paper calls each of the bathtub's four
+  depth does ([THEORY-tmpvvxcf](../theory.d/THEORY-tmpvvxcf.md)). The paper calls each of the bathtub's four
   orders correct at its own time scale, which is nearer to Weinberger's
   position than his reply suggests.
 ---
@@ -40,6 +40,6 @@ Intelligence and Statistics, 81–88, https://proceedings.mlr.press/r5/dash05a.h
 
 ## Standing in the record
 
-Read in NOTE-tmpyvtvx; its account is THEORY-tmpvvxcf. It stands in for the thesis
-LIT-tmpxqxgz: it carries the central result, the bathtub simulation and two
+Read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md); its account is [THEORY-tmpvvxcf](../theory.d/THEORY-tmpvvxcf.md). It stands in for the thesis
+[LIT-tmpxqxgz](LIT-tmpxqxgz.md): it carries the central result, the bathtub simulation and two
 theorems without their proofs.

@@ -102,9 +102,9 @@ just as much an action, and the do-operator has no way to write it down.
 
 ## Connections
 
-It answers Dash (2003), LIT-tmpxqxgz, which could not be fetched, and Dash and
+It answers Dash (2003), [LIT-tmpxqxgz](../literature.d/LIT-tmpxqxgz.md), which could not be fetched, and Dash and
 Druzdzel (2001), not held. What it says of Dash is its own report; his 2005
-paper (LIT-tmprnf3f, read in NOTE-tmpyvtvx) calls the settled model correct at its
+paper ([LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](NOTE-tmpyvtvx.md)) calls the settled model correct at its
 time scale. The
 framework is Iwasaki and Simon's ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread). It notes that Blom
 and colleagues ([LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), unread) deny a causal reading to both kinds of model, and leaves the

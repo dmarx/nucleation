@@ -24,7 +24,7 @@ date: '2026-12-22'
 source:
 - LIT-tmprnf3f
 summary: >-
-  Dash (2005), LIT-tmprnf3f, read in NOTE-tmpyvtvx in place of his thesis, LIT-tmpxqxgz.
+  Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md) in place of his thesis, [LIT-tmpxqxgz](../literature.d/LIT-tmpxqxgz.md).
   Weinberger (2021) accepts the result and disputes what it says of a
   model's adequacy. The sharp edge: not every manipulation is mispredicted.
   Fixing a variable that is already exogenous is safe, and so is fixing any
@@ -35,7 +35,7 @@ summary: >-
 
 ## Source
 
-Dash (2005), LIT-tmprnf3f, read in NOTE-tmpyvtvx.
+Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md).
 
 ## What was actually shown
 
@@ -57,9 +57,9 @@ variable, the two orders agree.
   its time scale.
 - **That the failure is common.** That is argued, not measured.
 - **That it holds for every variable.** The theorem's "for any Y" is too
-  strong if read so (NOTE-tmpyvtvx).
+  strong if read so ([NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md)).
 
 ## Connections
 
-- **THEORY-tmp3gzvz.** Takes this result as a premise and argues that it does
+- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md).** Takes this result as a premise and argues that it does
   not make the settled model inadequate.

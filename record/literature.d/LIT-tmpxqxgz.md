@@ -7,7 +7,7 @@ status_note: >-
   which returned a Cloudflare challenge (403) on 2026-12-22. The older
   address OpenAlex lists, https://d-scholarship.pitt.edu/7811/1/Dash_April2003.pdf,
   returned 404. OpenAlex's other locations are CiteSeerX summary pages, not
-  tried. Read in its place: Dash (2005), LIT-tmprnf3f, extracted from it
+  tried. Read in its place: Dash (2005), [LIT-tmprnf3f](LIT-tmprnf3f.md), extracted from it
 title: 'Caveats for Causal Reasoning with Equilibrium Models'
 version: 2
 history:
@@ -51,7 +51,7 @@ work.
 
 ## Standing in the record
 
-Unfetched, unread. LIT-tmprnf3f, read in NOTE-tmpyvtvx, stands in for its
+Unfetched, unread. [LIT-tmprnf3f](LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md), stands in for its
 central result and not for its proofs or its further examples. [LIT-tmpxfjpx](LIT-tmpxfjpx.md) relies on its
 results and rejects its conclusion, so it is the first test of
 [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md).
