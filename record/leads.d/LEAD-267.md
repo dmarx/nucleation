@@ -4,9 +4,11 @@ status: Open
 formerly:
 - LEAD-tmpnvrld
 title: 'Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions'
-version: 4
+version: 5
 stage: idea
 delegation: agent
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, reframed as an extension of CASE-412's model
 method:
 - formal
 history:
@@ -20,6 +22,11 @@ history:
 - version: 4
   date: '2026-12-05'
   note: metadata
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 tags:
 - society-and-governance
 - law

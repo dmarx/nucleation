@@ -4,15 +4,22 @@ status: Open
 formerly:
 - LEAD-tmpeng6t
 title: 'Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 priority: 25
 delegation: agent
 urgency: high
+blocked_on:
+- the owner's ruling on adding A23 §9's two arms (adaptive agentic memory, fixed constitutional steering) to the plan
 method:
 - empirical
 tags:

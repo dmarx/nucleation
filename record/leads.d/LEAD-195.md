@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpyy05z
 title: 'Rule on whether a symmetry or conservation law, or a possibility fact in Deutsch and Marletto''s sense, counts as realizing a constraint'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling between CLAIM-1094 and CLAIM-1105, and between CLAIM-1161 and CLAIM-1037, and so on whether CLAIM-477's scope is restricted (CLAIM-477, note of 2026-11-22)
 method:
 - conceptual
 tags:

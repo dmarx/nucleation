@@ -4,10 +4,12 @@ status: Open
 formerly:
 - LEAD-tmpfq5cj
 title: 'Put the exchange''s testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships'
-version: 3
+version: 4
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, since A51 §8 withdraws its motivation
 method:
 - formal
 - operationalization
@@ -15,6 +17,11 @@ history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 tags:
 - complex-systems
 - society-and-governance

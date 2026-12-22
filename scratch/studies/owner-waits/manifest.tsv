@@ -1,0 +1,516 @@
+id	host	path	heading	host_status	kind	shard
+W000	ARG-007	record/arguments.d/ARG-007.md	Note of 2026-11-22: a rule for the mapping premise, from [LEAD-053](../leads.d/LEAD-053.md)	Active	choice	d
+W001	ARG-019	record/arguments.d/ARG-019.md	Note of 2026-11-22: a receiver-restricted order with results	Proposed	choice	d
+W002	ARG-028	record/arguments.d/ARG-028.md	Note of 2026-11-22: two alternative protocols for the judgement this argument leaves open, as [LEAD-201](../leads.d/LEAD-201.md) and [LEAD-204](../leads.d/LEAD-204.md) inherit it	Proposed	choice	a
+W003	ARG-278	record/arguments.d/ARG-278.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A60 ""Significance"", A62 §§9.19.2 to 9.19.6, A75 §6.3"	Proposed	choice	b
+W004	CASE-013	record/cases.d/CASE-013.md	"Note of 2026-11-04: re-derived a third time, from ""Organizational Nucleation and SLT"""	Active	attribution	
+W005	CASE-014	record/cases.d/CASE-014.md	Note of 2026-10-22: the question asked again	Deferred	choice	c
+W006	CASE-048	record/cases.d/CASE-048.md	"Note of 2026-10-12: two senses of ""cover"", left to the owner"	Active	choice	d
+W007	CASE-055	record/cases.d/CASE-055.md	Note of 2026-11-22: a draft preregistration, nothing fixed	Active	attribution	
+W008	CASE-091	record/cases.d/CASE-091.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A10 §11"	Active	choice	a
+W009	CASE-131	record/cases.d/CASE-131.md	"Note of 2026-12-02: read as an individuated representational obstruction, from ""Propose Executive Summaries"""	Active	attribution	
+W010	CASE-148	record/cases.d/CASE-148.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A27, the manuscript's Study D	Active	attribution	
+W011	CASE-148	record/cases.d/CASE-148.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A5 §8 and A6 §9	Active	attribution	
+W012	CASE-172	record/cases.d/CASE-172.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A32 §§1 and 7"	Active	attribution	
+W013	CASE-189	record/cases.d/CASE-189.md	Note of 2026-11-25: the supply parameter computed, closing the note of 2026-11-24	Active	attribution	
+W014	CASE-225	record/cases.d/CASE-225.md	Note of 2026-11-25: rerun by a session other than the filer's	Active	choice	b
+W015	CASE-242	record/cases.d/CASE-242.md	Note of 2026-11-12: the chain as a readiness question	Proposed	attribution	
+W016	CASE-255	record/cases.d/CASE-255.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A69 §12.15"	Active	choice	c
+W017	CASE-262	record/cases.d/CASE-262.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A69 §§12.14.7 and 12.14.8"	Active	choice	d
+W018	CASE-265	record/cases.d/CASE-265.md	Note of 2026-11-25: rerun by a session other than the filer's	Active	choice	a
+W019	CASE-268	record/cases.d/CASE-268.md	Note of 2026-11-25: rerun by a session other than the filer's	Active	choice	b
+W020	CASE-326	record/cases.d/CASE-326.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30, a contract reading and its limit	Active	attribution	
+W021	CASE-347	record/cases.d/CASE-347.md	Note of 2026-11-25: rerun, one statement corrected, and what holds it back	Active	choice	c
+W022	CASE-365	record/cases.d/CASE-365.md	Note of 2026-11-25: rerun, one figure corrected, and what holds it back	Active	choice	d
+W023	CASE-367	record/cases.d/CASE-367.md	Note of 2026-11-25: rerun, one statement corrected, and what holds it back	Active	choice	a
+W024	CASE-388	record/cases.d/CASE-388.md	Note of 2026-11-23: what the design leaves open	Active	attribution	
+W025	CASE-388	record/cases.d/CASE-388.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A27, the manuscript's Study C	Active	attribution	
+W026	CASE-412	record/cases.d/CASE-412.md	Note of 2026-11-25: half of [CLAIM-700](../claims.d/CLAIM-700.md)'s study, run, from the review of the manuscript governance-of-becoming, Part III	Active	attribution	
+W027	CASE-427	record/cases.d/CASE-427.md	Note of 2026-11-24: the assistant's check	Active	attribution	
+W028	CASE-496	record/cases.d/CASE-496.md	Note of 2026-12-11: Mukherjee and the Inspector General, read	Proposed	choice	b
+W029	CLAIM-003	record/claims.d/CLAIM-003.md	Note of 2026-10-18: taken up again, with self-attribution as a third quantity	Proposed	choice	c
+W030	CLAIM-016	record/claims.d/CLAIM-016.md	Note of 2026-10-12: grounds now held (status unchanged)	Deferred	choice	a
+W031	CLAIM-016	record/claims.d/CLAIM-016.md	Note of 2026-10-18: graded integration returns, and a candidate repair	Deferred	choice	a
+W032	CLAIM-025	record/claims.d/CLAIM-025.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A40 §10 D	Active	attribution	
+W033	CLAIM-025	record/claims.d/CLAIM-025.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §18 and A36 §19	Active	attribution	
+W034	CLAIM-027	record/claims.d/CLAIM-027.md	Note of 2026-10-18: a proposed manuscript that rebuilds the essay	Active	choice	d
+W035	CLAIM-029	record/claims.d/CLAIM-029.md	Note of 2026-10-15: three observations the defeater runs together	Proposed	choice	a
+W036	CLAIM-039	record/claims.d/CLAIM-039.md	Note of 2026-10-23: the line reopened	Active	choice	b
+W037	CLAIM-044	record/claims.d/CLAIM-044.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Proposed	attribution	
+W038	CLAIM-068	record/claims.d/CLAIM-068.md	Note of 2026-10-10: the replies	Active	choice	c
+W039	CLAIM-088	record/claims.d/CLAIM-088.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A8 §5 and A9 §13"	Active	attribution	
+W040	CLAIM-1001	record/claims.d/CLAIM-1001.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §XV"	Proposed	attribution	
+W041	CLAIM-1002	record/claims.d/CLAIM-1002.md	"Note of 2026-11-23: two senses of ""distinct"""	Active	attribution	
+W042	CLAIM-1004	record/claims.d/CLAIM-1004.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U2	Active	attribution	
+W043	CLAIM-1016	record/claims.d/CLAIM-1016.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A18 §3	Active	attribution	
+W044	CLAIM-1024	record/claims.d/CLAIM-1024.md	Note of 2026-11-23: three of the four components now Active	Proposed	choice	d
+W045	CLAIM-1024	record/claims.d/CLAIM-1024.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Proposed	attribution	
+W046	CLAIM-1025	record/claims.d/CLAIM-1025.md	Note of 2026-11-23: against A58's joint relation and the two terms	Active	attribution	
+W047	CLAIM-1038	record/claims.d/CLAIM-1038.md	Note of 2026-11-23: beside A54's parallel routes and adaptive governance	Active	attribution	
+W048	CLAIM-1054	record/claims.d/CLAIM-1054.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A18 §11	Active	attribution	
+W049	CLAIM-1064	record/claims.d/CLAIM-1064.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §10	Active	attribution	
+W050	CLAIM-1064	record/claims.d/CLAIM-1064.md	Note of 2026-11-25: the researcher's side of the same pattern	Active	attribution	
+W051	CLAIM-1064	record/claims.d/CLAIM-1064.md	"Note of 2026-11-26: the exchange ""Alignment consequences brainstorm"" (ChatGPT, U6–A11, U7–A13, U8–A15)"	Active	attribution	
+W052	CLAIM-1070	record/claims.d/CLAIM-1070.md	Note of 2026-11-23: A50's revision of the thesis	Active	choice	a
+W053	CLAIM-1093	record/claims.d/CLAIM-1093.md	Note of 2026-11-23: the study filed	Active	attribution	
+W054	CLAIM-1093	record/claims.d/CLAIM-1093.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W055	CLAIM-1099	record/claims.d/CLAIM-1099.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W056	CLAIM-1099	record/claims.d/CLAIM-1099.md	Note of 2026-11-23: the study filed	Active	attribution	
+W057	CLAIM-1099	record/claims.d/CLAIM-1099.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W058	CLAIM-1108	record/claims.d/CLAIM-1108.md	Note of 2026-11-22: why the possibility dimension alone is already partial (the assistant's)	Active	attribution	
+W059	CLAIM-1115	record/claims.d/CLAIM-1115.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W060	CLAIM-1121	record/claims.d/CLAIM-1121.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A52 §4.17.3"	Active	choice	b
+W061	CLAIM-1140	record/claims.d/CLAIM-1140.md	Note of 2026-11-23: what it adds to [CLAIM-406](CLAIM-406.md) and [CLAIM-721](CLAIM-721.md)	Active	attribution	
+W062	CLAIM-1140	record/claims.d/CLAIM-1140.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A18 §5	Active	attribution	
+W063	CLAIM-1140	record/claims.d/CLAIM-1140.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A6 §6	Active	attribution	
+W064	CLAIM-1153	record/claims.d/CLAIM-1153.md	Note of 2026-12-09: premise superseded	Proposed	choice	c
+W065	CLAIM-1156	record/claims.d/CLAIM-1156.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30 and A32	Active	attribution	
+W066	CLAIM-1177	record/claims.d/CLAIM-1177.md	Note of 2026-11-23: in A60's terms	Active	attribution	
+W067	CLAIM-1180	record/claims.d/CLAIM-1180.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W068	CLAIM-1184	record/claims.d/CLAIM-1184.md	Note of 2026-11-25: a parallel instrumentalism, from the manuscript governance-of-becoming, Article 8	Superseded	attribution	
+W069	CLAIM-1190	record/claims.d/CLAIM-1190.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W070	CLAIM-1196	record/claims.d/CLAIM-1196.md	Note of 2026-11-23: carried to collectives	Proposed	attribution	
+W071	CLAIM-1198	record/claims.d/CLAIM-1198.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §5"	Active	attribution	
+W072	CLAIM-1198	record/claims.d/CLAIM-1198.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A33 §16"	Active	attribution	
+W073	CLAIM-1200	record/claims.d/CLAIM-1200.md	Note of 2026-11-25: the owner's account of their motivation	Proposed	attribution	
+W074	CLAIM-1212	record/claims.d/CLAIM-1212.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A37 §1"	Active	attribution	
+W075	CLAIM-1219	record/claims.d/CLAIM-1219.md	Note of 2026-11-24: the separating point was stated earlier, the closing pass	Superseded	attribution	
+W076	CLAIM-1220	record/claims.d/CLAIM-1220.md	Note of 2026-11-24: correlated corrective failure, the closing pass	Active	attribution	
+W077	CLAIM-1221	record/claims.d/CLAIM-1221.md	Note of 2026-11-25: the threat point run on a fallback the supply erodes, from the manuscript governance-of-becoming, Article 9	Active	attribution	
+W078	CLAIM-1232	record/claims.d/CLAIM-1232.md	Note of 2026-11-25: whose wording this is, from the review of the manuscript governance-of-becoming, Part III	Active	attribution	
+W079	CLAIM-1239	record/claims.d/CLAIM-1239.md	Note of 2026-11-24: the assistant's gap fill	Active	attribution	
+W080	CLAIM-1239	record/claims.d/CLAIM-1239.md	Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I	Active	choice	d
+W081	CLAIM-1240	record/claims.d/CLAIM-1240.md	Note of 2026-11-25: the complements field added	Active	attribution	
+W082	CLAIM-1241	record/claims.d/CLAIM-1241.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A60 §8.12.2"	Active	choice	a
+W083	CLAIM-1243	record/claims.d/CLAIM-1243.md	Note of 2026-11-24: a gap in how the two divisions line up, the assistant's	Active	attribution	
+W084	CLAIM-1244	record/claims.d/CLAIM-1244.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A17 §5"	Active	attribution	
+W085	CLAIM-1245	record/claims.d/CLAIM-1245.md	Note of 2026-11-24: its bearing on the exchange's critique of conservatism, the closing pass	Active	attribution	
+W086	CLAIM-1248	record/claims.d/CLAIM-1248.md	Note of 2026-11-25: re-derived, one step that does not follow, and what holds it back	Proposed	choice	b
+W087	CLAIM-1252	record/claims.d/CLAIM-1252.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A37 §5 and A39 Section 16.7"	Active	attribution	
+W088	CLAIM-1253	record/claims.d/CLAIM-1253.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A32 §1"	Active	attribution	
+W089	CLAIM-1256	record/claims.d/CLAIM-1256.md	Note of 2026-11-24: the structural expectation it instantiates, the closing pass	Active	attribution	
+W090	CLAIM-1256	record/claims.d/CLAIM-1256.md	Note of 2026-11-24: rests on structural expectation, at the owner's ruling on duplicates	Active	attribution	
+W091	CLAIM-1262	record/claims.d/CLAIM-1262.md	Note of 2026-12-08: Thurgood et al., Alerting on SLOs, read	Active	choice	c
+W092	CLAIM-1264	record/claims.d/CLAIM-1264.md	Note of 2026-11-24: where this sits among the exchange's accounts of memes, the closing pass	Active	attribution	
+W093	CLAIM-1269	record/claims.d/CLAIM-1269.md	Note of 2026-11-24: both classes are one quantity, and a uniform bias escapes both	Active	attribution	
+W094	CLAIM-1270	record/claims.d/CLAIM-1270.md	Note of 2026-11-24: supersedes the later statement of the same claim, with its probes	Active	attribution	
+W095	CLAIM-1270	record/claims.d/CLAIM-1270.md	"Note of 2026-11-25: which ""character"" is meant, from the manuscript governance-of-becoming, Article 1"	Active	attribution	
+W096	CLAIM-1276	record/claims.d/CLAIM-1276.md	Note of 2026-11-24: the exchange had put the objection's case, the closing pass	Active	attribution	
+W097	CLAIM-1279	record/claims.d/CLAIM-1279.md	Note of 2026-11-25: restoration and a copied majority, from the manuscript governance-of-becoming, Article 7	Active	attribution	
+W098	CLAIM-1284	record/claims.d/CLAIM-1284.md	Note of 2026-11-24: a correction to the gap note, at the owner's objection	Active	attribution	
+W099	CLAIM-1285	record/claims.d/CLAIM-1285.md	Note of 2026-11-25: fidelity against convergence, from the manuscript governance-of-becoming, Article 7	Active	attribution	
+W100	CLAIM-1287	record/claims.d/CLAIM-1287.md	Note of 2026-11-24: the derivation A46 leaves out (the assistant)	Active	attribution	
+W101	CLAIM-1287	record/claims.d/CLAIM-1287.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A20 §6"	Active	choice	d
+W102	CLAIM-1303	record/claims.d/CLAIM-1303.md	Note of 2026-11-24: the prediction that tells it from an action heuristic	Active	attribution	
+W103	CLAIM-1303	record/claims.d/CLAIM-1303.md	Note of 2026-11-25: [CASE-346](../cases.d/CASE-346.md)'s identification limit does not reach this test	Active	attribution	
+W104	CLAIM-1307	record/claims.d/CLAIM-1307.md	"Note of 2026-11-25: the summary's ""procedure that stays what it was"""	Active	attribution	
+W105	CLAIM-1308	record/claims.d/CLAIM-1308.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A25 §12"	Active	attribution	
+W106	CLAIM-1317	record/claims.d/CLAIM-1317.md	Note of 2026-11-24: the neighbours filed from A22 and A24, the closing pass	Active	attribution	
+W107	CLAIM-1321	record/claims.d/CLAIM-1321.md	"Note of 2026-11-28: the exchange ""Explain Questions Answer Game"", A28–A29"	Superseded	choice	a
+W108	CLAIM-1336	record/claims.d/CLAIM-1336.md	Note of 2026-11-24: what it says of the owner's service-level agreements, the closing pass	Active	attribution	
+W109	CLAIM-1338	record/claims.d/CLAIM-1338.md	Note of 2026-11-25: Part II's studies	Active	attribution	
+W110	CLAIM-1339	record/claims.d/CLAIM-1339.md	Note of 2026-11-25: when the withdrawal reads provenance, from the manuscript governance-of-becoming	Proposed	attribution	
+W111	CLAIM-1340	record/claims.d/CLAIM-1340.md	Note of 2026-11-24: the legal premise is narrower than A48 says (the assistant)	Active	attribution	
+W112	CLAIM-1341	record/claims.d/CLAIM-1341.md	Note of 2026-11-24: the same idea filed earlier, the closing pass	Active	choice	b
+W113	CLAIM-1341	record/claims.d/CLAIM-1341.md	Note of 2026-11-24: rests on the governance heuristic, at the owner's ruling on duplicates	Active	attribution	
+W114	CLAIM-1344	record/claims.d/CLAIM-1344.md	Note of 2026-11-28: [TERM-177](../terms.d/TERM-177.md) superseded (the assistant, at the owner's request)	Proposed	choice	c
+W115	CLAIM-1357	record/claims.d/CLAIM-1357.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A46 §1.2"	Active	choice	d
+W116	CLAIM-136	record/claims.d/CLAIM-136.md	Note of 2026-10-27: the scope it was filed under	Proposed	choice	a
+W117	CLAIM-1367	record/claims.d/CLAIM-1367.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A35 §§1-4 and 12"	Proposed	attribution	
+W118	CLAIM-137	record/claims.d/CLAIM-137.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U4 and A5	Proposed	attribution	
+W119	CLAIM-1371	record/claims.d/CLAIM-1371.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A25 §7 and §14, and A32 §4"	Active	choice	b
+W120	CLAIM-1390	record/claims.d/CLAIM-1390.md	Note of 2026-11-26: what the distribution protects against, and what not (the assistant)	Active	attribution	
+W121	CLAIM-1390	record/claims.d/CLAIM-1390.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A45 §8"	Active	choice	c
+W122	CLAIM-1396	record/claims.d/CLAIM-1396.md	Note of 2026-11-26: what separates the four (the assistant)	Proposed	attribution	
+W123	CLAIM-1398	record/claims.d/CLAIM-1398.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", U12 and A25, with A27, A30 and A32"	Proposed	choice	d
+W124	CLAIM-1406	record/claims.d/CLAIM-1406.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A18 §6 and A20 §5"	Proposed	choice	a
+W125	CLAIM-1417	record/claims.d/CLAIM-1417.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A5 §6"	Proposed	attribution	
+W126	CLAIM-142	record/claims.d/CLAIM-142.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A5 §4 and A6 §9	Proposed	attribution	
+W127	CLAIM-1429	record/claims.d/CLAIM-1429.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A21 §7 and A35 §19"	Active	attribution	
+W128	CLAIM-1429	record/claims.d/CLAIM-1429.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A67 §11.18, §11.29.4 and ""Significance"" §1, and A83 §8"	Active	attribution	
+W129	CLAIM-1430	record/claims.d/CLAIM-1430.md	Note of 2026-11-26: the condition the claim leaves out (the assistant)	Proposed	attribution	
+W130	CLAIM-1437	record/claims.d/CLAIM-1437.md	Note of 2026-12-08: Scarantino (2017), Van Kleef (2009) and Keltner and Haidt (1999), read	Proposed	choice	b
+W131	CLAIM-1451	record/claims.d/CLAIM-1451.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A67 §11.9.3 to §11.11, with the Δ for [ADR-069](../decisions.d/ADR-069.md) run"	Active	attribution	
+W132	CLAIM-1453	record/claims.d/CLAIM-1453.md	Note of 2026-11-26: two tensions the requirements leave open (the assistant)	Active	attribution	
+W133	CLAIM-1453	record/claims.d/CLAIM-1453.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A35 §16"	Active	attribution	
+W134	CLAIM-1457	record/claims.d/CLAIM-1457.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A18 §2"	Proposed	choice	c
+W135	CLAIM-1476	record/claims.d/CLAIM-1476.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A12 §18"	Proposed	choice	d
+W136	CLAIM-1476	record/claims.d/CLAIM-1476.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §IX and A32 §5"	Proposed	attribution	
+W137	CLAIM-1500	record/claims.d/CLAIM-1500.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §V"	Proposed	attribution	
+W138	CLAIM-1502	record/claims.d/CLAIM-1502.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A21 §1 and §11"	Proposed	attribution	
+W139	CLAIM-152	record/claims.d/CLAIM-152.md	Note of 2026-10-12: a competent-uptake standard on the pragmatic-transport line, left to the owner	Active	choice	a
+W140	CLAIM-1530	record/claims.d/CLAIM-1530.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A34 §§8.4, 11.3 and 11.4"	Active	choice	b
+W141	CLAIM-1532	record/claims.d/CLAIM-1532.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A8 §1 and §4"	Proposed	choice	c
+W142	CLAIM-1536	record/claims.d/CLAIM-1536.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §III, A25 §8 and A35 §4"	Active	attribution	
+W143	CLAIM-1542	record/claims.d/CLAIM-1542.md	Note of 2026-11-28: the lead's reconciliation of the filing's sections	Proposed	attribution	
+W144	CLAIM-1542	record/claims.d/CLAIM-1542.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §VII.2, A25 §6 and A35 §8"	Proposed	attribution	
+W145	CLAIM-1548	record/claims.d/CLAIM-1548.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A17 §7 and A18 §VII"	Active	attribution	
+W146	CLAIM-1568	record/claims.d/CLAIM-1568.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A32 §4"	Proposed	attribution	
+W147	CLAIM-157	record/claims.d/CLAIM-157.md	Note of 2026-12-09: split into necessity and sufficiency	Superseded	choice	d
+W148	CLAIM-1577	record/claims.d/CLAIM-1577.md	Note of 2026-11-29: what the owner's sharper reading A leaves of this one	Proposed	choice	a
+W149	CLAIM-1599	record/claims.d/CLAIM-1599.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A67 §11.18.6"	Active	attribution	
+W150	CLAIM-160	record/claims.d/CLAIM-160.md	Note of 2026-10-12: whose uptake fixes the act, left to the owner	Proposed	choice	b
+W151	CLAIM-1604	record/claims.d/CLAIM-1604.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A71 §13.24 and A81 §20"	Active	choice	c
+W152	CLAIM-1606	record/claims.d/CLAIM-1606.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A58 §7.31 and A71 §13.2.4"	Active	choice	d
+W153	CLAIM-1607	record/claims.d/CLAIM-1607.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A54 §5.22.3 and ""Significance"" §2"	Active	choice	a
+W154	CLAIM-162	record/claims.d/CLAIM-162.md	Note of 2026-11-22: the cost-side fit of promote_when (1) now has a candidate	Proposed	choice	b
+W155	CLAIM-1628	record/claims.d/CLAIM-1628.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A17 §§3 and 13"	Active	attribution	
+W156	CLAIM-1658	record/claims.d/CLAIM-1658.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §X and §XVIII"	Active	choice	c
+W157	CLAIM-1670	record/claims.d/CLAIM-1670.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A21 §3"	Active	attribution	
+W158	CLAIM-1699	record/claims.d/CLAIM-1699.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A21 §3"	Active	attribution	
+W159	CLAIM-1703	record/claims.d/CLAIM-1703.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A19 §7"	Proposed	attribution	
+W160	CLAIM-1734	record/claims.d/CLAIM-1734.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A45 §4 and §18"	Proposed	choice	d
+W161	CLAIM-174	record/claims.d/CLAIM-174.md	Note of 2026-12-09: premise superseded	Proposed	choice	a
+W162	CLAIM-1744	record/claims.d/CLAIM-1744.md	"Note of 2026-12-09: the exchange ""Parasitic life strategies"", A25 §VI"	Proposed	choice	b
+W163	CLAIM-1747	record/claims.d/CLAIM-1747.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A21 §5 and A23 §IV"	Proposed	attribution	
+W164	CLAIM-1749	record/claims.d/CLAIM-1749.md	Note of 2026-12-08: the five works [LEAD-361](../leads.d/LEAD-361.md) names, read	Proposed	choice	c
+W165	CLAIM-178	record/claims.d/CLAIM-178.md	"Note of 2026-11-25: the exchange ""Hyper article interpretation"", U16 and U19"	Active	attribution	
+W166	CLAIM-178	record/claims.d/CLAIM-178.md	"Note of 2026-11-25: the exchange ""Hyper article interpretation"", U10"	Active	attribution	
+W167	CLAIM-178	record/claims.d/CLAIM-178.md	"Note of 2026-11-25: the exchange ""Hyper article interpretation"", U1 and U2"	Active	attribution	
+W168	CLAIM-178	record/claims.d/CLAIM-178.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A8 §4 and A9 §11"	Active	attribution	
+W169	CLAIM-1793	record/claims.d/CLAIM-1793.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A19 §§1 and 3"	Proposed	attribution	
+W170	CLAIM-1813	record/claims.d/CLAIM-1813.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A16 §§1-2 and 11"	Proposed	attribution	
+W171	CLAIM-182	record/claims.d/CLAIM-182.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A10 §5 and A14"	Active	attribution	
+W172	CLAIM-1831	record/claims.d/CLAIM-1831.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A8 §12"	Proposed	choice	d
+W173	CLAIM-1924	record/claims.d/CLAIM-1924.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A21 §16"	Proposed	choice	a
+W174	CLAIM-194	record/claims.d/CLAIM-194.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §7, a miscitation	Active	attribution	
+W175	CLAIM-1942	record/claims.d/CLAIM-1942.md	"Note of 2026-12-08: the exchange ""Academic Research on Prisons"", A6 §5"	Active	choice	b
+W176	CLAIM-1943	record/claims.d/CLAIM-1943.md	"Note of 2026-12-08: the exchange ""Academic Research on Prisons"", A4 §IV, A5 §4.4"	Active	choice	c
+W177	CLAIM-196	record/claims.d/CLAIM-196.md	Note of 2026-11-26: tautology, and where the content is	Proposed	choice	d
+W178	CLAIM-197	record/claims.d/CLAIM-197.md	Note of 2026-10-12: a change of cover filed on 2026-10-10	Active	choice	a
+W179	CLAIM-1977	record/claims.d/CLAIM-1977.md	Note of 2026-12-11: Hopkins, Kane, Lovett and Moshkovitz, read	Proposed	choice	b
+W180	CLAIM-201	record/claims.d/CLAIM-201.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32, a loose citation	Proposed	attribution	
+W181	CLAIM-2017	record/claims.d/CLAIM-2017.md	Note of 2026-12-14: Guizzardi (2005), read	Proposed	choice	c
+W182	CLAIM-204	record/claims.d/CLAIM-204.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Proposed	attribution	
+W183	CLAIM-217	record/claims.d/CLAIM-217.md	Note of 2026-10-12: a circularity charge, left to the owner	Proposed	choice	d
+W184	CLAIM-221	record/claims.d/CLAIM-221.md	Note of 2026-10-12: filed positions on main	Proposed	choice	a
+W185	CLAIM-223	record/claims.d/CLAIM-223.md	Note of 2026-10-29: the relation, decided	Active	choice	b
+W186	CLAIM-235	record/claims.d/CLAIM-235.md	Note of 2026-11-22: estimators and a test, but no counts	Active	choice	c
+W187	CLAIM-252	record/claims.d/CLAIM-252.md	Note of 2026-10-12: a counter on main that reads fidelity normatively, left to the owner	Active	choice	d
+W188	CLAIM-294	record/claims.d/CLAIM-294.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A15 §III"	Active	attribution	
+W189	CLAIM-303	record/claims.d/CLAIM-303.md	Note of 2026-11-23: the work transferred to claimants, filed	Active	attribution	
+W190	CLAIM-303	record/claims.d/CLAIM-303.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §7, a miscitation	Active	attribution	
+W191	CLAIM-303	record/claims.d/CLAIM-303.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A5 §4"	Active	choice	a
+W192	CLAIM-308	record/claims.d/CLAIM-308.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A6 §8 and A7 §10.4, what the guarantee compares"	Active	choice	b
+W193	CLAIM-346	record/claims.d/CLAIM-346.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A52 §4.9.5"	Active	choice	c
+W194	CLAIM-347	record/claims.d/CLAIM-347.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §10 and A36 §9	Active	attribution	
+W195	CLAIM-348	record/claims.d/CLAIM-348.md	Note of 2026-11-12: activity weighting as such a coarse-graining, the assistant's, accepted by the owner	Active	attribution	
+W196	CLAIM-348	record/claims.d/CLAIM-348.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A16	Active	attribution	
+W197	CLAIM-348	record/claims.d/CLAIM-348.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §11	Active	attribution	
+W198	CLAIM-348	record/claims.d/CLAIM-348.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §§2 and 8, A46 §4 and A48 §4	Active	attribution	
+W199	CLAIM-354	record/claims.d/CLAIM-354.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A16 §3"	Active	attribution	
+W200	CLAIM-355	record/claims.d/CLAIM-355.md	Note of 2026-11-22: [CASE-114](../cases.d/CASE-114.md)'s test, run	Active	choice	d
+W201	CLAIM-358	record/claims.d/CLAIM-358.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W202	CLAIM-400	record/claims.d/CLAIM-400.md	"Note of 2026-11-23: a grammar of permission, from ""Explain First Contact RL"""	Active	attribution	
+W203	CLAIM-402	record/claims.d/CLAIM-402.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §5	Active	attribution	
+W204	CLAIM-404	record/claims.d/CLAIM-404.md	Note of 2026-11-22: the loop between two institutions, derived for one model	Active	choice	a
+W205	CLAIM-405	record/claims.d/CLAIM-405.md	"Note of 2026-11-07: the horizon as part of the criterion, from ""Individuation, Possibility, and Disposition"""	Active	attribution	
+W206	CLAIM-406	record/claims.d/CLAIM-406.md	Note of 2026-11-23: the loop at the level of a proposal	Active	attribution	
+W207	CLAIM-419	record/claims.d/CLAIM-419.md	"Note of 2026-11-12: the misfits the filings themselves report, counted, from ""luria experiment design"""	Active	attribution	
+W208	CLAIM-422	record/claims.d/CLAIM-422.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W209	CLAIM-430	record/claims.d/CLAIM-430.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Proposed	attribution	
+W210	CLAIM-430	record/claims.d/CLAIM-430.md	"Note of 2026-11-25: who coined ""perspectival invitation"", from the review of the manuscript governance-of-becoming, Part III"	Proposed	attribution	
+W211	CLAIM-437	record/claims.d/CLAIM-437.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A13 §1, U11 and A14"	Proposed	choice	b
+W212	CLAIM-440	record/claims.d/CLAIM-440.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A20 §3"	Proposed	choice	c
+W213	CLAIM-445	record/claims.d/CLAIM-445.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A9 §14"	Active	attribution	
+W214	CLAIM-445	record/claims.d/CLAIM-445.md	"Note of 2026-12-08: the exchange ""Academic Research on Prisons"", A3 §8 and A4 §VI"	Active	choice	b
+W215	CLAIM-445	record/claims.d/CLAIM-445.md	"Note of 2026-12-14: the exchange ""Wars of the Roses"", A13 §5, A18 §5, A30 §1 and §5"	Active	choice	b
+W216	CLAIM-448	record/claims.d/CLAIM-448.md	Note of 2026-11-22: the settling model built and run ([LEAD-123](../leads.d/LEAD-123.md))	Active	choice	d
+W217	CLAIM-462	record/claims.d/CLAIM-462.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A9 §10"	Active	attribution	
+W218	CLAIM-469	record/claims.d/CLAIM-469.md	Note of 2026-11-25: carried to publishing systems	Active	attribution	
+W219	CLAIM-471	record/claims.d/CLAIM-471.md	Note of 2026-11-22: a held case for the clause version 5 dropped, from [LEAD-164](../leads.d/LEAD-164.md)	Active	choice	a
+W220	CLAIM-474	record/claims.d/CLAIM-474.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W221	CLAIM-475	record/claims.d/CLAIM-475.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A16 §9 and A18 §8	Active	attribution	
+W222	CLAIM-476	record/claims.d/CLAIM-476.md	Note of 2026-10-27 (U15–U23): inquiry as specification, and a weaker apparatus	Proposed	choice	b
+W223	CLAIM-477	record/claims.d/CLAIM-477.md	Note of 2026-11-22: defeater (b)'s candidate, ruled as alternatives	Active	choice	c
+W224	CLAIM-478	record/claims.d/CLAIM-478.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W225	CLAIM-478	record/claims.d/CLAIM-478.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A20 §2"	Active	choice	d
+W226	CLAIM-498	record/claims.d/CLAIM-498.md	Note of 2026-11-15: Zhou, Chen, Chen, Zhang & Yan (2024), read	Proposed	choice	a
+W227	CLAIM-510	record/claims.d/CLAIM-510.md	Note of 2026-11-22: three candidate cases, under three readings of the condition, from [LEAD-164](../leads.d/LEAD-164.md)	Proposed	choice	b
+W228	CLAIM-523	record/claims.d/CLAIM-523.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A15	Active	attribution	
+W229	CLAIM-523	record/claims.d/CLAIM-523.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §13 and A36 §12	Active	attribution	
+W230	CLAIM-523	record/claims.d/CLAIM-523.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A40 §3.4 and §7	Active	attribution	
+W231	CLAIM-523	record/claims.d/CLAIM-523.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A67 §11.11"	Active	attribution	
+W232	CLAIM-523	record/claims.d/CLAIM-523.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A16 §5 and A18 §IX"	Active	attribution	
+W233	CLAIM-535	record/claims.d/CLAIM-535.md	Note of 2026-11-25: applied to research evaluation, and the half it drops	Active	attribution	
+W234	CLAIM-535	record/claims.d/CLAIM-535.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A41 §2 and A43's outline §9.5"	Active	attribution	
+W235	CLAIM-537	record/claims.d/CLAIM-537.md	"Note of 2026-11-04: a resource-budget index, from ""Organizational Nucleation and SLT"""	Active	attribution	
+W236	CLAIM-545	record/claims.d/CLAIM-545.md	"Note of 2026-11-04: normative axes, from ""Organizational Nucleation and SLT"""	Active	attribution	
+W237	CLAIM-545	record/claims.d/CLAIM-545.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §16	Active	attribution	
+W238	CLAIM-552	record/claims.d/CLAIM-552.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W239	CLAIM-552	record/claims.d/CLAIM-552.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A16 §8	Active	attribution	
+W240	CLAIM-556	record/claims.d/CLAIM-556.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W241	CLAIM-556	record/claims.d/CLAIM-556.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A16 §7 and A18 §7	Active	attribution	
+W242	CLAIM-558	record/claims.d/CLAIM-558.md	Note of 2026-11-22: decay by task type	Active	choice	c
+W243	CLAIM-566	record/claims.d/CLAIM-566.md	Note of 2026-11-05: A's second synthesis on DNA origami	Active	attribution	
+W244	CLAIM-569	record/claims.d/CLAIM-569.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U21 and A30	Active	attribution	
+W245	CLAIM-570	record/claims.d/CLAIM-570.md	Note of 2026-11-05: the DNA origami readings, read across	Active	attribution	
+W246	CLAIM-571	record/claims.d/CLAIM-571.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30	Active	attribution	
+W247	CLAIM-572	record/claims.d/CLAIM-572.md	Note of 2026-11-05: the DNA origami readings, read across	Active	attribution	
+W248	CLAIM-572	record/claims.d/CLAIM-572.md	Note of 2026-11-22: value of information read (Whitmeyer), for [LEAD-145](../leads.d/LEAD-145.md)	Active	attribution	
+W249	CLAIM-577	record/claims.d/CLAIM-577.md	Note of 2026-11-05: the DNA origami readings, read across	Active	attribution	
+W250	CLAIM-582	record/claims.d/CLAIM-582.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A50 §3.11.5"	Active	choice	d
+W251	CLAIM-603	record/claims.d/CLAIM-603.md	Note of 2026-11-13: a proposed test, by the capability trajectory under withdrawal (the assistant's)	Proposed	attribution	
+W252	CLAIM-603	record/claims.d/CLAIM-603.md	Note of 2026-11-22: Harvey, the 10 Principles, read	Proposed	choice	c
+W253	CLAIM-603	record/claims.d/CLAIM-603.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §2	Proposed	attribution	
+W254	CLAIM-603	record/claims.d/CLAIM-603.md	"Note of 2026-12-09: the exchange ""Parasitic life strategies"", A1 §§3 and 7"	Proposed	choice	c
+W255	CLAIM-605	record/claims.d/CLAIM-605.md	"Note of 2026-11-13: what this model says about a reversibility principle read as ""go gradually"" (the assistant's)"	Active	attribution	
+W256	CLAIM-613	record/claims.d/CLAIM-613.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §3"	Proposed	attribution	
+W257	CLAIM-615	record/claims.d/CLAIM-615.md	Note of 2026-11-23: restated for collectives, uncited	Active	attribution	
+W258	CLAIM-616	record/claims.d/CLAIM-616.md	Note of 2026-11-22: the first project run, from [LEAD-098](../leads.d/LEAD-098.md)	Proposed	choice	a
+W259	CLAIM-621	record/claims.d/CLAIM-621.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A4 §4	Active	attribution	
+W260	CLAIM-624	record/claims.d/CLAIM-624.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §10"	Active	attribution	
+W261	CLAIM-624	record/claims.d/CLAIM-624.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A17 §11"	Active	attribution	
+W262	CLAIM-630	record/claims.d/CLAIM-630.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A8 §1"	Proposed	choice	b
+W263	CLAIM-632	record/claims.d/CLAIM-632.md	"Note of 2026-11-12: A's comparative form, from ""Identify Synthesis Opportunities"""	Active	attribution	
+W264	CLAIM-632	record/claims.d/CLAIM-632.md	Note of 2026-11-12: a sprinkler response as a conjunction of capacities	Active	attribution	
+W265	CLAIM-656	record/claims.d/CLAIM-656.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A13 §3-4, A15 §2-3"	Active	choice	c
+W266	CLAIM-657	record/claims.d/CLAIM-657.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A6 §5	Active	attribution	
+W267	CLAIM-657	record/claims.d/CLAIM-657.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A13 §11"	Active	choice	d
+W268	CLAIM-666	record/claims.d/CLAIM-666.md	"Note of 2026-11-12: a design proposal for the luria tool, from ""luria experiment design"""	Active	attribution	
+W269	CLAIM-668	record/claims.d/CLAIM-668.md	"Note of 2026-11-25: the exchange ""Hyper article interpretation"", U17 and A35"	Active	attribution	
+W270	CLAIM-670	record/claims.d/CLAIM-670.md	Note of 2026-11-25: the hold-up sources are now read	Proposed	attribution	
+W271	CLAIM-673	record/claims.d/CLAIM-673.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §4"	Active	attribution	
+W272	CLAIM-673	record/claims.d/CLAIM-673.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A16 §9 and A18 §X"	Active	attribution	
+W273	CLAIM-679	record/claims.d/CLAIM-679.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W274	CLAIM-682	record/claims.d/CLAIM-682.md	Note of 2026-11-13: Marcuse and Illich, read	Active	choice	a
+W275	CLAIM-682	record/claims.d/CLAIM-682.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §4	Active	attribution	
+W276	CLAIM-684	record/claims.d/CLAIM-684.md	"Note of 2026-11-13: [CLAIM-605](CLAIM-605.md)'s model and the reading ""go gradually"" (the assistant's)"	Active	attribution	
+W277	CLAIM-708	record/claims.d/CLAIM-708.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A7 §I"	Proposed	choice	b
+W278	CLAIM-719	record/claims.d/CLAIM-719.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W279	CLAIM-721	record/claims.d/CLAIM-721.md	Note of 2026-11-22: the model has been written ([LEAD-104](../leads.d/LEAD-104.md))	Active	choice	c
+W280	CLAIM-722	record/claims.d/CLAIM-722.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §1"	Active	attribution	
+W281	CLAIM-727	record/claims.d/CLAIM-727.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A21 §12 and A23 §X"	Active	attribution	
+W282	CLAIM-728	record/claims.d/CLAIM-728.md	Note of 2026-11-22: the argument of 2026-11-17 is now filed ([LEAD-133](../leads.d/LEAD-133.md))	Proposed	choice	d
+W283	CLAIM-728	record/claims.d/CLAIM-728.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A16 §14	Proposed	attribution	
+W284	CLAIM-728	record/claims.d/CLAIM-728.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A48 §§7–8	Proposed	attribution	
+W285	CLAIM-728	record/claims.d/CLAIM-728.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A73 §5 C6"	Proposed	choice	d
+W286	CLAIM-731	record/claims.d/CLAIM-731.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30 and A32, applied to contracts	Active	attribution	
+W287	CLAIM-731	record/claims.d/CLAIM-731.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A36 §7	Active	attribution	
+W288	CLAIM-737	record/claims.d/CLAIM-737.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §13"	Active	attribution	
+W289	CLAIM-739	record/claims.d/CLAIM-739.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A4 §2"	Active	choice	d
+W290	CLAIM-741	record/claims.d/CLAIM-741.md	Note of 2026-11-25: defeated standing, from the manuscript governance-of-becoming, Article 8	Active	attribution	
+W291	CLAIM-754	record/claims.d/CLAIM-754.md	Note of 2026-11-23: the scalar once declared	Active	choice	a
+W292	CLAIM-754	record/claims.d/CLAIM-754.md	"Note of 2026-11-23: which inquiry frontier, from ""Explain First Contact RL"""	Active	attribution	
+W293	CLAIM-754	record/claims.d/CLAIM-754.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A5 §7"	Active	attribution	
+W294	CLAIM-760	record/claims.d/CLAIM-760.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A40 §2.4 and §4.4	Active	attribution	
+W295	CLAIM-760	record/claims.d/CLAIM-760.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A14 §9"	Active	attribution	
+W296	CLAIM-761	record/claims.d/CLAIM-761.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A3 §5 and A5 §4.2"	Active	attribution	
+W297	CLAIM-762	record/claims.d/CLAIM-762.md	Note of 2026-11-22: the laboratory of genres, run in simulation	Active	choice	b
+W298	CLAIM-778	record/claims.d/CLAIM-778.md	Note of 2026-11-22: [LEAD-199](../leads.d/LEAD-199.md)'s count meets defeater (a)	Proposed	choice	c
+W299	CLAIM-781	record/claims.d/CLAIM-781.md	Note of 2026-12-09: premise superseded	Proposed	choice	d
+W300	CLAIM-788	record/claims.d/CLAIM-788.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W301	CLAIM-830	record/claims.d/CLAIM-830.md	"Note of 2026-11-22: the name ""Gibrat"" (alternative b)"	Proposed	choice	a
+W302	CLAIM-870	record/claims.d/CLAIM-870.md	Note of 2026-12-09: premise superseded	Proposed	choice	b
+W303	CLAIM-878	record/claims.d/CLAIM-878.md	Note of 2026-11-23: the manuscript governance-of-possibility	Active	attribution	
+W304	CLAIM-878	record/claims.d/CLAIM-878.md	Note of 2026-11-23: the study filed	Active	attribution	
+W305	CLAIM-878	record/claims.d/CLAIM-878.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W306	CLAIM-913	record/claims.d/CLAIM-913.md	Note of 2026-11-25: a parallel instrumentalism, from the manuscript governance-of-becoming, Article 8	Proposed	attribution	
+W307	CLAIM-921	record/claims.d/CLAIM-921.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W308	CLAIM-921	record/claims.d/CLAIM-921.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W309	CLAIM-942	record/claims.d/CLAIM-942.md	Note of 2026-11-23: the synthesis review's audit	Proposed	choice	c
+W310	CLAIM-949	record/claims.d/CLAIM-949.md	Note of 2026-11-22: Kolmogorov, read	Proposed	choice	d
+W311	CLAIM-954	record/claims.d/CLAIM-954.md	Note of 2026-11-25: where this result sits in [CLAIM-402](CLAIM-402.md)'s decomposition, from the review of the manuscript governance-of-becoming, Part III	Active	attribution	
+W312	DISTINCTION-008	record/distinctions.d/DISTINCTION-008.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A14 §5"	Proposed	choice	a
+W313	LEAD-001	record/leads.d/LEAD-001.md	Note of 2026-11-23: the case set filed	Open	choice	e
+W314	LEAD-011	record/leads.d/LEAD-011.md	Note of 2026-11-23: the lead run	Open	choice	e
+W315	LEAD-023	record/leads.d/LEAD-023.md	Note of 2026-11-22: what the run did and what remains	Open	choice	e
+W316	LEAD-026	record/leads.d/LEAD-026.md	Note of 2026-11-22: carried out on a simulated model	Open	choice	e
+W317	LEAD-036	record/leads.d/LEAD-036.md	Note of 2026-11-22: carried out by simulation	Done	choice	e
+W318	LEAD-040	record/leads.d/LEAD-040.md	Note of 2026-11-22: carried out in part	Open	choice	e
+W319	LEAD-043	record/leads.d/LEAD-043.md	Note of 2026-11-22: a toy-scale run, done	Open	choice	e
+W320	LEAD-044	record/leads.d/LEAD-044.md	Note of 2026-11-23: the lead run	Open	choice	e
+W321	LEAD-057	record/leads.d/LEAD-057.md	Note of 2026-11-22: carried out on one model	Done	choice	e
+W322	LEAD-059	record/leads.d/LEAD-059.md	Note of 2026-11-22: already held, by [CLAIM-629](../claims.d/CLAIM-629.md)	Open	choice	e
+W323	LEAD-063	record/leads.d/LEAD-063.md	Note of 2026-11-22: carried out for one measure	Done	choice	e
+W324	LEAD-065	record/leads.d/LEAD-065.md	Note of 2026-11-22: run	Done	choice	e
+W325	LEAD-069	record/leads.d/LEAD-069.md	Note of 2026-11-22: the criteria applied, with two readings	Open	choice	e
+W326	LEAD-085	record/leads.d/LEAD-085.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A23 §9"	Open	choice	e
+W327	LEAD-093	record/leads.d/LEAD-093.md	Note of 2026-11-22: carried out by a delegated lead worker	Done	choice	e
+W328	LEAD-098	record/leads.d/LEAD-098.md	Note of 2026-11-22: carried out in part	Open	choice	e
+W329	LEAD-100	record/leads.d/LEAD-100.md	Note of 2026-11-22: the order defined and its results proved	Open	choice	e
+W330	LEAD-100	record/leads.d/LEAD-100.md	Note of 2026-12-09: reopened	Open	choice	e
+W331	LEAD-109	record/leads.d/LEAD-109.md	Note of 2026-11-22: carried out	Done	choice	e
+W332	LEAD-126	record/leads.d/LEAD-126.md	Note of 2026-11-22: none of the four works reached	Open	choice	e
+W333	LEAD-128	record/leads.d/LEAD-128.md	Note of 2026-11-22: carried out — a fit was made; no cost-side published fit found	Open	choice	e
+W334	LEAD-129	record/leads.d/LEAD-129.md	Note of 2026-11-22: carried out, as an illustrative matched comparison	Open	choice	e
+W335	LEAD-134	record/leads.d/LEAD-134.md	Note of 2026-11-22: carried out	Open	choice	e
+W336	LEAD-141	record/leads.d/LEAD-141.md	Note of 2026-11-22: Axelrod and colleagues read, and the search for tests of H1 and H3	Open	choice	e
+W337	LEAD-145	record/leads.d/LEAD-145.md	Note of 2026-11-22: carried out	Open	choice	e
+W338	LEAD-147	record/leads.d/LEAD-147.md	Note of 2026-11-22: carried out by a delegated worker	Done	choice	e
+W339	LEAD-159	record/leads.d/LEAD-159.md	Note of 2026-11-22: run as a constructed model; what remains	Open	choice	e
+W340	LEAD-167	record/leads.d/LEAD-167.md	Note of 2026-11-22: carried out on a minimal scaffolding model	Open	choice	e
+W341	LEAD-168	record/leads.d/LEAD-168.md	Note of 2026-11-22: the construction built and run	Done	choice	e
+W342	LEAD-173	record/leads.d/LEAD-173.md	Note of 2026-11-22: carried out for VAR(1) and VAR(2)	Done	choice	e
+W343	LEAD-180	record/leads.d/LEAD-180.md	Note of 2026-11-23: carried out in reduced form	Done	choice	e
+W344	LEAD-201	record/leads.d/LEAD-201.md	Note of 2026-11-22: two alternative protocols for the judgement this lead leaves open	Open	choice	e
+W345	LEAD-204	record/leads.d/LEAD-204.md	Note of 2026-11-22: two alternative protocols for the judgement this lead leaves open	Open	choice	e
+W346	LEAD-215	record/leads.d/LEAD-215.md	Note of 2026-11-22: Davies and Pfenning, read	Open	choice	e
+W347	LEAD-215	record/leads.d/LEAD-215.md	Note of 2026-11-25: Martin-Löf, read	Open	choice	e
+W348	LEAD-226	record/leads.d/LEAD-226.md	Note of 2026-11-23: the study filed	Open	choice	e
+W349	LEAD-226	record/leads.d/LEAD-226.md	Note of 2026-11-25: the policy learned, from the manuscript governance-of-becoming, Article 6	Open	attribution	
+W350	LEAD-235	record/leads.d/LEAD-235.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A14 §2"	Open	choice	e
+W351	LEAD-243	record/leads.d/LEAD-243.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W352	LEAD-243	record/leads.d/LEAD-243.md	Note of 2026-11-25: one directed edge of the environment, from the manuscript governance-of-becoming	Open	attribution	
+W353	LEAD-250	record/leads.d/LEAD-250.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W354	LEAD-254	record/leads.d/LEAD-254.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W355	LEAD-254	record/leads.d/LEAD-254.md	Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I	Open	choice	e
+W356	LEAD-254	record/leads.d/LEAD-254.md	Note of 2026-11-25: the open item computed for a scalar capacity, from the manuscript governance-of-becoming, Article 9	Open	choice	e
+W357	LEAD-254	record/leads.d/LEAD-254.md	"Note of 2026-11-26: the exchange ""Alignment consequences brainstorm"" (ChatGPT, U2–A4, U3–A5)"	Open	attribution	
+W358	LEAD-256	record/leads.d/LEAD-256.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W359	LEAD-260	record/leads.d/LEAD-260.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W360	LEAD-260	record/leads.d/LEAD-260.md	Note of 2026-11-25: the first site was run, from the manuscript governance-of-becoming, Article 7	Open	choice	e
+W361	LEAD-260	record/leads.d/LEAD-260.md	Note of 2026-11-26: model retirements as natural seed withdrawal	Open	choice	e
+W362	LEAD-262	record/leads.d/LEAD-262.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W363	LEAD-262	record/leads.d/LEAD-262.md	Note of 2026-11-25: what the record does in part, from the manuscript governance-of-becoming, Article 3	Open	attribution	
+W364	LEAD-265	record/leads.d/LEAD-265.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W365	LEAD-267	record/leads.d/LEAD-267.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W366	LEAD-276	record/leads.d/LEAD-276.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W367	LEAD-276	record/leads.d/LEAD-276.md	Note of 2026-11-25: the record's rungs for arm (c), from the manuscript governance-of-becoming, Article 1	Open	attribution	
+W368	LEAD-280	record/leads.d/LEAD-280.md	Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'	Open	choice	e
+W369	LEAD-291	record/leads.d/LEAD-291.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A83 §10.3, §10.4 and §15.6, and the overlap with [CASE-364](../cases.d/CASE-364.md)"	Open	attribution	
+W370	LEAD-316	record/leads.d/LEAD-316.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A25 §11"	Open	choice	e
+W371	LEAD-342	record/leads.d/LEAD-342.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A52 §§4.11.2–4.11.3 and A56 §6.12.6"	Open	choice	e
+W372	LEAD-472	record/leads.d/LEAD-472.md	Note of 2026-12-11: run by a lead worker; all five read and filed	Open	choice	e
+W373	LEAD-478	record/leads.d/LEAD-478.md	Note of 2026-12-11: both works read	Open	choice	e
+W374	LEAD-498	record/leads.d/LEAD-498.md	Note of 2026-12-09: the run, what was done and what remains	Open	choice	e
+W375	LEAD-512	record/leads.d/LEAD-512.md	Note of 2026-12-14: Gould, abstracts and quoted passages	Open	choice	e
+W376	LIT-005	record/literature.d/LIT-005.md	Note of 2026-11-22: Â, C1 and C2 computed	Proposed	choice	b
+W377	LIT-049	record/literature.d/LIT-049.md	Note of 2026-11-22: δC computed on a worked model	Proposed	choice	c
+W378	NOTE-1825	record/notes.d/NOTE-1825.md	Note of 2026-11-22: Georgiev, Gómez-Serrano, Tao and Wagner, read further	Skimmed	choice	d
+W379	QUESTION-007	record/questions.d/QUESTION-007.md	Note of 2026-10-18: re-raised as a fourth paper, in agreement with the deferral	Deferred	choice	a
+W380	QUESTION-010	record/questions.d/QUESTION-010.md	Note of 2026-11-15: telling survival from rebuilding after an erasure	Open	attribution	
+W381	QUESTION-023	record/questions.d/QUESTION-023.md	Note of 2026-10-12: a change of cover filed on 2026-10-10	Open	choice	b
+W382	QUESTION-044	record/questions.d/QUESTION-044.md	Note of 2026-10-18: a minimal affect sidesteps part of the split	Open	choice	c
+W383	QUESTION-050	record/questions.d/QUESTION-050.md	Note of 2026-10-12: the restated relational thesis and filed cases	Open	choice	d
+W384	QUESTION-052	record/questions.d/QUESTION-052.md	Note of 2026-11-22: the directed case, localized, by [LEAD-142](../leads.d/LEAD-142.md)	Open	choice	a
+W385	QUESTION-061	record/questions.d/QUESTION-061.md	Note of 2026-10-18: a third quantity, self-attribution	Open	choice	b
+W386	QUESTION-063	record/questions.d/QUESTION-063.md	"Note of 2026-11-28: the exchange ""Hyper Palatable Foods Explained"", U6–A9"	Open	attribution	
+W387	QUESTION-071	record/questions.d/QUESTION-071.md	Note of 2026-11-22: a case pair, and an answer offered for each part	Open	choice	c
+W388	QUESTION-072	record/questions.d/QUESTION-072.md	"Note of 2026-11-25: the exchange ""Hyper article interpretation"", A5"	Open	attribution	
+W389	QUESTION-086	record/questions.d/QUESTION-086.md	Note of 2026-11-12: a proposed test from maternal microchimerism, the assistant's, accepted by the owner	Open	attribution	
+W390	QUESTION-105	record/questions.d/QUESTION-105.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A9 §15"	Open	attribution	
+W391	QUESTION-108	record/questions.d/QUESTION-108.md	"Note of 2026-11-12: the owner's ""equip an agent with luria"", and the ablations proposed, from ""luria experiment design"""	Open	attribution	
+W392	QUESTION-116	record/questions.d/QUESTION-116.md	Note of 2026-11-22: a lagged block test, run on [CASE-101](../cases.d/CASE-101.md)'s populations	Open	choice	d
+W393	QUESTION-117	record/questions.d/QUESTION-117.md	Note of 2026-11-22: a reduced [CASE-092](../cases.d/CASE-092.md), derived inside one class and outside others	Open	choice	a
+W394	QUESTION-130	record/questions.d/QUESTION-130.md	Note of 2026-11-22: the finite construction, built ([LEAD-067](../leads.d/LEAD-067.md))	Open	choice	b
+W395	QUESTION-131	record/questions.d/QUESTION-131.md	Note of 2026-11-22: constructions in each direction, from [LEAD-076](../leads.d/LEAD-076.md)	Open	choice	c
+W396	QUESTION-132	record/questions.d/QUESTION-132.md	Note of 2026-11-22: the restricted theorem, and where it stops	Open	choice	d
+W397	QUESTION-133	record/questions.d/QUESTION-133.md	Note of 2026-11-22: joint persistence reached by adaptation, in a restricted class	Open	choice	a
+W398	QUESTION-159	record/questions.d/QUESTION-159.md	Note of 2026-11-15: Schlag, Irie and Schmidhuber (2021), read	'Open'	choice	a
+W399	QUESTION-159	record/questions.d/QUESTION-159.md	Note of 2026-11-26: von Oswald et al. (2023), read	'Open'	choice	a
+W400	QUESTION-217	record/questions.d/QUESTION-217.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A9 §6"	Open	attribution	
+W401	QUESTION-221	record/questions.d/QUESTION-221.md	Note of 2026-11-22: the aggregate's dependence, linear Gaussian VAR(1), one step	Open	choice	b
+W402	QUESTION-252	record/questions.d/QUESTION-252.md	Note of 2026-11-22: the table for linear Gaussian VAR(1) and VAR(2)	Open	choice	c
+W403	QUESTION-252	record/questions.d/QUESTION-252.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A9 §8"	Open	attribution	
+W404	QUESTION-265	record/questions.d/QUESTION-265.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A46 §§5–7 and 13, a candidate answer and a misreading	Open	attribution	
+W405	QUESTION-267	record/questions.d/QUESTION-267.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §6	Open	attribution	
+W406	QUESTION-276	record/questions.d/QUESTION-276.md	"Note of 2026-11-04: the individuation of motivating perspectives, from ""Organizational Nucleation and SLT"""	Open	attribution	
+W407	QUESTION-277	record/questions.d/QUESTION-277.md	Note of 2026-11-25: the five dimensions and the senses of individuation, from the manuscript governance-of-becoming, Article 1	Open	attribution	
+W408	QUESTION-281	record/questions.d/QUESTION-281.md	Note of 2026-11-25: equivalence classes and character, from the manuscript governance-of-becoming, Article 1	Open	attribution	
+W409	QUESTION-285	record/questions.d/QUESTION-285.md	Note of 2026-11-12: a proposed cross-line account, and the ruling it needs	Open	attribution	
+W410	QUESTION-374	record/questions.d/QUESTION-374.md	Note of 2026-11-05: the DNA origami readings, read across	Open	attribution	
+W411	QUESTION-374	record/questions.d/QUESTION-374.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A9 §4"	Open	attribution	
+W412	QUESTION-395	record/questions.d/QUESTION-395.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Open	attribution	
+W413	QUESTION-395	record/questions.d/QUESTION-395.md	Note of 2026-11-23: the study filed	Open	attribution	
+W414	QUESTION-395	record/questions.d/QUESTION-395.md	"Note of 2026-11-23: redundancy and differentiation in a coverage model, from ""Explain First Contact RL"""	Open	attribution	
+W415	QUESTION-439	record/questions.d/QUESTION-439.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A4	Open	attribution	
+W416	QUESTION-454	record/questions.d/QUESTION-454.md	Note of 2026-11-12: formation and maintenance provenance of an authorization, the assistant's, accepted by the owner	Open	attribution	
+W417	QUESTION-458	record/questions.d/QUESTION-458.md	"Note of 2026-12-02: the owner's statement of luria's motivation, the exchange ""Propose Executive Summaries"", U21"	Open	attribution	
+W418	QUESTION-458	record/questions.d/QUESTION-458.md	Note of 2026-12-05: Jayshree et al., read	Open	attribution	
+W419	QUESTION-472	record/questions.d/QUESTION-472.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Open	attribution	
+W420	QUESTION-476	record/questions.d/QUESTION-476.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §13	Open	attribution	
+W421	QUESTION-476	record/questions.d/QUESTION-476.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A9 §8"	Open	attribution	
+W422	QUESTION-480	record/questions.d/QUESTION-480.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A9 §2"	Answered	attribution	
+W423	QUESTION-483	record/questions.d/QUESTION-483.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U14 and A16	Open	attribution	
+W424	QUESTION-484	record/questions.d/QUESTION-484.md	Note of 2026-11-22: a pair that differs only in the decider's reliability ([LEAD-033](../leads.d/LEAD-033.md))	Open	choice	d
+W425	QUESTION-485	record/questions.d/QUESTION-485.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Open	attribution	
+W426	QUESTION-521	record/questions.d/QUESTION-521.md	Note of 2026-11-23: criteria that might divide the cases	Open	attribution	
+W427	QUESTION-533	record/questions.d/QUESTION-533.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A9 §9 and A10 §7"	Open	attribution	
+W428	QUESTION-545	record/questions.d/QUESTION-545.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", U18 and A35 §§16–19"	Answered	attribution	
+W429	QUESTION-551	record/questions.d/QUESTION-551.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A12 §11, A14 §V and A15 §VIII"	Open	choice	a
+W430	SYNTHESIS-007	record/syntheses.d/SYNTHESIS-007.md	"Note of 2026-11-04: normative axes, from ""Organizational Nucleation and SLT"""	Superseded	attribution	
+W431	SYNTHESIS-012	record/syntheses.d/SYNTHESIS-012.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A8 §2"	Proposed	choice	b
+W432	SYNTHESIS-016	record/syntheses.d/SYNTHESIS-016.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A8 §1"	Proposed	choice	c
+W433	SYNTHESIS-017	record/syntheses.d/SYNTHESIS-017.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A6 §4"	Proposed	choice	d
+W434	SYNTHESIS-020	record/syntheses.d/SYNTHESIS-020.md	Note of 2026-11-25: a record of wins has been read	Proposed	attribution	
+W435	SYNTHESIS-036	record/syntheses.d/SYNTHESIS-036.md	Note of 2026-11-25: what has moved since version 3, from the manuscript governance-of-becoming, Article 4	Proposed	attribution	
+W436	SYNTHESIS-038	record/syntheses.d/SYNTHESIS-038.md	"Note of 2026-11-12: A37's map of the line, from ""Medical Ethics and Media Enshitification"""	Proposed	choice	a
+W437	SYNTHESIS-068	record/syntheses.d/SYNTHESIS-068.md	Note of 2026-11-25: invocation, from the manuscript governance-of-becoming, Article 3	Proposed	attribution	
+W438	SYNTHESIS-100	record/syntheses.d/SYNTHESIS-100.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A3 and A12"	Proposed	choice	b
+W439	SYNTHESIS-102	record/syntheses.d/SYNTHESIS-102.md	Note of 2026-11-25: two components are now Active	Proposed	attribution	
+W440	SYNTHESIS-118	record/syntheses.d/SYNTHESIS-118.md	"Note of 2026-11-21: the exchange ""Rich Get Richer Power Laws"" and the links not stated"	Proposed	choice	c
+W441	SYNTHESIS-121	record/syntheses.d/SYNTHESIS-121.md	Note of 2026-11-23: the study filed	Current	attribution	
+W442	SYNTHESIS-122	record/syntheses.d/SYNTHESIS-122.md	"Note of 2026-11-23: the scope of the decline of ""an ecology of regulatory perspectives"""	Current	attribution	
+W443	SYNTHESIS-124	record/syntheses.d/SYNTHESIS-124.md	Note of 2026-11-23: the study filed	Proposed	attribution	
+W444	SYNTHESIS-124	record/syntheses.d/SYNTHESIS-124.md	Note of 2026-11-25: three ways of losing a route under use-following budgets, unjoined	Proposed	attribution	
+W445	SYNTHESIS-125	record/syntheses.d/SYNTHESIS-125.md	Note of 2026-11-25: the count of Part II's joins	Proposed	attribution	
+W446	SYNTHESIS-125	record/syntheses.d/SYNTHESIS-125.md	Note of 2026-11-25: the verdicts on Part I's new joins J1.8 and J1.9	Proposed	attribution	
+W447	SYNTHESIS-125	record/syntheses.d/SYNTHESIS-125.md	Note of 2026-11-25: two parts out of date, from the manuscript governance-of-becoming, Articles 7 and 8	Proposed	attribution	
+W448	SYNTHESIS-128	record/syntheses.d/SYNTHESIS-128.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A6 §3"	Proposed	choice	d
+W449	TERM-006	record/terms.d/TERM-006.md	Note of 2026-10-18: a candidate repair, the objection outstanding	Deferred	choice	a
+W450	TERM-012	record/terms.d/TERM-012.md	"Note of 2026-11-13: the exchange ""Analyze technological civilization trap"""	Deferred	choice	b
+W451	TERM-027	record/terms.d/TERM-027.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A2 and A4 §7	Active	attribution	
+W452	TERM-030	record/terms.d/TERM-030.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W453	TERM-038	record/terms.d/TERM-038.md	Note of 2026-10-27: asked without a domain	Active	choice	c
+W454	TERM-060	record/terms.d/TERM-060.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A16 §10"	Active	attribution	
+W455	TERM-064	record/terms.d/TERM-064.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U27 and A42	Active	attribution	
+W456	TERM-064	record/terms.d/TERM-064.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A8 §2 and A9's opening"	Active	attribution	
+W457	TERM-071	record/terms.d/TERM-071.md	"Note of 2026-11-07: conditional persistence, a sense the term lacks, from ""Individuation, Possibility, and Disposition"""	Active	choice	d
+W458	TERM-101	record/terms.d/TERM-101.md	"Note of 2026-11-28: the exchange ""Hyper Palatable Foods Explained"", U3–A5"	Active	attribution	
+W459	TERM-114	record/terms.d/TERM-114.md	"Note of 2026-11-17: a proposed authority component, from ""Assess Depp Heard Abuse"""	Active	choice	a
+W460	TERM-116	record/terms.d/TERM-116.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30	Active	attribution	
+W461	TERM-119	record/terms.d/TERM-119.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A18 §15	Active	attribution	
+W462	TERM-125	record/terms.d/TERM-125.md	Note of 2026-11-22: Frischmann and Benesch, read	Active	choice	b
+W463	TERM-127	record/terms.d/TERM-127.md	"Note of 2026-12-02: the exchange ""Philosophical Discourse on Care Transfer"", A15 §I"	Proposed	attribution	
+W464	TERM-129	record/terms.d/TERM-129.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A17 §3"	Active	attribution	
+W465	TERM-130	record/terms.d/TERM-130.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A17 §9"	Active	attribution	
+W466	TERM-131	record/terms.d/TERM-131.md	Note of 2026-11-19: identifiability and localization of what is retained (the owner)	Active	choice	c
+W467	TERM-151	record/terms.d/TERM-151.md	Note of 2026-11-22: Davies and Pfenning, read	Active	choice	b
+W468	TERM-151	record/terms.d/TERM-151.md	Note of 2026-11-22: Dunfield and Krishnaswami, read	Active	choice	b
+W469	TERM-159	record/terms.d/TERM-159.md	Note of 2026-11-23: what this wording drops	Deferred	attribution	
+W470	TERM-159	record/terms.d/TERM-159.md	Note of 2026-11-23: the bounds the components do give	Deferred	attribution	
+W471	TERM-160	record/terms.d/TERM-160.md	Note of 2026-11-23: the bounds the components do give	Active	attribution	
+W472	TERM-163	record/terms.d/TERM-163.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30	Active	attribution	
+W473	TERM-163	record/terms.d/TERM-163.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A18 §14	Active	attribution	
+W474	TERM-163	record/terms.d/TERM-163.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A40 §7	Active	attribution	
+W475	TERM-163	record/terms.d/TERM-163.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53	Active	attribution	
+W476	TERM-164	record/terms.d/TERM-164.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W477	TERM-166	record/terms.d/TERM-166.md	Note of 2026-11-23: five criteria, and whether the name undersells	Active	attribution	
+W478	TERM-167	record/terms.d/TERM-167.md	Note of 2026-11-23: a gap of the manuscript governance-of-possibility	Active	attribution	
+W479	TERM-167	record/terms.d/TERM-167.md	"Note of 2026-11-26: the exchange ""Alignment consequences brainstorm"" (ChatGPT, U8–A15)"	Active	attribution	
+W480	TERM-177	record/terms.d/TERM-177.md	"Note of 2026-11-28: the exchange ""Explain Questions Answer Game"", U14, U17, A29"	Superseded	choice	d
+W481	TERM-180	record/terms.d/TERM-180.md	"Note of 2026-12-02: the exchange ""Propose Executive Summaries"", A23 §4 and A25 §10"	Active	choice	a
+W482	TERM-180	record/terms.d/TERM-180.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A32 §2 and A35 §VII"	Active	attribution	
+W483	TERM-181	record/terms.d/TERM-181.md	"Note of 2026-12-02: the exchange ""Branch · Branch · Propose Executive Summaries"", A58 §7.2.2 and A85 §2.2"	Active	choice	b
+W484	TERM-181	record/terms.d/TERM-181.md	"Note of 2026-12-06: the exchange ""Contemporary Advertising Ecosystem"", A23 §XI and closing section"	Active	attribution	
+W485	TERM-232	record/terms.d/TERM-232.md	"Note of 2026-12-05: the exchange ""Universal Memory Schema Argument"", A8 §11"	Proposed	attribution	
+W486	TERM-234	record/terms.d/TERM-234.md	Note of 2026-12-05: a productive constraint, the chain that would not cross schemes	Proposed	choice	c
+W487	THEORY-058	record/theory.d/THEORY-058.md	Note of 2026-11-22: three readings against both routes of promote_when	Active	choice	d
+W488	THEORY-067	record/theory.d/THEORY-067.md	Note of 2026-11-22: [LEAD-078](../leads.d/LEAD-078.md), bundling by self-prediction	Proposed	choice	a
+W489	THEORY-070	record/theory.d/THEORY-070.md	Note of 2026-11-22: a cost-side fit is now in the record (promote_when (1))	Active	choice	b
+W490	THEORY-072	record/theory.d/THEORY-072.md	Note of 2026-11-22: Mossio and Moreno (2010) and Bich, Mossio, Ruiz-Mirazo and Moreno (2016), read	Active	choice	c
+W491	THEORY-1011	record/theory.d/THEORY-1011.md	Note of 2026-10-27: Hase et al. meet the refutation clause for the localization part	Rejected	choice	d
+W492	THEORY-107	record/theory.d/THEORY-107.md	Note of 2026-11-15: nine readings on where merge loss lives	Proposed	choice	a
+W493	THEORY-1275	record/theory.d/THEORY-1275.md	Note of 2026-11-22: the antecedents sampled, and the SGD sweep ([LEAD-175](../leads.d/LEAD-175.md))	Active	choice	b
+W494	THEORY-1398	record/theory.d/THEORY-1398.md	Note of 2026-11-05: the DNA origami readings, read across	Active	attribution	
+W495	THEORY-148	record/theory.d/THEORY-148.md	"Note of 2026-11-23: ""transient"" in two senses, from ""Explain First Contact RL"""	Proposed	attribution	
+W496	THEORY-1758	record/theory.d/THEORY-1758.md	"Note of 2026-11-25: the exchange ""Hyper article interpretation"", A5"	Active	attribution	
+W497	THEORY-1776	record/theory.d/THEORY-1776.md	Note of 2026-11-22: Georgiev, Gómez-Serrano, Tao and Wagner, read further	Proposed	choice	c
+W498	THEORY-2000	record/theory.d/THEORY-2000.md	Note of 2026-11-22: the SRE workbook read; this theory's promote_when is met	Proposed	choice	d
+W499	THEORY-2101	record/theory.d/THEORY-2101.md	Note of 2026-11-20: restated in a 2026 interview	Proposed	choice	a
+W500	THEORY-2225	record/theory.d/THEORY-2225.md	Note of 2026-12-08: the same group's longitudinal follow-up, read	Active	choice	b
+W501	THEORY-2407	record/theory.d/THEORY-2407.md	Note of 2026-12-08: Bostrom (2012), read	Proposed	choice	c
+W502	THEORY-2419	record/theory.d/THEORY-2419.md	Note of 2026-12-05: Krier (2026), read	Proposed	choice	d
+W503	THEORY-2449	record/theory.d/THEORY-2449.md	Note of 2026-12-08: Roelofs et al. (2019), read	Proposed	choice	a
+W504	THEORY-2475	record/theory.d/THEORY-2475.md	Note of 2026-12-08: Bich (2024), read	Active	choice	b
+W505	THEORY-2498	record/theory.d/THEORY-2498.md	Note of 2026-12-08: Blokhuis, Lacoste and Nghe, read	Active	choice	c
+W506	THEORY-2507	record/theory.d/THEORY-2507.md	Note of 2026-12-08: Angeli, De Leenheer and Sontag, read	Active	choice	d
+W507	THEORY-2549	record/theory.d/THEORY-2549.md	Note of 2026-12-05: the owner's direction	Proposed	choice	a
+W508	THEORY-429	record/theory.d/THEORY-429.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32, a limit on novelty	Active	attribution	
+W509	THEORY-487	record/theory.d/THEORY-487.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32	Active	attribution	
+W510	THEORY-607	record/theory.d/THEORY-607.md	Note of 2026-11-22: the objective computed on a scaffolding model	Proposed	choice	b
+W511	THEORY-787	record/theory.d/THEORY-787.md	"Note of 2026-10-29: the ""in trouble if"" clause is met for effective information"	'Rejected'	choice	c
+W512	THEORY-787	record/theory.d/THEORY-787.md	Note of 2026-10-29: the independent interventionist test, and what it can show	'Rejected'	choice	c
+W513	THEORY-797	record/theory.d/THEORY-797.md	Note of 2026-11-22: [LEAD-035](../leads.d/LEAD-035.md), the promote_when's refutation met in small models	Proposed	choice	c
+W514	THEORY-885	record/theory.d/THEORY-885.md	Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A40 §4.2	Active	attribution	

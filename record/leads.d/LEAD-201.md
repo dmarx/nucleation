@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmp84yvk
 title: 'Measure how much of the owner''s originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record''s conventions'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's choice between LEAD-214 (CLAIM-217's side of ARG-028) and LEAD-213 (CLAIM-206's side) as the protocol for its judgement
 method:
 - empirical
 - operationalization

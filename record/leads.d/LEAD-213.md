@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2h1r1
 title: 'Judge retention and drift by triangulating three probe families, a mechanical retention measure, blind model raters and the owner on a subsample, and count a finding only where they agree'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -14,9 +14,16 @@ history:
     feasibly handle on your own and get started". One of two alternative
     protocols for the judgement LEAD-201 and LEAD-204 leave open; the other
     is LEAD-214. Which to adopt is ARG-028's open dispute and the owner's call.
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's choice between LEAD-213 and LEAD-214, ARG-028's open dispute between CLAIM-206 and CLAIM-217
 method:
 - empirical
 - operationalization

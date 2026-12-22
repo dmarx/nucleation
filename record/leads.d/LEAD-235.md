@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0j28l
 title: 'Review for promotion the Proposed entries the record functionally treats as held, found from executed studies that reproduce, demonstrated claims whose premises are held, terms in settled use and entries that Active entries and manuscripts rely on, with reliance as a reason to review and never as warrant'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -14,9 +14,16 @@ history:
     use your best judgement"), ruled on the first worklist's ten and
     twelve; see the note of that date. Status stays Open: the syntheses,
     the kept entries and the discovery signals remain.
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: underway
 delegation: human
 urgency: high
+blocked_on:
+- the owner's ruling on whether the status review's worklist records the reason an entry stays Proposed as well as the action, and on whether the discovery signals join the worklist script (both changes to ADR-057's procedure)
 method:
 - formal
 - operationalization

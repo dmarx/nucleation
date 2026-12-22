@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmp5pwlw
 title: 'Run the forgetting study in small transformers: whether apparent forgetting is loss, readdressing, interference or suppression'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether QUESTION-274 stays in the lead's advances
 method:
 - empirical
 tags:

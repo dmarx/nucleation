@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmp5l71z
 title: 'Build a multi-agent environment in which cooperation can change the participants'' capacities and dependencies, implicit contracts can form and governance can be revised, and compare regimes matched on joint production and ordinary behaviour by their responses to withdrawal, disagreement, renegotiation and unforeseen contingencies'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, reframed around implicit contracts forming endogenously
 method:
 - formal
 - operationalization

@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmp5rqo7
 title: 'Compare equal-budget interventions at different locations in an organization''s constraint structure'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on whether the lead is done, with one case meeting the standard (CASE-406)
 method:
 - empirical
 - historical

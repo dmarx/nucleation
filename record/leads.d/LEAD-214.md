@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxq8z2
 title: 'Judge retention and drift with raters as the criterion: readers outside the project, blind to the hypothesis, score content units of the originating turn in each version against a rubric fixed in advance, with a second rater'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -14,9 +14,16 @@ history:
     feasibly handle on your own and get started". One of two alternative
     protocols for the judgement LEAD-201 and LEAD-204 leave open; the other
     is LEAD-213. Which to adopt is ARG-028's open dispute and the owner's call.
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's choice between LEAD-214 and LEAD-213, ARG-028's open dispute between CLAIM-217 and CLAIM-206
 method:
 - empirical
 - operationalization

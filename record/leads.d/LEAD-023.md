@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmp1nlm6
 title: 'Read the rest of the dynamics batch: synchrony, sheaves and time-varying data'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether the lead is done, with seven works skimmed and Pecora and Carroll (LIT-2265) unread
 method:
 - reading
 tags:

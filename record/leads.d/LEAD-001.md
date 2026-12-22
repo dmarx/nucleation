@@ -4,13 +4,21 @@ status: Open
 formerly:
 - LEAD-tmp46zy0
 title: 'Construct cases that separate reliable performance from non-accidental epistemic competence in a learning system'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
+blocked_on:
+- the owner's choice on grounding between CLAIM-1086 (the filed lean) and CLAIM-1028
+- the owner's choice on understanding between CLAIM-1092 (the filed lean) and CLAIM-1059
 method:
 - conceptual
 tags:

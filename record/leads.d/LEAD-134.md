@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpny0s9
 title: 'Run the imagined owner: a case with cause and report recorded apart, in which a unified self-model misdescribes who controls what'
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on whether the lead is done, now that CLAIM-355 is Active
 method:
 - formal
 tags:

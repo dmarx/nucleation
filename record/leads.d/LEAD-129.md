@@ -4,10 +4,12 @@ status: Open
 formerly:
 - LEAD-tmpn4zba
 title: 'Compare institutions with and without effective means to revise their governing standards, matched on resources and independence of evidence'
-version: 3
+version: 4
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- 'the owner''s ruling on whether CASE-377 keeps `illustrates: CLAIM-685` (the filed lean) or is bound only by `bears_on: QUESTION-128'
 method:
 - historical
 history:
@@ -19,6 +21,11 @@ history:
     has done this study: CLAIM-685: "the record holds no comparison
     of institutions with and without effective means to revise their
     governing standards, matched on resources". No other change.
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 tags:
 - society-and-governance
 - social-science

@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpxig9c
 title: 'Find or run a transmission chain whose endpoint is compared with a prior measured on its own transmitters before transmission, and chains started from different stances'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: high
+blocked_on:
+- the owner's choice of which transmission-chain studies of social and affective content to read (CLAIM-068, note of 2026-10-10)
 method:
 - reading
 - empirical

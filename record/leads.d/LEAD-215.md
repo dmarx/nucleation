@@ -4,14 +4,22 @@ status: Open
 formerly:
 - LEAD-tmp3xevc
 title: 'Read the type-theoretic sources for the account of specification, propositions as problems, realizability, refinement types and bidirectional typing, to test the correspondences the record states from memory'
-version: 4
+version: 5
 history:
 - version: 4
   date: '2026-11-22'
   note: note
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: underway
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's choice between ARG-211's two alternatives, on whether a met ascription is a requirement
+- the owner's choice between ARG-255's two readings, on whether universes handle a revision of what an answer could be
 method:
 - reading
 tags:

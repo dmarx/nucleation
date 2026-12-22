@@ -4,13 +4,20 @@ status: Open
 formerly:
 - LEAD-tmpvo9fs
 title: 'Test whether corrective processes stay effective when their findings go against the interests of the authority that controls their resources, evidence, criteria, personnel or continued existence'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, with its model side held
 method:
 - empirical
 tags:

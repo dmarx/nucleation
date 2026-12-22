@@ -4,13 +4,20 @@ status: Open
 formerly:
 - LEAD-tmpmmfxt
 title: 'Use simulated service ecologies as a testbed for the SRE readings: over-reliable providers and fallback erosion, retry amplification, operational overload under a protected allocation, error-budget precedence against fixed priorities, and utilization-funded recovery capabilities, each against a queueing or control baseline'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, narrowed to retry amplification and error-budget precedence
 method:
 - formal
 - operationalization

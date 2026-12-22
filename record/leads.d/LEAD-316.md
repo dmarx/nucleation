@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpwlebp
 title: 'Run institutional-alignment experiments on governed records kept by AI collectives, varying one governing arrangement at a time'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on adding A25 §11's row (enforced jurisdiction against none) and its two new measures to the plan
 method:
 - empirical
 tags:
