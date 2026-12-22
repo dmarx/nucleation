@@ -4,4 +4,4 @@
 
 ### Changed
 
-- The file-reading brief (v4) and the read-and-file skill list the field. The dated note on each assessed entry stays until the site shows the reading's own bullet there (dmarx/mantle#46).
+- The file-reading brief (v5) and the read-and-file skill list the field. They no longer write a dated note on each assessed entry; the entry lists the reading through `assessed_in`. A note is written only where the reading shows the entry's text should change.
