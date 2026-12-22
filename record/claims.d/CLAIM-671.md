@@ -10,7 +10,7 @@ statement: >-
   that vulnerability grounds special obligations under an independently
   justified principle, the transformation can strengthen that agent's
   responsibilities toward the constituent
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-11-12'
@@ -55,6 +55,14 @@ history:
     the four premises"): one of the four premises that held entries of the
     filing of 2026-12-07 at Proposed under ADR-179. Status Proposed →
     Active.
+- version: 11
+  date: '2026-12-22'
+  note: >-
+    From the reading of Tessman (NOTE-2002, THEORY-1914): a limit in "What
+    it does not say", that whether the principle binds an agent whom a
+    third party placed in the position (Kittay against Tessman) is not
+    settled by the claim. Moved from the dated note of 2026-11-16
+    ("Tessman, read"), which is removed.
 role: supposed
 warrant: interpretive
 defeated_if: >-
@@ -193,6 +201,14 @@ predicts it.
   ([TERM-083](../terms.d/TERM-083.md)); A12 §5: "A human constituent can possess moral claims that a
   cell, enzyme, or organizational subprocess does not possess in the same
   sense."
+- **Whether the principle binds an agent a third party placed in the
+  position.** Tessman (THEORY-1914, pp. 12-15) reports Kittay's view that
+  "a vulnerability-responsive moral requirement simply does not arise in
+  cases where the moral agent has been coerced into being in a position
+  where someone is dependent on her", and contests it where the dependent
+  is an innocent third party. Who placed the agent there, and whether the
+  dependent is that party, is a further condition on the principle that
+  the claim does not settle.
 
 ## Note of 2026-11-12: Fineman, read
 
@@ -265,14 +281,6 @@ exposure to unaccountable discretionary power, destroys capabilities
 people have reason to retain, or removes appropriate means of protection
 and redress", joins this claim's mechanism to [CLAIM-428](CLAIM-428.md) and
 [CLAIM-675](CLAIM-675.md). Not filed. No change.
-
-## Note of 2026-11-16: Tessman, read
-
-Tessman reports Kittay's view that "a vulnerability-responsive moral requirement simply does not arise
-in cases where the moral agent has been coerced into being in a position where someone is dependent on
-her", and contests it where the dependent is an innocent third party (pp. 12-15). For the claim's
-principle (vulnerability grounding special obligations), this marks a further condition: who placed
-the agent in the position, and whether the dependent is that party. Relation: none (note only).
 
 ## Note of 2026-11-16: Keller, read
 

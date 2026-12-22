@@ -20,7 +20,7 @@ statement: >-
   wrong while the one who commits it still answers for committing it, and
   the structuring is also a wrong of its own against the person structured,
   whether or not they comply
-version: 17
+version: 18
 history:
 - version: 14
   date: '2026-11-16'
@@ -57,6 +57,16 @@ history:
 - version: 17
   date: '2026-11-18'
   note: metadata
+- version: 18
+  date: '2026-12-22'
+  note: >-
+    Strawson's two kinds of plea, from the reading of NOTE-2058
+    (THEORY-1973), are a limit in "What it does not say": the actor
+    "still answers" only short of an excuse that removes responsibility
+    for the act or an exemption that suspends the reactive attitudes.
+    Moved from the Strawson bullet of the dated note of 2026-11-17, which
+    said the claim's limits could carry it; the note stays for Watson and
+    Miller.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -238,6 +248,15 @@ accepted philosophical taxonomy". Three further parts:
 - **That the second-order wrong is always the worse.** A9 §8: "Not
   everyone would agree that the second wrong is categorically worse, but
   there is good reason to regard it as qualitatively different."
+- **That the actor answers whatever the structuring.** The claim's "still
+  answers for committing it" holds short of Strawson's two kinds of plea
+  (THEORY-1973). An excuse such as coercion ("He was pushed", "They left
+  him no alternative") can leave the injury one for which the actor was
+  "not fully, or at all, responsible" (p. 193), so responsibility for the
+  act can go, not only lessen. An exemption ("His mind has been
+  systematically perverted") suspends the reactive attitudes toward the
+  actor, so conditioning carried far enough takes the actor out of
+  answering. Neither plea touches the structuring party's wrong.
 
 ## Note of 2026-11-16: Gaboriaud and colleagues, read
 
