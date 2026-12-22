@@ -1,0 +1,516 @@
+id	host	path	heading	reading	notes_on_host_before	chars	review_shard	review_verdict	state_now	flags	review_note
+N000	ARG-022	record/arguments.d/ARG-022.md	Note of 2026-10-29: rejected on its stated condition		1	585	a	kept	deleted		ARG-022 status_note carries the conclusion; the worked case itself is THEORY-168's note of 2026-10-29, still there (pointer checked)
+N001	ARG-128	record/arguments.d/ARG-128.md	Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read	NOTE-2288	1	720	b	kept	deleted		"THEORY-2204 bullet carries the reading and ""neither strengthens nor weakens""; the Langton assumption is in the host's body"
+N002	ARG-148	record/arguments.d/ARG-148.md	Note of 2026-11-22: Azizpour, Priesemann, Zierenberg and Levina, read	NOTE-2259	3	833	c	kept	deleted		"THEORY-2168 bullet carries the contrast and ""no bound on total""; the ARG-163 pointer is held by ARG-163 itself (it cites ARG-148, l. 73) and CLAIM-809 (ll. 138, 164, 257)"
+N003	ARG-148	record/arguments.d/ARG-148.md	Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read	NOTE-2288	3	756	c	kept	deleted		THEORY-2204 bullet; host body already names the untouched nonlinear strand
+N004	ARG-153	record/arguments.d/ARG-153.md	Note of 2026-11-22: Ghadimi Atigh and colleagues, and Bui and colleagues, read		1	977	d	kept	deleted		both parallels are in the bullets on THEORY-2192 and THEORY-2190; the radius-and-angle point is the host's own second difference
+N005	CASE-098	record/cases.d/CASE-098.md	Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read	NOTE-2585	6	515	e	kept	deleted		"THEORY-2685 bullet (treaties, MP's quote, page, ""carrying is not traced"")"
+N006	CASE-112	record/cases.d/CASE-112.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	4	263	f	kept	deleted		THEORY-2044 bullet on CASE-112, verbatim
+N007	CASE-112	record/cases.d/CASE-112.md	Note of 2026-11-22: Yang, read		4	378	f	kept	deleted		"THEORY-2193 bullet on CASE-112 (tilt, App. C, escape times); ""No edge"" is the bullet's form"
+N008	CASE-141	record/cases.d/CASE-141.md	Note of 2026-11-22: Merton's Matthew effect, read	NOTE-2268	2	603	a	kept	deleted		THEORY-2178 bullet on CASE-141
+N009	CASE-288	record/cases.d/CASE-288.md	Note of 2026-12-08: Slaby (2016), read	NOTE-2454	2	432	b	kept	deleted		THEORY-2562 bullet (presence bleed, arm C, no relation)
+N010	CASE-302	record/cases.d/CASE-302.md	Note of 2026-11-22: Yang, read		4	315	c	kept	deleted		THEORY-2193 bullet, near verbatim
+N011	CASE-303	record/cases.d/CASE-303.md	Note of 2026-11-22: Azizpour, Priesemann, Zierenberg and Levina, read	NOTE-2259	2	510	d	kept	deleted		the THEORY-2168 bullet carries it; the readout-window finding is about the paper, not the case
+N012	CASE-303	record/cases.d/CASE-303.md	Note of 2026-11-22: Reed and Hughes, read	NOTE-2264	2	444	d	kept	deleted		the THEORY-2177 bullet carries the contrast word for word
+N013	CASE-428	record/cases.d/CASE-428.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	822	e	bullet	deleted	quotes-lost:1	"THEORY-2550 bullet carries it but calls demand engineered CLAIM-1430's ""third rung""; CLAIM-1430 and CASE-428 put it as the second (the note made the same slip); also lost ""liability came late"""
+N014	CASE-432	record/cases.d/CASE-432.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	680	f	kept	deleted	quotes-lost:1	"THEORY-2550 bullet on CASE-432, with pages, ""a contrast"" and ""unverified"""
+N015	CASE-485	record/cases.d/CASE-485.md	Note of 2026-12-11: Fredericksen et al. (2017), read	NOTE-2557	1	536	a	kept	deleted	bearing-only	"CASE-485 ""What it cannot show"" already holds Ophiocordyceps open; the contrast detail is in NOTE-2557's CASE-485 bearing"
+N016	CLAIM-030	record/claims.d/CLAIM-030.md	"Note of 2026-11-13: readings for the exchange ""Analyze technological civilization trap"""		11	706	b	kept	deleted		THEORY-1838, THEORY-1858, THEORY-1864 bullets, one each for Kelly, Lanier, Ellul
+N017	CLAIM-030	record/claims.d/CLAIM-030.md	Note of 2026-12-08: Browne (2018), read	NOTE-2537	11	805	b	kept	deleted		THEORY-2576 bullet (A3's offer, pp. 188-189, ARG-308 Rejected, CLAIM-1965)
+N018	CLAIM-030	record/claims.d/CLAIM-030.md	Note of 2026-12-08: Petersson (2017), read	NOTE-2524	11	549	b	kept	deleted	quotes-lost:1	THEORY-2624 bullet (fn. 3 p. 201; §3 p. 205)
+N019	CLAIM-030	record/claims.d/CLAIM-030.md	Note of 2026-12-08: Hurley (2003), read	NOTE-2484	11	931	b	kept	deleted		THEORY-2584 bullet (p. 164; Colman R8 parallel to THEORY-127/THEORY-725 for preferences)
+N020	CLAIM-074	record/claims.d/CLAIM-074.md	Note of 2026-10-29: promoted		3	151	c	kept	deleted		status_note
+N021	CLAIM-074	record/claims.d/CLAIM-074.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	3	245	c	kept	deleted		THEORY-2062 bullet, verbatim
+N022	CLAIM-106	record/claims.d/CLAIM-106.md	Note of 2026-10-28: promoted		1	509	d	kept	deleted	quotes-lost:1	"the status_note restates the promotion whole; CLAIM-218's concession is in ""What it does not say"""
+N023	CLAIM-1132	record/claims.d/CLAIM-1132.md	Note of 2026-12-08: Werner and Hardt (2026), read	NOTE-2507	1	618	e	kept	deleted		THEORY-2635 bullet, near verbatim
+N024	CLAIM-1165	record/claims.d/CLAIM-1165.md	Note of 2026-12-08: Pham (2025), read	NOTE-2455	1	496	f	kept	deleted		THEORY-2569 bullet on CLAIM-1165 (p. 111, fn 39; no account of the means of revision)
+N025	CLAIM-1219	record/claims.d/CLAIM-1219.md	Note of 2026-11-24: superseded		4	325	a	kept	deleted		CLAIM-1219 status_note
+N026	CLAIM-125	record/claims.d/CLAIM-125.md	Note of 2026-10-29: promoted		7	655	b	kept	deleted		"status_note; the scope sentence itself is in history v3 and ""What it does not say"""
+N027	CLAIM-126	record/claims.d/CLAIM-126.md	Note of 2026-10-29: promoted		4	705	c	kept	deleted		"status_note, near verbatim (its ""note of 2026-10-19"" pointer resolves: that note is still in the host)"
+N028	CLAIM-128	record/claims.d/CLAIM-128.md	Note of 2026-11-19: Carnap, read	NOTE-2110	2	397	d	kept	deleted		the THEORY-2004 bullet carries it, sections and all
+N029	CLAIM-1284	record/claims.d/CLAIM-1284.md	Note of 2026-12-08: Petracca and Gallagher (2025), read	NOTE-2458	3	765	e	kept	deleted	quotes-lost:2	"THEORY-2572 Connections: ""a different stability mechanism (habit, sedimentation), not evidence for the reliance loop; no edge""; the Aoki aside adds nothing the claim needs"
+N030	CLAIM-1287	record/claims.d/CLAIM-1287.md	Note of 2026-11-27: Denison and colleagues, read	NOTE-2423	7	334	f	fold	folded		"CLAIM-1287's note ""reward tampering as the limit"" still called Denison's curriculum ""unread""; folded the reading's verdict (instrumental, not for its own sake) there; v4"
+N031	CLAIM-1365	record/claims.d/CLAIM-1365.md	Note of 2026-12-13: Kildall (1973), read	NOTE-2573	6	248	a	kept	deleted		THEORY-2678 bullet
+N032	CLAIM-1365	record/claims.d/CLAIM-1365.md	Note of 2026-12-13: Weiser (1984), read	NOTE-2571	6	224	a	kept	deleted		THEORY-2676 bullet
+N033	CLAIM-1365	record/claims.d/CLAIM-1365.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	6	750	a	bullet	deleted		"THEORY-2665 bullet says ""nothing on fidelity"" without the reason (storage strength is how well learned, not at what detail kept)"
+N034	CLAIM-1365	record/claims.d/CLAIM-1365.md	Note of 2026-12-13: Anderson and Schooler (1991), read	NOTE-2580	6	348	a	kept	deleted		THEORY-2671 bullet
+N035	CLAIM-1368	record/claims.d/CLAIM-1368.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	4	709	b	bullet	deleted		THEORY-2665 lost the note's scope limit: in the theory the loop costs access, not content (see 2)
+N036	CLAIM-1387	record/claims.d/CLAIM-1387.md	Note of 2026-12-08: Malmqvist (2024), read	NOTE-2492	9	416	c	kept	deleted		THEORY-2575 bullet (paraphrases the §4.1 sentence and its miscitation)
+N037	CLAIM-139	record/claims.d/CLAIM-139.md	Note of 2026-10-29: superseded		2	420	d	kept	deleted		"the status_note restates it; only ""and still bites it"" is gone, which ""objects to CLAIM-204 too"" carries"
+N038	CLAIM-1395	record/claims.d/CLAIM-1395.md	Note of 2026-12-13: Chaitin (1982), read	NOTE-2572	5	309	e	kept	deleted		THEORY-2675 bullet, verbatim
+N039	CLAIM-1403	record/claims.d/CLAIM-1403.md	Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read	NOTE-2574	8	550	f	kept	deleted		THEORY-2669 bullet on CLAIM-1403 (κ, φ, µ, σ, eq. 6; policy against per-entry)
+N040	CLAIM-1403	record/claims.d/CLAIM-1403.md	Note of 2026-12-13: Wilson (1992), read	NOTE-2570	8	559	f	kept	deleted		THEORY-2664 bullet on CLAIM-1403; the locality point is in THEORY-2664's account (§2.7) and its CLAIM-1440 bullet
+N041	CLAIM-1403	record/claims.d/CLAIM-1403.md	Note of 2026-12-13: Kildall (1973), read	NOTE-2573	8	532	f	bullet	deleted		"THEORY-2678 bullet on CLAIM-1403 lost ""not how often"", the respect in which Kildall's rule meets the claim (which denies frequency), and the pointer to THEORY-338's bound"
+N042	CLAIM-1403	record/claims.d/CLAIM-1403.md	Note of 2026-12-13: Weiser (1984), read	NOTE-2571	8	319	f	kept	deleted		THEORY-2676 bullet on CLAIM-1403, verbatim in substance
+N043	CLAIM-1403	record/claims.d/CLAIM-1403.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	8	509	f	kept	deleted		THEORY-2665 bullet on CLAIM-1403; the authorship line is provenance only
+N044	CLAIM-1412	record/claims.d/CLAIM-1412.md	Note of 2026-12-13: Kildall (1973), read	NOTE-2573	8	461	a	kept	deleted		"THEORY-2678 bullet; ""the next note"" (Pfenning and Platzer) is still on CLAIM-1412"
+N045	CLAIM-1420	record/claims.d/CLAIM-1420.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	519	b	kept	deleted	quotes-lost:1	THEORY-2549 bullet
+N046	CLAIM-1427	record/claims.d/CLAIM-1427.md	Note of 2026-12-13: Harman (1986), read	NOTE-2579	6	1217	c	kept	deleted	quotes-lost:2	THEORY-2672 Connections (CLAIM-1427 line) and NOTE-2579's Bearing bullet on CLAIM-1427, which carry the unsafe merge, positive undermining at one correction per conclusion, and the open/closed split
+N047	CLAIM-1427	record/claims.d/CLAIM-1427.md	Note of 2026-12-13: Kildall (1973), read	NOTE-2573	6	388	c	kept	deleted		THEORY-2678 bullet
+N048	CLAIM-1427	record/claims.d/CLAIM-1427.md	Note of 2026-12-13: Weiser (1984), read	NOTE-2571	6	514	c	kept	deleted		THEORY-2676 bullet
+N049	CLAIM-1427	record/claims.d/CLAIM-1427.md	Note of 2026-12-13: Chaitin (1982), read	NOTE-2572	6	310	c	kept	deleted		THEORY-2675 bullet
+N050	CLAIM-1440	record/claims.d/CLAIM-1440.md	Note of 2026-12-13: Harman (1986), read	NOTE-2579	6	684	d	kept	deleted		"THEORY-2672's body quotes the p. 12 retrieval cost and its ""What this does not say"" sets CLAIM-1440 beside it with the caution that Harman's balance is for a mind; but the sweep wrote no Parallels bullet for CLAIM-1440 on THEORY-2672 (see amendments)"
+N051	CLAIM-1440	record/claims.d/CLAIM-1440.md	Note of 2026-12-13: Wilson (1992), read	NOTE-2570	6	538	d	kept	deleted		the THEORY-2664 bullet carries it, page and quotations
+N052	CLAIM-1440	record/claims.d/CLAIM-1440.md	Note of 2026-12-13: Anderson and Schooler (1991), read	NOTE-2580	6	490	d	kept	deleted		the THEORY-2671 bullet carries it, page and quotations
+N053	CLAIM-1440	record/claims.d/CLAIM-1440.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	6	523	d	kept	deleted		the THEORY-2665 bullet carries it, page and quotation
+N054	CLAIM-1440	record/claims.d/CLAIM-1440.md	Note of 2026-12-13: Yalnizyan-Carson and Richards (2022), read	NOTE-2576	6	521	d	kept	deleted		the THEORY-2673 bullet carries it
+N055	CLAIM-1443	record/claims.d/CLAIM-1443.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	3	662	e	kept	deleted		THEORY-2549 bullet, verbatim
+N056	CLAIM-1448	record/claims.d/CLAIM-1448.md	Note of 2026-12-13: Weiser (1984), read	NOTE-2571	3	381	f	bullet	deleted		no bullet names CLAIM-1448 anywhere: Weiser's non-unique minimal slices (the claim's shape) and dataflow's conservative slices (its first horn) were lost; new bullet for THEORY-2676 below
+N057	CLAIM-1453	record/claims.d/CLAIM-1453.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	5	756	a	kept	deleted		THEORY-2549 bullet
+N058	CLAIM-1455	record/claims.d/CLAIM-1455.md	Note of 2026-12-13: Tran et al. (2022), read	NOTE-2569	3	371	b	kept	deleted		THEORY-2674 bullet, word for word
+N059	CLAIM-1455	record/claims.d/CLAIM-1455.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	3	562	b	kept	deleted		"THEORY-2665 bullet (pp. 43-44, p. 54, ""not condensation"")"
+N060	CLAIM-1533	record/claims.d/CLAIM-1533.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	602	c	kept	deleted		THEORY-2549 bullet, with pages
+N061	CLAIM-157	record/claims.d/CLAIM-157.md	Note of 2026-11-22: Ott and Antonsen, read	NOTE-2385	13	630	d	kept	deleted		the THEORY-2295 bullet carries the parallel and eq. 15; the one lost aside, that the isolated whole population passes trivially, does nothing for a Superseded criterion
+N062	CLAIM-1594	record/claims.d/CLAIM-1594.md	Note of 2026-12-13: Chaitin (1982), read	NOTE-2572	4	373	e	kept	deleted		THEORY-2675 bullet, verbatim
+N063	CLAIM-1594	record/claims.d/CLAIM-1594.md	Note of 2026-12-13: Anderson and Schooler (1991), read	NOTE-2580	4	571	e	kept	deleted		THEORY-2671 bullet, verbatim
+N064	CLAIM-1594	record/claims.d/CLAIM-1594.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	4	505	e	kept	deleted		THEORY-2665 bullet, verbatim
+N065	CLAIM-162	record/claims.d/CLAIM-162.md	Note of 2026-12-08: the second batch of flow readings ([LEAD-054](../leads.d/LEAD-054.md))		6	572	f	kept	deleted		"THEORY-2590 and THEORY-2605 bullets on CLAIM-162 carry both readings and the ""does not test"" verdict"
+N066	CLAIM-1641	record/claims.d/CLAIM-1641.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	624	a	kept	deleted	quotes-lost:1	THEORY-2549 bullet
+N067	CLAIM-1643	record/claims.d/CLAIM-1643.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	609	b	kept	deleted		THEORY-2549 bullet (p. 18, engineering rule not justification)
+N068	CLAIM-1696	record/claims.d/CLAIM-1696.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	524	c	restore	restored		"no bullet and no other carrier: NOTE-2450 only lists CLAIM-1696 under ""Qualifies"", and its line ""the dated notes on each entry below say what"" points here. The note argues a bearing (the claim names the risk Krier's system-level assignment leaves). Put back verbatim at the end of the host"
+N069	CLAIM-1711	record/claims.d/CLAIM-1711.md	Note of 2026-12-08: Roelofs et al. (2019), read	NOTE-2482	2	610	d	kept	deleted	bearing-only;quotes-lost:1	NOTE-2482's bearings section (the CLAIM-1711 bullet) says it: test size governs the gap, 10,000 as a minimum, the empirical face of the √(k/n) bound, a parallel, no max-information estimated; the sweep wrote no Parallels bullet, and none is needed while the NOTE carries it
+N070	CLAIM-172	record/claims.d/CLAIM-172.md	Note of 2026-11-22: Augustsson and colleagues, read		9	417	e	kept	deleted		THEORY-2300 bullet
+N071	CLAIM-172	record/claims.d/CLAIM-172.md	Note of 2026-12-08: Jurgens and Kirchhoff (2019), read	NOTE-2460	9	747	e	kept	deleted		THEORY-2574 bullet (quotes, ms. p. 9, no collective variable named)
+N072	CLAIM-175	record/claims.d/CLAIM-175.md	Note of 2026-12-08: Slaby (2016), read	NOTE-2454	2	386	f	kept	deleted	bearing-only;quotes-lost:2	"NOTE-2454's Bearing on the record: CLAIM-175, ""fn 3 favours complementarity, a single integrated system"""
+N073	CLAIM-181	record/claims.d/CLAIM-181.md	Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read	NOTE-2353	10	654	a	kept	deleted		THEORY-2262 bullet, and CLAIM-181's status_note of 2026-11-23
+N074	CLAIM-1814	record/claims.d/CLAIM-1814.md	Note of 2026-12-08: Werner and Hardt (2026), read	NOTE-2507	1	694	b	kept	deleted		THEORY-2635 bullet
+N075	CLAIM-1815	record/claims.d/CLAIM-1815.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	743	c	restore	restored		"as N068: the only statement of how the claim qualifies Krier's ""self-evolving harnesses"" and oversight points; NOTE-2450 lists it under ""Qualifies"" and defers to the dated note. Put back verbatim at the end of the host"
+N076	CLAIM-188	record/claims.d/CLAIM-188.md	Note of 2026-11-21: Lau et al., read	NOTE-2239	4	468	d	kept	deleted	orphan-found	"NOTE-2239's bearings say App. E's critique of the Laplace term is CLAIM-188's point; the ""benign degeneracy"" proviso matches the host's own regular-prior caveat"
+N077	CLAIM-195	record/claims.d/CLAIM-195.md	Note of 2026-12-14: OntoClean, read	NOTE-2595	3	432	e	kept	deleted	quotes-lost:1	THEORY-2686 bullet
+N078	CLAIM-1962	record/claims.d/CLAIM-1962.md	Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read	NOTE-2457	2	744	f	kept	deleted		"THEORY-2570 (What was actually shown, pp. 7, 9; What this does not say, ""Members are not passive""; Connections: CLAIM-1962 background) and NOTE-2457's Bearing"
+N079	CLAIM-1971	record/claims.d/CLAIM-1971.md	Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read	NOTE-2487	1	884	a	kept	deleted		THEORY-2581 bullet
+N080	CLAIM-2017	record/claims.d/CLAIM-2017.md	Note of 2026-12-14: Godfrey-Smith (2011, 2013), read	NOTE-2586	7	1028	b	bullet	deleted	bearing-only;quotes-lost:1	NOTE-2586's and NOTE-2584's Bearing bullets keep the parallel but not where it fails: the bond there is metabolic and mutualist, a feud's is antagonistic (see 2)
+N081	CLAIM-2018	record/claims.d/CLAIM-2018.md	Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read	NOTE-2585	1	452	c	irrelevant	deleted	bearing-only	"""a parallel only"", by the note's own account it neither tests nor illustrates the model; NOTE-2585 lists CLAIM-2018 among its parallels"
+N082	CLAIM-212	record/claims.d/CLAIM-212.md	Note of 2026-11-19: Carnap, read	NOTE-2110	4	296	d	kept	deleted		the THEORY-2004 bullet carries it, sections and all
+N083	CLAIM-258	record/claims.d/CLAIM-258.md	Note of 2026-11-19: Carnap, read	NOTE-2110	3	348	e	kept	deleted		NOTE-2110 Parallels bullet
+N084	CLAIM-276	record/claims.d/CLAIM-276.md	Note of 2026-11-27: Morrin et al. 2025, read	NOTE-2430	4	528	f	kept	deleted		THEORY-2324 bullet on CLAIM-276, with CLAIM-1419
+N085	CLAIM-277	record/claims.d/CLAIM-277.md	Note of 2026-12-05: Jayshree et al., read	NOTE-2449	12	801	a	kept	deleted		"THEORY-2476 bullet; the ""qualifies outcome-regularity as a design for calibrated trust"" line is in NOTE-2449's CLAIM-277 bearing"
+N086	CLAIM-279	record/claims.d/CLAIM-279.md	Note of 2026-10-29: promoted		6	548	b	fold	folded		CLAIM-279: the status note says THEORY-214 corroborates, and neither the body nor the relations said why. Folded into the r/place paragraph; v9
+N087	CLAIM-279	record/claims.d/CLAIM-279.md	Note of 2026-11-22: Chesson (2011), read	NOTE-2380	6	791	b	kept	deleted	quotes-lost:1	THEORY-2287 bullet (p. 48, coexistence vs regime/kind); the note of 2026-10-18 it pointed to is still on the host. MacArthur's ρ-to-1/ρ range is detail the claim does not use
+N088	CLAIM-284	record/claims.d/CLAIM-284.md	Note of 2026-10-29: promoted		5	255	c	kept	deleted		status_note
+N089	CLAIM-287	record/claims.d/CLAIM-287.md	Note of 2026-12-14: Guizzardi (2005), read	NOTE-2592	4	405	d	kept	deleted		the THEORY-2687 bullet carries it, page and quotation
+N090	CLAIM-294	record/claims.d/CLAIM-294.md	Note of 2026-12-13: Harman (1986), read	NOTE-2579	6	855	e	kept	deleted		THEORY-2672 bullet (Karen's case, order of inference, Harman's different conclusion)
+N091	CLAIM-300	record/claims.d/CLAIM-300.md	Note of 2026-12-13: Harman (1986), read	NOTE-2579	1	676	f	kept	deleted		THEORY-2672 bullet on CLAIM-300 (p. 50; pp. 33–35; the lapse's cost)
+N092	CLAIM-303	record/claims.d/CLAIM-303.md	Note of 2026-12-13: Anderson and Schooler (1991), read	NOTE-2580	11	885	a	kept	deleted		"THEORY-2671 bullet (only ""read for LEAD-501"" lost, which is provenance)"
+N093	CLAIM-313	record/claims.d/CLAIM-313.md	Note of 2026-10-19: Active, and [CLAIM-310](CLAIM-310.md) answers		1	300	b	kept	deleted		status_note
+N094	CLAIM-323	record/claims.d/CLAIM-323.md	Note of 2026-11-19: Carnap, read	NOTE-2110	2	300	c	kept	deleted		THEORY-2004 bullet
+N095	CLAIM-327	record/claims.d/CLAIM-327.md	Note of 2026-11-22: Müller, read		6	371	d	kept	deleted		"THEORY-2288's Bearing section says it: on CLAIM-327 its order parameters constrain only if read and acted on. Pointer: THEORY-2288's summary still says ""Notes on CLAIM-526 and CLAIM-327"", and the note on CLAIM-327 is gone; not my host"
+N096	CLAIM-328	record/claims.d/CLAIM-328.md	Note of 2026-12-08: Pham (2025), read	NOTE-2455	6	533	e	irrelevant	deleted	bearing-only	background: Pham has many entities, not many successor relations of one collective; neither supports the claim nor meets its defeater
+N097	CLAIM-329	record/claims.d/CLAIM-329.md	Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read	NOTE-2516	15	624	f	kept	deleted	quotes-lost:1	THEORY-2585 bullet on CLAIM-329
+N098	CLAIM-329	record/claims.d/CLAIM-329.md	Note of 2026-12-14: Godfrey-Smith (2009, 2011), read	NOTE-2588	15	1038	f	kept	deleted		THEORY-2679 bullet on CLAIM-329 (pp. 14–15, p. 20, LIT-4336 p. 58, the divide within continuation)
+N099	CLAIM-331	record/claims.d/CLAIM-331.md	Note of 2026-11-22: Kaur, Jain and Berman, read		9	438	a	kept	deleted		THEORY-2301 bullet, caution included
+N100	CLAIM-347	record/claims.d/CLAIM-347.md	Note of 2026-10-29: promoted		19	399	b	kept	deleted		"status_note, plus the THEORY-232 item under ""Relations"" (""Inclusion of complexes refines that comparison"")"
+N101	CLAIM-348	record/claims.d/CLAIM-348.md	Note of 2026-11-22: Shalizi and Moore, read	NOTE-2294	13	539	c	kept	deleted		THEORY-2205 bullet
+N102	CLAIM-355	record/claims.d/CLAIM-355.md	Note of 2026-11-22: Metzinger, read	NOTE-2312	9	589	d	kept	deleted		the THEORY-2222 bullet carries it, pages and the open suffering point
+N103	CLAIM-368	record/claims.d/CLAIM-368.md	Note of 2026-10-28: promoted		3	783	e	kept	deleted		status_note, in full
+N104	CLAIM-395	record/claims.d/CLAIM-395.md	Note of 2026-11-22: Mossio and Moreno (2010) and Bich, Mossio, Ruiz-Mirazo and Moreno (2016), read	NOTE-2310	4	622	f	kept	deleted		"THEORY-2221 and THEORY-2220 bullets on CLAIM-395, with pdf pages and ""not derived"""
+N105	CLAIM-402	record/claims.d/CLAIM-402.md	Note of 2026-11-19: Krohn and Weninger, read	NOTE-2140	8	343	a	kept	deleted		THEORY-2070 bullet
+N106	CLAIM-402	record/claims.d/CLAIM-402.md	Note of 2026-11-22: Merton's Matthew effect, read	NOTE-2268	8	633	a	kept	deleted		THEORY-2178 bullet
+N107	CLAIM-405	record/claims.d/CLAIM-405.md	Note of 2026-11-22: Ott and Antonsen 2009, read	NOTE-2378	8	509	b	kept	deleted		THEORY-2276 bullet
+N108	CLAIM-408	record/claims.d/CLAIM-408.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	2	437	c	kept	deleted		THEORY-2044 bullet
+N109	CLAIM-408	record/claims.d/CLAIM-408.md	Note of 2026-11-22: Yang, read		2	261	c	kept	deleted		THEORY-2193 bullet
+N110	CLAIM-418	record/claims.d/CLAIM-418.md	Note of 2026-12-08: García-Godínez (2024), read	NOTE-2500	13	1035	d	kept	deleted	quotes-lost:1	THEORY-2592's CLAIM-418 bullet carries both parts, pages 14, 16 and 17 (the bundle listed no bullet; it is there)
+N111	CLAIM-418	record/claims.d/CLAIM-418.md	Note of 2026-12-08: Hurley (2003), read	NOTE-2484	13	865	d	kept	deleted	quotes-lost:4	THEORY-2584's CLAIM-418 bullet carries it, with the p. 165 quotations and the ARG-293 rejection (the bundle listed no bullet; it is there)
+N112	CLAIM-418	record/claims.d/CLAIM-418.md	Note of 2026-12-08: Gallagher (2013), read	NOTE-2470	13	694	d	kept	deleted		THEORY-2633's CLAIM-418 bullet carries it, manuscript p. 5 (the bundle listed no bullet; it is there)
+N113	CLAIM-424	record/claims.d/CLAIM-424.md	Note of 2026-12-08: Gallagher and Petracca (2022), read	NOTE-2462	7	508	e	irrelevant	deleted	bearing-only	background: the paper does not discuss an institution revising its own standards; THEORY-2565 records its QUESTION-259 bearing
+N114	CLAIM-424	record/claims.d/CLAIM-424.md	Note of 2026-12-08: Hurley (2008), read	NOTE-2466	7	737	e	bullet	deleted		"no bullet names CLAIM-424; THEORY-2598 Connections says the contrast is ""in dated notes on each"", now gone. Proposed new Parallels bullet below"
+N115	CLAIM-426	record/claims.d/CLAIM-426.md	Note of 2026-11-19: Krohn and Weninger, read	NOTE-2140	3	340	f	kept	deleted		THEORY-2070 bullet on CLAIM-426, verbatim in substance
+N116	CLAIM-428	record/claims.d/CLAIM-428.md	Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read	NOTE-2585	4	726	a	kept	deleted		THEORY-2685 bullet
+N117	CLAIM-430	record/claims.d/CLAIM-430.md	Note of 2026-12-08: Segundo-Ortin (2022), read	NOTE-2501	8	785	b	kept	deleted		"THEORY-2623 bullet (""known only through Rogoff"", pp. 11-12, individuals not interaction)"
+N118	CLAIM-476	record/claims.d/CLAIM-476.md	Note of 2026-11-19: Carnap, read	NOTE-2110	8	685	c	kept	deleted	quotes-lost:1	THEORY-2004 bullet
+N119	CLAIM-481	record/claims.d/CLAIM-481.md	Note of 2026-11-22: Ott and Antonsen, read	NOTE-2385	6	722	d	kept	deleted		"the THEORY-2295 bullet carries eq. 10, the threshold and the contrast with CLAIM-478; ""only near threshold"" carries ""far from threshold it makes none"""
+N120	CLAIM-481	record/claims.d/CLAIM-481.md	Note of 2026-11-22 (later): Caprioglio and Berthouze, read		6	396	d	kept	deleted		the THEORY-2291 bullet carries it
+N121	CLAIM-489	record/claims.d/CLAIM-489.md	Note of 2026-10-29: rejected on its own condition	NOTE-613	1	724	e	kept	deleted		status_note, in full
+N122	CLAIM-491	record/claims.d/CLAIM-491.md	Note of 2026-12-08: Petersson (2017), read	NOTE-2524	11	529	f	bullet	deleted		"THEORY-2624 bullet on CLAIM-491 lost ""not by self-transformation"", the respect in which the parallel fails, and points at ""that claim's note of 2026-10-29"", which is ambiguous: CLAIM-491 has seven notes of that date; the one meant is ""team reasoners and team benefactors"""
+N123	CLAIM-528	record/claims.d/CLAIM-528.md	Note of 2026-12-08: Jurgens and Kirchhoff (2019), read	NOTE-2460	10	1165	a	fold	folded	quotes-lost:1	"CLAIM-528 ""What it does not say"": the record's main named opposition (the kept note of 2026-12-08 calls Kirchhoff and Kiverstein ""the opposing view to read"") is diachronic constitution, and both readings of it find it causal, reading 1; the host's prose said nothing of it. Detail also in NOTE-2460, THEORY-2574, QUESTION-607"
+N124	CLAIM-528	record/claims.d/CLAIM-528.md	Note of 2026-12-08: Schönherr and Westra (2017), read	NOTE-2456	10	931	a	kept	deleted		THEORY-2571 bullet
+N125	CLAIM-528	record/claims.d/CLAIM-528.md	Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read	NOTE-2516	10	967	a	fold	folded		with N123, same sentence in CLAIM-528 (pp. 8, 12); n. 7 detail stays in NOTE-2516
+N126	CLAIM-528	record/claims.d/CLAIM-528.md	Note of 2026-12-08: Hurley (2008), read	NOTE-2466	10	780	a	kept	deleted	bearing-only	NOTE-2466's CLAIM-528 bearing (SCM shows no intervention; one could show only that the mechanism is used)
+N127	CLAIM-528	record/claims.d/CLAIM-528.md	Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read	NOTE-2487	10	1166	a	kept	deleted		NOTE-2487's CLAIM-528 bearing (quote p. 443, straddling readings 1 and 2), THEORY-2581's bearing
+N128	CLAIM-528	record/claims.d/CLAIM-528.md	Note of 2026-12-08: Hurley and Noë (2003), read	NOTE-2530	10	643	a	irrelevant	deleted	orphan-found	"""Nothing here bears on the claim's division""; see pointer finding below"
+N129	CLAIM-593	record/claims.d/CLAIM-593.md	Note of 2026-11-19: Carnap, read	NOTE-2110	3	465	b	kept	deleted		THEORY-2004 bullet
+N130	CLAIM-593	record/claims.d/CLAIM-593.md	Note of 2026-12-08: Pham (2025), read	NOTE-2455	3	687	b	kept	deleted	quotes-lost:1	"NOTE-2455's Bearing bullet for CLAIM-593 (pp. 100-101, 108-109, p. 110 vs ""structure added by assumptions"") and THEORY-2569's Connections (""an analogy, so no edge"")"
+N131	CLAIM-597	record/claims.d/CLAIM-597.md	Note of 2026-12-08: a gene-driven active material, read		5	916	c	kept	deleted		THEORY-2618 bullet (the LEAD-025 provenance is not needed by the host)
+N132	CLAIM-602	record/claims.d/CLAIM-602.md	Note of 2026-12-08: Slaby (2016), read	NOTE-2454	11	446	d	kept	deleted		the THEORY-2562 bullet carries it, quotation and section
+N133	CLAIM-603	record/claims.d/CLAIM-603.md	Note of 2026-12-08: a gene-driven active material, read		10	661	e	kept	deleted		THEORY-2618 bullet
+N134	CLAIM-613	record/claims.d/CLAIM-613.md	Note of 2026-11-19: Hessel, Tan and Lee, read	NOTE-2164	3	366	f	kept	deleted		THEORY-2080 bullet on CLAIM-613
+N135	CLAIM-616	record/claims.d/CLAIM-616.md	Note of 2026-12-08: three synchronization and active-matter primaries, read		2	1299	a	kept	deleted		THEORY-2630, THEORY-2580, THEORY-2618 bullets
+N136	CLAIM-617	record/claims.d/CLAIM-617.md	Note of 2026-11-19: Krohn and Weninger, read	NOTE-2140	2	236	b	kept	deleted		THEORY-2070 bullet
+N137	CLAIM-621	record/claims.d/CLAIM-621.md	Note of 2026-12-14: Gonnet (2018), read	NOTE-2583	3	549	c	kept	deleted		THEORY-2681 bullet
+N138	CLAIM-626	record/claims.d/CLAIM-626.md	Note of 2026-11-22: Azizpour, Priesemann, Zierenberg and Levina, read	NOTE-2259	5	561	d	kept	deleted		the THEORY-2168 bullet carries it word for word
+N139	CLAIM-653	record/claims.d/CLAIM-653.md	Note of 2026-11-12: Gauthier, Hodler, Widmer and Zhuravskaya, read	NOTE-1742	14	403	e	irrelevant	deleted	bearing-only	"a stock assessment copied across claims; demotion of news posts and an engagement rise say nothing about heaviest users setting the mainstream, and ""investigative capacity"" belongs to CLAIM-656, which keeps its own copy"
+N140	CLAIM-673	record/claims.d/CLAIM-673.md	Note of 2026-12-08: Gallagher and Petracca (2022), read	NOTE-2462	5	513	f	kept	deleted		THEORY-2565 Connections (CLAIM-602, CLAIM-673: a parallel; a suspicion is not evidence) and NOTE-2462's Bearing
+N141	CLAIM-675	record/claims.d/CLAIM-675.md	Note of 2026-11-23: Lippl and Lindsey, read	NOTE-2415	8	607	a	kept	deleted		THEORY-2305 bullet
+N142	CLAIM-690	record/claims.d/CLAIM-690.md	Note of 2026-12-08: control in the legitimate-expectations literature, read for [LEAD-395](../leads.d/LEAD-395.md)		5	1211	b	kept	deleted		THEORY-2620 and THEORY-2627 bullets; the CLAIM-1963 sentence is in the latter
+N143	CLAIM-692	record/claims.d/CLAIM-692.md	Note of 2026-11-22: Bak, Tang and Wiesenfeld, read	NOTE-2269	1	972	c	kept	deleted	quotes-lost:2	THEORY-2179 bullet, with both exponents and p. 384
+N144	CLAIM-697	record/claims.d/CLAIM-697.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	3	263	d	kept	deleted		the THEORY-2062 bullet carries it word for word
+N145	CLAIM-702	record/claims.d/CLAIM-702.md	Note of 2026-11-22: Merton's Matthew effect, read	NOTE-2268	2	665	e	kept	deleted		THEORY-2178 bullet (p. 58, collaborations, testimony as evidence)
+N146	CLAIM-711	record/claims.d/CLAIM-711.md	Note of 2026-11-22: Frischmann and Benesch, read	NOTE-2359	7	554	f	kept	deleted		"THEORY-2267 bullet on CLAIM-711, pp. 437–42, ""Background, not evidence"""
+N147	CLAIM-731	record/claims.d/CLAIM-731.md	Note of 2026-11-22: Frischmann and Benesch, read	NOTE-2359	5	732	a	kept	deleted	bearing-only	NOTE-2359's CLAIM-731 bearing (both quotes' substance)
+N148	CLAIM-754	record/claims.d/CLAIM-754.md	Note of 2026-11-26: Veeriah et al. (2019), read	NOTE-2427	12	631	b	kept	deleted		THEORY-2318 bullet
+N149	CLAIM-758	record/claims.d/CLAIM-758.md	Note of 2026-11-23: Lippl and Lindsey, read	NOTE-2415	16	523	c	kept	deleted		THEORY-2305 bullet
+N150	CLAIM-758	record/claims.d/CLAIM-758.md	Note of 2026-12-13: Tran et al. (2022), read	NOTE-2569	16	595	c	kept	deleted		THEORY-2674 bullet
+N151	CLAIM-758	record/claims.d/CLAIM-758.md	Note of 2026-12-13: Bjork and Bjork (1992), read	NOTE-2581	16	554	c	kept	deleted		THEORY-2665 bullet
+N152	CLAIM-774	record/claims.d/CLAIM-774.md	Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read		3	427	d	kept	deleted		the THEORY-2191 bullet carries it
+N153	CLAIM-775	record/claims.d/CLAIM-775.md	Note of 2026-11-22: Dandi and colleagues, read	NOTE-2258	1	638	e	kept	deleted		THEORY-2170 bullet
+N154	CLAIM-781	record/claims.d/CLAIM-781.md	Note of 2026-11-22: Beck and Cohen, read	NOTE-2265	4	592	f	kept	deleted		THEORY-2176 bullet on CLAIM-781, p. 2
+N155	CLAIM-783	record/claims.d/CLAIM-783.md	Note of 2026-11-22: Freeman and Pfenning, read	NOTE-2350	6	987	a	kept	deleted		"THEORY-2259 body (""It parallels CLAIM-783's result...""), NOTE-2350; the realized-version point is part 6's own"
+N156	CLAIM-783	record/claims.d/CLAIM-783.md	Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read	NOTE-2353	6	897	a	kept	deleted		THEORY-2262 bullet
+N157	CLAIM-783	record/claims.d/CLAIM-783.md	Note of 2026-11-22: Kleene, read through van Oosten		6	425	a	kept	deleted		THEORY-2309 bullet
+N158	CLAIM-783	record/claims.d/CLAIM-783.md	Note of 2026-11-22: Dunfield and Krishnaswami, read	NOTE-2421	6	636	a	kept	deleted		THEORY-2310 bullet
+N159	CLAIM-783	record/claims.d/CLAIM-783.md	Note of 2026-11-25: Martin-Löf, read	NOTE-2419	6	717	a	kept	deleted		THEORY-2307 body and NOTE-2419's bearing
+N160	CLAIM-797	record/claims.d/CLAIM-797.md	Note of 2026-11-22: Cai and colleagues, read	NOTE-2277	1	496	b	kept	deleted		THEORY-2188 bullet
+N161	CLAIM-802	record/claims.d/CLAIM-802.md	Note of 2026-11-22: Yang, and Lee, Smith, Adam and Hoogland, read		1	436	c	kept	deleted		THEORY-2191 and THEORY-2193 bullets
+N162	CLAIM-804	record/claims.d/CLAIM-804.md	Note of 2026-11-22: Wang, Wu and Fan, read	NOTE-2274	4	494	d	kept	deleted		the THEORY-2186 bullet carries it
+N163	CLAIM-806	record/claims.d/CLAIM-806.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	5	426	e	kept	deleted		THEORY-2172 bullet (47%, Table 1, not tied to sublinear attachment)
+N164	CLAIM-809	record/claims.d/CLAIM-809.md	Note of 2026-11-22: Bak, Tang and Wiesenfeld, read	NOTE-2269	4	799	f	kept	deleted		THEORY-2179 bullet on CLAIM-809: the contrast of senses, p. 382, the named bullet
+N165	CLAIM-812	record/claims.d/CLAIM-812.md	Note of 2026-11-22: Quinn, Abbott, Transtrum, Machta & Sethna (2023), read	NOTE-2256	5	780	a	kept	deleted		THEORY-2167 bullet
+N166	CLAIM-814	record/claims.d/CLAIM-814.md	Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read	NOTE-2288	3	838	b	kept	deleted		"NOTE-2288's Bearing bullet (""no chaotic side ... loss of fading memory""), THEORY-2204's Connections (""Contrast with CLAIM-814""), and CLAIM-809's three cases (v3)"
+N167	CLAIM-815	record/claims.d/CLAIM-815.md	Note of 2026-11-22: Newman, read	NOTE-2261	2	802	c	kept	deleted		host history note (v-edit of 2026-11-22), body ll. 115-125 and NOTE-2261's CLAIM-815 bullet; THEORY-2169's `corroborates` edge is in its own front matter
+N168	CLAIM-815	record/claims.d/CLAIM-815.md	Note of 2026-11-22: Reed and Hughes, read	NOTE-2264	2	623	c	kept	deleted		THEORY-2177 bullet
+N169	CLAIM-817	record/claims.d/CLAIM-817.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	7	687	d	bullet	deleted		the THEORY-2172 bullet carries the agreement but drops the note's limit on it, that the paper keeps attachment for citation networks (amendment below)
+N170	CLAIM-817	record/claims.d/CLAIM-817.md	Note of 2026-11-22: Reed and Hughes, read		7	361	d	kept	deleted		the THEORY-2177 bullet carries it word for word
+N171	CLAIM-821	record/claims.d/CLAIM-821.md	Note of 2026-11-22: Clauset, Shalizi and Newman, read	NOTE-2262	2	661	e	kept	deleted		THEORY-2173 bullet, verbatim
+N172	CLAIM-821	record/claims.d/CLAIM-821.md	Note of 2026-11-22: Cai and colleagues, read	NOTE-2277	2	466	e	kept	deleted		THEORY-2188 bullet, verbatim
+N173	CLAIM-822	record/claims.d/CLAIM-822.md	Note of 2026-11-22: Cai and colleagues, read	NOTE-2277	1	409	f	kept	deleted		THEORY-2188 bullet on CLAIM-822
+N174	CLAIM-824	record/claims.d/CLAIM-824.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	5	361	a	kept	deleted		THEORY-2172 bullet
+N175	CLAIM-827	record/claims.d/CLAIM-827.md	Note of 2026-11-22: Wang, Wu and Fan, read	NOTE-2274	3	440	b	kept	deleted		THEORY-2186 bullet
+N176	CLAIM-828	record/claims.d/CLAIM-828.md	Note of 2026-11-22: Yang, read	NOTE-2280	2	417	c	kept	deleted	quotes-lost:1	THEORY-2193 bullet
+N177	CLAIM-830	record/claims.d/CLAIM-830.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	9	512	d	kept	deleted		the THEORY-2172 bullet carries it word for word
+N178	CLAIM-830	record/claims.d/CLAIM-830.md	Note of 2026-11-22: Merton, read	NOTE-2268	9	447	d	kept	deleted		the THEORY-2178 bullet carries it word for word
+N179	CLAIM-832	record/claims.d/CLAIM-832.md	Note of 2026-11-22: Dandi and colleagues, read	NOTE-2258	3	570	e	kept	deleted		THEORY-2170 bullet
+N180	CLAIM-832	record/claims.d/CLAIM-832.md	Note of 2026-11-22: Park and colleagues, read	NOTE-2260	3	397	e	kept	deleted		THEORY-2171 bullet
+N181	CLAIM-837	record/claims.d/CLAIM-837.md	Note of 2026-11-22: Wang, Wu and Fan, read	NOTE-2274	3	754	f	kept	deleted		THEORY-2186 bullet on CLAIM-837, with CLAIM-799 and ARG-188
+N182	CLAIM-838	record/claims.d/CLAIM-838.md	Note of 2026-11-22: Cai and colleagues, read	NOTE-2277	1	461	a	kept	deleted		THEORY-2188 bullet
+N183	CLAIM-847	record/claims.d/CLAIM-847.md	Note of 2026-11-22: Ansuini and colleagues, read	NOTE-2278	2	713	b	kept	deleted		THEORY-2189 bullet
+N184	CLAIM-850	record/claims.d/CLAIM-850.md	Note of 2026-11-21: Dambre, Verstraeten, Schrauwen and Massar, read	NOTE-2244	4	783	c	kept	deleted		THEORY-2158 bullet (marginal stability as a third thing; bearing filed on CLAIM-809). Only the aside that the logistic route runs on to r_∞ is lost, which the host's table already states
+N185	CLAIM-850	record/claims.d/CLAIM-850.md	Note of 2026-11-22: Bak, Tang and Wiesenfeld, read	NOTE-2269	4	712	c	kept	deleted		THEORY-2179 bullet
+N186	CLAIM-902	record/claims.d/CLAIM-902.md	"Note of 2026-11-22: read as resource-relative individuation, in the exchange ""Explain First Contact RL"""		1	866	d	kept	deleted		"CLAIM-1035 (Resource relativity) carries A29's reading and its correct report of CASE-344; CASE-344, which names CLAIM-902, carries the depth result; the host's ""What it does not say"" already leaves real co-occurrence to that case"
+N187	CLAIM-942	record/claims.d/CLAIM-942.md	Note of 2026-11-22: Dunfield and Krishnaswami, read	NOTE-2421	2	735	e	kept	deleted		"THEORY-2310 bullet; the note's last clause, that a failed check is repaired in the program, only elaborates ""no counterpart"""
+N188	CLAIM-984	record/claims.d/CLAIM-984.md	Note of 2026-11-25: Martin-Löf, read	NOTE-2419	2	775	f	kept	deleted		"THEORY-2307 bullet on CLAIM-984, with CLAIM-1289 and ""does not test the prediction"""
+N189	DISTINCTION-015	record/distinctions.d/DISTINCTION-015.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	3	511	a	kept	deleted		THEORY-2548 bullet
+N190	DISTINCTION-020	record/distinctions.d/DISTINCTION-020.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	2	828	b	kept	deleted		"THEORY-2573 ""What this does not say"" (no production graph; membership robustness cannot tell closed from supplied, DISTINCTION-020) and NOTE-2461 Limitations (""a group whose roles are refilled by an outside appointer would pass Rust's test"")"
+N191	LEAD-015	record/leads.d/LEAD-015.md	Note of 2026-12-09: done		3	540	c	kept	deleted		status_note
+N192	LEAD-018	record/leads.d/LEAD-018.md	Note of 2026-12-09: done		2	530	d	kept	deleted		the status_note restates it whole, evidence and what remains
+N193	LEAD-030	record/leads.d/LEAD-030.md	Note of 2026-11-25: closed		2	788	e	kept	deleted		status_note, in full
+N194	LEAD-036	record/leads.d/LEAD-036.md	Note of 2026-12-09: done		2	582	f	kept	deleted		LEAD-036 status_note (the sweep's move): evidence, ADR-195, what remains
+N195	LEAD-049	record/leads.d/LEAD-049.md	Note of 2026-12-09: done		2	485	a	kept	deleted		LEAD-049 status_note
+N196	LEAD-052	record/leads.d/LEAD-052.md	Note of 2026-12-09: done		2	575	b	kept	deleted		status_note
+N197	LEAD-053	record/leads.d/LEAD-053.md	Note of 2026-12-09: done		3	503	c	kept	deleted		host's note of 2026-11-22 (rule, boundary alternatives, CASE-342 test, what remains) and history v3
+N198	LEAD-053	record/leads.d/LEAD-053.md	Note of 2026-12-09: reopened		3	514	c	kept	deleted		status_note and history v4
+N199	LEAD-057	record/leads.d/LEAD-057.md	Note of 2026-12-07: Done		2	559	d	kept	deleted	quotes-lost:1	the status_note restates it whole; the owner's word is in the version 3 history item
+N200	LEAD-061	record/leads.d/LEAD-061.md	Note of 2026-12-09: done		2	434	e	kept	deleted		status_note, in full
+N201	LEAD-063	record/leads.d/LEAD-063.md	Note of 2026-12-09: done		2	445	f	kept	deleted		LEAD-063 status_note
+N202	LEAD-065	record/leads.d/LEAD-065.md	Note of 2026-12-09: done		2	501	a	kept	deleted		LEAD-065 status_note
+N203	LEAD-066	record/leads.d/LEAD-066.md	Note of 2026-12-09: done		2	557	b	kept	deleted		"status_note, but it carried the note's mistake that the criterion was met ""in a simulation"". History v2 says a derivation checked numerically. Corrected, v3 (see 3)"
+N204	LEAD-075	record/leads.d/LEAD-075.md	Note of 2026-12-09: done		2	426	c	kept	deleted		status_note
+N205	LEAD-080	record/leads.d/LEAD-080.md	Note of 2026-12-09: done		3	352	d	kept	deleted		the status_note restates it whole; the owner's words are in the version 3 history item
+N206	LEAD-084	record/leads.d/LEAD-084.md	Note of 2026-12-09: done		2	450	e	kept	deleted		status_note, in full
+N207	LEAD-090	record/leads.d/LEAD-090.md	Note of 2026-12-09: done		3	597	f	kept	deleted		LEAD-090 status_note
+N208	LEAD-093	record/leads.d/LEAD-093.md	Note of 2026-12-09: done		2	529	a	kept	deleted		LEAD-093 status_note
+N209	LEAD-094	record/leads.d/LEAD-094.md	Note of 2026-12-09: done		3	552	b	irrelevant	deleted		the closing was overtaken by the reopening the same day (status_note); the work done is in the note of 2026-11-22, including LIT-2254/LIT-2255 with no lawful copy
+N210	LEAD-094	record/leads.d/LEAD-094.md	Note of 2026-12-09: reopened		3	563	b	kept	deleted		status_note
+N211	LEAD-095	record/leads.d/LEAD-095.md	Note of 2026-12-09: done		2	475	c	kept	deleted		status_note
+N212	LEAD-100	record/leads.d/LEAD-100.md	Note of 2026-12-09: done		3	466	d	irrelevant	deleted		"a closing the reopening overtook the same day; its evidence and ""what remains"" are in the note of 2026-11-22, which stays"
+N213	LEAD-100	record/leads.d/LEAD-100.md	Note of 2026-12-09: reopened		3	453	d	kept	deleted		the status_note restates it whole
+N214	LEAD-103	record/leads.d/LEAD-103.md	Note of 2026-12-09: done		2	449	e	kept	deleted		status_note, in full
+N215	LEAD-104	record/leads.d/LEAD-104.md	Note of 2026-11-25: closed		2	655	f	kept	deleted		"LEAD-104 status_note, including ""not rerun"" and what stays the owner's"
+N216	LEAD-105	record/leads.d/LEAD-105.md	Note of 2026-12-09: done		2	633	a	kept	deleted		LEAD-105 status_note
+N217	LEAD-109	record/leads.d/LEAD-109.md	Note of 2026-12-09: done		2	434	b	kept	deleted		status_note
+N218	LEAD-110	record/leads.d/LEAD-110.md	Note of 2026-11-25: closed		2	479	c	kept	deleted		status_note
+N219	LEAD-114	record/leads.d/LEAD-114.md	Note of 2026-12-09: done		2	555	d	kept	deleted		the status_note restates it whole, ADR-195 proviso included
+N220	LEAD-118	record/leads.d/LEAD-118.md	Note of 2026-12-09: done		2	380	e	kept	deleted		status_note, in full. The 14 LIT notes it points to are still in place: 14 LITs name LEAD-118, and the sweep removed no LIT note that cites it
+N221	LEAD-135	record/leads.d/LEAD-135.md	Note of 2026-12-09: done		2	555	f	kept	deleted		LEAD-135 status_note
+N222	LEAD-137	record/leads.d/LEAD-137.md	Note of 2026-12-09: done		2	558	a	kept	deleted		LEAD-137 status_note
+N223	LEAD-147	record/leads.d/LEAD-147.md	Note of 2026-12-09: done		2	733	b	kept	deleted		"status_note, but it carried the note's ""met in a simulation"", which contradicts history v4 (""by a derivation and by a measurement on a corpus, not by a simulation""). Corrected, v5 (see 3)"
+N224	LEAD-156	record/leads.d/LEAD-156.md	Note of 2026-12-09: done		2	468	c	kept	deleted		status_note
+N225	LEAD-158	record/leads.d/LEAD-158.md	Note of 2026-12-09: done		3	720	d	kept	deleted		the status_note restates it whole
+N226	LEAD-168	record/leads.d/LEAD-168.md	Note of 2026-12-09: done		2	448	e	kept	deleted		status_note, in full
+N227	LEAD-171	record/leads.d/LEAD-171.md	Note of 2026-11-25: closed		2	306	f	kept	deleted		LEAD-171 status_note
+N228	LEAD-173	record/leads.d/LEAD-173.md	Note of 2026-12-09: done		2	428	a	kept	deleted		LEAD-173 status_note
+N229	LEAD-175	record/leads.d/LEAD-175.md	Note of 2026-12-09: done		3	563	b	kept	deleted		status_note
+N230	LEAD-180	record/leads.d/LEAD-180.md	Note of 2026-12-09: done		2	646	c	kept	deleted		status_note
+N231	LEAD-196	record/leads.d/LEAD-196.md	Note of 2026-12-09: done		2	466	d	kept	deleted		the status_note restates it whole
+N232	LEAD-288	record/leads.d/LEAD-288.md	Note of 2026-12-09: done		4	434	e	kept	deleted		status_note, in full
+N233	LEAD-289	record/leads.d/LEAD-289.md	Note of 2026-12-13: Dijkstra, Lamport, Martin, Scholten and Steffens (1978), read	NOTE-2578	4	411	f	kept	deleted		THEORY-2668 bullet on LEAD-289, with LEAD-315
+N234	LEAD-362	record/leads.d/LEAD-362.md	Note of 2026-12-09: done		3	242	a	kept	deleted		"LEAD-362 status_note; ""promotions and QUESTION-196's status are the owner's"" is in the body (lines 70, 90)"
+N235	LEAD-497	record/leads.d/LEAD-497.md	Note of 2026-12-09: done		3	440	b	kept	deleted		status_note
+N236	LIT-1172	record/literature.d/LIT-1172.md	Note of 2026-11-22: Martínez-Sánchez and colleagues, read	NOTE-2275	1	404	c	kept	deleted		THEORY-2187 bullet
+N237	LIT-1330	record/literature.d/LIT-1330.md	Note of 2026-11-22: Merton's Matthew effect, read	NOTE-2268	2	494	d	kept	deleted		the THEORY-2178 bullet carries it, pages 57 and 61
+N238	LIT-1465	record/literature.d/LIT-1465.md	Note of 2026-11-22: Ivern and Carbonell, read	NOTE-2309	4	381	e	kept	deleted		THEORY-2219 bullet
+N239	LIT-1698	record/literature.d/LIT-1698.md	Note of 2026-12-08: Hurley (2003), read	NOTE-2484	1	590	f	kept	deleted	quotes-lost:1	THEORY-2584 bullet on LIT-1698, p. 165 and the contrast with Sugden
+N240	LIT-1702	record/literature.d/LIT-1702.md	Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read	NOTE-2315	1	460	a	kept	deleted		THEORY-2225 bullet
+N241	LIT-1713	record/literature.d/LIT-1713.md	Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read	NOTE-2315	1	417	b	kept	deleted		THEORY-2225 bullet
+N242	LIT-1721	record/literature.d/LIT-1721.md	Note of 2026-12-08: Petracca and Gallagher (2025), read	NOTE-2458	2	496	c	kept	deleted	quotes-lost:1	THEORY-2572 bullet
+N243	LIT-1721	record/literature.d/LIT-1721.md	Note of 2026-12-08: Gallagher and Petracca (2022), read	NOTE-2462	2	523	c	kept	deleted	quotes-lost:1	THEORY-2565 bullet
+N244	LIT-1925	record/literature.d/LIT-1925.md	Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read	NOTE-2452	2	580	d	kept	deleted	quotes-lost:1	the THEORY-2564 bullet carries it; the Unfetched standing is the host's status
+N245	LIT-2037	record/literature.d/LIT-2037.md	Note of 2026-11-22: Yang, read	NOTE-2280	1	400	e	kept	deleted		THEORY-2193 bullet (ΔAIC = +19.3, App. C)
+N246	LIT-2381	record/literature.d/LIT-2381.md	Note of 2026-11-22: Ivern and Carbonell, read	NOTE-2309	1	360	f	kept	deleted		"THEORY-2219 bullet on LIT-2381; ""stays Unfetched"" is the host's status"
+N247	LIT-2401	record/literature.d/LIT-2401.md	Note of 2026-11-22: Ivern and Carbonell, read	NOTE-2309	1	299	a	kept	deleted		THEORY-2219 bullet
+N248	LIT-2418	record/literature.d/LIT-2418.md	Note of 2026-11-22: Ivern and Carbonell, read	NOTE-2309	1	410	b	kept	deleted		THEORY-2219 bullet
+N249	LIT-2421	record/literature.d/LIT-2421.md	Note of 2026-11-22: Ivern and Carbonell, read	NOTE-2309	1	394	c	kept	deleted		THEORY-2219 bullet
+N250	LIT-2467	record/literature.d/LIT-2467.md	Note of 2026-11-22: Ivern and Carbonell, read	NOTE-2309	1	351	d	kept	deleted		NOTE-2309's Discussion (pp. 17–18) quotes the pity-timer passage and its Neighbours bullet names LIT-2467 for pity mechanics; the sweep wrote no Parallels bullet for LIT-2467 on THEORY-2219 (see amendments)
+N251	LIT-3042	record/literature.d/LIT-3042.md	Note of 2026-11-22: Kevei, read in Kesten's place	NOTE-2271	1	523	e	kept	deleted		"THEORY-2183 bullet; it drops ""E[A] = 1"", which κ = 1 already implies"
+N252	LIT-345	record/literature.d/LIT-345.md	Note of 2026-11-22: Yang, read		1	316	f	kept	deleted		THEORY-2193 bullet on LIT-345
+N253	LIT-571	record/literature.d/LIT-571.md	Note of 2026-12-08: Jurgens and Kirchhoff (2019), read	NOTE-2460	4	371	a	kept	deleted		THEORY-2574 bullet; NOTE-456's note of 2026-12-08 still there (pointer checked)
+N254	LIT-571	record/literature.d/LIT-571.md	Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read	NOTE-2487	4	495	a	kept	deleted		THEORY-2581 bullet; NOTE-456's note of 2026-12-08 still there
+N255	LIT-618	record/literature.d/LIT-618.md	Note of 2026-11-22: Yang, read		1	238	b	kept	deleted		THEORY-2193 bullet
+N256	LIT-850	record/literature.d/LIT-850.md	Note of 2026-11-22: Bui and colleagues, read	NOTE-2281	1	315	c	kept	deleted		THEORY-2190 bullet
+N257	LIT-858	record/literature.d/LIT-858.md	Note of 2026-11-22: Yang, read		1	244	d	kept	deleted		the THEORY-2193 bullet carries it word for word
+N258	LIT-862	record/literature.d/LIT-862.md	Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read		2	385	e	kept	deleted		THEORY-2191 bullet
+N259	LIT-864	record/literature.d/LIT-864.md	Note of 2026-11-22: Yang, read		1	240	f	kept	deleted		THEORY-2193 bullet on LIT-864
+N260	LIT-874	record/literature.d/LIT-874.md	Note of 2026-11-22: Ghadimi Atigh and colleagues, read	NOTE-2282	1	401	a	kept	deleted		THEORY-2192 bullet
+N261	NOTE-093	record/notes.d/NOTE-093.md	Note of 2026-11-22: Metzinger, read	NOTE-2312	2	543	b	bullet	deleted		THEORY-2222 bullet misattributes: teleological organisation is Basl and Sandler's side, not Bruckner's (his is autopoiesis, NOTE-093 body). The two sides are in the host's body (Contribution) (see 2)
+N262	NOTE-1188	record/notes.d/NOTE-1188.md	Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read		2	332	c	kept	deleted		THEORY-2191 bullet
+N263	NOTE-1262	record/notes.d/NOTE-1262.md	Note of 2026-11-22: Čater, Čater and Ivašković, read	NOTE-2305	2	608	d	kept	deleted		the THEORY-2215 bullet carries it
+N264	NOTE-1293	record/notes.d/NOTE-1293.md	Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read	NOTE-2315	2	474	e	kept	deleted		THEORY-2225 bullet
+N265	NOTE-1315	record/notes.d/NOTE-1315.md	Note of 2026-11-22: Čater, Čater and Ivašković, read	NOTE-2305	2	480	f	fold	folded		"NOTE-2305 names NOTE-1315 only as ""a different triad of components""; that the two place commitment on opposite sides (component here, outcome in LIT-1138) bears directly on NOTE-1315's argument on CLAIM-492, which turns on whether commitment counts as part of the self. Folded into that bullet of Bearing on the record; v2"
+N266	NOTE-1372	record/notes.d/NOTE-1372.md	Note of 2026-11-22: Crutchfield and Feldman, read	NOTE-2286	1	705	a	kept	deleted		THEORY-2200 Connections names the parallel; its promote_when already names Shalizi and Crutchfield as the second reading
+N267	NOTE-1409	record/notes.d/NOTE-1409.md	Note of 2026-11-22: Merton's Matthew effect, read	NOTE-2268	1	659	b	kept	deleted		THEORY-2178 bullet
+N268	NOTE-1443	record/notes.d/NOTE-1443.md	Note of 2026-11-22: Mossio and Moreno (2010) and Bich, Mossio, Ruiz-Mirazo and Moreno (2016), read	NOTE-2311	1	368	c	kept	deleted		THEORY-2220 bullet
+N269	NOTE-1515	record/notes.d/NOTE-1515.md	Note of 2026-11-22: Martela and Ryan (2019), read	NOTE-2304	1	486	d	kept	deleted		THEORY-2214's NOTE-1515 bullet carries the .81 and p. 124 (the bundle listed no bullet; it is there); the null-under-control detail is about Martela and Ryan, not this reading
+N270	NOTE-1820	record/notes.d/NOTE-1820.md	Note of 2026-11-22: Georgiev, Gómez-Serrano, Tao and Wagner, read further		1	551	e	kept	deleted		THEORY-1776 bullet
+N271	NOTE-1907	record/notes.d/NOTE-1907.md	Note of 2026-11-21: Dambre, Verstraeten, Schrauwen and Massar, read	NOTE-2244	1	413	f	kept	deleted		THEORY-2158 bullet on NOTE-1907
+N272	NOTE-1988	record/notes.d/NOTE-1988.md	Note of 2026-11-21: Dambre, Verstraeten, Schrauwen and Massar, read	NOTE-2244	1	481	a	kept	deleted		NOTE-2244's bearing on NOTE-1988
+N273	NOTE-2263	record/notes.d/NOTE-2263.md	Note of 2026-11-22: Barabási and Albert, and Barabási's chapter, read	NOTE-2272	1	1014	b	kept	deleted		NOTE-2272's and NOTE-2270's Bearing bullets for NOTE-2263 hold the contrast and the parallel point by point
+N274	NOTE-456	record/notes.d/NOTE-456.md	Note of 2026-12-08: Jurgens and Kirchhoff (2019), read	NOTE-2460	3	618	c	irrelevant	deleted		background that only says the reading answers neither open question; NOTE-2460 carries Jurgens and Kirchhoff's relation to this programme
+N275	NOTE-458	record/notes.d/NOTE-458.md	Note of 2026-12-08: Lewis-Martin (2023), read	NOTE-2453	1	503	d	kept	deleted		the THEORY-2567 bullet carries it, p. 40 and the social-habits point
+N276	NOTE-566	record/notes.d/NOTE-566.md	Note of 2026-11-22: Čater, Čater and Ivašković, read	NOTE-2305	1	466	e	kept	deleted		THEORY-2215 bullet
+N277	NOTE-660	record/notes.d/NOTE-660.md	Note of 2026-11-21: Baik, Ben Arous and Péché, read	NOTE-2241	1	395	f	kept	deleted		THEORY-2148 bullet on NOTE-660 (complex Gaussian, largest eigenvalue, LIT-2988)
+N278	NOTE-678	record/notes.d/NOTE-678.md	Note of 2026-11-22: Krapivsky, Redner and Leyvraz, and Barabási's chapter, read	NOTE-2267	1	731	a	kept	deleted		THEORY-2184 and THEORY-2181 bullets; LIT-3046 registered unread is the LIT's own fact
+N279	NOTE-774	record/notes.d/NOTE-774.md	Note of 2026-11-22: Yang, Steinhardt and Hu, read	NOTE-2276	1	426	b	kept	deleted		THEORY-2185 bullet
+N280	NOTE-789	record/notes.d/NOTE-789.md	Note of 2026-11-22: Ansuini and colleagues, read	NOTE-2278	1	490	c	kept	deleted		THEORY-2189 bullet
+N281	NOTE-805	record/notes.d/NOTE-805.md	Note of 2026-11-21: Baik, Ben Arous and Péché, read	NOTE-2241	1	397	d	kept	deleted		the THEORY-2148 bullet carries it word for word
+N282	QUESTION-024	record/questions.d/QUESTION-024.md	Note of 2026-11-26: von Oswald et al. (2023), read	NOTE-2426	4	462	e	kept	deleted	bearing-only	"NOTE-2426 Connections: ""QUESTION-024 (analogy). Inducing a map from examples."" An analogy, no edge; the question's own notes already say that synthetic lexical tasks leave transfer across wordings untested"
+N283	QUESTION-045	record/questions.d/QUESTION-045.md	Note of 2026-11-22: Zidda and colleagues, read for [LEAD-106](../leads.d/LEAD-106.md)		7	759	f	kept	deleted		"THEORY-2277's Connections bullet on QUESTION-045 (""may keep the trauma cue unbound… does not show the bias blocks disconfirmation""); the design limits are in THEORY-2277 itself"
+N284	QUESTION-058	record/questions.d/QUESTION-058.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	2	363	a	kept	deleted		THEORY-2009 bullet
+N285	QUESTION-081	record/questions.d/QUESTION-081.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	1	273	b	kept	deleted		NOTE-2127 bullet
+N286	QUESTION-093	record/questions.d/QUESTION-093.md	Note of 2026-12-08: Hurley (2003), read	NOTE-2484	6	536	c	kept	deleted		THEORY-2584 bullet
+N287	QUESTION-118	record/questions.d/QUESTION-118.md	Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read	NOTE-2516	17	370	d	kept	deleted		the THEORY-2585 bullet carries it, p. 7
+N288	QUESTION-119	record/questions.d/QUESTION-119.md	Note of 2026-11-22: Čater, Čater and Ivašković, read	NOTE-2305	3	506	e	kept	deleted		THEORY-2215 bullet, verbatim
+N289	QUESTION-125	record/questions.d/QUESTION-125.md	Note of 2026-11-19: Poole and colleagues, read	NOTE-2099	4	356	f	kept	deleted		THEORY-2031 bullet on QUESTION-125
+N290	QUESTION-164	record/questions.d/QUESTION-164.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	1	290	a	kept	deleted		THEORY-2009 bullet
+N291	QUESTION-166	record/questions.d/QUESTION-166.md	Note of 2026-11-21: Wei et al. (2008), read	NOTE-2254	1	370	b	kept	deleted		THEORY-2164 bullet
+N292	QUESTION-218	record/questions.d/QUESTION-218.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	9	315	c	kept	deleted		THEORY-2044 bullet
+N293	QUESTION-236	record/questions.d/QUESTION-236.md	Note of 2026-11-19: the pretraining works, read	NOTE-2159	1	503	d	kept	deleted		"the THEORY-2077 and THEORY-2072 bullets carry one reading each, and ""does not settle the question"" with them"
+N294	QUESTION-259	record/questions.d/QUESTION-259.md	Note of 2026-12-08: Gallagher and Petracca (2022), read	NOTE-2462	8	414	e	kept	deleted		THEORY-2565 bullet, verbatim
+N295	QUESTION-259	record/questions.d/QUESTION-259.md	Note of 2026-12-08: Hurley (2008), read	NOTE-2466	8	783	e	kept	deleted		THEORY-2598 bullet, verbatim
+N296	QUESTION-259	record/questions.d/QUESTION-259.md	Note of 2026-12-08: Gallagher (2013), read	NOTE-2470	8	811	e	kept	deleted		THEORY-2633 bullet
+N297	QUESTION-260	record/questions.d/QUESTION-260.md	Note of 2026-12-08: Browne (2018), read	NOTE-2537	10	462	f	kept	deleted		THEORY-2576 bullet on QUESTION-260, with QUESTION-603 and QUESTION-604
+N298	QUESTION-264	record/questions.d/QUESTION-264.md	Note of 2026-12-08: Werner and Hardt (2026), read	NOTE-2507	8	839	a	kept	deleted	quotes-lost:1	NOTE-2507's QUESTION-264 bearing, THEORY-2635
+N299	QUESTION-264	record/questions.d/QUESTION-264.md	Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read	NOTE-2516	8	769	a	kept	deleted	bearing-only;quotes-lost:2	NOTE-2516's QUESTION-264 bearing
+N300	QUESTION-264	record/questions.d/QUESTION-264.md	Note of 2026-12-08: Petersson (2017), read	NOTE-2524	8	509	a	kept	deleted	bearing-only;quotes-lost:1	NOTE-2524's QUESTION-264 bearing
+N301	QUESTION-264	record/questions.d/QUESTION-264.md	Note of 2026-12-08: Gallagher (2013), read	NOTE-2470	8	807	a	kept	deleted		NOTE-2470's QUESTION-264 bearing, THEORY-2633
+N302	QUESTION-284	record/questions.d/QUESTION-284.md	Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read	NOTE-2585	10	430	b	kept	deleted		THEORY-2685 bullet
+N303	QUESTION-299	record/questions.d/QUESTION-299.md	Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read	NOTE-2315	6	568	c	kept	deleted		NOTE-2315 bullet
+N304	QUESTION-300	record/questions.d/QUESTION-300.md	Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read	NOTE-2315	4	453	d	kept	deleted		the THEORY-2225 bullet carries it, Table 5 figures included
+N305	QUESTION-300	record/questions.d/QUESTION-300.md	Note of 2026-12-08: Law and colleagues 2025 and 2026, read	NOTE-2485	4	661	d	kept	deleted		the THEORY-2637 and THEORY-2636 bullets carry one reading each
+N306	QUESTION-487	record/questions.d/QUESTION-487.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	512	e	kept	deleted	orphan-found	"NOTE-2450 Bearing: ""Background. QUESTION-487 (the paper's principal-agent analysis runs downward only)"""
+N307	QUESTION-493	record/questions.d/QUESTION-493.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	5	397	f	kept	deleted		THEORY-2062 bullet on QUESTION-493
+N308	QUESTION-505	record/questions.d/QUESTION-505.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	4	474	a	kept	deleted		THEORY-2172 bears_on QUESTION-505; the exponent figures are in NOTE-2263 (lines 79-80, 161)
+N309	QUESTION-511	record/questions.d/QUESTION-511.md	Note of 2026-11-22: Yang, and Lee, Smith, Adam and Hoogland, read		4	622	b	kept	deleted		THEORY-2193 and THEORY-2191 bullets
+N310	QUESTION-512	record/questions.d/QUESTION-512.md	Note of 2026-11-22: Yang, Steinhardt and Hu, read	NOTE-2276	1	509	c	kept	deleted		THEORY-2185 bullet
+N311	QUESTION-515	record/questions.d/QUESTION-515.md	Note of 2026-11-22: Cai and colleagues, read	NOTE-2277	4	667	d	bullet	deleted		the THEORY-2188 bullet drops the note's one point on the question's second sense: the paper places any irreversibility outside the objective, a joint energy even for two modalities (amendment below)
+N312	QUESTION-520	record/questions.d/QUESTION-520.md	Note of 2026-11-25: answered		1	1091	e	fold	folded		"the status_note dropped CLAIM-1157's qualification of the second part, and the body still read the matter as open; folded into ""What makes it open"", version 3"
+N313	QUESTION-562	record/questions.d/QUESTION-562.md	Note of 2026-12-08: Werner and Hardt (2026), read	NOTE-2507	3	1094	f	kept	deleted		NOTE-2507's Bearing (QUESTION-562: pp. 14–15, p. 16, no criterion, no restoration or transmission test) and THEORY-2635's Connections
+N314	QUESTION-603	record/questions.d/QUESTION-603.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	4	623	a	kept	deleted		THEORY-2573 bullet
+N315	QUESTION-605	record/questions.d/QUESTION-605.md	Note of 2026-12-08: Schönherr and Westra (2017), read	NOTE-2456	3	745	b	kept	deleted	quotes-lost:1	THEORY-2571 bullet
+N316	QUESTION-605	record/questions.d/QUESTION-605.md	Note of 2026-12-08: Hurley (2003), read	NOTE-2484	3	518	b	kept	deleted		THEORY-2584 bullet
+N317	QUESTION-607	record/questions.d/QUESTION-607.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	7	602	c	kept	deleted		THEORY-2573 bullet
+N318	QUESTION-607	record/questions.d/QUESTION-607.md	Note of 2026-12-08: Hurley (1994), read	NOTE-2515	7	886	c	kept	deleted	quotes-lost:2	THEORY-2626 bullet
+N319	QUESTION-607	record/questions.d/QUESTION-607.md	Note of 2026-12-08: Hurley and Noë (2003), read	NOTE-2530	7	826	c	kept	deleted		THEORY-2589 bullet
+N320	QUESTION-608	record/questions.d/QUESTION-608.md	Note of 2026-12-08: Hurley (2008), read	NOTE-2466	1	906	d	bullet	deleted		"NOTE-2466's bearings keep the Table 1 parallel, but the sweep wrote no Parallels bullet for QUESTION-608 on THEORY-2598, and the note's point that the roles are action and understanding, not TERM-073's interpretation, is nowhere now (new bullet below). Pointer: THEORY-2598's Connections say ""in dated notes on each"" for QUESTION-608, CLAIM-424 and LIT-571; the notes on QUESTION-608 and CLAIM-424 are gone (grep ""Note of 2026-12-08: Hurley""), LIT-571's stays; not my host to repoint"
+N321	SYNTHESIS-073	record/syntheses.d/SYNTHESIS-073.md	Note of 2026-11-22: Martínez-Sánchez and colleagues, read	NOTE-2275	1	498	e	kept	deleted		THEORY-2187 bullet
+N322	SYNTHESIS-120	record/syntheses.d/SYNTHESIS-120.md	Note of 2026-11-22: Stringer and colleagues, read	NOTE-2257	3	640	f	bullet	deleted		THEORY-2174 bullet on SYNTHESIS-120 lost where the correction lives: CLAIM-848 and ARG-130 were corrected in place by ARG-169, which is why the synthesis's use is unaffected; ARG-169 is not among the synthesis's components
+N323	TERM-027	record/terms.d/TERM-027.md	Note of 2026-11-27: Morrin et al. 2025, read	NOTE-2430	2	462	a	kept	deleted		THEORY-2324 bullet
+N324	TERM-057	record/terms.d/TERM-057.md	Note of 2026-11-22: Martínez-Sánchez and colleagues, read	NOTE-2275	1	560	b	kept	deleted		THEORY-2187 bullet
+N325	TERM-058	record/terms.d/TERM-058.md	Note of 2026-11-22: Martínez-Sánchez and colleagues, read	NOTE-2275	1	506	c	kept	deleted		THEORY-2187 bullet
+N326	TERM-066	record/terms.d/TERM-066.md	Note of 2026-12-08: Gallagher and Petracca (2022), read	NOTE-2462	6	576	d	kept	deleted	quotes-lost:2	the THEORY-2565 bullet carries it, p. 18 and the judgement that no sense of capture is said to apply
+N327	TERM-072	record/terms.d/TERM-072.md	Note of 2026-12-08: Hurley and Noë (2003), read	NOTE-2530	12	862	e	kept	deleted	quotes-lost:3	THEORY-2589 bullet; the correction of the registration's gloss is on LIT-3754 (l. 38, 105)
+N328	TERM-072	record/terms.d/TERM-072.md	Note of 2026-12-08: Segundo-Ortin (2022), read	NOTE-2501	12	712	e	kept	deleted	quotes-lost:1	THEORY-2623 bullet
+N329	TERM-080	record/terms.d/TERM-080.md	Note of 2026-12-08: Petersson (2017), read	NOTE-2524	3	580	f	kept	deleted	bearing-only	NOTE-2524's Bearing (TERM-080: background; a secondary reading of Bratman's and Tuomela's criteria)
+N330	TERM-088	record/terms.d/TERM-088.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	10	749	a	kept	deleted	quotes-lost:1	"NOTE-2461's TERM-088 bearing (""an instance of the slide between senses""), THEORY-2573"
+N331	TERM-099	record/terms.d/TERM-099.md	Note of 2026-11-26: Niebudek and Iniewicz (2023), read	NOTE-2429	6	480	b	kept	deleted		THEORY-2315 bullet (the caution is in it)
+N332	TERM-134	record/terms.d/TERM-134.md	Note of 2026-11-22: Davies and Pfenning, read	NOTE-2351	4	677	c	kept	deleted		THEORY-2260 bullet
+N333	TERM-134	record/terms.d/TERM-134.md	Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read	NOTE-2353	4	785	c	kept	deleted		THEORY-2262 bullet (the contrast with Freeman and Pfenning's lattice is held by the host's remaining Freeman and Pfenning note)
+N334	TERM-134	record/terms.d/TERM-134.md	Note of 2026-11-22: Dunfield and Krishnaswami, read	NOTE-2421	4	683	c	bullet	deleted		THEORY-2310 bullet cites CLAIM-1327 but drops what it argues against this term: that requiring and failing come apart, which the term's descriptor and imposition join
+N335	TERM-140	record/terms.d/TERM-140.md	Note of 2026-11-22: Shalizi and Moore, read	NOTE-2294	4	529	d	kept	deleted		the THEORY-2205 bullet carries it word for word
+N336	TERM-151	record/terms.d/TERM-151.md	Note of 2026-11-25: Martin-Löf, read	NOTE-2419	5	801	e	kept	deleted		"THEORY-2307 bullet; ""no checking algorithm"" is incidental"
+N337	TERM-152	record/terms.d/TERM-152.md	Note of 2026-11-22: Freeman and Pfenning, read	NOTE-2350	5	781	f	kept	deleted		THEORY-2259 bullet on TERM-152 (layered specification, p. 2 finiteness)
+N338	TERM-152	record/terms.d/TERM-152.md	Note of 2026-11-22: Dunfield and Krishnaswami, read	NOTE-2421	5	719	f	kept	deleted		THEORY-2310 bullet on TERM-152 (§6.4, §4.6)
+N339	TERM-152	record/terms.d/TERM-152.md	Note of 2026-11-22: Kolmogorov, read	NOTE-2422	5	636	f	kept	deleted		THEORY-2308 bullet on TERM-152 (p. 59, ARG-245)
+N340	TERM-153	record/terms.d/TERM-153.md	Note of 2026-11-22: Davies and Pfenning, read	NOTE-2351	5	460	a	kept	deleted		THEORY-2260 bullet
+N341	TERM-153	record/terms.d/TERM-153.md	Note of 2026-11-22: Kolmogorov, read	NOTE-2422	5	683	a	kept	deleted		THEORY-2308 bullet
+N342	TERM-154	record/terms.d/TERM-154.md	Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read	NOTE-2353	6	752	b	kept	deleted		THEORY-2262 bullet; the dropped directive's code (THEORY-2262) is no longer cited by the host
+N343	TERM-186	record/terms.d/TERM-186.md	Note of 2026-12-13: Anderson and Schooler (1991), read	NOTE-2580	5	498	c	kept	deleted		THEORY-2671 bullet
+N344	TERM-229	record/terms.d/TERM-229.md	Note of 2026-12-08: Petracca and Gallagher (2025), read	NOTE-2458	1	796	d	kept	deleted		"NOTE-2458's bearings (TERM-229 bullet, p. 11) and THEORY-2572's Connections carry the parallel and the passer-by case; ""the paper does not use the word authority"" is the only thing lost, and ""a parallel"" carries its force"
+N345	THEORY-078	record/theory.d/THEORY-078.md	Note of 2026-11-21: Song, Ahn & Yun, read	NOTE-2250	1	376	e	kept	deleted		"NOTE-2250 Connections (""THEORY-731, THEORY-078 say what spans it, which this paper does not""); the finding itself is NOTE-2250's subject"
+N346	THEORY-080	record/theory.d/THEORY-080.md	Note of 2026-11-19: Poole and colleagues, read	NOTE-2099	2	243	f	kept	deleted		"THEORY-2031 bullet on THEORY-080, with ""the identification is the reader's"""
+N347	THEORY-081	record/theory.d/THEORY-081.md	Note of 2026-11-22: Quinn, Abbott, Transtrum, Machta & Sethna (2023), read	NOTE-2256	1	567	a	kept	deleted		THEORY-2167 bullet
+N348	THEORY-083	record/theory.d/THEORY-083.md	Note of 2026-11-22: Yang, Steinhardt and Hu, read	NOTE-2276	5	452	b	kept	deleted		THEORY-2185 bullet; the residual-structure pointer at THEORY-788 still resolves (THEORY-788 keeps its note of 2026-11-22)
+N349	THEORY-083	record/theory.d/THEORY-083.md	Note of 2026-11-22: Ansuini and colleagues, read	NOTE-2278	5	375	b	kept	deleted		THEORY-2189 bullet
+N350	THEORY-086	record/theory.d/THEORY-086.md	Note of 2026-11-19: Poole and colleagues, read	NOTE-2099	2	297	c	kept	deleted		THEORY-2031 bullet
+N351	THEORY-087	record/theory.d/THEORY-087.md	Note of 2026-11-22: Quinn, Abbott, Transtrum, Machta & Sethna (2023), read	NOTE-2256	4	541	d	kept	deleted		the THEORY-2167 bullet carries it, §§1 and 5 and the absence of singular learning theory
+N352	THEORY-1043	record/theory.d/THEORY-1043.md	Note of 2026-11-19: Carnap, read	NOTE-2110	1	334	e	kept	deleted		THEORY-2004 bullet, verbatim
+N353	THEORY-1049	record/theory.d/THEORY-1049.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1213	2	513	f	kept	deleted		THEORY-1049 status_note, verbatim in substance
+N354	THEORY-106	record/theory.d/THEORY-106.md	Note of 2026-11-22: Dandi and colleagues, read	NOTE-2258	2	443	a	kept	deleted		THEORY-2170 bullet
+N355	THEORY-106	record/theory.d/THEORY-106.md	Note of 2026-11-22: Wang, Wu and Fan, read	NOTE-2274	2	471	a	kept	deleted		THEORY-2186 bullet
+N356	THEORY-1070	record/theory.d/THEORY-1070.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	1	264	b	kept	deleted		THEORY-2044 bullet
+N357	THEORY-1072	record/theory.d/THEORY-1072.md	Note of 2026-11-19: Carnap, read	NOTE-2110	1	331	c	kept	deleted	quotes-lost:1	NOTE-2110 bullet
+N358	THEORY-1082	record/theory.d/THEORY-1082.md	Note of 2026-11-22: Bačić, Schaub, Kurths and Witthaut, read	NOTE-2338	1	533	d	kept	deleted		the THEORY-2247 bullet carries it
+N359	THEORY-1094	record/theory.d/THEORY-1094.md	Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read	NOTE-2353	1	715	e	kept	deleted	quotes-lost:1	THEORY-2262 bullet
+N360	THEORY-1098	record/theory.d/THEORY-1098.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1243	1	470	f	kept	deleted		THEORY-1098 status_note
+N361	THEORY-1099	record/theory.d/THEORY-1099.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1234	1	468	a	kept	deleted		THEORY-1099 status_note
+N362	THEORY-1101	record/theory.d/THEORY-1101.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1242	1	563	b	kept	deleted		status_note
+N363	THEORY-1102	record/theory.d/THEORY-1102.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1240	1	589	c	kept	deleted		status_note
+N364	THEORY-1103	record/theory.d/THEORY-1103.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1236	1	485	d	kept	deleted		the status_note restates it whole; the version 2 history item says the same at length
+N365	THEORY-1104	record/theory.d/THEORY-1104.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1242	2	603	e	kept	deleted		status_note, in full
+N366	THEORY-1105	record/theory.d/THEORY-1105.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1237	1	490	f	kept	deleted		THEORY-1105 status_note
+N367	THEORY-1106	record/theory.d/THEORY-1106.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1235	1	472	a	kept	deleted		THEORY-1106 status_note
+N368	THEORY-1107	record/theory.d/THEORY-1107.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1241	2	445	b	kept	deleted		status_note
+N369	THEORY-1108	record/theory.d/THEORY-1108.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1238	1	477	c	kept	deleted		status_note
+N370	THEORY-1109	record/theory.d/THEORY-1109.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1239	1	560	d	kept	deleted		"the status_note restates it whole (CLAIM-506 is Active now, so ""Proposed"" was rightly dropped)"
+N371	THEORY-1139	record/theory.d/THEORY-1139.md	Note of 2026-10-30: promoted		1	337	e	kept	deleted		status_note, in full
+N372	THEORY-1142	record/theory.d/THEORY-1142.md	Note of 2026-11-25: Martin-Löf, read	NOTE-2419	1	749	f	kept	deleted		"THEORY-2307 bullet on THEORY-1142 (p. 3, CLAIM-949, ""a contrast"")"
+N373	THEORY-1151	record/theory.d/THEORY-1151.md	Note of 2026-10-30: promoted		1	267	a	kept	deleted		THEORY-1151 status_note
+N374	THEORY-1165	record/theory.d/THEORY-1165.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	1	1022	b	bullet	deleted	quotes-lost:1	THEORY-2573's Connections item keeps the first paragraph (minimal vs attributive agency). It drops the parallel on authorship: binding to a novel policy by exemplarizing a random response (p. 52), with no condition of breakdown (see 2). The Dworkin paragraph only restates that contrast for one case
+N375	THEORY-1227	record/theory.d/THEORY-1227.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	2	293	c	kept	deleted		NOTE-2096 bullet
+N376	THEORY-1275	record/theory.d/THEORY-1275.md	Note of 2026-11-21: Hoogland, Wang, Farrugia-Roberts, Carroll, Wei & Murfet, read	NOTE-2248	4	398	d	kept	deleted		the THEORY-2160 bullet carries it, §5 and the quotation
+N377	THEORY-1275	record/theory.d/THEORY-1275.md	Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read		4	348	d	kept	deleted		the THEORY-2191 bullet carries it word for word
+N378	THEORY-1287	record/theory.d/THEORY-1287.md	Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read	NOTE-2452	2	684	e	kept	deleted	quotes-lost:1	THEORY-2564 bullet
+N379	THEORY-1288	record/theory.d/THEORY-1288.md	Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read	NOTE-2516	3	646	f	kept	deleted		THEORY-2585 bullet on THEORY-1288 (pp. 7–8, p. 8, outside the scope)
+N380	THEORY-1299	record/theory.d/THEORY-1299.md	Note of 2026-11-22: Metzinger, read	NOTE-2312	1	433	a	kept	deleted		THEORY-2222 bullet
+N381	THEORY-1344	record/theory.d/THEORY-1344.md	Note of 2026-11-21: Reddy, Levine and Dragan, read	NOTE-2236	1	587	b	kept	deleted		THEORY-2147 bullet
+N382	THEORY-1348	record/theory.d/THEORY-1348.md	Note of 2026-11-22: Bak, Tang and Wiesenfeld, read	NOTE-2269	1	573	c	kept	deleted	quotes-lost:1	THEORY-2179 bullet
+N383	THEORY-1350	record/theory.d/THEORY-1350.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	686	d	kept	deleted	quotes-lost:2	"the THEORY-2549 bullet carries it, pp. 7 and 16; ""a weak foundation for an ontology"" is the only phrase dropped, and ""surface label"" carries it"
+N384	THEORY-1353	record/theory.d/THEORY-1353.md	Note of 2026-11-19: Liu, Neubig and Xiong, read	NOTE-2154	2	304	e	kept	deleted		THEORY-2066 bullet, verbatim
+N385	THEORY-137	record/theory.d/THEORY-137.md	Note of 2026-11-22: Mulgan, read	NOTE-2306	2	628	f	kept	deleted	orphan-found	THEORY-2216 bullet on THEORY-137 (pp. 906–907, p. 910, proposal not description)
+N386	THEORY-137	record/theory.d/THEORY-137.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	599	f	bullet	deleted	quotes-lost:1	THEORY-2549 bullet on THEORY-137 lost the respect in which the analogy fails: Krier's concerns the describers' policies, the account's the described institution
+N387	THEORY-1370	record/theory.d/THEORY-1370.md	Note of 2026-11-22: Yang, read		2	393	a	kept	deleted		THEORY-2193 bullet
+N388	THEORY-139	record/theory.d/THEORY-139.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	2	644	b	bullet	deleted		"THEORY-2573's ""Not that such groups are morally responsible ... This is not THEORY-139's claim"" and NOTE-2461's ""(a contrast)"" keep the contrast. Lost: Pettit's corporations would be Rust's ""reasoning agents"", and Rust doubts a purely reasoning corporation could exist without retentive norms (p. 54) (see 2)"
+N389	THEORY-1431	record/theory.d/THEORY-1431.md	Note of 2026-11-21: Dambre, Verstraeten, Schrauwen and Massar, read	NOTE-2244	1	635	c	bullet	deleted		"THEORY-2158 bullet says ""at most"" and then ""that fixed total""; the note's condition for a fixed total (fading memory) is lost"
+N390	THEORY-1560	record/theory.d/THEORY-1560.md	Note of 2026-12-13: Nystrom, Crafting Interpreters, read	NOTE-2566	1	645	d	bullet	deleted		"NOTE-2566 keeps the bootstrapping quotation (§1.3), the VM's trust (ch. 28) and a bearings bullet, but the note's own point, that the JVM's load-time verification guards against crafted bytecode and not a subverted compiler, is nowhere now, and the sweep wrote no Parallels bullet for THEORY-1560 on THEORY-2663 (new bullet below). Pointer: NOTE-2566's bearings end ""A dated note on THEORY-1560"", which is gone; not my host to repoint"
+N391	THEORY-1579	record/theory.d/THEORY-1579.md	Note of 2026-11-22: Syropoulos, Law, Coleman and Young, read	NOTE-2315	1	391	e	kept	deleted		THEORY-2225 bullet, verbatim
+N392	THEORY-1605	record/theory.d/THEORY-1605.md	Note of 2026-12-08: Browne (2018), read	NOTE-2537	3	547	f	kept	deleted		THEORY-2576 bullet on THEORY-1605 (p. 189, p. 196, the two cuts)
+N393	THEORY-161	record/theory.d/THEORY-161.md	Note of 2026-11-19: Carnap, read	NOTE-2110	2	368	a	kept	deleted		THEORY-2004 bullet
+N394	THEORY-162	record/theory.d/THEORY-162.md	Note of 2026-11-22: Dunfield and Krishnaswami, read	NOTE-2421	1	558	b	kept	deleted		"THEORY-2310 bullet; ""nothing toward promote_when"" follows from the status_note (promote_when asks for a static rival)"
+N395	THEORY-1630	record/theory.d/THEORY-1630.md	Note of 2026-12-08: Hurley (2003), read	NOTE-2484	4	815	c	kept	deleted		THEORY-2584 bullet
+N396	THEORY-169	record/theory.d/THEORY-169.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	4	371	d	kept	deleted		the THEORY-2062 bullet carries it word for word
+N397	THEORY-1735	record/theory.d/THEORY-1735.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	524	e	bullet	deleted		"lost: THEORY-2549 Parallels covers THEORY-402, 1747 and 1782 of ""the multi-agent evidence"" but not THEORY-1735 (CooperBench). Proposed new bullet below"
+N398	THEORY-1747	record/theory.d/THEORY-1747.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	409	f	kept	deleted		THEORY-2549 bullet on THEORY-1747
+N399	THEORY-1782	record/theory.d/THEORY-1782.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	558	a	kept	deleted		THEORY-2549 bullet
+N400	THEORY-1784	record/theory.d/THEORY-1784.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	427	b	irrelevant	deleted	quotes-lost:1	"Krier's doubt that ""the loop is closing"" (p. 20) is background to the reading's 4-of-26 finding, not a test of it, and does nothing for promote_when (a check against the text). NOTE-2450 lists THEORY-1784 among its parallels, no edge"
+N401	THEORY-1789	record/theory.d/THEORY-1789.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	377	c	irrelevant	deleted		"""consistent, no edge"": Krier's scepticism agreeing with the finding does nothing for a reading of the DGM logs"
+N402	THEORY-1793	record/theory.d/THEORY-1793.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	500	d	bullet	deleted		NOTE-2450 names THEORY-1793 only in a list of parallels; the content (Krier's contrast with Yampolskiy's single self-modifying agent, p. 19; this reading a small instance of the agent-internal loop; nothing on whether such loops close at scale) is nowhere now, and the sweep wrote no Parallels bullet for THEORY-1793 on THEORY-2549 (new bullet below)
+N403	THEORY-1830	record/theory.d/THEORY-1830.md	Note of 2026-11-22: Gingrich, Horowitz, Perunov and England, read	NOTE-2291	1	481	e	kept	deleted		"the host's own last ""What this does not say"" bullet (1/ε² against ln(1/ε)); THEORY-2196 and NOTE-2291 record the contrast"
+N404	THEORY-1837	record/theory.d/THEORY-1837.md	Note of 2026-12-08: Slaby (2016), read	NOTE-2454	1	450	f	kept	deleted		THEORY-2562 bullet on THEORY-1837
+N405	THEORY-186	record/theory.d/THEORY-186.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	4	277	a	kept	deleted		THEORY-2009 bullet
+N406	THEORY-187	record/theory.d/THEORY-187.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	4	469	b	kept	deleted		NOTE-2127 and NOTE-2099 bullets
+N407	THEORY-1871	record/theory.d/THEORY-1871.md	Note of 2026-11-26: von Oswald et al. (2023), read	NOTE-2426	1	573	c	kept	deleted		THEORY-2313 bullet
+N408	THEORY-188	record/theory.d/THEORY-188.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	4	574	d	kept	deleted		the THEORY-2172 bullet carries it word for word
+N409	THEORY-188	record/theory.d/THEORY-188.md	Note of 2026-11-22: Bui and colleagues, read		4	365	d	irrelevant	deleted		says only that no bearing was found beyond a shared geometry; the THEORY-2190 bullet records the check anyway
+N410	THEORY-1938	record/theory.d/THEORY-1938.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	622	e	bullet	deleted		"lost: no bullet names THEORY-1938; NOTE-2450 lists it under ""Qualifies"" only by code. Proposed new bullet below"
+N411	THEORY-1948	record/theory.d/THEORY-1948.md	Note of 2026-12-08: Slaby (2016), read	NOTE-2454	1	425	f	kept	deleted		THEORY-2562 bullet on THEORY-1948
+N412	THEORY-1978	record/theory.d/THEORY-1978.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	631	a	bullet	deleted	quotes-lost:1	"THEORY-2549 has no bullet for THEORY-1978; NOTE-2450 only lists the code, so the quote and the ""not the independent confirmation promote_when asks for"" went nowhere"
+N413	THEORY-2006	record/theory.d/THEORY-2006.md	Note of 2026-11-19: Howard and Ruder, read	NOTE-2141	4	273	b	kept	deleted		THEORY-2084 bullet
+N414	THEORY-2015	record/theory.d/THEORY-2015.md	Note of 2026-11-19: Anguita and colleagues, read	NOTE-2159	2	308	c	kept	deleted		THEORY-2077 bullet
+N415	THEORY-2025	record/theory.d/THEORY-2025.md	Note of 2026-11-19: Anguita and colleagues, read	NOTE-2159	2	366	d	kept	deleted		the THEORY-2077 bullet carries it word for word
+N416	THEORY-2027	record/theory.d/THEORY-2027.md	Note of 2026-11-19: Liu, Neubig and Xiong, read	NOTE-2154	2	310	e	kept	deleted		THEORY-2066 bullet, verbatim
+N417	THEORY-2037	record/theory.d/THEORY-2037.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	1	289	f	kept	deleted	quotes-lost:1	NOTE-2160 bullet on THEORY-2037
+N418	THEORY-2041	record/theory.d/THEORY-2041.md	Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read	NOTE-2288	4	647	a	kept	deleted		NOTE-2288's THEORY-2041 bearing, THEORY-2204
+N419	THEORY-2045	record/theory.d/THEORY-2045.md	Note of 2026-11-19: Howard and Ruder, read	NOTE-2141	2	232	b	kept	deleted		THEORY-2084 bullet
+N420	THEORY-2050	record/theory.d/THEORY-2050.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	2	231	c	kept	deleted		THEORY-2062 bullet
+N421	THEORY-2050	record/theory.d/THEORY-2050.md	Note of 2026-11-26: von Oswald et al. (2023), read	NOTE-2426	2	541	c	kept	deleted		THEORY-2313 bullet
+N422	THEORY-2052	record/theory.d/THEORY-2052.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	1	266	d	kept	deleted		the THEORY-2062 bullet carries it word for word
+N423	THEORY-206	record/theory.d/THEORY-206.md	Note of 2026-11-19: Poole and colleagues, read	NOTE-2099	2	309	e	kept	deleted		THEORY-2031 bullet, verbatim
+N424	THEORY-2086	record/theory.d/THEORY-2086.md	Note of 2026-11-22: Yang, read		1	234	f	kept	deleted		THEORY-2193 bullet on THEORY-2086
+N425	THEORY-209	record/theory.d/THEORY-209.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	5	248	a	kept	deleted		THEORY-2009 bullet
+N426	THEORY-209	record/theory.d/THEORY-209.md	Note of 2026-11-21: Song, Ahn & Yun, read	NOTE-2250	5	458	a	kept	deleted		THEORY-2161 bullet
+N427	THEORY-2103	record/theory.d/THEORY-2103.md	Note of 2026-12-08: Hurley (2008), read	NOTE-2466	1	792	b	kept	deleted		THEORY-2598 bullet (QUESTION-605's framing is on that question)
+N428	THEORY-211	record/theory.d/THEORY-211.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	3	303	c	kept	deleted		THEORY-2009 bullet
+N429	THEORY-2115	record/theory.d/THEORY-2115.md	Note of 2026-12-08: Hurley and Noë (2003), read	NOTE-2530	1	642	d	kept	deleted		the THEORY-2589 bullet carries it, pp. 139, 145 and 161
+N430	THEORY-2131	record/theory.d/THEORY-2131.md	Note of 2026-11-21: Mitzenmacher, read	NOTE-2237	2	599	e	kept	deleted		THEORY-2150 bullet
+N431	THEORY-2133	record/theory.d/THEORY-2133.md	Note of 2026-11-22: Dandi and colleagues, read	NOTE-2258	1	464	f	kept	deleted		THEORY-2170 bullet on THEORY-2133
+N432	THEORY-2148	record/theory.d/THEORY-2148.md	Note of 2026-11-22: Takeuchi and Sano, read	NOTE-2284	1	651	a	kept	deleted		THEORY-2201 bullet
+N433	THEORY-2151	record/theory.d/THEORY-2151.md	Note of 2026-11-22: Crutchfield and Feldman, read	NOTE-2286	1	835	b	fold	folded		"THEORY-2151: NOTE-2286's Bearing bullet keeps the alias list, the exponents, the ""different context"" and the silence on criticality. It does not keep that logarithmic growth also comes from the parameter-free Thue–Morse sequence, a scope limit on the account. Folded into ""What this does not say""; v3; directive added for THEORY-2200 (Proposed)"
+N434	THEORY-2160	record/theory.d/THEORY-2160.md	Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read		2	708	c	kept	deleted		THEORY-2191 bullet
+N435	THEORY-2229	record/theory.d/THEORY-2229.md	Note of 2026-12-08: Hurley (1994), read	NOTE-2515	2	1047	d	kept	deleted	quotes-lost:1	THEORY-2626's Connections and NOTE-2515's bearings both set Hurley's two readings beside this account's split-brain pattern (Sergent, pp. 52, 73 in the NOTE); no Parallels bullet was written, and none is needed while the Connections item carries it
+N436	THEORY-2259	record/theory.d/THEORY-2259.md	Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read	NOTE-2353	2	932	e	kept	deleted		"THEORY-2262 Bearing (cites F&P as the origin, ""limited to restrictions on the structure of algebraic datatypes"", p. 169) and NOTE-2353 (a): ""the finite declared vocabulary survives, now of predicates"". Only the aside that liquid types lack recursive-datatype refinements goes, and nothing uses it"
+N437	THEORY-2269	record/theory.d/THEORY-2269.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	663	f	kept	deleted	quotes-lost:1	THEORY-2549 bullet on THEORY-2269 (fn 4, p. 10; p. 13; the question of what would internalize them)
+N438	THEORY-2270	record/theory.d/THEORY-2270.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	593	a	kept	deleted		THEORY-2549 bullet
+N439	THEORY-228	record/theory.d/THEORY-228.md	Note of 2026-11-19: McDermott and colleagues, read	NOTE-2138	2	396	b	kept	deleted		THEORY-2072 bullet
+N440	THEORY-2305	record/theory.d/THEORY-2305.md	Note of 2026-11-26: Veeriah et al. (2019), read	NOTE-2427	1	369	c	kept	deleted		THEORY-2318 bullet
+N441	THEORY-2395	record/theory.d/THEORY-2395.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	723	d	kept	deleted	quotes-lost:2	the THEORY-2549 bullet carries it, pp. 2, 20 and 24
+N442	THEORY-2397	record/theory.d/THEORY-2397.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	546	e	kept	deleted	quotes-lost:1	THEORY-2549 bullet
+N443	THEORY-2404	record/theory.d/THEORY-2404.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	672	f	bullet	deleted	quotes-lost:1	THEORY-2549 bullet on THEORY-2404 lost that Krier endorses the control agenda citing the GDM roadmap (Phuong et al. 2026), not this paper, so his endorsement is not engagement with THEORY-2404's own argument
+N444	THEORY-2409	record/theory.d/THEORY-2409.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	785	a	fold	folded	quotes-lost:1	"THEORY-2409 ""What it does not show"" says applicability to trained systems ""is disputed"" with no source; Krier is one side of that dispute. NOTE-2450 lists THEORY-2409 under ""Qualifies"" by code only, so nothing else carried it"
+N445	THEORY-246	record/theory.d/THEORY-246.md	Note of 2026-11-19: McDermott and colleagues, read	NOTE-2138	3	277	b	kept	deleted		NOTE-2138 bullet
+N446	THEORY-246	record/theory.d/THEORY-246.md	Note of 2026-11-22: Yang, Steinhardt and Hu, read	NOTE-2276	3	497	b	kept	deleted		THEORY-2185 bullet
+N447	THEORY-2483	record/theory.d/THEORY-2483.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	1	525	c	kept	deleted		THEORY-2573 bullet
+N448	THEORY-2488	record/theory.d/THEORY-2488.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	1	457	d	kept	deleted		the THEORY-2573 bullet carries it, pp. 33–35
+N449	THEORY-251	record/theory.d/THEORY-251.md	Note of 2026-11-22: Ansuini and colleagues, read	NOTE-2278	1	489	e	kept	deleted		THEORY-2189 bullet
+N450	THEORY-2548	record/theory.d/THEORY-2548.md	"Note of 2026-12-05: Drexler (2025), ""The Resource Frame"", read"		1	566	f	kept	deleted		"THEORY-2561's account (the condition of a system acting on final goals, IV) and its Connections (""the conditional reading of THEORY-2407 that THEORY-2548 develops""); that Krier, not Drexler, recasts the remainder as principal-agent is THEORY-2548's own statement"
+N451	THEORY-2560	record/theory.d/THEORY-2560.md	"Note of 2026-12-05: Drexler (2025), ""The Resource Frame"", read"		1	497	a	kept	deleted	quotes-lost:1	"THEORY-2561 body: ""Agrees with THEORY-2560 ... on domestication, without an edge"""
+N452	THEORY-2565	record/theory.d/THEORY-2565.md	Note of 2026-12-08: Gallagher (2013), read	NOTE-2470	1	635	b	kept	deleted	quotes-lost:1	"NOTE-2470's Bearing bullet for THEORY-2565 (""suspect"", p. 3; ""the 2022 paper's central move"")"
+N453	THEORY-2567	record/theory.d/THEORY-2567.md	Note of 2026-12-08: García-Godínez (2024), read	NOTE-2500	2	923	c	bullet	deleted	quotes-lost:1	no bullet was made (the note names THEORY-2592, whose Parallels has none for THEORY-2567). NOTE-2500 l. 217 and THEORY-2592's Bearing keep the contrast's core, but not its point: both count a university, for different reasons. A new bullet in THEORY-2592's Parallels, below
+N454	THEORY-2572	record/theory.d/THEORY-2572.md	Note of 2026-12-08: Gallagher (2013), read	NOTE-2470	2	776	d	kept	deleted	quotes-lost:1	the THEORY-2633 bullet carries it, manuscript pp. 5 and 11
+N455	THEORY-259	record/theory.d/THEORY-259.md	Note of 2026-11-19: Carnap, read	NOTE-2110	2	422	e	kept	deleted		THEORY-2017 bullet
+N456	THEORY-265	record/theory.d/THEORY-265.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	2	287	f	kept	deleted		THEORY-2044 bullet on THEORY-265, p. 23
+N457	THEORY-277	record/theory.d/THEORY-277.md	Note of 2026-11-19: Carnap, read	NOTE-2110	2	283	a	kept	deleted		THEORY-2004 bullet
+N458	THEORY-285	record/theory.d/THEORY-285.md	Note of 2026-12-08: four near studies read		2	1007	b	kept	deleted		"THEORY-2632, THEORY-2593 Bearing bullets and THEORY-2578 bullet, each ""not a test"""
+N459	THEORY-305	record/theory.d/THEORY-305.md	Note of 2026-11-22: Cai and colleagues, read	NOTE-2277	2	412	c	kept	deleted		THEORY-2188 bullet
+N460	THEORY-380	record/theory.d/THEORY-380.md	Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read	NOTE-2574	3	490	d	kept	deleted		the THEORY-2669 bullet carries it word for word
+N461	THEORY-380	record/theory.d/THEORY-380.md	Note of 2026-12-13: Pfenning and Platzer (2013), read	NOTE-2567	3	262	d	kept	deleted		the THEORY-2677 bullet carries it word for word
+N462	THEORY-402	record/theory.d/THEORY-402.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	519	e	kept	deleted		THEORY-2549 bullet
+N463	THEORY-407	record/theory.d/THEORY-407.md	Note of 2026-11-19: Poole and colleagues, read	NOTE-2099	2	305	f	kept	deleted		THEORY-2031 bullet on THEORY-407
+N464	THEORY-420	record/theory.d/THEORY-420.md	Note of 2026-11-21: Xu, and Acharya, Rimal & Dhakal, read	NOTE-2249	3	831	a	kept	deleted		THEORY-2159 and THEORY-2162 bullets
+N465	THEORY-420	record/theory.d/THEORY-420.md	Note of 2026-11-22: Wang, Wu and Fan, read	NOTE-2274	3	506	a	kept	deleted		THEORY-2186 bullet
+N466	THEORY-431	record/theory.d/THEORY-431.md	Note of 2026-11-22: Gingrich, Horowitz, Perunov and England, read	NOTE-2291	1	447	b	kept	deleted		"NOTE-2291's Bearing bullet and THEORY-2196's Connections (""respects the current fluctuation theorem"")"
+N467	THEORY-433	record/theory.d/THEORY-433.md	Note of 2026-11-19: Carnap, read	NOTE-2110	1	304	c	kept	deleted		THEORY-2017 bullet
+N468	THEORY-448	record/theory.d/THEORY-448.md	Note of 2026-11-12: Greely (2026), Alabama's LePage decision, the future of ex vivo embryos, and more, read	NOTE-1733	7	313	d	irrelevant	deleted		a reading that bears on the host in no way; the THEORY-1713 bullet records the check
+N469	THEORY-452	record/theory.d/THEORY-452.md	Note of 2026-11-19: Carnap, read	NOTE-2110	1	281	e	kept	deleted		THEORY-2004 bullet, verbatim
+N470	THEORY-458	record/theory.d/THEORY-458.md	Note of 2026-12-08: Hurley (2008), read	NOTE-2466	1	594	f	kept	deleted		"the reading of LIT-3757 (Connections: THEORY-458, consistent; layer 2 is the comparator) and NOTE-2466's Bearing (""a model, not a test"")"
+N471	THEORY-493	record/theory.d/THEORY-493.md	Note of 2026-11-12: Finn, read	NOTE-1753	1	387	a	kept	deleted	bearing-only	NOTE-1753's bearing on THEORY-493 and LIT-124 / NOTE-163
+N472	THEORY-520	record/theory.d/THEORY-520.md	Note of 2026-12-08: Jurgens and Kirchhoff (2019), read	NOTE-2460	4	706	b	kept	deleted	quotes-lost:1	NOTE-2460's Bearing bullet (p. 7, De Jaegher and Di Paolo not cited, nothing toward promote_when)
+N473	THEORY-549	record/theory.d/THEORY-549.md	Note of 2026-12-14: Guizzardi (2005), read	NOTE-2592	3	874	c	kept	deleted	quotes-lost:1	"NOTE-2592 bullet. Host's OntoClean note pointed to ""the note of 2026-12-14 on Guizzardi (2005)"", now gone: repointed at NOTE-2592's Parallels (see Pointers)"
+N474	THEORY-554	record/theory.d/THEORY-554.md	Note of 2026-11-22: Metzinger, read	NOTE-2312	1	404	d	kept	deleted		the THEORY-2222 bullet carries it, p. 44 and the moratorium
+N475	THEORY-575	record/theory.d/THEORY-575.md	Note of 2026-12-08: Pham (2025), read	NOTE-2455	3	346	e	kept	deleted		THEORY-2569 bullet, verbatim
+N476	THEORY-575	record/theory.d/THEORY-575.md	Note of 2026-12-14: Guizzardi (2005), read	NOTE-2592	3	573	e	kept	deleted		THEORY-2687 bullet
+N477	THEORY-582	record/theory.d/THEORY-582.md	Note of 2026-12-08: Schönherr and Westra (2017), read	NOTE-2456	8	897	f	kept	deleted	quotes-lost:2	THEORY-2571 bullet on THEORY-582 (p. 6, no argument, no Adams and Aizawa)
+N478	THEORY-582	record/theory.d/THEORY-582.md	Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read	NOTE-2487	8	720	f	kept	deleted		THEORY-2581 bullet on THEORY-582 (pp. 443, 445)
+N479	THEORY-600	record/theory.d/THEORY-600.md	Note of 2026-11-19: Carnap, read	NOTE-2110	1	395	a	kept	deleted		THEORY-2017 bullet
+N480	THEORY-612	record/theory.d/THEORY-612.md	Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read	NOTE-2452	1	537	b	kept	deleted		THEORY-2564 bullet
+N481	THEORY-614	record/theory.d/THEORY-614.md	Note of 2026-11-19: Brown and colleagues, read	NOTE-2160	2	226	c	kept	deleted		THEORY-2062 bullet
+N482	THEORY-661	record/theory.d/THEORY-661.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	719	d	kept	deleted	quotes-lost:2	"the THEORY-2549 bullet carries it, pp. 9 and 11 and the ""only loosely"""
+N483	THEORY-662	record/theory.d/THEORY-662.md	Note of 2026-11-22: Dorsch, Coeckelbergh and Vierkant, read	NOTE-2307	2	650	e	kept	deleted		"NOTE-2307 Connections: ""THEORY-662 ... support, from the cognitive side, for the paper's reflective-luck premise"""
+N484	THEORY-663	record/theory.d/THEORY-663.md	Note of 2026-12-08: Scarantino (2017) and Van Kleef (2009), read	NOTE-2471	2	728	f	kept	deleted		THEORY-2595 and THEORY-2328 bullets on THEORY-663, with LEAD-313 and pages
+N485	THEORY-688	record/theory.d/THEORY-688.md	Note of 2026-11-19: McDermott and colleagues, read	NOTE-2138	1	314	a	kept	deleted		THEORY-2072 bullet
+N486	THEORY-725	record/theory.d/THEORY-725.md	Note of 2026-12-08: Rust (2025), read	NOTE-2461	1	514	b	kept	deleted		THEORY-2573 bullet
+N487	THEORY-731	record/theory.d/THEORY-731.md	Note of 2026-11-21: Song, Ahn & Yun, read	NOTE-2250	1	562	c	kept	deleted		NOTE-2250 Connections (ll. 112-115: the dominant subspace is the outlier set; THEORY-731 says what spans it, the paper does not). The fact about training dynamics is one the host does not address
+N488	THEORY-738	record/theory.d/THEORY-738.md	Note of 2026-11-21: Xu, read	NOTE-2249	1	475	d	kept	deleted		the THEORY-2162 bullet carries it
+N489	THEORY-740	record/theory.d/THEORY-740.md	Note of 2026-11-21: Amari, Park & Ozeki (2006) and Wei et al. (2008), read	NOTE-2255	3	673	e	kept	deleted		THEORY-2163 and THEORY-2164 bullets
+N490	THEORY-742	record/theory.d/THEORY-742.md	Note of 2026-11-21: Transtrum et al. (2015), read	NOTE-2242	2	439	f	kept	deleted		THEORY-2154 bullet on THEORY-742
+N491	THEORY-743	record/theory.d/THEORY-743.md	Note of 2026-11-21: Bialek, Nemenman & Tishby, read	NOTE-2243	1	519	a	kept	deleted		THEORY-2151 bullet
+N492	THEORY-754	record/theory.d/THEORY-754.md	Note of 2026-11-22: Martínez-Sánchez and colleagues, read	NOTE-2275	1	498	b	kept	deleted		THEORY-2187 bullet
+N493	THEORY-773	record/theory.d/THEORY-773.md	Note of 2026-11-19: Wang and Slotine, read	NOTE-2096	2	488	c	kept	deleted		THEORY-2044 bullet
+N494	THEORY-782	record/theory.d/THEORY-782.md	Note of 2026-11-22: Yang, read		1	277	d	kept	deleted		the THEORY-2193 bullet carries it word for word
+N495	THEORY-784	record/theory.d/THEORY-784.md	Note of 2026-11-22: Crutchfield and Feldman, read	NOTE-2286	1	725	e	kept	deleted		NOTE-2286 Connections and THEORY-2200 Bearing (γ as power-law entropy convergence, infinitary); the derivation step is in NOTE-689's note of 2026-11-22, still in place. The gloss on γ/(2β) and the remark on others' fitted exponents are not needed by the account
+N496	THEORY-790	record/theory.d/THEORY-790.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	1	217	f	kept	deleted		THEORY-2009 bullet on THEORY-790
+N497	THEORY-803	record/theory.d/THEORY-803.md	Note of 2026-11-22: Broido and Clauset, read	NOTE-2263	1	564	a	kept	deleted		THEORY-2172 bullet
+N498	THEORY-805	record/theory.d/THEORY-805.md	Note of 2026-11-19: McDermott and colleagues, read	NOTE-2138	1	258	b	kept	deleted		THEORY-2072 bullet
+N499	THEORY-813	record/theory.d/THEORY-813.md	Note of 2026-11-19: Poole and colleagues, read	NOTE-2099	4	282	c	kept	deleted		NOTE-2099 bullet
+N500	THEORY-813	record/theory.d/THEORY-813.md	Note of 2026-11-22: Dandi and colleagues, read	NOTE-2258	4	321	c	kept	deleted		THEORY-2170 bullet
+N501	THEORY-813	record/theory.d/THEORY-813.md	Note of 2026-11-22: Yang, Steinhardt and Hu, read	NOTE-2276	4	496	c	kept	deleted		THEORY-2185 bullet
+N502	THEORY-820	record/theory.d/THEORY-820.md	Note of 2026-11-22: Shalizi and Moore, read	NOTE-2294	2	487	d	kept	deleted		"THEORY-2205's ""What this does not say"" (macro Markov in its own past, against THEORY-820's conditioning on the micro past, no comparison made) and NOTE-2294's bearings carry the contrast; no Parallels bullet was written, and none is needed"
+N503	THEORY-835	record/theory.d/THEORY-835.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	572	e	kept	deleted		THEORY-2549 bullet
+N504	THEORY-841	record/theory.d/THEORY-841.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	1	484	f	kept	deleted		THEORY-2549 bullet on THEORY-841 (p. 12, p. 3, Hayek 1944/1948 not 1945)
+N505	THEORY-854	record/theory.d/THEORY-854.md	Note of 2026-11-19: Krohn and Weninger, read	NOTE-2140	1	220	a	kept	deleted		THEORY-2070 bullet
+N506	THEORY-863	record/theory.d/THEORY-863.md	Note of 2026-12-05: Krier (2026), read	NOTE-2450	2	694	b	kept	deleted	quotes-lost:1	THEORY-2549 bullet
+N507	THEORY-906	record/theory.d/THEORY-906.md	Note of 2026-10-30: promoted, and the wider thesis filed beside it	NOTE-1129	1	535	c	kept	deleted		status_note
+N508	THEORY-967	record/theory.d/THEORY-967.md	Note of 2026-11-19: Hu, Petty, Shi, Merrill and Linzen, read	NOTE-2157	2	233	d	bullet	deleted		the THEORY-2071 bullet has the parallel backwards: it says Hu and colleagues' heads arise from natural text and THEORY-967's from a bracket corpus; the note says the reverse, which is what the two papers report (amendment below)
+N509	THEORY-967	record/theory.d/THEORY-967.md	Note of 2026-11-21: Hoogland, Wang, Farrugia-Roberts, Carroll, Wei & Murfet, read	NOTE-2248	2	508	d	kept	deleted		"the THEORY-2160 bullet carries it, §6.2 and ""weak support at most"""
+N510	THEORY-981	record/theory.d/THEORY-981.md	Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read	NOTE-2127	1	304	e	kept	deleted		THEORY-2009 bullet
+N511	THEORY-985	record/theory.d/THEORY-985.md	Note of 2026-11-19: Carnap, read	NOTE-2110	1	494	f	kept	deleted		THEORY-2004 bullet on THEORY-985 (§§90–91, symmetry as a requirement)
+N512	THEORY-992	record/theory.d/THEORY-992.md	Note of 2026-12-18: Peng, Kleinberg and Garg, read	NOTE-2596	1	841	a	kept	deleted		THEORY-2692 bullet
+N513	THEORY-997	record/theory.d/THEORY-997.md	Note of 2026-11-19: Anguita and colleagues, read	NOTE-2159	1	319	b	kept	deleted		NOTE-2159 bullet
+N514	THEORY-999	record/theory.d/THEORY-999.md	Note of 2026-11-19: Carnap, read	NOTE-2110	2	222	c	kept	deleted		THEORY-2004 bullet

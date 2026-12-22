@@ -39,3 +39,35 @@ See CASE-tmpupk02. In short:
 - Cited claims are touched 1.65 times as often.
 - A touch is no likelier to revise them (OR 0.93 [0.77, 1.10]).
 - The touches that concentrate most are converse relations, dated notes and membership.
+
+## Picking up the sweep where it stopped
+
+`deleted-sections.tsv` gives each of the 515 sections the sweep deleted
+(commit `2069202b`, dmarx/nucleation#1137) a stable id, `N000` to `N514`.
+These are the ids the reviewers' reports use
+(`scratch/workers/upkeep-notes-review/2026-12-21/*.md`, dmarx/nucleation#1139).
+Its columns:
+
+- `id`
+- `host`: the host's code
+- `path`: the host's path
+- `heading`
+- `reading`: the reading NOTE the section names
+- `notes_on_host_before`: the host's dated notes before the sweep
+- `chars`
+- `review_shard`
+- `review_verdict`
+- `state_now`: `deleted`, `folded` or `restored`
+- `flags`: the mechanical signs of loss found so far:
+  - `orphan-found`: content carried nowhere, since repaired;
+  - `bearing-only`: the only trace is a mention in the reading NOTE's "Bearing on the record";
+  - `quotes-lost:N`: N of its quotations appear nowhere in the record now.
+- `review_note`
+
+A section's full text is
+`git show 2069202b~1:<path>`, under its heading.
+
+`note-queue.tsv` ranks every document that had dated notes before the
+sweep by how many it had: 2,966 documents and 6,677 notes. Its other
+columns are the count now and the number the sweep deleted. It is the
+order for a pass document by document, most notes first.
