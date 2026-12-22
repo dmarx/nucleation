@@ -102,10 +102,10 @@ just as much an action, and the do-operator has no way to write it down.
 
 ## Connections
 
-It answers Dash (2003), LIT-tmpxqxgz, registered and unread, and Dash and
+It answers Dash (2003), [LIT-tmpxqxgz](../literature.d/LIT-tmpxqxgz.md), registered and unread, and Dash and
 Druzdzel (2001), not held. The
 framework is Iwasaki and Simon's ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread). It notes that Blom
-and colleagues (LIT-tmp5yqv1, unread) deny a causal reading to both kinds of model, and leaves the
+and colleagues ([LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), unread) deny a causal reading to both kinds of model, and leaves the
 dispute open.
 
 ## Bearing on the record

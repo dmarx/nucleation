@@ -40,6 +40,6 @@ work.
 
 ## Standing in the record
 
-Registered Deferred, unread. LIT-tmpxfjpx relies on its
+Registered Deferred, unread. [LIT-tmpxfjpx](LIT-tmpxfjpx.md) relies on its
 results and rejects its conclusion, so it is the first test of
-THEORY-tmp3gzvz.
+[THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md).

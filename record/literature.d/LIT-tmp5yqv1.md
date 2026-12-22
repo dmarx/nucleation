@@ -39,5 +39,5 @@ Blom, van Diepen and Mooij (2021), Journal of Machine Learning Research
 
 ## Standing in the record
 
-Registered Deferred, unread. It bears on THEORY-tmp3gzvz
-and THEORY-tmp8pl4u, both of which read equilibrium models causally.
+Registered Deferred, unread. It bears on [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md)
+and [THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md), both of which read equilibrium models causally.
