@@ -28,7 +28,6 @@ bears_on:
 - THEORY-138
 - THEORY-1289
 ---
-<!-- pattern-ok-file: retired-citations, THEORY-tmp8pl4u — Proposed; this reading's own filing and the account filed the same day that it bears on -->
 
 # NOTE-tmp61mug: Weinberger — Intervening and Letting Go
 
@@ -118,8 +117,8 @@ dispute open.
   The piston is also a second system with the structure the account
   describes: let go, pressure follows the load; pinned, it does not. That
   meets the letter of the account's `promote_when`, which accepts a second
-  worked system. It is the same author's, and earlier, so whether it should
-  count is the owner's call.
+  worked system. It is the same author's, and earlier, so the
+  owner left the account Proposed until Dash's independent case was read.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (supports its third step, and shows a condition at work).** The
   pinned piston is another loop that a clamp cuts. The claim's first step
   is conditional on the loop bringing the variable to rest, and the piston

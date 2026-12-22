@@ -1,17 +1,5 @@
 ---
-status: Proposed
-status_note: >-
-  Kept Proposed at the owner's word of 2026-12-22 ("leave it proposed"),
-  since Weinberger's piston is the same author's. An independent author's
-  case has since been read, Dash (2005) in NOTE-tmpyvtvx, and meets the
-  promote_when. Promotion awaits the owner
-promote_when: >-
-  An independent author, or a second worked system, derives a longer-scale
-  causal relation by equilibrating a feedback loop, and shows that it holds
-  under changes to the exogenous input and fails when a variable on the loop
-  is held fixed. A measured system counts, and so does a proof for a stated
-  class of models. More examples of feedback that omit the clamped case do
-  not.
+status: Active
 title: 'Control exploits feedback loops, not clamped variables'
 statement: >-
   Weinberger (2026) holds that a control system uses a feedback loop at a
@@ -20,7 +8,27 @@ statement: >-
   holds only while the loop's own variables are free to adjust, so holding
   one of them fixed by intervention destroys the control it was meant to
   secure
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    Promoted at the owner's word ("promote on the pr branch without
+    merging"), after an earlier ruling the same day to leave it Proposed,
+    since the only second system then read, the piston of Weinberger
+    (2021), was the same author's. What met the condition is Dash (2005),
+    LIT-tmprnf3f, read in NOTE-tmpyvtvx: an independent author derives the
+    relation of inflow to outflow in a bathtub by equilibrating its
+    feedback loop, finds it in data in which inflow varies, and shows that
+    it fails when the depth is fixed. Dash says nothing of control, and
+    the filer of both readings is the same. The account presupposes
+    THEORY-tmp3gzvz, which is still Proposed. The promote_when deleted
+    here read: An independent author, or a second worked system, derives a
+    longer-scale causal relation by equilibrating a feedback loop, and
+    shows that it holds under changes to the exogenous input and fails
+    when a variable on the loop is held fixed. A measured system counts,
+    and so does a proof for a stated class of models. More examples of
+    feedback that omit the clamped case do not.
 warrant: interpretive
 defeated_if: >-
   A control system in which a variable on the stabilizing loop is held fixed
@@ -72,6 +80,14 @@ Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOT
 The derivation is from textbook equations and nothing was measured. It
 could have failed: had equilibrium speed not depended on load, the usual
 description of the governor would have been right.
+
+## An independent case
+
+Dash (2005), LIT-tmprnf3f, read in NOTE-tmpyvtvx, derives the same structure
+in a bathtub. Once the depth has settled, inflow sets outflow. With the
+depth fixed, outflow follows the drain size and not the inflow. The filer's
+integration of Dash's equations agrees. It supports the causal half of this
+account. Reading that structure as control is Weinberger's.
 
 ## What this does not say
 

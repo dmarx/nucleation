@@ -32,7 +32,6 @@ summary: >-
   variable and intervening on it. The wording is the assistant's (Claude,
   in this session).
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp8pl4u — Proposed; the account this claim sharpens, which it does not rest on -->
 
 # CLAIM-tmp0x046: Control excludes the clamp, not constancy at rest
 

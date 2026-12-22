@@ -28,7 +28,7 @@ bears_on:
 - THEORY-tmp8pl4u
 - CLAIM-478
 ---
-<!-- pattern-ok-file: retired-citations, THEORY-tmp3gzvz, THEORY-tmp8pl4u — Proposed; this reading's own filing and the accounts of the same pull request it bears on -->
+<!-- pattern-ok-file: retired-citations, THEORY-tmp3gzvz — Proposed; the account of the same pull request it bears on -->
 
 # NOTE-tmpyvtvx: Dash — Restructuring Dynamic Causal Systems in Equilibrium
 
@@ -122,8 +122,8 @@ Weinberger reports.
   filer's integration agrees: at rest, raising inflow from 0.5 to 0.8 raised
   outflow from 0.5 to 0.8, and changing the drain changed only depth and
   pressure. With the depth clamped, inflow made no difference and outflow
-  followed the drain. Dash says nothing of control. Whether to promote is
-  the owner's call.
+  followed the drain. Dash says nothing of control. The owner
+  promoted the account on this case.
 - **[CLAIM-478](../claims.d/CLAIM-478.md) (an instance, with a caution on rates).** Settling at one rate
   leaves a relation that constrains the next, and the causal order changes
   at each step. But with rates only two to five times apart, no structure
