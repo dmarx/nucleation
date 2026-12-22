@@ -233,3 +233,17 @@ In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A13 §4
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
 A use of the "organizational autonomy" sense, and an example of why a claim should name its sense. [LIT-3789](../literature.d/LIT-3789.md) ([NOTE-2453](../notes.d/NOTE-2453.md)) uses "individuality" and "individuation" for the enactive sense: a group is an individual when its processes are operationally closed and precarious (pp. 44–46). It sets aside the social theorists' "individualism" (fn. 1, p. 34). It also rejects physical cohesion, nearer this term's descriptive or dynamical senses, as insufficient: "individuality cannot be defined in strictly physical terms" (p. 42). Its autonomy is a network of mutually enabling processes, not [TERM-070](TERM-070.md)'s closure of constraints. With precariousness dropped, which the chapter allows, a crystal would count as "self-individuating" (p. 46). A parallel, not evidence. No change to the definition. No status change.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A parallel, and an instance of the slide this term guards
+against. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), names his sense:
+"I take 'individuality' as a simple synonym for 'operational closure'"
+(fn 4, p. 33). He sets aside the fuller biological senses (evolutionary
+role, genidentity). That is the rule this term asks of a claim.
+
+His evidence in §3, persistence through changes of membership (p. 36), is
+the dynamical sense. His conclusion is closure, the organizational-autonomy
+sense. This term already says why the step needs more: "A pattern can be
+dynamically individuated while sustained wholly from outside". No change
+to the definition.

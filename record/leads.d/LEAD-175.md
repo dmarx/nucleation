@@ -3,13 +3,6 @@ number: 175
 status: Done
 formerly:
 - LEAD-tmpvdouu
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, its own "What would
-  count" met in a simulation run before ADR-195 required a
-  pre-registration, so closing it records that the work was done and
-  promotes nothing. Evidence: CASE-402 and CLAIM-1057 (the 6-gon not
-  reached, "inaccessible"). Other trainers and the finite-dataset
-  posterior remain, for a new lead.
 title: 'Re-run the toy-model-of-superposition check: SGD at n = 1,000 and on both sides of n = 600, and posterior sampling across n for the chain''s critical sample sizes'
 version: 2
 history:
@@ -105,3 +98,7 @@ lead's scripts (`scratch/studies/lead-175`).
   interruption, but a resume from a stale checkpoint would leave no mark in
   the output, and the checkpoints are not kept. That no posterior run was
   resumed is therefore likely, not shown.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-402](../cases.d/CASE-402.md), [CLAIM-1057](../claims.d/CLAIM-1057.md): not reached, "inaccessible". What remains: Other trainers; finite-dataset posterior. Further work on it would be a new lead.

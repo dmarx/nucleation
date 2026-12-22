@@ -46,7 +46,6 @@ summary: >-
   filer's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-949, ARG-245 — Proposed or new; the claim this reading was done for, and the argument that weighs it -->
-<!-- pattern-ok-file: retired-citations TERM-152, TERM-153 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2308: Intuitionistic logic is a calculus of problems
 
@@ -103,8 +102,3 @@ formulas get their sense as problems.
 - **Anything about revising a problem.** A problem's sense is fixed
   independently of what we know (p. 65); the calculus composes and solves
   problems and never changes one.
-
-## Parallels
-
-- [TERM-152](../terms.d/TERM-152.md): a problem with many solutions is a partial specification of them, and an "inhaltslos" problem (p. 59) is one that no realization passes. How far a question is such a problem is weighed in [ARG-245](../arguments.d/ARG-245.md). A parallel, no edge.
-- [TERM-153](../terms.d/TERM-153.md): logical and mathematical problems have "die spezielle Eigenschaft der Allgemeingültigkeit ihrer Lösungen" (p. 61), which is what a certificate is for; but Kolmogorov makes it a property of the domain, not a record kept with the solution.

@@ -89,7 +89,3 @@ is positive-sum, and the present generation could have absorbed the rise.
 On [QUESTION-299](../questions.d/QUESTION-299.md), as evidence for its summary's point that lay judgement
 reaches the far future only when prompted. Not on [QUESTION-301](../questions.d/QUESTION-301.md): legacy
 and being remembered are absent.
-
-## Parallels
-
-- [QUESTION-300](../questions.d/QUESTION-300.md): no direct bearing: concern for future people is moved by an argument with no self in it, but no measure of the self's extent was taken, so the paper cannot say the concern moved without one (no page in the note; [NOTE-2485](../notes.d/NOTE-2485.md)).

@@ -41,6 +41,7 @@ summary: >-
   Benaych-Georges and Nadakuditi, which this paper corroborates
   ([ARG-145](../arguments.d/ARG-145.md)). Proposed until a second reading confirms it.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2201 — new; the reading of Takeuchi and Sano, 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations ARG-145 — Proposed; the neighbouring reading and the argument of 2026-11-21 -->
 
 # THEORY-2148: Spikes above 1+√(N/M) pull out the top eigenvalue
@@ -79,7 +80,13 @@ M^(−1/3) in ℓ (Theorem 1.2).
   any learner: it is a transition in the law of an estimator's top
   eigenvalue.
 
-## Parallels
+## Note of 2026-11-22: Takeuchi and Sano, read
 
-- [NOTE-660](../notes.d/NOTE-660.md): the source of the spiked covariance model that the analogy analysis borrows. The theorem is for complex Gaussian samples and the largest eigenvalue, while real data and several outliers are Baik and Silverstein's ([LIT-2988](../literature.d/LIT-2988.md)). Background, no edge (no page in the note).
-- [NOTE-805](../notes.d/NOTE-805.md): the spiked-matrix transition the "BBP-type weak-recovery transitions" are named after: a threshold in an estimator's top eigenvalue, with the eigenvector overlap vanishing below it (Paul, [LIT-3006](../literature.d/LIT-3006.md)) (no page in the note).
+**Background, no edge.** The GUE Tracy-Widom law this theorem gives at
+the edge of a sample covariance spectrum, fluctuations of order
+M^(−2/3) below the threshold, turns up in a growing interface: Takeuchi
+and Sano ([LIT-2982](../literature.d/LIT-2982.md), [NOTE-2284](../notes.d/NOTE-2284.md); [THEORY-2201](THEORY-2201.md)) find the local radius
+of a curved turbulent front distributed as GUE TW, skewness about 0.2241
+and kurtosis about 0.09345, with GOE for flat fronts (p. 3). The same
+distribution, from a different object; nothing here bears on the
+threshold or the outlier this theorem proves.

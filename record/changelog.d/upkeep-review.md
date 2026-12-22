@@ -1,17 +1,16 @@
-### Changed
-
-- Before a sweep takes a note off an entry, the note's content is checked against the whole entry. What the entry's prose should state is folded into that prose. The reading's bullet keeps the note's caution. Prose elsewhere that points at the note is repointed ([ADR-tmpupk01](record/decisions.d/ADR-tmpupk01.md), point 5; `upkeep-notes-sweep` brief v2).
-
 ### Fixed
 
-- The 515 notes the first upkeep sweep took off were reviewed one by one:
-  - 8 were folded into their entries' prose;
-  - 2 were restored;
-  - 28 bullets or reading sections were amended;
-  - 2 copied status reasons were corrected.
+- Seven entries state in their prose what only a dated note had said, eight notes in all:
+  - a qualification on CLAIM-528;
+  - a source for THEORY-2409's dispute;
+  - CLAIM-279's grounds;
+  - a scope limit on THEORY-2151;
+  - QUESTION-520's answered part;
+  - CLAIM-1287's now-read curriculum;
+  - NOTE-1315's disagreement.
 
-  Prose that pointed at the removed notes was repointed at where their content is now.
+  Two dead pointers in SYNTHESIS-026 and SYNTHESIS-052 are repaired.
 
 ### Added
 
-- [LEAD-tmpcsplt](record/leads.d/LEAD-tmpcsplt.md): split the CASE scheme, with observations of the world as a scheme of their own (dmarx/nucleation#1138).
+- LEAD-tmpcsplt: split the CASE scheme, with observations of the world as a scheme of their own (dmarx/nucleation#1138).

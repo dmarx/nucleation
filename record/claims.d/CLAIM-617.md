@@ -103,6 +103,9 @@ study that would test the claim.
   is insufficient on its own". Testing the claim needs verdicts measured
   independently of the move ([CLAIM-342](CLAIM-342.md)).
 
+## Note of 2026-11-19: Krohn and Weninger, read
+A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): participants' acts of reference may produce the community referred to, as judgements of legitimacy are here said to produce succession.
+
 ## Note of 2026-11-23: the study run on public records
 
 <!-- pattern-ok-block: retired-citations CLAIM-1067, CLAIM-1154 — new, Proposed; the run and its two readings -->

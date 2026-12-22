@@ -57,6 +57,9 @@ In the survey's framing, active learning lets the learner pose queries, usually 
 - Little on agents whose queries are actions in a world, or on interventional or structural queries.
 - It does not quantify how often active learning fails.
 
+## Note of 2026-11-19: Howard and Ruder, read
+A parallel ([NOTE-2141](../notes.d/NOTE-2141.md)): Howard and Ruder use the same measure of labels needed to reach a level, by transfer rather than by choosing which examples to label.
+
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
 Six readings bear on this account.

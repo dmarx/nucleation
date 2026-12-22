@@ -43,7 +43,6 @@ summary: >-
   replicated.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-860 — Proposed; the assistant's derivation of the norm growth -->
-<!-- pattern-ok-file: retired-citations ARG-153, THEORY-188 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2190: Hyperbolic cones make embeddings compatible
 
@@ -75,9 +74,3 @@ Representation Learning", ICML 2025 (PMLR 267), arXiv 2506.05826,
 - Anything about checkpoints of one training run, or about cones of
   concepts: each cone is one item's, between two models.
 - That the norm-based uncertainty is calibrated against error.
-
-## Parallels
-
-- [ARG-153](../arguments.d/ARG-153.md): the aperture depends on the apex's radius (Eq. 11), and every cone holds only points farther out than its apex ([CLAIM-860](../claims.d/CLAIM-860.md)), which agrees that the cost of restriction is set by radius as well as by angle. Nothing on dimension (d = 128 throughout). A parallel, no edge.
-- [THEORY-188](THEORY-188.md): no bearing beyond the shared geometry: the Lorentz model for embeddings whose radius is read as certainty, where the account uses the hyperbolic disk to generate degree distributions and clustering (no page in the note).
-- [LIT-850](../literature.d/LIT-850.md): background: the work is cited in the related work (§6) among efforts to align representations across models, beside backward-compatible training, the paper's own setting.

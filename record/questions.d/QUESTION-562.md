@@ -80,6 +80,23 @@ and leaves open "when that shaping becomes objectionable". A parallel, not
 evidence; no relation is written until the work is read. The wording is
 the assistant's (Claude, in this session).
 
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-2507](../notes.d/NOTE-2507.md); its account is [THEORY-2635](../theory.d/THEORY-2635.md).
+A parallel at the level of a collective's options, not evidence; no
+relation. Two passages give routes by which governing allocation reaches
+what a collective can recognize, not only what it selects. Excluding
+groups from education and the like affects "their ability to recognize
+problems and solutions" (p. 14), which the authors call an attempt to
+privatize the commons of opportunities "indirectly by excluding certain
+people from the capability to specify opportunities" (p. 15). And a
+group's opportunity domains "are determined by what problems emerge in
+the domain of realization" (p. 16), which institutions allocate. The
+paper offers no criterion separating the three outcomes this question
+asks for, and no restoration or transmission test; the Republic of
+Letters (p. 15) is an illustration. The question is unchanged. The
+wording is the reader's (Claude, in this session).
+
 ## Note of 2026-12-08: Moles Velázquez (2007), read
 
 A parallel, at the individual level. It comes from a neighbour, not from

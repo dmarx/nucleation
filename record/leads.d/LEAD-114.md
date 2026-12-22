@@ -1,12 +1,6 @@
 ---
 number: 114
 status: Done
-status_note: >-
-  On 2026-12-09: Its "What would count" was met in a simulation run
-  before ADR-195 required a pre-registration, so closing it records that
-  the work was done and promotes nothing; the evidence is CASE-378,
-  CLAIM-972 and CLAIM-973. Larger groups and the mechanism remain, for a
-  new lead.
 formerly:
 - LEAD-tmpjnlxv
 title: 'Learn a non-abelian task with no matrix representation imposed, and recover its irreducibles from the weights without supplying the group, or show them unrecoverable'
@@ -73,3 +67,7 @@ per-element matrices. What remains: larger non-abelian groups, the mechanism by
 which a generalising network comes to compute a valid group, and whether
 explicit `ρ(g)` matrices can be pinned beyond a per-block basis. Status and
 stage left for the owner.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-378](../cases.d/CASE-378.md), [CLAIM-972](../claims.d/CLAIM-972.md), [CLAIM-973](../claims.d/CLAIM-973.md). What remains: Larger groups; mechanism. Further work on it would be a new lead.

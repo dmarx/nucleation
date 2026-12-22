@@ -157,6 +157,17 @@ Tronick.
 - How do breakdowns and repairs over many encounters change individual
   capacities, the developmental route the authors name?
 
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+Background. Jurgens and Kirchhoff (2019, [LIT-3733](../literature.d/LIT-3733.md), read in
+[NOTE-2460](NOTE-2460.md)) build an enactive account of social cognition on the same
+programme (De Jaegher, Di Paolo and Gallagher 2010; Fuchs and De Jaegher
+2009) without citing this paper, and add a metaphysics of constitution:
+"diachronic constitution", which they count "a species of causation" (n. 9,
+ms. p. 6). It answers neither open question above: it proposes no
+measurement that would show an interaction, rather than its participants,
+sustaining a pattern.
+
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
 [LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](NOTE-2456.md). It widens one

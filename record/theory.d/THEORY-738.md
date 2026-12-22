@@ -119,3 +119,12 @@ then be beaten.
 - **Not for class sizes other than a step.** The certificate works
   whenever M's off-diagonal entries are negative; only the step case is
   checked here.
+
+## Note of 2026-11-21: Xu, read
+
+A parallel ([NOTE-2249](../notes.d/NOTE-2249.md)): Xu's suggested training origin for the
+unembedding's bottom band, after Thrampoulidis ([LIT-3011](../literature.d/LIT-3011.md)) and Zhao et
+al. ([LIT-3013](../literature.d/LIT-3013.md)), is an implicit-geometry result of the same family as
+this one, the odds among plausible next tokens staying finite while their
+separation from the rest grows in norm. Untested by Xu. No relation
+written.

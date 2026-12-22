@@ -239,6 +239,18 @@ answer frontier by the kind of inquiry and its acceptance standard;
 [CLAIM-1190](CLAIM-1190.md) complements this claim. No status change. The note is the
 assistant's (Claude, in this session); adopting it is the owner's call.
 
+## Note of 2026-11-26: Veeriah et al. (2019), read
+
+
+A parallel only. [LIT-3295](../literature.d/LIT-3295.md) ([NOTE-2427](../notes.d/NOTE-2427.md)) has an agent learn which
+targets to predict: "questions" in the general-value-function sense, 128
+cumulants and discounts in a fixed family. They are chosen only for their
+effect on one fixed main task, are never pursued, and are never used to
+act. The paper shows that what a learner predicts can be learned, and that
+this changes what it can later do through its representation. It does not
+show formulation of questions in this claim's inquiry-frontier sense. No
+status change.
+
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §7
 
 A5 §7 of the exchange "Universal Memory Schema Argument" (ChatGPT,

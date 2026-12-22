@@ -71,6 +71,22 @@ some consumers and not others, but behavioural and in a lesioned brain.
 undetermined. [CLAIM-003](../claims.d/CLAIM-003.md): independent evidence for its access half, argued
 in [ARG-202](../arguments.d/ARG-202.md).
 
+## Note of 2026-12-08: Hurley (1994), read
+
+From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-3869](../literature.d/LIT-3869.md),
+[NOTE-2515](../notes.d/NOTE-2515.md), [THEORY-2626](THEORY-2626.md)). **A parallel, no relation.** The lecture
+starts from Sergent's (1990) patients ([LIT-3841](../literature.d/LIT-3841.md), Deferred), who were
+"no better than chance" at same/different comparisons across the midline
+yet found higher/lower comparisons "'very easy'" (p.52). That is the
+pattern this account reports, identity not compared across the midline
+while other functions stay unified. Hurley offers two readings of such a
+case on the assumption that both sides' contents are conscious. One is
+partial unity, nontransitive co-consciousness. The other is duplication of
+the shared content in two strongly unified centres. She argues that "There
+is no subjective viewpoint from which the issue can be determined" (p.73).
+The lecture does not choose between them. Like this review, it leaves the
+subject question open. No status changes.
+
 ## Note of 2026-12-08: Downey (2016), read
 
 Downey's PhD thesis, [LIT-3840](../literature.d/LIT-3840.md), Chapter Four read in [NOTE-2496](../notes.d/NOTE-2496.md) (the

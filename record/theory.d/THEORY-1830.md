@@ -45,6 +45,7 @@ summary: >-
   the proposed law, Ẇ ≥ F(P₁, P₂, …) with F unspecified, is a schema whose
   content lies only in its instances.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2196 — Proposed; the reading of Gingrich and colleagues, 2026-11-22 -->
 
 # THEORY-1830: Biochemical function needs dissipation
 
@@ -85,3 +86,11 @@ in proportion to accuracy.
   relation** ([THEORY-1268](THEORY-1268.md)), which prices the precision of a counted
   current as 1/ε², where the ESA relation prices adaptation accuracy as
   ln(1/ε).
+
+## Note of 2026-11-22: Gingrich, Horowitz, Perunov and England, read
+
+**A contrast**, no edge ([LIT-2981](../literature.d/LIT-2981.md), [NOTE-2291](../notes.d/NOTE-2291.md), [THEORY-2196](THEORY-2196.md)). The
+uncertainty relation is now proved for every current of a Markov jump
+network, pricing current precision as 1/ε²; Tu's relation prices
+adaptation accuracy logarithmically. Different observables, so the proof
+leaves the difference noted above as it was. Status unchanged.

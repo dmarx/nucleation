@@ -240,3 +240,16 @@ claim's break-even. A procedure "makes the task feasible under a budget of
 [CLAIM-761](CLAIM-761.md)'s first question, not to this claim. No change proposed. The note
 is the assistant's (Claude, in this session); adopting it is the owner's
 call.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel for the clause "recurrence is evidence of reuse" ([LIT-4191](../literature.d/LIT-4191.md),
+[NOTE-2580](../notes.d/NOTE-2580.md)); no relation, being about human memory and the texts people
+meet. [NOTE-873](../notes.d/NOTE-873.md) said Anderson and Milson's need probability "could be read
+for" this inference. Anderson and Schooler measure it. In newspaper
+headlines, speech to children and mail, the chance that an item is needed
+again is proportional to its past frequency (p. 402), and falls as a power
+function of the time since it was last needed (p. 403). Their stopping rule,
+"stop when C > pG" (p. 400), gives every item the same gain G, so it has no
+term for this claim's weighting by reconstruction cost. Read for
+[LEAD-501](../leads.d/LEAD-501.md). The note is the assistant's (Claude, in this session).

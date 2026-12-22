@@ -44,7 +44,3 @@ The reading in [NOTE-1947](../notes.d/NOTE-1947.md), results 1–6; the prologue
 ## What it does not say
 
 What remains open to someone who declines a technology. Kelly's measure is the adopter's options, the measure [CLAIM-677](../claims.d/CLAIM-677.md) sets aside.
-
-## Parallels
-
-- [CLAIM-030](../claims.d/CLAIM-030.md): a point of contact, not evidence. The technium's tendencies "outside of our wants", from self-reinforcing feedback, apply the claim's thesis to technology by analogy and assertion.

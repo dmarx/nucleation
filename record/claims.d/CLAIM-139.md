@@ -3,11 +3,6 @@ number: 139
 status: Superseded
 superseded_by:
 - CLAIM-204
-status_note: >-
-  On 2026-10-29: Superseded by CLAIM-204, the restatement filed on
-  2026-10-10, in the chain CLAIM-133, this entry, CLAIM-204. The
-  objections filed against this entry stay pointed at it; CLAIM-216
-  objects to CLAIM-204 too.
 formerly:
 - CLAIM-tmpb0jfe
 title: 'Identity in relations; fidelity as what persists'
@@ -203,3 +198,10 @@ thesis that way. Both are proposals. This entry keeps A218's words, and its
 defeat condition is now bound to a margin, a power and observables fixed
 before the data ([CLAIM-238](CLAIM-238.md)), with transfer tested between languages
 ([CLAIM-222](CLAIM-222.md)).
+
+## Note of 2026-10-29: superseded
+
+Superseded by [CLAIM-204](CLAIM-204.md), the restatement the record filed on 2026-10-10. The
+chain reads [CLAIM-133](CLAIM-133.md), then this entry, then [CLAIM-204](CLAIM-204.md). The objections filed
+against this entry stay pointed at it. [CLAIM-216](CLAIM-216.md), that one conjunctive thesis
+is defeated whole, already objects to [CLAIM-204](CLAIM-204.md) too, and still bites it.

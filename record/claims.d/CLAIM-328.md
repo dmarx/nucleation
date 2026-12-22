@@ -154,6 +154,16 @@ Hall of Fame and the press trace through Montreal ([CLAIM-1047](CLAIM-1047.md), 
 corroborates this claim). The respects come apart as the claim says, and
 participants keep them apart. The claim is unchanged.
 
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in [NOTE-2455](../notes.d/NOTE-2455.md) ([LIT-3753](../literature.d/LIT-3753.md)).
+**Background.** The paper has no plural-successor case. Its universalist
+four-dimensionalist grants overlapping groups (the Beatles, Queen and a
+Beatles–Queen) and lets "intention and interest" (p. 107) pick which is
+meant. That is many entities, not many successor relations of one
+collective, so it neither supports this claim nor meets its defeater. No
+relation. The claim is unchanged.
+
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
 From the reading in [NOTE-2464](../notes.d/NOTE-2464.md) ([LIT-3795](../literature.d/LIT-3795.md); [THEORY-2563](../theory.d/THEORY-2563.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.

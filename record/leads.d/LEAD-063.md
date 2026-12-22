@@ -1,11 +1,6 @@
 ---
 number: 63
 status: Done
-status_note: >-
-  On 2026-12-09: Its "What would count" was met by construction:
-  CASE-350 and CLAIM-927 give verdicts on both models under Phi_AR.
-  Other measures, beyond the lead's "one measure", remain, for a new
-  lead.
 formerly:
 - LEAD-tmpat49k
 title: 'Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model'
@@ -74,3 +69,7 @@ comparison under IIT's own Phi on discrete models, a cluster-index
 (dynamic-core) measure, or an anti-nesting rule justified on other grounds;
 and empirical estimates of seam coupling in brains and in groups, which
 would say where real cases fall. Status and stage are left to the owner.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-350](../cases.d/CASE-350.md), [CLAIM-927](../claims.d/CLAIM-927.md): verdicts on both, Phi_AR. What remains: Other measures (beyond the lead's "one measure"). Further work on it would be a new lead.

@@ -373,3 +373,29 @@ organization. The anatomical, behavioural, agential and phenomenal unity
 that the exchange ties to this term is not in the term; the thesis
 separates anatomy from perceptual unity, and agency (group cognition) from
 consciousness. The term is unchanged.
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-2530](../notes.d/NOTE-2530.md). A parallel, no relation. The
+paper does not use "perspective" in any of this term's senses; the word
+appears only as a visual effect ("parallax, perspective, looming",
+p. 144). The parallel is with sense 1's mutual conditioning: a cortical
+area's qualitative expression depends on its place in "higher-order ...
+relations between mappings" from inputs to cortex and from cortex back out
+to those inputs (p. 146), not on the area. That concerns which character an
+experience has, not a perspective, and the registration's gloss that the
+paper bears on "whether what fixes a perspective's character is its
+organization or its realizer" is corrected on [LIT-3754](../literature.d/LIT-3754.md). The term is
+unchanged.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-2501](../notes.d/NOTE-2501.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel, no relation.** Sense 1 has
+availability, significance and efficacy mutually conditioned. The paper
+has, for an individual, significance (educated intention) conditioning
+what becomes perceptually available: with the information held fixed, "What
+changes, I hold, is our tendency to seek this information in different
+situations" (p. 8), and intention "also makes it possible that we access
+information not previously present" (p. 7). "Perspective" is not a term of
+the paper; "from a socio-normative perspective" (p. 2) is ordinary usage.
+The term is unchanged.

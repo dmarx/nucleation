@@ -3,13 +3,6 @@ number: 125
 status: Active
 formerly:
 - CLAIM-tmpnyfix
-status_note: >-
-  On 2026-10-29: promoted by the eleventh status review (ADR-057) on the
-  owner's assent: its premises CLAIM-121 and CLAIM-070 and its grounds are
-  Active, and its three objections are written in, CLAIM-237 and CLAIM-245
-  by version 2's restatement and CLAIM-207 by version 3's scope sentence.
-  What it holds is that the literature read leaves its two parts open, and
-  nothing in the record settles either.
 title: 'Two open problems for cover-changing transport'
 statement: >-
   Directed transport between empirical models whose covers change has two
@@ -268,6 +261,16 @@ Correction of 2026-11-11: [THEORY-174](../theory.d/THEORY-174.md) is Active sinc
 review (2026-10-29), on a checked re-derivation of the corrected Theorem 44
 (its note of 2026-10-29). This claim's grounds are unchanged, and
 [THEORY-174](../theory.d/THEORY-174.md) is not among them.
+
+## Note of 2026-10-29: promoted
+
+The eleventh status review ([ADR-057](../decisions.d/ADR-057.md)) promoted this claim on the owner's
+assent. Its premises [CLAIM-121](CLAIM-121.md) and [CLAIM-070](CLAIM-070.md) are Active, and so are its
+grounds. Its three objections are written in: [CLAIM-237](CLAIM-237.md) and [CLAIM-245](CLAIM-245.md) by
+version 2's restatement, and [CLAIM-207](CLAIM-207.md) by version 3's scope sentence, which
+says the answered half is about kernels between empirical models and not
+yet about translation. What the claim holds is that the literature read
+here leaves its two parts open, and nothing in the record settles either.
 
 ## Note of 2026-11-11: how much signalling, as version 2 says
 

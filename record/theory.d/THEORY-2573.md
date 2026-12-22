@@ -65,7 +65,6 @@ summary: >-
   not say such groups are responsible agents.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-071, DISTINCTION-020, CLAIM-174 — Proposed; the account whose conditions this applies and entries it is set against, named and not leaned on -->
-<!-- pattern-ok-file: retired-citations THEORY-2483, THEORY-2488 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2573: Groups bound by their own precedent are minimal agents
 
@@ -121,7 +120,9 @@ some groups.
 
 ## What this does not say
 
-- **Not that such groups are morally responsible.** Minimal agency does not preclude moral agency and is "insuﬃcient for moral agency" (p. 31). This is not [THEORY-139](THEORY-139.md)'s claim. Pettit's corporations, correcting inconsistency by authorised avowal, would be "reasoning agents" in Rust's terms, and Rust doubts a purely reasoning corporation could exist without retentive norms (p. 54).
+- **Not that such groups are morally responsible.** Minimal agency does
+  not preclude moral agency and is "insuﬃcient for moral agency" (p. 31).
+  This is not [THEORY-139](THEORY-139.md)'s claim.
 - **Not that closure in groups has been shown.** No production graph is
   given. Membership robustness is the dynamical sense of individuation
   ([TERM-088](../terms.d/TERM-088.md)), and it cannot tell a closed group from one supplied from
@@ -141,19 +142,13 @@ some groups.
 
 - **[THEORY-1119](THEORY-1119.md) / [THEORY-071](THEORY-071.md).** Extends the proposal to groups, and reads
   two conditions differently from it (dated note on [THEORY-071](THEORY-071.md)).
-- **[THEORY-1165](THEORY-1165.md).** A contrast at a different level. Kahl denies attributive agency to rule-driven revision. Rust grants minimal agency on a standing temporal priority rule. Both can be right. Rust's "capacity to bind itself to a novel policy by exemplarizing an initially random response" (p. 52) parallels [THEORY-1165](THEORY-1165.md)'s authorship at the minimal level, with no condition of breakdown.
+- **[THEORY-1165](THEORY-1165.md).** A contrast at a different level. Kahl denies attributive
+  agency to rule-driven revision. Rust grants minimal agency on a standing
+  temporal priority rule. Both can be right.
 - **[CLAIM-174](../claims.d/CLAIM-174.md).** A contrast. The paper calls intentional-stance
   attributions "extrinsic" (p. 42).
 - **[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-602](../questions.d/QUESTION-602.md).** Bears on both; see the dated
   notes there.
-
-## Parallels
-
-- [THEORY-725](THEORY-725.md): Rust turns from List and Pettit's premise-based procedure to their precedent-based one, which sequences propositions "by temporal order" (p. 47), and calls the precedent-based procedure "more evolutionarily rudimentary" (fn 17). Nothing on robustness. Background, no relation.
-- [QUESTION-607](../questions.d/QUESTION-607.md): a parallel. The norms a system is sensitive to "are a function of what it has done in the past under similar circumstances" (p. 42), and for a group an earlier accepted attitude settles a present conflict (p. 48): history working as precedent, asserted, with no observation that would tell constitution from production.
-- [THEORY-2488](THEORY-2488.md): a parallel. Rust also keeps a system's own maintenance (operational closure) apart from its being a source of activity (interactional asymmetry), notes that autocatalytic sets meet both and are not agents (pp. 33-35), and grounds agents' norms in the closed organization.
-- [QUESTION-603](../questions.d/QUESTION-603.md): background: fn 11 (p. 40) reports that Petersson (2007, [LIT-3814](../literature.d/LIT-3814.md)) bases causal agency on Hurley's unit of activity and departs from it, "All causal agents are not units of activity in Hurley's sense"; nothing on when taking part is rational for a constituent.
-- [THEORY-2483](THEORY-2483.md): a parallel: fn 9 (p. 37), after Elder-Vass, grants that Luhmann's self-perpetuating communications may meet closure but says the account "either struggles to satisfy the second, interactional asymmetry condition, or is at least conspicuously silent on how it would do so", a different ground from Mingers' doubt about literal self-production.
 
 ## Note of 2026-12-08: García-Godínez (2024), read
 

@@ -367,6 +367,17 @@ members' perception, measured by agreement with statements, so it is no
 evidence on what persistence through turnover consists in, and it does not
 meet the defeater. No `corroborates` is written. The claim is unchanged.
 
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md). Background only. The paper is about an
+individual's experience, not a collective's persistence. It rejects
+modelling cultural transmission as "transmission of information among
+individuals" after which "there is no longer any work left for cultural
+practices to do" (p. 6), which is consonant with transmission of an
+organization rather than of contents, but it says nothing of what keeps a
+collective the same through turnover. No relation written. The claim is
+unchanged.
+
 ## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
 
 From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **Qualifies; a case of the line this
@@ -382,6 +393,22 @@ Africa" ("this was like Zimbabwe"), a resemblance. One word covers both,
 so the paper cannot say whether the 2015–2017 conflict continues the
 earlier one or recurs. An entry citing the paper for persistence should
 say which of its resonances it means. No change to the claim.
+
+## Note of 2026-12-14: Godfrey-Smith (2009, 2011), read
+
+A parallel, no change. Godfrey-Smith's formal reproduction, in which a
+parent determines the offspring's form without contributing its matter
+(retroviruses, prions, LINE transposons; [LIT-4025](../literature.d/LIT-4025.md), [NOTE-2588](../notes.d/NOTE-2588.md), pp.
+14-15), is causal transmission without material continuity, as this
+claim's persistence by transmission is. He also sets reproduction apart
+from the turnover by which this claim's collective persists:
+multiplication implies "a sense of reproduction that goes beyond mere
+replacement, or turnover" (p. 20), and "reproduction, in the sense used
+here, is not a matter of making a continuation of the parent, but making
+something new" ([LIT-4336](../literature.d/LIT-4336.md), [NOTE-2584](../notes.d/NOTE-2584.md), p. 58). His two modes,
+persisting through turnover and reproducing something new, divide
+continuation from reproduction; this claim's divide, transmission
+against resemblance, falls within continuation.
 
 ## Note of 2026-12-14: Guizzardi (2005), read
 

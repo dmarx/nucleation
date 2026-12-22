@@ -1,13 +1,6 @@
 ---
 number: 1101
 status: Active
-status_note: >-
-  On 2026-10-30: promoted by the twenty-second status review under
-  ADR-065: it reports what Tobiasson and colleagues find and conclude, and
-  NOTE-1242 read the paper in full. Whether normalized stem length is in
-  general no clock of acquisition is THEORY-1201's question, which keeps
-  this entry's old promote_when; the record's own critique, once in the
-  title, is CLAIM-509.
 formerly:
 - THEORY-tmpbinho
 title: 'Stem length is not an acquisition clock'
@@ -170,3 +163,7 @@ Neither happened on these data.
 - **[QUESTION-277](../questions.d/QUESTION-277.md).** The question distinguishes a single merger from a
   sequence of associations. Any sequence needs a clock. This account says
   the clock most used for the purpose is unreliable.
+
+## Note of 2026-10-30: promoted, and the wider thesis filed beside it
+
+The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Tobiasson and colleagues find and conclude, and [NOTE-1242](../notes.d/NOTE-1242.md) read the paper in full. Whether normalized stem length is in general no clock of acquisition is [THEORY-1201](THEORY-1201.md)'s question, Proposed, which keeps this entry's old promote_when. The record's own critique, once in the title, is now [CLAIM-509](../claims.d/CLAIM-509.md), Proposed.

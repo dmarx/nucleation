@@ -94,6 +94,9 @@ seen at the boundary. Neither is the case.
   at finite times. The exponents here are asymptotic rates and say nothing
   about transient growth.
 
+## Note of 2026-11-19: Poole and colleagues, read
+A parallel ([NOTE-2099](../notes.d/NOTE-2099.md)): Poole and colleagues relate the logarithm of χ1 to the Lyapunov exponent of a mean-field average over products of random Jacobians at initialization, the i.i.d. random-product setting this account fits.
+
 ## Note of 2026-11-22: Alsmeyer and Mentemeier, skimmed
 
 **Background.** Alsmeyer and Mentemeier ([LIT-3045](../literature.d/LIT-3045.md), skimmed in

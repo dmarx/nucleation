@@ -114,6 +114,17 @@ precision reading itself was not exposed to any test.
 - Cross-modal fluency ([LIT-190](../literature.d/LIT-190.md), [NOTE-146](../notes.d/NOTE-146.md)) is the record's other reading of
   fluency misattribution.
 
+## Note of 2026-11-22: Dorsch, Coeckelbergh and Vierkant, read
+
+A **parallel**, no edge ([LIT-2373](../literature.d/LIT-2373.md), [NOTE-2307](../notes.d/NOTE-2307.md)). Dorsch and colleagues'
+epistemic-luck argument rests on the premise that "no phenomenological
+difference exists" between metacognitive feelings from reliable processes
+and from systemic biases, so that users "remain reflectively unable to
+determine whether the underlying process tracks truth" (p. 14). This
+account's fluency, an inference whose cause "is internal and not given to
+introspection", is the cognitive-side reason that premise would hold. The
+paper does not cite it.
+
 ## Note of 2026-11-27: applied to insight
 
 At the owner's "double click on the felt quality of insight", [CLAIM-1374](../claims.d/CLAIM-1374.md) applies this account to the aha. Insight is a sudden rise in inferred precision, credited to the idea in view as its truth, and so it is a valid cue only when the rise comes from the idea's fit. A use of this account, not new evidence for it; no change to its status.

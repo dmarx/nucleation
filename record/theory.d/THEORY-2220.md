@@ -58,8 +58,3 @@ On [THEORY-072](THEORY-072.md), which draws the same line and asks whether the a
 differentiation into closure: here the multiplicity of constraints is part
 of closure, and time-scale differentiation is a further condition, for
 control.
-
-## Parallels
-
-- [CLAIM-395](../claims.d/CLAIM-395.md): Consistent: the flame is put on the single-constraint side (pdf p. 7), the authors' side of the claim's lower bound, stated informally, not derived.
-- [NOTE-1443](../notes.d/NOTE-1443.md): background: an earlier source of [NOTE-1443](../notes.d/NOTE-1443.md)'s river-bed and water-cycle arguments, with the same verdict, "there is a single constraint, and then, no organisational closure" (pdf p. 9).

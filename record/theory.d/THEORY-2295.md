@@ -56,7 +56,6 @@ summary: >-
   independently.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2276, CLAIM-1058, CLAIM-1088 — Proposed or new; the sequel's reading and the verdict filed from this one -->
-<!-- pattern-ok-file: retired-citations CLAIM-157 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2295: Ott–Antonsen manifold reduces Kuramoto to ODEs
 
@@ -103,8 +102,3 @@ breaks the invariance except at full locking.
   slaved).
 - Its bearing on [CLAIM-478](../claims.d/CLAIM-478.md)'s defeater (a) is contested; see
   [CLAIM-1058](../claims.d/CLAIM-1058.md) and [CLAIM-1088](../claims.d/CLAIM-1088.md).
-
-## Parallels
-
-- [CLAIM-481](../claims.d/CLAIM-481.md): with Lorentzian frequencies of width Δ, coupling slows the collective mode, whose damping Δ − K/2 goes to zero at Kc = 2Δ (eq. 10). Coupling therefore separates time scales only near threshold, which is [CLAIM-478](../claims.d/CLAIM-478.md)'s second half rather than this claim's splitting, and the result is consistent with coupling not separating time scales by itself. A parallel, no edge.
-- [CLAIM-157](../claims.d/CLAIM-157.md): a parallel: each community's order parameter obeys a closed equation at any coupling between communities (eq. 15), so closure of a collective variable does not wait on a weakly coupled block, the nonlinear counterpart of [CLAIM-388](../claims.d/CLAIM-388.md) and the gap [QUESTION-218](../questions.d/QUESTION-218.md) asks about.

@@ -40,7 +40,6 @@ summary: >-
   enough to name its premises, not to assess them.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-431, CLAIM-432 — Proposed; the positions this one is set beside -->
-<!-- pattern-ok-file: retired-citations THEORY-137 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2216: Corporate agency must be moralised collectivism
 
@@ -70,7 +69,3 @@ On [QUESTION-265](../questions.d/QUESTION-265.md), as a third position beside [C
 "psychopathic" said of a corporate group as the structural absence of a
 mechanism for moral reasons, which removes moral agency rather than
 grounding blame.
-
-## Parallels
-
-- [THEORY-137](THEORY-137.md): a parallel. Recognizing a corporate group as a moral agent decided by what the recognition does (pp. 906-907), and a new group that "must first demonstrate that it will be morally reliable" (p. 910): a normative version of regulative attribution, offered as proposal, not description.

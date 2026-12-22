@@ -255,6 +255,17 @@ So for the misfits that were eventually noticed, the claim's sequence holds: for
 
 What the count cannot reach is this claim's remaining test, a misfit never noticed. Only decisions were coded. The claim is unchanged.
 
+## Note of 2026-11-22: Rondon, Kawaguchi and Jhala, read
+<!-- pattern-ok-file: retired-citations THEORY-2262 — Proposed; filed for LEAD-215 -->
+
+A parallel from type inference (no edge). In liquid types
+([THEORY-2262](../theory.d/THEORY-2262.md); [NOTE-2353](../notes.d/NOTE-2353.md)) the vocabulary of inferable types is a
+fixed qualifier set. A property it cannot state is lost, as a weaker type
+or a failure, until the programmer notices and adds a qualifier (p. 160).
+The paper names the difficulty this claim names: a failure does not say
+whether the program is wrong or the vocabulary too small, and telling the
+two apart is future work (p. 169).
+
 ## Note of 2026-11-22: synchronization as homogenization, from the exchange "Explain First Contact RL" (https://chatgpt.com/share/6b037165-3a1c-83ea-9d7c-311c7807acd3)
 
 A qualification, from A18 §6. A treats this claim's danger as the failure

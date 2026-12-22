@@ -56,6 +56,9 @@ The thesis is that lazy training never lowers within-class variability below its
 
 A verified-lazy network on real data whose NC1 stays at its initial value while the same architecture, trained out of the lazy regime, collapses would confirm it; one whose NC1 falls well below its initial value with the kernel verified static would reject it. [QUESTION-192](../questions.d/QUESTION-192.md) asks the same thing as a question; this entry is the answer Kothapalli and Tirer propose.
 
+## Note of 2026-11-19: Poole and colleagues, read
+A parallel ([NOTE-2099](../notes.d/NOTE-2099.md)): Poole and colleagues' layerwise covariance recursion is, in substance, the kernel recursion of the infinite-width regime; they predate the name and do not make the identification.
+
 ## Note of 2026-11-20: the lazy regime as two levels
 
 [CLAIM-775](../claims.d/CLAIM-775.md) reads the lazy, kernel regime this reading describes as a
@@ -65,3 +68,17 @@ readout, in the sense of [CLAIM-478](../claims.d/CLAIM-478.md) (version 5). Feat
 reading says alone produces neural collapse, is then what happens when the
 hidden layers are not slower than the readout by a factor that grows with
 width. A bearing of use; nothing here tests the reading.
+
+## Note of 2026-11-22: Dandi and colleagues, read
+
+Dandi and colleagues ([LIT-2983](../literature.d/LIT-2983.md), [NOTE-2258](../notes.d/NOTE-2258.md), [THEORY-2170](THEORY-2170.md)): **a
+parallel.** Learned structure appears only off the kernel regime: after a
+maximal-update step, not in random features. No relation.
+
+## Note of 2026-11-22: Yang, Steinhardt and Hu, read
+
+Yang, Steinhardt and Hu ([LIT-2957](../literature.d/LIT-2957.md), [NOTE-2276](../notes.d/NOTE-2276.md), [THEORY-2185](THEORY-2185.md)): **a parallel.**
+Both concern the data's role in collapse. Yang and colleagues are the
+feature-learning side: the residual variation is structured by the input,
+against the unconstrained-feature model, which "completely ignores the role
+of the input data". No kernel-regime comparison. A note, no relation.

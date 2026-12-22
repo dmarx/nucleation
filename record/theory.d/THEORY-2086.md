@@ -32,6 +32,7 @@ summary: >-
   compositions on their own operation. Proposed until its promote_when is
   met.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # THEORY-2086: Pre-grokked parts can hinder polynomial grokking
 
@@ -42,3 +43,9 @@ At p = 97 with three seeds: frozen addition embedding takes 2a+b from 0.5 to 0.3
 ## Evidence
 
 Three seeds averaged; a coarse grid; transplant without ablation.
+
+## Note of 2026-11-22: Yang, read
+
+Background. Another account of grokking in modular arithmetic: Yang
+([THEORY-2193](THEORY-2193.md)) times it by a probe's crossing and a weight-decay-driven
+escape, with no transfer or pre-training.

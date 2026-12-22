@@ -41,6 +41,7 @@ summary: >-
 corroborates:
 - CLAIM-533
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations THEORY-1321 — Proposed; the companion THEORY and the claim this bears on, cited as open -->
 
 # THEORY-1348: Irruptions loosen behaviour but don't direct it
@@ -89,3 +90,13 @@ explicitly does not.
   to separate motivated unpredictability from other unpredictability.
 - That attunement makes underdetermined behaviour the agent's own. That is
   the paper's further, unestablished claim ([THEORY-1321](THEORY-1321.md)).
+
+## Note of 2026-11-22: Bak, Tang and Wiesenfeld, read
+
+**Background.** Self-organized criticality is one of the paper's
+candidate amplifiers of irruptions (§5.2.2). Its founding letter
+([LIT-2992](../literature.d/LIT-2992.md), read in [NOTE-2269](../notes.d/NOTE-2269.md); the reading is [THEORY-2179](THEORY-2179.md)) says
+how such a state amplifies: "A perturbation can lead to anything from a
+shift of a single pendulum to an avalanche, depending on where the
+perturbation is applied" (p. 382). The amplification is undirected,
+which fits the account's §5.2.3. No edge.

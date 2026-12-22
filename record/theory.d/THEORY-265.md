@@ -194,3 +194,6 @@ same.
 
 The re-run is the record's own, from a transcription whose figures were
 read from their captions only.
+
+## Note of 2026-11-19: Wang and Slotine, read
+A parallel ([NOTE-2096](../notes.d/NOTE-2096.md)): Wang and Slotine remark that high-density regions of a network synchronize fast and act as leaders for sparse ones (p. 23), the same within-module-first ordering in a deterministic setting.

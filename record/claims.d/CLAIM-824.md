@@ -65,7 +65,7 @@ summary: >-
 bears_on:
 - QUESTION-505
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2169, THEORY-2173, THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
 <!-- pattern-ok-file: retired-citations TERM-144 — Proposed; the term filed on the name Gibrat -->
 <!-- pattern-ok-file: retired-citations THEORY-2183, THEORY-2182, ARG-183 — Proposed, Skimmed or new; the neighbours' readings of 2026-11-22 and the argument on them -->
 <!-- pattern-ok-file: retired-citations CLAIM-830, CLAIM-795, CLAIM-803, THEORY-2150, ARG-140 — Proposed or new; claims filed with this one from the same exchange, and the reading and argument of 2026-11-21 -->
@@ -195,6 +195,12 @@ lognormal is excluded for one data set of 24, so a floor has to be read
 from the dynamics, not from the fitted cross-section; this is [CLAIM-803](CLAIM-803.md)'s
 demand for dynamics. The US-cities row is in the note of this date on
 [QUESTION-506](../questions.d/QUESTION-506.md). No edge.
+
+## Note of 2026-11-22: Broido and Clauset, read
+
+Broido and Clauset ([LIT-2963](../literature.d/LIT-2963.md), read in [NOTE-2263](../notes.d/NOTE-2263.md); the reading is [THEORY-2172](../theory.d/THEORY-2172.md)): **a parallel**. Lognormal-like degree tails are common, and the paper
+names neither Gibrat nor multiplicative growth. No edge. Status
+unchanged.
 
 ## Change of 2026-11-22
 
