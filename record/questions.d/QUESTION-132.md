@@ -4,11 +4,14 @@ status: Open
 formerly:
 - QUESTION-tmp0885h
 title: 'Under what conditions do initially equivalent adaptive operators differentiate into functionally complementary specialists that each have positive recovery growth when rare, rather than into roles kept in place by external load balancing or by persistent authority asymmetries?'
-version: 8
+version: 9
 history:
 - version: 8
   date: '2026-11-22'
   note: note
+- version: 9
+  date: '2026-12-22'
+  note: the quoted heading of CLAIM-369 follows its retitling to three boundaries
 tags:
 - complex-systems
 - ecology
@@ -53,7 +56,7 @@ outcomes look alike from usage statistics and differ in kind:
 contribution F_i(c_t, w_t), with ẇ_i = w_i F_i(c_t, w_t). Here w_i is an
 unnormalized participation intensity. If influence is a normalized share,
 the dynamics are of replicator type and F_i is measured against the
-population mean ([CLAIM-369](../claims.d/CLAIM-369.md), "Two boundaries of application"). While the others
+population mean ([CLAIM-369](../claims.d/CLAIM-369.md), "Three boundaries of application"). While the others
 follow a resident regime and i is very rare, its long-run recovery
 exponent is
 
