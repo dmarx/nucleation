@@ -14,7 +14,7 @@ statement: >-
   resources, the interpretation–authority loop can close between the two
   institutions, so that formal independence of the evaluator's procedure
   does not make its evaluation independent
-version: 15
+version: 16
 history:
 - version: 2
   date: '2026-10-21'
@@ -62,6 +62,16 @@ history:
 - version: 15
   date: '2026-11-24'
   note: metadata
+- version: 16
+  date: '2026-12-22'
+  note: >-
+    The note-by-note pass on this claim's dated notes: all 20 come off.
+    Folded into "What it does not say": the routes filed beside its two
+    (circumstances, execution, formation; the training loop), A11 §6's
+    caution, and the two-institution loop derived for one model, whose
+    warrant is the owner's ruling (LEAD-tmpow089). The readings the
+    other notes reported each name this claim in their `bears_on`, and
+    the claim lists them through `bearing`. The statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -131,7 +141,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- pattern-ok-file: retired-citations CASE-244, CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
+<!-- pattern-ok-file: retired-citations CASE-244, CLAIM-660, CLAIM-1438 — Proposed; named in "What it does not say" as routes and readings filed beside this claim -->
 <!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; open claims and readings this claim rests on or cites, and it is Proposed with them -->
 <!-- pattern-ok-file: retired-citations TERM-066 — Proposed; cited for the outside standard a verdict of capture would need, not used -->
 <!-- ref::uses-file: TERM-064 — stated in "legible"; the body uses the word in the sense that term defines -->
@@ -304,7 +314,9 @@ standards and tempered equality of intellectual authority.
   not a claim that any particular media organization or political movement
   has been captured." A26: "We can establish those distinctions now without
   making contested claims about any specific contemporary political actor
-  or policy." The works the replies cited for real cases were read on
+  or policy." A11 §6 of the exchange "Assess Depp Heard Abuse" names what a
+  finding would need: "We need evidence of intention, anticipation,
+  capacity, and causal influence." The works the replies cited for real cases were read on
   2026-10-21, except Stigler ([LIT-1324](../literature.d/LIT-1324.md)) and Entman ([LIT-1332](../literature.d/LIT-1332.md)),
   which are Unavailable. Di Tella and Franceschelli give an association
   within newspaper and presidency, not a showing of covert intent; A21's
@@ -343,266 +355,57 @@ by the evaluation), and
   interpretation can prevail because it is better supported." Whether
   entrenched authority is capture or merited trust is [QUESTION-087](../questions.d/QUESTION-087.md), and
   [CLAIM-277](CLAIM-277.md) gives no criterion.
-- **That the loop between institutions is a result.** [CLAIM-330](CLAIM-330.md) and
+- **That the loop between institutions is a result in general.** [CLAIM-330](CLAIM-330.md) and
   [CLAIM-340](CLAIM-340.md) are linearizations of one organization's model. A20 called
   [CLAIM-330](CLAIM-330.md) "the corresponding symmetry-breaking theorem" for regulators;
-  it is a local instability condition for [CASE-092](../cases.d/CASE-092.md)'s unbuilt model, and the
-  two-institution version has not been derived. The claim is interpretive.
+  it is a local instability condition for [CASE-092](../cases.d/CASE-092.md)'s model. The
+  two-institution version is derived for that model only. CASE-401 couples
+  an evaluator and the party it evaluates, through the party's hold on the
+  evaluator's evidence (θ) and resources (ω) and the evaluator's hold on the
+  party's standing (ψ) and evidence (χ). With each stable alone, the pair
+  leaves symmetry exactly when (θ + σ_E ω)(χ + σ_P ψ) > Δ_E Δ_P, Δ_i being
+  each institution's own margin (CLAIM-1000). Against the second defeat
+  condition, the loop between them adds something there: CLAIM-1202 sets
+  out four cases, one of them an evaluator whose authority stays balanced
+  while its reading is captured, this claim's last clause in the model.
+  Read as capacity, resources drop from the linear condition but capture
+  one side below it (CLAIM-1021). Whether that moves the third part's
+  warrant is the owner's ruling (LEAD-tmpow089); until then the claim is
+  interpretive.
 - **That an evaluator's dependence on others is a failure of its autonomy.**
   A21 §6: "Such external dependence is not necessarily a failure of
   autonomy. It may be one of the organizational conditions that makes
   meaningful accountability possible."
-
-## Note of 2026-11-12: outside governance across organisms, platforms and newsrooms, from "Medical Ethics and Media Enshitification"
-
-The exchange (2026-11-11) cites this claim more than any other, in A19, A21,
-A23, A25, A27, A29, A31, A33 and A35, and describes it accurately each time.
-It extends it in three directions, each filed separately: across an organism
-boundary, with a third route, execution, beside evidence and criteria
-([CLAIM-660](CLAIM-660.md), [CASE-244](../cases.d/CASE-244.md)); to platforms that shape the evidence a user
-reads and then read the user's induced behaviour as preference (A23 §3, see
-the note on [CLAIM-342](CLAIM-342.md)); and to newsrooms governed through "resource
-dependencies" rather than instructions ([CLAIM-656](CLAIM-656.md)). A23 §2 adds a temporal point from the X feed experiment ([LIT-2431](../literature.d/LIT-2431.md),
-unread when this note was written): accounts followed under the algorithm
-stayed followed after it was switched off, so the evidence channel outlives
-the steering. No status change.
-
-Correction of 2026-11-12, after the reading ([NOTE-1742](../notes.d/NOTE-1742.md)): "stayed
-followed after it was switched off" reads as the same people failing to
-reverse, and the experiment does not show that. Those switched off were
-users who had chosen the algorithmic feed, a different population from those
-switched on, and the authors name selection as a possible contributor. The
-persistence is inferred by comparing groups, not observed as a non-reversal
-in the same users. The point that the evidence channel can outlive the
-steering stands as the authors' interpretation, not as a measured
-within-person effect.
-
-## Note of 2026-11-12: Neighbour of [LIT-2453](../literature.d/LIT-2453.md) — Sabour, Liu et al., read
-
-From the reading in [NOTE-1762](../notes.d/NOTE-1762.md) ([LIT-2385](../literature.d/LIT-2385.md)), the reader's assessment as
-checked by the filer: supports, as an individual-level instance.
-Participants' own evaluation procedures were steered by what a covertly
-instructed adviser supplied, while they judged the adviser helpful, so the
-steering was not visible from inside. The scenarios were hypothetical and
-low-stakes.
-
-## Note of 2026-11-12: The transaction test: An experimental method for assessing online interfaces (Bogliacino, Pejsachowicz, Liva, Lupiáñez-Villanueva 2026), read
-
-From the reading in [NOTE-1783](../notes.d/NOTE-1783.md) ([LIT-2413](../literature.d/LIT-2413.md)), the reader's assessment as
-checked by the filer: **leaves open**; only an analogy at the individual
-level. An interface that hides information governs a choice through the
-evidence it receives without making the choice, which is the informational
-route at person scale; the paper says nothing about organizations or about
-evaluative independence.
-
-## Note of 2026-11-12: Liang, Li, Aroles and Granter (2025), Content Creation within the Algorithmic Environment: A Systematic Review, read
-
-From the reading in [NOTE-1743](../notes.d/NOTE-1743.md) ([LIT-2390](../literature.d/LIT-2390.md)), the reader's assessment as
-checked by the filer: **Supports by analogy, at the level of individual
-workers, not organizations**. Both routes appear: platforms govern what
-creators see of their own performance (metrics, visibility; informational),
-and creators internalise metric success as the criterion of good work ("free
-control"; evaluative). The shadowbanning episode is a clean instance of the
-interpretation–authority loop: the platform is "the authoritative
-interpreter of the algorithm" whose statement dissolves creators'
-independently built theory of how they are being evaluated. The review's
-evidence is qualitative and second-hand (47 articles, mostly
-platform-unspecified), so this is illustration, not a test.
-
-## Note of 2026-11-12: Boxer, McFowland and Neill, read
-
-From the reading in [NOTE-1741](../notes.d/NOTE-1741.md) ([LIT-2344](../literature.d/LIT-2344.md)), the reader's assessment as
-checked by the filer: result 8, re-arrest as outcome, is evidence shaped by
-the policing being evaluated.
-
-## Note of 2026-11-12: Bisiani, Gulyas, Moore and Heravi, read
-
-From the reading in [NOTE-1745](../notes.d/NOTE-1745.md) ([LIT-2346](../literature.d/LIT-2346.md)), the reader's assessment as
-checked by the filer: pageview targets as criteria redirecting labour (§2.2)
-are an instance, theorised not measured.
-
-## Note of 2026-11-12: Radsch, read
-
-From the reading in [NOTE-1795](../notes.d/NOTE-1795.md) ([LIT-2357](../literature.d/LIT-2357.md)), the reader's assessment as
-checked by the filer: Radsch's "referral traffic" as the governing valuation
-benchmark set by the platform is close to the criteria route.
-
-## Note of 2026-11-12: Étienne Brown, read
-
-From the reading in [NOTE-1792](../notes.d/NOTE-1792.md) ([LIT-2425](../literature.d/LIT-2425.md)), the reader's assessment as
-checked by the filer: **supports by analogy at the individual level, with a
-distinction.** Brown's Farah case is informational influence on a person's
-self-evaluation: the recommender changes the evidence (what content appears)
-and the person's own procedure draws the conclusion, falsely. His
-explainability remedy is a way to keep the evidence from carrying a hidden
-criterion (location read as behaviour). This is the informational route with
-no evaluative capture; it fits CLAIM-404's distinction. The paper does not
-discuss organizations or self-sustaining loops.
-
-## Note of 2026-11-12: Gauthier, Hodler, Widmer and Zhuravskaya, read
-
-From the reading in [NOTE-1742](../notes.d/NOTE-1742.md) ([LIT-2431](../literature.d/LIT-2431.md)), the reader's assessment as
-checked by the filer: **supports, as an instance of the informational route
-with a self-sustaining channel, with a caveat.** The algorithm changes what
-users see without dictating any belief; attitudes moved without partisanship
-moving; and the authors' mechanism (algorithm-induced follows persisting in
-the chronological feed) is exactly "the evidence channel outlives the
-steering", the note CLAIM-404 already carries. The caveat to add: the
-persistence is inferred across populations (switch-off arm is users who had
-chosen the algorithm), not observed as reversal in the same users; the
-authors name unobserved selection as a possible contributor. The paper does
-not separate informational from evaluative influence (no measure of
-criteria), so it bears on the informational route only.
-
-## Note of 2026-11-12: Lefèvre, Errando, Afilipoaie, Ranaivoson and Wiart, read
-
-From the reading in [NOTE-1777](../notes.d/NOTE-1777.md) ([LIT-2445](../literature.d/LIT-2445.md)), the reader's assessment as
-checked by the filer: an instance of the informational route: platforms
-shape which news reaches audiences and, through dependency, editorial
-choices, without dictating them; outlets' editorial-algorithm committees
-(Interviewee 40) are an internal counterweight.
-
-## Note of 2026-11-15: a third route, through circumstances, from "Assess Depp Heard Abuse"
-
-
-At U6 of the exchange "Assess Depp Heard Abuse"
-(https://chatgpt.com/share/6afa2a8d-2598-83ea-8d1a-d9ceb992a99c), after A9
-on responsibility for creating the conditions of others' wrongdoing, the
-owner wrote: "this reminds me of russian work on 'reflexive control' as a
-grey tactic". A11 develops the link with Lefebvre and Thomas
-([LIT-1339](../literature.d/LIT-1339.md), Unavailable); A30 §3, reading the
-record, found this claim and called its form "arguably more precise".
-
-The exchange adds one thing this claim's two routes do not hold. A11 §4
-separates "**Epistemic manipulation:** Make the target believe something
-false, so that its subsequent decision follows from mistaken premises" from
-"**Normative manipulation:** Exploit the target's actual values,
-commitments, and decision rules, so that acting according to them produces
-an outcome chosen by the manipulator". The first is a case of this claim's
-evidence route. The second is not its criteria route: the target's criteria are not
-redirected but used as they stand, and what the manipulator sets is the
-situation they are applied to (A13's case, filed as [CLAIM-703](CLAIM-703.md) from
-Keller's moral blackmail). For an organization, the corresponding route
-would be governing it through the circumstances its procedures face, as a
-fait accompli does for a court ([CLAIM-464](CLAIM-464.md)). The claim is
-unchanged; whether "circumstances" is a third route or a case of "evidence"
-is left open here.
-
-## Note of 2026-11-16: Umpleby on Lefebvre, read
-
-The claim's dated note records A11's link from reflexive control to Lefebvre's model of ethical
-cognition. Umpleby's account, read as a stand-in for Lefebvre's unread works, confirms that the model
-belongs to the reflexive-control tradition: a 2000 Moscow meeting "on Reflexive Control to honor
-Vladimir Lefebvre" (p. 67). It describes two culturally typed ethical systems and nothing about
-governing an organization. A11's table of the two systems (compromise and confrontation) is in tension
-with Umpleby, whose first, Western system makes the compromiser the saint (p. 66). The claim is
-unchanged. Relation: none.
-
-## Note of 2026-11-16: Keller, read
-
-The claim's dated note marks normative manipulation as a route "through circumstances", distinct from
-evidence and criteria. Keller states it in general form: "if I have the power to change your
-circumstances, then I may have the power to change the moral demands you face" (p. 20). He writes of
-persons, not organizations. The claim is unchanged. Relation: none.
-
-## Note of 2026-11-16: de Boer and Raaphorst, read
-
-The authors' best explanation for a direct effect of automation on enforcement style is that it "alters
-the choice architecture of street"-level bureaucrats, who must enter their observations into the system
-(p. 55): governance of conduct through what a procedure asks for, without lowering the discretion people
-feel they have (the mediation was not significant). This is an empirical instance, weak (cross-sectional,
-p < .10 in places), of governing through the criteria a procedure uses. The fit is partial: CLAIM-404 is about governance from outside the organization, and INSPECT is the organization's own system. Relation: bears_on, weakly; the filer may prefer none.
-
-## Note of 2026-11-17: reflexive control again, for moral conditions, from "Assess Depp Heard Abuse"
-
-The owner returned to reflexive control at U6 of the exchange "Assess Depp
-Heard Abuse" (2026-11-15): "this reminds me of russian work on "reflexive
-control" as a grey tactic". This claim was filed from the owner's first
-such turn (U20 of 2026-10-20), about an organization's evidence and
-criteria. The second turn came in a discussion of moral responsibility,
-and A11 carried reflexive control from what a target believes to what it
-ought to do. A11 §1's "**You don't necessarily need to control someone's
-decision. You can control the premises from which they make it.**" is this
-claim's evidence route; A calls the genus "agency-mediated control", a
-label for this claim's genus that needs no code.
-
-A11 §4 then names "**Normative manipulation:** Exploit the target's actual
-values, commitments, and decision rules, so that acting according to them
-produces an outcome chosen by the manipulator", and A13 §2 its strongest
-form, "Creating genuine moral obligations". That is a route this claim does
-not hold. Its evidence route moves a*(e) with U fixed, and its criteria
-route moves U. In A's route neither moves: the manipulator changes the
-state of the world itself, the target sees it accurately, and its correct
-decision moves because the world did. It is held as [CLAIM-703](CLAIM-703.md), from the first share of
-the same exchange, which complements this claim; A15 §7's condition (the manipulator
-controls the trigger and escapes the cost), which makes it a way of being
-governed, is [CLAIM-713](CLAIM-713.md)'s.
-The use of a manipulated party's real wrongs against it, before an
-anticipated audience, is [CLAIM-726](CLAIM-726.md).
-
-A11 §6 adds a caution this claim's edge already states ("It does not say
-that any regulator, newsroom or expert body is captured"): "We need
-evidence of intention, anticipation, capacity, and causal influence."
-
-No status changes.
-
-## Note of 2026-11-22: the loop between two institutions, derived for one model
-
-"The two-institution version has not been derived" (What it does not say) no longer holds for [CASE-092](../cases.d/CASE-092.md)'s model as [LEAD-090](../leads.d/LEAD-090.md) built it. [LEAD-015](../leads.d/LEAD-015.md)'s build, [CASE-401](../cases.d/CASE-401.md), couples two such institutions, an evaluator and the party it evaluates, through the party's hold on the evaluator's evidence (θ) and resources (ω) and the evaluator's hold on the party's standing (ψ) and evidence (χ). With each institution stable alone, the pair leaves symmetry exactly when (θ + σ_E ω)(χ + σ_P ψ) > Δ_E Δ_P, Δ_i being each institution's own margin ([CLAIM-1000](CLAIM-1000.md)).
-
-For this claim's second defeat condition, the showing that the loop between the institutions "adds nothing to the two loops within them": in this model it adds something. [CLAIM-1202](CLAIM-1202.md) sets out four cases: capture with no loop inside either institution; an evaluator in Regime B whose authority stays balanced while its reading is captured, which is "formal independence of the evaluator's procedure does not make its evaluation independent" in the model; capture through resources with the evidence independent; and no capture once the return channel is cut. Under a second reading of resources, as capacity ([CLAIM-1021](CLAIM-1021.md)), the resource channel drops from the linear condition but captures one side below it. All three are Proposed, and demonstrated only for the model. Whether the third part's warrant moves is the owner's call. The claim is unchanged.
-
-## Note of 2026-11-24: the exchange "Memes, Contracts, and Systemic Normativity", U6/A7
-
-
-At U6 the owner asked to "relate this to Nucleation's account of reflexive
-control", after earlier turns on memes as nucleation sites and as
-characters of perspectives. A7, reading the repository, opens with this
-claim, quoting A20 §9's sentence from the claim's body ("Control over an
-organization need not consist in issuing its decisions...") as the claim's
-own; it is A20's wording, which the claim quotes. A7 reads the two routes
-correctly, and [CLAIM-703](CLAIM-703.md) as a third.
-
-What A7 adds is an influence on how the target's organization forms,
-carried by a transmissible expression and then maintained by the target,
-filed as [CLAIM-1307](CLAIM-1307.md) (A's, Proposed). This claim's three routes act on
-a decision's conditions; that one predicts effects that outlast the source
-and reach circumstances never presented. [ARG-242](../arguments.d/ARG-242.md) finds [CASE-191](../cases.d/CASE-191.md) and
-[CASE-123](../cases.d/CASE-123.md) carry its possibility half and nothing built carries its
-cultural carrier. A7 §7's "governance character", the relations deciding
-whose perspective becomes effective, is a label for the governing
-organization among regimes that [CLAIM-025](CLAIM-025.md) already separates.
-
-One miscitation: A7 §4 cites [CLAIM-340](CLAIM-340.md) for "reinforcement is not
-sufficient evidence of capture. A well-supported interpretation can
-legitimately acquire authority through similar dynamics." [CLAIM-340](CLAIM-340.md) is
-about whether scoring predictions committed before the evidence removes
-capture, and says nothing of the kind; the point is [TERM-066](../terms.d/TERM-066.md)'s clause
-"without a gain in fidelity". The claim is unchanged.
-
-## Note of 2026-11-25: from the review of the manuscript governance-of-becoming, Part II: a correction
-
-
-The note of 2026-11-24 above says "This claim's three routes". This claim
-holds two routes (evidence and criteria); [CLAIM-703](CLAIM-703.md) holds the third
-(circumstances), and [CLAIM-1307](CLAIM-1307.md) proposes a fourth (formation). Found by
-the Part II drafter and confirmed by the independent join reader. The
-wording is the assistant's (Claude, in this session).
-
-## Note of 2026-11-27: the training loop as the closed loop
-
-<!-- pattern-ok-block: retired-citations CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
-
-At the owner's word, [CLAIM-1438](CLAIM-1438.md) reads this claim's last clause as the loop of training on human approval. The evaluator, a rater or a reward model, scores a model whose responses are its evidence. Sycophancy acts on the evaluator's criteria, flattery on its evidence, and reward tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what generalizes up that ladder is specification gaming in general. An application; no change to this claim.
-
-## Note of 2026-12-11: Mississippi's Parole Board and the private prisons' infractions
-
-An instance by analogy, no edge. In Mukherjee's Mississippi study
-([NOTE-2559](../notes.d/NOTE-2559.md)) release is decided by the state Parole Board, whose
-chief evidence of conduct is the infractions that the private prison
-gives; the operator, paid per occupied bed, moves the Board's decisions
-through the evidence they receive, without making any of them. The
-Inspector General's review ([NOTE-2560](../notes.d/NOTE-2560.md)) shows the converse case of a
-buyer governing contractors largely through what they report, with a
-practice (new arrivals held in segregation units) that the reported
-categories did not flag.
+- **That evidence and criteria are the only routes.** The claim holds two,
+  and others are filed beside it.
+  - *Circumstances* ([CLAIM-703](CLAIM-703.md), which complements this
+    claim). A11 §4 of "Assess Depp Heard Abuse" names "**Normative
+    manipulation:** Exploit the target's actual values, commitments, and
+    decision rules, so that acting according to them produces an outcome
+    chosen by the manipulator". The evidence route moves a*(e) with U fixed,
+    and the criteria route moves U. In this route neither moves: the
+    manipulator changes the situation, the target sees it accurately, and
+    its correct decision moves because the world did. For an organization
+    it is governance through the circumstances its procedures face, as a
+    fait accompli does for a court ([CLAIM-464](CLAIM-464.md)). Keller gives
+    the general form, "if I have the power to change your circumstances,
+    then I may have the power to change the moral demands you face" (p. 20;
+    NOTE-2005). [CLAIM-713](CLAIM-713.md) gives the condition that makes it
+    a way of being governed: the manipulator controls the trigger and
+    escapes the cost. [CLAIM-726](CLAIM-726.md) is the use of the party's
+    real wrongs against it.
+  - *Execution*, across an organism boundary ([CLAIM-660](CLAIM-660.md),
+    [CASE-244](../cases.d/CASE-244.md)); and newsrooms governed through
+    "resource dependencies" rather than instructions
+    ([CLAIM-656](CLAIM-656.md)). Both come from the exchange "Medical Ethics
+    and Media Enshitification".
+  - *Formation* ([CLAIM-1307](CLAIM-1307.md), resting on this claim). Here
+    an influence on how the target's organization forms is carried by a
+    transmissible expression and then kept up by the target. It predicts
+    effects that outlast the source and reach circumstances never presented.
+  - The training loop on human approval ([CLAIM-1438](CLAIM-1438.md), at
+    the owner's word) reads this claim's last clause. The evaluator, a rater
+    or a reward model, scores a model whose responses are its evidence.
+    Sycophancy acts on its criteria, flattery on its evidence, and reward
+    tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what
+    generalizes is specification gaming in general.
