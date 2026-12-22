@@ -247,9 +247,15 @@ not a finding.
   leaves open, which kind of bearing it is, and the page. The entry lists
   the reading through the converse, `bearing`;
   `python3 scratch/tools/note_bearings.py check` names any the field lacks.
-  - **No dated note on the entry for a bearing.** Write one only when the
-    reading shows the entry's own text should change, saying what and why.
-    Change a status there only if the note says why.
+  - **No dated note on the entry for a bearing.** Where the reading shows
+    the entry's own text should change, make the change in the entry, with
+    a version and a history item naming the reading; where it is the
+    owner's call, file a LEAD that `advances` the entry (ADR-tmpassmt).
+  - **No bullet for "none".** That a work was checked against an entry
+    and bears on it not at all stays in the curation entry, not the NOTE.
+  - **An objection is a relation.** The THEORY carries `objects_to` to a
+    claim the work's finding tells against (ADR-tmpobjth). An objection
+    a reader of the claim must not miss also goes into the claim's body.
   - This includes the weaker bearings a reader reports, such as a
     contrast, not only the codes the brief named. A request to read a work
     is a request for these bullets and relations too; do not leave them
