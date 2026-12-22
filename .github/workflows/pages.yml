@@ -23,7 +23,7 @@
 # (workflow_dispatch) always builds.
 #
 # mantle is pinned by commit, on mantle's main (the merge of
-# dmarx/mantle#41). Move the pin to a tag once mantle cuts one.
+# dmarx/mantle#49). Move the pin to a tag once mantle cuts one.
 name: Pages
 
 on:
@@ -98,7 +98,7 @@ jobs:
         with:
           node-version: "22"
       - id: mantle
-        uses: dmarx/mantle@38adb2cbe37fc52267e742b6965c9e13cfd30bd9
+        uses: dmarx/mantle@24ffd50a750b623033b6774cae70ac8e5f81a5c7
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
