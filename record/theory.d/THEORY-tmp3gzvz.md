@@ -26,6 +26,8 @@ tags:
 - causality
 - philosophy-of-science
 date: '2026-12-22'
+presupposes:
+- THEORY-tmpvvxcf
 source:
 - LIT-tmpxfjpx
 summary: >-
@@ -70,6 +72,10 @@ It would fail if there were a neutral ground for preferring one.
 
 ## Connections
 
+- **THEORY-tmpvvxcf (presupposed).** Dash's result, which this account keeps, is
+  what gives the settled model its false predictions. In the paper read for
+  it Dash calls the settled order correct at its time scale, so the dispute
+  is narrower than this paper's account of his thesis suggests.
 - **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** Presupposes this account: it treats the governor's
   equilibrium model as causal although fixing engine speed breaks it.
 - **[THEORY-138](THEORY-138.md).** Consistent. The paper takes over the interventionist

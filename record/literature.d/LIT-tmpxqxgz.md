@@ -1,10 +1,15 @@
 ---
-status: Deferred
+status: Unfetched
 status_note: >-
-  registered 2026-12-22 from the reading of Weinberger (2021); the
-  university's repository lists a PDF, not yet opened
+  A lawful copy is located and was not read. The University of Pittsburgh
+  repository's page (https://d-scholarship.pitt.edu/7811/) names the PDF at
+  https://d-scholarship.pitt.edu/downloads/c296556a-ebef-4204-9034-5de634bc266c,
+  which returned a Cloudflare challenge (403) on 2026-12-22. The older
+  address OpenAlex lists, https://d-scholarship.pitt.edu/7811/1/Dash_April2003.pdf,
+  returned 404. OpenAlex's other locations are CiteSeerX summary pages, not
+  tried. Read in its place: Dash (2005), LIT-tmprnf3f, extracted from it
 title: 'Caveats for Causal Reasoning with Equilibrium Models'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-22'
@@ -14,6 +19,12 @@ history:
     the University of Pittsburgh repository's page, whose date is used.
     No email address sent. Not held: no hit for the title in record/ on
     this branch, cut from staging.
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    Status Deferred to Unfetched, at the owner's "Read Dash 2003 first": the
+    repository's PDF is behind a bot check. The neighbour LIT-tmprnf3f was read
+    instead.
 tags:
 - causality
 - probabilistic-modeling
@@ -40,6 +51,7 @@ work.
 
 ## Standing in the record
 
-Registered Deferred, unread. [LIT-tmpxfjpx](LIT-tmpxfjpx.md) relies on its
+Unfetched, unread. LIT-tmprnf3f, read in NOTE-tmpyvtvx, stands in for its
+central result and not for its proofs or its further examples. [LIT-tmpxfjpx](LIT-tmpxfjpx.md) relies on its
 results and rejects its conclusion, so it is the first test of
 [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md).

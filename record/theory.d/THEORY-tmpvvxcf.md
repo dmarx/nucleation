@@ -1,0 +1,65 @@
+---
+status: Proposed
+promote_when: >-
+  The thesis's proofs of the two conditions are read and hold, with the
+  first stated for the right variables; or an independent author proves or
+  measures the same failure, a causal graph learned from settled data that
+  mispredicts the effect of fixing one of its variables.
+title: 'Causal order learned at equilibrium can mispredict manipulation'
+statement: >-
+  Dash (2005) shows, for a simulated bathtub, that fixing a variable and
+  letting the system settle do not always commute: where a variable settles
+  through a feedback loop by way of other variables, the causal order
+  learned from settled data is right for the undisturbed system at that time
+  scale and wrong about what follows when a variable on the loop is fixed
+version: 1
+warrant: demonstrated
+defeated_if: >-
+  An error in the derivation for the bathtub, such that the settled model
+  does predict what fixing the depth does to outflow.
+tags:
+- causality
+- probabilistic-modeling
+date: '2026-12-22'
+source:
+- LIT-tmprnf3f
+summary: >-
+  Dash (2005), LIT-tmprnf3f, read in NOTE-tmpyvtvx in place of his thesis, LIT-tmpxqxgz.
+  Weinberger (2021) accepts the result and disputes what it says of a
+  model's adequacy. The sharp edge: not every manipulation is mispredicted.
+  Fixing a variable that is already exogenous is safe, and so is fixing any
+  variable when the settling one acts directly on its own rate of change.
+---
+
+# THEORY-tmpvvxcf: Causal order learned at equilibrium can mispredict manipulation
+
+## Source
+
+Dash (2005), LIT-tmprnf3f, read in NOTE-tmpyvtvx.
+
+## What was actually shown
+
+- **By derivation.** In the bathtub, fixing the depth after settling leaves
+  inflow as the only cause of outflow. Fixing it first and then letting the
+  rest settle makes pressure and drain size the causes.
+- **By simulation.** A discovery algorithm run on settled data most often
+  returns the first of these orders.
+- **By the filer's check.** Integrating the equations with the depth
+  clamped, outflow follows the drain and not the inflow, as the second
+  order says.
+
+It could have come out otherwise: when pressure or outflow is the settling
+variable, the two orders agree.
+
+## What this does not say
+
+- **That settled causal models are false.** The paper calls each correct at
+  its time scale.
+- **That the failure is common.** That is argued, not measured.
+- **That it holds for every variable.** The theorem's "for any Y" is too
+  strong if read so (NOTE-tmpyvtvx).
+
+## Connections
+
+- **THEORY-tmp3gzvz.** Takes this result as a premise and argues that it does
+  not make the settled model inadequate.
