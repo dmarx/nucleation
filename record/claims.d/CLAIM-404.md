@@ -359,18 +359,18 @@ by the evaluation), and
   [CLAIM-340](CLAIM-340.md) are linearizations of one organization's model. A20 called
   [CLAIM-330](CLAIM-330.md) "the corresponding symmetry-breaking theorem" for regulators;
   it is a local instability condition for [CASE-092](../cases.d/CASE-092.md)'s model. The
-  two-institution version is derived for that model only. CASE-401 couples
+  two-institution version is derived for that model only. [CASE-401](../cases.d/CASE-401.md) couples
   an evaluator and the party it evaluates, through the party's hold on the
   evaluator's evidence (θ) and resources (ω) and the evaluator's hold on the
   party's standing (ψ) and evidence (χ). With each stable alone, the pair
   leaves symmetry exactly when (θ + σ_E ω)(χ + σ_P ψ) > Δ_E Δ_P, Δ_i being
-  each institution's own margin (CLAIM-1000). Against the second defeat
-  condition, the loop between them adds something there: CLAIM-1202 sets
+  each institution's own margin ([CLAIM-1000](CLAIM-1000.md)). Against the second defeat
+  condition, the loop between them adds something there: [CLAIM-1202](CLAIM-1202.md) sets
   out four cases, one of them an evaluator whose authority stays balanced
   while its reading is captured, this claim's last clause in the model.
   Read as capacity, resources drop from the linear condition but capture
-  one side below it (CLAIM-1021). Whether that moves the third part's
-  warrant is the owner's ruling (LEAD-tmpow089); until then the claim is
+  one side below it ([CLAIM-1021](CLAIM-1021.md)). Whether that moves the third part's
+  warrant is the owner's ruling ([LEAD-tmpow089](../leads.d/LEAD-tmpow089.md)); until then the claim is
   interpretive.
 - **That an evaluator's dependence on others is a failure of its autonomy.**
   A21 §6: "Such external dependence is not necessarily a failure of
@@ -390,7 +390,7 @@ by the evaluation), and
     fait accompli does for a court ([CLAIM-464](CLAIM-464.md)). Keller gives
     the general form, "if I have the power to change your circumstances,
     then I may have the power to change the moral demands you face" (p. 20;
-    NOTE-2005). [CLAIM-713](CLAIM-713.md) gives the condition that makes it
+    [NOTE-2005](../notes.d/NOTE-2005.md)). [CLAIM-713](CLAIM-713.md) gives the condition that makes it
     a way of being governed: the manipulator controls the trigger and
     escapes the cost. [CLAIM-726](CLAIM-726.md) is the use of the party's
     real wrongs against it.
