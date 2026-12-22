@@ -83,7 +83,7 @@ description of the governor would have been right.
 
 ## An independent case
 
-Dash (2005), LIT-tmprnf3f, read in NOTE-tmpyvtvx, derives the same structure
+Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md), derives the same structure
 in a bathtub. Once the depth has settled, inflow sets outflow. With the
 depth fixed, outflow follows the drain size and not the inflow. The filer's
 integration of Dash's equations agrees. It supports the causal half of this
