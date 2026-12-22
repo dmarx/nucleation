@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
 ---
 name: file-reading
-version: 6
+version: 7
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -107,7 +107,12 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    its authors, with `source:`, a `promote_when` asking only for what the
    title asserts (ADR-065), `warrant` and `defeated_if`, and its relations
    where the report names the reading as evidence (`corroborates`,
-   `bounds`, `bears_on`; ADR-058, ADR-094, ADR-093).
+   `objects_to`, `bounds`, `bears_on`; ADR-058, ADR-tmpobjth, ADR-094,
+   ADR-093). `objects_to` is for a claim the work's own finding tells
+   against. Where that objection is one a reader of the claim must not
+   miss (it meets the claim's `defeated_if`, or the claim's text would
+   mislead without it), write it into the claim's body too, in the same
+   contribution, with the reading's code.
 3. **The LIT**: status (`Active` once read, whatever the lead's
    shorthand; `Read` is the NOTE's status, not the LIT's), `status_note`, a new history version and the
    summary rewritten from the reading. Correct the citation from the text,
@@ -117,12 +122,14 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    "Bearing on the record" leads with, in bold, one bullet per entry
    (ADR-tmpassmt). `python3 scratch/tools/note_bearings.py check` names
    any it lacks. The bullet is the bearing: say there which kind it is
-   (supports, qualifies, objects, parallel, none) and on what page. The
-   entry lists the reading through the field's converse, `bearing`,
-   so **write no dated note on the entry** for a bearing. Write one only
-   when the reading shows the entry's own text should change, headed
-   `## Note of {DATE}: <Authors> (<year>), read`, saying what should
-   change and why. An entry the reading runs parallel to, or is
+   (supports, qualifies, objects, parallel) and on what page. **Write no
+   bullet for an entry the work bears on not at all**: that you checked
+   it stays in your report. The entry lists the reading through the
+   field's converse, `bearing`, so **write no dated note on the entry**.
+   Where the reading shows the entry's own text should change, **make the
+   change**, in the entry's body, with a version and a history item
+   naming the reading. Where the change is the owner's call, file a LEAD
+   that `advances` the entry instead. An entry the reading runs parallel to, or is
    background for, without bearing on it is a bullet in the THEORY's
    `## Parallels` section, with its code, the parallel in a sentence or
    two and its page (ADR-200).
@@ -153,6 +160,11 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v7 (2026-12-22): `objects_to` from the THEORY to a claim the work
+  tells against, and the objection in the claim's body where a reader must
+  not miss it (ADR-tmpobjth). No bullet for a bearing of "none". An owed
+  change is made, or filed as a LEAD, never a dated note (ADR-tmpassmt v4).
 
 - v6 (2026-12-22): the field is `bears_on`, extended to NOTE, not a
   relation of its own (ADR-tmpassmt v3).

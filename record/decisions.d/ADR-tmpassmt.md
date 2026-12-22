@@ -1,12 +1,22 @@
 ---
 status: Proposed
 title: 'A reading names the entries it bears on in its NOTE''s `bears_on`, and the entry it bears on is not written to'
-version: 3
+version: 4
 tags:
 - record
 - schema
 date: '2026-12-22'
 history:
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    Point 5 is replaced, and a point 6 added, at the owner's word of
+    2026-12-22: "If the entry owes a change, we should just make the
+    change instead of documenting that it is owed beneath the content
+    that owes it", and of "that it was checked": "this is information
+    that should stay local to the agent performing the reading and
+    doesn't need to be logged on the record." Point 5 had a reading that
+    showed an entry's text should change write a dated note saying so.
 - version: 3
   date: '2026-12-22'
   note: >-
@@ -33,8 +43,10 @@ summary: >-
   scheme a reading weighs itself against from a NOTE. The entry's list of
   the readings that bear on it is the derived converse, `bearing`, and
   what each reading found is that bullet's text. The filing briefs stop
-  writing a dated note on each such entry; they write one only where the
-  reading shows the entry's text should change. dmarx/mantle#46 asks for
+  writing a dated note on each such entry. Where the reading shows the
+  entry's text should change, the filer makes the change, or files a LEAD
+  where it is the owner's call; a bearing of "none" gets no bullet.
+  dmarx/mantle#46 asks for
   the bullet beside each reading on the entry's page. The owner, on
   2026-12-22: "we should push this up into a relation field on the
   NOTEs", "let's just change the briefs now and let mantle catch up
@@ -64,7 +76,8 @@ Most bearing sections already have the shape a relation needs. Each bullet leads
 3. **Kept in step by CI.** docs-check runs `note_bearings.py check`, which fails, naming them, on bearings the field lacks. `write` fills them. A NOTE filed by a brief lists the field itself.
 4. **The copied note stops now.** The entry already lists its readings through `bearing`, the converse luria derives and the site renders among the entry's in-links. dmarx/mantle#46 asks for the page to group in-links by relation and to show each reading's own bullet beside it. That improves the page, but nothing waits on it.
    - The existing copies become candidates for removal under [ADR-200](ADR-200.md)'s point 4. Each is removed only where the reading's bullet carries what the copy says.
-5. **A reading that shows an entry's text should change still gets a dated note on the entry**, saying what should change and why. That is a proposal to the entry, not a copy of the bearing. Writing the change into the entry is a separate matter.
+5. **A change the entry owes is made, not noted.** Where a reading shows an entry's own text should change, the filer changes it, in the same contribution, with a version and a history item naming the reading. Where the change is the owner's call, the filer files a LEAD that `advances` the entry. No dated note records that a change is owed.
+6. **"None" is not a bearing.** That a work was checked against an entry and bears on it not at all stays in the reader's report and the curation entry. It gets no bullet in the NOTE and so no `bears_on` edge. Existing "none" bullets are left for a later sweep.
 
 ## Alternatives considered
 
