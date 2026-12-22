@@ -44,6 +44,9 @@ Trained networks are found with characters of ℤ/p, with circles for months, an
 
 A non-abelian task learned without a matrix representation imposed, analysed without the group being supplied in advance. Its irreducibles would be either recovered from the weights or shown to be unrecoverable.
 
+## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
+A parallel ([NOTE-2127](../notes.d/NOTE-2127.md)): one answer to where learned structure comes from is the parameterization's own symmetry plus gradient noise, which pulls units toward exact copies with no data symmetry (Chen and colleagues). Their sets are redundancies, not structure of the data.
+
 ## Note of 2026-11-22: a non-abelian case learned and analysed blind ([LEAD-114](../leads.d/LEAD-114.md))
 [LEAD-114](../leads.d/LEAD-114.md) carried out the study this question's "what would answer it" names.
 [CASE-378](../cases.d/CASE-378.md) trains networks on S3 and S4 composition with elements as

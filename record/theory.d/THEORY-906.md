@@ -3,13 +3,6 @@ number: 906
 status: Active
 formerly:
 - THEORY-tmpaf612
-status_note: >-
-  On 2026-10-30: promoted by the twenty-third status review under ADR-065:
-  its title reports what the authors' summary says of five cases chosen on
-  the outcome, with the summary's own limits in it, and NOTE-1129 read the
-  summary in full. Whether emergencies are linked to democratic erosion,
-  as the authors conclude, is the question of THEORY-1229, which keeps
-  this entry's old promote_when.
 title: 'Emergency powers helped erode five democracies'
 statement: >-
   In five formerly stable democracies selected because they later
@@ -92,3 +85,12 @@ chosen because democracy eroded.
   powers) and its authorizing move (emergency rhetoric). It is not evidence
   for the mechanism, which the claim says can run where the original
   threat was real and no one acts in bad faith.
+
+## Note of 2026-10-30: promoted, and the wider thesis filed beside it
+
+The twenty-third status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): its
+title reports what the authors' summary says of five cases chosen on the
+outcome, with the summary's own limits in it, and [NOTE-1129](../notes.d/NOTE-1129.md) read the
+summary in full. Whether emergencies are linked to democratic erosion, as
+the authors conclude, is [THEORY-1229](THEORY-1229.md)'s question, Proposed, which
+keeps this entry's old promote_when.

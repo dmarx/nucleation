@@ -112,7 +112,3 @@ Evans's remark (p.67), not an argument of her own.
 - [THEORY-2229](THEORY-2229.md) is a parallel, not an edge. The lecture offers nontransitivity
   and duplication as rival readings of the split-brain pattern that account
   reports.
-
-## Parallels
-
-- [QUESTION-607](../questions.d/QUESTION-607.md): poses the question without answering it. Footnote 14 (p. 71): external mechanisms of integration might support unified consciousness for an acallosal dependent on them since infancy but not for a recent commissurotomy patient; whether the history constitutes the unity is left open.

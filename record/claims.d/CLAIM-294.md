@@ -67,6 +67,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- pattern-ok-file: retired-citations THEORY-1736 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-294: Current belief is not sufficient for updating
@@ -164,3 +165,18 @@ A29 §10 reaches this claim from the logic of forgetting without citing it. K = 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A15 §III
 
 A15 §III (exchange l.4869-4913) cites this claim, faithfully, as establishing "that different histories can produce identical present conclusions while requiring different subsequent revisions", beside [CLAIM-300](CLAIM-300.md) and [CLAIM-299](CLAIM-299.md), and offers a normative bridge from them: "If another agent must competently revise an inherited state, and doing so requires distinctions that one's own intervention has rendered inaccessible, one may have a duty to preserve those distinctions. This is the essence of justificatory stewardship." The case that joins them is the exchange's: "A successful intervention can destroy or obscure the evidence of its own necessity. The oxygen administration changes the patient's oxygen saturation" (the owner's EMT example, U2). In this claim's terms the intervention makes two histories (the patient needed oxygen and got it; the patient never needed it) agree on the present state, while the right revision (stop or continue) differs; the agent who intervened holds the distinction that tells them apart. [CLAIM-1670](CLAIM-1670.md) files that mechanism and [CLAIM-1672](CLAIM-1672.md) the duty; this claim is the formal reason the present state cannot replace the reasons, and stays a descriptive result: the duty is not derived from it. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)). A parallel. Karen's case (pp. 33-35) is this claim's
+structure: the same current beliefs, with and without the remembered test
+report behind them, call for different revisions under the foundations
+theory. A second instance is the order of inference (pp. 59-60): the minimal
+change that removes the same inconsistency differs before and after one has
+inferred not P and not Q, "since in a coherence approach no record has to be
+kept of one's reasons for one's beliefs." Harman's normative conclusion
+differs from this claim's use: a bounded reasoner should revise without the
+missing state. No edge. The note is the assistant's (Claude, in this
+session).

@@ -58,7 +58,6 @@ summary: >-
   evaluation; holding it from the group's perspective is the agency
   transformation. Filed from [NOTE-2524](../notes.d/NOTE-2524.md).
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-491 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2624: Team reasoning changes the subject of intention
 
@@ -132,8 +131,3 @@ treatment" carries the perspective (§4, p. 210).
   agential bearer, the group as subject of intention in one individual's
   head (§5, p. 212). Independent evidence for the claim's "need not
   coincide"; [ARG-300](../arguments.d/ARG-300.md) weighs it.
-
-## Parallels
-
-- [CLAIM-491](../claims.d/CLAIM-491.md): the paper gives the same contrast as that claim's note of 2026-10-29 "team reasoners and team benefactors", from Bacharach, but defines the team reasoner by profile selection and a change of the subject of intention (§6, p. 214), not by self-transformation; that reasoner need not "have a conception of the collective in any important sense" (§6, p. 214). Nothing on whose good either one aims at. Background.
-- [CLAIM-030](../claims.d/CLAIM-030.md): background. Petersson works within mental individualism and sets group agents aside (fn. 3, p. 201); the nearest contact is that a member's intention resting on expectations of the others' parts can miss the profile a team reasoner selects (§3, p. 205).

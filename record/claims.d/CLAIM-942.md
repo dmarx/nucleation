@@ -48,6 +48,7 @@ summary: >-
   ([CLAIM-785](CLAIM-785.md)) through the direction of fit. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 <!-- pattern-ok-file: retired-citations CLAIM-785, CLAIM-943, SYNTHESIS-114 — Proposed; the claims, reading and account this joins, and the claim filed with it -->
 
 # CLAIM-942: Inquiry and engineering differ by direction of fit
@@ -108,3 +109,15 @@ rests on it to its premises ([CLAIM-943](CLAIM-943.md) names it under `complemen
 skill would do this itself for a Proposed claim, but this one was filed the
 day before under the dialectic regime with adopting it left to the owner, so
 the reversal is put to the owner rather than made.
+
+## Note of 2026-11-22: Dunfield and Krishnaswami, read
+
+A parallel, no relation written. SML-CIDRE chose bidirectional typing
+over inference because "type inference finds all behaviours, not only the
+intended behaviours", while annotations "force programmers to write down
+the behaviours they intend" (§9.1 of their survey; [THEORY-2310](../theory.d/THEORY-2310.md), read in
+[NOTE-2421](../notes.d/NOTE-2421.md)). Inference describes what a program does; annotation requires
+what it should do, the claim's inquiry and engineering inside one type
+checker. The rewriting of a requirement into a description has no
+counterpart there: a failed check is repaired in the program, not the
+annotation, unless the programmer decides otherwise.

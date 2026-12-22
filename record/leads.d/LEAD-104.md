@@ -3,12 +3,6 @@ number: 104
 status: Done
 formerly:
 - LEAD-tmphzndq
-status_note: >-
-  On 2026-11-25: closed as Done in the recomputation pass of LEAD-252, since
-  CASE-364 builds CLAIM-605's model modified as CLAIM-721 says and
-  demonstrates the trap, which is what would count. CASE-364 was not rerun
-  in that pass; whether the model moves CLAIM-721's warrant, and the
-  adoption of CASE-364 and CLAIM-950, stay the owner's.
 title: 'Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity'
 version: 2
 history:
@@ -68,3 +62,7 @@ scratch/studies/lead-104/. [CLAIM-950](../claims.d/CLAIM-950.md) corroborates [C
 formal demonstration of the loop; whether that moves [CLAIM-721](../claims.d/CLAIM-721.md)'s warrant to
 demonstrated, and whether to adopt the new entries, is the owner's. The
 status and stage of this lead are left for the owner to mark.
+
+## Note of 2026-11-25: closed
+
+Closed as Done in the recomputation pass of [LEAD-252](LEAD-252.md) (history, version 2), after reading the run: [CASE-364](../cases.d/CASE-364.md) builds [CLAIM-605](../claims.d/CLAIM-605.md)'s model modified as [CLAIM-721](../claims.d/CLAIM-721.md) says and demonstrates the trap, which is what would count. [CASE-364](../cases.d/CASE-364.md) was not itself rerun in this pass. Whether the model moves [CLAIM-721](../claims.d/CLAIM-721.md)'s warrant, and the adoption of [CASE-364](../cases.d/CASE-364.md) and [CLAIM-950](../claims.d/CLAIM-950.md), stay the owner's. The note is the assistant's (Claude, in this session).

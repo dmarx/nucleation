@@ -49,7 +49,6 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations ARG-335 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- pattern-ok-file: retired-citations CLAIM-1412, TERM-186 — Proposed; the claim and term the reading qualifies -->
-<!-- pattern-ok-file: retired-citations CLAIM-1389, CLAIM-1403 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2669: Tracing and reference counting solve one fix-point equation from opposite ends, and every collector of a subset counts at its boundary
 
@@ -94,8 +93,3 @@ That liveness ought to be reachability: the account takes a complete root
 set as given. That counting is a popularity score: it asks whether any
 counted object refers to an object, not how many do. Nothing about records;
 the bearing on the forgetting line is by analogy.
-
-## Parallels
-
-- [CLAIM-1403](../claims.d/CLAIM-1403.md): Bacon, Cheng and Rajan price a collector by collection cost κ, frequency φ, mutation overhead µ and metadata space σ, τ = φκ + µ (§7, eq. 6); the claim prices a tier per entry, they price the policy that maintains tiers, which the claim's transition term only touches.
-- [THEORY-380](THEORY-380.md): a parallel: garbage collection written as a fixed point of a monotone system over the object graph, tracing its least solution and reference counting its greatest (§3.2); [THEORY-380](THEORY-380.md)'s provenance is a least fixed point of the same kind, and [CLAIM-1389](../claims.d/CLAIM-1389.md)'s retention join a third.

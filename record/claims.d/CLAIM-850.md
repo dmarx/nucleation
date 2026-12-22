@@ -53,6 +53,7 @@ summary: >-
   record had no claim relating them. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations TERM-142, CLAIM-810, CLAIM-846, ARG-129 — filed with this claim on 2026-11-21 -->
 
 
@@ -149,6 +150,18 @@ outcomes").
   point stands: a law can be stable under rescaling while each trajectory
   is unpredictable.
 
+## Note of 2026-11-21: Dambre, Verstraeten, Schrauwen and Massar, read
+
+A **contrast**, no edge. Dambre and colleagues ([LIT-2971](../literature.d/LIT-2971.md), read in
+[NOTE-2244](../notes.d/NOTE-2244.md); [THEORY-2158](../theory.d/THEORY-2158.md)) put their reservoirs "close to the edge of
+stability" and measure capacity up to and past the undriven system's
+bifurcation. That edge is a third thing beside this claim's three: the
+loss of linear stability of a fixed point (spectral radius 1 for the echo
+state network), marginal stability, which is neither chaos nor
+criticality in the claim's senses, though the logistic map's route
+continues to the period-doubling accumulation point the claim names. The
+reading's bearing on computation is filed on [CLAIM-809](CLAIM-809.md).
+
 ## Note of 2026-11-22: Azizpour, Priesemann, Zierenberg and Levina, read
 
 Weak support, by statement ([NOTE-2259](../notes.d/NOTE-2259.md), [THEORY-2168](../theory.d/THEORY-2168.md)). The paper
@@ -157,6 +170,18 @@ bifurcation" as transitions whose optimal side can differ, citing
 Toyoizumi and Abbott ([LIT-3028](../literature.d/LIT-3028.md), registered, Deferred) for the chaos
 side. It treats branching criticality only, and does not show that the
 three are distinct properties; no relation is written.
+
+## Note of 2026-11-22: Bak, Tang and Wiesenfeld, read
+
+**Background.** Bak, Tang and Wiesenfeld ([LIT-2992](../literature.d/LIT-2992.md), [NOTE-2269](../notes.d/NOTE-2269.md),
+[THEORY-2179](../theory.d/THEORY-2179.md)) call their critical state one of "minimally stable"
+clusters that have stopped percolating (p. 382). That is not the
+"marginal stability" of the note above, the loss of linear stability of
+one fixed point: theirs is spatially extended and is, on their account,
+critical. The claim's separation of chaos, criticality and cascade is
+untouched; the letter's conjecture that SOC underlies turbulence too
+(p. 381) runs criticality and cascade together without argument. No
+edge. Status unchanged.
 
 ## Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read
 

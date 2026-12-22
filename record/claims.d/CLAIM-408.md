@@ -61,6 +61,7 @@ summary: >-
   any reform, or about anyone's intent, and it does not show that a tipped
   allocation outlasts the constraint's return: in this model it does not.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # CLAIM-408: Shared constraint stabilizes equal authority
 
@@ -183,3 +184,12 @@ Only the first is demonstrated here.
   question, and whether undifferentiated processes come to hold
   differentiated authority at all is [QUESTION-083](../questions.d/QUESTION-083.md)'s. This claim shows only
   that a symmetric rule can make an unequal allocation the stable one.
+
+## Note of 2026-11-19: Wang and Slotine, read
+A parallel from Wang and Slotine ([NOTE-2096](../notes.d/NOTE-2096.md)): the sign of the coupling selects synchrony or anti-synchrony, and "Oscillator-death as a transition state between synchronized and anti-synchronized solutions does not exist except when γ = 0" (§3.3). A differentiation by the sign of coupling, not by a bifurcation of basins; no bearing on the claim's own mechanism.
+
+## Note of 2026-11-22: Yang, read
+
+A parallel in another domain. Yang's probe ([THEORY-2193](../theory.d/THEORY-2193.md)) obeys the
+same pitchfork normal form, ε̇ = (β − βc)ε − αε³ plus noise, with the
+symmetric state losing stability as β crosses βc. No edge.

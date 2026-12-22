@@ -56,7 +56,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1748, THEORY-2440 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- pattern-ok-file: retired-citations THEORY-1871, THEORY-2050 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2313: Trained transformers bind tokens, then optimize in context
 
@@ -82,11 +81,6 @@ discovered a hybrid algorithm that descends over layers the mesa-objective"
 - **Anything about language models.** "Strictly speaking, these results are
   not sufficient to make claims on whether mesa-optimization is occurring
   within standard Transformers" (Appendix G).
-
-## Parallels
-
-- [THEORY-2050](THEORY-2050.md): deeper trained models behave like ridge or least squares rather than one gradient step, on autoregressive tasks with linear probes, and the Sherman–Morrison construction is realized as an actual layer, the mesa-layer. Neither paper's evidence on trained models is an exact identity. A parallel, consistent (no page in the note).
-- [THEORY-1871](THEORY-1871.md): the mesa-layer, "a locally optimal fast weight programmer", places the delta rule between Hebbian fast weights and exact optimization, and the paper uses that account's DPFP features in its language-model runs. It offers no new test of the capacity clause. A parallel and an extension (no page in the note).
 
 ## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
 

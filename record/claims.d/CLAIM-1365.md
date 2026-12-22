@@ -104,6 +104,7 @@ must be kept only where a later step uses it.
   field would not, by itself, accomplish much"; what matters is the
   operational meaning each value has for search, views, review and agents.
 
+
 ## Note of 2026-12-13: Harman (1986), read
 
 Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
@@ -120,6 +121,17 @@ course of an argument, against long-term acceptance (p. 61), is a two-level
 availability. He does not separate availability from fidelity. An analogy; no
 edge. The note is the assistant's (Claude, in this session).
 
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)); no relation. A displaced
+register's value stays live and correct in memory: availability changed,
+standing not.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. A slice is a view
+for one purpose; the original program keeps its standing.
+
 ## Note of 2026-12-13: Chaitin (1982), read
 
 Supports ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md), [THEORY-2675](../theory.d/THEORY-2675.md), which corroborates
@@ -127,3 +139,22 @@ this claim). A spilled computation is "kept in storage rather than in a
 register" (§2, p. 99), and "Spilling a computation is not the same as
 eliminating its node from the graph" (§5, p. 100): availability governed
 apart from standing, by a rule of its own.
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel for separating availability from what is kept ([LIT-4181](../literature.d/LIT-4181.md),
+[NOTE-2581](../notes.d/NOTE-2581.md)); no relation, being an analogy from human memory. Storage
+strength, which "once accumulated is never lost" (p. 42), and retrieval
+strength, which alone fixes recall and is lost to the use of competitors
+(pp. 42-44), are separate variables with separate dynamics, and the
+chapter argues that keeping them apart is adaptive (p. 49). Storage
+strength is how well learned an item is, not at what level of detail it is
+kept, so the chapter says nothing of fidelity as representation, and
+nothing of standing. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel on availability alone ([LIT-4191](../literature.d/LIT-4191.md), [NOTE-2580](../notes.d/NOTE-2580.md)); no
+relation. Availability is graded by estimated need, independent of any
+truth-value; nothing on standing or fidelity. The note is the assistant's
+(Claude, in this session).

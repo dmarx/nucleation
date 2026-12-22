@@ -186,3 +186,14 @@ in a figure and states it in words, without numbers. The former
 promote_when, which asked for another pretraining
 setting and for an intervention on within-class spread at a fixed loss,
 moves unchanged to [QUESTION-236](../questions.d/QUESTION-236.md).
+
+## Note of 2026-11-19: McDermott and colleagues, read
+A parallel ([NOTE-2138](../notes.d/NOTE-2138.md)): McDermott and colleagues' Corollary 1 gives a mechanism of this shape, a shallow label-collapsed structure capping transfer, in a nearest-neighbour bound, not in ResNets.
+
+## Note of 2026-11-22: Yang, Steinhardt and Hu, read
+
+Yang, Steinhardt and Hu ([LIT-2957](../literature.d/LIT-2957.md), [NOTE-2276](../notes.d/NOTE-2276.md), [THEORY-2185](THEORY-2185.md)): **a parallel and
+a contrast.** Their residual fine structure under coarse labels is the
+kind of information transfer to other classes would need, and it survives
+collapse in ResNet; but they do not test transfer, and this account's
+finding is about separation measured on the training classes. No relation.

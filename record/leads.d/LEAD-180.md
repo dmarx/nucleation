@@ -1,14 +1,6 @@
 ---
 number: 180
 status: Done
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, in the closing of the
-  leads whose own "What would count" the triage of that date found met; it
-  was met in a simulation run before ADR-195 required a pre-registration,
-  so the closing records that the work was done and promotes nothing.
-  Evidence: CASE-415, CLAIM-1194, CLAIM-1077. What remains, the owner's
-  choice between CLAIM-1091 and CLAIM-1018 and a real testbed, would be a
-  new lead.
 formerly:
 - LEAD-tmpw70h3
 title: 'Run the robust-governance study: four governance architectures over cooperative, honestly dissenting and adversarial specialists, including an evaluator-capture variant'
@@ -96,3 +88,7 @@ novel task that looks like an attack, outside the mimic's mirror); a
 real federated testbed; evaluators whose honesty and jurisdiction are
 not given by stipulation; and adaptive governance that revises its own
 rules and not only its parameters. Status and stage are the owner's.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-415](../cases.d/CASE-415.md), [CLAIM-1194](../claims.d/CLAIM-1194.md), [CLAIM-1077](../claims.d/CLAIM-1077.md). What remains: Owner's choice [CLAIM-1091](../claims.d/CLAIM-1091.md) vs [CLAIM-1018](../claims.d/CLAIM-1018.md); real testbed. Further work on it would be a new lead.

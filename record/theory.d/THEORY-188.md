@@ -52,6 +52,7 @@ summary: >-
   heterogeneity.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-817 — Proposed; the claim whose aside the note of 2026-11-22 sets against the chapter -->
+<!-- pattern-ok-file: retired-citations THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
 
 # THEORY-188: Hyperbolic geometry yields power laws, clustering
 
@@ -156,6 +157,16 @@ local-clustering clause has no held source. If promoted, the title should
 name the clustering coefficient and the ζ/α < 1 condition for the global
 one.
 
+## Note of 2026-11-22: Broido and Clauset, read
+
+**Background** ([LIT-2963](../literature.d/LIT-2963.md), read in [NOTE-2263](../notes.d/NOTE-2263.md); the reading is
+[THEORY-2172](THEORY-2172.md)). The CAIDA autonomous-system graphs, the Internet case,
+are among the few networks with strong evidence of a power-law degree
+distribution in their test (half Strong, half Weakest), so the Internet
+degree law this account's source fits is one of the better-supported
+cases. Their verdict on networks in general is disputed ([LIT-3041](../literature.d/LIT-3041.md)).
+No edge.
+
 ## Note of 2026-11-22: Barabási's chapter, read
 
 **A rival framing** ([LIT-2968](../literature.d/LIT-2968.md), [NOTE-2270](../notes.d/NOTE-2270.md)). The chapter reads
@@ -171,3 +182,11 @@ produced, so neither refutes the other. Whether the static hyperbolic
 model of this account, which has no growth, generates an effective linear
 attachment is not settled by the chapter, which cites the growing
 popularity-similarity model. No edge.
+
+## Note of 2026-11-22: Bui and colleagues, read
+
+No bearing beyond the shared geometry. Bui et al. ([THEORY-2190](THEORY-2190.md)) use
+the Lorentz model for embeddings whose radius is read as certainty; the
+random-graph account here uses the hyperbolic disk to generate degree
+distributions and clustering. Recorded so the reading's check of this
+entry is on file.

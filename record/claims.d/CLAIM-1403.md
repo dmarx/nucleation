@@ -148,6 +148,42 @@ hot.
 
 [THEORY-2316](../theory.d/THEORY-2316.md) corroborates this claim's term for "the attention it consumes in contexts that do not need it" and gives it a magnitude. On contract question answering, adding distractor documents from K=1 to K=50 lowers F1 from 74.3 to 47.5, averaged over four models including two frontier ones ([NOTE-2425](../notes.d/NOTE-2425.md)). For a record read into a model's context, entries the task does not need are this cost.
 
+## Note of 2026-12-13: Bacon, Cheng and Rajan (2004), read
+
+A parallel. Bacon, Cheng and Rajan ([LIT-4176](../literature.d/LIT-4176.md), [NOTE-2574](../notes.d/NOTE-2574.md), §7) price
+a collector by its collection cost κ, frequency φ, mutation overhead µ and
+metadata space σ, with total time τ = φκ + µ (eq. 6): the cost of a review
+pass, how often it runs, the cost added to every filing, and the
+bookkeeping kept. This claim prices a tier per entry; Bacon prices the
+policy that maintains tiers, which this claim's transition term only
+touches.
+
+## Note of 2026-12-13: Wilson (1992), read
+
+A parallel. Wilson ([LIT-4178](../literature.d/LIT-4178.md), [NOTE-2570](../notes.d/NOTE-2570.md), §2.7, p. 16): "All garbage
+collection strategies involve similar space-time tradeoffs—garbage
+collections are postponed so that garbage detection work is done less
+often, and that means that space is not reclaimed as quickly", and the cost
+of holding garbage is locality, not space alone. Deferring review trades
+detection work against carrying cost, which here is attention in contexts
+that do not need the entry.
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)); no relation. Kildall displaces
+"the register containing the live expression with the largest distance
+to its occurrence" (§6, p. 201): a rule by when an item is next needed,
+not how often, with every reload costing the same, the case of this claim
+with constant recovery cost. The record's paging readings ([THEORY-338](../theory.d/THEORY-338.md))
+hold the bound such rules are measured against.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. Weiser weighs
+reusing earlier slicing work "at the expense of remembering the value of
+R for all slices" (p. 355): retention against reconstruction, named but
+not priced.
+
 ## Note of 2026-12-13: Chaitin (1982), read
 
 Supports and narrows ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md), [THEORY-2675](../theory.d/THEORY-2675.md), which
@@ -171,3 +207,12 @@ to be needed earns easy reach, the use-based choice this claim denies once
 the loss of missing an entry varies by entry. The two agree when G varies;
 the paper does not let it. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to two terms ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md)); no relation.
+Retrieval noise is interference within the set of items a cue designates
+(p. 43), so an item's noise depends on its competitors, the
+non-independence this claim's own caveat names. Recovery is cheap for what
+is high in storage strength, "relearnable at an accelerated rate" (p. 49).
+The note is the assistant's (Claude, in this session).

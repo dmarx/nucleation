@@ -1,16 +1,15 @@
-### Changed
-
-- Before a sweep takes a note off an entry, the note's content is checked against the whole entry. What the entry's prose should state is folded into that prose. The reading's bullet keeps the note's caution. Prose elsewhere that points at the note is repointed ([ADR-200](record/decisions.d/ADR-200.md), point 5; `upkeep-notes-sweep` brief v2).
-
 ### Fixed
 
-- The 515 notes the first upkeep sweep took off were reviewed one by one:
-  - 8 were folded into their entries' prose;
-  - 2 were restored;
-  - 28 bullets or reading sections were amended;
-  - 2 copied status reasons were corrected.
+- Seven entries state in their prose what only a dated note had said, eight notes in all:
+  - a qualification on [CLAIM-528](record/claims.d/CLAIM-528.md);
+  - a source for [THEORY-2409](record/theory.d/THEORY-2409.md)'s dispute;
+  - [CLAIM-279](record/claims.d/CLAIM-279.md)'s grounds;
+  - a scope limit on [THEORY-2151](record/theory.d/THEORY-2151.md);
+  - [QUESTION-520](record/questions.d/QUESTION-520.md)'s answered part;
+  - [CLAIM-1287](record/claims.d/CLAIM-1287.md)'s now-read curriculum;
+  - [NOTE-1315](record/notes.d/NOTE-1315.md)'s disagreement.
 
-  Prose that pointed at the removed notes was repointed at where their content is now.
+  Two dead pointers in [SYNTHESIS-026](record/syntheses.d/SYNTHESIS-026.md) and [SYNTHESIS-052](record/syntheses.d/SYNTHESIS-052.md) are repaired.
 
 ### Added
 

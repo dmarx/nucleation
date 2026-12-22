@@ -33,7 +33,6 @@ summary: >-
   In-context learning is learning of the model running in an episode
   (TERM-131, version 2). Proposed until its promote_when is met.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2050, THEORY-2052, THEORY-614 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2062: In-context few-shot gains grow with model size
 
@@ -54,13 +53,3 @@ spectrum on which tasks differ.
 Benchmarks and synthetic tasks across eight sizes, one run each. No model
 without pretraining, no variation in pretraining length, no cost to a
 threshold reported as a number.
-
-## Parallels
-
-- [THEORY-2050](THEORY-2050.md): that account is a from-scratch case at the de novo end of this paper's spectrum: in-context learning of functions not seen in training. A parallel (no page in the note).
-- [THEORY-2052](THEORY-2052.md): a from-scratch case at the de novo end of the spectrum this paper leaves open, where an outer loop provably yields in-context learning of unseen functions. A parallel (no page in the note).
-- [QUESTION-493](../questions.d/QUESTION-493.md): closed-book answers are read as knowledge absorbed in the parameters and few-shot gains on those tasks as adapting to format, so zero-shot performance understates what the system has: possession apart from accessibility, an analogy for the question's distinction, not evidence (no page in the note; [NOTE-2160](../notes.d/NOTE-2160.md)).
-- [CLAIM-074](../claims.d/CLAIM-074.md): In the few-shot setting the context carries signal and the weights carry the interpreter, which changes only in pretraining.
-- [CLAIM-697](../claims.d/CLAIM-697.md): Few-shot elicitation of a frozen model fits this resource-conditional disposition, with the number of demonstrations and the context window as operating budget.
-- [THEORY-614](THEORY-614.md): a parallel. This account is a theory of the recognition end of the few-shot spectrum, with GPT-3's few-shot behaviour the phenomenon explained.
-- [THEORY-169](THEORY-169.md): background for [TERM-131](../terms.d/TERM-131.md): in-context learning keeps no state beyond the sequence; on [THEORY-169](THEORY-169.md) conditioning and per-sequence weight updates differ in what is kept, not in kind, so retention is the test of whether it is learning.

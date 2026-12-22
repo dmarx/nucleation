@@ -62,7 +62,3 @@ and show no collective structure.
 [QUESTION-281](../questions.d/QUESTION-281.md): measured behavioral states as metastable basins with
 heavy-tailed residences, a case of distinctions that persist and give way;
 the transitions themselves are not identified.
-
-## Parallels
-
-- [CLAIM-331](../claims.d/CLAIM-331.md): a parallel: slow behavioral states that bias fast movement are metastable basins in a transfer operator's slow eigenvectors, slowness as an operational mark of a behavioral level; where the gap between fast and slow rates is wide, a single-resolution analysis misses the slow level.

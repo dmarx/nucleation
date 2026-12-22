@@ -88,6 +88,7 @@ summary: >-
 <!-- pattern-ok-file: retired-citations THEORY-2166 — new; the reading of 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations ARG-134 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
+<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # CLAIM-812: Sloppiness and strata meet twice, part once
 
@@ -236,6 +237,19 @@ paper does not test the claim.
 ## Note of 2026-11-21: Transtrum and Qiu, read
 
 Supporting, for the fold-edge half ([NOTE-2253](../notes.d/NOTE-2253.md), [THEORY-2166](../theory.d/THEORY-2166.md)). The manifold boundary approximation follows a geodesic to a boundary of the model manifold where the smallest Fisher eigenvalue goes to zero, and the merging of two terms is among the boundaries it follows. In the sum of exponentials it is the only finite one, the edge where this claim's sloppy eigenvalue goes to zero with the squared distance to the stratum. The method says nothing about the finite-sample half. Filer A reported this bearing (readings batch 2). The note is the assistant's (Claude, in this session).
+
+## Note of 2026-11-22: Quinn, Abbott, Transtrum, Machta & Sethna (2023), read
+
+A parallel, in Bayesian-prior terms, to the finite-sample half
+([NOTE-2256](../notes.d/NOTE-2256.md), [THEORY-2167](../theory.d/THEORY-2167.md)). For the mutual-information-maximizing
+prior, "Along a short dimension (say ≲1 standard deviations) the atoms
+will lie only at the boundaries" (§5.1), and as noise falls dimensions
+"smoothly pass from" the unresolved category to the resolved one: a
+direction too sloppy for the data is treated as a choice among edge
+models, not as a resolved parameter. That is the claim's "counts like a
+flat one at finite n" seen through the prior, not through the learning
+coefficient, and the review does not mention singular learning theory.
+No relation is written.
 
 ## Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read
 

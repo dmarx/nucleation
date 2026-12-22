@@ -57,10 +57,6 @@ locations. Its cases are prokaryotic (chemotaxis, the lac operon), and
 On [THEORY-072](THEORY-072.md): differentiation at distinct time scales, on this account, is
 a condition organisms meet beyond closure, not part of it.
 
-## Parallels
-
-- [CLAIM-395](../claims.d/CLAIM-395.md): Consistent: a loop of processes on one constraint is feedback, not closure; feedback "depends, in its basic instances, on the action of only one constraint", while closure "implies the mutual dependence of several constraints" (pdf p. 14). The authors' side of the claim's lower bound, stated informally, not derived.
-
 ## Note of 2026-12-08: Bich (2024), read
 
 **Consistent; an extension by one of the authors**, no edge. Bich's

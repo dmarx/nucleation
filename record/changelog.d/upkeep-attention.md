@@ -1,6 +1,6 @@
 ### Changed
 
-- A reading with no relation to an entry is written in its THEORY's "Parallels" section, not as a dated note on the entry. A dated note that only reports an entry's own status change becomes its `status_note`. The existing notes of both kinds are taken off their entries ([ADR-200](record/decisions.d/ADR-200.md)).
+- A reading that bears on an entry in no way is written in its THEORY's "Parallels" section, not as a dated note on the entry. The file-reading brief v3 and the read-and-file skill now say so. The existing notes of that kind, and notes that only report an entry's status change, are to come off document by document, each read beside the whole entry, most notes first ([ADR-200](record/decisions.d/ADR-200.md), Proposed). A first bulk sweep was rolled back.
 
 ### Added
 

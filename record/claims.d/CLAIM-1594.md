@@ -117,3 +117,29 @@ accountability he denies for the jurors, for whom after the verdict "it is no
 longer necessary to remember the reasons" (p. 50), though a court keeps that
 record for others. An analogy; no edge. The note is the assistant's (Claude,
 in this session).
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md)); no relation. Chaitin's spill cost,
+uses "weighted by its estimated execution frequency" (§5, p. 100),
+prices the first ground, recurring economy; recomputation, where
+possible, is the reconstruction the other grounds are priced against.
+
+## Note of 2026-12-13: Anderson and Schooler (1991), read
+
+A parallel to the first ground ([LIT-4191](../literature.d/LIT-4191.md), [NOTE-2580](../notes.d/NOTE-2580.md)); no relation.
+Need probability is recurring economy estimated from use, and the paper
+shows recency and spacing carry information about it beyond frequency
+(pp. 402-405). Its stopping rule, "stop when C > pG" (p. 400), takes the
+gain G as the same for every item, so the other three grounds, rare needs
+whose loss is large, cannot appear in it. The note is the assistant's
+(Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+A parallel to corrective readiness ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md)); no
+relation. When a new procedure is dropped and the old one becomes relevant
+again, "the recovery of access to the old procedure, with disuse of the new
+procedure, would be adaptive" (p. 50); the theory keeps everything in
+storage and so serves rare returns without pricing them. The note is the
+assistant's (Claude, in this session).

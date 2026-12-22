@@ -64,7 +64,3 @@ The rules and worked examples of Lectures 4 and 5. Read in [NOTE-2567](../notes.
 
 [CLAIM-1412](../claims.d/CLAIM-1412.md): a self-citing cluster kept by counting is kept by liveness
 too; seeding from effects is what frees it ([ARG-331](../arguments.d/ARG-331.md)).
-
-## Parallels
-
-- [THEORY-380](THEORY-380.md): a parallel: liveness stated as Datalog-style rules saturated to their least model (L4 §3), with Datalog implementations of program analysis cited.

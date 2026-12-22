@@ -414,3 +414,6 @@ What this does for the claim:
   ([TERM-087](../terms.d/TERM-087.md), note of this date).
 
 No status, title or warrant changes.
+
+## Note of 2026-11-19: Carnap, read
+Background, not corroboration. Carnap makes possible cases relative to a language: "Our first step in making this vague concept more precise and specific consists in realizing that it must be taken as relative to a language sys- tem" (§18A), and "the same sentence may have different meanings in different systems" (§15A). That is a formal precedent for the same material yielding different objects under a different apparatus. Carnap would not call it constitutive in Barad's sense, so it does not bear on what makes this claim more than [CLAIM-469](CLAIM-469.md)'s operational facts ([NOTE-2110](../notes.d/NOTE-2110.md)). The claim is unchanged.

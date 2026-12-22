@@ -55,7 +55,6 @@ summary: >-
   parthood, given separately. It does not meet the common-cause
   underdetermination result of [THEORY-1288](THEORY-1288.md).
 ---
-<!-- pattern-ok-file: retired-citations THEORY-612 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2564: Recast as causal-betweenness experiments, top-down mutual manipulability experiments are not fat-handed
 
@@ -127,9 +126,3 @@ asserts that it does not; it does not check other routes.
   that defends mutual manipulability.
 - **[THEORY-1288](THEORY-1288.md)**: its reach is qualified, not contradicted. The two can
   both be right, so no `rivals` is written.
-
-## Parallels
-
-- [LIT-1925](../literature.d/LIT-1925.md): Background, nothing on that work's content: the paper does not cite Krickel 2018, only Krickel 2020, for trivial extendedness (p. 554) and, with Kirchhoff 2017, as metaphysical claims it sets aside (fn 5). Both make mutual manipulability causal, this one through Craver, Glennan and Povich's causal betweenness rather than temporal parts.
-- [THEORY-1287](THEORY-1287.md): a parallel. Boundaries assumed to "include all its components" ("Original formulation of mutual manipulability"), parthood a separate condition (fn. 1): the recast experiments show causal relevance and leave parthood given, the same gap; its report of [LIT-1931](../literature.d/LIT-1931.md) is secondhand.
-- [THEORY-612](THEORY-612.md): a parallel: it relays Woodward's Independent Fixability, "causal dependency relations satisfy IF, whereas non-causal dependency relations such as constitution and supervenience manifestly do not" ("Mutual manipulability reformulated"), the principle [THEORY-612](THEORY-612.md) uses to deny that a whole and its parts are causally related; not evidence for its niche-construction argument.

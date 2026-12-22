@@ -134,3 +134,16 @@ whether the term should say which reading it means is the owner's call.
 The mode distinction parallels, and does not replace, this term's two
 directions: the survey's modes can be reversed without changing who must
 fit (§6.5).
+
+## Note of 2026-11-25: Martin-Löf, read
+<!-- pattern-ok-file: retired-citations THEORY-2307 — Proposed or Skimmed; filed for LEAD-215 -->
+
+A parallel (no edge). Martin-Löf's table of readings ([THEORY-2307](../theory.d/THEORY-2307.md);
+[NOTE-2419](../notes.d/NOTE-2419.md)) reads one form of judgement, a ∈ A, both as "a is an
+element of the set A" and as "a is a method of fulfilling (realizing) the
+intention (expectation) A" (p. 5), Heyting's reading, in which the
+judgement is world to word. The direction belongs to the reading of the
+judgement, not to its form, which agrees with this term's criterion that
+the thing and its test, not the sentence's wording, settle it. The book
+has no inference or checking algorithm and says nothing on the
+bidirectional correspondence. The definition stands.

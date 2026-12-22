@@ -67,7 +67,3 @@ models the first happened.
   "untested".
 - Not about learning: the only trajectory is through depth.
 - Not invariant under invertible maps of the residual stream ([THEORY-018](THEORY-018.md)).
-
-## Parallels
-
-- [THEORY-420](THEORY-420.md): a parallel: the paper cites [THEORY-420](THEORY-420.md)'s source and LASER ([LIT-3012](../literature.d/LIT-3012.md)), which removes small singular components to improve a model.

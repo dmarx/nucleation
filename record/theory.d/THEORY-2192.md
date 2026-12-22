@@ -41,7 +41,6 @@ summary: >-
   "coarse-to-fine" names a label projection, not an order of learning.
   Proposed until replicated.
 ---
-<!-- pattern-ok-file: retired-citations ARG-153 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2192: Hyperbolic prototypes learn from coarse labels
 
@@ -72,8 +71,3 @@ Ghadimi Atigh, van Spengler, Long, Ayoughi, Kasarla & Mettes (2026),
   ancestors.
 - That entailment cones alone place samples at the right depth: the
   paper adds the Busemann term because they do not.
-
-## Parallels
-
-- [ARG-153](../arguments.d/ARG-153.md): the entailment loss is purely angular, and a separate Busemann term does the radial work, added because the angular terms leave samples "biased towards internal classes". That is the argument's split between the angular part and the radial structure, made in practice. A parallel, no edge (no page in the note).
-- [LIT-874](../literature.d/LIT-874.md): background, applied: class prototypes are placed by this work's distortion-minimizing objective, fitting hyperbolic to tree distances, and the work is cited, with Ganea et al., for hyperbolic geometry beating Euclidean in hierarchical tasks (A.4).

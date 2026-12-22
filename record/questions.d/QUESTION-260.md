@@ -168,6 +168,14 @@ becomes the we-mode intention the account requires is not shown
 ([NOTE-2500](../notes.d/NOTE-2500.md), Limitations). [THEORY-2592](../theory.d/THEORY-2592.md) `bears_on` this question.
 No status change.
 
+## Note of 2026-12-08: Browne (2018), read
+
+Background. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-2537](../notes.d/NOTE-2537.md), takes
+identifying as a team member to be "an agency transformation from an
+individual agent to a team (or group) agent" (p. 189), and assumes it
+rather than giving conditions for it. The question's refinements
+[QUESTION-603](QUESTION-603.md) and [QUESTION-604](QUESTION-604.md) carry what she bears on.
+
 ## Note of 2026-12-08: Nave (2022), read
 
 From Nave's 2022 PhD thesis [LIT-3872](../literature.d/LIT-3872.md), skimmed in [NOTE-2491](../notes.d/NOTE-2491.md) as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md), which was not reached; the bearing is the thesis's, not the article's. **Supplies a third criterion of agency and a candidate test; does not answer.** Nave holds that only a system whose structure is rebuilt by the activity it enables has purposes of its own: in a cell "there is not only dependence of activity upon activity but of existence upon activity" (p. 14), and closure of precarious processes is not enough (p. 278). That is stricter than [TERM-063](../terms.d/TERM-063.md)'s criterion, and would count a tradition as an agent only if its constraints were precarious and rebuilt by its own activity. Nave states it for metabolic constraints, says it "could, in principle, be instantiated at all different scales" (p. 321), and leaves the social scale to be checked (p. 316). Carried over to perspectives, which is the record's step, it gives a test parallel to Lewis-Martin's above: a perspective is constitutive of an agent when it is among the constraints the agent's activity rebuilds and on which that activity depends. Relation: [THEORY-2606](../theory.d/THEORY-2606.md) `bears_on`. No status change. The wording is the reader's (Claude, in this session).

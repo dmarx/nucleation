@@ -45,7 +45,6 @@ summary: >-
   sweep is input scaling. Proposed until the theorems are confirmed.
 ---
 <!-- pattern-ok-file: retired-citations ARG-128, ARG-146 — Proposed; the claims that use this reading, and the arguments of 2026-11-21 -->
-<!-- pattern-ok-file: retired-citations CLAIM-850 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2158: Reservoir capacity sums to at most N
 
@@ -88,9 +87,3 @@ grows, linear memory gives way to nonlinear capacity.
   theoretical insight", or for nonlinear readouts.
 - Not which allocation is useful: "Some systems may carry out more
   interesting computations than others".
-
-## Parallels
-
-- [THEORY-1431](THEORY-1431.md): The capacity measure applies to any driven system with a linear readout, this origami reservoir included: for i.i.d. input its capacities sum to at most the number of observed variables, and to exactly that number if it has fading memory, so it would say how that fixed total divides between memory and nonlinearity, not whether it computes more. The record holds no capacity figure for it.
-- [CLAIM-850](../claims.d/CLAIM-850.md): a contrast. The reservoirs' "edge of stability", the loss of linear stability of a fixed point (spectral radius 1), is marginal stability, neither chaos nor criticality in the claim's senses; the reading's bearing on computation is filed on [CLAIM-809](../claims.d/CLAIM-809.md).
-- [NOTE-1907](../notes.d/NOTE-1907.md): background: the capacity bound is met with equality only under fading memory, a state that forgets its initial condition, for which the contraction and the echo state property discussed in [NOTE-1907](../notes.d/NOTE-1907.md) are the usual sufficient conditions.

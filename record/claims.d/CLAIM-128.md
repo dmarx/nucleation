@@ -128,3 +128,6 @@ Active. This claim keeps the thesis built on it, that a ranking of
 translations exists only relative to a task and that the theory of
 fidelity fixes no weighting, and is interpretive. Its defeat condition was
 already about the thesis and is unchanged.
+
+## Note of 2026-11-19: Carnap, read
+A parallel from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md)). His comparative confirmation leaves most pairs incomparable because admissible measures disagree (§82), and he resolves it not from the order but by choosing one measure, provisionally and by its consequences (§110A). The same move this claim leaves to a task's priorities. The claim is unchanged.

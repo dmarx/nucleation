@@ -280,6 +280,15 @@ claim to industrial ecosystems and draws productive specialization against
 destructive lock-in ([TERM-164](../terms.d/TERM-164.md)), with the justification standard left
 open.
 
+## Note of 2026-11-23: Lippl and Lindsey, read
+<!-- pattern-ok-file: retired-citations THEORY-2305 — Proposed or new; filed by the lead run of 2026-11-23 -->
+
+A parallel only ([THEORY-2305](../theory.d/THEORY-2305.md); [NOTE-2415](../notes.d/NOTE-2415.md)): pretraining is
+always to convergence, so nothing on time course. But the scale of the
+weights after pretraining, which the pretraining objective does not see,
+decides whether fine-tuning can still pick out a sparse set of new or
+reused features. No status change.
+
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U1–A2)
 
 
@@ -367,3 +376,22 @@ memory needed to recover the corrected answers rose while the present
 answers stayed exact. Whether the claim's "later acquisitions" should
 include later corrections of what was condensed is left for the owner; no
 change to the statement is proposed here, and the claim is unchanged.
+
+## Note of 2026-12-13: Tran et al. (2022), read
+
+A contrast ([LIT-4173](../literature.d/LIT-4173.md), [NOTE-2569](../notes.d/NOTE-2569.md)); no relation. Forgetting by unit
+turnover protects a network against overfitting inside its training
+distribution, with an optimum: "low levels of neurogenesis may promote
+overfitting (i.e., memorization or no forgetting), high levels of
+neurogenesis may promote underfitting (i.e., forgetting)" (Discussion).
+That is the regularization picture this claim is kept apart from, not
+overconsolidation. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Background ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md)). In the theory "high retrieval
+strength is assumed to retard the accumulation of additional storage strength" (p. 43),
+and entrenched old habits return under stress (p. 39): cases where strong
+prior learning raises the cost of updating. Not this claim's signature,
+which needs the cost of a declared later acquisition rising with continued
+stabilization. The note is the assistant's (Claude, in this session).

@@ -144,3 +144,20 @@ the paper's "could be accommodated" to "could not be").
 From the reading in [NOTE-1741](../notes.d/NOTE-1741.md) ([LIT-2344](../literature.d/LIT-2344.md)), the reader's assessment as
 checked by the filer: CBS subgroups are feature groups defined by attribute
 values; the authors' §5.4 caution parallels the distinction.
+
+## Note of 2026-12-08: Pham (2025), read
+
+Pham (2025), [LIT-3753](../literature.d/LIT-3753.md), read in [NOTE-2455](../notes.d/NOTE-2455.md), is **background**: she
+restricts her account to organized groups and sets aside larger and
+unorganized collectives (fn 2, p. 93; fn 3), so she neither uses nor tests
+the feature-group half. No relation.
+
+## Note of 2026-12-14: Guizzardi (2005), read
+
+From [NOTE-2592](../notes.d/NOTE-2592.md) ([LIT-4346](../literature.d/LIT-4346.md)). **A parallel.** Guizzardi's "Social
+Being", whose identity survives a change of members, set against a Group
+of members with extensional identity (p. 108), is a version of this
+account's organized social group. His «collective», a whole whose members
+"play the same role type" (p. 183), is nearer a group of members than an
+organized group with a structure of distinct nodes, which on his scheme is
+a functional complex (p. 183). No change.

@@ -37,6 +37,7 @@ summary: >-
   wording is the assistant's (Claude, in this session).
 ---
 
+<!-- pattern-ok-file: retired-citations SYNTHESIS-026, SYNTHESIS-052 — named as the two entries whose dead pointers the rollback kept fixed, not leaned on -->
 # LEAD-502: Measure the record's dated notes as events, then decide whether to digest them or move them to objects of their own
 
 ## Why
@@ -154,8 +155,29 @@ At the owner's "classify the various forms of upkeep so we can be more targeted 
 - **The event model (plan step 3) already has an object for half the notes.** A reading's THEORY is an event with a date, a source, a voice and the entries it bears on, one reading touching many entries, which is plan step 3's sketch. Readings' bearings and no-relation readings are 42 % of notes. Written on the THEORY, they would cost no new scheme. The entry's page would assemble them from the THEORY's relations, as a view does now from `bears_on`.
 
 **Recommendation (plan step 4).** Event objects, built from what exists rather than a new scheme, and in steps:
-1. Done now, under [ADR-200](../decisions.d/ADR-200.md) (Proposed): status reports become `status_note`, and no-relation readings become bullets in their THEORY's "Parallels". The sweep took 515 of the 776 candidate notes off their entries. 70 status reasons went to `status_note` and 380 bullets to 150 readings. 261 notes stayed, because they argue a bearing or carry argument.
+1. Started under [ADR-200](../decisions.d/ADR-200.md) (Proposed), then rolled back: status reports become `status_note`, and no-relation readings become bullets in their THEORY's "Parallels". A bulk sweep took 515 notes off; the note of 2026-12-22 says why it was undone and how the work now proceeds.
 2. Next, for the owner's choice: readings' bearings onto the reading too (2,176 notes by the sorter), with each entry's page listing the readings that bear on it. That needs a view for the page and a migration like this one, judged per note.
 3. Converse relations and membership, the two writes that concentrate most, derived by luria rather than written onto the target. That is a change to luria and to [ADR-178](../decisions.d/ADR-178.md).
 
 A digest is not recommended. It leaves the touches where they are, and [CLAIM-1427](../claims.d/CLAIM-1427.md)'s condition rules out merging notes a later correction might separate. Still owed from earlier notes: why the relabel null fits better, and an age term.
+
+## Note of 2026-12-22: the sweep rolled back, the notes to come off one document at a time
+
+The owner asked whether the notes the sweep removed had been looked over. Their concern was that some carried content to fold into the entry's prose rather than drop: "Being isolated to a dated note ... signals that it's a candidate to be dropped. We still need to review those candidates".
+
+The review (dmarx/nucleation#1139) read all 515 sections beside their hosts, and found the sweep had lost content:
+- 8 sections needed folding into the entry's prose, and 2 restoring;
+- 26 bullets needed amending or writing;
+- some prose elsewhere still pointed at the deleted sections;
+- 4 sections it had marked kept turned out to be carried nowhere.
+
+A mechanical check then found 60 sections whose quotations now appear nowhere in the record, and 17 whose only trace is a one-line mention in the reading's NOTE.
+
+The owner, on 2026-12-22: "I'm increasingly worried that the better approach might be to just rollback the whole removal exercise and do it document-by-document starting with the documents with the most notes first, and then we can do programmatic removals after we have a better idea what we might be leaving on the table by not being more hands on."
+
+**What was done.** The sweep is rolled back (dmarx/nucleation#1142):
+- **Undone:** every deleted section is back verbatim, and the status notes, Parallels bullets, acknowledgements and repointed lines the sweep and its review wrote are gone.
+- **Kept:** the review's 8 folds, and two pointer fixes in [SYNTHESIS-026](../syntheses.d/SYNTHESIS-026.md) and [SYNTHESIS-052](../syntheses.d/SYNTHESIS-052.md) that were dead before the sweep. The study ([CASE-509](../cases.d/CASE-509.md), [CLAIM-2048](../claims.d/CLAIM-2048.md)), [ADR-200](../decisions.d/ADR-200.md) (Proposed, its point 4 rewritten) and the briefs are also kept.
+
+**What comes next.** The queue in `scratch/studies/upkeep-attention/note-queue.tsv` ranks the 2,966 documents with dated notes by how many they have, [CLAIM-478](../claims.d/CLAIM-478.md) first with 31. The top 50 hold 690 notes. Each document is read whole and each of its notes decided by hand, with the decision and its reason written down. The sweep's sections keep their ids (`N000` to `N514`, in `deleted-sections.tsv`) with the review's verdicts and the flags of loss, so its review can be picked up again. Removal by script waits until the cases show what it would leave out.
+

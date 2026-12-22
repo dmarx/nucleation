@@ -55,7 +55,7 @@ summary: >-
   derived for one prior; the statements about criticality are asserted,
   not shown.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, cited for a scope limit -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22, cited for a scope limit -->
 
 # THEORY-2151: Predictive information grows as (K/2) log N
 
@@ -108,6 +108,15 @@ or the basis; it does not, in the annealed calculation.
 - **Its value for a finite future.** I_pred(T, T) is a case of Eq. 6, not
   the headline quantity; for S₁ = cT^μ it is (2 − 2^μ)cT^μ.
 
-## Parallels
+## Note of 2026-11-22: Crutchfield and Feldman, read
 
-- [THEORY-743](THEORY-743.md): a parallel: statistical complexity identified with the entropy of the minimal compression of the past that keeps the predictive information, framed as an information bottleneck (§5.2, §6); [THEORY-743](THEORY-743.md)'s result that bottleneck optima coarsen the causal-state partition is the precise form of that sketch.
+**A parallel, with a stated contrast**, no edge ([LIT-3010](../literature.d/LIT-3010.md), read in
+[NOTE-2286](../notes.d/NOTE-2286.md); [THEORY-2200](THEORY-2200.md)). Crutchfield and Feldman treat excess
+entropy and this paper's predictive information as one quantity (their
+alias list), report its Ising exponents, and say its parameter-count
+result "holds in a slightly different context than ours": an observer
+learning a distribution by successive sampling, not one reading block
+histograms. They add that logarithmic growth of the excess entropy also
+comes from the Thue–Morse sequence, which has no parameter at all
+([TERM-141](../terms.d/TERM-141.md), version 2). They do not take up the assertion that predictive
+information diverges at critical points. Status unchanged.

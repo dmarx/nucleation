@@ -74,3 +74,13 @@ possibly know" (2008, p. 4).
   cart-pole the maxima are not ([THEORY-1336](THEORY-1336.md)).
 - That it measures cost, viability or closed-loop control.
 - That it is a universal drive in organisms.
+
+## Note of 2026-11-21: Reddy, Levine and Dragan, read
+
+A parallel, not evidence. First Contact ([NOTE-2236](../notes.d/NOTE-2236.md)) scores an interface
+by the information from command to the state Δ steps later, and names the
+choice of Δ as its primary limit. Empowerment here is channel capacity from
+actions to the sensor n steps later, so it carries the same choice of
+horizon; First Contact cites empowerment as the measure of influence it
+extends by scoring intuitiveness as well. [CLAIM-787](../claims.d/CLAIM-787.md) reads the horizon
+as the level at which influence is judged.

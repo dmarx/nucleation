@@ -36,6 +36,7 @@ summary: >-
   systems in general, only that large deviations do not deliver it and
   that in the cycling case it has no limit.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 
 # THEORY-1370: Large deviations fix only exit time's exponent
 
@@ -77,3 +78,11 @@ its front matter ([NOTE-1562](../notes.d/NOTE-1562.md)).
 ## Note of 2026-11-21: a related Bovier paper read
 
 This reading's promote_when names Bovier, Eckhoff, Gayrard and Klein 2004, on reversible diffusions. The record read on 2026-11-21 their 2000 paper on reversible Markov chains ([THEORY-2137](THEORY-2137.md)), which gives sharp exit times as valley mass over capacity and one low-lying eigenvalue per metastable point. It is the discrete counterpart and does not itself meet the promote_when, which asks for the diffusion result.
+
+## Note of 2026-11-22: Yang, read
+
+Background. Yang ([THEORY-2193](THEORY-2193.md), App. C) compares an Eyring–Kramers
+form for grokking's escape time with a power law in weight decay and
+rejects the Kramers regime for its data (six points), reading the escape
+as drift-dominated: a tilt γU(ε) added by hand, not a small-noise exit.
+So the paper never enters the regime this reading is about.

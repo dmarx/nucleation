@@ -68,6 +68,7 @@ summary: >-
   information-theoretic form open. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2672 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- pattern-ok-file: retired-citations TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
 <!-- pattern-ok-file: retired-citations THEORY-2660, CLAIM-2002, CLAIM-1978 — Proposed or new; filed by the lead's run of 2026-12-11, or the claim the reading was to place -->
 
@@ -182,6 +183,25 @@ every insertion sequence or only the observed stream.
 A parallel and an instance, not evidence for the derivation above; no
 relation is written from the reading.
 
+
+## Note of 2026-12-13: Harman (1986), read
+
+Harman, Change in View ([LIT-4190](../literature.d/LIT-4190.md)), read in [NOTE-2579](../notes.d/NOTE-2579.md)
+([THEORY-2672](../theory.d/THEORY-2672.md)). A parallel in a human reasoner; the derivation is
+untouched. Harman's coherence theory keeps no justifications for what one
+fully accepts (pp. 41-42), which merges Karen who believes her history course
+was easy because of a test report with a Karen who holds the same beliefs
+without it; the correction "the report was wrong" then separates them under
+the foundations theory (pp. 33-35). The merge is unsafe in this claim's sense,
+and Harman accepts the loss: beliefs persist after their evidence is
+discredited. His answer is to change the correction family, not to keep more:
+positive undermining acts on what is kept, a new belief that one's reasons
+"are no good" (p. 39), at the cost of one correction per conclusion, since a
+successful debriefing must "directly attack each of these conclusions
+themselves" (p. 40). His rule that dependencies are kept "Until an inquiry is
+ended" (p. 50) says when a family of corrections is declared. An analogy; no
+edge. The note is the assistant's (Claude, in this session).
+
 ## Note of 2026-12-13: Alchourrón, Gärdenfors and Makinson (1985), reread for the forgetting lead
 
 No new reading: [LIT-1050](../literature.d/LIT-1050.md) as read in [NOTE-874](../notes.d/NOTE-874.md), with [THEORY-347](../theory.d/THEORY-347.md) and [THEORY-353](../theory.d/THEORY-353.md),
@@ -212,3 +232,26 @@ Recovery fits the same frame: over a closed theory, contracting by x and
 adding x back restores the theory, since "every ¬x ∨ a survives" ([NOTE-874](../notes.d/NOTE-874.md)),
 and bases lose this ([THEORY-347](../theory.d/THEORY-347.md)). Instances, not new evidence; no relation is
 written. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Kildall (1973), read
+
+Parallel ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)); no relation. Kildall's common
+subexpression pools are partitions into classes "known to have
+equivalent values" (§4, p. 198); the meet intersects classes, so two
+expressions stay merged only if they agree on every path. No minimality
+result is stated.
+
+## Note of 2026-12-13: Weiser (1984), read
+
+Parallel ([LIT-4186](../literature.d/LIT-4186.md), [NOTE-2571](../notes.d/NOTE-2571.md)); no relation. A slice is a
+condensation exact for one declared family of observations and no other:
+"there is no way to guarantee that a slice will fail to halt whenever
+the original program fails to halt" (footnote 1, p. 353). Safety relative
+to a declared family, as here. Weiser's merging of slices within 30
+statements (p. 356) is a lossy condensation with no such condition.
+
+## Note of 2026-12-13: Chaitin (1982), read
+
+Parallel ([LIT-4179](../literature.d/LIT-4179.md), [NOTE-2572](../notes.d/NOTE-2572.md)); no relation. Coalescing merges a
+copy's source and target "only if these nodes do not interfere with each
+other" (§2, p. 99): a merge safe because no use tells the two apart.

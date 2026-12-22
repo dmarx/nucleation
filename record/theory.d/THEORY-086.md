@@ -145,6 +145,9 @@ theorems, consistent with them.
   are different objects and should not be cited as agreeing or
   disagreeing.
 
+## Note of 2026-11-19: Poole and colleagues, read
+A parallel ([NOTE-2099](../notes.d/NOTE-2099.md)): the covariance recursion of Poole and colleagues' mean-field theory is the layerwise kernel recursion behind this account, at initialization; the identification is the reader's, not the paper's.
+
 ## Note of 2026-11-22: Stringer and colleagues, read
 
 Stringer and colleagues ([LIT-2972](../literature.d/LIT-2972.md), [NOTE-2257](../notes.d/NOTE-2257.md), [THEORY-2174](THEORY-2174.md)): **a

@@ -3,9 +3,6 @@ number: 362
 status: Done
 formerly:
 - LEAD-tmpgxgcj
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, after the transfer
-  theorem was read and checked ([CLAIM-2001](../claims.d/CLAIM-2001.md)); nothing remains in the lead.
 title: 'Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout''s reuse guarantee'
 version: 2
 history:
@@ -88,3 +85,7 @@ Remark 3.2 of the paper misprints its δ; Thresholdout does not use it.
 Left unchecked: the paper's many-query results (Lemma 3.6, Lemma 5.1,
 Corollary 5.2), which Thresholdout does not use. What remains of the
 lead: the promotions and [QUESTION-196](../questions.d/QUESTION-196.md)'s status, the owner's.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, after the transfer theorem was read and checked. Nothing remains in the lead. Promotions and [QUESTION-196](../questions.d/QUESTION-196.md)'s status are the owner's.

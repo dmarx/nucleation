@@ -30,7 +30,6 @@ summary: >-
   and more, read in [NOTE-1733](../notes.d/NOTE-1733.md) (Skimmed). Greely revisits his 2022
   prediction that IVF would survive Dobbs. In LePage v.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-448 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-1713: LePage wouldn't have ended IVF; law overreacted
 
@@ -41,7 +40,3 @@ Greely argues that the Alabama Supreme Court's LePage decision only extended a p
 ## Evidence
 
 The reading in [NOTE-1733](../notes.d/NOTE-1733.md); its key results are quoted there with locations.
-
-## Parallels
-
-- [THEORY-448](THEORY-448.md): no bearing; ex vivo embryos are outside gestation.

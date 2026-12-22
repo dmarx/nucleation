@@ -117,3 +117,20 @@ operational capability. The authors' own caveat, that "systems with a
 forgetting, could perform, as well as our model with partial forgetting",
 has the shape of this claim's defeater. The note is the assistant's
 (Claude, in this session).
+
+## Note of 2026-12-13: Tran et al. (2022), read
+
+A weak parallel ([LIT-4173](../literature.d/LIT-4173.md), [NOTE-2569](../notes.d/NOTE-2569.md)); no relation. Turnover that
+discards learned detail buys generalization, but it is random noise, not
+condensation that preserves capability, and no new capability forms. The
+note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-13: Bjork and Bjork (1992), read
+
+Background ([LIT-4181](../literature.d/LIT-4181.md), [NOTE-2581](../notes.d/NOTE-2581.md)). A different generative role for
+forgetting: lowered access makes later study more effective, since gains in
+retrieval strength are larger for items low in it (pp. 43-44), and in
+Estes's reading of the spacing effect forgetting before a repetition "is
+exactly what is necessary to maximize the effectiveness of the second
+presentation" (p. 54). Not condensation. The note is the assistant's
+(Claude, in this session).

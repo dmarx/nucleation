@@ -51,6 +51,7 @@ summary: >-
   computation was re-run by a second checker on 2026-11-06
   (scratch/formal/tms_critical_sizes_check.py).
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
 
 # THEORY-1275: SGD transitions only partly match the posterior
 
@@ -139,6 +140,21 @@ title's "at the point estimates" and its "not across their spread"
 already hedge. The estimate also depends on the localizer's precision γ
 and on per-point sampler settings, neither of which the paper's
 calibration covers. No status change.
+
+## Note of 2026-11-21: Hoogland, Wang, Farrugia-Roberts, Carroll, Wei & Murfet, read
+
+Background ([NOTE-2248](../notes.d/NOTE-2248.md)): the later paper cites this one as its only
+empirical precedent, transitions of SGD and of the Bayesian posterior
+"reflected as sudden changes in the estimated LLC" (§5), and extends the
+coefficient's use to stages of transformer training. No relation
+written.
+
+## Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read
+
+Background. Lee et al. ([THEORY-2191](THEORY-2191.md)) place themselves in the line of
+work that reads training's stages as the Bayesian posterior's
+transitions, and name the link to SGD as their main gap, as this reading's
+own comparison of SGD's chain with critical sample sizes does.
 
 ## Note of 2026-11-22: the antecedents sampled, and the SGD sweep ([LEAD-175](../leads.d/LEAD-175.md))
 

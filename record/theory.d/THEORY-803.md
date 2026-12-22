@@ -23,6 +23,7 @@ summary: >-
 extends:
 - THEORY-190
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
 
 
 # THEORY-803: Real networks self-similar under renormalization
@@ -56,3 +57,13 @@ metric spaces underlie them. The authors assert both.
 The comparison against a null ordering that the promote_when describes.
 If null layers collapse as well, the self-similarity is not evidence of
 the geometry.
+
+## Note of 2026-11-22: Broido and Clauset, read
+
+**Background** ([LIT-2963](../literature.d/LIT-2963.md), read in [NOTE-2263](../notes.d/NOTE-2263.md); the reading is
+[THEORY-2172](THEORY-2172.md)). Their test is of the degree distribution alone, and they
+call it "a weak discriminator between mechanisms"; this account's
+self-similarity under renormalization concerns clustering and
+degree–degree correlations as well, a richer test of the kind they ask
+for, "beyond static degree distributions". Half the CAIDA Internet graphs
+are Strong in their test. No edge.

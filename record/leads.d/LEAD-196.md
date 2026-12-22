@@ -1,10 +1,6 @@
 ---
 number: 196
 status: Done
-status_note: >-
-  On 2026-12-09: marked Done at the owner's word, its criterion met by
-  reading: [LIT-3154](../literature.d/LIT-3154.md), read, with [CLAIM-1181](../claims.d/CLAIM-1181.md) and [ARG-236](../arguments.d/ARG-236.md) ("They do"). Chesson
-  1990 and 1994 still need copies, for a new lead if wanted.
 formerly:
 - LEAD-tmpzg55g
 title: 'Read the consumer-resource competition works'
@@ -86,3 +82,7 @@ owner; and the 1994 paper, which needs a copy. Whether the 2011 chapter
 settles [CASE-118](../cases.d/CASE-118.md)'s question for the 1990 paper, and whether [QUESTION-083](../questions.d/QUESTION-083.md)'s
 recommendation is met, are filed as two readings each on those entries,
 for the owner. The lead's status and stage are the owner's to change.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [LIT-3154](../literature.d/LIT-3154.md) read; [CLAIM-1181](../claims.d/CLAIM-1181.md), [ARG-236](../arguments.d/ARG-236.md) ("They do"). What remains: Chesson 1990 and 1994 need copies. Further work on it would be a new lead.

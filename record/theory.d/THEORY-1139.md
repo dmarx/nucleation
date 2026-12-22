@@ -1,11 +1,6 @@
 ---
 number: 1139
 status: Active
-status_note: >-
-  On 2026-10-30: promoted as a report of what the paper measured (ADR-065).
-  The paper's explanation of its accuracy, that the learned maps have the
-  class-aligned geometry its theory prescribes, is THEORY-1220, which
-  extends this entry and keeps its old condition.
 formerly:
 - THEORY-tmpe8kmr
 title: 'Learned sheaf maps top heterophilic benchmarks'
@@ -114,3 +109,10 @@ specific baselines on the benchmarks.
   here ([QUESTION-130](../questions.d/QUESTION-130.md)).
 - **Anything about larger graphs or other tasks.** Only node
   classification on these nine sets is reported.
+
+## Note of 2026-10-30: promoted
+
+Promoted as a report of what the paper measured ([ADR-065](../decisions.d/ADR-065.md)). The paper's
+explanation of its accuracy, that the learned maps have the class-aligned
+geometry its theory prescribes, is [THEORY-1220](THEORY-1220.md), Proposed, which
+extends this entry and keeps its old condition.

@@ -76,6 +76,7 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2288 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 # CLAIM-327: Collective variables are dynamics when read
 
@@ -222,6 +223,14 @@ more directly than on the second, and it is not the intervention the
 defeated_if names.
 
 The claim stays Proposed.
+
+## Note of 2026-11-22: Müller, read
+
+A note, no edge. Müller 2026 ([THEORY-2288](../theory.d/THEORY-2288.md)) holds that social order
+parameters, dynamical and structural, constrain the interacting
+individuals. On this claim's condition they do so only where members read
+and act on them; the paper does not separate those cases from
+coordination that is only measured.
 
 ## Note of 2026-12-14: the exchange "Wars of the Roses", A9 §2
 

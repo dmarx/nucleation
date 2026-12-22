@@ -233,6 +233,13 @@ checked by the filer: only loosely; this is a recommender that openly lets
 supply-side state steer what users are offered, a benign
 manufacturing-capacity version of the steering those claims are about.
 
+## Note of 2026-11-12: Gauthier, Hodler, Widmer and Zhuravskaya, read
+
+From the reading in [NOTE-1742](../notes.d/NOTE-1742.md) ([LIT-2431](../literature.d/LIT-2431.md)), the reader's assessment as
+checked by the filer: the feed demotes news-organization posts by 58% and
+raises engagement, consistent with the claims' selection picture at the
+distribution layer; no bearing on investigative capacity.
+
 ## Note of 2026-11-12: the readings weighed together
 
 [ARG-089](../arguments.d/ARG-089.md) weighs the readings of this pass against both halves of the
