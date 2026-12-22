@@ -14,7 +14,7 @@ summary: >-
   `dialectic` view reads it unchanged, since it gathers every inbound
   `objects_to`. Where a reader of the claim must not miss the objection,
   the claim's body states it too, in the same contribution. First use:
-  THEORY-1471, the pooled cash-transfer trials, objects to CLAIM-603.
+  [THEORY-1471](../theory.d/THEORY-1471.md), the pooled cash-transfer trials, objects to [CLAIM-603](../claims.d/CLAIM-603.md).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-603 — Proposed; the claim the relation was first fired on -->
 
@@ -37,7 +37,7 @@ The owner, on 2026-12-22: a verdict on the evidence "should probably be mostly c
 
 ## Fired once
 
-THEORY-1471 (Banerjee, Hanna, Kreindler and Olken, the pooled cash-transfer trials) now `objects_to` CLAIM-603. Its own "What this does not say" already said the finding "bears against carrying the Samaritan's-dilemma logic of THEORY-1480 and CLAIM-603 ... down to" households. CLAIM-603's body already states the objection, in "What the counterpoint readings show". It is the case point 3 asks for, met before this decision. The THEORY still `corroborates` CLAIM-600: one work can tell for one claim and against another.
+[THEORY-1471](../theory.d/THEORY-1471.md) (Banerjee, Hanna, Kreindler and Olken, the pooled cash-transfer trials) now `objects_to` [CLAIM-603](../claims.d/CLAIM-603.md). Its own "What this does not say" already said the finding "bears against carrying the Samaritan's-dilemma logic of [THEORY-1480](../theory.d/THEORY-1480.md) and [CLAIM-603](../claims.d/CLAIM-603.md) ... down to" households. [CLAIM-603](../claims.d/CLAIM-603.md)'s body already states the objection, in "What the counterpoint readings show". It is the case point 3 asks for, met before this decision. The THEORY still `corroborates` [CLAIM-600](../claims.d/CLAIM-600.md): one work can tell for one claim and against another.
 
 ## Alternatives considered
 
