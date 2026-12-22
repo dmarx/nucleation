@@ -1,5 +1,10 @@
 ---
 status: Proposed
+status_note: >-
+  Kept Proposed at the owner's word of 2026-12-22 ("leave it proposed"). The
+  piston of Weinberger (2021) meets the letter of the promote_when as a
+  second worked system, but it is the same author's and was read by the same
+  filer. An independent author's case is still wanted.
 promote_when: >-
   An independent author, or a second worked system, derives a longer-scale
   causal relation by equilibrating a feedback loop, and shows that it holds
