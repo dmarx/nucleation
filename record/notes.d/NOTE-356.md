@@ -26,6 +26,9 @@ summary: >-
   needs information directly available for global control, and
   perception makes availability indirect. Both moves are proposed and
   defended against a few cases, not demonstrated.
+assesses:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed: accounts this reading bears on, cited for where they stand, not as settled -->
 

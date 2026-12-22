@@ -45,6 +45,15 @@ summary: >-
   subspace whose projections show broken lattice symmetries and the
   dimers' emergent U(1). All the models' answers were known; the
   non-equilibrium example is one figure.
+assesses:
+- THEORY-194
+- THEORY-019
+- THEORY-017
+- THEORY-002
+- QUESTION-025
+- THEORY-185
+- THEORY-036
+- THEORY-198
 ---
 <!-- pattern-ok-file: retired-citations THEORY-002, THEORY-036 — Proposed; cited as accounts this reading is set beside -->
 

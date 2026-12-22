@@ -29,6 +29,11 @@ summary: >-
   modalities and drug-invariant frontal-parietal disconnection under
   anaesthesia. It is a theory of access; it calls phenomenality without
   access untested, and admits the main theories cannot yet be told apart.
+assesses:
+- THEORY-102
+- THEORY-100
+- THEORY-023
+- THEORY-096
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-100, THEORY-023 — Proposed; named as theories this reading bears on, not leaned on -->

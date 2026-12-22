@@ -29,6 +29,8 @@ summary: >-
   holds its class for a fixed delay before switching. The iron link is a
   correlation through a promoter reporter, and the model is fitted to two
   time points.
+assesses:
+- THEORY-136
 ---
 
 

@@ -34,6 +34,8 @@ summary: >-
   same curves, but exact finite-N agreement is rejected: the differences
   from the Gaussian decay as N^(-1/2), so the paper supports only an
   asymptotic ("weak") universality, as an observation, not a theorem.
+assesses:
+- QUESTION-120
 ---
 
 # NOTE-933: Donoho & Tanner — observed universality of phase transitions

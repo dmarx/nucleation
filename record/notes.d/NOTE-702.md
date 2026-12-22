@@ -30,6 +30,17 @@ summary: >-
   criteria do not separate AI from other artefacts. Origin, mechanism,
   where the goals come from, and asserted absences (no intelligence, no
   mental states) do that. No level of abstraction is ever specified.
+assesses:
+- CLAIM-010
+- QUESTION-009
+- CLAIM-030
+- CLAIM-045
+- ADR-024
+- THEORY-071
+- THEORY-173
+- THEORY-043
+- THEORY-065
+- THEORY-075
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited as the open question this paper does not answer -->
 <!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; cited as the permissiveness objection the paper's criteria meet, not as standing -->

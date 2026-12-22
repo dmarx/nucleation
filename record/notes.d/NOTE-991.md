@@ -35,6 +35,11 @@ summary: >-
   body part to the other's. Context acts as a prior. No brain area is
   self-specific. The authors grant there is little direct evidence and
   that the account is hard to falsify with standard fMRI.
+assesses:
+- THEORY-064
+- THEORY-322
+- THEORY-045
+- QUESTION-048
 ---
 <!-- pattern-ok-file: retired-citations THEORY-769 — Proposed; filed from this reading, named -->
 

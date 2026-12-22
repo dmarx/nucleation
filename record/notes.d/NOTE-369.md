@@ -23,6 +23,8 @@ summary: >-
   explanations and not others. Consciousness probably stays internal,
   because no twin case for it can be built. The thesis needs only a weak
   parity-style functionalism.
+assesses:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: an account this reading bears on, cited for where it stands, not as settled -->
 

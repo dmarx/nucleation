@@ -33,6 +33,12 @@ summary: >-
   scaling forms and a fast-learning condition; on TinyStories and
   WikiText-103 transformers match the predicted exponents up to about 10^8
   tokens and horizons of a few tens of tokens.
+assesses:
+- THEORY-201
+- THEORY-195
+- QUESTION-025
+- THEORY-186
+- CLAIM-008
 ---
 <!-- pattern-ok-file: retired-citations THEORY-201, THEORY-182, THEORY-183, THEORY-186, CLAIM-008 — Proposed, open or Superseded; cited as what this reading bears on or produced -->
 <!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->

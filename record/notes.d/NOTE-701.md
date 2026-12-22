@@ -35,6 +35,10 @@ summary: >-
   only that "for most entities there is no LoA at which they can be
   considered an agent" (p. 26), and promises a payoff for distributed
   morality that it does not deliver.
+assesses:
+- QUESTION-009
+- CLAIM-010
+- ADR-024
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; the open question this paper offers an answer to -->
 <!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited as the objection this paper's criteria meet -->

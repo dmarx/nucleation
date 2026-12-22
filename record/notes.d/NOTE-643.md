@@ -29,6 +29,10 @@ summary: >-
   connected and two-copy systems are judged as before. For non-binary
   variables multimaximal couplings can fail to exist, can be non-unique,
   and are not stable under coarse-graining (Examples 1–3).
+assesses:
+- THEORY-013
+- THEORY-014
+- CLAIM-069
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading adds to them -->

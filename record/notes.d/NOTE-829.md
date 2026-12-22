@@ -29,6 +29,10 @@ summary: >-
   uniqueness for states and cyclic representations is proved (Thm 4.35),
   and the argument transfers. The commutative GNS space L²(μ) is written
   out explicitly (Ex. 4.86, Lemma 3.28).
+assesses:
+- THEORY-004
+- THEORY-005
+- THEORY-009
 ---
 <!-- pattern-ok-file: retired-citations THEORY-005 — Proposed; the accounts that cite this book or bear on its Riesz passage -->
 

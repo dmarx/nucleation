@@ -26,6 +26,12 @@ summary: >-
   living, settled or latent, and three manual systems are reported in
   use with "eager acceptance". It says nothing about what keeping one
   costs.
+assesses:
+- ADR-032
+- CLAIM-180
+- CLAIM-182
+- CLAIM-179
+- QUESTION-037
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 

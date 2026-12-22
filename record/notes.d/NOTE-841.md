@@ -26,6 +26,11 @@ summary: >-
   linear predictor whose extra error falls as 1/m, scaled by a variance
   that is at most E[g*²] for bounded labels. Nothing requires the views
   to be exchangeable.
+assesses:
+- THEORY-001
+- THEORY-005
+- QUESTION-052
+- THEORY-009
 ---
 <!-- pattern-ok-file: retired-citations THEORY-001, THEORY-005 — Proposed; the accounts this reading bears on -->
 

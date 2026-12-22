@@ -37,6 +37,12 @@ summary: >-
   for every no-signalling model (Prop 5.6). Prop 6.3 restates the known
   torsor description of Ȟ¹. Prop 6.1 is false in the "only if" direction;
   the PR box refutes it.
+assesses:
+- THEORY-012
+- THEORY-014
+- THEORY-013
+- THEORY-015
+- THEORY-016
 ---
 
 # NOTE-252: On the Cohomology of Contextuality

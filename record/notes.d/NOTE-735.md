@@ -23,6 +23,9 @@ summary: >-
   the effect must be one recognition can give a reason for, not merely
   cause. Timeless meaning is to be explained from occasion meaning. It is
   an analysis of meaning, offered "roughly", not of illocutionary acts.
+assesses:
+- CLAIM-221
+- THEORY-172
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-221, CLAIM-151 — Proposed or Open; the objection, claim, question and case this reading bears on, open -->
 

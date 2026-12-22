@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
 ---
 name: file-reading
-version: 3
+version: 4
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -113,7 +113,11 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    summary rewritten from the reading. Correct the citation from the text,
    and correct what the record said of the work before it was read where
    the reading shows it wrong.
-4. **A dated note on every entry the reading bears on**, headed
+4. **`assesses` on the NOTE**: the code of every entry a bullet of its
+   "Bearing on the record" leads with, in bold, one bullet per entry
+   (ADR-tmpassmt). `python3 scratch/tools/note_assesses.py check` names
+   any it lacks. **And, until dmarx/mantle#46 shows the reading's bullet on
+   the entry's page, a dated note on every entry the reading bears on**, headed
    `## Note of {DATE}: <Authors> (<year>), read`, naming the kind of
    bearing. No version bumps. An entry the reading runs parallel to, or is
    background for, without bearing on it gets no note: write it in the
@@ -146,6 +150,10 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v4 (2026-12-22): the NOTE lists in `assesses` every entry its bearing
+  section leads a bullet with (ADR-tmpassmt); the dated note on the
+  entry stays until dmarx/mantle#46 shows the bullet on its page.
 
 - v3 (2026-12-21): a reading with no relation to an entry is a bullet in
   its THEORY's "Parallels" section, not a dated note on the entry

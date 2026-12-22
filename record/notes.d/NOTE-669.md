@@ -31,6 +31,9 @@ summary: >-
   an outward-push loss (HIE), using no level information, raises this to
   75–84% and improves link prediction and node classification, most on
   the least tree-like graphs.
+assesses:
+- QUESTION-025
+- CLAIM-119
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-119, LIT-267 — Open or Proposed; cited as the question this reading was filed for and the accounts it joins -->
 

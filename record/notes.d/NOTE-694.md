@@ -31,6 +31,11 @@ summary: >-
   against v1; it places all of the mapping's content at the trace
   condition, and says nothing to the later point that the trace condition
   does not select the coarse variables.
+assesses:
+- THEORY-197
+- THEORY-202
+- THEORY-194
+- QUESTION-025
 ---
 
 # NOTE-694: Comment on "Why does deep and cheap learning work so well?"

@@ -32,6 +32,9 @@ summary: >-
   entropy-regularised alternating-projection method (Sinkhorn Value
   Iteration) reaches ε accuracy in O(‖c‖²∞ log(|X||Y|)/((1−γ)⁵ε²))
   iterations under exact inner projections.
+assesses:
+- QUESTION-008
+- CLAIM-034
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-008, CLAIM-034 — Deferred or Proposed; the set-aside question this work was filed for and its surviving one-way claim, cited as open -->
 

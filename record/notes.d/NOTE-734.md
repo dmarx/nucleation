@@ -22,6 +22,10 @@ summary: >-
   exchange requires) and to maxims of Quantity, Quality, Relation and
   Manner. Grice flags the second Quantity maxim as disputable, defers
   Relation, and calls the information-exchange framing too narrow.
+assesses:
+- CLAIM-221
+- QUESTION-073
+- THEORY-172
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-221 — Proposed or Open; the objection, claim and question this reading bears on, open -->
 

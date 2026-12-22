@@ -27,6 +27,13 @@ summary: >-
   Pythia models fit unigram-sampled text, then bigram-sampled text, then
   fit them worse, then better again. The n-gram/moment equivalence is an
   identity of one-hot indicators. The ordering argument is a heuristic.
+assesses:
+- QUESTION-039
+- THEORY-229
+- THEORY-086
+- THEORY-204
+- THEORY-201
+- THEORY-039
 ---
 <!-- pattern-ok-file: retired-citations THEORY-201, THEORY-039 — Proposed; the account filed from this reading and the accounts of acquisition order it is set beside -->
 

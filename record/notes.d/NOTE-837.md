@@ -29,6 +29,8 @@ summary: >-
   embedding. On the torus the gap is O(σ²) in the bandwidth. Kernel
   mutual information characterizes independence; conditional
   independence only one way.
+assesses:
+- THEORY-233
 ---
 
 # NOTE-837: Bach — Information Theory with Kernel Methods

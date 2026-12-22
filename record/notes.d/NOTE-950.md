@@ -36,6 +36,12 @@ summary: >-
   large-scale structural layer. Effects are small (prediction–outcome
   correlations of about 0.04–0.10), and no learning in the participants
   was measured.
+assesses:
+- THEORY-057
+- CLAIM-341
+- CLAIM-336
+- CLAIM-342
+- QUESTION-121
 ---
 
 # NOTE-950: Ma & Kragel — map-like emotion knowledge in hippocampus and vmPFC

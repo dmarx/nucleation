@@ -41,6 +41,15 @@ summary: >-
   slow eigenfunction is recovered well and the slow eigenvalue is not. That
   slow eigenfunctions are closed in mean, and in law only under a condition,
   is the record's addition.
+assesses:
+- THEORY-762
+- QUESTION-222
+- CLAIM-164
+- CLAIM-157
+- THEORY-744
+- CLAIM-331
+- QUESTION-217
+- THEORY-257
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and a reading this paper bears on, nothing here rests on their being settled -->
 # NOTE-986: Nadler, Lafon, Coifman and Kevrekidis — Diffusion maps and reaction coordinates

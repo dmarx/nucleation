@@ -27,6 +27,8 @@ summary: >-
   policies, and OFC for option-specific values and option-level prediction
   errors. It predicts phasic dopamine at subtask boundaries and a possible
   neural pseudo-reward. Option discovery is named as the central problem.
+assesses:
+- THEORY-056
 ---
 <!-- pattern-ok-file: retired-citations THEORY-056 — Proposed theories and Deferred seeds, named as accounts this reading bears on; written from the lint report -->
 

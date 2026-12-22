@@ -52,6 +52,10 @@ summary: >-
   |x| for more features than it has neurons. Everything is shown in toy
   models only, and the authors expect the geometry and learning-dynamics
   results to generalise least.
+assesses:
+- THEORY-017
+- THEORY-004
+- THEORY-008
 ---
 
 # NOTE-278: Toy Models of Superposition

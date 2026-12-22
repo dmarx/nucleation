@@ -30,6 +30,10 @@ summary: >-
   binary data. Under imbalance, majority classifiers are longer and
   minority classifiers closer together. No finite weight decay gives SELI,
   and SGD approaches it more slowly as imbalance grows.
+assesses:
+- QUESTION-051
+- THEORY-083
+- QUESTION-080
 ---
 <!-- pattern-ok-file: retired-citations THEORY-286 — Proposed; the record's statement of collapse, its account of limiting dynamics, the MSE account filed beside this reading, and the account filed from it -->
 

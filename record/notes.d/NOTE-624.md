@@ -42,6 +42,9 @@ summary: >-
   contextually controlled quantum switches, that the causally separable
   fraction is bounded below by the separable local fraction and can
   equal it.
+assesses:
+- THEORY-171
+- THEORY-165
 ---
 
 <!-- pattern-ok-file: retired-citations LIT-813 — Superseded; the withdrawn predecessor whose polytope and causal-fraction claims this paper proves -->

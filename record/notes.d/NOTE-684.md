@@ -36,6 +36,10 @@ summary: >-
   displacements at about the same training-set size as test error falls.
   That coincidence is offered as the reason deformation stability tracks
   performance on images, which is not tested on images.
+assesses:
+- THEORY-195
+- QUESTION-025
+- THEORY-186
 ---
 <!-- pattern-ok-file: retired-citations THEORY-186, THEORY-200 — Proposed or open; cited as what this reading produced or bears on -->
 

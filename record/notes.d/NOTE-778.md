@@ -27,6 +27,8 @@ summary: >-
   from the price. Markets with more traders, more activity or a Metaculus
   twin revert more, but those splits are correlational and only
   marginally significant.
+assesses:
+- QUESTION-047
 ---
 
 # NOTE-778: Rasooly and Rozzi — How manipulable are prediction markets?

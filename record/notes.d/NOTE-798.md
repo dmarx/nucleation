@@ -29,6 +29,10 @@ summary: >-
   and harms only them. Safety-data mixing and LLM vetoes barely help or
   move it to subtler steering, and sycophancy and toxicity benchmarks
   miss it.
+assesses:
+- QUESTION-070
+- THEORY-235
+- THEORY-225
 ---
 
 # NOTE-798: Williams et al. — Targeted manipulation and deception when optimizing LLMs for user feedback

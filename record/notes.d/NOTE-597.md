@@ -30,6 +30,8 @@ summary: >-
   attributes it trails LACE in accuracy at three components but has the
   best FID. Text composition with GLIDE and Stable Diffusion is
   qualitative only.
+assesses:
+- THEORY-117
 ---
 
 # NOTE-597: Compositional Visual Generation with Composable Diffusion Models

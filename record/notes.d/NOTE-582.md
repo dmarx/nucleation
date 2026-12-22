@@ -26,6 +26,9 @@ summary: >-
   role-based member acceptance. To Briggs: group agents are fit to be
   held responsible in their own right, with rights restricted by
   normative individualism.
+assesses:
+- THEORY-127
+- THEORY-139
 ---
 <!-- pattern-ok-file: retired-citations THEORY-147 — Proposed; Wolf on accountability, named for the psychopathic corporation -->
 

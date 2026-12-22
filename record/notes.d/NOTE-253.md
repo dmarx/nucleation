@@ -44,6 +44,12 @@ summary: >-
   Kochen–Specker cover of Abramsky–Mansfield–Barbosa, is never detected at
   any level under the paper's definitions (my proof and computation). That
   refutes the paper's closing Conjecture 9.1.
+assesses:
+- THEORY-012
+- THEORY-014
+- THEORY-013
+- THEORY-015
+- THEORY-016
 ---
 
 # NOTE-253: Towards a complete cohomology invariant for non-locality and contextuality

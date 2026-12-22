@@ -29,6 +29,8 @@ summary: >-
   non-conscious (§5), and functional kinds are defended against homology
   (§6). Gilbert's plural-subject account is rejected as reducible to
   individual commitments.
+assesses:
+- THEORY-043
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-057 — Proposed; the record's constructionist account of emotion categories, named for contrast -->

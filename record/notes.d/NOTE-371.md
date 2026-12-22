@@ -29,6 +29,8 @@ summary: >-
   suffering are reconciled by policy: biting the bullet, reform and common
   sense each have uses, and Dennett stays with "there are no such things
   as pains, although of course people do feel pain".
+assesses:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the account this reading may bear on, not leaned on -->
 

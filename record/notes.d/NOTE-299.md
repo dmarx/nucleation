@@ -36,6 +36,10 @@ summary: >-
   space in quantum notation, which the authors half-concede (a
   "quantization … of this set theoretical model", §3.3). Two of the chosen
   counts are infeasible: parrot and guppy.
+assesses:
+- THEORY-012
+- THEORY-013
+- THEORY-017
 ---
 
 # NOTE-299: A theory of concepts and their combinations II: A Hilbert space representation

@@ -30,6 +30,8 @@ summary: >-
   adds and drops information and a chain of translations can erode a
   message. Poetry, where grammar and sound carry meaning, allows only
   creative transposition.
+assesses:
+- THEORY-170
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-170 — Proposed; filed from this reading, under test -->

@@ -43,6 +43,9 @@ summary: >-
   any classical realist representation, a weaker assumption, while
   noncontextuality theorems apply even to a prepare-measure scenario with
   no Bell-like constraint.
+assesses:
+- THEORY-016
+- THEORY-011
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed or Open; the theories, question and claims this reading bears on, open -->
 

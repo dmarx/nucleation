@@ -35,6 +35,13 @@ summary: >-
   footnote makes prescience vacuous, and a strict inequality fails in
   general. The result survives. The "objectivity" is relative to the
   measuring instrument, as the paper's own logistic-map example shows.
+assesses:
+- CLAIM-152
+- THEORY-157
+- QUESTION-220
+- QUESTION-217
+- THEORY-257
+- QUESTION-218
 ---
 <!-- pattern-ok-file: retired-citations THEORY-157, THEORY-257 — Proposed; readings this note connects to, nothing here rests on their being settled -->
 <!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->

@@ -31,6 +31,16 @@ summary: >-
   not from learned ideas about the brain. The judgement is about where
   another, drawn person is; the step to the self, and on to a
   "phenomenological sense" of where we reside, is assumed and not tested.
+assesses:
+- THEORY-766
+- THEORY-769
+- THEORY-767
+- THEORY-458
+- THEORY-768
+- QUESTION-048
+- TERM-045
+- ADR-024
+- THEORY-417
 ---
 <!-- pattern-ok-file: retired-citations THEORY-768 — Proposed; the account whose self-location dimension this reading is set against, not leaned on -->
 <!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-458 — Proposed; named to say this reading does not bear on them -->

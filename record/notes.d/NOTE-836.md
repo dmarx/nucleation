@@ -27,6 +27,9 @@ summary: >-
   reproducing property and Pythagoras. Existence of a minimizer, the
   extension from F to the completed RKHS, and the semiparametric
   Theorem 2 are not proved here.
+assesses:
+- THEORY-009
+- THEORY-314
 ---
 <!-- pattern-ok-file: retired-citations NOTE-230 — Superseded; the seeded skim this reading replaces -->
 

@@ -34,6 +34,10 @@ summary: >-
   rest length of a spring. The spinal cord is shown, by reflex probes,
   to be retuned before a voluntary movement, and optical information may
   set the tuning directly.
+assesses:
+- CLAIM-175
+- CASE-046
+- THEORY-069
 ---
 <!-- pattern-ok-file: retired-citations THEORY-069 — Proposed; the claim that names the term and the later coordination-dynamics account, open -->
 <!-- pattern-ok-file: retired-citations THEORY-302 — Proposed; the account filed from this reading -->

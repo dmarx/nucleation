@@ -33,6 +33,8 @@ summary: >-
   the same communicative success and convergence. Input variability,
   greater in larger groups, predicted gains in structure; small groups
   differed more from each other on every measure.
+assesses:
+- THEORY-155
 ---
 
 # NOTE-628: Larger communities create more systematic languages

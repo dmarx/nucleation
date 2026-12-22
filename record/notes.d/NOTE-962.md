@@ -30,6 +30,10 @@ summary: >-
   lateral premotor cortex for the second, as 12 healthy volunteers did. The
   authors take her compliance as "a clear act of intention" that "confirmed
   beyond any doubt" her awareness. No question was asked or answered.
+assesses:
+- CASE-107
+- CLAIM-342
+- QUESTION-121
 ---
 
 # NOTE-962: Owen et al. — detecting awareness in the vegetative state

@@ -28,6 +28,9 @@ summary: >-
   parts "step back", as in the founding case of "Diane". The Self is an
   active healer, not a witness. A practitioner's essay; its evidence is
   clinical experience.
+assesses:
+- THEORY-044
+- THEORY-051
 ---
 <!-- pattern-ok-file: retired-citations THEORY-044 — Proposed; named in Bearing on the record -->
 <!-- pattern-ok-file: retired-citations THEORY-051 — Proposed; named in Bearing on the record -->

@@ -26,6 +26,11 @@ summary: >-
   truth guarantee by the speaker plus a negotiable informative update; the
   same declarative sentence can be either. Argued from linguistic evidence,
   not tested.
+assesses:
+- CLAIM-061
+- CLAIM-054
+- CLAIM-014
+- CLAIM-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-162 — Proposed; filed from this reading with two others -->
 <!-- pattern-ok-file: retired-citations CLAIM-054, CLAIM-014 — Proposed; open, and cited as open: the claim is under test, not settled -->

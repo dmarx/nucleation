@@ -35,6 +35,12 @@ summary: >-
   was not one of the two behaviourally unresponsive patients: retesting
   found inconsistent signs of a minimally conscious state, but no bedside
   communication.
+assesses:
+- CASE-107
+- CLAIM-341
+- CLAIM-337
+- CLAIM-342
+- QUESTION-121
 ---
 
 # NOTE-964: Monti et al. — willful modulation of brain activity in disorders of consciousness

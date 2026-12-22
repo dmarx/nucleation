@@ -31,6 +31,14 @@ summary: >-
   without prior onset. Samples of 9 to 13, single leading questions, no
   ownership item, no expectation measure, and a 0.13 °C cooling of the
   real hand in one comparison of four, significant only one-tailed.
+assesses:
+- THEORY-769
+- THEORY-768
+- THEORY-766
+- THEORY-767
+- THEORY-458
+- THEORY-064
+- QUESTION-048
 ---
 <!-- pattern-ok-file: retired-citations THEORY-769, THEORY-767, THEORY-768, THEORY-458 — Proposed; accounts this reading bears on, named and not leaned on -->
 

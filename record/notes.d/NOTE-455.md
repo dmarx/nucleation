@@ -26,6 +26,10 @@ summary: >-
   practical identity. Reflective self-consciousness breaks given unity and
   sets the task of rebuilding it, so unity of agency is "an achievement, not
   a given".
+assesses:
+- THEORY-040
+- THEORY-029
+- THEORY-065
 ---
 <!-- pattern-ok-file: retired-citations THEORY-065 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 <!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; named in Bearing on the record -->

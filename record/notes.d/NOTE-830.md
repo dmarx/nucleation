@@ -26,6 +26,12 @@ summary: >-
   and for a bounded kernel it bounds −HSIC(Z,Y) + γHSIC(Z,Z) up to a
   remainder of second order in the critic's variance (Thm B.1, whose
   printed remainder has the wrong sign).
+assesses:
+- THEORY-003
+- THEORY-312
+- THEORY-006
+- THEORY-227
+- QUESTION-052
 ---
 
 # NOTE-830: Li et al. — Self-Supervised Learning with Kernel Dependence Maximization

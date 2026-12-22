@@ -27,6 +27,8 @@ summary: >-
   P(+ω)/P(−ω) = e^{ω} for any whole number of cycles. At long times it
   gives a heat fluctuation theorem and Gaussians with variance twice the
   mean.
+assesses:
+- THEORY-026
 ---
 
 # NOTE-413: Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences
