@@ -15,7 +15,7 @@ statement: >-
   Formal contextuality is a failure of global extension, distinct from
   ordinary context dependence, and needs Contextuality-by-Default when
   marginals shift with context
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-19'
@@ -41,6 +41,17 @@ history:
     ARG-022 is Rejected, and the Superseded CASE-008 is dropped from
     illustrated_by, its successor CASE-035 being listed. The claim is
     unchanged.
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    In the grounds, LIT-842 is replaced by its reading, THEORY-623, which
+    holds that the corpus models are all signalling (NOTE-645), as CLAIM-800
+    v2 and CLAIM-830 v2 do. "What it does not say" now states the limit on
+    "needs" that sat in the history of version 2, in "Language data are
+    signalling" and in the dated note of 2026-10-19: where the shift can be
+    attributed to a declared causal order, LIT-843's causal-past route
+    (THEORY-171, NOTE-646) applies the sheaf criterion instead. The
+    statement and status are unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -62,7 +73,7 @@ grounds:
 - LIT-016
 - LIT-777
 - LIT-831
-- LIT-842
+- THEORY-623
 - LIT-844
 - THEORY-014
 - THEORY-020
@@ -102,9 +113,21 @@ finding about judgements. [NOTE-600](../notes.d/NOTE-600.md)'s reader adds that 
 connected systems the two criteria coincide, and that this is the reader's
 inference, not the paper's.
 
+Nor does it say that Contextuality-by-Default is the only tool when
+marginals shift. Where the shift can be attributed to a declared causal
+order, Abramsky, Barbosa and Searle's causal-past route (LIT-843,
+THEORY-171) makes signalling from the causal past part of the classical
+model, and the sheaf criterion applies to the relaxed no-signalling
+conditions. CbD is needed where the signalling cannot be so attributed,
+which is the paper's own account of the difference. The subject-to-verb
+influence that makes Wang et al.'s corpus models signal is the kind of
+thing a declared order could absorb (NOTE-646). So "needs" holds, as stated,
+for shifts no declared causal order accounts for; whether it concedes to
+"can handle" beyond them is open (CLAIM-1164, CLAIM-1166, CLAIM-1207).
+
 ## Language data are signalling
 
-In Wang et al. ([LIT-842](../literature.d/LIT-842.md)), every model estimated from the corpora is signalling.
+In Wang et al. ([LIT-842](../literature.d/LIT-842.md), read in THEORY-623), every model estimated from the corpora is signalling.
 The sheaf criterion could not be applied to any of them, and only
 Contextuality-by-Default could. That is direct support for this claim.
 

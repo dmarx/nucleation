@@ -14,7 +14,7 @@ statement: >-
   the target is given time, quiet and a simpler presentation is a test that
   sorts a familiar class of manipulative tactics, though not a definition of
   manipulation, which no single mechanism yet gives (THEORY-225)
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,6 +26,15 @@ history:
 - version: 2
   date: '2026-12-02'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    A "What it does not say" section is added, carrying the limit from the
+    skim of Moles Velázquez (2007) (NOTE-2525, THEORY-2604): automatic
+    bypass such as the chameleon effect or ideomotor activation may route
+    around evaluation with no shortage of capacity, outside the
+    load-dependent class the test sorts. Moved from the dated note of
+    2026-12-08, which is removed. The statement is unchanged.
 tags:
 - persuasion-and-influence
 - cognition
@@ -59,6 +68,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1424, CLAIM-1408 — Proposed, Open or new; the claims it rests on, the readings and lead, and the claims beside it -->
+<!-- pattern-ok-file: retired-citations THEORY-2604 — Proposed; a skimmed reading, cited as the claim's limit -->
 
 # CLAIM-1358: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart
 
@@ -106,23 +116,18 @@ cases. It is not a definition of manipulation:
 The test does fit [THEORY-235](../theory.d/THEORY-235.md)'s harm, covert influence that exploits a
 person's decision-making vulnerabilities. Working memory is one.
 
-## Note of 2026-12-08: Moles Velázquez (2007), read
+## What it does not say
 
-A parallel, with a rival reading. Moles Velázquez's Warwick thesis,
-[LIT-3837](../literature.d/LIT-3837.md), was skimmed in [NOTE-2525](../notes.d/NOTE-2525.md) as a neighbour of Hurley 2004,
-and its account is [THEORY-2604](../theory.d/THEORY-2604.md). Like this claim, it marks off influence
-that routes around evaluation: speech that "bypasses" the audience's
-ability to judge it (p. 132). Part of its story is about cost, and so fits
-this claim. Correcting the bias "might prove just too costly; lots of
-mental resources are required for 'policing'" (p. 80), and controlling
-automatic processes "requires a great amount of attention and effort" (p.
-69). The rival reading: the bypass the thesis leans on most, the chameleon
-effect ("the mere perception of a piece of behaviour increases the
-likelihood of an agent acting likewise without the intention of doing so",
-p. 30) and ideomotor activation (p. 70), is not described as needing any
-shortage of capacity. If it works as well with time and quiet, it is a case
-of influence routing around evaluation outside this claim's load-dependent
-class, which the restoring-capacity test would not sort. The claim does
-not say the class is exhaustive, so this is a limit, not a defeater. The
-passages read do not settle which reading holds. Not evidence; no relation.
-The wording is the reader's (Claude, in this session).
+- **That the load-dependent class is all influence that routes around
+  evaluation.** Moles Velázquez's thesis (LIT-3837, skimmed in NOTE-2525;
+  THEORY-2604) also marks off speech that "bypasses" the audience's ability
+  to judge it (p. 132), and part of its story is about cost: correcting the
+  bias "might prove just too costly; lots of mental resources are required
+  for 'policing'" (p. 80). But the bypass it leans on most, the chameleon
+  effect ("the mere perception of a piece of behaviour increases the
+  likelihood of an agent acting likewise without the intention of doing
+  so", p. 30) and ideomotor activation (p. 70), is not described as needing
+  any shortage of capacity. If such automatic influence works as well with
+  time and quiet, it routes around evaluation outside this claim's class,
+  and the restoring-capacity test does not sort it. The passages read do
+  not settle whether it does.
