@@ -2,7 +2,7 @@
 {#- .claude/briefs/owner-waits-to-leads.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/owner-waits-to-leads.md (ADR-189) -#}
 ---
 name: owner-waits-to-leads
-version: 1
+version: 2
 status: current
 purpose: >-
   Read each dated note that puts a choice to the owner, decide whether the
@@ -69,6 +69,13 @@ alternatives. Give exactly one verdict:
   - Never put two different choices in one lead.
 - **`attribution`**: the note carries no choice beyond the attribution
   sentence.
+- **`filing`**: the note leaves to the owner, or to nobody, work a filer
+  may do and that costs about as much as describing it: a claim,
+  distinction, question or proposed study to file, an entry to revise,
+  entries to integrate into a synthesis. Never draft a lead for it. Name
+  the work in a line, and the lead hands it to the `lead-to-filing`
+  brief's workers to do. A lead is for work that costs more than its
+  description (a reading, a study) or that waits on a ruling.
 - **`not the owner's`**: the note says the owner must decide, but the
   record's rules let the lead or a skill make it. Example: a Proposed
   claim's status, which the promotion review sets. Say which rule.
@@ -115,5 +122,8 @@ Use `method: conceptual`, `stage: specified`, `delegation: human` and
 
 ## Changes
 
+- v2: 2026-12-22. A filing-work choice is done, not led (verdict `filing`).
+  At the owner's turn that a lead for a paragraph's work is "calling a
+  meeting to schedule a meeting".
 - v1: first version, 2026-12-22. At the owner's turn of that day: "we
   should push these up into LEADs. there may already be overlap."

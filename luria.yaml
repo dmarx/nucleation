@@ -790,6 +790,9 @@ vocabularies:
       owner-waits-to-leads:
         label: Put the owner's open choices into leads
         blurb: reading each dated note that puts a choice to the owner, and drafting the lead that holds the choice where none does
+      lead-to-filing:
+        label: Do the filing a lead names
+        blurb: doing the filing work a lead names, a claim, distinction, question or study to file or an entry to revise or integrate, so that the lead is deleted rather than kept
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).

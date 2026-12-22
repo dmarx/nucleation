@@ -22,7 +22,13 @@ statement: >-
   overlap, leaving directions and signs unchanged, raised task arithmetic's
   accuracy by 7 to 19 points on CLIP ViT benchmarks and improved other
   merging methods on vision and language benchmarks
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - mathematics
@@ -39,6 +45,8 @@ summary: >-
   in the same runs, and improves TIES, DARE and TSV-M, the last by under
   a point. A rival diagnosis to sign conflict, [THEORY-107](THEORY-107.md). The wording is
   the reader's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1874 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 

@@ -19,7 +19,13 @@ statement: >-
   calibration prompt per task, kept over 90% of single-LoRA subject fidelity
   with nine LoRAs on FLUX.1-dev, above task arithmetic, TIES and DARE
   applied to the same updates
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - representation-learning
@@ -35,6 +41,8 @@ summary: >-
   FLUX.1-dev it scores DINO 0.6713 against 0.4723 for TIES and 0.6240
   for IterIS, a 90.2% recovery. One LoRA pool, no seeds. The wording is
   the reader's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account this one is set beside -->
 

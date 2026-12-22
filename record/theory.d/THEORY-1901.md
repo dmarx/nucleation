@@ -21,7 +21,13 @@ statement: >-
   task matrix into a shared orthogonal basis and trims outlying off-diagonal
   couplings generalized to a held-out domain slightly better on average than
   TIES and TSV across eight benchmarks
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - representation-learning
@@ -37,6 +43,8 @@ summary: >-
   TIES (Table 1), with no seeds reported. The paper reads the overlap as
   the cause of conflict; that link is argued, not tested. The wording is
   the reader's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account whose notion of conflict this one differs from -->
 

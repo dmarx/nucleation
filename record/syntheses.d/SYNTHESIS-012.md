@@ -8,13 +8,15 @@ statement: >-
   The record's grammar is an apparatus in the operational sense: fixed at
   any moment, amended by decision when a misfit is noticed, and made of
   typed relations more rigid than their relata without being sound for it;
-  that it constitutes the record's objects is Proposed; its revision is the
+  its predicates, enforced softly in prose or hard in lint, bound how far
+  an entry can drift under restatement; it reports what rests on a retired
+  entry and leaves the withdrawal to judgment; that it constitutes the record's objects is Proposed; its revision is the
   record's own case of inquiry as specification under resource bounds; an
   amendment can make a distinction expressible or make an expressible one
   produce findings; and that Luria keeps apart what misaligned institutions
   couple, so that the record is a model of distributed institutional
   alignment, is a reading proposed and untested
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -36,6 +38,27 @@ history:
     relation counts of version 1 and the audit of candidate links are
     dropped from the body; they are in version 2 and the curation entries
     of 2026-11-07 and 2026-11-23. The title is unchanged.
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    From the note of 2026-12-02 on this entry (A8 §2 of the exchange
+    "Propose Executive Summaries"), at the lead-to-filing pass, coverage. It
+    integrates CLAIM-664 (the record computes no withdrawals) and CLAIM-783
+    (projected predicates bound drift by intersection), in force and on
+    this line, stated in the section on the grammar and the section on
+    luria as apparatus. CLAIM-1440 and TERM-186, also on the line, are left
+    to SYNTHESIS-017, which has integrated them since its version 4, and
+    the reason is given under "Where it stands". Version 3's statement:
+    "The record's grammar is an apparatus in the operational sense: fixed
+    at any moment, amended by decision when a misfit is noticed, and made
+    of typed relations more rigid than their relata without being sound
+    for it; that it constitutes the record's objects is Proposed; its
+    revision is the record's own case of inquiry as specification under
+    resource bounds; an amendment can make a distinction expressible or
+    make an expressible one produce findings; and that Luria keeps apart
+    what misaligned institutions couple, so that the record is a model of
+    distributed institutional alignment, is a reading proposed and
+    untested". The title is unchanged.
 defeated_if: >-
   A component misstated or misattributed
   here; an in-force component whose line is record-as-apparatus left out
@@ -80,6 +103,8 @@ integrates:
 - CLAIM-792
 - CLAIM-1453
 - QUESTION-545
+- CLAIM-664
+- CLAIM-783
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-183, CLAIM-472, CLAIM-476, TERM-087, CLAIM-1200 — Proposed; components and held entries the argument cites, with their standing -->
 <!-- pattern-ok-file: retired-citations ARG-268, CLAIM-1449, ARG-266, SYNTHESIS-127 — Proposed, Open or Rejected; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
@@ -118,6 +143,19 @@ often and relation types never redeclared ([CASE-180](../cases.d/CASE-180.md)). 
 instance in which the rigidity outran the relata: a fixed converse
 asserted an inference nobody made, and the grammar gained a relation.
 
+**The grammar's predicates bound how an entry can drift.** Read each of an
+entry's predicates as a test, enforced as a projection onto the versions
+that pass it. Then every restatement lands in the intersection of those
+sets, drift from a start inside it is bounded by its diameter, and each
+added predicate can only shrink it; a prose convention and a lint rule are
+the same predicate enforced at different strengths. A predicate the entry
+already passes when it is added holds that dimension at the entry's own
+value from then on; one it fails moves the entry, to a convention that
+keeps nothing of it there or back to its source ([CLAIM-783](../claims.d/CLAIM-783.md), the formal
+half of the owner's reframe of 2026-11-21 that adding predicates is adding
+constraints). It is a model, proved under its convexity and error
+assumptions, not a measurement of the record's restatements.
+
 **So luria is an apparatus in the operational sense; that it constitutes
 the record's objects is the open part.** Under [TERM-089](../terms.d/TERM-089.md)'s four functions,
 luria differentiates, retains, enforces and revises the distinctions that
@@ -125,7 +163,13 @@ fix what counts as a referable and governable object in the record
 ([CLAIM-469](../claims.d/CLAIM-469.md), resting on [CLAIM-479](../claims.d/CLAIM-479.md) and [CLAIM-419](../claims.d/CLAIM-419.md), grounded in [CASE-131](../cases.d/CASE-131.md) and
 the measured revision of the grammar, [CASE-178](../cases.d/CASE-178.md)). [TERM-089](../terms.d/TERM-089.md) also says what
 this does not give: a self-modifying apparatus need not be epistemically
-self-correcting. That the record's objects are constituted in Barad's
+self-correcting. What the apparatus enforces stops short of judgment:
+retiring an entry reports what rests on it and leaves whether each
+dependant falls to a judgment, and since the record's relations record
+support of unrecorded strength, no rule reading only the support graph and
+the entries' statuses could make that judgment correctly ([CLAIM-664](../claims.d/CLAIM-664.md), A's
+boundary, with the derivation from [CLAIM-293](../claims.d/CLAIM-293.md) that makes it a reason
+for the boundary). That the record's objects are constituted in Barad's
 sense, [TERM-087](../terms.d/TERM-087.md)'s agential cut, is the owner's further thesis
 ([CLAIM-476](../claims.d/CLAIM-476.md)); its first defeater, that "constituted" adds nothing to the
 operational facts, is unanswered, and [QUESTION-366](../questions.d/QUESTION-366.md) asks for a consequence
@@ -228,7 +272,8 @@ governing-possibility's ([SYNTHESIS-127](SYNTHESIS-127.md)).
 
 The operational part is firm: [CLAIM-469](../claims.d/CLAIM-469.md), [CLAIM-419](../claims.d/CLAIM-419.md), [CLAIM-479](../claims.d/CLAIM-479.md) and
 [CLAIM-470](../claims.d/CLAIM-470.md) are in force on documented cases and studies ([CASE-131](../cases.d/CASE-131.md),
-[CASE-178](../cases.d/CASE-178.md), [CASE-180](../cases.d/CASE-180.md), [CASE-300](../cases.d/CASE-300.md)). The constitutive reading and its normative
+[CASE-178](../cases.d/CASE-178.md), [CASE-180](../cases.d/CASE-180.md), [CASE-300](../cases.d/CASE-300.md)), and so are [CLAIM-664](../claims.d/CLAIM-664.md) and [CLAIM-783](../claims.d/CLAIM-783.md), each
+demonstrated. The constitutive reading and its normative
 consequence ([CLAIM-476](../claims.d/CLAIM-476.md), [CLAIM-472](../claims.d/CLAIM-472.md)) are Proposed. Everything the exchange
 added is Proposed and A's, except the narrowing of the consequentiality
 instance and the bounds on distribution and on the counterexample, which
@@ -236,6 +281,12 @@ are the assistant's. The tests are [SYNTHESIS-090](SYNTHESIS-090.md)'s: a dry-ru
 report by perturbation ([LEAD-300](../leads.d/LEAD-300.md)), the owner's own noticing over time
 ([LEAD-312](../leads.d/LEAD-312.md)), and experiments on governed records kept by AI
 collectives ([LEAD-316](../leads.d/LEAD-316.md)).
+
+Two entries on the line are left to another account, for a reason.
+[CLAIM-1440](../claims.d/CLAIM-1440.md), that keeping an entry costs its retrieval and not only its
+storage, and [TERM-186](../terms.d/TERM-186.md), availability, are about what a record keeps and
+how present it keeps it, not about what its grammar is or does; they are
+integrated by [SYNTHESIS-017](SYNTHESIS-017.md), the account of what records secure.
 
 ## Not stated on the record
 

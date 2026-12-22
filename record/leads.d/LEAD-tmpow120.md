@@ -3,7 +3,7 @@ status: Open
 title: Decide whether the record-as-apparatus line gets one account that integrates
   its two syntheses
 stage: specified
-delegation: agent
+delegation: human
 method:
 - conceptual
 tags:
@@ -17,6 +17,8 @@ advances:
 - CLAIM-181
 - CLAIM-183
 - CLAIM-419
+blocked_on:
+- the owner's ruling on whether the record-as-apparatus line gets one account over its two syntheses
 summary: The same note says [SYNTHESIS-012](../syntheses.d/SYNTHESIS-012.md) and [SYNTHESIS-090](../syntheses.d/SYNTHESIS-090.md) both carry record-as-apparatus
   alone and neither integrates the other, so A8 had to write two executive
   summaries for one line. As of today no synthesis integrates both. [SYNTHESIS-017](../syntheses.d/SYNTHESIS-017.md),
@@ -35,7 +37,7 @@ The same note says [SYNTHESIS-012](../syntheses.d/SYNTHESIS-012.md) and [SYNTHES
 
 ## What it would do
 
-A worker does the filing the summary names, under the rule it cites, and the lead is then Done.
+The owner rules, and the ruling is written on the entries it concerns as a revision, with a history item. The lead is then Done.
 
 ## Where it came from
 
