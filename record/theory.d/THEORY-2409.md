@@ -84,7 +84,7 @@ provisional as it is. The `promote_when` asks only that a reading confirm
 the work states this account. The paper treats the shutdown problem for
 idealized expected-utility maximizers; whether its impossibility results
 bear on trained systems that are not such maximizers is disputed. Krier
-(2026, NOTE-2450) is one side: he meets shutdown structurally, with goals
+(2026, [NOTE-2450](../notes.d/NOTE-2450.md)) is one side: he meets shutdown structurally, with goals
 scoped to a session, models that "defer to the user when re-prompted" and
 harnesses that "enforce hard conditions like interrupts, inference caps,
 model re-routing, and session resets" (pp. 14–15), and calls the Palisade
