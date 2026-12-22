@@ -25,7 +25,7 @@ summary: >-
 
 ## Context
 
-A reading records each of its bearings as a bullet in its NOTE's "Bearing on the record". Since ADR-tmpassmt the NOTE's `bears_on` names the entry each bullet leads with. Since ADR-tmpobjth a THEORY can `objects_to` a claim. But a bullet is not an item. Nothing can cite it, reply to it or count it. Its verdict on the claim reaches the record's structure only if some THEORY of the work happens to carry the matching edge.
+A reading records each of its bearings as a bullet in its NOTE's "Bearing on the record". Since [ADR-tmpassmt](ADR-tmpassmt.md) the NOTE's `bears_on` names the entry each bullet leads with. Since [ADR-tmpobjth](ADR-tmpobjth.md) a THEORY can `objects_to` a claim. But a bullet is not an item. Nothing can cite it, reply to it or count it. Its verdict on the claim reaches the record's structure only if some THEORY of the work happens to carry the matching edge.
 
 The owner, on 2026-12-22, set out two ways to give it structure:
 
@@ -46,20 +46,20 @@ And: "what makes ARGs useful is less that they can be used as intermediate objec
 
 ## Decision
 
-1. **The item is a THEORY of the finding.** The passage a structural bearing rests on is filed as a THEORY of its own, stating what the work finds, attributed to its authors. That is what ADR-061 says a THEORY is: "a claim about what a source says". It is not a new scheme. A work gets one THEORY per finding that bears on the record, not one for "the work's central account". A bearing whose finding is already an existing THEORY's statement uses that THEORY.
+1. **The item is a THEORY of the finding.** The passage a structural bearing rests on is filed as a THEORY of its own, stating what the work finds, attributed to its authors. That is what [ADR-061](ADR-061.md) says a THEORY is: "a claim about what a source says". It is not a new scheme. A work gets one THEORY per finding that bears on the record, not one for "the work's central account". A bearing whose finding is already an existing THEORY's statement uses that THEORY.
 2. **The THEORY names its reading.** `grounds` is extended to THEORY → NOTE: the reading the account rests on. This is the owner's NOTE-A → THEORY-C arrow. It reuses the relation that already runs from CLAIM and ARG to the readings they start from.
 3. **One input: an edge on the THEORY.** Where the finding bears on the claim with nothing added, the THEORY carries the verdict:
    - `corroborates` when it tells for the claim;
-   - `objects_to` when it tells against it (ADR-tmpobjth);
-   - `bounds` when it marks a limit the claim's text cites (ADR-094).
+   - `objects_to` when it tells against it ([ADR-tmpobjth](ADR-tmpobjth.md));
+   - `bounds` when it marks a limit the claim's text cites ([ADR-094](ADR-094.md)).
 4. **More than one input: an ARG.** Where the finding bears on the claim only together with another premise, the bearing is an ARG with that premise named. Such premises include:
    - an analogy, as in a work on persons applied to organizations;
    - a move across scale or domain;
    - a model's assumption;
    - another claim of the record's own.
 
-   The ARG concludes the claim, or a claim that `objects_to` it. Its status is the verdict on the inference (ADR-061). It does not put an edge on the THEORY: the inference is the record's, and an edge on the THEORY would credit the authors with it.
-5. **No structure for what bears on nothing.** A parallel, a mapping or a test "not as evidence for or against" stays prose. It goes in the THEORY's Parallels where it is worth keeping (ADR-200), or nowhere. "None" gets no bullet (ADR-tmpassmt, point 6).
+   The ARG concludes the claim, or a claim that `objects_to` it. Its status is the verdict on the inference ([ADR-061](ADR-061.md)). It does not put an edge on the THEORY: the inference is the record's, and an edge on the THEORY would credit the authors with it.
+5. **No structure for what bears on nothing.** A parallel, a mapping or a test "not as evidence for or against" stays prose. It goes in the THEORY's Parallels where it is worth keeping ([ADR-200](ADR-200.md)), or nowhere. "None" gets no bullet ([ADR-tmpassmt](ADR-tmpassmt.md), point 6).
 6. **Until accepted, nothing changes.** If it is accepted, three things follow:
    - the `grounds` relation is extended;
    - the file-reading brief and the read-and-file skill ask for a THEORY per finding and apply points 3 to 5;
@@ -71,14 +71,14 @@ Eight of the 71 bullets the keyword sort calls objections with no edge were read
 
 | NOTE → claim | What the bullet says | Route |
 |---|---|---|
-| NOTE-2267 → CLAIM-796 | Evidence for CLAIM-806's objection to CLAIM-796 | Point 3, on the objector: THEORY-2181 grounds CLAIM-806 through ARG-184. Already structured. |
-| NOTE-2493 → CLAIM-1076 | The claim cited the study, from its abstract, as showing what the full text does not | Point 4: ARG-312, Rejected, already says why. The claim's body already carries it. |
-| NOTE-1760 → CLAIM-621 | Value projection is a direct instance (result 8, "boundary objects") | Point 1: a finding other than THEORY-1663's statement, so it gets a THEORY of its own that `corroborates` CLAIM-621. Today it is held only in a copied dated note on the claim. |
-| NOTE-813 → CLAIM-013 | Qualifies the claim, as CLAIM-097 does | Point 3: `bounds` from THEORY-250, since the claim's text cites the work as qualifying it. |
-| NOTE-1717 → CLAIM-266 | Consistent "by analogy only" | Point 5, or point 4 if anyone leans on it. |
-| NOTE-2174 → CLAIM-596 | An analogy | Point 5. |
-| NOTE-2037 → CLAIM-732 | "Related, not filed as a relation": a mapping onto stages | Point 5. |
-| NOTE-1867 → CLAIM-664 | An external test, "not as evidence for or against" | Point 5. |
+| [NOTE-2267](../notes.d/NOTE-2267.md) → [CLAIM-796](../claims.d/CLAIM-796.md) | Evidence for [CLAIM-806](../claims.d/CLAIM-806.md)'s objection to [CLAIM-796](../claims.d/CLAIM-796.md) | Point 3, on the objector: [THEORY-2181](../theory.d/THEORY-2181.md) grounds [CLAIM-806](../claims.d/CLAIM-806.md) through [ARG-184](../arguments.d/ARG-184.md). Already structured. |
+| [NOTE-2493](../notes.d/NOTE-2493.md) → [CLAIM-1076](../claims.d/CLAIM-1076.md) | The claim cited the study, from its abstract, as showing what the full text does not | Point 4: [ARG-312](../arguments.d/ARG-312.md), Rejected, already says why. The claim's body already carries it. |
+| [NOTE-1760](../notes.d/NOTE-1760.md) → [CLAIM-621](../claims.d/CLAIM-621.md) | Value projection is a direct instance (result 8, "boundary objects") | Point 1: a finding other than [THEORY-1663](../theory.d/THEORY-1663.md)'s statement, so it gets a THEORY of its own that `corroborates` [CLAIM-621](../claims.d/CLAIM-621.md). Today it is held only in a copied dated note on the claim. |
+| [NOTE-813](../notes.d/NOTE-813.md) → [CLAIM-013](../claims.d/CLAIM-013.md) | Qualifies the claim, as [CLAIM-097](../claims.d/CLAIM-097.md) does | Point 3: `bounds` from [THEORY-250](../theory.d/THEORY-250.md), since the claim's text cites the work as qualifying it. |
+| [NOTE-1717](../notes.d/NOTE-1717.md) → [CLAIM-266](../claims.d/CLAIM-266.md) | Consistent "by analogy only" | Point 5, or point 4 if anyone leans on it. |
+| [NOTE-2174](../notes.d/NOTE-2174.md) → [CLAIM-596](../claims.d/CLAIM-596.md) | An analogy | Point 5. |
+| [NOTE-2037](../notes.d/NOTE-2037.md) → [CLAIM-732](../claims.d/CLAIM-732.md) | "Related, not filed as a relation": a mapping onto stages | Point 5. |
+| [NOTE-1867](../notes.d/NOTE-1867.md) → [CLAIM-664](../claims.d/CLAIM-664.md) | An external test, "not as evidence for or against" | Point 5. |
 
 None of the eight is a direct objection lacking its edge. The keyword sort put "against", "objects" and "contradicts" in a bullet's text for a direct objection. In this sample, those words came instead from:
 - naming another claim's objection;
@@ -89,7 +89,7 @@ Two of the eight were already structured, through an ARG. One needs a THEORY of 
 
 ## Alternatives considered
 
-- **A new scheme for the passage**, between NOTE and THEORY. Rejected for now. A THEORY of a finding is already what ADR-061 calls a THEORY, and 531 works already have several. A new scheme would split one kind of claim across two. This is revisited if THEORYs of findings turn out to need fields that accounts do not, or the reverse.
+- **A new scheme for the passage**, between NOTE and THEORY. Rejected for now. A THEORY of a finding is already what [ADR-061](ADR-061.md) calls a THEORY, and 531 works already have several. A new scheme would split one kind of claim across two. This is revisited if THEORYs of findings turn out to need fields that accounts do not, or the reverse.
 - **The ARG route for every bearing**: THEORY → ARG → a claim that objects. Kept for bearings with more than one input. For a finding that bears alone it adds two items to carry one edge, the "bit convoluted" path the owner described.
 - **Edges straight from the NOTE** (`corroborates` or `objects_to` from a reading). Rejected. The NOTE is the reading, not a statement of what the work finds. One NOTE bears on many entries with different verdicts. And a verdict on the NOTE cannot be answered without answering the whole reading.
 
