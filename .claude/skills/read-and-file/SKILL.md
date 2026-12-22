@@ -256,6 +256,13 @@ not a finding.
     the entry's own text should change, make the change in the entry, with
     a version and a history item naming the reading; where it is the
     owner's call, file a LEAD that `advances` the entry (ADR-tmpassmt).
+  - **A correction goes where a reader of the entry will meet it.** A
+    limit the entry concedes goes in its "What it does not say" (add the
+    section if it has none), a case it excludes in its `defeated_if`, a
+    wrong sentence is rewritten. A `## Note of …` at the end is not the
+    entry's text: a reader of the statement does not reach it, and a
+    `bounds` edge cannot cite it (ADR-094). The history item says when
+    and why.
   - **No bullet for "none".** That a work was checked against an entry
     and bears on it not at all stays in the curation entry, not the NOTE.
   - **An objection is a relation.** The THEORY carries `objects_to` to a

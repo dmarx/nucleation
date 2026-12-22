@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
 ---
 name: file-reading
-version: 8
+version: 9
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -79,14 +79,20 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
   `note`, `theory`, `lit` (a work you quoted or relied on, ADR-114), and
   `arg` (a support judgement, step 9, ADR-061). Ask the lead before
   creating any other kind.
-- **Edit existing entries only by appending** a dated note at the end,
-  below any note already there, except the LIT you read (and, if the lead
-  says so in `{CHANGES}`, an entry whose attribution the reading
-  corrects, with a new history version). Several filers write to the same
-  entries in `{SHARED}`.
+- **A correction or limit goes into the entry's own text, never a dated
+  note.** Where the reading shows an entry's text is wrong or too broad,
+  change that text: "What it does not say" for a limit the entry
+  concedes, `defeated_if` for a case it excludes, the body sentence that
+  is wrong. Give it a new version and a history item naming the reading;
+  the history is the record of when and why. A change to a claim's
+  statement or title is the owner's: file a LEAD that `advances` the
+  entry, not a note on it. Several filers write to the same entries in
+  `{SHARED}`, so list each entry you edit in your report; the lead
+  serializes the merge. Add nothing to an entry beyond that, apart from
+  the LIT you read.
 - **Do not change the status of any held entry** except the LIT you read.
-  If the reading meets a THEORY's `promote_when`, say so in a dated note
-  on it and in your reply; the lead decides.
+  If the reading meets a THEORY's `promote_when`, say so in the NOTE's
+  bullet on it and in your reply; the lead decides.
 - Do not run `luria repair`, `link --fix`, `index` or `lint` (ADR-054).
 - Bare codes only; never write a link target. Titles and H1 headings
   carry no codes.
@@ -175,6 +181,11 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v9 (2026-12-22): a correction or limit goes into the entry's own text,
+  with a history item, never a dated note at its end. v1 to v8 told
+  filers to edit only by appending a dated note, and the bearing sweep
+  found that rule behind most of the 52 owed changes it listed.
 
 - v8 (2026-12-22): a THEORY per finding that bears on the record; a
   bearing that needs another premise is an ARG, not an edge on the THEORY

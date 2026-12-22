@@ -2,7 +2,7 @@
 {#- .claude/briefs/exchange-filing.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-filing.md (ADR-189) -#}
 ---
 name: exchange-filing
-version: 5
+version: 6
 status: current
 purpose: >-
   Have the worker who ledgered a segment file its assigned entries and dated notes in a shared tree, listing its files for the lead to commit.
@@ -104,10 +104,15 @@ Other workers write in the same tree at the same time.
 - **Dated notes** on existing entries: append a section
   `## Note of {DATE}: the exchange "{EXCHANGE}", A<n> §x`
   saying what the exchange supports, qualifies or leaves open, in whose
-  voice, with the turn. Do not change statuses, statements, relations or
-  versions of existing entries: say in the note what change you would
-  propose, and that it waits on the owner. A note that names a new entry
-  as evidence: write that relation on the NEW entry (e.g. `bears_on`).
+  voice, with the turn. A note that names a new entry as evidence: write
+  that relation on the NEW entry (e.g. `bears_on`).
+- **A correction or limit goes into the entry's own text**, not a note.
+  A limit the entry concedes goes in its "What it does not say", a case
+  it excludes in its `defeated_if`, a wrong body sentence is rewritten,
+  each with a new version and a history item naming the exchange and the
+  turn. List the entry among your edited files. A change to a status,
+  statement or title is the owner's: file a LEAD that `advances` the
+  entry, saying the change you propose.
 - **Excuses** (`pattern-ok`): at the top of each file you create or edit (just below
   the frontmatter), list in an
   `<!-- pattern-ok-file: retired-citations CODE CODE — reason -->` directive each code
@@ -152,6 +157,9 @@ added, anything skipped and why, findings the lead must know, then FILES.
 
 ## Changes
 
+- v6 (2026-12-22): a correction or limit goes into the entry's own text,
+  and a change for the owner into a LEAD; v5 put both in a dated note,
+  where the bearing sweep found them stranded (file-reading v9).
 - v5 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it (ADR-190).
 - v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-188). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
