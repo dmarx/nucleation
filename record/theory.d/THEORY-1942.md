@@ -10,7 +10,7 @@ statement: >-
   that a special relation to an outcome survives the finding that it was not
   one's fault; and on his later reading, morality keeps its immunity to luck
   only by ceasing to be the supreme kind of value (as reported by Nelkin)
-version: 1
+version: 2
 tags:
 - ethics
 - moral-psychology
@@ -21,7 +21,11 @@ promote_when: >-
   the 1993 Postscript confirms that it keeps the Control Principle for
   morality and moves the luck-dependent judgments to ethics
 source:
-- LIT-2695 (the new LIT for SEP "Moral Luck")
+- LIT-2695
+history:
+- version: 2
+  date: '2026-12-22'
+  note: the source field held a filer's note after the code; now the bare code
 ---
 # THEORY-1942: Agent-regret fits faultless harm
 

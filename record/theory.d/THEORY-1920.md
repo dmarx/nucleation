@@ -12,7 +12,7 @@ statement: >-
   takes effect through built-in safeguards, interactive control and ex-ante
   contestation of design choices, and after it through review and
   intervention requests, which are necessarily post hoc
-version: 1
+version: 2
 tags:
 - society-and-governance
 - philosophy-of-technology
@@ -21,11 +21,15 @@ promote_when: >-
   practices, the lifecycle scope of contestability, and the statement that
   subjects' intervention requests are necessarily post hoc
 source:
-- LIT-2684 (the new LIT for Alfrink et al.)
+- LIT-2684
 corroborates:
 - CLAIM-706
 bears_on:
 - QUESTION-471
+history:
+- version: 2
+  date: '2026-12-22'
+  note: the source field held a filer's note after the code; now the bare code
 ---
 # THEORY-1920: AI decisions should be contestable throughout
 
