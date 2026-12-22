@@ -37,5 +37,5 @@ Iwasaki and Simon (1994), Artificial Intelligence 67(1), 143–194, doi 10.1016/
 ## Standing in the record
 
 Registered Deferred, unread. It is the source of the dynamic
-causal models LIT-tmptacb5 uses, and of a formal link between causal order and time
-scale that bears on CLAIM-478 and THEORY-661.
+causal models [LIT-tmptacb5](LIT-tmptacb5.md) uses, and of a formal link between causal order and time
+scale that bears on [CLAIM-478](../claims.d/CLAIM-478.md) and [THEORY-661](../theory.d/THEORY-661.md).

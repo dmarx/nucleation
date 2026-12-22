@@ -36,6 +36,6 @@ Bechtel and Bich (2024), The Journal of Physiology 602(22), 6003–6020, doi 10.
 
 ## Standing in the record
 
-Registered Deferred, unread. LIT-tmptacb5 takes its history of
-homeostasis from it. It bears on THEORY-2221, on which homeostasis belongs
+Registered Deferred, unread. [LIT-tmptacb5](LIT-tmptacb5.md) takes its history of
+homeostasis from it. It bears on [THEORY-2221](../theory.d/THEORY-2221.md), on which homeostasis belongs
 to the constitutive regime and not to regulation.

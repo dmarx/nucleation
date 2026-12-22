@@ -118,10 +118,10 @@ as necessary to yield the higher-scale relationship."
 
 ## Connections
 
-It applies Weinberger (2021), LIT-tmpxfjpx, on when an equilibrium model applies,
+It applies Weinberger (2021), [LIT-tmpxfjpx](../literature.d/LIT-tmpxfjpx.md), on when an equilibrium model applies,
 and Weinberger (2020) on near-decomposability, not held. Its models are
-Iwasaki and Simon's (1994), LIT-tmpeeq0a. It takes its history of
-homeostasis from Bechtel and Bich (2024), LIT-tmpo2b64, and its call to look at
+Iwasaki and Simon's (1994), [LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md). It takes its history of
+homeostasis from Bechtel and Bich (2024), [LIT-tmpo2b64](../literature.d/LIT-tmpo2b64.md), and its call to look at
 a mechanism within its organism from Bich and Bechtel (2022), [LIT-3535](../literature.d/LIT-3535.md),
 registered and unread, whose expected account is [THEORY-2473](../theory.d/THEORY-2473.md). Simon's
 architecture ([LIT-905](../literature.d/LIT-905.md)) is the ancestor of both the ordering method and the
@@ -165,7 +165,7 @@ time-scale argument.
   The paper says its scales do not raise the overlap of variables that
   drives the constitution debate, so it is not evidence for the claim.
 
-- **CLAIM-tmp0x046 (supports its third step; its second limits this paper).** The
+- **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (supports its third step; its second limits this paper).** The
   claim was filed from this reading. The paper argues independently that a
   clamp ends the matching. Its statement that matching requires the lack of
   a setpoint is what the claim denies.

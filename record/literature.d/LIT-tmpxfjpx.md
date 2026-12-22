@@ -37,6 +37,6 @@ Weinberger (2021), Erkenntnis 88(6), 2467–2491, doi 10.1007/s10670-021-00463-0
 
 ## Standing in the record
 
-Registered Deferred, unread. It holds the argument that LIT-tmptacb5
+Registered Deferred, unread. It holds the argument that [LIT-tmptacb5](LIT-tmptacb5.md)
 reports and builds on, that a causal model can be adequate though it fails
 under some interventions on its own variables.

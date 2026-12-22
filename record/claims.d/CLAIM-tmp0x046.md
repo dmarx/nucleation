@@ -24,7 +24,7 @@ date: '2026-12-22'
 line:
 - formal-apparatus
 summary: >-
-  From the reading of Weinberger (2026), NOTE-tmpws0w9, filed at the owner's
+  From the reading of Weinberger (2026), [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md), filed at the owner's
   "File both offers" (2026-12-22). The paper says the Watt governor matches
   steam to load only because it lacks a setpoint. Matching follows from
   rest alone, and integral control has both. The control theory is
@@ -80,13 +80,13 @@ not follow d.
 
 ## Bearing on the reading
 
-THEORY-tmp8pl4u holds that clamping a loop's variable destroys the relation the loop
+[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) holds that clamping a loop's variable destroys the relation the loop
 makes. That is step 3, reached there by causal ordering, and it stands. The
 paper's further statement, that the governor's role "requires that it does
 not have a setpoint in the way that integrated governors do", is true of
 that device and not of control in general, by step 2.
 
-## Admission (ADR-075)
+## Admission ([ADR-075](../decisions.d/ADR-075.md))
 
 *A derivation.* No claim held here separates a regulated variable from a
 clamped one. Steps 1 and 2 are standard control theory; steps 3 and 4 apply

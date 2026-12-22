@@ -81,7 +81,7 @@ description of the governor would have been right.
 
 ## Connections
 
-- **CLAIM-tmp0x046 (corroborated in part).** This account reaches that claim's
+- **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's
   third step, that a clamp ends the matching, by causal ordering. The claim
   derives it without this account. Its second step limits what the paper
   says of setpoints.
