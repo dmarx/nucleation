@@ -41,6 +41,13 @@ summary: >-
   relevant direction is kept and that irrelevant ones contract at
   b^−(d−2λ) rest on a scaling argument. On the paper's own scalings the
   dividing line is λ = d/2, not 0.
+bears_on:
+- THEORY-742
+- QUESTION-217
+- THEORY-202
+- THEORY-194
+- THEORY-198
+- QUESTION-220
 ---
 # NOTE-972: Raju, Machta and Sethna — Information loss under coarse graining
 

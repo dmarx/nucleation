@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeo8wq
 title: 'Index the resource-bounded constraint system''s reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition'
-version: 6
+version: 7
 history:
 - version: 5
   date: '2026-12-02'
@@ -16,9 +16,17 @@ history:
 - version: 6
   date: '2026-12-05'
   note: metadata
+- version: 7
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, narrowed to reach indexed by actor, the authority index W and the four predicates per transition
+- 'the owner''s ruling on which reading of CLAIM-675''s decline the success condition means: capacity as the actor''s state, or rebuilding the capacity counted in its cost'
 method:
 - formal
 tags:

@@ -27,6 +27,11 @@ summary: >-
   (eq. 3.29), a metric on distributions exactly when k is characteristic.
   HSIC is the squared Hilbert–Schmidt norm of the centred cross-covariance.
   Every result is for a fixed kernel.
+bears_on:
+- THEORY-003
+- THEORY-009
+- THEORY-005
+- QUESTION-052
 ---
 <!-- pattern-ok-file: retired-citations THEORY-005 — Proposed; the accounts that cite this review, and the operator account its §3.2 and §4 bear on -->
 

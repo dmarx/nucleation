@@ -40,6 +40,12 @@ summary: >-
   trained networks do RG is qualitative. [LIT-873](../literature.d/LIT-873.md) is right that fitting
   the distribution need not give RG, though it does not engage the
   identity.
+bears_on:
+- THEORY-197
+- THEORY-194
+- THEORY-036
+- QUESTION-025
+- THEORY-185
 ---
 <!-- pattern-ok-file: retired-citations THEORY-036 — Proposed or open; cited as what this reading produced, the account it is set beside, a neighbour, and the question it does not answer -->
 

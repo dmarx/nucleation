@@ -35,6 +35,12 @@ summary: >-
   power-law spectrum lacks. Masked text diffusion and ImageNet diffusion
   show a susceptibility peak at an intermediate noise, over about one
   decade of distance and with no non-hierarchical control.
+bears_on:
+- THEORY-199
+- THEORY-201
+- THEORY-195
+- THEORY-194
+- QUESTION-025
 ---
 <!-- pattern-ok-file: retired-citations THEORY-199, THEORY-201, THEORY-203 — Proposed or open; cited as what this reading produced or bears on -->
 

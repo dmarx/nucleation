@@ -36,6 +36,12 @@ summary: >-
   measurements, coarse-graining and mixing, and NCF is multiplicative
   under products (Theorem 2). It lower-bounds the failure probability of
   Z2-linear MBQC (Theorem 3) and of k-consistent games (Theorem 4).
+bears_on:
+- THEORY-012
+- THEORY-014
+- THEORY-165
+- THEORY-168
+- CLAIM-105
 ---
 
 

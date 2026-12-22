@@ -29,6 +29,11 @@ summary: >-
   metric were weak; specialised VQA and detector metrics stay best
   elsewhere. Human ratings cover only six 2023-era models, and the
   interaction category remains near ceiling for humans.
+bears_on:
+- CLAIM-097
+- CLAIM-013
+- CLAIM-123
+- CLAIM-321
 ---
 
 <!-- pattern-ok-file: retired-citations CLAIM-013 — Proposed; named as the manuscript claim this reading bears on -->

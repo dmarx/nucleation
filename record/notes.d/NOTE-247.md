@@ -37,6 +37,8 @@ summary: >-
   structure-preserving maps the category is equivalent to the groupoid of
   finite sets labelled by positive reals (the basis norms), and with
   comonoid homomorphisms it is equivalent to FinSet.
+bears_on:
+- THEORY-017
 ---
 
 

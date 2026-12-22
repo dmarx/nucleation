@@ -26,6 +26,9 @@ summary: >-
   trained on synthetic biographies mixed into web text show near-zero
   recall below a threshold model size and mixing ratio, and 4–16 times
   more training barely moves it.
+bears_on:
+- QUESTION-039
+- THEORY-039
 ---
 <!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the accounts this reading is compared with, and the one it produces, not leaned on -->
 

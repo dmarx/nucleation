@@ -27,6 +27,8 @@ summary: >-
   worst-group accuracy: Waterbirds 79.4 → 87.1, CelebA 56.0 → 82.0,
   MultiCelebA 20.8 → 46.0. Layer 7 beats 8 everywhere in Figure 8.
   Intermediate features are less displaced by shift for minority groups.
+bears_on:
+- THEORY-083
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 

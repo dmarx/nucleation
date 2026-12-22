@@ -28,6 +28,10 @@ summary: >-
   for at most one value (Theorem 4.6). Only the 1- and 2-splits matter
   (Theorems 4.1, 4.3). For continuous densities, all splits make any
   difference in distribution contextual.
+bears_on:
+- THEORY-013
+- THEORY-012
+- THEORY-168
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading adds to them -->

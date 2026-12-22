@@ -27,6 +27,8 @@ summary: >-
   game-theoretic motive is one paragraph, the history is narrative, and
   the one number (the transaction sector's share of GNP) is cited, not
   derived.
+bears_on:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named to say this essay does not bear on it -->
 

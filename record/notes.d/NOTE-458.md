@@ -24,6 +24,8 @@ summary: >-
   modulates its coupling for its own maintenance. Life is sufficient, not
   necessary. The definition is a proposal: the authors say asymmetry's
   formalization is incomplete and modeller-relative.
+bears_on:
+- ADR-024
 ---
 <!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 

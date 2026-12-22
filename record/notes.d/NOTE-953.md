@@ -37,6 +37,8 @@ summary: >-
   uncertainty separability does not. Unfitted model-free agents show a
   flexibility–stability trade-off that model-based agents and humans do
   not.
+bears_on:
+- CLAIM-340
 ---
 
 # NOTE-953: Sung, Rigotti & Lee — factorized goal and uncertainty codes in lateral PFC

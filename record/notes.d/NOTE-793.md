@@ -26,6 +26,13 @@ summary: >-
   of commitments it calls a reference frame, so agency attributions are
   frame-relative. Each step is adapted from a cited result. It gives no
   definition of a frame, no proof and no principle for choosing one.
+bears_on:
+- QUESTION-032
+- CLAIM-174
+- CLAIM-194
+- THEORY-232
+- THEORY-071
+- THEORY-208
 ---
 <!-- pattern-ok-file: retired-citations THEORY-249, CLAIM-174, THEORY-071, THEORY-232, THEORY-208 — Proposed; the theory filed from this reading and the claims and accounts it bears on, open -->
 

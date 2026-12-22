@@ -35,6 +35,10 @@ summary: >-
   inverse-image corollary linking PL(S) and L(S), values in a pseudo-state,
   and the algebra of the quantity-value candidates. The Heyting structure
   on Sub_cl(Σ) is still only sketched.
+bears_on:
+- THEORY-037
+- THEORY-024
+- THEORY-020
 ---
 
 # NOTE-326: 'What is a Thing?': Topos Theory in the Foundations of Physics

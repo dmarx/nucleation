@@ -241,15 +241,20 @@ not a finding.
   - a `promote_when` that asks only for what the title asserts (ADR-065).
 - **The LIT**: status `Active` if it is worth reading, a new history
   version, and a summary rewritten from the reading.
-- **Every entry the reading bears on** gets a dated section, "Note of DATE:
-  AUTHOR, read", saying what the reading supports, qualifies or leaves
-  open. Change a status there only if the note says why.
+- **The NOTE's `bears_on`** names every entry a bullet of its "Bearing on
+  the record" leads with, in bold (ADR-tmpassmt). The bullet is the
+  bearing: it says what the reading supports, qualifies, objects to or
+  leaves open, which kind of bearing it is, and the page. The entry lists
+  the reading through the converse, `bearing`;
+  `python3 scratch/tools/note_bearings.py check` names any the field lacks.
+  - **No dated note on the entry for a bearing.** Write one only when the
+    reading shows the entry's own text should change, saying what and why.
+    Change a status there only if the note says why.
   - This includes the weaker bearings a reader reports, such as a
     contrast, not only the codes the brief named. A request to read a work
-    is a request for these notes and relations too; do not leave them for
-    the owner to ask for. Say in the note which kind of bearing it is, and
-    write a relation (step 9) only where the note names the reading as
-    evidence.
+    is a request for these bullets and relations too; do not leave them
+    for the owner to ask for. Write a relation (step 9) only where the
+    bullet names the reading as evidence.
   - A parallel, an analogy or background that bears on nothing the entry
     says gets no note on the entry. It is a bullet in the THEORY's
     `## Parallels` section, with the entry's code, the parallel in a

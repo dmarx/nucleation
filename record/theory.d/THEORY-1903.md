@@ -19,7 +19,13 @@ statement: >-
   rescaling the mean generator to the members' mean norm is what lifts the
   merge, on five Llama-3.1-8B experts from 41.01 to 46.25, above the
   experts' own 44.71
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - mathematics
@@ -36,6 +42,8 @@ summary: >-
   so(d) without it scores 41.01, barely above averaging rotations
   directly (39.53). One base model, the authors' own experts, no seeds.
   The wording is the reader's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the other ablation in which rescaling matters most -->
 

@@ -4,8 +4,17 @@ status: Open
 formerly:
 - LEAD-tmp1d2jf
 title: 'Read Hopkins, Kane, Lovett and Moshkovitz on bounded-memory active learning, with Kane et al. on inference dimension and Bhattacharjee and Mahajan, for what a memory that keeps its inferences must keep besides to stay revisable'
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: agent
+blocked_on:
+- 'the owner''s ruling on whether Theorem 15''s corner point defeats CLAIM-1977 or narrows it (the filed lean: narrowing)'
 method:
 - reading
 urgency: high

@@ -29,6 +29,10 @@ summary: >-
   a coupling of context-indexed variables whose same-content copies
   satisfy a property C. For inconsistently connected binary systems, C is
   multimaximality, characterized by adjacent pairs (Theorem II.3).
+bears_on:
+- THEORY-012
+- THEORY-013
+- CLAIM-069
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; cited for what this reading adds to it -->

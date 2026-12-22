@@ -32,6 +32,10 @@ summary: >-
   to large. The comparison with evolved crp-knockout strains supports the
   network's sign structure strongly and its irreversibility predictions
   only weakly; no transient perturbation was done in cells.
+bears_on:
+- THEORY-136
+- THEORY-178
+- THEORY-058
 ---
 
 

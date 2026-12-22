@@ -28,6 +28,11 @@ summary: >-
   costs accuracy asymmetrically. Under this method there is no common task
   representation across the two presentations, only partly overlapping
   mechanisms; the authors note they cannot prove the negative.
+bears_on:
+- QUESTION-024
+- CLAIM-029
+- CLAIM-118
+- THEORY-169
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-029, THEORY-264 — Proposed; the claims and theories this reading bears on or files, open -->
 

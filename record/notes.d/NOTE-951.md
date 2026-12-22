@@ -32,6 +32,13 @@ summary: >-
   with the same speller he had used before CLIS. Over days 106–462 he
   produced intelligible text on 44 of 107 days on which spelling was
   attempted, at about 1 character per minute.
+bears_on:
+- CASE-107
+- QUESTION-121
+- CLAIM-342
+- CLAIM-339
+- CLAIM-337
+- CLAIM-341
 ---
 
 # NOTE-951: Chaudhary et al. — intracortical spelling in a completely locked-in patient

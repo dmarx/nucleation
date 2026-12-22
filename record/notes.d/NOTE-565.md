@@ -22,6 +22,10 @@ summary: >-
   accountability may need nothing metaphysically robust. What makes a self
   a fit target of reactive attitudes is offered as a hunch: an intelligent
   self that perceives, understands and appreciates the world as we do.
+bears_on:
+- THEORY-122
+- THEORY-118
+- THEORY-121
 ---
 <!-- pattern-ok-file: retired-citations THEORY-147 — Proposed; the account filed from this reading -->
 <!-- pattern-ok-file: retired-citations THEORY-122, THEORY-118 — Proposed; Wolf's Reason View, Fischer and Ravizza's account and Wolf's asymmetry, named for how the lecture bears on them -->

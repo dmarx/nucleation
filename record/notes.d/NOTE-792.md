@@ -30,6 +30,10 @@ summary: >-
   change the transition matrix, so reproducibility cannot cause
   convergence. A population with all four strategies equally represented
   is never the worst and has low variance.
+bears_on:
+- QUESTION-047
+- THEORY-148
+- CLAIM-192
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-192, THEORY-148 — Proposed; the thesis and the transient-diversity account this reading bears on, named and not leaned on -->
 

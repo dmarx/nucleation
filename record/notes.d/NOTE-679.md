@@ -42,6 +42,9 @@ summary: >-
   cosh of the distances after centring at a new mean, with a perturbation
   bound growing as sinh² of the diameter; hyperbolic PGA has spurious local
   minima and only a local-convexity guarantee.
+bears_on:
+- QUESTION-025
+- THEORY-196
 ---
 <!-- pattern-ok-file: retired-citations THEORY-196, CLAIM-119, LIT-267 — Proposed or open; cited as what this reading produced and the accounts it bears on -->
 

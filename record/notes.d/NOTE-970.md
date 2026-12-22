@@ -36,6 +36,13 @@ summary: >-
   which the paper reads as proof of the energy cascade. That inference
   fails: one-point skewness alone produces the inequality. No information
   quantity is tied to the energy balance, and none is transferred.
+bears_on:
+- QUESTION-219
+- THEORY-754
+- THEORY-661
+- CLAIM-157
+- QUESTION-222
+- THEORY-709
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-970: Granero-Belinchón, Roux and Garnier — Scaling of information in turbulence

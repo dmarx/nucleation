@@ -40,6 +40,11 @@ summary: >-
   self-copying bits has Ψ = 1 bit and no emergence. Ψ is the whole-minus-sum
   information about V's next value minus V's one-step dynamical dependence,
   which ties it to Barnett–Seth dynamical independence ([THEORY-764](../theory.d/THEORY-764.md)).
+bears_on:
+- THEORY-497
+- QUESTION-115
+- QUESTION-218
+- QUESTION-222
 ---
 <!-- pattern-ok-file: retired-citations THEORY-497, THEORY-257 — Proposed; the accounts this reading bears on, open, nothing here rests on their being settled -->
 

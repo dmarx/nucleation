@@ -38,6 +38,8 @@ summary: >-
   paper's own weight-decay control shows FC2's α below 2, and traps in
   both layers, *without* a collapse (Fig. 6, Table 2). That undercuts its
   headline claim that α < 2 "invariably" heralds collapse.
+bears_on:
+- THEORY-035
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
 

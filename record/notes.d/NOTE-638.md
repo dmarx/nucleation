@@ -28,6 +28,9 @@ summary: >-
   distortion is defined as an expected maximum but the proofs use maxima
   of expectations; with KL divergence the function is the information
   bottleneck, which the paper does not note.
+bears_on:
+- CLAIM-050
+- CLAIM-088
 ---
 
 

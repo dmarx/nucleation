@@ -26,6 +26,13 @@ summary: >-
   probing and linear subspaces, then holds in all such models or none when
   Γ ⊆ N and Γ_q ⊆ M. Parallelism survives only inside N. There are no
   experiments.
+bears_on:
+- QUESTION-027
+- CLAIM-148
+- CLAIM-209
+- CLAIM-193
+- CLAIM-142
+- THEORY-175
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-209, CLAIM-193, CLAIM-142 — Open or Proposed; the question this work was registered for and the entries it is set beside, open -->
 <!-- pattern-ok-file: retired-citations CASE-398, CLAIM-1020, CLAIM-1027, CLAIM-1080 — new; filed by the lead run of 2026-11-23 -->

@@ -31,6 +31,9 @@ summary: >-
   heat-kernel bounds are cited rather than proved and one Hölder step holds
   only for d_T ≥ 1. Empirically it keeps tree neighbourhoods (best MAP) and
   not global distances (more distortion than hyperbolic MDS).
+bears_on:
+- QUESTION-025
+- CLAIM-119
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-119 — Proposed or open; cited as the question and claim this reading bears on -->
 

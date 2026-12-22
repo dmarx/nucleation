@@ -28,6 +28,9 @@ summary: >-
   prediction-error responses, effort costs and the override of defaults. It
   is a synthesis without a fitted model, and it leaves open how EVC is
   computed and what the cost function is.
+bears_on:
+- THEORY-056
+- THEORY-029
 ---
 <!-- pattern-ok-file: retired-citations THEORY-029, THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->
 

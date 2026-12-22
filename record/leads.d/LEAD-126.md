@@ -4,12 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpmbmxn
 title: 'Read the work on constitutive relevance for where maintenance is realized'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: high
 blocked_on:
-- 'a copy of the work behind SSRN, which the owner must supply; the others can be read now'
+- copies of Krickel (LIT-1925), Craver, Glennan and Povich (LIT-1931), Harinen (LIT-1938) and Romero (LIT-1933), whose only free copies are behind PhilArchive's and PhilSci-Archive's challenges, and of Segura (LIT-1030), behind SSRN, which the owner must supply
 method:
 - reading
 tags:

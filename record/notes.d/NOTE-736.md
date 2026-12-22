@@ -25,6 +25,10 @@ summary: >-
   with uptake as the audience's grasp of it. The scheme strains on orders
   and fails on institutional acts. What all illocutions share is an
   overt intention meant to be understood.
+bears_on:
+- CLAIM-221
+- CLAIM-151
+- QUESTION-073
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-221, CLAIM-151 — Proposed or Open; the objection, claim, question and cases this reading bears on, open -->
 

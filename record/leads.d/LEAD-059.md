@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpa2mqc
 title: 'File the demonstrated corollary that answers part of the question on reinforcing loops'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on marking the lead Done, since CLAIM-629 holds the corollary, and on whether to retitle it
 method:
 - formal
 tags:

@@ -28,6 +28,9 @@ summary: >-
   reductionist, nonconscious-priming, choice-overload and cultural
   critiques. Autonomy lies not in being an uncaused cause but in the
   capacity to "reflectively endorse or reject prompted actions" (p. 1573).
+bears_on:
+- THEORY-029
+- THEORY-040
 ---
 <!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040 — Proposed; this reading's bearing on them is stated, nothing here rests on them -->
 

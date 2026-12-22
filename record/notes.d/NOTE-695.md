@@ -40,6 +40,12 @@ summary: >-
   The case is interpretive. It shows fit, not entailment, and the one
   concrete construction of structural identity it cites works only for
   space-times without symmetries.
+bears_on:
+- THEORY-034
+- CLAIM-136
+- CLAIM-134
+- CLAIM-138
+- CLAIM-137
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-134, CLAIM-136, CLAIM-137, CLAIM-138, THEORY-038 — Proposed; cited as the open accounts and claims this reading bears on, not as settled -->
 

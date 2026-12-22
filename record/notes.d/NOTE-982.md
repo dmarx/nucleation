@@ -34,6 +34,13 @@ summary: >-
   vanishes. This is the positive half of Onsager's conjecture only. It
   does not show that rougher solutions dissipate. Two printed formulas in
   the manuscript are wrong as typeset, without effect on the result.
+bears_on:
+- THEORY-749
+- QUESTION-219
+- THEORY-754
+- QUESTION-217
+- QUESTION-220
+- QUESTION-221
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-257 — Proposed; open claims and readings this reading is set beside and does not address, nothing here rests on their being settled -->
 # NOTE-982: Constantin, E and Titi — Onsager's conjecture on energy conservation

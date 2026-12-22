@@ -34,6 +34,11 @@ summary: >-
   (h_i = λ_i^(1/2) f_i). The top-d eigenfunctions span the subspace that
   minimizes worst-case L²(p) approximation error over targets with
   E_p⁺[(g(a₁) − g(a₂))²] ≤ ε; that error is ε/(2(1 − λ_(d+1))).
+bears_on:
+- THEORY-001
+- THEORY-007
+- THEORY-005
+- THEORY-009
 ---
 <!-- pattern-ok-file: retired-citations THEORY-001, THEORY-005 — Proposed; the theories that cite this paper, open until it and its companions are read -->
 

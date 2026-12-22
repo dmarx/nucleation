@@ -31,6 +31,12 @@ summary: >-
   about the IB solutions at finite β, nor whether they nest. The record
   supplies the proof of the limit and shows that every finite-β optimum is
   a stochastic coarsening of the causal partition ([THEORY-743](../theory.d/THEORY-743.md)).
+bears_on:
+- QUESTION-220
+- CLAIM-152
+- THEORY-157
+- THEORY-194
+- THEORY-668
 ---
 <!-- pattern-ok-file: retired-citations THEORY-157 — Proposed; readings this note connects to, nothing here rests on their being settled -->
 # NOTE-976: Shalizi and Crutchfield — Information bottlenecks, causal states and statistical relevance bases

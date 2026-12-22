@@ -29,6 +29,10 @@ summary: >-
   The authors withdrew the paper in 2024 because its "locale of inputs" is
   not fit for purpose. This reading finds that Proposition 5's meet can
   leave the poset and that distributivity fails.
+bears_on:
+- THEORY-012
+- THEORY-014
+- THEORY-165
 ---
 
 <!-- pattern-ok-file: retired-citations LIT-813 — Superseded: the paper this note reads, withdrawn by its authors -->

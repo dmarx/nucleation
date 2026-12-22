@@ -4,10 +4,12 @@ status: Open
 formerly:
 - LEAD-tmpu1jj5
 title: 'Test formation and maintenance provenance for a maintained object richer than a scalar capacity, first in artificial agents, with interventions on the maintaining mechanism inside a declared boundary and dispositional models as the rival'
-version: 3
+version: 4
 stage: specified
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether to narrow, lower or close the lead, narrowed to an object richer than a scalar and the dispositional rival
 method:
 - empirical
 - formal
@@ -22,6 +24,11 @@ history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 tags:
 - individuation
 - cultural-evolution

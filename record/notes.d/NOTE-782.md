@@ -37,6 +37,11 @@ summary: >-
   effect vanishes once the disconnected component is removed. A residual
   stream direction passes the same test. One-dimensional fact patches and
   rank-1 edits are shown to be nearly interchangeable.
+bears_on:
+- QUESTION-030
+- CLAIM-130
+- CLAIM-150
+- TERM-038
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1011 — Proposed; ROME's storage reading, cited as the hypothesis THEORY-282 bears on, not leaned on -->
 <!-- pattern-ok-file: retired-citations THEORY-1026 — Proposed; Hase et al.'s account of why tracing and editing come apart, cited as open -->

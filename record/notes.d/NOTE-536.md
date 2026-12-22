@@ -28,6 +28,9 @@ summary: >-
   (93.17%). Middle residual updates add most; OOD-fitted residual scales
   downweight the last layers. The profile's shape persists over 50 decoding
   steps.
+bears_on:
+- THEORY-035
+- THEORY-039
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-035 — Rejected; named as the record's verdict on the compression account of generalization, which this paper's vocabulary echoes -->

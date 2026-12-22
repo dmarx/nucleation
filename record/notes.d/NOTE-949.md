@@ -39,6 +39,11 @@ summary: >-
   on the spot in elicitation. The evidence is about the response under
   each procedure; nothing in it tests whether a constructed preference
   persists or changes later judgements.
+bears_on:
+- CLAIM-341
+- TERM-039
+- CLAIM-127
+- CLAIM-342
 ---
 
 # NOTE-949: Slovic — the construction of preference

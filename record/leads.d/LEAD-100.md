@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphklt0
 title: 'Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness'
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-12-05'
@@ -17,9 +17,16 @@ history:
   date: '2026-12-09'
   note: >-
     Reopened at the owner's word of 2026-12-09: whether the order and its results settle ARG-019 is the owner's call, not yet made.
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: agent
 urgency: medium
+blocked_on:
+- 'the owner''s ruling on whether TERM-150 and CLAIM-944 settle ARG-019: reading (a), narrowed (the filed lean), or reading (b), settled'
 method:
 - formal
 tags:

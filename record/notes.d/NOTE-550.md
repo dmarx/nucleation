@@ -29,6 +29,8 @@ summary: >-
   The group's judgment on a conclusion can be fixed by members' judgments
   on premises alone. Emergent agency without members' conception of the
   group is judged unintelligible (§6).
+bears_on:
+- THEORY-043
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; the record's account of composed and decomposed minds, named for what this paper bears on -->

@@ -23,6 +23,8 @@ summary: >-
   vanilla 1.69–4.34, weight matching 0.34–1.56, learned matching 0.00 (ViT
   ×3), 0.02 (Tiny Shakespeare), 0.42 (BookCorpus); permutation-only learned
   0.29–1.60. Learned matching mainly refines O. Small models only.
+bears_on:
+- THEORY-010
 ---
 
 

@@ -30,6 +30,9 @@ summary: >-
   behind it is bad luck. The primary harm is situated hermeneutical
   inequality. Secondary harms include lost epistemic confidence and the
   social construction of identity.
+bears_on:
+- THEORY-317
+- QUESTION-072
 ---
 <!-- pattern-ok-file: retired-citations THEORY-317, THEORY-326 — Proposed; the account from the précis and the account filed from this reading -->
 

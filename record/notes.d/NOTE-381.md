@@ -31,6 +31,8 @@ summary: >-
   either generalises into causal exclusion or is ad hoc, and group-level
   explanation is often simpler. Kammerer's is still the best
   anti-nesting principle the author has met.
+bears_on:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the account this reading bears on, not leaned on -->
 

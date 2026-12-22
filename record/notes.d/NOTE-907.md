@@ -42,6 +42,8 @@ summary: >-
   does not state a containment theorem or the NP-completeness of containment or
   equivalence as such; both are standard corollaries of Lemma 13's proof and Theorem
   11's construction, and later papers cite them to it.
+bears_on:
+- CLAIM-308
 ---
 
 # NOTE-907: Chandra & Merlin — Optimal implementation of conjunctive queries in relational data bases

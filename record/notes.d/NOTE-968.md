@@ -39,6 +39,9 @@ summary: >-
   monotonicity and non-negative atoms. A game-theoretic argument that
   unique information depends on the source–source marginal is offered
   against Bertschinger et al.
+bears_on:
+- CLAIM-335
+- THEORY-712
 ---
 
 

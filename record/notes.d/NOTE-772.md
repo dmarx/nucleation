@@ -38,6 +38,11 @@ summary: >-
   much weaker and dataset-dependent, and there is no agreed threshold for
   calling a network collapsed. It also reports that networks more collapsed
   on ImageNet transfer worse.
+bears_on:
+- QUESTION-051
+- THEORY-083
+- THEORY-104
+- THEORY-213
 ---
 <!-- pattern-ok-file: retired-citations THEORY-104 — Proposed; the record's accounts of collapse, of layer-wise readout under shift, and of a symmetry account, which this review bears on -->
 

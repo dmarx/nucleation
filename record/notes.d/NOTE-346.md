@@ -28,6 +28,9 @@ summary: >-
   nothing but a conviction. Adding experience to physics' fundamentals
   would need independent evidence, which is absent. Argument by analogy,
   with one introspective premise.
+bears_on:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; this entry says how the work bears on those accounts, and does not lean on them -->
 

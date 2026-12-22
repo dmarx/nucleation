@@ -29,6 +29,8 @@ summary: >-
   k-decision problems, with three equivalent forms, and shows that for
   dichotomies two-action problems, and so the type I/type II error
   trade-off, already decide the order.
+bears_on:
+- THEORY-028
 ---
 
 # NOTE-595: Equivalent Comparisons of Experiments

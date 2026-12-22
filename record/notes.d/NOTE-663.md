@@ -29,6 +29,8 @@ summary: >-
   "topological simplification" reading and the Betti-number experiments go
   beyond them. The measured changes are fragmentation, not merging, at
   ηλ_max far below 1.
+bears_on:
+- THEORY-039
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the record's account of later training phases, which this reading bears on -->

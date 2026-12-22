@@ -35,6 +35,13 @@ summary: >-
   pre-registered difference-score test was inconclusive, so the study
   shows that the standard controls do not exclude suggestion, not that
   the illusion is suggestion.
+bears_on:
+- THEORY-765
+- THEORY-769
+- THEORY-767
+- THEORY-768
+- THEORY-458
+- QUESTION-048
 ---
 <!-- pattern-ok-file: retired-citations THEORY-765, THEORY-769, THEORY-767, THEORY-768 — Proposed; the accounts this reading bears on, named and not leaned on -->
 <!-- pattern-ok-file: retired-citations THEORY-458 — Proposed; the ownership–agency account this reading touches, not leaned on -->

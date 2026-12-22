@@ -40,6 +40,13 @@ summary: >-
   hand-chosen time recovers the decay of the conditional mean that the
   Markovian scheme misses. The paper states no fluctuation–dissipation
   relation and no criterion for when the Markovian term suffices.
+bears_on:
+- QUESTION-222
+- QUESTION-221
+- CLAIM-327
+- CLAIM-331
+- CLAIM-388
+- THEORY-755
 ---
 <!-- pattern-ok-file: retired-citations THEORY-257, CLAIM-327 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-989: Chorin, Hald and Kupferman — Optimal prediction and the Mori–Zwanzig representation

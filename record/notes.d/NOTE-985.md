@@ -35,6 +35,16 @@ summary: >-
   operator (α = 1). The truncation is claimed accurate to relative
   precision δ, which is wrong: the bound is absolute. Several displays
   carry errors, and the heat-kernel proof has a gap.
+bears_on:
+- QUESTION-217
+- CLAIM-164
+- CLAIM-331
+- THEORY-186
+- THEORY-086
+- THEORY-481
+- THEORY-478
+- QUESTION-160
+- THEORY-009
 ---
 <!-- pattern-ok-file: retired-citations NOTE-784 — Skimmed; the earlier reading whose phrase is checked here -->
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-186 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->

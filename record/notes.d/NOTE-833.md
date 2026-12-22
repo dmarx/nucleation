@@ -29,6 +29,10 @@ summary: >-
   that known classes sharing a rival attribute make it worse. The
   general error bound (Theorem 5.6) is approximate and averages all
   known classes into one block.
+bears_on:
+- THEORY-228
+- QUESTION-052
+- CLAIM-152
 ---
 <!-- pattern-ok-file: retired-citations NOTE-227 — Superseded; the skim of HaoChen et al. that first listed this paper -->
 <!-- pattern-ok-file: retired-citations THEORY-005, THEORY-320 — Proposed; an operator account this paper does not restate, and the account filed from this reading -->

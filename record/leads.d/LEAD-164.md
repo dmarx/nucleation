@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmptsimb
 title: 'Find a held case that checks a measured correspondence against evidence the measurement did not itself produce'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on which reading (A, B or C) of "evidence the measurement did not itself produce" CLAIM-510's condition means, and with it whether CLAIM-471's "estimate" returns to "establish"
 method:
 - reading
 - conceptual

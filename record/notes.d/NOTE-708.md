@@ -43,6 +43,11 @@ summary: >-
   author grades it so. The paper also argues that near the spinodal the
   barrier is negligible, so heterogeneous substrates must act on the
   prefactor, not the barrier.
+bears_on:
+- CLAIM-176
+- QUESTION-037
+- CLAIM-186
+- CLAIM-181
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 

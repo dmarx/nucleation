@@ -39,6 +39,10 @@ summary: >-
   identity (Thm 3.4). Evidence: 27 concepts on LLaMA-2 7B (26 show a
   common direction; thing⇒part does not), read from histograms and
   heatmaps with no test statistic, plus a Gemma-2B heatmap comparison.
+bears_on:
+- THEORY-017
+- THEORY-004
+- THEORY-008
 ---
 
 # NOTE-302: The Linear Representation Hypothesis and the Geometry of Large Language Models

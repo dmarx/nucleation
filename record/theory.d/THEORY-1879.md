@@ -20,7 +20,13 @@ statement: >-
   directions of the other tasks' latent features reduces the loss, raising
   task-arithmetic merges of eight GLUE LoRAs on Llama3-8B from 63.3 to 72.8
   average
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - representation-learning
@@ -38,6 +44,8 @@ summary: >-
   size. That the output shift is the cause is the paper's account; it
   does not measure the term falling with the gain. The wording is the
   reader's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmpkj4cf
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1897 — Proposed; filed with this entry -->
 <!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account this one is set beside -->

@@ -32,6 +32,10 @@ summary: >-
   Stronger coupling lowers the information the driven particle shares with
   the drive and raises what the particles share. Without the drive, the
   coupled particles are statistically independent.
+bears_on:
+- QUESTION-063
+- CLAIM-172
+- CLAIM-167
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-167 — Proposed; the coupling-architecture claims this reading bears on, open -->
 

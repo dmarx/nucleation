@@ -40,6 +40,8 @@ summary: >-
   transition samples per chain. The guarantee assumes independent draws
   from the occupancy measures, which needs restarts; samples from one
   running trajectory are outside it.
+bears_on:
+- QUESTION-008
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-008, CLAIM-034 — Deferred or Proposed; the set-aside question this work was filed for and its surviving one-way claim, cited as open -->
 

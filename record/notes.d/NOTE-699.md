@@ -41,6 +41,13 @@ summary: >-
   The paper never addresses that distinction, and in one of its own two
   examples the default is overridden by ease of rectification, which is
   a control criterion, not a causal one.
+bears_on:
+- QUESTION-009
+- CLAIM-030
+- THEORY-149
+- CLAIM-010
+- ADR-024
+- THEORY-208
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited as the question this paper sidesteps -->
 <!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited because the paper's causal criterion meets its form again -->

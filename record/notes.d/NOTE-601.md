@@ -34,6 +34,8 @@ summary: >-
   are categories, instances functors to Set, and a schema map induces
   migrations Σ ⊣ Δ ⊣ Π. The other five chapters were seen only at their
   openings and summaries.
+bears_on:
+- CLAIM-119
 ---
 
 <!-- pattern-ok-file: retired-citations CLAIM-119 — Proposed; named for the bearing reported, not edited -->

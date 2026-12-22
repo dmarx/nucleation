@@ -26,6 +26,9 @@ summary: >-
   function. A without P (superblindsight) seems not to occur; P without A
   is suggested, not shown, by the noticed drill, Sperling arrays, hypnotic
   analgesia and anaesthesia.
+bears_on:
+- THEORY-100
+- THEORY-023
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-100, THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->

@@ -42,6 +42,14 @@ summary: >-
   the paper's own Fig. 9 follows the former. Localization, stability and
   the near-linear complexity are argued or observed, not proved for the
   compressed algorithm.
+bears_on:
+- QUESTION-217
+- QUESTION-218
+- THEORY-745
+- CLAIM-164
+- CLAIM-331
+- THEORY-661
+- QUESTION-222
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
 

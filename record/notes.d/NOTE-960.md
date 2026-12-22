@@ -35,6 +35,11 @@ summary: >-
   perceived. The paper fixes the model and re-samples the data, and
   answers the worry that this confirms a wrong model by appeal to
   existence: agents without the right priors cannot exist.
+bears_on:
+- CLAIM-341
+- CLAIM-339
+- CLAIM-342
+- CLAIM-337
 ---
 
 # NOTE-960: Friston et al. — action and behavior: a free-energy formulation

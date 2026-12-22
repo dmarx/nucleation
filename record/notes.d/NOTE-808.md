@@ -29,6 +29,12 @@ summary: >-
   concept state in a second sector of Fock space. Negation appears only
   as the orthocomplement used to reach conjunction from disjunction, and
   is never measured.
+bears_on:
+- QUESTION-055
+- THEORY-041
+- CLAIM-041
+- THEORY-013
+- CLAIM-119
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-119, THEORY-013 — Proposed; the claim and account this reading bears on, open -->
 

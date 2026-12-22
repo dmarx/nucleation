@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmpd9e32
 title: 'Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: medium
+blocked_on:
+- the owner's ruling on replacing CLAIM-1749's ground THEORY-2449 with THEORY-2619 (supersede rather than promote), and on promoting THEORY-2420 (CLAIM-1749, note of 2026-12-08). This blocks only those choices; phases 1–4 are not blocked by it.
 method:
 - empirical
 - historical

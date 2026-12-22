@@ -40,6 +40,12 @@ summary: >-
   (1.00037 against 1). The maximal information is log 4 in the ordered
   phase and decays algebraically with the buffer in the critical one.
   The model's operators were known; the optimality theorem is cited.
+bears_on:
+- THEORY-194
+- THEORY-017
+- QUESTION-025
+- THEORY-185
+- THEORY-036
 ---
 <!-- pattern-ok-file: retired-citations THEORY-036 — Proposed; cited as accounts this reading is set beside -->
 

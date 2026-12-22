@@ -30,6 +30,10 @@ summary: >-
   experiments it reviews are read to show. "Felt" here means attended and
   reportable; the paper does not separate felt from unfelt in any further
   sense.
+bears_on:
+- QUESTION-059
+- THEORY-045
+- THEORY-093
 ---
 <!-- pattern-ok-file: retired-citations THEORY-101, THEORY-045, THEORY-093, THEORY-057 — Proposed; the accounts this reading bears on, open -->
 

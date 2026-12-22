@@ -39,6 +39,8 @@ summary: >-
   Lipschitz maps from n-point subsets of any metric space into ℓ₂ extend
   to the whole space with Lipschitz constant at most C(log n)^{1/2} times
   the original.
+bears_on:
+- QUESTION-120
 ---
 
 # NOTE-930: Johnson & Lindenstrauss — extensions of Lipschitz mappings into a Hilbert space

@@ -29,6 +29,8 @@ summary: >-
   speaker bet on novel-word meanings as predicted (r = .93); speakers'
   free descriptions follow informativeness only weakly (r = .19), and
   colour terms not at all.
+bears_on:
+- THEORY-172
 ---
 
 # NOTE-627: Informative communication in word production and word learning

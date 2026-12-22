@@ -31,6 +31,8 @@ summary: >-
   LoRA finetuning of SD v2 on its own selected samples, is rated best by
   humans in every sub-category, but
   its binding score falls sharply on pairs unseen in finetuning.
+bears_on:
+- THEORY-117
 ---
 
 # NOTE-592: T2I-CompBench

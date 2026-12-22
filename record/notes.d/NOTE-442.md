@@ -38,6 +38,9 @@ summary: >-
   Connell's quasi-simplex). Basic needs are defined by their consequences
   for well-being, and need-deprivation is offered as a principal source of
   distress and psychopathology.
+bears_on:
+- THEORY-029
+- THEORY-040
 ---
 <!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040 — Proposed; the bearing of this reading on them is stated, nothing here rests on them -->
 

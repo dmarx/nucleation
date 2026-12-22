@@ -31,6 +31,10 @@ summary: >-
   the belief sustains itself. Shown only in illustrative simulations,
   which also contrast exposure that restores context sensitivity with a
   precision-lowering drug that removes symptoms until it stops.
+bears_on:
+- QUESTION-045
+- THEORY-058
+- THEORY-053
 ---
 
 # NOTE-766: Linson et al. — Impaired context disambiguation in post-traumatic psychopathology

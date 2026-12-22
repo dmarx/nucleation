@@ -30,6 +30,9 @@ summary: >-
   change (p = 0.4625 for the q values), as the QQ equality predicts.
   Paired context effects across 72 studies lie along the predicted line of
   slope −1 (r = −0.82).
+bears_on:
+- THEORY-166
+- THEORY-013
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->

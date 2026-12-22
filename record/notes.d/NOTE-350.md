@@ -27,6 +27,9 @@ summary: >-
   behaviourism smuggles it in, and that every content-ascribing theory
   owes a "loan of intelligence" that must be repaid by analysing away a
   little man. Ends on belief's two norms, truth and accurate avowal.
+bears_on:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
 

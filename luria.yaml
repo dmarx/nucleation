@@ -787,6 +787,12 @@ vocabularies:
       dead-note-pointers:
         label: Repoint prose at removed dated notes
         blurb: repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content (ADR-200)
+      owner-waits-to-leads:
+        label: Put the owner's open choices into leads
+        blurb: reading each dated note that puts a choice to the owner, and drafting the lead that holds the choice where none does
+      lead-to-filing:
+        label: Do the filing a lead names
+        blurb: doing the filing work a lead names, a claim, distinction, question or study to file or an entry to revise or integrate, so that the lead is deleted rather than kept
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).
@@ -837,12 +843,14 @@ relations:
     required: false
     label: Bears on
     converse_label: Bearing on it
-    converse_blurb: the claims, accounts and cases that bear on this question without answering it, written by `luria link --fix` from their `bears_on` (ADR-060, ADR-092)
+    blurb: the entries this one bears on. From a claim, account, case, distinction or synthesis it reaches a question it bears on without answering it (ADR-060, ADR-092); from a reading (NOTE), each entry a bullet of its "Bearing on the record" leads with, whose text says what the reading found, support, qualification, objection, parallel or nothing (ADR-tmpassmt)
+    converse_blurb: the entries that bear on this one, derived from their `bears_on`; a reading reaches this list from its bearing section, without a note written here (ADR-060, ADR-092, ADR-tmpassmt)
     between:
       CASE: QUESTION
       CLAIM: QUESTION
       DISTINCTION: QUESTION
       EXEC: QUESTION
+      NOTE: [CLAIM, QUESTION, THEORY, TERM, CASE, ARG, SYNTHESIS, DISTINCTION, LEAD, ADR]
       SYNTHESIS: QUESTION
       THEORY: QUESTION
   between:

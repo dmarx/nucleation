@@ -31,6 +31,11 @@ summary: >-
   sensed with high precision, so covert attention to a place biases an
   overt saccade there, which the authors read as support for the premotor
   theory.
+bears_on:
+- CLAIM-337
+- CLAIM-341
+- CLAIM-339
+- CLAIM-342
 ---
 
 # NOTE-956: Parr & Friston — attention or salience?

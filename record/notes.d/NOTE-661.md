@@ -34,6 +34,10 @@ summary: >-
   directions, the bulk is finite-sample noise, and weight decay acts as a
   nuclear norm. Power-law targets are recovered mode by mode, giving
   heavy-tailed spectra and LASSO-rate scaling laws.
+bears_on:
+- THEORY-180
+- THEORY-106
+- THEORY-169
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-106 — Proposed; its scope is compared with this paper's interpolation peak -->

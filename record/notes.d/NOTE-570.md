@@ -21,6 +21,9 @@ summary: >-
   doctrine, after which banks built systems to detect reportable deposits,
   and corporate narratives and counter-narratives. The paper is agnostic
   about whether institutions have minds.
+bears_on:
+- THEORY-139
+- THEORY-127
 ---
 <!-- pattern-ok-file: retired-citations THEORY-137 — Proposed; the account filed from this reading -->
 

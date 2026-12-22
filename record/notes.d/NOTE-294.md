@@ -44,6 +44,9 @@ summary: >-
   lattice is not shown to be non-distributive or orthomodular, and the
   paper contains no Hilbert-space model and no treatment of combination;
   both are deferred to Part II.
+bears_on:
+- THEORY-012
+- THEORY-013
 ---
 
 # NOTE-294: A theory of concepts and their combinations I: The structure of the sets of contexts and properties

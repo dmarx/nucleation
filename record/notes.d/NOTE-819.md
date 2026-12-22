@@ -26,6 +26,9 @@ summary: >-
   simulations at N = 30 and 100, recall degrades severely near 0.15N
   patterns, memories closer than about a tenth of N fuse, and overload
   makes every memory irretrievable unless old ones are forgotten.
+bears_on:
+- CLAIM-179
+- CLAIM-182
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 

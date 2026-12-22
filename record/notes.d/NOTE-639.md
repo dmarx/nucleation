@@ -27,6 +27,9 @@ summary: >-
   early steps. Measured gains are in CLIP and caption similarity and
   human preference on two-subject prompts; attribute binding improves
   only in the figures, and relations are not addressed.
+bears_on:
+- CLAIM-123
+- CLAIM-321
 ---
 
 

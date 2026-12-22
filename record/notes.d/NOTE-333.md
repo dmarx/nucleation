@@ -41,6 +41,10 @@ summary: >-
   a global element 1 → Ω in Set^B, so the logic of "all consistent sets at
   once" is the distributive but non-Boolean Heyting algebra of sieves on
   B.
+bears_on:
+- THEORY-024
+- THEORY-020
+- THEORY-037
 ---
 
 # NOTE-333: Topos Theory and Consistent Histories: The Internal Logic of the Set of All Consistent Sets

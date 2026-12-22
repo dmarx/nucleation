@@ -27,6 +27,10 @@ summary: >-
   (pp. 5–6). Learning to make "a different or better difference" is the
   only mark given that separates it from a sea wave. The no-understanding
   premise rests on anecdote, and no criteria for agency are stated.
+bears_on:
+- QUESTION-009
+- THEORY-071
+- ADR-024
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred: named as the open question this editorial does not answer -->
 <!-- pattern-ok-file: retired-citations THEORY-071 — Proposed: named as the account this editorial's thesis conflicts with, not as support -->

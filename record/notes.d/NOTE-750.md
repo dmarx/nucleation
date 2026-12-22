@@ -30,6 +30,10 @@ summary: >-
   ICLR 2026 reviews named clarity and relevance less often. "Meaning" is
   measured by embedding position and by an LLM judge, never by the
   writers.
+bears_on:
+- QUESTION-002
+- CLAIM-115
+- CLAIM-147
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-147 — Proposed; the trope study this reading bears on, open -->
 <!-- pattern-ok-file: retired-citations CLAIM-115 — Superseded by CLAIM-220; the thesis this reading bears on, cited as it stood -->

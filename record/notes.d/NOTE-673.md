@@ -33,6 +33,10 @@ summary: >-
   collapse across layers by eye and keep their communities; downscaled
   replicas reproduce three dynamics, and multiscale greedy routing
   succeeds more often.
+bears_on:
+- THEORY-188
+- THEORY-190
+- QUESTION-025
 ---
 <!-- pattern-ok-file: retired-citations THEORY-188, THEORY-196 — Open or Proposed; cited for bearing -->
 

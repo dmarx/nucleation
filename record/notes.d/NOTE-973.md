@@ -33,6 +33,13 @@ summary: >-
   on isotropic turbulence and channel flow, beats Smagorinsky and the
   t-model on the Taylor–Green vortex, and puts the subgrid drain at the
   cutoff, as DNS does.
+bears_on:
+- QUESTION-222
+- CLAIM-331
+- QUESTION-219
+- THEORY-257
+- CLAIM-327
+- CLAIM-157
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-973: Parish and Duraisamy — Non-Markovian closure for LES via Mori–Zwanzig

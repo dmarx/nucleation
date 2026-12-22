@@ -31,6 +31,11 @@ summary: >-
   within-class covariance, gradient flow drives every singular value of
   Σ_W^(−1/2)M̃ to infinity as (4t/N)^(1/4), and drives them to equality.
   That gives NC1–NC4 in closed form.
+bears_on:
+- QUESTION-051
+- QUESTION-080
+- THEORY-083
+- THEORY-039
 ---
 <!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; the record's statement of collapse, its account of limiting dynamics, its comparison of late training phases, and the account filed from this reading -->
 

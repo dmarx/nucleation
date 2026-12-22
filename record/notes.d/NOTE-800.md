@@ -30,6 +30,11 @@ summary: >-
   embeddings settle into the top Laplacian eigenvectors without a rank
   bottleneck, shown empirically, with an informal partial proof. Why
   deeper models prefer geometry is left open.
+bears_on:
+- QUESTION-060
+- THEORY-274
+- QUESTION-052
+- THEORY-229
 ---
 <!-- pattern-ok-file: retired-citations THEORY-274 — Proposed; the account this reading bears on, and the one filed from it, open -->
 

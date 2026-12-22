@@ -36,6 +36,10 @@ summary: >-
   kernels. CKA is only loosely tied to NBS, inside a rank-dependent
   envelope. The result is finite-dimensional and linear; the infinite
   limits are heuristic.
+bears_on:
+- THEORY-004
+- THEORY-002
+- CLAIM-193
 ---
 <!-- pattern-ok-file: retired-citations THEORY-002, CLAIM-193 — Proposed; the theories and claim this reading bears on, open -->
 

@@ -42,6 +42,9 @@ summary: >-
   is tight. The lower bound comes from Leighton and Rao's flow–cut gap,
   and the same embeddings give an O(log k) max-flow/min-cut gap for k
   commodities.
+bears_on:
+- THEORY-392
+- QUESTION-120
 ---
 
 # NOTE-928: Linial, London & Rabinovich — the geometry of graphs

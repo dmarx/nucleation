@@ -31,6 +31,9 @@ summary: >-
   dictatorial authority. The Orwell/Stalin indeterminacy is rebuilt
   without verificationism: the two readings compress and predict equally,
   so neither better describes the pattern.
+bears_on:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts the reading may bear on, not leaned on -->
 

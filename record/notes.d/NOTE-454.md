@@ -24,6 +24,8 @@ summary: >-
   (an aversive cue; a maze barrier needing horizon four) and exploring by
   novelty. Its scalability is argued from pruning, not demonstrated; its
   first-principles grounding is cited, not developed.
+bears_on:
+- THEORY-045
 ---
 <!-- pattern-ok-file: retired-citations THEORY-045 — Proposed; named because its source LIT-542 is the record's other active-inference holding, not leaned on -->
 

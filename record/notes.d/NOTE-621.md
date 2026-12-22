@@ -26,6 +26,8 @@ summary: >-
   the post-update prediction; shows a trained single layer finds these
   weights up to scale, and that deeper trained models implement a
   curvature-corrected variant (GD++) rather than gradient descent.
+bears_on:
+- THEORY-169
 ---
 
 

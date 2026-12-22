@@ -27,6 +27,10 @@ summary: >-
   object counts alone. Mean causality passes 0.9 beyond about 4.4k, 2.0k
   and 1.1k co-occurrences respectively, at any training step.
   Correlational; LREs are relation maps, not attribute directions.
+bears_on:
+- QUESTION-025
+- THEORY-185
+- THEORY-234
 ---
 
 # NOTE-786: Merullo et al. — Linear Representations and Pretraining Data Frequency

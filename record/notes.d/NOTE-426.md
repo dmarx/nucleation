@@ -30,6 +30,8 @@ summary: >-
   self-organized-criticality corollary is a mean-field divergence. As
   Grinstein and Linsker showed, it does not survive keeping the quartic
   term.
+bears_on:
+- THEORY-026
 ---
 
 # NOTE-426: Information theory explanation of the fluctuation theorem, maximum entropy production and self-organized criticality in non-equilibrium stationary states

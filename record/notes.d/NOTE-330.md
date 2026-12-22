@@ -29,6 +29,8 @@ summary: >-
   learning and anticipation) and the cellular one (unmyelinated, ligand-
   and ion-permeable interoceptive axons, with ephaptic coupling, as the
   root of sentience) are hypotheses, and are presented as such.
+bears_on:
+- THEORY-045
 ---
 <!-- pattern-ok-file: retired-citations THEORY-045, LIT-193, THEORY-090 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 

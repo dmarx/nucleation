@@ -29,6 +29,14 @@ summary: >-
   eigenvector structure goes beyond what the shared laws imply. The pullback
   metric also gives minimum-disturbance steering, whose cost advantage over
   Euclidean steering it predicts.
+bears_on:
+- QUESTION-027
+- CLAIM-209
+- CLAIM-148
+- THEORY-175
+- CLAIM-193
+- CLAIM-142
+- QUESTION-052
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-209, CLAIM-193, CLAIM-142 — Open or Proposed; the question this work was registered for and the entries it is set beside, open -->
 

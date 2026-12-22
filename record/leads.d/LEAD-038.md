@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmp3wftc
 title: 'Construct a manipulated will and its unmanipulated twin and find a present-structure feature that tells them apart, or argue that none can and state what a record of the will''s formation must contain'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: high
+blocked_on:
+- the owner's ruling between CLAIM-866 and CLAIM-867 on a retained channel, and on whether CLAIM-868 answers QUESTION-071 (QUESTION-071, note of 2026-11-22)
 method:
 - conceptual
 tags:

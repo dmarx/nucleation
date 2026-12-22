@@ -43,6 +43,12 @@ summary: >-
   simulations, that orthogonal layers or suitable pretraining give such
   starts and scaled Gaussian layers do not, and that orthogonal tanh
   networks near gain 1 keep their Jacobians near-isometric.
+bears_on:
+- THEORY-186
+- THEORY-187
+- THEORY-182
+- THEORY-039
+- THEORY-086
 ---
 <!-- pattern-ok-file: retired-citations THEORY-186 — Proposed; the account of the three-layer result, which this paper first derived -->
 <!-- pattern-ok-file: retired-citations THEORY-182, THEORY-039 — Proposed; accounts this reading bears on -->

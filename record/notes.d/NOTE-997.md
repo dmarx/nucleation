@@ -34,6 +34,13 @@ summary: >-
   conclude the illusion is a perceptual one, "driven primarily by
   multisensory mechanisms". The reply grants every number and disputes
   that the asynchronous condition controls for expectation.
+bears_on:
+- THEORY-765
+- THEORY-769
+- THEORY-767
+- THEORY-768
+- THEORY-458
+- QUESTION-048
 ---
 <!-- pattern-ok-file: retired-citations THEORY-765, THEORY-769, THEORY-767, THEORY-768, THEORY-458 — Proposed; the accounts this comment bears on, examined and not leaned on -->
 

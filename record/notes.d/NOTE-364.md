@@ -34,6 +34,9 @@ summary: >-
   story coheres around two points there are two selves. The essay argues by
   analogy and thought experiment. Its evolutionary account of self-talk is
   speculation, and its evidence is cited.
+bears_on:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the open question the essay's robot bears on, not leaned on -->

@@ -25,6 +25,9 @@ summary: >-
   argument from consciousness is that its extreme form is solipsism. The
   positive case is admitted to be weak ("recitations tending to produce
   belief"); the programme is to educate a child-machine.
+bears_on:
+- THEORY-023
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed: named as the account this reading bears on, not as support -->
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed: named as the account this reading bears on, not as support -->

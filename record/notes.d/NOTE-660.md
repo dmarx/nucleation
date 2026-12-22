@@ -34,6 +34,11 @@ summary: >-
   Wikipedia that the predicted embeddings match word2vec's features and
   scores better than truncated PMI or PPMI. Its account of analogies is an
   empirical spiked-random-matrix fit.
+bears_on:
+- THEORY-001
+- THEORY-009
+- THEORY-002
+- THEORY-086
 ---
 <!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; named for the bearing of this reading on its caveat -->
 <!-- pattern-ok-file: retired-citations THEORY-002 — Proposed; named for a bearing, not as settled -->

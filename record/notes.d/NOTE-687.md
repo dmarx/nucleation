@@ -32,6 +32,15 @@ summary: >-
   symbol. On character-level text, the correlation decay exponent predicts
   where the loss for a given context length levels off. The route from
   correlations to learned hidden variables is argued, not proved.
+bears_on:
+- QUESTION-025
+- THEORY-185
+- THEORY-182
+- THEORY-183
+- THEORY-195
+- THEORY-186
+- CLAIM-046
+- CLAIM-119
 ---
 <!-- pattern-ok-file: retired-citations THEORY-182, THEORY-183, THEORY-186, THEORY-201, CLAIM-119, LIT-267 — Proposed or open; cited as what this reading bears on or produced -->
 

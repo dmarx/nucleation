@@ -4,14 +4,21 @@ status: Open
 formerly:
 - LEAD-tmp2guat
 title: 'Simulate populations with the same turnover and aggregate statistics where the criteria of individuality disagree, and test a search procedure and a lagged block criterion against them'
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: agent
 urgency: medium
+blocked_on:
+- the owner's ruling on whether CASE-347's result, which separates the commonly driven population only while its driver is observed, answers QUESTION-115 and QUESTION-116 for the model
 method:
 - empirical
 - formal

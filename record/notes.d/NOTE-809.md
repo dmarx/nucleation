@@ -31,6 +31,11 @@ summary: >-
   unnormalized patch: patching the subspace the rowspace component spans,
   as Makelov et al. specify, recovers the full effect. Its own GPT-2
   experiments agree that MLP8 carries almost no name-position information.
+bears_on:
+- QUESTION-030
+- CLAIM-150
+- CLAIM-130
+- THEORY-282
 ---
 
 # NOTE-809: Wu et al. — a reply to Makelov et al.'s interpretability illusion arguments

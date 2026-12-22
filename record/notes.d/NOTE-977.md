@@ -38,6 +38,20 @@ summary: >-
   source of dynamical sufficiency among several, distinct from symmetry
   (equitable partitions) and from linkage-equilibrium character
   aggregation.
+bears_on:
+- THEORY-661
+- QUESTION-221
+- CLAIM-388
+- QUESTION-218
+- CLAIM-157
+- CLAIM-331
+- THEORY-733
+- THEORY-257
+- CLAIM-327
+- QUESTION-217
+- QUESTION-220
+- QUESTION-222
+- QUESTION-219
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 

@@ -27,6 +27,9 @@ summary: >-
   mainly by driving 55–60% of agents, almost all of the majority, into
   silence. The network's direct effect on perception is small and not
   even of constant sign. Simulation only, with no empirical validation.
+bears_on:
+- QUESTION-047
+- CLAIM-192
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-192 — Proposed; the thesis this reading bears on, named and not leaned on, and the account filed from this reading -->
 

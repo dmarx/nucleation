@@ -53,6 +53,10 @@ summary: >-
   of G (Theorem 4.1). (3) An informal argument, explicitly "not a genuine
   deduction" (§5.2), that if partial truth is fixed by which weakenings of
   a proposition are totally true, the truth value is a sieve.
+bears_on:
+- THEORY-024
+- THEORY-020
+- THEORY-037
 ---
 
 # NOTE-329: A Topos Perspective on the Kochen-Specker Theorem: II. Conceptual Aspects, and Classical Analogues

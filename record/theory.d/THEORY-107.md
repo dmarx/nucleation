@@ -24,7 +24,13 @@ statement: >-
   interference in parameter coordinates: redundant small updates dilute the
   influential ones, and influential updates of different models conflict in
   sign
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    `bears_on` the question filed from THEORY-107's note of 2026-11-15, on
+    where merge interference lives (the lead-to-filing pass)
 tags:
 - loss-landscapes
 - anthology-candidate
@@ -44,6 +50,7 @@ summary: >-
   among checkpoints of one task as across tasks.
 bears_on:
 - QUESTION-069
+- QUESTION-tmpkj4cf
 ---
 
 # THEORY-107: Merging loses accuracy through interference

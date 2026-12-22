@@ -30,6 +30,14 @@ summary: >-
   qubit's circle violates it, up to √2, the stabilizer octahedron
   saturates it, and the simplicial theory escapes it because its jointly
   predictable states lack the orbit.
+bears_on:
+- QUESTION-067
+- THEORY-011
+- THEORY-015
+- THEORY-016
+- THEORY-010
+- CLAIM-009
+- CLAIM-037
 ---
 <!-- pattern-ok-file: retired-citations THEORY-010, CLAIM-009, CLAIM-037 — Proposed; the theories and claims this reading bears on or files, open -->
 

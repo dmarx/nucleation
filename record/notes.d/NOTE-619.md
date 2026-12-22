@@ -26,6 +26,8 @@ summary: >-
   Shannon capacity). It adds the information bottleneck, age of
   information, joint source–channel coding and LLMs as tools, and lists
   open problems. It catalogues rather than reconciles.
+bears_on:
+- CLAIM-088
 ---
 
 

@@ -30,6 +30,10 @@ summary: >-
   dichotomies are decodable above a shuffle null in 15 of 16 regions (GU
   0.82). Clustered neurons provably cap the condition geometry's
   participation ratio near min(k, M).
+bears_on:
+- THEORY-083
+- THEORY-102
+- THEORY-008
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 

@@ -26,6 +26,8 @@ summary: >-
   n < d, with n = tr(Σ(Σ + λnI)⁻¹) (Theorem 2). For sub-Gaussian rows the
   i.i.d.-design MSE converges to the surrogate formula (Theorem 3), at an
   observed O(1/d) rate.
+bears_on:
+- THEORY-080
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->

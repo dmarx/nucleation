@@ -26,6 +26,11 @@ summary: >-
   internal features, best on 8 of 10 shifts. A probe on the located variable
   beats a probe on its orthogonal complement on 7 of 10. Interchange
   accuracy and predictive power rise together only up to a point.
+bears_on:
+- QUESTION-030
+- QUESTION-028
+- CLAIM-078
+- CLAIM-150
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-078 — Proposed; the success criterion this reading is set beside, open -->
 <!-- pattern-ok-file: retired-citations THEORY-287 — Proposed; the account filed from this reading, and the one it is read against -->

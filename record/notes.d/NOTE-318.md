@@ -36,6 +36,8 @@ summary: >-
   initialisation). Switching to linearised training later gives better
   test accuracy (VGG-16 0.13 → 0.82 as the switch moves from ≤200 to 5,000
   iterations).
+bears_on:
+- THEORY-035
 ---
 
 # NOTE-318: New Evidence of the Two-Phase Learning Dynamics of Neural Networks

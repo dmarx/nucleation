@@ -4,8 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpel4ju
 title: 'Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection'
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: specified
 delegation: agent
+blocked_on:
+- 'the owner''s ruling under ADR-074 on two copies: a course resource behind a login on the University of Sao Paulo''s Moodle, possibly Gould 1999 (LIT-4293), and an Internet Archive lending scan of Collision of Wills (LIT-4231)'
 method:
 - reading
 urgency: high

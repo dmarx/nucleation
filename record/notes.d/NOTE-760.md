@@ -26,6 +26,12 @@ summary: >-
   luckiness function v. The switch distribution nearly resolves AIC–BIC,
   the RIPr gives tests safe under optional continuation, and MDL and Bayes
   can be inconsistent under misspecification. Results are cited, not proved.
+bears_on:
+- THEORY-087
+- CLAIM-154
+- CLAIM-188
+- QUESTION-040
+- THEORY-035
 ---
 <!-- pattern-ok-file: retired-citations THEORY-080, THEORY-035 — Proposed or Rejected; entries this review bears on, open or retired -->
 

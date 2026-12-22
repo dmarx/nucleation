@@ -37,6 +37,13 @@ summary: >-
   on moral evaluation, a parameter the paper leaves unspecified. No
   criterion of agency is applied to the supra-agent, and responsibility for
   DM, which Floridi & Sanders 2004 promised, is still not given.
+bears_on:
+- QUESTION-009
+- CLAIM-030
+- CLAIM-045
+- CLAIM-060
+- ADR-024
+- THEORY-208
 ---
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what this paper does and does not supply for it -->
 <!-- pattern-ok-file: retired-citations CLAIM-010 — Rejected; the permissiveness objection, cited as history the paper's usage bears on -->

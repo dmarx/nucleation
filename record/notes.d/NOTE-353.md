@@ -30,6 +30,9 @@ summary: >-
   degree, by how tightly their states are tied to one interpretation.
   Evolution explains easily why the strategy works; how the machinery does
   it is open, and the language of thought is a bet, not a necessity.
+bears_on:
+- THEORY-043
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-023 — Proposed; named as accounts this reading bears on, not leaned on -->
 

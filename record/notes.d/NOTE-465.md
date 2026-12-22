@@ -26,6 +26,10 @@ summary: >-
   reflective rejection of a threat to that identity. Valuing any identity
   commits us to valuing humanity, reasons are public, and animals' pain can
   obligate us. Argued, but "sketchy" by its own account.
+bears_on:
+- THEORY-029
+- THEORY-047
+- THEORY-075
 ---
 <!-- pattern-ok-file: retired-citations THEORY-075 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 <!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; named in Bearing on the record -->

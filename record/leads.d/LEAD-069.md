@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpbkgep
 title: 'Decide whether the record individuates the Game of Life block and eater, so that the Life constructions meet both halves of the answer to the achievement question'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 stage: idea
 delegation: human
 urgency: high
+blocked_on:
+- the owner's choice between CLAIM-871 (reading a, TERM-088's dynamical sense) and CLAIM-870 (reading b, CLAIM-157's one system) for QUESTION-281's "a form the record individuates"; then the lead's status and stage
 method:
 - conceptual
 tags:

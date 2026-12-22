@@ -24,6 +24,8 @@ summary: >-
   question stays open. Disjunctive and superficial-role identities are
   metaphysically possible but could never be accepted by inference to the
   best explanation.
+bears_on:
+- THEORY-023
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->

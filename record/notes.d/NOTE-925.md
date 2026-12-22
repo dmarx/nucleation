@@ -29,6 +29,8 @@ summary: >-
   to a constant, and the distributional lemma plus a union bound is the best
   route. The proof is an encoding argument over k-sparse point sets with
   k = ε⁻²/256, and the count it ends on is m = Ω(k lg(d/k)).
+bears_on:
+- QUESTION-120
 ---
 
 # NOTE-925: Larsen & Nelson — optimality of the Johnson–Lindenstrauss lemma

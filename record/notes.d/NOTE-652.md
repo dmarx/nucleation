@@ -31,6 +31,11 @@ summary: >-
   but with large and uneven losses. The assumption that such spaces differ
   by an angle-preserving map is never tested directly, and the evidence
   supports it only approximately.
+bears_on:
+- THEORY-175
+- THEORY-018
+- THEORY-112
+- THEORY-008
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-082 — Proposed; cited as the accounts and claims this reading bears on, not as settled -->
 

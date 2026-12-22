@@ -38,6 +38,8 @@ summary: >-
   so the plateau is when the attention extraction circuit forms. Nothing
   in the three phases is a compression of input information: the last
   phase adds individual-specific information.'
+bears_on:
+- THEORY-035
 ---
 
 # NOTE-319: How do language models learn facts? Dynamics, curricula and hallucinations
