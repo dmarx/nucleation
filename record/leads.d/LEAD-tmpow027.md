@@ -17,13 +17,13 @@ advances:
 - CLAIM-303
 blocked_on:
 - the owner's ruling on adding the realized-sequence bullet to CLAIM-308
-summary: 'CLAIM-308''s note of 2026-12-05 (A6 §8 and A7 §10.4 of "Universal
+summary: '[CLAIM-308](../claims.d/CLAIM-308.md)''s note of 2026-12-05 (A6 §8 and A7 §10.4 of "Universal
   Memory Schema Argument") finds that its competitive guarantee compares costs
   on the realized sequence of uses. It does not compare policies whose filings
   bring about different sequences, so value from uses that filing would enable
   goes unpriced. The proposed change is a bullet under "What it does not say":
   "That it prices filings which change which uses occur: the comparison is
-  on the realized sequence of uses." The same limitation goes on CLAIM-303
+  on the realized sequence of uses." The same limitation goes on [CLAIM-303](../claims.d/CLAIM-303.md)
   in a note from that batch. Adding it bounds the claim''s "no deterministic
   rule … guarantees materially better" to cost. Leaving it out leaves that
   scope unstated.'
@@ -33,7 +33,7 @@ summary: 'CLAIM-308''s note of 2026-12-05 (A6 §8 and A7 §10.4 of "Universal
 
 ## Why
 
-CLAIM-308's note of 2026-12-05 (A6 §8 and A7 §10.4 of "Universal Memory Schema Argument") finds that its competitive guarantee compares costs on the realized sequence of uses. It does not compare policies whose filings bring about different sequences, so value from uses that filing would enable goes unpriced. The proposed change is a bullet under "What it does not say": "That it prices filings which change which uses occur: the comparison is on the realized sequence of uses." The same limitation goes on CLAIM-303 in a note from that batch. Adding it bounds the claim's "no deterministic rule … guarantees materially better" to cost. Leaving it out leaves that scope unstated.
+[CLAIM-308](../claims.d/CLAIM-308.md)'s note of 2026-12-05 (A6 §8 and A7 §10.4 of "Universal Memory Schema Argument") finds that its competitive guarantee compares costs on the realized sequence of uses. It does not compare policies whose filings bring about different sequences, so value from uses that filing would enable goes unpriced. The proposed change is a bullet under "What it does not say": "That it prices filings which change which uses occur: the comparison is on the realized sequence of uses." The same limitation goes on [CLAIM-303](../claims.d/CLAIM-303.md) in a note from that batch. Adding it bounds the claim's "no deterministic rule … guarantees materially better" to cost. Leaving it out leaves that scope unstated.
 
 ## What it would do
 
@@ -43,4 +43,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-308, its section "Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §8 and A7 §10.4, what the guarantee compares" (W192 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-308](../claims.d/CLAIM-308.md), its section "Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §8 and A7 §10.4, what the guarantee compares" (W192 in scratch/studies/owner-waits/manifest.tsv).

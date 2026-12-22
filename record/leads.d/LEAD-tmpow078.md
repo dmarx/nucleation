@@ -28,7 +28,7 @@ summary: CLAIM-252's note of 2026-10-12 records a counter that reads fidelity
 
 ## Why
 
-CLAIM-252's note of 2026-10-12 records a counter that reads fidelity normatively and leaves to the owner whether CLAIM-189 (Proposed) and CLAIM-252 conflict. If they conflict, a rivals or correction relation is written and one gives way; if not, they stand side by side. The interlocutor reads them as compatible (advice only); CLAIM-250 was filed from the same exchange.
+[CLAIM-252](../claims.d/CLAIM-252.md)'s note of 2026-10-12 records a counter that reads fidelity normatively and leaves to the owner whether [CLAIM-189](../claims.d/CLAIM-189.md) (Proposed) and [CLAIM-252](../claims.d/CLAIM-252.md) conflict. If they conflict, a rivals or correction relation is written and one gives way; if not, they stand side by side. The interlocutor reads them as compatible (advice only); [CLAIM-250](../claims.d/CLAIM-250.md) was filed from the same exchange.
 
 ## What it would do
 
@@ -38,4 +38,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-252, its section "Note of 2026-10-12: a counter on main that reads fidelity normatively, left to the owner" (W187 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-252](../claims.d/CLAIM-252.md), its section "Note of 2026-10-12: a counter on main that reads fidelity normatively, left to the owner" (W187 in scratch/studies/owner-waits/manifest.tsv).

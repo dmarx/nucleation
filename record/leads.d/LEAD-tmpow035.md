@@ -19,7 +19,7 @@ advances:
 - CLAIM-710
 blocked_on:
 - the owner's ruling on bringing the governance seam into TERM-125
-summary: The reading of Frischmann and Benesch (LIT-3136, NOTE-2359; TERM-125's
+summary: The reading of Frischmann and Benesch ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../notes.d/NOTE-2359.md); [TERM-125](../terms.d/TERM-125.md)'s
   note of 2026-11-22) reports Frischmann and Ohm's line between a speed bump,
   which only costs, and a checkpoint, which opens a "governance seam". That
   is the term's impedance against its gate. Two things are put together. First,
@@ -34,7 +34,7 @@ summary: The reading of Frischmann and Benesch (LIT-3136, NOTE-2359; TERM-125's
 
 ## Why
 
-The reading of Frischmann and Benesch (LIT-3136, NOTE-2359; TERM-125's note of 2026-11-22) reports Frischmann and Ohm's line between a speed bump, which only costs, and a checkpoint, which opens a "governance seam". That is the term's impedance against its gate. Two things are put together. First, cite the seam as the literature's form of the distinction and list "friction with a functional purpose" as a neighbouring sense. Second, note that the seam names the gate, not the intervention opportunity, so adopting it as a synonym for either would blur them. Adopting it gives the term a published precedent. Declining it keeps the term's distinctions on its own cases.
+The reading of Frischmann and Benesch ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../notes.d/NOTE-2359.md); [TERM-125](../terms.d/TERM-125.md)'s note of 2026-11-22) reports Frischmann and Ohm's line between a speed bump, which only costs, and a checkpoint, which opens a "governance seam". That is the term's impedance against its gate. Two things are put together. First, cite the seam as the literature's form of the distinction and list "friction with a functional purpose" as a neighbouring sense. Second, note that the seam names the gate, not the intervention opportunity, so adopting it as a synonym for either would blur them. Adopting it gives the term a published precedent. Declining it keeps the term's distinctions on its own cases.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- TERM-125, its section "Note of 2026-11-22: Frischmann and Benesch, read" (W462 in scratch/studies/owner-waits/manifest.tsv).
+- [TERM-125](../terms.d/TERM-125.md), its section "Note of 2026-11-22: Frischmann and Benesch, read" (W462 in scratch/studies/owner-waits/manifest.tsv).

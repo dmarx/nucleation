@@ -19,7 +19,7 @@ advances:
 blocked_on:
 - the owner's ruling on keeping the split and the two additions
 summary: A58 §7.31 and A71 §13.2.4 of the exchange "Branch · Branch · Propose
-  Executive Summaries" propose keeping CLAIM-1606's two-sided split as the
+  Executive Summaries" propose keeping [CLAIM-1606](../claims.d/CLAIM-1606.md)'s two-sided split as the
   claim, telling the three lists as views of it, and adding composition and
   development to "What it does not derive", raised in its note of 2026-12-02.
   Not made at v3 (2026-12-07). Adopting it restructures the body; declining
@@ -30,7 +30,7 @@ summary: A58 §7.31 and A71 §13.2.4 of the exchange "Branch · Branch · Propos
 
 ## Why
 
-A58 §7.31 and A71 §13.2.4 of the exchange "Branch · Branch · Propose Executive Summaries" propose keeping CLAIM-1606's two-sided split as the claim, telling the three lists as views of it, and adding composition and development to "What it does not derive", raised in its note of 2026-12-02. Not made at v3 (2026-12-07). Adopting it restructures the body; declining keeps the three lists as they are.
+A58 §7.31 and A71 §13.2.4 of the exchange "Branch · Branch · Propose Executive Summaries" propose keeping [CLAIM-1606](../claims.d/CLAIM-1606.md)'s two-sided split as the claim, telling the three lists as views of it, and adding composition and development to "What it does not derive", raised in its note of 2026-12-02. Not made at v3 (2026-12-07). Adopting it restructures the body; declining keeps the three lists as they are.
 
 ## What it would do
 
@@ -40,4 +40,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1606, its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A58 §7.31 and A71 §13.2.4" (W152 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1606](../claims.d/CLAIM-1606.md), its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A58 §7.31 and A71 §13.2.4" (W152 in scratch/studies/owner-waits/manifest.tsv).

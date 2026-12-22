@@ -20,7 +20,7 @@ advances:
 blocked_on:
 - the owner's ruling on "orthogonal" against "complements"
 summary: The owner said "orthogonal" (U12); the drafts at A27 and A30 of the
-  exchange "Propose Executive Summaries" say "complements", raised in CLAIM-1398's
+  exchange "Propose Executive Summaries" say "complements", raised in [CLAIM-1398](../claims.d/CLAIM-1398.md)'s
   note of 2026-12-02. "Orthogonal" says the two vary independently; "complements"
   says each adds to the other. The manuscript text follows whichever is chosen.
 ---
@@ -30,7 +30,7 @@ summary: The owner said "orthogonal" (U12); the drafts at A27 and A30 of the
 
 ## Why
 
-The owner said "orthogonal" (U12); the drafts at A27 and A30 of the exchange "Propose Executive Summaries" say "complements", raised in CLAIM-1398's note of 2026-12-02. "Orthogonal" says the two vary independently; "complements" says each adds to the other. The manuscript text follows whichever is chosen.
+The owner said "orthogonal" (U12); the drafts at A27 and A30 of the exchange "Propose Executive Summaries" say "complements", raised in [CLAIM-1398](../claims.d/CLAIM-1398.md)'s note of 2026-12-02. "Orthogonal" says the two vary independently; "complements" says each adds to the other. The manuscript text follows whichever is chosen.
 
 ## What it would do
 
@@ -40,4 +40,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1398, its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", U12 and A25, with A27, A30 and A32" (W123 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1398](../claims.d/CLAIM-1398.md), its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", U12 and A25, with A27, A30 and A32" (W123 in scratch/studies/owner-waits/manifest.tsv).

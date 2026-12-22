@@ -46,4 +46,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1457, its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §2" (W134 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1457](../claims.d/CLAIM-1457.md), its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §2" (W134 in scratch/studies/owner-waits/manifest.tsv).

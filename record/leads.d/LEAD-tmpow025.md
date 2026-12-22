@@ -33,7 +33,7 @@ summary: CLAIM-1744's body note and its note of 2026-12-09 propose marking
 
 ## Why
 
-CLAIM-1744's body note and its note of 2026-12-09 propose marking it a member of organizational-origins-of-misalignment in `works`. A25 §VI of "Parasitic life strategies" calls domestication "highly relevant to The Organizational Origins of Misalignment", whose concern A25 §XV gives as the claim's second clause, "effective optimization without corresponding answerability". The manuscript does not cite the claim, so ADR-178's citation rule does not decide it. The curation entry of 2026-12 lists it as a waiting choice. Marking it adds the claim to the manuscript's member set. Not marking it leaves it outside.
+[CLAIM-1744](../claims.d/CLAIM-1744.md)'s body note and its note of 2026-12-09 propose marking it a member of organizational-origins-of-misalignment in `works`. A25 §VI of "Parasitic life strategies" calls domestication "highly relevant to The Organizational Origins of Misalignment", whose concern A25 §XV gives as the claim's second clause, "effective optimization without corresponding answerability". The manuscript does not cite the claim, so [ADR-178](../decisions.d/ADR-178.md)'s citation rule does not decide it. The curation entry of 2026-12 lists it as a waiting choice. Marking it adds the claim to the manuscript's member set. Not marking it leaves it outside.
 
 ## What it would do
 
@@ -43,4 +43,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1744, its section "Note of 2026-12-09: the exchange "Parasitic life strategies", A25 §VI" (W162 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1744](../claims.d/CLAIM-1744.md), its section "Note of 2026-12-09: the exchange "Parasitic life strategies", A25 §VI" (W162 in scratch/studies/owner-waits/manifest.tsv).

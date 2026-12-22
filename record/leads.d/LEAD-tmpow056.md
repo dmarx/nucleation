@@ -20,22 +20,22 @@ advances:
 blocked_on:
 - the owner's ruling on whether CLAIM-923 answers QUESTION-131's first two
   parts
-summary: 'LEAD-076 built the constructions QUESTION-131 asks for, filed as
-  CLAIM-923 (Active, demonstrated, `bears_on` the question). Under a resolution
+summary: '[LEAD-076](LEAD-076.md) built the constructions [QUESTION-131](../questions.d/QUESTION-131.md) asks for, filed as
+  [CLAIM-923](../claims.d/CLAIM-923.md) (Active, demonstrated, `bears_on` the question). Under a resolution
   that seeks joint satisfaction, thwarting needs structural frustration. Thwarting
   where joint satisfaction is attainable needs a resolution weighing authority
   or preference. Frustration without thwarting can be unvoiced or idle. The
   note of 2026-11-22: "Whether the first and second parts of ''What would
   answer it'' are answered is the owner''s call". The third part is answered
   only for the silencing test. A yes changes the edge to `answers` and splits
-  the question (ADR-049). A no leaves it Open with CLAIM-923 bearing on it.'
+  the question ([ADR-049](../decisions.d/ADR-049.md)). A no leaves it Open with [CLAIM-923](../claims.d/CLAIM-923.md) bearing on it.'
 ---
 
 # LEAD-tmpow056: Decide whether the frustration-and-thwarting claim answers the first and second parts of the question relating them, so that it takes `answers` and the question splits
 
 ## Why
 
-LEAD-076 built the constructions QUESTION-131 asks for, filed as CLAIM-923 (Active, demonstrated, `bears_on` the question). Under a resolution that seeks joint satisfaction, thwarting needs structural frustration. Thwarting where joint satisfaction is attainable needs a resolution weighing authority or preference. Frustration without thwarting can be unvoiced or idle. The note of 2026-11-22: "Whether the first and second parts of 'What would answer it' are answered is the owner's call". The third part is answered only for the silencing test. A yes changes the edge to `answers` and splits the question (ADR-049). A no leaves it Open with CLAIM-923 bearing on it.
+[LEAD-076](LEAD-076.md) built the constructions [QUESTION-131](../questions.d/QUESTION-131.md) asks for, filed as [CLAIM-923](../claims.d/CLAIM-923.md) (Active, demonstrated, `bears_on` the question). Under a resolution that seeks joint satisfaction, thwarting needs structural frustration. Thwarting where joint satisfaction is attainable needs a resolution weighing authority or preference. Frustration without thwarting can be unvoiced or idle. The note of 2026-11-22: "Whether the first and second parts of 'What would answer it' are answered is the owner's call". The third part is answered only for the silencing test. A yes changes the edge to `answers` and splits the question ([ADR-049](../decisions.d/ADR-049.md)). A no leaves it Open with [CLAIM-923](../claims.d/CLAIM-923.md) bearing on it.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- QUESTION-131, its section "Note of 2026-11-22: constructions in each direction, from [LEAD-076](../leads.d/LEAD-076.md)" (W395 in scratch/studies/owner-waits/manifest.tsv).
+- [QUESTION-131](../questions.d/QUESTION-131.md), its section "Note of 2026-11-22: constructions in each direction, from [LEAD-076](../leads.d/LEAD-076.md)" (W395 in scratch/studies/owner-waits/manifest.tsv).

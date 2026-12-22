@@ -19,10 +19,10 @@ advances:
 blocked_on:
 - the owner's ruling on naming the two functions in CLAIM-1390
 summary: 'A45 §8 of "Contemporary Advertising Ecosystem" reads the liquid-democratic
-  advertising design (CASE-472) as an implementation of CLAIM-1390. Its table
+  advertising design ([CASE-472](../cases.d/CASE-472.md)) as an implementation of [CLAIM-1390](../claims.d/CLAIM-1390.md). Its table
   has ten functions, including "Representation | Scoped and revocable liquid
   delegation" and "Institutional succession | Portable relationships and effective
-  forkability". CLAIM-1390''s note of 2026-12-06: "whether the statement should
+  forkability". [CLAIM-1390](../claims.d/CLAIM-1390.md)''s note of 2026-12-06: "whether the statement should
   name them is the owner''s call". Naming them would be a new version with
   a longer list. Not naming them leaves A45''s table as an application.'
 ---
@@ -32,7 +32,7 @@ summary: 'A45 §8 of "Contemporary Advertising Ecosystem" reads the liquid-democ
 
 ## Why
 
-A45 §8 of "Contemporary Advertising Ecosystem" reads the liquid-democratic advertising design (CASE-472) as an implementation of CLAIM-1390. Its table has ten functions, including "Representation | Scoped and revocable liquid delegation" and "Institutional succession | Portable relationships and effective forkability". CLAIM-1390's note of 2026-12-06: "whether the statement should name them is the owner's call". Naming them would be a new version with a longer list. Not naming them leaves A45's table as an application.
+A45 §8 of "Contemporary Advertising Ecosystem" reads the liquid-democratic advertising design ([CASE-472](../cases.d/CASE-472.md)) as an implementation of [CLAIM-1390](../claims.d/CLAIM-1390.md). Its table has ten functions, including "Representation | Scoped and revocable liquid delegation" and "Institutional succession | Portable relationships and effective forkability". [CLAIM-1390](../claims.d/CLAIM-1390.md)'s note of 2026-12-06: "whether the statement should name them is the owner's call". Naming them would be a new version with a longer list. Not naming them leaves A45's table as an application.
 
 ## What it would do
 
@@ -42,4 +42,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1390, its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §8" (W121 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1390](../claims.d/CLAIM-1390.md), its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §8" (W121 in scratch/studies/owner-waits/manifest.tsv).

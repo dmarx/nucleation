@@ -23,8 +23,8 @@ advances:
 blocked_on:
 - the owner's ruling on a relation from the claim to CLAIM-1657 or CLAIM-1647
 summary: A12 §18 of the exchange "Philosophical Discourse on Care Transfer"
-  sets CLAIM-1476 beside CLAIM-1657 and CLAIM-1647 (both Active), raised in
-  its note of 2026-12-02; no relation is proposed. Writing one ties CLAIM-1476's
+  sets [CLAIM-1476](../claims.d/CLAIM-1476.md) beside [CLAIM-1657](../claims.d/CLAIM-1657.md) and [CLAIM-1647](../claims.d/CLAIM-1647.md) (both Active), raised in
+  its note of 2026-12-02; no relation is proposed. Writing one ties [CLAIM-1476](../claims.d/CLAIM-1476.md)'s
   standing or reading to theirs; leaving none keeps it a parallel. Read-and-file
   step 9a may make this the filer's call, not the owner's.
 ---
@@ -34,7 +34,7 @@ summary: A12 §18 of the exchange "Philosophical Discourse on Care Transfer"
 
 ## Why
 
-A12 §18 of the exchange "Philosophical Discourse on Care Transfer" sets CLAIM-1476 beside CLAIM-1657 and CLAIM-1647 (both Active), raised in its note of 2026-12-02; no relation is proposed. Writing one ties CLAIM-1476's standing or reading to theirs; leaving none keeps it a parallel. Read-and-file step 9a may make this the filer's call, not the owner's.
+A12 §18 of the exchange "Philosophical Discourse on Care Transfer" sets [CLAIM-1476](../claims.d/CLAIM-1476.md) beside [CLAIM-1657](../claims.d/CLAIM-1657.md) and [CLAIM-1647](../claims.d/CLAIM-1647.md) (both Active), raised in its note of 2026-12-02; no relation is proposed. Writing one ties [CLAIM-1476](../claims.d/CLAIM-1476.md)'s standing or reading to theirs; leaving none keeps it a parallel. Read-and-file step 9a may make this the filer's call, not the owner's.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1476, its section "Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §18" (W135 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1476](../claims.d/CLAIM-1476.md), its section "Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §18" (W135 in scratch/studies/owner-waits/manifest.tsv).

@@ -19,15 +19,15 @@ advances:
 - QUESTION-115
 blocked_on:
 - the owner's ruling on whether CASE-320's variant meets THEORY-607's promote_when
-summary: 'THEORY-607''s promote_when asks for one objective, prediction error
+summary: '[THEORY-607](../theory.d/THEORY-607.md)''s promote_when asks for one objective, prediction error
   plus cost, that picks out the collectives "with the selected grain shifting
-  as the transition proceeds". Its note of 2026-11-22 reports CASE-320: Bourrat''s
+  as the transition proceeds". Its note of 2026-11-22 reports [CASE-320](../cases.d/CASE-320.md): Bourrat''s
   δC|E with cost picks the patches at every stage without shifting; an unconditional,
   distributional δC with cost (the assistant''s form, not the paper''s) does
-  shift, in a narrow window of κ. Raised there and in LEAD-167''s note of
-  the same date. A yes opens THEORY-607 to promotion; a no leaves it Proposed.
-  The promotion review reads promote_when (ADR-187), and the status review
-  could rule it under ADR-057.'
+  shift, in a narrow window of κ. Raised there and in [LEAD-167](LEAD-167.md)''s note of
+  the same date. A yes opens [THEORY-607](../theory.d/THEORY-607.md) to promotion; a no leaves it Proposed.
+  The promotion review reads promote_when ([ADR-187](../decisions.d/ADR-187.md)), and the status review
+  could rule it under [ADR-057](../decisions.d/ADR-057.md).'
 ---
 <!-- pattern-ok-file: retired-citations CASE-320 THEORY-607 — named as the entries the choice is about -->
 
@@ -35,7 +35,7 @@ summary: 'THEORY-607''s promote_when asks for one objective, prediction error
 
 ## Why
 
-THEORY-607's promote_when asks for one objective, prediction error plus cost, that picks out the collectives "with the selected grain shifting as the transition proceeds". Its note of 2026-11-22 reports CASE-320: Bourrat's δC|E with cost picks the patches at every stage without shifting; an unconditional, distributional δC with cost (the assistant's form, not the paper's) does shift, in a narrow window of κ. Raised there and in LEAD-167's note of the same date. A yes opens THEORY-607 to promotion; a no leaves it Proposed. The promotion review reads promote_when (ADR-187), and the status review could rule it under ADR-057.
+[THEORY-607](../theory.d/THEORY-607.md)'s promote_when asks for one objective, prediction error plus cost, that picks out the collectives "with the selected grain shifting as the transition proceeds". Its note of 2026-11-22 reports [CASE-320](../cases.d/CASE-320.md): Bourrat's δC|E with cost picks the patches at every stage without shifting; an unconditional, distributional δC with cost (the assistant's form, not the paper's) does shift, in a narrow window of κ. Raised there and in [LEAD-167](LEAD-167.md)'s note of the same date. A yes opens [THEORY-607](../theory.d/THEORY-607.md) to promotion; a no leaves it Proposed. The promotion review reads promote_when ([ADR-187](../decisions.d/ADR-187.md)), and the status review could rule it under [ADR-057](../decisions.d/ADR-057.md).
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- LEAD-167, its section "Note of 2026-11-22: carried out on a minimal scaffolding model" (W340 in scratch/studies/owner-waits/manifest.tsv).
+- [LEAD-167](LEAD-167.md), its section "Note of 2026-11-22: carried out on a minimal scaffolding model" (W340 in scratch/studies/owner-waits/manifest.tsv).

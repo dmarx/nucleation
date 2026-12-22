@@ -30,7 +30,7 @@ summary: CLAIM-152 charges circularity; CLAIM-217's note of 2026-10-12 asks
 
 ## Why
 
-CLAIM-152 charges circularity; CLAIM-217's note of 2026-10-12 asks whether the charge reaches its competent-uptake standard, and its status_note of 2026-10-30 is still unanswered. If it applies, CLAIM-217 needs a non-circular standard or narrows; if not, the status_note's doubt is discharged. The interlocutor's reading is advice only.
+[CLAIM-152](../claims.d/CLAIM-152.md) charges circularity; [CLAIM-217](../claims.d/CLAIM-217.md)'s note of 2026-10-12 asks whether the charge reaches its competent-uptake standard, and its status_note of 2026-10-30 is still unanswered. If it applies, [CLAIM-217](../claims.d/CLAIM-217.md) needs a non-circular standard or narrows; if not, the status_note's doubt is discharged. The interlocutor's reading is advice only.
 
 ## What it would do
 
@@ -40,4 +40,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-217, its section "Note of 2026-10-12: a circularity charge, left to the owner" (W183 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-217](../claims.d/CLAIM-217.md), its section "Note of 2026-10-12: a circularity charge, left to the owner" (W183 in scratch/studies/owner-waits/manifest.tsv).

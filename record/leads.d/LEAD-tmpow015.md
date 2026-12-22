@@ -19,13 +19,13 @@ advances:
 blocked_on:
 - the owner's choice between TERM-144 and the note on CLAIM-830 for the name
   "Gibrat"
-summary: 'CLAIM-830 uses "Gibrat''s lognormal growth" for proportional growth
+summary: '[CLAIM-830](../claims.d/CLAIM-830.md) uses "Gibrat''s lognormal growth" for proportional growth
   without entry. Simon, as Newman reports him, called the rich-get-richer
   rule with entry "the Gibrat principle". Two alternatives were filed on 2026-11-22:
-  (a) TERM-144, which gives the senses with sources and is the filed lean,
-  and (b) the note on CLAIM-830, which reads "Gibrat growth" there as proportional
+  (a) [TERM-144](../terms.d/TERM-144.md), which gives the senses with sources and is the filed lean,
+  and (b) the note on [CLAIM-830](../claims.d/CLAIM-830.md), which reads "Gibrat growth" there as proportional
   growth without entry or a floor and stands alone if the owner prefers no
-  term. Choosing (a) adopts TERM-144. Choosing (b) leaves the vocabulary without
+  term. Choosing (a) adopts [TERM-144](../terms.d/TERM-144.md). Choosing (b) leaves the vocabulary without
   the term.'
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-830 TERM-144 — named as the entries the choice is about -->
@@ -34,7 +34,7 @@ summary: 'CLAIM-830 uses "Gibrat''s lognormal growth" for proportional growth
 
 ## Why
 
-CLAIM-830 uses "Gibrat's lognormal growth" for proportional growth without entry. Simon, as Newman reports him, called the rich-get-richer rule with entry "the Gibrat principle". Two alternatives were filed on 2026-11-22: (a) TERM-144, which gives the senses with sources and is the filed lean, and (b) the note on CLAIM-830, which reads "Gibrat growth" there as proportional growth without entry or a floor and stands alone if the owner prefers no term. Choosing (a) adopts TERM-144. Choosing (b) leaves the vocabulary without the term.
+[CLAIM-830](../claims.d/CLAIM-830.md) uses "Gibrat's lognormal growth" for proportional growth without entry. Simon, as Newman reports him, called the rich-get-richer rule with entry "the Gibrat principle". Two alternatives were filed on 2026-11-22: (a) [TERM-144](../terms.d/TERM-144.md), which gives the senses with sources and is the filed lean, and (b) the note on [CLAIM-830](../claims.d/CLAIM-830.md), which reads "Gibrat growth" there as proportional growth without entry or a floor and stands alone if the owner prefers no term. Choosing (a) adopts [TERM-144](../terms.d/TERM-144.md). Choosing (b) leaves the vocabulary without the term.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-830, its section "Note of 2026-11-22: the name "Gibrat" (alternative b)" (W301 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-830](../claims.d/CLAIM-830.md), its section "Note of 2026-11-22: the name "Gibrat" (alternative b)" (W301 in scratch/studies/owner-waits/manifest.tsv).

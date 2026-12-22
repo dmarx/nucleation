@@ -22,12 +22,12 @@ blocked_on:
 - the owner's ruling on filing A14 §5's curation axis as a distinction
 summary: 'A14 §5 of the exchange "Contemporary Advertising Ecosystem" draws
   a curation axis: serving an endorsed pursuit against serving the consumption
-  that competes with it. DISTINCTION-008''s note of 2026-12-06 says this is
-  not DISTINCTION-008''s appetitive/consummatory axis, since both of those
+  that competes with it. [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md)''s note of 2026-12-06 says this is
+  not [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md)''s appetitive/consummatory axis, since both of those
   work within consumption. It proposes filing the new axis as a distinction
-  of its own with DISTINCTION-008 and CLAIM-1525 as neighbours, and says this
+  of its own with [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md) and [CLAIM-1525](../claims.d/CLAIM-1525.md) as neighbours, and says this
   waits on the owner. Nothing on the record files it yet. Filing it gives
-  DISTINCTION-025''s granted-precedence reading a curation-side counterpart.'
+  [DISTINCTION-025](../distinctions.d/DISTINCTION-025.md)''s granted-precedence reading a curation-side counterpart.'
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1525 DISTINCTION-008 DISTINCTION-025 — named as the entries the choice is about -->
 
@@ -35,7 +35,7 @@ summary: 'A14 §5 of the exchange "Contemporary Advertising Ecosystem" draws
 
 ## Why
 
-A14 §5 of the exchange "Contemporary Advertising Ecosystem" draws a curation axis: serving an endorsed pursuit against serving the consumption that competes with it. DISTINCTION-008's note of 2026-12-06 says this is not DISTINCTION-008's appetitive/consummatory axis, since both of those work within consumption. It proposes filing the new axis as a distinction of its own with DISTINCTION-008 and CLAIM-1525 as neighbours, and says this waits on the owner. Nothing on the record files it yet. Filing it gives DISTINCTION-025's granted-precedence reading a curation-side counterpart.
+A14 §5 of the exchange "Contemporary Advertising Ecosystem" draws a curation axis: serving an endorsed pursuit against serving the consumption that competes with it. [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md)'s note of 2026-12-06 says this is not [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md)'s appetitive/consummatory axis, since both of those work within consumption. It proposes filing the new axis as a distinction of its own with [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md) and [CLAIM-1525](../claims.d/CLAIM-1525.md) as neighbours, and says this waits on the owner. Nothing on the record files it yet. Filing it gives [DISTINCTION-025](../distinctions.d/DISTINCTION-025.md)'s granted-precedence reading a curation-side counterpart.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- DISTINCTION-008, its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A14 §5" (W312 in scratch/studies/owner-waits/manifest.tsv).
+- [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md), its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A14 §5" (W312 in scratch/studies/owner-waits/manifest.tsv).

@@ -20,7 +20,7 @@ advances:
 - TERM-100
 blocked_on:
 - the owner's ruling on revising CLAIM-1248's title and step 4
-summary: 'The re-derivation of 2026-11-25 (LEAD-252''s recomputation pass)
+summary: 'The re-derivation of 2026-11-25 ([LEAD-252](LEAD-252.md)''s recomputation pass)
   found that step 4 does not follow. A45''s fourth test, perturbing the local
   coupling, is a maintenance-provenance test of the constituents'' own process,
   and it does part conditioned from negotiated coordination. What follows
@@ -35,7 +35,7 @@ summary: 'The re-derivation of 2026-11-25 (LEAD-252''s recomputation pass)
 
 ## Why
 
-The re-derivation of 2026-11-25 (LEAD-252's recomputation pass) found that step 4 does not follow. A45's fourth test, perturbing the local coupling, is a maintenance-provenance test of the constituents' own process, and it does part conditioned from negotiated coordination. What follows is narrower: removing the supervisor is the one such test with respect to the supervisor. Revising the title and step 4 states that narrower claim. Leaving them states a step the record has found invalid. The note gives the revision to "the filer's or the owner's".
+The re-derivation of 2026-11-25 ([LEAD-252](LEAD-252.md)'s recomputation pass) found that step 4 does not follow. A45's fourth test, perturbing the local coupling, is a maintenance-provenance test of the constituents' own process, and it does part conditioned from negotiated coordination. What follows is narrower: removing the supervisor is the one such test with respect to the supervisor. Revising the title and step 4 states that narrower claim. Leaving them states a step the record has found invalid. The note gives the revision to "the filer's or the owner's".
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1248, its section "Note of 2026-11-25: re-derived, one step that does not follow, and what holds it back" (W086 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1248](../claims.d/CLAIM-1248.md), its section "Note of 2026-11-25: re-derived, one step that does not follow, and what holds it back" (W086 in scratch/studies/owner-waits/manifest.tsv).

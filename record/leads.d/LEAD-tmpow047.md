@@ -21,10 +21,10 @@ advances:
 - CLAIM-2034
 blocked_on:
 - the owner's ruling on the ontological placement of a feud
-summary: 'CLAIM-2017''s notes of 2026-12-14 file three placements from Guizzardi
-  (2005): a relator (CLAIM-2037, "the reader''s best fit"), a collective (CLAIM-2036,
-  "a poor fit") and a perdurant (CLAIM-2039). They then file a fourth from
-  OntoClean, a rigid social whole (CLAIM-2034). They are "for the owner to
+summary: '[CLAIM-2017](../claims.d/CLAIM-2017.md)''s notes of 2026-12-14 file three placements from Guizzardi
+  (2005): a relator ([CLAIM-2037](../claims.d/CLAIM-2037.md), "the reader''s best fit"), a collective ([CLAIM-2036](../claims.d/CLAIM-2036.md),
+  "a poor fit") and a perdurant ([CLAIM-2039](../claims.d/CLAIM-2039.md)). They then file a fourth from
+  OntoClean, a rigid social whole ([CLAIM-2034](../claims.d/CLAIM-2034.md)). They are "for the owner to
   choose between", and each alternative''s body says "The owner chooses".
   The relator makes the feud depend on both parties. The social whole makes
   it a substantial whole constituted by its carriers. The perdurant applies
@@ -37,7 +37,7 @@ summary: 'CLAIM-2017''s notes of 2026-12-14 file three placements from Guizzardi
 
 ## Why
 
-CLAIM-2017's notes of 2026-12-14 file three placements from Guizzardi (2005): a relator (CLAIM-2037, "the reader's best fit"), a collective (CLAIM-2036, "a poor fit") and a perdurant (CLAIM-2039). They then file a fourth from OntoClean, a rigid social whole (CLAIM-2034). They are "for the owner to choose between", and each alternative's body says "The owner chooses". The relator makes the feud depend on both parties. The social whole makes it a substantial whole constituted by its carriers. The perdurant applies the claim's persistence conditions only loosely. The choice fixes what ends a feud on the record's account.
+[CLAIM-2017](../claims.d/CLAIM-2017.md)'s notes of 2026-12-14 file three placements from Guizzardi (2005): a relator ([CLAIM-2037](../claims.d/CLAIM-2037.md), "the reader's best fit"), a collective ([CLAIM-2036](../claims.d/CLAIM-2036.md), "a poor fit") and a perdurant ([CLAIM-2039](../claims.d/CLAIM-2039.md)). They then file a fourth from OntoClean, a rigid social whole ([CLAIM-2034](../claims.d/CLAIM-2034.md)). They are "for the owner to choose between", and each alternative's body says "The owner chooses". The relator makes the feud depend on both parties. The social whole makes it a substantial whole constituted by its carriers. The perdurant applies the claim's persistence conditions only loosely. The choice fixes what ends a feud on the record's account.
 
 ## What it would do
 
@@ -47,4 +47,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-2017, its section "Note of 2026-12-14: Guizzardi (2005), read" (W181 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-2017](../claims.d/CLAIM-2017.md), its section "Note of 2026-12-14: Guizzardi (2005), read" (W181 in scratch/studies/owner-waits/manifest.tsv).

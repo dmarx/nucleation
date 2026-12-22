@@ -20,16 +20,16 @@ advances:
 blocked_on:
 - the owner's ruling on adding administration of consequences as a ground
 summary: A4 §2 of the exchange "Philosophical Discourse on Care Transfer"
-  proposes administration of consequences as a sixth ground in CLAIM-739's
+  proposes administration of consequences as a sixth ground in [CLAIM-739](../claims.d/CLAIM-739.md)'s
   statement, raised in its note of 2026-12-02. Adding it widens the claim
-  and sharpens its tension with CLAIM-749 (Active); declining keeps five grounds.
+  and sharpens its tension with [CLAIM-749](../claims.d/CLAIM-749.md) (Active); declining keeps five grounds.
 ---
 
 # LEAD-tmpow084: Decide whether the claim on grounds of domination gains a sixth ground
 
 ## Why
 
-A4 §2 of the exchange "Philosophical Discourse on Care Transfer" proposes administration of consequences as a sixth ground in CLAIM-739's statement, raised in its note of 2026-12-02. Adding it widens the claim and sharpens its tension with CLAIM-749 (Active); declining keeps five grounds.
+A4 §2 of the exchange "Philosophical Discourse on Care Transfer" proposes administration of consequences as a sixth ground in [CLAIM-739](../claims.d/CLAIM-739.md)'s statement, raised in its note of 2026-12-02. Adding it widens the claim and sharpens its tension with [CLAIM-749](../claims.d/CLAIM-749.md) (Active); declining keeps five grounds.
 
 ## What it would do
 
@@ -39,4 +39,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-739, its section "Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A4 §2" (W289 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-739](../claims.d/CLAIM-739.md), its section "Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A4 §2" (W289 in scratch/studies/owner-waits/manifest.tsv).

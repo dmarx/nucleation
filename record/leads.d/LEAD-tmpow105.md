@@ -29,7 +29,7 @@ summary: LEAD-141's note of 2026-11-22 found that Axelrod and colleagues (LIT-31
 
 ## Why
 
-LEAD-141's note of 2026-11-22 found that Axelrod and colleagues (LIT-3135) do not test Metzinger's H1 (ARG-215, Rejected) and that a Europe PMC search found no study that manipulates the agent's awareness of its own control and records the onset or end of episodes. It leaves to the owner whether to file the test as a proposed-study CASE. Run-lead step 3, under ADR-195, tells a worker to draft and file a proposed-study CASE when a computational or empirical lead has none, and then stop.
+[LEAD-141](LEAD-141.md)'s note of 2026-11-22 found that Axelrod and colleagues ([LIT-3135](../literature.d/LIT-3135.md)) do not test Metzinger's H1 ([ARG-215](../arguments.d/ARG-215.md), Rejected) and that a Europe PMC search found no study that manipulates the agent's awareness of its own control and records the onset or end of episodes. It leaves to the owner whether to file the test as a proposed-study CASE. Run-lead step 3, under [ADR-195](../decisions.d/ADR-195.md), tells a worker to draft and file a proposed-study CASE when a computational or empirical lead has none, and then stop.
 
 ## What it would do
 
@@ -39,4 +39,4 @@ A worker does the filing the summary names, under the rule it cites, and the lea
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- LEAD-141, its section "Note of 2026-11-22: Axelrod and colleagues read, and the search for tests of H1 and H3" (W336 in scratch/studies/owner-waits/manifest.tsv).
+- [LEAD-141](LEAD-141.md), its section "Note of 2026-11-22: Axelrod and colleagues read, and the search for tests of H1 and H3" (W336 in scratch/studies/owner-waits/manifest.tsv).

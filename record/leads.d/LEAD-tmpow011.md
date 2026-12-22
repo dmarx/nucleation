@@ -35,7 +35,7 @@ summary: CLAIM-1924's note of 2026-12-06 reads CASE-466 (A21 §8). There a
 
 ## Why
 
-CLAIM-1924's note of 2026-12-06 reads CASE-466 (A21 §8). There a maintainer who is not substitutable still gains no say, "which suggests the missing mechanism is organization, not scarcity". If the case holds, the claim's narrowing to substitutable parts may be stronger than it needs, and the note leaves widening to the owner. Widening makes organization, not substitutability, the condition in the claim's answer to QUESTION-461. Keeping it leaves CASE-466 as an illustration that exceeds the claim.
+[CLAIM-1924](../claims.d/CLAIM-1924.md)'s note of 2026-12-06 reads [CASE-466](../cases.d/CASE-466.md) (A21 §8). There a maintainer who is not substitutable still gains no say, "which suggests the missing mechanism is organization, not scarcity". If the case holds, the claim's narrowing to substitutable parts may be stronger than it needs, and the note leaves widening to the owner. Widening makes organization, not substitutability, the condition in the claim's answer to [QUESTION-461](../questions.d/QUESTION-461.md). Keeping it leaves [CASE-466](../cases.d/CASE-466.md) as an illustration that exceeds the claim.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1924, its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §16" (W173 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1924](../claims.d/CLAIM-1924.md), its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §16" (W173 in scratch/studies/owner-waits/manifest.tsv).

@@ -21,9 +21,9 @@ blocked_on:
 - the owner's ruling on TERM-131 version 3
 summary: The owner (2026-11-19) proposed distinguishing learning that is merely
   persisted from learning that is concretely indexable, sharpened to identifiability
-  against localization. CLAIM-765 shows the two come apart in all four combinations.
-  TERM-131's note of that date drafts a candidate version 3 that "waits on
-  the owner's ruling". Its status_note says CLAIM-758 waits on it. THEORY-1024
+  against localization. [CLAIM-765](../claims.d/CLAIM-765.md) shows the two come apart in all four combinations.
+  [TERM-131](../terms.d/TERM-131.md)'s note of that date drafts a candidate version 3 that "waits on
+  the owner's ruling". Its status_note says [CLAIM-758](../claims.d/CLAIM-758.md) waits on it. [THEORY-1024](../theory.d/THEORY-1024.md)
   suggests a third property, editability. Adopting v3 obliges every claim
   using the term to declare its kind of retention. Declining keeps version
   2's single sense.
@@ -34,7 +34,7 @@ summary: The owner (2026-11-19) proposed distinguishing learning that is merely
 
 ## Why
 
-The owner (2026-11-19) proposed distinguishing learning that is merely persisted from learning that is concretely indexable, sharpened to identifiability against localization. CLAIM-765 shows the two come apart in all four combinations. TERM-131's note of that date drafts a candidate version 3 that "waits on the owner's ruling". Its status_note says CLAIM-758 waits on it. THEORY-1024 suggests a third property, editability. Adopting v3 obliges every claim using the term to declare its kind of retention. Declining keeps version 2's single sense.
+The owner (2026-11-19) proposed distinguishing learning that is merely persisted from learning that is concretely indexable, sharpened to identifiability against localization. [CLAIM-765](../claims.d/CLAIM-765.md) shows the two come apart in all four combinations. [TERM-131](../terms.d/TERM-131.md)'s note of that date drafts a candidate version 3 that "waits on the owner's ruling". Its status_note says [CLAIM-758](../claims.d/CLAIM-758.md) waits on it. [THEORY-1024](../theory.d/THEORY-1024.md) suggests a third property, editability. Adopting v3 obliges every claim using the term to declare its kind of retention. Declining keeps version 2's single sense.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- TERM-131, its section "Note of 2026-11-19: identifiability and localization of what is retained (the owner)" (W466 in scratch/studies/owner-waits/manifest.tsv).
+- [TERM-131](../terms.d/TERM-131.md), its section "Note of 2026-11-19: identifiability and localization of what is retained (the owner)" (W466 in scratch/studies/owner-waits/manifest.tsv).

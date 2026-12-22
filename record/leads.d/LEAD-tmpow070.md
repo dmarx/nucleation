@@ -19,7 +19,7 @@ advances:
 blocked_on:
 - the owner's ruling on adding the case to the grounds
 summary: A46 §1.2 of the exchange "Branch · Branch · Propose Executive Summaries"
-  proposes CASE-442 (Active) as a ground of CLAIM-1357, raised in its note
+  proposes [CASE-442](../cases.d/CASE-442.md) (Active) as a ground of [CLAIM-1357](../claims.d/CLAIM-1357.md), raised in its note
   of 2026-12-02. Adding it gives the claim a filed case; leaving it keeps
   the grounds as they are.
 ---
@@ -28,7 +28,7 @@ summary: A46 §1.2 of the exchange "Branch · Branch · Propose Executive Summar
 
 ## Why
 
-A46 §1.2 of the exchange "Branch · Branch · Propose Executive Summaries" proposes CASE-442 (Active) as a ground of CLAIM-1357, raised in its note of 2026-12-02. Adding it gives the claim a filed case; leaving it keeps the grounds as they are.
+A46 §1.2 of the exchange "Branch · Branch · Propose Executive Summaries" proposes [CASE-442](../cases.d/CASE-442.md) (Active) as a ground of [CLAIM-1357](../claims.d/CLAIM-1357.md), raised in its note of 2026-12-02. Adding it gives the claim a filed case; leaving it keeps the grounds as they are.
 
 ## What it would do
 
@@ -38,4 +38,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1357, its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A46 §1.2" (W115 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1357](../claims.d/CLAIM-1357.md), its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A46 §1.2" (W115 in scratch/studies/owner-waits/manifest.tsv).

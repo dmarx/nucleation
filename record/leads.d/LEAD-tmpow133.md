@@ -35,7 +35,7 @@ summary: LEAD-168's note of 2026-11-22 (CASE-380) files two alternative readings
 
 ## Why
 
-LEAD-168's note of 2026-11-22 (CASE-380) files two alternative readings, both Proposed v2. In CLAIM-978, with fixed policies the arrangements part only on an adverse order the executive withholds. In CLAIM-979, with anticipation the first difference moves to the ruling, so "alike in routine" holds only where deterrence does not bind. LEAD-168 was marked Done on 2026-12-09, and its closing note says "Owner's choice of reading". The record files no lean. The choice fixes what QUESTION-278 and QUESTION-279 take "alike in routine" to mean.
+[LEAD-168](LEAD-168.md)'s note of 2026-11-22 ([CASE-380](../cases.d/CASE-380.md)) files two alternative readings, both Proposed v2. In [CLAIM-978](../claims.d/CLAIM-978.md), with fixed policies the arrangements part only on an adverse order the executive withholds. In [CLAIM-979](../claims.d/CLAIM-979.md), with anticipation the first difference moves to the ruling, so "alike in routine" holds only where deterrence does not bind. [LEAD-168](LEAD-168.md) was marked Done on 2026-12-09, and its closing note says "Owner's choice of reading". The record files no lean. The choice fixes what [QUESTION-278](../questions.d/QUESTION-278.md) and [QUESTION-279](../questions.d/QUESTION-279.md) take "alike in routine" to mean.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- LEAD-168, its section "Note of 2026-11-22: the construction built and run" (W341 in scratch/studies/owner-waits/manifest.tsv).
+- [LEAD-168](LEAD-168.md), its section "Note of 2026-11-22: the construction built and run" (W341 in scratch/studies/owner-waits/manifest.tsv).

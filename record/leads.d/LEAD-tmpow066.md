@@ -31,7 +31,7 @@ summary: CLAIM-1024's summary says "All four are Proposed" and its body "all
 
 ## Why
 
-CLAIM-1024's summary says "All four are Proposed" and its body "all Proposed", but all four components were Active by 2026-11-24; its note of 2026-11-23 left the revision to the owner. Revising states the claim's standing as it is now; leaving it keeps text that misreports the record. Part of the stale text is in the assistant's section, which may make it the filer's (see section 4); the concession to CLAIM-1185 is a separate choice and is not drafted here.
+[CLAIM-1024](../claims.d/CLAIM-1024.md)'s summary says "All four are Proposed" and its body "all Proposed", but all four components were Active by 2026-11-24; its note of 2026-11-23 left the revision to the owner. Revising states the claim's standing as it is now; leaving it keeps text that misreports the record. Part of the stale text is in the assistant's section, which may make it the filer's (see section 4); the concession to [CLAIM-1185](../claims.d/CLAIM-1185.md) is a separate choice and is not drafted here.
 
 ## What it would do
 
@@ -41,4 +41,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1024, its section "Note of 2026-11-23: three of the four components now Active" (W044 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1024](../claims.d/CLAIM-1024.md), its section "Note of 2026-11-23: three of the four components now Active" (W044 in scratch/studies/owner-waits/manifest.tsv).

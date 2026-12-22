@@ -18,14 +18,14 @@ advances:
 - CLAIM-105
 blocked_on:
 - the owner's ruling on narrowing CLAIM-235's title
-summary: 'CLAIM-937 (LEAD-072) gives bias-reduced estimators of signalling,
+summary: '[CLAIM-937](../claims.d/CLAIM-937.md) ([LEAD-072](LEAD-072.md)) gives bias-reduced estimators of signalling,
   a Clopper-Pearson interval valid at every count, and a Bonferroni-Fisher
-  test with a stated null. On LIT-842''s systems one signals beyond sampling
-  error. The application to LIT-851 is blocked for lack of counts. CLAIM-235''s
+  test with a stated null. On [LIT-842](../literature.d/LIT-842.md)''s systems one signals beyond sampling
+  error. The application to [LIT-851](../literature.d/LIT-851.md) is blocked for lack of counts. [CLAIM-235](../claims.d/CLAIM-235.md)''s
   note of 2026-11-22: "Whether this claim''s title … should now be narrowed
   for signalling is the owner''s call; this note leaves it as it stands."
   Narrowing would keep the claim for the contextual fraction and deficiency
-  only. Leaving it keeps a title the record''s own CLAIM-937 qualifies.'
+  only. Leaving it keeps a title the record''s own [CLAIM-937](../claims.d/CLAIM-937.md) qualifies.'
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-937 — named as the entries the choice is about -->
 
@@ -33,7 +33,7 @@ summary: 'CLAIM-937 (LEAD-072) gives bias-reduced estimators of signalling,
 
 ## Why
 
-CLAIM-937 (LEAD-072) gives bias-reduced estimators of signalling, a Clopper-Pearson interval valid at every count, and a Bonferroni-Fisher test with a stated null. On LIT-842's systems one signals beyond sampling error. The application to LIT-851 is blocked for lack of counts. CLAIM-235's note of 2026-11-22: "Whether this claim's title … should now be narrowed for signalling is the owner's call; this note leaves it as it stands." Narrowing would keep the claim for the contextual fraction and deficiency only. Leaving it keeps a title the record's own CLAIM-937 qualifies.
+[CLAIM-937](../claims.d/CLAIM-937.md) ([LEAD-072](LEAD-072.md)) gives bias-reduced estimators of signalling, a Clopper-Pearson interval valid at every count, and a Bonferroni-Fisher test with a stated null. On [LIT-842](../literature.d/LIT-842.md)'s systems one signals beyond sampling error. The application to [LIT-851](../literature.d/LIT-851.md) is blocked for lack of counts. [CLAIM-235](../claims.d/CLAIM-235.md)'s note of 2026-11-22: "Whether this claim's title … should now be narrowed for signalling is the owner's call; this note leaves it as it stands." Narrowing would keep the claim for the contextual fraction and deficiency only. Leaving it keeps a title the record's own [CLAIM-937](../claims.d/CLAIM-937.md) qualifies.
 
 ## What it would do
 
@@ -43,4 +43,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-235, its section "Note of 2026-11-22: estimators and a test, but no counts" (W186 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-235](../claims.d/CLAIM-235.md), its section "Note of 2026-11-22: estimators and a test, but no counts" (W186 in scratch/studies/owner-waits/manifest.tsv).

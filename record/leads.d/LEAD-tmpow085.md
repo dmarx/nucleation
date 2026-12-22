@@ -35,7 +35,7 @@ summary: CLAIM-781 rests on CLAIM-157, Superseded on 2026-12-09 by CLAIM-2000
 
 ## Why
 
-CLAIM-781 rests on CLAIM-157, Superseded on 2026-12-09 by CLAIM-2000 (necessity) and CLAIM-1999 (sufficiency), both Proposed; its note of 2026-12-09 leaves the re-pointing to the owner, and the finding is acknowledged until 2027-03-09. Each answer changes which half CLAIM-781 depends on; neither leaves it without a premise. CLAIM-174, CLAIM-870 and CLAIM-1153 need the same choice and could join this lead.
+[CLAIM-781](../claims.d/CLAIM-781.md) rests on [CLAIM-157](../claims.d/CLAIM-157.md), Superseded on 2026-12-09 by [CLAIM-2000](../claims.d/CLAIM-2000.md) (necessity) and [CLAIM-1999](../claims.d/CLAIM-1999.md) (sufficiency), both Proposed; its note of 2026-12-09 leaves the re-pointing to the owner, and the finding is acknowledged until 2027-03-09. Each answer changes which half [CLAIM-781](../claims.d/CLAIM-781.md) depends on; neither leaves it without a premise. [CLAIM-174](../claims.d/CLAIM-174.md), [CLAIM-870](../claims.d/CLAIM-870.md) and [CLAIM-1153](../claims.d/CLAIM-1153.md) need the same choice and could join this lead.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-781, its section "Note of 2026-12-09: premise superseded" (W299 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-781](../claims.d/CLAIM-781.md), its section "Note of 2026-12-09: premise superseded" (W299 in scratch/studies/owner-waits/manifest.tsv).

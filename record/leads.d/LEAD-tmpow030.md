@@ -21,12 +21,12 @@ advances:
 - TERM-127
 blocked_on:
 - the owner's ruling on whether CLAIM-708's statement names both directions
-summary: 'A7 §I of "Philosophical Discourse on Care Transfer" (CLAIM-708''s
+summary: 'A7 §I of "Philosophical Discourse on Care Transfer" ([CLAIM-708](../claims.d/CLAIM-708.md)''s
   note of 2026-12-02) states the claim''s distinction in the enabling direction:
   a duty to keep another''s conditions such that they can meet their obligations
   ("responsibility for the conditions under which responsibility itself can
-  be exercised"). CLAIM-708 develops only the wrong of structuring those conditions
-  so that a wrong becomes likely. CLAIM-1685 is where the two meet. Naming
+  be exercised"). [CLAIM-708](../claims.d/CLAIM-708.md) develops only the wrong of structuring those conditions
+  so that a wrong becomes likely. [CLAIM-1685](../claims.d/CLAIM-1685.md) is where the two meet. Naming
   both widens the statement to a positive duty. Keeping it leaves the enabling
   direction to the exchange''s entries. No change was proposed in the note.'
 ---
@@ -36,7 +36,7 @@ summary: 'A7 §I of "Philosophical Discourse on Care Transfer" (CLAIM-708''s
 
 ## Why
 
-A7 §I of "Philosophical Discourse on Care Transfer" (CLAIM-708's note of 2026-12-02) states the claim's distinction in the enabling direction: a duty to keep another's conditions such that they can meet their obligations ("responsibility for the conditions under which responsibility itself can be exercised"). CLAIM-708 develops only the wrong of structuring those conditions so that a wrong becomes likely. CLAIM-1685 is where the two meet. Naming both widens the statement to a positive duty. Keeping it leaves the enabling direction to the exchange's entries. No change was proposed in the note.
+A7 §I of "Philosophical Discourse on Care Transfer" ([CLAIM-708](../claims.d/CLAIM-708.md)'s note of 2026-12-02) states the claim's distinction in the enabling direction: a duty to keep another's conditions such that they can meet their obligations ("responsibility for the conditions under which responsibility itself can be exercised"). [CLAIM-708](../claims.d/CLAIM-708.md) develops only the wrong of structuring those conditions so that a wrong becomes likely. [CLAIM-1685](../claims.d/CLAIM-1685.md) is where the two meet. Naming both widens the statement to a positive duty. Keeping it leaves the enabling direction to the exchange's entries. No change was proposed in the note.
 
 ## What it would do
 
@@ -46,4 +46,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-708, its section "Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §I" (W277 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-708](../claims.d/CLAIM-708.md), its section "Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §I" (W277 in scratch/studies/owner-waits/manifest.tsv).

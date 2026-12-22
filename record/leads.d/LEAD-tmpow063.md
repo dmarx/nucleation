@@ -20,14 +20,14 @@ advances:
 - QUESTION-568
 blocked_on:
 - the owner's ruling on narrowing the THEORY-2407 / THEORY-2548 rivals edge
-summary: At the owner's direction of 2026-12-05, Bostrom (THEORY-2407) was
-  set as a rival to Krier (THEORY-2548) "if not as an outright counter". The
-  reading of 2026-12-08 (NOTE-2477) finds Bostrom conditions the convergence
+summary: At the owner's direction of 2026-12-05, Bostrom ([THEORY-2407](../theory.d/THEORY-2407.md)) was
+  set as a rival to Krier ([THEORY-2548](../theory.d/THEORY-2548.md)) "if not as an outright counter". The
+  reading of 2026-12-08 ([NOTE-2477](../notes.d/NOTE-2477.md)) finds Bostrom conditions the convergence
   too ("in many situations"; resource acquisition argued for "a superintelligent
   singleton"). So the two differ only on whether those conditions are advanced
   AI's default or a design choice. "The edge stays; whether it should narrow
   is the owner's call." Narrowing would restate what the rivalry is over,
-  or change the relation (ADR-022). Keeping it holds the owner's framing of
+  or change the relation ([ADR-022](../decisions.d/ADR-022.md)). Keeping it holds the owner's framing of
   2026-12-05.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2407 THEORY-2548 — named as the entries the choice is about -->
@@ -36,7 +36,7 @@ summary: At the owner's direction of 2026-12-05, Bostrom (THEORY-2407) was
 
 ## Why
 
-At the owner's direction of 2026-12-05, Bostrom (THEORY-2407) was set as a rival to Krier (THEORY-2548) "if not as an outright counter". The reading of 2026-12-08 (NOTE-2477) finds Bostrom conditions the convergence too ("in many situations"; resource acquisition argued for "a superintelligent singleton"). So the two differ only on whether those conditions are advanced AI's default or a design choice. "The edge stays; whether it should narrow is the owner's call." Narrowing would restate what the rivalry is over, or change the relation (ADR-022). Keeping it holds the owner's framing of 2026-12-05.
+At the owner's direction of 2026-12-05, Bostrom ([THEORY-2407](../theory.d/THEORY-2407.md)) was set as a rival to Krier ([THEORY-2548](../theory.d/THEORY-2548.md)) "if not as an outright counter". The reading of 2026-12-08 ([NOTE-2477](../notes.d/NOTE-2477.md)) finds Bostrom conditions the convergence too ("in many situations"; resource acquisition argued for "a superintelligent singleton"). So the two differ only on whether those conditions are advanced AI's default or a design choice. "The edge stays; whether it should narrow is the owner's call." Narrowing would restate what the rivalry is over, or change the relation ([ADR-022](../decisions.d/ADR-022.md)). Keeping it holds the owner's framing of 2026-12-05.
 
 ## What it would do
 
@@ -46,4 +46,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- THEORY-2407, its section "Note of 2026-12-08: Bostrom (2012), read" (W501 in scratch/studies/owner-waits/manifest.tsv).
+- [THEORY-2407](../theory.d/THEORY-2407.md), its section "Note of 2026-12-08: Bostrom (2012), read" (W501 in scratch/studies/owner-waits/manifest.tsv).

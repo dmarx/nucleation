@@ -32,7 +32,7 @@ summary: LEAD-167's note of 2026-11-22 lists as its second owner's call whether
 
 ## Why
 
-LEAD-167's note of 2026-11-22 lists as its second owner's call whether LIT-005 (Bourrat 2024) and LIT-049 (Bourrat 2023), both Proposed, change standing after CASE-320 computed their measures. The computation found each measure passes a counterfeit, and the transition's onset sign went untested. A change moves the two papers' standing; none keeps them as they are. The status review could rule this under ADR-057.
+[LEAD-167](LEAD-167.md)'s note of 2026-11-22 lists as its second owner's call whether [LIT-005](../literature.d/LIT-005.md) (Bourrat 2024) and [LIT-049](../literature.d/LIT-049.md) (Bourrat 2023), both Proposed, change standing after [CASE-320](../cases.d/CASE-320.md) computed their measures. The computation found each measure passes a counterfeit, and the transition's onset sign went untested. A change moves the two papers' standing; none keeps them as they are. The status review could rule this under [ADR-057](../decisions.d/ADR-057.md).
 
 ## What it would do
 
@@ -42,4 +42,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- LEAD-167, its section "Note of 2026-11-22: carried out on a minimal scaffolding model" (W340 in scratch/studies/owner-waits/manifest.tsv).
+- [LEAD-167](LEAD-167.md), its section "Note of 2026-11-22: carried out on a minimal scaffolding model" (W340 in scratch/studies/owner-waits/manifest.tsv).

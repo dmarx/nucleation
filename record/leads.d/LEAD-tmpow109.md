@@ -35,7 +35,7 @@ summary: LEAD-173 worked QUESTION-252's table for linear Gaussian VAR(1) and
 
 ## Why
 
-LEAD-173 worked QUESTION-252's table for linear Gaussian VAR(1) and VAR(2) (CASE-327). With an external target, CLAIM-893 finds the five conditions separate except three entailments; with the target as Y's own future, CLAIM-894 (Proposed) finds sufficiency and fidelity each collapse into D ∧ M, leaving three conditions. CLAIM-894 says the two are alternatives of declaration and the choice is the owner's. Raised in LEAD-173's note of 2026-11-22; LEAD-173 closed Done on 2026-12-09 with approximate versions and wider classes left. QUESTION-252's note of the same date also leaves to the owner whether these answer it for the class; that follows from this choice but is a separate ruling.
+[LEAD-173](LEAD-173.md) worked [QUESTION-252](../questions.d/QUESTION-252.md)'s table for linear Gaussian VAR(1) and VAR(2) ([CASE-327](../cases.d/CASE-327.md)). With an external target, [CLAIM-893](../claims.d/CLAIM-893.md) finds the five conditions separate except three entailments; with the target as Y's own future, [CLAIM-894](../claims.d/CLAIM-894.md) (Proposed) finds sufficiency and fidelity each collapse into D ∧ M, leaving three conditions. [CLAIM-894](../claims.d/CLAIM-894.md) says the two are alternatives of declaration and the choice is the owner's. Raised in [LEAD-173](LEAD-173.md)'s note of 2026-11-22; [LEAD-173](LEAD-173.md) closed Done on 2026-12-09 with approximate versions and wider classes left. [QUESTION-252](../questions.d/QUESTION-252.md)'s note of the same date also leaves to the owner whether these answer it for the class; that follows from this choice but is a separate ruling.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- LEAD-173, its section "Note of 2026-11-22: carried out for VAR(1) and VAR(2)" (W342 in scratch/studies/owner-waits/manifest.tsv).
+- [LEAD-173](LEAD-173.md), its section "Note of 2026-11-22: carried out for VAR(1) and VAR(2)" (W342 in scratch/studies/owner-waits/manifest.tsv).

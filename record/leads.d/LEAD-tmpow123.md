@@ -19,13 +19,13 @@ advances:
 blocked_on:
 - the owner's ruling on whether CASE-352 and CLAIM-933 reject THEORY-797
 summary: 'The promote_when says the account "is refuted if, near the central
-  path, the ω_j spread apart or stall while L⊥_LS stays negligible". LEAD-035''s
-  note of 2026-11-22 on THEORY-797 (CASE-352, CLAIM-933, Proposed) finds exactly
+  path, the ω_j spread apart or stall while L⊥_LS stays negligible". [LEAD-035](LEAD-035.md)''s
+  note of 2026-11-22 on [THEORY-797](../theory.d/THEORY-797.md) ([CASE-352](../cases.d/CASE-352.md), [CLAIM-933](../claims.d/CLAIM-933.md), Proposed) finds exactly
   that in small ReLU networks, three seeds. With no weight decay the ω_j spread
   apart. With it they stall. The renormalized control matches the law. The
   test is at toy scale, not in the networks the account is about. The owner
-  can reject THEORY-797 or keep it Proposed until a test at scale. A status
-  change like this belongs to the status review under ADR-057: a pass changes
+  can reject [THEORY-797](../theory.d/THEORY-797.md) or keep it Proposed until a test at scale. A status
+  change like this belongs to the status review under [ADR-057](../decisions.d/ADR-057.md): a pass changes
   statuses in its own pull request, and the owner assents by merging.'
 ---
 <!-- pattern-ok-file: retired-citations CASE-352 CLAIM-933 THEORY-797 — named as the entries the choice is about -->
@@ -34,7 +34,7 @@ summary: 'The promote_when says the account "is refuted if, near the central
 
 ## Why
 
-The promote_when says the account "is refuted if, near the central path, the ω_j spread apart or stall while L⊥_LS stays negligible". LEAD-035's note of 2026-11-22 on THEORY-797 (CASE-352, CLAIM-933, Proposed) finds exactly that in small ReLU networks, three seeds. With no weight decay the ω_j spread apart. With it they stall. The renormalized control matches the law. The test is at toy scale, not in the networks the account is about. The owner can reject THEORY-797 or keep it Proposed until a test at scale. A status change like this belongs to the status review under ADR-057: a pass changes statuses in its own pull request, and the owner assents by merging.
+The promote_when says the account "is refuted if, near the central path, the ω_j spread apart or stall while L⊥_LS stays negligible". [LEAD-035](LEAD-035.md)'s note of 2026-11-22 on [THEORY-797](../theory.d/THEORY-797.md) ([CASE-352](../cases.d/CASE-352.md), [CLAIM-933](../claims.d/CLAIM-933.md), Proposed) finds exactly that in small ReLU networks, three seeds. With no weight decay the ω_j spread apart. With it they stall. The renormalized control matches the law. The test is at toy scale, not in the networks the account is about. The owner can reject [THEORY-797](../theory.d/THEORY-797.md) or keep it Proposed until a test at scale. A status change like this belongs to the status review under [ADR-057](../decisions.d/ADR-057.md): a pass changes statuses in its own pull request, and the owner assents by merging.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- THEORY-797, its section "Note of 2026-11-22: [LEAD-035](../leads.d/LEAD-035.md), the promote_when's refutation met in small models" (W513 in scratch/studies/owner-waits/manifest.tsv).
+- [THEORY-797](../theory.d/THEORY-797.md), its section "Note of 2026-11-22: [LEAD-035](../leads.d/LEAD-035.md), the promote_when's refutation met in small models" (W513 in scratch/studies/owner-waits/manifest.tsv).

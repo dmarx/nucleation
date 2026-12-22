@@ -35,7 +35,7 @@ summary: CLAIM-630's note of 2026-12-02 finds that its premise, that ADR-032's
 
 ## Why
 
-CLAIM-630's note of 2026-12-02 finds that its premise, that ADR-032's second-occurrence rule is the record's rule for coding an argument, no longer holds. ADR-072 (Active, 2026-11-04) limits that rule to ADRs and DPs and files a CLAIM or ARG once it has content of its own. The proposal keeps the statement and adds a scope clause naming ADR-072. A later step would ask whether first-occurrence filing on content beats both rules on drift. With the clause, the claim stands as a result about two rules the record no longer applies to its arguments. Without it, the claim reads as if it governed the record's current practice.
+[CLAIM-630](../claims.d/CLAIM-630.md)'s note of 2026-12-02 finds that its premise, that [ADR-032](../decisions.d/ADR-032.md)'s second-occurrence rule is the record's rule for coding an argument, no longer holds. [ADR-072](../decisions.d/ADR-072.md) (Active, 2026-11-04) limits that rule to ADRs and DPs and files a CLAIM or ARG once it has content of its own. The proposal keeps the statement and adds a scope clause naming [ADR-072](../decisions.d/ADR-072.md). A later step would ask whether first-occurrence filing on content beats both rules on drift. With the clause, the claim stands as a result about two rules the record no longer applies to its arguments. Without it, the claim reads as if it governed the record's current practice.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-630, its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", A8 §1" (W262 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-630](../claims.d/CLAIM-630.md), its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", A8 §1" (W262 in scratch/studies/owner-waits/manifest.tsv).

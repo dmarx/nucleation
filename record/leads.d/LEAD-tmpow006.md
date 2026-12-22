@@ -34,7 +34,7 @@ summary: CLAIM-136 was filed scoped to communicative acts and their participants
 
 ## Why
 
-CLAIM-136 was filed scoped to communicative acts and their participants because nothing argued the general version. Its note of 2026-10-27 records the owner's U6, which set the record's ambitions as "extremely abstract and unrestricted", and CLAIM-477's unrestricted frame. It leaves whether to restate the claim without a domain to the owner. This is a different choice from the strict/weak one in its status_note. Dropping the domain would make the claim the owner's U54 wording on "objects" in general, with no argument yet for either version in general. Keeping it leaves the scope following the argument.
+[CLAIM-136](../claims.d/CLAIM-136.md) was filed scoped to communicative acts and their participants because nothing argued the general version. Its note of 2026-10-27 records the owner's U6, which set the record's ambitions as "extremely abstract and unrestricted", and [CLAIM-477](../claims.d/CLAIM-477.md)'s unrestricted frame. It leaves whether to restate the claim without a domain to the owner. This is a different choice from the strict/weak one in its status_note. Dropping the domain would make the claim the owner's U54 wording on "objects" in general, with no argument yet for either version in general. Keeping it leaves the scope following the argument.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-136, its section "Note of 2026-10-27: the scope it was filed under" (W116 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-136](../claims.d/CLAIM-136.md), its section "Note of 2026-10-27: the scope it was filed under" (W116 in scratch/studies/owner-waits/manifest.tsv).

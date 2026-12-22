@@ -21,7 +21,7 @@ blocked_on:
 summary: 'A52 §4.9.5 of "Branch · Branch · Propose Executive Summaries" says
   the epistemic obstruction reappears as infeasibility once information constraints
   enter the admissible policy model, so "independent" is relative to a level.
-  CLAIM-346 already grants that recoding for aggregation, and its defeater
+  [CLAIM-346](../claims.d/CLAIM-346.md) already grants that recoding for aggregation, and its defeater
   excludes recoding by changing the demands. The note of 2026-12-02: "The
   assistant would propose adding the epistemic case to ''What it does not
   say''; that wording change waits on the owner." Adding it would state the
@@ -33,7 +33,7 @@ summary: 'A52 §4.9.5 of "Branch · Branch · Propose Executive Summaries" says
 
 ## Why
 
-A52 §4.9.5 of "Branch · Branch · Propose Executive Summaries" says the epistemic obstruction reappears as infeasibility once information constraints enter the admissible policy model, so "independent" is relative to a level. CLAIM-346 already grants that recoding for aggregation, and its defeater excludes recoding by changing the demands. The note of 2026-12-02: "The assistant would propose adding the epistemic case to 'What it does not say'; that wording change waits on the owner." Adding it would state the level-relativity for all three obstructions. Not adding it leaves the note as the only record of it.
+A52 §4.9.5 of "Branch · Branch · Propose Executive Summaries" says the epistemic obstruction reappears as infeasibility once information constraints enter the admissible policy model, so "independent" is relative to a level. [CLAIM-346](../claims.d/CLAIM-346.md) already grants that recoding for aggregation, and its defeater excludes recoding by changing the demands. The note of 2026-12-02: "The assistant would propose adding the epistemic case to 'What it does not say'; that wording change waits on the owner." Adding it would state the level-relativity for all three obstructions. Not adding it leaves the note as the only record of it.
 
 ## What it would do
 
@@ -43,4 +43,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-346, its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A52 §4.9.5" (W193 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-346](../claims.d/CLAIM-346.md), its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A52 §4.9.5" (W193 in scratch/studies/owner-waits/manifest.tsv).

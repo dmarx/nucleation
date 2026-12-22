@@ -19,10 +19,10 @@ advances:
 - CLAIM-477
 blocked_on:
 - the owner's ruling on the rewording, then on the premise relation
-summary: The same note of 2026-12-02 asks for CLAIM-478's rests_on to CLAIM-477
+summary: The same note of 2026-12-02 asks for [CLAIM-478](../claims.d/CLAIM-478.md)'s rests_on to [CLAIM-477](../claims.d/CLAIM-477.md)
   to be rechecked once the wording is fixed. It waits on the lead above. If
-  the narrowed wording no longer needs CLAIM-477, the relation goes; if it
-  does, it stays. LEAD-094 holds only the choice between CLAIM-1058 and CLAIM-1088.
+  the narrowed wording no longer needs [CLAIM-477](../claims.d/CLAIM-477.md), the relation goes; if it
+  does, it stays. [LEAD-094](LEAD-094.md) holds only the choice between [CLAIM-1058](../claims.d/CLAIM-1058.md) and [CLAIM-1088](../claims.d/CLAIM-1088.md).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1058 CLAIM-1088 — named as the entries the choice is about -->
 
@@ -30,7 +30,7 @@ summary: The same note of 2026-12-02 asks for CLAIM-478's rests_on to CLAIM-477
 
 ## Why
 
-The same note of 2026-12-02 asks for CLAIM-478's rests_on to CLAIM-477 to be rechecked once the wording is fixed. It waits on the lead above. If the narrowed wording no longer needs CLAIM-477, the relation goes; if it does, it stays. LEAD-094 holds only the choice between CLAIM-1058 and CLAIM-1088.
+The same note of 2026-12-02 asks for [CLAIM-478](../claims.d/CLAIM-478.md)'s rests_on to [CLAIM-477](../claims.d/CLAIM-477.md) to be rechecked once the wording is fixed. It waits on the lead above. If the narrowed wording no longer needs [CLAIM-477](../claims.d/CLAIM-477.md), the relation goes; if it does, it stays. [LEAD-094](LEAD-094.md) holds only the choice between [CLAIM-1058](../claims.d/CLAIM-1058.md) and [CLAIM-1088](../claims.d/CLAIM-1088.md).
 
 ## What it would do
 
@@ -40,4 +40,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-478, its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §2" (W225 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-478](../claims.d/CLAIM-478.md), its section "Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §2" (W225 in scratch/studies/owner-waits/manifest.tsv).

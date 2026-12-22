@@ -21,9 +21,9 @@ blocked_on:
   study
 summary: A69 §§12.14.7 and 12.14.8 of the exchange "Branch · Branch · Propose
   Executive Summaries" propose further arms (retained infrastructure, an alternative
-  provider and others) for CASE-262, raised in its note of 2026-12-02. One
-  answer widens the case, with CLAIM-675 and QUESTION-398 tested against the
-  larger design; the other keeps the case as LEAD-197 runs it and files the
+  provider and others) for [CASE-262](../cases.d/CASE-262.md), raised in its note of 2026-12-02. One
+  answer widens the case, with [CLAIM-675](../claims.d/CLAIM-675.md) and [QUESTION-398](../questions.d/QUESTION-398.md) tested against the
+  larger design; the other keeps the case as [LEAD-197](LEAD-197.md) runs it and files the
   arms as a study of their own. The owner's U13 left further research to future
   work.
 ---
@@ -32,7 +32,7 @@ summary: A69 §§12.14.7 and 12.14.8 of the exchange "Branch · Branch · Propos
 
 ## Why
 
-A69 §§12.14.7 and 12.14.8 of the exchange "Branch · Branch · Propose Executive Summaries" propose further arms (retained infrastructure, an alternative provider and others) for CASE-262, raised in its note of 2026-12-02. One answer widens the case, with CLAIM-675 and QUESTION-398 tested against the larger design; the other keeps the case as LEAD-197 runs it and files the arms as a study of their own. The owner's U13 left further research to future work.
+A69 §§12.14.7 and 12.14.8 of the exchange "Branch · Branch · Propose Executive Summaries" propose further arms (retained infrastructure, an alternative provider and others) for [CASE-262](../cases.d/CASE-262.md), raised in its note of 2026-12-02. One answer widens the case, with [CLAIM-675](../claims.d/CLAIM-675.md) and [QUESTION-398](../questions.d/QUESTION-398.md) tested against the larger design; the other keeps the case as [LEAD-197](LEAD-197.md) runs it and files the arms as a study of their own. The owner's U13 left further research to future work.
 
 ## What it would do
 
@@ -42,4 +42,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CASE-262, its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A69 §§12.14.7 and 12.14.8" (W017 in scratch/studies/owner-waits/manifest.tsv).
+- [CASE-262](../cases.d/CASE-262.md), its section "Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A69 §§12.14.7 and 12.14.8" (W017 in scratch/studies/owner-waits/manifest.tsv).

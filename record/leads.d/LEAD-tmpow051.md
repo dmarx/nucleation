@@ -19,8 +19,8 @@ advances:
 - QUESTION-433
 blocked_on:
 - the owner's ruling on revising CLAIM-558's part-1 figure
-summary: 'LEAD-124''s refit of Tatel''s posted data (CASE-314, THEORY-2211,
-  ARG-201) splits the pooled 0.08 SD a month into laboratory tasks (0.16)
+summary: '[LEAD-124](LEAD-124.md)''s refit of Tatel''s posted data ([CASE-314](../cases.d/CASE-314.md), [THEORY-2211](../theory.d/THEORY-2211.md),
+  [ARG-201](../arguments.d/ARG-201.md)) splits the pooled 0.08 SD a month into laboratory tasks (0.16)
   and real-world tasks (about 0.05), with medical and dental at 0.043 a month
   (0.12 within six months). Sports and military tasks show no measurable decline.
   The note of 2026-11-22 finds the claim qualified, not defeated: "whether
@@ -34,7 +34,7 @@ summary: 'LEAD-124''s refit of Tatel''s posted data (CASE-314, THEORY-2211,
 
 ## Why
 
-LEAD-124's refit of Tatel's posted data (CASE-314, THEORY-2211, ARG-201) splits the pooled 0.08 SD a month into laboratory tasks (0.16) and real-world tasks (about 0.05), with medical and dental at 0.043 a month (0.12 within six months). Sports and military tasks show no measurable decline. The note of 2026-11-22 finds the claim qualified, not defeated: "whether to revise part 1's figure is the owner's call". Revising would put the clinical rate, closest to part 3's case, in the claim. Keeping it leaves the pooled rate.
+[LEAD-124](LEAD-124.md)'s refit of Tatel's posted data ([CASE-314](../cases.d/CASE-314.md), [THEORY-2211](../theory.d/THEORY-2211.md), [ARG-201](../arguments.d/ARG-201.md)) splits the pooled 0.08 SD a month into laboratory tasks (0.16) and real-world tasks (about 0.05), with medical and dental at 0.043 a month (0.12 within six months). Sports and military tasks show no measurable decline. The note of 2026-11-22 finds the claim qualified, not defeated: "whether to revise part 1's figure is the owner's call". Revising would put the clinical rate, closest to part 3's case, in the claim. Keeping it leaves the pooled rate.
 
 ## What it would do
 
@@ -44,4 +44,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-558, its section "Note of 2026-11-22: decay by task type" (W242 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-558](../claims.d/CLAIM-558.md), its section "Note of 2026-11-22: decay by task type" (W242 in scratch/studies/owner-waits/manifest.tsv).

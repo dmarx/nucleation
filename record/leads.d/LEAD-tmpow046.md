@@ -20,10 +20,10 @@ advances:
 - CLAIM-1935
 blocked_on:
 - the owner's ruling on a relation between CLAIM-1658 and CLAIM-1935
-summary: 'In CLAIM-1658, a service supplies the consumer''s capacity to judge
-  any verdict. CLAIM-1935, filed from A45 §6 of "Contemporary Advertising
+summary: 'In [CLAIM-1658](../claims.d/CLAIM-1658.md), a service supplies the consumer''s capacity to judge
+  any verdict. [CLAIM-1935](../claims.d/CLAIM-1935.md), filed from A45 §6 of "Contemporary Advertising
   Ecosystem", has a service relationship shape the criteria by which alternatives
-  to it are judged. CLAIM-1658''s note of 2026-12-06 calls them close but
+  to it are judged. [CLAIM-1658](../claims.d/CLAIM-1658.md)''s note of 2026-12-06 calls them close but
   different: "the service shapes the criteria of judgment rather than supplying
   the capacity to judge. A relation between the two would be the owner''s
   call." Writing one, for example complements, would join them in the dependence-and-domination
@@ -35,7 +35,7 @@ summary: 'In CLAIM-1658, a service supplies the consumer''s capacity to judge
 
 ## Why
 
-In CLAIM-1658, a service supplies the consumer's capacity to judge any verdict. CLAIM-1935, filed from A45 §6 of "Contemporary Advertising Ecosystem", has a service relationship shape the criteria by which alternatives to it are judged. CLAIM-1658's note of 2026-12-06 calls them close but different: "the service shapes the criteria of judgment rather than supplying the capacity to judge. A relation between the two would be the owner's call." Writing one, for example complements, would join them in the dependence-and-domination argument. Writing none leaves them as neighbours named only in prose.
+In [CLAIM-1658](../claims.d/CLAIM-1658.md), a service supplies the consumer's capacity to judge any verdict. [CLAIM-1935](../claims.d/CLAIM-1935.md), filed from A45 §6 of "Contemporary Advertising Ecosystem", has a service relationship shape the criteria by which alternatives to it are judged. [CLAIM-1658](../claims.d/CLAIM-1658.md)'s note of 2026-12-06 calls them close but different: "the service shapes the criteria of judgment rather than supplying the capacity to judge. A relation between the two would be the owner's call." Writing one, for example complements, would join them in the dependence-and-domination argument. Writing none leaves them as neighbours named only in prose.
 
 ## What it would do
 
@@ -45,4 +45,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- CLAIM-1658, its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §X and §XVIII" (W156 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-1658](../claims.d/CLAIM-1658.md), its section "Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §X and §XVIII" (W156 in scratch/studies/owner-waits/manifest.tsv).
