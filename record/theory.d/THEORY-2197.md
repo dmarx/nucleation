@@ -19,7 +19,14 @@ statement: >-
   an infinite correlation length with nothing tuned, and that at the
   transition the correlation length diverges as an essential singularity,
   not a power
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-842: the finding marks a limit of the claim with nothing added, and
+    the claim's own text cites it (ADR-tmpfindg point 3; the bearing
+    sweep, two readers agreeing).
 tags:
 - natural-sciences
 - thermodynamics
@@ -35,6 +42,8 @@ summary: >-
   al. (1977). Grounds [CLAIM-841](../claims.d/CLAIM-841.md)'s XY row with Kosterlitz's lecture
   ([THEORY-2206](THEORY-2206.md)) ([ARG-198](../arguments.d/ARG-198.md)), and the BKT case of [CLAIM-862](../claims.d/CLAIM-862.md).
   Proposed until checked against the primary papers.
+bounds:
+- CLAIM-842
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2206, ARG-198, CLAIM-862 — new or Skimmed; this reading, its companion and the entries it grounds -->
 <!-- pattern-ok-file: retired-citations CLAIM-841 — Proposed -->

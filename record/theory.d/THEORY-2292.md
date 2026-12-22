@@ -21,7 +21,14 @@ statement: >-
   enslavement reducible and diachronic, downward causation through
   constraints makes it irreducible, and Synergetics alone does not settle
   between them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-478: the finding marks a limit of the claim with nothing added, and
+    the claim's own text cites it (ADR-tmpfindg point 3; the bearing
+    sweep, two readers agreeing).
 tags:
 - philosophy-of-science
 - complex-systems
@@ -37,6 +44,8 @@ summary: >-
   only that far. Bears on [CLAIM-478](../claims.d/CLAIM-478.md)'s wording of constraint and on
   [CLAIM-526](../claims.d/CLAIM-526.md), as notes only. Proposed until the reading of the debate is
   confirmed by another survey.
+bounds:
+- CLAIM-478
 ---
 
 # THEORY-2292: Slaving principle alone is only descriptive

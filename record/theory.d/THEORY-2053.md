@@ -12,8 +12,16 @@ statement: >-
   exclusive, improves meta-test performance on non-mutually-exclusive
   few-shot classification and pose regression, on top of Yin et al.'s
   meta-regularization
-version: 2
+version: 3
 history:
+- version: 3
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-758: the finding marks a limit of the claim with nothing added, and
+    the claim's own text cites it (ADR-tmpfindg point 3; the bearing
+    sweep). The second reader was unsure, since the claim calls this its
+    first defeater; it is written to match THEORY-2056, cited for the
+    same exclusion in the same sentence.
 - version: 2
   date: '2026-12-07'
   note: status
@@ -42,6 +50,8 @@ summary: >-
   reading supports the case's held-out task-generating processes, since
   learner overfitting survives shuffling, and adds two rules, several
   seeds and pre/post-update accuracy as the diagnostic. Read in its NOTE.
+bounds:
+- CLAIM-758
 ---
 
 # THEORY-2053: Label re-keying curbs meta-overfitting
