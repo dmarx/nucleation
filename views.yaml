@@ -36,3 +36,31 @@ schemes:
     sorts: [number, title, urgency, priority, stage, status]
     filters: [status, urgency, stage, delegation]
 terms: [tags, line, works]
+# How a field's values look, wherever a list or a document page shows them
+# (mantle's decision on field display). Status is a pill coloured by the
+# groups luria.yaml declares on it; the first rule a value matches wins, so
+# a value in two groups (LIT's Deferred is citable and undecided) takes the
+# earlier rule. A status in no group (Unread, Draft) is an uncoloured pill.
+# tags, line and works take colours from a palette, picked from the value
+# itself, so a new term needs no change here.
+fields:
+  status:
+    display: pill
+    colors:
+      - group: retired
+        color: "#8a8478"
+      - group: undecided
+        color: "#b07d1a"
+      - group: citable
+        color: "#3b7d3a"
+  tags:
+    display: pill
+    palette: categorical
+  line:
+    display: pill
+    palette: categorical
+  works:
+    display: pill
+    palette: categorical
+palettes:
+  categorical: ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#9c755f"]
