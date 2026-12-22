@@ -14,7 +14,7 @@ statement: >-
   overfitting to a data distribution, nor task-level overfitting within a
   training task distribution, and it is a failure only relative to that
   family and horizon
-version: 6
+version: 7
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -44,6 +44,18 @@ history:
 - version: 6
   date: '2026-12-07'
   note: status
+- version: 7
+  date: '2026-12-22'
+  note: >-
+    The readings of Yin and colleagues (NOTE-2116, THEORY-2056) and of
+    Rajendran, Irpan and Jang (NOTE-2089, THEORY-2053), in the note of
+    2026-11-19, said their cases press the first clause of defeated_if and
+    that the Not-overfitting bullet does not yet exclude them. Both
+    predated version 2, whose statement and defeated_if exclude
+    task-level overfitting within a training task distribution. Those
+    sentences now say so, and the Not-overfitting bullet names
+    task-level overfitting beside overfitting over examples. The
+    statement is unchanged.
 tags:
 - learning-theory
 - representation-learning
@@ -154,7 +166,9 @@ coverage lost.
 
 - **Not overfitting.** Overfitting fails across a distribution of
   examples; this can occur on a learner that generalizes on its training
-  distribution.
+  distribution. Nor is it task-level overfitting, a failure on new tasks
+  drawn from the training task distribution: the later family lies
+  outside that distribution (version 2).
 - **Not forgetting.** Held capabilities may be kept; what rises is the
   cost of those not yet held.
 - **Not one scalar.** Reusable structure, the capacity to acquire new
@@ -200,9 +214,9 @@ al. ([LIT-2810](../literature.d/LIT-2810.md)), registered unread, are the empiri
 
 Springer and colleagues ([THEORY-2006](../theory.d/THEORY-2006.md)), read, are the claim's prime case, and they qualify it. Past an inflection point the base model improves while the fine-tuned model gets worse, by forgetting that grows with pre-training: "for modifications of equal magnitude, models that have undergone longer pre-training exhibit greater forgetting". The new task itself gets worse only in some settings (RTE and TREC at a tuned learning rate). The case counts only if the cost of acquiring includes collateral loss of held capability, which the Not-forgetting bullet excludes.
 
-Yin and colleagues ([THEORY-2056](../theory.d/THEORY-2056.md)), read, observe a learner whose training loss improves while its capacity to adapt is lost: "models that converge to a memorization solution have lower training error than solutions which use the task training data". They call it "a subtle form of task overfitting", distinct from standard overfitting. That has the claim's signature and an existing name, so it presses the first clause of defeated_if: here the failure is overfitting, across a distribution of tasks rather than of examples.
+Yin and colleagues ([THEORY-2056](../theory.d/THEORY-2056.md)), read, observe a learner whose training loss improves while its capacity to adapt is lost: "models that converge to a memorization solution have lower training error than solutions which use the task training data". They call it "a subtle form of task overfitting", distinct from standard overfitting. That has the claim's signature and an existing name: the failure is overfitting, across a distribution of tasks rather than of examples. It pressed version 1's first defeater; version 2 excludes it by declaring the later family outside the training task distribution.
 
-Rajendran, Irpan and Jang ([THEORY-2053](../theory.d/THEORY-2053.md)), read, add learner overfitting: a base learner that fails on new tasks even when tasks are mutually exclusive, while meta-training performance holds. It is a second named overfitting with the same signature, and the same pressure on the first clause of defeated_if. The claim's Not-overfitting bullet, which defines overfitting over examples, does not yet exclude it.
+Rajendran, Irpan and Jang ([THEORY-2053](../theory.d/THEORY-2053.md)), read, add learner overfitting: a base learner that fails on new tasks even when tasks are mutually exclusive, while meta-training performance holds. It is a second named overfitting with the same signature, and version 2 excludes it the same way: its statement and defeated_if set task-level overfitting within a training task distribution apart, and the Not-overfitting bullet names it.
 
 Han and colleagues ([THEORY-2015](../theory.d/THEORY-2015.md)), read: higher pre-training weight decay gives a worse pre-training loss and a better fine-tuned score. That fits the claim's trade between the present objective and later acquisition, but it compares regimes, not continued training within one, measures plasticity only as the fine-tuned score, and does not measure forgetting. It qualifies the claim: a preventive regime exists, the trap itself is not shown.
 

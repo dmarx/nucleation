@@ -13,11 +13,21 @@ statement: >-
   inverse of their strength, strongest first: equalizing rates within a
   layer reverses and compresses the staged hierarchy of learning rather than
   removing it
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-11-21'
   note: note
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    Three qualifications from the reading of Bernstein and Newhouse
+    (NOTE-2232, THEORY-2136) move from the dated note of 2026-11-21 into
+    "What it does not say": the fixed-rate update against the exact
+    steepest step, Newton–Schulz exact only in the limit, and unequal
+    steps for non-square layers or unequal masses. The note keeps the
+    confirmation and the spectral-condition paper. The claim is
+    unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -124,6 +134,18 @@ entry of 2026-11-20, 234553). Steps to half-learn each mode:
 - Not that modes with zero target behave: under polar updates they oscillate
   at amplitude of order lr, and a learned mode overshoots by of order lr,
   unless the rate decays.
+- Not that it is the exact steepest step. The derivation uses the
+  fixed-rate update −lr·polar(G) of Bernstein and Newhouse's eq. 2, not the
+  steepest step of their Proposition 1, which scales the update by the
+  gradient's dual norm (THEORY-2136, NOTE-2232). The weakest-first order
+  should survive, since every mode still gets the same step, but the
+  times √(s/2)/lr were not derived for it.
+- Not that it holds for the updates used in practice. These approximate
+  the polar factor by a Newton–Schulz iteration, exact only in the limit.
+- Not that it holds for non-square layers or unequal masses. Their
+  duality map scales by √(d_out/d_in), and unequal masses do the same, so
+  the two layers take unequal steps; the derivation assumes square layers
+  moving by the same lr.
 - Nothing about which optimizer to use. It describes the order in which a
   linear network learns, not what anyone should do.
 
@@ -140,7 +162,7 @@ one. What bears on depth is [CLAIM-767](CLAIM-767.md), and the claim filed on de
 
 ## Note of 2026-11-21: modular duality read
 
-Bernstein and Newhouse ([THEORY-2136](../theory.d/THEORY-2136.md), read in [NOTE-2232](../notes.d/NOTE-2232.md)) confirm that modular dualization of a linear layer is the polar factor scaled by √(d_out/d_in), 1 for this claim's square layers, with every singular value of the update the same. Three qualifications: the derivation uses the fixed-rate update of their eq. 2, not the exact steepest step of their Proposition 1, which scales by the gradient's dual norm (the weakest-first order should survive, since every mode still gets the same step); practical updates use Newton–Schulz, exact only in the limit; and non-square layers or unequal masses give the two layers unequal steps. The paper says nothing about the order of learning. The spectral-condition paper ([THEORY-2139](../theory.d/THEORY-2139.md)) rescales gradients without changing their spectrum, so it does not bear on this claim.
+Bernstein and Newhouse ([THEORY-2136](../theory.d/THEORY-2136.md), read in [NOTE-2232](../notes.d/NOTE-2232.md)) confirm that modular dualization of a linear layer is the polar factor scaled by √(d_out/d_in), 1 for this claim's square layers, with every singular value of the update the same. Its three qualifications are in "What it does not say". The paper says nothing about the order of learning. The spectral-condition paper ([THEORY-2139](../theory.d/THEORY-2139.md)) rescales gradients without changing their spectrum, so it does not bear on this claim.
 
 ## Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read
 

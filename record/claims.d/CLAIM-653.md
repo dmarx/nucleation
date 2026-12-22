@@ -10,7 +10,7 @@ statement: >-
   everyone is offered; and if heavy users habituate and seek more extreme
   material, the mainstream drifts toward it, which may explain why
   mainstream pornography channels now carry material once niche or extreme
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-12'
@@ -26,6 +26,21 @@ history:
     ADR-085, which it takes part in: bears_on QUESTION-129
     (organizational-normativity). Found at the line audit of
     2026-11-18. No other change.
+- version: 4
+  date: '2026-12-22'
+  note: >-
+    The body's citation under A27 §3 listed Adler (LIT-2392) and Hu and
+    colleagues (LIT-2407) among works "all unread"; both are read
+    (NOTE-1776, THEORY-1712; NOTE-1774). After the reading of Hu and
+    colleagues (NOTE-1774), the citation now says what each gives: Adler,
+    that platform-read demand shapes production, weighted to the
+    mainstream; Hu and colleagues, a supply-side mechanism of quality
+    decline, not evidence of minority capture. The dated note of
+    2026-11-12 on Hu and colleagues, whose content is now in that
+    sentence, is removed. "All registered unread" under the evidence is
+    corrected the same way: Ince and colleagues and de Roos and Willkomm
+    are read, Wright and Herbenick and Shor and Seida Unavailable. The
+    claim is unchanged.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -99,8 +114,16 @@ A27 §3 notes the decisive structural point for testing: "escalation or
 desensitization is not necessary for this loop to operate". A27 §3 also
 adds the supply side the owner's mechanism needs, that ranking makes the
 recommender part of "the production environment, not merely the
-consumption environment" (Adler, [LIT-2392](../literature.d/LIT-2392.md); Qian and Jain, [LIT-2469](../literature.d/LIT-2469.md);
-Hu and colleagues, [LIT-2407](../literature.d/LIT-2407.md); all unread).
+consumption environment". Of its sources, Adler (LIT-2392, read in
+NOTE-1776) supports the premise that platform-read demand shapes
+production, but weights the mainstream, not the heaviest users. Hu and
+colleagues (LIT-2407, read in NOTE-1774) give a formal supply-side
+mechanism of quality decline: a platform's learning dynamics change what
+producers make, and quality can fall with no change in anyone's taste,
+which matches A27 §3's point that escalation is unnecessary. Their model
+has no activity-weighted demand, heavy users or extremity, so it is not
+evidence of minority capture, and gives nothing to the structural premise,
+which is CLAIM-658's, or to the escalation half. Qian and Jain (LIT-2469) are unread.
 
 ## Evidence, as A reports it
 
@@ -114,7 +137,8 @@ Hu and colleagues, [LIT-2407](../literature.d/LIT-2407.md); all unread).
 - A27's evidential table rates the full industry-wide escalation story "A
   plausible hypothesis, but not yet demonstrated".
 
-All registered unread; [ARG-095](../arguments.d/ARG-095.md).
+Ince and colleagues and de Roos and Willkomm are read (notes below);
+Wright and Herbenick and Shor and Seida are Unavailable. [ARG-095](../arguments.d/ARG-095.md).
 
 ## What it does not say
 
@@ -138,19 +162,6 @@ evidence "Against a strong industry-wide version" should not stand alone:
 the same group's longer series may point the other way on that measure.
 Neither study is read, and nothing here is a finding. The defeater's
 parenthesis citing Shor and Seida is kept, marked unread. No status change.
-
-## Note of 2026-11-12: Incentivizing High-Quality Content in Online Recommender Systems (Hu, Jagadeesan, Jordan, Steinhardt), read
-
-From the reading in [NOTE-1774](../notes.d/NOTE-1774.md) ([LIT-2407](../literature.d/LIT-2407.md)), the reader's assessment as
-checked by the filer: **qualifies / leaves open**. It supplies a
-demonstrated (formal) supply-side link: platform algorithms change what
-producers make, and quality can degrade with no change in anyone's taste,
-which matches A27 §3's point that escalation is unnecessary. It does not
-model activity-weighted demand, heavy users or extremity, so it gives
-nothing to the claim's structural premise (that belongs to [CLAIM-658](CLAIM-658.md))
-or to its escalation half. The CLAIM's citation should describe it as a
-supply-side mechanism of quality decline, not as evidence of minority
-capture.
 
 ## Note of 2026-11-12: Secondary analysis of loot box data: Are high-spending "whales" wealthy gamers or problem gamblers? (Close, Spicer, Nicklin, Uther, J. Lloyd, H. Lloyd 2021), read
 

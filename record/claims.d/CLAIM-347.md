@@ -11,7 +11,7 @@ statement: >-
   relief is strict enlargement of that complex for the same declared
   demands, reorganizations that relieve different conflicts are
   incomparable, and dropping or suppressing a demand is not relief
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-18'
@@ -37,6 +37,16 @@ history:
 - version: 5
   date: '2026-11-23'
   note: metadata
+- version: 6
+  date: '2026-12-22'
+  note: >-
+    The note of 2026-11-04 on Chou, Chua, Teo and Zheng said "the ordinal
+    fact depends on which realisations are likely". The reading
+    (NOTE-1604) said the measure depends on it: the complex is fixed by
+    which realisations can be met together, not by their likelihood. The
+    sentence now says that the value of an enlargement, measured in
+    expected sales, depends on which realisations are likely. The claim
+    is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -362,7 +372,7 @@ survive it, which the paper does not report. No status changes.
 
 ## Note of 2026-11-04: Chou, Chua, Teo and Zheng, "Design for Process Flexibility", read
 
-A structural echo that qualifies the claim ([NOTE-1604](../notes.d/NOTE-1604.md)). Adding plant–product links enlarges the set of demand realisations that can be met together, and the long chain is a cheap enlargement close to the full complex. This literature measures the enlargement in expected sales, not ordinally, and its correlated-demand example shows that a sparse enlargement can be worth almost nothing when the demands that matter arrive together. So the ordinal fact depends on which realisations are likely. It leaves open whether the chain's near-completeness has an ordinal statement. No status changes.
+A structural echo that qualifies the claim ([NOTE-1604](../notes.d/NOTE-1604.md)). Adding plant–product links enlarges the set of demand realisations that can be met together, and the long chain is a cheap enlargement close to the full complex. This literature measures the enlargement in expected sales, not ordinally, and its correlated-demand example shows that a sparse enlargement can be worth almost nothing when the demands that matter arrive together. So the value of an enlargement, measured in expected sales, depends on which realisations are likely; the complex itself is fixed by which realisations can be met together, not by their likelihood. It leaves open whether the chain's near-completeness has an ordinal statement. No status changes.
 
 ## Note of 2026-11-04: Ratliff, Dong, Sekar and Fiez, "A Perspective on Incentive Design", read
 
