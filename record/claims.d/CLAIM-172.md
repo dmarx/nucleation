@@ -134,7 +134,6 @@ complements:
 - CLAIM-157
 - CLAIM-616
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2300 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations CLAIM-616 — filed from the same exchange, Proposed -->
 <!-- pattern-ok-file: retired-citations CLAIM-167 — Proposed; the owner's challenge that occasioned version 3, open -->
 <!-- pattern-ok-file: retired-citations CLAIM-163, CLAIM-165 — Proposed; the earlier objection this bears on and the open objection to this claim -->
@@ -237,26 +236,6 @@ A contrast with version 5's sharpening, that synchrony matched to the strong cou
 <!-- pattern-ok-file: retired-citations THEORY-2250 — Proposed; filed by LEAD-023 -->
 
 A stronger case than this claim's own ([THEORY-2250](../theory.d/THEORY-2250.md); [NOTE-2341](../notes.d/NOTE-2341.md)). In Wang and Tang's dynamical quorum sensing each cell both senses and shifts a shared signal, so the coupling is mutual through the medium, and the pair's collective variable, the signal's oscillation, does not exist before coupling: the cells are quiescent alone. The claim's HKB cases coordinate oscillators that already exist. This one shows mutual coupling creating the collective variable, which fits the claim's mark and widens its examples. Supports; no status change.
-
-## Note of 2026-11-22: Augustsson and colleagues, read
-
-A parallel, no edge. In Augustsson and colleagues' adaptive network
-([THEORY-2300](../theory.d/THEORY-2300.md)) identical oscillators with no imposed groups split by
-themselves into a mutually entrained cluster and a desynchronized group;
-the cluster carries a collective frequency neither group's members have
-alone. It does not test the claim's sufficiency.
-
-## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
-
-[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md). A parallel. Facing Adams and
-Aizawa's pendulums, Jurgens and Kirchhoff concede that coupled dancers stay
-"ontologically distinct" and say only that "the activity of the two agents
-co-constitute one another in the sense of reciprocally causing the ongoing
-and temporally extended act of dancing" (ms. p. 9). This claim's route,
-individuating a new system by a collective variable without inferring
-parthood in the members, is the one that passage approaches without taking:
-the paper names no collective variable. No relation is written. The wording
-is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 

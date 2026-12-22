@@ -1,6 +1,12 @@
 ---
 number: 1108
 status: Active
+status_note: >-
+  On 2026-10-30: Promoted under ADR-065 as a report of what Imachi and
+  colleagues' cultivation shows and what they infer from it, read in
+  full in NOTE-1238. Whether the Asgard ancestor depended on metabolic
+  partners is THEORY-1200's question, which keeps this entry's old
+  promote_when.
 formerly:
 - THEORY-tmpyig9c
 title: 'Asgard ancestor was likely syntrophic'
@@ -140,7 +146,3 @@ from genomes expected. It did not.
   complexity and do not take it as contrary evidence.
 - **[LIT-1597](../literature.d/LIT-1597.md).** The hydrogen hypothesis shares the word "syntrophy" and
   little else with this model.
-
-## Note of 2026-10-30: promoted, and the wider thesis filed beside it
-
-The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Imachi and colleagues' cultivation shows and what they infer from it, and [NOTE-1238](../notes.d/NOTE-1238.md) read the paper in full. Whether the Asgard ancestor depended on metabolic partners is [THEORY-1200](THEORY-1200.md)'s question, Proposed, which keeps this entry's old promote_when.

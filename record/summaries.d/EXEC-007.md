@@ -4,12 +4,20 @@ status: Current
 formerly:
 - EXEC-tmp7oe5w
 title: 'How an organization can know and fail to correct'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. The status review in "What
+    would move it next" names only the derivation still Proposed;
+    dmarx/nucleation#920 is merged.
 tags:
 - self-governance
 - epistemology
@@ -21,8 +29,7 @@ bears_on:
 - QUESTION-278
 - QUESTION-261
 ---
-<!-- pattern-ok-file: retired-citations ARG-277, CLAIM-1571, CLAIM-1553, CLAIM-1546, CLAIM-1556, CLAIM-1568, CLAIM-1563, TERM-206, CLAIM-1564, CASE-437 — Proposed; the line's offered members, reported with their standing -->
-<!-- pattern-ok-file: retired-citations ARG-275 — Rejected; the argument from the model check to CLAIM-1561, reported as rejected -->
+<!-- pattern-ok-file: retired-citations ARG-277, CLAIM-1571, CLAIM-1553, CLAIM-1546, CLAIM-1556, CLAIM-1568, CLAIM-1563, TERM-206, CLAIM-1564, CASE-437, ARG-275 — not in force; the entries the summary cites where it reports them, its weak points among them, and the members its Membership section names -->
 
 # EXEC-007: How an organization can know and fail to correct
 
@@ -148,43 +155,48 @@ The argument from the model to [CLAIM-1561](../claims.d/CLAIM-1561.md) is reject
 claim that capacity lost to suppression is not regained rests on
 interpretation alone.
 
-## Its standing
+## Where it is weak
 
-The first part is held (Active): the three achievements ([CLAIM-523](../claims.d/CLAIM-523.md)) and
-the five stages ([CLAIM-403](../claims.d/CLAIM-403.md)) on interpretive warrant, the policy result
-([CLAIM-535](../claims.d/CLAIM-535.md)) and the two lock-ins ([CLAIM-466](../claims.d/CLAIM-466.md)) demonstrated, with
-legibility ([TERM-064](../terms.d/TERM-064.md)) and both cases. They were filed between October and
-early November 2026. The three achievements are the owner's synthesis;
-the five stages are the assistant's development of an observation of the
-owner's; the policy result is the assistant's.
-
-The second part, fifteen claims, two arguments, a term and two cases, is
-offered (Proposed), and nearly all of it is a language model's, from the
-exchange of 2026-11-28, with the two derivations about silence and the
-model check the assistant's; none of it has been through a
-status review. Three of its claims are derived but not yet adopted: the
-report count ([CLAIM-1544](../claims.d/CLAIM-1544.md)), problem-monitor silence ([CLAIM-1571](../claims.d/CLAIM-1571.md)) and the
-model check ([CLAIM-1549](../claims.d/CLAIM-1549.md)). Three are offered on empirical warrant
-([CLAIM-1545](../claims.d/CLAIM-1545.md), [CLAIM-1546](../claims.d/CLAIM-1546.md), [CLAIM-1553](../claims.d/CLAIM-1553.md)), but the works they cite are
-registered and not yet read, so their warrant is as yet the exchange's
-report of that literature. The rest are interpretive. No Proposed entry
-has five or more entries resting on it, counted through the chain, so the
-line has no candidates for promotion; the selection claim ([CLAIM-1559](../claims.d/CLAIM-1559.md)),
-with four, is the one the second part argues from. Of the held entries,
-legibility ([TERM-064](../terms.d/TERM-064.md)) has 121 entries resting on it, the three
-achievements ([CLAIM-523](../claims.d/CLAIM-523.md)) 26, the policy result ([CLAIM-535](../claims.d/CLAIM-535.md)) 21 and the
-Columbia case ([CASE-138](../cases.d/CASE-138.md)) eleven.
-
-Three members have joined the line since this summary was drafted, none
-yet reviewed. Two are Proposed and interpretive: that correctability is
-robust against opposition ([CLAIM-724](../claims.d/CLAIM-724.md)), filed on 2026-11-17 on the line on
-realizability, and that an agent can carry out and question a
-constitution without authority to amend it ([CLAIM-1610](../claims.d/CLAIM-1610.md)), filed on
-2026-12-02 from an exchange with a language model (ChatGPT). The third
-is the line's first question of its own, from the same exchange and
-Open: when governing what a collective selects becomes governing the
-perspective it is ([QUESTION-562](../questions.d/QUESTION-562.md)), shared with the line on the
-organization of perspective.
+- **Its founding claim is argued, not shown.** The three achievements
+  ([CLAIM-523](../claims.d/CLAIM-523.md), 56 entries resting on it) are interpretive: the owner's
+  synthesis of three terms, settled neither way by proof or by data, and
+  illustrated by one fictional case ([CASE-132](../cases.d/CASE-132.md)) and one documented one
+  ([CASE-138](../cases.d/CASE-138.md)). The five stages ([CLAIM-403](../claims.d/CLAIM-403.md), seven) are interpretive too. A
+  study that makes each achievement fail while the others hold, as the
+  Luria study under rising automation would ([LEAD-291](../leads.d/LEAD-291.md)), would test it.
+- **Its strongest claim is contradicted by the record's own check.**
+  That capacity lost to suppression is not regained ([CLAIM-1561](../claims.d/CLAIM-1561.md),
+  interpretive, three resting on it) rests on interpretation alone: the
+  model offered for it, run as its code implements it, shows voice
+  recovering after reform ([CLAIM-1549](../claims.d/CLAIM-1549.md), demonstrated, on the stipulated
+  [CASE-437](../cases.d/CASE-437.md)), and the argument from the model is rejected ([ARG-275](../arguments.d/ARG-275.md)).
+  Removing a biased regime after varying periods and measuring recovery
+  ([LEAD-331](../leads.d/LEAD-331.md)) is its test.
+- **The selection mechanism rests on an analogy.** That the consequences
+  of speaking change what a whole knows with no member changing a belief
+  ([CLAIM-1559](../claims.d/CLAIM-1559.md), interpretive, seven) is argued from Holman and Bruner's
+  funding model ([ARG-277](../arguments.d/ARG-277.md)), whose mechanism, more output, is not the
+  affective one, fewer contributions, and which carries no estimate of
+  size. A model with the affective mechanism, or a measured comparison
+  of what accurate reporting costs the reporter ([LEAD-439](../leads.d/LEAD-439.md)), would
+  strengthen it.
+- **Its empirical claims on safety rest on literature not read.** Fear
+  against futility ([CLAIM-1545](../claims.d/CLAIM-1545.md)) is grounded on Morrison's review and a
+  second work ([LIT-3344](../literature.d/LIT-3344.md), [LIT-3342](../literature.d/LIT-3342.md)), neither read, so its warrant is the
+  exchange's report of them; directed safety ([CLAIM-1546](../claims.d/CLAIM-1546.md)) and the two
+  effects of a response ([CLAIM-1553](../claims.d/CLAIM-1553.md)) are grounded the same way. Reading
+  the works, and testing directed safety against independent measures
+  ([LEAD-330](../leads.d/LEAD-330.md)), would give them their own evidence.
+- **Two empirical claims have one case or none.** That self-revision
+  beats monitoring when standards fail ([CLAIM-685](../claims.d/CLAIM-685.md)) has no evidence on
+  the record; the comparison of institutions it names ([LEAD-129](../leads.d/LEAD-129.md)) would
+  supply it. That protecting a reporter's identity makes an operation
+  more transparent ([CLAIM-1948](../claims.d/CLAIM-1948.md)) rests on one documented case ([CASE-127](../cases.d/CASE-127.md)),
+  which does not test what caused the later fall in accidents.
+- **A purpose governing its own reconsideration is argued from one
+  example.** [CLAIM-1371](../claims.d/CLAIM-1371.md) (interpretive, five resting on it) is ChatGPT's,
+  argued from shareholder primacy; documented cases of a purpose closing
+  its own review would widen it.
 
 ## What is open
 
@@ -206,12 +218,11 @@ organization of perspective.
   see whether capacities recover at once or must be rebuilt ([LEAD-331](../leads.d/LEAD-331.md)),
   the test [CLAIM-1561](../claims.d/CLAIM-1561.md) needs; and compare four ways of coordinating at
   matched performance by cost, inquiry repertoire and recovery ([LEAD-332](../leads.d/LEAD-332.md)).
-- **Reading.** The employee-voice and psychological-safety works the
-  empirical claims cite ([LIT-3344](../literature.d/LIT-3344.md), [LIT-3342](../literature.d/LIT-3342.md), [LIT-3340](../literature.d/LIT-3340.md), [LIT-3333](../literature.d/LIT-3333.md) and
-  others) are Deferred; reading them would give those claims their own
-  warrant or narrow them.
-- **A status review** of [CLAIM-1544](../claims.d/CLAIM-1544.md), [CLAIM-1571](../claims.d/CLAIM-1571.md) and [CLAIM-1549](../claims.d/CLAIM-1549.md), which are
-  derived, and of [CLAIM-1559](../claims.d/CLAIM-1559.md).
+- **Reading** (see "Where it is weak"). The employee-voice and
+  psychological-safety works the empirical claims cite ([LIT-3344](../literature.d/LIT-3344.md),
+  [LIT-3342](../literature.d/LIT-3342.md), [LIT-3340](../literature.d/LIT-3340.md), [LIT-3333](../literature.d/LIT-3333.md) and others) are Deferred; reading them
+  would give those claims their own warrant or narrow them.
+- **A status review** of [CLAIM-1571](../claims.d/CLAIM-1571.md), which is derived.
 
 ## Where to read more
 
@@ -232,7 +243,7 @@ how the coupling of evidence, evaluation and authority decides whether a
 system can correct itself. None fails that test.
 
 **What was applied.** The line additions and links went into
-dmarx/nucleation#920, not yet merged. [CASE-431](../cases.d/CASE-431.md), Volkswagen's defeat
+dmarx/nucleation#920, merged on 2026-12-02. [CASE-431](../cases.d/CASE-431.md), Volkswagen's defeat
 device, kept this line and gained gamed-evaluators: software that
 recognized a test is a gamed evaluator, found out by measurement held
 apart from the evaluation. [QUESTION-041](../questions.d/QUESTION-041.md) and [QUESTION-278](../questions.d/QUESTION-278.md), the questions

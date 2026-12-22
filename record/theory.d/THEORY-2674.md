@@ -64,3 +64,8 @@ targeting experiments ([NOTE-2569](../notes.d/NOTE-2569.md)).
 [QUESTION-552](../questions.d/QUESTION-552.md) only at a distance: a second benefit of forgetting, against
 overfitting, and a caution that pruning aimed at low-importance units did
 no better than random. For a record, an analogy.
+
+## Parallels
+
+- [CLAIM-758](../claims.d/CLAIM-758.md): a contrast: unit turnover protects a network against overfitting inside its training distribution, with an optimum, "low levels of neurogenesis may promote overfitting (i.e., memorization or no forgetting), high levels of neurogenesis may promote underfitting (i.e., forgetting)" (Discussion); the regularization picture the claim is kept apart from, not overconsolidation.
+- [CLAIM-1455](../claims.d/CLAIM-1455.md): A weak parallel: turnover that discards learned detail buys generalization, but it is random noise, not condensation that preserves capability, and no new capability forms.

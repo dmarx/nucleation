@@ -33,7 +33,7 @@ summary: >-
   stated predictions, supported so far by examples. It reads Haken's
   enslavement causally, where Schmietendorf ([THEORY-2292](THEORY-2292.md)) cautions
   that the slaving principle supports by itself only a descriptive reading.
-  Notes on [CLAIM-526](../claims.d/CLAIM-526.md) and [CLAIM-327](../claims.d/CLAIM-327.md), no edges. Proposed until its
+  A note on [CLAIM-526](../claims.d/CLAIM-526.md), and a bearing on [CLAIM-327](../claims.d/CLAIM-327.md), no edges. Proposed until its
   predictions are tested; the promote_when asks for intervention evidence
   for the constraint it names.
 ---
@@ -65,4 +65,4 @@ coupling, and bidirectional influence across scales.
 On [CLAIM-526](../claims.d/CLAIM-526.md), its sixth prediction would test whether social order
 parameters have dynamics of their own, but only by intervention, not by
 bidirectional dependence ([CLAIM-334](../claims.d/CLAIM-334.md)). On [CLAIM-327](../claims.d/CLAIM-327.md), its order parameters
-constrain only if read and acted on. Notes only.
+constrain only if read and acted on. No edges; a note on [CLAIM-526](../claims.d/CLAIM-526.md).

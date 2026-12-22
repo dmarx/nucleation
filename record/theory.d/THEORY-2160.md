@@ -42,7 +42,7 @@ summary: >-
   the coefficient's decreases are unexplained; the estimator is run at one
   fixed nβ and γ per setting.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2191 — Proposed or Deferred; the reading of Lee et al. filed 2026-11-22, and Carroll et al., registered from it and unread -->
+<!-- pattern-ok-file: retired-citations THEORY-967 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2160: LLC plateaus divide training into stages
 
@@ -80,17 +80,10 @@ settings.
   n/log n) and γ are fixed per setting, and no division under other values
   is reported.
 
-## Note of 2026-11-22: Lee, Smith, Adam and Hoogland, read
+## Parallels
 
-A parallel that extends the method. Lee et al. ([THEORY-2191](THEORY-2191.md)), from
-the same group, use the same localized SGLD at checkpoints, swapping the
-LLC for a per-sample covariance, and match their language-model stages
-to the same structures, induction heads among them. They cite this
-work's TMLR version, with Carroll et al. 2025 ([LIT-3049](../literature.d/LIT-3049.md)), for
-Type-A and Type-B Bayesian transitions, the second an equal-loss
-transition with a falling LLC, which is a name for the decreases this
-reading reports ([QUESTION-518](../questions.d/QUESTION-518.md)). Neither supports nor contradicts the
-reading's sentence.
+- [THEORY-967](THEORY-967.md): the heads that later form the induction circuit begin to compose in LM2, "the foundations ... laid in advance of any measurable change in model outputs or attention patterns" (§6.2). That is groundwork before a visible change of role, which neither tests nor contradicts repurposing. A parallel, weak support at most.
+- [THEORY-1275](THEORY-1275.md): background: the paper cites it as its only empirical precedent, transitions of SGD and the posterior "reflected as sudden changes in the estimated LLC" (§5), and extends the coefficient to stages of transformer training.
 
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 

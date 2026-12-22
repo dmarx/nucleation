@@ -1,6 +1,13 @@
 ---
 number: 52
 status: Done
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, in the closing of the
+  leads whose own "What would count" the triage of that date found met; it
+  was met in a simulation run before ADR-195 required a pre-registration,
+  so the closing records that the work was done and promotes nothing.
+  Evidence: CASE-351, CLAIM-929, CLAIM-930. What remains, off-symmetry
+  data and larger trees and networks, would be a new lead.
 formerly:
 - LEAD-tmp8w5n1
 title: 'Train on synthetic data with a known tree and spectral strength per level varied independently of the tree, and map when acquisition is coarse-first, fine-first, simultaneous or mixed'
@@ -53,7 +60,6 @@ Where the record names it:
 Order set by spectral strength rather than depth answers [QUESTION-217](../questions.d/QUESTION-217.md) for
 these classes and bears on [QUESTION-039](../questions.d/QUESTION-039.md).
 
-
 ## Note of 2026-11-22: carried out
 
 <!-- pattern-ok-file: retired-citations CASE-351, CLAIM-929, CLAIM-930 — new; the study and claims of this lead, filed 2026-11-22 -->
@@ -71,7 +77,3 @@ compressed spread ([CLAIM-930](../claims.d/CLAIM-930.md)). What remains: data of
 symmetry, sampled or noisy items, hidden-layer probes as decoders, larger
 trees and networks, and explanations for the ReLU network's compression
 and the three-layer linear network's heavier weighting of target strength.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-351](../cases.d/CASE-351.md), [CLAIM-929](../claims.d/CLAIM-929.md), [CLAIM-930](../claims.d/CLAIM-930.md). What remains: Off-symmetry data, larger trees and networks. Further work on it would be a new lead.

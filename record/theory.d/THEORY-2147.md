@@ -71,3 +71,7 @@ ground truth the method never saw, and in one domain it failed outright at
 - Not that assistance it scores well leaves the user's own skill intact;
   unassisted skill is not measured.
 - Not a general rule for Δ; the authors call its choice the primary limit.
+
+## Parallels
+
+- [THEORY-1344](THEORY-1344.md): First Contact scores an interface by the information from a command to the state Δ steps later, and names the choice of Δ as its primary limit. Empowerment carries the same choice of horizon, which [CLAIM-787](../claims.d/CLAIM-787.md) reads as the level at which influence is judged. A parallel, not evidence (no page in the note).

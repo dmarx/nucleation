@@ -60,7 +60,6 @@ summary: >-
   call.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2148, ARG-151 — Proposed; the readings and argument of 2026-11-21 -->
-<!-- pattern-ok-file: retired-citations ARG-188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-837: Active features hide in the noise bulk
 
@@ -214,14 +213,3 @@ ground state", while the weight covariance's aligned outlier appears only
 at t_c (eq. 39). That is this claim's window, a feature active and
 improving the fit before a spectral estimator sees it, in a second model
 and with the weight spectrum as the estimator rather than sample PCA.
-
-## Note of 2026-11-22: Wang, Wu and Fan, read
-
-Wang, Wu and Fan ([LIT-2984](../literature.d/LIT-2984.md), [NOTE-2274](../notes.d/NOTE-2274.md), [THEORY-2186](../theory.d/THEORY-2186.md)): **a parallel.** Their Proposition 35 and Theorem 5 give the same order
-for a gradient-trained two-layer network: a rank-one weight update for any
-step size, an outlier in the weights' singular values only if θ1 >
-γ0^(1/4), and an outlier in the test-data conjugate kernel only if, in
-addition, z′(−1/λ1) > 0. That is this claim's switch-on before detection,
-with the two detections in series as here in the hidden layer and its
-readout. Another model, so a note and no relation; [CLAIM-799](CLAIM-799.md) takes it as
-evidence ([ARG-188](../arguments.d/ARG-188.md)).

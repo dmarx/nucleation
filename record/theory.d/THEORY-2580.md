@@ -46,6 +46,7 @@ summary: >-
   removes the input, and the learned frequency is kept because nothing
   restores or decays it, not because anything maintains it.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-616 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 # THEORY-2580: An adaptive oscillator learns its input's frequency and keeps it when the input stops
 
 ## Source
@@ -74,3 +75,7 @@ frequency depends nonlinearly on ω.
 - **Nothing about biology.** The rule is offered for robots' pattern
   generators; its biological relevance "has to be investigated in further
   research" (p. 277).
+
+## Parallels
+
+- [CLAIM-616](../claims.d/CLAIM-616.md): External forcing for support and dependence, and entrainment against learning as the route by which forcing leaves a lasting change, the claim's individuation transition.

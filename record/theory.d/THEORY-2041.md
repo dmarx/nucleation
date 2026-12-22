@@ -84,14 +84,3 @@ the side on which a finite-time optimum lies depends on "the type of
 phase transition", citing for the chaos transition Toyoizumi and Abbott
 ([LIT-3028](../literature.d/LIT-3028.md), registered, Deferred), where the supercritical side helps.
 It does not bear on the depth scales shown here. No relation is written.
-
-## Note of 2026-11-22: Natschläger, Bertschinger and Legenstein, read
-
-**A parallel** ([LIT-3058](../literature.d/LIT-3058.md), [NOTE-2288](../notes.d/NOTE-2288.md), [THEORY-2204](THEORY-2204.md)). The same
-Derrida-style annealed mean field of two trajectories, following Derrida
-and Pomeau, gives the order-to-chaos line of driven recurrent threshold
-networks, K·P_bf = 1, as this reading gives it for wide random
-feedforward networks; there the input is injected at every step and the
-states are binary. The companion ties the line to readout performance on
-time series, which this reading's depth scales do not address. No
-relation is written.

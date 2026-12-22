@@ -30,6 +30,7 @@ summary: >-
   Malmqvist (2024), read in [NOTE-2492](../notes.d/NOTE-2492.md). Proposed: the survey lists the
   four causes and argues for none of them.
 ---
+<!-- pattern-ok-file: retired-citations CLAIM-1387 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2575: Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target
 
@@ -42,3 +43,7 @@ Sycophancy has several causes acting together: what the training text holds, wha
 ## Evidence
 
 None of its own. Each cause is a list of possibilities with a citation, and several citations name the wrong paper ([NOTE-2492](../notes.d/NOTE-2492.md), Limitations).
+
+## Parallels
+
+- [CLAIM-1387](../claims.d/CLAIM-1387.md): A parallel, not evidence: the survey names the same two sources, biased training data and RLHF, but asserts both; its only sentence for imitation (§4.1) is cited to Sharma et al., who do not say it.

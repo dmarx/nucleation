@@ -112,9 +112,9 @@ jobs:
           python-version: "3.12"
       - id: generate
         # Pin a released tag once you depend on this in anger.
-        uses: dmarx/luria/actions/generate@2.2.0
+        uses: dmarx/luria/actions/generate@2.3.0
         with:
-          pip-spec: luria==2.2.0
+          pip-spec: luria==2.3.0
           # Assign real numbers to merge-allocated temporary codes
           # (LU-ADR-049) — only where merges serialize, which this job is.
           # Harmless if no scheme sets `allocate = "merge"`.
@@ -134,14 +134,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@2.2.0
+      - uses: dmarx/luria/actions/lint@2.3.0
         with:
           # The identifier check is the `luria-sources` extension since luria
           # 2.1 (LU-ADR-164), not on PyPI: luria.yaml names it, and a lint
           # without it fails. Installed from the same tag as luria. Retired
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
-          pip-spec: luria==2.2.0 git+https://github.com/dmarx/luria@2.2.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==2.3.0 git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources
 
   back-merge:
     if: >-
@@ -174,18 +174,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@2.2.0
+      - uses: dmarx/luria/actions/generate@2.3.0
         with:
-          pip-spec: luria==2.2.0
+          pip-spec: luria==2.3.0
           views: "false"
-      - uses: dmarx/luria/actions/lint@2.2.0
+      - uses: dmarx/luria/actions/lint@2.3.0
         with:
           # The identifier check is the `luria-sources` extension since luria
           # 2.1 (LU-ADR-164), not on PyPI: luria.yaml names it, and a lint
           # without it fails. Installed from the same tag as luria. Retired
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
-          pip-spec: luria==2.2.0 git+https://github.com/dmarx/luria@2.2.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==2.3.0 git+https://github.com/dmarx/luria@2.3.0#subdirectory=extensions/luria-sources
 
   collect:
     # After docs-generate, from the branch tip, so the two bot pushes do not
@@ -204,7 +204,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==2.2.0
+      - run: pip install luria==2.3.0
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

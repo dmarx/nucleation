@@ -22,11 +22,18 @@ promote_when: >-
   record's own linear-Gaussian computation (CLAIM-849, NOTE-2243)
   gives the exponent for one family and shows the annealed coefficient too
   large; it is the filer's and does not by itself meet this.
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    Folded into "What this does not say", from the dated note of
+    2026-11-22 (Crutchfield and Feldman, read): logarithmic growth also
+    comes from the parameter-free Thue–Morse sequence, and their reading
+    of the parameter-count result's context. No other change.
 tags:
 - information-theory
 - learning-theory
@@ -48,7 +55,7 @@ summary: >-
   derived for one prior; the statements about criticality are asserted,
   not shown.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
+<!-- pattern-ok-file: retired-citations THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, cited for a scope limit -->
 
 # THEORY-2151: Predictive information grows as (K/2) log N
 
@@ -93,18 +100,14 @@ or the basis; it does not, in the annealed calculation.
   of the system" is stated with details "to be worked out" (§6, fn. 9).
 - **That a growing I_pred implies criticality.** Logarithmic growth comes
   from learning with no transition.
+- **That logarithmic growth implies parameters.** Crutchfield and Feldman
+  ([THEORY-2200](THEORY-2200.md)) find it also in the Thue–Morse sequence, which has no
+  parameter at all ([TERM-141](../terms.d/TERM-141.md), version 2), and place the parameter-count
+  result in "a slightly different context than ours": an observer
+  learning a distribution by successive sampling.
 - **Its value for a finite future.** I_pred(T, T) is a case of Eq. 6, not
   the headline quantity; for S₁ = cT^μ it is (2 − 2^μ)cT^μ.
 
-## Note of 2026-11-22: Crutchfield and Feldman, read
+## Parallels
 
-**A parallel, with a stated contrast**, no edge ([LIT-3010](../literature.d/LIT-3010.md), read in
-[NOTE-2286](../notes.d/NOTE-2286.md); [THEORY-2200](THEORY-2200.md)). Crutchfield and Feldman treat excess
-entropy and this paper's predictive information as one quantity (their
-alias list), report its Ising exponents, and say its parameter-count
-result "holds in a slightly different context than ours": an observer
-learning a distribution by successive sampling, not one reading block
-histograms. They add that logarithmic growth of the excess entropy also
-comes from the Thue–Morse sequence, which has no parameter at all
-([TERM-141](../terms.d/TERM-141.md), version 2). They do not take up the assertion that predictive
-information diverges at critical points. Status unchanged.
+- [THEORY-743](THEORY-743.md): a parallel: statistical complexity identified with the entropy of the minimal compression of the past that keeps the predictive information, framed as an information bottleneck (§5.2, §6); [THEORY-743](THEORY-743.md)'s result that bottleneck optima coarsen the causal-state partition is the precise form of that sketch.

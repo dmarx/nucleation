@@ -63,7 +63,7 @@ bears_on:
 - QUESTION-505
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-803 — Proposed; the claim on the confound of the attachment test -->
-<!-- pattern-ok-file: retired-citations THEORY-2173, THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
+<!-- pattern-ok-file: retired-citations THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
 <!-- pattern-ok-file: retired-citations CLAIM-796, CLAIM-817, CLAIM-830 — Proposed or new; the claim objected to and the claims and case this rests on, filed from the same exchange -->
 <!-- pattern-ok-file: retired-citations THEORY-2181, THEORY-2184, ARG-184 — Proposed; the readings of 2026-11-22 and the argument that says how they bear -->
 
@@ -140,12 +140,6 @@ note "the indistinguishability of power laws and stretched exponentials"
 (p. 26). The sublinear-against-linear distinction the claim draws is a
 model distinction that a finite cross-section often cannot make. No edge.
 
-## Note of 2026-11-22: Broido and Clauset, read
-
-Broido and Clauset ([LIT-2963](../literature.d/LIT-2963.md), read in [NOTE-2263](../notes.d/NOTE-2263.md); the reading is [THEORY-2172](../theory.d/THEORY-2172.md)): **background**. The Weibull (stretched exponential) is favoured over
-the power law for 47% of network data sets (Table 1), though the paper
-does not tie this to sublinear attachment. No edge. Status unchanged.
-
 ## Note of 2026-11-22: Krapivsky, Redner and Leyvraz, read
 
 Krapivsky, Redner and Leyvraz ([LIT-2974](../literature.d/LIT-2974.md), [NOTE-2267](../notes.d/NOTE-2267.md); the reading is
@@ -172,4 +166,3 @@ and a geometric factor times a power below. There, balance kills the power
 law rather than producing it. So "a power law at a marginal point" is not
 a general rule of balanced rates; it holds for the cascade and for the
 attachment kernel, and fails for this one. No edge.
-

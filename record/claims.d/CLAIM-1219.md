@@ -3,6 +3,11 @@ number: 1219
 status: Superseded
 formerly:
 - CLAIM-tmp1nubb
+status_note: >-
+  On 2026-11-24: superseded by [CLAIM-1270](CLAIM-1270.md) at the owner's word on
+  duplicates: the two state one proposition, and [CLAIM-1270](CLAIM-1270.md) came first and
+  carries the separating case. This entry's six probes are now listed
+  there.
 title: 'Implicit contracts can''t be read off behaviour'
 statement: >-
   An implicit contract cannot be read off consistent behaviour: arrangements
@@ -153,13 +158,6 @@ contracts, where no declared term says which perturbation to run, A20
 say which achievement sustains it. The earlier entries are the idea's
 home; this one complements them. The wording is the assistant's (Claude,
 in this session); adopting it is the owner's call.
-
-## Note of 2026-11-24: superseded
-
-Superseded by [CLAIM-1270](CLAIM-1270.md) at the owner's word on duplicates
-(2026-11-24). The two state one proposition. That entry, from A16, came
-first and carries the separating case; this one's six probes are now listed
-there. The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-07: out of governance-of-becoming again
 

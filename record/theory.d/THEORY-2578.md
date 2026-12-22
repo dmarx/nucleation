@@ -89,3 +89,7 @@ hypervigilant scanpaths in PTSD, and found the opposite sign.
   expectation by Kimble and colleagues 2014 ([THEORY-2632](THEORY-2632.md)).
 - **[CLAIM-1076](../claims.d/CLAIM-1076.md)** counted this study as reduced sampling against
   trauma-exposed controls; [ARG-312](../arguments.d/ARG-312.md) finds it carries less.
+
+## Parallels
+
+- [THEORY-285](THEORY-285.md): shorter search scanpaths in PTSD, which the authors read as a lowered detection threshold, not as withheld evidence. A contrast, not a test of the model (no page in the note).

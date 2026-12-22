@@ -41,6 +41,7 @@ summary: >-
   and an instance of stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).
 ---
 
+<!-- pattern-ok-file: retired-citations THEORY-1560 — not in force; an entry this reading runs parallel to, added in the review of the upkeep sweep of 2026-12-21 -->
 # THEORY-2663: An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard
 
 ## The account
@@ -78,3 +79,8 @@ is disposable. [CLAIM-761](../claims.d/CLAIM-761.md): settling once what would b
 use is stored work, with the costs the claim's guards name (the coupling
 between resolver and interpreter, the restriction that keeps copy-down
 valid).
+
+## Parallels
+
+- [THEORY-1560](THEORY-1560.md): background: the book defines bootstrapping, after which "you can discard the original one compiled from the other compiler" (§1.3), which is what leaves a binary descended only from earlier binaries of itself, and clox's VM runs bytecode unchecked because "The VM trusts its own compiler" (ch. 28); the JVM's load-time verification guards against crafted bytecode, not a subverted compiler. Nothing on trusting binaries.
+

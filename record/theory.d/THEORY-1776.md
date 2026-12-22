@@ -41,6 +41,10 @@ known constructions in most and improved several, worked best on smooth hill-cli
 scores at scale, and exploited loopholes in leaky verifiers, so that the choice of verifier
 decided the quality of its results.
 
+## Parallels
+
+- [NOTE-1820](../notes.d/NOTE-1820.md): A contrast: the AlphaEvolve preprint compares itself head to head with FunSearch (Table 1, p. 3) and inherits from it the idea of evolving programs rather than constructions; its evaluators exploited through discretization and through an LLM in the loop have no counterpart in FunSearch's fixed programmatic evaluator.
+
 ## Note of 2026-11-22: Georgiev, Gómez-Serrano, Tao and Wagner, read further
 
 A reading of the preprint's §6 (dated note of 2026-11-22 on [LIT-2474](../literature.d/LIT-2474.md)) bears

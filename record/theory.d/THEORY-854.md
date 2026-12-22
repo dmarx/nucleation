@@ -115,6 +115,3 @@ The channels named, with the evidence the paper gives:
   (the evidence for a category must not pass through the category's use)
   is what this channel would violate. Showing that it does so in a given
   case needs the identification that promote_when asks for.
-
-## Note of 2026-11-19: Krohn and Weninger, read
-A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): self-fulfilling reference on Reddit, where naming a community that does not exist is sometimes followed by its creation.

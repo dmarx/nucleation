@@ -75,6 +75,3 @@ flow.
   learning curve, at several η/S.
 - **Or a derivation:** comparing the drift rate TC₀ with the rate of the
   slowest singular-value transition.
-
-## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
-A parallel ([NOTE-2127](../notes.d/NOTE-2127.md)): Chen and colleagues' stochastic collapse is a noise-driven pull toward symmetric sets in the permutation and sign cases; it leaves this question where it was.

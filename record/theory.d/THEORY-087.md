@@ -90,7 +90,6 @@ bears_on:
 ---
 <!-- pattern-ok-file: retired-citations THEORY-079, THEORY-080 — Proposed; an account that presupposes this one and one that extends it, named in Connections -->
 
-<!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 
 # THEORY-087: Singular models pay λ log n, below d/2
 
@@ -314,12 +313,3 @@ Two parallels.
   minimiser", and call the Laplace form "ill-defined for neural networks".
 
 Neither changes the reading; no relation is written.
-
-## Note of 2026-11-22: Quinn, Abbott, Transtrum, Machta & Sethna (2023), read
-
-A parallel ([NOTE-2256](../notes.d/NOTE-2256.md), [THEORY-2167](THEORY-2167.md)). The review notes that BIC
-and AIC are derived "in the limit of abundant, informative data" (§1), and
-its §5 case against the Jeffreys prior in sloppy models, where "Scaling
-the metric g → M g has no effect at all", is a case of that limit failing
-when many directions are unresolved. It does not mention singular
-learning theory or a learning coefficient. No relation is written.

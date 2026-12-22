@@ -191,11 +191,6 @@ a normative commitment to the choice of mereology, and that when it does,
 the mereology's fit with the commitment must not be counted as evidence for
 it. No status change.
 
-## Note of 2026-11-12: Greely (2026), Alabama's LePage decision, the future of ex vivo embryos, and more, read
-
-From the reading in [NOTE-1733](../notes.d/NOTE-1733.md) ([LIT-2399](../literature.d/LIT-2399.md)), the reader's assessment as
-checked by the filer: no bearing; ex vivo embryos are outside gestation.
-
 ## Note of 2026-11-12: Żuradzki (2026), Ethics-first metaphysics: normative considerations as evidence for ontological commitments, read
 
 From the reading in [NOTE-1744](../notes.d/NOTE-1744.md) ([LIT-2382](../literature.d/LIT-2382.md)), the reader's assessment as

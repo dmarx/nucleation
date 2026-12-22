@@ -67,9 +67,6 @@ Extended pre-training improves the base model steadily. For a modification of fi
 ## Note of 2026-11-19: Anguita and colleagues, read
 A contrast ([NOTE-2159](../notes.d/NOTE-2159.md)): Anguita and colleagues vary initialization, not pretraining length, and measure only fine-tuning error, so their account says nothing about catastrophic overtraining or forgetting.
 
-## Note of 2026-11-19: Howard and Ruder, read
-A parallel ([NOTE-2141](../notes.d/NOTE-2141.md)): Howard and Ruder also find that full fine-tuning at an aggressive rate loses the pretrained benefit and that a gentler schedule keeps it; they do not vary pretraining length.
-
 ## Note of 2026-11-19: the data-scheduling readings, read
 Two parallels. Gururangan and colleagues ([NOTE-2151](../notes.d/NOTE-2151.md)): more relevant continued pretraining helps and irrelevant hurts, so content, not only length, decides. Liu and colleagues ([NOTE-2154](../notes.d/NOTE-2154.md)) cite this account and find at most a faint version of its pattern at 160M, and suggest midtraining "may prevent overtraining", untested.
 

@@ -88,3 +88,7 @@ arithmetic "is equivalent to Kleene's 1945-realizability".
   p. 8).
 - **Anything in Kleene's own words** beyond the one passage the survey
   quotes (n. 7). The clauses are van Oosten's restatement.
+
+## Parallels
+
+- [CLAIM-783](../claims.d/CLAIM-783.md): part 6's witness argument has the shape of Kleene's existential clause, since the entry, with trivial realizers of the tests it passes, realizes "some version passes them all". A parallel to a demonstrated result, not support (no page in the note).

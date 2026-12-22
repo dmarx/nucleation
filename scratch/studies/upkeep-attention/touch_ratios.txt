@@ -1,0 +1,12 @@
+dated_note_added                               n= 2636 MH(age)=2.3 [2.03,2.58] matched=2.33
+directive_comment                              n= 2681 MH(age)=0.97 [0.92,1.04] matched=1.4
+history_item_only                              n= 2206 MH(age)=1.81 [1.6,2.0] matched=1.85
+link_markup_or_rewrap                          n=   46 MH(age)=1.73 [0.98,2.75] matched=1.52
+masked_text_codes_h_citation_parentheses       n= 1236 MH(age)=1.7 [1.55,2.01] matched=1.65
+membership_works_line_tags                     n= 1464 MH(age)=2.25 [2.07,2.57] matched=1.91
+other_frontmatter_summary_formerly             n=  167 MH(age)=1.09 [0.79,1.43] matched=1.39
+relation_field                                 n= 1053 MH(age)=2.53 [2.18,2.94] matched=2.85
+status_change                                  n=  686 MH(age)=1.53 [1.34,1.7] matched=1.66
+status_note                                    n=  195 MH(age)=0.61 [0.44,0.81] matched=1.4
+substantive_revision                           n=  969 MH(age)=1.5 [1.23,1.72] matched=1.48
+warrant_or_role_backfill                       n=  313 MH(age)=1.02 [0.82,1.27] matched=0.86

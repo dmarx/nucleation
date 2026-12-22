@@ -89,3 +89,7 @@ from the published version in [NOTE-2255](../notes.d/NOTE-2255.md).
   singularities**, which it names as another framework and does not use.
 - **Large networks.** Every derivation is in a model with two effective
   parameters near C.
+
+## Parallels
+
+- [THEORY-740](THEORY-740.md): a parallel: [THEORY-740](THEORY-740.md)'s plateaus wait at the origin of a product parameterization, a singular point of the kind treated (w = 0, v = 0), and end in an escape whose time is of order the log of the inverse initial scale.

@@ -44,6 +44,7 @@ summary: >-
   defeats [CLAIM-809](../claims.d/CLAIM-809.md) ([ARG-196](../arguments.d/ARG-196.md)).
 ---
 <!-- pattern-ok-file: retired-citations ARG-196, CLAIM-850 — Unavailable, Proposed or new; the work this stands in for and the entries it bears on -->
+<!-- pattern-ok-file: retired-citations ARG-128 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2204: Random networks compute best near chaos line
 
@@ -93,3 +94,8 @@ have peaked away from where performance does; neither did.
 Qualifies [CLAIM-809](../claims.d/CLAIM-809.md) ([ARG-196](../arguments.d/ARG-196.md)). Bears on [QUESTION-507](../questions.d/QUESTION-507.md) (points 1 and
 2) and [CLAIM-850](../claims.d/CLAIM-850.md). Contrast with [CLAIM-814](../claims.d/CLAIM-814.md) and [THEORY-2168](THEORY-2168.md); parallel to
 [THEORY-2041](THEORY-2041.md).
+
+## Parallels
+
+- [ARG-148](../arguments.d/ARG-148.md): a classic case that tests on nonlinear tasks (delayed parity, random Boolean functions), marking the territory the argument says its case leaves untouched. It reports task-averaged performance only, with no total capacity. Background (no page in the note).
+- [ARG-128](../arguments.d/ARG-128.md): the companion of the 2004 edge-of-chaos work also cites Langton (1990), and it shows task-averaged readout performance near the order–chaos line, not a total capacity. So it neither strengthens nor weakens the bound the argument reads. Background (no page in the note).

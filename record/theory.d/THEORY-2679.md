@@ -83,3 +83,7 @@ roles" (p. 21).
 - Anything about the Darwinian space of Chapter 3, which the chapter
   invokes ("the gradient and multi-dimensional character seen in the
   analyses in Chapter 3", p. 3) and which the record has not read.
+
+## Parallels
+
+- [CLAIM-329](../claims.d/CLAIM-329.md): a parallel: formal reproduction, form without the parent's matter (pp. 14-15), is causal transmission without material continuity; the divide of persisting through turnover from reproducing something new (p. 20; [LIT-4336](../literature.d/LIT-4336.md), p. 58) places the claim's own divide, transmission against resemblance, within continuation.

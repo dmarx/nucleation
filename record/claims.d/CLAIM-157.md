@@ -442,17 +442,6 @@ the lattice's homogeneous boundary. This bounds the claim without objecting to
 it: the block test still names the block it is defined to name. No change of
 status or title.
 
-## Note of 2026-11-22: Ott and Antonsen, read
-
-A parallel, no edge. In Ott and Antonsen's model of communities of
-oscillators ([NOTE-2385](../notes.d/NOTE-2385.md), eq. 15) each community's order parameter
-obeys a closed equation at any coupling between communities, so closure of
-a community's collective variable does not wait on the community's being
-a weakly coupled block: the nonlinear counterpart of [CLAIM-388](CLAIM-388.md), and the gap
-between closure and block that [QUESTION-218](../questions.d/QUESTION-218.md) asks about. The whole
-population, isolated, passes this criterion trivially. The criterion is
-unchanged.
-
 ## Note of 2026-11-22 (later): Caprioglio and Berthouze, read
 
 Evidence, weak ([THEORY-2291](../theory.d/THEORY-2291.md) corroborates this claim). In simulations

@@ -54,7 +54,6 @@ summary: >-
   owner's call.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-847 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-797: High-dimensional geometry is a null baseline
 
@@ -131,11 +130,3 @@ escape it. That is this claim's null and its escape route, in the setting of
 nearest-neighbour search; [THEORY-369](../theory.d/THEORY-369.md) holds the consequence for indexing.
 What the record lacked is the null read as a baseline for representation
 dynamics, and the entropic reading of the shell.
-
-## Note of 2026-11-22: Cai and colleagues, read
-
-Cai, Zhang, Liu and Shi ([LIT-2975](../literature.d/LIT-2975.md), [NOTE-2277](../notes.d/NOTE-2277.md), [THEORY-2188](../theory.d/THEORY-2188.md)): **background.**
-Their Gibbs density with a cosine alignment potential is a von
-Mises–Fisher-like law of concentration of order 1/τ, on S¹ and S² in their
-experiments; this claim's concentration null is what such a bias has to
-beat in high dimension, a point the paper does not address. No relation.

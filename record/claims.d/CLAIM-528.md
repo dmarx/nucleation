@@ -16,11 +16,18 @@ statement: >-
   settled parthood; and which of the two a given dependence is depends on
   the time resolution at which a description treats the parts' response as
   instantaneous
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-06'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "What it does not say" now states that the diachronic constitution of
+    Jurgens and Kirchhoff (2019) and Kirchhoff and Kiverstein (2020) is
+    causal by their own statements and so falls on reading 1. Folded in
+    from the dated notes of 2026-12-08 on those two readings.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -149,7 +156,18 @@ between two readings.
   constitution is relative to it. Krickel 2018 ([LIT-1925](../literature.d/LIT-1925.md), unread)
   reportedly reads mutual manipulability causally, between a component
   and temporal parts of the phenomenon, which would be the same move from
-  the other side. Nothing here rests on that report.
+  the other side. Nothing here rests on that report. The diachronic
+  constitution the record has read is causal by its authors' own
+  statements: "a species of causation, i.e., constitutive causation"
+  (Jurgens and Kirchhoff 2019, [LIT-3733](../literature.d/LIT-3733.md), n. 9), and "between mere causes
+  and constituent causes", with a constituent identified by an
+  intervention that changes the experience (Kirchhoff and Kiverstein
+  2020, [LIT-3729](../literature.d/LIT-3729.md), pp. 8, 12). So it falls on reading 1 and is consistent
+  with this claim, the concession [QUESTION-607](../questions.d/QUESTION-607.md) records; read
+  synchronically, Jurgens and Kirchhoff's bet that mutual manipulation
+  settles the constitutive relation (n. 12) is the view this claim
+  denies. Neither concludes from its pairing of scale with time scale
+  that a verdict of constitution is relative to resolution.
 
 ## Note of 2026-12-08: the exchange "Susan Hurley Themes", A3 and A4 §6
 
@@ -167,24 +185,6 @@ says they cannot for realization at a time, so [LEAD-449](../leads.d/LEAD-449.md
 the other four. Kirchhoff and Kiverstein is the opposing view to read: a
 contrast, not evidence, so no relation is written. The wording is the
 assistant's (Claude, in this session).
-
-## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
-
-[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md). A parallel, consistent with
-this claim and not evidence for it, so no relation is written. The
-"diachronic constitution" the 2026-12-08 note above set against this claim
-is, in its 2019 statement, "a species of causation, i.e., constitutive
-causation" (n. 9, ms. p. 6): a dependence through time, called causal,
-which is this claim's reading 1. The paper also pairs scale with time
-scale, "macroscale processes ... exist over a longer timescale than
-microscale events" (p. 7; n. 10), as part 3 does, but does not conclude
-that the verdict of constitution is relative to resolution. Its bet that
-"interventionism ... or mutual manipulation" settles the constitutive
-relation (n. 12, p. 9) is compatible with this claim only because its
-constitution is diachronic; read synchronically it is the view this claim
-denies. None of the defeated_if conditions is met. [QUESTION-607](../questions.d/QUESTION-607.md)'s note
-of the same date records the concession. The wording is the reader's
-(Claude, in this session).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
@@ -221,75 +221,6 @@ does not claim that interventions show constitution at a time, so the
 second reading stands. Fn 5's pointer to temporal proposals (Kirchhoff
 2017, Krickel 2020) is a parallel to the third part, not an argument for
 it. No status change.
-
-## Note of 2026-12-08: Schönherr and Westra (2017), read
-
-[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](../theory.d/THEORY-2571.md).
-Background; no defeater. The paper does not discuss interventions on
-constitution. Its §3 is an argument about confounded causes: an
-interactive-versus-observational manipulation changes co-presence,
-knowledge of the partner's task, communication and attention at once,
-so it cannot show what interaction as such does (pp. 10, 12), a
-methodological cousin of fat-handedness that concerns causes, not
-constituents. Its §4 conclusion, that genuine interactivity is "often the
-distal cause" of a representation that does the explanatory work (p. 21),
-is a causal claim: production, on this claim's division. None of the
-`defeated_if` conditions is met. No relation written. The wording is the reader's (Claude, in this session).
-
-## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
-
-[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](../theory.d/THEORY-2585.md). A parallel, on
-this claim's terms. The paper's diachronic constitution is causal,
-"between mere causes and constituent causes" (p. 8), and its criterion for
-a constituent is an intervention that changes the experience (p. 12), so
-its relation falls on this claim's first reading, production over time,
-which interventions can show; it does not claim that interventions reveal
-a relation beyond causation. Its n. 7 bears on the time-resolution clause
-from the other side: "To say that a system is in some particular state X
-at a particular point in time is to say that the average of the system's
-states during that period of time was X" (p. 8). None of the
-`defeated_if` conditions is met. No relation written. The wording is the
-reader's (Claude, in this session).
-
-## Note of 2026-12-08: Hurley (2008), read
-
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md). **Background, no relation.** The shared
-circuits model gives the constitutive reading of [QUESTION-605](../questions.d/QUESTION-605.md) its case,
-that understanding another's action is running one's own control circuits
-in reverse with output inhibited (pp. 16-17). It is offered as answering
-"how possibly?" rather than "how actually?" (p. 3), and reports no
-intervention; on this claim's division even the interventions Hurley's
-predictions invite (associated deficits, p. 18) would show the mechanism
-used, not that the capacity consists in it. None of the `defeated_if`
-conditions is met. The wording is the reader's (Claude, in this session).
-
-## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
-
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md). **A parallel on part 3, a
-contrast in definition; no relation, and none of the defeated_if
-conditions is met.** "What exact role (if any) an element plays in X
-depends on how one chooses to describe and observe X" (p. 443) is this
-claim's description-relativity, stated for the contextual, enabling and
-constitutive roles and not tied to time resolution. Its constitutive
-element is "part of the processes that produce X" and yet "must be present
-in the same time frame as the phenomenon" (p. 443): it straddles this
-claim's reading 1 (produced through) and reading 2 (consists in), and
-leaves the time frame, the resolution part 3 says fixes the verdict,
-unspecified. Its own constitutive case is an over-time dynamical account
-(more sensor-sensor encounters because mutual scanning is stable,
-pp. 444-445), which on this claim's division is production. It offers no
-intervention that changes a synchronic capacity while sparing other parts.
-The wording is the reader's (Claude, in this session).
-
-## Note of 2026-12-08: Hurley and Noë (2003), read
-
-[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-2530](../notes.d/NOTE-2530.md). Background. Their best human evidence
-for cortical deference is an intervention, TMS to visual cortex of early
-blind Braille readers (p. 139, reporting Cohen et al. 1997, [LIT-3828](../literature.d/LIT-3828.md)),
-from which they conclude to the area's "qualitative expression". They do
-not separate production from constitution, and their explanatory claim is
-made compatible with neural supervenience (p. 161), a synchronic relation.
-Nothing here bears on the claim's division. The claim is unchanged.
 
 ## Note of 2026-12-08: Downey (2016), read
 

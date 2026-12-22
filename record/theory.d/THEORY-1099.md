@@ -3,6 +3,12 @@ number: 1099
 status: Active
 formerly:
 - THEORY-tmp5wptr
+status_note: >-
+  On 2026-10-30: promoted by the twenty-second status review under
+  ADR-065: it reports what Kay and colleagues' dating finds and how the
+  authors read it, and NOTE-1234 read the paper in full. Whether the
+  host's elaboration predates the mitochondrion is THEORY-1203's question,
+  Proposed, which keeps this entry's old promote_when.
 title: 'Host complexity predates the mitochondrion'
 statement: >-
   On Kay and colleagues' relaxed-clock dating of pre-LECA gene duplications,
@@ -176,7 +182,3 @@ force it.
   before mitochondrial endosymbiosis".
 - **[LIT-1597](../literature.d/LIT-1597.md).** The hydrogen hypothesis is the paper's example of a
   mitochondria-early model, and is rejected.
-
-## Note of 2026-10-30: promoted, and the wider thesis filed beside it
-
-The twenty-second status review promoted this reading under [ADR-065](../decisions.d/ADR-065.md): it reports what Kay and colleagues' dating finds and how the authors read it, and [NOTE-1234](../notes.d/NOTE-1234.md) read the paper in full. Whether the host's elaboration predates the mitochondrion is [THEORY-1203](THEORY-1203.md)'s question, Proposed, which keeps this entry's old promote_when.

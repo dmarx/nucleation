@@ -114,8 +114,6 @@ summary: >-
 <!-- pattern-ok-file: retired-citations THEORY-2154, THEORY-2165, THEORY-2163, ARG-160 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 <!-- pattern-ok-file: retired-citations THEORY-2167 — Proposed or new; the 2023 review's reading, filed 2026-11-22 -->
-<!-- pattern-ok-file: retired-citations THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
-<!-- pattern-ok-file: retired-citations CLAIM-861 — Proposed; alternative (a), filed 2026-11-22 from the readings of Quinn and colleagues and of Shalizi and Moore -->
 
 # TERM-140: sloppy
 
@@ -271,12 +269,3 @@ above (version 4).
   is not yet low effective dimension.
 
 The note is the assistant's (Claude, in this session).
-
-## Note of 2026-11-22: Shalizi and Moore, read
-
-**Background, with a parallel**, no edge ([LIT-2996](../literature.d/LIT-2996.md), [NOTE-2294](../notes.d/NOTE-2294.md),
-[THEORY-2205](../theory.d/THEORY-2205.md)). Shalizi and Moore reduce states by prediction, not
-parameters by sensitivity, and use no Fisher information. Their macrostate
-is relative to the observables chosen, as sloppiness here is relative to
-a design; [CLAIM-861](../claims.d/CLAIM-861.md) (alternative a, Proposed) states the shared
-shape. Status unchanged.

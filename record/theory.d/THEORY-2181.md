@@ -78,3 +78,7 @@ marginal in γ.
   none of which the paper treats.
 - Not a rigorous result: the equations are for averages, and the γ > 1
   analysis is leading order.
+
+## Parallels
+
+- [NOTE-678](../notes.d/NOTE-678.md): the Krapivsky side of the master-equation treatment of growing networks that the note cites. Background, no edge (no page in the note).

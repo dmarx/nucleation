@@ -120,12 +120,6 @@ governance. Filed as [CLAIM-359](CLAIM-359.md), which complements this claim, an
 [CLAIM-349](CLAIM-349.md). Neither measures fidelity where there is no ground
 truth, the gap this claim names.
 
-## Note of 2026-11-27: Morrin et al. 2025, read
-
-<!-- pattern-ok-block: retired-citations CLAIM-1419 — the readings and accounts filed on 2026-11-27, Proposed or new -->
-
-A parallel in a population of two. Morrin et al. ([NOTE-2430](../notes.d/NOTE-2430.md)) describe a user left "epistemically unmoored" from consensus reality while the model supplies coherence to chaotic input: coherence rising as fidelity falls, in a user and a chatbot. [CLAIM-1419](CLAIM-1419.md) applies this claim to that dyad. An analogy, so no edge.
-
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
 <!-- pattern-ok-file: retired-citations TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->

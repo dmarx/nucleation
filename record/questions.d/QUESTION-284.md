@@ -264,11 +264,3 @@ contracted as an alliance in the feud, a post held as a feud position).
 [CLAIM-2017](../claims.d/CLAIM-2017.md) and [CLAIM-2015](../claims.d/CLAIM-2015.md), filed from the exchange, hold the
 conflict as an organization and its reorganization of members'
 evaluation. The question is unchanged.
-
-## Note of 2026-12-14: Pellis, Pas and Duineveld (2018), read
-
-From [NOTE-2585](../notes.d/NOTE-2585.md) ([LIT-4198](../literature.d/LIT-4198.md)). **A parallel.** The paper holds
-that in conflict discourses "Actors in this regard are likewise
-constituted in discourses; one does not pre-exist the other"
-(Theorising): relations constituting the entities they relate. Asserted
-from Foucault, not shown. The question is unchanged.

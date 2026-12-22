@@ -106,3 +106,7 @@ Neither happened.
   no longer gives them.
 - **What "stabilizing" and "equalizing" mean.** The chapter does not use
   those words. They are Chesson (2000), [LIT-1219](../literature.d/LIT-1219.md), Unavailable.
+
+## Parallels
+
+- [CLAIM-279](../claims.d/CLAIM-279.md): "Differences in performance under specific conditions lead to tolerance of average performance differences" (p. 48), A46's point about complementary operators said of species; it concerns the coexistence of differentiated components, not whether a role is a regime or a kind, which is the claim's thesis.

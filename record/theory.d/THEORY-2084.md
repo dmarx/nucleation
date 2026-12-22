@@ -32,6 +32,7 @@ summary: >-
   owner's point at U37 needed: labelled samples to a level. Proposed until
   its promote_when is met.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-2045 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2084: ULMFiT matches 10× labels with 100 examples
 
@@ -51,6 +52,11 @@ data, where it helps most on the smallest dataset.
 
 One figure of single runs on validation error, and ablation tables at
 full data. Pretraining and unlabelled data are not counted as cost.
+
+## Parallels
+
+- [THEORY-2006](THEORY-2006.md): full fine-tuning at an aggressive rate loses the pretrained benefit and a gentler schedule keeps it; pretraining length is not varied (no page in the note; [NOTE-2141](../notes.d/NOTE-2141.md)).
+- [THEORY-2045](THEORY-2045.md): The same measure, labels needed to reach a level, met by transfer rather than by choosing which examples to label.
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
 <!-- pattern-ok-file: retired-citations THEORY-2059 — Proposed or newly filed; cited from the readings of 2026-11-19 -->

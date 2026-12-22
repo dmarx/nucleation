@@ -37,7 +37,6 @@ integrates:
 ---
 <!-- pattern-ok-file: retired-citations THEORY-497 — Proposed; components, decisions and accounts cited with their standing -->
 <!-- pattern-ok-file: retired-citations SYNTHESIS-075 — Proposed; cited with its standing -->
-<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # SYNTHESIS-073: Granger and transfer entropy are only predictive
 
@@ -166,11 +165,3 @@ Tested by [ADR-075](../decisions.d/ADR-075.md)'s step 5 at this review and not f
 - That Granger analysis or transfer entropy is useless; [CLAIM-333](../claims.d/CLAIM-333.md) and
   [CLAIM-335](../claims.d/CLAIM-335.md) both disclaim it.
 - Whether ΦID's quantities are interventional ([NOTE-010](../notes.d/NOTE-010.md)'s C4, [THEORY-497](../theory.d/THEORY-497.md)).
-
-## Note of 2026-11-22: Martínez-Sánchez and colleagues, read
-
-Martínez-Sánchez, Arranz and Lozano-Durán ([LIT-2965](../literature.d/LIT-2965.md), [NOTE-2275](../notes.d/NOTE-2275.md), [THEORY-2187](../theory.d/THEORY-2187.md)): **background,
-consistent.** SURD is in the family this account holds, a predictive
-quantity relative to an information set, with the leak as an explicit
-measure of what the information set lacks. The leak does not supply an
-interventional reading. No component changes.

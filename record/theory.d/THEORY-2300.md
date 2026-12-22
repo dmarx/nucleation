@@ -68,3 +68,7 @@ instability of synchrony, is kept through bifurcations of one group's
 dynamics, and passes away in jumps. Keeping and making come apart here:
 the membership persists while the dynamics changes, and changes only at
 crises.
+
+## Parallels
+
+- [CLAIM-172](../claims.d/CLAIM-172.md): identical oscillators in an adaptive network, with no imposed groups, split by themselves into a mutually entrained cluster and a desynchronized group, the cluster carrying a collective frequency no member has alone; it does not test the claim's sufficiency (no page in the note).

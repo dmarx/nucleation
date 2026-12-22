@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmp9bkxx
 title: 'Resource-bounded realizability and individuation'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected. CLAIM-1439 and CLAIM-922 are
+    no longer said to be not yet adopted; "What would move it next" points
+    at the new section for the status review and CLAIM-576's comparison,
+    and four of the leads it counted as carried out but Open are Done.
 tags:
 - mathematics
 - complex-systems
@@ -27,7 +36,7 @@ bears_on:
 - QUESTION-404
 - QUESTION-546
 ---
-<!-- pattern-ok-file: retired-citations CLAIM-1085, CLAIM-1204, CLAIM-1205, CLAIM-1090, CLAIM-1078, CLAIM-1160, CLAIM-1107, CLAIM-983, CLAIM-986, CLAIM-1416, CLAIM-1058, CLAIM-1088, TERM-118, CLAIM-969, CLAIM-968, CLAIM-1197, CLAIM-1130, ARG-227, CLAIM-966, CLAIM-1036 — Proposed; the claims, terms, cases and arguments the summary reports, counts as promotion candidates, or names in its membership proposals -->
+<!-- pattern-ok-file: retired-citations CLAIM-1085, CLAIM-1204, CLAIM-1205, CLAIM-1090, CLAIM-1078, CLAIM-1160, CLAIM-1107, CLAIM-983, CLAIM-986, CLAIM-1416, CLAIM-1058, CLAIM-1088, CLAIM-1197, CLAIM-1130, ARG-227, CLAIM-966, CLAIM-1036, CASE-407, CLAIM-1013, CLAIM-1043, CLAIM-1089 — Proposed; the claims, cases and arguments the summary reports, names where its line is weak, or names in its membership proposals -->
 
 # EXEC-008: Resource-bounded realizability and individuation
 
@@ -95,7 +104,7 @@ configurations reachable from one another within a budget form classes
 that nest as the budget grows ([CLAIM-581](../claims.d/CLAIM-581.md)). Processes within a budget
 compose only when the budget composed with itself stays within it
 ([CLAIM-563](../claims.d/CLAIM-563.md)), and how the resource composes fixes the modal logic of
-"reachable within budget" ([CLAIM-1439](../claims.d/CLAIM-1439.md), derived but not yet adopted).
+"reachable within budget" ([CLAIM-1439](../claims.d/CLAIM-1439.md)).
 Where the resource that pays for crossing barriers also sets them, as
 heat does when DNA origami anneals, more of it can make a target harder
 to reach ([CLAIM-594](../claims.d/CLAIM-594.md), [CASE-216](../cases.d/CASE-216.md)).
@@ -122,7 +131,7 @@ languages equally hard to satisfy can differ in how hard it is to move
 between their solutions ([CLAIM-565](../claims.d/CLAIM-565.md), [CLAIM-607](../claims.d/CLAIM-607.md)). An intervention that
 admits a staging architecture creates reachability only where the
 original space is disconnected, and otherwise only lowers the bottleneck
-([CLAIM-922](../claims.d/CLAIM-922.md), derived but not yet adopted, from the executed study
+([CLAIM-922](../claims.d/CLAIM-922.md), derived from the executed study
 [CASE-345](../cases.d/CASE-345.md)).
 
 **Telling apart, and turning into one another.** The second half of the
@@ -200,57 +209,70 @@ by storing work, by learning or by building the capacities a difference
 needs to matter. No relation on the record says so; the reading is the
 writer's, offered to the owner as a candidate claim.
 
-## Its standing
+## Where it is weak
 
-Fifty-nine of the line's 143 claims are Active, that is, held. The
-formal core filed on 2026-11-05 and reviewed at the status reviews from
-2026-11-06 is held almost entire, and almost all of it is demonstrated:
-the three properties and the budgeted complexes ([CLAIM-567](../claims.d/CLAIM-567.md), [CLAIM-586](../claims.d/CLAIM-586.md),
-[CLAIM-560](../claims.d/CLAIM-560.md), [CLAIM-583](../claims.d/CLAIM-583.md), [CLAIM-582](../claims.d/CLAIM-582.md)), the threshold and its consequences
-([CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-569](../claims.d/CLAIM-569.md), [CLAIM-581](../claims.d/CLAIM-581.md), [CLAIM-563](../claims.d/CLAIM-563.md), [CLAIM-577](../claims.d/CLAIM-577.md)), the
-complexity results ([CLAIM-575](../claims.d/CLAIM-575.md), [CLAIM-578](../claims.d/CLAIM-578.md), [CLAIM-565](../claims.d/CLAIM-565.md), [CLAIM-607](../claims.d/CLAIM-607.md)), the
-individuation results ([CLAIM-574](../claims.d/CLAIM-574.md), [CLAIM-557](../claims.d/CLAIM-557.md), [CLAIM-570](../claims.d/CLAIM-570.md), [CLAIM-592](../claims.d/CLAIM-592.md),
-[CLAIM-590](../claims.d/CLAIM-590.md), [CLAIM-593](../claims.d/CLAIM-593.md)) and the nucleation results ([CLAIM-595](../claims.d/CLAIM-595.md), [CLAIM-596](../claims.d/CLAIM-596.md),
-[CLAIM-598](../claims.d/CLAIM-598.md), [CLAIM-599](../claims.d/CLAIM-599.md)). [CLAIM-568](../claims.d/CLAIM-568.md), [CLAIM-566](../claims.d/CLAIM-566.md), [CLAIM-556](../claims.d/CLAIM-556.md) and [CLAIM-761](../claims.d/CLAIM-761.md) are
-held as interpretive, [CLAIM-562](../claims.d/CLAIM-562.md) as empirical. [TERM-114](../terms.d/TERM-114.md), [TERM-117](../terms.d/TERM-117.md) and
-[TERM-105](../terms.d/TERM-105.md) are held.
-
-Twelve Proposed entries are load-bearing, five or more entries resting on
-each, counted through the chain of support. They are functionally held
-and the first candidates for promotion at the next status review:
-- [CLAIM-478](../claims.d/CLAIM-478.md) (twenty-three), the owner's claim that rate differences make
-  structure. It was filed for the distributed-agency line, and whether
-  Ott and Antonsen's reduction meets its first defeater is filed as two
-  alternatives, [CLAIM-1058](../claims.d/CLAIM-1058.md) (not met, the filer's lean) and [CLAIM-1088](../claims.d/CLAIM-1088.md)
-  (met within its class), for the owner to choose between.
-- [TERM-131](../terms.d/TERM-131.md) (nineteen), learning; a candidate third version waits on the
-  owner's ruling.
-- [CLAIM-1218](../claims.d/CLAIM-1218.md) (thirteen), the owner's claim that a meme can be a
-  nucleation site, filed for the distributed-agency and
-  pragmatic-transport lines.
-- [CASE-357](../cases.d/CASE-357.md) (ten), the assistant's toy-scale study of a trigger that
-  fine-tuning stops expressing without removing.
-- [CLAIM-697](../claims.d/CLAIM-697.md) (eight); it uses a term not yet adopted ([TERM-118](../terms.d/TERM-118.md)), and
-  nothing else holds it.
-- [CLAIM-758](../claims.d/CLAIM-758.md) (eight), overconsolidation, the owner's generalization of
-  overfitting.
-- [TERM-158](../terms.d/TERM-158.md) (seven), richness, another model's.
-- [CLAIM-576](../claims.d/CLAIM-576.md) (six), the general object the realizability syntheses
-  proposed, a system as a repertoire of realizable processes. It stays
-  Proposed because no comparison on file shows the repertoire doing work
-  that a costed configuration space with its moves does not.
-- [CLAIM-1104](../claims.d/CLAIM-1104.md) (six), another model's claim that identity stabilization
-  and adaptability are not two ends of one scale.
-- [CLAIM-611](../claims.d/CLAIM-611.md) (five), that what persists is the organization that keeps a
-  repertoire realizable.
-- [CLAIM-1132](../claims.d/CLAIM-1132.md) (five), another model's claim that possibility is shaped by
-  affordable legibility.
-- [TERM-185](../terms.d/TERM-185.md) (five), potential consequentiality.
-
-Twenty-five members are derived but not yet adopted, demonstrated and
-Proposed, among them [CLAIM-697](../claims.d/CLAIM-697.md), [CLAIM-1439](../claims.d/CLAIM-1439.md), [CLAIM-922](../claims.d/CLAIM-922.md), [CLAIM-969](../claims.d/CLAIM-969.md),
-[CLAIM-968](../claims.d/CLAIM-968.md) and [CLAIM-646](../claims.d/CLAIM-646.md). [CLAIM-611](../claims.d/CLAIM-611.md) and [CLAIM-615](../claims.d/CLAIM-615.md) are Proposed and
-interpretive.
+- **Its most relied-on claim is interpretive and grounded on fictional
+  cases.** That a regime, its governing organization and the capacity to
+  transform it fail separately ([CLAIM-025](../claims.d/CLAIM-025.md), 121 entries resting on it
+  through the chain) is grounded on three constructions ([CASE-036](../cases.d/CASE-036.md),
+  [CASE-111](../cases.d/CASE-111.md), [CASE-112](../cases.d/CASE-112.md)), none documented. A documented case of
+  transformation capacity degrading apart from the regime and its
+  governance would strengthen it.
+- **That rate differences make structure meets an objection not yet
+  answered.** [CLAIM-478](../claims.d/CLAIM-478.md) (interpretive, 29 resting on it) is objected to
+  by the reading that Ott and Antonsen's reduction closes an effective
+  constraint without a rate difference ([CLAIM-1088](../claims.d/CLAIM-1088.md)); the reading that it
+  does not ([CLAIM-1058](../claims.d/CLAIM-1058.md)) is the other alternative. The owner's choice
+  between them, and the rest of the reading [LEAD-094](../leads.d/LEAD-094.md) names, would settle
+  it.
+- **Stored work is a thesis without a computed witness.** That a
+  stabilized constraint can be stored work ([CLAIM-761](../claims.d/CLAIM-761.md), interpretive, 28
+  resting on it) and that cheaper is not work saved ([CLAIM-760](../claims.d/CLAIM-760.md)) are
+  argued. A witness whose saving is computed against a stated cost of
+  forming the constraint, the stored-work model extended to a store its
+  own use updates ([LEAD-237](../leads.d/LEAD-237.md)) and the precursor search of [LEAD-380](../leads.d/LEAD-380.md) would
+  strengthen it.
+- **The diagnostic account is interpretive above a demonstrated core.**
+  The three properties, the threshold and the complexity and
+  individuation results are demonstrated, but the classifications built
+  on them are interpretive: assembly, persistence and regeneration as
+  separate ([CLAIM-566](../claims.d/CLAIM-566.md), fourteen), the four ways a transition fails
+  ([CLAIM-568](../claims.d/CLAIM-568.md)) and the six-level hierarchy ([CLAIM-556](../claims.d/CLAIM-556.md)), which leaves open
+  whether a failure of information is a fifth way ([QUESTION-404](../questions.d/QUESTION-404.md)). A
+  declared model in which each class's remedy is tried against the
+  others, and the assembly studies scored by committor ([LEAD-116](../leads.d/LEAD-116.md)), would
+  test them.
+- **The general object and the persistence theses are not yet shown to
+  do work.** The repertoire as the system's object ([CLAIM-576](../claims.d/CLAIM-576.md), nine) has
+  no comparison on file that it makes and a costed configuration space
+  with its moves does not ([LEAD-440](../leads.d/LEAD-440.md), [LEAD-246](../leads.d/LEAD-246.md)). What persists ([CLAIM-611](../claims.d/CLAIM-611.md),
+  eight) and identity by causal transmission ([CLAIM-615](../claims.d/CLAIM-615.md), five) are
+  interpretive, and whether an outside maintainer is part of what is
+  transmitted stands as two readings, each objecting to the other
+  ([CLAIM-983](../claims.d/CLAIM-983.md), [CLAIM-986](../claims.d/CLAIM-986.md)).
+- **Its empirical evidence is one simulation study and the record's own
+  model.** Where an intervention acts ([CLAIM-562](../claims.d/CLAIM-562.md)) is grounded on Stern,
+  Pinson and Murugan's simulations, read from the preprint, with
+  actuation statistics from one 4 × 4 pattern ([THEORY-1418](../theory.d/THEORY-1418.md)). Its
+  out-of-sample corroboration is one kinetic model the record built
+  ([CASE-389](../cases.d/CASE-389.md); [CLAIM-1085](../claims.d/CLAIM-1085.md), [CLAIM-1204](../claims.d/CLAIM-1204.md), transferring across architectures
+  of one system, not across systems), and its organizational instance is
+  one school system in which place and kind of instrument vary together
+  ([CLAIM-1160](../claims.d/CLAIM-1160.md), objected to by [CLAIM-1107](../claims.d/CLAIM-1107.md)). A predictor tested in another
+  system ([LEAD-183](../leads.d/LEAD-183.md)), equal-budget comparisons at different places in one
+  organization ([LEAD-044](../leads.d/LEAD-044.md)) and independent replication of the readings
+  (the eight questions under "Whether the readings replicate") would
+  widen it.
+- **The learning strand leans on what the record does not yet hold.** A
+  function-preserving rescaling that changes what fine-tuning learns
+  ([CLAIM-1043](../claims.d/CLAIM-1043.md), demonstrated, six resting on it; run as [CASE-407](../cases.d/CASE-407.md), seven)
+  carries the reading that present function does not fix learnability
+  ([CLAIM-1013](../claims.d/CLAIM-1013.md)), which corroborates the three frontiers ([CLAIM-754](../claims.d/CLAIM-754.md)) and is
+  objected to by the reading that the rescaling changes the procedure,
+  not the learner ([CLAIM-1089](../claims.d/CLAIM-1089.md)). A status review would settle whether the
+  record holds the first two, and an answer to the objection the third.
+- **A lead carried out waits on a ruling:** the suppressed-against-removed
+  study ([LEAD-082](../leads.d/LEAD-082.md)), run at toy scale as [CASE-357](../cases.d/CASE-357.md).
 
 ## What is open
 
@@ -285,10 +307,9 @@ interpretive.
 
 ## What would move it next
 
-- **A status review** of the twelve promotion candidates and the 25
-  derived ones, with the owner's choices between [CLAIM-1058](../claims.d/CLAIM-1058.md) and
-  [CLAIM-1088](../claims.d/CLAIM-1088.md), [CLAIM-1090](../claims.d/CLAIM-1090.md) and [CLAIM-1078](../claims.d/CLAIM-1078.md), and [CLAIM-983](../claims.d/CLAIM-983.md) and [CLAIM-986](../claims.d/CLAIM-986.md).
-- **The comparison [CLAIM-576](../claims.d/CLAIM-576.md) waits on**, and [LEAD-246](../leads.d/LEAD-246.md): profiles of two
+- **The rulings and the status review "Where it is weak" names**, with
+  the owner's choice between [CLAIM-1090](../claims.d/CLAIM-1090.md) and [CLAIM-1078](../claims.d/CLAIM-1078.md).
+- **The comparison [CLAIM-576](../claims.d/CLAIM-576.md)'s test asks for** ([LEAD-440](../leads.d/LEAD-440.md)), and [LEAD-246](../leads.d/LEAD-246.md): profiles of two
   organizations matched on their ordinary behaviour, probed at rising
   observing and acting budgets, to see whether the two-budget account
   tells them apart.
@@ -300,8 +321,9 @@ interpretive.
 - **Reading** transaction-cost economics against the stored-work model
   ([LEAD-263](../leads.d/LEAD-263.md)), and extending that model to a store its own use updates
   ([LEAD-237](../leads.d/LEAD-237.md)).
-- **Closing what was done.** Eleven of the line's leads were carried out
-  in November 2026 and are still marked Open.
+- **Closing what was done.** Four of the leads carried out in November
+  2026 are now Done ([LEAD-075](../leads.d/LEAD-075.md), [LEAD-080](../leads.d/LEAD-080.md), [LEAD-095](../leads.d/LEAD-095.md), [LEAD-135](../leads.d/LEAD-135.md)); the others
+  still marked Open, [LEAD-082](../leads.d/LEAD-082.md) among them, wait on a ruling.
 
 ## Where to read more
 

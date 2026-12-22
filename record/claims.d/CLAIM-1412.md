@@ -155,14 +155,6 @@ garbage" (§4, p. 971). A record's filers can revive any entry, so no such
 proof applies to it. Supports the claim's limit, by contrast, with Wilson
 ([ARG-339](../arguments.d/ARG-339.md)).
 
-## Note of 2026-12-13: Kildall (1973), read
-
-Background ([LIT-4189](../literature.d/LIT-4189.md), [NOTE-2573](../notes.d/NOTE-2573.md)). Kildall's liveness is relative to
-declared entries and exits and conservative by construction: "A variable
-v is live at a node N if v could possibly be referenced in an expression
-subsequent to node N" (§6, p. 200). The only deletion the paper licenses
-is a node no entry reaches. The self-feeding case is the next note's.
-
 ## Note of 2026-12-13: Pfenning and Platzer (2013), read
 
 Supports and narrows ([LIT-4188](../literature.d/LIT-4188.md), [NOTE-2567](../notes.d/NOTE-2567.md), [THEORY-2677](../theory.d/THEORY-2677.md), which

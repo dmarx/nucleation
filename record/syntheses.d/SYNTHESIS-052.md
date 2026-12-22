@@ -142,8 +142,8 @@ of them; the Superseded [SYNTHESIS-005](SYNTHESIS-005.md) listed [CASE-142](../c
   rests on [CLAIM-030](../claims.d/CLAIM-030.md): "A collective's reasons need not be any of its
   members' reasons, so aggregating members' conclusions, as polling does,
   can yield verdicts the collective's own reasons do not support". Its
-  step 3 rests on [THEORY-131](../theory.d/THEORY-131.md) and [THEORY-139](../theory.d/THEORY-139.md), both Proposed, which its note
-  of 2026-10-29 says holds it back. It bears on [QUESTION-082](../questions.d/QUESTION-082.md) (the owner's,
+  step 3 rests on [THEORY-131](../theory.d/THEORY-131.md) and [THEORY-139](../theory.d/THEORY-139.md), both Proposed, which its version-2
+  history note says holds it back. It bears on [QUESTION-082](../questions.d/QUESTION-082.md) (the owner's,
   Open), which keeps three answers live: the polity's decisions carry its
   members' reasons, its own, or none.
 - **Attributing a mind.** [QUESTION-049](../questions.d/QUESTION-049.md) (raised by the synthesis review of

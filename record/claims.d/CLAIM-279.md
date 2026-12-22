@@ -3,12 +3,18 @@ number: 279
 status: Active
 formerly:
 - CLAIM-tmpgfyls
+status_note: >-
+  On 2026-10-29: promoted by the fourteenth status review, at its ruling
+  (the owner delegated these rulings): its ground [CASE-079](../cases.d/CASE-079.md) is Active, no
+  objection is filed, nothing meets its defeated_if, and [THEORY-214](../theory.d/THEORY-214.md)
+  corroborates it. The niche-emergence test it disclaims ([QUESTION-083](../questions.d/QUESTION-083.md)) is
+  unrun; the claim does not depend on it.
 title: 'Denoiser, critic, re-noiser are regimes'
 statement: >-
   Whether an intervention stabilizes or destabilizes a pattern is relative
   to a policy and a frame, so denoiser, critic and re-noiser are regimes an
   operator falls into, not kinds of operator
-version: 8
+version: 9
 history:
 - version: 3
   date: '2026-10-29'
@@ -26,6 +32,13 @@ history:
 - version: 8
   date: '2026-11-22'
   note: note
+- version: 9
+  date: '2026-12-21'
+  note: >-
+    Folded into the body, from the dated note of 2026-10-29 (promoted):
+    THEORY-214's attack-or-innovation ambiguity on r/place is the claim's
+    relativity observed, which is why the status note says it
+    corroborates. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -93,7 +106,8 @@ opposite direction is also denoising relative to *its* preferred pattern.
 And a third group might deliberately introduce apparently random pixels to
 disrupt both." So: "the classification of an intervention as denoising,
 re-noising, stabilizing, or destructive is **relative to a policy and a
-representational frame**."
+representational frame**." [THEORY-214](../theory.d/THEORY-214.md)'s attack-or-innovation ambiguity
+on r/place is this relativity observed, and corroborates the claim.
 
 The structure is [CLAIM-152](CLAIM-152.md)'s. An individuation built on sufficiency is
 relative to its target. A classification of acts as signal-restoring or
@@ -192,16 +206,6 @@ stable equilibrium.
 
 The claim is unchanged and stays Proposed.
 
-## Note of 2026-10-29: promoted
-
-The fourteenth status review promoted the claim, at the status review's
-ruling (the owner delegated these rulings). Its ground [CASE-079](../cases.d/CASE-079.md) is
-Active, no objection is filed, and nothing meets its defeated_if.
-[THEORY-214](../theory.d/THEORY-214.md)'s attack-or-innovation ambiguity on r/place is this claim's
-relativity, observed, and now corroborates it. The niche-emergence test
-it disclaims ([QUESTION-083](../questions.d/QUESTION-083.md)) is still unrun; the claim does not depend on
-it.
-
 ## Note of 2026-11-22: a role refilled by other units
 
 [NOTE-1414](../notes.d/NOTE-1414.md) offered Ito and Kaneko's core and periphery as a small case for
@@ -211,20 +215,5 @@ this by removing the core. Former periphery units fall into the core role
 and re-form it at its size and structure, so the role is a regime units
 fall into, not a kind of unit. This is one model at one parameter point,
 and the case illustrates the claim without grounding it.
-
-The claim is unchanged.
-
-## Note of 2026-11-22: Chesson (2011), read
-
-A parallel only, not evidence for the claim. The note of 2026-10-18
-gives A46's point that "two operators with different overall success can
-stay complementary because they do well in different circumstances".
-Chesson's 2011 chapter, [LIT-3154](../literature.d/LIT-3154.md) ([NOTE-2380](../notes.d/NOTE-2380.md)), says the same of
-species: "Differences in performance under specific conditions lead to
-tolerance of average performance differences" (p. 48). In MacArthur's
-model the specific differences lower the overlap ρ, and the tolerated
-fitness ratio is then any value between ρ and 1/ρ. That concerns
-coexistence of differentiated components, not whether a role is a
-regime or a kind, which is this claim's thesis.
 
 The claim is unchanged.

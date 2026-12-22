@@ -129,6 +129,3 @@ x^r. That is a combination of distinct monomials x^(r−S) with nonzero
 coefficients, so it is not 0, which is a contradiction. The ∏(rᵢ+1) rows
 are therefore independent, and the network has at least ∏(rᵢ+1) neurons.
 The argument uses σ_e ≠ 0 only for d − K ≤ e ≤ d.
-
-## Note of 2026-11-19: Poole and colleagues, read
-A parallel ([NOTE-2099](../notes.d/NOTE-2099.md)): Poole and colleagues separate depth from width for generic random networks, by geometry (Theorem 1 against exponential growth of curve length), where this account does it for monomials at fixed neuron count.

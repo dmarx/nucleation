@@ -55,7 +55,6 @@ bears_on:
 - QUESTION-219
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157 — Proposed; the block criterion this account is contrasted with, open -->
-<!-- pattern-ok-file: retired-citations THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 # THEORY-754: Energy transfer is local in scale
 
 ## Source
@@ -195,11 +194,3 @@ local.
   reading as fractions assumes is consistent only with σ₃ ≤ 1/3, and
   Kolmogorov's 1/3 is the largest exponent at which a cascade can carry
   energy to arbitrarily small scales.
-
-## Note of 2026-11-22: Martínez-Sánchez and colleagues, read
-
-Martínez-Sánchez, Arranz and Lozano-Durán ([LIT-2965](../literature.d/LIT-2965.md), [NOTE-2275](../notes.d/NOTE-2275.md), [THEORY-2187](THEORY-2187.md)): **background.** The
-paper's variables are the volume-averaged interscale fluxes Σ̃ = τᵢⱼS̄ᵢⱼ of
-filtered fields, the kind of filtered flux this account bounds, and it finds directed,
-forward dependence among them. It measures prediction among the fluxes,
-not the flux. No relation.

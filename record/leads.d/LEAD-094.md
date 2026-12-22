@@ -3,6 +3,12 @@ number: 94
 status: Open
 formerly:
 - LEAD-tmpha13d
+status_note: >-
+  On 2026-12-09: reopened at the owner's word, after the check of that
+  date found the closing premature. The reading is done, but the criterion
+  is whether Ott and Antonsen's reduction meets CLAIM-478's defeater (a):
+  the choice between CLAIM-1058 (it does not) and CLAIM-1088 (it does),
+  argued in ARG-220, on which the lead waits.
 title: 'Read the dynamics batch on scale separation and localized structure, with Ott and Antonsen''s reduction as a candidate defeater'
 version: 3
 history:
@@ -130,11 +136,3 @@ a Cloudflare challenge), still Unfetched.
 [CLAIM-1088](../claims.d/CLAIM-1088.md); a copy of Fenichel, Knobloch, Haken or Yadav, if one can
 be supplied; and the full reading of the skimmed works, if wanted. The
 status and stage of this lead are unchanged.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: Read; [ARG-220](../arguments.d/ARG-220.md) with [CLAIM-1058](../claims.d/CLAIM-1058.md) / [CLAIM-1088](../claims.d/CLAIM-1088.md) alternatives. What remains: Owner's choice; [LIT-2254](../literature.d/LIT-2254.md), [LIT-2255](../literature.d/LIT-2255.md) no lawful copy. Further work on it would be a new lead.
-
-## Note of 2026-12-09: reopened
-
-Reopened at the owner's word of 2026-12-09, after the check of that date found the closing premature. The reading is done, but this lead's criterion is whether Ott and Antonsen's reduction meets [CLAIM-478](../claims.d/CLAIM-478.md)'s defeater (a), and that is the choice between [CLAIM-1058](../claims.d/CLAIM-1058.md) (it does not) and [CLAIM-1088](../claims.d/CLAIM-1088.md) (it does), argued in [ARG-220](../arguments.d/ARG-220.md). The lead waits on that ruling. The closing note above stands as the record of the work done.

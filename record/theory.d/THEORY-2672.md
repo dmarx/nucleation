@@ -118,3 +118,9 @@ minimizing change in view" (p. 61).
   an inquiry is open, conclusions once it closes.
 - [CLAIM-1427](../claims.d/CLAIM-1427.md): dropping justifications is an unsafe merge in its sense, which
   Harman accepts and answers by changing the corrections owed.
+
+## Parallels
+
+- [CLAIM-300](../claims.d/CLAIM-300.md): Harman's closed inquiry is the claim's sufficiency in a mind: "it is no longer necessary to remember the reasons for the verdict, since the inquiry is now closed" (p. 50). Karen's withdrawn test report (pp. 33–35) is the lapse, whose cost, beliefs surviving their discredited evidence, Harman accepts. A parallel, no edge.
+- [CLAIM-294](../claims.d/CLAIM-294.md): a parallel: Karen's case (pp. 33-35) has the claim's structure, the same current beliefs calling for different revisions with and without the remembered report behind them, as does the order of inference (pp. 59-60); Harman's conclusion differs from the claim's use: a bounded reasoner should revise without the missing state.
+- [CLAIM-1440](../claims.d/CLAIM-1440.md): a parallel for a mind: the third cost clutter avoidance presupposes is limits on "information retrieval," so "the more one believes the more difficult it is to recall relevant beliefs when one needs them" (p. 12), the claim's first clause stated for a reasoner beside time and storage; an argument about human memory, not evidence about the record's retrieval.

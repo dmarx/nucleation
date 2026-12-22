@@ -46,7 +46,6 @@ summary: >-
 draws_on:
 - THEORY-029
 ---
-<!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations THEORY-029 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
 <!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- pattern-ok-file: retired-citations CLAIM-465 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
@@ -163,14 +162,3 @@ A23 then reads Frankfurt into the dynamics. A higher-order volition is "a prefer
 [CLAIM-465](../claims.d/CLAIM-465.md)'s release condition and [CLAIM-359](../claims.d/CLAIM-359.md)'s capture of authority-allocating processes bear on the same regime.
 
 No status changes.
-
-## Note of 2026-11-19: Wang and Slotine, read
-A parallel from Wang and Slotine ([NOTE-2096](../notes.d/NOTE-2096.md)): which of two collective patterns a coupled pair settles into can be set by the sign of the coupling (§3.3), not only by a tilt between basins.
-
-## Note of 2026-11-22: Yang, read
-
-A parallel. To make its pitchfork escape at all, Yang ([THEORY-2193](../theory.d/THEORY-2193.md),
-App. C) adds to the normal form a tilt −γU′(ε) "from the encoder's
-upstream loss component that favors the memorization basin", the h of
-this case, and finds escape times that grow without bound as the tilt's
-weight decay goes to zero. No edge.

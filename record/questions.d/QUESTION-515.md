@@ -22,7 +22,6 @@ summary: >-
   baseline any such model has to beat ([CLAIM-822](../claims.d/CLAIM-822.md)).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-798, CLAIM-842, THEORY-1095, THEORY-2051 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
-<!-- pattern-ok-file: retired-citations THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # QUESTION-515: What follows if the representational manifold a deep network learns, a high-dimensional system, is modelled as an active-matter system?
 
@@ -89,16 +88,6 @@ Dandi and colleagues ([LIT-2983](../literature.d/LIT-2983.md), [NOTE-2258](../no
 the question open.** One gradient step and no dynamics; the spiked picture
 of learned features is a theorem there, which supports only the claim that
 the spectral perspective is not merely an analogy ([CLAIM-799](../claims.d/CLAIM-799.md)).
-
-## Note of 2026-11-22: Cai and colleagues, read
-
-Cai, Zhang, Liu and Shi ([LIT-2975](../literature.d/LIT-2975.md), [NOTE-2277](../notes.d/NOTE-2277.md), [THEORY-2188](../theory.d/THEORY-2188.md)): **background;
-leaves it open.** It gives the "forces" half of A29 §2's particle picture
-an explicit population form for contrastive objectives: an alignment field
-and a partition field that is a mean field through the representation's
-own density. It says nothing on activity or criticality, and places the
-source of any irreversibility outside the objective, which is a joint
-energy even for two modalities ([CLAIM-798](../claims.d/CLAIM-798.md)'s note). No relation.
 
 ## Note of 2026-11-22: Toner and Tu (1998), and the Mermin–Wagner neighbours, read
 

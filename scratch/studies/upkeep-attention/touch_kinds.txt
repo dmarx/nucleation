@@ -1,0 +1,12 @@
+  2681 19.6% directive comment
+  2636 19.3% dated note added
+  2206 16.2% history item only
+  1464 10.7% membership (works, line, tags)
+  1236  9.1% masked text (codes, H1, citation parentheses)
+  1053  7.7% relation field
+   973  7.1% substantive revision
+   686  5.0% status change
+   313  2.3% warrant or role backfill
+   195  1.4% status note
+   167  1.2% other frontmatter (summary, formerly, ...)
+    46  0.3% link markup or rewrap

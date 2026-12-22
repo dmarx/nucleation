@@ -36,6 +36,7 @@ summary: >-
   acquisition lowering a later one's cost, the earlier cost counted.
   Proposed until its promote_when is met.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-967 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2071: Formal-language pre-pretraining saves tokens
 
@@ -53,6 +54,10 @@ pruning after the first phase remain important at the end.
 
 Pythia-architecture models at 160M and 1B; one 1B run; a restarted
 warmup in all two-phase arms; post-hoc ablation for mechanism.
+
+## Parallels
+
+- [THEORY-967](THEORY-967.md): in that account bracket-matching heads arise from natural text; in this paper a bracket corpus seeds heads that are later used for natural text. A parallel (no page in the note).
 
 ## Note of 2026-11-19: the scheduling follow-up readings, read
 <!-- pattern-ok-file: retired-citations ARG-122, THEORY-2067, THEORY-2075, THEORY-2078 — Proposed or newly filed; cited from the readings of 2026-11-19 -->

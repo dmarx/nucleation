@@ -51,6 +51,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations ARG-330 — Proposed; readings and arguments of the forgetting lead, cited with their standing -->
 <!-- pattern-ok-file: retired-citations CLAIM-1368 — Proposed; the claim the argument filed with this reading concludes -->
+<!-- pattern-ok-file: retired-citations CLAIM-1365, TERM-186 — not in force; entries this reading runs parallel to, moved here from their dated notes in the sweep of 2026-12-21 -->
 
 # THEORY-2671: Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing
 
@@ -87,3 +88,11 @@ probability the question names as "expected reuse"; recency and spacing,
 and not only recurrence, are evidence of it. The account assumes the
 demand stream is exogenous; [ARG-330](../arguments.d/ARG-330.md) argues what that means for
 [CLAIM-1368](../claims.d/CLAIM-1368.md).
+
+## Parallels
+
+- [CLAIM-1440](../claims.d/CLAIM-1440.md): The same premise for a mind: "It is just too expensive to maintain access to an unbounded number of items", and "In any system responsible for managing a vast data base there must be failures of retrieval" (p. 396); the cost is per item considered, not per item stored.
+- [CLAIM-1594](../claims.d/CLAIM-1594.md): Need probability is recurring economy estimated from use, and recency and spacing carry information about it beyond frequency (pp. 402-405). The stopping rule, "stop when C > pG" (p. 400), gives every item the same gain G, so the other three grounds, rare needs whose loss is large, cannot appear in it.
+- [TERM-186](../terms.d/TERM-186.md): Availability graded continuously by estimated need, with one threshold set by the ratio of the cost of considering an item to the gain of retrieving it, and resources allocated "according to their need probability" (p. 400): closer to a ranking than to discrete tiers.
+- [CLAIM-303](../claims.d/CLAIM-303.md): A parallel for the clause "recurrence is evidence of reuse", about human memory: [NOTE-873](../notes.d/NOTE-873.md) said Anderson and Milson's need probability "could be read for" it, and Anderson and Schooler measure it, the chance an item is needed again proportional to its past frequency (p. 402) and falling as a power of the time since last need (p. 403). The rule "stop when C > pG" (p. 400) has no term for the claim's weighting by reconstruction cost.
+- [CLAIM-1365](../claims.d/CLAIM-1365.md): a parallel on availability alone: availability is graded by estimated need, independent of any truth-value; nothing on standing or fidelity.

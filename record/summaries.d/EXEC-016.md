@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmpiekfb
 title: 'Evidence for experience'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: "What would move it next" no
+    longer asks a status review of CLAIM-355, now held, or whether
+    LEAD-063 is done, which it is, and points at the new section. Pull
+    request #920 is recorded as merged.
 tags:
 - consciousness
 - phenomenal-unity
@@ -30,7 +39,7 @@ bears_on:
 - QUESTION-560
 - QUESTION-368
 ---
-<!-- pattern-ok-file: retired-citations ARG-271, CASE-350, CASE-376, CASE-434, CLAIM-003, CLAIM-1418, CLAIM-1472, CLAIM-1583, CLAIM-1587, CLAIM-412, CLAIM-439, CLAIM-643, CLAIM-927, CLAIM-971, TERM-082 — Proposed; cited where the summary reports it or proposes a change to it -->
+<!-- pattern-ok-file: retired-citations ARG-271, CASE-350, CASE-376, CASE-434, CLAIM-003, CLAIM-1418, CLAIM-1472, CLAIM-1583, CLAIM-1587, CLAIM-412, CLAIM-439, CLAIM-643, CLAIM-927, CLAIM-971, TERM-082, THEORY-868 — Proposed; cited where the summary reports it or proposes a change to it -->
 <!-- pattern-ok-file: retired-citations ARG-018 — Rejected; cited where the summary reports it or proposes a change to it -->
 
 # EXEC-016: Evidence for experience
@@ -172,36 +181,57 @@ experience can be given an organizational account ([QUESTION-560](../questions.d
 are now the line's deepest questions: every functional "felt" it holds
 answers the access side of them.
 
-## Its standing
+## Where it is weak
 
-Four of the line's fifteen claims are held (Active). One is
-demonstrated: that matched behaviour can hide differences in efficacy
-([CLAIM-414](../claims.d/CLAIM-414.md)), which twenty-two entries rest on, counted through the chain,
-mostly on other lines. Three are
-interpretive: the locked-in limit ([CLAIM-460](../claims.d/CLAIM-460.md)), the grounding relation
-([CLAIM-413](../claims.d/CLAIM-413.md)) and the objection to the constitutive thesis ([CLAIM-411](../claims.d/CLAIM-411.md)). The
-two terms the thesis is stated in, interpretation and perspective, are
-held, and both are load-bearing: forty-five entries rest on perspective
-and twenty-four on interpretation.
-
-The rest is Proposed, "stated and plausible, not yet held". The line's
-standing point ([CLAIM-643](../claims.d/CLAIM-643.md)) is Proposed because most of its grounds are
-Proposed readings and adopting the synthesis of their limits is the
-owner's call. The constitutive thesis ([CLAIM-412](../claims.d/CLAIM-412.md)) is held back by two
-unanswered objections, eliminativism and circularity, and by the missing
-sufficiency condition. The constructed owner ([CLAIM-355](../claims.d/CLAIM-355.md)) was held back
-because no case showed a self-model misdescribing who controls what; the
-run of 2026-11-22 supplies one, and whether it suffices to promote the
-claim is the owner's call. Two claims are derived but not yet adopted:
-the integration result ([CLAIM-927](../claims.d/CLAIM-927.md)) and the misattribution result
-([CLAIM-971](../claims.d/CLAIM-971.md)), both demonstrated in models whose code is under
-scratch/studies/. No Proposed member is load-bearing, so the line has no
-promotion candidate at [ADR-156](../decisions.d/ADR-156.md)'s threshold.
-
-Most of the line's argument came from two dialogues the owner held with
-a language model (2026-10-17, and ChatGPT on 2026-10-21) and from the assistant's (Claude's)
-filings, models and searches since. Its evidence layer is published
-readings, about fifty, most of them Proposed.
+- **Its standing point is a synthesis of readings, and no case tests
+  it.** That no evidence held separates experience from access
+  ([CLAIM-643](../claims.d/CLAIM-643.md), interpretive) states what seven readings' limits come to
+  together. The bounded search of 2026-11-22 found no case of access and
+  experience apart, and left unread the works it registered: relative
+  blindsight and its patient version, two intracranial rivalry studies and
+  a paper on validating tests for consciousness. Reading them ([LEAD-112](../leads.d/LEAD-112.md)) is
+  the cheapest step that could strengthen or overturn it.
+- **The constitutive thesis lacks its sufficiency condition.** That
+  experience is constituted by interpretation ([CLAIM-412](../claims.d/CLAIM-412.md), interpretive)
+  meets a held objection, that broad interpretation admits unconscious
+  processing ([CLAIM-411](../claims.d/CLAIM-411.md)), and two the record names and has not answered,
+  eliminativism by another name ([THEORY-868](../theory.d/THEORY-868.md)) and circularity. A statement
+  of the qualifying organization that does not lean on report, as
+  [QUESTION-254](../questions.d/QUESTION-254.md) asks, would answer the first; replies to the other two
+  would strengthen it.
+- **Its held bounds are interpretive, from one dialogue or one case.** The
+  grounding relation ([CLAIM-413](../claims.d/CLAIM-413.md)) and the objection ([CLAIM-411](../claims.d/CLAIM-411.md)) come from
+  the exchange of 2026-10-21; the locked-in limit ([CLAIM-460](../claims.d/CLAIM-460.md)) is argued
+  from one documented case ([CASE-107](../cases.d/CASE-107.md)). An argued derivation of the
+  locked-in asymmetry, or a second case, would strengthen the last.
+- **The constructed owner is shown in a model whose modeller writes both
+  self-models.** The single owner of a response ([CLAIM-355](../claims.d/CLAIM-355.md), interpretive)
+  rests on organizational affect ([CLAIM-039](../claims.d/CLAIM-039.md), interpretive), and its
+  support is one built model ([CASE-376](../cases.d/CASE-376.md), [CLAIM-971](../claims.d/CLAIM-971.md)): it shows what a
+  centralized self-model does once present, not that a distributed agent
+  would come to hold one. The run is carried out and its lead ([LEAD-134](../leads.d/LEAD-134.md))
+  awaits a ruling. A case in which a distributed agent forms such a model
+  would strengthen it.
+- **The group case rests on one measure, in one model.** The integration
+  result ([CLAIM-927](../claims.d/CLAIM-927.md), demonstrated, on [CASE-350](../cases.d/CASE-350.md)) separates tightly from
+  loosely coupled wholes, not minds from groups, so it fails half of
+  [QUESTION-046](../questions.d/QUESTION-046.md)'s test, for that measure only; the lead that ran it
+  ([LEAD-063](../leads.d/LEAD-063.md)) is carried out. A second measure, IIT's own Phi, a
+  dynamic-core measure or a justified anti-nesting rule, and estimates of
+  seam coupling in real brains and groups, would strengthen it.
+- **The machine result is interpretive and untested.** Unconscious access
+  as content in a format flexible consumers cannot read ([CLAIM-1418](../claims.d/CLAIM-1418.md),
+  interpretive) joins one interpretability reading ([THEORY-865](../theory.d/THEORY-865.md)) to an
+  invariance result ([THEORY-227](../theory.d/THEORY-227.md)). The J-space test ([LEAD-290](../leads.d/LEAD-290.md)) would test
+  its content half.
+- **The felt half answers only the access side.** Every "felt" the line
+  holds is functional: valence modelled by the system ([CLAIM-439](../claims.d/CLAIM-439.md),
+  interpretive), and affective communication without experience
+  ([CLAIM-1472](../claims.d/CLAIM-1472.md)), which the reflexes support only by analogy, granted that
+  affect can be functional without experience ([ARG-271](../arguments.d/ARG-271.md)). What it is for a
+  state to be felt ([QUESTION-559](../questions.d/QUESTION-559.md)) and whether that has an organizational
+  account ([QUESTION-560](../questions.d/QUESTION-560.md)) are open; an answer to either would reach the
+  phenomenal side.
 
 ## What is open
 
@@ -221,21 +251,11 @@ readings, about fifty, most of them Proposed.
 
 ## What would move it next
 
-- **A case where access and experience come apart.** The search of
-  2026-11-22 found registered works it did not read: relative blindsight
-  and its patient version, two intracranial rivalry studies, and a paper
-  on validating tests for consciousness. Reading them is the cheapest step
-  that could change [CLAIM-643](../claims.d/CLAIM-643.md). The lead that ran the search is [LEAD-112](../leads.d/LEAD-112.md).
-- **A second measure** for [QUESTION-046](../questions.d/QUESTION-046.md): IIT's own Phi on discrete
-  models, a dynamic-core measure, or an anti-nesting rule justified on
-  other grounds, as [LEAD-063](../leads.d/LEAD-063.md)'s note leaves open, and estimates of seam
-  coupling in real brains and groups.
-- **The J-space test** ([LEAD-290](../leads.d/LEAD-290.md)): whether the same content sits in and
-  outside the reportable format, differing only in which consumers follow
-  a swap. It would test [CLAIM-1418](../claims.d/CLAIM-1418.md)'s content half.
-- **A status review** of [CLAIM-643](../claims.d/CLAIM-643.md), [CLAIM-355](../claims.d/CLAIM-355.md) (with the owner's call on
-  whether [LEAD-134](../leads.d/LEAD-134.md)'s run answers Drayson's objection), [CLAIM-927](../claims.d/CLAIM-927.md) and
-  [CLAIM-971](../claims.d/CLAIM-971.md), and of whether [LEAD-063](../leads.d/LEAD-063.md) and [LEAD-134](../leads.d/LEAD-134.md) are done.
+- **What "Where it is weak" names:** reading the works the search of
+  2026-11-22 registered, a second measure for [QUESTION-046](../questions.d/QUESTION-046.md) (as
+  [LEAD-063](../leads.d/LEAD-063.md)'s note leaves open), the J-space test ([LEAD-290](../leads.d/LEAD-290.md)), and a ruling
+  on [LEAD-134](../leads.d/LEAD-134.md)'s run.
+- **A status review** of [CLAIM-643](../claims.d/CLAIM-643.md), [CLAIM-927](../claims.d/CLAIM-927.md) and [CLAIM-971](../claims.d/CLAIM-971.md).
 
 ## Where to read more
 
@@ -249,8 +269,8 @@ is [CLAIM-643](../claims.d/CLAIM-643.md); the thesis and its bounds are [CLAIM-4
 ## Membership
 
 **Applied.** The line additions and links this summary's review of the
-line's members proposed were made in dmarx/nucleation#920, not yet
-merged when this was written. Distributed-agency was added to [CLAIM-414](../claims.d/CLAIM-414.md)
+line's members proposed were made in dmarx/nucleation#920, merged on
+2026-12-02. Distributed-agency was added to [CLAIM-414](../claims.d/CLAIM-414.md)
 and [CASE-126](../cases.d/CASE-126.md), whose subject is also how a whole's operative direction
 relates to its members'; organization-of-perspective to [TERM-072](../terms.d/TERM-072.md), used
 mostly there; and this line to [LEAD-112](../leads.d/LEAD-112.md), which advances [QUESTION-048](../questions.d/QUESTION-048.md).

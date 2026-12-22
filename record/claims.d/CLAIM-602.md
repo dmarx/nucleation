@@ -282,14 +282,6 @@ is [CLAIM-1364](CLAIM-1364.md)'s.
 A bearing of scope and a corroboration of the model's numbers, recomputed;
 the claim is unchanged.
 
-## Note of 2026-12-08: Slaby (2016), read
-
-From [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)). **Background, at most a contrast.**
-Slaby's harm runs through habituated affect, not through capacity lost to
-substituted work. His nearest passage, that devices give access that
-"quickly exceeds what an individual employee can reliably process" (The
-socially invaded mind II), is overload, not erosion. No relation.
-
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
 From [NOTE-2462](../notes.d/NOTE-2462.md) ([LIT-3745](../literature.d/LIT-3745.md)), filed as [THEORY-2565](../theory.d/THEORY-2565.md). **A parallel,

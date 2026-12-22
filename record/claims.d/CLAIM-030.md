@@ -70,7 +70,6 @@ complements:
 - CLAIM-332
 ---
 <!-- pattern-ok-file: retired-citations TERM-080 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- pattern-ok-file: retired-citations THEORY-1838, THEORY-1858, THEORY-1864 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; open, and cited as open: under test, not settled -->
 <!-- pattern-ok-file: retired-citations QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->
 
@@ -136,12 +135,6 @@ appropriate procedure of informed evaluation", is this claim with an
 evaluative standard left as a parameter ("an appropriate procedure"). Not
 filed. No change.
 
-## Note of 2026-11-13: readings for the exchange "Analyze technological civilization trap"
-
-- **Kelly** ([THEORY-1838](../theory.d/THEORY-1838.md)): the technium has tendencies "outside of our wants" from self-reinforcing feedback, this claim's thesis applied to technology by analogy and assertion. A point of contact, not evidence; no relation.
-- **Lanier** ([THEORY-1858](../theory.d/THEORY-1858.md)): treats that attribution to technology as part of a dogma; an objection to the application, not to the claim.
-- **Ellul 1983** ([THEORY-1864](../theory.d/THEORY-1864.md)): the technical system's autonomy, and "particular choices no longer have much significance"; consistent with the claim, asserted.
-
 ## Note of 2026-11-13: emergent purpose divergence, filed as a question
 
 The note above recorded A20 §I's "emergent purpose divergence" as this
@@ -175,40 +168,3 @@ So the reading does not `corroborate` this claim; [ARG-310](../arguments.d/ARG-3
 says why. Its cases, the jury trial among them, are where the claim's
 drift would have to be shown against a role-based rival. No status
 change.
-
-## Note of 2026-12-08: Browne (2018), read
-
-Not an objection. The exchange "Susan Hurley Themes" (A3) offered Browne
-(2018), [LIT-3747](../literature.d/LIT-3747.md), as a potential defeater for strong distributed-agency
-hypotheses, and its registration set it against this claim. Read in full
-([NOTE-2537](../notes.d/NOTE-2537.md)), it does not bear on the claim. Its "team" is each
-member's mode of reasoning from the team's payoffs (pp. 188-189), its
-question is whether adopting that mode is rational for the individual,
-and it says nothing of organized wholes or of mechanisms that fix a
-whole's operative intention. [ARG-308](../arguments.d/ARG-308.md) files the route as Rejected;
-A's objection itself is held as [CLAIM-1965](CLAIM-1965.md), which `objects_to` this
-claim. No change to this claim.
-
-## Note of 2026-12-08: Petersson (2017), read
-
-Background, no edge. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-2524](../notes.d/NOTE-2524.md),
-works within mental individualism and sets group agents aside (fn. 3,
-p. 201), so it is not about a whole's operative intention. Its nearest
-contact is that a member's intention resting on expectations of the others'
-parts ("given beliefs about how others act upon their preferences on behalf
-of the group", §3, p. 205) can fail to reach the profile a team reasoner
-selects.
-
-## Note of 2026-12-08: Hurley (2003), read
-
-A parallel. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-2484](../notes.d/NOTE-2484.md)) holds that "lower-level rationality
-(or irrationality) may coexist with, or even explain, higher-level
-irrationality (or rationality)": a group "can behave irrationally as a
-unit, although the agents composing it are individually rational", and
-conversely (p. 164). That speaks to the gap between levels, not to a
-whole's operative intention or the mechanisms producing it, so it is not
-evidence for the claim as stated. Colman's reply (Response, section R8,
-[LIT-3859](../literature.d/LIT-3859.md)) runs parallel to the claim's grounds [THEORY-127](../theory.d/THEORY-127.md) and
-[THEORY-725](../theory.d/THEORY-725.md) for preferences rather than judgments: by Arrow's theorem
-"there can be no rational collective agency implementing the preferences
-of a group". No relation; no status change.

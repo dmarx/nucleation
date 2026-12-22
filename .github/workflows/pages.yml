@@ -1,42 +1,29 @@
-# Publish the record as a browsable site on GitHub Pages (LU-ADR-042).
+# Publish the record as a browsable site on GitHub Pages, built by mantle
+# (dmarx/mantle's action; the decision making mantle the record's site).
 #
-# `luria site` stages every page the record publishes — the decisions, the
-# principles document, the devlog books, the reports — with paths preserved,
-# so the relative links `luria link --fix` already wrote keep resolving. The
-# composite action builds that vault with a pinned Quartz, which gives the
-# citations a graph and backlinks without anyone maintaining either.
+# mantle exports the record with luria and builds a static site that
+# queries it in the browser: the list views `views.yaml` declares, term
+# indexes, graph views and search. It replaces the Quartz vault `luria site`
+# built, which had outgrown its heap at this record's size (ADR-193) and
+# took about twenty minutes a build; mantle takes about four.
 #
-# The site is built from the committed views, so it builds after the job
-# that commits them: `workflow_run` fires when the Docs workflow completes on
-# the default branch, by which time its generation job has pushed the
-# regenerated views, and the checkout is the head of the default branch. A
-# pull request builds nothing — a branch carries no views of its own
-# (LU-ADR-068). If you rename the Docs workflow, rename it here too.
+# The site is built after the job that commits the views: `workflow_run`
+# fires when the Docs or Promote workflow completes on the default branch,
+# and the checkout is the head of the default branch. A pull request builds
+# nothing. If you rename either workflow, rename it here too.
 #
-# Before the first deploy succeeds, set Settings → Pages → Source to
-# "GitHub Actions". That is a repository setting; no file in the repository
-# can turn it on, and until it is on the `deploy` job fails with "Pages is
-# not enabled" while `build` stays green.
+# Settings → Pages → Source must be "GitHub Actions": `deploy-pages`
+# publishes the artifact. No file in the repository can set it.
 #
-# At most one deploy every two hours (the decision on the Pages cadence of
-# 2026-11-07, in record/decisions.d): the build takes long,
-# and merges come in runs. A merge still triggers this workflow, but the
-# `gate` job skips the build when the last deploy to the `github-pages`
-# environment is less than two hours old, or already published this commit.
-# A scheduled run every two hours applies the same gate, so a skipped merge
-# is published by the next one, at most about two hours late. A manual run
+# At most one deploy every two hours (ADR-081). A merge still triggers this
+# workflow, but the `gate` job skips the build when the last deploy to the
+# `github-pages` environment is less than two hours old, or already
+# published this commit. A scheduled run every two hours applies the same
+# gate, so a skipped merge is published by the next one. A manual run
 # (workflow_dispatch) always builds.
 #
-# A manual run can also time the build: check `timings` and the run
-# uploads a `site-perf` artifact (step durations, Quartz's phase totals, a
-# per-emitter timeline, the slowest pages, the output by kind) and writes the
-# same table to the job summary, through the `timings` input of luria's
-# `actions/site`. Off by default: verbose Quartz logs a line per emitted
-# file, about 37,000 lines a build at this record's size.
-#
-# Delete this file if you would rather not publish. Nothing else depends on
-# it — `luria site` is a build step, and the record it reads is the record
-# every other command reads.
+# mantle is pinned by commit: its action is not yet on mantle's default
+# branch. Move the pin to a tag once mantle cuts one.
 name: Pages
 
 on:
@@ -49,11 +36,6 @@ on:
   schedule:
     - cron: '23 */2 * * *'
   workflow_dispatch:
-    inputs:
-      timings:
-        description: Time the build and upload the site-perf report
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -112,15 +94,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - id: site
-        # Pin a released tag once you depend on this in anger.
-        uses: dmarx/luria/actions/site@2.2.0
+      - uses: actions/setup-node@v4
         with:
-          pip-spec: luria==2.2.0
-          timings: ${{ inputs.timings && 'true' || 'false' }}
+          node-version: "22"
+      - id: mantle
+        uses: dmarx/mantle@59917d268a20860e55dc0796123ddcf760032b10
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ steps.site.outputs.path }}
+          path: ${{ steps.mantle.outputs.path }}
 
   # Separate from the build because it is the only job that needs to write.
   deploy:

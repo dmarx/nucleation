@@ -73,3 +73,7 @@ oscillators, long-time motion off the manifold exists.
 - [CLAIM-478](../claims.d/CLAIM-478.md)'s defeater (a): the attraction's condition names no ratio of
   rates. Whether that meets (a) is contested; see [CLAIM-1058](../claims.d/CLAIM-1058.md) and
   [CLAIM-1088](../claims.d/CLAIM-1088.md).
+
+## Parallels
+
+- [CLAIM-405](../claims.d/CLAIM-405.md): an illustration. Whether a population settles onto a low-dimensional state depends on the metric (yes in the frequency-weighted metric, no for the distribution itself); once the metric is fixed the verdict is settled and could have been false, as the claim says of a fixed criterion.

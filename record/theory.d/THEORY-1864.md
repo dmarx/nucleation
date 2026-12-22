@@ -44,3 +44,7 @@ The reading in [NOTE-1920](../notes.d/NOTE-1920.md), results 1–6. Corroborates
 ## What it does not say
 
 That no one could build the capacity to correct it: Ellul says such a reactive capability may be emerging.
+
+## Parallels
+
+- [CLAIM-030](../claims.d/CLAIM-030.md): consistent, asserted. Ellul's autonomy of the technical system, in which "particular choices no longer have much significance", agrees with the claim without arguing it.

@@ -4,12 +4,21 @@ status: Current
 formerly:
 - EXEC-tmp9vzwl
 title: 'Flourishing and meaning in life'
-version: 2
+version: 3
 date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
   note: status
+- version: 3
+  date: '2026-12-21'
+  note: >-
+    "Its standing" became "Where it is weak" (the decision making the
+    summary say where its line is weak); wording the promotion review of
+    2026-12-07 had made false is corrected: the two further limits on
+    freedom are no longer called Proposed, CLAIM-737 is no longer said to
+    wait on adoption, and "What would move it next" points at the new
+    section. Pull request #920 is recorded as merged.
 tags:
 - well-being
 - ethics
@@ -23,7 +32,7 @@ bears_on:
 - QUESTION-369
 - QUESTION-462
 ---
-<!-- pattern-ok-file: retired-citations ARG-106, ARG-102, CLAIM-753, CLAIM-680, CLAIM-683, TERM-120, ARG-105, CLAIM-681, CASE-263, CLAIM-1373, CLAIM-1382, ARG-108, CLAIM-1401, CLAIM-1379, CLAIM-1423, CLAIM-1493, CLAIM-1352, CLAIM-1445 — Proposed; the line's members and readings the summary reports with their standing, and members named in its membership -->
+<!-- pattern-ok-file: retired-citations ARG-106, ARG-102, CLAIM-753, CLAIM-680, CLAIM-683, TERM-120, ARG-105, CLAIM-681, CASE-263, CLAIM-1373, CLAIM-1382, ARG-108, CLAIM-1401, CLAIM-1379, CLAIM-1423, CLAIM-1493, CLAIM-1352, CLAIM-1445, CLAIM-1454, CASE-430 — Proposed; the line's members and readings the summary reports with their standing, and members named in its membership -->
 
 # EXEC-009: Flourishing and meaning in life
 
@@ -103,7 +112,7 @@ Gardner's objection, that Sen asserts rather than argues the priority of
 capability over achieved functioning, qualifies its vocabulary and not
 its conclusion ([ARG-105](../arguments.d/ARG-105.md)). Beside the trajectory, assistance is also to
 be judged by the participation in worthwhile activity it enables or
-displaces now ([CLAIM-676](../claims.d/CLAIM-676.md)). Two further limits on freedom are Proposed.
+displaces now ([CLAIM-676](../claims.d/CLAIM-676.md)). Two further limits on freedom follow.
 Time surrendered to activities a person cannot reasonably refuse limits
 what they can pursue whatever their income ([CLAIM-681](../claims.d/CLAIM-681.md)). A technology can
 become practically compulsory with no rule requiring it, as
@@ -154,31 +163,54 @@ become someone who values what is not yet intelligible to them
 ([CLAIM-1356](../claims.d/CLAIM-1356.md)). This is filed from a later exchange with the same model
 (2026-11-26).
 
-## Its standing
+## Where it is weak
 
-Five of the line's twenty claims are Active, that is, held: [CLAIM-674](../claims.d/CLAIM-674.md),
-[CLAIM-689](../claims.d/CLAIM-689.md), [CLAIM-352](../claims.d/CLAIM-352.md) and [CLAIM-676](../claims.d/CLAIM-676.md), all interpretive, and [CLAIM-675](../claims.d/CLAIM-675.md),
-demonstrated. So the first result, the rejection of origin as a
-criterion, the Sen mapping and the two assessments of support are held.
-[CLAIM-675](../claims.d/CLAIM-675.md) was promoted at the status review of 2026-11-18 after its
-derivation was re-run.
-
-The rest is Proposed, that is, offered on evidence that is suggestive
-rather than settling, and all of it is interpretive. Several say what
-holds them back. [CLAIM-680](../claims.d/CLAIM-680.md)'s step from fallibilism about worth to a
-limit on what institutions may impose is asserted, not argued, and waits
-on a general claim the record has not adopted ([CLAIM-737](../claims.d/CLAIM-737.md)). [CLAIM-681](../claims.d/CLAIM-681.md) has
-no mechanism for its clause that productivity gains can leave freedom
-smaller. [CLAIM-753](../claims.d/CLAIM-753.md) waits on the rival account of introjection. [CLAIM-677](../claims.d/CLAIM-677.md)
-stands with its measure pressed by Marcuse ([ARG-108](../arguments.d/ARG-108.md)). [CLAIM-1373](../claims.d/CLAIM-1373.md) and
-[CLAIM-1382](../claims.d/CLAIM-1382.md) are alternatives, and choosing between them is the owner's
-call. [CLAIM-1382](../claims.d/CLAIM-1382.md) is nonetheless load-bearing. Four entries rest on it
-directly, and sixteen in all once what rests on those is counted, which
-is the record's measure; past five, the record treats a Proposed entry
-as functionally held. So [CLAIM-1382](../claims.d/CLAIM-1382.md) is the line's one candidate for
-promotion at the next status review, and the fork it belongs to is the
-line's most pressing decision. Nothing on the line is derived but not
-yet adopted.
+- **Its first result is interpretive, and the step it needs is a
+  model's.** That satisfied preferences do not show better lives
+  ([CLAIM-674](../claims.d/CLAIM-674.md), interpretive) takes its premise from Wolf ([THEORY-1836](../theory.d/THEORY-1836.md)), but
+  the step to arrangements is the other model's ([ARG-106](../arguments.d/ARG-106.md)), and Wolf says
+  her account is of little practical use. Marcuse and Illich corroborate
+  only the separation of satisfaction from how lives go ([ARG-102](../arguments.d/ARG-102.md)). An
+  argument for the step, or a study in which reported well-being rises
+  while engagement with what is worthwhile narrows, would strengthen it.
+- **Its most relied-on claim is an interpretive mapping.** Sen's two
+  freedoms read as reach and organization ([CLAIM-352](../claims.d/CLAIM-352.md), interpretive, twenty
+  entries resting on it) is the owner's connection, and by its own edge
+  reachable states are not capabilities until a map says which reachable
+  trajectories are valued functionings. Stating that map would strengthen
+  it, and with it the line's one derived result ([CLAIM-675](../claims.d/CLAIM-675.md)), which rests on
+  it.
+- **Its assessments of support are modelled, not observed.** The
+  capability trajectory ([CLAIM-675](../claims.d/CLAIM-675.md)) is demonstrated in an illustrative
+  model that, by its source's own word, is no evidence that any technology
+  produces decline; participation displaced ([CLAIM-676](../claims.d/CLAIM-676.md)) is interpretive,
+  corroborated by readings taken as stand-ins. The assisted-learning study
+  ([LEAD-197](../leads.d/LEAD-197.md)) would test the first.
+- **It leans on what the record does not yet hold.** The counterfeit of
+  the three needs ([CLAIM-1382](../claims.d/CLAIM-1382.md), fifteen entries resting on it) and the
+  coupled model of interest ([CASE-430](../cases.d/CASE-430.md), stipulated, five) carry others.
+  A status review would settle whether the record holds them; for
+  [CLAIM-1382](../claims.d/CLAIM-1382.md) it is also the choice of the fork it belongs to.
+- **Objections and rivals stand against parts of it.** The demonstrated
+  counter that linear coupling leaves support no role ([CLAIM-1454](../claims.d/CLAIM-1454.md)) stands
+  against competence and valuation sustaining an interest ([CLAIM-1352](../claims.d/CLAIM-1352.md));
+  self-determination theory's introjection is unanswered against
+  [CLAIM-753](../claims.d/CLAIM-753.md); and Marcuse presses [CLAIM-677](../claims.d/CLAIM-677.md)'s measure ([ARG-108](../arguments.d/ARG-108.md)). An
+  argument that formation under control bears on autonomy and not on a
+  want's worth, and a model in which support decides the outcome, would
+  answer the first two.
+- **A held step is asserted, not argued.** The step from fallibilism about
+  worth to a limit on what institutions may impose ([CLAIM-680](../claims.d/CLAIM-680.md)) is the
+  other model's, and its general form ([CLAIM-737](../claims.d/CLAIM-737.md)) is held; resting
+  [CLAIM-680](../claims.d/CLAIM-680.md) on it would ground the step.
+- **The standard has no statement that could fail.** It is filed only as
+  a question ([QUESTION-465](../questions.d/QUESTION-465.md)), and its one test is a stipulated pair
+  ([CASE-263](../cases.d/CASE-263.md)). Filing the standard as a claim, with [CASE-263](../cases.d/CASE-263.md) as its first
+  test, would give objections something to attach to.
+- **What a need is, is open.** The chatbot application turns on
+  [QUESTION-369](../questions.d/QUESTION-369.md), whose two answers ([CLAIM-1373](../claims.d/CLAIM-1373.md), [CLAIM-1382](../claims.d/CLAIM-1382.md)) the record files
+  as a fork. A search for interventions that thwart a candidate need and
+  leave a functional deficit ([LEAD-127](../leads.d/LEAD-127.md)) would bear on it.
 
 ## What is open
 
@@ -195,19 +227,14 @@ yet adopted.
 
 ## What would move it next
 
-- **A statement of the standard that can fail.** Filing the standard as
-  a claim, with [CASE-263](../cases.d/CASE-263.md) as its first test, would give objections
-  something to attach to.
-- **The owner's choice** between [CLAIM-1373](../claims.d/CLAIM-1373.md) and [CLAIM-1382](../claims.d/CLAIM-1382.md), which is
-  also a status review of a load-bearing entry.
-- **The held-back steps.** Adopting or rejecting [CLAIM-737](../claims.d/CLAIM-737.md) decides
-  [CLAIM-680](../claims.d/CLAIM-680.md). A mechanism, or a narrowing, would settle [CLAIM-681](../claims.d/CLAIM-681.md).
-- **Field tests.** The line's assessments of support ([CLAIM-675](../claims.d/CLAIM-675.md),
-  [CLAIM-676](../claims.d/CLAIM-676.md)) are argued and modelled, not observed. The assisted-learning
-  study ([LEAD-197](../leads.d/LEAD-197.md)) would test whether support that does the hard step
-  lowers later unaided skill; a comparison of populations matched on
-  present outcomes ([LEAD-283](../leads.d/LEAD-283.md)) would test [CLAIM-677](../claims.d/CLAIM-677.md)'s measure; a search
-  for interventions that thwart a candidate need and leave a functional
+- **What "Where it is weak" names:** the standard stated as a claim with
+  [CASE-263](../cases.d/CASE-263.md) as its test, the choice of the fork, which is also a status
+  review of a load-bearing entry, [CLAIM-680](../claims.d/CLAIM-680.md) rested on [CLAIM-737](../claims.d/CLAIM-737.md), and the
+  assisted-learning study ([LEAD-197](../leads.d/LEAD-197.md)).
+- **A mechanism, or a narrowing,** would settle [CLAIM-681](../claims.d/CLAIM-681.md).
+- **Field tests.** A comparison of populations matched on present
+  outcomes ([LEAD-283](../leads.d/LEAD-283.md)) would test [CLAIM-677](../claims.d/CLAIM-677.md)'s measure, and a search for
+  interventions that thwart a candidate need and leave a functional
   deficit ([LEAD-127](../leads.d/LEAD-127.md)) bears on [QUESTION-369](../questions.d/QUESTION-369.md). None of these leads carries
   the line.
 
@@ -229,7 +256,7 @@ and how arrangements and technologies widen or narrow the lives open to
 people.
 
 **What was applied.** The line additions and links went into
-dmarx/nucleation#920, not yet merged. [CLAIM-1401](../claims.d/CLAIM-1401.md), [CLAIM-1379](../claims.d/CLAIM-1379.md) and
+dmarx/nucleation#920, merged on 2026-12-02. [CLAIM-1401](../claims.d/CLAIM-1401.md), [CLAIM-1379](../claims.d/CLAIM-1379.md) and
 [CLAIM-1382](../claims.d/CLAIM-1382.md) kept this line and gained gamed-evaluators, as entries of its
 sycophancy and delusion threads. Seven links tie members in: [CLAIM-1423](../claims.d/CLAIM-1423.md),
 [CLAIM-1493](../claims.d/CLAIM-1493.md) and [CLAIM-1432](../claims.d/CLAIM-1432.md) complement [CLAIM-1356](../claims.d/CLAIM-1356.md), which puts the forming
@@ -249,7 +276,7 @@ purpose comes to be, not how a life goes or which lives an arrangement
 leaves open. It keeps distributed-agency. If the owner reads the forming
 of purpose in general as this line's subject, the member stays, and the
 link already applied carries it. One judgement of support: [CLAIM-680](../claims.d/CLAIM-680.md)
-should rest on [CLAIM-737](../claims.d/CLAIM-737.md) once [CLAIM-737](../claims.d/CLAIM-737.md) is held, as [CLAIM-680](../claims.d/CLAIM-680.md)'s own note
+should rest on [CLAIM-737](../claims.d/CLAIM-737.md), which is now held, as [CLAIM-680](../claims.d/CLAIM-680.md)'s own note
 says.
 
 **Members for a line that does not yet exist.** None.

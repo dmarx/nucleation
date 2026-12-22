@@ -597,91 +597,10 @@ vocabularies:
         label: Reframed
         blurb: replaced by a better-framed question, named in `superseded_by`
   lines:
-    label: Lines of inquiry
-    blurb: A named line of the record's own argument, so that a line can be set aside as a whole and what depends on it can be found. Retracting a line is a status change on its members, never a deletion (ADR-032).
     alert: Closed, so that a line is one somebody named.
-    terms:
-      distributed-agency:
-        label: Distributed agency
-        blurb: what an organized whole is, and how its operative direction relates to its members' — where the essay started
-      will-organization:
-        label: Will-organization
-        blurb: what organizes practical efficacy in an agent, and how that organization becomes precarious. Normative judgment about organizations is a line of its own (ADR-089)
-      organizational-normativity:
-        label: Normative judgment about organizations
-        blurb: whether an organization's own dynamics ground norms of function and failure, and what judging an organization needs beyond them — fixed relata before a judgment is well-defined, viability that does not establish what ought to persist, histories a present state does not show, a failure norm set by a system's own upkeep, and a bounded duty of answerability for the wrong beyond harm, with the routes by which an organization becomes normatively less informed; split from will-organization (ADR-089). What wholes and parts owe each other, and what those who govern an arrangement others depend on owe, is a line of its own (ADR-100)
-      dependence-and-domination:
-        label: Wholes, parts and dependence
-        blurb: what wholes and their parts owe and can claim of each other, and when a dependence becomes domination or exploitation — control over the terms on which a dependence is met, not the size of the dependence, decides which way it runs and whether a whole's need of a part is the part's hold; exploitation and domination are judged against a standard declared with the judgment; and those who control an arrangement others depend on owe accountability and justification that rise with how indispensable it has become and how durably their choices narrow what is later open. "Organization" here is TERM-074's sense 1, a relational arrangement, unless an entry says otherwise, and the bearers of obligations, agents or roles, are kept apart from the ground of the obligation; split from organizational-normativity (ADR-100)
-      rightful-power:
-        label: 'Rightful power: restriction, answerability and rights'
-        blurb: what makes power over others' capabilities rightful and keeps it so — when a capability should be restricted and by whom, where legitimacy and adequacy come from, when answerability is owed and to whom, which rights no institution creates or extinguishes, how remedies can be foreclosed before review, and accountability for correction without blame; the argument filed from the exchange "Assess Depp Heard Abuse", carried beside dependence-and-domination and organizational-normativity, which its entries keep (the decision adding this line)
-      organizational-affect:
-        label: Organizational affect
-        blurb: affective states as properties of organized systems, read through Frijda — the line the will paper grew out of
-      authenticity:
-        label: Authenticity and concordance
-        blurb: what makes a will-organization the agent's own, and normativity across the scales an agent spans. Set aside on 2026-10-05 as future work
-      pragmatic-transport:
-        label: Contextual pragmatic information transport
-        blurb: what survives when an utterance is translated, retold or rendered in another medium — communicative identity as relationally organized observables, and fidelity as directed, task-relative transport between observational systems
-      nucleating-argument:
-        label: Nucleating an argument
-        blurb: how an argument developed across stateless sessions settles into stable, addressable structure — what drifts, what anchors it, and what anchoring costs. What a record of it keeps, and the record as its own apparatus, are lines of their own (ADR-082)
-      records-of-inquiry:
-        label: What a record of inquiry keeps
-        blurb: what a record of a developing argument or inquiry can secure through revision — traceable change, accountability structure, decision sufficiency — and what keeping it buys beyond current conclusions; split from nucleating-argument (ADR-082)
-      record-as-apparatus:
-        label: The record as its own apparatus
-        blurb: what an apparatus of record-keeping makes determinate and how its grammar is fixed and revised through use — the record itself as the case; inquiry as specification in general is learning-and-inquiry's; split from nucleating-argument (ADR-082)
-      learning-and-inquiry:
-        label: Learning and inquiry
-        blurb: how a system that draws distinctions comes to learn and to inquire — distinctions relative to a target and a budget, learning as the formation of a maintained capacity, distinction or channel, occasioned and not guaranteed by a discrepancy it cannot resolve, and inquiry as specification that can revise its own language, answers and criteria; kept apart from what a record of inquiry secures (records-of-inquiry) and from the record as its own apparatus (record-as-apparatus)
-      evidence-for-experience:
-        label: Evidence for experience
-        blurb: what could show that a system, organized, non-biological or without a cortex, has experience and not only access or function, and what each kind of evidence (report, deficit, architecture, behaviour) can and cannot establish
-      learned-structure:
-        label: How training finds structure
-        blurb: why trained networks come to have the structure they have, which features, symmetries and connected solution sets training reaches and why — understanding, not instruction for practice, which belongs to the anthology
-      formal-apparatus:
-        label: Formal apparatus
-        blurb: results that hold whatever any substantive line concludes — gluing and contextuality, comparison of experiments and probes, identifiability, conservation, and thresholds for naming a unit; held as a second line by the general results other lines borrow, so that setting a substantive line aside does not retire them (ADR-040)
-      readiness:
-        label: Readiness and slack
-        blurb: what it takes to keep, reach and pay for capacities whose value lies in rare circumstances — readiness as response capability, slack and reconfiguration slack as different reserves, the resource threshold of a transition and its obstructions, and budget rules that remove options no one chose to give up (ADR-073). When transient support can be withdrawn is a line of its own (ADR-087)
-      transient-support:
-        label: Withdrawing transient support
-        blurb: when support that establishes or sustains a party can be withdrawn without its decline — supplied upkeep that never becomes optional, supply that does the party's work and lowers the capacity it keeps, a savings buffer as a stock of time, dependency against division of labour by who supplies, and independence from what founded an organization against independence from what feeds it; split from readiness (ADR-087)
-      realizability:
-        label: Resource-bounded realizability and individuation
-        blurb: what a constrained system can realize, reach, tell apart and become under computational and physical bounds — compatibility against reachability, budgeted composition of processes, finding against navigating, restricted and enriched Yoneda profiles, isomorphism against persistence, with origami as the laboratory (ADR-073)
-      flourishing-and-meaning:
-        label: Flourishing and meaning in life
-        blurb: what makes a life go well for the one living it and what makes it meaningful — meaning in life as subjective attraction to what is objectively worthwhile (Wolf), capability and agency freedom against functionings achieved and well-being freedom (Sen), basic needs against what only raises reported well-being, self-realization and its distortions when a life is organized around a proxy for its good, and how arrangements and technologies widen or narrow the lives open to people. Whose a will is stays with authenticity, what organizes efficacy with will-organization, judging an organization with organizational-normativity, and a whole's success against its members' good with distributed-agency (ADR-099)
-      organization-of-perspective:
-        label: The organization of perspective
-        blurb: how a perspective is organized, held and changed by an individual or a collective, and how an organization of perspectives keeps or loses its identity; atlas scope 09 (ADR-146). What an organized whole is stays with distributed-agency
-      self-correction:
-        label: How an organization can know and fail to correct
-        blurb: the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 (ADR-146), first named as a candidate line at the synthesis review of 2026-11-23
-      governing-possibility:
-        label: Governing possibility
-        blurb: regulation as the governance of which organizations a system can attain, sustain and revise, not only of conduct within one; readiness under matched present performance, and identity stabilization as filtering indexed to the timescales of demands; atlas scope 14 (ADR-146). The cost structure of what is realizable stays with realizability, slack with readiness
-      scholarly-publishing:
-        label: Scholarly publishing over governed records
-        blurb: what a research record keeps when publishing separates communication, attribution, preservation, assessment and evaluation — articles as views over a maintained record, editorial assessments as attributable judgements, journals as feeds over editors, and what a host does not supply; atlas scope 15 (ADR-146). What a record of inquiry keeps stays with records-of-inquiry, the record's own machinery with record-as-apparatus
-      gamed-evaluators:
-        label: Gamed evaluators
-        blurb: what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence, and the super-line over them, whose entries carry this line beside their own (ADR-155, as amended)
-      inherited-trauma:
-        label: Inherited trauma
-        blurb: whether the effects of trauma reach descendants who did not live through it, and by which route (germline epigenetic marks, the womb, parenting or culture), and what study designs could tell the routes apart in humans (the decision adding this line)
-      hyperbolic-codes:
-        label: Hyperbolic codes
-        blurb: trees and hierarchies coded in hyperbolic space, in embeddings, in neural codes such as odour space and hippocampal place cells, and in hyperbolic neural networks; what the geometry costs and what evidence separates it from a flat code (the decision adding this line)
-      harmful-species:
-        label: Harmful species, natural evil and eradication
-        blurb: how harms built into a way of life in nature (parasitism, parasitoidism, disease vectors) are to be judged, and whether and when deliberately eliminating such a species, locally or everywhere, is permissible — whether such harm is an evil or nature is nonmoral, the level of organization at which harm and value are reckoned, the value of a species or lineage against the suffering its way of life causes, the standing of a harmful but innocent organism, and local elimination against global extinction. The relationship between a parasite and its host is dependence-and-domination's; this line asks about kinds and about our response to them (the decision adding this line)
+    # Read off the LINE documents, one per line, and described by the LINE scheme: its title and
+    # blurb are this vocabulary's label and blurb (the decision making lines documents).
+    source: LINE
   works:
     label: Works
     blurb: A manuscript the record's claims are marshalled into. Membership says a claim is in the work; whether the record believes it is the status, and the two disagree (ADR-032).
@@ -811,6 +730,9 @@ vocabularies:
       exec-promote:
         label: Promote a workshop summary to an EXEC entry
         blurb: promoting a workshop summary to an EXEC entry, refreshed against the current view
+      exec-weak-points:
+        label: Say where a summary's line is weak
+        blurb: refreshing an executive summary so its third section says where its line is weak and what would strengthen it (ADR-tmpgui9x)
       expected-readings:
         label: File the readings the record expects from unread works
         blurb: filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected
@@ -832,6 +754,9 @@ vocabularies:
       motivating-draft-audit:
         label: Audit one chunk of a motivating draft
         blurb: auditing one chunk of a manuscript's motivating draft against the record and the outline (write-manuscript step 2)
+      note-kinds-check:
+        label: Label a sample of dated notes by what they do
+        blurb: labelling a sample of the record's dated notes by what each does for its entry, blind to the lead's classifier (LEAD-502)
       owner-choice-lean:
         label: Where the owner stands on a set of alternatives
         blurb: inferring from the record's neighbourhood which of a set of alternatives the owner's views favour
@@ -853,6 +778,15 @@ vocabularies:
       summary-from-view:
         label: Write an executive summary from its line's view
         blurb: writing a line's executive summary from its line view
+      upkeep-notes-sweep:
+        label: Take upkeep notes off their entries
+        blurb: taking status-change notes and no-relation reading notes off the entries they are written on, their reason to status_note and their judgement to the reading (ADR-tmpupk01)
+      upkeep-notes-review:
+        label: Review the notes the upkeep sweep removed
+        blurb: reviewing each dated note the upkeep sweep took off an entry, so that its content is accounted for, folded into the entry's prose, or rightly dropped (ADR-tmpupk01)
+      dead-note-pointers:
+        label: Repoint prose at removed dated notes
+        blurb: repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content (ADR-tmpupk01)
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).
@@ -1317,7 +1251,6 @@ schemes:
       the two records (ADR-001).
     dir: record/literature.d
     output: docs/literature
-    active: Active
     render: index
     allocate: merge
     alias: LIT-{first_author}-{published:.4}-{number:03d}
@@ -1400,11 +1333,6 @@ schemes:
             require: any
             tags: [anthology-candidate, publishable, untried, novelty-unchecked]
     axis: tags
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Deferred, Unavailable, Unfetched]
     successor: superseded_by
   NOTE:
     title: Readings
@@ -1414,7 +1342,6 @@ schemes:
       which is the LIT's, and the two may disagree. No NOTE means the work is unread.
     dir: record/notes.d
     output: docs/notes
-    active: Read
     render: index
     allocate: merge
     uniform_ok: absence of a NOTE means unread (ADR-025), so every filed note is a finished reading; `Unread` is reserved for a paper deliberately set aside
@@ -1458,11 +1385,6 @@ schemes:
         from: paper
         many: true
     axis: tags
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Skimmed]
     successor: superseded_by
   THEORY:
     title: Accounts
@@ -1474,7 +1396,6 @@ schemes:
       would make the record give it up.
     dir: record/theory.d
     output: docs/theory
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1560,7 +1481,6 @@ schemes:
             - Active
             blurb: in force — what a view naming this group renders
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   ADR:
     title: Decisions
@@ -1570,11 +1490,9 @@ schemes:
       reason was wrong.
     dir: record/decisions.d
     output: docs/decisions
-    active: Active
     render: index
     allocate: merge
     successor: superseded_by
-    retires_on: Superseded
     fields:
       status:
         vocabulary: statuses
@@ -1617,11 +1535,9 @@ schemes:
       A standing value that decisions cite by number, stated as a claim someone could disagree
       with. Read as one page.
     dir: record/principles.d
-    active: Active
     render: document
     output: docs/design-principles.md
     successor: superseded_by
-    retires_on: Superseded
     fields:
       status:
         vocabulary: statuses
@@ -1661,7 +1577,6 @@ schemes:
       and a narrowed Open parent (ADR-049).
     dir: record/questions.d
     output: docs/questions
-    active: Open
     render: index
     allocate: merge
     references:
@@ -1706,11 +1621,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: line
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Answered]
     successor: superseded_by
   CLAIM:
     title: Claims
@@ -1722,7 +1632,6 @@ schemes:
       chains.
     dir: record/claims.d
     output: docs/claims
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1789,7 +1698,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: line
-    retires_on: Superseded
     successor: superseded_by
   CASE:
     title: Cases
@@ -1799,7 +1707,6 @@ schemes:
       much of it is fact, and reported_in says where the record got it (ADR-051).
     dir: record/cases.d
     output: docs/cases
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1845,7 +1752,6 @@ schemes:
         vocabulary: case-kinds
         required: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   TERM:
     title: Terms
@@ -1857,7 +1763,6 @@ schemes:
       the DISTINCTION scheme).
     dir: record/terms.d
     output: docs/terms
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1911,7 +1816,6 @@ schemes:
         vocabulary: lines
         many: true
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   ARG:
     title: Arguments
@@ -1922,7 +1826,6 @@ schemes:
       critical questions answered in its body.
     dir: record/arguments.d
     output: docs/arguments
-    active: Active
     render: index
     allocate: merge
     references:
@@ -1974,7 +1877,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
   LEAD:
     title: Leads
@@ -1986,7 +1888,6 @@ schemes:
       claims and cases (ADR-109).
     dir: record/leads.d
     output: docs/leads
-    active: Open
     render: index
     allocate: merge
     references:
@@ -2045,11 +1946,6 @@ schemes:
         many: true
         required: true
     axis: line
-    retires_on: Superseded
-    # Settled, not replaced: citing one needs no `pattern-ok` (ADR-192).
-    # The check reads the `citable` group now; this key still loads until
-    # luria#448.
-    also_citable: [Done]
     successor: superseded_by
 
   DISTINCTION:
@@ -2065,7 +1961,6 @@ schemes:
       scheme).
     dir: record/distinctions.d
     output: docs/distinctions
-    active: Active
     render: index
     allocate: merge
     references:
@@ -2118,7 +2013,6 @@ schemes:
             - Deferred
             blurb: not yet decided — what the pending report selects
     axis: line
-    retires_on: Superseded
     successor: superseded_by
 
   POSTMORTEM:
@@ -2134,7 +2028,6 @@ schemes:
       RETRO scheme).
     dir: record/postmortems.d
     output: docs/postmortems
-    active: Accepted
     render: index
     allocate: merge
     references:
@@ -2177,7 +2070,6 @@ schemes:
         many: true
         required: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
 
   RETRO:
@@ -2193,7 +2085,6 @@ schemes:
       POSTMORTEM (the decision adding the RETRO scheme).
     dir: record/retrospectives.d
     output: docs/retrospectives
-    active: Accepted
     render: index
     allocate: merge
     references:
@@ -2237,7 +2128,6 @@ schemes:
         many: true
         required: false
     axis: tags
-    retires_on: Superseded
     successor: superseded_by
 
   SYNTHESIS:
@@ -2250,7 +2140,6 @@ schemes:
       `integrates` and the generated views give, and its body does not restate them (ADR-151).
     dir: record/syntheses.d
     output: docs/syntheses
-    active: Current
     render: index
     allocate: merge
     use:
@@ -2276,7 +2165,6 @@ schemes:
         required: true
         blurb: what would show the account unfaithful - a component misstated or misattributed, an in-force component of its scope left out, or a link stated that no component states
     axis: line
-    retires_on: Superseded
     successor: superseded_by
     references:
       bears_on:
@@ -2289,6 +2177,45 @@ schemes:
         required_when:
           status:
           - Superseded
+  LINE:
+    title: Line of Inquiry
+    blurb: >-
+      A named line of the record's own argument, one document per line: what the line asks, what
+      it holds and leaves to its neighbours, and where it stands. Entries carry its slug in `line`,
+      so that a line can be set aside as a whole and what depends on it can be found; its title and
+      summary are the line's label and blurb wherever a view names it, and this title and blurb
+      describe the `lines` vocabulary, which is read off these documents. A new line is a new LINE,
+      filed by decision. A line set aside is Deferred, never deleted: retracting a line is a status
+      change on its members (the decision making lines documents; ADR-032).
+    dir: record/lines.d
+    output: docs/lines
+    render: index
+    # Numbered when filed, not at promotion: the vocabulary reads its terms in number order, which is
+    # the order every view lists lines in, so a line keeps its place from the moment it is filed.
+    alias: LINE-{slug}
+    fields:
+      status:
+        vocabulary: statuses
+        groups:
+          citable:
+            tags:
+            - Active
+            - Deferred
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`); a line set aside is still a line
+          retired:
+            tags:
+            - Superseded
+            - Rejected
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
+          undecided:
+            tags:
+            - Proposed
+            blurb: not yet decided — what the pending report selects
+      slug:
+        label: Slug
+        blurb: the line's value, as entries spell it in `line`
+        required: true
+        unique: true
   EXEC:
     title: Executive summaries
     blurb: >-
@@ -2304,7 +2231,6 @@ schemes:
       the map of a line).
     dir: record/summaries.d
     output: docs/summaries
-    active: Current
     render: index
     allocate: merge
     use:
@@ -2331,7 +2257,6 @@ schemes:
         many: true
         required: false
     axis: line
-    retires_on: Superseded
     successor: superseded_by
     references:
       bears_on:
@@ -2697,8 +2622,6 @@ views:
   briefs-index:
     template: .claude/briefs/parts/index.md.j2
     output: docs/briefs/README.md
-site:
-  social_cards: false
 roles:
   scanned:
     scanned: true

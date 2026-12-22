@@ -3,6 +3,13 @@ number: 137
 status: Done
 formerly:
 - LEAD-tmpojgj4
+status_note: >-
+  On 2026-12-09: marked Done at the owner's word, its own "What would
+  count" met in a simulation run before ADR-195 required a
+  pre-registration, so closing it records that the work was done and
+  promotes nothing. Evidence: CASE-375 and CLAIM-970 (the two variables
+  diverge off the lattice). The uniqueness part and lagged or nonlinear
+  readings remain, for a new lead.
 title: 'Check on a non-lattice system of coupled agents whether variables chosen for informativeness across a buffer match the gap-isolated block'
 version: 3
 history:
@@ -70,7 +77,3 @@ remains: the uniqueness part of [QUESTION-065](../questions.d/QUESTION-065.md) i
 is shown for one model family with one reading of informativeness
 (equal-time); a conditional-information or time-lagged reading, or a nonlinear
 system, is left open. Status and stage unchanged; the owner marks the lead.
-
-## Note of 2026-12-09: done
-
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-195](../decisions.d/ADR-195.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-375](../cases.d/CASE-375.md), [CLAIM-970](../claims.d/CLAIM-970.md): diverge off lattice. What remains: Uniqueness part; lagged or nonlinear readings. Further work on it would be a new lead.
