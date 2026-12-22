@@ -17,7 +17,7 @@ statement: >-
   meeting them all is not enough, since support can carry a function nobody
   names before withdrawal; and persistence after withdrawal is needed to
   tell which, though slow reversion can mimic it
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-11-06'
@@ -134,6 +134,22 @@ history:
 - version: 11
   date: '2026-12-02'
   note: metadata
+- version: 12
+  date: '2026-12-22'
+  note: >-
+    Corrections moved into the text from the bearing sweep's owed list
+    (ADR-tmpdjgbj). In "What it does not say", the bullet "Not yet in the
+    title" becomes two limits the claim concedes: that the party can use
+    the flux (Griffith et al., NOTE-1709), and when or in what steps help
+    may be withheld (Koedinger and Aleven, NOTE-1708); whether the flux
+    condition should take the first in is the owner's, and a lead
+    proposes it. A third limit, on the unit whose persistence counts, is
+    added there from item 6 of "What the counterpoints changed" (LaVoice,
+    NOTE-1680) and the dated note of 2026-11-05 on persistence after
+    shocks (Chetty, Hendren and Katz, NOTE-1695). The dated
+    note of 2026-11-05 on assistance and skill is removed: its four
+    points (Macnamara et al., Bainbridge, Koedinger and Aleven, Griffith
+    et al.) are all now in the text.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -487,7 +503,11 @@ The case could plainly occur: community water schemes that fail after the foundi
 
 ## What it does not say
 
-- **Not yet in the title:** that an available flux is used only in proportion to the party's own capacity to use it (Griffith et al., [NOTE-1709](../notes.d/NOTE-1709.md)), and that early withholding of help is not safe by default (Koedinger and Aleven, [NOTE-1708](../notes.d/NOTE-1708.md)).
+- **Not that the party can use the flux.** The first condition asks only that the flux stay available. Griffith et al. (NOTE-1709, THEORY-1523) find an outside flux that stays available used only in proportion to the party's own capacity to use it, so a flux that stays available is not enough without the party's own work. The statement does not yet say so of the flux; that it should is the owner's call.
+
+- **Not when, or in what steps, help may be withheld.** Early withholding of help is not safe by default, and tutors withdraw help in steps as competence is shown, not in one event (Koedinger and Aleven, NOTE-1708, THEORY-1520). The conditions say what must hold when support ends, not how soon or how gradually it may end.
+
+- **Not that a unit's persistence shows withdrawal was safe for another.** The conditions apply to a stated unit, and it must be the one the support was for. A place can persist after support while the community it was meant to serve is dispersed (Collins and Shester, NOTE-1683; LaVoice, NOTE-1680), and in Moving to Opportunity the gain went to children who moved young while their parents gained nothing (Chetty, Hendren and Katz, NOTE-1695).
 
 - **Added at the move:** how support is withdrawn, taper or cut
   ([CLAIM-605](CLAIM-605.md)); withdrawal at failure, the hardest case (Bainbridge, read
@@ -539,16 +559,6 @@ The original consensus statement on weaning, Boles et al. 2007 ([LIT-2213](../li
 ## Note of 2026-11-05: Knack, "Aid Dependence and the Quality of Governance", read
 
 Knack's cross-section of 80 aid recipients, 1982–95 ([NOTE-1707](../notes.d/NOTE-1707.md)), finds higher mean aid going with smaller gains in governance, an effect that roughly doubles when instrumented. That supports the clause that support failing the conditions leaves decay, for aid that substitutes for a state's own work. It is evidence on support in progress only. There are no withdrawal episodes, so the withdrawal conditions go untested. It adds a complication the synthesis lacks: steady aid harms more than erratic aid of the same mean. The state-level evidence the synthesis lacked is still thin: Bräutigam and Knack 2004 ([LIT-2221](../literature.d/LIT-2221.md)) and Ahmed 2012 ([LIT-2220](../literature.d/LIT-2220.md)) were not reached, and Knack's own estimates rest on instruments whose exclusion is untested. No status changes.
-
-## Note of 2026-11-05: the readings on assistance and skill
-
-Read to fill a gap the supplied-maintenance filing left; the works were chosen by the assistant.
-
-- **The third condition is qualified in its unit.** Under automation the operator keeps doing the job while the subtask the automation performs decays (Macnamara et al., [NOTE-1710](../notes.d/NOTE-1710.md)). The condition that the party did the work throughout must hold for each subtask, not only for the role.
-- **A withdrawal the claim did not consider.** Automation hands work back at its failures, when the system is least predictable, in Ahn's reading of Bainbridge ([NOTE-1713](../notes.d/NOTE-1713.md); Bainbridge's own text, [LIT-2225](../literature.d/LIT-2225.md), was not reached). That is an unplanned withdrawal at the hardest case, unlike the planned exits the claim's conditions assume.
-- **Timing and grading.** Koedinger and Aleven ([NOTE-1708](../notes.d/NOTE-1708.md)) find that early withholding is not safe by default, and their tutors withdraw help gradually as competence is shown.
-- **The flux is not enough on its own.** Griffith et al. ([NOTE-1709](../notes.d/NOTE-1709.md)) find outside technology stays available but is used only in proportion to a party's own R&D.
-
 
 ## Note of 2026-11-06: Cohen and Levinthal, "Absorptive Capacity", read
 
