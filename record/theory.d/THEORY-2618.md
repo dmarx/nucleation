@@ -91,7 +91,7 @@ stopped with synthesis.
 
 ## Parallels
 
-- CLAIM-478: the material separates a fast mechanical rate from a slow
+- [CLAIM-478](../claims.d/CLAIM-478.md): the material separates a fast mechanical rate from a slow
   gene-expression rate by construction, and the slow layer carries a
   further regulatory layer (CI repression, PRC1 cross-linking) that governs
   the motor supply. The claim's "hierarchies of rates and constraints can

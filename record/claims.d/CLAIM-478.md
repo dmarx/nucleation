@@ -147,7 +147,7 @@ change.
   exceeds a finite factor. "Scale separation" suggests an asymptotic regime
   the mechanism does not require. The geometry is tree-like, Gromov-hyperbolic
   with a defect that does not grow as the rates separate, and the tree is
-  the nesting of windows between rates; CLAIM-781 argues that the gap that
+  the nesting of windows between rates; [CLAIM-781](CLAIM-781.md) argues that the gap that
   makes each level, by closure of its slow variable, is the gap that spaces
   it in the tree. That supports the claim's form in a model. It does not
   test defeater (a), which asks about the systems the record's
@@ -246,42 +246,42 @@ reflect a disparity in characteristic rates of change".
   symmetry is broken, the authors' "Goldstone modes", which mix with the
   conserved density to make sound, and the speed fluctuation, slaved to
   the density gradient, is the first half in the same system (Toner and Tu
-  1995 and 1998, NOTE-1228, NOTE-2285; THEORY-1085, THEORY-2199). The
+  1995 and 1998, [NOTE-1228](../notes.d/NOTE-1228.md), [NOTE-2285](../notes.d/NOTE-2285.md); [THEORY-1085](../theory.d/THEORY-1085.md), [THEORY-2199](../theory.d/THEORY-2199.md)). The
   scaling there is hyperdiffusive (z = 6/5 in two dimensions), not
   τ_k = 1/(Dk²). Two chemical readings add more, which the claim had not
   taken in. A slowed reaction channel makes an approximate conservation
   law: suppressing a cocycle's reactions by a factor ε conserves the
   island total over the window the suppression opens, with the slow
   reaction, not a slow variable, making the constraint (Dal Cengio, Lecomte
-  and Polettini, NOTE-1476). And a rate difference can need a second
+  and Polettini, [NOTE-1476](../notes.d/NOTE-1476.md)). And a rate difference can need a second
   separation to make a constraint: in Remlein, Esposito and Avanzini
-  (NOTE-1468, THEORY-1250) exchange equilibria fix the slow dynamics only
+  ([NOTE-1468](../notes.d/NOTE-1468.md), [THEORY-1250](../theory.d/THEORY-1250.md)) exchange equilibria fix the slow dynamics only
   when abundance is separated as well as rate, with the limits taken in
   order, and the window has three time scales, its upper end set by
   capacity, not by a slow mode.
 - **Not the only way an effective constraint is made.** In Di Biagio and
-  Rovelli 2021 (NOTE-1226) a classical sum rule holds for a third system
+  Rovelli 2021 ([NOTE-1226](../notes.d/NOTE-1226.md)) a classical sum rule holds for a third system
   because the information that would break it is out of that system's
   reach, not because anything is slow: a constraint by inaccessibility,
   with a graded error.
 - **Not that slowing shows new organization forming.** Scheffer et al.
-  2009 (NOTE-1536, THEORY-1315) give the generic slowing near an
+  2009 ([NOTE-1536](../notes.d/NOTE-1536.md), [THEORY-1315](../theory.d/THEORY-1315.md)) give the generic slowing near an
   instability that the second half uses, and warn that the same signals,
   "less pronounced", come before thresholds that are not bifurcations
   (p. 31).
 - **Not that a separation, once made, holds.** Ashwin et al. 2012
-  (NOTE-1215, THEORY-1052): "only when the parameter variation is very slow
+  ([NOTE-1215](../notes.d/NOTE-1215.md), [THEORY-1052](../theory.d/THEORY-1052.md)): "only when the parameter variation is very slow
   with respect to the slow variable and there are three timescales is
   tracking guaranteed" (p. 16). The drift that counts is the attractor's in
   state space, not the parameter's, and a separation can be lost because
   the input speeds up, with no mode slowing.
-- **Not that a constraint so made is a good one.** Flack 2017 (NOTE-1216;
-  THEORY-1073): components tune to a much slower aggregate "regardless of
+- **Not that a constraint so made is a good one.** Flack 2017 ([NOTE-1216](../notes.d/NOTE-1216.md);
+  [THEORY-1073](../theory.d/THEORY-1073.md)): components tune to a much slower aggregate "regardless of
   whether it actually does a good job of summarizing the regularities"
   (§6). One that summarizes poorly will likely fail, and "failure may just
   take longer if the time scale separation is very large".
-- **Not that slaving is causal by itself.** Schmietendorf 2026 (NOTE-2394,
-  THEORY-2292): the slaving principle supports by itself only a descriptive
+- **Not that slaving is causal by itself.** Schmietendorf 2026 ([NOTE-2394](../notes.d/NOTE-2394.md),
+  [THEORY-2292](../theory.d/THEORY-2292.md)): the slaving principle supports by itself only a descriptive
   reading. This claim's "constraint" is Montévil and Mossio's, relative to a
   time scale, and should not be read as the causal reading Stephan warns
   against.
@@ -296,7 +296,7 @@ reflect a disparity in characteristic rates of change".
 - **Not new as mathematics.** Every step is a known result. The claim is the
   interpretation: that these results are one way structure is made, and that
   the making can run both ways. Nor is it new as philosophy. Juarrero 2023
-  (NOTE-1532, ch. 12; THEORY-1306) holds both directions from hierarchy
+  ([NOTE-1532](../notes.d/NOTE-1532.md), ch. 12; [THEORY-1306](../theory.d/THEORY-1306.md)) holds both directions from hierarchy
   theory, coherence making slower wholes and a separation of cycling rates
   as a condition of control between levels, with no mechanism and a
   constraint that is not relative to a time scale. For the book a rate

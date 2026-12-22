@@ -65,7 +65,7 @@ the transitions themselves are not identified.
 
 ## Parallels
 
-- CLAIM-478: slow behavioural states that organize fast movement are found
+- [CLAIM-478](../claims.d/CLAIM-478.md): slow behavioural states that organize fast movement are found
   as metastable basins, and a wide gap between rates hides them from an
   analysis at one resolution (key result 3). The separation that makes a
   level can hide it from a single-scale observer. The paper assumes the

@@ -71,7 +71,7 @@ crises.
 
 ## Parallels
 
-- CLAIM-478: slowly adapting weights carry the split, and the fast phases
+- [CLAIM-478](../claims.d/CLAIM-478.md): slowly adapting weights carry the split, and the fast phases
   keep to it through changes of their own dynamics, which has the claim's
   shape. The separation is imposed (ε fixed at 0.01), not made or varied,
   so it is no test of the mechanism.
