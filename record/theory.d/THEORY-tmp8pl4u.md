@@ -8,8 +8,15 @@ statement: >-
   relation holds only while the loop is free to adjust, so an intervention
   that holds one of the loop's variables fixed by cutting the loop
   destroys the control it was meant to secure
-version: 4
+version: 5
 history:
+- version: 5
+  date: '2026-12-23'
+  note: >-
+    `presupposes` THEORY-tmp3gzvz dropped, at the owner's "Drop the dependence". The
+    causal reading of the settled relation does not need that account's
+    argument, since THEORY-tmpoiovm's method gives it too. Weinberger's own case still
+    runs through the 2021 paper. Statement and status unchanged.
 - version: 4
   date: '2026-12-23'
   note: >-
@@ -59,8 +66,6 @@ tags:
 date: '2026-12-22'
 source:
 - LIT-tmptacb5
-presupposes:
-- THEORY-tmp3gzvz
 bears_on:
 - QUESTION-440
 corroborates:
@@ -73,6 +78,7 @@ summary: >-
   makes the same longer-scale relation, so the paper's further claim, that
   this role requires the lack of a setpoint, is left out of the statement.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-tmp3gzvz — Proposed; the argument Weinberger uses here, which this account no longer rests on -->
 
 # THEORY-tmp8pl4u: Control exploits feedback loops, not clamped variables
 
@@ -121,14 +127,17 @@ account. Reading that structure as control is Weinberger's.
 
 ## Connections
 
-- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (presupposed).** The governor's equilibrium model fails
-  when engine speed is fixed. Reading it as causal all the same needs that
-  account's argument.
+- **THEORY-tmp3gzvz (Weinberger's route, not needed).** The governor's
+  equilibrium model fails when engine speed is fixed. Weinberger reads it as
+  causal all the same by that account's argument. The settled equations give
+  the same reading without it. Solved in THEORY-tmpoiovm's way, the balance of
+  torques sets steam torque from load, and the arms then set speed from
+  steam torque. Applying the method to the governor is the filer's step.
 - **[THEORY-tmpoiovm](THEORY-tmpoiovm.md) (why the statement says "by cutting the loop").** Holding a loop's variable destroys
   the relation only if the loop is cut. A bathtub's depth held by adjusting
   gravity leaves outflow following inflow, because the loop is rerouted
-  ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)). That reading also finds the longer-scale relation causal
-  without [THEORY-tmp3gzvz](THEORY-tmp3gzvz.md)'s argument.
+  ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)). That reading also finds the bathtub's
+  longer-scale relation causal.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's
   third step, that a clamp ends the matching, by causal ordering. The claim
   derives it without this account. Its second step limits what the paper
