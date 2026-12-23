@@ -50,7 +50,7 @@ summary: >-
   among checkpoints of one task as across tasks.
 bears_on:
 - QUESTION-069
-- QUESTION-tmpkj4cf
+- QUESTION-640
 ---
 
 # THEORY-107: Merging loses accuracy through interference

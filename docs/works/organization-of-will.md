@@ -38,7 +38,7 @@ luria's pending report counts.
 - [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 200 rest on it, interpretive
 - [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 121 rest on it, interpretive
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md) — Stability does not entail viability *(Active)*: 60 rest on it, demonstrated
-- [CLAIM-075](../../record/claims.d/CLAIM-075.md) — Viability does not settle what ought to persist *(Active)*: 26 rest on it, interpretive
+- [CLAIM-075](../../record/claims.d/CLAIM-075.md) — Viability does not settle what ought to persist *(Active)*: 27 rest on it, interpretive
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 24 rest on it, demonstrated
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 23 rest on it, interpretive
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)*: 22 rest on it, interpretive
@@ -58,6 +58,13 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md), [CLAIM-027](../../record/claims.d/CLAIM-027.md), [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-027](../../record/claims.d/CLAIM-027.md), [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1496](../../record/notes.d/NOTE-1496.md) — Metzinger — The problem of mental action *(Read)* ← [CLAIM-027](../../record/claims.d/CLAIM-027.md), [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1570](../../record/notes.d/NOTE-1570.md) — Damavandi, Hagh, Santangelo and Manning — Energetic rigidity I *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1589](../../record/notes.d/NOTE-1589.md) — Abel et al. — When a single origami vertex folds rigidly from flat *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1619](../../record/notes.d/NOTE-1619.md) — Kang, Kim, Yang and Ryu — Physics-informed neural networks for programmable origami *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md), [CLAIM-079](../../record/claims.d/CLAIM-079.md)
 - [THEORY-132](../../record/theory.d/THEORY-132.md) — Stability and resilience are distinct, can trade *(Active)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
 - [THEORY-142](../../record/theory.d/THEORY-142.md) — Exploitation crowds out exploration *(Active)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
@@ -72,17 +79,66 @@ through it.
 - [LIT-292](../../record/literature.d/LIT-292.md) — Identification and Identity *(Active)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-1861](../../record/literature.d/LIT-1861.md) — Can populations be healthy? Perspectives from Georges Canguilhem and Geoffrey Rose *(Active)* ← [CLAIM-018](../../record/claims.d/CLAIM-018.md)
 - [LIT-1876](../../record/literature.d/LIT-1876.md) — Reasoning in Life: Values and Normativity in Georges Canguilhem *(Active)* ← [CLAIM-018](../../record/claims.d/CLAIM-018.md)
+- [NOTE-744](../../record/notes.d/NOTE-744.md) — Noggle — The Ethics of Manipulation *(Read)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
+- [NOTE-745](../../record/notes.d/NOTE-745.md) — Susser, Roessler and Nissenbaum — Technology, autonomy, and manipulation *(Read)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
+- [NOTE-847](../../record/notes.d/NOTE-847.md) — Harland — Beyond the Moral Influence Theory? *(Read)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
+- [NOTE-1032](../../record/notes.d/NOTE-1032.md) — Beckers and Halpern — Abstracting causal models *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1447](../../record/notes.d/NOTE-1447.md) — Vissio — Reasoning in Life *(Read)* ← [CLAIM-018](../../record/claims.d/CLAIM-018.md)
+- [NOTE-1452](../../record/notes.d/NOTE-1452.md) — Giroux — Can populations be healthy? *(Read)* ← [CLAIM-018](../../record/claims.d/CLAIM-018.md)
+- [NOTE-1508](../../record/notes.d/NOTE-1508.md) — Jennings — Attention as the Source of a Free Will *(Read)* ← [CLAIM-027](../../record/claims.d/CLAIM-027.md)
+- [NOTE-1553](../../record/notes.d/NOTE-1553.md) — Liebman and Mahoney — Expiring budgets and wasteful year-end spending *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1556](../../record/notes.d/NOTE-1556.md) — Erkut, Ingolfsson and Erdoğan — Ambulance location for maximum survival *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1557](../../record/notes.d/NOTE-1557.md) — Rocks and Mehta — Local energetics in Maxwell–Calladine constraint counting *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1558](../../record/notes.d/NOTE-1558.md) — Liu, Zhang and Fang — Origami spring structures fitted to 3D curves *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1562](../../record/notes.d/NOTE-1562.md) — Freidlin & Wentzell — Random Perturbations of Dynamical Systems, front matter *(Skimmed)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1565](../../record/notes.d/NOTE-1565.md) — Deng et al. — Laser reprogramming of magnetic anisotropy in soft composites *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1566](../../record/notes.d/NOTE-1566.md) — Ratliff, Dong, Sekar and Fiez — A perspective on incentive design *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1567](../../record/notes.d/NOTE-1567.md) — Guigues, Kleywegt and Nascimento — A Markov preparedness metric for ambulance selection and reassignment *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1569](../../record/notes.d/NOTE-1569.md) — Zang et al. — Prestress-controlled frustration in Kresling origami assemblies *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1573](../../record/notes.d/NOTE-1573.md) — U.S. Fire Administration — Dispatched and canceled en route *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1578](../../record/notes.d/NOTE-1578.md) — Asano — Stability principle of the passive rimless wheel *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1586](../../record/notes.d/NOTE-1586.md) — Obayashi, Aoi, Tsuchiya and Kokubu — The basin of attraction of passive dynamic walking *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1588](../../record/notes.d/NOTE-1588.md) — Connelly and Whiteley — Second-order rigidity and prestress stability for tensegrity frameworks *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1590](../../record/notes.d/NOTE-1590.md) — Berglund — Kramers' law: validity, derivations and generalisations *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1594](../../record/notes.d/NOTE-1594.md) — Siemroth — Optimal budget rules against wasteful year-end spending *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1596](../../record/notes.d/NOTE-1596.md) — Hopkins — Flexure motion stages via Freedom, Actuation and Constraint Topologies (PhD thesis) *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1597](../../record/notes.d/NOTE-1597.md) — Kinoshita and Ohsaki — Bistable compliant frames converted from truss mechanisms *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1598](../../record/notes.d/NOTE-1598.md) — Kuehn — A mathematical framework for critical transitions *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1599](../../record/notes.d/NOTE-1599.md) — Gerardi and Maestri — Dynamic contracting with limited commitment and the ratchet effect *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1600](../../record/notes.d/NOTE-1600.md) — Liu, Fang, Xu and Wang — Multistable origami metamaterials for mechanical learning *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1610](../../record/notes.d/NOTE-1610.md) — Martinengo et al. — Spaced digital education for health professionals *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1614](../../record/notes.d/NOTE-1614.md) — Chen and Santangelo — Branches of triangulated origami near the unfolded state *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1615](../../record/notes.d/NOTE-1615.md) — Stern et al. — Supervised training of a creased sheet by crease-stiffness plasticity *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1616](../../record/notes.d/NOTE-1616.md) — Mirth et al. — Energy landscapes by sublevelset persistent homology *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1623](../../record/notes.d/NOTE-1623.md) — Rockafellar and Uryasev — Optimization of conditional value-at-risk *(Read)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [NOTE-1626](../../record/notes.d/NOTE-1626.md) — Cumberworth and Reinhardt — Models and simulations of structural DNA nanotechnology *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1639](../../record/notes.d/NOTE-1639.md) — Majikes et al. — Complex cooperativity in DNA origami revealed via design-dependent defectivity *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1642](../../record/notes.d/NOTE-1642.md) — Aksel et al. — Design principles for accurate folding of DNA origami *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-1792](../../record/notes.d/NOTE-1792.md) — Étienne Brown — Recommended Selves: Authenticity and Algorithmic Filtering *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1826](../../record/notes.d/NOTE-1826.md) — Kephart and Chess — The vision of autonomic computing *(Read)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [NOTE-1842](../../record/notes.d/NOTE-1842.md) — Polski and Ostrom — An Institutional Framework for Policy Analysis and Design *(Skimmed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [NOTE-1866](../../record/notes.d/NOTE-1866.md) — Basurto, Kingsley, McQueen, Smith and Weible — A Systematic Approach to Institutional Analysis: Applying Crawford and Ostrom's Grammar *(Read)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [NOTE-1891](../../record/notes.d/NOTE-1891.md) — Lovett and Riedener (2021) — Group Agents and Moral Status: What Can We Owe to Organizations? *(Read)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
+- [NOTE-1895](../../record/notes.d/NOTE-1895.md) — Thompson (2022) — Groups as intergenerational agents: Responsibility through time and change *(Read)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
+- [NOTE-1898](../../record/notes.d/NOTE-1898.md) — Wardrope (2019) — Does clinical ethics need a Land Ethic? *(Skimmed)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
+- [NOTE-2007](../../record/notes.d/NOTE-2007.md) — Zeiser (2024) — Owning Decisions: AI Decision-Support and the Attributability-Gap *(Read)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
+- [NOTE-2191](../../record/notes.d/NOTE-2191.md) — Tomasello — An agency-based model of executive and metacognitive regulation *(Read)* ← [CLAIM-487](../../record/claims.d/CLAIM-487.md)
+- [NOTE-2355](../../record/notes.d/NOTE-2355.md) — Axelrod, Zhu and Qiu — Frontal tDCS increases mind-wandering without changing meta-awareness *(Read)* ← [CLAIM-027](../../record/claims.d/CLAIM-027.md)
+- [NOTE-2357](../../record/notes.d/NOTE-2357.md) — Axelrod, Rees, Lavidor and Bar — Increasing propensity to mind-wander with tDCS *(Read)* ← [CLAIM-027](../../record/claims.d/CLAIM-027.md)
+- [NOTE-2358](../../record/notes.d/NOTE-2358.md) — Boayue and colleagues — A registered report on increasing mind-wandering with tDCS *(Read)* ← [CLAIM-027](../../record/claims.d/CLAIM-027.md)
+- [NOTE-2360](../../record/notes.d/NOTE-2360.md) — Leffler (2024) — Constitutivism's plight: inescapability, normativity, and relativism *(Read)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
+- [NOTE-2472](../../record/notes.d/NOTE-2472.md) — Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance *(Read)* ← [CLAIM-025](../../record/claims.d/CLAIM-025.md)
+- [NOTE-2545](../../record/notes.d/NOTE-2545.md) — Rolston — a species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms *(Read)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md): 0 relation(s) inside, 35 outside; also on will-organization, realizability: Regime, governance and capacity fail separately
-- [CLAIM-122](../../record/claims.d/CLAIM-122.md): 0 relation(s) inside, 17 outside; also on will-organization: Will-organization is no higher-order preference
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md): 1 relation(s) inside, 15 outside; also on will-organization, governing-possibility: Acting and governing among regimes differ
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md): 1 relation(s) inside, 6 outside; also on will-organization: Possessing a regime is not its being effective
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md): 0 relation(s) inside, 5 outside; also on will-organization: Precedence, jurisdiction, suspension vary apart
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md): 1 relation(s) inside, 2 outside; also on will-organization: The agent is independently warranted
 - [CLAIM-116](../../record/claims.d/CLAIM-116.md): 0 relation(s) inside, 2 outside; also on will-organization: Regulation does not establish a will
 - [CLAIM-032](../../record/claims.d/CLAIM-032.md): 0 relation(s) inside, 1 outside; also on will-organization: Northstar is not analogous to Fraenkel's regime
 
@@ -100,7 +156,7 @@ lines.
 - [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 200 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md)]
 - [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis), 121 rest on it: Regime, governance and capacity fail separately
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md), Active (demonstrated, thesis), 60 rest on it: Stability does not entail viability [grounds [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-134](../../record/theory.d/THEORY-134.md)]
-- [CLAIM-075](../../record/claims.d/CLAIM-075.md), Active (interpretive, disclaimed), 26 rest on it: Viability does not settle what ought to persist
+- [CLAIM-075](../../record/claims.d/CLAIM-075.md), Active (interpretive, disclaimed), 27 rest on it: Viability does not settle what ought to persist
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 24 rest on it: Precedence, jurisdiction, suspension vary apart
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 23 rest on it: Constraints may not govern their own authority
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md), Active (interpretive, thesis), 22 rest on it: Acting and governing among regimes differ

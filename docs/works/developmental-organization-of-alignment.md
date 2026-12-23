@@ -34,13 +34,13 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 54 rest on it, interpretive
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 55 rest on it, interpretive
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md) — Rights, demands and commitments are distinct *(Active)*: 12 rest on it, interpretive
 - [CLAIM-1896](../../record/claims.d/CLAIM-1896.md) — An environment of immediately available options short-circuits an endorsed pursuit *(Proposed)*: 6 rest on it, interpretive
+- [CLAIM-1604](../../record/claims.d/CLAIM-1604.md) — Alignment is the maintenance of just cooperation through organizational development *(Active)*: 5 rest on it, interpretive
 - [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Standing constrains what an agent may optimize *(Active)*: 4 rest on it, interpretive
-- [CLAIM-1604](../../record/claims.d/CLAIM-1604.md) — Alignment is the maintenance of just cooperation through organizational development *(Active)*: 4 rest on it, interpretive
+- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) — An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*: 3 rest on it, interpretive
-- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) — An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show *(Active)*: 3 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1896](../../record/claims.d/CLAIM-1896.md).
 
@@ -60,6 +60,23 @@ through it.
 - [THEORY-1927](../../record/theory.d/THEORY-1927.md) — Predictive policing learns where it looked *(Proposed)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [THEORY-1975](../../record/theory.d/THEORY-1975.md) — Obligation needs no second-personal authority *(Active)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
 - [THEORY-1984](../../record/theory.d/THEORY-1984.md) — Legal rights reduce to eight Hohfeldian relations *(Active)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
+- [NOTE-1051](../../record/notes.d/NOTE-1051.md) — Short, Hill and Brown — What is ideological capture and how do we measure it *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1124](../../record/notes.d/NOTE-1124.md) — Gollwitzer & Sheeran — Implementation intentions and goal achievement: a meta-analysis *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1126](../../record/notes.d/NOTE-1126.md) — Friedkin, Jia & Bullo — A theory of the evolution of social power *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1130](../../record/notes.d/NOTE-1130.md) — Gerstner et al. — Eligibility traces and plasticity on behavioral time scales *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1135](../../record/notes.d/NOTE-1135.md) — Jia, MirTabatabaei, Friedkin & Bullo — Opinion dynamics and the evolution of social power in influence networks *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1138](../../record/notes.d/NOTE-1138.md) — Friston et al. — Active inference and learning *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1145](../../record/notes.d/NOTE-1145.md) — Shazeer et al. — Outrageously large neural networks: the sparsely-gated mixture-of-experts layer *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1147](../../record/notes.d/NOTE-1147.md) — Jacobs, Jordan, Nowlan and Hinton — Adaptive mixtures of local experts *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1151](../../record/notes.d/NOTE-1151.md) — Leibo et al. — Multi-agent reinforcement learning in sequential social dilemmas *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1152](../../record/notes.d/NOTE-1152.md) — Foerster et al. — Counterfactual multi-agent policy gradients *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1153](../../record/notes.d/NOTE-1153.md) — Wolpert & Tumer — Optimal reward functions in distributed reinforcement learning *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-2025](../../record/notes.d/NOTE-2025.md) — Ensign, Friedler, Neville, Scheidegger and Venkatasubramanian (2018) — Runaway Feedback Loops in Predictive Policing *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-2035](../../record/notes.d/NOTE-2035.md) — Wenar and Cruft — Rights *(Read)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
+- [NOTE-2065](../../record/notes.d/NOTE-2065.md) — Stern — Darwall on Second-Personal Ethics *(Read)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
+- [NOTE-2071](../../record/notes.d/NOTE-2071.md) — Hohfeld — Some fundamental legal conceptions *(Read)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
+- [NOTE-2449](../../record/notes.d/NOTE-2449.md) — Jayshree, Sharma, Agrawal and Jiang — a recorded cause helps a supervisor calibrate trust only when an explicit rule turns it into magnitude *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 
 ## Possible black sheep
 
@@ -69,7 +86,7 @@ to the readings count as inside.
 - [CLAIM-1896](../../record/claims.d/CLAIM-1896.md): 0 relation(s) inside, 21 outside; also on organizational-affect, will-organization: An environment of immediately available options short-circuits an endorsed pursuit
 - [CLAIM-1905](../../record/claims.d/CLAIM-1905.md): 0 relation(s) inside, 14 outside; also on dependence-and-domination, rightful-power: A delegation network is forkable only if the relationships that compose it can be reconstituted elsewhere
 - [CLAIM-1880](../../record/claims.d/CLAIM-1880.md): 0 relation(s) inside, 8 outside; also on dependence-and-domination, rightful-power: Collective autonomy requires reproducing the capabilities through which agents govern their interdependence, and productive arrangements can erode them
-- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md): 0 relation(s) inside, 6 outside; also on rightful-power, realizability: Justice includes developing an organization that relieves conflicts among justified demands
+- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md): 0 relation(s) inside, 7 outside; also on rightful-power, realizability: Justice includes developing an organization that relieves conflicts among justified demands
 - [CLAIM-1931](../../record/claims.d/CLAIM-1931.md): 0 relation(s) inside, 6 outside; also on dependence-and-domination, distributed-agency: Contemporary advertising is a kind of community appropriation
 - [CLAIM-1936](../../record/claims.d/CLAIM-1936.md): 0 relation(s) inside, 5 outside; also on readiness, self-correction, dependence-and-domination: Under an arrangement that erodes the capability to reform it, the parts of that capability exercised only at a transition are lost first
 - [CLAIM-1945](../../record/claims.d/CLAIM-1945.md): 0 relation(s) inside, 5 outside; also on dependence-and-domination, rightful-power: Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them
@@ -84,15 +101,15 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 54 rest on it: Trust as a regularity of earned grants
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 55 rest on it: Trust as a regularity of earned grants
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md), Active (interpretive, thesis), 12 rest on it: Rights, demands and commitments are distinct [complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)]
+- [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), Active (interpretive, thesis), 5 rest on it: Alignment is the maintenance of just cooperation through organizational development
 - [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), Active (interpretive, thesis), 4 rest on it: Standing constrains what an agent may optimize [complements [CLAIM-1949](../../record/claims.d/CLAIM-1949.md), [CLAIM-738](../../record/claims.d/CLAIM-738.md)]
-- [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), Active (interpretive, thesis), 4 rest on it: Alignment is the maintenance of just cooperation through organizational development
+- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 4 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [rests_on [CLAIM-277](../../record/claims.d/CLAIM-277.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)]
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), Active (interpretive, thesis), 3 rest on it: A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it
-- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 3 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [rests_on [CLAIM-277](../../record/claims.d/CLAIM-277.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)]
+- [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), Active (interpretive, thesis), 2 rest on it: A healthy endorsement cycle can sustain injustice toward those outside it [rests_on [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)]
 - [CLAIM-1944](../../record/claims.d/CLAIM-1944.md), Active (interpretive, thesis), 2 rest on it: A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing [rests_on [CLAIM-1941](../../record/claims.d/CLAIM-1941.md)]
 - [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Active (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands
-- [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), Active (interpretive, thesis), 1 rest on it: A healthy endorsement cycle can sustain injustice toward those outside it [rests_on [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)]
 - [CLAIM-1945](../../record/claims.d/CLAIM-1945.md), Active (interpretive, thesis), 0 rest on it: Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them
 - [CLAIM-1946](../../record/claims.d/CLAIM-1946.md), Active (interpretive, thesis), 0 rest on it: Coerced endorsement launders authority into apparent legitimacy [complements [CLAIM-1869](../../record/claims.d/CLAIM-1869.md)]
 - [CLAIM-1949](../../record/claims.d/CLAIM-1949.md), Active (interpretive, thesis), 0 rest on it: The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority [rests_on [CLAIM-738](../../record/claims.d/CLAIM-738.md); complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)]

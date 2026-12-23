@@ -20,11 +20,11 @@ A reference the reader cannot follow: the code names no document in this record.
 - [`record/claims.d/CLAIM-476.md:350`](../../record/claims.d/CLAIM-476.md)
 - [`record/leads.d/LEAD-526.md:77`](../../record/leads.d/LEAD-526.md)
 - [`record/literature.d/LIT-1652.md:90`](../../record/literature.d/LIT-1652.md)
-- [`record/notes.d/NOTE-1231.md:355`](../../record/notes.d/NOTE-1231.md)
+- [`record/notes.d/NOTE-1231.md:358`](../../record/notes.d/NOTE-1231.md)
 
 ### DP-010 — resolves to nothing (1 unmarked site)
 
-- [`record/notes.d/NOTE-286.md:185`](../../record/notes.d/NOTE-286.md)
+- [`record/notes.d/NOTE-286.md:188`](../../record/notes.d/NOTE-286.md)
 
 ### DP-015 — resolves to nothing (1 unmarked site)
 
@@ -62,4 +62,4 @@ None. Every scanned file is checked. ✅
 
 ## Directives that no longer apply
 
-- record/notes.d/NOTE-1717.md:32: annotation names CASE-253, QUESTION-458, which does resolve here
+- record/notes.d/NOTE-1717.md:36: annotation names CASE-253, QUESTION-458, which does resolve here

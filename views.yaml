@@ -64,3 +64,11 @@ fields:
     palette: categorical
 palettes:
   categorical: ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#9c755f"]
+
+# `manuscripts`: the works under scratch/manuscripts/, one folder each, are
+# published beside the record: each numbered file is a chapter, and each
+# document's page lists the chapters that cite it (mantle's decision on
+# manuscripts). The folders are values of `works`, which names them.
+manuscripts:
+  dir: scratch/manuscripts
+  field: works

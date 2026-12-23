@@ -247,7 +247,7 @@ not a finding.
 - **The LIT**: status `Active` if it is worth reading, a new history
   version, and a summary rewritten from the reading.
 - **The NOTE's `bears_on`** names every entry a bullet of its "Bearing on
-  the record" leads with, in bold (ADR-tmpassmt). The bullet is the
+  the record" leads with, in bold (ADR-202). The bullet is the
   bearing: it says what the reading supports, qualifies, objects to or
   leaves open, which kind of bearing it is, and the page. The entry lists
   the reading through the converse, `bearing`;
@@ -255,7 +255,7 @@ not a finding.
   - **No dated note on the entry for a bearing.** Where the reading shows
     the entry's own text should change, make the change in the entry, with
     a version and a history item naming the reading; where it is the
-    owner's call, file a LEAD that `advances` the entry (ADR-tmpassmt).
+    owner's call, file a LEAD that `advances` the entry (ADR-202).
   - **No bullet for "none".** That a work was checked against an entry
     and bears on it not at all stays in the curation entry, not the NOTE.
   - **An objection is a relation.** The THEORY carries `objects_to` to a

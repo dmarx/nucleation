@@ -40,12 +40,12 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 161 rest on it, interpretive
-- [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 80 rest on it, demonstrated
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 54 rest on it, interpretive
+- [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 81 rest on it, demonstrated
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 55 rest on it, interpretive
 - [CLAIM-287](../../record/claims.d/CLAIM-287.md) — Persistence is capacity to reinstate *(Active)*: 40 rest on it, interpretive
 - [CLAIM-284](../../record/claims.d/CLAIM-284.md) — A self governs the conditions of its persistence *(Active)*: 34 rest on it, interpretive
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 23 rest on it, interpretive
-- [CLAIM-275](../../record/claims.d/CLAIM-275.md) — Intervention can precede interpretation *(Active)*: 14 rest on it, interpretive
+- [CLAIM-275](../../record/claims.d/CLAIM-275.md) — Intervention can precede interpretation *(Active)*: 15 rest on it, interpretive
 - [CLAIM-280](../../record/claims.d/CLAIM-280.md) — Product and producer persist separately *(Active)*: 13 rest on it, interpretive
 - [CLAIM-276](../../record/claims.d/CLAIM-276.md) — Stable interpretation is no evidence of truth *(Proposed)*: 10 rest on it, interpretive
 - [CLAIM-122](../../record/claims.d/CLAIM-122.md) — Will-organization is no higher-order preference *(Active)*: 3 rest on it, interpretive
@@ -70,6 +70,7 @@ through it.
 - [THEORY-216](../../record/theory.d/THEORY-216.md) — r/place coalition survival is barely predictable *(Active)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md), [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-280](../../record/claims.d/CLAIM-280.md)
 - [THEORY-218](../../record/theory.d/THEORY-218.md) — Mona Lisa on r/place was decided in a forum *(Active)* ← [CLAIM-272](../../record/claims.d/CLAIM-272.md), [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-279](../../record/claims.d/CLAIM-279.md)
 - [THEORY-1119](../../record/theory.d/THEORY-1119.md) — Minimal agency needs three sufficient marks *(Active)* ← [CLAIM-284](../../record/claims.d/CLAIM-284.md), [CLAIM-288](../../record/claims.d/CLAIM-288.md)
+- [NOTE-1354](../../record/notes.d/NOTE-1354.md) — Škorić, de Hoogh and Zannone — Evidence-based subjective logic *(Read)* ← [CLAIM-281](../../record/claims.d/CLAIM-281.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)
 - [THEORY-143](../../record/theory.d/THEORY-143.md) — Sparse networks find truth when evidence is scarce *(Proposed)* ← [CLAIM-276](../../record/claims.d/CLAIM-276.md)
 - [THEORY-146](../../record/theory.d/THEORY-146.md) — Industry funding skews unbiased researchers *(Active)* ← [CLAIM-276](../../record/claims.d/CLAIM-276.md)
 - [THEORY-219](../../record/theory.d/THEORY-219.md) — Agency needs a standpoint that revises standards *(Proposed)* ← [CLAIM-288](../../record/claims.d/CLAIM-288.md)
@@ -88,15 +89,58 @@ through it.
 - [THEORY-1927](../../record/theory.d/THEORY-1927.md) — Predictive policing learns where it looked *(Proposed)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [LIT-516](../../record/literature.d/LIT-516.md) — Time, Structure and Fluctuations *(Active)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
 - [LIT-1017](../../record/literature.d/LIT-1017.md) — Autopoiesis, Adaptivity, Teleology, Agency *(Active)* ← [CLAIM-288](../../record/claims.d/CLAIM-288.md)
+- [NOTE-1032](../../record/notes.d/NOTE-1032.md) — Beckers and Halpern — Abstracting causal models *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1051](../../record/notes.d/NOTE-1051.md) — Short, Hill and Brown — What is ideological capture and how do we measure it *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1075](../../record/notes.d/NOTE-1075.md) — Swidler — Culture in action *(Read)* ← [CLAIM-287](../../record/claims.d/CLAIM-287.md)
+- [NOTE-1082](../../record/notes.d/NOTE-1082.md) — Radvansky et al. — Walking through doorways causes forgetting: further explorations *(Read)* ← [CLAIM-287](../../record/claims.d/CLAIM-287.md)
+- [NOTE-1124](../../record/notes.d/NOTE-1124.md) — Gollwitzer & Sheeran — Implementation intentions and goal achievement: a meta-analysis *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1126](../../record/notes.d/NOTE-1126.md) — Friedkin, Jia & Bullo — A theory of the evolution of social power *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1130](../../record/notes.d/NOTE-1130.md) — Gerstner et al. — Eligibility traces and plasticity on behavioral time scales *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1135](../../record/notes.d/NOTE-1135.md) — Jia, MirTabatabaei, Friedkin & Bullo — Opinion dynamics and the evolution of social power in influence networks *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1136](../../record/notes.d/NOTE-1136.md) — Zorowitz, Momennejad & Daw — Anxiety, avoidance, and sequential evaluation *(Read)* ← [CLAIM-283](../../record/claims.d/CLAIM-283.md)
+- [NOTE-1138](../../record/notes.d/NOTE-1138.md) — Friston et al. — Active inference and learning *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1145](../../record/notes.d/NOTE-1145.md) — Shazeer et al. — Outrageously large neural networks: the sparsely-gated mixture-of-experts layer *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1147](../../record/notes.d/NOTE-1147.md) — Jacobs, Jordan, Nowlan and Hinton — Adaptive mixtures of local experts *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1151](../../record/notes.d/NOTE-1151.md) — Leibo et al. — Multi-agent reinforcement learning in sequential social dilemmas *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1152](../../record/notes.d/NOTE-1152.md) — Foerster et al. — Counterfactual multi-agent policy gradients *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1153](../../record/notes.d/NOTE-1153.md) — Wolpert & Tumer — Optimal reward functions in distributed reinforcement learning *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1228](../../record/notes.d/NOTE-1228.md) — Toner & Tu — How birds fly together *(Read)* ← [CLAIM-280](../../record/claims.d/CLAIM-280.md)
+- [NOTE-1360](../../record/notes.d/NOTE-1360.md) — Franklin — The Autobiography of Benjamin Franklin *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1369](../../record/notes.d/NOTE-1369.md) — Cooper and West — Division of labour and the evolution of extreme specialization *(Read)* ← [CLAIM-279](../../record/claims.d/CLAIM-279.md)
+- [NOTE-1377](../../record/notes.d/NOTE-1377.md) — Letten, Ke and Fukami — Linking modern coexistence theory and contemporary niche theory *(Read)* ← [CLAIM-279](../../record/claims.d/CLAIM-279.md)
+- [NOTE-1396](../../record/notes.d/NOTE-1396.md) — Kalla and Broockman — Reducing exclusionary attitudes through interpersonal conversation *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1405](../../record/notes.d/NOTE-1405.md) — Pettigrew and Tropp — Meta-analytic tests of three mediators of contact *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1407](../../record/notes.d/NOTE-1407.md) — Pettigrew and Tropp — A meta-analytic test of intergroup contact theory *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1408](../../record/notes.d/NOTE-1408.md) — Pettigrew — Intergroup contact theory *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1414](../../record/notes.d/NOTE-1414.md) — Ito and Kaneko — Spontaneous structure formation in a network of chaotic units *(Read)* ← [CLAIM-279](../../record/claims.d/CLAIM-279.md)
+- [NOTE-1418](../../record/notes.d/NOTE-1418.md) — Scacco and Warren — Can social contact reduce prejudice and discrimination? *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1419](../../record/notes.d/NOTE-1419.md) — Lemmer and Wagner — Can we really reduce ethnic prejudice outside the lab? *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-1463](../../record/notes.d/NOTE-1463.md) — Liang, De Los Rios & Busiello — Thermodynamic space of reaction networks *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1464](../../record/notes.d/NOTE-1464.md) — Rao & Esposito — Thermodynamics of open chemical reaction networks *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1468](../../record/notes.d/NOTE-1468.md) — Remlein, Esposito & Avanzini — Open reaction networks emerging in closed ones *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1496](../../record/notes.d/NOTE-1496.md) — Metzinger — The problem of mental action *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1650](../../record/notes.d/NOTE-1650.md) — Coates et al. — Kenya country study of sustainability and exit strategies in Food for Peace projects *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1661](../../record/notes.d/NOTE-1661.md) — Moss, Pettersson and van de Walle — An aid-institutions paradox *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1792](../../record/notes.d/NOTE-1792.md) — Étienne Brown — Recommended Selves: Authenticity and Algorithmic Filtering *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
+- [NOTE-1826](../../record/notes.d/NOTE-1826.md) — Kephart and Chess — The vision of autonomic computing *(Read)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [NOTE-1842](../../record/notes.d/NOTE-1842.md) — Polski and Ostrom — An Institutional Framework for Policy Analysis and Design *(Skimmed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [NOTE-1866](../../record/notes.d/NOTE-1866.md) — Basurto, Kingsley, McQueen, Smith and Weible — A Systematic Approach to Institutional Analysis: Applying Crawford and Ostrom's Grammar *(Read)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [NOTE-2025](../../record/notes.d/NOTE-2025.md) — Ensign, Friedler, Neville, Scheidegger and Venkatasubramanian (2018) — Runaway Feedback Loops in Predictive Policing *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-2380](../../record/notes.d/NOTE-2380.md) — Chesson — Ecological Niches and Diversity Maintenance *(Read)* ← [CLAIM-279](../../record/claims.d/CLAIM-279.md)
+- [NOTE-2430](../../record/notes.d/NOTE-2430.md) — Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it) *(Read)* ← [CLAIM-276](../../record/claims.d/CLAIM-276.md)
+- [NOTE-2449](../../record/notes.d/NOTE-2449.md) — Jayshree, Sharma, Agrawal and Jiang — a recorded cause helps a supervisor calibrate trust only when an explicit rule turns it into magnitude *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-2455](../../record/notes.d/NOTE-2455.md) — Pham — Social Groups, Structure, and Change *(Read)* ← [CLAIM-287](../../record/claims.d/CLAIM-287.md)
+- [NOTE-2459](../../record/notes.d/NOTE-2459.md) — Rietveld and Kiverstein — A Rich Landscape of Affordances, in Russian translation *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
+- [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-2471](../../record/notes.d/NOTE-2471.md) — Scarantino — How to Do Things with Emotional Expressions: The Theory of Affective Pragmatics *(Read)* ← [CLAIM-283](../../record/claims.d/CLAIM-283.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md): 1 relation(s) inside, 49 outside; also on distributed-agency: Claimed precedence is not granted authority
-- [CLAIM-122](../../record/claims.d/CLAIM-122.md): 0 relation(s) inside, 17 outside; also on will-organization: Will-organization is no higher-order preference
-- [CLAIM-275](../../record/claims.d/CLAIM-275.md): 0 relation(s) inside, 7 outside; also on distributed-agency: Intervention can precede interpretation
 - [ARG-036](../../record/arguments.d/ARG-036.md): 1 relation(s) inside, 3 outside; also on distributed-agency: Restricted lab models → habit to insight regimes
 
 ## All members
@@ -109,12 +153,12 @@ lines.
 ### CLAIM
 
 - [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 161 rest on it: Claimed precedence is not granted authority
-- [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 80 rest on it: Self-grant bans do not stop self-amplification [complements [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 54 rest on it: Trust as a regularity of earned grants [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md); complements [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
+- [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 81 rest on it: Self-grant bans do not stop self-amplification [complements [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 55 rest on it: Trust as a regularity of earned grants [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md); complements [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
 - [CLAIM-287](../../record/claims.d/CLAIM-287.md), Active (interpretive, thesis), 40 rest on it: Persistence is capacity to reinstate [complements [CLAIM-280](../../record/claims.d/CLAIM-280.md)]
 - [CLAIM-284](../../record/claims.d/CLAIM-284.md), Active (interpretive, thesis), 34 rest on it: A self governs the conditions of its persistence [grounds [THEORY-1119](../../record/theory.d/THEORY-1119.md); complements [CLAIM-286](../../record/claims.d/CLAIM-286.md)]
 - [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 23 rest on it: Constraints may not govern their own authority [complements [CLAIM-272](../../record/claims.d/CLAIM-272.md)]
-- [CLAIM-275](../../record/claims.d/CLAIM-275.md), Active (interpretive, thesis), 14 rest on it: Intervention can precede interpretation
+- [CLAIM-275](../../record/claims.d/CLAIM-275.md), Active (interpretive, thesis), 15 rest on it: Intervention can precede interpretation
 - [CLAIM-280](../../record/claims.d/CLAIM-280.md), Active (interpretive, thesis), 13 rest on it: Product and producer persist separately [grounds [THEORY-214](../../record/theory.d/THEORY-214.md), [THEORY-216](../../record/theory.d/THEORY-216.md); complements [CLAIM-273](../../record/claims.d/CLAIM-273.md), [CLAIM-287](../../record/claims.d/CLAIM-287.md)]
 - [CLAIM-122](../../record/claims.d/CLAIM-122.md), Active (interpretive, thesis), 3 rest on it: Will-organization is no higher-order preference
 - [CLAIM-279](../../record/claims.d/CLAIM-279.md), Active (interpretive, thesis), 3 rest on it: Denoiser, critic, re-noiser are regimes

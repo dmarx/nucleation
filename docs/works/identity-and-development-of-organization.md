@@ -51,14 +51,14 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
-- None.
+- [NOTE-2236](../../record/notes.d/NOTE-2236.md) — Reddy, Levine and Dragan — First Contact, read for the record's account of learning occasioned by obstruction *(Read)* ← [CLAIM-532](../../record/claims.d/CLAIM-532.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-532](../../record/claims.d/CLAIM-532.md): 0 relation(s) inside, 38 outside; also on will-organization, distributed-agency: A discrepancy occasions self-formation
+- [CLAIM-532](../../record/claims.d/CLAIM-532.md): 1 relation(s) inside, 38 outside; also on will-organization, distributed-agency: A discrepancy occasions self-formation
 - [CLAIM-1627](../../record/claims.d/CLAIM-1627.md): 0 relation(s) inside, 5 outside; also on distributed-agency, formal-apparatus: A cycle class is an individuated obstruction while its offsets persist
 
 ## All members
