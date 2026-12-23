@@ -13,7 +13,7 @@ statement: >-
   needed it and, nine times in ten, an ADR, so the levels are rarer events
   of one loop of work, not slower processes of their own, and the grammar's
   rates fell while filing rose
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-27'
@@ -33,6 +33,16 @@ history:
   note: >-
     Draws on THEORY-1279 ("This case is consistent with that"). First
     application of draws_on (ADR-095). No other change.
+- version: 6
+  date: '2026-12-23'
+  note: >-
+    On the third reading, a bullet: the case bears on CLAIM-478's defeater
+    (a) only weakly, and is at most a case of a separation of rates made by
+    organization in a form the claim's second half does not name. It was
+    in CLAIM-478's note of 2026-10-27 on how the record's grammar grows,
+    which came off in the note-by-note pass (#1144) on the ground that this
+    case held it; the review of that pass found it held only the
+    correction. The measurements are unchanged.
 standing: documented
 kind: executed-study
 tags:
@@ -197,6 +207,12 @@ On the third reading:
   changes arriving in the same pull requests as ordinary document work.
   That fits threshold-triggered revisions within one workflow better than
   distinct processes running on separate clocks.
+- **It bears on CLAIM-478 only weakly.** A hierarchy of rates made by
+  thresholds in one loop, and not by slow modes, bears on the claim's
+  defeater (a) only weakly, since the record is not a system the claim's
+  individuation results treat. It is at most a case in which a separation
+  of rates is produced by organization, in a form the claim's second half
+  does not name.
 
 A study that could separate the readings would:
 - give uncertainty for each rate;

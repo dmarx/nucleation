@@ -13,7 +13,7 @@ statement: >-
   differences in turn, as when modes slow near an instability and become
   order parameters, so hierarchies of rates and constraints can produce one
   another
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-11'
@@ -57,6 +57,33 @@ history:
     (NOTE-1476) and a second separation, of abundance (NOTE-1468). Three parallels went to their readings. 17 stay. The
     statement, the defeaters and the relations are unchanged. Each
     decision and its reason is in
+    scratch/studies/upkeep-attention/by-document/CLAIM-478.md.
+- version: 9
+  date: '2026-12-23'
+  note: >-
+    The review of the note-by-note pass of version 8 (#1144), applied by
+    the rule that a correction goes into the entry it corrects, not a
+    dated note (proposed on 2026-12-22). Four more notes come off,
+    all of 2026-11-05: the constraint-architecture readings, the DNA
+    origami readings, the further DNA origami readings, and the readings
+    on correction, repair, replication and nucleation barriers. The first
+    note's claim-level sentence on Silverberg et al. and QUESTION-391, which
+    version 2's history quotes, is now in "Not the only way an effective
+    constraint is made", with the remark that none of the four readings
+    tests the second direction; the cautions of the other three notes are
+    now in the readings' bullets on this claim (NOTE-1644, NOTE-1632,
+    NOTE-1645, NOTE-1641, NOTE-1639, NOTE-1640, NOTE-1636), and NOTE-1631
+    gains its bears_on. The note on A's synthesis on DNA origami no longer
+    leans on the removed note for "the readings filed here". The sixth
+    route's z = 6/5 is given as argued (THEORY-1095, Proposed), not as
+    fact. Version 8's history says three parallels went to their readings;
+    there were four (THEORY-2300, THEORY-2301, THEORY-2618, NOTE-2096),
+    from three notes, and the one on NOTE-2096 is now on THEORY-2044 too.
+    Elsewhere, entries that pointed at notes version 8 took off are
+    repointed (CLAIM-626, SYNTHESIS-124), and CASE-180 and CASE-178 now
+    hold the points of the notes on the record's own layers and grammar
+    that they had been said to hold. 13 notes stay. The statement, the
+    defeaters and the relations are unchanged. Each decision is in
     scratch/studies/upkeep-attention/by-document/CLAIM-478.md.
 role: thesis
 warrant: interpretive
@@ -131,6 +158,8 @@ bears_on:
 <!-- pattern-ok-file: retired-citations THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
 <!-- pattern-ok-file: retired-citations CLAIM-805 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
 <!-- pattern-ok-file: retired-citations ARG-125 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- pattern-ok-file: retired-citations THEORY-2300, THEORY-2301, THEORY-2618, SYNTHESIS-124 — Proposed; the readings that took version 8's parallels, and an account repointed, cited in version 9's history -->
+<!-- pattern-ok-file: retired-citations THEORY-1095 — Proposed; the exponents of Toner and Tu's flock, cited as argued, at the review of the note-by-note pass of 2026-12-23 -->
 <!-- pattern-ok-file: retired-citations CLAIM-1094 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
 
 # CLAIM-478: Rate differences make structure
@@ -247,8 +276,9 @@ reflect a disparity in characteristic rates of change".
   conserved density to make sound, and the speed fluctuation, slaved to
   the density gradient, is the first half in the same system (Toner and Tu
   1995 and 1998, [NOTE-1228](../notes.d/NOTE-1228.md), [NOTE-2285](../notes.d/NOTE-2285.md); [THEORY-1085](../theory.d/THEORY-1085.md), [THEORY-2199](../theory.d/THEORY-2199.md)). The
-  scaling there is hyperdiffusive (z = 6/5 in two dimensions), not
-  τ_k = 1/(Dk²). Two chemical readings add more, which the claim had not
+  scaling there is hyperdiffusive, not τ_k = 1/(Dk²): argued to be
+  z = 6/5 in two dimensions (THEORY-1095, Proposed; the exactness of the
+  exponents is not settled). Two chemical readings add more, which the claim had not
   taken in. A slowed reaction channel makes an approximate conservation
   law: suppressing a cocycle's reactions by a factor ε conserves the
   island total over the window the suppression opens, with the slow
@@ -263,7 +293,16 @@ reflect a disparity in characteristic rates of change".
   Rovelli 2021 ([NOTE-1226](../notes.d/NOTE-1226.md)) a classical sum rule holds for a third system
   because the information that would break it is out of that system's
   reach, not because anything is slow: a constraint by inaccessibility,
-  with a graded error.
+  with a graded error. Nor need the separation be one of time. In
+  Silverberg et al. (NOTE-1554) facet planarity is a constraint below the
+  bending energy scale and a degree of freedom above it; the mapping onto
+  time scales holds only where stiffer modes also relax faster, which the
+  paper does not discuss. Silverberg et al.'s separation by energy scale
+  is the form QUESTION-391 asks about; whether it reduces to a separation
+  by time scale is open. The other constraint-architecture readings of
+  the same day (NOTE-1564, NOTE-1565, NOTE-1561) support the form loosely
+  or by its idealized end, and none of the four tests the second
+  direction, that organization makes new separations.
 - **Not that slowing shows new organization forming.** Scheffer et al.
   2009 ([NOTE-1536](../notes.d/NOTE-1536.md), [THEORY-1315](../theory.d/THEORY-1315.md)) give the generic slowing near an
   instability that the second half uses, and warn that the same signals,
@@ -375,58 +414,11 @@ cheap to hold, not faster to make. The owner's thesis is [CLAIM-533](CLAIM-533.m
 
 The claim is unchanged.
 
-## Note of 2026-11-05: the constraint-architecture readings
-
-Four readings from the pasted synthesis on constraint architectures bear on the claim. Silverberg et al. ([NOTE-1554](../notes.d/NOTE-1554.md)) support its form with an energetic rather than a temporal separation: the number of degrees of freedom is "a variable quantity that changes with the experimental energy scale", facet planarity acting as a constraint below the bending scale and as a freedom above it. The mapping onto time scales holds only where stiffer modes also relax faster, which the paper does not discuss. Li and Choi ([NOTE-1564](../notes.d/NOTE-1564.md)) treat planarity as an on-off constraint, the idealized end of that picture. In Deng et al. ([NOTE-1565](../notes.d/NOTE-1565.md)) particle orientations constrain a film's response below the polymer's melting point and are degrees of freedom above it. DeLuca et al.'s simulated DNA origami ([NOTE-1561](../notes.d/NOTE-1561.md)) "establishes local order before it establishes global order", loose support. None tests the claim's second direction, that organization makes new separations.
-
-Silverberg et al.'s separation by energy scale is the form [QUESTION-391](../questions.d/QUESTION-391.md) asks about; whether it reduces to a separation by time scale is open. No status changes.
-
-## Note of 2026-11-05: the DNA origami readings
-
-Read on the owner's request to connect the record's realizability inquiry to DNA origami; the works were chosen by the assistant.
-
-**Rothemund, "Folding DNA to create nanoscale shapes and patterns".** Rothemund (2006), [LIT-2120](../literature.d/LIT-2120.md), read in [NOTE-1631](../notes.d/NOTE-1631.md), supports the claim as a design hypothesis:
-hierarchical composition wants triangles to form at a high temperature and inter-triangle bonds only
-at a much lower one, so that formed parts act as rigid units; bonds that form while triangles are
-"partially melted, disordered and floppy" give poor structures. "These experiments are
-preliminary".
-
-**Sobczak, "Investigations of the DNA origami folding process".** Sobczak's dissertation (2018), [LIT-2138](../literature.d/LIT-2138.md), read in part in [NOTE-1644](../notes.d/NOTE-1644.md), supports the claim
-modestly: spurious and dye binding equilibrate fast relative to folding, and the folding assay
-relies on that separation of timescales. It does not show the fast degrees of freedom making
-structure.
-
-**Majikes et al., "Revealing thermodynamics of DNA origami folding via affine transformations".** Majikes et al. (2020), [LIT-2117](../literature.d/LIT-2117.md), build their reporter on a separation of stability scales: anchor domains predicted to melt near 70 °C against 35 °C for the melt sub-sequence. Over the window where the fold melts, the anchor is a fixed constraint, so that "the fluorophore is unquenched only when the melt sub-sequence dehybridizes". This is weak support, by design rather than by a natural process. The separation is one of temperature, not time, so the paper leaves the claim's dynamic reading open.
-
-**Dannenberg et al. and Schneider, Möritz and Dietz, two DNA origami readings.** Mild support from both. In Dannenberg and colleagues' model ([NOTE-1645](../notes.d/NOTE-1645.md)) a single staple goes
-from 20 to 80% bound over about 2.5 °C while the slower ramp sets the order, and bound staples pin
-loops for later binding; Schneider, Möritz and Dietz ([NOTE-1641](../notes.d/NOTE-1641.md)) find time constants clustered
-near 0.5, 30 and 300 min, with early domains constraining later binding by shortening loops. No
-timescale analysis in either shows that the separation makes the constraint.
-
-No status changes.
-
 ## Note of 2026-11-05: A's synthesis on DNA origami
 
 From the synthesis on DNA origami by another assistant (A), pasted by the owner on 2026-11-05 and filed with its four further works in this pull request.
 
-A puts the claim's point in molecular terms: "the constraints themselves are created during assembly", and an early interaction "can establish a relatively persistent constraint on subsequent, faster-scale motions and binding events". A asks when this is "genuinely causal rather than merely a change in how we describe a completed object". The readings filed here contain the test A asks for. Schneider, Möritz and Dietz ([NOTE-1641](../notes.d/NOTE-1641.md)) removed the twenty earliest-binding segments, and the compacted intermediate did not form; the unfolded state "prevails for hours" before a slower pathway folds. An intervention on the early constraint changed the later dynamics, which a redescription would not.
-
-No status changes.
-
-## Note of 2026-11-05: the further DNA origami readings
-
-The works cited in A's two syntheses on DNA origami, pasted by the owner on 2026-11-05, read in this pull request.
-
-**Majikes, Hasni, Haridas, Robertson, Pintar, Zwolak and Liddle, "Complex cooperativity in DNA origami revealed via design-dependent defectivity".** Majikes et al. (2026), [LIT-2127](../literature.d/LIT-2127.md), give some support. Their inter-fold cooperativity is a settled fold acting as a constraint on what follows: "the closing of one fold reduces the possible conformations available to the entire remaining scaffold". Its aggregate, the skew of first-fold penalties, predicts defectivity. No timescale separation is analysed.
-
-No status changes.
-
-## Note of 2026-11-05: the readings on correction, repair, replication and nucleation barriers
-
-Read at the owner's invitation to add readings to the DNA origami filing; the works were chosen by the assistant.
-
-**Winfree and Bekbolatov, "Proofreading tile sets".** Supports. The error rate is set by the ratio of two time scales, the dissociation of a mismatched tile against its coverage by growth. The covered tile becomes a constraint on all later growth. In Scheckenbach et al. ([LIT-2139](../literature.d/LIT-2139.md)), on the reader's reading, the unrepairable scaffold is the slow constraint against which staples exchange fast. Left open: neither varies the separation systematically.
+A puts the claim's point in molecular terms: "the constraints themselves are created during assembly", and an early interaction "can establish a relatively persistent constraint on subsequent, faster-scale motions and binding events". A asks when this is "genuinely causal rather than merely a change in how we describe a completed object". The readings of DNA origami filed the same day contain the test A asks for. Schneider, Möritz and Dietz ([NOTE-1641](../notes.d/NOTE-1641.md)) removed the twenty earliest-binding segments, and the compacted intermediate did not form; the unfolded state "prevails for hours" before a slower pathway folds. An intervention on the early constraint changed the later dynamics, which a redescription would not.
 
 No status changes.
 
