@@ -30,6 +30,8 @@ summary: >-
   something else. Versions 1–2 held that independent predictors share no
   information about the target; v6 withdraws it. For two predictors I_VK
   is Bertschinger et al.'s optimisation, so S_VK is their CI.
+bears_on:
+- THEORY-708
 ---
 
 # NOTE-966: Griffith and Koch — Quantifying synergistic mutual information

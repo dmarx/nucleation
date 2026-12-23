@@ -2702,9 +2702,9 @@ how an argument developed across stateless sessions settles into stable, address
 
 ### [SYNTHESIS-016](../record/syntheses.d/SYNTHESIS-016.md): Nucleating-argument: three accounts, one rule
 
-*Proposed 路 version 3*
+*Proposed 路 version 4*
 
-The account of the nucleating-argument line, over the accounts of its three parts: drift ([SYNTHESIS-014](../record/syntheses.d/SYNTHESIS-014.md)), anchors ([SYNTHESIS-013](../record/syntheses.d/SYNTHESIS-013.md)) and the costs of anchoring ([SYNTHESIS-015](../record/syntheses.d/SYNTHESIS-015.md)). They meet at [ADR-032](../record/decisions.d/ADR-032.md)'s rule for when to code an argument, which the anchors part justifies by drift ([CLAIM-176](../record/claims.d/CLAIM-176.md)) and the costs part by effort ([CLAIM-308](../record/claims.d/CLAIM-308.md)). Where the two justifications part is [CLAIM-630](../record/claims.d/CLAIM-630.md)'s, a derivation in the assistant's voice. The account adds nothing of its own; its standing is its components'.
+The account of the nucleating-argument line, over the accounts of its three parts: drift ([SYNTHESIS-014](../record/syntheses.d/SYNTHESIS-014.md)), anchors ([SYNTHESIS-013](../record/syntheses.d/SYNTHESIS-013.md)) and the costs of anchoring ([SYNTHESIS-015](../record/syntheses.d/SYNTHESIS-015.md)), with the line's formal account of what restatement keeps ([CLAIM-779](../record/claims.d/CLAIM-779.md), [CLAIM-773](../record/claims.d/CLAIM-773.md), [CLAIM-772](../record/claims.d/CLAIM-772.md)). They meet at the question of when to code an argument. The record codes one on its content ([ADR-072](../record/decisions.d/ADR-072.md)); the line holds two rules it compared, a second-occurrence rule justified by drift ([CLAIM-176](../record/claims.d/CLAIM-176.md)) and a cost-weighted one by effort ([CLAIM-308](../record/claims.d/CLAIM-308.md)). Where the two part is [CLAIM-630](../record/claims.d/CLAIM-630.md)'s, a derivation in the assistant's voice. The account adds nothing of its own; its standing is its components'.
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
@@ -2715,8 +2715,11 @@ The account of the nucleating-argument line, over the accounts of its three part
 | [CLAIM-186](../record/claims.d/CLAIM-186.md) | CLAIM | Active | Drift tracks arrival rate over anchoring rate |
 | [CLAIM-303](../record/claims.d/CLAIM-303.md) | CLAIM | Active | Filing is worth it only when reuse covers cost |
 | [CLAIM-308](../record/claims.d/CLAIM-308.md) | CLAIM | Active | Cost-weighted recurrence is the filing rule |
+| [CLAIM-779](../record/claims.d/CLAIM-779.md) | CLAIM | Active | Only exact copying keeps a feature's start |
+| [CLAIM-773](../record/claims.d/CLAIM-773.md) | CLAIM | Active | Drift splits by how each feature is copied |
+| [CLAIM-772](../record/claims.d/CLAIM-772.md) | CLAIM | Proposed | Forgetting and anchoring are one contraction |
 
-**What would show the account unfaithful:** A part account or component misstated or misattributed here; an in-force component of the line that no part account integrates; or a link stated here that neither a part account, a component nor [CLAIM-630](../record/claims.d/CLAIM-630.md) states.
+**What would show the account unfaithful:** A part account or component misstated or misattributed here; an in-force component of the line that neither this account nor a part account integrates; or a link stated here that neither a part account, a component nor [CLAIM-630](../record/claims.d/CLAIM-630.md) states.
 
 #### [SYNTHESIS-014](../record/syntheses.d/SYNTHESIS-014.md): Memoryless exchanges lose what was said
 
@@ -2807,7 +2810,7 @@ what a record of a developing argument or inquiry can secure through revision 鈥
 
 ### [SYNTHESIS-017](../record/syntheses.d/SYNTHESIS-017.md): Records secure traceability, not correctness
 
-*Proposed 路 version 6*
+*Proposed 路 version 7*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
@@ -2869,7 +2872,7 @@ what an apparatus of record-keeping makes determinate and how its grammar is fix
 - [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), set out under its first line: First Contact RL exchange: the self thesis mapped
 ### [SYNTHESIS-012](../record/syntheses.d/SYNTHESIS-012.md): The record's grammar is an amendable apparatus
 
-*Proposed 路 version 3*
+*Proposed 路 version 4*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
@@ -2903,6 +2906,8 @@ what an apparatus of record-keeping makes determinate and how its grammar is fix
 | [CLAIM-792](../record/claims.d/CLAIM-792.md) | CLAIM | Active | Noticing misfits delegated, not revision |
 | [CLAIM-1453](../record/claims.d/CLAIM-1453.md) | CLAIM | Active | A platform for institutional alignment must govern development |
 | [QUESTION-545](../record/questions.d/QUESTION-545.md) | QUESTION | Answered | What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model? |
+| [CLAIM-664](../record/claims.d/CLAIM-664.md) | CLAIM | Active | The record computes no withdrawals |
+| [CLAIM-783](../record/claims.d/CLAIM-783.md) | CLAIM | Active | Projected predicates bound drift by intersection |
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component whose line is record-as-apparatus left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
 
@@ -4763,7 +4768,7 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 
 ### [SYNTHESIS-128](../record/syntheses.d/SYNTHESIS-128.md): Gamed evaluators: the account
 
-*Proposed 路 version 1*
+*Proposed 路 version 2*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
@@ -4787,6 +4792,8 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 | [CLAIM-1443](../record/claims.d/CLAIM-1443.md) | CLAIM | Active | Optimization turns pathological by eroding its evaluators |
 | [CLAIM-1434](../record/claims.d/CLAIM-1434.md) | CLAIM | Proposed | A sycophantic chatbot withholds the other's eyes that apophany has lost |
 | [CLAIM-1444](../record/claims.d/CLAIM-1444.md) | CLAIM | Proposed | The model's narrative priors can be the dyad's attractor |
+| [CLAIM-1461](../record/claims.d/CLAIM-1461.md) | CLAIM | Proposed | Each position of a gamed evaluator yields to a different remedy |
+| [CLAIM-1463](../record/claims.d/CLAIM-1463.md) | CLAIM | Proposed | Removing the evaluator is the top rung of the sycophancy ladder and the last stage of the pathology |
 | [THEORY-2331](../record/theory.d/THEORY-2331.md) | THEORY | Proposed | Most define deception as intended; misleading need not be |
 | [THEORY-2332](../record/theory.d/THEORY-2332.md) | THEORY | Proposed | Self-deception needs a motive, not an intention |
 | [THEORY-2330](../record/theory.d/THEORY-2330.md) | THEORY | Proposed | Delusions are irrational beliefs, in degree not kind |

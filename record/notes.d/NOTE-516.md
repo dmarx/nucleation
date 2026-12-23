@@ -26,6 +26,8 @@ summary: >-
   mispredicts across phases; with 10% label noise, the sharp phases beat
   flat but poorly connected phase III, and double descent appears along the
   Hessian transition.
+bears_on:
+- THEORY-087
 ---
 
 

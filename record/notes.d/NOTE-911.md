@@ -44,6 +44,8 @@ summary: >-
   alone, and recovered from overload. Upkeep and query savings share one cost, but
   staleness is a constraint set by the user, not a priced term, and build cost,
   switching cost and storage are absent.
+bears_on:
+- CLAIM-303
 ---
 
 # NOTE-911: Labrinidis & Roussopoulos — Balancing performance and data freshness in web database servers

@@ -39,6 +39,9 @@ summary: >-
   not.
 bears_on:
 - CLAIM-340
+- CLAIM-341
+- CLAIM-342
+- QUESTION-121
 ---
 
 # NOTE-953: Sung, Rigotti & Lee — factorized goal and uncertainty codes in lateral PFC

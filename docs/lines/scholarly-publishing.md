@@ -34,7 +34,7 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 189 rest on it
+- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 190 rest on it
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
 - [CASE-131](../../record/cases.d/CASE-131.md) — The graph that asserted an unmade inference *(Active)*: 27 rest on it
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
@@ -62,6 +62,8 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-367](../../record/theory.d/THEORY-367.md) — Minimal witnesses are query-invariant *(Active)* ← [CLAIM-1321](../../record/claims.d/CLAIM-1321.md), [CLAIM-1573](../../record/claims.d/CLAIM-1573.md)
+- [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [TERM-064](../../record/terms.d/TERM-064.md)
 - [THEORY-836](../../record/theory.d/THEORY-836.md) — Nicaragua's independent outlets drifted to regime *(Active)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [THEORY-840](../../record/theory.d/THEORY-840.md) — V-information is estimable in high dimension *(Active)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [THEORY-842](../../record/theory.d/THEORY-842.md) — Voters' issue emphasis tracks news emphasis *(Active)* ← [TERM-064](../../record/terms.d/TERM-064.md)
@@ -70,6 +72,44 @@ through it.
 - [THEORY-1758](../../record/theory.d/THEORY-1758.md) — Publications as claim-and-support graphs *(Active)* ← [CLAIM-1273](../../record/claims.d/CLAIM-1273.md)
 - [THEORY-1918](../../record/theory.d/THEORY-1918.md) — Platforms cheapen exit, lack effective voice *(Active)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [THEORY-1968](../../record/theory.d/THEORY-1968.md) — Participation is meaningful as it shifts power *(Proposed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1033](../../record/notes.d/NOTE-1033.md) — Kleinberg and Raghavan — Algorithmic monoculture and social welfare *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1034](../../record/notes.d/NOTE-1034.md) — Bergemann and Morris — Information design, a unified perspective *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1035](../../record/notes.d/NOTE-1035.md) — Hyzen, Van den Bulck, Puppis, Kulig and Paulussen — Epistemic welfare and algorithmic recommender systems *(Skimmed)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1041](../../record/notes.d/NOTE-1041.md) — James, Hynes, Whelan, Dreher and Humphry — From access and transparency to refusal *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1044](../../record/notes.d/NOTE-1044.md) — Perdomo, Zrnic, Mendler-Dünner and Hardt — Performative prediction *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1046](../../record/notes.d/NOTE-1046.md) — McCombs and Shaw — The agenda-setting function of mass media *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1047](../../record/notes.d/NOTE-1047.md) — Barnehl and Schumacher — Media capture, captured *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1048](../../record/notes.d/NOTE-1048.md) — Xu, Zhao, Song, Stewart and Ermon — A theory of usable information under computational constraints *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1050](../../record/notes.d/NOTE-1050.md) — Espeland and Sauder — Rankings and reactivity *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1384](../../record/notes.d/NOTE-1384.md) — Cover — Violence and the word *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1501](../../record/notes.d/NOTE-1501.md) — Vaswani et al. — Attention is all you need *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1511](../../record/notes.d/NOTE-1511.md) — Klyubin, Polani & Nehaniv — Empowerment (2005) *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1514](../../record/notes.d/NOTE-1514.md) — Klyubin, Polani & Nehaniv — Keep your options open *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1559](../../record/notes.d/NOTE-1559.md) — Chen, Tan and Yan — General-purpose mechanical computing by origami circuit reconfiguration *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1600](../../record/notes.d/NOTE-1600.md) — Liu, Fang, Xu and Wang — Multistable origami metamaterials for mechanical learning *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1716](../../record/notes.d/NOTE-1716.md) — Kiczales, Lamping, Mendhekar, Maeda, Lopes, Loingtier and Irwin — Aspect-oriented programming *(Skimmed)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
+- [NOTE-1718](../../record/notes.d/NOTE-1718.md) — Kiczales, des Rivières and Bobrow — The Art of the Metaobject Protocol, chapter 5 *(Skimmed)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
+- [NOTE-1831](../../record/notes.d/NOTE-1831.md) — Clark, Ciccarese and Goble — Micropublications: a semantic model for claims, evidence, arguments and annotations in biomedical communications *(Read)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
+- [NOTE-1901](../../record/notes.d/NOTE-1901.md) — Ahmed (2021) — Complaint! *(Skimmed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1956](../../record/notes.d/NOTE-1956.md) — Chang et al. — Programmable branched flow of light *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1957](../../record/notes.d/NOTE-1957.md) — Bruna and Mallat — Invariant scattering convolution networks *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1958](../../record/notes.d/NOTE-1958.md) — Fel, Kowal et al. — Shaping and monitoring models through their internal representations *(Skimmed)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1959](../../record/notes.d/NOTE-1959.md) — Plate — Holographic reduced representations *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1960](../../record/notes.d/NOTE-1960.md) — Reisizadeh et al. — Hidden-state leakage in model unlearning *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1961](../../record/notes.d/NOTE-1961.md) — Elazar et al. — Amnesic Probing *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1967](../../record/notes.d/NOTE-1967.md) — Patsyk, Sivan, Segev and Bandres — Branched flow of light in a soap film *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1968](../../record/notes.d/NOTE-1968.md) — Márquez et al. — Angle multiplexing and Bragg selectivity in volume holography *(Skimmed)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1980](../../record/notes.d/NOTE-1980.md) — Braun et al. — Erased but not forgotten *(Skimmed)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1985](../../record/notes.d/NOTE-1985.md) — Kumar, Tan and Sharma — Probing classifiers are unreliable for concept removal *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1987](../../record/notes.d/NOTE-1987.md) — Lu et al. — When are concepts erased from diffusion models? *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1991](../../record/notes.d/NOTE-1991.md) — Ravfogel et al. — Null It Out (INLP) *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2459](../../record/notes.d/NOTE-2459.md) — Rietveld and Kiverstein — A Rich Landscape of Affordances, in Russian translation *(Read)* ← [DISTINCTION-009](../../record/distinctions.d/DISTINCTION-009.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -156,7 +196,7 @@ lines.
 
 ### TERM
 
-- [TERM-064](../../record/terms.d/TERM-064.md), Active, 189 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
+- [TERM-064](../../record/terms.d/TERM-064.md), Active, 190 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
 - [TERM-202](../../record/terms.d/TERM-202.md), Active, 5 rest on it: quality assurance (filtering what is made available) (also: distributed-agency)
 - [TERM-177](../../record/terms.d/TERM-177.md), Superseded, 2 rest on it: feed [complements [TERM-175](../../record/terms.d/TERM-175.md)] (also: records-of-inquiry)
 - [TERM-175](../../record/terms.d/TERM-175.md), Proposed, 1 rest on it: hyperarticle [complements [TERM-177](../../record/terms.d/TERM-177.md)] (also: records-of-inquiry)

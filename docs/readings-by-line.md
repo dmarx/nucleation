@@ -563,7 +563,7 @@ serve none.
 - [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, distributed-agency, dependence-and-domination, authenticity)*
 - [THEORY-1918](../record/theory.d/THEORY-1918.md): Platforms cheapen exit, lack effective voice *(used by 1)*
 - [THEORY-2147](../record/theory.d/THEORY-2147.md): Command–transition MI scores assistive interfaces *(used by 6; also realizability)*
-- [THEORY-2266](../record/theory.d/THEORY-2266.md): Frontal tDCS fails to raise mind-wandering *(used by 1)*
+- [THEORY-2266](../record/theory.d/THEORY-2266.md): Frontal tDCS fails to raise mind-wandering *(used by 2)*
 - [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also organizational-affect)*
 
 ## Normative judgment about organizations

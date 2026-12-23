@@ -45,7 +45,7 @@ summary: >-
   does not measure the term falling with the gain. The wording is the
   reader's; adopting it is the owner's call.
 bears_on:
-- QUESTION-tmpkj4cf
+- QUESTION-640
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1897 — Proposed; filed with this entry -->
 <!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the coordinate account this one is set beside -->

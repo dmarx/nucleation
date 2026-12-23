@@ -40,6 +40,8 @@ summary: >-
   the level where causation happens rests on the choice of a uniform
   intervention distribution at each level, which the paper adopts and
   does not test.
+bears_on:
+- QUESTION-040
 ---
 <!-- pattern-ok-file: retired-citations THEORY-071 — Proposed; compared, nothing here rests on them -->
 

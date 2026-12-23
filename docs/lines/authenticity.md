@@ -19,6 +19,7 @@ what makes a will-organization the agent's own, and normativity across the scale
 | TERM | 0 | 0 | 0 | 2 | 2 |
 | CASE | 2 | 0 | 0 | 0 | 2 |
 | ARG | 0 | 1 | 0 | 0 | 1 |
+| LEAD | 2 | 0 | 0 | 0 | 2 |
 
 ## Open questions
 
@@ -51,6 +52,8 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-1285](../../record/theory.d/THEORY-1285.md) — Whose action it is results from individuation *(Active)* ← [QUESTION-011](../../record/questions.d/QUESTION-011.md), [CASE-128](../../record/cases.d/CASE-128.md)
+- [NOTE-2180](../../record/notes.d/NOTE-2180.md) — Tomasello and Vaish — Origins of Human Cooperation and Morality *(Read)* ← [CLAIM-096](../../record/claims.d/CLAIM-096.md), [QUESTION-007](../../record/questions.d/QUESTION-007.md)
+- [NOTE-2185](../../record/notes.d/NOTE-2185.md) — Tomasello et al. — Understanding and sharing intentions: The origins of cultural cognition *(Read)* ← [CLAIM-096](../../record/claims.d/CLAIM-096.md), [QUESTION-007](../../record/questions.d/QUESTION-007.md)
 - [THEORY-027](../../record/theory.d/THEORY-027.md) — Liberalism and Pareto clash despite comparability *(Active)* ← [QUESTION-007](../../record/questions.d/QUESTION-007.md)
 - [THEORY-029](../../record/theory.d/THEORY-029.md) — Higher-order attitudes can't confer ownership *(Proposed)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
 - [THEORY-040](../../record/theory.d/THEORY-040.md) — Manipulation cases have no shown historical escape *(Proposed)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
@@ -71,6 +74,24 @@ through it.
 - [THEORY-1987](../../record/theory.d/THEORY-1987.md) — Attributability and accountability deserts differ *(Proposed)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
 - [THEORY-2000](../../record/theory.d/THEORY-2000.md) — Blameless postmortems aim correction at systems *(Proposed)* ← [CLAIM-742](../../record/claims.d/CLAIM-742.md)
 - [THEORY-2294](../../record/theory.d/THEORY-2294.md) — Leaders keep postmortems blameless *(Active)* ← [CLAIM-742](../../record/claims.d/CLAIM-742.md)
+- [NOTE-847](../../record/notes.d/NOTE-847.md) — Harland — Beyond the Moral Influence Theory? *(Read)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
+- [NOTE-1126](../../record/notes.d/NOTE-1126.md) — Friedkin, Jia & Bullo — A theory of the evolution of social power *(Read)* ← [CLAIM-364](../../record/claims.d/CLAIM-364.md)
+- [NOTE-1130](../../record/notes.d/NOTE-1130.md) — Gerstner et al. — Eligibility traces and plasticity on behavioral time scales *(Read)* ← [CLAIM-364](../../record/claims.d/CLAIM-364.md)
+- [NOTE-1135](../../record/notes.d/NOTE-1135.md) — Jia, MirTabatabaei, Friedkin & Bullo — Opinion dynamics and the evolution of social power in influence networks *(Read)* ← [CLAIM-364](../../record/claims.d/CLAIM-364.md)
+- [NOTE-1147](../../record/notes.d/NOTE-1147.md) — Jacobs, Jordan, Nowlan and Hinton — Adaptive mixtures of local experts *(Read)* ← [CLAIM-362](../../record/claims.d/CLAIM-362.md)
+- [NOTE-1466](../../record/notes.d/NOTE-1466.md) — Saligrama — information before commitment in safe adaptive control *(Read)* ← [CASE-128](../../record/cases.d/CASE-128.md)
+- [NOTE-1531](../../record/notes.d/NOTE-1531.md) — Deci & Ryan — The General Causality Orientations Scale *(Read)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
+- [NOTE-1734](../../record/notes.d/NOTE-1734.md) — Millum (2025) — No Right to an Open Future *(Read)* ← [CASE-128](../../record/cases.d/CASE-128.md)
+- [NOTE-1755](../../record/notes.d/NOTE-1755.md) — Muñoz et al. (2020) — Researcher Perspectives on Ethical Considerations in Adaptive Deep Brain Stimulation Trials *(Skimmed)* ← [CASE-128](../../record/cases.d/CASE-128.md)
+- [NOTE-1891](../../record/notes.d/NOTE-1891.md) — Lovett and Riedener (2021) — Group Agents and Moral Status: What Can We Owe to Organizations? *(Read)* ← [CLAIM-104](../../record/claims.d/CLAIM-104.md)
+- [NOTE-1895](../../record/notes.d/NOTE-1895.md) — Thompson (2022) — Groups as intergenerational agents: Responsibility through time and change *(Read)* ← [CLAIM-104](../../record/claims.d/CLAIM-104.md)
+- [NOTE-1924](../../record/notes.d/NOTE-1924.md) — Marcuse (1964) — One-Dimensional Man *(Read)* ← [QUESTION-057](../../record/questions.d/QUESTION-057.md)
+- [NOTE-2007](../../record/notes.d/NOTE-2007.md) — Zeiser (2024) — Owning Decisions: AI Decision-Support and the Attributability-Gap *(Read)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
+- [NOTE-2048](../../record/notes.d/NOTE-2048.md) — Shoemaker — Blameworthy but Unblamable: A Paradox of Corporate Responsibility *(Skimmed)* ← [CLAIM-742](../../record/claims.d/CLAIM-742.md)
+- [NOTE-2053](../../record/notes.d/NOTE-2053.md) — King — Two Faces of Desert *(Read)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
+- [NOTE-2058](../../record/notes.d/NOTE-2058.md) — Strawson — Freedom and Resentment *(Read)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
+- [NOTE-2082](../../record/notes.d/NOTE-2082.md) — Lunney and Lueder — Postmortem Culture: Learning from Failure *(Read)* ← [CLAIM-742](../../record/claims.d/CLAIM-742.md)
+- [NOTE-2391](../../record/notes.d/NOTE-2391.md) — Rogers, Suriar, Lueder, Deo and Sudhakar — Postmortem Culture: Learning from Failure (workbook) *(Read)* ← [CLAIM-742](../../record/claims.d/CLAIM-742.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -124,6 +145,11 @@ lines.
 ### ARG
 
 - [ARG-030](../../record/arguments.d/ARG-030.md), Proposed, 0 rest on it: Low supervisory cost → non-domination not all [concludes [CLAIM-362](../../record/claims.d/CLAIM-362.md)]
+
+### LEAD
+
+- [LEAD-528](../../record/leads.d/LEAD-528.md), Open, 0 rest on it: Decide whether to reopen the authenticity line [advances [CLAIM-016](../../record/claims.d/CLAIM-016.md), [QUESTION-007](../../record/questions.d/QUESTION-007.md), [TERM-006](../../record/terms.d/TERM-006.md)]
+- [LEAD-560](../../record/leads.d/LEAD-560.md), Open, 0 rest on it: Decide whether the relativized definition of cross-scale concordance removes the reason the original cross-scale concordance term was set aside [advances [TERM-012](../../record/terms.d/TERM-012.md)]
 
 ## Existing accounts
 

@@ -44,7 +44,7 @@ source:
 - LIT-2629
 bears_on:
 - QUESTION-318
-- QUESTION-tmpkj4cf
+- QUESTION-640
 summary: >-
   Zhu (2026), [LIT-2629](../literature.d/LIT-2629.md), read in [NOTE-1989](../notes.d/NOTE-1989.md) (v1 in full to §8, v3
   skimmed). On Qwen2.5-1.5B, with reduced replications on Llama-3.2-1B

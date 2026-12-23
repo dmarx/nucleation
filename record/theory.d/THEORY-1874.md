@@ -45,7 +45,7 @@ summary: >-
   rival diagnosis to TIES's sign conflicts, [THEORY-107](THEORY-107.md). The wording is
   the reader's; adopting it is the owner's call.
 bears_on:
-- QUESTION-tmpkj4cf
+- QUESTION-640
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1898 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 

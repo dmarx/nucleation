@@ -20,7 +20,7 @@ affective states as properties of organized systems, read through Frijda — the
 | CASE | 9 | 5 | 0 | 1 | 15 |
 | ARG | 1 | 7 | 2 | 0 | 10 |
 | DISTINCTION | 0 | 8 | 1 | 0 | 9 |
-| LEAD | 25 | 0 | 0 | 1 | 26 |
+| LEAD | 31 | 0 | 0 | 1 | 32 |
 
 ## Open questions
 
@@ -114,6 +114,13 @@ through it.
 - [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Active)* ← [CLAIM-039](../../record/claims.d/CLAIM-039.md), [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-432](../../record/claims.d/CLAIM-432.md), [QUESTION-053](../../record/questions.d/QUESTION-053.md)
 - [THEORY-2609](../../record/theory.d/THEORY-2609.md) — Communication is information transfer designed to influence, by intention or by selection *(Proposed)* ← [CLAIM-1437](../../record/claims.d/CLAIM-1437.md), [CLAIM-1973](../../record/claims.d/CLAIM-1973.md), [QUESTION-544](../../record/questions.d/QUESTION-544.md), [ARG-314](../../record/arguments.d/ARG-314.md)
 - [LIT-1438](../../record/literature.d/LIT-1438.md) — The current status of research on the structure of evaluative space *(Active)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-897](../../record/claims.d/CLAIM-897.md), [CLAIM-898](../../record/claims.d/CLAIM-898.md), [CLAIM-899](../../record/claims.d/CLAIM-899.md)
+- [NOTE-1143](../../record/notes.d/NOTE-1143.md) — Balduzzi et al. — Open-ended learning in symmetric zero-sum games *(Read)* ← [CLAIM-434](../../record/claims.d/CLAIM-434.md), [CLAIM-436](../../record/claims.d/CLAIM-436.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1155](../../record/notes.d/NOTE-1155.md) — Balduzzi et al. — Re-evaluating evaluation *(Read)* ← [CLAIM-436](../../record/claims.d/CLAIM-436.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-446](../../record/claims.d/CLAIM-446.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1429](../../record/notes.d/NOTE-1429.md) — Abuhamdeh — Investigating the flow experience *(Read)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-441](../../record/claims.d/CLAIM-441.md), [TERM-076](../../record/terms.d/TERM-076.md)
+- [NOTE-2297](../../record/notes.d/NOTE-2297.md) — Rheinberg, Manig, Kliegl, Engeser and Vollmeyer — Flow at work, happiness in leisure *(Read)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-441](../../record/claims.d/CLAIM-441.md), [TERM-076](../../record/terms.d/TERM-076.md)
+- [NOTE-2298](../../record/notes.d/NOTE-2298.md) — Engeser and Baumann — Fluctuation of flow and affect in everyday life *(Read)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-441](../../record/claims.d/CLAIM-441.md), [TERM-076](../../record/terms.d/TERM-076.md)
+- [NOTE-2471](../../record/notes.d/NOTE-2471.md) — Scarantino — How to Do Things with Emotional Expressions: The Theory of Affective Pragmatics *(Read)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-442](../../record/claims.d/CLAIM-442.md), [CLAIM-1437](../../record/claims.d/CLAIM-1437.md), [CLAIM-1479](../../record/claims.d/CLAIM-1479.md)
+- [NOTE-2539](../../record/notes.d/NOTE-2539.md) — Keltner and Haidt — Social Functions of Emotions at Four Levels of Analysis *(Read)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md), [CLAIM-1437](../../record/claims.d/CLAIM-1437.md), [CLAIM-1471](../../record/claims.d/CLAIM-1471.md)
 - [THEORY-101](../../record/theory.d/THEORY-101.md) — Consciousness began as hedonic valence *(Proposed)* ← [CLAIM-435](../../record/claims.d/CLAIM-435.md), [QUESTION-059](../../record/questions.d/QUESTION-059.md), [TERM-076](../../record/terms.d/TERM-076.md)
 - [THEORY-894](../../record/theory.d/THEORY-894.md) — Every finite game is potential plus harmonic *(Active)* ← [CLAIM-434](../../record/claims.d/CLAIM-434.md), [QUESTION-268](../../record/questions.d/QUESTION-268.md), [TERM-076](../../record/terms.d/TERM-076.md)
 - [THEORY-2229](../../record/theory.d/THEORY-2229.md) — Split-brain splits perception, not responses *(Proposed)* ← [CLAIM-003](../../record/claims.d/CLAIM-003.md), [QUESTION-061](../../record/questions.d/QUESTION-061.md), [ARG-202](../../record/arguments.d/ARG-202.md)
@@ -121,6 +128,14 @@ through it.
 - [THEORY-2328](../../record/theory.d/THEORY-2328.md) — Expressed emotions inform observers by inference and by reaction *(Active)* ← [CLAIM-1468](../../record/claims.d/CLAIM-1468.md), [QUESTION-544](../../record/questions.d/QUESTION-544.md), [ARG-307](../../record/arguments.d/ARG-307.md)
 - [THEORY-2605](../../record/theory.d/THEORY-2605.md) — Momentary flow goes with momentary happiness at work *(Proposed)* ← [CLAIM-441](../../record/claims.d/CLAIM-441.md), [CLAIM-872](../../record/claims.d/CLAIM-872.md), [ARG-313](../../record/arguments.d/ARG-313.md)
 - [LIT-1468](../../record/literature.d/LIT-1468.md) — Deeply Felt Affect: The Emergence of Valence in Deep Active Inference *(Active)* ← [CLAIM-438](../../record/claims.d/CLAIM-438.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md), [CLAIM-468](../../record/claims.d/CLAIM-468.md)
+- [NOTE-1153](../../record/notes.d/NOTE-1153.md) — Wolpert & Tumer — Optimal reward functions in distributed reinforcement learning *(Read)* ← [CLAIM-436](../../record/claims.d/CLAIM-436.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-2319](../../record/notes.d/NOTE-2319.md) — de Haan et al., the split-brain review, read as a stand-in for Pinto et al. 2017 on whether access and experience divide together *(Read)* ← [CLAIM-003](../../record/claims.d/CLAIM-003.md), [CLAIM-039](../../record/claims.d/CLAIM-039.md), [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-2392](../../record/notes.d/NOTE-2392.md) — State of Indiana — Complaint against Richard Sackler et al. *(Skimmed)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-432](../../record/claims.d/CLAIM-432.md), [CASE-405](../../record/cases.d/CASE-405.md)
+- [NOTE-2410](../../record/notes.d/NOTE-2410.md) — Council on Ethics, Norwegian Government Pension Fund Global — Recommendation to remove Siemens AG from the watch list *(Read)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-432](../../record/claims.d/CLAIM-432.md), [CASE-405](../../record/cases.d/CASE-405.md)
+- [NOTE-2457](../../record/notes.d/NOTE-2457.md) — Slaby, Mühlhoff and Wüschner — Affective Arrangements *(Read)* ← [CLAIM-1473](../../record/claims.d/CLAIM-1473.md), [CLAIM-1962](../../record/claims.d/CLAIM-1962.md), [TERM-193](../../record/terms.d/TERM-193.md)
+- [NOTE-2488](../../record/notes.d/NOTE-2488.md) — Phillips, blindsight read as degraded conscious vision under conservative report criteria *(Read)* ← [CLAIM-003](../../record/claims.d/CLAIM-003.md), [CLAIM-1418](../../record/claims.d/CLAIM-1418.md), [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-2526](../../record/notes.d/NOTE-2526.md) — Ilies et al. — Flow at work and basic psychological needs *(Read)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-441](../../record/claims.d/CLAIM-441.md)
+- [NOTE-2527](../../record/notes.d/NOTE-2527.md) — Vargas et al. — Lead yourself to the zone and be happy *(Read)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-441](../../record/claims.d/CLAIM-441.md)
 - [THEORY-045](../../record/theory.d/THEORY-045.md) — Felt affect is experience of the regulatory state *(Proposed)* ← [QUESTION-059](../../record/questions.d/QUESTION-059.md), [TERM-076](../../record/terms.d/TERM-076.md)
 - [THEORY-062](../../record/theory.d/THEORY-062.md) — Reliability, not a supervisor, arbitrates control *(Proposed)* ← [CLAIM-447](../../record/claims.d/CLAIM-447.md), [CLAIM-1939](../../record/claims.d/CLAIM-1939.md)
 - [THEORY-090](../../record/theory.d/THEORY-090.md) — Basic affective consciousness is subcortical *(Proposed)* ← [CLAIM-435](../../record/claims.d/CLAIM-435.md), [QUESTION-059](../../record/questions.d/QUESTION-059.md)
@@ -135,6 +150,26 @@ through it.
 - [LIT-1451](../../record/literature.d/LIT-1451.md) — Emotions are emergent processes: they require a dynamic computational architecture *(Active)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md)
 - [LIT-1458](../../record/literature.d/LIT-1458.md) — Levels of valence *(Active)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-437](../../record/claims.d/CLAIM-437.md)
 - [LIT-1878](../../record/literature.d/LIT-1878.md) — On the mechanics of goal striving: Experimental evidence of coasting and shifting *(Active)* ← [CLAIM-468](../../record/claims.d/CLAIM-468.md), [CLAIM-505](../../record/claims.d/CLAIM-505.md)
+- [NOTE-799](../../record/notes.d/NOTE-799.md) — Luppi et al. — A synergistic workspace for human consciousness *(Read)* ← [CLAIM-003](../../record/claims.d/CLAIM-003.md), [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-1096](../../record/notes.d/NOTE-1096.md) — Flayelle et al. — A taxonomy of technology design features that promote potentially addictive online behaviours *(Read)* ← [CLAIM-432](../../record/claims.d/CLAIM-432.md), [CASE-151](../../record/cases.d/CASE-151.md)
+- [NOTE-1126](../../record/notes.d/NOTE-1126.md) — Friedkin, Jia & Bullo — A theory of the evolution of social power *(Read)* ← [CLAIM-448](../../record/claims.d/CLAIM-448.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1135](../../record/notes.d/NOTE-1135.md) — Jia, MirTabatabaei, Friedkin & Bullo — Opinion dynamics and the evolution of social power in influence networks *(Read)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-448](../../record/claims.d/CLAIM-448.md)
+- [NOTE-1141](../../record/notes.d/NOTE-1141.md) — Son et al. — QTRAN: learning to factorize with transformation *(Read)* ← [CLAIM-436](../../record/claims.d/CLAIM-436.md), [CLAIM-448](../../record/claims.d/CLAIM-448.md)
+- [NOTE-1142](../../record/notes.d/NOTE-1142.md) — Hart & Mas-Colell — A simple adaptive procedure leading to correlated equilibrium *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1144](../../record/notes.d/NOTE-1144.md) — Sato & Crutchfield — Coupled replicator equations for the dynamics of learning in multiagent systems *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1146](../../record/notes.d/NOTE-1146.md) — Czarnecki et al. — Real world games look like spinning tops *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1149](../../record/notes.d/NOTE-1149.md) — Börgers & Sarin — Learning through reinforcement and replicator dynamics *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1150](../../record/notes.d/NOTE-1150.md) — Foerster et al. — Learning with opponent-learning awareness *(Read)* ← [CLAIM-448](../../record/claims.d/CLAIM-448.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1154](../../record/notes.d/NOTE-1154.md) — Rashid et al. — QMIX: monotonic value function factorisation *(Read)* ← [CLAIM-448](../../record/claims.d/CLAIM-448.md), [CLAIM-451](../../record/claims.d/CLAIM-451.md)
+- [NOTE-1438](../../record/notes.d/NOTE-1438.md) — Thürmer, Scheier & Carver — Coasting and shifting *(Read)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-468](../../record/claims.d/CLAIM-468.md)
+- [NOTE-1442](../../record/notes.d/NOTE-1442.md) — Fulford, Johnson, Llabre & Carver — Pushing and coasting *(Read)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-468](../../record/claims.d/CLAIM-468.md)
+- [NOTE-1450](../../record/notes.d/NOTE-1450.md) — Orehek, Bessarabova, Chen & Kruglanski — Positive affect as feedback *(Read)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md), [CLAIM-468](../../record/claims.d/CLAIM-468.md)
+- [NOTE-2195](../../record/notes.d/NOTE-2195.md) — Tomasello — Social cognition and metacognition in great apes: a theory *(Read)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md), [QUESTION-266](../../record/questions.d/QUESTION-266.md)
+- [NOTE-2377](../../record/notes.d/NOTE-2377.md) — Federal Reserve — Wells Fargo no longer subject to the 2018 asset growth restriction *(Read)* ← [CASE-151](../../record/cases.d/CASE-151.md), [CASE-405](../../record/cases.d/CASE-405.md)
+- [NOTE-2390](../../record/notes.d/NOTE-2390.md) — Gallo, Lynch and Tomy — Out of Site, Out of Mind? The Role of the Government-Appointed Corporate Monitor *(Read)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-432](../../record/claims.d/CLAIM-432.md)
+- [NOTE-2403](../../record/notes.d/NOTE-2403.md) — Knight — Slammed for Bribery, Siemens Continued to Ignore Red Flags *(Read)* ← [CLAIM-432](../../record/claims.d/CLAIM-432.md), [CASE-405](../../record/cases.d/CASE-405.md)
+- [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-1962](../../record/claims.d/CLAIM-1962.md), [TERM-193](../../record/terms.d/TERM-193.md)
+- [NOTE-2497](../../record/notes.d/NOTE-2497.md) — Van Kleef — How Emotions Regulate Social Life: The Emotions as Social Information (EASI) Model *(Read)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-442](../../record/claims.d/CLAIM-442.md)
 - [THEORY-027](../../record/theory.d/THEORY-027.md) — Liberalism and Pareto clash despite comparability *(Active)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md)
 - [THEORY-056](../../record/theory.d/THEORY-056.md) — Regulation is not separate from emotion generation *(Proposed)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md)
 - [THEORY-057](../../record/theory.d/THEORY-057.md) — Emotion categories are not natural kinds *(Proposed)* ← [QUESTION-044](../../record/questions.d/QUESTION-044.md)
@@ -210,6 +245,64 @@ through it.
 - [LIT-3352](../../record/literature.d/LIT-3352.md) — The Interaction of Person-Affect-Cognition-Execution (I-PACE) model for addictive behaviors: Update, generalization to addictive behaviors beyond internet-use disorders, and specification of the process character of addictive behaviors *(Deferred)* ← [CLAIM-1567](../../record/claims.d/CLAIM-1567.md)
 - [LIT-3464](../../record/literature.d/LIT-3464.md) — Learning reinforces curiosity for related information *(Deferred)* ← [CLAIM-1761](../../record/claims.d/CLAIM-1761.md)
 - [LIT-3511](../../record/literature.d/LIT-3511.md) — The experience of effort in ADHD: a scoping review *(Deferred)* ← [CLAIM-1769](../../record/claims.d/CLAIM-1769.md)
+- [NOTE-761](../../record/notes.d/NOTE-761.md) — Theriault et al. — Allostasis at the core of brain function *(Read)* ← [QUESTION-059](../../record/questions.d/QUESTION-059.md)
+- [NOTE-768](../../record/notes.d/NOTE-768.md) — Nowak et al. — Functional Synchronization *(Read)* ← [QUESTION-053](../../record/questions.d/QUESTION-053.md)
+- [NOTE-785](../../record/notes.d/NOTE-785.md) — Brouillet and Friston — Relative fluency (unfelt vs felt) in active inference *(Read)* ← [QUESTION-059](../../record/questions.d/QUESTION-059.md)
+- [NOTE-812](../../record/notes.d/NOTE-812.md) — Cogitate Consortium — Adversarial testing of GNWT and IIT *(Read)* ← [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-818](../../record/notes.d/NOTE-818.md) — Gidon, Aru and Larkum — Does neural computation feel like something? *(Read)* ← [QUESTION-059](../../record/questions.d/QUESTION-059.md)
+- [NOTE-994](../../record/notes.d/NOTE-994.md) — Borg, Harrison, Stazicker & Salomons — Is the folk concept of pain polyeidic? *(Read)* ← [QUESTION-059](../../record/questions.d/QUESTION-059.md)
+- [NOTE-1007](../../record/notes.d/NOTE-1007.md) — Reuter, Sienhold & Sytsma — Putting pain in its proper place *(Read)* ← [QUESTION-059](../../record/questions.d/QUESTION-059.md)
+- [NOTE-1056](../../record/notes.d/NOTE-1056.md) — Gładziejewski — Real patterns, the predictive mind, and the manifest image *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1063](../../record/notes.d/NOTE-1063.md) — Laukkonen, Friston & Chandaria — A beautiful loop *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1066](../../record/notes.d/NOTE-1066.md) — Carruthers & Gennaro — Higher-Order Theories of Consciousness (SEP) *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1069](../../record/notes.d/NOTE-1069.md) — Gurnee — Verbalizable representations form a global workspace in language models *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1071](../../record/notes.d/NOTE-1071.md) — Graziano — Illusionism big and small *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1072](../../record/notes.d/NOTE-1072.md) — FEMA — National Incident Management System, third edition *(Skimmed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Cooley — Human nature and the social order *(Skimmed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1085](../../record/notes.d/NOTE-1085.md) — Lerman, Yan & Wu — The majority illusion in social networks *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1101](../../record/notes.d/NOTE-1101.md) — The current status of research on the structure of evaluative space *(Read)* ← [CLAIM-435](../../record/claims.d/CLAIM-435.md)
+- [NOTE-1112](../../record/notes.d/NOTE-1112.md) — Theory of Value: An Axiomatic Analysis of Economic Equilibrium *(Skimmed)* ← [CLAIM-436](../../record/claims.d/CLAIM-436.md)
+- [NOTE-1120](../../record/notes.d/NOTE-1120.md) — Brown, Price & Dombrovski — Anxiety as a disorder of uncertainty *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1122](../../record/notes.d/NOTE-1122.md) — Juhász — Temporary protection and technology adoption (December 2015 draft) *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1123](../../record/notes.d/NOTE-1123.md) — De Kleine et al. — Impaired action-safety learning and excessive relief during avoidance *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1125](../../record/notes.d/NOTE-1125.md) — Bjørnskov, Voigt & Khesali — Unconstitutional states of emergency (2021 working paper) *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1127](../../record/notes.d/NOTE-1127.md) — Chou, Wilson & Smith — The influence of anxiety on exploration *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1128](../../record/notes.d/NOTE-1128.md) — Goodson et al. — The standalone effect of safety behavior manipulations *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1133](../../record/notes.d/NOTE-1133.md) — Ku & Finch — Routines die hard: ontological agency in securitisation *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1134](../../record/notes.d/NOTE-1134.md) — Mancinelli & Bach — A systematic review of human avoidance learning *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1136](../../record/notes.d/NOTE-1136.md) — Zorowitz, Momennejad & Daw — Anxiety, avoidance, and sequential evaluation *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1137](../../record/notes.d/NOTE-1137.md) — Craske et al. — Maximizing exposure therapy: an inhibitory learning approach *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1138](../../record/notes.d/NOTE-1138.md) — Friston et al. — Active inference and learning *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1140](../../record/notes.d/NOTE-1140.md) — Kaisers & Tuyls — Frequency adjusted multi-agent Q-learning *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1151](../../record/notes.d/NOTE-1151.md) — Leibo et al. — Multi-agent reinforcement learning in sequential social dilemmas *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1152](../../record/notes.d/NOTE-1152.md) — Foerster et al. — Counterfactual multi-agent policy gradients *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1156](../../record/notes.d/NOTE-1156.md) — Omidshafiei et al. — α-Rank: multi-agent evaluation by evolution *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1159](../../record/notes.d/NOTE-1159.md) — Kwon and Perchet — Blackwell approachability with partial monitoring: optimal convergence rates *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1162](../../record/notes.d/NOTE-1162.md) — Lattimore and Szepesvári — Cleaning up the neighborhood: a full classification for adversarial partial monitoring *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1164](../../record/notes.d/NOTE-1164.md) — Bartók, Foster, Pál, Rakhlin and Szepesvári — Partial monitoring: classification, regret bounds and algorithms *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1330](../../record/notes.d/NOTE-1330.md) — Chowdhury & Mémoli — Network Gromov–Wasserstein *(Read)* ← [CLAIM-448](../../record/claims.d/CLAIM-448.md)
+- [NOTE-1406](../../record/notes.d/NOTE-1406.md) — Revonsuo — Binding and the phenomenal unity of consciousness *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1482](../../record/notes.d/NOTE-1482.md) — Bencherki — A pre-individual perspective to organizational action *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1543](../../record/notes.d/NOTE-1543.md) — Lucas & Griffiths — Learning the form of causal relationships with hierarchical Bayesian models *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1546](../../record/notes.d/NOTE-1546.md) — Jiang & Lucas — Actively learning to learn causal relationships *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1548](../../record/notes.d/NOTE-1548.md) — Mathys et al. — Uncertainty in perception and the Hierarchical Gaussian Filter *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1552](../../record/notes.d/NOTE-1552.md) — Mathys, Daunizeau, Friston & Stephan — A Bayesian foundation for individual learning under uncertainty *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-1975](../../record/notes.d/NOTE-1975.md) — Hubinger et al. — Sleeper Agents *(Read)* ← [CLAIM-448](../../record/claims.d/CLAIM-448.md)
+- [NOTE-2184](../../record/notes.d/NOTE-2184.md) — Recht — Announcing The Irrational Decision *(Read)* ← [CLAIM-440](../../record/claims.d/CLAIM-440.md)
+- [NOTE-2299](../../record/notes.d/NOTE-2299.md) — Sridhar, Biagi and Wake, read for whether an instruction on the link from threat to action moves avoidance with threat expectancy unchanged *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-2300](../../record/notes.d/NOTE-2300.md) — Vestring and colleagues, read for whether a drug changes the weight objective threat has on approach while the threat itself is held fixed *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-2317](../../record/notes.d/NOTE-2317.md) — Brascamp, Blake and Knapen, unreportable rivalry switches, read for what removing awareness of a switch removes from fronto-parietal cortex *(Read)* ← [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-2318](../../record/notes.d/NOTE-2318.md) — Kapoor et al., prefrontal decoding of rivalry without report, read for whether its no-report design removes post-perceptual cognition *(Read)* ← [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-2332](../../record/notes.d/NOTE-2332.md) — Meckes, Cole, Gee and Lancaster, read for whether cutting a safety behaviour with exposure held fixed produces lasting change *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-2478](../../record/notes.d/NOTE-2478.md) — Korn and colleagues, read for whether lorazepam changes defensive behaviour while the rated threat probability stays the same *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-2502](../../record/notes.d/NOTE-2502.md) — Godfrey-Smith — review of Schechter, Self-Consciousness and 'Split' Brains *(Read)* ← [CLAIM-039](../../record/claims.d/CLAIM-039.md)
+- [NOTE-2515](../../record/notes.d/NOTE-2515.md) — Hurley — Unity and Objectivity *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-2529](../../record/notes.d/NOTE-2529.md) — Vervliet and Indekeu, read for whether avoidance returns after extinction with threat belief corrected *(Read)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md)
+- [NOTE-2531](../../record/notes.d/NOTE-2531.md) — Canales-Johnson et al., front-to-back information flow tracking bistable perception with and without report *(Read)* ← [QUESTION-061](../../record/questions.d/QUESTION-061.md)
+- [NOTE-2541](../../record/notes.d/NOTE-2541.md) — Thurgood et al. — SLO alerting that fires on the share of an error budget spent and sets urgency by burn rate *(Read)* ← [CLAIM-1262](../../record/claims.d/CLAIM-1262.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -225,7 +318,6 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CASE-151](../../record/cases.d/CASE-151.md): 1 relation(s) inside, 7 outside; also on distributed-agency, gamed-evaluators: Wells Fargo's Community Bank, 2002–2016
 - [CLAIM-1211](../../record/claims.d/CLAIM-1211.md): 1 relation(s) inside, 6 outside; also on rightful-power: Emergency regimes are cheaper to enter than leave
 - [CLAIM-1516](../../record/claims.d/CLAIM-1516.md): 0 relation(s) inside, 6 outside; also on distributed-agency: An influential node has several centralities that can come apart
 - [CLAIM-1916](../../record/claims.d/CLAIM-1916.md): 0 relation(s) inside, 6 outside; also on dependence-and-domination: An advertiser can profit from the gap between what an agent is susceptible to and what serves it, and adaptive targeting has an incentive to keep the gap open
@@ -239,8 +331,9 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1509](../../record/claims.d/CLAIM-1509.md): 1 relation(s) inside, 2 outside; also on pragmatic-transport: A resharing policy probed across transformed content samples a perspective's character
 - [CASE-504](../../record/cases.d/CASE-504.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: A child whose distress stabilizes a marriage
 - [LEAD-269](../../record/leads.d/LEAD-269.md): 1 relation(s) inside, 2 outside; also on will-organization: Tell a governance heuristic from an action heuristic: after clear feedback in one of several tasks that share a cue, test whether the shift toward deliberation generalizes across the tasks that share it, including those where intuition is still right, measured by response time and markers of deliberation apart from the choice
+- [LEAD-599](../../record/leads.d/LEAD-599.md): 1 relation(s) inside, 2 outside; also on transient-support, dependence-and-domination, gamed-evaluators: Decide whether the claim on care transfer is related to the claims the exchange sets beside it
 - [CLAIM-1510](../../record/claims.d/CLAIM-1510.md): 0 relation(s) inside, 1 outside; also on pragmatic-transport: A curator between evaluative domains transports distinctions partially
-- No relation at all: [QUESTION-019](../../record/questions.d/QUESTION-019.md), [QUESTION-561](../../record/questions.d/QUESTION-561.md), [QUESTION-593](../../record/questions.d/QUESTION-593.md), [QUESTION-638](../../record/questions.d/QUESTION-638.md), [TERM-209](../../record/terms.d/TERM-209.md), [CASE-014](../../record/cases.d/CASE-014.md), [CASE-024](../../record/cases.d/CASE-024.md)
+- No relation at all: [QUESTION-561](../../record/questions.d/QUESTION-561.md), [QUESTION-593](../../record/questions.d/QUESTION-593.md), [QUESTION-638](../../record/questions.d/QUESTION-638.md), [TERM-209](../../record/terms.d/TERM-209.md), [CASE-014](../../record/cases.d/CASE-014.md), [CASE-024](../../record/cases.d/CASE-024.md)
 
 ## All members
 
@@ -501,6 +594,12 @@ lines.
 - [LEAD-336](../../record/leads.d/LEAD-336.md), Open, 0 rest on it: Read a primary wanting-liking dissociation study and an outside replication [advances [THEORY-893](../../record/theory.d/THEORY-893.md), [THEORY-895](../../record/theory.d/THEORY-895.md)]
 - [LEAD-414](../../record/leads.d/LEAD-414.md), Open, 0 rest on it: Vary encounter availability with independently elicited commitments and response dispositions held fixed, and measure attainment of endorsed pursuits rather than clicks [advances [CLAIM-1518](../../record/claims.d/CLAIM-1518.md), [CLAIM-1896](../../record/claims.d/CLAIM-1896.md)] (also: will-organization)
 - [LEAD-508](../../record/leads.d/LEAD-508.md), Open, 0 rest on it: Read Butler's temporal interpersonal emotion systems, for whether a coupled emotional system is a group subject of affect [advances [QUESTION-053](../../record/questions.d/QUESTION-053.md)]
+- [LEAD-542](../../record/leads.d/LEAD-542.md), Open, 0 rest on it: Decide whether to file pursuit-supporting against consumption-optimizing curation as a distinction of its own [advances [DISTINCTION-008](../../record/distinctions.d/DISTINCTION-008.md), [DISTINCTION-025](../../record/distinctions.d/DISTINCTION-025.md)] (also: distributed-agency)
+- [LEAD-565](../../record/leads.d/LEAD-565.md), Open, 0 rest on it: Decide whether to reopen the Microsoft specimen case, now that the owner has asked again about "What is it like to be Microsoft?" [advances [QUESTION-019](../../record/questions.d/QUESTION-019.md)] (also: will-organization)
+- [LEAD-570](../../record/leads.d/LEAD-570.md), Open, 0 rest on it: Choose between readings (a) and (b) of a bid-only advertising auction against the curation claim's definition of curation [advances [CLAIM-1532](../../record/claims.d/CLAIM-1532.md)] (also: distributed-agency)
+- [LEAD-576](../../record/leads.d/LEAD-576.md), Open, 0 rest on it: Decide whether the appraisal-as-negotiation claim's first defeater reads "in a system whose rankings agree on every pair" to match version 8's concession [advances [CLAIM-440](../../record/claims.d/CLAIM-440.md)] (also: distributed-agency)
+- [LEAD-599](../../record/leads.d/LEAD-599.md), Open, 0 rest on it: Decide whether the claim on care transfer is related to the claims the exchange sets beside it [advances [CLAIM-1476](../../record/claims.d/CLAIM-1476.md)] (also: transient-support, dependence-and-domination, gamed-evaluators)
+- [LEAD-640](../../record/leads.d/LEAD-640.md), Open, 0 rest on it: Decide whether the executed settling model moves the acyclic-record-as-artifact claim's warrant from interpretive to demonstrated [advances [CLAIM-448](../../record/claims.d/CLAIM-448.md)] (also: distributed-agency)
 - [LEAD-041](../../record/leads.d/LEAD-041.md), Done, 0 rest on it: Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives [advances [CLAIM-440](../../record/claims.d/CLAIM-440.md), [QUESTION-601](../../record/questions.d/QUESTION-601.md)] (also: distributed-agency)
 
 ## Existing accounts

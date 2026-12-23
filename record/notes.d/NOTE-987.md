@@ -45,6 +45,8 @@ bears_on:
 - QUESTION-115
 - QUESTION-218
 - QUESTION-222
+- THEORY-257
+- THEORY-733
 ---
 <!-- pattern-ok-file: retired-citations THEORY-497, THEORY-257 — Proposed; the accounts this reading bears on, open, nothing here rests on their being settled -->
 

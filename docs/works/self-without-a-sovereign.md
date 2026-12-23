@@ -51,6 +51,10 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-1360](../../record/notes.d/NOTE-1360.md) — Franklin — The Autobiography of Benjamin Franklin *(Read)* ← [CLAIM-425](../../record/claims.d/CLAIM-425.md), [CLAIM-426](../../record/claims.d/CLAIM-426.md)
+- [NOTE-1378](../../record/notes.d/NOTE-1378.md) — Carstens and Land — Hyperstition: an introduction *(Read)* ← [CLAIM-425](../../record/claims.d/CLAIM-425.md), [CLAIM-426](../../record/claims.d/CLAIM-426.md)
+- [NOTE-1482](../../record/notes.d/NOTE-1482.md) — Bencherki — A pre-individual perspective to organizational action *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-563](../../record/theory.d/THEORY-563.md) — Consciousness is a coarse real pattern *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
@@ -60,13 +64,45 @@ through it.
 - [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-1396](../../record/literature.d/LIT-1396.md) — Hyperstition: An Introduction *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
 - [LIT-1397](../../record/literature.d/LIT-1397.md) — Fallibility, reflexivity, and the human uncertainty principle *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
+- [NOTE-1056](../../record/notes.d/NOTE-1056.md) — Gładziejewski — Real patterns, the predictive mind, and the manifest image *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1063](../../record/notes.d/NOTE-1063.md) — Laukkonen, Friston & Chandaria — A beautiful loop *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1066](../../record/notes.d/NOTE-1066.md) — Carruthers & Gennaro — Higher-Order Theories of Consciousness (SEP) *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1069](../../record/notes.d/NOTE-1069.md) — Gurnee — Verbalizable representations form a global workspace in language models *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1071](../../record/notes.d/NOTE-1071.md) — Graziano — Illusionism big and small *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1072](../../record/notes.d/NOTE-1072.md) — FEMA — National Incident Management System, third edition *(Skimmed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1074](../../record/notes.d/NOTE-1074.md) — Wacquant — A concise genealogy and anatomy of habitus *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1075](../../record/notes.d/NOTE-1075.md) — Swidler — Culture in action *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1077](../../record/notes.d/NOTE-1077.md) — Abbott — Linked ecologies (through its French precursor) *(Skimmed)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1078](../../record/notes.d/NOTE-1078.md) — Sewell — A theory of structure *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Cooley — Human nature and the social order *(Skimmed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1085](../../record/notes.d/NOTE-1085.md) — Lerman, Yan & Wu — The majority illusion in social networks *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1092](../../record/notes.d/NOTE-1092.md) — Penglase — The unspoken whiteness of Brazilian jiu-jitsu *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1361](../../record/notes.d/NOTE-1361.md) — International Court of Justice — Chagos advisory opinion *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1362](../../record/notes.d/NOTE-1362.md) — Soros — Fallibility, reflexivity, and the human uncertainty principle *(Read)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
+- [NOTE-1365](../../record/notes.d/NOTE-1365.md) — Human Rights Watch — That's When the Nightmare Started *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1405](../../record/notes.d/NOTE-1405.md) — Pettigrew and Tropp — Meta-analytic tests of three mediators of contact *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1406](../../record/notes.d/NOTE-1406.md) — Revonsuo — Binding and the phenomenal unity of consciousness *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1408](../../record/notes.d/NOTE-1408.md) — Pettigrew — Intergroup contact theory *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1409](../../record/notes.d/NOTE-1409.md) — Merton — The self-fulfilling prophecy *(Read)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
+- [NOTE-1411](../../record/notes.d/NOTE-1411.md) — Seeley et al. — Stop signals provide cross inhibition in honeybee swarms *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1489](../../record/notes.d/NOTE-1489.md) — Tsoukas & Chia — On organizational becoming *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-2461](../../record/notes.d/NOTE-2461.md) — Rust — Minimal Group Agency: A Bio-Social Ontology *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2470](../../record/notes.d/NOTE-2470.md) — Gallagher — The socially extended mind *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2484](../../record/notes.d/NOTE-2484.md) — The limits of individualism are not the limits of rationality *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2491](../../record/notes.d/NOTE-2491.md) — Nave — Every body’s gotta eat: why autonomous systems can’t live on prediction-error minimization alone *(Skimmed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2500](../../record/notes.d/NOTE-2500.md) — García-Godínez — From group to institutional agency *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2515](../../record/notes.d/NOTE-2515.md) — Hurley — Unity and Objectivity *(Read)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [NOTE-2516](../../record/notes.d/NOTE-2516.md) — Kirchhoff and Kiverstein (2020), Attuning to the World *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-2524](../../record/notes.d/NOTE-2524.md) — Petersson — Team Reasoning and Collective Intentionality *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2537](../../record/notes.d/NOTE-2537.md) — Browne — Why should we team reason? *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-425](../../record/claims.d/CLAIM-425.md): 1 relation(s) inside, 10 outside; also on distributed-agency: Self-governance: authority from grounds
 - [CLAIM-1133](../../record/claims.d/CLAIM-1133.md): 1 relation(s) inside, 2 outside; also on distributed-agency: A team: pseudo-self with separable perspectives
 
 ## All members

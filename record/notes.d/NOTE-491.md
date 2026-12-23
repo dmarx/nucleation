@@ -24,6 +24,8 @@ summary: >-
   objection to any functional definition. What survives is that
   psychological states may be computational states of an automaton, typed
   by the laws they fall under.
+bears_on:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named for the premise this reading narrows, no relation claimed -->
 

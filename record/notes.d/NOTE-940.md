@@ -28,6 +28,8 @@ summary: >-
   and Ulam-map lattices show it detecting the coupling direction where
   time-delayed mutual information fails; a heart–breath pair shows an
   asymmetry that the author says a common trigger could also explain.
+bears_on:
+- TERM-057
 ---
 
 # NOTE-940: Schreiber — Measuring information transfer

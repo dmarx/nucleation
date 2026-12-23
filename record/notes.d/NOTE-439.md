@@ -32,6 +32,7 @@ bears_on:
 - THEORY-029
 - THEORY-040
 - THEORY-050
+- THEORY-056
 ---
 <!-- pattern-ok-file: retired-citations THEORY-029, THEORY-040, THEORY-056, THEORY-050 — Proposed; this reading's bearing on them is stated, nothing here rests on them -->
 

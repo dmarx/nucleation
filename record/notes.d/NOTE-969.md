@@ -39,6 +39,8 @@ bears_on:
 - CLAIM-331
 - THEORY-257
 - QUESTION-218
+- THEORY-661
+- CLAIM-157
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-969: Eyink and Aluie — Localness of energy cascade I

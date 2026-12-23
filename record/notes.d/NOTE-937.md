@@ -31,6 +31,8 @@ summary: >-
   bounds. It is zero exactly when the other source is Blackwell-sufficient.
   The measures are non-negative, satisfy the bivariate PI axioms and the
   identity property, and are a convex programme, but are bivariate only.
+bears_on:
+- CLAIM-335
 ---
 
 # NOTE-937: Bertschinger, Rauh, Olbrich, Jost and Ay — Quantifying unique information

@@ -28,13 +28,13 @@ summary: >-
   read-and-file skill apply it, and the bearings without an edge are left
   to a sweep by readers.
 ---
-<!-- pattern-ok-file: retired-citations ADR-tmpobjth, ADR-tmpassmt, ADR-200, CLAIM-806, CLAIM-796, CLAIM-013, ARG-312, ARG-184, CLAIM-1076, THEORY-1663, THEORY-2181, THEORY-250 — Proposed or Rejected; the decisions this one builds on and the cases it was tried on -->
+<!-- pattern-ok-file: retired-citations ADR-tmpobjth, ADR-202, ADR-200, CLAIM-806, CLAIM-796, CLAIM-013, ARG-312, ARG-184, CLAIM-1076, THEORY-1663, THEORY-2181, THEORY-250 — Proposed or Rejected; the decisions this one builds on and the cases it was tried on -->
 
 # ADR-tmpfindg: A reading bears on a claim through a THEORY per finding, or through an ARG when the bearing needs another premise
 
 ## Context
 
-A reading records each of its bearings as a bullet in its NOTE's "Bearing on the record". Since [ADR-tmpassmt](ADR-tmpassmt.md) the NOTE's `bears_on` names the entry each bullet leads with. Since [ADR-tmpobjth](ADR-tmpobjth.md) a THEORY can `objects_to` a claim. But a bullet is not an item. Nothing can cite it, reply to it or count it. Its verdict on the claim reaches the record's structure only if some THEORY of the work happens to carry the matching edge.
+A reading records each of its bearings as a bullet in its NOTE's "Bearing on the record". Since [ADR-202](ADR-202.md) the NOTE's `bears_on` names the entry each bullet leads with. Since [ADR-tmpobjth](ADR-tmpobjth.md) a THEORY can `objects_to` a claim. But a bullet is not an item. Nothing can cite it, reply to it or count it. Its verdict on the claim reaches the record's structure only if some THEORY of the work happens to carry the matching edge.
 
 The owner, on 2026-12-22, set out two ways to give it structure:
 
@@ -68,7 +68,7 @@ And: "what makes ARGs useful is less that they can be used as intermediate objec
    - another claim of the record's own.
 
    The ARG concludes the claim, or a claim that `objects_to` it. Its status is the verdict on the inference ([ADR-061](ADR-061.md)). It does not put an edge on the THEORY: the inference is the record's, and an edge on the THEORY would credit the authors with it.
-5. **No structure for what bears on nothing.** A parallel, a mapping or a test "not as evidence for or against" stays prose. It goes in the THEORY's Parallels where it is worth keeping ([ADR-200](ADR-200.md)), or nowhere. "None" gets no bullet ([ADR-tmpassmt](ADR-tmpassmt.md), point 6).
+5. **No structure for what bears on nothing.** A parallel, a mapping or a test "not as evidence for or against" stays prose. It goes in the THEORY's Parallels where it is worth keeping ([ADR-200](ADR-200.md)), or nowhere. "None" gets no bullet ([ADR-202](ADR-202.md), point 6).
 6. **Applied now.** The file-reading brief (v8) and the read-and-file skill ask for a THEORY per finding and apply points 3 to 5. Bearings already written are sorted by a sweep of readers, objections first, each into points 1, 3, 4 or 5. A bullet's words do not say its route.
 
 ## Tried on a sample
