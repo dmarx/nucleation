@@ -34,6 +34,7 @@ summary: >-
 bears_on:
 - THEORY-014
 - THEORY-013
+- THEORY-012
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-013 — Proposed; this reading bears on it without settling its promote_when -->

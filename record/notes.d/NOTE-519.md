@@ -26,6 +26,8 @@ summary: >-
   for 2N > n; det(Ω⁻¹) ~ λ, so Ē_test → ∞ at 2N = n unless the test set is
   within σ² ≲ λ of the training set. N/n → ∞ recovers Gaussian kernel
   regression. Theory matches MNIST, Fashion- and Kannada-MNIST.
+bears_on:
+- THEORY-086
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->

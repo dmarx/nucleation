@@ -33,6 +33,7 @@ bears_on:
 - THEORY-018
 - QUESTION-027
 - CLAIM-193
+- THEORY-002
 ---
 <!-- pattern-ok-file: retired-citations THEORY-002, CLAIM-193 — Proposed or Open; the theory, claim and question this reading bears on, open -->
 

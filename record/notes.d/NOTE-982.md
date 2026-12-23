@@ -41,6 +41,14 @@ bears_on:
 - QUESTION-217
 - QUESTION-220
 - QUESTION-221
+- THEORY-661
+- CLAIM-157
+- THEORY-733
+- THEORY-257
+- CLAIM-331
+- CLAIM-327
+- CLAIM-388
+- THEORY-755
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, CLAIM-327, THEORY-257 — Proposed; open claims and readings this reading is set beside and does not address, nothing here rests on their being settled -->
 # NOTE-982: Constantin, E and Titi — Onsager's conjecture on energy conservation

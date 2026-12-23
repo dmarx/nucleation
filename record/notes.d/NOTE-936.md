@@ -30,6 +30,9 @@ summary: >-
   I(S; R). Interaction information is synergy minus redundancy for three
   variables and a signed mixture for four, which explains its negativity
   and its +1 bit for both 3-parity and three copies.
+bears_on:
+- THEORY-712
+- CLAIM-335
 ---
 
 # NOTE-936: Williams and Beer — Nonnegative decomposition of multivariate information

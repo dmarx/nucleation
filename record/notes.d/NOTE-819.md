@@ -29,6 +29,7 @@ summary: >-
 bears_on:
 - CLAIM-179
 - CLAIM-182
+- CLAIM-180
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-179, CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 

@@ -34,6 +34,7 @@ summary: >-
   not reproduced by the null it describes.
 bears_on:
 - THEORY-043
+- THEORY-026
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the accounts this reading is placed against, not as support -->

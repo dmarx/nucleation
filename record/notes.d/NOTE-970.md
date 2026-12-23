@@ -43,6 +43,13 @@ bears_on:
 - CLAIM-157
 - QUESTION-222
 - THEORY-709
+- QUESTION-217
+- QUESTION-220
+- QUESTION-221
+- QUESTION-218
+- CLAIM-331
+- THEORY-257
+- THEORY-733
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-157, THEORY-257 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-970: Granero-Belinchón, Roux and Garnier — Scaling of information in turbulence

@@ -25,6 +25,8 @@ summary: >-
   preserving" without body, history and autobiographical memory, and no
   "person behind the mask" for a role player, whose identity is a shifting
   distribution of roles. Argued by method and scenario; nothing is measured.
+bears_on:
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this reading bears on, not leaned on -->
 
