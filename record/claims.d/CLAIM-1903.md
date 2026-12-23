@@ -12,7 +12,22 @@ statement: >-
   capabilities through which its own governance can be evaluated,
   contested and replaced, with investigation, standard-setting, evaluation,
   delivery, adjudication and revision of its rules held apart
-version: 1
+version: 3
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    No longer a member of the work rightful-power. That work has no
+    manuscript, and its membership is ADR-169's reading of the
+    factorization's Work VIII, which does not state, use or cite this
+    claim (ADR-178); it carries the line rightful-power, which the work is
+    named for and is not.
+- version: 3
+  date: '2026-12-23'
+  note: >-
+    A member of the work rightful-power again, at the owner's word of
+    2026-12-23: a work still being planned may extend its plan with later
+    developments (ADR-tmpf2qsd). Version 2's removal is undone.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -29,9 +44,9 @@ line:
 - rightful-power
 - dependence-and-domination
 works:
-- rightful-power
 - developmental-organization-of-alignment
 - organizational-origins-of-misalignment
+- rightful-power
 rests_on:
 - CLAIM-673
 - CLAIM-727

@@ -1,0 +1,5 @@
+<!-- scratch/manuscripts/justificatory-stewardship/motivating/U2-request-duty-toward-justifiability.md -->
+<!-- Verbatim from the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02; https://chatgpt.com/share/6b108119-0d98-83e9-ab3e-e0730ad212ed), turn U2: the owner's question and the EMT case. Decoded with scratch/tools/chatgpt_share.py. The owner's words. -->
+
+===== U2 (user) 2026-12-02 19:03 UTC =====
+What I'm particularly interested in here is examining the potential existence of something like a duty towards justifiability. As a motivating example: consider an EMT delivering a patient to an ER and the receiving nurse inquiring why the patient is being administered a common, low risk intervention like oxygen nasal canula. In spite of the intervention being low risk, the EMT has a duty to communicate a justification, both towards the receiving nurse so they can take over care without unnecessary duplicated effort or risk of inadvertently discontinuing a justified intervention, as well as to the patient to ensure the care the EMT determined was merited for that patient is maintained.

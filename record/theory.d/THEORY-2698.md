@@ -13,23 +13,6 @@ statement: >-
   destroys the control it was meant to secure
 version: 4
 history:
-- version: 4
-  date: '2026-12-23'
-  note: >-
-    Statement narrowed at the owner's "Make all three changes". It said
-    that holding a loop variable fixed by intervention destroys the
-    control; it now says so of an intervention that cuts the loop. The
-    case that showed the difference is a bathtub whose depth is held by
-    adjusting gravity, in NOTE-2600. The qualification is the filer's,
-    and Weinberger's text does not draw it. The end of the old statement
-    read: the longer-scale relation holds only while the loop's own
-    variables are free to adjust, so holding one of them fixed by
-    intervention destroys the control it was meant to secure.
-- version: 3
-  date: '2026-12-23'
-  note: >-
-    Connection to THEORY-2699 added, with a limit on the statement found in
-    NOTE-2600. The statement itself is unchanged, pending the owner.
 - version: 2
   date: '2026-12-22'
   note: >-
@@ -49,6 +32,23 @@ history:
     when a variable on the loop is held fixed. A measured system counts,
     and so does a proof for a stated class of models. More examples of
     feedback that omit the clamped case do not.
+- version: 3
+  date: '2026-12-23'
+  note: >-
+    Connection to THEORY-2699 added, with a limit on the statement found in
+    NOTE-2600. The statement itself is unchanged, pending the owner.
+- version: 4
+  date: '2026-12-23'
+  note: >-
+    Statement narrowed at the owner's "Make all three changes". It said
+    that holding a loop variable fixed by intervention destroys the
+    control; it now says so of an intervention that cuts the loop. The
+    case that showed the difference is a bathtub whose depth is held by
+    adjusting gravity, in NOTE-2600. The qualification is the filer's,
+    and Weinberger's text does not draw it. The end of the old statement
+    read: the longer-scale relation holds only while the loop's own
+    variables are free to adjust, so holding one of them fixed by
+    intervention destroys the control it was meant to secure.
 warrant: interpretive
 defeated_if: >-
   A control system in which a variable on the stabilizing loop is held fixed

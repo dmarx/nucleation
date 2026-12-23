@@ -1,0 +1,4 @@
+<!-- scratch/manuscripts/capability-restraint-relational-freedom/motivating/U19-owner-method.md — exchange "Assess Depp Heard Abuse", share https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, turn U19 (the owner's method, assuming the judgment accurate; CLAIM-718). Verbatim from the decoded transcript; nothing trimmed or paraphrased inside the turn. -->
+
+===== U19 (user) 2026-11-16 09:15 UTC =====
+measurement challenges aside, we can still examine scenarios from the perspective of trying to ascertain what kinds of properties we feel productive vs coercive scenarios should exhibit. what are desirable properties for an organization of relationships? instead of assuming a toolkit for objective measurement even exists, let's instead examine how we would describe various relationships if we took for granted that our particular normative judgement about that relationship was accurate?
