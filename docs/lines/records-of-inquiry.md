@@ -240,7 +240,7 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-1820](../../record/claims.d/CLAIM-1820.md): 0 relation(s) inside, 6 outside; also on learning-and-inquiry: Requirements can develop through cooperation in five senses that need separate arguments
+- [CLAIM-1820](../../record/claims.d/CLAIM-1820.md): 0 relation(s) inside, 8 outside; also on learning-and-inquiry: Requirements can develop through cooperation in five senses that need separate arguments
 - [CLAIM-789](../../record/claims.d/CLAIM-789.md): 1 relation(s) inside, 4 outside; also on nucleating-argument, record-as-apparatus: Exact copying conserves staleness
 - [CLAIM-1680](../../record/claims.d/CLAIM-1680.md): 0 relation(s) inside, 4 outside; also on distributed-agency: A capability an organization can reproduce is distinct from one it presently realizes
 - [CLAIM-1342](../../record/claims.d/CLAIM-1342.md): 0 relation(s) inside, 3 outside: Check each parameter's reading in toy models

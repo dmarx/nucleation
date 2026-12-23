@@ -37,7 +37,7 @@ under this skill.
 
 - **There is a WORK document for it.** If there is none, file one
   (`luria new work`) by decision, on the model of ADR-106 and
-  ADR-tmpmxdj1: its slug, its title and summary (the work's label and
+  ADR-205: its slug, its title and summary (the work's label and
   blurb, read wherever a view names the work), a body saying what the
   work argues, its form and where to read it, and its first members. The summary names the request and the draft, and, once it
   exists, the directory. The `works` vocabulary is read off these
@@ -45,7 +45,7 @@ under this skill.
 - **Members are found by reading**, under ADR-178's rule (which
   superseded ADR-104's). While a work has only a plan and no prose, an
   entry filed later may also join it as an extension of the plan
-  (ADR-tmpf2qsd); drafting revisits those like any other member. A CLAIM or ARG is a member when the manuscript, or
+  (ADR-206); drafting revisits those like any other member. A CLAIM or ARG is a member when the manuscript, or
   a passage offered for it, states its proposition, uses it as a step, or
   cites it anywhere: text, reference list, provenance table or anchor list.
   A citation is rebutted only when reading shows it mispaired (the entry

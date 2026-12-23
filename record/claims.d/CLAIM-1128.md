@@ -29,7 +29,7 @@ history:
   note: >-
     A member of the work self-without-a-sovereign again, at the owner's
     word of 2026-12-23: a work still being planned may extend its plan with
-    later developments (ADR-tmpf2qsd). The previous version's removal is
+    later developments (ADR-206). The previous version's removal is
     undone.
 role: thesis
 warrant: interpretive

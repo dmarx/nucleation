@@ -128,13 +128,13 @@ luria's pending report counts.
 - [CLAIM-570](../../record/claims.d/CLAIM-570.md) — Budgets where indistinct is reachable: an up-set *(Active)*: 4 rest on it, demonstrated
 - [CLAIM-1013](../../record/claims.d/CLAIM-1013.md) — Current function does not fix learnability *(Proposed)*: 4 rest on it, interpretive
 - [CLAIM-1066](../../record/claims.d/CLAIM-1066.md) — Slow modes carry identity, must stay controllable *(Active)*: 4 rest on it, interpretive
+- [CASE-300](../../record/cases.d/CASE-300.md) — Who changes the record's grammar *(Active)*: 4 rest on it
 - [CASE-389](../../record/cases.d/CASE-389.md) — Seed sets in kinetic constraint growth *(Active)*: 4 rest on it
 - [CLAIM-568](../../record/claims.d/CLAIM-568.md) — Four ways a transition can fail *(Active)*: 3 rest on it, interpretive
 - [CLAIM-1036](../../record/claims.d/CLAIM-1036.md) — Self-changing values fix no scalar optimum *(Proposed)*: 3 rest on it, demonstrated
 - [CLAIM-1243](../../record/claims.d/CLAIM-1243.md) — Three kinds of relational uncertainty *(Active)*: 3 rest on it, interpretive
 - [TERM-164](../../record/terms.d/TERM-164.md) — destructive lock-in *(Active)*: 3 rest on it
 - [CASE-212](../../record/cases.d/CASE-212.md) — Three demands and four configurations *(Active)*: 3 rest on it
-- [CASE-300](../../record/cases.d/CASE-300.md) — Who changes the record's grammar *(Active)*: 3 rest on it
 - [CASE-315](../../record/cases.d/CASE-315.md) — Readiness simulator: spend-matching, carry-over *(Active)*: 3 rest on it
 - [CASE-326](../../record/cases.d/CASE-326.md) — One cost model for stored work *(Active)*: 3 rest on it
 
@@ -887,9 +887,9 @@ lines.
 - [CASE-199](../../record/cases.d/CASE-199.md), Active, 13 rest on it: Three configurations with one-way costs [illustrates [CLAIM-581](../../record/claims.d/CLAIM-581.md), [CLAIM-590](../../record/claims.d/CLAIM-590.md)]
 - [CASE-357](../../record/cases.d/CASE-357.md), Active, 12 rest on it: Trigger residue after suppressive fine-tuning [draws_on [THEORY-1900](../../record/theory.d/THEORY-1900.md), [THEORY-1902](../../record/theory.d/THEORY-1902.md)] (also: learned-structure, distributed-agency)
 - [CASE-295](../../record/cases.d/CASE-295.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 5 rest on it: A stipulated two-step acquisition [bears_on [QUESTION-495](../../record/questions.d/QUESTION-495.md)] (also: learned-structure)
+- [CASE-300](../../record/cases.d/CASE-300.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 4 rest on it: Who changes the record's grammar [bears_on [QUESTION-388](../../record/questions.d/QUESTION-388.md)] (also: record-as-apparatus)
 - [CASE-389](../../record/cases.d/CASE-389.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 4 rest on it: Seed sets in kinetic constraint growth [bears_on [QUESTION-380](../../record/questions.d/QUESTION-380.md); illustrates [CLAIM-562](../../record/claims.d/CLAIM-562.md), [CLAIM-599](../../record/claims.d/CLAIM-599.md); draws_on [THEORY-1418](../../record/theory.d/THEORY-1418.md), [THEORY-1451](../../record/theory.d/THEORY-1451.md)] (also: formal-apparatus)
 - [CASE-212](../../record/cases.d/CASE-212.md), Active, 3 rest on it: Three demands and four configurations [illustrates [CLAIM-586](../../record/claims.d/CLAIM-586.md)]
-- [CASE-300](../../record/cases.d/CASE-300.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Who changes the record's grammar [bears_on [QUESTION-388](../../record/questions.d/QUESTION-388.md)] (also: record-as-apparatus)
 - [CASE-315](../../record/cases.d/CASE-315.md), Active, 3 rest on it: Readiness simulator: spend-matching, carry-over [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, formal-apparatus, governing-possibility)
 - [CASE-326](../../record/cases.d/CASE-326.md), Active, 3 rest on it: One cost model for stored work [illustrates [CLAIM-891](../../record/claims.d/CLAIM-891.md); draws_on [THEORY-348](../../record/theory.d/THEORY-348.md), [THEORY-351](../../record/theory.d/THEORY-351.md)] (also: distributed-agency, nucleating-argument)
 - [CASE-236](../../record/cases.d/CASE-236.md), Active, 2 rest on it: Chain and complete graph on n + 1 configurations [illustrates [CLAIM-581](../../record/claims.d/CLAIM-581.md)] (also: formal-apparatus)

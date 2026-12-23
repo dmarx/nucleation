@@ -17,15 +17,16 @@ A document is awaiting a decision when its status is in its scheme's `undecided`
 - DISTINCTION: `Deferred`, `Proposed`
 - SYNTHESIS: `Proposed`
 - LINE: `Proposed`
+- WORK: `Proposed`
 - EXEC: `Proposed`
 
 Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their status.
 
-**4331 document(s) awaiting a decision, 36 undated.**
+**4332 document(s) awaiting a decision, 36 undated.**
 
 ## LITs
 
-1071 of the 4331.
+1071 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -1103,7 +1104,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## THEORYs
 
-1577 of the 4331.
+1577 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -1143,7 +1144,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-22 | Proposed | [THEORY-2175](../../record/theory.d/THEORY-2175.md) | 4 | 17 | Jumping to lower states yields 1/i visits |
 | 2026-11-22 | Proposed | [THEORY-2184](../../record/theory.d/THEORY-2184.md) | 4 | 13 | BA model needs growth and linear attachment |
 | 2026-11-27 | Proposed | [THEORY-2324](../../record/theory.d/THEORY-2324.md) | 4 | 7 | Chatbots can co-create delusions in the vulnerable by drift |
-| 2026-12-02 | Proposed | [THEORY-2341](../../record/theory.d/THEORY-2341.md) | 4 | 3 | Rational belief often rests on reasons the believer does not hold |
+| 2026-12-02 | Proposed | [THEORY-2341](../../record/theory.d/THEORY-2341.md) | 4 | 4 | Rational belief often rests on reasons the believer does not hold |
 | 2026-12-09 | Proposed | [THEORY-2643](../../record/theory.d/THEORY-2643.md) | 4 | 14 | A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms |
 | 2026-12-09 | Proposed | [THEORY-2642](../../record/theory.d/THEORY-2642.md) | 4 | 13 | Most accounts of why extinction is bad put the value lost somewhere other than the species, and disease vectors are the case the field accepts as a possible exception |
 | 2026-12-09 | Proposed | [THEORY-2651](../../record/theory.d/THEORY-2651.md) | 4 | 9 | Systemic evil, the system of natural selection that makes pain and suffering nomologically necessary, is an axiological evil without a chooser, and a problem for anyone who holds that the world is overall not bad |
@@ -1488,7 +1489,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-10-09 | Proposed | [THEORY-201](../../record/theory.d/THEORY-201.md) | 0 | 29 | Training size sets the depth of learned hierarchy |
 | 2026-10-09 | Proposed | [THEORY-199](../../record/theory.d/THEORY-199.md) | 0 | 24 | Top class is lost at a sharp noise threshold |
 | 2026-10-09 | Proposed | [THEORY-167](../../record/theory.d/THEORY-167.md) | 0 | 22 | All wondertales share one function sequence |
-| 2026-10-09 | Proposed | [THEORY-173](../../record/theory.d/THEORY-173.md) | 0 | 18 | Large models are cultural technologies, not agents |
+| 2026-10-09 | Proposed | [THEORY-173](../../record/theory.d/THEORY-173.md) | 0 | 19 | Large models are cultural technologies, not agents |
 | 2026-10-09 | Proposed | [THEORY-157](../../record/theory.d/THEORY-157.md) | 0 | 15 | Sufficiency theorems hold in Markov categories |
 | 2026-10-09 | Proposed | [THEORY-170](../../record/theory.d/THEORY-170.md) | 0 | 14 | Languages differ in what they oblige, not allow |
 | 2026-10-09 | Proposed | [THEORY-200](../../record/theory.d/THEORY-200.md) | 0 | 8 | Deep nets gain synonym invariance as they learn |
@@ -2244,8 +2245,8 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-19 | Proposed | [THEORY-2009](../../record/theory.d/THEORY-2009.md) | 0 | 17 | SGD can be attracted to symmetry-induced sets |
 | 2026-11-19 | Proposed | [THEORY-2065](../../record/theory.d/THEORY-2065.md) | 0 | 17 | Mixing prerequisite skills speeds learning |
 | 2026-11-19 | Proposed | [THEORY-2066](../../record/theory.d/THEORY-2066.md) | 0 | 12 | Specialized late data helps distant domains |
+| 2026-11-19 | Proposed | [THEORY-2094](../../record/theory.d/THEORY-2094.md) | 0 | 12 | Paradigms enable puzzles and expose anomalies |
 | 2026-11-19 | Proposed | [THEORY-2045](../../record/theory.d/THEORY-2045.md) | 0 | 11 | Active learning usually but not reliably helps |
-| 2026-11-19 | Proposed | [THEORY-2094](../../record/theory.d/THEORY-2094.md) | 0 | 11 | Paradigms enable puzzles and expose anomalies |
 | 2026-11-19 | Proposed | [THEORY-2043](../../record/theory.d/THEORY-2043.md) | 0 | 10 | Contraction gives exponential convergence |
 | 2026-11-19 | Proposed | [THEORY-2055](../../record/theory.d/THEORY-2055.md) | 0 | 10 | Covering partitions only coarsen under GD |
 | 2026-11-19 | Proposed | [THEORY-2049](../../record/theory.d/THEORY-2049.md) | 0 | 9 | Test-time training matches attention, not recall |
@@ -2687,7 +2688,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## ADRs
 
-10 of the 4331.
+10 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -2704,7 +2705,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## QUESTIONs
 
-6 of the 4331.
+6 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -2717,7 +2718,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## CLAIMs
 
-1036 of the 4331.
+1037 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -2754,12 +2755,12 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-26 | Proposed | [CLAIM-1437](../../record/claims.d/CLAIM-1437.md) | 6 | 83 | Emotion communicates affect to the grantor |
 | 2026-11-26 | Proposed | [CLAIM-1376](../../record/claims.d/CLAIM-1376.md) | 6 | 11 | Claimed and granted readiness are one kind at two levels |
 | 2026-11-27 | Proposed | [CLAIM-1385](../../record/claims.d/CLAIM-1385.md) | 6 | 13 | A delusional aha is closure reached on an unfinished Gestalt |
-| 2026-12-06 | Proposed | [CLAIM-1896](../../record/claims.d/CLAIM-1896.md) | 6 | 33 | An environment of immediately available options short-circuits an endorsed pursuit |
+| 2026-12-06 | Proposed | [CLAIM-1896](../../record/claims.d/CLAIM-1896.md) | 6 | 34 | An environment of immediately available options short-circuits an endorsed pursuit |
 | 2026-11-12 | Proposed | [CLAIM-649](../../record/claims.d/CLAIM-649.md) | 5 | 38 | Absent response is diagnostic evidence |
 | 2026-11-21 | Proposed | [CLAIM-785](../../record/claims.d/CLAIM-785.md) | 5 | 19 | Each predicate constrains later revisions |
 | 2026-11-26 | Proposed | [CLAIM-1391](../../record/claims.d/CLAIM-1391.md) | 5 | 32 | A conversation can nucleate a delusion that outlasts it |
 | 2026-11-27 | Proposed | [CLAIM-1405](../../record/claims.d/CLAIM-1405.md) | 5 | 18 | Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it |
-| 2026-12-06 | Proposed | [CLAIM-1894](../../record/claims.d/CLAIM-1894.md) | 5 | 22 | Display advertising ignores the creator's standing over which advertisers they platform |
+| 2026-12-06 | Proposed | [CLAIM-1894](../../record/claims.d/CLAIM-1894.md) | 5 | 23 | Display advertising ignores the creator's standing over which advertisers they platform |
 | 2026-10-11 | Proposed | [CLAIM-174](../../record/claims.d/CLAIM-174.md) | 4 | 137 | Three tests for agency, a fourth for will |
 | 2026-10-16 | Proposed | [CLAIM-327](../../record/claims.d/CLAIM-327.md) | 4 | 104 | Collective variables are dynamics when read |
 | 2026-10-31 | Proposed | [CLAIM-519](../../record/claims.d/CLAIM-519.md) | 4 | 66 | Competence does not establish a world model |
@@ -2775,7 +2776,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-10-09 | Proposed | [CLAIM-082](../../record/claims.d/CLAIM-082.md) | 3 | 90 | Value is fixed by contrasts within the system |
 | 2026-10-11 | Proposed | [CLAIM-162](../../record/claims.d/CLAIM-162.md) | 3 | 80 | Flow is effortless because valuations coincide |
 | 2026-10-11 | Proposed | [CLAIM-165](../../record/claims.d/CLAIM-165.md) | 3 | 29 | Entrained dancers are still two subjects |
-| 2026-10-13 | Proposed | [CLAIM-286](../../record/claims.d/CLAIM-286.md) | 3 | 50 | Habit to insight as regimes of one organization |
+| 2026-10-13 | Proposed | [CLAIM-286](../../record/claims.d/CLAIM-286.md) | 3 | 51 | Habit to insight as regimes of one organization |
 | 2026-10-15 | Proposed | [CLAIM-317](../../record/claims.d/CLAIM-317.md) | 3 | 26 | Networked media collapse kept-apart audiences |
 | 2026-10-22 | Proposed | [CLAIM-415](../../record/claims.d/CLAIM-415.md) | 3 | 86 | Organized by a judgement no collective holds |
 | 2026-11-12 | Proposed | [CLAIM-651](../../record/claims.d/CLAIM-651.md) | 3 | 13 | Registering absence needs no sentience |
@@ -2794,7 +2795,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-10-08 | Proposed | [CLAIM-004](../../record/claims.d/CLAIM-004.md) | 2 | 57 | Some translation differences change the act |
 | 2026-10-11 | Proposed | [CLAIM-170](../../record/claims.d/CLAIM-170.md) | 2 | 69 | Agents are factorizations relative to a target |
 | 2026-10-16 | Proposed | [CLAIM-336](../../record/claims.d/CLAIM-336.md) | 2 | 103 | Transport and will-organization are one model |
-| 2026-10-22 | Proposed | [CLAIM-425](../../record/claims.d/CLAIM-425.md) | 2 | 48 | Self-governance: authority from grounds |
+| 2026-10-22 | Proposed | [CLAIM-425](../../record/claims.d/CLAIM-425.md) | 2 | 49 | Self-governance: authority from grounds |
 | 2026-10-23 | Proposed | [CLAIM-442](../../record/claims.d/CLAIM-442.md) | 2 | 52 | Emotion claims precedence; valence is granted |
 | 2026-11-13 | Proposed | [CLAIM-670](../../record/claims.d/CLAIM-670.md) | 2 | 92 | An arrangement can produce exploitable dependence |
 | 2026-11-17 | Proposed | [CLAIM-728](../../record/claims.d/CLAIM-728.md) | 2 | 92 | Residual control leaves terms at discretion |
@@ -2820,7 +2821,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-28 | Proposed | [CLAIM-1489](../../record/claims.d/CLAIM-1489.md) | 2 | 16 | Any process can signal obstruction, but only some can register pleasantness |
 | 2026-11-28 | Proposed | [CLAIM-1517](../../record/claims.d/CLAIM-1517.md) | 2 | 6 | A feed's coverage is its sampling rate over its arrival rate, so a better-connected position can see less of what reaches it |
 | 2026-12-02 | Proposed | [CLAIM-1664](../../record/claims.d/CLAIM-1664.md) | 2 | 34 | So-called alignment is an organizational problem that precedes AI |
-| 2026-12-02 | Proposed | [CLAIM-1672](../../record/claims.d/CLAIM-1672.md) | 2 | 30 | Service responsibility includes keeping the grounds others will need |
+| 2026-12-02 | Proposed | [CLAIM-1672](../../record/claims.d/CLAIM-1672.md) | 2 | 32 | Service responsibility includes keeping the grounds others will need |
 | 2026-12-04 | Proposed | [CLAIM-1801](../../record/claims.d/CLAIM-1801.md) | 2 | 20 | A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion |
 | 2026-12-04 | Proposed | [CLAIM-1831](../../record/claims.d/CLAIM-1831.md) | 2 | 6 | Learning, learning to learn and intelligence are distinct developmental achievements that need not move together |
 | 2026-12-04 | Proposed | [CLAIM-1790](../../record/claims.d/CLAIM-1790.md) | 2 | 3 | The loci where learning is performed, retained, developed, made effective and governed can come apart, so one organization can learn from another's activity without the capabilities or authority passing to it |
@@ -2832,7 +2833,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-10-08 | Proposed | [CLAIM-029](../../record/claims.d/CLAIM-029.md) | 1 | 45 | A model's response is a pragmatic frame |
 | 2026-10-08 | Proposed | [CLAIM-034](../../record/claims.d/CLAIM-034.md) | 1 | 42 | Fidelity is one translation goal among several |
 | 2026-10-08 | Proposed | [CLAIM-052](../../record/claims.d/CLAIM-052.md) | 1 | 40 | Framing operations generally do not commute |
-| 2026-10-10 | Proposed | [CLAIM-220](../../record/claims.d/CLAIM-220.md) | 1 | 170 | What survives is what receivers recover |
+| 2026-10-10 | Proposed | [CLAIM-220](../../record/claims.d/CLAIM-220.md) | 1 | 171 | What survives is what receivers recover |
 | 2026-10-10 | Proposed | [CLAIM-217](../../record/claims.d/CLAIM-217.md) | 1 | 88 | Competent uptake as the standard of sufficiency |
 | 2026-10-10 | Proposed | [CLAIM-137](../../record/claims.d/CLAIM-137.md) | 1 | 74 | Kinds identified by a realization-free invariant |
 | 2026-10-10 | Proposed | [CLAIM-138](../../record/claims.d/CLAIM-138.md) | 1 | 50 | Newman objection is the collapse objection |
@@ -2978,7 +2979,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-10-08 | Proposed | [CLAIM-064](../../record/claims.d/CLAIM-064.md) | 0 | 13 | Translation reconstructs the situation of saying |
 | 2026-10-08 | Proposed | [CLAIM-095](../../record/claims.d/CLAIM-095.md) | 0 | 13 | Meet objections with results, not hedges |
 | 2026-10-08 | Proposed | [CLAIM-007](../../record/claims.d/CLAIM-007.md) | 0 | 7 | The reconstruction path is observable |
-| 2026-10-09 | Proposed | [CLAIM-037](../../record/claims.d/CLAIM-037.md) | 0 | 106 | Contextuality is failure of global extension |
+| 2026-10-09 | Proposed | [CLAIM-037](../../record/claims.d/CLAIM-037.md) | 0 | 107 | Contextuality is failure of global extension |
 | 2026-10-09 | Proposed | [CLAIM-127](../../record/claims.d/CLAIM-127.md) | 0 | 66 | Framing should index the model, not its cover |
 | 2026-10-09 | Proposed | [CLAIM-013](../../record/claims.d/CLAIM-013.md) | 0 | 22 | T2I benchmarks miss stance and uptake |
 | 2026-10-10 | Proposed | [CLAIM-204](../../record/claims.d/CLAIM-204.md) | 0 | 98 | Uptake-grounded kind, receiver-recovered fidelity |
@@ -3030,14 +3031,14 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-10-20 | Proposed | [CLAIM-396](../../record/claims.d/CLAIM-396.md) | 0 | 10 | Information direction follows drive, not coupling |
 | 2026-10-20 | Proposed | [CLAIM-393](../../record/claims.d/CLAIM-393.md) | 0 | 9 | Folk agency attributions cannot defeat the test |
 | 2026-10-21 | Proposed | [CLAIM-412](../../record/claims.d/CLAIM-412.md) | 0 | 124 | Experience is constituted by interpretation |
-| 2026-10-22 | Proposed | [CLAIM-417](../../record/claims.d/CLAIM-417.md) | 0 | 148 | Organizational perspectives explain the self |
+| 2026-10-22 | Proposed | [CLAIM-417](../../record/claims.d/CLAIM-417.md) | 0 | 151 | Organizational perspectives explain the self |
 | 2026-10-22 | Proposed | [CLAIM-430](../../record/claims.d/CLAIM-430.md) | 0 | 49 | Taking part can precede reinterpretation |
 | 2026-10-23 | Proposed | [CLAIM-432](../../record/claims.d/CLAIM-432.md) | 0 | 107 | A corporation can lack remorse functionally |
 | 2026-10-23 | Proposed | [CLAIM-439](../../record/claims.d/CLAIM-439.md) | 0 | 101 | Valence is felt when the system models it |
 | 2026-10-23 | Proposed | [CLAIM-441](../../record/claims.d/CLAIM-441.md) | 0 | 87 | Flow tells against no-contest, no-valence |
 | 2026-10-23 | Proposed | [CLAIM-431](../../record/claims.d/CLAIM-431.md) | 0 | 78 | Corporate remorse cannot be told from prudence |
 | 2026-10-23 | Proposed | [CLAIM-435](../../record/claims.d/CLAIM-435.md) | 0 | 47 | Common currency and override as two regimes |
-| 2026-10-23 | Proposed | [CLAIM-426](../../record/claims.d/CLAIM-426.md) | 0 | 43 | Self-fulfilling judgements: visibility is evidence |
+| 2026-10-23 | Proposed | [CLAIM-426](../../record/claims.d/CLAIM-426.md) | 0 | 44 | Self-fulfilling judgements: visibility is evidence |
 | 2026-10-27 | Proposed | [CLAIM-468](../../record/claims.d/CLAIM-468.md) | 0 | 33 | Valence intensity need not be potential strength |
 | 2026-10-27 | Proposed | [CLAIM-472](../../record/claims.d/CLAIM-472.md) | 0 | 27 | Apparatus choice is evaluable, not just verifiable |
 | 2026-10-27 | Proposed | [CLAIM-461](../../record/claims.d/CLAIM-461.md) | 0 | 17 | Compensation can be the more faithful report |
@@ -3182,6 +3183,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-22 | Proposed | [CLAIM-975](../../record/claims.d/CLAIM-975.md) | 0 | 13 | Failed refinement check doesn't convict program |
 | 2026-11-22 | Proposed | [CLAIM-978](../../record/claims.d/CLAIM-978.md) | 0 | 13 | Fixed policies part only at a withheld order |
 | 2026-11-22 | Proposed | [CLAIM-979](../../record/claims.d/CLAIM-979.md) | 0 | 13 | Anticipating agents part before execution |
+| 2026-11-22 | Proposed | [CLAIM-1039](../../record/claims.d/CLAIM-1039.md) | 0 | 12 | Members separable, perspectives not |
 | 2026-11-22 | Proposed | [CLAIM-1327](../../record/claims.d/CLAIM-1327.md) | 0 | 12 | A requirement can already be met |
 | 2026-11-22 | Proposed | [CLAIM-897](../../record/claims.d/CLAIM-897.md) | 0 | 12 | Evaluative-space channels are perspectives |
 | 2026-11-22 | Proposed | [CLAIM-963](../../record/claims.d/CLAIM-963.md) | 0 | 12 | Agent factorizations differ only in grain |
@@ -3193,13 +3195,14 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-22 | Proposed | [CLAIM-896](../../record/claims.d/CLAIM-896.md) | 0 | 11 | Signalling bias costs power, not validity |
 | 2026-11-22 | Proposed | [CLAIM-910](../../record/claims.d/CLAIM-910.md) | 0 | 11 | IBP features cannot tell drive from coupling |
 | 2026-11-22 | Proposed | [CLAIM-983](../../record/claims.d/CLAIM-983.md) | 0 | 11 | Maintainer is channel, not content transmitted |
-| 2026-11-22 | Proposed | [CLAIM-1039](../../record/claims.d/CLAIM-1039.md) | 0 | 10 | Members separable, perspectives not |
+| 2026-11-22 | Proposed | [CLAIM-1019](../../record/claims.d/CLAIM-1019.md) | 0 | 10 | Self-like unity needs no singular perspective |
 | 2026-11-22 | Proposed | [CLAIM-1174](../../record/claims.d/CLAIM-1174.md) | 0 | 10 | A self as a sloppy mess, in the technical sense |
 | 2026-11-22 | Proposed | [CLAIM-873](../../record/claims.d/CLAIM-873.md) | 0 | 10 | Share-dependent advantage is not independent |
 | 2026-11-22 | Proposed | [CLAIM-940](../../record/claims.d/CLAIM-940.md) | 0 | 10 | IB refinability is closed under products |
 | 2026-11-22 | Proposed | [CLAIM-991](../../record/claims.d/CLAIM-991.md) | 0 | 10 | Competence fixes readable, not answerable, queries |
 | 2026-11-22 | Proposed | [CLAIM-992](../../record/claims.d/CLAIM-992.md) | 0 | 10 | Feature grain narrows the alignment test |
 | 2026-11-22 | Proposed | [CLAIM-1122](../../record/claims.d/CLAIM-1122.md) | 0 | 9 | Adaptation need not cost perceptual latency |
+| 2026-11-22 | Proposed | [CLAIM-1133](../../record/claims.d/CLAIM-1133.md) | 0 | 9 | A team: pseudo-self with separable perspectives |
 | 2026-11-22 | Proposed | [CLAIM-1200](../../record/claims.d/CLAIM-1200.md) | 0 | 9 | A governed record can align reward with value |
 | 2026-11-22 | Proposed | [CLAIM-874](../../record/claims.d/CLAIM-874.md) | 0 | 9 | Share-dependent advantage counts as independent |
 | 2026-11-22 | Proposed | [CLAIM-907](../../record/claims.d/CLAIM-907.md) | 0 | 9 | Plurality does not imply curvature |
@@ -3216,8 +3219,6 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-22 | Proposed | [CLAIM-933](../../record/claims.d/CLAIM-933.md) | 0 | 8 | Quarter-power law is not gradient descent |
 | 2026-11-22 | Proposed | [CLAIM-937](../../record/claims.d/CLAIM-937.md) | 0 | 8 | Signalling: valid tests, no unbiased estimator |
 | 2026-11-22 | Proposed | [CLAIM-939](../../record/claims.d/CLAIM-939.md) | 0 | 8 | Two-valued p(Y|x) gives nested IB optima |
-| 2026-11-22 | Proposed | [CLAIM-1019](../../record/claims.d/CLAIM-1019.md) | 0 | 7 | Self-like unity needs no singular perspective |
-| 2026-11-22 | Proposed | [CLAIM-1133](../../record/claims.d/CLAIM-1133.md) | 0 | 7 | A team: pseudo-self with separable perspectives |
 | 2026-11-22 | Proposed | [CLAIM-1159](../../record/claims.d/CLAIM-1159.md) | 0 | 7 | A governed record can partly bear a perspective |
 | 2026-11-22 | Proposed | [CLAIM-882](../../record/claims.d/CLAIM-882.md) | 0 | 7 | Optimizer changes skill timing in ReLU nets |
 | 2026-11-22 | Proposed | [CLAIM-929](../../record/claims.d/CLAIM-929.md) | 0 | 7 | Kernels and linear nets order levels differently |
@@ -3491,6 +3492,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-12-04 | Proposed | [CLAIM-1754](../../record/claims.d/CLAIM-1754.md) | 0 | 16 | Governing organization should add value over routing only where evaluation is incomplete, endogenous or contested |
 | 2026-12-04 | Proposed | [CLAIM-1734](../../record/claims.d/CLAIM-1734.md) | 0 | 13 | Alignment of intelligence, of motivation, of will and of development are four problems that the optimizer picture compresses into finding a suitable objective |
 | 2026-12-04 | Proposed | [CLAIM-1775](../../record/claims.d/CLAIM-1775.md) | 0 | 12 | For a Bayesian learner with a fixed hypothesis space and likelihood, the posterior is a sufficient developmental state |
+| 2026-12-04 | Proposed | [CLAIM-1820](../../record/claims.d/CLAIM-1820.md) | 0 | 8 | Requirements can develop through cooperation in five senses that need separate arguments |
 | 2026-12-04 | Proposed | [CLAIM-1705](../../record/claims.d/CLAIM-1705.md) | 0 | 7 | A formative relationship cannot establish its legitimacy by producing a person who endorses it, so sincere endorsement does not show the autonomous provenance of what is endorsed |
 | 2026-12-04 | Proposed | [CLAIM-1726](../../record/claims.d/CLAIM-1726.md) | 0 | 7 | Agency can be recruited into the erosion of autonomy: a person can act intelligently and deliberately within an arrangement whose governance of their activity lies elsewhere |
 | 2026-12-04 | Proposed | [CLAIM-1743](../../record/claims.d/CLAIM-1743.md) | 0 | 7 | A model of a learner's development held by a researcher or a training organization is not evidence of the learner's own intelligence, so the locus of a developmental model must be declared |
@@ -3536,7 +3538,6 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-12-04 | Proposed | [CLAIM-1804](../../record/claims.d/CLAIM-1804.md) | 0 | 2 | Attention can be captured, redirected, hijacked, or have its governance captured, and only the last two compromise a person's governance of attention |
 | 2026-12-04 | Proposed | [CLAIM-1808](../../record/claims.d/CLAIM-1808.md) | 0 | 2 | An intelligent process can contribute to danger by serving the purposes it was recruited for exceptionally well |
 | 2026-12-04 | Proposed | [CLAIM-1814](../../record/claims.d/CLAIM-1814.md) | 0 | 2 | Allocating all inquiry by present estimates of developmental value can exclude the experiences through which those estimates would improve, so protected exploration maintains intelligence |
-| 2026-12-04 | Proposed | [CLAIM-1820](../../record/claims.d/CLAIM-1820.md) | 0 | 2 | Requirements can develop through cooperation in five senses that need separate arguments |
 | 2026-12-04 | Proposed | [CLAIM-1825](../../record/claims.d/CLAIM-1825.md) | 0 | 2 | In a linear structural model with every variable excited, developmental prediction error bounds the error in the direct causal couplings, scaled by the conditioning of the response |
 | 2026-12-04 | Proposed | [CLAIM-1718](../../record/claims.d/CLAIM-1718.md) | 0 | 1 | Reconfiguration, endogenous reconfiguration, reflexive evaluation, self-governance and legitimate self-governance are distinct achievements |
 | 2026-12-04 | Proposed | [CLAIM-1719](../../record/claims.d/CLAIM-1719.md) | 0 | 1 | Binding oneself to an arrangement that governs one's future susceptibility reaches further than binding oneself to an activity, and authorizing a transformative relationship does not authorize it to extinguish one's authority to reconsider it |
@@ -3613,7 +3614,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-12-05 | Proposed | [CLAIM-1845](../../record/claims.d/CLAIM-1845.md) | 0 | 0 | How often an activity is observed under an organization is no evidence of its value apart from that organization's costs |
 | 2026-12-05 | Proposed | [CLAIM-1852](../../record/claims.d/CLAIM-1852.md) | 0 | 0 | Intelligence is in part the capacity to anticipate and coordinate the development of the resolutions through which later possibilities become accessible |
 | 2026-12-06 | Proposed | [CLAIM-1921](../../record/claims.d/CLAIM-1921.md) | 0 | 29 | Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority |
-| 2026-12-06 | Proposed | [CLAIM-1927](../../record/claims.d/CLAIM-1927.md) | 0 | 27 | Commercial, political and technological selection can converge on eroding epistemic capability without coordination |
+| 2026-12-06 | Proposed | [CLAIM-1927](../../record/claims.d/CLAIM-1927.md) | 0 | 28 | Commercial, political and technological selection can converge on eroding epistemic capability without coordination |
 | 2026-12-06 | Proposed | [CLAIM-1931](../../record/claims.d/CLAIM-1931.md) | 0 | 24 | Contemporary advertising is a kind of community appropriation |
 | 2026-12-06 | Proposed | [CLAIM-1933](../../record/claims.d/CLAIM-1933.md) | 0 | 20 | Evaluative influence gained by delegation should not convert into constitutional authority |
 | 2026-12-06 | Proposed | [CLAIM-1923](../../record/claims.d/CLAIM-1923.md) | 0 | 18 | Disclosure is adequate only on the timescale of the decision it is meant to govern |
@@ -3624,13 +3625,13 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-12-06 | Proposed | [CLAIM-1939](../../record/claims.d/CLAIM-1939.md) | 0 | 8 | An endorsed pursuit and what one is predisposed to consume differ in the authority granted them, not in the kind of salience, and model-based against cached control is a second axis that crosses that difference |
 | 2026-12-06 | Proposed | [CLAIM-1866](../../record/claims.d/CLAIM-1866.md) | 0 | 7 | Paying curators in proportion to the revenue of the advertisers they approve rewards approval |
 | 2026-12-06 | Proposed | [CLAIM-1917](../../record/claims.d/CLAIM-1917.md) | 0 | 7 | Automated ad placement makes creators platform advertisers they would not endorse, while placement can still be read as endorsement |
+| 2026-12-06 | Proposed | [CLAIM-1873](../../record/claims.d/CLAIM-1873.md) | 0 | 6 | Curators can pool evaluative knowledge without pooling the authority to act on it |
 | 2026-12-06 | Proposed | [CLAIM-1876](../../record/claims.d/CLAIM-1876.md) | 0 | 6 | Delegation can pass four separable things: access to a judgment, authority to act on it, a part in collective decisions, and authority to revise the organization |
 | 2026-12-06 | Proposed | [CLAIM-1891](../../record/claims.d/CLAIM-1891.md) | 0 | 6 | Subsidy displacement and objective displacement are complementary mechanisms of the loss of investigative capacity, not rival explanations |
 | 2026-12-06 | Proposed | [CLAIM-1903](../../record/claims.d/CLAIM-1903.md) | 0 | 6 | An institution that supplies a governance capability should keep its own governance contestable and replaceable |
 | 2026-12-06 | Proposed | [CLAIM-1915](../../record/claims.d/CLAIM-1915.md) | 0 | 6 | Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate |
 | 2026-12-06 | Proposed | [CLAIM-1865](../../record/claims.d/CLAIM-1865.md) | 0 | 5 | Commercial selection favors questions with purchasable answers |
 | 2026-12-06 | Proposed | [CLAIM-1868](../../record/claims.d/CLAIM-1868.md) | 0 | 5 | An aligned organization reproduces the conditions under which its alignment can continue to be legitimately determined |
-| 2026-12-06 | Proposed | [CLAIM-1873](../../record/claims.d/CLAIM-1873.md) | 0 | 5 | Curators can pool evaluative knowledge without pooling the authority to act on it |
 | 2026-12-06 | Proposed | [CLAIM-1905](../../record/claims.d/CLAIM-1905.md) | 0 | 5 | A delegation network is forkable only if the relationships that compose it can be reconstituted elsewhere |
 | 2026-12-06 | Proposed | [CLAIM-1906](../../record/claims.d/CLAIM-1906.md) | 0 | 5 | Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability |
 | 2026-12-06 | Proposed | [CLAIM-1932](../../record/claims.d/CLAIM-1932.md) | 0 | 5 | Advertising judgment can be delegated by domain and revoked without ending the subscription |
@@ -3757,10 +3758,11 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-12-21 | Proposed | [CLAIM-2048](../../record/claims.d/CLAIM-2048.md) | 0 | 2 | Cited claims are touched more, not revised more per touch |
 | 2026-12-22 | Proposed | [CLAIM-2049](../../record/claims.d/CLAIM-2049.md) | 0 | 0 | Where a user's memory schema must keep changing, residual control over its changes belongs in part with the user |
 | 2026-12-22 | Proposed | [CLAIM-2050](../../record/claims.d/CLAIM-2050.md) | 0 | 0 | Organizations that build influence infrastructure can acquire influence over the institutions that govern it |
+| 2026-12-23 | Proposed | [CLAIM-2052](../../record/claims.d/CLAIM-2052.md) | 0 | 4 | A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use |
 
 ## CASEs
 
-163 of the 4331.
+163 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -3930,7 +3932,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## TERMs
 
-108 of the 4331.
+108 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -4045,7 +4047,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## ARGs
 
-222 of the 4331.
+222 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -4225,7 +4227,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-28 | Proposed | [ARG-272](../../record/arguments.d/ARG-272.md) | 0 | 6 | The evaluation-budget toy, by formal application, shows assurance crowding out richer appraisal |
 | 2026-11-28 | Proposed | [ARG-271](../../record/arguments.d/ARG-271.md) | 0 | 4 | The reflex, by analogy, shows affective communication needs no experience only with functional affect granted |
 | 2026-11-28 | Proposed | [ARG-277](../../record/arguments.d/ARG-277.md) | 0 | 4 | Holman and Bruner's funding model, by analogy, shows that the affective consequences of speaking can bias a whole with no member's belief changed |
-| 2026-12-02 | Proposed | [ARG-278](../../record/arguments.d/ARG-278.md) | 0 | 25 | The observation-class criterion, applied to a memory schema whose requirements develop and whose revision needs governance, shows that no schema is right for every user |
+| 2026-12-02 | Proposed | [ARG-278](../../record/arguments.d/ARG-278.md) | 0 | 29 | The observation-class criterion, applied to a memory schema whose requirements develop and whose revision needs governance, shows that no schema is right for every user |
 | 2026-12-02 | Proposed | [ARG-280](../../record/arguments.d/ARG-280.md) | 0 | 2 | A schema better for present use and worse to amend, under requirements that develop, shows by a second route that no schema is right for every user |
 | 2026-12-05 | Proposed | [ARG-286](../../record/arguments.d/ARG-286.md) | 0 | 3 | That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure |
 | 2026-12-06 | Proposed | [ARG-288](../../record/arguments.d/ARG-288.md) | 0 | 1 | Quality assurance, as explication, covers admitting an advertiser without endorsing it, but not what admission tells an audience |
@@ -4274,7 +4276,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## DISTINCTIONs
 
-33 of the 4331.
+33 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -4314,7 +4316,7 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 
 ## SYNTHESISs
 
-105 of the 4331.
+105 of the 4332.
 
 | Open since | Status | Code | Relied on | Cited | Title |
 |---|---|---|--:|--:|---|
@@ -4421,8 +4423,8 @@ Not covered: NOTE, LEAD, POSTMORTEM, RETRO — no `undecided` group on their sta
 | 2026-11-28 | Proposed | [SYNTHESIS-131](../../record/syntheses.d/SYNTHESIS-131.md) | 0 | 8 | Affect is conditioned on the level that bears it |
 | 2026-11-28 | Proposed | [SYNTHESIS-130](../../record/syntheses.d/SYNTHESIS-130.md) | 0 | 7 | Curation is affective communication in feeds |
 | 2026-11-28 | Proposed | [SYNTHESIS-128](../../record/syntheses.d/SYNTHESIS-128.md) | 0 | 5 | Gamed evaluators: the account |
+| 2026-12-02 | Proposed | [SYNTHESIS-135](../../record/syntheses.d/SYNTHESIS-135.md) | 0 | 7 | Perspectives persist, transform and may govern their own reproduction |
 | 2026-12-02 | Proposed | [SYNTHESIS-134](../../record/syntheses.d/SYNTHESIS-134.md) | 0 | 2 | Knowing, acting and remaining correctable |
-| 2026-12-02 | Proposed | [SYNTHESIS-135](../../record/syntheses.d/SYNTHESIS-135.md) | 0 | 2 | Perspectives persist, transform and may govern their own reproduction |
 
 *Relied on* counts the documents that depend on each one, directly or transitively, through `rests_on`, `grounds`, `uses`, `presupposes` — and ranks the table, age breaking ties. An open question many documents rest on is a decision the record has already built on.
 

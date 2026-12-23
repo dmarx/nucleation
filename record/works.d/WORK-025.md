@@ -18,7 +18,7 @@ history:
   date: '2026-12-23'
   note: >-
     The nine advertising claims are members again, as extensions of the
-    prospectus (ADR-tmpf2qsd).
+    prospectus (ADR-206).
 - version: 4
   date: '2026-12-23'
   note: >-
@@ -87,7 +87,7 @@ can lower timely correction at fixed review capacity. It is [ADR-169](../decisio
 first application, for the prospectus's §6, the throughput of rights. The
 nine Proposed members came later, from the exchange "Contemporary
 Advertising Ecosystem", as developments the prospectus is extended with
-([ADR-tmpf2qsd](../decisions.d/ADR-tmpf2qsd.md)): claims on display advertising and the creator's standing
+([ADR-206](../decisions.d/ADR-206.md)): claims on display advertising and the creator's standing
 over which advertisers their work platforms ([CLAIM-1894](../claims.d/CLAIM-1894.md)), on ad curation
 and delegated representation, and on the contestability of an institution
 that supplies a governance capability. Most of them carry the line

@@ -86,7 +86,7 @@ history:
 - version: 13
   date: '2026-12-23'
   note: >-
-    Complements CLAIM-tmp0s0qo, filed 2026-12-23: the other side of the
+    Complements CLAIM-2052, filed 2026-12-23: the other side of the
     relation that claim declares. No other change.
 role: counter
 warrant: interpretive
@@ -121,7 +121,7 @@ summary: >-
 complements:
 - CLAIM-476
 - CLAIM-479
-- CLAIM-tmp0s0qo
+- CLAIM-2052
 ---
 <!-- pattern-ok-file: retired-citations ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- pattern-ok-file: retired-citations CLAIM-1049 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->

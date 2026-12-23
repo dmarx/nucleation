@@ -61,7 +61,7 @@ membership pass against the draft's text.
 It has no executive summary and no members. [ADR-169](../decisions.d/ADR-169.md) left its membership
 for later: the paste's own claims were to be read for it once they were
 filed. No entry carries it yet, so its map is empty. Whether a work with
-no members should be set aside is the owner's call ([ADR-tmpmxdj1](../decisions.d/ADR-tmpmxdj1.md)).
+no members should be set aside is the owner's call ([ADR-205](../decisions.d/ADR-205.md)).
 
 ## Read more
 

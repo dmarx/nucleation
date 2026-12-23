@@ -18,7 +18,7 @@ history:
   date: '2026-12-23'
   note: >-
     The four later claims are members again, as extensions of the plan
-    (ADR-tmpf2qsd).
+    (ADR-206).
 - version: 4
   date: '2026-12-23'
   note: >-
@@ -89,7 +89,7 @@ There is no executive summary. The work has nine members, all claims:
 three in force and six Proposed. Four of them ([CLAIM-1019](../claims.d/CLAIM-1019.md), [CLAIM-1039](../claims.d/CLAIM-1039.md),
 [CLAIM-1128](../claims.d/CLAIM-1128.md) and [CLAIM-1133](../claims.d/CLAIM-1133.md), on teams and self-like unity) come from a later
 exchange, "Explain First Contact RL" of 2026-11-22, as developments the
-plan is extended with ([ADR-tmpf2qsd](../decisions.d/ADR-tmpf2qsd.md)). Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md),
+plan is extended with ([ADR-206](../decisions.d/ADR-206.md)). Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md),
 which is not a member.
 
 ## Read more

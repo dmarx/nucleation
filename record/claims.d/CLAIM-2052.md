@@ -1,5 +1,8 @@
 ---
+number: 2052
 status: Proposed
+formerly:
+- CLAIM-tmp0s0qo
 title: "A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use"
 statement: >-
   What a cooperation requires of a memory or record is in large part tacit
@@ -52,7 +55,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations ARG-278, CLAIM-1820, THEORY-2094 — Proposed; cited as what this claim complements or proposes for, with their standing stated where cited -->
 
-# CLAIM-tmp0s0qo: A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use
+# CLAIM-2052: A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use
 
 ## The claim
 

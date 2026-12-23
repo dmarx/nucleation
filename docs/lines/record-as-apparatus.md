@@ -14,7 +14,7 @@ what an apparatus of record-keeping makes determinate and how its grammar is fix
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 55 | 97 | 3 | 0 | 155 |
+| CLAIM | 55 | 98 | 3 | 0 | 156 |
 | QUESTION | 16 | 0 | 0 | 2 | 18 |
 | TERM | 12 | 10 | 0 | 1 | 23 |
 | CASE | 19 | 11 | 0 | 0 | 30 |
@@ -84,11 +84,11 @@ luria's pending report counts.
 - [TERM-154](../../record/terms.d/TERM-154.md) — witness *(Proposed)*: 5 rest on it
 - [TERM-152](../../record/terms.d/TERM-152.md) — specification *(Proposed)*: 4 rest on it
 - [TERM-196](../../record/terms.d/TERM-196.md) — record (structured memory) *(Active)*: 4 rest on it
+- [CASE-300](../../record/cases.d/CASE-300.md) — Who changes the record's grammar *(Active)*: 4 rest on it
 - [CLAIM-651](../../record/claims.d/CLAIM-651.md) — Registering absence needs no sentience *(Proposed)*: 3 rest on it, interpretive
 - [CLAIM-1605](../../record/claims.d/CLAIM-1605.md) — An inadequate representational grammar can obstruct the effective realization of standing *(Active)*: 3 rest on it, interpretive
 - [CASE-243](../../record/cases.d/CASE-243.md) — Smoke detector in an empty building *(Active)*: 3 rest on it
 - [CASE-299](../../record/cases.d/CASE-299.md) — The staging branch's unstated requirement *(Active)*: 3 rest on it
-- [CASE-300](../../record/cases.d/CASE-300.md) — Who changes the record's grammar *(Active)*: 3 rest on it
 - [CASE-307](../../record/cases.d/CASE-307.md) — Revision rates of claims with inbound edges *(Active)*: 3 rest on it
 - [CASE-421](../../record/cases.d/CASE-421.md) — Sensor-channel ladder and a learning forager *(Active)*: 3 rest on it
 - [LEAD-289](../../record/leads.d/LEAD-289.md) — Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive *(Open)*: 3 rest on it
@@ -210,6 +210,7 @@ through it.
 - [THEORY-2143](../../record/theory.d/THEORY-2143.md) — Seminorm contraction leaves the kernel free *(Active)* ← [CLAIM-772](../../record/claims.d/CLAIM-772.md), [TERM-132](../../record/terms.d/TERM-132.md)
 - [THEORY-2668](../../record/theory.d/THEORY-2668.md) — A collector can reclaim concurrently with a program that rewires the graph only if the program cooperates and never revives garbage *(Proposed)* ← [QUESTION-552](../../record/questions.d/QUESTION-552.md), [ARG-339](../../record/arguments.d/ARG-339.md)
 - [THEORY-2671](../../record/theory.d/THEORY-2671.md) — Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing *(Proposed)* ← [QUESTION-552](../../record/questions.d/QUESTION-552.md), [ARG-330](../../record/arguments.d/ARG-330.md)
+- [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-2052](../../record/claims.d/CLAIM-2052.md)
 - [NOTE-1042](../../record/notes.d/NOTE-1042.md) — Collins — Learning from the outsider within *(Read)* ← [CLAIM-406](../../record/claims.d/CLAIM-406.md), [QUESTION-072](../../record/questions.d/QUESTION-072.md)
 - [NOTE-1049](../../record/notes.d/NOTE-1049.md) — Kay, Kasirzadeh and Mohamed — Epistemic injustice in generative AI *(Read)* ← [CLAIM-406](../../record/claims.d/CLAIM-406.md), [QUESTION-072](../../record/questions.d/QUESTION-072.md)
 - [NOTE-1220](../../record/notes.d/NOTE-1220.md) — Faye & Jaksland — Barad, Bohr, and quantum mechanics *(Read)* ← [CLAIM-476](../../record/claims.d/CLAIM-476.md), [TERM-087](../../record/terms.d/TERM-087.md)
@@ -333,7 +334,6 @@ through it.
 - [THEORY-2672](../../record/theory.d/THEORY-2672.md) — A bounded reasoner should keep no record of the justifications of what it fully accepts, and drop a belief only when it positively believes its reasons were no good *(Proposed)* ← [QUESTION-552](../../record/questions.d/QUESTION-552.md)
 - [THEORY-2673](../../record/theory.d/THEORY-2673.md) — A capped episodic memory that forgets its least recently used entries can outperform an unbounded one, when its states are stored with structure *(Proposed)* ← [QUESTION-552](../../record/questions.d/QUESTION-552.md)
 - [THEORY-2674](../../record/theory.d/THEORY-2674.md) — Turnover of a small fraction of a network's units during training regularizes it, as dropout does *(Proposed)* ← [QUESTION-552](../../record/questions.d/QUESTION-552.md)
-- [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 - [LIT-988](../../record/literature.d/LIT-988.md) — Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [NOTE-708](../../record/notes.d/NOTE-708.md) — Vekilov — Nucleation *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 - [NOTE-709](../../record/notes.d/NOTE-709.md) — Ostwald — Studies on the formation and transformation of solids, I *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
@@ -460,7 +460,7 @@ lines.
 - [CLAIM-1440](../../record/claims.d/CLAIM-1440.md), Active (empirical, thesis), 18 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on [QUESTION-552](../../record/questions.d/QUESTION-552.md); complements [CLAIM-1594](../../record/claims.d/CLAIM-1594.md)] (also: records-of-inquiry)
 - [CLAIM-479](../../record/claims.d/CLAIM-479.md), Active (demonstrated, thesis), 16 rest on it: Typed relations are more constrained than relata [grounds [CASE-131](../../record/cases.d/CASE-131.md); complements [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [rests_on [CLAIM-419](../../record/claims.d/CLAIM-419.md), [CLAIM-479](../../record/claims.d/CLAIM-479.md); grounds [CASE-131](../../record/cases.d/CASE-131.md), [CASE-178](../../record/cases.d/CASE-178.md); uses [TERM-089](../../record/terms.d/TERM-089.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), [CLAIM-1247](../../record/claims.d/CLAIM-1247.md), [CLAIM-1297](../../record/claims.d/CLAIM-1297.md), [CLAIM-1834](../../record/claims.d/CLAIM-1834.md), [CLAIM-470](../../record/claims.d/CLAIM-470.md)] (also: scholarly-publishing)
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Active (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-1001](../../record/claims.d/CLAIM-1001.md), [CLAIM-476](../../record/claims.d/CLAIM-476.md), [CLAIM-479](../../record/claims.d/CLAIM-479.md)] (also: nucleating-argument, records-of-inquiry)
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Active (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-1001](../../record/claims.d/CLAIM-1001.md), [CLAIM-2052](../../record/claims.d/CLAIM-2052.md), [CLAIM-476](../../record/claims.d/CLAIM-476.md), [CLAIM-479](../../record/claims.d/CLAIM-479.md)] (also: nucleating-argument, records-of-inquiry)
 - [CLAIM-783](../../record/claims.d/CLAIM-783.md), Active (demonstrated, thesis), 11 rest on it: Projected predicates bound drift by intersection [uses [TERM-132](../../record/terms.d/TERM-132.md), [TERM-134](../../record/terms.d/TERM-134.md); complements [CLAIM-985](../../record/claims.d/CLAIM-985.md)] (also: formal-apparatus)
 - [CLAIM-1429](../../record/claims.d/CLAIM-1429.md), Active (interpretive, thesis), 9 rest on it: Luria keeps apart what misaligned institutions couple [rests_on [CLAIM-419](../../record/claims.d/CLAIM-419.md), [CLAIM-469](../../record/claims.d/CLAIM-469.md), [CLAIM-479](../../record/claims.d/CLAIM-479.md)] (also: organizational-normativity)
 - [CLAIM-1390](../../record/claims.d/CLAIM-1390.md), Active (interpretive, thesis), 8 rest on it: Alignment can be distributed across a governed organization [rests_on [CLAIM-1429](../../record/claims.d/CLAIM-1429.md)] (also: distributed-agency)
@@ -609,6 +609,7 @@ lines.
 - [CLAIM-2003](../../record/claims.d/CLAIM-2003.md), Proposed (interpretive, thesis), 0 rest on it: A collector fixes what may go by a test and leaves only the timing to policy; a record has no such test, so its timing policy decides what goes [rests_on [CLAIM-1412](../../record/claims.d/CLAIM-1412.md); grounds [THEORY-2664](../../record/theory.d/THEORY-2664.md), [THEORY-2666](../../record/theory.d/THEORY-2666.md), [THEORY-2667](../../record/theory.d/THEORY-2667.md), [THEORY-2669](../../record/theory.d/THEORY-2669.md), [THEORY-2670](../../record/theory.d/THEORY-2670.md), [THEORY-2676](../../record/theory.d/THEORY-2676.md), [THEORY-2677](../../record/theory.d/THEORY-2677.md); bears_on [QUESTION-552](../../record/questions.d/QUESTION-552.md)] (also: records-of-inquiry)
 - [CLAIM-2042](../../record/claims.d/CLAIM-2042.md), Proposed (interpretive, thesis), 0 rest on it: Where an invariant of identity is undecidable, a stronger decidable condition stands in for it [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md)]
 - [CLAIM-2048](../../record/claims.d/CLAIM-2048.md), Proposed (empirical, counter), 0 rest on it: Cited claims are touched more, not revised more per touch [grounds [CASE-509](../../record/cases.d/CASE-509.md); corroborates [CLAIM-863](../../record/claims.d/CLAIM-863.md); objects_to [CLAIM-864](../../record/claims.d/CLAIM-864.md)] (also: nucleating-argument)
+- [CLAIM-2052](../../record/claims.d/CLAIM-2052.md), Proposed (interpretive, thesis), 0 rest on it: A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use [grounds [CASE-300](../../record/cases.d/CASE-300.md), [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-181](../../record/claims.d/CLAIM-181.md)] (also: learning-and-inquiry)
 
 ### QUESTION
 
@@ -661,9 +662,9 @@ lines.
 
 - [CASE-131](../../record/cases.d/CASE-131.md), Active, 27 rest on it: The graph that asserted an unmade inference [illustrates [CLAIM-181](../../record/claims.d/CLAIM-181.md)] (also: scholarly-publishing)
 - [CASE-178](../../record/cases.d/CASE-178.md), Active, 16 rest on it: How the record's grammar grows [illustrates [CLAIM-470](../../record/claims.d/CLAIM-470.md), [CLAIM-476](../../record/claims.d/CLAIM-476.md); draws_on [THEORY-1279](../../record/theory.d/THEORY-1279.md)]
+- [CASE-300](../../record/cases.d/CASE-300.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 4 rest on it: Who changes the record's grammar [bears_on [QUESTION-457](../../record/questions.d/QUESTION-457.md), [QUESTION-458](../../record/questions.d/QUESTION-458.md); illustrates [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-419](../../record/claims.d/CLAIM-419.md)] (also: realizability)
 - [CASE-243](../../record/cases.d/CASE-243.md), Active, 3 rest on it: Smoke detector in an empty building (also: pragmatic-transport, distributed-agency, organizational-normativity)
 - [CASE-299](../../record/cases.d/CASE-299.md), Active, 3 rest on it: The staging branch's unstated requirement [illustrates [CLAIM-784](../../record/claims.d/CLAIM-784.md), [CLAIM-786](../../record/claims.d/CLAIM-786.md)]
-- [CASE-300](../../record/cases.d/CASE-300.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Who changes the record's grammar [bears_on [QUESTION-457](../../record/questions.d/QUESTION-457.md), [QUESTION-458](../../record/questions.d/QUESTION-458.md); illustrates [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-419](../../record/claims.d/CLAIM-419.md)] (also: realizability)
 - [CASE-307](../../record/cases.d/CASE-307.md), Active, 3 rest on it: Revision rates of claims with inbound edges (also: nucleating-argument)
 - [CASE-421](../../record/cases.d/CASE-421.md), Active, 3 rest on it: Sensor-channel ladder and a learning forager [illustrates [CLAIM-651](../../record/claims.d/CLAIM-651.md); draws_on [THEORY-1646](../../record/theory.d/THEORY-1646.md), [THEORY-220](../../record/theory.d/THEORY-220.md)] (also: distributed-agency, organizational-normativity)
 - [CASE-348](../../record/cases.d/CASE-348.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: A collective improving its own improver [bears_on [QUESTION-457](../../record/questions.d/QUESTION-457.md); draws_on [THEORY-1754](../../record/theory.d/THEORY-1754.md), [THEORY-1784](../../record/theory.d/THEORY-1784.md), [THEORY-1799](../../record/theory.d/THEORY-1799.md)] (also: distributed-agency, realizability)

@@ -6,6 +6,11 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [23 Dec 21:00 — What held promotion back on 2026-12-23, and why staging never saw it](2026-12.md#what-held-promotion-back-on-2026-12-23-and-why-staging-never-saw-it)
+- [23 Dec 20:00 — First drafts of twenty-six works, and a gap check against the record's own index](2026-12.md#first-drafts-of-twenty-six-works-and-a-gap-check-against-the-records-own-index)
+- [23 Dec 15:00 — Planned works take extensions; the thirteen memberships restored](2026-12.md#planned-works-take-extensions-the-thirteen-memberships-restored)
+- [23 Dec 09:30 — Works are WORK documents, and what their writers found](2026-12.md#works-are-work-documents-and-what-their-writers-found)
+- [23 Dec 07:00 — The LIT scheme is retitled Literature, so "works" names one thing](2026-12.md#the-lit-scheme-is-retitled-literature-so-works-names-one-thing)
 - [23 Dec 03:15 — The bearings backfill missed three kinds of lead, and its check shared the blind spot](2026-12.md#the-bearings-backfill-missed-three-kinds-of-lead-and-its-check-shared-the-blind-spot)
 - [23 Dec 03:00 — The CLAIM-478 pass, read a second time: four dead pointers and four more notes off](2026-12.md#the-claim-478-pass-read-a-second-time-four-dead-pointers-and-four-more-notes-off)
 - [22 Dec 19:30 — Drafting how a reading bears on a claim: a THEORY per finding, or an ARG](2026-12.md#drafting-how-a-reading-bears-on-a-claim-a-theory-per-finding-or-an-arg)
@@ -74,9 +79,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-108 entries across 2 books, newest first.
+113 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 65 | 2026-12-02 | 2026-12-23 |
+| [2026-12](2026-12.md) | 70 | 2026-12-02 | 2026-12-23 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

@@ -27,7 +27,7 @@ history:
   note: >-
     A member of the work rightful-power again, at the owner's word of
     2026-12-23: a work still being planned may extend its plan with later
-    developments (ADR-tmpf2qsd). Version 2's removal is undone.
+    developments (ADR-206). Version 2's removal is undone.
 role: thesis
 warrant: interpretive
 defeated_if: >-

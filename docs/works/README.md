@@ -3,8 +3,9 @@
 # Works
 
 *The manuscripts the record's argument is gathering toward, one page each.
-Generated from the `works` vocabulary in `luria.yaml` and the entries that
-name a work in `works:`. Edit those, not this page.*
+Generated from the WORK documents, which the `works` vocabulary is read
+off, and the entries that name a work in `works:`. Edit those, not this
+page.*
 
 | work | claims | of them Active | arguments | summary |
 |---|---|---|---|---|

@@ -21,7 +21,7 @@ history:
 - version: 2
   date: '2026-12-23'
   note: >-
-    Complements CLAIM-tmp0s0qo, filed 2026-12-23: the other side of the
+    Complements CLAIM-2052, filed 2026-12-23: the other side of the
     relation that claim declares. No other change.
 tags:
 - epistemology
@@ -33,7 +33,7 @@ line:
 complements:
 - CLAIM-1639
 - CLAIM-1625
-- CLAIM-tmp0s0qo
+- CLAIM-2052
 summary: >-
   A's, from the turn re-auditing the program's open problems against
   staging of the four turns of A the owner pasted on 2026-12-04 with the
