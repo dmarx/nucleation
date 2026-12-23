@@ -10,12 +10,12 @@ summary: >-
   At the owner's word of 2026-12-23 ("add these back. These works were
   drafts being planned right? no reason we can't extend those plans with
   later developments"). For a work that has no prose yet, only a plan
-  (an essay plan, a prospectus, an outline), the reading rule of ADR-178
+  (an essay plan, a prospectus, an outline), the reading rule of [ADR-178](ADR-178.md)
   is not the only way in. An entry filed later may join the work as a
   development the plan could be extended with, and it stays a member
   although no text of the plan states, uses or cites it. The thirteen
   memberships removed from self-without-a-sovereign and rightful-power
-  that day under ADR-178 are restored. Rejected: holding a planned work
+  that day under [ADR-178](ADR-178.md) are restored. Rejected: holding a planned work
   to its plan's text, which freezes the plan when it was written.
 ---
 
@@ -23,18 +23,18 @@ summary: >-
 
 ## Context
 
-ADR-178 makes a CLAIM or ARG a member of a work when the manuscript, or a
+[ADR-178](ADR-178.md) makes a CLAIM or ARG a member of a work when the manuscript, or a
 passage offered for it, states, uses or cites it, and says that a passage
 which only extends the discussion does not count. Many works have no
-manuscript yet: the four essay plans of 2026-10-22 (WORK-006 to WORK-009),
-the components of the research program's factorization (ADR-169), and the
-outlines (WORK-018). For these, the only text is a plan, and often the plan
+manuscript yet: the four essay plans of 2026-10-22 ([WORK-006](../works.d/WORK-006.md) to [WORK-009](../works.d/WORK-009.md)),
+the components of the research program's factorization ([ADR-169](ADR-169.md)), and the
+outlines ([WORK-018](../works.d/WORK-018.md)). For these, the only text is a plan, and often the plan
 is not on the record at all.
 
-On 2026-12-23, reviewing the new WORK documents (ADR-tmpmxdj1), thirteen
-memberships were removed under ADR-178's rule: nine claims from
-rightful-power (WORK-025) and four from self-without-a-sovereign
-(WORK-006). They had been filed later than the plans, and nothing read
+On 2026-12-23, reviewing the new WORK documents ([ADR-tmpmxdj1](ADR-tmpmxdj1.md)), thirteen
+memberships were removed under [ADR-178](ADR-178.md)'s rule: nine claims from
+rightful-power ([WORK-025](../works.d/WORK-025.md)) and four from self-without-a-sovereign
+([WORK-006](../works.d/WORK-006.md)). They had been filed later than the plans, and nothing read
 showed the plans used them. The owner reversed this: the works were
 drafts being planned, and nothing prevents extending the plans with later
 developments.
@@ -47,10 +47,10 @@ developments.
    the plan does not state, use or cite it.
 2. **The thirteen memberships are restored**, each with a history item on
    the claim that cites this decision.
-3. **ADR-178 still governs reading-based membership**, and governs a work
+3. **[ADR-178](ADR-178.md) still governs reading-based membership**, and governs a work
    once it has text. When a draft is written, its membership is revisited
    under the write-manuscript skill: an extension the draft takes up is a
-   member by ADR-178, and one it leaves out is left out by the drafter's
+   member by [ADR-178](ADR-178.md), and one it leaves out is left out by the drafter's
    reading, written on the entry.
 
 ## Alternatives considered
