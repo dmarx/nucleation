@@ -1,0 +1,107 @@
+<!-- scratch/manuscripts/mathematics-of-governable-organization/07-reorganization-geometry.md -->
+
+# 7. Reorganization Geometry
+
+## The cost of moving between organizations, as distinct from holding one
+
+**Abstract.** The sixth area separates two costs that ordinary accounting merges: what it takes to hold a configuration and what it takes to move to another. Its central result is A's: for a fixed architecture and one capacity that must be held at each moment, the resource threshold for reaching a target is the least, over admissible paths, of the peak requirement along the path, which can exceed what either end requires and is infinite when no path joins them (CLAIM-571). This is the most relied-on result in the survey; ninety-four entries rest on it. Its structure was given in chapter 3: it is an ultrametric under peak costs (CLAIM-581) and the least cost of a max-enriched category (CLAIM-563). The area's second result applies it to memory: a schema can serve present demands on a smaller budget than an alternative and need a larger budget to be amended, with service kept, to serve demands that arise later, under an exact condition on one cost term (CLAIM-1639), with a case in which keeping service while migrating needs a class of slack (CASE-438). A's general statement that development changes the conditions of development (CLAIM-1811) is Proposed and interpretive, and this chapter treats it as a hypothesis these results would instance, not as a result.
+
+## 7.1 Reaching a target can cost more than holding it
+
+> *CLAIM-571. Active; demonstrated; thesis. A's proposal and construction, from a pasted synthesis on constraint architectures; narrowed at a status review to one capacity. Proof: the construction written in the entry, "Checked by the filer"; the threshold identified with a merge level in a work the record has read. Ninety-four entries rest on it.*
+
+"For a fixed architecture and one resource that must be held at each moment, the resource threshold for reaching a target configuration need not equal the resource requirement of the target: it is the least, over admissible transition paths, of the peak requirement along the path, and it is infinite when no admissible path joins the two" (CLAIM-571).
+
+**The construction.** Fix an architecture. Let Q be its configurations, r(q) the resource it takes to hold q, and Γ(A, B) the continuous paths from A to B the declared transformations allow. The bottleneck budget is B*(A, B) = inf over γ ∈ Γ(A, B) of max_t r(γ(t)), with the infimum over no paths read as +∞ (CLAIM-571). Then:
+
+- **Never below the endpoints**: every path contains A and B.
+- **Can be above them**: A's example, Q = [0, 1], r(q) = 0.7 + 2.4q(1 − q). Both endpoints cost 0.7; every path passes through q = ½, where r = 1.3, so B* = 1.3. "At a budget of 1.0 the feasible set {q : r(q) ≤ 1.0} is q(1 − q) ≤ 1/8, that is [0, 0.1464…] ∪ [0.8536…, 1], … two components, each endpoint feasible and neither reachable from the other. The components merge at 1.3" (CLAIM-571).
+- **Can be infinite**: "If the declared transformations admit no path, B* = +∞ whatever the endpoints cost" (CLAIM-571).
+
+The gap B* − max(r(A), r(B)) is the transition's reconfiguration slack, 0.6 in the example (CLAIM-571).
+
+**What the readings add, as the entry records them.** The threshold is a merge level in sublevel-set persistence: "two configurations are in the same connected component if there is a path between the configurations that does not exceed the chosen energy barrier", so B* is the death of a zero-dimensional bar; that summary "keeps only the lowest barrier", and other routes are in the one-dimensional bars, "which B* does not use" (CLAIM-571, quoting the work read). A physical case in which it is infinite is a near-flat rigid origami vertex, whose two nappes "have split into two disconnected components"; and that infinity is itself relative to the declared transformations, since when faces may pass through each other the trajectories can cross (CLAIM-571, quoting the work read).
+
+**The architecture is part of the statement.** "Change it and Q, r and Γ change with it" (CLAIM-571). The record holds a case that lowers the threshold in A's example from 1.3 to 1.0 by admitting a switch to a staging architecture as a move, and one in which a per-period budget of 1.0 reaches 1.3 by carry-over (CLAIM-571). The defeater accordingly excludes "a change of architecture that lowers the threshold; the claim is about one capacity under one fixed architecture" (CLAIM-571).
+
+**What it does not say.** "That the peak is the only cost": for cumulative expenditure "a path costs its integral, not its peak, and time can substitute for peak capacity"; "Anything for several resources at once"; "That organizations have such an r. The construction is formal; an organizational configuration space with a holding requirement is A's model, not something the record has measured"; and "That sublevel-set inclusion is viability" (CLAIM-571).
+
+**Its place among the areas.** CLAIM-571 is the hinge of chapters 3, 6 and 7. It is the resource-quantitative form of chapter 6's separation of feasible from reachable (CLAIM-567 uses its example as the witness); chapter 3 shows that its threshold, with identities free, is a pseudo-ultrametric (CLAIM-581) and the least cost in the max-enriched category (CLAIM-563); and the budget rule of chapter 3 loses exactly the transitions whose threshold exceeds the holding cost (CLAIM-577). These links are stated by the entries themselves.
+
+## 7.2 A schema adequate now can be inadequate to develop
+
+> *CLAIM-1639. Active; demonstrated; thesis. A's wording, from an exchange of 2026-11-30; the construction the filing assistant's. Proof: a construction run by exact minimax search over the fifteen partitions of four histories, with a closed-form condition and three controls.*
+
+"A memory schema can be operationally adequate and developmentally inadequate: a schema that serves its present demands on a smaller budget than an alternative can need a larger budget than the alternative to be amended, with service kept, to serve demands that arise later through its use, so a schema efficient for the uses its designers anticipated is not thereby the better schema for its user, and present adequacy does not rank schemas" (CLAIM-1639).
+
+A's framing set four "evaluative objects" for an inherited schema (operating cost, effective capability, developmental capability, and reconfiguration capacity), and stated the possibility: "A schema can be highly efficient at supporting activities its designers anticipated while being expensive to transform in response to activities that emerge through its use. It can be operationally adequate but developmentally inadequate" (CLAIM-1639, quoting A). The record's construction supplies a witness.
+
+**The construction.** Histories {A, B, C, D}; present demands whose coarsest adequate schema is AB|CD, later demands whose coarsest adequate schema is AC|BD (the setting of CASE-438, §7.3). A schema is a partition p with k compiled operations per class, and each period it must hold r(p, k) = c·|p| + m·k·|p| + (W − s·k), with c the upkeep of a class, m of a compiled operation per class, W the work of serving present demands without compiled operations, and s the work each saves (CLAIM-1639). The *operational threshold* is r(AB|CD, k); the *developmental threshold* B*(k) is CLAIM-571's bottleneck from AB|CD to AC|BD by single-history moves, every intermediate schema adequate for the earlier or the later demands, each move rebuilding the compiled operations of each new class while the old still serve (CLAIM-1639).
+
+**The run**, at c = 1, m = ½, W = 6, s = 6/5:
+
+| k | operational r | developmental B* |
+|---|---|---|
+| 0 | 8 | 9 |
+| 1 | 7.8 | 10.3 |
+| 2 | 7.6 | 11.6 |
+| 3 | 7.4 | 12.9 |
+| 4 | 7.2 | 14.2 |
+
+"At a budget from 7.2 up to 8, only the consolidated schema (k = 4) serves the present demands. From 9 up to 14.2, both serve them and only the lean one (k = 0) can be amended to serve the later demands without a lapse in service. The consolidated schema is better on the operational frontier and worse on the developmental one" (CLAIM-1639).
+
+**The condition.** The cheapest migration's peak is the split AB|CD → A|B|CD, which creates two classes, so B*(k) = 3c + W + (5m − s)k, while r(AB|CD, k) = 2c + W + (2m − s)k. "More compiled operations lower the first threshold and raise the second exactly when 2m < s < 5m" (CLAIM-1639). A sweep of 20,000 random parameter draws found the separation in 5,445 and agreed with the condition in all 20,000.
+
+**The controls.** With m = 0 (compiled operations free to hold and rebuild), B* falls with k and there is no separation; with no transient rebuild, the separation narrows to 2m < s < 3m and persists; with s below 2m, consolidation raises both thresholds and there is no operational gain to trade (CLAIM-1639).
+
+**What it shows and does not.** "It is built in by one term, and the controls say which. The separation needs upkeep that grows with the classes a migration passes through (m > 0) and a saving that beats that upkeep at the present schema but not at the migration's peak … the construction shows it suffices, not that memories have it" (CLAIM-1639). "Present adequacy does not rank schemas"; it is "Not overconsolidation", since "Nothing here is learned over time; the comparison is between two designs"; and it says "Nothing about which schema a user should have. That needs the later demands, which the user 'may not yet know'" (CLAIM-1639). The defeater includes a showing "that the construction's one mechanism, upkeep of compiled operations that grows with the classes a migration must pass through, cannot arise in a memory" (CLAIM-1639); that clause is object 3, and chapter 1 lists the entry's "so … for its user" clause as object 4.
+
+## 7.3 Keeping service while regrouping needs slack
+
+> *CASE-438. Active (a case). The construction, the run, the controls and the use of CLAIM-571's bottleneck the filing assistant's.*
+
+"One user whose acceptable actions on four histories move from the first profile of the two-user case to the second: the schema AB|CD, the only coarsest adequate one before, is inadequate after, because the change splits a class it merges; a change that splits no merged class leaves it adequate; the new coarsest schema AC|BD crosses the old one, and moving from one to the other by single-history moves with every intermediate schema adequate before or after needs three classes at the peak, one more than either end, while without that condition two suffice" (CASE-438).
+
+The run, a minimax search over the fifteen partitions of {A, B, C, D}:
+
+| | result |
+|---|---|
+| AB\|CD adequate before / after | yes / no |
+| control: the actions swapped, splitting no merged class | AB\|CD adequate |
+| bottleneck AB\|CD → AC\|BD, service kept | 3 classes |
+| control: service not required | 2 classes |
+| later profiles, each history any non-empty subset of two actions (81) | AB\|CD stays adequate in 49, fails in 32 |
+| of the 32: every adequate two-class schema incomparable with AB\|CD | 32 |
+
+(CASE-438). What it can show: that a schema adequate at one time can fail at another "only when the acceptable sets change in ways that split a class the schema merges"; that "Repair is regrouping, not refining", since under a two-class budget every two-class schema that works crosses the old one; and that "Migration needs slack. Keeping service while regrouping takes a third class at the peak" (CASE-438). It cannot show "that requirements change this way, or how often. The 32 of 81 is a count under a stipulated uniform choice of profile, not a frequency among users" (CASE-438).
+
+This case joins chapters 4 and 7. Adequacy of a schema is chapter 4's lemma in its policy form (CLAIM-535: a schema is adequate when each class shares an acceptable action); the cost of moving between adequate schemas is this chapter's bottleneck. The join is made in the case itself, which uses CLAIM-571's threshold "with classes as the held resource" (CASE-438).
+
+## 7.4 The general statement, held as a hypothesis
+
+> *CLAIM-1811. Proposed; interpretive; thesis. A's, from the turn factoring the research program.*
+
+"In organization, inquiry, representation, cooperation, authority, justice, memory, culture and governance, an organized system's activity transforms the conditions under which its later activity takes place, and this recursive structure is proposed as the program's unifying hypothesis, without its having been shown to be one mechanism" (CLAIM-1811). A states it in a table, with entries such as "Memory: Retaining work transforms the cost and organization of later work" and "Inquiry: Answering questions transforms the space of later questions", and "cautions that the domains have not been shown to instantiate one mathematical mechanism: the unity is a research hypothesis" (CLAIM-1811). Its defeater: "in these domains the conditions of later activity are shown to be fixed with respect to the system's activity, or treating them as transformed explains nothing a fixed-conditions account does not" (CLAIM-1811).
+
+The outline for this work lists CLAIM-1811 as "the general statement this section's results instance". The drafter notes that the instancing is itself unstated. CLAIM-1639 shows that a schema's present efficiency can raise the cost of its later amendment, which is a case of activity transforming the conditions of later activity only if consolidation is read as the schema's own activity; in the construction it is a design parameter k, compared across two designs, and the entry says explicitly that "Nothing here is learned over time". CLAIM-1575 shows that a capability changes the distribution of questions an inquiry reaches, which is closer: there the capability's acquisition changes μ. So CLAIM-1575 is the nearer instance of CLAIM-1811's "Inquiry" row, and CLAIM-1639 is an instance of its "Memory" row only under a dynamic reading the construction does not run. This is a join, listed in chapter 12.
+
+## 7.5 Readings elsewhere
+
+- **Mechanism interpretation.** That an organization can be stuck by the cost of passage rather than by the cost of its destination; that slack is a resource for change rather than waste; that a memory schema efficient for anticipated uses can lock in its user. Argued in the works on the passage from obstruction to reorganization, the governance of possibility, and the governance of memory (its §5), of which CLAIM-571 and CLAIM-1639 are members.
+- **Empirical hypothesis.** That organizations have a holding requirement over a configuration space "is A's model, not something the record has measured" (CLAIM-571); that memories have upkeep that grows with the classes a migration passes through is what CLAIM-1639's construction shows suffices, "not that memories have it". That a user's requirements change at all, and change through the use itself, is a premise both constructions stipulate: CASE-438 changes one user's acceptable actions by hand, and CLAIM-1639 posits "demands that arise later through its use". The record's statement of that premise says that the record "does not show that demands change through the cooperation itself" (CLAIM-1820, Proposed, A's). What it holds is narrower: a provider-induced form, that a producer taking part in specifying what its consumers require "can come to organize their developing requirements around its own evaluative criterion" (CLAIM-1608, Active, interpretive), and the owner's thesis that the right schema "should evolve with that person's needs as they engage with the system" (CLAIM-1611, Active, interpretive), whose defeater counts as defeat "a showing that users' requirements on what memory must distinguish do not change through their use of the system" (CLAIM-1611). The change through use is that thesis's premise, and no entry shows it. Benchmark succession is offered as a candidate instance at the scale of a research community (CLAIM-1781, Proposed).
+
+**A weaker premise, and what of this chapter survives on it.** The record now holds, as a Proposed claim, a premise weaker than change through use: "What a cooperation requires of a memory or record is in large part tacit when the cooperation begins, and is made stateable in use, a step at a time, as the work exposes what had been relied on without being said. So the distinctions a schema must hold are those formalized so far, and their number grows with use, even where the requirements themselves do not change" (CLAIM-tmp0s0qo, Proposed, interpretive; grounded on Shipman and Marshall, LIT-756, read as NOTE-1446, and on CASE-300; the wording is the filing assistant's, and adopting it is the owner's call). It answers ARG-278's critical question 2, that the criterion "takes acceptable sets A(w) as given and fixed" (ARG-278), by applying the criterion at each stage to the formalized part of a fixed A(w). Of CLAIM-1820's five senses it covers the first and fifth and "says nothing for the third (changed circumstances) or the fourth (changed evaluative commitments)" (CLAIM-tmp0s0qo). A note on ARG-278 of 2026-12-23 proposes resting that argument's step 2 on it; "this note changes nothing in it" (ARG-278), and the change is the owner's call. Its limits: the evidence is experience reports, whose incremental-formalization claim NOTE-1446 rates "weak to moderate"; CASE-300 is the record studying itself; it does not show that needs change or grow; CLAIM-1611's "evolve with that person's needs" carries over only on the reading that needs become stated; and its warning that "a provider can formalize a user's requirements in its own categories" (CLAIM-tmp0s0qo) is the provider-induced form CLAIM-1608 already holds.
+
+What the chapter's results do on it is the drafter's, and is stated in chapter 4's terms. Model a stage by the stated sets S_t(w) ⊇ A(w), with an unstated requirement read as admitting anything the stated part admits (the drafter's modelling), so that formalizing narrows: S_{t+1}(w) ⊆ S_t(w).
+
+- *Adequacy is monotone across stages.* A schema adequate at t + 1 has, in each class, a common action in the sets S_{t+1}, hence in the larger sets S_t, so it was adequate at t. Stages only remove schemas from the adequate set. CASE-438's change fails this: AC|BD, adequate at t₂, is inadequate at t₁, where A accepts only x and C only y. So CASE-438 is a change in what the user accepts, not a formalization, and illustrates the stronger premise only.
+- *Regrouping can still be forced.* Narrowing breaks a schema exactly when it splits a class the schema merges, the first thing CASE-438 shows, now without changing A(w). And because one fixed problem can have several incomparable coarsest adequate schemas (CLAIM-535's policy-relativity bullet), the repair can cross the old schema. On three histories and two actions, let S_t be {x} at A, {x, y} at B and {y} at C, so that AB|C and A|BC are both coarsest adequate, and hold AB|C. If B is then stated as {y}, AB|C fails, and the only two-class repair, A|BC, crosses it. Checked by hand; not on the record.
+- *Slack is not shown.* In that example the repair is one single-history move, B* = 2, with no intermediate schema. CASE-438's need for a third class at the peak, and its 32 failing profiles of 81, were computed for a change in what is accepted and do not carry over. Whether formalization can require slack is open.
+- *CLAIM-1639 reads the stronger premise.* Its later demands are CASE-438's t₂ profile (CLAIM-1639). The separation is demonstrated as stated. As a model of one user's development under formalization it is not, since its target AC|BD is inadequate at t₁, and by the first bullet no formalized later stage can make a schema adequate that was not. Under formalization the migration's service condition, every intermediate schema adequate for the earlier or the later stage, reduces to adequacy at the earlier stage; how the separation behaves under that condition is not computed. ARG-280's step 4 is not addressed by the note.
+- **Normative implication.** Which schema a user should have "needs the later demands" (CLAIM-1639).
+
+## 7.6 What the area establishes, and what it does not
+
+It establishes that reaching can cost more than holding, with an exact threshold that is infinite when no path exists (CLAIM-571); that a schema's present efficiency and its cost of amendment can come apart under an exact condition on one cost term, with controls (CLAIM-1639); and, in a case, that migration with service kept needs a class of slack and that repair is regrouping rather than refining (CASE-438). The first is A's; the second and third are constructions by the filing assistant.
+
+It does not establish that organizations have such thresholds, how requirements change, or which schema a user should hold. On the weaker premise that requirements are formalized in use (CLAIM-tmp0s0qo, Proposed, on experience reports rated weak to moderate and the record's study of itself), the drafter's reading in §7.5 keeps CASE-438's first result and the possibility of forced regrouping, and loses the slack result, the count and CLAIM-1639 as a model of one user's development; whatever needs requirements to change, CLAIM-1820's third and fourth senses, keeps the gap. And it does not establish A's unifying hypothesis (CLAIM-1811), which is Proposed and which these results instance only under readings the entries do not make.
