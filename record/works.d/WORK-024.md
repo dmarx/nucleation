@@ -38,7 +38,7 @@ contribution.
 ## Form and state
 
 A component of the factorization, the first of its three works of
-normative theory (ADR-169). Its plan is ChatGPT's prospectus, which the
+normative theory ([ADR-169](../decisions.d/ADR-169.md)). Its plan is ChatGPT's prospectus, which the
 record does not hold: the owner's paste of 2026-12-04 was not saved. In
 place of the prospectus, the work's folder keeps every passage of the
 record that states or quotes it, verbatim. No precursor chapter is named
@@ -50,7 +50,7 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." The outline
 was seeded from the record's account of the prospectus and from Section 5
 of ChatGPT's manuscript sketch in "Branch · Branch · Propose Executive
@@ -59,11 +59,11 @@ prose. The draft is written from the outline, the entries and the seeds
 the outline names, which it quotes as ChatGPT's draft.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 It has no executive summary. Its map counts 1 member, the first
-application of ADR-169: CLAIM-1607, that justice includes developing an
+application of [ADR-169](../decisions.d/ADR-169.md): [CLAIM-1607](../claims.d/CLAIM-1607.md), that justice includes developing an
 organization that relieves conflicts among justified demands (§9). The
 full membership pass, work by work, was left for later.
 
@@ -75,4 +75,4 @@ drafting notes and the open items, and OUTLINE.md is outline v1. Its
 motivating/quoted-in-record.md holds the record's quotations of the
 prospectus, since the prospectus itself is not available. The work's map
 lists its member and the open question it bears on. The decision that
-added the work is ADR-169.
+added the work is [ADR-169](../decisions.d/ADR-169.md).

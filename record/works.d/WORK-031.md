@@ -47,7 +47,7 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." The work has
 no members, so the draft is written from the entries the outline names and
 the entries those cite, the outline having been seeded from the prospectus
@@ -55,13 +55,13 @@ as this document records it and from the entries the paste's last two
 turns filed.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
-It has no executive summary and no members. ADR-169 left its membership
+It has no executive summary and no members. [ADR-169](../decisions.d/ADR-169.md) left its membership
 for later: the paste's own claims were to be read for it once they were
 filed. No entry carries it yet, so its map is empty. Whether a work with
-no members should be set aside is the owner's call (ADR-tmpmxdj1).
+no members should be set aside is the owner's call ([ADR-tmpmxdj1](../decisions.d/ADR-tmpmxdj1.md)).
 
 ## Read more
 
@@ -71,4 +71,4 @@ its numbered chapter files. Its README gives the draft's status, its
 sources, the drafting notes and the open items, and OUTLINE.md is outline
 v1. It has no motivating/ folder, since the motivating text is not
 available. The work's map exists but lists nothing. The work was added by
-ADR-169.
+[ADR-169](../decisions.d/ADR-169.md).

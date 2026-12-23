@@ -66,19 +66,19 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It stands
 alone, not as a part of organization-of-perspective. It argues from the
 record's entries and quotes the exchange's turns only as the exchange's.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 There is no executive summary. The work has two members, both claims in
 force, and both are members of organization-of-perspective as well. Its
-cases are filed, Challenger to Columbia as CASE-138 and United 173 and
-Crew Resource Management as CASE-127, and neither is a member.
+cases are filed, Challenger to Columbia as [CASE-138](../cases.d/CASE-138.md) and United 173 and
+Crew Resource Management as [CASE-127](../cases.d/CASE-127.md), and neither is a member.
 
 ## Read more
 

@@ -80,7 +80,7 @@ day: "outlines were already heavily workshopped in the associated chatgpt
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It was
 written in parallel, in five parts (the front matter and Chapter 1; Part
 I; Part II; Parts III and IV; Parts V and VI with the conclusion), each
@@ -92,14 +92,14 @@ uses the literature read since v8. The folder's README still describes the
 outline stage.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 Its map counts 740 members: 706 claims, 23 arguments, 5 cases, 3 terms, 2
 distinctions and 1 lead. It has no executive summary. Two focused works
 are parts of it and pass their members up: political-economy-of-alignment
-(ADR-177) and developmental-organization-of-alignment (ADR-180). It is
-also Work XIII of the research program's factorization (ADR-169).
+([ADR-177](../decisions.d/ADR-177.md)) and developmental-organization-of-alignment ([ADR-180](../decisions.d/ADR-180.md)). It is
+also Work XIII of the research program's factorization ([ADR-169](../decisions.d/ADR-169.md)).
 
 ## Read more
 
@@ -112,5 +112,5 @@ gives the owner's rulings and the outline-stage status and open items, and
 OUTLINE.md is outline v8. Its motivating/ folder holds A43's outline,
 ChatGPT's sketch and the exchange's early drafts, verbatim, and audit/
 holds the audits of the sketch. The work's map lists its members and the
-open questions they bear on. The decisions are ADR-152, which added the
-work, ADR-166 for its outline, ADR-177, ADR-180 and ADR-169.
+open questions they bear on. The decisions are [ADR-152](../decisions.d/ADR-152.md), which added the
+work, [ADR-166](../decisions.d/ADR-166.md) for its outline, [ADR-177](../decisions.d/ADR-177.md), [ADR-180](../decisions.d/ADR-180.md) and [ADR-169](../decisions.d/ADR-169.md).

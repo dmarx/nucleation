@@ -39,7 +39,7 @@ as an application of the theory, not a premise.
 ## Form and state
 
 A component of the factorization, the second of its four foundational
-works (ADR-169). Its plan is ChatGPT's prospectus, which the record does
+works ([ADR-169](../decisions.d/ADR-169.md)). Its plan is ChatGPT's prospectus, which the record does
 not hold: the owner's paste of 2026-12-04 was not saved. In place of the
 prospectus, the work's folder keeps every passage of the record that
 states or quotes it, verbatim. No precursor chapter is named for it.
@@ -50,7 +50,7 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." Its base is
 §2, "Systems that draw distinctions", of
 from-obstruction-to-reorganization, made standalone and extended under the
@@ -59,14 +59,14 @@ subsection by subsection. The outline was seeded from the record's account
 of the prospectus and from that section.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 It has no executive summary. Its map counts 2 members, the first
-application of ADR-169. CLAIM-350, that a judgment is preserved exactly
+application of [ADR-169](../decisions.d/ADR-169.md). [CLAIM-350](../claims.d/CLAIM-350.md), that a judgment is preserved exactly
 when it is constant on fibres (§2), is demonstrated and has 90 entries
 resting on it; it is also a member of
-mathematics-of-governable-organization. CLAIM-557, observing splits and
+mathematics-of-governable-organization. [CLAIM-557](../claims.d/CLAIM-557.md), observing splits and
 acting merges (§3), is demonstrated. The full membership pass, work by
 work, was left for later.
 
@@ -80,4 +80,4 @@ the prospectus, since the prospectus itself is not available. The section
 the draft takes as its base is in from-obstruction-to-reorganization's
 folder, scratch/manuscripts/from-obstruction-to-reorganization/. The
 work's map lists its members, the open question they bear on, and the
-readings they argue from. The decision that added the work is ADR-169.
+readings they argue from. The decision that added the work is [ADR-169](../decisions.d/ADR-169.md).

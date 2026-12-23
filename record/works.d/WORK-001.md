@@ -59,22 +59,22 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It is written
 fresh from the outline and the entries it cites, with ChatGPT's
 seven-section draft as the motivating draft, quoted as "the earlier draft"
 where a phrase of it is kept. It takes the reordering of the opening that
 ChatGPT proposed at A297, which the owner may still overrule, and it
-presents the intervention test CLAIM-027's note names as owed, not done.
+presents the intervention test [CLAIM-027](../claims.d/CLAIM-027.md)'s note names as owed, not done.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 The work has 16 members, all claims: 15 in force and one Proposed. It has
 no executive summary yet. A few of its claims carry much of the record:
-about two hundred entries rest on each of CLAIM-047, CLAIM-080 and
-CLAIM-027.
+about two hundred entries rest on each of [CLAIM-047](../claims.d/CLAIM-047.md), [CLAIM-080](../claims.d/CLAIM-080.md) and
+[CLAIM-027](../claims.d/CLAIM-027.md).
 
 ## Read more
 
@@ -88,6 +88,6 @@ workbench entries for 2026-10-04 to 2026-10-06, and the four works it
 cites that the record did not hold were registered in the curation entry
 of 2026-10-07. The work's map lists its members, the open questions they
 bear on and its load-bearing claims. The works vocabulary itself was set
-up by ADR-032, with this essay's exchange as its evidence. ADR-169 keeps
+up by [ADR-032](../decisions.d/ADR-032.md), with this essay's exchange as its evidence. [ADR-169](../decisions.d/ADR-169.md) keeps
 the factorization's architecture-of-will apart from this essay, and
-ADR-149 counts the essay among the atlas's articles.
+[ADR-149](../decisions.d/ADR-149.md) counts the essay among the atlas's articles.

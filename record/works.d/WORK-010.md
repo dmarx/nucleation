@@ -61,20 +61,20 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It keeps
 A49's title and rebuilds the argument from the entries, with A49 as the
 motivating draft, quoted only as "the draft", and with the additions
 placed where ChatGPT offered them.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 The work has no executive summary. It has 29 members, all claims: 23 in
-force and 6 Proposed. Membership was first read under ADR-104's rule of
-statement and use. ADR-178 superseded that rule and made a citation
-membership too, and on that rule CLAIM-354 and CLAIM-684 joined.
+force and 6 Proposed. Membership was first read under [ADR-104](../decisions.d/ADR-104.md)'s rule of
+statement and use. [ADR-178](../decisions.d/ADR-178.md) superseded that rule and made a citation
+membership too, and on that rule [CLAIM-354](../claims.d/CLAIM-354.md) and [CLAIM-684](../claims.d/CLAIM-684.md) joined.
 
 ## Read more
 
@@ -84,6 +84,6 @@ in its numbered chapter files. Its README gives the draft's status, the
 drafting notes and the open items, and OUTLINE.md is outline v1. Its
 motivating/ folder holds A49 and the turns that offer additions to it,
 verbatim. The work's map gives its members, the open questions they bear
-on and its load-bearing members. The work was added by ADR-104 and its
-membership rule replaced by ADR-178. ADR-149 counts it among the
+on and its load-bearing members. The work was added by [ADR-104](../decisions.d/ADR-104.md) and its
+membership rule replaced by [ADR-178](../decisions.d/ADR-178.md). [ADR-149](../decisions.d/ADR-149.md) counts it among the
 hyperarticle atlas's articles.

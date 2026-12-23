@@ -38,7 +38,7 @@ that service responsibility includes keeping the grounds others will need.
 
 ## Form and state
 
-A component of the research program's factorization (ADR-169). Its plan is
+A component of the research program's factorization ([ADR-169](../decisions.d/ADR-169.md)). Its plan is
 ChatGPT's prospectus, which the record does not hold: the owner's paste of
 2026-12-04 was not saved. Its argument comes from an earlier exchange,
 "Philosophical Discourse on Care Transfer" of 2026-12-02, whose turns are
@@ -50,7 +50,7 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." The outline
 was seeded from that exchange (A4 to A15) and from the prospectus as the
 record holds it. The draft is written from the outline and the entries it
@@ -58,12 +58,12 @@ names, drawing on ChatGPT's essay draft (A7) and synthesis (A15) in the
 exchange.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
-It has no executive summary. It has one member, CLAIM-1672, which is
-Proposed and was named by ADR-169 as its first application. Two entries
-rest on it, and it grounds one reading, THEORY-2341, that rational belief
+It has no executive summary. It has one member, [CLAIM-1672](../claims.d/CLAIM-1672.md), which is
+Proposed and was named by [ADR-169](../decisions.d/ADR-169.md) as its first application. Two entries
+rest on it, and it grounds one reading, [THEORY-2341](../theory.d/THEORY-2341.md), that rational belief
 often rests on reasons the believer does not hold. The work's map flags
 the claim as a possible black sheep: nearly all its relations run outside
 the work, and it is also on the lines organizational-normativity and
@@ -77,4 +77,4 @@ status, the drafting notes and the open items, and OUTLINE.md is outline
 v1. Its motivating/ folder holds the owner's requests and ChatGPT's turns
 of "Philosophical Discourse on Care Transfer", one turn per file,
 verbatim. The work's map lists its one member and the reading it touches.
-The work was added by ADR-169.
+The work was added by [ADR-169](../decisions.d/ADR-169.md).

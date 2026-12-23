@@ -63,19 +63,19 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It is one
 paper, not two: the constitutive question is its last section. It is
 written from the outline, the entries the outline cites and the exchange's
 turns as motivating drafts, which it quotes only as the exchange's.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 The work has 20 members: 19 claims (14 in force, five Proposed) and one
 Proposed argument. It has no executive summary. r/place is filed as
-CASE-079, which is not a member.
+[CASE-079](../cases.d/CASE-079.md), which is not a member.
 
 ## Read more
 

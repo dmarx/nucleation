@@ -50,26 +50,26 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." The outline
 was seeded from the companion's ten areas as the record holds them and
 from the formal-apparatus line, and the draft is written from the outline
 and the entries it cites.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 It has no executive summary. It has 2 members, both claims in force, both
-named by ADR-169's first application:
+named by [ADR-169](../decisions.d/ADR-169.md)'s first application:
 
-- CLAIM-350, that a judgment is preserved exactly when it is constant on
+- [CLAIM-350](../claims.d/CLAIM-350.md), that a judgment is preserved exactly when it is constant on
   the fibres of a coarse-graining, for observation and representation. It
   is load-bearing: ninety entries rest on it.
-- CLAIM-1627, that a cycle class is an individuated obstruction while its
+- [CLAIM-1627](../claims.d/CLAIM-1627.md), that a cycle class is an individuated obstruction while its
   offsets persist, for compatibility geometry.
 
-Both are also members of other components of the factorization. ADR-169
+Both are also members of other components of the factorization. [ADR-169](../decisions.d/ADR-169.md)
 left the full membership pass, work by work, for later.
 
 ## Read more
@@ -80,4 +80,4 @@ in its numbered chapter files. Its README gives the draft's status, its
 sources, the drafting notes and the open items, and OUTLINE.md is outline
 v1. It has no motivating/ folder, since no motivating draft was found. The
 work's map lists the two members and the open question they bear on. The
-work was added by ADR-169.
+work was added by [ADR-169](../decisions.d/ADR-169.md).

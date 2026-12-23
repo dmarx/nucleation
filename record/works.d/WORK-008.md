@@ -45,8 +45,8 @@ across institutions.
 
 The record holds two claims for it. A collective that replaces all its
 members persists, when it does, by causal transmission, not resemblance
-(CLAIM-329); that is a criterion for a perspective's carriers, and no entry
-carries it to perspectives themselves (SYNTHESIS-135). And influence persists in three
+([CLAIM-329](../claims.d/CLAIM-329.md)); that is a criterion for a perspective's carriers, and no entry
+carries it to perspectives themselves ([SYNTHESIS-135](../syntheses.d/SYNTHESIS-135.md)). And influence persists in three
 separable ways ([CLAIM-420](../claims.d/CLAIM-420.md)). In the exchange behind it, ChatGPT corrected
 the owner's account of the parties: they did not swap memberships, but
 coalitions developed, migrated, split and recombined through institutions
@@ -71,20 +71,20 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It stands
 alone, not as a part of organization-of-perspective. It argues from the
 record's entries and quotes the exchange's turns only as the exchange's.
-It uses CLAIM-329 for carriers only, and leaves the criterion of a
+It uses [CLAIM-329](../claims.d/CLAIM-329.md) for carriers only, and leaves the criterion of a
 perspective's own historical identity open, as the record does.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 There is no executive summary. The work has two members, both claims in
 force, and both are members of organization-of-perspective as well.
-Realignment is filed as CASE-133, which is not a member.
+Realignment is filed as [CASE-133](../cases.d/CASE-133.md), which is not a member.
 
 ## Read more
 

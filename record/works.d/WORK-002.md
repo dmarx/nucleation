@@ -62,15 +62,15 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It revises C7
 on the outline's default shape, recast around the three separate
 propositions of the revision plan of 2026-10-10 (A232), with the
-discriminating study of CASE-055 as its §10 and the formal agenda of the
+discriminating study of [CASE-055](../cases.d/CASE-055.md) as its §10 and the formal agenda of the
 same plan as an appendix.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 The work has 43 members: 40 claims (28 in force, 12 Proposed) and three
@@ -86,7 +86,7 @@ status, the drafting notes and the open items, and OUTLINE.md is outline
 v1. Its motivating/ folder holds C7 verbatim and the exchanges' later
 plans for a revision. The record's reading of the manuscript is in the
 workbench entry of 2026-10-09, and the work's map lists its members, the
-open questions they bear on and its load-bearing claims. ADR-032 names its
+open questions they bear on and its load-bearing claims. [ADR-032](../decisions.d/ADR-032.md) names its
 reconstruction as the second worked example of the argument schemes,
-ADR-033 and ADR-034 extended the topics for its bibliography, and ADR-149
+[ADR-033](../decisions.d/ADR-033.md) and [ADR-034](../decisions.d/ADR-034.md) extended the topics for its bibliography, and [ADR-149](../decisions.d/ADR-149.md)
 counts it among the atlas's articles.

@@ -53,7 +53,7 @@ It began as a theoretical sketch, which ChatGPT drafted at A43 on
 protection explained", for a sketched manuscript: an abstract, thirteen
 sections and a reference list. Its sections include three worked examples,
 two propositions and four hypotheses with a design. Two later turns offer
-theses for a manuscript, and ADR-106 reads both as offered for another
+theses for a manuscript, and [ADR-106](../decisions.d/ADR-106.md) reads both as offered for another
 one, so the work is A43 alone. A43 is now saved verbatim in the work's
 folder.
 
@@ -63,19 +63,19 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It revises
 A43's sketch into a full paper, toward the three places A43's closing note
 names, written from the outline and the entries; A43 is quoted only as
 "the draft".
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 The work has no executive summary. It has 22 members: 21 claims in force
-and one Proposed ARG. CLAIM-354 joined under ADR-178's rule that a
-citation is membership, after ADR-106 had set it aside as a reference-list
+and one Proposed ARG. [CLAIM-354](../claims.d/CLAIM-354.md) joined under [ADR-178](../decisions.d/ADR-178.md)'s rule that a
+citation is membership, after [ADR-106](../decisions.d/ADR-106.md) had set it aside as a reference-list
 citation only.
 
 ## Read more
@@ -85,5 +85,5 @@ The draft is in its numbered chapter files. Its README gives the draft's
 status, the drafting notes and the open items, and OUTLINE.md is outline
 v1. Its motivating/ folder holds A43, verbatim. The work's map gives its
 members, the open questions they bear on and its load-bearing members. The
-work was added by ADR-106, and ADR-178 changed its membership rule.
-ADR-149 counts it among the hyperarticle atlas's articles.
+work was added by [ADR-106](../decisions.d/ADR-106.md), and [ADR-178](../decisions.d/ADR-178.md) changed its membership rule.
+[ADR-149](../decisions.d/ADR-149.md) counts it among the hyperarticle atlas's articles.

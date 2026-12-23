@@ -46,7 +46,7 @@ owner's essay `organization-of-will`.
 ## Form and state
 
 A component of the factorization, the second of its two works on
-relational organization (ADR-169). Its plan is ChatGPT's prospectus, which
+relational organization ([ADR-169](../decisions.d/ADR-169.md)). Its plan is ChatGPT's prospectus, which
 the record does not hold: the owner's paste of 2026-12-04 was not saved.
 In place of the prospectus, the work's folder keeps every passage of the
 record that states or quotes it, verbatim. Its precursor is the fourth
@@ -58,18 +58,18 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." The outline
 was seeded from the record's account of the prospectus and from the
 precursor. The draft is written from the outline and the entries, with the
 precursor used for order and seeds and not edited.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
 It has no executive summary. Its map counts 1 member, the first
-application of ADR-169: CLAIM-889, that will-organization beats control on
+application of [ADR-169](../decisions.d/ADR-169.md): [CLAIM-889](../claims.d/CLAIM-889.md), that will-organization beats control on
 Northstar, a demonstrated claim that stands in the work's comparison under
 interventions on authority. The full membership pass, work by work, was
 left for later.
@@ -84,4 +84,4 @@ prospectus, since the prospectus itself is not available. The precursor
 chapter is
 scratch/manuscripts/governance-of-becoming/04-architecture-of-will.md. The
 work's map lists its member and the open question it bears on. The
-decision that added the work is ADR-169.
+decision that added the work is [ADR-169](../decisions.d/ADR-169.md).

@@ -47,7 +47,7 @@ perspective. Its step to norms, the article says, is weaker than it looks.
 A component of the research program's factorization. Its plan is ChatGPT's
 prospectus, which the record does not hold: the owner's paste of
 2026-12-04 was not saved. Its precursor is a full article in another
-work's series, and that series keeps its members (ADR-169).
+work's series, and that series keeps its members ([ADR-169](../decisions.d/ADR-169.md)).
 
 A first draft exists: 6 chapter files, about 19,000 words in all, written
 by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
@@ -55,7 +55,7 @@ by Claude on 2026-12-23 from OUTLINE v1, at the owner's go of that day:
 discussions. we should have enough prior work done that we can move
 forward and draft prose for all works." It was written without the further
 workshop round on the outline that the write-manuscript skill normally
-asks for (ADR-166), and under the owner's rule on length: "length is not a
+asks for ([ADR-166](../decisions.d/ADR-166.md)), and under the owner's rule on length: "length is not a
 concern. I'd prefer long and thorough over short and lossy." It extends
 the precursor, Article 7 of governance-of-becoming: it follows the
 prospectus's nine sections, carries the article's argument forward under
@@ -64,14 +64,14 @@ motivating folder was made, since the article's plans are already saved in
 governance-of-becoming's folder.
 
 Still owed: the skill's step 7, an independent review of the draft;
-ADR-075's independent reading of each join the draft lists; and a
+[ADR-075](../decisions.d/ADR-075.md)'s independent reading of each join the draft lists; and a
 membership pass against the draft's text.
 
-It has no executive summary. The work has one member, CLAIM-068, that
+It has no executive summary. The work has one member, [CLAIM-068](../claims.d/CLAIM-068.md), that
 transmission stabilizes pragmatic stances. It is in force and is
-load-bearing: eleven entries rest on it. It was ADR-169's first
+load-bearing: eleven entries rest on it. It was [ADR-169](../decisions.d/ADR-169.md)'s first
 application, for the prospectus's §2, convergence and drift. The work
-argues from two readings, THEORY-164 and THEORY-173, and ARG-027, a
+argues from two readings, [THEORY-164](../theory.d/THEORY-164.md) and [THEORY-173](../theory.d/THEORY-173.md), and [ARG-027](../arguments.d/ARG-027.md), a
 Rejected argument for the member, is listed as retired.
 
 ## Read more
@@ -82,4 +82,4 @@ status, its sources, the drafting notes and the open items, and OUTLINE.md
 is outline v1. It has no motivating/ folder. Its precursor is
 scratch/manuscripts/governance-of-becoming/07-memes-that-make-worlds.md,
 Article 7 of that series. The work's map lists the member, the open
-question it bears on and the readings. The work was added by ADR-169.
+question it bears on and the readings. The work was added by [ADR-169](../decisions.d/ADR-169.md).
