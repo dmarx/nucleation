@@ -6,7 +6,7 @@
 # pull request can cite another's codes without stacking on its branch.
 # This workflow merges staging into main, then does what docs-generate does
 # on a push to main: concretizes the temporary codes and repairs the
-# sources, all at once for the batch (no views: ADR-tmp575cs). Last, it
+# sources, all at once for the batch (no views: the decision of 2026-12-23). Last, it
 # merges main back into staging, so staging carries the permanent codes. Docs
 # does that back-merge too, after any push to main, so a promotion merged
 # by hand needs no extra step.
@@ -70,7 +70,7 @@ jobs:
       # temporary ones (merges serialize here, so this is where numbers are
       # assigned) and the source repairs that follow from them, pushed to
       # main. No views: the record is published by mantle from the sources
-      # (ADR-198), so `luria index` no longer runs in CI (ADR-tmp575cs).
+      # (ADR-198), so `luria index` no longer runs in CI (the decision of 2026-12-23).
       - id: generate
         name: Concretize and repair the promoted tree
         if: steps.ahead.outputs.count != '0'
