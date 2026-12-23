@@ -69,7 +69,7 @@ history:
     Folded into "What it does not say": the routes filed beside its two
     (circumstances, execution, formation; the training loop), A11 §6's
     caution, and the two-institution loop derived for one model, whose
-    warrant is the owner's ruling (LEAD-tmpow089). The readings the
+    warrant is the owner's ruling (LEAD-615). The readings the
     other notes reported each name this claim in their `bears_on`, and
     the claim lists them through `bearing`. The statement is unchanged.
 - version: 17
@@ -392,7 +392,7 @@ by the evaluation), and
   channel cut (ψ = χ = 0), which keeps the pair symmetric.
   Read as capacity, resources drop from the linear condition but capture
   one side below it ([CLAIM-1021](CLAIM-1021.md)). Whether that moves the third part's
-  warrant is the owner's ruling ([LEAD-tmpow089](../leads.d/LEAD-tmpow089.md)); until then the claim is
+  warrant is the owner's ruling ([LEAD-615](../leads.d/LEAD-615.md)); until then the claim is
   interpretive.
 - **That an evaluator's dependence on others is a failure of its autonomy.**
   A21 §6: "Such external dependence is not necessarily a failure of
