@@ -313,16 +313,16 @@ standards and tempered equality of intellectual authority.
 Two applications of the routes are filed beside it. From the same
 exchange, "Medical Ethics and Media Enshitification", newsrooms are
 governed through "resource dependencies" rather than instructions
-(CLAIM-656). The training loop on human approval (CLAIM-1438, at the
+([CLAIM-656](CLAIM-656.md)). The training loop on human approval ([CLAIM-1438](CLAIM-1438.md), at the
 owner's word) reads this claim's last clause: the evaluator, a rater or a
 reward model, scores a model whose responses are its evidence. Sycophancy
 acts on its criteria, misreported work on its evidence, rubric edits on
-its record, and reward tampering removes it. CLAIM-1363 objects that what
+its record, and reward tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what
 generalizes is specification gaming in general. A11 of the exchange
 "Assess Depp Heard Abuse" calls the claim's genus "agency-mediated
 control", and A7 §7's "governance character", the relations deciding whose
 perspective becomes effective, is a label for the governing organization
-among regimes that CLAIM-025 already separates; both are labels that need
+among regimes that [CLAIM-025](CLAIM-025.md) already separates; both are labels that need
 no code.
 
 ## What it does not say
