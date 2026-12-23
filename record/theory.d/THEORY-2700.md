@@ -1,5 +1,8 @@
 ---
+number: 2700
 status: Active
+formerly:
+- THEORY-tmpvvxcf
 title: 'Causal order learned at equilibrium can mispredict manipulation'
 statement: >-
   Dash (2005) shows, for a simulated bathtub, that where a variable
@@ -16,7 +19,7 @@ history:
   note: >-
     Proposed to Active and reworded, at the owner's "Make all three
     changes". What met the condition is Blom, van Diepen and Mooij (2021),
-    LIT-tmp5yqv1, read in NOTE-tmplyj31: independent authors show the
+    LIT-4352, read in NOTE-2600: independent authors show the
     learned graph mispredicting what fixing the depth does. It is the same
     bathtub, so no second system has been shown. Dash's theorems are not
     part of the statement, and their proofs remain unread. The old
@@ -36,23 +39,23 @@ tags:
 - probabilistic-modeling
 date: '2026-12-22'
 source:
-- LIT-tmprnf3f
-- LIT-tmp5yqv1
+- LIT-4355
+- LIT-4352
 summary: >-
-  Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md) in place of his thesis, [LIT-tmpxqxgz](../literature.d/LIT-tmpxqxgz.md).
+  Dash (2005), [LIT-4355](../literature.d/LIT-4355.md), read in [NOTE-2602](../notes.d/NOTE-2602.md) in place of his thesis, [LIT-4358](../literature.d/LIT-4358.md).
   Weinberger (2021) accepts the result and disputes what it says of a
   model's adequacy. The sharp edge: not every manipulation is mispredicted.
   Fixing a variable that is already exogenous is safe, and so is fixing any
   variable when the settling one acts directly on its own rate of change.
 ---
 
-# THEORY-tmpvvxcf: Causal order learned at equilibrium can mispredict manipulation
+# THEORY-2700: Causal order learned at equilibrium can mispredict manipulation
 
 ## Source
 
-Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md).
+Dash (2005), [LIT-4355](../literature.d/LIT-4355.md), read in [NOTE-2602](../notes.d/NOTE-2602.md).
 Where the failure lies is from Blom, van Diepen and Mooij (2021),
-[LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), read in [NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md).
+[LIT-4352](../literature.d/LIT-4352.md), read in [NOTE-2600](../notes.d/NOTE-2600.md).
 
 ## What was actually shown
 
@@ -74,11 +77,11 @@ variable, the two orders agree.
   its time scale.
 - **That the failure is common.** That is argued, not measured.
 - **That it holds for every variable.** The theorem's "for any Y" is too
-  strong if read so ([NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md)).
+  strong if read so ([NOTE-2602](../notes.d/NOTE-2602.md)).
 
 ## Connections
 
-- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md).** Takes this result as a premise and argues that it does
+- **[THEORY-2697](THEORY-2697.md).** Takes this result as a premise and argues that it does
   not make the settled model inadequate.
-- **[THEORY-tmpoiovm](THEORY-tmpoiovm.md).** Shows the same failure for the same bathtub, by another
-  author, and places it in the step from equations to a graph ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)).
+- **[THEORY-2699](THEORY-2699.md).** Shows the same failure for the same bathtub, by another
+  author, and places it in the step from equations to a graph ([NOTE-2600](../notes.d/NOTE-2600.md)).

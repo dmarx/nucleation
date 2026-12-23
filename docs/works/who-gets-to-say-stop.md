@@ -58,6 +58,7 @@ through it.
 - [NOTE-1088](../../record/notes.d/NOTE-1088.md) — GAO — NASA: better mechanisms needed for sharing lessons learned *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
 - [NOTE-1560](../../record/notes.d/NOTE-1560.md) — Tatel — A meta-analysis of procedural skill retention and decay *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
 - [NOTE-1610](../../record/notes.d/NOTE-1610.md) — Martinengo et al. — Spaced digital education for health professionals *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [NOTE-1612](../../record/notes.d/NOTE-1612.md) — Oskar et al. — Procedural skills decay in emergency medicine *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
 - [NOTE-2034](../../record/notes.d/NOTE-2034.md) — NTSB (2019) — Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona (HAR-19/03) *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
 - [NOTE-2301](../../record/notes.d/NOTE-2301.md) — Tatel and Ackerman's posted data and analysis script for the meta-analysis of procedural skill decay *(Read)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
 - [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
