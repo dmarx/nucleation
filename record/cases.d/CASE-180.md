@@ -12,7 +12,7 @@ statement: >-
   been redeclared; the layers' event rates are ordered as the exchange
   guessed, but only after the first day, when all of them change together,
   and the grammar is slow to revise without being slow to grow
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-27'
@@ -26,6 +26,15 @@ history:
 - version: 3
   date: '2026-11-07'
   note: metadata
+- version: 4
+  date: '2026-12-23'
+  note: >-
+    On the third reading, a bullet: the slow layers are also the ones the
+    lint enforces, so slowness and enforcement are not separated, and the
+    case does not test CLAIM-478's direction. It was in CLAIM-478's note
+    of 2026-10-27 on the record's own layers, which came off in the
+    note-by-note pass (#1144) on the ground that this case held it; the
+    review of that pass found it did not. The measurements are unchanged.
 standing: documented
 kind: executed-study
 tags:
@@ -172,6 +181,11 @@ On the third reading:
   changes arriving in the same pull requests as ordinary document work.
   That fits threshold-triggered revisions within one workflow better than
   distinct processes running on separate clocks.
+- **Slowness and enforcement are not separated.** The slow layers are
+  also the ones the lint enforces, so this measurement cannot tell a layer
+  that constrains because it is slow from one that constrains because it
+  is enforced. It does not test [CLAIM-478](../claims.d/CLAIM-478.md)'s direction, that the slow
+  layers constrain because they are slow.
 
 A study that could separate the readings would:
 - give uncertainty for each rate;

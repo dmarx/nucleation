@@ -68,3 +68,11 @@ phase that peers leave free (Theorem 7).
 Proofs in the paper, with worked examples (Van der Pol and
 FitzHugh–Nagumo oscillators, gaits, flocking). The conditions are
 sufficient; the auxiliary system has to be found case by case.
+
+## Parallels
+
+- [CLAIM-478](../claims.d/CLAIM-478.md): relative degrees of freedom contract quickly and the
+  synchronous relation then holds as a constraint, a set that is "both an
+  invariant set and a linear constraint" (Ex. 4.2). A worked case of the
+  shape the claim describes, in a deterministic network; not evidence for
+  the claim's general form.
