@@ -37,6 +37,7 @@ bears_on:
 - CLAIM-341
 - CLAIM-342
 - CASE-107
+- QUESTION-121
 ---
 
 # NOTE-948: Kübler & Birbaumer — BCI and extinction of goal-directed thinking in CLIS

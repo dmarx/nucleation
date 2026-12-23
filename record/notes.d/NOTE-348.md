@@ -35,6 +35,8 @@ summary: >-
   analogy, with no experiment and few neural claims. Against Damasio, the
   body is a resource the brain exploits, not what an emotion is made of;
   on Elliot it proposes, without evidence, the reverse causal direction.
+bears_on:
+- THEORY-045
 ---
 <!-- pattern-ok-file: retired-citations THEORY-045, THEORY-056 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 <!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->

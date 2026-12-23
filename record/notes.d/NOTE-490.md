@@ -25,6 +25,8 @@ summary: >-
   theory and Searle's Chinese room are criticised. Block grants the model for
   intelligence and intentionality and doubts it for phenomenal
   consciousness.
+bears_on:
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this bears on, no relation claimed -->
 

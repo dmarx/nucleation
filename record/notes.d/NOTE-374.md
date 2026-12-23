@@ -26,6 +26,8 @@ summary: >-
   Fission and the too-many-thinkers objection are the two arguments that do
   the work. It avoids the word "self". One in-text citation (Olson and Witt
   2020) has no matching bibliography entry.
+bears_on:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; named as the bridge this reading bears on, not leaned on -->
 

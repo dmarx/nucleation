@@ -28,6 +28,9 @@ summary: >-
   and domain walls as the dominant information-transfer structures; k = 1
   and local time-lagged mutual information do not. The averages carry
   none of this.
+bears_on:
+- TERM-057
+- CLAIM-335
 ---
 
 # NOTE-943: Lizier, Prokopenko and Zomaya — Local information transfer as a spatiotemporal filter

@@ -38,6 +38,9 @@ summary: >-
 bears_on:
 - THEORY-011
 - QUESTION-067
+- THEORY-012
+- THEORY-013
+- THEORY-015
 ---
 <!-- pattern-ok-file: retired-citations THEORY-013, THEORY-303, NOTE-237 — Proposed or Superseded; accounts this reading bears on, an account filed from it, and the skim it replaces -->
 

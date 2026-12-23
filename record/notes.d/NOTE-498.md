@@ -23,6 +23,8 @@ summary: >-
   that differ from perceptual ones in nine documented ways. Iconicity is
   defined by tracking and mirroring. Infant and animal iconic thinking is
   conceded but placed inside a cognitive envelope.
+bears_on:
+- THEORY-102
 ---
 
 # NOTE-498: Block — Précis of The Border between Seeing and Thinking

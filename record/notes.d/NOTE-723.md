@@ -36,6 +36,8 @@ summary: >-
   decision systems ordinarily fail it, because failure is corrected from
   outside. A conceptual necessary condition, applied to cases; not a
   sufficient theory and not measured.
+bears_on:
+- CLAIM-285
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-285, THEORY-071 — Proposed; open claims and readings, cited as what this reading bears on, nothing here rests on their being settled -->
 
