@@ -1251,7 +1251,7 @@ fields:
     vocabulary: works
 schemes:
   LIT:
-    title: Works
+    title: Literature
     blurb: >-
       One entry per work: its bibliography, its source identifier and its standing here, which
       is whether it is worth reading and not whether its findings are true. A work nobody has
