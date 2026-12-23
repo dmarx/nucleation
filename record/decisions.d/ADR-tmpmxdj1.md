@@ -9,7 +9,7 @@ date: '2026-12-23'
 summary: >-
   Proposed, from the owner's report of 2026-12-23 that the record's works are
   not published and that nothing could even say so. A scheme, WORK, holds one
-  document per work, as LINE does for lines (ADR-201). Its slug is the value
+  document per work, as LINE does for lines ([ADR-201](ADR-201.md)). Its slug is the value
   entries carry in `works`, and its title and summary are the work's label
   and blurb, verbatim. Its body says what the work argues, what form it is in
   and where to read it: its manuscript, if one has chapters, and its map. The
@@ -17,7 +17,7 @@ summary: >-
   member changes. Each work then has a page on the record's site, which can
   say what the work lacks. Rejected: publishing luria's generated maps on the
   site in its place, which gives a work a page but no identity; luria's
-  mechanical migration; and leaving works in luria.yaml, which ADR-201 did
+  mechanical migration; and leaving works in luria.yaml, which [ADR-201](ADR-201.md) did
   only because nothing per work existed to write a body from.
 ---
 
@@ -27,7 +27,7 @@ summary: >-
 
 A work is a term of the closed `works` vocabulary in luria.yaml: a label, a
 blurb and nothing else. It is "a manuscript the record's claims are
-marshalled into", and membership says a claim is in the work (ADR-032).
+marshalled into", and membership says a claim is in the work ([ADR-032](ADR-032.md)).
 Entries carry it in `works` (CLAIM, ARG and the summaries), and luria
 renders a map of each work into docs/works from record/views.d/work.md.j2:
 the work's members, the open questions they bear on, and its load-bearing
@@ -39,8 +39,8 @@ There are 33 works, and they are of different kinds:
   numbered chapters (`governance-of-becoming`, `governance-of-possibility`,
   `from-obstruction-to-reorganization`), and one has only an outline and
   working material (`organizational-origins-of-misalignment`);
-- the hyperarticle atlas and its series (ADR-149);
-- the components of the research program's factorization (ADR-169).
+- the hyperarticle atlas and its series ([ADR-149](ADR-149.md));
+- the components of the research program's factorization ([ADR-169](ADR-169.md)).
 
 Their membership ranges from 753 entries to none.
 
@@ -54,8 +54,8 @@ list was also called Works. The owner's report of that day was that the
 works are not being published, and that it was hard even to say they were
 missing.
 
-Lines were in the same position until ADR-201 made them LINE documents.
-ADR-201 left works in luria.yaml because no document per work existed to
+Lines were in the same position until [ADR-201](ADR-201.md) made them LINE documents.
+[ADR-201](ADR-201.md) left works in luria.yaml because no document per work existed to
 write a body from. That reason is weaker now. The blurbs are long and
 specific, the manuscript folders have READMEs and outlines, and each work
 has a generated map. mantle made decision tags TAG documents for the same
@@ -68,7 +68,7 @@ scheme.
    LINE's model. Its `slug` is the value entries carry in `works`,
    unchanged. Its title is the work's label and its summary the work's
    blurb, kept verbatim, so every view that prints them prints the same
-   words. As in ADR-201, a code in a summary is written in backticks,
+   words. As in [ADR-201](ADR-201.md), a code in a summary is written in backticks,
    since luria prints a sourced term's blurb into views in other
    directories without rebasing its links. WORK documents are numbered
    when filed, in the vocabulary's present order, so every view keeps
@@ -78,7 +78,7 @@ scheme.
    series, component of the factorization); and where to read it (its
    manuscript folder, if one exists, and its map). Each body is written by
    hand from the work's blurb, its manuscript's README, outline or
-   introduction, and its map. The deciding ADR (ADR-149, ADR-169) is cited
+   introduction, and its map. The deciding ADR ([ADR-149](ADR-149.md), [ADR-169](ADR-169.md)) is cited
    where there is one.
 3. **The `works` vocabulary is read off the WORK documents** (`source:
    WORK`). The scheme's title and blurb become the vocabulary's label and
@@ -104,7 +104,7 @@ scheme.
   stand in for a work's document.
 - **luria's `promote_vocabulary` migration.** It would write the same
   scheme, but each document would hold only its blurb: 33 pages that
-  repeat one sentence. ADR-201 rejected it for lines for the same reason.
+  repeat one sentence. [ADR-201](ADR-201.md) rejected it for lines for the same reason.
 - **Point each work at its manuscript folder.** Only four of 33 works have
   one, and a folder's README is working material that mantle deliberately
   leaves unpublished (its manuscripts decision).
