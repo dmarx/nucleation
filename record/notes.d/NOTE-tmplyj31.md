@@ -23,8 +23,8 @@ summary: >-
   equation the intervention replaces. The graph over variables that
   discovery algorithms learn does not say, and so misleads. Holding a
   bathtub's depth by adjusting gravity leaves outflow following inflow;
-  holding it with a hose does not. This reaches a defeat condition of
-  [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md) as that is worded.
+  holding it with a hose does not. This reached a defeat condition of
+  [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md), since narrowed.
 bears_on:
 - THEORY-tmp3gzvz
 - THEORY-tmp8pl4u
@@ -32,7 +32,7 @@ bears_on:
 - CLAIM-tmp0x046
 - THEORY-138
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp3gzvz, THEORY-tmpvvxcf — Proposed; accounts of the same pull request that this reading bears on -->
+<!-- pattern-ok-file: retired-citations THEORY-tmp3gzvz — Proposed; an account of the same pull request that this reading bears on -->
 
 # NOTE-tmplyj31: Blom, van Diepen & Mooij — Conditional Independences and Causal Relations Implied by Sets of Equations
 
@@ -111,8 +111,8 @@ read.
 
 ## Bearing on the record
 
-- **[THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md) (reaches a defeat condition as worded).** That account is
-  defeated by "a single equilibrium model that is right under both holding
+- **[THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md) (reached a defeat condition, and narrowed it).** Version 1 of that
+  account named as a defeat condition "a single equilibrium model that is right under both holding
   and letting go". One set of labelled settled equations is. Solved as it
   stands it gives the let-go bathtub, and with the depth equation replaced
   it gives the held one. Weinberger's piston goes the same way: replace the
@@ -124,20 +124,20 @@ read.
   demand to be right about every intervention still cannot be met. The
   thesis in the title survives. The argument that one must choose between
   two models, each for its own case, does not survive for equations.
-- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (supports it, and shows its statement too broad).** Fixing
+- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (supports it, and showed its statement too broad).** Fixing
   the inflow changes the settled outflow in the causal ordering graph, so
   the longer-scale relation is causal on this account too, and without the
-  argument of [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md). But the statement says that holding a loop
+  argument of [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md). But the statement then said that holding a loop
   variable fixed destroys the relation. Held by the hose, it does. Held by
   gravity, it does not: in the filer's integration, raising inflow from 0.5
   to 0.8 left the depth at 1.0 and raised outflow to 0.8. The loop is then
-  rerouted and not cut. The account's `defeated_if` already asks for the
-  loop to be cut, and its statement should.
-- **[THEORY-tmpvvxcf](../theory.d/THEORY-tmpvvxcf.md) (an independent author's case; meets its promote_when).**
+  rerouted and not cut. The account's `defeated_if` already asked for the
+  loop to be cut, and its statement now does.
+- **[THEORY-tmpvvxcf](../theory.d/THEORY-tmpvvxcf.md) (an independent author's case; met its promote_when).**
   Table 2 and Figure 13 show the learned graph mispredicting what fixing the
   depth does. It is the same bathtub, so this confirms the derivation and
-  adds no second system. The paper also says that the account's wording
-  misplaces the failure. Fixing and settling do commute for the equations,
+  adds no second system. The account's first wording placed the failure in
+  settling, which this paper rejects. Fixing and settling do commute for the equations,
   and the graph is where the prediction is lost.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (the same line, drawn from the other side).** Gravity that
   adjusts until the depth returns to a set value is integral control: the

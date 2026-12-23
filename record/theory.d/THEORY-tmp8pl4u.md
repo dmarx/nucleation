@@ -3,13 +3,25 @@ status: Active
 title: 'Control exploits feedback loops, not clamped variables'
 statement: >-
   Weinberger (2026) holds that a control system uses a feedback loop at a
-  shorter time scale to make a causal relation at a longer one, as the Watt
-  governor makes steam supply follow workload; the longer-scale relation
-  holds only while the loop's own variables are free to adjust, so holding
-  one of them fixed by intervention destroys the control it was meant to
-  secure
-version: 3
+  shorter time scale to make a causal relation at a longer one, as the
+  Watt governor makes steam supply follow workload; the longer-scale
+  relation holds only while the loop is free to adjust, so an intervention
+  that holds one of the loop's variables fixed by cutting the loop
+  destroys the control it was meant to secure
+version: 4
 history:
+- version: 4
+  date: '2026-12-23'
+  note: >-
+    Statement narrowed at the owner's "Make all three changes". It said
+    that holding a loop variable fixed by intervention destroys the
+    control; it now says so of an intervention that cuts the loop. The
+    case that showed the difference is a bathtub whose depth is held by
+    adjusting gravity, in NOTE-tmplyj31. The qualification is the filer's,
+    and Weinberger's text does not draw it. The end of the old statement
+    read: the longer-scale relation holds only while the loop's own
+    variables are free to adjust, so holding one of them fixed by
+    intervention destroys the control it was meant to secure.
 - version: 3
   date: '2026-12-23'
   note: >-
@@ -56,7 +68,7 @@ corroborates:
 summary: >-
   Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md). Argued from causal models of
   a bathtub and the Watt governor, and carried to homeostasis by analogy.
-  The sharp edge: what destroys the relation is a clamp from outside, not
+  The sharp edge: what destroys the relation is a clamp that cuts the loop, not
   constancy. An integral controller holds its variable at a setpoint and
   makes the same longer-scale relation, so the paper's further claim, that
   this role requires the lack of a setpoint, is left out of the statement.
@@ -112,7 +124,7 @@ account. Reading that structure as control is Weinberger's.
 - **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (presupposed).** The governor's equilibrium model fails
   when engine speed is fixed. Reading it as causal all the same needs that
   account's argument.
-- **[THEORY-tmpoiovm](THEORY-tmpoiovm.md) (a limit on the statement).** Holding a loop's variable destroys
+- **[THEORY-tmpoiovm](THEORY-tmpoiovm.md) (why the statement says "by cutting the loop").** Holding a loop's variable destroys
   the relation only if the loop is cut. A bathtub's depth held by adjusting
   gravity leaves outflow following inflow, because the loop is rerouted
   ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)). That reading also finds the longer-scale relation causal

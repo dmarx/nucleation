@@ -1,11 +1,5 @@
 ---
 status: Proposed
-status_note: >-
-  One of its defeat conditions is reached as worded (2026-12-23): a single
-  set of labelled settled equations is right under both holding and letting
-  go, by Blom, van Diepen and Mooij (2021), NOTE-tmplyj31. The filer reads
-  this as narrowing the account to graphs over variables, not as defeating
-  its title. The owner has not ruled
 promote_when: >-
   An independent author defends or uses, for a stated system, an
   equilibrium causal model known to fail when one of its variables is held
@@ -13,21 +7,36 @@ promote_when: >-
   replies to this paper finds none that restores the postulate. Another
   system in which the two models differ does not settle it, since both sides
   accept that they do.
-title: 'Failing some interventions does not make a causal model inadequate'
+title: 'Failing some interventions does not make a causal graph inadequate'
 statement: >-
   Weinberger (2021) argues that a causal model can be adequate though it
-  makes false predictions about interventions on some of its variables: a
-  system with a self-regulating variable has one causal order at equilibrium
-  when that variable is held fixed and another when it is let go, each
-  model holds only for its own case, and to demand that a model be right
-  about interventions on all its variables arbitrarily favours the first
-version: 1
+  makes false predictions about interventions on some of its variables.
+  Taken of models that are graphs over variables: a system with a
+  self-regulating variable has one causal order at equilibrium when that
+  variable is held fixed and another when it is let go, no one such graph
+  gives both, each holds for its own case, and to demand that a graph be
+  right about interventions on all its variables arbitrarily favours the
+  first
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    Narrowed from causal models to graphs over variables, at the owner's
+    "Make all three changes". This is a change of claim made after a
+    defeat condition was reached. Version 1
+    named as a defeat condition "a single
+    equilibrium model that is right under both holding and letting go",
+    and a set of labelled settled equations is one (NOTE-tmplyj31). The
+    title said "model" where it now says "graph". The old statement spoke
+    of "a causal model" throughout, and said "each model holds only for
+    its own case". Status unchanged: the promote_when is not met.
 warrant: interpretive
 defeated_if: >-
   A reason, not itself the manipulation postulate, for holding that the
-  model of the let-go system misdescribes the causal relations of that
-  system while it is let go; or a single equilibrium model that is right
-  under both holding and letting go.
+  graph of the let-go system misdescribes the causal relations of that
+  system while it is let go; or a single graph over variables, for the
+  settled system, that is right under both holding and letting go.
 tags:
 - causality
 - philosophy-of-science
@@ -45,7 +54,7 @@ summary: >-
   is easily filled.
 ---
 
-# THEORY-tmp3gzvz: Failing some interventions does not make a causal model inadequate
+# THEORY-tmp3gzvz: Failing some interventions does not make a causal graph inadequate
 
 ## Source
 
@@ -68,6 +77,9 @@ It would fail if there were a neutral ground for preferring one.
 
 ## What this does not say
 
+- **That no equilibrium model covers both cases.** A set of settled
+  equations does, once it is said which equation gives way (NOTE-tmplyj31).
+  Weinberger does not make this restriction to graphs. It is the filer's.
 - **That any failed prediction can be excused.** The excuse is for
   interventions that stop the system from settling, and the dynamic model
   says which those are.

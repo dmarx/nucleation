@@ -29,7 +29,7 @@ summary: >-
   edge: settled equations do carry causal claims. It is the step to a graph
   over variables that loses them.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp3gzvz, THEORY-tmpvvxcf — Proposed; the two accounts this one narrows -->
+<!-- pattern-ok-file: retired-citations THEORY-tmp3gzvz — Proposed; an account this one narrows -->
 
 # THEORY-tmpoiovm: A graph of variables alone leaves interventions ambiguous
 
@@ -65,8 +65,8 @@ over variables is right.
 - **[THEORY-tmpvvxcf](THEORY-tmpvvxcf.md).** The same failure, placed elsewhere. Dash says fixing and
   settling do not commute. Here they do for the equations, and the graph is
   what fails.
-- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md).** No `rivals`: that account can keep its thesis about
-  graphs. What it loses is the claim that no one equilibrium model covers
-  both cases ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)).
+- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md).** No `rivals`: that account is now restricted to
+  graphs over variables, since a set of settled equations covers both of its
+  cases ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)).
 - **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** The longer-scale relation is causal here too. Whether
   holding a loop's variable destroys it depends on the equation replaced.
