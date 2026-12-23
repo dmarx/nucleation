@@ -52,7 +52,7 @@ chapters, no outline and no executive summary. It has one member, a claim
 in force: [CLAIM-1624](../claims.d/CLAIM-1624.md), that raising recognition can lower timely correction
 at fixed review capacity. It is [ADR-169](../decisions.d/ADR-169.md)'s first application, for the
 prospectus's §6, the throughput of rights. The rest of the prospectus's
-membership is the pass ADR-169 left for later.
+membership is the pass [ADR-169](../decisions.d/ADR-169.md) left for later.
 
 ## Read more
 
