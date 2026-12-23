@@ -56,7 +56,7 @@ updated: `docs/` and the generated regions of README.md and CLAUDE.md, whose
 principles list and record description are views. Whether to remove them,
 and the views that produce them from luria.yaml, is a separate question for
 the owner: the configuration still says they are part of the record
-(LU-DP-019), and an agent reading this repository's CLAUDE.md reads a
+([LU-DP-019](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-19)), and an agent reading this repository's CLAUDE.md reads a
 view that will now drift.
 
 ## Consequences
