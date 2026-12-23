@@ -43,7 +43,9 @@ under this skill.
   exists, the directory. The `works` vocabulary is read off these
   documents, so `luria.yaml` does not change.
 - **Members are found by reading**, under ADR-178's rule (which
-  superseded ADR-104's). A CLAIM or ARG is a member when the manuscript, or
+  superseded ADR-104's). While a work has only a plan and no prose, an
+  entry filed later may also join it as an extension of the plan
+  (ADR-tmpf2qsd); drafting revisits those like any other member. A CLAIM or ARG is a member when the manuscript, or
   a passage offered for it, states its proposition, uses it as a step, or
   cites it anywhere: text, reference list, provenance table or anchor list.
   A citation is rebutted only when reading shows it mispaired (the entry

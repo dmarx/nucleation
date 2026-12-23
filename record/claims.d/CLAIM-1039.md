@@ -16,7 +16,7 @@ statement: >-
   distribution over a shared interpretive space, the members' carrier-tagged
   measures are always mutually singular while the measures they project to
   can coincide
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-23'
@@ -26,6 +26,13 @@ history:
     Applications"), whose text is not on the record, and this claim was
     filed a month later from "Explain First Contact RL"; nothing read shows
     the plan states, uses or cites it (ADR-178).
+- version: 3
+  date: '2026-12-23'
+  note: >-
+    A member of the work self-without-a-sovereign again, at the owner's
+    word of 2026-12-23: a work still being planned may extend its plan with
+    later developments (ADR-tmpf2qsd). The previous version's removal is
+    undone.
 role: counter
 warrant: demonstrated
 tags:
@@ -35,6 +42,8 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+works:
+- self-without-a-sovereign
 objects_to:
 - CLAIM-1133
 rests_on:
