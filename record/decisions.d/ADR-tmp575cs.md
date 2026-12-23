@@ -25,8 +25,8 @@ with luria and builds its own site; it reads no view luria renders. Docs on
 a push to main and Promote after a promotion still ran luria's generate
 action with views on: `luria index` rewrote the generated documents under
 `docs/` and the generated regions, committed them to main, and `luria index
---verify` checked that they render. That is about six minutes of each
-promotion spent on files the site does not use.
+--verify` checked that they render: work on every promotion for files the
+site does not use.
 
 On 2026-12-23 the owner stopped a Promote run (51438263327) during that
 step. The promotion itself had already been pushed to main (48a5c60f), so
@@ -61,8 +61,8 @@ that will now drift.
 
 ## Consequences
 
-- A promotion's follow-up is concretize, repair, lint and back-merge,
-  minutes shorter, and no longer fails on a view that does not render.
+- A promotion's follow-up is concretize, repair, lint and back-merge, and
+  no longer waits on or fails over a view that does not render.
 - The views in the repository go stale from the next promotion on. Running
   `luria index` locally still writes them; nothing in CI does.
 - The promotion pushed on 2026-12-23 gets its follow-up from the first
