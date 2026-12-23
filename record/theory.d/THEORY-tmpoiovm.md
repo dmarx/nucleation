@@ -24,7 +24,7 @@ source:
 corroborates:
 - CLAIM-tmp0x046
 summary: >-
-  Blom, van Diepen and Mooij (2021), LIT-tmp5yqv1, read in NOTE-tmplyj31. Active
+  Blom, van Diepen and Mooij (2021), [LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), read in [NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md). Active
   because the proofs were read and the worked case was reproduced. The sharp
   edge: settled equations do carry causal claims. It is the step to a graph
   over variables that loses them.
@@ -35,7 +35,7 @@ summary: >-
 
 ## Source
 
-Blom, van Diepen and Mooij (2021), LIT-tmp5yqv1, read in NOTE-tmplyj31.
+Blom, van Diepen and Mooij (2021), [LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), read in [NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md).
 
 ## What was actually shown
 
@@ -62,11 +62,11 @@ over variables is right.
 
 ## Connections
 
-- **THEORY-tmpvvxcf.** The same failure, placed elsewhere. Dash says fixing and
+- **[THEORY-tmpvvxcf](THEORY-tmpvvxcf.md).** The same failure, placed elsewhere. Dash says fixing and
   settling do not commute. Here they do for the equations, and the graph is
   what fails.
-- **THEORY-tmp3gzvz.** No `rivals`: that account can keep its thesis about
+- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md).** No `rivals`: that account can keep its thesis about
   graphs. What it loses is the claim that no one equilibrium model covers
-  both cases (NOTE-tmplyj31).
-- **THEORY-tmp8pl4u.** The longer-scale relation is causal here too. Whether
+  both cases ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)).
+- **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** The longer-scale relation is causal here too. Whether
   holding a loop's variable destroys it depends on the equation replaced.

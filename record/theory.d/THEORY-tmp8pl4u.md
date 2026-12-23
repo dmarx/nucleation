@@ -112,10 +112,10 @@ account. Reading that structure as control is Weinberger's.
 - **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (presupposed).** The governor's equilibrium model fails
   when engine speed is fixed. Reading it as causal all the same needs that
   account's argument.
-- **THEORY-tmpoiovm (a limit on the statement).** Holding a loop's variable destroys
+- **[THEORY-tmpoiovm](THEORY-tmpoiovm.md) (a limit on the statement).** Holding a loop's variable destroys
   the relation only if the loop is cut. A bathtub's depth held by adjusting
   gravity leaves outflow following inflow, because the loop is rerouted
-  (NOTE-tmplyj31). That reading also finds the longer-scale relation causal
+  ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)). That reading also finds the longer-scale relation causal
   without [THEORY-tmp3gzvz](THEORY-tmp3gzvz.md)'s argument.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's
   third step, that a clamp ends the matching, by causal ordering. The claim

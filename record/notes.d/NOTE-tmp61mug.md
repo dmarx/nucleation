@@ -107,7 +107,7 @@ paper ([LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](
 time scale. The
 framework is Iwasaki and Simon's ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread). It notes that Blom
 and colleagues ([LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md)) deny a causal reading to both kinds of model, and leaves the
-dispute open. Read since, in NOTE-tmplyj31, that paper denies it only to a graph
+dispute open. Read since, in [NOTE-tmplyj31](NOTE-tmplyj31.md), that paper denies it only to a graph
 over variables.
 
 ## Bearing on the record

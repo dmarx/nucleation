@@ -34,7 +34,7 @@ summary: >-
   independences and is what discovery algorithms learn. The other, over
   variables and equations, encodes the effects of interventions. The first
   is often called the causal graph, and the paper argues that it is not one
-  (THEORY-tmpoiovm).
+  ([THEORY-tmpoiovm](../theory.d/THEORY-tmpoiovm.md)).
 ---
 
 # LIT-tmp5yqv1: Conditional independences and causal relations implied by sets of equations
@@ -44,7 +44,7 @@ Blom, van Diepen and Mooij (2021), Journal of Machine Learning Research
 
 ## Standing in the record
 
-Read in NOTE-tmplyj31; its account is THEORY-tmpoiovm. Weinberger
-(2021), LIT-tmpxfjpx, says that it denies a causal reading to equilibrium
+Read in [NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md); its account is [THEORY-tmpoiovm](../theory.d/THEORY-tmpoiovm.md). Weinberger
+(2021), [LIT-tmpxfjpx](LIT-tmpxfjpx.md), says that it denies a causal reading to equilibrium
 models. It denies one to the graph over variables, and gives one to the
 equations.

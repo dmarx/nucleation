@@ -24,7 +24,7 @@ summary: >-
   discovery algorithms learn does not say, and so misleads. Holding a
   bathtub's depth by adjusting gravity leaves outflow following inflow;
   holding it with a hose does not. This reaches a defeat condition of
-  THEORY-tmp3gzvz as that is worded.
+  [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md) as that is worded.
 bears_on:
 - THEORY-tmp3gzvz
 - THEORY-tmp8pl4u
@@ -101,8 +101,8 @@ graph with variables alone cannot say which.
 
 ## Connections
 
-It builds on Iwasaki and Simon (LIT-tmpeeq0a, unread) and corrects how Dash
-(2005), LIT-tmprnf3f, describes his result. Weinberger (2021), LIT-tmpxfjpx,
+It builds on Iwasaki and Simon ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread) and corrects how Dash
+(2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), describes his result. Weinberger (2021), [LIT-tmpxfjpx](../literature.d/LIT-tmpxfjpx.md),
 cites it as denying a causal reading to equilibrium and dynamic models
 alike. This paper denies one to the graph over variables. It gives settled
 equations a causal reading, and nowhere denies one to dynamic models.
@@ -111,7 +111,7 @@ read.
 
 ## Bearing on the record
 
-- **THEORY-tmp3gzvz (reaches a defeat condition as worded).** That account is
+- **[THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md) (reaches a defeat condition as worded).** That account is
   defeated by "a single equilibrium model that is right under both holding
   and letting go". One set of labelled settled equations is. Solved as it
   stands it gives the let-go bathtub, and with the depth equation replaced
@@ -124,27 +124,27 @@ read.
   demand to be right about every intervention still cannot be met. The
   thesis in the title survives. The argument that one must choose between
   two models, each for its own case, does not survive for equations.
-- **THEORY-tmp8pl4u (supports it, and shows its statement too broad).** Fixing
+- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (supports it, and shows its statement too broad).** Fixing
   the inflow changes the settled outflow in the causal ordering graph, so
   the longer-scale relation is causal on this account too, and without the
-  argument of THEORY-tmp3gzvz. But the statement says that holding a loop
+  argument of [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md). But the statement says that holding a loop
   variable fixed destroys the relation. Held by the hose, it does. Held by
   gravity, it does not: in the filer's integration, raising inflow from 0.5
   to 0.8 left the depth at 1.0 and raised outflow to 0.8. The loop is then
   rerouted and not cut. The account's `defeated_if` already asks for the
   loop to be cut, and its statement should.
-- **THEORY-tmpvvxcf (an independent author's case; meets its promote_when).**
+- **[THEORY-tmpvvxcf](../theory.d/THEORY-tmpvvxcf.md) (an independent author's case; meets its promote_when).**
   Table 2 and Figure 13 show the learned graph mispredicting what fixing the
   depth does. It is the same bathtub, so this confirms the derivation and
   adds no second system. The paper also says that the account's wording
   misplaces the failure. Fixing and settling do commute for the equations,
   and the graph is where the prediction is lost.
-- **CLAIM-tmp0x046 (the same line, drawn from the other side).** Gravity that
+- **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (the same line, drawn from the other side).** Gravity that
   adjusts until the depth returns to a set value is integral control: the
   depth is constant at rest and the matching holds. The hose is that claim's
   clamp. The claim derives this for a controller, and here it falls out of
   which equation is replaced.
-- **THEORY-138 (an objection it appears to survive).** If fixing a variable
+- **[THEORY-138](../theory.d/THEORY-138.md) (an objection it appears to survive).** If fixing a variable
   is ambiguous, so might be "an intervention on X". Woodward's conditions
   settle this case. Gravity acts on pressure by a route that avoids depth,
   which M2 forbids, so it is not an intervention on depth with respect to
