@@ -10,7 +10,16 @@ statement: >-
   may suffice for some of what is attributed to a self with no unique
   overarching perspective, since integration does not entail organizational
   singularity, nor organizational singularity phenomenal singularity
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    No longer a member of the work self-without-a-sovereign. That work is
+    one of ChatGPT's four essay plans of 2026-10-22 (A33 of "Graph Learning
+    Applications"), whose text is not on the record, and this claim was
+    filed a month later from "Explain First Contact RL"; nothing read shows
+    the plan states, uses or cites it (ADR-178).
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -32,8 +41,6 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
-works:
-- self-without-a-sovereign
 rests_on:
 - CLAIM-418
 complements:

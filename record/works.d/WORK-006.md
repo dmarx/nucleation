@@ -3,10 +3,20 @@ number: 6
 status: Active
 title: The Self Without a Sovereign
 slug: self-without-a-sovereign
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    The summary called it the owner's essay. It is one of ChatGPT's four
+    essay plans (A33), and no essay was written (the workbench entry of
+    2026-10-22). CLAIM-1019, CLAIM-1039, CLAIM-1128 and CLAIM-1133, filed a
+    month later from "Explain First Contact RL", are no longer members: the
+    plan's text is not on the record, and nothing read shows it uses them
+    (ADR-178).
 date: '2026-12-23'
-summary: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph
-  Learning Applications" (A33), later folded into organization-of-perspective: distributed agency, organizational
+summary: 'an essay plan, one of the four candidate 6,000-word essays ChatGPT outlined on 2026-10-22, at the
+  owner''s request, in the exchange "Graph Learning Applications" (A33); never drafted, and later folded into organization-of-perspective: distributed agency, organizational
   perspectives and the fiction of a single owner. Many functions credited to a unified self are better
   explained by historically organized, partly overlapping perspectives that can represent themselves as
   one owner without that owner being a further executive entity; Clive Wearing as the opening case'
@@ -44,10 +54,8 @@ owner's word. The manuscript ChatGPT wrote next,
 essay exists in the repository, and there are no chapters and no executive
 summary.
 
-The work has nine members, all claims: three in force and six Proposed.
-Four of them ([CLAIM-1019](../claims.d/CLAIM-1019.md), [CLAIM-1039](../claims.d/CLAIM-1039.md), [CLAIM-1128](../claims.d/CLAIM-1128.md) and [CLAIM-1133](../claims.d/CLAIM-1133.md), on teams
-and self-like unity) come from a later exchange, "Explain First Contact RL"
-of 2026-11-22. Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md), which is not a member.
+The work has five members, all claims: two in force and three Proposed.
+Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md), which is not a member.
 
 ## Read more
 
