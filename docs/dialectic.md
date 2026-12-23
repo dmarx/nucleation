@@ -3,11 +3,11 @@
 # Objections and replies
 
 Each objection with the reply to it and the reply to that, as one thread. A
-claim's replies are the claims that object to it, that undercut an argument
+claim's replies are the claims, and the readings (THEORY), that object to it, that undercut an argument
 concluding it (through that argument), or that deny a reading it rests on or
 is corroborated by (through that reading). Faceted by voice and by credence,
 so an open objection is a counter still Proposed ([ADR-032](../record/decisions.d/ADR-032.md), [ADR-061](../record/decisions.d/ADR-061.md),
-[ADR-175](../record/decisions.d/ADR-175.md), [ADR-176](../record/decisions.d/ADR-176.md)).
+[ADR-175](../record/decisions.d/ADR-175.md), [ADR-176](../record/decisions.d/ADR-176.md), [ADR-204](../record/decisions.d/ADR-204.md)).
 
 ## From Fidelity as matched judgement distributions
 
@@ -523,6 +523,11 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 - [CLAIM-584](../record/claims.d/CLAIM-584.md) — Unused specialized capability is wasteful *(disclaimed, Proposed)*
   - [CLAIM-561](../record/claims.d/CLAIM-561.md) — Mobilize early though cancellation is likely *(thesis, Active)* — through [ARG-053](../record/arguments.d/ARG-053.md)
+
+## From The supply, not the loss, decides dependency
+
+- [CLAIM-603](../record/claims.d/CLAIM-603.md) — The supply, not the loss, decides dependency *(thesis, Proposed)*
+  - [THEORY-1471](../record/theory.d/THEORY-1471.md) — Pooled trials show no cash-transfer work effect *(Active)*
 
 ## From History is a further relatum of judgment
 

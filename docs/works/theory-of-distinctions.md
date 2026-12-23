@@ -58,14 +58,18 @@ through it.
 - [NOTE-1629](../../record/notes.d/NOTE-1629.md) — Douglas et al. — Self-assembly of DNA into nanoscale three-dimensional shapes *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1630](../../record/notes.d/NOTE-1630.md) — Ni et al. — Cooperativity, entropy, and effective concentration in DNA origami self-replication *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1631](../../record/notes.d/NOTE-1631.md) — Rothemund — Folding DNA to create nanoscale shapes and patterns *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1632](../../record/notes.d/NOTE-1632.md) — Majikes et al. — Thermodynamics of a single DNA origami fold via affine transformations *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1633](../../record/notes.d/NOTE-1633.md) — Majikes et al. — The blocked state as a limit on single-fold yield in DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1634](../../record/notes.d/NOTE-1634.md) — Douglas, Bachelet and Church — A logic-gated DNA origami nanorobot *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1635](../../record/notes.d/NOTE-1635.md) — Marras et al. — Programmable motion of DNA origami mechanisms *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1637](../../record/notes.d/NOTE-1637.md) — Wagenbauer, Wachauf and Dietz — Quantifying quality in DNA self-assembly *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1638](../../record/notes.d/NOTE-1638.md) — Cumberworth, Frenkel and Reinhardt — Design-dependent nucleation barriers in DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1639](../../record/notes.d/NOTE-1639.md) — Majikes et al. — Complex cooperativity in DNA origami revealed via design-dependent defectivity *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1641](../../record/notes.d/NOTE-1641.md) — Schneider, Möritz and Dietz — The sequence of events during folding of a DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1642](../../record/notes.d/NOTE-1642.md) — Aksel et al. — Design principles for accurate folding of DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1643](../../record/notes.d/NOTE-1643.md) — Dunn et al. — Guiding the folding pathway of DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-1644](../../record/notes.d/NOTE-1644.md) — Sobczak — Investigations of the DNA origami folding process (dissertation) *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1645](../../record/notes.d/NOTE-1645.md) — Dannenberg et al. — Modelling DNA origami self-assembly at the domain level *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
 - [NOTE-2138](../../record/notes.d/NOTE-2138.md) — McDermott, Yap, Szolovits and Zitnik — Structure-inducing pre-training *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
 
 ## Possible black sheep

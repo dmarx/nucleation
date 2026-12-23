@@ -236,7 +236,7 @@ not a finding.
     short verbatim quotes), Assumptions, Concepts, Bearing on the record,
     and Limitations.
 - **A THEORY** (`luria new theory`), `Proposed`, for each finding of the
-  work that bears on the record (ADR-tmpfindg):
+  work that bears on the record (ADR-203):
   - the finding, attributed to its authors;
   - its verdict on a claim as an edge (`corroborates`, `objects_to`,
     `bounds`) only where the finding bears on the claim with nothing
@@ -259,7 +259,7 @@ not a finding.
   - **No bullet for "none".** That a work was checked against an entry
     and bears on it not at all stays in the curation entry, not the NOTE.
   - **An objection is a relation.** The THEORY carries `objects_to` to a
-    claim the work's finding tells against (ADR-tmpobjth). An objection
+    claim the work's finding tells against (ADR-204). An objection
     a reader of the claim must not miss also goes into the claim's body.
   - This includes the weaker bearings a reader reports, such as a
     contrast, not only the codes the brief named. A request to read a work

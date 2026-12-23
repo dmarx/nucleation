@@ -40,7 +40,7 @@ history:
   date: '2026-12-22'
   note: >-
     `objects_to` CLAIM-603, the first use of the relation from a reading
-    (ADR-tmpobjth). "What this does not say" already said the finding
+    (ADR-204). "What this does not say" already said the finding
     "bears against carrying the Samaritan's-dilemma logic of THEORY-1480
     and CLAIM-603 ... down to" households, and CLAIM-603's body states
     the objection in its own counterpoint section. No other change.

@@ -22,7 +22,7 @@ history:
     that lets incompatible meanings coexist (projection, result 8), is an
     instance of an expression reproduced apart from agreement on its
     concept, as NOTE-1760's bullet on the claim says. Filed at the first
-    use of ADR-tmpfindg, point 3; until then the bearing was held only in
+    use of ADR-203, point 3; until then the bearing was held only in
     a copied dated note on the claim. No other change.
 source:
 - LIT-2361

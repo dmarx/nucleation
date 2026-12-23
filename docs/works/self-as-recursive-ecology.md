@@ -89,10 +89,13 @@ through it.
 - [THEORY-1927](../../record/theory.d/THEORY-1927.md) — Predictive policing learns where it looked *(Proposed)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [LIT-516](../../record/literature.d/LIT-516.md) — Time, Structure and Fluctuations *(Active)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
 - [LIT-1017](../../record/literature.d/LIT-1017.md) — Autopoiesis, Adaptivity, Teleology, Agency *(Active)* ← [CLAIM-288](../../record/claims.d/CLAIM-288.md)
+- [NOTE-723](../../record/notes.d/NOTE-723.md) — Kahl — How continuity distinguishes autonomy from agency in agentic AI *(Read)* ← [CLAIM-285](../../record/claims.d/CLAIM-285.md)
 - [NOTE-1032](../../record/notes.d/NOTE-1032.md) — Beckers and Halpern — Abstracting causal models *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
 - [NOTE-1051](../../record/notes.d/NOTE-1051.md) — Short, Hill and Brown — What is ideological capture and how do we measure it *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1075](../../record/notes.d/NOTE-1075.md) — Swidler — Culture in action *(Read)* ← [CLAIM-287](../../record/claims.d/CLAIM-287.md)
+- [NOTE-1076](../../record/notes.d/NOTE-1076.md) — Pierson — Increasing returns, path dependence and the study of politics (working paper) *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1082](../../record/notes.d/NOTE-1082.md) — Radvansky et al. — Walking through doorways causes forgetting: further explorations *(Read)* ← [CLAIM-287](../../record/claims.d/CLAIM-287.md)
+- [NOTE-1091](../../record/notes.d/NOTE-1091.md) — Aevyra — The Ledger of Will *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
 - [NOTE-1124](../../record/notes.d/NOTE-1124.md) — Gollwitzer & Sheeran — Implementation intentions and goal achievement: a meta-analysis *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1126](../../record/notes.d/NOTE-1126.md) — Friedkin, Jia & Bullo — A theory of the evolution of social power *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1130](../../record/notes.d/NOTE-1130.md) — Gerstner et al. — Eligibility traces and plasticity on behavioral time scales *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
@@ -104,6 +107,7 @@ through it.
 - [NOTE-1151](../../record/notes.d/NOTE-1151.md) — Leibo et al. — Multi-agent reinforcement learning in sequential social dilemmas *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1152](../../record/notes.d/NOTE-1152.md) — Foerster et al. — Counterfactual multi-agent policy gradients *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1153](../../record/notes.d/NOTE-1153.md) — Wolpert & Tumer — Optimal reward functions in distributed reinforcement learning *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
+- [NOTE-1216](../../record/notes.d/NOTE-1216.md) — Flack — Coarse-graining as a downward causation mechanism *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-1228](../../record/notes.d/NOTE-1228.md) — Toner & Tu — How birds fly together *(Read)* ← [CLAIM-280](../../record/claims.d/CLAIM-280.md)
 - [NOTE-1360](../../record/notes.d/NOTE-1360.md) — Franklin — The Autobiography of Benjamin Franklin *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
 - [NOTE-1369](../../record/notes.d/NOTE-1369.md) — Cooper and West — Division of labour and the evolution of extreme specialization *(Read)* ← [CLAIM-279](../../record/claims.d/CLAIM-279.md)
@@ -123,6 +127,8 @@ through it.
 - [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
 - [NOTE-1650](../../record/notes.d/NOTE-1650.md) — Coates et al. — Kenya country study of sustainability and exit strategies in Food for Peace projects *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
 - [NOTE-1661](../../record/notes.d/NOTE-1661.md) — Moss, Pettersson and van de Walle — An aid-institutions paradox *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1663](../../record/notes.d/NOTE-1663.md) — Moore — Revenues, state formation and the quality of governance *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
+- [NOTE-1664](../../record/notes.d/NOTE-1664.md) — Andrews, Pritchett & Woolcock — Escaping capability traps through problem-driven iterative adaptation *(Read)* ← [CLAIM-273](../../record/claims.d/CLAIM-273.md)
 - [NOTE-1792](../../record/notes.d/NOTE-1792.md) — Étienne Brown — Recommended Selves: Authenticity and Algorithmic Filtering *(Read)* ← [CLAIM-122](../../record/claims.d/CLAIM-122.md)
 - [NOTE-1826](../../record/notes.d/NOTE-1826.md) — Kephart and Chess — The vision of autonomic computing *(Read)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
 - [NOTE-1842](../../record/notes.d/NOTE-1842.md) — Polski and Ostrom — An Institutional Framework for Policy Analysis and Design *(Skimmed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
@@ -135,6 +141,7 @@ through it.
 - [NOTE-2459](../../record/notes.d/NOTE-2459.md) — Rietveld and Kiverstein — A Rich Landscape of Affordances, in Russian translation *(Read)* ← [CLAIM-275](../../record/claims.d/CLAIM-275.md)
 - [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [NOTE-2471](../../record/notes.d/NOTE-2471.md) — Scarantino — How to Do Things with Emotional Expressions: The Theory of Affective Pragmatics *(Read)* ← [CLAIM-283](../../record/claims.d/CLAIM-283.md)
+- [NOTE-2592](../../record/notes.d/NOTE-2592.md) — Guizzardi — Ontological Foundations for Structural Conceptual Models, chapter 4 and parts of chapters 5 and 6 *(Read)* ← [CLAIM-287](../../record/claims.d/CLAIM-287.md)
 
 ## Possible black sheep
 

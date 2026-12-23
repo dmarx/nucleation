@@ -74,6 +74,7 @@ through it.
 - [NOTE-1050](../../record/notes.d/NOTE-1050.md) — Espeland and Sauder — Rankings and reactivity *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
 - [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Cooley — Human nature and the social order *(Skimmed)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
 - [NOTE-1092](../../record/notes.d/NOTE-1092.md) — Penglase — The unspoken whiteness of Brazilian jiu-jitsu *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
+- [NOTE-1348](../../record/notes.d/NOTE-1348.md) — Goguen & Burstall — Institutions *(Read)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1409](../../record/notes.d/NOTE-1409.md) — Merton — The self-fulfilling prophecy *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
 - [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
@@ -81,15 +82,18 @@ through it.
 - [NOTE-1559](../../record/notes.d/NOTE-1559.md) — Chen, Tan and Yan — General-purpose mechanical computing by origami circuit reconfiguration *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1624](../../record/notes.d/NOTE-1624.md) — Chen et al. — Topological mechanics of origami and kirigami *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1716](../../record/notes.d/NOTE-1716.md) — Kiczales, Lamping, Mendhekar, Maeda, Lopes, Loingtier and Irwin — Aspect-oriented programming *(Skimmed)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1718](../../record/notes.d/NOTE-1718.md) — Kiczales, des Rivières and Bobrow — The Art of the Metaobject Protocol, chapter 5 *(Skimmed)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1802](../../record/notes.d/NOTE-1802.md) — DeChurch and Mesmer-Magnus — Measuring shared team mental models: A meta-analysis *(Superseded)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [NOTE-1818](../../record/notes.d/NOTE-1818.md) — Jaradeh et al. — Open Research Knowledge Graph: Next Generation Infrastructure for Semantic Scholarly Knowledge *(Read)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [NOTE-1831](../../record/notes.d/NOTE-1831.md) — Clark, Ciccarese and Goble — Micropublications: a semantic model for claims, evidence, arguments and annotations in biomedical communications *(Read)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1855](../../record/notes.d/NOTE-1855.md) — Khatua, Zhu et al. — CooperBench: Why Coding Agents Cannot be Your Teammates Yet *(Read)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
+- [NOTE-1859](../../record/notes.d/NOTE-1859.md) — Lebo, Sahoo and McGuinness (eds.) — PROV-O: The PROV Ontology *(Skimmed)* ← [CLAIM-299](../../record/claims.d/CLAIM-299.md)
 - [NOTE-1882](../../record/notes.d/NOTE-1882.md) — Clark and Brennan — Grounding in communication *(Read)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [NOTE-1884](../../record/notes.d/NOTE-1884.md) — Li, Zoumpoulis, Puranam, Parker et al. — Artificial intelligences and human scientists exhibit complementary strengths in theory building *(Read)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [NOTE-1901](../../record/notes.d/NOTE-1901.md) — Ahmed (2021) — Complaint! *(Skimmed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1995](../../record/notes.d/NOTE-1995.md) — Frey and Schneider (2020) — Effective Voice: Beyond Exit and Affect in Online Communities *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
@@ -100,7 +104,7 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
 - [CLAIM-466](../../record/claims.d/CLAIM-466.md): 0 relation(s) inside, 9 outside; also on distributed-agency, self-correction: Selection and self-scoring lock-in need two cures
-- [CLAIM-299](../../record/claims.d/CLAIM-299.md): 0 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
+- [CLAIM-299](../../record/claims.d/CLAIM-299.md): 1 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, scholarly-publishing, gamed-evaluators: Record-based counts reproduce the proxy problem
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, scholarly-publishing: The drafted manuscript dropped items unargued
 

@@ -1,5 +1,8 @@
 ---
+number: 2051
 status: Active
+formerly:
+- CLAIM-tmp0x046
 title: 'Control excludes the clamp, not constancy at rest'
 statement: >-
   Where a controller senses a load only through the variable x that the load
@@ -24,7 +27,7 @@ date: '2026-12-22'
 line:
 - formal-apparatus
 summary: >-
-  From the reading of Weinberger (2026), [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md), filed at the owner's
+  From the reading of Weinberger (2026), [NOTE-2601](../notes.d/NOTE-2601.md), filed at the owner's
   "File both offers" (2026-12-22). The paper says the Watt governor matches
   steam to load only because it lacks a setpoint. Matching follows from
   rest alone, and integral control has both. The control theory is
@@ -33,7 +36,7 @@ summary: >-
   in this session).
 ---
 
-# CLAIM-tmp0x046: Control excludes the clamp, not constancy at rest
+# CLAIM-2051: Control excludes the clamp, not constancy at rest
 
 ## The claim
 
@@ -79,7 +82,7 @@ not follow d.
 
 ## Bearing on the reading
 
-[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) holds that clamping a loop's variable destroys the relation the loop
+[THEORY-2698](../theory.d/THEORY-2698.md) holds that clamping a loop's variable destroys the relation the loop
 makes. That is step 3, reached there by causal ordering, and it stands. The
 paper's further statement, that the governor's role "requires that it does
 not have a setpoint in the way that integrated governors do", is true of

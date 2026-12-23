@@ -1,5 +1,8 @@
 ---
+number: 2698
 status: Active
+formerly:
+- THEORY-tmp8pl4u
 title: 'Control exploits feedback loops, not clamped variables'
 statement: >-
   Weinberger (2026) holds that a control system uses a feedback loop at a
@@ -10,23 +13,6 @@ statement: >-
   destroys the control it was meant to secure
 version: 4
 history:
-- version: 4
-  date: '2026-12-23'
-  note: >-
-    Statement narrowed at the owner's "Make all three changes". It said
-    that holding a loop variable fixed by intervention destroys the
-    control; it now says so of an intervention that cuts the loop. The
-    case that showed the difference is a bathtub whose depth is held by
-    adjusting gravity, in NOTE-tmplyj31. The qualification is the filer's,
-    and Weinberger's text does not draw it. The end of the old statement
-    read: the longer-scale relation holds only while the loop's own
-    variables are free to adjust, so holding one of them fixed by
-    intervention destroys the control it was meant to secure.
-- version: 3
-  date: '2026-12-23'
-  note: >-
-    Connection to THEORY-tmpoiovm added, with a limit on the statement found in
-    NOTE-tmplyj31. The statement itself is unchanged, pending the owner.
 - version: 2
   date: '2026-12-22'
   note: >-
@@ -34,18 +20,35 @@ history:
     merging"), after an earlier ruling the same day to leave it Proposed,
     since the only second system then read, the piston of Weinberger
     (2021), was the same author's. What met the condition is Dash (2005),
-    LIT-tmprnf3f, read in NOTE-tmpyvtvx: an independent author derives the
+    LIT-4355, read in NOTE-2602: an independent author derives the
     relation of inflow to outflow in a bathtub by equilibrating its
     feedback loop, finds it in data in which inflow varies, and shows that
     it fails when the depth is fixed. Dash says nothing of control, and
     the filer of both readings is the same. The account presupposes
-    THEORY-tmp3gzvz, which is still Proposed. The promote_when deleted
+    THEORY-2697, which is still Proposed. The promote_when deleted
     here read: An independent author, or a second worked system, derives a
     longer-scale causal relation by equilibrating a feedback loop, and
     shows that it holds under changes to the exogenous input and fails
     when a variable on the loop is held fixed. A measured system counts,
     and so does a proof for a stated class of models. More examples of
     feedback that omit the clamped case do not.
+- version: 3
+  date: '2026-12-23'
+  note: >-
+    Connection to THEORY-2699 added, with a limit on the statement found in
+    NOTE-2600. The statement itself is unchanged, pending the owner.
+- version: 4
+  date: '2026-12-23'
+  note: >-
+    Statement narrowed at the owner's "Make all three changes". It said
+    that holding a loop variable fixed by intervention destroys the
+    control; it now says so of an intervention that cuts the loop. The
+    case that showed the difference is a bathtub whose depth is held by
+    adjusting gravity, in NOTE-2600. The qualification is the filer's,
+    and Weinberger's text does not draw it. The end of the old statement
+    read: the longer-scale relation holds only while the loop's own
+    variables are free to adjust, so holding one of them fixed by
+    intervention destroys the control it was meant to secure.
 warrant: interpretive
 defeated_if: >-
   A control system in which a variable on the stabilizing loop is held fixed
@@ -58,15 +61,15 @@ tags:
 - philosophy-of-science
 date: '2026-12-22'
 source:
-- LIT-tmptacb5
+- LIT-4356
 presupposes:
-- THEORY-tmp3gzvz
+- THEORY-2697
 bears_on:
 - QUESTION-440
 corroborates:
-- CLAIM-tmp0x046
+- CLAIM-2051
 summary: >-
-  Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md). Argued from causal models of
+  Weinberger (2026), [LIT-4356](../literature.d/LIT-4356.md), read in [NOTE-2601](../notes.d/NOTE-2601.md). Argued from causal models of
   a bathtub and the Watt governor, and carried to homeostasis by analogy.
   The sharp edge: what destroys the relation is a clamp that cuts the loop, not
   constancy. An integral controller holds its variable at a setpoint and
@@ -74,11 +77,11 @@ summary: >-
   this role requires the lack of a setpoint, is left out of the statement.
 ---
 
-# THEORY-tmp8pl4u: Control exploits feedback loops, not clamped variables
+# THEORY-2698: Control exploits feedback loops, not clamped variables
 
 ## Source
 
-Weinberger (2026), [LIT-tmptacb5](../literature.d/LIT-tmptacb5.md), read in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md).
+Weinberger (2026), [LIT-4356](../literature.d/LIT-4356.md), read in [NOTE-2601](../notes.d/NOTE-2601.md).
 
 ## What was actually shown
 
@@ -100,7 +103,7 @@ description of the governor would have been right.
 
 ## An independent case
 
-Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md), derives the same structure
+Dash (2005), [LIT-4355](../literature.d/LIT-4355.md), read in [NOTE-2602](../notes.d/NOTE-2602.md), derives the same structure
 in a bathtub. Once the depth has settled, inflow sets outflow. With the
 depth fixed, outflow follows the drain size and not the inflow. The filer's
 integration of Dash's equations agrees. It supports the causal half of this
@@ -110,7 +113,7 @@ account. Reading that structure as control is Weinberger's.
 
 - **That regulated quantities must vary at equilibrium.** With integral
   control the speed returns to its setpoint at every load and steam still
-  matches load (the filer's check, in [NOTE-tmpws0w9](../notes.d/NOTE-tmpws0w9.md)). The variable must be free to
+  matches load (the filer's check, in [NOTE-2601](../notes.d/NOTE-2601.md)). The variable must be free to
   move during the transient.
 - **That interventions are not a means of control.** Changing the load is an
   intervention, and it works through the loop.
@@ -121,15 +124,15 @@ account. Reading that structure as control is Weinberger's.
 
 ## Connections
 
-- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (presupposed).** The governor's equilibrium model fails
+- **[THEORY-2697](THEORY-2697.md) (presupposed).** The governor's equilibrium model fails
   when engine speed is fixed. Reading it as causal all the same needs that
   account's argument.
-- **[THEORY-tmpoiovm](THEORY-tmpoiovm.md) (why the statement says "by cutting the loop").** Holding a loop's variable destroys
+- **[THEORY-2699](THEORY-2699.md) (why the statement says "by cutting the loop").** Holding a loop's variable destroys
   the relation only if the loop is cut. A bathtub's depth held by adjusting
   gravity leaves outflow following inflow, because the loop is rerouted
-  ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)). That reading also finds the longer-scale relation causal
-  without [THEORY-tmp3gzvz](THEORY-tmp3gzvz.md)'s argument.
-- **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's
+  ([NOTE-2600](../notes.d/NOTE-2600.md)). That reading also finds the longer-scale relation causal
+  without [THEORY-2697](THEORY-2697.md)'s argument.
+- **[CLAIM-2051](../claims.d/CLAIM-2051.md) (corroborated in part).** This account reaches that claim's
   third step, that a clamp ends the matching, by causal ordering. The claim
   derives it without this account. Its second step limits what the paper
   says of setpoints.

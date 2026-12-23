@@ -17,14 +17,14 @@ that are Superseded or Rejected do not count. They are read off the
 relations when this page is built, so a reading gains or loses a line as
 the argument around it changes.
 
-Of 1111 readings in force,
-972 serve at least one line and 139
+Of 1114 readings in force,
+974 serve at least one line and 140
 serve none.
 
 | line | readings it uses |
 |---|---|
 | Distributed agency | 431 |
-| Will-organization | 78 |
+| Will-organization | 79 |
 | Normative judgment about organizations | 35 |
 | Wholes, parts and dependence | 30 |
 | Rightful power: restriction, answerability and rights | 15 |
@@ -37,7 +37,7 @@ serve none.
 | Learning and inquiry | 4 |
 | Evidence for experience | 15 |
 | How training finds structure | 150 |
-| Formal apparatus | 141 |
+| Formal apparatus | 143 |
 | Readiness and slack | 17 |
 | Withdrawing transient support | 69 |
 | Resource-bounded realizability and individuation | 66 |
@@ -565,6 +565,7 @@ serve none.
 - [THEORY-2147](../record/theory.d/THEORY-2147.md): Command–transition MI scores assistive interfaces *(used by 6; also realizability)*
 - [THEORY-2266](../record/theory.d/THEORY-2266.md): Frontal tDCS fails to raise mind-wandering *(used by 2)*
 - [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also organizational-affect)*
+- [THEORY-2698](../record/theory.d/THEORY-2698.md): Control exploits feedback loops, not clamped variables *(used by 2; also formal-apparatus)*
 
 ## Normative judgment about organizations
 
@@ -1217,6 +1218,8 @@ serve none.
 - [THEORY-2322](../record/theory.d/THEORY-2322.md): Trained specification gaming generalizes, rarely, to reward tampering *(used by 3; also learned-structure, distributed-agency)*
 - [THEORY-2435](../record/theory.d/THEORY-2435.md): A finite-POMDP environment has a linear predictive state of at most as many tests as states *(used by 2; also distributed-agency)*
 - [THEORY-2463](../record/theory.d/THEORY-2463.md): Answers computed by a differentially private mechanism stay valid for statistical queries chosen adaptively from earlier answers *(used by 5; also gamed-evaluators, distributed-agency)*
+- [THEORY-2698](../record/theory.d/THEORY-2698.md): Control exploits feedback loops, not clamped variables *(used by 2; also will-organization)*
+- [THEORY-2699](../record/theory.d/THEORY-2699.md): A graph of variables alone leaves interventions ambiguous *(used by 1)*
 
 ## Readiness and slack
 
@@ -1439,6 +1442,7 @@ where the argument has not yet built on what the record has read.
 
 - [THEORY-580](../record/theory.d/THEORY-580.md): Causal explainability is a linear program
 - [THEORY-1123](../record/theory.d/THEORY-1123.md): COTA's causal term is constant on its feasible set
+- [THEORY-2700](../record/theory.d/THEORY-2700.md): Causal order learned at equilibrium can mispredict manipulation
 
 ### cognition
 

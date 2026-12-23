@@ -81,6 +81,7 @@ through it.
 - [NOTE-1147](../../record/notes.d/NOTE-1147.md) — Jacobs, Jordan, Nowlan and Hinton — Adaptive mixtures of local experts *(Read)* ← [CLAIM-362](../../record/claims.d/CLAIM-362.md)
 - [NOTE-1466](../../record/notes.d/NOTE-1466.md) — Saligrama — information before commitment in safe adaptive control *(Read)* ← [CASE-128](../../record/cases.d/CASE-128.md)
 - [NOTE-1531](../../record/notes.d/NOTE-1531.md) — Deci & Ryan — The General Causality Orientations Scale *(Read)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
+- [NOTE-1599](../../record/notes.d/NOTE-1599.md) — Gerardi and Maestri — Dynamic contracting with limited commitment and the ratchet effect *(Read)* ← [CASE-128](../../record/cases.d/CASE-128.md)
 - [NOTE-1734](../../record/notes.d/NOTE-1734.md) — Millum (2025) — No Right to an Open Future *(Read)* ← [CASE-128](../../record/cases.d/CASE-128.md)
 - [NOTE-1755](../../record/notes.d/NOTE-1755.md) — Muñoz et al. (2020) — Researcher Perspectives on Ethical Considerations in Adaptive Deep Brain Stimulation Trials *(Skimmed)* ← [CASE-128](../../record/cases.d/CASE-128.md)
 - [NOTE-1891](../../record/notes.d/NOTE-1891.md) — Lovett and Riedener (2021) — Group Agents and Moral Status: What Can We Owe to Organizations? *(Read)* ← [CLAIM-104](../../record/claims.d/CLAIM-104.md)

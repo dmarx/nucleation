@@ -4215,7 +4215,7 @@ The account of the readiness line, over the accounts of its two parts: keeping a
 
 ### [SYNTHESIS-124](../record/syntheses.d/SYNTHESIS-124.md): Use-based budgets keep routes only if drilled
 
-*Proposed · version 3*
+*Proposed · version 4*
 
 A thematic account, across lines, of the joins the manuscript governance-of-possibility makes on readiness under budget rules and on lock-in, and that no entry maps (JC1, JC5, JC10, JC11), with the joins of the same scope that entries state (JC2, JC3, JC9). It was filed for that manuscript at the owner's ruling of 2026-11-23: "the manuscript is a view over the argument. preferably, nothing in it is new. restatements are fine. if they aren't directly mappable to anything already on the record, instead of throwing them away just file them as syntheses." It integrates [CLAIM-878](../record/claims.d/CLAIM-878.md), [CLAIM-1099](../record/claims.d/CLAIM-1099.md), [TERM-164](../record/terms.d/TERM-164.md) and [THEORY-1073](../record/theory.d/THEORY-1073.md), which no account integrated before. JC5 passes [ADR-075](../record/decisions.d/ADR-075.md)'s test and is filed as [CLAIM-1180](../record/claims.d/CLAIM-1180.md). JC1 is a study, not a claim, and is held as [CASE-412](../record/cases.d/CASE-412.md). JC10 and JC11 fail. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 

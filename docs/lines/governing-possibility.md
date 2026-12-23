@@ -87,9 +87,11 @@ through it.
 - [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-1628](../../record/claims.d/CLAIM-1628.md)
 - [NOTE-2459](../../record/notes.d/NOTE-2459.md) — Rietveld and Kiverstein — A Rich Landscape of Affordances, in Russian translation *(Read)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)
 - [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-1628](../../record/claims.d/CLAIM-1628.md)
+- [NOTE-2501](../../record/notes.d/NOTE-2501.md) — Segundo-Ortin — Socio-cultural norms in ecological psychology: The education of intention *(Read)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)
 - [NOTE-2545](../../record/notes.d/NOTE-2545.md) — Rolston — a species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms *(Read)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
 - [NOTE-2546](../../record/notes.d/NOTE-2546.md) — Wienhues, Baard, Donoso and Oksanen: a map of why extinction might be bad, on which most grounds put the value lost somewhere other than the species *(Read)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
 - [NOTE-2547](../../record/notes.d/NOTE-2547.md) — Donhauser on Smith: a species' intrinsic value is its flourishing as a Hennigian individual, and saving one that threatens human survival would be wrong *(Read)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
+- [NOTE-2560](../../record/notes.d/NOTE-2560.md) — Inspector General — federal contract prisons recorded more incidents than comparable Bureau prisons, under monitoring that missed contractor failures *(Skimmed)* ← [CLAIM-1355](../../record/claims.d/CLAIM-1355.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 

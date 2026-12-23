@@ -2,7 +2,7 @@
 
 # Lines of work
 
-96 lines, walked from `extends:` and `corrects:` on LIT documents. Each step explains itself; this page is the order they came in.
+97 lines, walked from `extends:` and `corrects:` on LIT documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -306,6 +306,15 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [LIT-1833](../record/literature.d/LIT-1833.md) — Multi-Level Cause-Effect Systems *(Active)*
   - [LIT-1834](../record/literature.d/LIT-1834.md) — Causal feature learning: an overview *(Active)*
+
+### From Causality and model abstraction
+
+- [LIT-4353](../record/literature.d/LIT-4353.md) — Causality and model abstraction *(Deferred)*
+  - [LIT-4352](../record/literature.d/LIT-4352.md) — Conditional independences and causal relations implied by sets of equations *(Active)*
+  - [LIT-4355](../record/literature.d/LIT-4355.md) — Restructuring Dynamic Causal Systems in Equilibrium *(Active)* — also carries further LIT-4358
+  - [LIT-4356](../record/literature.d/LIT-4356.md) — Homeostasis and causal control *(Active)* — also carries further LIT-4357
+- [LIT-4357](../record/literature.d/LIT-4357.md) — Intervening and Letting Go: On the Adequacy of Equilibrium Causal Models *(Active)*
+- [LIT-4358](../record/literature.d/LIT-4358.md) — Caveats for Causal Reasoning with Equilibrium Models *(Unfetched)*
 
 ## cognition
 
