@@ -10,7 +10,7 @@ statement: >-
   it describes, can keep it in circulation, so symbolic stability can
   persist while conceptual stability fails, and a durable dispute over a
   term shows a durable relation among its uses, not one concept
-version: 5
+version: 6
 history:
 - version: 3
   date: '2026-11-10'
@@ -26,6 +26,12 @@ history:
 - version: 5
   date: '2026-12-07'
   note: status
+- version: 6
+  date: '2026-12-22'
+  note: >-
+    The dated note of 2026-11-12 on Moats et al. comes off. It copied
+    NOTE-1760's bullet on this claim, and the bearing is now the edge
+    THEORY-1663 `corroborates` this claim (ADR-tmpfindg). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -109,12 +115,6 @@ against rival users is what does the reproducing.
   roles automatically makes the symbol an autonomous individual".
 - That any measurement has separated reproduction by rivalry from
   reproduction by a shared profile. None is cited.
-
-## Note of 2026-11-12: Moats et al. (2026), read
-
-From the reading in [NOTE-1760](../notes.d/NOTE-1760.md) ([LIT-2361](../literature.d/LIT-2361.md)), the reader's assessment as
-checked by the filer: value projection is a direct instance ("boundary
-objects", result 8; "green transition" persists because vague).
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A4 §4
 

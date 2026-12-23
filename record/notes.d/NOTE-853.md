@@ -28,6 +28,7 @@ summary: >-
   pre-emptive, as with an un-refreshed list of expert witnesses.
 bears_on:
 - QUESTION-072
+- THEORY-317
 ---
 <!-- pattern-ok-file: retired-citations THEORY-317 — Proposed; the account from the précis and the accounts filed from this batch -->
 

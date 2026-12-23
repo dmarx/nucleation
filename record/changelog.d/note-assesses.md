@@ -4,4 +4,4 @@
 
 ### Changed
 
-- The file-reading brief (v6) and the read-and-file skill list the field. They no longer write a dated note on each entry a reading bears on. A note is written only where the reading shows the entry's text should change.
+- The file-reading brief (v7) and the read-and-file skill list the field. They no longer write a dated note on an entry a reading bears on. Where the reading shows the entry's text should change, the filer makes the change, or files a LEAD where it is the owner's call. A bearing of "none" gets no bullet.

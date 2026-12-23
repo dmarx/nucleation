@@ -33,6 +33,7 @@ bears_on:
 - CLAIM-022
 - THEORY-047
 - THEORY-139
+- QUESTION-071
 ---
 <!-- pattern-ok-file: retired-citations THEORY-040, CLAIM-016 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
 

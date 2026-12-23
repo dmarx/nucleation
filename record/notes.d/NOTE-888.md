@@ -48,6 +48,9 @@ summary: >-
   update against both. Build cost appears in the table but is outside the triangle,
   there is no workload weighting, no time or deadline, and no cost of examining
   an item other than reading it.
+bears_on:
+- CLAIM-310
+- CLAIM-307
 ---
 
 # NOTE-888: Athanassoulis et al. — Designing access methods: the RUM conjecture

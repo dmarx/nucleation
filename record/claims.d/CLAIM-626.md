@@ -11,11 +11,20 @@ statement: >-
   of locking, the reduction fails while the locked state still exists; when
   the maintenance of the coupling slows, the reduction stays good while the
   organization nears its fold
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-11-23'
   note: metadata
+- version: 4
+  date: '2026-12-23'
+  note: >-
+    Repointed, at the review of the CLAIM-478 note-by-note pass (#1144):
+    the defeater and "What it does not say" cited CLAIM-478's note of
+    2026-11-03 on Scheffer et al., which came off in that pass. Both now
+    cite the bullet of CLAIM-478's "What it does not say" that holds its
+    point ("Not that slowing shows new organization forming"). The test
+    the defeater names is unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -24,8 +33,8 @@ defeated_if: >-
   showing that in the systems the record treats one kind of slowing always
   comes with another, so that observing one fixes the rest. Also defeated
   as a separate entry if the dissociation is already stated by CLAIM-478
-  with its note of 2026-11-03 (Scheffer et al.: slowing is not a sign of
-  new organization) or by CLAIM-521: the claim is that the three bear
+  ("What it does not say": slowing does not show new organization forming;
+  Scheffer et al., NOTE-1536) or by CLAIM-521: the claim is that the three bear
   oppositely on the reduction, which neither states. Not defeated by the
   remark that each arm is a known result; the claim is their dissociation.
 tags:
@@ -108,7 +117,8 @@ export, so that definition (presumably A20 §1) is missing.
 
 - That early-warning signals can tell the three apart. Why such signals are
   weak evidence is [THEORY-136](../theory.d/THEORY-136.md)'s and [THEORY-214](../theory.d/THEORY-214.md)'s point; see also [CLAIM-478](CLAIM-478.md)'s
-  note of 2026-11-03 on Scheffer et al.
+  "What it does not say" ("Not that slowing shows new organization
+  forming"), on Scheffer et al.
 - That the three kinds are exhaustive.
 - That the maintenance arm holds without its caveats: [CLAIM-521](CLAIM-521.md)'s
   dissociation is built in when coupling does not feed maintenance, and in

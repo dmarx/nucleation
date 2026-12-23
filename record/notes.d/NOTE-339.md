@@ -36,6 +36,8 @@ summary: >-
   for messages. He finds near-relatives in Bayes nets, case-based
   reasoning, blackboards, Cyc and Soar, and concludes that the theory has
   never been implemented. Its claims of lineage are asserted, not shown.
+bears_on:
+- THEORY-043
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043 — Proposed; the account that cites this reading, named in Bearing on the record, not leaned on -->
 <!-- pattern-ok-file: retired-citations LIT-046 — Proposed; named as a neighbouring account of collective intelligence, not leaned on -->

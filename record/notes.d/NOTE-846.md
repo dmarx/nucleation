@@ -31,6 +31,7 @@ summary: >-
 bears_on:
 - THEORY-007
 - THEORY-009
+- THEORY-001
 ---
 <!-- pattern-ok-file: retired-citations THEORY-001 — Proposed; the accounts this reading bears on, and the one filed from it -->
 <!-- pattern-ok-file: retired-citations NOTE-227 — Superseded; the skim of HaoChen et al., named for its wording about this paper -->

@@ -30,6 +30,7 @@ summary: >-
 bears_on:
 - THEORY-015
 - QUESTION-067
+- THEORY-011
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-044, CLAIM-142 — Proposed or Open; the theories, question and claims this reading bears on, open -->
 <!-- pattern-ok-file: retired-citations NOTE-238 — Superseded; the seeding skim this reading replaces -->

@@ -53,3 +53,38 @@ def test_check_names_a_bearing_the_field_lacks(tmp_path):
     (d / "NOTE-0009.md").write_text(na.with_field(NOTE, ["CLAIM-478"]))
     missing = na.check(tmp_path)
     assert missing == {"NOTE-0009": ["CLAIM-581", "CLAIM-591"]}
+
+
+WRAPPED = """---
+status: Read
+bears_on:
+- THEORY-214
+---
+# NOTE-0010: A reading whose bearings were partly backfilled
+
+## Bearing on the record
+
+- **[CLAIM-478](../claims.d/CLAIM-478.md): rate-induced tipping is the failure of the separation
+  the claim relies on.** Text naming CLAIM-999 in passing.
+- [THEORY-857](../theory.d/THEORY-857.md) and [CASE-111](../cases.d/CASE-111.md) hold C2; [CLAIM-888](../claims.d/CLAIM-888.md) is only mentioned.
+- [LIT-0002](../literature.d/LIT-0002.md)'s summary is fair.
+- **[THEORY-214](../theory.d/THEORY-214.md).** Already in the field.
+- Plain prose naming CLAIM-777 leads with no code.
+"""
+
+
+def test_a_bold_lead_that_wraps_onto_a_second_line_counts():
+    assert "CLAIM-478" in na.bearings(WRAPPED, "NOTE-0010")
+    assert "CLAIM-999" not in na.bearings(WRAPPED, "NOTE-0010")
+
+
+def test_a_lead_of_plain_links_counts_up_to_the_first_text():
+    codes = na.bearings(WRAPPED, "NOTE-0010")
+    assert codes == ["CLAIM-478", "THEORY-857", "CASE-111", "THEORY-214"]
+
+
+def test_write_adds_missing_codes_to_an_existing_field():
+    out = na.with_field(WRAPPED, na.bearings(WRAPPED, "NOTE-0010"))
+    assert na.field(out) == ["THEORY-214", "CLAIM-478", "THEORY-857", "CASE-111"]
+    assert "bears_on:\n- THEORY-214\n- CLAIM-478\n- THEORY-857\n- CASE-111\n---\n" in out
+    assert na.with_field(out, na.bearings(out, "NOTE-0010")) == out

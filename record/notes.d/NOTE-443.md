@@ -33,6 +33,9 @@ summary: >-
 bears_on:
 - THEORY-056
 - THEORY-029
+- THEORY-047
+- THEORY-049
+- THEORY-054
 ---
 <!-- pattern-ok-file: retired-citations THEORY-067 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 <!-- pattern-ok-file: retired-citations THEORY-029, THEORY-049, THEORY-054, THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->

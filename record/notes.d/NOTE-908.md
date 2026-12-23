@@ -41,6 +41,8 @@ summary: >-
   virt whenever there were updates, because reading the stored result cost about
   as much as recomputing it. Staleness is defined as the delay from update to reply,
   sketched, and never measured; build cost and storage are outside the model.
+bears_on:
+- CLAIM-303
 ---
 
 # NOTE-908: Labrinidis & Roussopoulos — WebView materialization

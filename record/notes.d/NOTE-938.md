@@ -29,6 +29,8 @@ summary: >-
   Weinman exponential is the one case where the stronger form fails.
   Extensions to multi-information (Eqs. 23, 30). Conditional mutual
   information is not treated.
+bears_on:
+- TERM-057
 ---
 
 # NOTE-938: Kraskov, Stögbauer and Grassberger — Estimating mutual information

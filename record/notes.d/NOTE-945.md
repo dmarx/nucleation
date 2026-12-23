@@ -29,6 +29,8 @@ summary: >-
   entropies) are 1 bit each, again localizing a joint bit. By PID,
   transfer entropy is unique plus synergistic information; conditioning
   adds synergy, it does not only remove redundancy.
+bears_on:
+- THEORY-275
 ---
 
 # NOTE-945: James, Barnett and Crutchfield — Information flows? A critique of transfer entropies

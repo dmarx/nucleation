@@ -47,6 +47,8 @@ bears_on:
 - CLAIM-331
 - CLAIM-388
 - THEORY-755
+- THEORY-733
+- THEORY-257
 ---
 <!-- pattern-ok-file: retired-citations THEORY-257, CLAIM-327 — Proposed; open claims and readings this reading bears on, nothing here rests on their being settled -->
 # NOTE-989: Chorin, Hald and Kupferman — Optimal prediction and the Mori–Zwanzig representation

@@ -1012,11 +1012,12 @@ relations:
     many: true
     required: false
     label: Objects to
-    blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. Read by the `dialectic` view, so an objection, its reply and the reply to that read as one thread (ADR-032, ADR-176)
+    blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. From a reading (THEORY), a claim of the record's own that the work's finding tells against, the converse of `corroborates`. Read by the `dialectic` view, so an objection, its reply and the reply to that read as one thread (ADR-032, ADR-176, ADR-tmpobjth)
     converse_label: Objected to by
-    converse_blurb: the converse of `objects_to`, written by `luria link --fix`.
+    converse_blurb: the claims, and the readings (THEORY), that tell against this claim; derived from their `objects_to` (ADR-tmpobjth)
     between:
       CLAIM: CLAIM
+      THEORY: CLAIM
   denies:
     field: denies
     converse: denied_by

@@ -54,6 +54,7 @@ summary: >-
   "unclear".
 bears_on:
 - ADR-032
+- CASE-094
 ---
 
 # NOTE-893: Karlin, Manasse, Rudolph & Sleator — Competitive snoopy caching

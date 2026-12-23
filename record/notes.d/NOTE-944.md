@@ -34,6 +34,8 @@ summary: >-
   the other source's posteriors, count what survives, take the smaller
   direction. I_red satisfies all four axioms and gives a nonnegative PID.
   It agrees with I_min except where I_min overstates redundancy.
+bears_on:
+- THEORY-581
 ---
 
 # NOTE-944: Harder, Salge and Polani — A bivariate measure of redundant information

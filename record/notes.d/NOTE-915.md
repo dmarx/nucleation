@@ -55,6 +55,8 @@ summary: >-
   the tuples derivable from the new base. The paper is an extended abstract: the
   theorems are stated without proof (proofs are referred to a 1992 AT&T report),
   cost claims are argued, not measured, and there are no experiments.
+bears_on:
+- CLAIM-303
 ---
 
 # NOTE-915: Gupta, Mumick & Subrahmanian — Maintaining views incrementally
