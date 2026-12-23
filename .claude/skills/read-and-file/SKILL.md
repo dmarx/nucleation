@@ -255,7 +255,7 @@ not a finding.
   - **No dated note on the entry for a bearing.** Where the reading shows
     the entry's own text should change, make the change in the entry, with
     a version and a history item naming the reading; where it is the
-    owner's call, file a LEAD that `advances` the entry (ADR-tmpassmt).
+    owner's call, file a LEAD that `advances` the entry (ADR-202).
   - **No bullet for "none".** That a work was checked against an entry
     and bears on it not at all stays in the curation entry, not the NOTE.
   - **An objection is a relation.** The THEORY carries `objects_to` to a
