@@ -97,7 +97,8 @@ It would fail if there were a neutral ground for preferring one.
 - **[THEORY-tmpoiovm](THEORY-tmpoiovm.md).** Reads settled equations causally and denies that the graph over
   variables is a causal graph. One set of equations covers both of this
   account's cases, though not every intervention ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)).
-- **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** Presupposes this account: it treats the governor's
+- **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** Weinberger's case there uses this account,
+  though its conclusion does not need it: it treats the governor's
   equilibrium model as causal although fixing engine speed breaks it.
 - **[THEORY-138](THEORY-138.md).** Consistent. The paper takes over the interventionist
   notion of a cause and denies a further demand on models.

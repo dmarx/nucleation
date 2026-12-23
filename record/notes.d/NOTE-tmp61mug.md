@@ -112,9 +112,10 @@ over variables.
 
 ## Bearing on the record
 
-- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (its premise, and a second worked system).** That account
+- **[THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md) (its author's premise, and a second worked system).** That account
   uses the equilibrium model of the governor as a causal model although it
   fails when engine speed is fixed. This paper is the argument that it may.
+  The account no longer rests on it, since [NOTE-tmplyj31](NOTE-tmplyj31.md) found another route.
   The piston is also a second system with the structure the account
   describes: let go, pressure follows the load; pinned, it does not. That
   meets the letter of the account's `promote_when`, which accepts a second
