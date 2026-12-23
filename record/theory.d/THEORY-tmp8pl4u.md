@@ -127,10 +127,10 @@ account. Reading that structure as control is Weinberger's.
 
 ## Connections
 
-- **THEORY-tmp3gzvz (Weinberger's route, not needed).** The governor's
+- **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (Weinberger's route, not needed).** The governor's
   equilibrium model fails when engine speed is fixed. Weinberger reads it as
   causal all the same by that account's argument. The settled equations give
-  the same reading without it. Solved in THEORY-tmpoiovm's way, the balance of
+  the same reading without it. Solved in [THEORY-tmpoiovm](THEORY-tmpoiovm.md)'s way, the balance of
   torques sets steam torque from load, and the arms then set speed from
   steam torque. Applying the method to the governor is the filer's step.
 - **[THEORY-tmpoiovm](THEORY-tmpoiovm.md) (why the statement says "by cutting the loop").** Holding a loop's variable destroys
