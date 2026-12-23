@@ -54,7 +54,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md): 0 relation(s) inside, 6 outside; also on rightful-power, realizability: Justice includes developing an organization that relieves conflicts among justified demands
+- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md): 0 relation(s) inside, 7 outside; also on rightful-power, realizability: Justice includes developing an organization that relieves conflicts among justified demands
 
 ## All members
 

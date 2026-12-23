@@ -6,6 +6,12 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [22 Dec 16:00 — Readings bear on entries through `bears_on`, not a relation of their own](2026-12.md#readings-bear-on-entries-through-bears_on-not-a-relation-of-their-own)
+- [22 Dec 15:00 — The copied reading notes stop now, not when the site can show the bullet](2026-12.md#the-copied-reading-notes-stop-now-not-when-the-site-can-show-the-bullet)
+- [22 Dec 14:00 — A lead for a paragraph's work is a meeting to schedule a meeting: the twelve filing leads done and deleted](2026-12.md#a-lead-for-a-paragraphs-work-is-a-meeting-to-schedule-a-meeting-the-twelve-filing-leads-done-and-deleted)
+- [22 Dec 12:00 — The owner's open choices go to leads: 134 filed, 47 leads say what they wait on](2026-12.md#the-owners-open-choices-go-to-leads-134-filed-47-leads-say-what-they-wait-on)
+- [22 Dec 10:00 — Readings name what they assess: `assesses` on NOTE, backfilled from the bearing bullets](2026-12.md#readings-name-what-they-assess-assesses-on-note-backfilled-from-the-bearing-bullets)
+- [22 Dec 08:00 — CLAIM-478 note by note: the most-noted entry had no upkeep, and owed its body three folds](2026-12.md#claim-478-note-by-note-the-most-noted-entry-had-no-upkeep-and-owed-its-body-three-folds)
 - [22 Dec 04:00 — The upkeep sweep rolled back: what a dated note leaves out is found one document at a time](2026-12.md#the-upkeep-sweep-rolled-back-what-a-dated-note-leaves-out-is-found-one-document-at-a-time)
 - [21 Dec 20:00 — A note being removable is a candidate, not a verdict: the review of the upkeep sweep](2026-12.md#a-note-being-removable-is-a-candidate-not-a-verdict-the-review-of-the-upkeep-sweep)
 - [21 Dec 15:00 — Settled entries look revised because the record writes onto them; the upkeep notes come off](2026-12.md#settled-entries-look-revised-because-the-record-writes-onto-them-the-upkeep-notes-come-off)
@@ -64,9 +70,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-98 entries across 2 books, newest first.
+104 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 55 | 2026-12-02 | 2026-12-22 |
+| [2026-12](2026-12.md) | 61 | 2026-12-02 | 2026-12-22 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

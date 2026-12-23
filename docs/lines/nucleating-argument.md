@@ -19,7 +19,7 @@ how an argument developed across stateless sessions settles into stable, address
 | TERM | 6 | 0 | 0 | 0 | 6 |
 | CASE | 7 | 2 | 0 | 0 | 9 |
 | ARG | 1 | 4 | 1 | 0 | 6 |
-| LEAD | 19 | 0 | 0 | 3 | 22 |
+| LEAD | 23 | 0 | 0 | 3 | 26 |
 
 ## Open questions
 
@@ -92,9 +92,17 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-851](../../record/notes.d/NOTE-851.md) — Ashby — Design for a Brain *(Read)* ← [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-179](../../record/claims.d/CLAIM-179.md), [CLAIM-180](../../record/claims.d/CLAIM-180.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md), [QUESTION-038](../../record/questions.d/QUESTION-038.md)
+- [NOTE-1638](../../record/notes.d/NOTE-1638.md) — Cumberworth, Frenkel and Reinhardt — Design-dependent nucleation barriers in DNA origami *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md), [CLAIM-595](../../record/claims.d/CLAIM-595.md), [QUESTION-397](../../record/questions.d/QUESTION-397.md), [TERM-117](../../record/terms.d/TERM-117.md)
 - [THEORY-960](../../record/theory.d/THEORY-960.md) — DeGroot consensus needs one aperiodic closed class *(Active)* ← [CLAIM-772](../../record/claims.d/CLAIM-772.md), [CLAIM-793](../../record/claims.d/CLAIM-793.md), [TERM-132](../../record/terms.d/TERM-132.md), [ARG-124](../../record/arguments.d/ARG-124.md)
+- [NOTE-708](../../record/notes.d/NOTE-708.md) — Vekilov — Nucleation *(Read)* ← [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-186](../../record/claims.d/CLAIM-186.md), [QUESTION-037](../../record/questions.d/QUESTION-037.md)
+- [NOTE-811](../../record/notes.d/NOTE-811.md) — Kunz & Rittel — Issues as Elements of Information Systems *(Read)* ← [CLAIM-179](../../record/claims.d/CLAIM-179.md), [CLAIM-180](../../record/claims.d/CLAIM-180.md), [CLAIM-182](../../record/claims.d/CLAIM-182.md), [QUESTION-037](../../record/questions.d/QUESTION-037.md)
+- [NOTE-1640](../../record/notes.d/NOTE-1640.md) — Winfree and Bekbolatov — Proofreading tile sets *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-595](../../record/claims.d/CLAIM-595.md), [QUESTION-397](../../record/questions.d/QUESTION-397.md), [TERM-117](../../record/terms.d/TERM-117.md)
 - [THEORY-335](../../record/theory.d/THEORY-335.md) — Selective accessibility's key step is unmeasured *(Active)* ← [CLAIM-315](../../record/claims.d/CLAIM-315.md), [QUESTION-109](../../record/questions.d/QUESTION-109.md), [QUESTION-323](../../record/questions.d/QUESTION-323.md)
 - [THEORY-2044](../../record/theory.d/THEORY-2044.md) — Partial contraction yields synchronization *(Active)* ← [CLAIM-772](../../record/claims.d/CLAIM-772.md), [TERM-132](../../record/terms.d/TERM-132.md), [ARG-124](../../record/arguments.d/ARG-124.md)
+- [NOTE-709](../../record/notes.d/NOTE-709.md) — Ostwald — Studies on the formation and transformation of solids, I *(Read)* ← [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-186](../../record/claims.d/CLAIM-186.md)
+- [NOTE-2229](../../record/notes.d/NOTE-2229.md) — Jafarpour, Cisneros-Velarde and Bullo — Weak and semi-contraction *(Read)* ← [CLAIM-772](../../record/claims.d/CLAIM-772.md), [TERM-132](../../record/terms.d/TERM-132.md), [ARG-124](../../record/arguments.d/ARG-124.md)
+- [NOTE-2580](../../record/notes.d/NOTE-2580.md) — Anderson & Schooler — Reflections of the environment in memory *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1455](../../record/claims.d/CLAIM-1455.md), [QUESTION-095](../../record/questions.d/QUESTION-095.md)
 - [THEORY-132](../../record/theory.d/THEORY-132.md) — Stability and resilience are distinct, can trade *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-195](../../record/claims.d/CLAIM-195.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [CLAIM-185](../../record/claims.d/CLAIM-185.md), [CLAIM-195](../../record/claims.d/CLAIM-195.md)
 - [THEORY-136](../../record/theory.d/THEORY-136.md) — Abrupt change doesn't show alternative states *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [QUESTION-172](../../record/questions.d/QUESTION-172.md)
@@ -113,6 +121,32 @@ through it.
 - [THEORY-2143](../../record/theory.d/THEORY-2143.md) — Seminorm contraction leaves the kernel free *(Active)* ← [CLAIM-772](../../record/claims.d/CLAIM-772.md), [TERM-132](../../record/terms.d/TERM-132.md)
 - [THEORY-2316](../../record/theory.d/THEORY-2316.md) — Presentation alone costs language models accuracy, and activations tell which presentation it was *(Active)* ← [CLAIM-1269](../../record/claims.d/CLAIM-1269.md), [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
 - [LIT-920](../../record/literature.d/LIT-920.md) — Studien über die Bildung und Umwandlung fester Körper. 1. Abhandlung: Übersättigung und Überkaltung *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-779](../../record/notes.d/NOTE-779.md) — Kanerva — Sparse Distributed Memory and Related Models *(Read)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md), [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-819](../../record/notes.d/NOTE-819.md) — Hopfield — Neural networks and physical systems with emergent collective computational abilities *(Read)* ← [CLAIM-179](../../record/claims.d/CLAIM-179.md), [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-835](../../record/notes.d/NOTE-835.md) — Grudin — Groupware and social dynamics *(Read)* ← [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-179](../../record/claims.d/CLAIM-179.md)
+- [NOTE-1460](../../record/notes.d/NOTE-1460.md) — Mitra, Singhal & Buckley — Improving automatic query expansion *(Read)* ← [CLAIM-301](../../record/claims.d/CLAIM-301.md), [TERM-056](../../record/terms.d/TERM-056.md)
+- [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1571](../../record/notes.d/NOTE-1571.md) — Stern, Pinson & Murugan — Distractor branches and folding islands in self-folding origami *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1626](../../record/notes.d/NOTE-1626.md) — Cumberworth and Reinhardt — Models and simulations of structural DNA nanotechnology *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1628](../../record/notes.d/NOTE-1628.md) — Zhou et al. — Mutations in artificial self-replicating tiles *(Read)* ← [CLAIM-595](../../record/claims.d/CLAIM-595.md), [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1630](../../record/notes.d/NOTE-1630.md) — Ni et al. — Cooperativity, entropy, and effective concentration in DNA origami self-replication *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1639](../../record/notes.d/NOTE-1639.md) — Majikes et al. — Complex cooperativity in DNA origami revealed via design-dependent defectivity *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1645](../../record/notes.d/NOTE-1645.md) — Dannenberg et al. — Modelling DNA origami self-assembly at the domain level *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1660](../../record/notes.d/NOTE-1660.md) — Schubert et al. — tree recruitment 16–18 years after applied nucleation, plantation and natural regeneration in Costa Rica *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1839](../../record/notes.d/NOTE-1839.md) — Xue et al. — PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1849](../../record/notes.d/NOTE-1849.md) — Wu et al. — LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1857](../../record/notes.d/NOTE-1857.md) — Xu et al. — A-MEM: Agentic Memory for LLM Agents *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-2084](../../record/notes.d/NOTE-2084.md) — Lu and Kankanhalli 2026 — Agentic-TTT: Training Test-time Policy for Test-time Training *(Read)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md), [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-2228](../../record/notes.d/NOTE-2228.md) — Bordelon, Noci, Li, Hanin and Pehlevan — Depthwise hyperparameter transfer *(Read)* ← [CLAIM-767](../../record/claims.d/CLAIM-767.md), [CLAIM-773](../../record/claims.d/CLAIM-773.md)
+- [NOTE-2230](../../record/notes.d/NOTE-2230.md) — Yang, Yu, Zhu and Hayou — Feature learning in infinite-depth networks *(Read)* ← [CLAIM-767](../../record/claims.d/CLAIM-767.md), [CLAIM-773](../../record/claims.d/CLAIM-773.md)
+- [NOTE-2353](../../record/notes.d/NOTE-2353.md) — Rondon, Kawaguchi and Jhala — Liquid Types *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md), [TERM-134](../../record/terms.d/TERM-134.md)
+- [NOTE-2363](../../record/notes.d/NOTE-2363.md) — Shavit & Sharon — ETI and the Neolithic Revolution (2023) *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-2365](../../record/notes.d/NOTE-2365.md) — Wimsatt & Schank — Generative entrenchment, modularity and evolvability (2004) *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-2425](../../record/notes.d/NOTE-2425.md) — Extraneous Cognitive Load in Large Language Models *(Read)* ← [CLAIM-1269](../../record/claims.d/CLAIM-1269.md), [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
+- [NOTE-2570](../../record/notes.d/NOTE-2570.md) — Wilson — Uniprocessor garbage collection techniques *(Read)* ← [CLAIM-1361](../../record/claims.d/CLAIM-1361.md), [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
+- [NOTE-2572](../../record/notes.d/NOTE-2572.md) — Chaitin — Register allocation and spilling via graph coloring *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [ARG-262](../../record/arguments.d/ARG-262.md)
+- [NOTE-2576](../../record/notes.d/NOTE-2576.md) — Yalnizyan-Carson & Richards — Forgetting enhances episodic control with structured memories *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1455](../../record/claims.d/CLAIM-1455.md)
+- [NOTE-2581](../../record/notes.d/NOTE-2581.md) — Bjork & Bjork — A new theory of disuse and an old theory of stimulus fluctuation *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1455](../../record/claims.d/CLAIM-1455.md)
 - [THEORY-137](../../record/theory.d/THEORY-137.md) — Mind attributions shape the institutions *(Proposed)* ← [CLAIM-183](../../record/claims.d/CLAIM-183.md)
 - [THEORY-155](../../record/theory.d/THEORY-155.md) — Bayesian iterated learning converges to the prior *(Active)* ← [CLAIM-191](../../record/claims.d/CLAIM-191.md)
 - [THEORY-272](../../record/theory.d/THEORY-272.md) — Hopfield nets recall up to about 0.15N *(Active)* ← [QUESTION-201](../../record/questions.d/QUESTION-201.md)
@@ -182,6 +216,99 @@ through it.
 - [LIT-921](../../record/literature.d/LIT-921.md) — Sparse Distributed Memory and Related Models *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
 - [LIT-1648](../../record/literature.d/LIT-1648.md) — Individuation in Light of Notions of Form and Information *(Unavailable)* ← [ARG-045](../../record/arguments.d/ARG-045.md)
 - [LIT-1848](../../record/literature.d/LIT-1848.md) — Sparse Distributed Memory: Principles and Operation *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
+- [NOTE-792](../../record/notes.d/NOTE-792.md) — Devezer et al. — Scientific discovery in a model-centric framework *(Read)* ← [CLAIM-192](../../record/claims.d/CLAIM-192.md)
+- [NOTE-795](../../record/notes.d/NOTE-795.md) — Handfield et al. — Cooperative Dilemmas in Rational Debate *(Read)* ← [CLAIM-192](../../record/claims.d/CLAIM-192.md)
+- [NOTE-810](../../record/notes.d/NOTE-810.md) — Vilone and Polizzi — Opinion misperception and the emergence of silence *(Read)* ← [CLAIM-192](../../record/claims.d/CLAIM-192.md)
+- [NOTE-831](../../record/notes.d/NOTE-831.md) — Farrell & Ioannou — Generalized Stability Theory I *(Read)* ← [CLAIM-186](../../record/claims.d/CLAIM-186.md)
+- [NOTE-839](../../record/notes.d/NOTE-839.md) — Trefethen et al. — Hydrodynamic Stability Without Eigenvalues *(Read)* ← [CLAIM-186](../../record/claims.d/CLAIM-186.md)
+- [NOTE-842](../../record/notes.d/NOTE-842.md) — Farrell & Ioannou — Generalized Stability Theory II *(Read)* ← [CLAIM-186](../../record/claims.d/CLAIM-186.md)
+- [NOTE-907](../../record/notes.d/NOTE-907.md) — Chandra & Merlin — Optimal implementation of conjunctive queries in relational data bases *(Read)* ← [CLAIM-308](../../record/claims.d/CLAIM-308.md)
+- [NOTE-921](../../record/notes.d/NOTE-921.md) — Halevy — Answering queries using views: a survey *(Read)* ← [CLAIM-308](../../record/claims.d/CLAIM-308.md)
+- [NOTE-1091](../../record/notes.d/NOTE-1091.md) — Aevyra — The Ledger of Will *(Read)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
+- [NOTE-1121](../../record/notes.d/NOTE-1121.md) — Edwards et al. — Skills homework and phone coaching in a DBT intensive outpatient programme *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1124](../../record/notes.d/NOTE-1124.md) — Gollwitzer & Sheeran — Implementation intentions and goal achievement: a meta-analysis *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1131](../../record/notes.d/NOTE-1131.md) — Sheeran, Listrom & Gollwitzer — The when and how of planning: 642 tests of implementation intentions *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1231](../../record/notes.d/NOTE-1231.md) — Clarke, Grumberg, Jha, Lu & Veith — Counterexample-guided abstraction refinement *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-1232](../../record/notes.d/NOTE-1232.md) — Simon — ill structured problems *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1446](../../record/notes.d/NOTE-1446.md) — Shipman & Marshall — Formality considered harmful *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-1454](../../record/notes.d/NOTE-1454.md) — Flynn, Kanerva & Bhadkamkar — SDM principles and operation *(Skimmed)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
+- [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-185](../../record/claims.d/CLAIM-185.md)
+- [NOTE-1625](../../record/notes.d/NOTE-1625.md) — Lee Tin Wah et al. — Observing and controlling the folding pathway of DNA origami *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1627](../../record/notes.d/NOTE-1627.md) — Shirt-Ediss, Torelli et al. — Optimising DNA origami assembly by reducing off-target interactions *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1632](../../record/notes.d/NOTE-1632.md) — Majikes et al. — Thermodynamics of a single DNA origami fold via affine transformations *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1634](../../record/notes.d/NOTE-1634.md) — Douglas, Bachelet and Church — A logic-gated DNA origami nanorobot *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1641](../../record/notes.d/NOTE-1641.md) — Schneider, Möritz and Dietz — The sequence of events during folding of a DNA origami *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1642](../../record/notes.d/NOTE-1642.md) — Aksel et al. — Design principles for accurate folding of DNA origami *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1643](../../record/notes.d/NOTE-1643.md) — Dunn et al. — Guiding the folding pathway of DNA origami *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1644](../../record/notes.d/NOTE-1644.md) — Sobczak — Investigations of the DNA origami folding process (dissertation) *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1647](../../record/notes.d/NOTE-1647.md) — Ostrom, Gibson, Shivakumar and Andersson — Aid, incentives and sustainability *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1648](../../record/notes.d/NOTE-1648.md) — Cesarini, Lindqvist, Notowidigdo and Östling — Lottery wealth and the labour supply of Swedish winners and their spouses *(Read)* ← [CLAIM-595](../../record/claims.d/CLAIM-595.md)
+- [NOTE-1650](../../record/notes.d/NOTE-1650.md) — Coates et al. — Kenya country study of sustainability and exit strategies in Food for Peace projects *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1657](../../record/notes.d/NOTE-1657.md) — Morris et al. — global review of conservation translocations of terrestrial vertebrates *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1661](../../record/notes.d/NOTE-1661.md) — Moss, Pettersson and van de Walle — An aid-institutions paradox *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1663](../../record/notes.d/NOTE-1663.md) — Moore — Revenues, state formation and the quality of governance *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1664](../../record/notes.d/NOTE-1664.md) — Andrews, Pritchett & Woolcock — Escaping capability traps through problem-driven iterative adaptation *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1666](../../record/notes.d/NOTE-1666.md) — Schröder, Persson & De Roos — Direct experimental evidence for alternative stable states *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1668](../../record/notes.d/NOTE-1668.md) — Araki et al. — Fitness of hatchery-reared salmonids in the wild *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1670](../../record/notes.d/NOTE-1670.md) — Mussmann et al. — translocated greater prairie chickens and the perpetuation of conservation reliance *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1671](../../record/notes.d/NOTE-1671.md) — Golosov, Graber, Mogstad and Novgorodsky — How Americans respond to lottery windfalls *(Read)* ← [CLAIM-595](../../record/claims.d/CLAIM-595.md)
+- [NOTE-1676](../../record/notes.d/NOTE-1676.md) — Holl et al. — a call for practical spatially patterned forest restoration methods *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1677](../../record/notes.d/NOTE-1677.md) — Kadowaki et al. — Merging community assembly into the regime-shift approach for restoration *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1678](../../record/notes.d/NOTE-1678.md) — Pritchett, Woolcock & Andrews — Looking like a state: isomorphic mimicry and premature load bearing *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1682](../../record/notes.d/NOTE-1682.md) — Azam, Devarajan and O'Connell — Aid dependence as learning by doing in tax collection *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1700](../../record/notes.d/NOTE-1700.md) — Suding, Gross & Houseman — Alternative states and positive feedbacks in restoration ecology *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-1719](../../record/notes.d/NOTE-1719.md) — Gal et al. — Textual Inversion *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1720](../../record/notes.d/NOTE-1720.md) — Ruiz et al. — DreamBooth *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1721](../../record/notes.d/NOTE-1721.md) — Black Forest Labs — FLUX.1 Kontext *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1722](../../record/notes.d/NOTE-1722.md) — Ye et al. — IP-Adapter *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1723](../../record/notes.d/NOTE-1723.md) — Wang et al. — InstantID *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1724](../../record/notes.d/NOTE-1724.md) — Li et al. — PhotoMaker *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1725](../../record/notes.d/NOTE-1725.md) — Hu et al. — LoRA *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-1820](../../record/notes.d/NOTE-1820.md) — Romera-Paredes et al. — Mathematical discoveries from program search with large language models *(Read)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1836](../../record/notes.d/NOTE-1836.md) — Bansal et al. — Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance *(Read)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [NOTE-1843](../../record/notes.d/NOTE-1843.md) — Jung, Rubinstein, Uselis, Yun and Oh — MEME: Multi-entity & Evolving Memory Evaluation *(Read)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1851](../../record/notes.d/NOTE-1851.md) — Tempich, Pinto, Sure and Staab — An Argumentation Ontology for DIstributed, Loosely-controlled and evolvInG Engineering processes of oNTologies (DILIGENT) *(Read)* ← [CLAIM-179](../../record/claims.d/CLAIM-179.md)
+- [NOTE-1858](../../record/notes.d/NOTE-1858.md) — Jiménez Gutiérrez et al. — HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models *(Read)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1860](../../record/notes.d/NOTE-1860.md) — Mo, Zheng et al. — AgentIdeaBench: Benchmarking Scientific Ideation in the Agent Era *(Skimmed)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1867](../../record/notes.d/NOTE-1867.md) — Hu, Wang and McAuley — Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions *(Read)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1874](../../record/notes.d/NOTE-1874.md) — Edge et al. — From Local to Global: A GraphRAG Approach to Query-Focused Summarization *(Read)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1888](../../record/notes.d/NOTE-1888.md) — Wang et al. — PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature *(Read)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [NOTE-1952](../../record/notes.d/NOTE-1952.md) — Ramsauer et al. — Hopfield networks is all you need *(Read)* ← [QUESTION-201](../../record/questions.d/QUESTION-201.md)
+- [NOTE-1956](../../record/notes.d/NOTE-1956.md) — Chang et al. — Programmable branched flow of light *(Read)* ← [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-1957](../../record/notes.d/NOTE-1957.md) — Bruna and Mallat — Invariant scattering convolution networks *(Read)* ← [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-1959](../../record/notes.d/NOTE-1959.md) — Plate — Holographic reduced representations *(Read)* ← [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-1967](../../record/notes.d/NOTE-1967.md) — Patsyk, Sivan, Segev and Bandres — Branched flow of light in a soap film *(Read)* ← [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-1968](../../record/notes.d/NOTE-1968.md) — Márquez et al. — Angle multiplexing and Bragg selectivity in volume holography *(Skimmed)* ← [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-1977](../../record/notes.d/NOTE-1977.md) — Nickel, Rosasco and Poggio — Holographic embeddings of knowledge graphs *(Read)* ← [CLAIM-182](../../record/claims.d/CLAIM-182.md)
+- [NOTE-2087](../../record/notes.d/NOTE-2087.md) — Tandon and others 2025 — End-to-End Test-Time Training for Long Context *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-2128](../../record/notes.d/NOTE-2128.md) — Sun and others 2020 — Test-Time Training with Self-Supervision for Generalization under Distribution Shifts *(Read)* ← [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-2139](../../record/notes.d/NOTE-2139.md) — Petty, van Steenkiste and Linzen — How Does Code Pretraining Affect Language Model Task Performance? *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2144](../../record/notes.d/NOTE-2144.md) — Zhang and colleagues — Beyond Random Sampling: Efficient Language Model Pretraining via Curriculum Learning *(Read)* ← [QUESTION-397](../../record/questions.d/QUESTION-397.md)
+- [NOTE-2148](../../record/notes.d/NOTE-2148.md) — Jiang and colleagues — Procedural Pretraining: Warming Up Language Models with Abstract Data *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2157](../../record/notes.d/NOTE-2157.md) — Hu, Petty, Shi, Merrill and Linzen — Between Circuits and Chomsky: Pre-pretraining on Formal Languages Imparts Linguistic Biases *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2158](../../record/notes.d/NOTE-2158.md) — Hernandez and colleagues — Scaling Laws for Transfer *(Read)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
+- [NOTE-2163](../../record/notes.d/NOTE-2163.md) — Papadimitriou and Jurafsky — Learning Music Helps You Read *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2167](../../record/notes.d/NOTE-2167.md) — Driscoll, Shenoy and Sussillo — Flexible multitask computation in recurrent networks utilizes shared dynamical motifs *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2168](../../record/notes.d/NOTE-2168.md) — Furuta and colleagues — Towards Empirical Interpretation of Internal Circuits and Properties in Grokked Transformers on Modular Polynomials *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2171](../../record/notes.d/NOTE-2171.md) — Goudar and colleagues — Schema formation in a neural population subspace underlies learning-to-learn in flexible sensorimotor problem-solving *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2173](../../record/notes.d/NOTE-2173.md) — Maennel and colleagues — What Do Neural Networks Learn When Trained With Random Labels? *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2174](../../record/notes.d/NOTE-2174.md) — Zhang, Lepori and Pavlick — Instilling Inductive Biases with Subnetworks *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2176](../../record/notes.d/NOTE-2176.md) — Kuhn — The Structure of Scientific Revolutions *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2177](../../record/notes.d/NOTE-2177.md) — Kindi — Thomas Kuhn and why radicals need tradition. The surprising role of dogma in scientific revolutions *(Read)* ← [TERM-117](../../record/terms.d/TERM-117.md)
+- [NOTE-2219](../../record/notes.d/NOTE-2219.md) — Belrose, Ostrovsky, McKinney, Furman, Smith, Halawi, Biderman and Steinhardt — The tuned lens *(Read)* ← [CLAIM-767](../../record/claims.d/CLAIM-767.md)
+- [NOTE-2221](../../record/notes.d/NOTE-2221.md) — Fedus and colleagues — Hyperbolic discounting and learning over multiple horizons *(Skimmed)* ← [CLAIM-777](../../record/claims.d/CLAIM-777.md)
+- [NOTE-2231](../../record/notes.d/NOTE-2231.md) — De Pasquale, Smith, Bullo and Valcher — Dual seminorms and ergodic coefficients *(Read)* ← [CLAIM-772](../../record/claims.d/CLAIM-772.md)
+- [NOTE-2235](../../record/notes.d/NOTE-2235.md) — Large, Liu, Huh, Bahng, Isola and Bernstein — The modular norm *(Read)* ← [CLAIM-767](../../record/claims.d/CLAIM-767.md)
+- [NOTE-2350](../../record/notes.d/NOTE-2350.md) — Freeman and Pfenning — Refinement Types for ML *(Read)* ← [TERM-134](../../record/terms.d/TERM-134.md)
+- [NOTE-2351](../../record/notes.d/NOTE-2351.md) — Davies and Pfenning — Intersection Types and Computational Effects *(Read)* ← [TERM-134](../../record/terms.d/TERM-134.md)
+- [NOTE-2439](../../record/notes.d/NOTE-2439.md) — Portelas, Colas, Hofmann and Oudeyer — a teacher sampling a continuous environment space by absolute learning progress *(Read)* ← [QUESTION-397](../../record/questions.d/QUESTION-397.md)
+- [NOTE-2566](../../record/notes.d/NOTE-2566.md) — Nystrom — Crafting Interpreters *(Read)* ← [CLAIM-1361](../../record/claims.d/CLAIM-1361.md)
+- [NOTE-2569](../../record/notes.d/NOTE-2569.md) — Tran, Santoro, Liu, Josselyn, Richards & Frankland — Adult neurogenesis acts as a neural regularizer *(Read)* ← [CLAIM-1455](../../record/claims.d/CLAIM-1455.md)
+- [NOTE-2571](../../record/notes.d/NOTE-2571.md) — Weiser — Program Slicing *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
+- [NOTE-2573](../../record/notes.d/NOTE-2573.md) — Kildall — A unified approach to global program optimization *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
+- [NOTE-2574](../../record/notes.d/NOTE-2574.md) — Bacon, Cheng and Rajan — A unified theory of garbage collection *(Read)* ← [CLAIM-1403](../../record/claims.d/CLAIM-1403.md)
+- [NOTE-2575](../../record/notes.d/NOTE-2575.md) — Hayes — Ephemerons: a new finalization mechanism *(Read)* ← [CLAIM-1361](../../record/claims.d/CLAIM-1361.md)
+- [NOTE-2577](../../record/notes.d/NOTE-2577.md) — Ungar — Generation Scavenging: A non-disruptive high performance storage reclamation algorithm *(Read)* ← [CLAIM-1361](../../record/claims.d/CLAIM-1361.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -198,14 +325,10 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-1239](../../record/claims.d/CLAIM-1239.md): 0 relation(s) inside, 17 outside; also on will-organization, distributed-agency: Contract-like relations govern deviation
-- [CLAIM-1269](../../record/claims.d/CLAIM-1269.md): 1 relation(s) inside, 8 outside; also on pragmatic-transport: Biases as spurious sensitivity or invariance
-- [TERM-117](../../record/terms.d/TERM-117.md): 1 relation(s) inside, 8 outside; also on realizability: productive nucleus
+- [CLAIM-1239](../../record/claims.d/CLAIM-1239.md): 1 relation(s) inside, 17 outside; also on will-organization, distributed-agency: Contract-like relations govern deviation
 - [CASE-094](../../record/cases.d/CASE-094.md): 1 relation(s) inside, 7 outside; also on distributed-agency: The LEGO bin
 - [CLAIM-190](../../record/claims.d/CLAIM-190.md): 1 relation(s) inside, 4 outside: Anchoring measures cannot certify drift fell
-- [CLAIM-1361](../../record/claims.d/CLAIM-1361.md): 0 relation(s) inside, 4 outside; also on records-of-inquiry: Most new entries are short-lived, by hypothesis
 - [CLAIM-1724](../../record/claims.d/CLAIM-1724.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry: Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls
-- [TERM-056](../../record/terms.d/TERM-056.md): 1 relation(s) inside, 2 outside: question drift
 - [LEAD-293](../../record/leads.d/LEAD-293.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn
 - No relation at all: [CLAIM-1772](../../record/claims.d/CLAIM-1772.md), [CASE-306](../../record/cases.d/CASE-306.md)
 
@@ -355,6 +478,10 @@ lines.
 - [LEAD-240](../../record/leads.d/LEAD-240.md), Open, 0 rest on it: Test in a repeated-judgement task whether an anchor's or a frame's influence persists after it is withdrawn and challenged, depends on the path by which later evidence arrives and transfers to judgements it never touched, to tell anchoring by nucleation from insufficient adjustment and selective accessibility [advances [CLAIM-1272](../../record/claims.d/CLAIM-1272.md), [CLAIM-315](../../record/claims.d/CLAIM-315.md)]
 - [LEAD-293](../../record/leads.d/LEAD-293.md), Open, 0 rest on it: Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn [advances [CLAIM-1455](../../record/claims.d/CLAIM-1455.md)] (also: record-as-apparatus)
 - [LEAD-446](../../record/leads.d/LEAD-446.md), Open, 0 rest on it: Compare drift and filing cost under first-occurrence and second-occurrence coding [advances [CLAIM-176](../../record/claims.d/CLAIM-176.md)]
+- [LEAD-538](../../record/leads.d/LEAD-538.md), Open, 0 rest on it: Decide whether the filing-cost claim takes a scope note that it prices filing for the record's own reuse and not what is owed to others [advances [CLAIM-303](../../record/claims.d/CLAIM-303.md)]
+- [LEAD-553](../../record/leads.d/LEAD-553.md), Open, 0 rest on it: Decide whether the cost-weighted-recurrence filing rule says it does not price filings that change which uses occur [advances [CLAIM-303](../../record/claims.d/CLAIM-303.md), [CLAIM-308](../../record/claims.d/CLAIM-308.md)]
+- [LEAD-555](../../record/leads.d/LEAD-555.md), Open, 0 rest on it: Decide whether the claim that costly filing waits past the second occurrence gains a scope clause naming the second-time-rule decision [advances [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-308](../../record/claims.d/CLAIM-308.md), [CLAIM-630](../../record/claims.d/CLAIM-630.md), [QUESTION-098](../../record/questions.d/QUESTION-098.md)]
+- [LEAD-593](../../record/leads.d/LEAD-593.md), Open, 0 rest on it: Choose between "or" and "and" in the definition shared by the claim on organizations and the term it uses [advances [CLAIM-1239](../../record/claims.d/CLAIM-1239.md)] (also: will-organization, distributed-agency)
 - [LEAD-095](../../record/leads.d/LEAD-095.md), Done, 0 rest on it: Build a small stochastic assembly model in which support can be withdrawn at chosen intermediate states and the nucleus's relations switched on as a state and as a rate modifier separately [advances [QUESTION-397](../../record/questions.d/QUESTION-397.md)] (also: transient-support, realizability)
 - [LEAD-199](../../record/leads.d/LEAD-199.md), Done, 0 rest on it: Count, from the record's git history, how often each claim takes a substantive revision before and after its first inbound rests_on or grounds edge, to see whether entries settle as relations accrue [advances [CLAIM-768](../../record/claims.d/CLAIM-768.md), [CLAIM-778](../../record/claims.d/CLAIM-778.md)] (also: record-as-apparatus)
 - [LEAD-205](../../record/leads.d/LEAD-205.md), Done, 0 rest on it: Read the two semicontraction papers, to see whether contraction with respect to a seminorm states in one theory what the record puts together from Markov retention and partial contraction, and whether its conditions say which features a restatement conserves [advances [CLAIM-772](../../record/claims.d/CLAIM-772.md), [TERM-132](../../record/terms.d/TERM-132.md)] (also: formal-apparatus)
@@ -367,7 +494,7 @@ are kept as they are.
 - [SYNTHESIS-013](../../record/syntheses.d/SYNTHESIS-013.md) — Addressability, not storage, nucleates argument *(Proposed)*: integrated by an account on the line, last revised 2026-11-26
 - [SYNTHESIS-014](../../record/syntheses.d/SYNTHESIS-014.md) — Memoryless exchanges lose what was said *(Proposed)*: integrated by an account on the line, last revised 2026-11-07
 - [SYNTHESIS-015](../../record/syntheses.d/SYNTHESIS-015.md) — Anchoring entrenches; filing pays only on reuse *(Proposed)*: integrated by an account on the line, last revised 2026-11-26
-- [SYNTHESIS-016](../../record/syntheses.d/SYNTHESIS-016.md) — Nucleating-argument: three accounts, one rule *(Proposed)*: the line's own, last revised 2026-11-08
+- [SYNTHESIS-016](../../record/syntheses.d/SYNTHESIS-016.md) — Nucleating-argument: three accounts, one rule *(Proposed)*: the line's own, last revised 2026-12-22
 - [SYNTHESIS-115](../../record/syntheses.d/SYNTHESIS-115.md) — Transmission forgets; records secure traceability *(Proposed)*: filed under learning-and-inquiry, last revised 2026-11-21
 - [SYNTHESIS-125](../../record/syntheses.d/SYNTHESIS-125.md) — Memes, Contracts exchange: norms from reliance *(Proposed)*: filed under distributed-agency, last revised 2026-11-25
 

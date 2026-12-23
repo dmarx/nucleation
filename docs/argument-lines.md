@@ -728,6 +728,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
                 - [CLAIM-1844](../record/claims.d/CLAIM-1844.md) — Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization *(Proposed)* — through [ARG-286](../record/arguments.d/ARG-286.md) — also rests on CLAIM-1611
               - [CLAIM-1856](../record/claims.d/CLAIM-1856.md) — The nonuniversality of memory schemas belongs with the results on histogram bin widths, kernel bandwidths and adaptive optimization *(Proposed)*
               - [CLAIM-1858](../record/claims.d/CLAIM-1858.md) — No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it *(Proposed)*
+              - [CLAIM-2049](../record/claims.d/CLAIM-2049.md) — Where a user's memory schema must keep changing, residual control over its changes belongs in part with the user *(Proposed)* — also rests on CLAIM-728
         - [CLAIM-758](../record/claims.d/CLAIM-758.md) — Overconsolidation, a generalization of overfitting *(Active)* — also rests on CLAIM-569
           - [CLAIM-1104](../record/claims.d/CLAIM-1104.md) — Revisable constraints matched to demand timescales *(Active)* — also rests on CLAIM-025, CLAIM-478
             - [CLAIM-1066](../record/claims.d/CLAIM-1066.md) — Slow modes carry identity, must stay controllable *(Active)* — also rests on CLAIM-1192, CLAIM-331

@@ -4,7 +4,7 @@
 
 ---
 name: file-reading
-version: 3
+version: 6
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -161,12 +161,19 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    summary rewritten from the reading. Correct the citation from the text,
    and correct what the record said of the work before it was read where
    the reading shows it wrong.
-4. **A dated note on every entry the reading bears on**, headed
-   `## Note of {DATE}: <Authors> (<year>), read`, naming the kind of
-   bearing. No version bumps. An entry the reading runs parallel to, or is
-   background for, without bearing on it gets no note: write it in the
-   THEORY's `## Parallels` section, one bullet per entry with its code,
-   the parallel in a sentence or two and its page ([ADR-200](../../record/decisions.d/ADR-200.md)).
+4. **`bears_on` on the NOTE**: the code of every entry a bullet of its
+   "Bearing on the record" leads with, in bold, one bullet per entry
+   ([ADR-202](../../record/decisions.d/ADR-202.md)). `python3 scratch/tools/note_bearings.py check` names
+   any it lacks. The bullet is the bearing: say there which kind it is
+   (supports, qualifies, objects, parallel, none) and on what page. The
+   entry lists the reading through the field's converse, `bearing`,
+   so **write no dated note on the entry** for a bearing. Write one only
+   when the reading shows the entry's own text should change, headed
+   `## Note of {DATE}: <Authors> (<year>), read`, saying what should
+   change and why. An entry the reading runs parallel to, or is
+   background for, without bearing on it is a bullet in the THEORY's
+   `## Parallels` section, with its code, the parallel in a sentence or
+   two and its page ([ADR-200](../../record/decisions.d/ADR-200.md)).
 5. **Every other work the NOTE quotes or relies on**, at second hand
    included, gets its own LIT, Deferred if you did not read it ([ADR-114](../../record/decisions.d/ADR-114.md),
    points 1 and 5). Search the tree and every remote head for it first,
@@ -179,7 +186,7 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    not show what it was said to. "X does not show Y" is the ARG from X to
    Y, Rejected; its title names its route ([ADR-136](../../record/decisions.d/ADR-136.md)). An ARG concludes
    only a CLAIM or a TERM. A judgement about a QUESTION or a THEORY goes
-   in a dated note on it. Where the conclusion the reading rejects is
+   in the NOTE's bullet on it (step 4). Where the conclusion the reading rejects is
    held by no entry, ask the lead for a counter CLAIM in the voice of
    whoever put it forward, and have the ARG conclude that (step 9).
 
@@ -194,6 +201,18 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v6 (2026-12-22): the field is `bears_on`, extended to NOTE, not a
+  relation of its own ([ADR-202](../../record/decisions.d/ADR-202.md) v3).
+
+- v5 (2026-12-22): no dated note on an assessed entry for its bearing;
+  the NOTE's bullet and `assesses` carry it, and the entry lists the
+  reading through `assessed_in`. A note only where the entry's text
+  should change.
+
+- v4 (2026-12-22): the NOTE lists in `assesses` every entry its bearing
+  section leads a bullet with ([ADR-202](../../record/decisions.d/ADR-202.md)); the dated note on the
+  entry stays until dmarx/mantle#46 shows the bullet on its page.
 
 - v3 (2026-12-21): a reading with no relation to an entry is a bullet in
   its THEORY's "Parallels" section, not a dated note on the entry

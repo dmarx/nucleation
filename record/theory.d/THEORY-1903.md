@@ -43,7 +43,7 @@ summary: >-
   directly (39.53). One base model, the authors' own experts, no seeds.
   The wording is the reader's; adopting it is the owner's call.
 bears_on:
-- QUESTION-tmpkj4cf
+- QUESTION-640
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107 — Proposed; the other ablation in which rescaling matters most -->
 

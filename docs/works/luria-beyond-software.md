@@ -54,19 +54,35 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-1872](../../record/notes.d/NOTE-1872.md) — Chong, Zhang, Fan and Du — EvoOntology: A Self-Evolving Ontology Layer for Data Agents *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md), [CLAIM-667](../../record/claims.d/CLAIM-667.md)
 - [THEORY-386](../../record/theory.d/THEORY-386.md) — Optimal cached interval width is a cube root *(Active)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [THEORY-389](../../record/theory.d/THEORY-389.md) — Rewriting queries using views is NP-complete *(Active)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [THEORY-2023](../../record/theory.d/THEORY-2023.md) — Learned adaptation routing doubles utility *(Proposed)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-708](../../record/notes.d/NOTE-708.md) — Vekilov — Nucleation *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-709](../../record/notes.d/NOTE-709.md) — Ostwald — Studies on the formation and transformation of solids, I *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-1091](../../record/notes.d/NOTE-1091.md) — Aevyra — The Ledger of Will *(Read)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
+- [NOTE-1231](../../record/notes.d/NOTE-1231.md) — Clarke, Grumberg, Jha, Lu & Veith — Counterexample-guided abstraction refinement *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-1232](../../record/notes.d/NOTE-1232.md) — Simon — ill structured problems *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md)
+- [NOTE-1446](../../record/notes.d/NOTE-1446.md) — Shipman & Marshall — Formality considered harmful *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
+- [NOTE-1829](../../record/notes.d/NOTE-1829.md) — Anonymous — TRACE-OU-Bench (Hugging Face dataset) *(Read)* ← [CLAIM-667](../../record/claims.d/CLAIM-667.md)
+- [NOTE-1840](../../record/notes.d/NOTE-1840.md) — Fang, Jian, Li and Ma — AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md)
+- [NOTE-1847](../../record/notes.d/NOTE-1847.md) — Halilaj, Grangel-González, Coskun and Auer — Git4Voc: Git-based Versioning for Collaborative Vocabulary Development *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md)
+- [NOTE-1850](../../record/notes.d/NOTE-1850.md) — Hegde et al. — A change language for ontologies and knowledge graphs *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md)
+- [NOTE-1853](../../record/notes.d/NOTE-1853.md) — Tudorache, Nyulas, Noy and Musen — WebProtégé: A collaborative ontology editor and knowledge acquisition tool for the Web *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md)
+- [NOTE-1861](../../record/notes.d/NOTE-1861.md) — Xie et al. — From Scientific Observations to Mechanisms: Benchmarking Hypothesis Generation *(Read)* ← [CLAIM-667](../../record/claims.d/CLAIM-667.md)
+- [NOTE-1866](../../record/notes.d/NOTE-1866.md) — Basurto, Kingsley, McQueen, Smith and Weible — A Systematic Approach to Institutional Analysis: Applying Crawford and Ostrom's Grammar *(Read)* ← [CLAIM-419](../../record/claims.d/CLAIM-419.md)
+- [NOTE-1869](../../record/notes.d/NOTE-1869.md) — Jansen, Clark, Downey and Weld — Generating Literature-Driven Scientific Theories at Scale *(Read)* ← [CLAIM-667](../../record/claims.d/CLAIM-667.md)
+- [NOTE-2084](../../record/notes.d/NOTE-2084.md) — Lu and Kankanhalli 2026 — Agentic-TTT: Training Test-time Policy for Test-time Training *(Read)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
+- [NOTE-2158](../../record/notes.d/NOTE-2158.md) — Hernandez and colleagues — Scaling Laws for Transfer *(Read)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
+- [NOTE-2353](../../record/notes.d/NOTE-2353.md) — Rondon, Kawaguchi and Jhala — Liquid Types *(Read)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-419](../../record/claims.d/CLAIM-419.md): 1 relation(s) inside, 17 outside; also on record-as-apparatus: Ungrammatical moves amend the grammar
 - [CLAIM-177](../../record/claims.d/CLAIM-177.md): 1 relation(s) inside, 13 outside; also on nucleating-argument, records-of-inquiry: Memoryless collaboration loses the argument
-- [CLAIM-667](../../record/claims.d/CLAIM-667.md): 0 relation(s) inside, 11 outside; also on record-as-apparatus: Governed schema change helps where categories fail
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, scholarly-publishing: The drafted manuscript dropped items unargued
 
 ## All members

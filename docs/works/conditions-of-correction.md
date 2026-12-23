@@ -40,13 +40,13 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 104 rest on it, interpretive
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 83 rest on it, interpretive
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 35 rest on it, demonstrated
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 36 rest on it, demonstrated
 - [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 16 rest on it, interpretive
+- [CLAIM-297](../../record/claims.d/CLAIM-297.md) — Authority feedback amplifies early advantage *(Active)*: 13 rest on it, interpretive
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
-- [CLAIM-297](../../record/claims.d/CLAIM-297.md) — Authority feedback amplifies early advantage *(Active)*: 12 rest on it, interpretive
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 7 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
@@ -64,6 +64,10 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-1968](../../record/theory.d/THEORY-1968.md) — Participation is meaningful as it shifts power *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1090](../../record/notes.d/NOTE-1090.md) — Rogers Commission — Report on the Space Shuttle Challenger accident *(Skimmed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1091](../../record/notes.d/NOTE-1091.md) — Aevyra — The Ledger of Will *(Read)* ← [CLAIM-294](../../record/claims.d/CLAIM-294.md), [CLAIM-300](../../record/claims.d/CLAIM-300.md)
+- [NOTE-1901](../../record/notes.d/NOTE-1901.md) — Ahmed (2021) — Complaint! *(Skimmed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [THEORY-151](../../record/theory.d/THEORY-151.md) — Objectivity lies in community criticism *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [THEORY-327](../../record/theory.d/THEORY-327.md) — Testimonial injustice is ingenuous, not deliberate *(Active)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [THEORY-347](../../record/theory.d/THEORY-347.md) — Equivalent belief bases can revise differently *(Active)* ← [CLAIM-294](../../record/claims.d/CLAIM-294.md)
@@ -90,14 +94,61 @@ through it.
 - [THEORY-2094](../../record/theory.d/THEORY-2094.md) — Paradigms enable puzzles and expose anomalies *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
 - [THEORY-2382](../../record/theory.d/THEORY-2382.md) — An explanation answers a why-question fixed by its context *(Proposed)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [LIT-988](../../record/literature.d/LIT-988.md) — Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-1035](../../record/notes.d/NOTE-1035.md) — Hyzen, Van den Bulck, Puppis, Kulig and Paulussen — Epistemic welfare and algorithmic recommender systems *(Skimmed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1041](../../record/notes.d/NOTE-1041.md) — James, Hynes, Whelan, Dreher and Humphry — From access and transparency to refusal *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1042](../../record/notes.d/NOTE-1042.md) — Collins — Learning from the outsider within *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1049](../../record/notes.d/NOTE-1049.md) — Kay, Kasirzadeh and Mohamed — Epistemic injustice in generative AI *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1051](../../record/notes.d/NOTE-1051.md) — Short, Hill and Brown — What is ideological capture and how do we measure it *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1072](../../record/notes.d/NOTE-1072.md) — FEMA — National Incident Management System, third edition *(Skimmed)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1086](../../record/notes.d/NOTE-1086.md) — NTSB — United Airlines Flight 173, Portland, 1978 *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1087](../../record/notes.d/NOTE-1087.md) — Helmreich, Merritt & Wilhelm — The evolution of Crew Resource Management training *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1141](../../record/notes.d/NOTE-1141.md) — Son et al. — QTRAN: learning to factorize with transformation *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1154](../../record/notes.d/NOTE-1154.md) — Rashid et al. — QMIX: monotonic value function factorisation *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1232](../../record/notes.d/NOTE-1232.md) — Simon — ill structured problems *(Read)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
+- [NOTE-1374](../../record/notes.d/NOTE-1374.md) — Friedkin — A formal theory of reflected appraisals in the evolution of power *(Read)* ← [CLAIM-297](../../record/claims.d/CLAIM-297.md)
+- [NOTE-1384](../../record/notes.d/NOTE-1384.md) — Cover — Violence and the word *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1392](../../record/notes.d/NOTE-1392.md) — DeMarzo, Vayanos and Zwiebel — Persuasion bias, social influence, and unidimensional opinions *(Read)* ← [CLAIM-297](../../record/claims.d/CLAIM-297.md)
+- [NOTE-1407](../../record/notes.d/NOTE-1407.md) — Pettigrew and Tropp — A meta-analytic test of intergroup contact theory *(Read)* ← [CLAIM-297](../../record/claims.d/CLAIM-297.md)
+- [NOTE-1418](../../record/notes.d/NOTE-1418.md) — Scacco and Warren — Can social contact reduce prejudice and discrimination? *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1482](../../record/notes.d/NOTE-1482.md) — Bencherki — A pre-individual perspective to organizational action *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1497](../../record/notes.d/NOTE-1497.md) — Metzinger — M-Autonomy *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1559](../../record/notes.d/NOTE-1559.md) — Chen, Tan and Yan — General-purpose mechanical computing by origami circuit reconfiguration *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1566](../../record/notes.d/NOTE-1566.md) — Ratliff, Dong, Sekar and Fiez — A perspective on incentive design *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-1567](../../record/notes.d/NOTE-1567.md) — Guigues, Kleywegt and Nascimento — A Markov preparedness metric for ambulance selection and reassignment *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-1573](../../record/notes.d/NOTE-1573.md) — U.S. Fire Administration — Dispatched and canceled en route *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1805](../../record/notes.d/NOTE-1805.md) — Zhang et al. — AsynCodeBench: Benchmarking Collaboration of Asynchronous Multi-Agent Systems in Software Engineering *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1814](../../record/notes.d/NOTE-1814.md) — Ghareeb et al. — A multi-agent system for automating scientific discovery *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1824](../../record/notes.d/NOTE-1824.md) — Majumder et al. — DiscoveryBench: Towards Data-Driven Discovery with Large Language Models *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-1840](../../record/notes.d/NOTE-1840.md) — Fang, Jian, Li and Ma — AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge *(Read)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
+- [NOTE-1846](../../record/notes.d/NOTE-1846.md) — Huang et al. — DISCERN: Can AI Agents Work Like Scientists and Guide Discovery? *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1862](../../record/notes.d/NOTE-1862.md) — Li, Naito and Shirado — Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1875](../../record/notes.d/NOTE-1875.md) — Bao et al. — Contemporary AI lacks the imagination to diverge or negate in science *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-1896](../../record/notes.d/NOTE-1896.md) — Prest (2017) — Performing the Racial Scale: From Colonial Saint-Domingue to Contemporary Hollywood *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1897](../../record/notes.d/NOTE-1897.md) — H-France Forum 19(5) (2024) — on Prest, Public Theatre and the Enslaved People of Colonial Saint-Domingue *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2110](../../record/notes.d/NOTE-2110.md) — Carnap — Logical Foundations of Probability *(Read)* ← [CLAIM-294](../../record/claims.d/CLAIM-294.md)
+- [NOTE-2176](../../record/notes.d/NOTE-2176.md) — Kuhn — The Structure of Scientific Revolutions *(Read)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
+- [NOTE-2236](../../record/notes.d/NOTE-2236.md) — Reddy, Levine and Dragan — First Contact, read for the record's account of learning occasioned by obstruction *(Read)* ← [CLAIM-532](../../record/claims.d/CLAIM-532.md)
+- [NOTE-2352](../../record/notes.d/NOTE-2352.md) — Meijer and Rantzer — dual control and exploration-exploitation in linear systems *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-2422](../../record/notes.d/NOTE-2422.md) — Kolmogorov — Zur Deutung der intuitionistischen Logik *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2466](../../record/notes.d/NOTE-2466.md) — Hurley — The shared circuits model (SCM) *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2472](../../record/notes.d/NOTE-2472.md) — Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-2491](../../record/notes.d/NOTE-2491.md) — Nave — Every body’s gotta eat: why autonomous systems can’t live on prediction-error minimization alone *(Skimmed)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2579](../../record/notes.d/NOTE-2579.md) — Harman — Change in View: a bounded reasoner keeps no record of its justifications once an inquiry closes, and drops a belief only when it comes to believe its reasons were no good *(Read)* ← [CLAIM-294](../../record/claims.d/CLAIM-294.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
-- [CLAIM-300](../../record/claims.d/CLAIM-300.md): 0 relation(s) inside, 9 outside; also on formal-apparatus, records-of-inquiry: Sufficiency voids history until it lapses
+- [CLAIM-300](../../record/claims.d/CLAIM-300.md): 1 relation(s) inside, 9 outside; also on formal-apparatus, records-of-inquiry: Sufficiency voids history until it lapses
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md): 0 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
 - [CLAIM-1906](../../record/claims.d/CLAIM-1906.md): 1 relation(s) inside, 4 outside; also on distributed-agency, self-correction, rightful-power: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability
 
@@ -110,13 +161,13 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); complements [CLAIM-532](../../record/claims.d/CLAIM-532.md)]
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 104 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 83 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); complements [CLAIM-532](../../record/claims.d/CLAIM-532.md)]
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 56 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 35 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 36 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
 - [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis), 16 rest on it: A discrepancy occasions self-formation [rests_on [CLAIM-535](../../record/claims.d/CLAIM-535.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md)]
+- [CLAIM-297](../../record/claims.d/CLAIM-297.md), Active (interpretive, thesis), 13 rest on it: Authority feedback amplifies early advantage [complements [CLAIM-466](../../record/claims.d/CLAIM-466.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
-- [CLAIM-297](../../record/claims.d/CLAIM-297.md), Active (interpretive, thesis), 12 rest on it: Authority feedback amplifies early advantage [complements [CLAIM-466](../../record/claims.d/CLAIM-466.md)]
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 7 rest on it: Five separable stages of epistemic inclusion [grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
 - [CLAIM-294](../../record/claims.d/CLAIM-294.md), Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds [THEORY-347](../../record/theory.d/THEORY-347.md), [THEORY-353](../../record/theory.d/THEORY-353.md)]
 - [CLAIM-300](../../record/claims.d/CLAIM-300.md), Active (demonstrated, thesis), 1 rest on it: Sufficiency voids history until it lapses

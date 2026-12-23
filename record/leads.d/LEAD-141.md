@@ -28,7 +28,7 @@ date: '2026-11-19'
 line:
 - will-organization
 operationalized_in:
-- CASE-tmpwtcqm
+- CASE-510
 advances:
 - CLAIM-027
 summary: >-

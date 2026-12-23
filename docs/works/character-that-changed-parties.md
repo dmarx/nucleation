@@ -48,7 +48,25 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-1075](../../record/notes.d/NOTE-1075.md) — Swidler — Culture in action *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md)
+- [NOTE-1089](../../record/notes.d/NOTE-1089.md) — Acharya, Blackwell & Sen — The political legacy of American slavery *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md)
 - [THEORY-889](../../record/theory.d/THEORY-889.md) — Slavery's legacy shapes white Southern politics *(Active)* ← [CLAIM-420](../../record/claims.d/CLAIM-420.md)
+- [NOTE-1072](../../record/notes.d/NOTE-1072.md) — FEMA — National Incident Management System, third edition *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1173](../../record/notes.d/NOTE-1173.md) — Olsson et al. — In-context learning and induction heads *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1183](../../record/notes.d/NOTE-1183.md) — Wang, Hu, Du, Cheng, Wang and Zou — Fine-tuning mechanisms of LLMs via circuit analysis *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1186](../../record/notes.d/NOTE-1186.md) — Bayazit, Mueller and Bosselut — Crosscoding through time *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1188](../../record/notes.d/NOTE-1188.md) — Wang, Hoogland, van Wingerden, Furman and Murfet — Refined local learning coefficients of attention heads *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1373](../../record/notes.d/NOTE-1373.md) — Marquis and Tilcsik — Imprinting: toward a multilevel theory *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1386](../../record/notes.d/NOTE-1386.md) — Feldman and Pentland — Reconceptualizing organizational routines *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1389](../../record/notes.d/NOTE-1389.md) — Gioia, Schultz and Corley — Organizational identity, image, and adaptive instability *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1891](../../record/notes.d/NOTE-1891.md) — Lovett and Riedener (2021) — Group Agents and Moral Status: What Can We Owe to Organizations? *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1895](../../record/notes.d/NOTE-1895.md) — Thompson (2022) — Groups as intergenerational agents: Responsibility through time and change *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2455](../../record/notes.d/NOTE-2455.md) — Pham — Social Groups, Structure, and Change *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2464](../../record/notes.d/NOTE-2464.md) — Sani, Herrera and Bowe — Perceived collective continuity and ingroup identification as defence against death awareness *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2516](../../record/notes.d/NOTE-2516.md) — Kirchhoff and Kiverstein (2020), Attuning to the World *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2525](../../record/notes.d/NOTE-2525.md) — Moles Velázquez — Autonomy, free speech and mental contamination *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2584](../../record/notes.d/NOTE-2584.md) — Godfrey-Smith — Agents and acacias *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2588](../../record/notes.d/NOTE-2588.md) — Godfrey-Smith — Darwinian Populations and Natural Selection, Chapter 4 (2008 sample) *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 
 ## Possible black sheep
 

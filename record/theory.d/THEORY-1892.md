@@ -38,7 +38,7 @@ source:
 bears_on:
 - QUESTION-069
 - QUESTION-318
-- QUESTION-tmpkj4cf
+- QUESTION-640
 summary: >-
   Ortiz-Jimenez, Favero & Frossard (2023), [LIT-2634](../literature.d/LIT-2634.md), read in
   [NOTE-1979](../notes.d/NOTE-1979.md). Post-hoc linearised CLIP models lose single-task
