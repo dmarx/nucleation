@@ -6,6 +6,10 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [23 Dec 03:15 — The bearings backfill missed three kinds of lead, and its check shared the blind spot](2026-12.md#the-bearings-backfill-missed-three-kinds-of-lead-and-its-check-shared-the-blind-spot)
+- [23 Dec 03:00 — The CLAIM-478 pass, read a second time: four dead pointers and four more notes off](2026-12.md#the-claim-478-pass-read-a-second-time-four-dead-pointers-and-four-more-notes-off)
+- [22 Dec 19:30 — Drafting how a reading bears on a claim: a THEORY per finding, or an ARG](2026-12.md#drafting-how-a-reading-bears-on-a-claim-a-theory-per-finding-or-an-arg)
+- [22 Dec 18:00 — A reading can object to a claim; owed changes are made, not noted](2026-12.md#a-reading-can-object-to-a-claim-owed-changes-are-made-not-noted)
 - [22 Dec 16:00 — Readings bear on entries through `bears_on`, not a relation of their own](2026-12.md#readings-bear-on-entries-through-bears_on-not-a-relation-of-their-own)
 - [22 Dec 15:00 — The copied reading notes stop now, not when the site can show the bullet](2026-12.md#the-copied-reading-notes-stop-now-not-when-the-site-can-show-the-bullet)
 - [22 Dec 14:00 — A lead for a paragraph's work is a meeting to schedule a meeting: the twelve filing leads done and deleted](2026-12.md#a-lead-for-a-paragraphs-work-is-a-meeting-to-schedule-a-meeting-the-twelve-filing-leads-done-and-deleted)
@@ -70,9 +74,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-104 entries across 2 books, newest first.
+108 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 61 | 2026-12-02 | 2026-12-22 |
+| [2026-12](2026-12.md) | 65 | 2026-12-02 | 2026-12-23 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

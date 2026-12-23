@@ -20,7 +20,7 @@ A reference the reader cannot follow: the code names no document in this record.
 - [`record/claims.d/CLAIM-476.md:350`](../../record/claims.d/CLAIM-476.md)
 - [`record/leads.d/LEAD-526.md:77`](../../record/leads.d/LEAD-526.md)
 - [`record/literature.d/LIT-1652.md:90`](../../record/literature.d/LIT-1652.md)
-- [`record/notes.d/NOTE-1231.md:358`](../../record/notes.d/NOTE-1231.md)
+- [`record/notes.d/NOTE-1231.md:360`](../../record/notes.d/NOTE-1231.md)
 
 ### DP-010 — resolves to nothing (1 unmarked site)
 

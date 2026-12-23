@@ -121,6 +121,7 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-1624](../../record/notes.d/NOTE-1624.md) — Chen et al. — Topological mechanics of origami and kirigami *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md)
 - [NOTE-1899](../../record/notes.d/NOTE-1899.md) — Fineman (2010) — The Vulnerable Subject and the Responsive State *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-671](../../record/claims.d/CLAIM-671.md)
 - [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-732](../../record/claims.d/CLAIM-732.md)
 - [NOTE-2071](../../record/notes.d/NOTE-2071.md) — Hohfeld — Some fundamental legal conceptions *(Read)* ← [CLAIM-722](../../record/claims.d/CLAIM-722.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-738](../../record/claims.d/CLAIM-738.md)
@@ -146,6 +147,7 @@ through it.
 - [NOTE-1892](../../record/notes.d/NOTE-1892.md) — van der Weele (2021) — Four Paradigm Cases of Dependency in Care Relations *(Skimmed)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md), [CLAIM-671](../../record/claims.d/CLAIM-671.md)
 - [NOTE-1895](../../record/notes.d/NOTE-1895.md) — Thompson (2022) — Groups as intergenerational agents: Responsibility through time and change *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md), [CLAIM-671](../../record/claims.d/CLAIM-671.md)
 - [NOTE-1901](../../record/notes.d/NOTE-1901.md) — Ahmed (2021) — Complaint! *(Skimmed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-1995](../../record/notes.d/NOTE-1995.md) — Frey and Schneider (2020) — Effective Voice: Beyond Exit and Affect in Online Communities *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-613](../../record/claims.d/CLAIM-613.md)
 - [NOTE-2062](../../record/notes.d/NOTE-2062.md) — Schlager and Ostrom — Property-rights regimes and natural resources *(Read)* ← [CLAIM-545](../../record/claims.d/CLAIM-545.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)
 - [NOTE-2472](../../record/notes.d/NOTE-2472.md) — Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md)
 - [NOTE-2479](../../record/notes.d/NOTE-2479.md) — Brown — A Theory of Legitimate Expectations *(Read)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md)
@@ -169,6 +171,7 @@ through it.
 - [THEORY-1344](../../record/theory.d/THEORY-1344.md) — Empowerment is action-to-sensor channel capacity *(Active)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-1459](../../record/theory.d/THEORY-1459.md) — Earned tax revenue builds state capacity *(Active)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [THEORY-1465](../../record/theory.d/THEORY-1465.md) — Asset threshold creates an ultra-poor trap *(Active)* ← [CLAIM-605](../../record/claims.d/CLAIM-605.md)
+- [THEORY-1471](../../record/theory.d/THEORY-1471.md) — Pooled trials show no cash-transfer work effect *(Active)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [THEORY-1474](../../record/theory.d/THEORY-1474.md) — Unreturnable aid gifts breed resentment *(Active)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [THEORY-1480](../../record/theory.d/THEORY-1480.md) — Predictable aid undermines local upkeep *(Active)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [THEORY-1492](../../record/theory.d/THEORY-1492.md) — Lasting exit needs resources and early linkage *(Active)* ← [CLAIM-605](../../record/claims.d/CLAIM-605.md)
@@ -213,6 +216,7 @@ through it.
 - [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Cooley — Human nature and the social order *(Skimmed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [NOTE-1086](../../record/notes.d/NOTE-1086.md) — NTSB — United Airlines Flight 173, Portland, 1978 *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [NOTE-1087](../../record/notes.d/NOTE-1087.md) — Helmreich, Merritt & Wilhelm — The evolution of Crew Resource Management training *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
+- [NOTE-1121](../../record/notes.d/NOTE-1121.md) — Edwards et al. — Skills homework and phone coaching in a DBT intensive outpatient programme *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [NOTE-1124](../../record/notes.d/NOTE-1124.md) — Gollwitzer & Sheeran — Implementation intentions and goal achievement: a meta-analysis *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [NOTE-1131](../../record/notes.d/NOTE-1131.md) — Sheeran, Listrom & Gollwitzer — The when and how of planning: 642 tests of implementation intentions *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [NOTE-1141](../../record/notes.d/NOTE-1141.md) — Son et al. — QTRAN: learning to factorize with transformation *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
@@ -233,10 +237,13 @@ through it.
 - [NOTE-1511](../../record/notes.d/NOTE-1511.md) — Klyubin, Polani & Nehaniv — Empowerment (2005) *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1514](../../record/notes.d/NOTE-1514.md) — Klyubin, Polani & Nehaniv — Keep your options open *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1521](../../record/notes.d/NOTE-1521.md) — Froese — Irruption Theory *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1556](../../record/notes.d/NOTE-1556.md) — Erkut, Ingolfsson and Erdoğan — Ambulance location for maximum survival *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
 - [NOTE-1558](../../record/notes.d/NOTE-1558.md) — Liu, Zhang and Fang — Origami spring structures fitted to 3D curves *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1559](../../record/notes.d/NOTE-1559.md) — Chen, Tan and Yan — General-purpose mechanical computing by origami circuit reconfiguration *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1564](../../record/notes.d/NOTE-1564.md) — Li & Choi — Rigidity control of general origami structures by facet planarity *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1565](../../record/notes.d/NOTE-1565.md) — Deng et al. — Laser reprogramming of magnetic anisotropy in soft composites *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1566](../../record/notes.d/NOTE-1566.md) — Ratliff, Dong, Sekar and Fiez — A perspective on incentive design *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
+- [NOTE-1571](../../record/notes.d/NOTE-1571.md) — Stern, Pinson & Murugan — Distractor branches and folding islands in self-folding origami *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
 - [NOTE-1574](../../record/notes.d/NOTE-1574.md) — Chen, Choi & Mahadevan — Deterministic and stochastic control of kirigami topology *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1575](../../record/notes.d/NOTE-1575.md) — Dollar and Howe — The highly adaptive SDM hand *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1594](../../record/notes.d/NOTE-1594.md) — Siemroth — Optimal budget rules against wasteful year-end spending *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
@@ -244,10 +251,13 @@ through it.
 - [NOTE-1599](../../record/notes.d/NOTE-1599.md) — Gerardi and Maestri — Dynamic contracting with limited commitment and the ratchet effect *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
 - [NOTE-1603](../../record/notes.d/NOTE-1603.md) — Hull and Tachi — Which quadrilateral origami tessellations can self-fold *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
 - [NOTE-1614](../../record/notes.d/NOTE-1614.md) — Chen and Santangelo — Branches of triangulated origami near the unfolded state *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
+- [NOTE-1616](../../record/notes.d/NOTE-1616.md) — Mirth et al. — Energy landscapes by sublevelset persistent homology *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1619](../../record/notes.d/NOTE-1619.md) — Kang, Kim, Yang and Ryu — Physics-informed neural networks for programmable origami *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [NOTE-1622](../../record/notes.d/NOTE-1622.md) — Murray and Sastry — Steering nonholonomic systems with sinusoids *(Read)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
+- [NOTE-1623](../../record/notes.d/NOTE-1623.md) — Rockafellar and Uryasev — Optimization of conditional value-at-risk *(Read)* ← [CLAIM-357](../../record/claims.d/CLAIM-357.md)
 - [NOTE-1646](../../record/notes.d/NOTE-1646.md) — Kline and Moretti — The Tennessee Valley Authority, agglomeration and the big push *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1647](../../record/notes.d/NOTE-1647.md) — Ostrom, Gibson, Shivakumar and Andersson — Aid, incentives and sustainability *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
+- [NOTE-1648](../../record/notes.d/NOTE-1648.md) — Cesarini, Lindqvist, Notowidigdo and Östling — Lottery wealth and the labour supply of Swedish winners and their spouses *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1649](../../record/notes.d/NOTE-1649.md) — Evans & Popova — cash transfers and temptation goods *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1651](../../record/notes.d/NOTE-1651.md) — Michaels et al. — Greenfield Sites and Services against slum upgrading in Tanzania, 35–40 years on *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1652](../../record/notes.d/NOTE-1652.md) — Christie et al. — Genetic adaptation to captivity in a single generation of hatchery steelhead *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
@@ -262,8 +272,10 @@ through it.
 - [NOTE-1666](../../record/notes.d/NOTE-1666.md) — Schröder, Persson & De Roos — Direct experimental evidence for alternative stable states *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1667](../../record/notes.d/NOTE-1667.md) — Banerjee, Duflo and Sharma — Ten years of the Targeting the Ultra Poor program in West Bengal *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1668](../../record/notes.d/NOTE-1668.md) — Araki et al. — Fitness of hatchery-reared salmonids in the wild *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
+- [NOTE-1669](../../record/notes.d/NOTE-1669.md) — Banerjee et al. — The Graduation program in six countries *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1671](../../record/notes.d/NOTE-1671.md) — Golosov, Graber, Mogstad and Novgorodsky — How Americans respond to lottery windfalls *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1673](../../record/notes.d/NOTE-1673.md) — Hankins, Hoekstra and Skiba — Large lottery wins postpone rather than prevent bankruptcy among Florida winners *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
+- [NOTE-1674](../../record/notes.d/NOTE-1674.md) — Brown et al. — Kirtland's Warbler viability after delisting, on supplied habitat *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1676](../../record/notes.d/NOTE-1676.md) — Holl et al. — a call for practical spatially patterned forest restoration methods *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1677](../../record/notes.d/NOTE-1677.md) — Kadowaki et al. — Merging community assembly into the regime-shift approach for restoration *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1679](../../record/notes.d/NOTE-1679.md) — Heins, Unrau and Avram — Gift-giving and reciprocity in global society: Introducing Marcel Mauss in international studies *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
@@ -273,6 +285,8 @@ through it.
 - [NOTE-1684](../../record/notes.d/NOTE-1684.md) — Baird, McKenzie & Özler — cash transfers and adult labour market outcomes *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1685](../../record/notes.d/NOTE-1685.md) — Banerjee, Hanna, Kreindler and Olken — Cash transfers and the labour supply of the poor in seven randomized evaluations *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1695](../../record/notes.d/NOTE-1695.md) — Chetty, Hendren and Katz — Childhood exposure to better neighbourhoods in Moving to Opportunity, read from the NBER working paper *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
+- [NOTE-1696](../../record/notes.d/NOTE-1696.md) — Davis and Weinstein — Bones, bombs and break points, read from the NBER working paper *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
+- [NOTE-1697](../../record/notes.d/NOTE-1697.md) — Bleakley and Lin — Portage and path dependence, read from the Philadelphia Fed working paper *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1700](../../record/notes.d/NOTE-1700.md) — Suding, Gross & Houseman — Alternative states and positive feedbacks in restoration ecology *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1701](../../record/notes.d/NOTE-1701.md) — Alía and Esteban — Weaning from mechanical ventilation *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
 - [NOTE-1702](../../record/notes.d/NOTE-1702.md) — Jaber et al. — Ventilator-induced diaphragmatic dysfunction in humans *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
@@ -298,7 +312,10 @@ through it.
 - [NOTE-1794](../../record/notes.d/NOTE-1794.md) — Robertson and others (2023) — Negativity drives online news consumption *(Read)* ← [CLAIM-656](../../record/claims.d/CLAIM-656.md)
 - [NOTE-1795](../../record/notes.d/NOTE-1795.md) — Radsch (2026) — Same gatekeepers, new tollbooths in the AI content licensing market *(Read)* ← [CLAIM-656](../../record/claims.d/CLAIM-656.md)
 - [NOTE-1798](../../record/notes.d/NOTE-1798.md) — Naudts, Helberger, Veale and Sax (2025) — A Right to Constructive Optimization: A Public Interest Approach to Recommender Systems in the Digital Services Act *(Read)* ← [CLAIM-545](../../record/claims.d/CLAIM-545.md)
+- [NOTE-1804](../../record/notes.d/NOTE-1804.md) — DeChurch and Mesmer-Magnus — Measuring shared team mental models: A meta-analysis *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [NOTE-1805](../../record/notes.d/NOTE-1805.md) — Zhang et al. — AsynCodeBench: Benchmarking Collaboration of Asynchronous Multi-Agent Systems in Software Engineering *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1809](../../record/notes.d/NOTE-1809.md) — Stasser and Titus — Pooling of unshared information in group decision making: Biased information sampling during discussion *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [NOTE-1813](../../record/notes.d/NOTE-1813.md) — Falbo — Hermeneutical Injustice: Distortion and Conceptual Aptness *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [NOTE-1814](../../record/notes.d/NOTE-1814.md) — Ghareeb et al. — A multi-agent system for automating scientific discovery *(Read)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [NOTE-1819](../../record/notes.d/NOTE-1819.md) — Buçinca, Malaya and Gajos — To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [NOTE-1836](../../record/notes.d/NOTE-1836.md) — Bansal et al. — Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance *(Read)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
@@ -311,6 +328,7 @@ through it.
 - [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2002](../../record/notes.d/NOTE-2002.md) — Tessman (2016) — Moral Failure: Response to Critics *(Read)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md)
 - [NOTE-2009](../../record/notes.d/NOTE-2009.md) — Lohmann et al. (2024): The Trauma and Mental Health Impacts of Coercive Control *(Read)* ← [CLAIM-545](../../record/claims.d/CLAIM-545.md)
+- [NOTE-2014](../../record/notes.d/NOTE-2014.md) — Coercion *(Skimmed)* ← [CLAIM-545](../../record/claims.d/CLAIM-545.md)
 - [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2022](../../record/notes.d/NOTE-2022.md) — Cameron (2022) — "Making Out" While Driving: Relational and Efficiency Games in the Gig Economy *(Read)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md)
 - [NOTE-2030](../../record/notes.d/NOTE-2030.md) — Bovens and Zouridis (2002) — From Street-Level to System-Level Bureaucracies *(Read)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md)
@@ -326,6 +344,8 @@ through it.
 - [NOTE-2073](../../record/notes.d/NOTE-2073.md) — Mischel, Ebbesen and Zeiss — Cognitive and attentional mechanisms in delay of gratification *(Read)* ← [CLAIM-344](../../record/claims.d/CLAIM-344.md)
 - [NOTE-2077](../../record/notes.d/NOTE-2077.md) — Locke — Second Treatise, on slavery, the legislative and trust *(Skimmed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
 - [NOTE-2314](../../record/notes.d/NOTE-2314.md) — Harvey (2004) — The 10 Principles of Burning Man *(Read)* ← [CLAIM-603](../../record/claims.d/CLAIM-603.md)
+- [NOTE-2451](../../record/notes.d/NOTE-2451.md) — Drexler — the creature frame against the resource frame: what AI does not inherit from evolution, and where its selection pressures point instead *(Read)* ← [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)
+- [NOTE-2453](../../record/notes.d/NOTE-2453.md) — Lewis-Martin — The Halls Have Eyes, chapter 1: What Kinds of Groups are Group Agents? *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [NOTE-2455](../../record/notes.d/NOTE-2455.md) — Pham — Social Groups, Structure, and Change *(Read)* ← [CLAIM-615](../../record/claims.d/CLAIM-615.md)
 - [NOTE-2461](../../record/notes.d/NOTE-2461.md) — Rust — Minimal Group Agency: A Bio-Social Ontology *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [NOTE-2464](../../record/notes.d/NOTE-2464.md) — Sani, Herrera and Bowe — Perceived collective continuity and ingroup identification as defence against death awareness *(Read)* ← [CLAIM-615](../../record/claims.d/CLAIM-615.md)
@@ -343,6 +363,7 @@ through it.
 - [NOTE-2534](../../record/notes.d/NOTE-2534.md) — Gabriel — the goal of alignment distinguished from instructions to values, and the choice of principles made a political question of fairness under pluralism *(Read)* ← [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)
 - [NOTE-2537](../../record/notes.d/NOTE-2537.md) — Browne — Why should we team reason? *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [NOTE-2540](../../record/notes.d/NOTE-2540.md) — Hadfield-Menell, Dragan, Abbeel and Russell — value alignment formalized as a cooperative game between one human and one robot over a static reward parameter *(Read)* ← [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)
+- [NOTE-2559](../../record/notes.d/NOTE-2559.md) — Mukherjee — private prisons in Mississippi lengthen time served through conduct violations they cite *(Skimmed)* ← [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)
 
 ## Possible black sheep
 
@@ -358,7 +379,7 @@ to the readings count as inside.
 - [CLAIM-1826](../../record/claims.d/CLAIM-1826.md): 0 relation(s) inside, 9 outside; also on organizational-normativity, dependence-and-domination: An inherited arrangement can carry epistemic, justificatory and governing debt, which vary apart
 - [CLAIM-1502](../../record/claims.d/CLAIM-1502.md): 1 relation(s) inside, 8 outside; also on organizational-affect, distributed-agency: Curation may be a mechanism of cultural individuation
 - [CLAIM-1532](../../record/claims.d/CLAIM-1532.md): 0 relation(s) inside, 8 outside; also on distributed-agency, organizational-affect: Curation is a consumption that drives further consumption of a selection of what is available, and the producer's filtering is quality assurance
-- [CLAIM-613](../../record/claims.d/CLAIM-613.md): 0 relation(s) inside, 7 outside; also on will-organization, distributed-agency: A fork can empower a suppressed disposition
+- [CLAIM-613](../../record/claims.d/CLAIM-613.md): 1 relation(s) inside, 7 outside; also on will-organization, distributed-agency: A fork can empower a suppressed disposition
 - [CLAIM-1500](../../record/claims.d/CLAIM-1500.md): 1 relation(s) inside, 7 outside; also on learning-and-inquiry, organizational-affect: Curation takes part in forming an organization's curiosity
 - [CLAIM-1607](../../record/claims.d/CLAIM-1607.md): 0 relation(s) inside, 7 outside; also on rightful-power, realizability: Justice includes developing an organization that relieves conflicts among justified demands
 - [CLAIM-1615](../../record/claims.d/CLAIM-1615.md): 1 relation(s) inside, 7 outside; also on learning-and-inquiry, pragmatic-transport: Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship

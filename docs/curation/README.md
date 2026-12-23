@@ -6,6 +6,10 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [23 Dec 00:59 — Reading of 2026-12-23: Blom, van Diepen and Mooij 2021, on what an equilibrium model says about interventions](2026-12.md#reading-of-2026-12-23-blom-van-diepen-and-mooij-2021-on-what-an-equilibrium-model-says-about-interventions)
+- [22 Dec 20:18 — Reading of 2026-12-22: Dash 2003 could not be fetched; his 2005 extract from it, read in its place](2026-12.md#reading-of-2026-12-22-dash-2003-could-not-be-fetched-his-2005-extract-from-it-read-in-its-place)
+- [22 Dec 18:27 — Reading of 2026-12-22: Weinberger, Intervening and Letting Go; the second worked system for the account of control filed the same day](2026-12.md#reading-of-2026-12-22-weinberger-intervening-and-letting-go-the-second-worked-system-for-the-account-of-control-filed-the-same-day)
+- [22 Dec 17:40 — Reading of 2026-12-22: Weinberger, Homeostasis and causal control; the matching it finds in the governor does not depend on lacking a setpoint](2026-12.md#reading-of-2026-12-22-weinberger-homeostasis-and-causal-control-the-matching-it-finds-in-the-governor-does-not-depend-on-lacking-a-setpoint)
 - [18 Dec 07:32 — Reading of 2026-12-18: Nelson, Nguyễn and Woodruff, On Deterministic Sketching and Streaming; the linear-readout upper bound of Garg, Kleinberg and Peng was published in 2012](2026-12.md#reading-of-2026-12-18-nelson-nguyễn-and-woodruff-on-deterministic-sketching-and-streaming-the-linear-readout-upper-bound-of-garg-kleinberg-and-peng-was-published-in-2012)
 - [18 Dec 07:24 — The manuscript-record experiment relayed from simple-substrate](2026-12.md#the-manuscript-record-experiment-relayed-from-simple-substrate)
 - [18 Dec 05:31 — Reading of 2026-12-18: Garg, Kleinberg and Peng, How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?; the cost of a linear readout, filed against the record's JL and sparse-recovery line](2026-12.md#reading-of-2026-12-18-garg-kleinberg-and-peng-how-many-features-can-a-language-model-store-under-the-linear-representation-hypothesis-the-cost-of-a-linear-readout-filed-against-the-records-jl-and-sparse-recovery-line)
@@ -65,11 +69,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-422 entries across 4 books, newest first.
+426 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 56 | 2026-12-02 | 2026-12-18 |
+| [2026-12](2026-12.md) | 60 | 2026-12-02 | 2026-12-23 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

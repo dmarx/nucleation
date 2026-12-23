@@ -66,7 +66,9 @@ through it.
 - [NOTE-2516](../../record/notes.d/NOTE-2516.md) — Kirchhoff and Kiverstein (2020), Attuning to the World *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 - [NOTE-2525](../../record/notes.d/NOTE-2525.md) — Moles Velázquez — Autonomy, free speech and mental contamination *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 - [NOTE-2584](../../record/notes.d/NOTE-2584.md) — Godfrey-Smith — Agents and acacias *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2585](../../record/notes.d/NOTE-2585.md) — Pellis, Pas and Duineveld — The Persistence of Tightly Coupled Conflicts *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 - [NOTE-2588](../../record/notes.d/NOTE-2588.md) — Godfrey-Smith — Darwinian Populations and Natural Selection, Chapter 4 (2008 sample) *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2592](../../record/notes.d/NOTE-2592.md) — Guizzardi — Ontological Foundations for Structural Conceptual Models, chapter 4 and parts of chapters 5 and 6 *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 
 ## Possible black sheep
 

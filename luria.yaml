@@ -1012,9 +1012,9 @@ relations:
     many: true
     required: false
     label: Objects to
-    blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. From a reading (THEORY), a claim of the record's own that the work's finding tells against, the converse of `corroborates`. Read by the `dialectic` view, so an objection, its reply and the reply to that read as one thread (ADR-032, ADR-176, ADR-tmpobjth)
+    blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. From a reading (THEORY), a claim of the record's own that the work's finding tells against, the converse of `corroborates`. Read by the `dialectic` view, so an objection, its reply and the reply to that read as one thread (ADR-032, ADR-176, ADR-204)
     converse_label: Objected to by
-    converse_blurb: the claims, and the readings (THEORY), that tell against this claim; derived from their `objects_to` (ADR-tmpobjth)
+    converse_blurb: the claims, and the readings (THEORY), that tell against this claim; derived from their `objects_to` (ADR-204)
     between:
       CLAIM: CLAIM
       THEORY: CLAIM

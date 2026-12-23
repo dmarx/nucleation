@@ -31,7 +31,7 @@ history:
   note: >-
     The dated note of 2026-11-12 on Moats et al. comes off. It copied
     NOTE-1760's bullet on this claim, and the bearing is now the edge
-    THEORY-1663 `corroborates` this claim (ADR-tmpfindg). No other change.
+    THEORY-1663 `corroborates` this claim (ADR-203). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-

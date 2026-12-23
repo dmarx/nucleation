@@ -64,6 +64,7 @@ through it.
 - [THEORY-367](../../record/theory.d/THEORY-367.md) — Minimal witnesses are query-invariant *(Active)* ← [CLAIM-1321](../../record/claims.d/CLAIM-1321.md), [CLAIM-1573](../../record/claims.d/CLAIM-1573.md)
 - [NOTE-1561](../../record/notes.d/NOTE-1561.md) — DeLuca et al. — Mechanism of DNA origami folding by mesoscopic simulation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1617](../../record/notes.d/NOTE-1617.md) — Jules et al. — Delicate memory structure of origami switches *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1624](../../record/notes.d/NOTE-1624.md) — Chen et al. — Topological mechanics of origami and kirigami *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md), [TERM-064](../../record/terms.d/TERM-064.md)
 - [THEORY-836](../../record/theory.d/THEORY-836.md) — Nicaragua's independent outlets drifted to regime *(Active)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [THEORY-840](../../record/theory.d/THEORY-840.md) — V-information is estimable in high dimension *(Active)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [THEORY-842](../../record/theory.d/THEORY-842.md) — Voters' issue emphasis tracks news emphasis *(Active)* ← [TERM-064](../../record/terms.d/TERM-064.md)
@@ -81,6 +82,7 @@ through it.
 - [NOTE-1047](../../record/notes.d/NOTE-1047.md) — Barnehl and Schumacher — Media capture, captured *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1048](../../record/notes.d/NOTE-1048.md) — Xu, Zhao, Song, Stewart and Ermon — A theory of usable information under computational constraints *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1050](../../record/notes.d/NOTE-1050.md) — Espeland and Sauder — Rankings and reactivity *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1348](../../record/notes.d/NOTE-1348.md) — Goguen & Burstall — Institutions *(Read)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1384](../../record/notes.d/NOTE-1384.md) — Cover — Violence and the word *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1495](../../record/notes.d/NOTE-1495.md) — Metzinger — The myth of cognitive agency *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
@@ -93,6 +95,7 @@ through it.
 - [NOTE-1716](../../record/notes.d/NOTE-1716.md) — Kiczales, Lamping, Mendhekar, Maeda, Lopes, Loingtier and Irwin — Aspect-oriented programming *(Skimmed)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1718](../../record/notes.d/NOTE-1718.md) — Kiczales, des Rivières and Bobrow — The Art of the Metaobject Protocol, chapter 5 *(Skimmed)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
 - [NOTE-1831](../../record/notes.d/NOTE-1831.md) — Clark, Ciccarese and Goble — Micropublications: a semantic model for claims, evidence, arguments and annotations in biomedical communications *(Read)* ← [CLAIM-469](../../record/claims.d/CLAIM-469.md)
+- [NOTE-1859](../../record/notes.d/NOTE-1859.md) — Lebo, Sahoo and McGuinness (eds.) — PROV-O: The PROV Ontology *(Skimmed)* ← [CLAIM-299](../../record/claims.d/CLAIM-299.md)
 - [NOTE-1901](../../record/notes.d/NOTE-1901.md) — Ahmed (2021) — Complaint! *(Skimmed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1956](../../record/notes.d/NOTE-1956.md) — Chang et al. — Programmable branched flow of light *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1957](../../record/notes.d/NOTE-1957.md) — Bruna and Mallat — Invariant scattering convolution networks *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
@@ -106,6 +109,7 @@ through it.
 - [NOTE-1985](../../record/notes.d/NOTE-1985.md) — Kumar, Tan and Sharma — Probing classifiers are unreliable for concept removal *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1987](../../record/notes.d/NOTE-1987.md) — Lu et al. — When are concepts erased from diffusion models? *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
 - [NOTE-1991](../../record/notes.d/NOTE-1991.md) — Ravfogel et al. — Null It Out (INLP) *(Read)* ← [TERM-064](../../record/terms.d/TERM-064.md)
+- [NOTE-1995](../../record/notes.d/NOTE-1995.md) — Frey and Schneider (2020) — Effective Voice: Beyond Exit and Affect in Online Communities *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
@@ -126,7 +130,6 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
 - [CASE-131](../../record/cases.d/CASE-131.md): 1 relation(s) inside, 10 outside; also on record-as-apparatus: The graph that asserted an unmade inference
-- [CLAIM-299](../../record/claims.d/CLAIM-299.md): 1 relation(s) inside, 7 outside; also on records-of-inquiry: Sufficiency, accountability, correctness split
 - [LEAD-480](../../record/leads.d/LEAD-480.md): 0 relation(s) inside, 4 outside; also on gamed-evaluators, organizational-normativity: Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation
 - [CASE-484](../../record/cases.d/CASE-484.md): 1 relation(s) inside, 3 outside; also on gamed-evaluators: Journals influencing the citation metrics that justify their prestige
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument: The drafted manuscript dropped items unargued
