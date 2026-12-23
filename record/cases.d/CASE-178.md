@@ -207,7 +207,7 @@ On the third reading:
   changes arriving in the same pull requests as ordinary document work.
   That fits threshold-triggered revisions within one workflow better than
   distinct processes running on separate clocks.
-- **It bears on CLAIM-478 only weakly.** A hierarchy of rates made by
+- **It bears on [CLAIM-478](../claims.d/CLAIM-478.md) only weakly.** A hierarchy of rates made by
   thresholds in one loop, and not by slow modes, bears on the claim's
   defeater (a) only weakly, since the record is not a system the claim's
   individuation results treat. It is at most a case in which a separation

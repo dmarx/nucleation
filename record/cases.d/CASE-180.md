@@ -184,7 +184,7 @@ On the third reading:
 - **Slowness and enforcement are not separated.** The slow layers are
   also the ones the lint enforces, so this measurement cannot tell a layer
   that constrains because it is slow from one that constrains because it
-  is enforced. It does not test CLAIM-478's direction, that the slow
+  is enforced. It does not test [CLAIM-478](../claims.d/CLAIM-478.md)'s direction, that the slow
   layers constrain because they are slow.
 
 A study that could separate the readings would:

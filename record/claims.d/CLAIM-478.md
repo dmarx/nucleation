@@ -277,7 +277,7 @@ reflect a disparity in characteristic rates of change".
   the density gradient, is the first half in the same system (Toner and Tu
   1995 and 1998, [NOTE-1228](../notes.d/NOTE-1228.md), [NOTE-2285](../notes.d/NOTE-2285.md); [THEORY-1085](../theory.d/THEORY-1085.md), [THEORY-2199](../theory.d/THEORY-2199.md)). The
   scaling there is hyperdiffusive, not τ_k = 1/(Dk²): argued to be
-  z = 6/5 in two dimensions (THEORY-1095, Proposed; the exactness of the
+  z = 6/5 in two dimensions ([THEORY-1095](../theory.d/THEORY-1095.md), Proposed; the exactness of the
   exponents is not settled). Two chemical readings add more, which the claim had not
   taken in. A slowed reaction channel makes an approximate conservation
   law: suppressing a cocycle's reactions by a factor ε conserves the
@@ -294,13 +294,13 @@ reflect a disparity in characteristic rates of change".
   because the information that would break it is out of that system's
   reach, not because anything is slow: a constraint by inaccessibility,
   with a graded error. Nor need the separation be one of time. In
-  Silverberg et al. (NOTE-1554) facet planarity is a constraint below the
+  Silverberg et al. ([NOTE-1554](../notes.d/NOTE-1554.md)) facet planarity is a constraint below the
   bending energy scale and a degree of freedom above it; the mapping onto
   time scales holds only where stiffer modes also relax faster, which the
   paper does not discuss. Silverberg et al.'s separation by energy scale
-  is the form QUESTION-391 asks about; whether it reduces to a separation
+  is the form [QUESTION-391](../questions.d/QUESTION-391.md) asks about; whether it reduces to a separation
   by time scale is open. The other constraint-architecture readings of
-  the same day (NOTE-1564, NOTE-1565, NOTE-1561) support the form loosely
+  the same day ([NOTE-1564](../notes.d/NOTE-1564.md), [NOTE-1565](../notes.d/NOTE-1565.md), [NOTE-1561](../notes.d/NOTE-1561.md)) support the form loosely
   or by its idealized end, and none of the four tests the second
   direction, that organization makes new separations.
 - **Not that slowing shows new organization forming.** Scheffer et al.
