@@ -12,7 +12,7 @@ summary: >-
   followup." Promote and Docs keep the follow-up a merge to main needs,
   `luria concretize` and `luria repair` committed to main, then the lint
   and the back-merge into staging, and drop `luria index` and `luria index
-  --verify`. The site is mantle's, built from the sources (ADR-198), so the
+  --verify`. The site is mantle's, built from the sources ([ADR-198](ADR-198.md)), so the
   rendered views no longer have a reader CI must keep current.
 ---
 
@@ -20,7 +20,7 @@ summary: >-
 
 ## Context
 
-Since ADR-198 the record is published by mantle, which exports the sources
+Since [ADR-198](ADR-198.md) the record is published by mantle, which exports the sources
 with luria and builds its own site; it reads no view luria renders. Docs on
 a push to main and Promote after a promotion still ran luria's generate
 action with views on: `luria index` rewrote the generated documents under
