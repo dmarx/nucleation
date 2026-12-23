@@ -602,109 +602,10 @@ vocabularies:
     # blurb are this vocabulary's label and blurb (the decision making lines documents).
     source: LINE
   works:
-    label: Works
-    blurb: A manuscript the record's claims are marshalled into. Membership says a claim is in the work; whether the record believes it is the status, and the two disagree (ADR-032).
     alert: Closed. A new manuscript is added here when one starts.
-    terms:
-      organization-of-will:
-        label: The Organization of Will
-        blurb: 'the owner''s essay, drafted 2026-10-04 to 2026-10-06: will-organization as the agent-indexed organization of practical efficacy, and why effective will is precarious'
-      what-survives-translation:
-        label: What Survives Translation?
-        blurb: 'the owner''s working manuscript, drafted October 2026: contextual pragmatic information transport, combining structuralism, speech-act pragmatics, sheaf-theoretic contextuality, symmetry, rate–distortion and Blackwell comparison, conditional diffusion and iterated learning'
-      from-obstruction-to-reorganization:
-        label: 'From Obstruction to Reorganization'
-        blurb: 'the owner''s manuscript, proposed 2026-10-11 as "luria: nucleating an argument" (an argument developed with stateless collaborators drifts in identity, not structure; a project memory that makes structures persist gives it anchors to grow on, and the manuscript becomes a view over the argument rather than its only copy), and drafted from 2026-11-20 at scratch/manuscripts/from-obstruction-to-reorganization/ as "From Obstruction to Reorganization": a theory of learning and inquiry, operationalized in the record in which it was developed, and the flywheel that machinery produced. luria is the tool and this record the case'
-      self-as-recursive-ecology:
-        label: The Self as a Recursive Ecology of Meaning and Influence
-        blurb: 'the owner''s manuscript idea, proposed 2026-10-13 from an exchange on meaning operators: a self as a metastable, recursively composed organization of processes that transform shared meaning and allocate authority to one another by endorsement, with trust, specialization and higher-level agency emerging rather than imposed; r/place as the observable case, and a constitutive question kept apart from the explanatory one'
-      organization-of-perspective:
-        label: 'The Organization of Perspective'
-        blurb: 'the owner''s manuscript, drafted 2026-10-22 from the exchange "Graph Learning Applications" (A34), superseding a plan of four 6,000-word essays: Character, Practical Authority, and Historical Persistence Across Minds and Institutions. An organizational perspective as a historically realized pattern through which information becomes salient, interpretable, evaluable and consequential for action, kept apart from its carriers, its lineage, the agents it serves and phenomenal subjectivity; Clive Wearing, Challenger and aviation safety, party realignment and commitments across political succession as its cases'
-      self-without-a-sovereign:
-        label: 'The Self Without a Sovereign'
-        blurb: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph Learning Applications" (A33), later folded into organization-of-perspective: distributed agency, organizational perspectives and the fiction of a single owner. Many functions credited to a unified self are better explained by historically organized, partly overlapping perspectives that can represent themselves as one owner without that owner being a further executive entity; Clive Wearing as the opening case'
-      who-gets-to-say-stop:
-        label: 'Who Gets to Say Stop?'
-        blurb: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph Learning Applications" (A33), later folded into organization-of-perspective: Challenger, Crew Resource Management and the organization of practical authority. An organization''s operative perspective is partly constituted by the maintained relations through which evidence becomes credible, objections consequential and decisions revisable, so it can hold accurate information and be unable to act on it'
-      character-that-changed-parties:
-        label: 'The Character That Changed Parties'
-        blurb: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph Learning Applications" (A33), later folded into organization-of-perspective: political realignment and the persistence of perspectives across institutions. The continuity of a political organization, the persistence of a perspective and the descent of a tradition are distinct, and a perspective can move between carriers without an immutable essence or one continuing collective agent'
-      who-makes-the-promise:
-        label: 'Who Makes the Promise When Governments Change?'
-        blurb: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph Learning Applications" (A33), later folded into organization-of-perspective: the state as a changing ecology of political authority. Legal continuity makes an international commitment the state''s, but its durability depends on processes on different timescales that reproduce, contest and transform the authority through which it is enacted; the Paris Agreement as the case'
-      capability-restraint-relational-freedom:
-        label: 'Capability, Restraint, and Relational Freedom'
-        blurb: 'the owner''s manuscript, requested at U22 of the exchange "Assess Depp Heard Abuse" and drafted by ChatGPT on 2026-11-16 (A49), extended in later turns: Toward a Theory of the Legitimate Governance of Capabilities. Restricting a capability is evaluated as a change to a whole relationship, not the subtraction of an option, and that a capability should be limited is kept apart from who may limit it; freedom as the legitimate governance of capability among interdependent agents. Its argument is held in the line rightful-power and its neighbours'
-      cost-structure-of-possibility:
-        label: 'The Cost Structure of Possibility'
-        blurb: 'the owner''s manuscript, requested at U19 of the exchange "Topological protection explained" and drafted by ChatGPT on 2026-11-19 (A43): Historical Investment, Effective Constraints, and the Emergence of Capabilities. An emergent organization is a historically accumulated investment that changes the cost structure of future possibility: past work leaves constraints that change what can be realized under bounded resources, including the cost of building further organization, and what it makes cheap can also lock in, so capability is kept apart from substantive freedom. Its argument is held mainly in the lines realizability and formal-apparatus, with will-organization and transient-support for its normative part'
-      governance-of-possibility:
-        label: 'Regulation as the Governance of Possibility'
-        blurb: 'the owner''s manuscript, requested at U24 and U25 of the exchange "Explain First Contact RL" and drafted by ChatGPT on 2026-11-23 (A48, fleshing out A46): Identity, Slow Modes, and the Temporal Organization of Adaptive Industrial Ecosystems. Regulation governs which organizations an industrial ecosystem can attain, sustain and revise, not only conduct within it; identity stabilization is selective temporal filtering indexed to the timescales of the demands; and adaptive governance keeps the capacity to reorganize viable, which a model with matched present performance separates from present performance. Its argument is held mainly in the lines realizability, distributed-agency, will-organization, formal-apparatus and readiness'
-      governance-of-becoming:
-        label: 'The Governance of Becoming'
-        blurb: 'the owner''s article series, requested at U31 of the exchange "Memes, Contracts, and Systemic Normativity" and proposed by ChatGPT on 2026-11-24 (A49) as fourteen articles and reordered at U32 (A51, the order the owner took on 2026-11-25), with governance-of-possibility as its Article 2, to be collected as The Governance of Becoming: Individuation, Interdependence, and the Organization of Possibility; its precursor draft is the manuscript Becoming Through One Another (A26 to A28), requested at U20. Organizations individuate through maintained relationships that make their processes mutually consequential, store work, distribute authority and create dependencies, implicit contracts among them; cooperation changes its participants, so exploitation, domination and agency without answerability can arise from success; normative governance is the legitimate organization of those transformations, including the capacity to discover and correct them, and constitutional regeneration is its political form. Its argument is held mainly in the lines distributed-agency, dependence-and-domination, organizational-normativity and will-organization'
-      conditions-of-correction:
-        label: 'Representation, Legibility, Learning, and the Conditions of Correction'
-        blurb: 'Article 1 of three drafted by ChatGPT on 2026-11-25 (A45 of the exchange "Hyper article interpretation", at the owner''s U21), the hyperarticle atlas''s first entry point: the record''s theory of inquiry in the abstract. Inquiry is resource-bounded specification; a representation makes some differences consequential; legibility is relative to a decision; recognizing an error is not correcting it; learning needs more than retention; and inquiry must be able to reconsider its own apparatus. Its argument is held mainly in the lines learning-and-inquiry, records-of-inquiry and self-correction (ADR-145)'
-      luria-beyond-software:
-        label: 'Nucleation as a Case Study in Applying Luria beyond Software Development'
-        blurb: 'Article 2 of A45 of the exchange "Hyper article interpretation" (2026-11-25), the atlas''s second entry point: the record as the operational demonstration of the theory through luria. Why a transcript is not enough, what luria maintains, the grammar Nucleation needed, the graph that invented a dependency, the record''s history of revising its representation, sources against views, and what the added structure costs. Its argument is held mainly in record-as-apparatus and records-of-inquiry, beside the manuscript from-obstruction-to-reorganization (ADR-145)'
-      hyperarticles:
-        label: 'Hyperarticles, Editorial Feeds, and Scientific Publishing over Governed Research Records'
-        blurb: 'Article 3 of A45 of the exchange "Hyper article interpretation" (2026-11-25), the atlas''s third entry point: an article is already a view; a hyperarticle is a versioned view over a maintained record, with the record as a reference implementation; one body of research as many views; a journal as a feed over editors; the publisher need not own the judgement; maintenance in place of publish-or-perish; and provenance for educators. Its argument is held mainly in the line scholarly-publishing (ADR-145)'
-      atlas:
-        label: 'Nucleation Hyperarticle Atlas'
-        blurb: 'the series of hyperarticles the owner asked for in the exchange "Hyper article interpretation" (U25 to U29, 2026-11-25), drafted by ChatGPT as an atlas (A56, revised at A59 and given outlines and core fibers at A65, v0.3, kept verbatim in scratch/atlas/atlas-v0.3.md): fifteen scopes in four regions, from inquiry and its records to publishing the atlas, each a future article, with three entry points (the theory, the implementation, the publication). Its articles that are works keep their own membership; its own members are the claims its prose states. Each scope is a line (ADR-146); its account, an account over the fifteen lines'' accounts, waits on those (ADR-149)'
-      organizational-origins-of-misalignment:
-        label: 'The Organizational Origins of Misalignment'
-        blurb: 'the manuscript ChatGPT proposed in the exchange "Alignment consequences brainstorm" (2026-11-26) from the owner''s U4 (the paperclip problem is which optimization objectives may steer significant levers of behavioural influence, and the attention economy already does it): titled at A8 "We Are Already Paperclip Maximizing: Optimization Jurisdiction and the Organizational Origins of Misalignment" after its six cases, and outlined at A11 §IX as "Optimization Without a Sovereign: The Organizational Origins of Misalignment" in five propositions. Optimization can be organized without a sovereign maximizer; an objective fails by its jurisdiction more than its content, reshapes the feedback that constrains it, and its success erodes the capacities that would evaluate and correct it; the alternative is the governed coexistence of heterogeneous demands. No draft yet; filed at the owner''s word (ADR-152). Its worked case is the focused work political-economy-of-alignment, a part of it whose members it shares (ADR-177)'
-      identity-and-development-of-organization:
-        label: 'The Identity and Development of Organization'
-        blurb: 'Work I of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Individuation, Constraint Accumulation, and the Emergence of Organized Possibility. What makes an organization an organization and how it becomes capable of what its processes could not do together: individuating achievements kept apart, maintenance provenance, constraint as accumulated work, timescale differentiation, frustration and the individuation of obstructions, self-formation, identity across change and the limits of development. Its precursor is Article 1 of governance-of-becoming (01-identity-of-organization.md)'
-      theory-of-distinctions:
-        label: 'A Theory of Distinctions'
-        blurb: 'Work II of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Representation, Observation, and the Organization of Possibility. A distinction''s adequacy is relative to what a system must observe, realize, evaluate or govern: sufficiency as factorization of a judgment through a representation, observing splits and acting merges, incomparable adequate representations, the cost of distinctions, self-certification and the development of distinctions. Extracted from the memory and inquiry manuscripts; standing is an application, not a premise'
-      organization-of-inquiry:
-        label: 'The Organization of Inquiry'
-        blurb: 'Work III of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): How Inquiry Changes the Inquirer. Inquiry as resource-bounded specification that develops the conditions under which questions become askable and answerable: the cost of asking, the joint inquiry frontier, evaluation as inquiry, acquired epistemic infrastructure, three developmental frontiers, and intelligence as anticipating how inquiry transforms reachable questions; Simon is the rival to meet. Its precursor is 05-inquiry- changes-the-inquirer.md of governance-of-becoming'
-      contracts-we-become:
-        label: 'The Contracts We Become'
-        blurb: 'Work V of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Relational Invocation, Stored Coordination, and the Formation of Interdependence. Maintained coordination acquires contractual structure without explicit contracting when it governs what happens on deviation, conflict or breach: reliance, complementary adaptation, operational standing, relational invocation, residual control, the economics and identity of contracts, and the step from operational to normative standing it does not take. Its precursor is 03-contracts-we-become.md of governance-of-becoming'
-      architecture-of-will:
-        label: 'The Architecture of Will'
-        blurb: 'Work VI of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Practical Authority, Organizational Affect, and the Negotiation of Incompatible Demands. An organization''s behaviour depends on the maintained relations governing which of its demands become practically effective, whether or not that authority is legitimate: differentiated authority, grants and recursive delegation, organizational affect, learned accommodation and entrenchment, and comparison of model classes under interventions on authority. Kept apart from rightful-power and from the owner''s essay organization-of-will; its precursor is 04-architecture-of-will.md of governance-of-becoming'
-      developmental-justice:
-        label: 'Developmental Justice'
-        blurb: 'Work VII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): The Political Economy of Becoming. What justice requires of relationships that transform the people, capabilities, dependencies and possibilities it applies to, evaluated across developmental histories: standing, histories of obligation, dependence and capability, domination, exploited commitment, the formation of options, incompatible justified demands, and justice through reorganization; substitutive against capacity-building assistance as a major contribution'
-      rightful-power:
-        label: 'Rightful Power'
-        blurb: 'Work VIII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): The Material Conditions of Authority, Contestation, and Correction. What an organization must be able to do for its participants'' rights and authority to be effectively realized: competence is not authority, rights as properties of policies, decision against challenge, the chain of contestation, the throughput of rights, preemption and siege, robust correctability, protected evidence and repair. Named for, and distinct from, the line of the same name'
-      justificatory-stewardship:
-        label: 'Justificatory Stewardship'
-        blurb: 'Work IX of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): The Ethics of Inheriting and Transferring Responsibility. What is owed to those who must continue, maintain, repair or govern the work left behind: handover, interventions that conceal their grounds, the beneficiary-grounded duty, justificatory debt (with epistemic and governing debt, proposed), prospective answerability, collective responsibility, maintenance, succession and the limits of stewardship'
-      organization-of-ignorance:
-        label: 'The Organization of Ignorance'
-        blurb: 'Work X of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): How Institutions Become Unable to Know What They Need to Know. Ignorance as a property of organizational arrangements: selective exposure, evaluative capture, penalized discovery, self-confirming governance, disappearing objections, representational ignorance, knowledge without correction, protected evidence and epistemic self- government, with remedies matched to mechanisms. Its precursor is 06-organization-of-ignorance.md of governance-of-becoming'
-      governance-of-memory:
-        label: 'The Governance of Memory'
-        blurb: 'Work XI of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): The Developmental Organization of Retained Work. Memory as the maintained organization of acquired distinctions, reasoning and capabilities: retention against operationalization, the economics of retained work, a schema as accumulated inquiry, operational against developmental adequacy, normative history, residual control over representation, constitutional memory and learning, and personal memory governed with its user'
-      memes-that-make-worlds:
-        label: 'Memes That Make Worlds'
-        blurb: 'Work XII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Pragmatic Transport, Cultural Nucleation, and the Formation of Operative Reality. What happens when an expression participates in organizing the world it describes: the limits of the replicator picture, convergence and drift, pragmatic transport, the meme as organizational seed, social attribution, hyperstition, self- confirmation against realization, and operative norms; a satellite work, not a premise of the alignment synthesis. Its precursor is 07-memes-that-make-worlds.md of governance-of-becoming'
-      mathematics-of-governable-organization:
-        label: 'The Mathematics of Governable Organization'
-        blurb: 'The formal companion of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Compatibility, Representation, Capability, and Development. The record''s formal results collected at their own level of abstraction and owned by no one manuscript: compatibility geometry, resource composition, observation and representation, dynamical individuation, capability dynamics, reorganization geometry, delegation, temporal governance, reflexive evaluation, transmission and memory; each result kept apart from its mechanism interpretation, empirical hypothesis and normative implication'
-      developmental-dynamics-of-evaluation:
-        label: 'The Developmental Dynamics of Evaluation'
-        blurb: 'The work ChatGPT added to its factorization later in the same paste (see ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04): Benchmark Depreciation, Technical Inheritance, and the Organization of Scientific Progress. Evaluation as infrastructure that a community develops around; information-theoretic limits on adaptive reuse of a holdout; conditional laws of declining certifiable resolution; saturation told apart from overfitting and capability; adaptive exposure and organizational development as the clocks of research; technical inheritance and generational development rates; benchmark succession; and governing scientific progress'
-      political-economy-of-alignment:
-        label: 'The Political Economy of Alignment'
-        blurb: 'the manuscript ChatGPT drafted three times in the exchange "Contemporary Advertising Ecosystem" (2026-12-06), at the owner''s U20, U23 and U32: "The Political Economy of Collective Autonomy" (A27), "The Political Economy of Epistemic Reproduction" (A33) and "The Political Economy of Alignment" (A46), each restructuring the last. Alignment as a problem of organizational development, with contemporary advertising as the motivating case: intermediation that separates the production of influence from authority over its allocation, displaces distributed curation, frustrates endorsed pursuits and erodes the capabilities (journalism, open source, science, civic organization) through which a society would correct it; liquid-democratic patronage as the constructive experiment. Part of organizational-origins-of-misalignment, whose worked case it is; its members are that work''s members too (ADR-177)'
-      developmental-organization-of-alignment:
-        label: 'Justice, Conferral, and the Developmental Organization of Alignment'
-        blurb: 'the six-part organization ChatGPT sketched at A55 of the exchange "Contemporary Advertising Ecosystem" (2026-12-07), at the owner''s U38, and distilled at A56: conferral and individuation; the pathology of endorsement; justice and standing; the political economy of correction; autonomy-preserving representation; developmental alignment. Conferral is a mechanism of individuation, justice a constraint on it and alignment its maintenance; healthy endorsement cycles make contributing to correction a path to standing, unhealthy ones make development depend on protecting injustice. Another organization of the material of political-economy-of-alignment, which A55 offered to become its spine, kept beside it rather than replacing it; part of organizational-origins-of-misalignment, whose members its members are too (ADR-177)'
+    # Read off the WORK documents, one per work, and described by the WORK scheme: its title and
+    # blurb are this vocabulary's label and blurb (the decision making works documents).
+    source: WORK
   # The briefs delegated workers are given, one term per current brief
   # (ADR-163). The `brief` view renders each from its template,
   # .claude/briefs/<term>.md.j2, with the standing instructions of its
@@ -2223,6 +2124,46 @@ schemes:
       slug:
         label: Slug
         blurb: the line's value, as entries spell it in `line`
+        required: true
+        unique: true
+  WORK:
+    title: Works
+    blurb: >-
+      A manuscript the record's claims are marshalled into, one document per work: what the work
+      argues, what form it is in and where to read it. Membership says a claim is in the work;
+      whether the record believes it is the status, and the two disagree (ADR-032). Entries carry
+      its slug in `works`; its title and summary are the work's label and blurb wherever a view
+      names it, and this title and blurb describe the `works` vocabulary, which is read off these
+      documents. A new work is a new WORK, filed when a manuscript starts; a work set aside is
+      Deferred, never deleted (the decision making works documents).
+    dir: record/works.d
+    # docs/works/README.md is the `works` view, the index of the works' maps.
+    output: docs/works/documents
+    render: index
+    # Numbered when filed: the vocabulary reads its terms in number order, which is the order every
+    # view lists works in.
+    alias: WORK-{slug}
+    fields:
+      status:
+        vocabulary: statuses
+        groups:
+          citable:
+            tags:
+            - Active
+            - Deferred
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`); a work set aside is still a work
+          retired:
+            tags:
+            - Superseded
+            - Rejected
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
+          undecided:
+            tags:
+            - Proposed
+            blurb: not yet decided — what the pending report selects
+      slug:
+        label: Slug
+        blurb: the work's value, as entries spell it in `works`
         required: true
         unique: true
   EXEC:

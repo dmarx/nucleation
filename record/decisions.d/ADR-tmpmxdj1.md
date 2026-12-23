@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'Works are WORK documents, and the works vocabulary is read off them'
 version: 1
 tags:
@@ -7,8 +7,9 @@ tags:
 - taxonomy
 date: '2026-12-23'
 summary: >-
-  Proposed, from the owner's report of 2026-12-23 that the record's works are
-  not published and that nothing could even say so. A scheme, WORK, holds one
+  At the owner's word of 2026-12-23 ("Accept and implement"), from their
+  report that day that the record's works are not published and that nothing
+  could even say so. A scheme, WORK, holds one
   document per work, as LINE does for lines (ADR-201). Its slug is the value
   entries carry in `works`, and its title and summary are the work's label
   and blurb, verbatim. Its body says what the work argues, what form it is in
@@ -18,7 +19,8 @@ summary: >-
   say what the work lacks. Rejected: publishing luria's generated maps on the
   site in its place, which gives a work a page but no identity; luria's
   mechanical migration; and leaving works in luria.yaml, which ADR-201 did
-  only because nothing per work existed to write a body from.
+  only because nothing per work existed to write a body from. The reasons
+  beyond the owner's request are the assistant's (Claude, in this session).
 ---
 
 # ADR-tmpmxdj1: Works are WORK documents, and the works vocabulary is read off them
@@ -64,6 +66,8 @@ scheme.
 
 ## Decision
 
+Accepted at the owner's word of 2026-12-23 ("Accept and implement").
+
 1. **A scheme, WORK, in `record/works.d`, one document per work,** on
    LINE's model. Its `slug` is the value entries carry in `works`,
    unchanged. Its title is the work's label and its summary the work's
@@ -72,7 +76,9 @@ scheme.
    since luria prints a sourced term's blurb into views in other
    directories without rebasing its links. WORK documents are numbered
    when filed, in the vocabulary's present order, so every view keeps
-   listing works in the order it does now.
+   listing works in the order it does now. The scheme's index renders
+   into docs/works/documents, because docs/works/README.md is already the
+   `works` view, the index of the works' maps, and stays so.
 2. **Its body says what the work is, without adding claims:** what it
    argues; its form and state (essay, manuscript with chapters, outline,
    series, component of the factorization); and where to read it (its
