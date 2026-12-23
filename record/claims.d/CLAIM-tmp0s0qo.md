@@ -50,6 +50,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
+<!-- pattern-ok-file: retired-citations ARG-278, ARG-280, CLAIM-1820, THEORY-2094 — Proposed; cited as what this claim complements or proposes for, with their standing stated where cited -->
 
 # CLAIM-tmp0s0qo: A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use
 
