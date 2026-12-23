@@ -51,7 +51,7 @@ jobs:
   # deployments, which `deploy-pages` writes, so runs the gate skipped do
   # not count.
   gate:
-    # A Docs run that failed has no regenerated views to publish.
+    # A Docs or Promote run that failed has not concretized what it merged.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
