@@ -52,7 +52,7 @@ summary: >-
 
 Dash (2005), [LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](../notes.d/NOTE-tmpyvtvx.md).
 Where the failure lies is from Blom, van Diepen and Mooij (2021),
-LIT-tmp5yqv1, read in NOTE-tmplyj31.
+[LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), read in [NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md).
 
 ## What was actually shown
 

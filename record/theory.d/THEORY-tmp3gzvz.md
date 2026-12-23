@@ -78,7 +78,7 @@ It would fail if there were a neutral ground for preferring one.
 ## What this does not say
 
 - **That no equilibrium model covers both cases.** A set of settled
-  equations does, once it is said which equation gives way (NOTE-tmplyj31).
+  equations does, once it is said which equation gives way ([NOTE-tmplyj31](../notes.d/NOTE-tmplyj31.md)).
   Weinberger does not make this restriction to graphs. It is the filer's.
 - **That any failed prediction can be excused.** The excuse is for
   interventions that stop the system from settling, and the dynamic model
