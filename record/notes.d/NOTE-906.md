@@ -52,6 +52,8 @@ summary: >-
   refresh give freshness 0.12, 0.57 and 0.62. Every item matters equally, staleness
   is a time average with no access or query model, the refresh budget is fixed rather
   than priced, and refresh, change and its detection are free of any other cost.
+bears_on:
+- CLAIM-303
 ---
 
 # NOTE-906: Cho & Garcia-Molina — Synchronizing a database to improve freshness (SIGMOD 2000)

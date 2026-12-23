@@ -32,6 +32,7 @@ summary: >-
   reported, not shown.
 bears_on:
 - THEORY-030
+- THEORY-026
 ---
 
 # NOTE-416: Statistical Physics of Adaptation

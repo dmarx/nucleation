@@ -13,7 +13,7 @@ statement: >-
   −2.3 to +1.4) and weekly hours by about −5 minutes (−1.7 to +1.4 hours),
   ruling out moderate reductions for men while leaving a wide range for
   women
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-06'
@@ -36,6 +36,14 @@ history:
     the reading is its premise (ADR-060). The relation was never written
     when the condition moved; sweep of 2026-11-11, from the reading
     review by question. No other change.
+- version: 5
+  date: '2026-12-22'
+  note: >-
+    `objects_to` CLAIM-603, the first use of the relation from a reading
+    (ADR-tmpobjth). "What this does not say" already said the finding
+    "bears against carrying the Samaritan's-dilemma logic of THEORY-1480
+    and CLAIM-603 ... down to" households, and CLAIM-603's body states
+    the objection in its own counterpoint section. No other change.
 tags:
 - social-science
 - society-and-governance
@@ -52,6 +60,8 @@ summary: >-
   transfers stop, nor about state-level aid.
 corroborates:
 - CLAIM-600
+objects_to:
+- CLAIM-603
 bears_on:
 - QUESTION-429
 ---

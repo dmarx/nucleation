@@ -46,6 +46,7 @@ summary: >-
 bears_on:
 - THEORY-016
 - THEORY-011
+- QUESTION-067
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed or Open; the theories, question and claims this reading bears on, open -->
 

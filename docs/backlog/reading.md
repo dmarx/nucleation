@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-174 Open leads.
+175 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -184,5 +184,6 @@ leads, not this page.*
 | 50 |  | idea | agent | [LEAD-465](../../record/leads.d/LEAD-465.md): Model a public-interest third party in the two-institution evaluator model, as tripartism proposes | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1202](../../record/claims.d/CLAIM-1202.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md) |
 | 50 |  | idea | agent | [LEAD-467](../../record/leads.d/LEAD-467.md): Read the democratic-resilience works for the split between onset and breakdown resilience | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1975](../../record/claims.d/CLAIM-1975.md) |
 | 50 |  | idea |  | [LEAD-469](../../record/leads.d/LEAD-469.md): Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) |
+| 50 |  | specified | agent | [LEAD-646](../../record/leads.d/LEAD-646.md): Read the Radner–Stiglitz and Feldbaum originals and the alternative value-of-information treatments the dual-control reading left aside | [CLAIM-572](../../record/claims.d/CLAIM-572.md), [QUESTION-374](../../record/questions.d/QUESTION-374.md), [THEORY-2263](../../record/theory.d/THEORY-2263.md), [THEORY-2261](../../record/theory.d/THEORY-2261.md) |
 | 55 | low | idea | human | [LEAD-515](../../record/leads.d/LEAD-515.md): Read the security-community literature, for whether a common threat nucleates a community and then stops maintaining it | [CLAIM-428](../../record/claims.d/CLAIM-428.md), [CLAIM-2013](../../record/claims.d/CLAIM-2013.md), [DISTINCTION-035](../../record/distinctions.d/DISTINCTION-035.md) |
 | 60 | low | idea | agent | [LEAD-510](../../record/leads.d/LEAD-510.md): Read the scoping review of differentiation of self, for the empirical standing of the Bowen entries | [TERM-264](../../record/terms.d/TERM-264.md) |

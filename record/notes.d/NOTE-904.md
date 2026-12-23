@@ -44,6 +44,8 @@ summary: >-
   No replacement rule won everywhere: on regular cyclic paths MRU was best. Everything
   is measured, nothing is proved; updates, joins, and the CPU cost of reasoning
   about cache contents were not modelled.
+bears_on:
+- CLAIM-303
 ---
 
 # NOTE-904: Dar, Franklin, Jónsson, Srivastava & Tan — Semantic data caching and replacement

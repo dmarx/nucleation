@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 88 rest on it, demonstrated
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 90 rest on it, demonstrated
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -48,14 +48,32 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-2072](../../record/theory.d/THEORY-2072.md) — Pretraining helps as its structure fits the task *(Proposed)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1032](../../record/notes.d/NOTE-1032.md) — Beckers and Halpern — Abstracting causal models *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1037](../../record/notes.d/NOTE-1037.md) — Rubenstein et al. — Causal consistency of structural equation models *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1091](../../record/notes.d/NOTE-1091.md) — Aevyra — The Ledger of Will *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
+- [NOTE-1625](../../record/notes.d/NOTE-1625.md) — Lee Tin Wah et al. — Observing and controlling the folding pathway of DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1626](../../record/notes.d/NOTE-1626.md) — Cumberworth and Reinhardt — Models and simulations of structural DNA nanotechnology *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1627](../../record/notes.d/NOTE-1627.md) — Shirt-Ediss, Torelli et al. — Optimising DNA origami assembly by reducing off-target interactions *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1628](../../record/notes.d/NOTE-1628.md) — Zhou et al. — Mutations in artificial self-replicating tiles *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1629](../../record/notes.d/NOTE-1629.md) — Douglas et al. — Self-assembly of DNA into nanoscale three-dimensional shapes *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1630](../../record/notes.d/NOTE-1630.md) — Ni et al. — Cooperativity, entropy, and effective concentration in DNA origami self-replication *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1631](../../record/notes.d/NOTE-1631.md) — Rothemund — Folding DNA to create nanoscale shapes and patterns *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1633](../../record/notes.d/NOTE-1633.md) — Majikes et al. — The blocked state as a limit on single-fold yield in DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1634](../../record/notes.d/NOTE-1634.md) — Douglas, Bachelet and Church — A logic-gated DNA origami nanorobot *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1637](../../record/notes.d/NOTE-1637.md) — Wagenbauer, Wachauf and Dietz — Quantifying quality in DNA self-assembly *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1638](../../record/notes.d/NOTE-1638.md) — Cumberworth, Frenkel and Reinhardt — Design-dependent nucleation barriers in DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1639](../../record/notes.d/NOTE-1639.md) — Majikes et al. — Complex cooperativity in DNA origami revealed via design-dependent defectivity *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1642](../../record/notes.d/NOTE-1642.md) — Aksel et al. — Design principles for accurate folding of DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1643](../../record/notes.d/NOTE-1643.md) — Dunn et al. — Guiding the folding pathway of DNA origami *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-1644](../../record/notes.d/NOTE-1644.md) — Sobczak — Investigations of the DNA origami folding process (dissertation) *(Read)* ← [CLAIM-557](../../record/claims.d/CLAIM-557.md)
+- [NOTE-2138](../../record/notes.d/NOTE-2138.md) — McDermott, Yap, Szolovits and Zitnik — Structure-inducing pre-training *(Read)* ← [CLAIM-350](../../record/claims.d/CLAIM-350.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-557](../../record/claims.d/CLAIM-557.md): 0 relation(s) inside, 10 outside; also on realizability, formal-apparatus: Observing splits, acting merges
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md): 1 relation(s) inside, 9 outside; also on pragmatic-transport, formal-apparatus: Judgment preserved iff constant on fibres
+- None.
 
 ## All members
 
@@ -66,7 +84,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 88 rest on it: Judgment preserved iff constant on fibres
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 90 rest on it: Judgment preserved iff constant on fibres
 - [CLAIM-557](../../record/claims.d/CLAIM-557.md), Active (demonstrated, thesis), 2 rest on it: Observing splits, acting merges
 
 ## Retired, bearing on members

@@ -36,6 +36,7 @@ bears_on:
 - QUESTION-071
 - THEORY-316
 - THEORY-119
+- THEORY-328
 ---
 <!-- pattern-ok-file: retired-citations THEORY-040, THEORY-119, THEORY-316, THEORY-328 — Proposed; the accounts this reading bears on, and the account filed from it -->
 

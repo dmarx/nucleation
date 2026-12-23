@@ -46,7 +46,7 @@ summary: >-
   a point. A rival diagnosis to sign conflict, [THEORY-107](THEORY-107.md). The wording is
   the reader's; adopting it is the owner's call.
 bears_on:
-- QUESTION-tmpkj4cf
+- QUESTION-640
 ---
 <!-- pattern-ok-file: retired-citations THEORY-107, THEORY-1874 — new tmp codes, or Proposed; source, reading and neighbouring accounts, named and not leaned on -->
 

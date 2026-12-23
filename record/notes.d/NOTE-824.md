@@ -30,6 +30,7 @@ summary: >-
   positive pairs.
 bears_on:
 - THEORY-009
+- THEORY-007
 ---
 <!-- pattern-ok-file: retired-citations NOTE-231 — Superseded; the seeded skim this reading replaces, named for a wording it corrects -->
 

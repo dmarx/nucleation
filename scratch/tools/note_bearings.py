@@ -4,13 +4,16 @@ record" section, and its `bears_on` field names the entry each bullet leads
 with (ADR-tmpassmt). The field is what a page derives "Bearing on it"
 from; the bullet's text is what the reading found.
 
-    python3 scratch/tools/note_bearings.py write   # add the field where it is missing
+    python3 scratch/tools/note_bearings.py write   # add to the field what it lacks
     python3 scratch/tools/note_bearings.py check   # exit 1 naming bearings the field lacks
 
-Run it from the repository root. Only codes in the bold lead of a top-level
-bullet count, only of the schemes `bears_on` reaches from a NOTE, and only codes that
-name a document. LIT and NOTE codes in a lead are the works a bearing is
-read through, not what it bears on.
+Run it from the repository root. Only codes in the lead of a top-level
+bullet count: its bold lead, which may wrap onto the bullet's next lines, or,
+in a bullet with no bold lead, the run of links it opens with. Only codes of
+the schemes `bears_on` reaches from a NOTE count, and only codes that name a
+document. LIT and NOTE codes in a lead are the works a bearing is read
+through, not what it bears on. `write` adds what a field lacks, to an
+existing field as to a missing one.
 """
 import re
 import sys
@@ -21,6 +24,19 @@ import fire
 HEADS = ("## Bearing on the record", "## How it bears on the record")
 TARGETS = {"CLAIM", "QUESTION", "THEORY", "TERM", "CASE", "ARG", "SYNTHESIS", "DISTINCTION", "LEAD", "ADR"}
 CODE = re.compile(r"\b([A-Z]+-(?:\d{3,4}|tmp[a-z0-9]{5}))\b")
+# a top-level bullet with its continuation lines, not its sub-bullets
+BULLET = re.compile(r"^- (.*(?:\n  (?!\s*- ).*)*)", re.M)
+BOLD = re.compile(r"\*\*(.*?)\*\*", re.S)
+LINKS = re.compile(r"(?:\[[^\]\n]+\]\([^)\n]*\)(?:\s*(?:,|and|/|&)\s*)?)+")
+
+
+def _lead(bullet: str) -> str:
+    """A bullet's lead: its bold lead, or else the run of links it opens with."""
+    if bullet.startswith("**"):
+        m = BOLD.match(bullet)
+        return m.group(1) if m else ""
+    m = LINKS.match(bullet)
+    return m.group(0) if m else ""
 
 
 def bearings(text: str, me: str) -> list[str]:
@@ -28,8 +44,8 @@ def bearings(text: str, me: str) -> list[str]:
     codes: list[str] = []
     for h in HEADS:
         for m in re.finditer(re.escape(h) + r"[^\n]*\n(.*?)(?=\n## |\Z)", text, re.S):
-            for b in re.finditer(r"^- \*\*(.*?)\*\*", m.group(1), re.M):
-                for c in CODE.findall(b.group(1)):
+            for b in BULLET.finditer(m.group(1)):
+                for c in CODE.findall(_lead(b.group(1))):
                     if c != me and c.split("-")[0] in TARGETS and c not in codes:
                         codes.append(c)
     return codes
@@ -48,11 +64,18 @@ def field(text: str) -> list[str]:
 
 
 def with_field(text: str, codes: list[str]) -> str:
-    """The text with `bears_on` added at the end of the frontmatter, if it has none."""
+    """The text with the codes `bears_on` lacks added: to the end of the field, or
+    as a new field at the end of the frontmatter."""
     fm, rest = _split(text)
-    if not codes or re.search(r"^bears_on:", fm, re.M):
+    lack = [c for c in codes if c not in field(text)]
+    if not lack:
         return text
-    return "---\n" + fm.rstrip("\n") + "\nbears_on:\n" + "\n".join(f"- {c}" for c in codes) + rest
+    items = "".join(f"- {c}\n" for c in lack)
+    m = re.search(r"^bears_on:\n((?:- .*\n?)*)", fm + "\n", re.M)
+    if m:
+        fm = ((fm + "\n")[: m.end(1)] + items + (fm + "\n")[m.end(1):]).rstrip("\n")
+        return "---\n" + fm + rest
+    return "---\n" + fm.rstrip("\n") + "\nbears_on:\n" + items.rstrip("\n") + rest
 
 
 def _notes(root: Path):
@@ -74,7 +97,7 @@ def check(root: Path = Path(".")) -> dict[str, list[str]]:
 
 
 def write(root: Path = Path(".")) -> int:
-    """Add `bears_on` to every NOTE that has bearings and no field; return how many."""
+    """Add to every NOTE's `bears_on` the bearings it lacks; return how many NOTEs changed."""
     n = 0
     for p, text, codes in _notes(Path(root)):
         new = with_field(text, codes)
@@ -86,7 +109,7 @@ def write(root: Path = Path(".")) -> int:
 
 class CLI:
     def write(self, root: str = "."):
-        print(f"{write(Path(root))} notes given `bears_on`")
+        print(f"{write(Path(root))} notes given the `bears_on` they lacked")
 
     def check(self, root: str = "."):
         missing = check(Path(root))

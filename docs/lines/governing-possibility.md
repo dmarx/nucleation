@@ -20,7 +20,7 @@ regulation as the governance of which organizations a system can attain, sustain
 | CASE | 3 | 1 | 0 | 0 | 4 |
 | ARG | 2 | 3 | 0 | 0 | 5 |
 | DISTINCTION | 0 | 3 | 0 | 0 | 3 |
-| LEAD | 10 | 0 | 0 | 0 | 10 |
+| LEAD | 13 | 0 | 0 | 0 | 13 |
 
 ## Open questions
 
@@ -68,6 +68,7 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-294](../../record/arguments.d/ARG-294.md), [ARG-295](../../record/arguments.d/ARG-295.md)
+- [NOTE-2507](../../record/notes.d/NOTE-2507.md) — Werner & Hardt — Actions, routines, and the common pool of opportunities *(Read)* ← [CLAIM-1132](../../record/claims.d/CLAIM-1132.md), [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)
 - [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-289](../../record/arguments.d/ARG-289.md)
 - [THEORY-153](../../record/theory.d/THEORY-153.md) — Viability needs five recursive subsystems *(Proposed)* ← [CLAIM-099](../../record/claims.d/CLAIM-099.md)
 - [THEORY-1335](../../record/theory.d/THEORY-1335.md) — Enabling constraints yield top-down governance *(Active)* ← [CLAIM-582](../../record/claims.d/CLAIM-582.md)
@@ -80,6 +81,15 @@ through it.
 - [LIT-4302](../../record/literature.d/LIT-4302.md) — 'The Battle of Westminster': developing the social identity model of crowd behaviour in order to explain the initiation and development of collective conflict *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
 - [LIT-4306](../../record/literature.d/LIT-4306.md) — Crowd action as intergroup process: introducing the police perspective *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
 - [LIT-4322](../../record/literature.d/LIT-4322.md) — The Intergroup Dynamics of Collective Empowerment: Substantiating the Social Identity Model of Crowd Behavior *(Deferred)* ← [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)
+- [NOTE-1581](../../record/notes.d/NOTE-1581.md) — Raussen — Connectivity of spaces of directed paths in concurrent computation *(Read)* ← [CLAIM-582](../../record/claims.d/CLAIM-582.md)
+- [NOTE-2437](../../record/notes.d/NOTE-2437.md) — Golovin and Krause — with diminishing expected returns given what is observed, greedy acquisition approaches the best adaptive policy, and without them nothing efficient does *(Read)* ← [CLAIM-1370](../../record/claims.d/CLAIM-1370.md)
+- [NOTE-2442](../../record/notes.d/NOTE-2442.md) — Bickford Smith et al. — information about parameters is not information about predictions, and EPIG targets predictions on a supplied distribution *(Read)* ← [TERM-185](../../record/terms.d/TERM-185.md)
+- [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-1628](../../record/claims.d/CLAIM-1628.md)
+- [NOTE-2459](../../record/notes.d/NOTE-2459.md) — Rietveld and Kiverstein — A Rich Landscape of Affordances, in Russian translation *(Read)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)
+- [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-1628](../../record/claims.d/CLAIM-1628.md)
+- [NOTE-2545](../../record/notes.d/NOTE-2545.md) — Rolston — a species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms *(Read)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
+- [NOTE-2546](../../record/notes.d/NOTE-2546.md) — Wienhues, Baard, Donoso and Oksanen: a map of why extinction might be bad, on which most grounds put the value lost somewhere other than the species *(Read)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
+- [NOTE-2547](../../record/notes.d/NOTE-2547.md) — Donhauser on Smith: a species' intrinsic value is its flourishing as a Hennigian individual, and saving one that threatens human survival would be wrong *(Read)* ← [CLAIM-1991](../../record/claims.d/CLAIM-1991.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -98,16 +108,14 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-582](../../record/claims.d/CLAIM-582.md): 1 relation(s) inside, 11 outside; also on realizability, formal-apparatus: Hard constraints cannot enlarge reach
 - [CLAIM-1616](../../record/claims.d/CLAIM-1616.md): 0 relation(s) inside, 11 outside; also on rightful-power, dependence-and-domination: Formal amendment authority and constitutional reach can diverge
 - [CLAIM-1722](../../record/claims.d/CLAIM-1722.md): 0 relation(s) inside, 10 outside; also on dependence-and-domination: Where another party can generate demands on a person's regulation more cheaply than the person can meet them, the person can keep the ability to resist each one and still lose effective autonomy, so an opportunity to decline is not a guarantee
 - [CLAIM-1868](../../record/claims.d/CLAIM-1868.md): 1 relation(s) inside, 9 outside; also on organizational-normativity: An aligned organization reproduces the conditions under which its alignment can continue to be legitimately determined
 - [CLAIM-1040](../../record/claims.d/CLAIM-1040.md): 0 relation(s) inside, 8 outside; also on realizability, distributed-agency: What counts as noise must be governed
-- [CLAIM-1132](../../record/claims.d/CLAIM-1132.md): 0 relation(s) inside, 8 outside; also on distributed-agency, realizability: Possibility is shaped by affordable legibility
+- [CLAIM-1132](../../record/claims.d/CLAIM-1132.md): 1 relation(s) inside, 8 outside; also on distributed-agency, realizability: Possibility is shaped by affordable legibility
 - [CLAIM-1177](../../record/claims.d/CLAIM-1177.md): 0 relation(s) inside, 8 outside; also on learning-and-inquiry, distributed-agency, readiness: Adaptive governance maintains an inquiry ecology
 - [CLAIM-1666](../../record/claims.d/CLAIM-1666.md): 0 relation(s) inside, 8 outside; also on dependence-and-domination: Abstraction is not enclosure
 - [CLAIM-1737](../../record/claims.d/CLAIM-1737.md): 1 relation(s) inside, 7 outside; also on will-organization: Governing the conditions under which an influence becomes effective differs from resisting each of its occurrences, and in a model where control gain is acquired the investment pays when its cost and upkeep are below the saved per-encounter cost
-- [CLAIM-1628](../../record/claims.d/CLAIM-1628.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: The capacities support must preserve are the governing ones
 - [LEAD-267](../../record/leads.d/LEAD-267.md): 0 relation(s) inside, 5 outside; also on rightful-power, readiness: Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions
 - [CLAIM-1350](../../record/claims.d/CLAIM-1350.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, distributed-agency: An unconstituted purpose is not an inaccessible one
 - [CASE-412](../../record/cases.d/CASE-412.md): 1 relation(s) inside, 4 outside; also on readiness, formal-apparatus, realizability: Regulation model under six budget regimes
@@ -241,6 +249,9 @@ lines.
 - [LEAD-492](../../record/leads.d/LEAD-492.md), Open, 0 rest on it: Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it [advances [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: dependence-and-domination, flourishing-and-meaning)
 - [LEAD-514](../../record/leads.d/LEAD-514.md), Open, 0 rest on it: Read the elaborated social identity model of crowds, for the owner's claim that an undifferentiated police response produces the crowd it responds to [advances [CLAIM-2014](../../record/claims.d/CLAIM-2014.md)] (also: distributed-agency)
 - [LEAD-525](../../record/leads.d/LEAD-525.md), Open, 0 rest on it: Find a documented case in which a rule, right, standard or institution made a history attainable that was not [advances [CLAIM-1173](../../record/claims.d/CLAIM-1173.md)] (also: realizability)
+- [LEAD-530](../../record/leads.d/LEAD-530.md), Open, 0 rest on it: Decide whether the co-development thesis replaces the temporal-response thesis as the central thesis of the governance-of-possibility manuscript [advances [CLAIM-1070](../../record/claims.d/CLAIM-1070.md)] (also: will-organization, realizability)
+- [LEAD-544](../../record/leads.d/LEAD-544.md), Open, 0 rest on it: Decide whether to revise the definition of constitutional capability so that recognizing inadequacy is a part of its own [advances [TERM-180](../../record/terms.d/TERM-180.md)] (also: dependence-and-domination, rightful-power)
+- [LEAD-607](../../record/leads.d/LEAD-607.md), Open, 0 rest on it: Decide whether the claim on fixed levels says what it does not fix [advances [CLAIM-582](../../record/claims.d/CLAIM-582.md)] (also: realizability, formal-apparatus)
 
 ## Existing accounts
 

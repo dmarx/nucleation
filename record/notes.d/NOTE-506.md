@@ -24,6 +24,8 @@ summary: >-
   necessary conditions; this refutes the sufficient one. Psychologism does
   not require our kind of processing, only processing that is not of the
   most elementary sort.
+bears_on:
+- THEORY-023
 ---
 <!-- pattern-ok-file: retired-citations THEORY-023 — Proposed; named as the account this bears on, no relation claimed -->
 

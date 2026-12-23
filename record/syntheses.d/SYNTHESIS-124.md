@@ -16,7 +16,7 @@ statement: >-
   outweighs its cost, if readiness is known; and lock-in by allocation and
   by consolidation are two routes with different remedies, while what
   justifies a lock-in and how long one stays hidden are not settled
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -33,6 +33,16 @@ history:
     record" to the account, as held by that case. The cross-line audit is
     recounted over the integrated entries, which no longer include the
     two leads.
+- version: 4
+  date: '2026-12-23'
+  note: >-
+    Repointed, at the review of the CLAIM-478 note-by-note pass (#1144):
+    JC11 cited CLAIM-478's note of 2026-10-27, which came off in that
+    pass, as recording Flack's limit as "a limit the claim lacks". The
+    claim now states it in "What it does not say" ("Not that a constraint
+    so made is a good one"), and JC11 and the table say so. CLAIM-478's
+    standing is corrected from Proposed to Active, as it has been since
+    its version 7.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the record that states part of this theme left out
@@ -250,8 +260,8 @@ the note on [CLAIM-1099](../claims.d/CLAIM-1099.md).**
   regularities well". If it summarizes them poorly, "the system likely
   fails in the end, later the larger the separation" ([THEORY-1073](../theory.d/THEORY-1073.md),
   Proposed; Flack 2017, informal: "No model is given"). [CLAIM-478](../claims.d/CLAIM-478.md)
-  (Proposed) records it, in its note of 2026-10-27, as "a limit the claim
-  lacks".
+  (Active) states it as a limit in "What it does not say" ("Not that a
+  constraint so made is a good one").
 - **Evidence by intervention.** Matched ordinary trajectories can conceal
   differences that a specified intervention exposes ([CLAIM-414](../claims.d/CLAIM-414.md), Active,
   demonstrated). [TERM-115](../terms.d/TERM-115.md)'s readiness is defined under an imposed
@@ -298,7 +308,7 @@ novel-demand arm is [CASE-397](../cases.d/CASE-397.md), mapped by [SYNTHESIS-121
 | [QUESTION-526](../questions.d/QUESTION-526.md) | the assistant's | Open |
 | [CLAIM-1108](../claims.d/CLAIM-1108.md) | A's, counter | Proposed, interpretive |
 | [THEORY-1073](../theory.d/THEORY-1073.md) | Flack (2017), read | Proposed |
-| [CLAIM-478](../claims.d/CLAIM-478.md) | the owner's prompt, A's synthesis; Flack in a note | Proposed, interpretive |
+| [CLAIM-478](../claims.d/CLAIM-478.md) | the owner's prompt, A's synthesis; Flack in "What it does not say" | Active, interpretive |
 | [CLAIM-414](../claims.d/CLAIM-414.md) | A's, re-run | Active, demonstrated |
 | [CASE-412](../cases.d/CASE-412.md) | the assistant's, executed study | Proposed |
 

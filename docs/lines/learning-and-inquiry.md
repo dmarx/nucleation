@@ -20,7 +20,7 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 | CASE | 6 | 6 | 0 | 0 | 12 |
 | ARG | 0 | 7 | 3 | 0 | 10 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 45 | 0 | 0 | 0 | 45 |
+| LEAD | 51 | 0 | 0 | 0 | 51 |
 
 ## Open questions
 
@@ -48,11 +48,11 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-095](../../record/terms.d/TERM-095.md) — inquiry *(Active)*: 111 rest on it
-- [TERM-092](../../record/terms.d/TERM-092.md) — inquiry frontier (formulable questions) *(Active)*: 105 rest on it
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 35 rest on it, demonstrated
+- [TERM-095](../../record/terms.d/TERM-095.md) — inquiry *(Active)*: 112 rest on it
+- [TERM-092](../../record/terms.d/TERM-092.md) — inquiry frontier (formulable questions) *(Active)*: 106 rest on it
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 104 rest on it, interpretive
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 83 rest on it, interpretive
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 36 rest on it, demonstrated
 - [CLAIM-1575](../../record/claims.d/CLAIM-1575.md) — A capability's utility is coverage under its own future *(Active)*: 32 rest on it, demonstrated
 - [CLAIM-1580](../../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Active)*: 23 rest on it, interpretive
 - [CLAIM-1360](../../record/claims.d/CLAIM-1360.md) — Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget *(Active)*: 20 rest on it, interpretive
@@ -66,8 +66,8 @@ luria's pending report counts.
 - [CLAIM-1140](../../record/claims.d/CLAIM-1140.md) — Failing to persuade does not show worthlessness *(Active)*: 8 rest on it, interpretive
 - [CLAIM-402](../../record/claims.d/CLAIM-402.md) — Predictive success not via own use warrants kinds *(Active)*: 7 rest on it, interpretive
 - [CLAIM-1119](../../record/claims.d/CLAIM-1119.md) — Alternative perspectives are legibility regimes *(Active)*: 7 rest on it, interpretive
+- [CLAIM-1611](../../record/claims.d/CLAIM-1611.md) — No memory schema is right for every user: the right one follows the user's demands and evolves with them *(Active)*: 7 rest on it, interpretive
 - [CLAIM-1004](../../record/claims.d/CLAIM-1004.md) — Persisted perspectives as nucleation sites *(Active)*: 6 rest on it, interpretive
-- [CLAIM-1611](../../record/claims.d/CLAIM-1611.md) — No memory schema is right for every user: the right one follows the user's demands and evolves with them *(Active)*: 6 rest on it, interpretive
 - [CLAIM-1148](../../record/claims.d/CLAIM-1148.md) — Maintained nuclei shorten time to response *(Active)*: 5 rest on it, interpretive
 - [CLAIM-1405](../../record/claims.d/CLAIM-1405.md) — Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it *(Proposed)*: 5 rest on it, interpretive
 - [TERM-242](../../record/terms.d/TERM-242.md) — developmental preconditioning *(Proposed)*: 5 rest on it
@@ -111,7 +111,16 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [NOTE-2427](../../record/notes.d/NOTE-2427.md) — Discovery of Useful Questions as Auxiliary Tasks *(Read)* ← [CLAIM-1003](../../record/claims.d/CLAIM-1003.md), [CLAIM-1009](../../record/claims.d/CLAIM-1009.md), [CLAIM-1130](../../record/claims.d/CLAIM-1130.md), [CLAIM-1197](../../record/claims.d/CLAIM-1197.md)
+- [NOTE-2444](../../record/notes.d/NOTE-2444.md) — Barnett & Crutchfield — the ε-transducer: causal states of a channel *(Read)* ← [CLAIM-1732](../../record/claims.d/CLAIM-1732.md), [CLAIM-1762](../../record/claims.d/CLAIM-1762.md), [CLAIM-1823](../../record/claims.d/CLAIM-1823.md), [CLAIM-1824](../../record/claims.d/CLAIM-1824.md)
 - [THEORY-2660](../../record/theory.d/THEORY-2660.md) — Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal *(Proposed)* ← [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md), [ARG-329](../../record/arguments.d/ARG-329.md)
+- [NOTE-2442](../../record/notes.d/NOTE-2442.md) — Bickford Smith et al. — information about parameters is not information about predictions, and EPIG targets predictions on a supplied distribution *(Read)* ← [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [QUESTION-558](../../record/questions.d/QUESTION-558.md)
+- [NOTE-2443](../../record/notes.d/NOTE-2443.md) — Shmueli — explanatory and predictive modelling differ at every step, and the wrong model can predict better *(Read)* ← [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [CLAIM-1755](../../record/claims.d/CLAIM-1755.md), [QUESTION-558](../../record/questions.d/QUESTION-558.md)
+- [NOTE-2445](../../record/notes.d/NOTE-2445.md) — Russell and Wefald — a computation is worth its effect on the action eventually taken, including through the computations it enables, and the tractable theory drops that *(Read)* ← [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [QUESTION-558](../../record/questions.d/QUESTION-558.md)
+- [NOTE-2446](../../record/notes.d/NOTE-2446.md) — Colas, Karch, Moulin-Frier and Oudeyer — autotelic agents stay near the goals their experience affords unless they internalize language and culture *(Read)* ← [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [QUESTION-558](../../record/questions.d/QUESTION-558.md)
+- [NOTE-2495](../../record/notes.d/NOTE-2495.md) — Ott et al. — Mapping global dynamics of benchmark creation and saturation *(Read)* ← [CLAIM-1781](../../record/claims.d/CLAIM-1781.md), [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [LEAD-361](../../record/leads.d/LEAD-361.md)
+- [NOTE-2521](../../record/notes.d/NOTE-2521.md) — Martínez-Plumed et al. — Research community dynamics behind popular AI benchmarks *(Read)* ← [CLAIM-1781](../../record/claims.d/CLAIM-1781.md), [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [LEAD-361](../../record/leads.d/LEAD-361.md)
+- [THEORY-1776](../../record/theory.d/THEORY-1776.md) — Verifier quality decides evolved constructions *(Proposed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md), [LEAD-588](../../record/leads.d/LEAD-588.md)
 - [THEORY-2316](../../record/theory.d/THEORY-2316.md) — Presentation alone costs language models accuracy, and activations tell which presentation it was *(Active)* ← [CLAIM-1408](../../record/claims.d/CLAIM-1408.md), [CLAIM-1424](../../record/claims.d/CLAIM-1424.md)
 - [THEORY-2384](../../record/theory.d/THEORY-2384.md) — Production and consumption produce each other *(Proposed)* ← [CLAIM-1520](../../record/claims.d/CLAIM-1520.md), [QUESTION-555](../../record/questions.d/QUESTION-555.md)
 - [THEORY-2420](../../record/theory.d/THEORY-2420.md) — On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting *(Active)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [ARG-306](../../record/arguments.d/ARG-306.md)
@@ -120,6 +129,16 @@ through it.
 - [THEORY-2538](../../record/theory.d/THEORY-2538.md) — Adapting the geometry of gradient steps to the gradients seen so far achieves regret comparable to the best fixed geometry chosen in hindsight *(Proposed)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md), [CLAIM-1856](../../record/claims.d/CLAIM-1856.md)
 - [THEORY-2619](../../record/theory.d/THEORY-2619.md) — In Kaggle competitions, where the private test split is i.i.d. with the reused public one, adaptive overfitting is small, often detectable but about a percentage point or less *(Proposed)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [ARG-306](../../record/arguments.d/ARG-306.md)
 - [LIT-988](../../record/literature.d/LIT-988.md) — Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md), [ARG-231](../../record/arguments.d/ARG-231.md)
+- [NOTE-1824](../../record/notes.d/NOTE-1824.md) — Majumder et al. — DiscoveryBench: Towards Data-Driven Discovery with Large Language Models *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md), [TERM-092](../../record/terms.d/TERM-092.md)
+- [NOTE-2422](../../record/notes.d/NOTE-2422.md) — Kolmogorov — Zur Deutung der intuitionistischen Logik *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md), [TERM-095](../../record/terms.d/TERM-095.md)
+- [NOTE-2434](../../record/notes.d/NOTE-2434.md) — Konyushkova, Sznitman and Fua — a learned predictor of one label's immediate effect on error makes a transferable greedy acquisition rule *(Read)* ← [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md)
+- [NOTE-2441](../../record/notes.d/NOTE-2441.md) — Bachman, Sordoni and Trischler — an acquisition policy meta-learned across tasks by reinforcement, with no model of the learner's change *(Read)* ← [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md)
+- [NOTE-2448](../../record/notes.d/NOTE-2448.md) — Richens & Everitt — robustness to local interventions fixes a causal model, from the policy *(Read)* ← [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [CLAIM-1776](../../record/claims.d/CLAIM-1776.md)
+- [NOTE-2503](../../record/notes.d/NOTE-2503.md) — Akhtar et al. — When AI benchmarks plateau *(Read)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [CLAIM-1851](../../record/claims.d/CLAIM-1851.md)
+- [NOTE-2507](../../record/notes.d/NOTE-2507.md) — Werner & Hardt — Actions, routines, and the common pool of opportunities *(Read)* ← [TERM-092](../../record/terms.d/TERM-092.md), [LEAD-335](../../record/leads.d/LEAD-335.md)
+- [NOTE-2525](../../record/notes.d/NOTE-2525.md) — Moles Velázquez — Autonomy, free speech and mental contamination *(Skimmed)* ← [CLAIM-1358](../../record/claims.d/CLAIM-1358.md), [CLAIM-1409](../../record/claims.d/CLAIM-1409.md)
+- [NOTE-2561](../../record/notes.d/NOTE-2561.md) — Hopkins, Kane, Lovett and Moshkovitz — a constant-size subset that keeps every label its sample infers gives zero-error active learning in constant memory with logarithmic queries, for a realizable target and valid answers *(Read)* ← [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), [QUESTION-611](../../record/questions.d/QUESTION-611.md)
+- [NOTE-2566](../../record/notes.d/NOTE-2566.md) — Nystrom — Crafting Interpreters *(Read)* ← [CLAIM-1596](../../record/claims.d/CLAIM-1596.md), [CLAIM-1832](../../record/claims.d/CLAIM-1832.md)
 - [THEORY-169](../../record/theory.d/THEORY-169.md) — In-context conditioning is training, in kind *(Active)* ← [CLAIM-1748](../../record/claims.d/CLAIM-1748.md)
 - [THEORY-225](../../record/theory.d/THEORY-225.md) — No single mechanism defines manipulation *(Active)* ← [CLAIM-1358](../../record/claims.d/CLAIM-1358.md)
 - [THEORY-235](../../record/theory.d/THEORY-235.md) — Covert exploitation always harms autonomy *(Active)* ← [CLAIM-1358](../../record/claims.d/CLAIM-1358.md)
@@ -153,7 +172,6 @@ through it.
 - [THEORY-1746](../../record/theory.d/THEORY-1746.md) — AI-Newton rediscovers laws without priors *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
 - [THEORY-1757](../../record/theory.d/THEORY-1757.md) — GPT-4 recursively improves its own improver *(Proposed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
 - [THEORY-1765](../../record/theory.d/THEORY-1765.md) — Forcing thought cuts AI overreliance, liked less *(Proposed)* ← [CLAIM-1409](../../record/claims.d/CLAIM-1409.md)
-- [THEORY-1776](../../record/theory.d/THEORY-1776.md) — Verifier quality decides evolved constructions *(Proposed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
 - [THEORY-1777](../../record/theory.d/THEORY-1777.md) — LLM theories more complex, not more predictive *(Proposed)* ← [ARG-231](../../record/arguments.d/ARG-231.md)
 - [THEORY-1793](../../record/theory.d/THEORY-1793.md) — Self-referential agents improve, sometimes regress *(Proposed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
 - [THEORY-1796](../../record/theory.d/THEORY-1796.md) — Autonomic elements run on human-set policy *(Proposed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
@@ -215,6 +233,40 @@ through it.
 - [LIT-3592](../../record/literature.d/LIT-3592.md) — On adaptive inference and confidence bands *(Deferred)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md)
 - [LIT-3597](../../record/literature.d/LIT-3597.md) — Bandwidth selection in kernel density estimation: Oracle inequalities and adaptive minimax optimality *(Deferred)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md)
 - [LIT-3602](../../record/literature.d/LIT-3602.md) — No free lunch theorems for optimization *(Deferred)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md)
+- [NOTE-1044](../../record/notes.d/NOTE-1044.md) — Perdomo, Zrnic, Mendler-Dünner and Hardt — Performative prediction *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
+- [NOTE-1050](../../record/notes.d/NOTE-1050.md) — Espeland and Sauder — Rankings and reactivity *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
+- [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Cooley — Human nature and the social order *(Skimmed)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
+- [NOTE-1092](../../record/notes.d/NOTE-1092.md) — Penglase — The unspoken whiteness of Brazilian jiu-jitsu *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
+- [NOTE-1232](../../record/notes.d/NOTE-1232.md) — Simon — ill structured problems *(Read)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
+- [NOTE-1335](../../record/notes.d/NOTE-1335.md) — Redko et al. — CO-Optimal Transport *(Read)* ← [TERM-092](../../record/terms.d/TERM-092.md)
+- [NOTE-1409](../../record/notes.d/NOTE-1409.md) — Merton — The self-fulfilling prophecy *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
+- [NOTE-1566](../../record/notes.d/NOTE-1566.md) — Ratliff, Dong, Sekar and Fiez — A perspective on incentive design *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-1567](../../record/notes.d/NOTE-1567.md) — Guigues, Kleywegt and Nascimento — A Markov preparedness metric for ambulance selection and reassignment *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-1573](../../record/notes.d/NOTE-1573.md) — U.S. Fire Administration — Dispatched and canceled en route *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-1625](../../record/notes.d/NOTE-1625.md) — Lee Tin Wah et al. — Observing and controlling the folding pathway of DNA origami *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1626](../../record/notes.d/NOTE-1626.md) — Cumberworth and Reinhardt — Models and simulations of structural DNA nanotechnology *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1639](../../record/notes.d/NOTE-1639.md) — Majikes et al. — Complex cooperativity in DNA origami revealed via design-dependent defectivity *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1642](../../record/notes.d/NOTE-1642.md) — Aksel et al. — Design principles for accurate folding of DNA origami *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1716](../../record/notes.d/NOTE-1716.md) — Kiczales, Lamping, Mendhekar, Maeda, Lopes, Loingtier and Irwin — Aspect-oriented programming *(Skimmed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1718](../../record/notes.d/NOTE-1718.md) — Kiczales, des Rivières and Bobrow — The Art of the Metaobject Protocol, chapter 5 *(Skimmed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1825](../../record/notes.d/NOTE-1825.md) — Georgiev, Gómez-Serrano, Tao and Wagner — Mathematical exploration and discovery at scale *(Skimmed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1826](../../record/notes.d/NOTE-1826.md) — Kephart and Chess — The vision of autonomic computing *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1828](../../record/notes.d/NOTE-1828.md) — Zhang, Hu, Lu, Lange and Clune — Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1830](../../record/notes.d/NOTE-1830.md) — Zelikman, Lorch, Mackey and Kalai — Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1840](../../record/notes.d/NOTE-1840.md) — Fang, Jian, Li and Ma — AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge *(Read)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
+- [NOTE-1871](../../record/notes.d/NOTE-1871.md) — Zhang et al. — Hyperagents *(Skimmed)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-1875](../../record/notes.d/NOTE-1875.md) — Bao et al. — Contemporary AI lacks the imagination to diverge or negate in science *(Read)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
+- [NOTE-1880](../../record/notes.d/NOTE-1880.md) — Yin et al. — Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement *(Read)* ← [QUESTION-388](../../record/questions.d/QUESTION-388.md)
+- [NOTE-2176](../../record/notes.d/NOTE-2176.md) — Kuhn — The Structure of Scientific Revolutions *(Read)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
+- [NOTE-2262](../../record/notes.d/NOTE-2262.md) — Clauset, Shalizi and Newman, Power-law distributions in empirical data, read for how to test a power law and why the lognormal is seldom excluded *(Read)* ← [CLAIM-821](../../record/claims.d/CLAIM-821.md)
+- [NOTE-2352](../../record/notes.d/NOTE-2352.md) — Meijer and Rantzer — dual control and exploration-exploitation in linear systems *(Read)* ← [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [NOTE-2437](../../record/notes.d/NOTE-2437.md) — Golovin and Krause — with diminishing expected returns given what is observed, greedy acquisition approaches the best adaptive policy, and without them nothing efficient does *(Read)* ← [CLAIM-1575](../../record/claims.d/CLAIM-1575.md)
+- [NOTE-2440](../../record/notes.d/NOTE-2440.md) — Littman, Sutton & Singh — state as predictions of action-conditional tests *(Read)* ← [CLAIM-1732](../../record/claims.d/CLAIM-1732.md)
+- [NOTE-2482](../../record/notes.d/NOTE-2482.md) — Roelofs et al. — A meta-analysis of overfitting in machine learning *(Read)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)
+- [NOTE-2532](../../record/notes.d/NOTE-2532.md) — Recht et al. — Do ImageNet classifiers generalize to ImageNet? *(Read)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)
+- [NOTE-2562](../../record/notes.d/NOTE-2562.md) — Bhattacharjee and Mahajan — a learner with room for a few facts, facing an arbitrary stream of facts and questions, can nearly match the best of several memory-bounded experts at choosing what to keep *(Skimmed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
+- [NOTE-2564](../../record/notes.d/NOTE-2564.md) — Kane, Lovett, Moran and Zhang — inference dimension, defined relative to the permitted queries, gives labels of n points in logarithmically many queries when finite and needs linearly many when not *(Skimmed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
+- [NOTE-2565](../../record/notes.d/NOTE-2565.md) — Hopkins, Kane, Lovett and Mahajan — under bounded or low noise, comparisons let a learner make no errors with high probability by keeping only answers that noisy sorting has made reliable, never withdrawing any *(Skimmed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -243,12 +295,10 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1264](../../record/claims.d/CLAIM-1264.md): 0 relation(s) inside, 8 outside; also on pragmatic-transport, will-organization: Memes can carry portable protocols
 - [CLAIM-1405](../../record/claims.d/CLAIM-1405.md): 1 relation(s) inside, 8 outside; also on distributed-agency: Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it
 - [TERM-163](../../record/terms.d/TERM-163.md): 0 relation(s) inside, 8 outside; also on readiness: adaptive inquiry readiness
-- [CLAIM-1130](../../record/claims.d/CLAIM-1130.md): 1 relation(s) inside, 7 outside; also on learned-structure, realizability: Unbounded learnability leaves no optimal policy
 - [CLAIM-1297](../../record/claims.d/CLAIM-1297.md): 1 relation(s) inside, 7 outside; also on record-as-apparatus: Inquiry as an atlas of partial representations
 - [CLAIM-1778](../../record/claims.d/CLAIM-1778.md): 0 relation(s) inside, 7 outside; also on dependence-and-domination: Influence on a person comes in three orders, on what they do, on which influences become effective, and on how their susceptibility develops, and education differs from indoctrination by whether it develops the capacity to contest what it installs
-- [CLAIM-1197](../../record/claims.d/CLAIM-1197.md): 1 relation(s) inside, 6 outside; also on learned-structure, realizability, formal-apparatus: Four conditions for an optimal learning policy
+- [CLAIM-1188](../../record/claims.d/CLAIM-1188.md): 1 relation(s) inside, 6 outside; also on readiness: Governance as co-developing inquiry and response
 - [CLAIM-1707](../../record/claims.d/CLAIM-1707.md): 1 relation(s) inside, 6 outside; also on learned-structure: Locating learning in a candidate system needs three tests: the experience made a difference, a change persisted in that system's retained organization, and the change contributes to the difference
-- [CLAIM-1188](../../record/claims.d/CLAIM-1188.md): 1 relation(s) inside, 5 outside; also on readiness: Governance as co-developing inquiry and response
 - [CLAIM-1345](../../record/claims.d/CLAIM-1345.md): 1 relation(s) inside, 5 outside; also on distributed-agency, will-organization: Distributed pathologies map onto organizations
 - [CLAIM-1350](../../record/claims.d/CLAIM-1350.md): 0 relation(s) inside, 5 outside; also on governing-possibility, distributed-agency: An unconstituted purpose is not an inaccessible one
 - [CLAIM-1380](../../record/claims.d/CLAIM-1380.md): 0 relation(s) inside, 5 outside; also on records-of-inquiry: Consolidation may make arguments units of work
@@ -265,12 +315,13 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1523](../../record/claims.d/CLAIM-1523.md): 0 relation(s) inside, 2 outside; also on readiness: Cheaper production makes scarce the developed capacity to direct attention, not attention as such
 - [CLAIM-1773](../../record/claims.d/CLAIM-1773.md): 1 relation(s) inside, 2 outside; also on will-organization: Curiosity can take as its object the adequacy of one's own learning and its governance, beyond the answer to a question
 - [CLAIM-1796](../../record/claims.d/CLAIM-1796.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: An organization's learning can be epistemic, procedural, volitional or reflexive, and all four can occur while a participating model stays unchanged
-- [CLAIM-1832](../../record/claims.d/CLAIM-1832.md): 0 relation(s) inside, 2 outside; also on self-correction: Developmental guidance can be compiled into an organization's dispositions, which then serve without the model that produced them, so intelligence can make itself obsolete unless the organization stays susceptible to evidence that its compiled guidance has failed
-- [CLAIM-1851](../../record/claims.d/CLAIM-1851.md): 1 relation(s) inside, 2 outside; also on gamed-evaluators: The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them
+- [CLAIM-1832](../../record/claims.d/CLAIM-1832.md): 1 relation(s) inside, 2 outside; also on self-correction: Developmental guidance can be compiled into an organization's dispositions, which then serve without the model that produced them, so intelligence can make itself obsolete unless the organization stays susceptible to evidence that its compiled guidance has failed
 - [QUESTION-530](../../record/questions.d/QUESTION-530.md): 0 relation(s) inside, 2 outside; also on distributed-agency, realizability: Is obtaining a grant of authority itself a costed transition, with a path, a peak and failure modes of its own, so that authorization is at once a cost on the budget an inquiry shares and a condition on which transitions count as reachable, and the two readings are one?
 - [QUESTION-533](../../record/questions.d/QUESTION-533.md): 0 relation(s) inside, 2 outside; also on distributed-agency: What is a transactive capacity of an organization, a competence usable only through what its members know of who can do what, of what is legible to whom and of who may authorize its use, and can the same competences be differently usable under different governance arrangements while the members' own capabilities are unchanged?
 - [TERM-238](../../record/terms.d/TERM-238.md): 1 relation(s) inside, 2 outside; also on readiness: developmental causal resolution
 - [CASE-388](../../record/cases.d/CASE-388.md): 1 relation(s) inside, 2 outside; also on distributed-agency: Proposal review regimes compared
+- [LEAD-547](../../record/leads.d/LEAD-547.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Decide whether the no-universal-memory-schema argument rests on the two information-bottleneck non-nesting claims as premises of its first step
+- [LEAD-583](../../record/leads.d/LEAD-583.md): 0 relation(s) inside, 2 outside: Decide whether the drawing-new-distinctions synthesis's claims take `learning-and-inquiry` beside `learned-structure`, as the decision adding that line gave three other claims
 - [LEAD-403](../../record/leads.d/LEAD-403.md): 0 relation(s) inside, 1 outside; also on learned-structure: Specialize a tokenizer step by step and measure at each step the cost of acquiring a held-out task family with held capabilities kept above a floor
 - No relation at all: [CLAIM-1235](../../record/claims.d/CLAIM-1235.md), [QUESTION-535](../../record/questions.d/QUESTION-535.md), [QUESTION-578](../../record/questions.d/QUESTION-578.md), [TERM-233](../../record/terms.d/TERM-233.md), [TERM-236](../../record/terms.d/TERM-236.md)
 
@@ -283,9 +334,9 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); uses [TERM-095](../../record/terms.d/TERM-095.md); complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1811](../../record/claims.d/CLAIM-1811.md)] (also: record-as-apparatus)
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); uses [TERM-092](../../record/terms.d/TERM-092.md), [TERM-095](../../record/terms.d/TERM-095.md); complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1639](../../record/claims.d/CLAIM-1639.md)] (also: record-as-apparatus)
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 35 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md)] (also: will-organization, formal-apparatus, distributed-agency, self-correction)
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 104 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); uses [TERM-095](../../record/terms.d/TERM-095.md); complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1811](../../record/claims.d/CLAIM-1811.md)] (also: record-as-apparatus)
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 83 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); uses [TERM-092](../../record/terms.d/TERM-092.md), [TERM-095](../../record/terms.d/TERM-095.md); complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1639](../../record/claims.d/CLAIM-1639.md)] (also: record-as-apparatus)
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 36 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md)] (also: will-organization, formal-apparatus, distributed-agency, self-correction)
 - [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 32 rest on it: A capability's utility is coverage under its own future [bears_on [QUESTION-558](../../record/questions.d/QUESTION-558.md); complements [CLAIM-1717](../../record/claims.d/CLAIM-1717.md), [CLAIM-1755](../../record/claims.d/CLAIM-1755.md)] (also: readiness, formal-apparatus)
 - [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 23 rest on it: Intelligence is a model of how inquiry moves its questions [rests_on [CLAIM-1575](../../record/claims.d/CLAIM-1575.md); bears_on [QUESTION-558](../../record/questions.d/QUESTION-558.md); complements [CLAIM-1106](../../record/claims.d/CLAIM-1106.md), [CLAIM-1809](../../record/claims.d/CLAIM-1809.md), [CLAIM-1842](../../record/claims.d/CLAIM-1842.md), [CLAIM-1852](../../record/claims.d/CLAIM-1852.md)] (also: readiness)
 - [CLAIM-1360](../../record/claims.d/CLAIM-1360.md), Active (interpretive, thesis), 20 rest on it: Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget (also: readiness)
@@ -296,8 +347,8 @@ lines.
 - [CLAIM-1140](../../record/claims.d/CLAIM-1140.md), Active (interpretive, thesis), 8 rest on it: Failing to persuade does not show worthlessness [rests_on [CLAIM-996](../../record/claims.d/CLAIM-996.md)] (also: distributed-agency)
 - [CLAIM-402](../../record/claims.d/CLAIM-402.md), Active (interpretive, thesis), 7 rest on it: Predictive success not via own use warrants kinds [grounds [THEORY-839](../../record/theory.d/THEORY-839.md), [THEORY-862](../../record/theory.d/THEORY-862.md); complements [CLAIM-1268](../../record/claims.d/CLAIM-1268.md)] (also: pragmatic-transport)
 - [CLAIM-1119](../../record/claims.d/CLAIM-1119.md), Active (interpretive, thesis), 7 rest on it: Alternative perspectives are legibility regimes [rests_on [CLAIM-996](../../record/claims.d/CLAIM-996.md); complements [CLAIM-1148](../../record/claims.d/CLAIM-1148.md)] (also: distributed-agency)
+- [CLAIM-1611](../../record/claims.d/CLAIM-1611.md), Active (interpretive, thesis), 7 rest on it: No memory schema is right for every user: the right one follows the user's demands and evolves with them [rests_on [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)] (also: record-as-apparatus)
 - [CLAIM-1004](../../record/claims.d/CLAIM-1004.md), Active (interpretive, thesis), 6 rest on it: Persisted perspectives as nucleation sites [bears_on [QUESTION-520](../../record/questions.d/QUESTION-520.md)] (also: distributed-agency, readiness)
-- [CLAIM-1611](../../record/claims.d/CLAIM-1611.md), Active (interpretive, thesis), 6 rest on it: No memory schema is right for every user: the right one follows the user's demands and evolves with them [rests_on [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)] (also: record-as-apparatus)
 - [CLAIM-1148](../../record/claims.d/CLAIM-1148.md), Active (interpretive, thesis), 5 rest on it: Maintained nuclei shorten time to response [rests_on [CLAIM-1004](../../record/claims.d/CLAIM-1004.md); complements [CLAIM-1119](../../record/claims.d/CLAIM-1119.md)] (also: readiness, distributed-agency)
 - [CLAIM-1002](../../record/claims.d/CLAIM-1002.md), Active (interpretive, thesis), 3 rest on it: Perspectives help only if failures independent [rests_on [CLAIM-1148](../../record/claims.d/CLAIM-1148.md); bears_on [QUESTION-520](../../record/questions.d/QUESTION-520.md)] (also: distributed-agency, readiness)
 - [CLAIM-1012](../../record/claims.d/CLAIM-1012.md), Active (interpretive, thesis), 3 rest on it: Hardest queries are not good governance [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); uses [TERM-095](../../record/terms.d/TERM-095.md); bears_on [QUESTION-524](../../record/questions.d/QUESTION-524.md)] (also: readiness)
@@ -478,8 +529,8 @@ lines.
 
 ### TERM
 
-- [TERM-095](../../record/terms.d/TERM-095.md), Active, 111 rest on it: inquiry [complements [TERM-092](../../record/terms.d/TERM-092.md), [TERM-159](../../record/terms.d/TERM-159.md), [TERM-160](../../record/terms.d/TERM-160.md)] (also: record-as-apparatus)
-- [TERM-092](../../record/terms.d/TERM-092.md), Active, 105 rest on it: inquiry frontier (formulable questions) [complements [TERM-095](../../record/terms.d/TERM-095.md), [TERM-160](../../record/terms.d/TERM-160.md)] (also: record-as-apparatus)
+- [TERM-095](../../record/terms.d/TERM-095.md), Active, 112 rest on it: inquiry [complements [TERM-092](../../record/terms.d/TERM-092.md), [TERM-159](../../record/terms.d/TERM-159.md), [TERM-160](../../record/terms.d/TERM-160.md)] (also: record-as-apparatus)
+- [TERM-092](../../record/terms.d/TERM-092.md), Active, 106 rest on it: inquiry frontier (formulable questions) [complements [TERM-095](../../record/terms.d/TERM-095.md), [TERM-160](../../record/terms.d/TERM-160.md)] (also: record-as-apparatus)
 - [TERM-160](../../record/terms.d/TERM-160.md), Active, 2 rest on it: joint inquiry frontier [complements [TERM-092](../../record/terms.d/TERM-092.md), [TERM-095](../../record/terms.d/TERM-095.md)] (also: record-as-apparatus)
 - [TERM-163](../../record/terms.d/TERM-163.md), Active, 0 rest on it: adaptive inquiry readiness (also: readiness)
 - [TERM-242](../../record/terms.d/TERM-242.md), Proposed, 5 rest on it: developmental preconditioning (also: readiness, learned-structure)
@@ -574,6 +625,12 @@ lines.
 - [LEAD-471](../../record/leads.d/LEAD-471.md), Open, 0 rest on it: Read Rothe, Lake and Gureckis on question asking, with Markant et al. and Coenen et al., for whether formulating a question is a bound of its own beside answering it [advances [CLAIM-475](../../record/claims.d/CLAIM-475.md), [QUESTION-524](../../record/questions.d/QUESTION-524.md), [TERM-092](../../record/terms.d/TERM-092.md)] (also: record-as-apparatus)
 - [LEAD-484](../../record/leads.d/LEAD-484.md), Open, 0 rest on it: Read Kontonis, Ma and Tzamos on simple questions, with Hopkins, Kane and Lovett, Ben-Eliezer et al., Diakonikolas, Kane and Ma, and Hanneke's star number, for how the query family fixes the cost of recovering a distinction [advances [CLAIM-1157](../../record/claims.d/CLAIM-1157.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md)] (also: formal-apparatus)
 - [LEAD-493](../../record/leads.d/LEAD-493.md), Open, 0 rest on it: Read Raz, Gonen, Lovett and Moshkovitz, Sharan, Sidford and Valiant, Marsden et al., Peng and Rubinstein, and Li et al. on memory lower bounds and trade-offs, for whether learning's resources trade along a frontier or each bind alone [advances [CLAIM-1157](../../record/claims.d/CLAIM-1157.md), [CLAIM-1977](../../record/claims.d/CLAIM-1977.md)] (also: realizability)
+- [LEAD-534](../../record/leads.d/LEAD-534.md), Open, 0 rest on it: Decide whether the inverse reading of intelligence is kept beside the owner's sharper reading, or dropped [advances [CLAIM-1577](../../record/claims.d/CLAIM-1577.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [QUESTION-558](../../record/questions.d/QUESTION-558.md)] (also: readiness)
+- [LEAD-547](../../record/leads.d/LEAD-547.md), Open, 0 rest on it: Decide whether the no-universal-memory-schema argument rests on the two information-bottleneck non-nesting claims as premises of its first step [advances [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: record-as-apparatus)
+- [LEAD-552](../../record/leads.d/LEAD-552.md), Open, 0 rest on it: Decide whether Theorem 15's corner point defeats the resource-bounded-learning frontier claim, leaves it standing, or narrows it to problems where a coupling is shown [advances [CLAIM-1157](../../record/claims.d/CLAIM-1157.md), [CLAIM-1197](../../record/claims.d/CLAIM-1197.md), [CLAIM-1977](../../record/claims.d/CLAIM-1977.md)] (also: realizability)
+- [LEAD-583](../../record/leads.d/LEAD-583.md), Open, 0 rest on it: Decide whether the drawing-new-distinctions synthesis's claims take `learning-and-inquiry` beside `learned-structure`, as the decision adding that line gave three other claims
+- [LEAD-588](../../record/leads.d/LEAD-588.md), Open, 0 rest on it: Decide whether the verifier-quality theory takes the reader's revised statement and promote_when from the note of 2026-11-22 [advances [QUESTION-388](../../record/questions.d/QUESTION-388.md), [THEORY-1776](../../record/theory.d/THEORY-1776.md)] (also: formal-apparatus, records-of-inquiry, gamed-evaluators, realizability, distributed-agency)
+- [LEAD-601](../../record/leads.d/LEAD-601.md), Open, 0 rest on it: Decide whether the claim on levels of learning is restated with the exchange's five achievements [advances [CLAIM-1831](../../record/claims.d/CLAIM-1831.md)]
 
 ## Existing accounts
 

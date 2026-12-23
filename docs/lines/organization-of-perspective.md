@@ -19,7 +19,7 @@ how a perspective is organized, held and changed by an individual or a collectiv
 | TERM | 2 | 2 | 0 | 0 | 4 |
 | CASE | 5 | 1 | 0 | 0 | 6 |
 | ARG | 0 | 8 | 3 | 0 | 11 |
-| LEAD | 9 | 0 | 0 | 0 | 9 |
+| LEAD | 10 | 0 | 0 | 0 | 10 |
 
 ## Open questions
 
@@ -66,10 +66,28 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-2687](../../record/theory.d/THEORY-2687.md) — Only a kind, a rigid sortal, supplies identity: phases and roles restrict a kind, and mixins span kinds without supplying it *(Proposed)* ← [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [CLAIM-2035](../../record/claims.d/CLAIM-2035.md), [CLAIM-2038](../../record/claims.d/CLAIM-2038.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-352](../../record/arguments.d/ARG-352.md)
+- [NOTE-1074](../../record/notes.d/NOTE-1074.md) — Wacquant — A concise genealogy and anatomy of habitus *(Read)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md), [TERM-072](../../record/terms.d/TERM-072.md), [CASE-130](../../record/cases.d/CASE-130.md)
+- [NOTE-1075](../../record/notes.d/NOTE-1075.md) — Swidler — Culture in action *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md), [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1078](../../record/notes.d/NOTE-1078.md) — Sewell — A theory of structure *(Read)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md), [TERM-072](../../record/terms.d/TERM-072.md), [CASE-133](../../record/cases.d/CASE-133.md)
+- [NOTE-2466](../../record/notes.d/NOTE-2466.md) — Hurley — The shared circuits model (SCM) *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md), [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-605](../../record/questions.d/QUESTION-605.md), [QUESTION-608](../../record/questions.d/QUESTION-608.md)
+- [NOTE-2516](../../record/notes.d/NOTE-2516.md) — Kirchhoff and Kiverstein (2020), Attuning to the World *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md)
+- [NOTE-2588](../../record/notes.d/NOTE-2588.md) — Godfrey-Smith — Darwinian Populations and Natural Selection, Chapter 4 (2008 sample) *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-2031](../../record/claims.d/CLAIM-2031.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md), [LEAD-523](../../record/leads.d/LEAD-523.md)
 - [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [ARG-289](../../record/arguments.d/ARG-289.md)
 - [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-604](../../record/questions.d/QUESTION-604.md), [ARG-300](../../record/arguments.d/ARG-300.md)
 - [THEORY-2686](../../record/theory.d/THEORY-2686.md) — Meta-properties of rigidity, identity, unity and dependence constrain what may subsume what, and every entity instantiates a unique most general property carrying its identity criterion *(Proposed)* ← [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-351](../../record/arguments.d/ARG-351.md)
 - [THEORY-2688](../../record/theory.d/THEORY-2688.md) — Combining rigidity, identity, own identity and dependence gives 24 combinations, cut to 14 by two entailments, that fall into 8 kinds of property *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-350](../../record/arguments.d/ARG-350.md), [ARG-351](../../record/arguments.d/ARG-351.md)
+- [NOTE-1077](../../record/notes.d/NOTE-1077.md) — Abbott — Linked ecologies (through its French precursor) *(Skimmed)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CASE-133](../../record/cases.d/CASE-133.md)
+- [NOTE-1090](../../record/notes.d/NOTE-1090.md) — Rogers Commission — Report on the Space Shuttle Challenger accident *(Skimmed)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md), [CASE-138](../../record/cases.d/CASE-138.md)
+- [NOTE-1092](../../record/notes.d/NOTE-1092.md) — Penglase — The unspoken whiteness of Brazilian jiu-jitsu *(Read)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CASE-130](../../record/cases.d/CASE-130.md)
+- [NOTE-2455](../../record/notes.d/NOTE-2455.md) — Pham — Social Groups, Structure, and Change *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md), [TERM-071](../../record/terms.d/TERM-071.md)
+- [NOTE-2459](../../record/notes.d/NOTE-2459.md) — Rietveld and Kiverstein — A Rich Landscape of Affordances, in Russian translation *(Read)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2470](../../record/notes.d/NOTE-2470.md) — Gallagher — The socially extended mind *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [NOTE-2484](../../record/notes.d/NOTE-2484.md) — The limits of individualism are not the limits of rationality *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-604](../../record/questions.d/QUESTION-604.md), [QUESTION-605](../../record/questions.d/QUESTION-605.md)
+- [NOTE-2507](../../record/notes.d/NOTE-2507.md) — Werner & Hardt — Actions, routines, and the common pool of opportunities *(Read)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [QUESTION-562](../../record/questions.d/QUESTION-562.md)
+- [NOTE-2515](../../record/notes.d/NOTE-2515.md) — Hurley — Unity and Objectivity *(Read)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md), [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2524](../../record/notes.d/NOTE-2524.md) — Petersson — Team Reasoning and Collective Intentionality *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [QUESTION-604](../../record/questions.d/QUESTION-604.md)
+- [NOTE-2586](../../record/notes.d/NOTE-2586.md) — Godfrey-Smith — Darwinian Individuals *(Read)* ← [CLAIM-2031](../../record/claims.d/CLAIM-2031.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md), [TERM-071](../../record/terms.d/TERM-071.md)
+- [NOTE-2589](../../record/notes.d/NOTE-2589.md) — Santelices — How many kinds of individual are there? *(Read)* ← [CLAIM-2031](../../record/claims.d/CLAIM-2031.md), [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md)
 - [THEORY-1279](../../record/theory.d/THEORY-1279.md) — Radial categories change as they are applied *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-1284](../../record/theory.d/THEORY-1284.md) — Organization is a secondary effect of change *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-2584](../../record/theory.d/THEORY-2584.md) — Individual rationality can require acting as part of a collective agent *(Proposed)* ← [QUESTION-604](../../record/questions.d/QUESTION-604.md), [ARG-293](../../record/arguments.d/ARG-293.md)
@@ -77,6 +95,25 @@ through it.
 - [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-294](../../record/arguments.d/ARG-294.md)
 - [THEORY-2679](../../record/theory.d/THEORY-2679.md) — For Darwinian purposes reproduction is graded and permissive, and needs only a countable individual *(Proposed)* ← [CLAIM-2032](../../record/claims.d/CLAIM-2032.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md)
 - [THEORY-2684](../../record/theory.d/THEORY-2684.md) — Kinds of individual are the combinations of three individuality attributes, each present or absent *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md), [ARG-346](../../record/arguments.d/ARG-346.md)
+- [NOTE-1072](../../record/notes.d/NOTE-1072.md) — FEMA — National Incident Management System, third edition *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1087](../../record/notes.d/NOTE-1087.md) — Helmreich, Merritt & Wilhelm — The evolution of Crew Resource Management training *(Read)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1089](../../record/notes.d/NOTE-1089.md) — Acharya, Blackwell & Sen — The political legacy of American slavery *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CASE-133](../../record/cases.d/CASE-133.md)
+- [NOTE-1173](../../record/notes.d/NOTE-1173.md) — Olsson et al. — In-context learning and induction heads *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [TERM-071](../../record/terms.d/TERM-071.md)
+- [NOTE-1186](../../record/notes.d/NOTE-1186.md) — Bayazit, Mueller and Bosselut — Crosscoding through time *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [TERM-071](../../record/terms.d/TERM-071.md)
+- [NOTE-1188](../../record/notes.d/NOTE-1188.md) — Wang, Hoogland, van Wingerden, Furman and Murfet — Refined local learning coefficients of attention heads *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [TERM-071](../../record/terms.d/TERM-071.md)
+- [NOTE-1373](../../record/notes.d/NOTE-1373.md) — Marquis and Tilcsik — Imprinting: toward a multilevel theory *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [NOTE-1386](../../record/notes.d/NOTE-1386.md) — Feldman and Pentland — Reconceptualizing organizational routines *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [NOTE-1891](../../record/notes.d/NOTE-1891.md) — Lovett and Riedener (2021) — Group Agents and Moral Status: What Can We Owe to Organizations? *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [NOTE-1895](../../record/notes.d/NOTE-1895.md) — Thompson (2022) — Groups as intergenerational agents: Responsibility through time and change *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [NOTE-2456](../../record/notes.d/NOTE-2456.md) — Schönherr and Westra — Beyond 'Interaction': How to Understand Social Effects on Social Cognition *(Read)* ← [QUESTION-605](../../record/questions.d/QUESTION-605.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md)
+- [NOTE-2462](../../record/notes.d/NOTE-2462.md) — Gallagher & Petracca — Trust as the glue of cognitive institutions *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [NOTE-2464](../../record/notes.d/NOTE-2464.md) — Sani, Herrera and Bowe — Perceived collective continuity and ingroup identification as defence against death awareness *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [NOTE-2487](../../record/notes.d/NOTE-2487.md) — De Jaegher, Di Paolo and Gallagher — Can social interaction constitute social cognition? *(Read)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md), [LEAD-449](../../record/leads.d/LEAD-449.md)
+- [NOTE-2491](../../record/notes.d/NOTE-2491.md) — Nave — Every body’s gotta eat: why autonomous systems can’t live on prediction-error minimization alone *(Skimmed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2525](../../record/notes.d/NOTE-2525.md) — Moles Velázquez — Autonomy, free speech and mental contamination *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-562](../../record/questions.d/QUESTION-562.md)
+- [NOTE-2530](../../record/notes.d/NOTE-2530.md) — Hurley and Noë — Neural Plasticity and Consciousness *(Read)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md), [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2537](../../record/notes.d/NOTE-2537.md) — Browne — Why should we team reason? *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-604](../../record/questions.d/QUESTION-604.md)
+- [NOTE-2584](../../record/notes.d/NOTE-2584.md) — Godfrey-Smith — Agents and acacias *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-2031](../../record/claims.d/CLAIM-2031.md)
 - [THEORY-060](../../record/theory.d/THEORY-060.md) — Life story is the form of diachronic identity *(Proposed)* ← [CASE-137](../../record/cases.d/CASE-137.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [TERM-071](../../record/terms.d/TERM-071.md)
 - [THEORY-418](../../record/theory.d/THEORY-418.md) — New individuality needs collaboration and closure *(Proposed)* ← [TERM-071](../../record/terms.d/TERM-071.md)
@@ -99,6 +136,46 @@ through it.
 - [THEORY-2685](../../record/theory.d/THEORY-2685.md) — Conflicts persist as semi-independent discourses through their couplings with other conflicts *(Proposed)* ← [QUESTION-639](../../record/questions.d/QUESTION-639.md)
 - [LIT-1902](../../record/literature.d/LIT-1902.md) — Agency Without Agents: Affective Forces, Communicative Events, and Organizational Becomings *(Active)* ← [ARG-044](../../record/arguments.d/ARG-044.md)
 - [LIT-3729](../../record/literature.d/LIT-3729.md) — Attuning to the World: The Diachronic Constitution of the Extended Conscious Mind *(Active)* ← [CLAIM-1971](../../record/claims.d/CLAIM-1971.md)
+- [NOTE-1057](../../record/notes.d/NOTE-1057.md) — Safron, Klimaj & Sheikhbahaee — IWMT and the Human Consciousness Hypothesis *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1058](../../record/notes.d/NOTE-1058.md) — Chandia-Jorquera et al. — Neurophenomenological signatures of pure awareness in Transcendental Meditation *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1059](../../record/notes.d/NOTE-1059.md) — Lee-Youngzie et al. — Towards a mathematical structure of global phenomenal consciousness *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1063](../../record/notes.d/NOTE-1063.md) — Laukkonen, Friston & Chandaria — A beautiful loop *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1066](../../record/notes.d/NOTE-1066.md) — Carruthers & Gennaro — Higher-Order Theories of Consciousness (SEP) *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1067](../../record/notes.d/NOTE-1067.md) — Barrett et al. — The theory of constructed emotion: more than a feeling *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1068](../../record/notes.d/NOTE-1068.md) — Lycan — Representational Theories of Consciousness (SEP) *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1069](../../record/notes.d/NOTE-1069.md) — Gurnee — Verbalizable representations form a global workspace in language models *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1070](../../record/notes.d/NOTE-1070.md) — Woods, Windt & Carter — Contentless experiences in meditation are neither truly contentless nor identical *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1073](../../record/notes.d/NOTE-1073.md) — Jensen Hughes — Post-incident analysis of the Brookhollow Apartment fire *(Read)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md)
+- [NOTE-1076](../../record/notes.d/NOTE-1076.md) — Pierson — Increasing returns, path dependence and the study of politics (working paper) *(Read)* ← [CASE-133](../../record/cases.d/CASE-133.md)
+- [NOTE-1082](../../record/notes.d/NOTE-1082.md) — Radvansky et al. — Walking through doorways causes forgetting: further explorations *(Read)* ← [TERM-071](../../record/terms.d/TERM-071.md)
+- [NOTE-1086](../../record/notes.d/NOTE-1086.md) — NTSB — United Airlines Flight 173, Portland, 1978 *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-1153](../../record/notes.d/NOTE-1153.md) — Wolpert & Tumer — Optimal reward functions in distributed reinforcement learning *(Read)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md)
+- [NOTE-1180](../../record/notes.d/NOTE-1180.md) — Rosen-Zvi, Chemudugunta, Griffiths, Smyth and Steyvers — Learning author-topic models from text corpora *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-1183](../../record/notes.d/NOTE-1183.md) — Wang, Hu, Du, Cheng, Wang and Zou — Fine-tuning mechanisms of LLMs via circuit analysis *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1360](../../record/notes.d/NOTE-1360.md) — Franklin — The Autobiography of Benjamin Franklin *(Read)* ← [CASE-143](../../record/cases.d/CASE-143.md)
+- [NOTE-1361](../../record/notes.d/NOTE-1361.md) — International Court of Justice — Chagos advisory opinion *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1365](../../record/notes.d/NOTE-1365.md) — Human Rights Watch — That's When the Nightmare Started *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1389](../../record/notes.d/NOTE-1389.md) — Gioia, Schultz and Corley — Organizational identity, image, and adaptive instability *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-1405](../../record/notes.d/NOTE-1405.md) — Pettigrew and Tropp — Meta-analytic tests of three mediators of contact *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1408](../../record/notes.d/NOTE-1408.md) — Pettigrew — Intergroup contact theory *(Read)* ← [CLAIM-417](../../record/claims.d/CLAIM-417.md)
+- [NOTE-1411](../../record/notes.d/NOTE-1411.md) — Seeley et al. — Stop signals provide cross inhibition in honeybee swarms *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1482](../../record/notes.d/NOTE-1482.md) — Bencherki — A pre-individual perspective to organizational action *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1484](../../record/notes.d/NOTE-1484.md) — Bencherki, Brummans & Vézy — Agency without agents *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1489](../../record/notes.d/NOTE-1489.md) — Tsoukas & Chia — On organizational becoming *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-1512](../../record/notes.d/NOTE-1512.md) — Marks, Lindsey & Olah — The Persona Selection Model *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2429](../../record/notes.d/NOTE-2429.md) — Between a role and identification. Understanding BDSM practices from practitioners' perspective *(Read)* ← [QUESTION-257](../../record/questions.d/QUESTION-257.md)
+- [NOTE-2452](../../record/notes.d/NOTE-2452.md) — Gillett, Whyte, Hewitson & Kaplan — Defending the use of the mutual manipulability criterion in the extended cognition debate *(Read)* ← [LEAD-449](../../record/leads.d/LEAD-449.md)
+- [NOTE-2454](../../record/notes.d/NOTE-2454.md) — Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack *(Read)* ← [CLAIM-424](../../record/claims.d/CLAIM-424.md)
+- [NOTE-2457](../../record/notes.d/NOTE-2457.md) — Slaby, Mühlhoff and Wüschner — Affective Arrangements *(Read)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md)
+- [NOTE-2458](../../record/notes.d/NOTE-2458.md) — Petracca & Gallagher — Norms are relational *(Read)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [NOTE-2460](../../record/notes.d/NOTE-2460.md) — Jurgens and Kirchhoff — Enactive social cognition: Diachronic constitution & coupled anticipation *(Read)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md)
+- [NOTE-2461](../../record/notes.d/NOTE-2461.md) — Rust — Minimal Group Agency: A Bio-Social Ontology *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2463](../../record/notes.d/NOTE-2463.md) — Baumgartner & Wilutzky — Is it possible to experimentally determine the extension of cognition? *(Read)* ← [LEAD-449](../../record/leads.d/LEAD-449.md)
+- [NOTE-2496](../../record/notes.d/NOTE-2496.md) — Downey — Radical Sensorimotor Enactivism, chapter four on split-brain syndrome *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2500](../../record/notes.d/NOTE-2500.md) — García-Godínez — From group to institutional agency *(Read)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [NOTE-2502](../../record/notes.d/NOTE-2502.md) — Godfrey-Smith — review of Schechter, Self-Consciousness and 'Split' Brains *(Read)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2514](../../record/notes.d/NOTE-2514.md) — Godfrey-Smith — Gradualism and the Evolution of Experience *(Skimmed)* ← [TERM-072](../../record/terms.d/TERM-072.md)
+- [NOTE-2590](../../record/notes.d/NOTE-2590.md) — Bramsen — The Micro-Sociology of Peace and Conflict, chapters 1 and 5 *(Read)* ← [CLAIM-2015](../../record/claims.d/CLAIM-2015.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -117,19 +194,15 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-424](../../record/claims.d/CLAIM-424.md): 1 relation(s) inside, 14 outside; also on distributed-agency: Reflexive governance is a capacity some have
 - [CLAIM-1564](../../record/claims.d/CLAIM-1564.md): 0 relation(s) inside, 7 outside; also on will-organization, self-correction: Affective governance can transform its members' concerns, not only select among them
 - [CLAIM-1864](../../record/claims.d/CLAIM-1864.md): 0 relation(s) inside, 6 outside; also on dependence-and-domination: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it
 - [ARG-025](../../record/arguments.d/ARG-025.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Matched trajectories → organizational self
-- [QUESTION-257](../../record/questions.d/QUESTION-257.md): 1 relation(s) inside, 4 outside; also on distributed-agency: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?
-- [CASE-138](../../record/cases.d/CASE-138.md): 1 relation(s) inside, 4 outside; also on will-organization, distributed-agency, self-correction: Challenger to Columbia
 - [LEAD-236](../../record/leads.d/LEAD-236.md): 0 relation(s) inside, 3 outside; also on distributed-agency: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds
-- [CLAIM-2015](../../record/claims.d/CLAIM-2015.md): 1 relation(s) inside, 2 outside; also on distributed-agency: A sustained conflict can reorganize which distinctions carry significance for its members
-- [CASE-143](../../record/cases.d/CASE-143.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
+- [CASE-143](../../record/cases.d/CASE-143.md): 1 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
 - [LEAD-120](../../record/leads.d/LEAD-120.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
 - [LEAD-326](../../record/leads.d/LEAD-326.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network
 - [CASE-462](../../record/cases.d/CASE-462.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief
-- No relation at all: [QUESTION-562](../../record/questions.d/QUESTION-562.md), [QUESTION-606](../../record/questions.d/QUESTION-606.md), [TERM-121](../../record/terms.d/TERM-121.md), [TERM-256](../../record/terms.d/TERM-256.md)
+- No relation at all: [QUESTION-606](../../record/questions.d/QUESTION-606.md), [TERM-121](../../record/terms.d/TERM-121.md), [TERM-256](../../record/terms.d/TERM-256.md)
 
 ## All members
 
@@ -211,6 +284,7 @@ lines.
 - [LEAD-326](../../record/leads.d/LEAD-326.md), Open, 0 rest on it: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network (also: distributed-agency)
 - [LEAD-449](../../record/leads.d/LEAD-449.md), Open, 0 rest on it: Design interventions that tell influencing, enabling, reproducing and governing a perspective apart [advances [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md)] (also: distributed-agency)
 - [LEAD-523](../../record/leads.d/LEAD-523.md), Open, 0 rest on it: Read Godfrey-Smith on Darwinian space, for whether classifying individuals by their profile across several dimensions already states the persistence-profile hypothesis [advances [CLAIM-2031](../../record/claims.d/CLAIM-2031.md), [QUESTION-639](../../record/questions.d/QUESTION-639.md)] (also: distributed-agency)
+- [LEAD-614](../../record/leads.d/LEAD-614.md), Open, 0 rest on it: Decide whether the term for persistence gains conditional persistence as a sense [advances [TERM-071](../../record/terms.d/TERM-071.md)] (also: distributed-agency)
 
 ## Existing accounts
 
