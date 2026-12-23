@@ -25,13 +25,13 @@ without that owner being a further executive entity. Its title names the
 fiction of a single owner, and Clive Wearing was to be its opening case.
 
 The claims the record holds for it include these. The single owner of a
-response is constructed (CLAIM-355). A perspective does not make an agent
-(CLAIM-418). Selves are better described as organizational perspectives
-(CLAIM-417). Self-like unity needs no singular perspective (CLAIM-1019).
+response is constructed ([CLAIM-355](../claims.d/CLAIM-355.md)). A perspective does not make an agent
+([CLAIM-418](../claims.d/CLAIM-418.md)). Selves are better described as organizational perspectives
+([CLAIM-417](../claims.d/CLAIM-417.md)). Self-like unity needs no singular perspective ([CLAIM-1019](../claims.d/CLAIM-1019.md)).
 Authority over conduct in self-governance should come from grounds, not
-visibility or apparent popularity (CLAIM-425), with the counter that a
+visibility or apparent popularity ([CLAIM-425](../claims.d/CLAIM-425.md)), with the counter that a
 judgement whose popularity helps make it true has evidence in its
-popularity (CLAIM-426).
+popularity ([CLAIM-426](../claims.d/CLAIM-426.md)).
 
 ## Form and state
 
@@ -45,9 +45,9 @@ essay exists in the repository, and there are no chapters and no executive
 summary.
 
 The work has nine members, all claims: three in force and six Proposed.
-Four of them (CLAIM-1019, CLAIM-1039, CLAIM-1128 and CLAIM-1133, on teams
+Four of them ([CLAIM-1019](../claims.d/CLAIM-1019.md), [CLAIM-1039](../claims.d/CLAIM-1039.md), [CLAIM-1128](../claims.d/CLAIM-1128.md) and [CLAIM-1133](../claims.d/CLAIM-1133.md), on teams
 and self-like unity) come from a later exchange, "Explain First Contact RL"
-of 2026-11-22. Clive Wearing is filed as CASE-137, which is not a member.
+of 2026-11-22. Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md), which is not a member.
 
 ## Read more
 

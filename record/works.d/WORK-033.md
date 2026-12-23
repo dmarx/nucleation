@@ -36,14 +36,14 @@ development comes to depend on protecting injustice.
 
 Another organization of the material of political-economy-of-alignment. A55
 offered itself as that manuscript's spine, and the owner kept it beside the
-manuscript rather than in its place (ADR-180). Like that work, it is part of
+manuscript rather than in its place ([ADR-180](../decisions.d/ADR-180.md)). Like that work, it is part of
 organizational-origins-of-misalignment, and its members carry that work's
 term too. There is no manuscript: A55 and A56 are turns of the exchange, and
 none has been drafted in this organization. The work has no chapters,
 outline or executive summary. It has 24 members, all claims, 12 in force and
 12 Proposed, each stated, used or cited by A55 or A56. Those most relied on
-are CLAIM-277, trust as a regularity of earned grants; CLAIM-738, that rights,
-demands and commitments are distinct; and CLAIM-1896, that an environment of
+are [CLAIM-277](../claims.d/CLAIM-277.md), trust as a regularity of earned grants; [CLAIM-738](../claims.d/CLAIM-738.md), that rights,
+demands and commitments are distinct; and [CLAIM-1896](../claims.d/CLAIM-1896.md), that an environment of
 immediately available options short-circuits an endorsed pursuit.
 
 ## Read more
@@ -51,4 +51,4 @@ immediately available options short-circuits an endorsed pursuit.
 There is no manuscript folder for this work. The umbrella's is
 scratch/manuscripts/organizational-origins-of-misalignment/. The work's map
 lists the members, the open questions they bear on and the load-bearing
-members. The work was added by ADR-180, beside the work ADR-177 added.
+members. The work was added by [ADR-180](../decisions.d/ADR-180.md), beside the work [ADR-177](../decisions.d/ADR-177.md) added.

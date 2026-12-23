@@ -24,17 +24,17 @@ The manuscript treats an organizational perspective as a historically
 realized pattern through which information becomes salient, interpretable,
 evaluable and consequential for action. It keeps that pattern apart from
 its carriers, its lineage, the agents it serves and phenomenal
-subjectivity. A perspective does not make an agent (CLAIM-418), and a
-perspective persists by transmission, not by resemblance (CLAIM-329).
+subjectivity. A perspective does not make an agent ([CLAIM-418](../claims.d/CLAIM-418.md)), and a
+perspective persists by transmission, not by resemblance ([CLAIM-329](../claims.d/CLAIM-329.md)).
 
 The claims it argues, as the record holds them, include these. The
 record's earlier "selves" are better described as organizational
-perspectives (CLAIM-417, the owner's thesis). A recorded correction is not
-a maintained one (CLAIM-422). Some organized systems have a capacity for
+perspectives ([CLAIM-417](../claims.d/CLAIM-417.md), the owner's thesis). A recorded correction is not
+a maintained one ([CLAIM-422](../claims.d/CLAIM-422.md)). Some organized systems have a capacity for
 reflexive governance, making the conditions of their own interpretation,
-evaluation and action available for revision (CLAIM-424). Influence
-persists in three separable ways (CLAIM-420), and political timescales are
-not merely nested (CLAIM-423). Its cases are Clive Wearing, Challenger and
+evaluation and action available for revision ([CLAIM-424](../claims.d/CLAIM-424.md)). Influence
+persists in three separable ways ([CLAIM-420](../claims.d/CLAIM-420.md)), and political timescales are
+not merely nested ([CLAIM-423](../claims.d/CLAIM-423.md)). Its cases are Clive Wearing, Challenger and
 aviation safety, and party realignment and commitments across political
 succession.
 
@@ -53,15 +53,15 @@ summary.
 
 The work has 14 members: nine claims (seven in force, two Proposed), one
 open question, three cases and one Proposed argument. The cases its
-summary names are filed (Clive Wearing as CASE-137, Challenger to Columbia
-as CASE-138, United 173 and Crew Resource Management as CASE-127,
-realignment as CASE-133), but none of them is a member.
+summary names are filed (Clive Wearing as [CASE-137](../cases.d/CASE-137.md), Challenger to Columbia
+as [CASE-138](../cases.d/CASE-138.md), United 173 and Crew Resource Management as [CASE-127](../cases.d/CASE-127.md),
+realignment as [CASE-133](../cases.d/CASE-133.md)), but none of them is a member.
 
 ## Read more
 
 The exchange is reconstructed in the workbench entry for 2026-10-22, which
 records the manuscript and the work's registration. The work's map lists
 its members, the open questions they bear on and its load-bearing claims.
-No decision added the work. ADR-146 added a line of the same name, which
-is a different vocabulary, and ADR-149 counts the work among the atlas's
+No decision added the work. [ADR-146](../decisions.d/ADR-146.md) added a line of the same name, which
+is a different vocabulary, and [ADR-149](../decisions.d/ADR-149.md) counts the work among the atlas's
 articles.

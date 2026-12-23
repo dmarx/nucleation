@@ -25,11 +25,11 @@ Resource Management, and its subject the organization of practical
 authority.
 
 The record holds two claims for it. A recorded correction is not a
-maintained one (CLAIM-422): a successful act, an executable procedure and
+maintained one ([CLAIM-422](../claims.d/CLAIM-422.md)): a successful act, an executable procedure and
 a maintained organizational capacity are different things. And some
 organized systems have a capacity for reflexive governance, making the
 conditions of their own interpretation, evaluation and action available
-for examination and revision (CLAIM-424).
+for examination and revision ([CLAIM-424](../claims.d/CLAIM-424.md)).
 
 ## Form and state
 
@@ -44,8 +44,8 @@ summary.
 
 The work has two members, both claims in force, and both are members of
 `organization-of-perspective` as well. Its cases are filed, Challenger to
-Columbia as CASE-138 and United 173 and Crew Resource Management as
-CASE-127, and neither is a member.
+Columbia as [CASE-138](../cases.d/CASE-138.md) and United 173 and Crew Resource Management as
+[CASE-127](../cases.d/CASE-127.md), and neither is a member.
 
 ## Read more
 

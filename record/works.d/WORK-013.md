@@ -41,8 +41,8 @@ mechanisms settles.
 The overview says that most of the series' results are about models. They
 show that a mechanism can do what is claimed and that two descriptions can
 come apart, not that any real organization works that way. Its most
-relied-on members include CLAIM-027, that the effective regime is set by
-maintained relations, and CLAIM-283, that claimed precedence is not
+relied-on members include [CLAIM-027](../claims.d/CLAIM-027.md), that the effective regime is set by
+maintained relations, and [CLAIM-283](../claims.d/CLAIM-283.md), that claimed precedence is not
 granted authority.
 
 ## Form and state
@@ -59,7 +59,7 @@ and the motivating drafts verbatim. There is no executive summary.
 
 It has 447 members: 430 claims (364 in force, 66 Proposed) and 17 ARGs (13
 in force, 4 Proposed). Six of its articles are precursor chapters of works
-in the research program's factorization (ADR-169).
+in the research program's factorization ([ADR-169](../decisions.d/ADR-169.md)).
 
 ## Read more
 
@@ -67,4 +67,4 @@ The series is in scratch/manuscripts/governance-of-becoming/: README.md,
 00-overview.md and METHOD.md, then 01-identity-of-organization.md and
 03-contracts-we-become.md to 09-political-economy-of-dependence.md. The
 work's map gives its members and load-bearing members. The work was added
-by ADR-147; see also ADR-149 and ADR-169.
+by [ADR-147](../decisions.d/ADR-147.md); see also [ADR-149](../decisions.d/ADR-149.md) and [ADR-169](../decisions.d/ADR-169.md).

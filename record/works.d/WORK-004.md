@@ -22,19 +22,19 @@ The work proposes that a self is a metastable, recursively composed
 organization of processes. Those processes transform shared meaning and
 allocate authority to one another by endorsement. On this view trust,
 specialization and higher-level agency emerge rather than being imposed.
-Trust is a regularity of earned grants (CLAIM-277), and a process that
-claims precedence has not thereby been granted authority (CLAIM-283).
+Trust is a regularity of earned grants ([CLAIM-277](../claims.d/CLAIM-277.md)), and a process that
+claims precedence has not thereby been granted authority ([CLAIM-283](../claims.d/CLAIM-283.md)).
 
 The work keeps two questions apart. The explanatory one is whether habit,
 akrasia, rumination, rigidity and insight are regimes of one organization
-(CLAIM-286). The constitutive one is what makes such an organization a
+([CLAIM-286](../claims.d/CLAIM-286.md)). The constitutive one is what makes such an organization a
 self, and its answer is that a self governs the conditions of its own
-persistence (CLAIM-284). Its observable case is r/place, the shared pixel
+persistence ([CLAIM-284](../claims.d/CLAIM-284.md)). Its observable case is r/place, the shared pixel
 canvas, where the same edit can denoise for one group and destroy for
-another (CLAIM-279), and a persistent product is not a persistent producer
-(CLAIM-280). Its limitations section grants the main objection against it,
+another ([CLAIM-279](../claims.d/CLAIM-279.md)), and a persistent product is not a persistent producer
+([CLAIM-280](../claims.d/CLAIM-280.md)). Its limitations section grants the main objection against it,
 that a sufficiently flexible operator framework could redescribe almost
-any dynamical process, and the counter CLAIM-288 is a member for that
+any dynamical process, and the counter [CLAIM-288](../claims.d/CLAIM-288.md) is a member for that
 section.
 
 ## Form and state
@@ -45,7 +45,7 @@ on 2026-10-13 and registered as a work later that day at the owner's word,
 without a decision. The record does not hold the outline's text, and there
 are no chapters and no executive summary. The work has 20 members: 19
 claims (14 in force, five Proposed) and one Proposed argument. r/place is
-filed as CASE-079, which is not a member.
+filed as [CASE-079](../cases.d/CASE-079.md), which is not a member.
 
 ## Read more
 

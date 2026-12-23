@@ -34,8 +34,8 @@ educators.
 It uses the record as a reference implementation of the governed research
 record underneath, not of a complete publishing system. It asks what tests
 would show that hyperarticles are better. Its most relied-on members
-include CLAIM-523, CLAIM-469, that luria is an apparatus for a record's
-objects, and CLAIM-178, that a manuscript is a view over the argument.
+include [CLAIM-523](../claims.d/CLAIM-523.md), [CLAIM-469](../claims.d/CLAIM-469.md), that luria is an apparatus for a record's
+objects, and [CLAIM-178](../claims.d/CLAIM-178.md), that a manuscript is a view over the argument.
 
 ## Form and state
 
@@ -46,11 +46,11 @@ with an abstract, ten sections and a conclusion, kept verbatim with the
 other two. It has no manuscript folder, no chapters and no executive
 summary.
 
-It has 23 members, all claims: 8 in force and 15 Proposed. ADR-145 records
+It has 23 members, all claims: 8 in force and 15 Proposed. [ADR-145](../decisions.d/ADR-145.md) records
 that 15 of its first 20 members were filed from the same exchange.
 
 ## Read more
 
 The text is Article 3 of scratch/atlas/a45-three-articles.md. The work's
 map gives its members and load-bearing members. The work was added by
-ADR-145, and ADR-149 counts it among the atlas's articles.
+[ADR-145](../decisions.d/ADR-145.md), and [ADR-149](../decisions.d/ADR-149.md) counts it among the atlas's articles.

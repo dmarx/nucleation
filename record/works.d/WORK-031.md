@@ -33,12 +33,12 @@ benchmark succession; and the governance of scientific progress.
 
 A work added at the end of the research program's factorization. It has no
 manuscript, no chapters, no outline, no executive summary and no members.
-ADR-169 left its membership for later: the paste's own claims were to be
+[ADR-169](../decisions.d/ADR-169.md) left its membership for later: the paste's own claims were to be
 read for it once they were filed. No entry carries it yet, so its map is
 empty. Whether a work with no members should be set aside is the owner's
-call (ADR-tmpmxdj1).
+call ([ADR-tmpmxdj1](../decisions.d/ADR-tmpmxdj1.md)).
 
 ## Read more
 
 There is no manuscript folder. The work's map exists but lists nothing. The
-work was added by ADR-169.
+work was added by [ADR-169](../decisions.d/ADR-169.md).

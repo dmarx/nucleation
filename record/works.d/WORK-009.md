@@ -26,7 +26,7 @@ and treaties, and generational memory. These processes reproduce, contest
 and transform the authority through which the commitment is enacted. The
 Paris Agreement is its case.
 
-What the record holds of this argument is CLAIM-423, the essay's one
+What the record holds of this argument is [CLAIM-423](../claims.d/CLAIM-423.md), the essay's one
 member. It says that such components are not merely nested by timescale:
 their different horizons affect which forms of influence each can
 accumulate, exercise and keep, so a state can stay continuous as an actor
@@ -42,13 +42,13 @@ the four were later folded. The essay exists only as A33's plan for it,
 in the exchange. The record keeps no essay text, no manuscript folder, no
 chapters and no executive summary.
 
-It has one member, CLAIM-423 (Active), which is also a member of
+It has one member, [CLAIM-423](../claims.d/CLAIM-423.md) (Active), which is also a member of
 organization-of-perspective, governance-of-possibility and
 organizational-origins-of-misalignment. No member is load-bearing.
 
 ## Read more
 
 The work's map lists its member and the open question it bears on,
-QUESTION-440. No decision added the work. The filing is told in the
+[QUESTION-440](../questions.d/QUESTION-440.md). No decision added the work. The filing is told in the
 workbench entry of 2026-10-22, record/workbench.d/2026/10/22/103821.md, at
 U33.

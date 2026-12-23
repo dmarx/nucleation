@@ -41,25 +41,25 @@ works yet.
 
 ## Form and state
 
-A series whose articles are works of their own (ADR-149). Its three entry
+A series whose articles are works of their own ([ADR-149](../decisions.d/ADR-149.md)). Its three entry
 points, the theory, the implementation and the publication, are the works
 `conditions-of-correction`, `luria-beyond-software` and `hyperarticles`
-(ADR-145). Other scopes that are works, among them
+([ADR-145](../decisions.d/ADR-145.md)). Other scopes that are works, among them
 `from-obstruction-to-reorganization`, `organization-of-will` and
 `governance-of-possibility`, keep their own membership. Each of the
-fifteen scopes is documented as a line (ADR-146).
+fifteen scopes is documented as a line ([ADR-146](../decisions.d/ADR-146.md)).
 
 The atlas's own members are the claims and arguments its prose states, not
 the codes its fiber lists cite. Its map counts 72: 54 claims and 18
 arguments, 17 of them Proposed. It has no manuscript beyond the v0.3 text,
 no chapters and no executive summary. Its synthesis, a synthesis over the
 fifteen lines' own, waits until each of those lines has a current one
-(ADR-149).
+([ADR-149](../decisions.d/ADR-149.md)).
 
 ## Read more
 
 The atlas is kept verbatim in scratch/atlas/atlas-v0.3.md, beside the
 three entry-point articles in scratch/atlas/a45-three-articles.md; it has
 no folder under scratch/manuscripts. The work's map lists its members and
-the open questions they bear on. The decisions are ADR-149, which added
-the work, ADR-146 and ADR-145.
+the open questions they bear on. The decisions are [ADR-149](../decisions.d/ADR-149.md), which added
+the work, [ADR-146](../decisions.d/ADR-146.md) and [ADR-145](../decisions.d/ADR-145.md).

@@ -41,15 +41,15 @@ perspective. Its step to norms, the article says, is weaker than it looks.
 A component of the research program's factorization. It has no manuscript of
 its own, no chapters and no executive summary. Its precursor is a full
 article in another work's series, and that series keeps its members
-(ADR-169). The work has one member, CLAIM-068, that transmission stabilizes
+([ADR-169](../decisions.d/ADR-169.md)). The work has one member, [CLAIM-068](../claims.d/CLAIM-068.md), that transmission stabilizes
 pragmatic stances. It is in force and is load-bearing: eleven entries rest on
-it. It was ADR-169's first application, for the prospectus's §2, convergence
-and drift. The work argues from two readings, THEORY-164 and THEORY-173, and
-ARG-027, a Rejected argument for the member, is listed as retired.
+it. It was [ADR-169](../decisions.d/ADR-169.md)'s first application, for the prospectus's §2, convergence
+and drift. The work argues from two readings, [THEORY-164](../theory.d/THEORY-164.md) and [THEORY-173](../theory.d/THEORY-173.md), and
+[ARG-027](../arguments.d/ARG-027.md), a Rejected argument for the member, is listed as retired.
 
 ## Read more
 
 There is no manuscript folder for the work. Its precursor is
 scratch/manuscripts/governance-of-becoming/07-memes-that-make-worlds.md,
 Article 7 of that series. The work's map lists the member, the open question
-it bears on and the readings. The work was added by ADR-169.
+it bears on and the readings. The work was added by [ADR-169](../decisions.d/ADR-169.md).

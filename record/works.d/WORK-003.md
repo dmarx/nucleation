@@ -25,7 +25,7 @@ distinction is relative to a target and a regime. One central kind of
 learning forms a maintained capacity, a new distinction or channel, which
 an unresolved discrepancy occasions but does not guarantee. Inquiry is a
 form of specification that can revise what counts as an answer
-(CLAIM-470). Without anchors, transmitted content drifts toward the
+([CLAIM-470](../claims.d/CLAIM-470.md)). Without anchors, transmitted content drifts toward the
 transmitters' priors. Part II argues that the record in which the theory
 was developed, Nucleation, kept with luria, holds it as content and runs
 on mechanisms that embody it. Part III traces the self-reinforcing cycle,
@@ -34,7 +34,7 @@ decisions, and sets it against the theory's predicted cycle.
 
 It began as a narrower manuscript, "luria: nucleating an argument", on
 what makes an argument developed across sessions settle into stable
-structure (QUESTION-037). That manuscript held that an argument developed
+structure ([QUESTION-037](../questions.d/QUESTION-037.md)). That manuscript held that an argument developed
 with collaborators who keep no memory fails in identity rather than
 structure, and that a project memory gives later argument anchors to grow
 on. The present draft widens the account to meet an objection to that
@@ -62,8 +62,8 @@ Read `README.md` first, then the files in order, from
 03, Part II files 04 and 05, and Part III files 06 to 11. The work's map
 lists its members and load-bearing claims.
 
-ADR-135 made the predecessor and this draft one work under the draft's
-name. ADR-143 took the protocol for writing a manuscript from how this one
-was made. ADR-169 counts it as the factorization's fourteenth work,
-ADR-149 as one of the atlas's articles, and ADR-145 kept the atlas's
+[ADR-135](../decisions.d/ADR-135.md) made the predecessor and this draft one work under the draft's
+name. [ADR-143](../decisions.d/ADR-143.md) took the protocol for writing a manuscript from how this one
+was made. [ADR-169](../decisions.d/ADR-169.md) counts it as the factorization's fourteenth work,
+[ADR-149](../decisions.d/ADR-149.md) as one of the atlas's articles, and [ADR-145](../decisions.d/ADR-145.md) kept the atlas's
 Article 2 apart from it.

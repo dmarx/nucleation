@@ -24,8 +24,8 @@ political realignment, and its subject the persistence of perspectives
 across institutions.
 
 The record holds two claims for it. A perspective persists by
-transmission, not resemblance (CLAIM-329). And influence persists in three
-separable ways (CLAIM-420). In the exchange behind it, ChatGPT corrected
+transmission, not resemblance ([CLAIM-329](../claims.d/CLAIM-329.md)). And influence persists in three
+separable ways ([CLAIM-420](../claims.d/CLAIM-420.md)). In the exchange behind it, ChatGPT corrected
 the owner's account of the parties: they did not swap memberships, but
 coalitions developed, migrated, split and recombined through institutions
 that kept their historical names.
@@ -42,7 +42,7 @@ essay exists in the repository, and there are no chapters and no executive
 summary.
 
 The work has two members, both claims in force, and both are members of
-`organization-of-perspective` as well. Realignment is filed as CASE-133,
+`organization-of-perspective` as well. Realignment is filed as [CASE-133](../cases.d/CASE-133.md),
 which is not a member.
 
 ## Read more

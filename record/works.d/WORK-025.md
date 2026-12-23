@@ -30,9 +30,9 @@ properties of policies; authority over a decision is not authority over its
 challenge; the chain of contestation; the throughput of rights; preemption
 and siege; robust correctability; and protected evidence and repair.
 
-The work is named for the line rightful-power, added by ADR-103, and is a
+The work is named for the line rightful-power, added by [ADR-103](../decisions.d/ADR-103.md), and is a
 different thing: the line is a question of the record's, and the work is a
-manuscript its claims could be marshalled into. ADR-169 says so when it adds
+manuscript its claims could be marshalled into. [ADR-169](../decisions.d/ADR-169.md) says so when it adds
 the work.
 
 ## Form and state
@@ -41,18 +41,18 @@ A component of the research program's factorization, with no manuscript, no
 chapters, no outline and no executive summary. It has 10 members, all
 claims, 1 in force and 9 Proposed.
 
-The member in force is CLAIM-1624, that raising recognition can lower timely
-correction at fixed review capacity. It is ADR-169's first application, for
+The member in force is [CLAIM-1624](../claims.d/CLAIM-1624.md), that raising recognition can lower timely
+correction at fixed review capacity. It is [ADR-169](../decisions.d/ADR-169.md)'s first application, for
 the prospectus's §6, the throughput of rights. The nine Proposed members came
 later, from the exchange "Contemporary Advertising Ecosystem": claims on
 display advertising and the creator's standing over which advertisers their
-work platforms (CLAIM-1894, on which five entries rest), on ad curation and
+work platforms ([CLAIM-1894](../claims.d/CLAIM-1894.md), on which five entries rest), on ad curation and
 delegated representation, and on the contestability of an institution that
 supplies a governance capability. Most of them carry the line rightful-power
-as well, and none is cited in ADR-169.
+as well, and none is cited in [ADR-169](../decisions.d/ADR-169.md).
 
 ## Read more
 
 There is no manuscript folder. The work's map lists the members, the open
 question they bear on and the one load-bearing member. The work was added by
-ADR-169; the line it is named for, by ADR-103.
+[ADR-169](../decisions.d/ADR-169.md); the line it is named for, by [ADR-103](../decisions.d/ADR-103.md).

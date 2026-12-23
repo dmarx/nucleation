@@ -36,17 +36,17 @@ any one work's reading with it.
 A companion to the components of the research program's factorization, not
 one of its fourteen works. It has no manuscript, no chapters, no outline and
 no executive summary. It has 2 members, both claims in force, both named by
-ADR-169's first application:
-- CLAIM-350, that a judgment is preserved exactly when it is constant on the
+[ADR-169](../decisions.d/ADR-169.md)'s first application:
+- [CLAIM-350](../claims.d/CLAIM-350.md), that a judgment is preserved exactly when it is constant on the
   fibres of a coarse-graining, for observation and representation. It is
   load-bearing: ninety entries rest on it.
-- CLAIM-1627, that a cycle class is an individuated obstruction while its
+- [CLAIM-1627](../claims.d/CLAIM-1627.md), that a cycle class is an individuated obstruction while its
   offsets persist, for compatibility geometry.
 
-Both are also members of other components of the factorization. ADR-169
+Both are also members of other components of the factorization. [ADR-169](../decisions.d/ADR-169.md)
 left the full membership pass, work by work, for later.
 
 ## Read more
 
 There is no manuscript folder. The work's map lists the two members and the
-open question they bear on. The work was added by ADR-169.
+open question they bear on. The work was added by [ADR-169](../decisions.d/ADR-169.md).

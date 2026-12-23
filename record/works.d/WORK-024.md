@@ -32,11 +32,11 @@ contribution.
 ## Form and state
 
 A component of the factorization, the first of its three works of
-normative theory (ADR-169). It exists as ChatGPT's prospectus only: it has
+normative theory ([ADR-169](../decisions.d/ADR-169.md)). It exists as ChatGPT's prospectus only: it has
 no manuscript, no chapters and no executive summary, and no precursor
 chapter is named for it.
 
-Its map counts 1 member, the first application of ADR-169: CLAIM-1607,
+Its map counts 1 member, the first application of [ADR-169](../decisions.d/ADR-169.md): [CLAIM-1607](../claims.d/CLAIM-1607.md),
 that justice includes developing an organization that relieves conflicts
 among justified demands (§9). The full membership pass, work by work, was
 left for later.
@@ -45,4 +45,4 @@ left for later.
 
 There is no folder under scratch/manuscripts for this work. The work's map
 lists its member and the open question it bears on. The decision that
-added the work is ADR-169.
+added the work is [ADR-169](../decisions.d/ADR-169.md).

@@ -41,15 +41,15 @@ experiment.
 ## Form and state
 
 A focused work declared part of organizational-origins-of-misalignment, whose
-worked case it is. By ADR-177's rule, every member of this work is a member
+worked case it is. By [ADR-177](../decisions.d/ADR-177.md)'s rule, every member of this work is a member
 of that one too. There is no manuscript in the record: the three drafts are
 turns of the exchange, and the work has no chapters, outline or executive
 summary of its own. It has 107 members: 106 claims, 57 in force and 49
 Proposed, and one Proposed argument. Membership counts a draft's citations as
-well as its statements and uses (ADR-178). The most relied on members include
-CLAIM-523, that getting from a discrepancy to action needs three
-achievements; CLAIM-605, that capacity support has a withdrawal deadline; and
-CLAIM-349, that access, authority and action on a signal separate.
+well as its statements and uses ([ADR-178](../decisions.d/ADR-178.md)). The most relied on members include
+[CLAIM-523](../claims.d/CLAIM-523.md), that getting from a discrepancy to action needs three
+achievements; [CLAIM-605](../claims.d/CLAIM-605.md), that capacity support has a withdrawal deadline; and
+[CLAIM-349](../claims.d/CLAIM-349.md), that access, authority and action on a signal separate.
 
 developmental-organization-of-alignment reorganizes much of the same
 material around another spine, beside this work and not in place of it.
@@ -59,5 +59,5 @@ material around another spine, beside this work and not in place of it.
 There is no manuscript folder for this work. The umbrella's is
 scratch/manuscripts/organizational-origins-of-misalignment/, an outline with
 working material. The work's map lists the members, the open questions they
-bear on and the load-bearing members. The work was added by ADR-177, its
-membership was widened by ADR-178, and its sibling was added by ADR-180.
+bear on and the load-bearing members. The work was added by [ADR-177](../decisions.d/ADR-177.md), its
+membership was widened by [ADR-178](../decisions.d/ADR-178.md), and its sibling was added by [ADR-180](../decisions.d/ADR-180.md).

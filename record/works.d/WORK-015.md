@@ -34,8 +34,8 @@ project and a philosophical inquiry. It holds that explicit identities,
 statuses and relations make certain changes inspectable, and that the
 record has revised its own grammar after failures in it. It leaves open
 whether this produces better inquiry at acceptable cost, and points to
-proposed tests. Its most relied-on members are CLAIM-303, CLAIM-177, that
-memoryless collaboration loses the argument, and CLAIM-419, that
+proposed tests. Its most relied-on members are [CLAIM-303](../claims.d/CLAIM-303.md), [CLAIM-177](../claims.d/CLAIM-177.md), that
+memoryless collaboration loses the argument, and [CLAIM-419](../claims.d/CLAIM-419.md), that
 ungrammatical moves amend the grammar.
 
 ## Form and state
@@ -46,15 +46,15 @@ hyperarticle atlas keeps it as its second entry point. It is one article
 with an abstract and eight sections, kept verbatim with the other two. It
 has no manuscript folder, no chapters and no executive summary. It treats
 the same demonstration as the manuscript from-obstruction-to-reorganization
-but is a different text, and ADR-145 left whether to fold the two to the
+but is a different text, and [ADR-145](../decisions.d/ADR-145.md) left whether to fold the two to the
 owner.
 
-It has 7 members, all claims in force. ADR-145 notes that CLAIM-303 is
-stated without citation, and CLAIM-667 only as the hypothesis of a
+It has 7 members, all claims in force. [ADR-145](../decisions.d/ADR-145.md) notes that [CLAIM-303](../claims.d/CLAIM-303.md) is
+stated without citation, and [CLAIM-667](../claims.d/CLAIM-667.md) only as the hypothesis of a
 proposed test.
 
 ## Read more
 
 The text is Article 2 of scratch/atlas/a45-three-articles.md. The work's
 map gives its members and load-bearing members. The work was added by
-ADR-145, and ADR-149 counts it among the atlas's articles.
+[ADR-145](../decisions.d/ADR-145.md), and [ADR-149](../decisions.d/ADR-149.md) counts it among the atlas's articles.

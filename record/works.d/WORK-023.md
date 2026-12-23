@@ -30,19 +30,19 @@ delegation, organizational affect, and learned accommodation and
 entrenchment. It ends by comparing model classes under interventions on
 authority.
 
-It is a descriptive theory of practical authority. ADR-169 keeps it apart
+It is a descriptive theory of practical authority. [ADR-169](../decisions.d/ADR-169.md) keeps it apart
 from the normative theory of `rightful-power`, and both apart from the
 owner's essay `organization-of-will`.
 
 ## Form and state
 
 A component of the factorization, the second of its two works on
-relational organization (ADR-169). It exists as ChatGPT's prospectus only:
+relational organization ([ADR-169](../decisions.d/ADR-169.md)). It exists as ChatGPT's prospectus only:
 it has no manuscript of its own, no chapters and no executive summary. Its
 precursor is the fourth article of the `governance-of-becoming` series,
 which keeps its own members.
 
-Its map counts 1 member, the first application of ADR-169: CLAIM-889,
+Its map counts 1 member, the first application of [ADR-169](../decisions.d/ADR-169.md): [CLAIM-889](../claims.d/CLAIM-889.md),
 that will-organization beats control on Northstar, a demonstrated claim
 that stands in the work's comparison under interventions on authority. The
 full membership pass, work by work, was left for later.
@@ -52,4 +52,4 @@ full membership pass, work by work, was left for later.
 There is no folder under scratch/manuscripts for this work. The precursor
 chapter is scratch/manuscripts/governance-of-becoming/04-architecture-of-will.md.
 The work's map lists its member and the open question it bears on. The
-decision that added the work is ADR-169.
+decision that added the work is [ADR-169](../decisions.d/ADR-169.md).

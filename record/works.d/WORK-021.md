@@ -32,12 +32,12 @@ meet.
 ## Form and state
 
 A component of the factorization, the third of its four foundational
-works (ADR-169). It exists as ChatGPT's prospectus only: it has no
+works ([ADR-169](../decisions.d/ADR-169.md)). It exists as ChatGPT's prospectus only: it has no
 manuscript of its own, no chapters and no executive summary. Its
 precursor is the fifth article of the `governance-of-becoming` series,
 which keeps its own members.
 
-Its map counts 1 member, the first application of ADR-169: CLAIM-470,
+Its map counts 1 member, the first application of [ADR-169](../decisions.d/ADR-169.md): [CLAIM-470](../claims.d/CLAIM-470.md),
 that inquiry is a form of specification (§1), on which 104 entries rest.
 It is also a member of the `atlas`. The full membership pass, work by
 work, was left for later.
@@ -47,4 +47,4 @@ work, was left for later.
 There is no folder under scratch/manuscripts for this work. The precursor
 chapter is scratch/manuscripts/governance-of-becoming/05-inquiry-changes-the-inquirer.md.
 The work's map lists its member and the readings it argues from. The
-decision that added the work is ADR-169.
+decision that added the work is [ADR-169](../decisions.d/ADR-169.md).

@@ -31,15 +31,15 @@ identity across change, and the limits of development.
 ## Form and state
 
 A component of the factorization, the first of its four foundational
-works (ADR-169). It exists as ChatGPT's prospectus only: it has no
+works ([ADR-169](../decisions.d/ADR-169.md)). It exists as ChatGPT's prospectus only: it has no
 manuscript of its own, no chapters and no executive summary. Its
 precursor is Article 1 of the `governance-of-becoming` series, which keeps
 its own members; a claim can belong to both.
 
-Its map counts 2 members, the first application of ADR-169: CLAIM-1627,
+Its map counts 2 members, the first application of [ADR-169](../decisions.d/ADR-169.md): [CLAIM-1627](../claims.d/CLAIM-1627.md),
 that a cycle class is an individuated obstruction while its offsets
-persist (§6), and CLAIM-532, that a discrepancy occasions self-formation
-(§7), on which 16 entries rest. ADR-169 passed over CLAIM-761, the
+persist (§6), and [CLAIM-532](../claims.d/CLAIM-532.md), that a discrepancy occasions self-formation
+(§7), on which 16 entries rest. [ADR-169](../decisions.d/ADR-169.md) passed over [CLAIM-761](../claims.d/CLAIM-761.md), the
 stored-work claim §3 states, and left the full membership pass for later.
 
 ## Read more
@@ -47,4 +47,4 @@ stored-work claim §3 states, and left the full membership pass for later.
 There is no folder under scratch/manuscripts for this work. The precursor
 chapter is scratch/manuscripts/governance-of-becoming/01-identity-of-organization.md.
 The work's map lists its members and the open questions they bear on. The
-decision that added the work is ADR-169.
+decision that added the work is [ADR-169](../decisions.d/ADR-169.md).

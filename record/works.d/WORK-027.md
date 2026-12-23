@@ -40,17 +40,17 @@ that enables correction can also fix a system's error at the anchor's own.
 A component of the research program's factorization. It has no manuscript of
 its own, no chapters and no executive summary. Its precursor is a full
 article in another work's series, and that series keeps its members
-(ADR-169). The work has 3 members, all claims: 2 in force and 1 Proposed. The
-two in force are ADR-169's first application, for the prospectus's §9:
-CLAIM-1183, that only unrewritable beacons improve accuracy, and CLAIM-1185,
+([ADR-169](../decisions.d/ADR-169.md)). The work has 3 members, all claims: 2 in force and 1 Proposed. The
+two in force are [ADR-169](../decisions.d/ADR-169.md)'s first application, for the prospectus's §9:
+[CLAIM-1183](../claims.d/CLAIM-1183.md), that only unrewritable beacons improve accuracy, and [CLAIM-1185](../claims.d/CLAIM-1185.md),
 that a miscalibrated protected beacon bounds correction. The Proposed member
-is CLAIM-1927, that commercial, political and technological selection can
+is [CLAIM-1927](../claims.d/CLAIM-1927.md), that commercial, political and technological selection can
 converge on eroding epistemic capability without coordination. It is a member
-through A33, a draft of political-economy-of-alignment (ADR-177). No member is load-bearing.
+through A33, a draft of political-economy-of-alignment ([ADR-177](../decisions.d/ADR-177.md)). No member is load-bearing.
 
 ## Read more
 
 There is no manuscript folder for the work. Its precursor is
 scratch/manuscripts/governance-of-becoming/06-organization-of-ignorance.md,
 Article 6 of that series. The work's map lists the members and the open
-questions they bear on. The work was added by ADR-169.
+questions they bear on. The work was added by [ADR-169](../decisions.d/ADR-169.md).

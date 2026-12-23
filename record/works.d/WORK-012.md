@@ -37,16 +37,16 @@ The paper's opening case is two industrial ecosystems with the same
 present output. They differ in how soon, and whether without outside
 money, they can reorganize. A model executed with tests illustrates
 this; its matched present output holds by construction. The paper examines
-no industrial case. Its most relied-on members include CLAIM-025, that regime,
-governance and capacity fail separately; CLAIM-571, that reaching a target
-can cost more than holding it; and CLAIM-079, that stability does not
+no industrial case. Its most relied-on members include [CLAIM-025](../claims.d/CLAIM-025.md), that regime,
+governance and capacity fail separately; [CLAIM-571](../claims.d/CLAIM-571.md), that reaching a target
+can cost more than holding it; and [CLAIM-079](../claims.d/CLAIM-079.md), that stability does not
 entail viability.
 
 ## Form and state
 
 It is the owner's manuscript, which they asked for at U24 and U25 of the
 exchange "Explain First Contact RL". It was written from ChatGPT's A48 of
-2026-11-23, which fleshed out A46, under ADR-143's protocol for writing a
+2026-11-23, which fleshed out A46, under [ADR-143](../decisions.d/ADR-143.md)'s protocol for writing a
 manuscript from the record, as that protocol's first application. It has
 ten numbered files, an introduction and nine chapters (§§1 to 15), and an
 analysis folder with the model and its tests. It also has a review and a
@@ -55,7 +55,7 @@ summary.
 
 It is its own work and also Article 2 of the series governance-of-becoming,
 whose members it does not share by that place. In the research program's
-factorization it is Work IV (ADR-169). It has 190 members: 188 claims, 164
+factorization it is Work IV ([ADR-169](../decisions.d/ADR-169.md)). It has 190 members: 188 claims, 164
 in force and 24 Proposed, and 2 ARGs in force.
 
 ## Read more
@@ -63,4 +63,4 @@ in force and 24 Proposed, and 2 ARGs in force.
 The manuscript is in scratch/manuscripts/governance-of-possibility/:
 README.md, then 00-introduction.md to 09-joins-and-conclusion.md. The
 work's map gives its members and load-bearing members. The work was added
-by ADR-144; see also ADR-143, ADR-147 and ADR-169.
+by [ADR-144](../decisions.d/ADR-144.md); see also [ADR-143](../decisions.d/ADR-143.md), [ADR-147](../decisions.d/ADR-147.md) and [ADR-169](../decisions.d/ADR-169.md).

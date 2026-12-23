@@ -62,13 +62,13 @@ the outline.
 Its map counts 740 members: 706 claims, 23 arguments, 5 cases, 3 terms,
 2 distinctions and 1 lead. It has no executive summary. Two focused works
 are parts of it and pass their members up: `political-economy-of-alignment`
-(ADR-177) and `developmental-organization-of-alignment` (ADR-180). It is
-also Work XIII of the research program's factorization (ADR-169).
+([ADR-177](../decisions.d/ADR-177.md)) and `developmental-organization-of-alignment` ([ADR-180](../decisions.d/ADR-180.md)). It is
+also Work XIII of the research program's factorization ([ADR-169](../decisions.d/ADR-169.md)).
 
 ## Read more
 
 Its manuscript folder is scratch/manuscripts/organizational-origins-of-misalignment/:
 README.md, OUTLINE.md and motivating/A43-outline.md. It has no chapter
 files. The work's map lists its members and the open questions they bear
-on. The decisions are ADR-152, which added the work, ADR-166 for its
-outline, ADR-177, ADR-180 and ADR-169.
+on. The decisions are [ADR-152](../decisions.d/ADR-152.md), which added the work, [ADR-166](../decisions.d/ADR-166.md) for its
+outline, [ADR-177](../decisions.d/ADR-177.md), [ADR-180](../decisions.d/ADR-180.md) and [ADR-169](../decisions.d/ADR-169.md).
