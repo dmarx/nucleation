@@ -19,7 +19,13 @@ statement: >-
   exemption suspend the attitudes toward the agent; and that a general
   thesis of determinism neither does nor could rationally undermine the
   framework of these attitudes
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-708, on a second reading by two readers:
+    its "What it does not say" holds the actor's answering short of Strawson's two kinds of plea, excuse and exemption.
 tags:
 - free-will
 - ethics
@@ -35,6 +41,8 @@ summary: >-
   ownership of a will does not supply. It qualifies [CLAIM-708](../claims.d/CLAIM-708.md) (see the
   NOTE) without a relation. The wording is the reader's; adopting it is
   the owner's call.
+bounds:
+- CLAIM-708
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-708, QUESTION-068 — new, Proposed or Deferred; the reading and the entries it bears on -->
 

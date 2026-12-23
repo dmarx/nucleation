@@ -19,7 +19,13 @@ statement: >-
   by the parameter-free skewness and kurtosis, and Airy₂ correlations, which
   they attribute to strictly local growth, intrinsic noise and the absence
   of quenched disorder
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-862, on a second reading by two readers:
+    its "What it does not say" names Takeuchi and Sano's three factors as further conditions a laboratory case must meet.
 tags:
 - complex-systems
 - natural-sciences
@@ -36,6 +42,8 @@ summary: >-
   are argued, not tested. Grounds [CLAIM-841](../claims.d/CLAIM-841.md)'s KPZ row with Kardar,
   Parisi and Zhang ([THEORY-2202](THEORY-2202.md)), and qualifies its "generically"
   for experiment ([ARG-195](../arguments.d/ARG-195.md)). Proposed until confirmed independently.
+bounds:
+- CLAIM-862
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2202, ARG-195 — new; this reading, its companion and the argument on the claim it grounds -->
 <!-- pattern-ok-file: retired-citations CLAIM-841 — Proposed or Open; the claim and lead it bears on -->

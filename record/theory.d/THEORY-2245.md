@@ -17,7 +17,13 @@ statement: >-
   same for both, from any initial state and down to a within-group noise
   correlation near 0.1, proved for uncoupled groups at large N and seen
   numerically with coupling inside the groups, which can weaken it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    bounds CLAIM-172, on a second reading by two readers:
+    its "What it does not say" excludes common noise syncing uncoupled groups, so matching collective variables is not the mark.
 tags:
 - complex-systems
 - network-science
@@ -31,6 +37,8 @@ summary: >-
   which synchrony between the collective variables of two groups is wholly
   exogenous. It does not say how to tell such synchrony from coupling in
   data. Proposed until its promote_when is met.
+bounds:
+- CLAIM-172
 ---
 
 # THEORY-2245: Common noise syncs uncoupled oscillator groups
