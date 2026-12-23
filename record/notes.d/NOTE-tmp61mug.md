@@ -106,8 +106,9 @@ Druzdzel (2001), not held. What it says of Dash is its own report; his 2005
 paper ([LIT-tmprnf3f](../literature.d/LIT-tmprnf3f.md), read in [NOTE-tmpyvtvx](NOTE-tmpyvtvx.md)) calls the settled model correct at its
 time scale. The
 framework is Iwasaki and Simon's ([LIT-tmpeeq0a](../literature.d/LIT-tmpeeq0a.md), unread). It notes that Blom
-and colleagues ([LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md), unread) deny a causal reading to both kinds of model, and leaves the
-dispute open.
+and colleagues ([LIT-tmp5yqv1](../literature.d/LIT-tmp5yqv1.md)) deny a causal reading to both kinds of model, and leaves the
+dispute open. Read since, in NOTE-tmplyj31, that paper denies it only to a graph
+over variables.
 
 ## Bearing on the record
 

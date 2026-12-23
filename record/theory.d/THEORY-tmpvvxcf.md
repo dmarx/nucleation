@@ -63,3 +63,5 @@ variable, the two orders agree.
 
 - **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md).** Takes this result as a premise and argues that it does
   not make the settled model inadequate.
+- **THEORY-tmpoiovm.** Shows the same failure for the same bathtub, by another
+  author, and places it in the step from equations to a graph (NOTE-tmplyj31).

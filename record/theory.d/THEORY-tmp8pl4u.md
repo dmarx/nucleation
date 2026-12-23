@@ -8,8 +8,13 @@ statement: >-
   holds only while the loop's own variables are free to adjust, so holding
   one of them fixed by intervention destroys the control it was meant to
   secure
-version: 2
+version: 3
 history:
+- version: 3
+  date: '2026-12-23'
+  note: >-
+    Connection to THEORY-tmpoiovm added, with a limit on the statement found in
+    NOTE-tmplyj31. The statement itself is unchanged, pending the owner.
 - version: 2
   date: '2026-12-22'
   note: >-
@@ -107,6 +112,11 @@ account. Reading that structure as control is Weinberger's.
 - **[THEORY-tmp3gzvz](THEORY-tmp3gzvz.md) (presupposed).** The governor's equilibrium model fails
   when engine speed is fixed. Reading it as causal all the same needs that
   account's argument.
+- **THEORY-tmpoiovm (a limit on the statement).** Holding a loop's variable destroys
+  the relation only if the loop is cut. A bathtub's depth held by adjusting
+  gravity leaves outflow following inflow, because the loop is rerouted
+  (NOTE-tmplyj31). That reading also finds the longer-scale relation causal
+  without [THEORY-tmp3gzvz](THEORY-tmp3gzvz.md)'s argument.
 - **[CLAIM-tmp0x046](../claims.d/CLAIM-tmp0x046.md) (corroborated in part).** This account reaches that claim's
   third step, that a clamp ends the matching, by causal ordering. The claim
   derives it without this account. Its second step limits what the paper

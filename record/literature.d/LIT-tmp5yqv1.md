@@ -1,10 +1,7 @@
 ---
-status: Deferred
-status_note: >-
-  registered 2026-12-22 from the reading of Weinberger (2021); open on
-  arXiv, not yet opened
+status: Active
 title: 'Conditional independences and causal relations implied by sets of equations'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-22'
@@ -14,6 +11,12 @@ history:
     the arXiv API. Weinberger (2021) cites the arXiv version.
     No email address sent. Not held: no hit for the title in record/ on
     this branch, cut from staging.
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    Status Deferred to Active, read in NOTE-tmplyj31 at the owner's "read Blom 2021".
+    The summary's report of Weinberger's view of it is replaced by what the
+    paper says.
 tags:
 - causality
 - probabilistic-modeling
@@ -23,13 +26,15 @@ arxiv: '2007.07183'
 first_author: 'Blom'
 keywords: []
 implementations: []
+extends:
+- LIT-tmpeeq0a
 summary: >-
-  Blom, van Diepen and Mooij, JMLR 22(178), 2021. By its abstract, it
-  uses Simon's causal ordering to build one graph that expresses the effects
-  of interventions on a set of equations and another that encodes
-  conditional independences. As Weinberger reports it, it denies that
-  equilibrium and dynamic causal models of his kind can be read causally.
-  Unverified until read.
+  Blom, van Diepen and Mooij, JMLR 22(178), 2021. A set of settled equations
+  yields two graphs. One, over variables alone, encodes conditional
+  independences and is what discovery algorithms learn. The other, over
+  variables and equations, encodes the effects of interventions. The first
+  is often called the causal graph, and the paper argues that it is not one
+  (THEORY-tmpoiovm).
 ---
 
 # LIT-tmp5yqv1: Conditional independences and causal relations implied by sets of equations
@@ -39,5 +44,7 @@ Blom, van Diepen and Mooij (2021), Journal of Machine Learning Research
 
 ## Standing in the record
 
-Registered Deferred, unread. It bears on [THEORY-tmp3gzvz](../theory.d/THEORY-tmp3gzvz.md)
-and [THEORY-tmp8pl4u](../theory.d/THEORY-tmp8pl4u.md), both of which read equilibrium models causally.
+Read in NOTE-tmplyj31; its account is THEORY-tmpoiovm. Weinberger
+(2021), LIT-tmpxfjpx, says that it denies a causal reading to equilibrium
+models. It denies one to the graph over variables, and gives one to the
+equations.

@@ -1,5 +1,11 @@
 ---
 status: Proposed
+status_note: >-
+  One of its defeat conditions is reached as worded (2026-12-23): a single
+  set of labelled settled equations is right under both holding and letting
+  go, by Blom, van Diepen and Mooij (2021), NOTE-tmplyj31. The filer reads
+  this as narrowing the account to graphs over variables, not as defeating
+  its title. The owner has not ruled
 promote_when: >-
   An independent author defends or uses, for a stated system, an
   equilibrium causal model known to fail when one of its variables is held
@@ -76,6 +82,9 @@ It would fail if there were a neutral ground for preferring one.
   what gives the settled model its false predictions. In the paper read for
   it Dash calls the settled order correct at its time scale, so the dispute
   is narrower than this paper's account of his thesis suggests.
+- **THEORY-tmpoiovm.** Reads settled equations causally and denies that the graph over
+  variables is a causal graph. One set of equations covers both of this
+  account's cases, though not every intervention (NOTE-tmplyj31).
 - **[THEORY-tmp8pl4u](THEORY-tmp8pl4u.md).** Presupposes this account: it treats the governor's
   equilibrium model as causal although fixing engine speed breaks it.
 - **[THEORY-138](THEORY-138.md).** Consistent. The paper takes over the interventionist
