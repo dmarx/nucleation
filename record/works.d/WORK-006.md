@@ -3,7 +3,7 @@ number: 6
 status: Active
 title: The Self Without a Sovereign
 slug: self-without-a-sovereign
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-23'
@@ -14,6 +14,11 @@ history:
     month later from "Explain First Contact RL", are no longer members: the
     plan's text is not on the record, and nothing read shows it uses them
     (ADR-178).
+- version: 3
+  date: '2026-12-23'
+  note: >-
+    The four later claims are members again, as extensions of the plan
+    (ADR-tmpf2qsd).
 date: '2026-12-23'
 summary: 'an essay plan, one of the four candidate 6,000-word essays ChatGPT outlined on 2026-10-22, at the
   owner''s request, in the exchange "Graph Learning Applications" (A33); never drafted, and later folded into organization-of-perspective: distributed agency, organizational
@@ -54,7 +59,10 @@ owner's word. The manuscript ChatGPT wrote next,
 essay exists in the repository, and there are no chapters and no executive
 summary.
 
-The work has five members, all claims: two in force and three Proposed.
+The work has nine members, all claims: three in force and six Proposed.
+Four of them ([CLAIM-1019](../claims.d/CLAIM-1019.md), [CLAIM-1039](../claims.d/CLAIM-1039.md), [CLAIM-1128](../claims.d/CLAIM-1128.md) and [CLAIM-1133](../claims.d/CLAIM-1133.md), on teams
+and self-like unity) come from a later exchange, "Explain First Contact RL"
+of 2026-11-22, as developments the plan is extended with ([ADR-tmpf2qsd](../decisions.d/ADR-tmpf2qsd.md)).
 Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md), which is not a member.
 
 ## Read more
