@@ -25,8 +25,8 @@ summary: CLAIM-404's third part (the interpretation–authority loop closing
   CASE-401 built the two-institution model and CLAIM-1000 (the condition),
   CLAIM-1202 (four capture cases, the loop between them adds something) and
   CLAIM-1021 (resources as capacity) now hold it for one model; all three
-  are Active, though the note said Proposed. Raised in a dated note of
-  2026-11-22 on CLAIM-404, now folded into its "What it does not say"; LEAD-015 closed Done on 2026-12-09 with "owner rules on CLAIM-404's
+  are Active. Raised on CLAIM-404, in its "What it does not say" bullet on
+  the loop between institutions; LEAD-015 closed Done on 2026-12-09 with "owner rules on CLAIM-404's
   warrant" left open. Moving it would make the third part demonstrated for
   that model; keeping it leaves the model a worked example under an interpretive
   claim. LEAD-015 also left open which reading of resources the record takes;
@@ -37,7 +37,7 @@ summary: CLAIM-404's third part (the interpretation–authority loop closing
 
 ## Why
 
-[CLAIM-404](../claims.d/CLAIM-404.md)'s third part (the interpretation–authority loop closing between an evaluator and the institution it evaluates) has warrant interpretive. [CASE-401](../cases.d/CASE-401.md) built the two-institution model and [CLAIM-1000](../claims.d/CLAIM-1000.md) (the condition), [CLAIM-1202](../claims.d/CLAIM-1202.md) (four capture cases, the loop between them adds something) and [CLAIM-1021](../claims.d/CLAIM-1021.md) (resources as capacity) now hold it for one model; all three are Active, though the note said Proposed. Raised in [CLAIM-404](../claims.d/CLAIM-404.md)'s note of 2026-11-22; [LEAD-015](LEAD-015.md) closed Done on 2026-12-09 with "owner rules on [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant" left open. Moving it would make the third part demonstrated for that model; keeping it leaves the model a worked example under an interpretive claim. [LEAD-015](LEAD-015.md) also left open which reading of resources the record takes; that is a separate choice, not in this lead.
+[CLAIM-404](../claims.d/CLAIM-404.md)'s third part (the interpretation–authority loop closing between an evaluator and the institution it evaluates) has warrant interpretive. [CASE-401](../cases.d/CASE-401.md) built the two-institution model and [CLAIM-1000](../claims.d/CLAIM-1000.md) (the condition), [CLAIM-1202](../claims.d/CLAIM-1202.md) (four capture cases, the loop between them adds something) and [CLAIM-1021](../claims.d/CLAIM-1021.md) (resources as capacity) now hold it for one model; all three are Active. Raised on CLAIM-404, in its "What it does not say" bullet on the loop between institutions; [LEAD-015](LEAD-015.md) closed Done on 2026-12-09 with "owner rules on [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant" left open. Moving it would make the third part demonstrated for that model; keeping it leaves the model a worked example under an interpretive claim. [LEAD-015](LEAD-015.md) also left open which reading of resources the record takes; that is a separate choice, not in this lead.
 
 ## What it would do
 

@@ -14,7 +14,7 @@ statement: >-
   resources, the interpretation–authority loop can close between the two
   institutions, so that formal independence of the evaluator's procedure
   does not make its evaluation independent
-version: 16
+version: 17
 history:
 - version: 2
   date: '2026-10-21'
@@ -72,6 +72,10 @@ history:
     warrant is the owner's ruling (LEAD-tmpow089). The readings the
     other notes reported each name this claim in their `bears_on`, and
     the claim lists them through `bearing`. The statement is unchanged.
+- version: 17
+  date: '2026-12-23'
+  note: >-
+    Review of the note-by-note pass (#1154). The routes bullet keeps the routes only (circumstances, execution, formation); newsrooms (CLAIM-656) and the training loop (CLAIM-1438) move to "Where it comes from" as applications, with CLAIM-1438's rungs as it states them (misreported work on the evidence, sycophancy on the criteria). The loop bullet names CLAIM-1202's four cases. The labels "agency-mediated control" (A11) and "governance character" (A7 §7), from the removed notes of 2026-11-17 and 2026-11-19, are restored in "Where it comes from".
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -306,6 +310,21 @@ the audited" are the safeguard. Longino's uptake and public standards
 criticism confers objectivity only where it has venues, uptake, public
 standards and tempered equality of intellectual authority.
 
+Two applications of the routes are filed beside it. From the same
+exchange, "Medical Ethics and Media Enshitification", newsrooms are
+governed through "resource dependencies" rather than instructions
+(CLAIM-656). The training loop on human approval (CLAIM-1438, at the
+owner's word) reads this claim's last clause: the evaluator, a rater or a
+reward model, scores a model whose responses are its evidence. Sycophancy
+acts on its criteria, misreported work on its evidence, rubric edits on
+its record, and reward tampering removes it. CLAIM-1363 objects that what
+generalizes is specification gaming in general. A11 of the exchange
+"Assess Depp Heard Abuse" calls the claim's genus "agency-mediated
+control", and A7 §7's "governance character", the relations deciding whose
+perspective becomes effective, is a label for the governing organization
+among regimes that CLAIM-025 already separates; both are labels that need
+no code.
+
 ## What it does not say
 
 - **That any institution is captured.** It names possible mechanisms. A20:
@@ -366,8 +385,11 @@ by the evaluation), and
   leaves symmetry exactly when (θ + σ_E ω)(χ + σ_P ψ) > Δ_E Δ_P, Δ_i being
   each institution's own margin ([CLAIM-1000](CLAIM-1000.md)). Against the second defeat
   condition, the loop between them adds something there: [CLAIM-1202](CLAIM-1202.md) sets
-  out four cases, one of them an evaluator whose authority stays balanced
-  while its reading is captured, this claim's last clause in the model.
+  out four cases: two institutions with no loop inside either are captured;
+  an evaluator whose authority stays balanced while its reading is
+  captured, this claim's last clause in the model; capture through
+  resources alone with the evidence untouched (θ = 0); and a return
+  channel cut (ψ = χ = 0), which keeps the pair symmetric.
   Read as capacity, resources drop from the linear condition but capture
   one side below it ([CLAIM-1021](CLAIM-1021.md)). Whether that moves the third part's
   warrant is the owner's ruling ([LEAD-tmpow089](../leads.d/LEAD-tmpow089.md)); until then the claim is
@@ -395,17 +417,9 @@ by the evaluation), and
     escapes the cost. [CLAIM-726](CLAIM-726.md) is the use of the party's
     real wrongs against it.
   - *Execution*, across an organism boundary ([CLAIM-660](CLAIM-660.md),
-    [CASE-244](../cases.d/CASE-244.md)); and newsrooms governed through
-    "resource dependencies" rather than instructions
-    ([CLAIM-656](CLAIM-656.md)). Both come from the exchange "Medical Ethics
-    and Media Enshitification".
+    [CASE-244](../cases.d/CASE-244.md)), from the exchange "Medical Ethics and Media
+    Enshitification".
   - *Formation* ([CLAIM-1307](CLAIM-1307.md), resting on this claim). Here
     an influence on how the target's organization forms is carried by a
     transmissible expression and then kept up by the target. It predicts
     effects that outlast the source and reach circumstances never presented.
-  - The training loop on human approval ([CLAIM-1438](CLAIM-1438.md), at
-    the owner's word) reads this claim's last clause. The evaluator, a rater
-    or a reward model, scores a model whose responses are its evidence.
-    Sycophancy acts on its criteria, flattery on its evidence, and reward
-    tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what
-    generalizes is specification gaming in general.
