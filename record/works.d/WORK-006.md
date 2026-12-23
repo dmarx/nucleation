@@ -62,7 +62,7 @@ summary.
 The work has nine members, all claims: three in force and six Proposed.
 Four of them ([CLAIM-1019](../claims.d/CLAIM-1019.md), [CLAIM-1039](../claims.d/CLAIM-1039.md), [CLAIM-1128](../claims.d/CLAIM-1128.md) and [CLAIM-1133](../claims.d/CLAIM-1133.md), on teams
 and self-like unity) come from a later exchange, "Explain First Contact RL"
-of 2026-11-22, as developments the plan is extended with (ADR-tmpf2qsd).
+of 2026-11-22, as developments the plan is extended with ([ADR-tmpf2qsd](../decisions.d/ADR-tmpf2qsd.md)).
 Clive Wearing is filed as [CASE-137](../cases.d/CASE-137.md), which is not a member.
 
 ## Read more

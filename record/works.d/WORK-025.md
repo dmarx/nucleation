@@ -60,7 +60,7 @@ The member in force is [CLAIM-1624](../claims.d/CLAIM-1624.md), that raising rec
 correction at fixed review capacity. It is [ADR-169](../decisions.d/ADR-169.md)'s first application, for
 the prospectus's §6, the throughput of rights. The nine Proposed members came
 later, from the exchange "Contemporary Advertising Ecosystem", as
-developments the prospectus is extended with (ADR-tmpf2qsd): claims on
+developments the prospectus is extended with ([ADR-tmpf2qsd](../decisions.d/ADR-tmpf2qsd.md)): claims on
 display advertising and the creator's standing over which advertisers their
 work platforms ([CLAIM-1894](../claims.d/CLAIM-1894.md)), on ad curation and delegated representation, and
 on the contestability of an institution that supplies a governance
