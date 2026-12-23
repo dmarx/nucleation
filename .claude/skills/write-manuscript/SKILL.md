@@ -1,6 +1,6 @@
 ---
 name: write-manuscript
-description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work in the `works` vocabulary and a motivating draft (an assistant's write-up, an owner's outline) through an outline workshopped with the owner before drafting and revised from each draft, to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-178 the membership rule (superseding ADR-104).
+description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work (a WORK document, read as the `works` vocabulary) and a motivating draft (an assistant's write-up, an owner's outline) through an outline workshopped with the owner before drafting and revised from each draft, to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-178 the membership rule (superseding ADR-104).
 ---
 <!-- .claude/skills/write-manuscript/SKILL.md -->
 <!-- pattern-ok-file: retired_in_working_document, retired-citations ADR-104 — Superseded by ADR-178; named as the rule ADR-178 replaced -->
@@ -35,11 +35,13 @@ under this skill.
 
 ## 1. The work
 
-- **There is a `works` term for it.** If there is none, add one by
-  decision, on the model of ADR-106: the term, its label and
-  blurb, and its first members. The blurb names the request and the draft,
-  and, once it exists, the directory. Changing `luria.yaml` waits on the
-  owner's merge.
+- **There is a WORK document for it.** If there is none, file one
+  (`luria new work`) by decision, on the model of ADR-106 and
+  ADR-tmpmxdj1: its slug, its title and summary (the work's label and
+  blurb, read wherever a view names the work), a body saying what the
+  work argues, its form and where to read it, and its first members. The summary names the request and the draft, and, once it
+  exists, the directory. The `works` vocabulary is read off these
+  documents, so `luria.yaml` does not change.
 - **Members are found by reading**, under ADR-178's rule (which
   superseded ADR-104's). A CLAIM or ARG is a member when the manuscript, or
   a passage offered for it, states its proposition, uses it as a step, or
