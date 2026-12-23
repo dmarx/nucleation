@@ -63,8 +63,14 @@ view that will now drift.
 
 - A promotion's follow-up is concretize, repair, lint and back-merge, and
   no longer waits on or fails over a view that does not render.
-- The views in the repository go stale from the next promotion on. Running
-  `luria index` locally still writes them; nothing in CI does.
+- Not yet fully true in luria 2.3.0: `luria concretize` ends by running
+  `luria index` itself, so a follow-up that has codes to number still
+  rewrites the views, and the repair commit carries them. A follow-up with
+  nothing to concretize writes none. Making concretize leave the views alone
+  is luria's change to make, with the publication configuration the owner
+  asked for the same day; until it lands, views go stale only between
+  promotions that number something.
+- Running `luria index` locally still writes the views.
 - The promotion pushed on 2026-12-23 gets its follow-up from the first
   Promote run after this decision merges into staging: staging is then
   ahead of main, so the run merges it, concretizes the batch together with
