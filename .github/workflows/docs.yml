@@ -1,12 +1,12 @@
 # The record's own CI, in the recommended shape (LU-ADR-029 and its amendment on where views land).
 # Three jobs on the default branch and pull requests, one on a schedule:
 #
-#   docs-generate  on push to the default branch: repairs the sources
-#                  (reference links, a journal entry's missing `created:`),
-#                  regenerates the derived views (index, tag pages, books,
-#                  README badges) and commits both back as the bot — derived
-#                  documentation is built, not maintained, and a view a human
-#                  has to rebuild by hand will drift.
+#   docs-generate  on push to the default branch: concretizes temporary
+#                  codes and repairs the sources (reference links, a journal
+#                  entry's missing `created:`), committing back as the bot.
+#                  It no longer regenerates the derived views: the record is
+#                  published by mantle from the sources (ADR-198,
+#                  ADR-tmp575cs).
 #   docs-lint      on push: gates what a generator cannot decide: unresolved
 #                  references, wikilinks that resolve to nothing, a title
 #                  disagreeing with its heading, stray files in a view
@@ -63,7 +63,7 @@ on:
     # commits too, so it is asked for.
     inputs:
       docs:
-        description: "Repair, regenerate, lint and back-merge main, as a push does"
+        description: "Concretize, repair, lint and back-merge main, as a push does"
         type: boolean
         default: true
       collect:
@@ -119,6 +119,10 @@ jobs:
           # (LU-ADR-049) — only where merges serialize, which this job is.
           # Harmless if no scheme sets `allocate = "merge"`.
           concretize: "true"
+          # No views: the record is published by mantle from the sources
+          # (ADR-198), so `luria index` no longer runs in CI (ADR-tmp575cs).
+          views: "false"
+          verify: "false"
 
   docs-lint:
     if: >-
