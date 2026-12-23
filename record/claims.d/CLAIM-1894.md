@@ -10,7 +10,16 @@ statement: >-
   advertisers' messages, with the intermediary matching advertisers to the
   audiences the creators cultivated, and they do so without regard to the
   creator's standing over which advertisers their work platforms
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    No longer a member of the work rightful-power. That work has no
+    manuscript, and its membership is ADR-169's reading of the
+    factorization's Work VIII, which does not state, use or cite this
+    claim (ADR-178); it carries the line rightful-power, which the work is
+    named for and is not.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -27,8 +36,6 @@ tags:
 date: '2026-12-06'
 line:
 - dependence-and-domination
-- rightful-power
-works:
 - rightful-power
 complements:
 - CLAIM-1869

@@ -3,10 +3,17 @@ number: 7
 status: Active
 title: Who Gets to Say Stop?
 slug: who-gets-to-say-stop
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    The summary called it the owner's essay. It is one of ChatGPT's four
+    essay plans (A33), and no essay was written (the workbench entry of
+    2026-10-22).
 date: '2026-12-23'
-summary: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph
-  Learning Applications" (A33), later folded into organization-of-perspective: Challenger, Crew Resource
+summary: 'an essay plan, one of the four candidate 6,000-word essays ChatGPT outlined on 2026-10-22, at the
+  owner''s request, in the exchange "Graph Learning Applications" (A33); never drafted, and later folded into organization-of-perspective: Challenger, Crew Resource
   Management and the organization of practical authority. An organization''s operative perspective is
   partly constituted by the maintained relations through which evidence becomes credible, objections consequential
   and decisions revisable, so it can hold accurate information and be unable to act on it'

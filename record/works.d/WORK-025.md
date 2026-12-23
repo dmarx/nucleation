@@ -3,7 +3,17 @@ number: 25
 status: Active
 title: Rightful Power
 slug: rightful-power
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    Nine Proposed claims from the exchange "Contemporary Advertising
+    Ecosystem" (CLAIM-1873, 1874, 1875, 1889, 1894, 1903, 1907, 1922, 1931)
+    are no longer members. The work has no manuscript, its membership is
+    ADR-169's reading of Work VIII, which uses none of them, and most carry
+    the line rightful-power, which the work is named for and is not
+    (ADR-178).
 date: '2026-12-23'
 summary: 'Work VIII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
   which asked that works be filed for its components (`ADR-169`): The Material Conditions of Authority,
@@ -38,21 +48,14 @@ the work.
 ## Form and state
 
 A component of the research program's factorization, with no manuscript, no
-chapters, no outline and no executive summary. It has 10 members, all
-claims, 1 in force and 9 Proposed.
-
-The member in force is [CLAIM-1624](../claims.d/CLAIM-1624.md), that raising recognition can lower timely
-correction at fixed review capacity. It is [ADR-169](../decisions.d/ADR-169.md)'s first application, for
-the prospectus's §6, the throughput of rights. The nine Proposed members came
-later, from the exchange "Contemporary Advertising Ecosystem": claims on
-display advertising and the creator's standing over which advertisers their
-work platforms ([CLAIM-1894](../claims.d/CLAIM-1894.md), on which five entries rest), on ad curation and
-delegated representation, and on the contestability of an institution that
-supplies a governance capability. Most of them carry the line rightful-power
-as well, and none is cited in [ADR-169](../decisions.d/ADR-169.md).
+chapters, no outline and no executive summary. It has one member, a claim
+in force: [CLAIM-1624](../claims.d/CLAIM-1624.md), that raising recognition can lower timely correction
+at fixed review capacity. It is [ADR-169](../decisions.d/ADR-169.md)'s first application, for the
+prospectus's §6, the throughput of rights. The rest of the prospectus's
+membership is the pass [ADR-169](../decisions.d/ADR-169.md) left for later.
 
 ## Read more
 
-There is no manuscript folder. The work's map lists the members, the open
-question they bear on and the one load-bearing member. The work was added by
+There is no manuscript folder. The work's map lists its member and the open
+questions it bears on. The work was added by
 [ADR-169](../decisions.d/ADR-169.md); the line it is named for, by [ADR-103](../decisions.d/ADR-103.md).

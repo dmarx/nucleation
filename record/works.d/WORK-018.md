@@ -3,18 +3,28 @@ number: 18
 status: Active
 title: The Organizational Origins of Misalignment
 slug: organizational-origins-of-misalignment
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    The summary described the work as titled at A8 and outlined at A11;
+    it now says where the work stands, from the folder's README and
+    OUTLINE (v8), and names its second part (ADR-180).
 date: '2026-12-23'
-summary: 'the manuscript ChatGPT proposed in the exchange "Alignment consequences brainstorm" (2026-11-26)
-  from the owner''s U4 (the paperclip problem is which optimization objectives may steer significant levers
-  of behavioural influence, and the attention economy already does it): titled at A8 "We Are Already Paperclip
-  Maximizing: Optimization Jurisdiction and the Organizational Origins of Misalignment" after its six
-  cases, and outlined at A11 §IX as "Optimization Without a Sovereign: The Organizational Origins of Misalignment"
-  in five propositions. Optimization can be organized without a sovereign maximizer; an objective fails
-  by its jurisdiction more than its content, reshapes the feedback that constrains it, and its success
-  erodes the capacities that would evaluate and correct it; the alternative is the governed coexistence
-  of heterogeneous demands. No draft yet; filed at the owner''s word (`ADR-152`). Its worked case is the
-  focused work political-economy-of-alignment, a part of it whose members it shares (`ADR-177`)'
+summary: >-
+  the manuscript ChatGPT proposed in the exchange "Alignment consequences brainstorm" (2026-11-26)
+  from the owner's U4 (the paperclip problem is which optimization objectives may steer significant
+  levers of behavioural influence, and the attention economy already does it), first outlined there
+  at A11 §IX as "Optimization Without a Sovereign": optimization can be organized without a
+  sovereign maximizer, and an objective's success can erode the capacities that would evaluate and
+  correct it. Filed at the owner's word (`ADR-152`). The exchange "Propose Executive Summaries"
+  drafted it at A27 and, at the owner's U22, began again from A43's outline under the working title
+  "Alignment as the Governance of Developmental Cooperation: Inquiry, Justice, and the Organization
+  of Intelligent Systems"; the folder holds outline v8 (2026-12-02), seventeen chapters (an opening chapter, six parts and a
+  conclusion) under the owner's thesis ruling of that day, for the owner to workshop. No prose is drafted, and
+  the title is the owner's to choose. Its parts are the focused works political-economy-of-alignment
+  (`ADR-177`) and developmental-organization-of-alignment (`ADR-180`), whose members it shares
 ---
 
 # WORK-018: The Organizational Origins of Misalignment

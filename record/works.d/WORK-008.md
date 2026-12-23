@@ -3,10 +3,17 @@ number: 8
 status: Active
 title: The Character That Changed Parties
 slug: character-that-changed-parties
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    The summary called it the owner's essay. It is one of ChatGPT's four
+    essay plans (A33), and no essay was written (the workbench entry of
+    2026-10-22).
 date: '2026-12-23'
-summary: 'the owner''s essay, proposed 2026-10-22 as one of four 6,000-word essays from the exchange "Graph
-  Learning Applications" (A33), later folded into organization-of-perspective: political realignment and
+summary: 'an essay plan, one of the four candidate 6,000-word essays ChatGPT outlined on 2026-10-22, at the
+  owner''s request, in the exchange "Graph Learning Applications" (A33); never drafted, and later folded into organization-of-perspective: political realignment and
   the persistence of perspectives across institutions. The continuity of a political organization, the
   persistence of a perspective and the descent of a tradition are distinct, and a perspective can move
   between carriers without an immutable essence or one continuing collective agent'

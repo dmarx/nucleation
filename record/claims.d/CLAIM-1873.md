@@ -12,7 +12,16 @@ statement: >-
   each publisher decides how much authority to give them, so that shared
   evaluation does not become an ecosystem-wide prohibition and pooling
   evaluative work need not pool allocation or pricing authority
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-23'
+  note: >-
+    No longer a member of the work rightful-power. That work has no
+    manuscript, and its membership is ADR-169's reading of the
+    factorization's Work VIII, which does not state, use or cite this
+    claim (ADR-178); it carries the line rightful-power, which the work is
+    named for and is not.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -27,8 +36,6 @@ tags:
 - law
 date: '2026-12-06'
 line:
-- rightful-power
-works:
 - rightful-power
 rests_on:
 - CLAIM-349
