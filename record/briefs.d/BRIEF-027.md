@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 1
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -18,6 +18,14 @@ used:
     The section argued about parties, not about its sources. It dropped entry codes
     it should have kept, credited one work with more than was known of it, and
     used facts from memory with no mark. The brief as filed answers each.
+- date: '2026-12-24'
+  pr: the pull request adding ADR-tmpd6ehf
+  outcome: v1, two sections, one concrete (character-that-changed-parties, section
+    3) and one abstract (contracts-we-become, section 3). Both argue about their
+    subjects, with documented cases found outside the record. One writer searched
+    for criticism of its main study and found a published challenge the record does
+    not hold; the brief had not asked for that. The same writer left four unsourced
+    statements unmarked. v2 answers both.
 ---
 
 # BRIEF-027: Write a section of a manuscript
@@ -57,6 +65,8 @@ notes. They are not a model for the prose.
 3. **Make the argument as strong as you can.** You are not limited to what
    the record holds. Bring in the example, the objection, the study or the
    history that does the work, and prefer a real case to a constructed one.
+   **Look for who disputes** the study or entry the section leans on most:
+   a close reading of a paper does not show whether it has been answered.
    Look outside sources up and open them before relying on them. Use
    lawful copies only, and stop at any bot check ([ADR-074](../decisions.d/ADR-074.md)).
 4. **Write it straight through, from the moves, with the sources closed.**
@@ -131,7 +141,8 @@ Search `{OUT}` for: the record, entry, the exchange, draft, owner,
 assistant, Active, Proposed, "this section", "the framework", "our
 distinction", "not claimed". Each hit is ordinary English about the subject
 or a sentence to rewrite. Check that each step you marked as held in
-`{FINDINGS}` has its code in the text.
+`{FINDINGS}` has its code in the text, and that every statement you list
+there as unsourced is marked `[cite]` in the text.
 
 ## Known failure modes
 
@@ -142,7 +153,11 @@ or a sentence to rewrite. Check that each step you marked as held in
   was built on was cited nowhere in the text.
 - **A citation stretched over a whole sentence** (trial): the work
   supported half of it.
+- **Unsourced statements listed in the notes and not marked in the text**
+  (v1).
 
 ## Changes
 
+- v2 (2026-12-24): search for who disputes the section's main source, and
+  check the `[cite]` marks against the notes. After the first two runs.
 - v1 (2026-12-24): first version, after a trial on one section.

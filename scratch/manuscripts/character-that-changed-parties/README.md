@@ -56,7 +56,7 @@ Files, in reading order (word counts by `wc -w`, comments and headings included)
 |---|---|---:|
 | `00-introduction.md` | title, abstract, §1 "Did the parties switch sides?", the plan of the essay, a note on method and limits | 1,442 |
 | `01-realignment-from-below.md` | §2 | 1,367 |
-| `02-character-carrier-lineage.md` | §3 | 1,427 |
+| `02-character-carrier-lineage.md` | §3, rewritten 2026-12-24 (below) | 3,498 |
 | `03-what-sociology-already-knows.md` | §4 | 1,235 |
 | `04-invariant-character.md` | §5 | 1,598 |
 | `05-persistence-without-an-immortal-actor.md` | §6, first part | 2,725 |
@@ -145,3 +145,9 @@ Each statement that something is absent from the record was tested against the P
 
 - CASE-222 has status Active and standing documented. Its summary still says "Proposed, because no source is read", and its version-2 note says no source was registered or fetched.
 - CASE-347's summary says "Four populations", while its title says "three populations". The arms are A, B, C and C0, so C0 is a fourth. This is a wording mismatch, not an error in the run.
+
+## Section 3 rewritten, 2026-12-24
+
+`02-character-carrier-lineage.md` is rewritten from the brief `manuscript-section` (BRIEF-027), under ADR-tmpd6ehf, as one of that decision's two demonstrations. Its standings, voices, joins, outside sources and `[cite]` marks are in `notes/02-character-carrier-lineage.md`. What this README says above about §3 describes the version of 2026-12-23. The other sections are still that version, and are not in the new section's register. The rewrite has had no independent review.
+
+It reports a published dispute over the evidence behind THEORY-889 (Bateman and Schickler 2023, doi:10.1561/115.00000047), which the record does not hold. Section 2 (§2.3) still gives that evidence as undisputed.
