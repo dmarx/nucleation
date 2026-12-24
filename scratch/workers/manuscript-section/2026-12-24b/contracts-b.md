@@ -21,8 +21,8 @@ Brief: BRIEF-027. Output: `04-operational-standing.md` (§5) and `05-relational-
 | Dropping a demand is not relief | CLAIM-556 | Active |
 | The ordinary course hides the arrangement; probes | CLAIM-1270 | Active, interpretive |
 | Repetition alone can confer operational standing | CLAIM-1631 | Active, demonstrated; the work's member |
-| Recognition neither makes nor is needed for a justified claim | CLAIM-1949 | Active per the outline |
-| Asserted, maintained, recognized, still no warrant | CLAIM-738 | as in §3 |
+| Recognition neither makes nor is needed for a justified claim | CLAIM-1949 | Active, interpretive |
+| Asserted, maintained, recognized, still no warrant | CLAIM-738 | Active, interpretive |
 | Three kinds of standing | DISTINCTION-012, TERM-210 | Active |
 | A claim that constrains, against one that pays | CLAIM-1252 | Active, interpretive |
 | Starved process not wronged | CLAIM-1267 | the owner's claim; the scheduler sentence is quoted there from the exchange |
@@ -83,7 +83,7 @@ Real cases throughout, an answer to "this is only strength", the separation of s
 |---|---|---|
 | Same request, different relationships; three kinds, three remedies; several acceptable arrangements do not separate two of them | CLAIM-1243 | Active, interpretive |
 | Who resolves can matter more than how ambiguous | CLAIM-1317 | Active, interpretive |
-| Different from residual control | CLAIM-728, CLAIM-1317 | CLAIM-1317 Active; CLAIM-728 not checked beyond its text |
+| Different from residual control | CLAIM-728, CLAIM-1317 | CLAIM-1317 Active; CLAIM-728 Proposed |
 | Bringing a misunderstanding into the open can be productive | CLAIM-1329 | Active; the owner's |
 | It dates relevance; clarifying can merge readings | CLAIM-1298 | Active |
 | Leaving it can be productive | CLAIM-1276 | Active |
