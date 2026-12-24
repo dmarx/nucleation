@@ -18,7 +18,7 @@ carries no `line` of its own. A reading serves a line when an entry of that
 line uses it: a claim or argument grounds on it, it corroborates a claim
 or marks the limit of one's scope, it answers or bears on a question, it
 reports a case, or a case or term draws on it. Its lines are the first
-lines of those entries, as ADR-085 reads a relation, and entries that are
+lines of those entries, as [ADR-085](../decisions.d/ADR-085.md) reads a relation, and entries that are
 Superseded or Rejected do not count. They are read off the relations when
 this page is built, so a reading gains or loses a line as the argument
 around it changes.

@@ -7,6 +7,6 @@ query: map-accounts
 
 # SEC-tmp0czix: Existing accounts
 
-SYNTHESIS entries touching the line. Under ADR-162 a line needs none; these
+SYNTHESIS entries touching the line. Under [ADR-162](../decisions.d/ADR-162.md) a line needs none; these
 are kept as they are. The line's chains of support are on the site's
 [argument view](#/graph/argument).

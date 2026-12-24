@@ -9,7 +9,7 @@ summary: >-
   At the owner's word of 2026-12-24: "build mantle views for the argument
   pages". A line's map, a work's map, the works index, readings by line, the
   current account and objections and replies are passages and SQL in
-  views.yaml, laid out by mantle (MA-ADR-026). Each is both a file at the
+  views.yaml, laid out by mantle (MA-[ADR-026](ADR-026.md)). Each is both a file at the
   path luria wrote it to, which Docs and Promote commit on main, and a page
   of the site (`#/page/line/<line>`, `#/page/work/<work>` and four more).
   The files stay because briefs send offline workers to a line's map, and
@@ -33,19 +33,19 @@ influenced_by:
 ## Context
 
 luria 3.0 renders nothing ([LU-ADR-171](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-171.md)). After the style guide, the
-backlog (ADR-tmp39yq0) and the briefs (ADR-tmpwnyz6), luria's `views:`
+backlog ([ADR-tmp39yq0](ADR-tmp39yq0.md)) and the briefs ([ADR-tmpwnyz6](ADR-tmpwnyz6.md)), luria's `views:`
 still held six views of this record. These are the argument pages:
-- a map per line (ADR-162) and per work;
+- a map per line ([ADR-162](ADR-162.md)) and per work;
 - the works index;
-- readings by line (ADR-090);
-- the current account (ADR-083);
-- objections and replies (ADR-176).
+- readings by line ([ADR-090](ADR-090.md));
+- the current account ([ADR-083](ADR-083.md));
+- objections and replies ([ADR-176](ADR-176.md)).
 
 The owner's word of 2026-12-24 covers them: "build mantle views for the
 argument pages."
 
-Since ADR-207, CI writes no luria views, so these files had stopped
-changing on main. Three briefs (BRIEF-005, BRIEF-011, BRIEF-021) send a
+Since [ADR-207](ADR-207.md), CI writes no luria views, so these files had stopped
+changing on main. Three briefs ([BRIEF-005](../briefs.d/BRIEF-005.md), [BRIEF-011](../briefs.d/BRIEF-011.md), [BRIEF-021](../briefs.d/BRIEF-021.md)) send a
 worker to read `docs/lines/<line>.md` or `docs/works/<work>.md` from the
 working tree, with no network.
 
@@ -58,7 +58,7 @@ working tree, with no network.
      `works:`;
    - the relations read from either side, from mantle's `held`;
    - reliance along `rests_on`, `grounds`, `uses` and `presupposes`, as
-     ADR-057 defines it;
+     [ADR-057](ADR-057.md) defines it;
    - the readings each line uses;
    - the reply threads.
 
@@ -108,11 +108,11 @@ worktree of staging, with link targets normalized:
 - **Site pages only.** This is what the backlog does. It would strand the
   three briefs, whose workers read a map from the working tree, and every
   link to these files in the record's prose.
-- **A layout in mantle per page kind.** Rejected in MA-ADR-026: the
+- **A layout in mantle per page kind.** Rejected in MA-[ADR-026](ADR-026.md): the
   members of a line, and what counts as one resting on another, are this
   record's model, not a shape every record shares.
 - **Leaving the luria templates until 3.0.** This is the status quo. CI
-  already stopped rendering them (ADR-207), so the files were frozen at
+  already stopped rendering them ([ADR-207](ADR-207.md)), so the files were frozen at
   whatever main last wrote, and every edit to a line moved them further
   from the record.
 

@@ -15,4 +15,4 @@ claim's replies are the claims, and the readings (THEORY), that object to it,
 that undercut an argument concluding it (through that argument), or that
 deny a reading it rests on or is corroborated by (through that reading).
 Faceted by voice and by credence, so an open objection is a counter still
-Proposed (ADR-032, ADR-061, ADR-175, ADR-176, ADR-204).
+Proposed ([ADR-032](../decisions.d/ADR-032.md), [ADR-061](../decisions.d/ADR-061.md), [ADR-175](../decisions.d/ADR-175.md), [ADR-176](../decisions.d/ADR-176.md), [ADR-204](../decisions.d/ADR-204.md)).
