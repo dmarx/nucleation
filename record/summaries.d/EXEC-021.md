@@ -329,7 +329,8 @@ are [CLAIM-075](../claims.d/CLAIM-075.md), [CLAIM-363](../claims.d/CLAIM-363.md)
 [CLAIM-619](../claims.d/CLAIM-619.md) and [CLAIM-1155](../claims.d/CLAIM-1155.md); the routes are [CLAIM-657](../claims.d/CLAIM-657.md), [CLAIM-652](../claims.d/CLAIM-652.md) and
 [CLAIM-1064](../claims.d/CLAIM-1064.md). Responsibility is [TERM-127](../terms.d/TERM-127.md), [CLAIM-708](../claims.d/CLAIM-708.md), [CLAIM-742](../claims.d/CLAIM-742.md) and
 [CLAIM-751](../claims.d/CLAIM-751.md). Optimization is [CLAIM-1287](../claims.d/CLAIM-1287.md) and [CLAIM-1443](../claims.d/CLAIM-1443.md). The line's chains
-of support are in `docs/argument-lines.md`.
+of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

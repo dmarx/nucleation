@@ -326,8 +326,8 @@ and [QUESTION-379](../questions.d/QUESTION-379.md). On telling apart: [CLAIM-264
 [CLAIM-350](../claims.d/CLAIM-350.md) and [CLAIM-535](../claims.d/CLAIM-535.md). On gluing: [CLAIM-131](../claims.d/CLAIM-131.md), [CLAIM-037](../claims.d/CLAIM-037.md) and [CLAIM-538](../claims.d/CLAIM-538.md).
 On keeping: [CLAIM-270](../claims.d/CLAIM-270.md), [CLAIM-635](../claims.d/CLAIM-635.md) and [CLAIM-783](../claims.d/CLAIM-783.md). On reaching: [CLAIM-571](../claims.d/CLAIM-571.md),
 [CLAIM-581](../claims.d/CLAIM-581.md) and [CLAIM-567](../claims.d/CLAIM-567.md). The bridge is [CLAIM-557](../claims.d/CLAIM-557.md) and [CLAIM-570](../claims.d/CLAIM-570.md). On
-scaling: [CLAIM-803](../claims.d/CLAIM-803.md), [CLAIM-841](../claims.d/CLAIM-841.md) and [CLAIM-813](../claims.d/CLAIM-813.md). The line's chains of
-support are in `docs/argument-lines.md`.
+scaling: [CLAIM-803](../claims.d/CLAIM-803.md), [CLAIM-841](../claims.d/CLAIM-841.md) and [CLAIM-813](../claims.d/CLAIM-813.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

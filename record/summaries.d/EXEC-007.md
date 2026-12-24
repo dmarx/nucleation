@@ -232,7 +232,8 @@ is [CLAIM-1544](../claims.d/CLAIM-1544.md), [CLAIM-1571](../claims.d/CLAIM-1571.
 [CLAIM-1546](../claims.d/CLAIM-1546.md) and [CLAIM-1550](../claims.d/CLAIM-1550.md); lost capacity is [CLAIM-1561](../claims.d/CLAIM-1561.md), with the model
 check [CLAIM-1549](../claims.d/CLAIM-1549.md) and [CASE-437](../cases.d/CASE-437.md). The leads are [LEAD-330](../leads.d/LEAD-330.md), [LEAD-331](../leads.d/LEAD-331.md) and
 [LEAD-332](../leads.d/LEAD-332.md). The question is [QUESTION-041](../questions.d/QUESTION-041.md), on distributed agency. The line's
-chains of support are in `docs/argument-lines.md`.
+chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

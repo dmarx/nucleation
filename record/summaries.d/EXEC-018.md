@@ -271,8 +271,8 @@ The questions are [QUESTION-478](../questions.d/QUESTION-478.md), [QUESTION-480]
 [CLAIM-739](../claims.d/CLAIM-739.md), [CLAIM-687](../claims.d/CLAIM-687.md) and [CLAIM-749](../claims.d/CLAIM-749.md); rights, [CLAIM-720](../claims.d/CLAIM-720.md) and [CLAIM-741](../claims.d/CLAIM-741.md);
 contractualism, [CASE-336](../cases.d/CASE-336.md) and [CLAIM-909](../claims.d/CLAIM-909.md); blame, [CLAIM-750](../claims.d/CLAIM-750.md) and [CLAIM-751](../claims.d/CLAIM-751.md).
 The summary of dependence-and-domination tells the shared entries'
-other story. The line's chains of support are in
-`docs/argument-lines.md`.
+other story. The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

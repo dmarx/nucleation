@@ -250,8 +250,8 @@ The root questions are [QUESTION-105](../questions.d/QUESTION-105.md), [QUESTION
 [CLAIM-295](../claims.d/CLAIM-295.md) and [CLAIM-178](../claims.d/CLAIM-178.md). The record–feed distinction is [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md).
 The retention part is [CLAIM-1365](../claims.d/CLAIM-1365.md), [CLAIM-1403](../claims.d/CLAIM-1403.md), [CLAIM-1427](../claims.d/CLAIM-1427.md) and [CLAIM-1395](../claims.d/CLAIM-1395.md).
 The studies are [CASE-091](../cases.d/CASE-091.md), [CASE-251](../cases.d/CASE-251.md) and [CASE-318](../cases.d/CASE-318.md), and the leads [LEAD-091](../leads.d/LEAD-091.md),
-[LEAD-014](../leads.d/LEAD-014.md), [LEAD-295](../leads.d/LEAD-295.md) and [LEAD-315](../leads.d/LEAD-315.md). The line's chains of support are in
-`docs/argument-lines.md`.
+[LEAD-014](../leads.d/LEAD-014.md), [LEAD-295](../leads.d/LEAD-295.md) and [LEAD-315](../leads.d/LEAD-315.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 
