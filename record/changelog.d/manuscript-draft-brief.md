@@ -1,7 +1,7 @@
 ### Added
 
 - A brief for writing one section of a manuscript as finished prose, with its bookkeeping in a separate notes file ([BRIEF-027](record/briefs.d/BRIEF-027.md)).
-- A manuscript's outline now says what is fixed: the thesis, the definitions, each section's claim, what each case is for, and what is left open. Writers make the case for it and propose changes in their notes. A new brief compares the finished text with the outline (BRIEF-030), beside new ones for fact-checks (BRIEF-028) and cold reads (BRIEF-029).
+- A manuscript's outline now says what is fixed: the thesis, the definitions, each section's claim, what each case is for, and what is left open. Writers make the case for it and propose changes in their notes. A new brief compares the finished text with the outline ([BRIEF-030](record/briefs.d/BRIEF-030.md)), beside new ones for fact-checks ([BRIEF-028](record/briefs.d/BRIEF-028.md)) and cold reads ([BRIEF-029](record/briefs.d/BRIEF-029.md)).
 
 ### Changed
 
