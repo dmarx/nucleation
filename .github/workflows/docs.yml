@@ -3,7 +3,8 @@
 #
 #   docs-generate  on push to the default branch: concretizes temporary
 #                  codes and repairs the sources (reference links, a journal
-#                  entry's missing `created:`), committing back as the bot.
+#                  entry's missing `created:`), then writes the files mantle
+#                  publishes (views.yaml `files`), committing back as the bot.
 #                  It no longer regenerates the derived views: the record is
 #                  published by mantle from the sources (ADR-198, and the
 #                  decision of 2026-12-23 that CI renders no views).
@@ -102,7 +103,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      sha: ${{ steps.generate.outputs.sha }}
+      sha: ${{ steps.publish.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -123,6 +124,28 @@ jobs:
           # (ADR-198), so `luria index` no longer runs in CI (the decision of 2026-12-23).
           views: "false"
           verify: "false"
+      # The files mantle publishes into the record (views.yaml `files`: the
+      # style guide), written from the commit just concretized and committed
+      # as the bot, where merges serialize (the decision of 2026-12-24 that
+      # the style guide is a file mantle publishes). Pinned to a mantle
+      # commit, so a change there reaches this record by a pull request.
+      - uses: dmarx/mantle/publish@94ee2e88a2bcba7372a3307c24ffe81fda988773
+        with:
+          mode: write
+      # `add -A`: a file mantle writes for the first time is one git has
+      # never seen.
+      - id: publish
+        run: |
+          git add -A
+          if git diff --staged --quiet; then
+            echo "sha=${{ steps.generate.outputs.sha }}" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -qm "docs: publish mantle files [skip ci]"
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   docs-lint:
     if: >-
@@ -182,6 +205,14 @@ jobs:
         with:
           pip-spec: luria==2.5.0
           views: "false"
+      # Lays out the files mantle publishes, so a passage tree that no longer
+      # composes (a part that names no document, a query views.yaml does not
+      # define, SQL that fails) fails here, not on main. Nothing is
+      # committed: the files are written on main only.
+      - uses: dmarx/mantle/publish@94ee2e88a2bcba7372a3307c24ffe81fda988773
+        with:
+          mode: write
+      - run: git checkout -- docs && git clean -fdq -- docs
       - uses: dmarx/luria/actions/lint@2.5.0
         with:
           # The identifier check is the `luria-sources` extension since luria

@@ -367,7 +367,7 @@ vocabularies:
         blurb: what moves between this record and the Anthology of the SOTA, and why
       style:
         label: Style
-        blurb: a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag
+        blurb: a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is published by mantle from the decisions carrying this tag
   claim-roles:
     label: Voices
     blurb: "Whose voice a CLAIM is in, within the record's own deliberation. Not whether the record believes it, which is the status: the two vary independently, and the mismatched pairs are the information (ADR-032)."
@@ -2219,6 +2219,41 @@ schemes:
         required_when:
           status:
           - Superseded
+  SEC:
+    title: Passages
+    blurb: >-
+      A passage of prose a page mantle composes carries: the style guide's, a brief's, an argument
+      page's. A composite passage lists its parts in order; a derived passage names the query, in
+      views.yaml, whose result follows its body. Their text is read only on the pages that compose
+      them; the index here lists them (the decision moving the record's pages to mantle).
+    dir: record/passages.d
+    output: docs/passages
+    render: index
+    allocate: merge
+    fields:
+      status:
+        vocabulary: statuses
+        groups:
+          citable:
+            tags:
+            - Active
+            blurb: the statuses a citation may lean on without an acknowledgement (`retired-citations`)
+          retired:
+            tags:
+            - Superseded
+            - Rejected
+            blurb: out of force and decided — what `retired-premises` and `retired_in_working_document` read
+          undecided:
+            tags:
+            - Proposed
+            blurb: not yet decided — what the pending report selects
+    references:
+      parts:
+        label: Parts
+        blurb: the passages composed under this one, in order, a heading level down
+        scheme: SEC
+        many: true
+        required: false
 remotes:
   ARXIV:
     name: arXiv
@@ -2528,21 +2563,9 @@ views:
   readings-by-line:
     template: record/views.d/readings-by-line.md.j2
     output: docs/readings-by-line.md
-  style-guide:
-    template: record/views.d/style-guide.md.j2
-    output: docs/style-guide.md
   # A page per line: the map of a line (ADR-162), one template rendered
   # once per term of `lines` (`each:`). It replaced
   # scratch/formal/line_view.py, retired on 2026-12-04.
-  # The backlog, one page per term of `lead-methods`: the Open leads of
-  # that kind, most pressing first (ADR-172).
-  backlog:
-    each: lead-methods
-    template: record/views.d/backlog.md.j2
-    output: docs/backlog/{term}.md
-  backlog-index:
-    template: record/views.d/backlog-index.md.j2
-    output: docs/backlog/README.md
   line:
     each: lines
     template: record/views.d/line.md.j2
