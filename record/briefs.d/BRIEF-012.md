@@ -3,7 +3,7 @@ number: 12
 status: Active
 title: A membership sweep of one work
 slug: membership-sweep
-summary: 'applying ADR-178 (a citation is membership) to one work''s manuscript:
+summary: 'applying [ADR-178](../decisions.d/ADR-178.md) (a citation is membership) to one work''s manuscript:
   members added (claims filed for it included), mispairings noted, a curation entry'
 version: 6
 date: '2026-12-24'
@@ -41,8 +41,8 @@ used:
 ## Read first
 
 1. `CLAUDE.md`, then `docs/record.md` on the `works` field.
-2. ADR-178 (the rule) and ADR-177 (an application of it, with its
-   table). ADR-104 is the superseded rule; read its reasons so you know what
+2. [ADR-178](../decisions.d/ADR-178.md) (the rule) and [ADR-177](../decisions.d/ADR-177.md) (an application of it, with its
+   table). [ADR-104](../decisions.d/ADR-104.md) is the superseded rule; read its reasons so you know what
    changed.
 3. `{DECISION}` and the work's curation entry or entries (search
    `record/curation.d` for the work's term), especially any "near but not
@@ -64,7 +64,7 @@ visible**. Membership says nothing of status: a Proposed or Rejected
 entry that is cited is a member; list retired ones separately in your
 report.
 
-**A citation of a Superseded entry passes to its successor** (ADR-178 as
+**A citation of a Superseded entry passes to its successor** ([ADR-178](../decisions.d/ADR-178.md) as
 revised 2026-12-07). Read the passage in context. Make the entry named in its
 `superseded_by` the member. Do not add the work to the Superseded entry, unless the
 passage draws on something only the superseded entry holds. A passage that
@@ -72,22 +72,22 @@ names a superseded entry only to record its supersession does not use it.
 List each such citation in the report, so the manuscript can be repointed.
 
 **A citation of a Rejected entry passes to an entry that holds its finding**
-(ADR-178 as revised 2026-12-07). A manuscript that cites a Rejected
+([ADR-178](../decisions.d/ADR-178.md) as revised 2026-12-07). A manuscript that cites a Rejected
 argument or claim, as an example or for its rejection, draws on what the
-rejection found. Find the in-force CLAIM or CASE that states it (ADR-136
+rejection found. Find the in-force CLAIM or CASE that states it ([ADR-136](../decisions.d/ADR-136.md)
 often filed one; the Rejected entry's summary names it). If one exists, make
 it the member. If none does, do not file one yourself: list the citation in
 the report as "needs a holder", with what the passage draws on, for the
 lead to file. Do not add the work to the Rejected entry.
 
-**Never remove a work from a retired entry** (ADR-178, at the owner's
+**Never remove a work from a retired entry** ([ADR-178](../decisions.d/ADR-178.md), at the owner's
 word of 2026-12-07). Retiring is by status, and the views filter retired
 entries out. A `works` value a retired entry already carries is provenance.
 
 **A claim filed for the manuscript is a member** like any other: a gap
 fill, a join, a counter. An older decision or skill clause that kept gap
 fills out unless the owner added them was revised at the owner's ruling of
-2026-12-07 ("GAP FILLS ARE MEMBERS"; ADR-144 v2). List such claims apart in
+2026-12-07 ("GAP FILLS ARE MEMBERS"; [ADR-144](../decisions.d/ADR-144.md) v2). List such claims apart in
 the curation entry and the pull request, to draw the owner's attention; do
 not hold them back.
 
@@ -97,7 +97,7 @@ does not draw on the entry. Do not count it, and say in the report how many
 you set aside so.
 
 If `{WORK}`'s blurb declares it part of another work, each member you add also
-gets the umbrella term (ADR-177's rule). The reverse does not hold.
+gets the umbrella term ([ADR-177](../decisions.d/ADR-177.md)'s rule). The reverse does not hold.
 
 ## Steps
 
@@ -131,7 +131,7 @@ gets the umbrella term (ADR-177's rule). The reverse does not hold.
    trailer lines your invoking message gives. Before pushing, merge
    `origin/staging` (`git fetch origin staging && git merge --no-edit
    origin/staging`) so the pull request starts current. Do not run `luria
-   repair`, `link --fix`, `index` or `lint` (ADR-054).
+   repair`, `link --fix`, `index` or `lint` ([ADR-054](../decisions.d/ADR-054.md)).
 9. Push, and open a pull request into `staging` with `gh api` (REST only),
    titled "Membership sweep: {WORK}", whose body gives the counts, the
    mispairings and the limits, and ends with the footer your invoking message
@@ -139,7 +139,7 @@ gets the umbrella term (ADR-177's rule). The reverse does not hold.
 
 ## Never
 
-- Never send an email address to any outside service (ADR-008).
+- Never send an email address to any outside service ([ADR-008](../decisions.d/ADR-008.md)).
 - Never edit an entry's statement, status or relations other than `works`.
 - Never edit `docs/` or `luria.yaml`.
 
@@ -154,27 +154,27 @@ as manuscript text.
 ## Changes
 
 - v1: first version.
-- v5: cites ADR-054 and ADR-008 where it carried them uncited, the first
-  application of ADR-183 (a brief cites by code each rule it carries).
+- v5: cites [ADR-054](../decisions.d/ADR-054.md) and [ADR-008](../decisions.d/ADR-008.md) where it carried them uncited, the first
+  application of [ADR-183](../decisions.d/ADR-183.md) (a brief cites by code each rule it carries).
 - v4: a citation of a Rejected entry passes to an in-force entry that
   holds its finding, and no work is ever removed from a retired entry, both
   at the owner's word of 2026-12-07.
 - v3: a citation of a Superseded entry passes to its successor, after the
-  run of 2026-12-07 made CLAIM-1219 a member again on a passage that only
+  run of 2026-12-07 made [CLAIM-1219](../claims.d/CLAIM-1219.md) a member again on a passage that only
   recorded its supersession.
 - v2: claims filed for the manuscript are members, and "not cited" lists
   are not citations; both after the run of 2026-12-07, where v1's silence
   on the first split two workers. The report is returned as the reply.
 - v6 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 
 ## Known failure modes
 
 - **Silence on claims filed for the manuscript** (v1, 2026-12-07): a worker
   that found an older decision excluding gap fills held them back, another
   added them. Fixed in v2 by the owner's ruling.
-- **Superseded entries counted as cited** (v2, 2026-12-07): CLAIM-1219 rejoined
+- **Superseded entries counted as cited** (v2, 2026-12-07): [CLAIM-1219](../claims.d/CLAIM-1219.md) rejoined
   governance-of-becoming on a passage that named it only as superseded by
-  CLAIM-1270. Fixed in v3.
+  [CLAIM-1270](../claims.d/CLAIM-1270.md). Fixed in v3.
 - **Report files refused**: every v1 worker was refused `{SCRATCH}/report.md`.
   Fixed in v2.

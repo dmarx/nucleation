@@ -30,7 +30,7 @@ used:
 - `{SUMMARY}`: the summary file whose "Black sheep" section is rechecked.
 - `{VIEW}`: the line's view.
 - `{LINE}`: the line.
-- `{DECISION}`: the path of ADR-162, if it is not yet in `{TREE}`.
+- `{DECISION}`: the path of [ADR-162](../decisions.d/ADR-162.md), if it is not yet in `{TREE}`.
 - `{RULINGS}` (optional): owner rulings already applied that bear on
   membership, such as a line-wide sweep, so the worker does not propose
   them again.
@@ -42,7 +42,7 @@ The first black-sheep sections went wrong in two ways:
   summary's narrative;
 - they treated `line` as single-valued.
 
-ADR-162 v3 corrects the test. A member is a black sheep only if it
+[ADR-162](../decisions.d/ADR-162.md) v3 corrects the test. A member is a black sheep only if it
 is not about the line's subject, judged by the line's blurb and
 questions. Lines are many-valued.
 
@@ -69,8 +69,8 @@ questions. Lines are many-valued.
    narrower, say so under "For the owner" and judge by it as written.
    **A member related (answers, objects to, bears on, refines, rests on)
    to an entry whose first line is this line is about this line's
-   subject** (ADR-085). Never drop such a member.
-   Read ADR-162's black-sheep test (at `{DECISION}`, or in
+   subject** ([ADR-085](../decisions.d/ADR-085.md)). Never drop such a member.
+   Read [ADR-162](../decisions.d/ADR-162.md)'s black-sheep test (at `{DECISION}`, or in
    `record/decisions.d/`), the
    line's LINE document (`record/lines.d/`, the one whose `slug` is
    `{LINE}`; its summary is the blurb), and the line's
@@ -92,7 +92,7 @@ questions. Lines are many-valued.
    five topic threads (`sycophancy`, `shortcut-learning`,
    `search-and-ranking`, `persuasion-and-influence`,
    `insight-and-delusion`), at the owner's ruling of 2026-12-02, which
-   amends ADR-155. A thread entry belongs on it as an additional line.
+   amends [ADR-155](../decisions.d/ADR-155.md). A thread entry belongs on it as an additional line.
    Propose adding the line; never moving the entry off its own.
 5. Under "Recheck", give the counts:
    - proposals before, and after;
@@ -125,7 +125,7 @@ Under 30 lines:
   kept its line, and 13 members were left with none. A drop is only safe
   once the other line's summary is known to keep it. The compile catches
   this, so drops wait for it.
-- **Drops against ADR-085** (found by the compile): 66 drops were of
+- **Drops against [ADR-085](../decisions.d/ADR-085.md)** (found by the compile): 66 drops were of
   members that answer, object to, bear on or refine an entry whose first
   line is the dropped line. Such a member is about that line's subject by
   the record's own rule.
@@ -137,10 +137,10 @@ Under 30 lines:
 
 - v5 (2026-12-21): a line's label and blurb are its LINE document's
   title and summary, in `record/lines.d/`, not a term in luria.yaml
-  (ADR-201).
+  ([ADR-201](../decisions.d/ADR-201.md)).
 - v4 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
-- v3 (2026-12-02): ADR-085's rule stated as part of the test; drops wait
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
+- v3 (2026-12-02): [ADR-085](../decisions.d/ADR-085.md)'s rule stated as part of the test; drops wait
   for the cross-line compile, which finds orphans. After the compile of
   v1's run.
 - v2 (2026-12-02): gap notes are in scope; missing note parts handled;

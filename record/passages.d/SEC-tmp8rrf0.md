@@ -12,7 +12,7 @@ persistence readings of 2026-12-14.
 
 **Routes.**
 
-- Try the repositories' machine interfaces first (ADR-101):
+- Try the repositories' machine interfaces first ([ADR-101](../decisions.d/ADR-101.md)):
   - Europe PMC REST,
     `https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`
     (check `isOpenAccess`);
@@ -63,7 +63,7 @@ persistence readings of 2026-12-14.
 - CORE's API answers a search and then gives no text ("Not available for
   public API users"); DOAB shows a bot check, and the DOAB and OAPEN REST
   APIs refuse this session or rate-limit it (429). Unpaywall needs an
-  email address: do without it (ADR-008).
+  email address: do without it ([ADR-008](../decisions.d/ADR-008.md)).
 - A university course copy can be blocked off-site (403, "Off-site access
   blocked", TU Eindhoven): the copy is located, so the work is Unfetched.
 - An author's site behind mod_security may answer curl with 406. Do not

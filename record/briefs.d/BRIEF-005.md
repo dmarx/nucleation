@@ -35,7 +35,7 @@ used:
   `scratch/exec-drafts/propose-executive-summaries/from-view/<line>.md`.
 - `{LINE}`: the line.
 - `{PROPOSALS}`: the line's proposals in parseable form
-  (`proposals/<line>.txt`), after the ADR-085 check withdrew what it
+  (`proposals/<line>.txt`), after the [ADR-085](../decisions.d/ADR-085.md) check withdrew what it
   forbids.
 - `{APPLIED}`: where the line additions and links were applied (pull
   requests), and which kinds were left for the owner.
@@ -45,7 +45,7 @@ used:
 - Do not commit, stage, push, pull or check out. Do not run `luria repair`,
   `link`, `index` or `lint`. The one luria command you run is `luria new
   exec`. You need no network.
-- Read ADR-156, ADR-162 and `docs/record.md`'s EXEC section. Read
+- Read [ADR-156](../decisions.d/ADR-156.md), [ADR-162](../decisions.d/ADR-162.md) and `docs/record.md`'s EXEC section. Read
   `record/summaries.d/EXEC-004.md` as the model of an EXEC entry's shape.
 - Do not open any SYNTHESIS. The summary was written without one, and
   promotion does not change that.
@@ -115,7 +115,7 @@ Under 30 lines per entry:
 ## Known failure modes
 
 - **Stale text outside "Its standing"** (v1): counts such as "eighteen
-  rest on CLAIM-571", which is now 75, and "see 'For the owner'"
+  rest on [CLAIM-571](../claims.d/CLAIM-571.md)", which is now 75, and "see 'For the owner'"
   pointing into notes that were not carried over.
 - **APPLIED taken on trust** (v1): where the pull request was unmerged,
   some workers checked its branch and some did not.
@@ -127,9 +127,9 @@ Under 30 lines per entry:
 
 - v4 (2026-12-21): a line's label and blurb are its LINE document's
   title and summary, in `record/lines.d/`, not a term in luria.yaml
-  (ADR-201).
+  ([ADR-201](../decisions.d/ADR-201.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): the refresh may correct what it makes false outside
   "Its standing"; an unmerged APPLIED is read from its branch. After its
   first run.

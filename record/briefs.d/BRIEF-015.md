@@ -32,12 +32,12 @@ owner's word", "the owner:"), and the owner's rulings in ADRs. An
 assistant's lean, an exchange's other assistant (A), or a filer's
 preference is **not** the owner's and is reported apart. Also count what
 the owner has built on: a manuscript the owner workshopped that relies on
-one alternative and not the other (ADR-187), and entries the owner
+one alternative and not the other ([ADR-187](../decisions.d/ADR-187.md)), and entries the owner
 adopted that rest on one side.
 
 ## Steps
 
-1. Read `CLAIM.md`'s scheme in `docs/record.md` and ADR-187.
+1. Read `CLAIM.md`'s scheme in `docs/record.md` and [ADR-187](../decisions.d/ADR-187.md).
 2. For each set, open every alternative whole (statement, body, notes) and
    say in one line what separates them.
 3. Search the neighbourhood: the entries each alternative rests on, is
@@ -53,7 +53,7 @@ adopted that rest on one side.
 ## Never
 
 - Never edit, commit or push. Never send an email address to an outside
-  service (ADR-008). Never present an assistant's lean as the owner's.
+  service ([ADR-008](../decisions.d/ADR-008.md)). Never present an assistant's lean as the owner's.
 
 ## Your report
 
@@ -64,5 +64,5 @@ settling question where open.
 ## Changes
 
 - v2 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v1: first version, 2026-12-07, for the promotion review.

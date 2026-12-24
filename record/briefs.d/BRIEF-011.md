@@ -65,7 +65,7 @@ used:
   line's map is its page, `docs/lines/<line>.md`, and a work's is
   `docs/works/<work>.md`. You need no network.
 - Read `.claude/skills/write-manuscript/SKILL.md` (steps 2, 2a and 5) and
-  ADR-143's invariants before writing.
+  [ADR-143](../decisions.d/ADR-143.md)'s invariants before writing.
 - **The owner's rulings govern.** Where a ruling and the motivating draft
   disagree, follow the ruling and log that you did.
 - **Every step names the entry that holds it**, with its standing (Active
@@ -151,7 +151,7 @@ Under 40 lines:
 ## Changes
 
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
   first revision run.
 - v1 (2026-12-02): first version.

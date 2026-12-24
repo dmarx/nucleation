@@ -51,7 +51,7 @@ used:
 
 ## Parameters
 
-- `{FINDINGS}`: your report, on your own branch (ADR-190).
+- `{FINDINGS}`: your report, on your own branch ([ADR-190](../decisions.d/ADR-190.md)).
 - `{SCRATCH}`: your scratch folder. Every download goes in an empty
   directory of its own under it.
 - `{WORKS}`: the works assigned to you. For each: its code, its citation
@@ -124,8 +124,8 @@ neighbour or supplement read:
 - **The wrong version of a work.** A long draft or a memo can pass for
   the registered paper (Wilson 1992); check the venue line or a footnote.
 - **The brief's codes are not the frame.** In both v0 runs the rechecks
-  found entries closer to the work than those the brief named (CLAIM-1832
-  for *Crafting Interpreters*, CLAIM-1395 for the collectors). Do the
+  found entries closer to the work than those the brief named ([CLAIM-1832](../claims.d/CLAIM-1832.md)
+  for *Crafting Interpreters*, [CLAIM-1395](../claims.d/CLAIM-1395.md) for the collectors). Do the
   recheck even when the named codes seem enough.
 - **An analogy's direction.** A reader took the collectors' remembered set
   to support a cheap cross-tier index for a record; the text showed it

@@ -63,7 +63,7 @@ Other workers write in the same tree at the same time.
 
 - **Do not commit, push, stage, stash, checkout, reset or pull.** The lead
   commits. Never run `git add -A`.
-- **Do not run `luria repair`, `link --fix`, `index` or `lint`** (ADR-054).
+- **Do not run `luria repair`, `link --fix`, `index` or `lint`** ([ADR-054](../decisions.d/ADR-054.md)).
 - **No network.** This is from knowledge, not lookup. Do not fetch the work.
 - **Create files only with `luria new <kind> --title "..."`**, then edit
   the file it prints. Edit no existing file: not the LIT (it stays
@@ -83,7 +83,7 @@ Other workers write in the same tree at the same time.
 
 ### Each THEORY
 
-Model it on THEORY-2312:
+Model it on [THEORY-2312](../theory.d/THEORY-2312.md):
 
 - `status: Proposed`; no `warrant` (so no `defeated_if`); `promote_when`: "A
   reading of the work confirms that <author> states <the account in
@@ -106,7 +106,7 @@ Model it on THEORY-2312:
   2026-12-02). The wording is the assistant's
   (Claude, in this session)." The reason it is Proposed (unread, filed
   from prior knowledge) goes in `status_note:`, not the summary
-  (ADR-188).
+  ([ADR-188](../decisions.d/ADR-188.md)).
 - Body: `# CODE: title`, a bibliographic line, `## The account, as
   expected` (a short paragraph, ending "This is the account the record
   expects to find. It is not quoted from the work, which is unread."),
@@ -145,7 +145,7 @@ of, then `FILES`.
 - **Scratch collisions** (v2): two workers wrote helper scripts of the
   same name at the scratchpad's top level, and one overwrote the other's.
 
-- **Treating an expected reading as inert** (v1, from THEORY-2312's
+- **Treating an expected reading as inert** (v1, from [THEORY-2312](../theory.d/THEORY-2312.md)'s
   wording, "it grounds nothing until then"). The owner corrected it on
   2026-12-02: the point of mining works for ideas is to build on them, and
   a dependence on an expected reading strengthens the argument and shows
@@ -154,8 +154,8 @@ of, then `FILES`.
 ## Changes
 
 - v5 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
-- v4: the voice line drops "adopting it is the owner's call", and the reason for Proposed goes in `status_note:` (ADR-188).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
+- v4: the voice line drops "adopting it is the owner's call", and the reason for Proposed goes in `status_note:` ([ADR-188](../decisions.d/ADR-188.md)).
 - v3 (2026-12-02): each worker keeps its scripts in its own folder. After
   the run for the alignment manuscript's works.
 
@@ -164,5 +164,5 @@ of, then `FILES`.
   reading. At the owner's correction of v1's first run.
 
 - v1 (2026-12-02): written for the expected readings of the works from the
-  exchange "Philosophical Discourse on Care Transfer", after THEORY-2312's
+  exchange "Philosophical Discourse on Care Transfer", after [THEORY-2312](../theory.d/THEORY-2312.md)'s
   precedent.

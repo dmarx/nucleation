@@ -4,7 +4,7 @@ status: Active
 title: An executive summary says where its line is weak
 slug: exec-weak-points
 summary: refreshing an executive summary so its third section says where its line
-  is weak and what would strengthen it (ADR-199)
+  is weak and what would strengthen it ([ADR-199](../decisions.d/ADR-199.md))
 version: 2
 date: '2026-12-24'
 preface:
@@ -41,9 +41,9 @@ used:
 
 ## The decision you work under
 
-Read ADR-199 first (`record/decisions.d/`), then EXEC-006 in full:
+Read [ADR-199](../decisions.d/ADR-199.md) first (`record/decisions.d/`), then [EXEC-006](../summaries.d/EXEC-006.md) in full:
 it is the first application and your model for "Where it is weak". Read
-ADR-188 (prose does not restate status) and the warrant vocabulary,
+[ADR-188](../decisions.d/ADR-188.md) (prose does not restate status) and the warrant vocabulary,
 `claim-warrants` in `luria.yaml`.
 
 ## What to do, per summary
@@ -111,7 +111,7 @@ added and removed; anything you could not settle. Then `FILES`.
 ## Changes
 
 - v1: first version, 2026-12-21, for the refresh of the summaries the
-  promotion review of 2026-12-07 left behind (ADR-199).
+  promotion review of 2026-12-07 left behind ([ADR-199](../decisions.d/ADR-199.md)).
 - v2: step 5 reads not-in-force from the configuration's citable
   groups; new text is bare codes; a merged pull request's knock-on
   sentences are corrected and drifted counts reported, from the first

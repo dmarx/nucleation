@@ -53,7 +53,7 @@ Other workers write in the same tree at the same time.
 
 - **Do not commit, push, stage, stash, checkout, reset or pull.** The lead
   commits. Never run `git add -A`.
-- **Do not run `luria repair`, `link --fix`, `index` or `lint`** (ADR-054).
+- **Do not run `luria repair`, `link --fix`, `index` or `lint`** ([ADR-054](../decisions.d/ADR-054.md)).
   You may check your own files' titles with
   `python3 -c "from luria.lint import check_title; ..."` and
   `luria.adr_index.read_document`, or just be careful.
@@ -70,7 +70,7 @@ Other workers write in the same tree at the same time.
   Create entries with `luria new claim --title "..."` (or question, term,
   lead, distinction, case, arg, synthesis); it prints the path, with a
   temporary code (e.g. CLAIM-tmpab12c). Then edit the file.
-- Model your entries on record/claims.d/CLAIM-1003.md (an exchange-filed
+- Model your entries on record/claims.d/[CLAIM-1003](../claims.d/CLAIM-1003.md).md (an exchange-filed
   thesis claim): `statement`, `role`, `warrant`, `defeated_if`, `tags`
   (closed `topics` vocabulary, primary first), `line`, relations,
   `summary`, then `# CODE: title` (title repeated word for word, the
@@ -83,11 +83,11 @@ Other workers write in the same tree at the same time.
     (ChatGPT, {DATE})").
   - A's ideas: summary ends "The wording is A's (ChatGPT, at A<n> of the
     exchange "{EXCHANGE}")." Active if you hold it, Proposed if unsure
-    (ADR-179).
+    ([ADR-179](../decisions.d/ADR-179.md)).
   - A gap you fill yourself (an unstated premise, a correction): the
     assistant's voice; summary ends "The wording is the assistant's
     (Claude, in this session)."
-  - Prose does not restate status (ADR-188): no "adopting it is the
+  - Prose does not restate status ([ADR-188](../decisions.d/ADR-188.md)): no "adopting it is the
     owner's call", no "Proposed because". A Proposed entry's doubt, or the
     premise holding it back, goes in `status_note:`; an entry with no
     doubt beyond awaiting the owner carries no `status_note`.
@@ -99,7 +99,7 @@ Other workers write in the same tree at the same time.
 - **Support judgements**: where your filing says one entry does, or does
   not, support another (narrows, qualifies, finds a citation carries less
   than claimed), file an ARG with `form`, `grounds`, `concludes`, and its
-  title naming the route ("X, by analogy, shows that Y") (ADR-061, ADR-136).
+  title naming the route ("X, by analogy, shows that Y") ([ADR-061](../decisions.d/ADR-061.md), [ADR-136](../decisions.d/ADR-136.md)).
   A claim's own `rests_on` needs none.
 - **Dated notes** on existing entries: append a section
   `## Note of {DATE}: the exchange "{EXCHANGE}", A<n> §x`
@@ -121,14 +121,14 @@ Other workers write in the same tree at the same time.
 - Keep entries tight. A claim is one thesis. Don't file more than assigned;
   if you think something assigned is already held, say so and skip it.
 - Fill a real gap you meet in an assigned item in the assistant's voice
-  (ADR-137), and report it.
+  ([ADR-137](../decisions.d/ADR-137.md)), and report it.
 
 ## Models to run
 
 An item marked "run" is a construction or model that the filing needs
 executed. Write the script, run it with `python3 -I` from your own scratch
 folder, and give the script and its numbers in the entry's body, as
-CLAIM-1235 does. A run that fails to show what the item says is a finding:
+[CLAIM-1235](../claims.d/CLAIM-1235.md) does. A run that fails to show what the item says is a finding:
 file what it shows, and report it.
 
 ## Your report
@@ -138,7 +138,7 @@ added, anything skipped and why, findings the lead must know, then FILES.
 
 ## Known failure modes
 
-- Two filers given notes on the same entry (CLAIM-478) both appended,
+- Two filers given notes on the same entry ([CLAIM-478](../claims.d/CLAIM-478.md)) both appended,
   and survived only because one was warned. Assign each existing entry
   to one filer.
 
@@ -153,8 +153,8 @@ added, anything skipped and why, findings the lead must know, then FILES.
 ## Changes
 
 - v5 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
-- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-188). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
+- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` ([ADR-188](../decisions.d/ADR-188.md)). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as [ADR-179](../decisions.d/ADR-179.md) says.
 - v3 (2026-12-05): the dated-note heading takes `{DATE}` instead of a
   literal date. For "Universal Memory Schema Argument".
 

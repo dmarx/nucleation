@@ -33,7 +33,7 @@ used:
 
 ## The decision you work under
 
-Read `record/decisions.d/` for ADR-162 first (in the tree, or at
+Read `record/decisions.d/` for [ADR-162](../decisions.d/ADR-162.md) first (in the tree, or at
 the path the invoking message gives). A generated line view is the map
 of a line. An executive summary (EXEC) is written from the view and the
 entries, with a "Black sheep" section. A line needs no synthesis.
@@ -44,9 +44,9 @@ entries, with a "Black sheep" section. A line needs no synthesis.
   repair`, `link`, `index` or `lint`. You need no network.
 - Do not open any SYNTHESIS while writing.
 - Models: read two of `record/summaries.d/EXEC-*.md` in full. Read
-  ADR-156 for the sections and voice: The question; Where it has got to;
+  [ADR-156](../decisions.d/ADR-156.md) for the sections and voice: The question; Where it has got to;
   Its standing; What is open; What would move it next; Where to read
-  more. Also `docs/style-guide.md` and DP-5 in
+  more. Also `docs/style-guide.md` and [DP-5](../../docs/design-principles.md#dp-5) in
   `docs/design-principles.md`. The line's label and blurb are its LINE
   document's title and summary (`record/lines.d/`, the one whose `slug` is
   the line).
@@ -60,7 +60,7 @@ entries, with a "Black sheep" section. A line needs no synthesis.
 2. **Find the line's question and its spine**: the open questions (roots
    first), the load-bearing members and the relations. Use the view's
    reliance counts. They count through the chain, as luria's pending
-   report does, and ADR-156's promotion threshold (five) uses that count.
+   report does, and [ADR-156](../decisions.d/ADR-156.md)'s promotion threshold (five) uses that count.
 3. **Write the summary.**
    - Frontmatter: status Proposed; title, the line's label; date; tags
      from the closed topics vocabulary, primary first; line; bears_on.
@@ -129,10 +129,10 @@ Under 50 lines:
 
 - v4 (2026-12-21): a line's label and blurb are its LINE document's
   title and summary, in `record/lines.d/`, not a term in luria.yaml
-  (ADR-201).
+  ([ADR-201](../decisions.d/ADR-201.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): the membership test is the line's subject, not the
   narrative; lines are many-valued; the proposals are ordered; reliance
-  counts through the chain. After ADR-162 v3.
+  counts through the chain. After [ADR-162](../decisions.d/ADR-162.md) v3.
 - v1 (2026-12-02): first version.

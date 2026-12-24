@@ -47,7 +47,7 @@ used:
    - **A revision of an existing entry** (a NOTE, a SYNTHESIS):
      - change only what the lead names;
      - bump `version` and add a `history` item, dated 2026-12-22, saying what changed and that it comes from the note of `<date>` (and the lead's code);
-     - a SYNTHESIS integrates entries by listing them in `integrates` and stating them in its prose, as the synthesis-review skill does (ADR-078).
+     - a SYNTHESIS integrates entries by listing them in `integrates` and stating them in its prose, as the synthesis-review skill does ([ADR-078](../decisions.d/ADR-078.md)).
 4. **Do not edit the note** that raised the lead, and do not delete or rewrite any dated note.
 
 ## Never
