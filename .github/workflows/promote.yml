@@ -86,7 +86,7 @@ jobs:
       # serialize (the decisions of 2026-12-24 that the style guide and the
       # briefs are files mantle publishes). Pinned to a mantle
       # commit, so a change there reaches this record by a pull request.
-      - uses: dmarx/mantle/publish@d18793cef4f0eae4ddf735a034bb0ad22e7462ab
+      - uses: dmarx/mantle/publish@38a5a7f0bbe44edc7ee692680ab7fd5677b8cd9e
         if: steps.ahead.outputs.count != '0'
         with:
           mode: write
