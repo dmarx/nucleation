@@ -58,8 +58,9 @@ file is wrong.
   earmarked note ([ADR-126](record/decisions.d/ADR-126.md)).
 - `.claude/briefs/`: the briefs delegated workers are given (readers,
   filers, summary writers, checkers), versioned with the runs they were
-  used in. Each is a template rendered with the standing instructions of
-  its kind of worker ([ADR-189](record/decisions.d/ADR-189.md)): render it with
+  used in. Each is a BRIEF document (`record/briefs.d/`) that mantle
+  publishes with the standing instructions of its kind of worker
+  ([ADR-189](record/decisions.d/ADR-189.md)): render it with
   `scratch/tools/render_brief.py`, then point the worker at the rendered
   file with its parameters; do not paraphrase it. Fix a brief in the pull request of the run that showed
   its flaw ([ADR-163](record/decisions.d/ADR-163.md)).

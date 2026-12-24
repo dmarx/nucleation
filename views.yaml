@@ -82,6 +82,18 @@ files:
     output: docs/style-guide.md
     layout: composition
     root: SEC-tmpxny38
+  # A page per brief, the page a worker is pointed at: the BRIEF document,
+  # its standing instructions laid out before it (`preface:`) and any
+  # shared rule text after it (`parts:`). And their index.
+  briefs:
+    output: docs/briefs/{term}.md
+    layout: composition
+    root: term
+    each: briefs
+  briefs-index:
+    output: docs/briefs/README.md
+    layout: composition
+    root: SEC-tmpcd3xh
 
 # `queries`: what a passage's `query:` names. A `sql` query runs against
 # the record's tables (`docs`: one row per document, its frontmatter as
@@ -182,6 +194,17 @@ queries:
       - {header: lead, value: "{code}: {title}"}
       - {header: advances, value: "{advances}"}
     empty: "0 Open leads."
+
+  # The briefs' index: one row per term of `briefs`, in the order the
+  # vocabulary reads them (the BRIEF documents' numbers).
+  briefs-list:
+    select: sql
+    sql: >-
+      SELECT label, value, blurb FROM terms WHERE vocabulary = 'briefs' ORDER BY position
+    layout: table
+    columns:
+    - {header: Brief, value: "[{label}]({value}.md)"}
+    - {header: For, value: "{blurb}"}
 
 # `tables`: SQL every query above may read, created before any runs.
 tables:

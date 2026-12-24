@@ -9,8 +9,9 @@ done. A brief is the message a worker gets for one part of that work.
 
 - **Render the brief from the run's branch**, then point the worker at
   the file: `python3 scratch/tools/render_brief.py <name> <path in the
-  scratchpad>`. The page under `docs/briefs/` is regenerated on the
-  default branch only, so it can lag a template changed since. The
+  scratchpad> --mantle <a mantle checkout>`. The page under
+  `docs/briefs/` is published on the default branch only, so it can lag
+  a brief changed since. The
   invoking message names the rendered file's path and gives only its parameters: the line, the segment, the
   working tree, the paths. Do not paste a paraphrase of a brief into a
   message. A paraphrase is a new, unreviewed version.
@@ -35,30 +36,34 @@ done. A brief is the message a worker gets for one part of that work.
 - **Record each use** in the brief's `used:` list: the date, the pull
   request, and one line on how it went.
 
-## Templates and standing instructions
+## Brief documents and standing instructions
 
-Each brief is a Jinja template, `<name>.md.j2`, rendered by luria as a view
-(ADR-189): the `brief` view renders one page per term of the `briefs`
-vocabulary in `luria.yaml`, into `docs/briefs/<name>.md`, and
-`briefs-index` lists them in `docs/briefs/README.md`. `render_brief.py`
-renders the same view from a branch. The worker reads the rendered brief,
+Each brief is a BRIEF document, `record/briefs.d/BRIEF-NNN.md`, whose
+`slug` is its name (the decision making briefs documents mantle
+publishes). mantle publishes one page per brief into
+`docs/briefs/<slug>.md`, on the default branch, and their index into
+`docs/briefs/README.md` (views.yaml `files`). `render_brief.py` runs the
+same publication from a branch. The worker reads the published brief,
 which is the whole of it: nothing for it to piece together.
 
 - **Standing instructions** are the rules every worker of a kind gets,
-  whatever its brief. They live once, in `parts/standing/`: `all.md.j2`
-  for every worker, and one file per role: `reader` (changes nothing in
-  the record), `writer` (edits entries; the lead commits) and `committer`
-  (commits its own branch). A brief calls `{{ standing("<role>") }}`
-  under its title, and `parts/standing.md.j2` decides what that role
-  gets. A brief that does not call it, or names a role with no file, does
-  not render, and the lint fails the pull request.
-- **A rule that should bind a kind of worker** is added to its file in
-  `parts/standing/`, not to each brief. A brief may be stricter than its
-  standing instructions, never looser, and says why where it differs.
-- **Other shared text** goes in `parts/` too, as a file a template
-  includes or a macro it imports. Paths resolve from the repository root.
-- **A new brief** is a template here and a term of the `briefs` vocabulary.
-  A retired brief leaves the vocabulary; its template stays, by status.
+  whatever its brief. They live once, as passages (SEC) in
+  `record/passages.d/`: one for every worker (SEC-tmpu9fg6) and one per
+  role: readers (SEC-tmpyuowl, change nothing in the record), writers
+  (SEC-tmpxgjlp, edit entries; the lead commits) and committers
+  (SEC-tmp53cx4, commit their own branch). Each role's "Standing
+  instructions" passage (SEC-tmp5zowh for readers, SEC-tmp0wmoa for
+  writers, SEC-tmpk4d7t for committers) lists the two as its parts. A
+  brief names its role's passage in `preface:`, which luria requires, so
+  a brief without its standing instructions fails the lint.
+- **A rule that should bind a kind of worker** is added to its passage,
+  not to each brief. A brief may be stricter than its standing
+  instructions, never looser, and says why where it differs.
+- **Other shared text** is a passage too, laid out after the brief's own
+  text when the brief lists it in `parts:`.
+- **A new brief** is a new BRIEF document (`luria new brief`); its slug
+  joins the `briefs` vocabulary, which is read off the documents. A
+  retired brief keeps its document, by status.
 
 ## How a brief changes
 
@@ -74,10 +79,14 @@ which is the whole of it: nothing for it to piece together.
 ## The frontmatter
 
 ```yaml
-name: <the file's stem>
-version: <n>
-status: current | retired
-purpose: <one line>
+status: Active          # Superseded or Rejected when retired, by status, never deleted
+title: <what the worker does, the page's heading>
+slug: <the brief's name>
+summary: <one line: the index's "For" column>
+version: <n>            # bumped with each change, said under "Changes"
+preface:
+- <the role's standing-instructions passage>
+purpose: <a paragraph>
 used:
 - date: 'YYYY-MM-DD'
   pr: <link or description>
@@ -86,13 +95,13 @@ used:
 
 ## The briefs
 
-The list is generated from the `briefs` vocabulary: `docs/briefs/README.md`.
+The list is published from the `briefs` vocabulary: `docs/briefs/README.md`.
 The retired `summary-polish.md` is the one brief kept here as a plain file;
 it was replaced by `summary-from-view`.
 
-Text that several briefs share lives once in `parts/` and is included,
-not copied: `parts/copies.md.j2` holds the rules for finding and reading a
-lawful copy (read-and-file step 5), and `parts/routes.md.j2` the known
-routes and traps. The read-and-file and run-lead skills point to them
-rather than restating them. Add a route or a trap there, in the pull
-request of the run that found it.
+Text that several briefs share lives once, as a passage, and is laid out
+where a brief lists it, not copied: SEC-tmp80vco holds the rules for
+finding and reading a lawful copy (read-and-file step 5), and SEC-tmp8rrf0
+the known routes and traps. The read-and-file and run-lead skills point
+to them rather than restating them. Add a route or a trap there, in the
+pull request of the run that found it.

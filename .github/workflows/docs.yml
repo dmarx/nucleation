@@ -125,9 +125,10 @@ jobs:
           views: "false"
           verify: "false"
       # The files mantle publishes into the record (views.yaml `files`: the
-      # style guide), written from the commit just concretized and committed
-      # as the bot, where merges serialize (the decision of 2026-12-24 that
-      # the style guide is a file mantle publishes). Pinned to a mantle
+      # style guide, and the briefs and their index), written from the
+      # commit just concretized and committed as the bot, where merges
+      # serialize (the decisions of 2026-12-24 that the style guide and the
+      # briefs are files mantle publishes). Pinned to a mantle
       # commit, so a change there reaches this record by a pull request.
       - uses: dmarx/mantle/publish@94ee2e88a2bcba7372a3307c24ffe81fda988773
         with:
