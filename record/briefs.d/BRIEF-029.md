@@ -6,6 +6,8 @@ slug: manuscript-cold-read
 summary: 'reading a finished manuscript as a stranger, for whether it argues and convinces (write-manuscript step 7)'
 revision: 2
 date: '2026-12-24'
+preface:
+- SEC-tmp5zowh
 purpose: 'Say what a reader given only the text takes from it, where it loses them, and which step does not convince (write-manuscript step 7).'
 used:
 - date: '2026-12-24'
@@ -20,8 +22,8 @@ Read all of `{TEXT}`, start to end. Open no other file. Codes in
 parentheses, such as [CLAIM-417](../claims.d/CLAIM-417.md), are citations; ignore them. Do not check
 facts; others are.
 
-This brief keeps what you may see narrow on purpose, and so it carries no
-standing instructions.
+The standing instructions apply only to how you write your report. Do not
+read anything they point to: what you may see is narrow on purpose.
 
 ## Parameters
 
