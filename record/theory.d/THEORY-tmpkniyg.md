@@ -26,8 +26,8 @@ promote_when: >-
   the main results with earlier slavery controlled. It is refuted if the
   relations hold under controls that are not themselves effects of slavery.
 summary: >-
-  The reply of Acharya, Blackwell and Sen (2023), a working draft, LIT-tmpy0lld, read
-  in full in NOTE-tmpcn648. The loss of significance is in the tables; that no prewar
+  The reply of Acharya, Blackwell and Sen (2023), a working draft, [LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md), read
+  in full in [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md). The loss of significance is in the tables; that no prewar
   relation existed does not follow, since several estimates are imprecise and
   a few relations remain.
 ---
@@ -37,8 +37,8 @@ summary: >-
 
 ## Source
 
-Acharya, Blackwell and Sen, LIT-tmpy0lld, a working draft of 24 August 2023, read in
-full in NOTE-tmpcn648. It answers LIT-tmpmbqt4, which the record has not read.
+Acharya, Blackwell and Sen, [LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md), a working draft of 24 August 2023, read in
+full in [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md). It answers [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), which the record has not read.
 
 ## What was actually shown
 
@@ -60,7 +60,7 @@ controls, as some did.
 
 - **Not that slavery and prewar politics were unrelated.** The draft grants
   that they varied together. Several estimates under controls are too
-  imprecise to exclude a sizable relation (NOTE-tmpcn648, Limitations).
+  imprecise to exclude a sizable relation ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md), Limitations).
 - **Not that abolition's effect is separated from slavery's.** The draft
   controls for earlier slave shares; it does not measure attitudes before and
   after.
@@ -68,6 +68,6 @@ controls, as some did.
 
 ## Connections
 
-- **THEORY-tmpmutjh.** The challenge it answers. Both can be right about the raw
+- **[THEORY-tmpmutjh](THEORY-tmpmutjh.md).** The challenge it answers. Both can be right about the raw
   correlations; they cannot both be right about what these do to the design.
-- **THEORY-1225.** The account it defends.
+- **[THEORY-1225](THEORY-1225.md).** The account it defends.

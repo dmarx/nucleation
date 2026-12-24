@@ -28,7 +28,7 @@ bears_on:
 - THEORY-tmpmutjh
 - CLAIM-420
 ---
-<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-tmpmutjh, THEORY-tmpkniyg — Proposed; the disputed account, the challenge to it, and the account this reading files -->
+<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-tmpmutjh — Proposed; the disputed account, the challenge to it, and the account this reading files -->
 
 # NOTE-tmpcn648: Acharya, Blackwell & Sen — Slavery, Politics, and Causality
 
@@ -98,8 +98,8 @@ produce both, and the design already controls for these.
 
 ## Connections
 
-It answers LIT-tmpmbqt4, which the record holds only through its authors' post
-(LIT-tmpis0ws, NOTE-tmpuk0ht) and the columns reprinted here. The two sides partly talk past
+It answers [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), which the record holds only through its authors' post
+([LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md), [NOTE-tmpuk0ht](NOTE-tmpuk0ht.md)) and the columns reprinted here. The two sides partly talk past
 each other. The post says the cotton instrument is not in question, and asks
 which treatment is being estimated, slavery as a whole or the struggle after
 abolition. The reply defends the estimate as an effect of slavery in 1860. It
@@ -107,17 +107,17 @@ touches the other question only by controlling for earlier slavery.
 
 ## Bearing on the record
 
-- **THEORY-1225 (defence, by its own authors).** The reply keeps the origin
+- **[THEORY-1225](../theory.d/THEORY-1225.md) (defence, by its own authors).** The reply keeps the origin
   in the period during and after emancipation. It is not the independent
   re-analysis that entry's `promote_when` asks for.
-- **THEORY-889 (defence and qualification).** The association is reported to
+- **[THEORY-889](../theory.d/THEORY-889.md) (defence and qualification).** The association is reported to
   survive without Virginia and with earlier slavery controlled. The reply
   grants that prewar outcomes varied with slavery before controls, so the
   body's line that counties voted alike in 1851 needs the qualification that
   this was without regard to party.
-- **THEORY-tmpmutjh (rebuttal).** It accepts the correlations and denies that they
+- **[THEORY-tmpmutjh](../theory.d/THEORY-tmpmutjh.md) (rebuttal).** It accepts the correlations and denies that they
   undermine the design.
-- **CLAIM-420 (leaves its example open).** Whether the transmitted attitude
+- **[CLAIM-420](../claims.d/CLAIM-420.md) (leaves its example open).** Whether the transmitted attitude
   was formed after slavery's end is what the two sides dispute.
 
 ## Limitations

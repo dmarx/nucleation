@@ -8,7 +8,7 @@ status_note: >-
   answered 403 and was left there; OSF's API answered 403 and eScholarship
   returned an empty page; the second author's department page links no
   copy, the first author's could not be reached; two web searches found no
-  manuscript. The authors' own summary, LIT-tmpis0ws, is read in its place
+  manuscript. The authors' own summary, [LIT-tmpis0ws](LIT-tmpis0ws.md), is read in its place
 title: 'Deeper Roots: Historical Causal Inference and the Political Legacy of Slavery'
 version: 1
 history:
@@ -34,9 +34,9 @@ summary: >-
   3(1), 95–124. By its abstract, it reconsiders the claim that white racial
   attitudes in the South were unrelated to the level of enslavement before
   the secession crisis, on which Acharya, Blackwell and Sen rest their
-  timing (LIT-1388), and finds slavery's prevalence a strong predictor of
+  timing ([LIT-1388](LIT-1388.md)), and finds slavery's prevalence a strong predictor of
   votes on slavery, secession and free Black rights well before the war.
-  Not read; the authors' summary (LIT-tmpis0ws) is.
+  Not read; the authors' summary ([LIT-tmpis0ws](LIT-tmpis0ws.md)) is.
 ---
 
 # LIT-tmpmbqt4: Deeper Roots: Historical Causal Inference and the Political Legacy of Slavery
@@ -62,13 +62,13 @@ Economy*, 3(1), 95–124. doi:10.1561/115.00000047.
 ## Standing in the record
 
 Registered at the owner's request of 2026-12-24, as the published challenge
-to the prewar evidence in LIT-1388, NOTE-1089, THEORY-889 and THEORY-1225.
+to the prewar evidence in [LIT-1388](LIT-1388.md), [NOTE-1089](../notes.d/NOTE-1089.md), [THEORY-889](../theory.d/THEORY-889.md) and [THEORY-1225](../theory.d/THEORY-1225.md).
 Its target is the authors' book *Deep Roots* (2018), which the record does
-not hold; the book extends LIT-1388 and shares its 1851 evidence.
+not hold; the book extends [LIT-1388](LIT-1388.md) and shares its 1851 evidence.
 
-- **What stands in for it.** The authors' post, LIT-tmpis0ws, read in NOTE-tmpuk0ht. It
+- **What stands in for it.** The authors' post, [LIT-tmpis0ws](LIT-tmpis0ws.md), read in [NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md). It
   carries the argument and describes the results. It lacks the tables, the
   models, the controls and the appendix.
-- **What the reply adds.** LIT-tmpy0lld, read in NOTE-tmpcn648, prints re-estimates of the
+- **What the reply adds.** [LIT-tmpy0lld](LIT-tmpy0lld.md), read in [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md), prints re-estimates of the
   article's main models. Those columns are the critics' rendering, not the
   article.

@@ -167,9 +167,9 @@ checks, was not read.
 
 ## Note of 2026-12-24: what the prewar votes show is disputed
 
-Bateman and Schickler (LIT-tmpmbqt4, unread, known through their summary, LIT-tmpis0ws;
-NOTE-tmpuk0ht, THEORY-tmpmutjh) dispute the prewar evidence. Acharya, Blackwell and Sen reply
-(LIT-tmpy0lld; NOTE-tmpcn648, THEORY-tmpkniyg).
+Bateman and Schickler ([LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), unread, known through their summary, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md);
+[NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md), [THEORY-tmpmutjh](THEORY-tmpmutjh.md)) dispute the prewar evidence. Acharya, Blackwell and Sen reply
+([LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md); [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md), [THEORY-tmpkniyg](THEORY-tmpkniyg.md)).
 
 - **The 1851 elections.** The line above that counties voted alike "in the
   1851 Georgia and Mississippi elections" is disputed directly. The critics

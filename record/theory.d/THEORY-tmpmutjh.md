@@ -27,10 +27,10 @@ promote_when: >-
   analysis, precise enough to exclude a relation of the size reported, finds
   none.
 summary: >-
-  Bateman and Schickler (2023), from their own summary, LIT-tmpis0ws, read in NOTE-tmpuk0ht;
-  their article, LIT-tmpmbqt4, is unread. It is a dispute over when and how the
+  Bateman and Schickler (2023), from their own summary, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md), read in [NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md);
+  their article, [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), is unread. It is a dispute over when and how the
   difference arose, not over whether slavery left one. Acharya, Blackwell and
-  Sen answer that most of the relations do not survive controls (THEORY-tmpkniyg).
+  Sen answer that most of the relations do not survive controls ([THEORY-tmpkniyg](THEORY-tmpkniyg.md)).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-tmpkniyg — Proposed; the account this one disputes and the reply to it -->
 
@@ -38,8 +38,8 @@ summary: >-
 
 ## Source
 
-Bateman and Schickler's post, LIT-tmpis0ws, read in full in NOTE-tmpuk0ht. It summarizes
-their article, LIT-tmpmbqt4, which could not be read.
+Bateman and Schickler's post, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md), read in full in [NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md). It summarizes
+their article, [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), which could not be read.
 
 ## What was actually shown
 
@@ -53,7 +53,7 @@ What the post reports; it prints no estimates in its text.
   high-slavery districts took the more radical side.
 
 The reply reprints models it attributes to the article, and grants that these
-outcomes varied with slavery (NOTE-tmpcn648).
+outcomes varied with slavery ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md)).
 
 ## What this does not say
 
@@ -66,8 +66,8 @@ outcomes varied with slavery (NOTE-tmpcn648).
 
 ## Connections
 
-- **THEORY-1225.** That account takes the timing as support for an origin in
+- **[THEORY-1225](THEORY-1225.md).** That account takes the timing as support for an origin in
   emancipation. The two cannot both be right about that step.
-- **THEORY-889.** Its association is untouched. What its timing clause is
+- **[THEORY-889](THEORY-889.md).** Its association is untouched. What its timing clause is
   worth as evidence is disputed.
-- **THEORY-tmpkniyg.** The reply.
+- **[THEORY-tmpkniyg](THEORY-tmpkniyg.md).** The reply.

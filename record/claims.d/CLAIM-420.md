@@ -196,14 +196,14 @@ is for the owner; no change is proposed here.
 
 ## Note of 2026-12-24: the hard case's timing is disputed
 
-The note of 2026-10-22 reads Acharya, Blackwell and Sen (LIT-1388) as two of
+The note of 2026-10-22 reads Acharya, Blackwell and Sen ([LIT-1388](../literature.d/LIT-1388.md)) as two of
 the claim's modes in sequence: descent from slavery by way of its abolition,
 then transmission of "a perspective formed later". The second step rests on
 their finding that counties did not differ before the war. Bateman and
-Schickler (LIT-tmpmbqt4, unread, known through their summary, LIT-tmpis0ws) dispute it:
+Schickler ([LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), unread, known through their summary, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md)) dispute it:
 votes on slavery and free Black rights, they report, already followed the
 local prevalence of enslavement. The authors reply that most of those
-relations fade under controls (LIT-tmpy0lld).
+relations fade under controls ([LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md)).
 
 - **If the challenge is right**, the attitude was partly formed under slavery,
   and the case is one of perspectival transmission from the start, perhaps

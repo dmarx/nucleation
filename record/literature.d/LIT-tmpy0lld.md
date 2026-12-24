@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-24 (NOTE-tmpcn648) from the working draft dated 24 August 2023
+  read in full 2026-12-24 ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md)) from the working draft dated 24 August 2023
   on the second author's site; worth reading as the reply to the challenge,
   and for its re-estimates of the disputed models. No published version was
   found
@@ -33,7 +33,7 @@ compared_against:
 - LIT-tmpmbqt4
 summary: >-
   Acharya, Blackwell and Sen (2023), a 16-page working draft answering
-  Bateman and Schickler (LIT-tmpmbqt4). They accept that prewar votes varied with
+  Bateman and Schickler ([LIT-tmpmbqt4](LIT-tmpmbqt4.md)). They accept that prewar votes varied with
   slavery, but hold that most of these relations vanish once the controls
   their own design uses are added, that the Virginia votes that keep one are
   poor measures of racial attitude, and that their results survive dropping
@@ -47,7 +47,7 @@ pp. https://www.mattblackwell.org/files/papers/slavery_causality.pdf.
 
 ## Key takeaways
 
-*From the reading, NOTE-tmpcn648.*
+*From the reading, [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md).*
 
 - **The assumption is conditional.** Their design needs slavery and prewar
   politics to be unrelated given controls, and most of the challenge's
@@ -63,7 +63,7 @@ pp. https://www.mattblackwell.org/files/papers/slavery_causality.pdf.
 
 ## Standing in the record
 
-The other side of the dispute over the timing in LIT-1388, THEORY-889 and
-THEORY-1225. It is by the authors whose claim is disputed, so it is not
+The other side of the dispute over the timing in [LIT-1388](LIT-1388.md), [THEORY-889](../theory.d/THEORY-889.md) and
+[THEORY-1225](../theory.d/THEORY-1225.md). It is by the authors whose claim is disputed, so it is not
 independent support for that claim. It defends their book, which the record
 does not hold.

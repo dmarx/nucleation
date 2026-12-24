@@ -1,9 +1,9 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-24 (NOTE-tmpuk0ht) from the authors' post; a short, open
+  read in full 2026-12-24 ([NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md)) from the authors' post; a short, open
   statement of the challenge to Deep Roots, without the article's tables or
-  models; it stands in for the article, LIT-tmpmbqt4, which could not be read
+  models; it stands in for the article, [LIT-tmpmbqt4](LIT-tmpmbqt4.md), which could not be read
 title: 'Deeper Roots'
 version: 1
 history:
@@ -41,7 +41,7 @@ https://www.broadstreet.blog/p/deeper-roots.
 
 ## Key takeaways
 
-*From the reading, NOTE-tmpuk0ht.*
+*From the reading, [NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md).*
 
 - **The 1851 elections were partisan.** Southern Rights and Unionist were
   largely the old Democratic and Whig parties renamed, so a flat relation to
@@ -57,6 +57,6 @@ https://www.broadstreet.blog/p/deeper-roots.
 
 ## Standing in the record
 
-It stands in for LIT-tmpmbqt4 as to the argument and the direction of the results,
+It stands in for [LIT-tmpmbqt4](LIT-tmpmbqt4.md) as to the argument and the direction of the results,
 and not as to their size or robustness. The authors of *Deep Roots* answer
-the article, not this post, in LIT-tmpy0lld.
+the article, not this post, in [LIT-tmpy0lld](LIT-tmpy0lld.md).

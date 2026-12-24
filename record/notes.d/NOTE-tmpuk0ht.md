@@ -26,14 +26,14 @@ bears_on:
 - THEORY-889
 - CLAIM-420
 ---
-<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-tmpmutjh — Proposed; the account this reading disputes and the one it files -->
+<!-- pattern-ok-file: retired-citations THEORY-1225 — Proposed; the account this reading disputes and the one it files -->
 
 # NOTE-tmpuk0ht: Bateman & Schickler — Deeper Roots (their summary post)
 
 ## Contribution
 
 It disputes one premise of *Deep Roots*, the book that Acharya, Blackwell
-and Sen built on LIT-1388: that before the Civil War there was no geographic
+and Sen built on [LIT-1388](../literature.d/LIT-1388.md): that before the Civil War there was no geographic
 correlation in the South between enslavement and white racist attitudes. It
 says why the evidence offered for that premise is weak, and offers prewar
 votes against it.
@@ -101,25 +101,25 @@ still be an effect of slavery, but not of that moment.
 
 ## Connections
 
-It summarizes LIT-tmpmbqt4, and restates its main argument and the direction of its
+It summarizes [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), and restates its main argument and the direction of its
 results. It does not carry the article's estimates, its models or its
-appendix. The reply, LIT-tmpy0lld (NOTE-tmpcn648), turns on a point the post does not
+appendix. The reply, [LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md) ([NOTE-tmpcn648](NOTE-tmpcn648.md)), turns on a point the post does not
 mention: whether the relations hold given controls.
 
 ## Bearing on the record
 
-- **THEORY-1225 (objection).** The account says the difference appeared after
+- **[THEORY-1225](../theory.d/THEORY-1225.md) (objection).** The account says the difference appeared after
   Reconstruction rather than before the war, "which supports its origin in the
   incentives that emancipation gave planters". The post denies the step: the
   relation was already there in votes on slavery and race, so the timing does
   not single out abolition. The association and its persistence are not
   denied.
-- **THEORY-889 (qualification).** The statement's timing clause reports county
+- **[THEORY-889](../theory.d/THEORY-889.md) (qualification).** The statement's timing clause reports county
   presidential vote, which the post does not re-examine. It gives a reason why
   such votes would show little: the parties kept slavery off the agenda. That
   it applies to the presidential vote is the filer's reading. The body's use
   of the 1851 elections is disputed directly.
-- **CLAIM-420 (qualification of its example).** The claim's note takes the
+- **[CLAIM-420](../claims.d/CLAIM-420.md) (qualification of its example).** The claim's note takes the
   attitude to have been formed after slavery's end. If the post is right, some
   of the difference was there before, and the example shows continuous
   transmission as well as descent. The claim itself does not need the example.
