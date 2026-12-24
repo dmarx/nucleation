@@ -190,3 +190,32 @@ The segregationist answers hang together in both parties and fade in both. Repub
 
 - The test the essay preached was runnable in an afternoon from public files, and it changed the thesis. It should have been run before the claim was written.
 - The mirror example was invented for the text and never computed. A worked example needs working.
+
+---
+
+## 2026-12-24, third pass: after the independent recount
+
+The recount (`checks/character-data.md`, tables in `analysis/`) reproduced every vote and percentage. Its list of measures, drawn up before anyone's votes were read, replaces the one in the second pass above.
+
+**How the claim now stands.** Lott opposed six of eleven measures, all six among the eight that changed the law. That is *much* of Colmer's pattern, not most. The refusal crossed the party line in reduced form, as the region's as much as the seat's.
+
+**The region's new Republicans (from `lott_years_groups.csv`, last vote on each measure).** Most Southern Republicans voted no on four of eleven: voting rights 1975 (10–17 on passage, 10–19 on the last vote), lawyers' fees 1976 (11–14), fair housing 1980 (10–20), the 1988 override (1–38). On the first three, most other Republicans voted yes. They voted yes on the other seven, voting rights 1981 (22–13) included. Most Southern Democrats voted yes on all eleven. In 1964 nearly all Southern members of either party had voted no (Enten 2013). So the common stand of the South had become, reduced, that of its new Republicans.
+
+**What that leaves the seat.** Two votes where Lott parted from the Southern Republican majority (1981, 1984), and a place toward the far end: of nine Southern Republicans with eight or more of the votes, one opposed a larger share. Sonny Montgomery, a Democrat with no link to Colmer, opposed five of eleven, those two included. The votes cannot show that the likeness was owing to the succession.
+
+**Also changed.**
+
+- *Colmer:* 24 of 27 measures opposed, one paired against, two not cast; the 1970 school aid bill and the 1972 employment act added.
+- *Whitten:* last no in 1976, yes from 1977; shows a member could move and keep the seat, not that voters did not matter. Montgomery added in sections 5 and 6.
+- *King holiday and lending:* out of the count. The holiday stays as a vote outside the list.
+- *Surveys:* the neighbourhood difference of the 1970s (41 against 53) given as a finding; the margin of thirteen points given for 1975; "drawn further apart" and "stood or fell together" gone; fresh samples said not to show what any person kept.
+- *Section 7:* the sentences on 1975 and on "nearly the whole of the Republican Party" replaced; the answer to issue sorting now rests on which refusals lasted and which lapsed; the ending names the South's new Republicans as the second carrier.
+- *Section 3:* one phrase, "The pattern is still what one would expect" to "For those years the pattern is what one would expect".
+- *Section 6:* the list of four ways a pattern reappears cut, for length.
+- *Note:* selection by someone other than the author, totals under other rules, the mislabelled roll call.
+
+**One point of the recount not followed.** It says that holding of both segregationist answers "fell by more than half in both parties". Among Democrats the refusal of a Black president went from 33.3 to 17.4 percent, a fall of 48 percent. The text says "by about half or more".
+
+**Still open.** The votes were known before the question was put, even if the list was not made from them. The nine Southern Republicans are those who served long enough to be compared, not a sample. Membership of the Southern Republican delegation changed over the period.
+
+**For the retro.** I named the party and the state as rivals and missed the region, which was the strongest. A rival should be sought from the table before a contrast is written up.
