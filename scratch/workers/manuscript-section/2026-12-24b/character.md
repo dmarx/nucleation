@@ -126,3 +126,67 @@ New arguments and examples:
 - Wrong: many publishers and repositories refused scripted access, so much of section 2 rests on abstracts. A person with a library should read Feinstein and Schickler, Schickler, and Chen et al. before publication.
 - Wrong theory: I took the 21 senators for a false statistic. It is true as to party switching, and the section is better for granting that.
 - Wrong theory: I first treated the Colmer to Lott succession as proof that the outlook crossed. It proves a route. The essay's own test caught it.
+
+---
+
+## 2026-12-24, second pass: revision on a cold reader's review and two fact-checks
+
+Applied to all seven files. Body text (without the References) went from about 16,100 to about 15,300 words. No `[cite]` mark is left. Code citations fall to 42 distinct codes.
+
+### The central step: what was looked for, found and changed
+
+The review was right that "the outlook kept its character through a change of party" had been claimed on one survey question that showed only who left. The comparison was then made two ways, and the claim now stands as follows.
+
+**Two seats in the House (new, in section 5).** Tabulated from Voteview's member-level files, H075 to H100, final-approval votes on measures chiefly about race or civil rights enforcement.
+
+- *Colmer (D, Mississippi, 1933–73).* No on lynching 1937, 1940; poll tax 1942, 1943, 1945, 1947, 1949, 1962; fair employment 1950, 1966, 1971; civil rights bills 1956, 1957, 1960, 1964, 1966, 1967, 1968; voting rights 1965, 1970; Commission on Civil Rights 1959, 1961, 1963, 1967, 1972. One yes: H.R. 4249 (1969), a weakened extension of the Voting Rights Act.
+- *Lott (R, same seat, 1973–89).* No on voting rights 1975, 1981; lawyers' fees 1976; fair housing 1980; King holiday 1979, 1983; H.R. 5490 (1984); Civil Rights Restoration Act 1988 and the override. Yes on equal credit 1976, the Commission 1977 and 1979, fair housing 1988. Seven of eleven measures opposed (the holiday and the 1988 Act each counted once).
+- *What would have counted against persistence.* Lott voting with the Republican majority whenever it favoured a bill (it did on six of these, and Lott voted no each time; in 1981 all but 17 Republicans voted yes), or voting as an ordinary Mississippi member had come to vote. Jamie Whitten (D, Mississippi, 1941–95) voted with Colmer through 1975 and against Lott from 1980.
+- *Votes seen and left out under the rule.* Lott voted yes on King busts (1979, 1981) and with a minority of 39 against the 1978 plan consolidating equal-employment enforcement. All Mississippi members, of both parties, opposed busing throughout, so busing does not discriminate.
+- *Limits.* The rule of selection was fixed after the votes were known. The search was by keyword in Voteview's descriptions. A general dislike of federal power explains many of the votes, though not the holiday. Two seats, not a region.
+
+**The other half: equal citizenship (new, in section 5).** Chicago's First District, De Priest (R), Mitchell (D, a former Republican), Dawson (D, a former Republican), from the House historian's three biographies, read. Lynching, the poll tax and job discrimination carried over; Mitchell disowned the fight over the Capitol's restaurant and was criticized by the NAACP. The text says this is one seat, and that most of the Democrats' change came by other routes.
+
+**Voters (new, in section 5): mostly against the strong claim.** Own tabulation of the General Social Survey cumulative file 1972–2024 (race = 1, region = 3, WTSSPS, leaners counted with parties). Not before and after 1963: the questions begin in 1972.
+
+| White Southerners | 1972–80 D / R | 1990–96 D / R |
+|---|---|---|
+| Would not vote for a Black president | 33 / 33 | 17 / 14 |
+| Whites may keep Black people out of neighbourhoods | 53 / 41 | 23 / 20 |
+| Oppose special government help (from 1975) | 57 / 58 | 54 / 71 |
+| Government should not reduce income differences (from 1978) | 35 / 49 | 25 / 50 |
+| Endorse segregated neighbourhoods, given no to a Black president | 81 / 73 | 59 / 52 |
+| The same, given yes | 42 / 28 | 15 / 11 |
+
+The segregationist answers hang together in both parties and fade in both. Republicans did not hold them more often. The share of their holders who were Democrats fell from about 61 to 43 percent, with everyone else's. So the essay now says that the outlook did not cross whole. Valentino and Sears (2005) and Knuckey (2006), abstracts only, are cited as the two sides of the published dispute.
+
+### Changes by section
+
+- **Abstract and 1.** Claim scaled to the above; roadmap and "the title is a provocation" cut; heading level fixed; 87.2 percent cited to the American Presidency Project; Vann "then breaking with the Republicans".
+- **2.** Fact-check corrections: Thurmond joined the Republicans; Vann's two periods; the bolters' aim; the smaller break after 1948 (so "and not before" is gone); Eastland's committee bypassed in 1964; migration study dated 1940–70; CIO density "tended". The preview of the prewar dispute cut to two sentences.
+- **3 (approved by the owner; light edits only).** (a) Heersink and Jenkins: votes won, not share. (b) Wisconsin: the governor's words, and the biographer's "remarkable reversal", stated. (c) Shafer and Johnston named as holders of the economic account. (d) The smaller break after 1948. (e) Two sentences: the survey shows who left, not what they answered afterwards. (f) CASE-098 "can be". (g) Scaffolding sentence on the county cut. (h) The exception of 1856. (i) Bateman–Schickler exchange cut from two paragraphs to one, with the authors' own count (two of six in Virginia, stricter method), the count their table gives by the simpler one (four), and their denial that low power explains the elections. (j) "Travelled the full distance" and "The succession was unbroken throughout" cut. (k) The uncited sentence on conservatives and the Republican Party replaced by one that needs no source. (l) 2023b is now 2023.
+- **4.** Rewritten, 1,838 to about 1,040 words. One voter throughout. Swidler corrected: both accounts predict lag, for different reasons. Origin of states' rights corrected to 1798. Abbott, Fligstein and McAdam, Mahoney and Thelen cut (the last two unopened).
+- **5.** Observer behind the card cut (it was wrong: a mirror leaves 2, −1, −1 alone); CLAIM-249 kept for the plain point. Lilla's reply, now read, stated and credited. The part on a character that consists in how one changes is cut (CLAIM-1135, CLAIM-424, Jenkins on the 1950s).
+- **6.** Lost Cause example cut and not replaced. "Almost no one could vote" replaced by a sentence without a figure. Shelby: the sentence is now about the twenty who had opposed the Act. De Priest replaces the uncited sentence on who kept the claims. Hedges put back on CLAIM-2007 and CLAIM-445.
+- **7.** The issue-sorting objection answered by name, and largely conceded for the voters. The film's "replaced by other Democrats" said to be false for six seats, named. Kruse credited. Lott's record given beside the complaint. The first film's claim about the present stated. The ending mended. A short note on the votes and surveys added before the References.
+- **References.** Added Lewis et al., General Social Survey, Valentino and Sears, Knuckey, the Southern Manifesto, Encyclopedia.com on Whitten. Dropped Abbott, Fligstein and McAdam (two), Mahoney and Thelen, Bateman and Schickler 2023a. Swain dated 2017 and 2018.
+
+### Points not taken, or taken in part
+
+- The reader wanted the practical payoff made prominent: it has its own heading in section 7.
+- The reader wanted the Virginia detail out; the counts are kept in two sentences because the authors' count and the table differ.
+- The pentagon example offered by the fact-check was not used. The section reads better without a second observer.
+- Books proposed as sources but unopened (Zieger, Delton, Maxwell and Shields, Blight) are not cited; the sentences were cut or weakened.
+- Aphoristic endings were thinned, not removed.
+
+### Still open
+
+- Kuziemko and Washington 2018, Valentino and Sears, Knuckey, Hirschman, Shafer and Johnston, and Richardson rest on abstracts, drafts or descriptions.
+- The roll-call and survey counts are this worker's and have not been checked by anyone else.
+- Whitten's reasons rest on one encyclopedia entry; the size of the Black electorate in the two districts was not looked up.
+- A pooled series before 1972 (Gallup, ANES) on several race questions would test the voters properly.
+
+### For the retro
+
+- The test the essay preached was runnable in an afternoon from public files, and it changed the thesis. It should have been run before the claim was written.
+- The mirror example was invented for the text and never computed. A worked example needs working.
