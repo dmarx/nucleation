@@ -2,7 +2,7 @@
 
 # contracts-3: "Reliance", section 3 of The Contracts We Become
 
-Text: `/tmp/claude-0/s/152472148405/scratchpad/out/contracts-3.md` (for
+Text: `(session file) out/contracts-3.md` (for
 `scratch/manuscripts/contracts-we-become/02-reliance.md`). The existing file
 at that path was not read, as instructed.
 
