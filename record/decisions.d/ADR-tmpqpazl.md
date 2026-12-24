@@ -10,18 +10,18 @@ summary: >-
   nucleation's chains to the web site publication, I just don't want the
   text file versions of those publications." The five chains keep their
   declarations in luria.yaml. luria walks and checks them, and the site shows
-  them, built by mantle from those declarations (ADR-198). None of them names
+  them, built by mantle from those declarations ([ADR-198](ADR-198.md)). None of them names
   an `output:` any more, which luria 2.5.0 allows. The six markdown pages are
   removed: the five chain pages and the arguments-by-conclusion outline.
   Rejected: having mantle's publication write the pages to the repository, and
-  leaving the frozen copies in place (ADR-207).
+  leaving the frozen copies in place ([ADR-207](ADR-207.md)).
 ---
 
 # ADR-tmpqpazl: The record publishes no markdown copy of its chains or its outline; the site shows them
 
 ## Context
 
-Since ADR-207, CI no longer regenerates the markdown views committed to the
+Since [ADR-207](ADR-207.md), CI no longer regenerates the markdown views committed to the
 repository, so the copies under `docs/` stopped changing on 2026-12-23. Six
 of them came from luria.yaml's graph declarations: the five chains
 (`docs/lineage.md`, `docs/theory-lines.md`, `docs/argument-lines.md`,
@@ -32,7 +32,7 @@ declarations, in the browser, from the current sources.
 
 mantle can now write those pages to the repository itself, as a `chain` or
 `outline` binding in views.yaml, with the same lines luria wrote. The
-exception is a step in a loop, which mantle writes flat. ADR-207 left open
+exception is a step in a loop, which mantle writes flat. [ADR-207](ADR-207.md) left open
 whether the frozen copies should go. The owner, 2026-12-24, answered for these
 six: "if I wanted these pages published as markdown files it would be on
 mantle to publish them, but I don't so we should remove them", and "I want
@@ -53,7 +53,7 @@ publications."
 3. **The outline's patterns keep their shared `output:`.** mantle joins
    patterns into one site view by that key, so it is what makes
    arguments-by-conclusion one view rather than two. CI writes nothing there
-   (ADR-207). It is the one place a removed path is still named. It can go
+   ([ADR-207](ADR-207.md)). It is the one place a removed path is still named. It can go
    when mantle takes a site view's grouping from somewhere else.
 4. **References to the pages point at the site.** The map template, and the
    executive summaries it wrote, now say where a line's chains of support
@@ -65,7 +65,7 @@ publications."
   `chain` and `outline` bindings, matching luria's pages. But it publishes a
   second copy that nobody asked for, and the site already serves the current
   one.
-- **Leave the frozen copies (ADR-207).** They agree with the sources less every
+- **Leave the frozen copies ([ADR-207](ADR-207.md)).** They agree with the sources less every
   day and still look authoritative. A reader of `docs/argument-lines.md` would
   be reading 2026-12-23's record without being told.
 - **Drop the chains from luria.yaml.** Then the site loses its views of them,
@@ -79,5 +79,5 @@ publications."
   `docs/arguments-by-conclusion.md` (point 3).
 - Generated pages that are still frozen (`docs/lines/`, and the generated
   regions of the README and CLAUDE.md) may still name a removed page.
-  ADR-040 and ADR-075 name `docs/argument-lines.md` as the design was then.
+  [ADR-040](ADR-040.md) and [ADR-075](ADR-075.md) name `docs/argument-lines.md` as the design was then.
   Neither is changed here.
