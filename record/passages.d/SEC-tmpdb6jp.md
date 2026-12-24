@@ -14,4 +14,4 @@ number from 0 to 100, lower first and 50 when unset, then by `urgency`
 (high, medium, low). The first table is the leads an LLM agent could carry
 out alone (`delegation: agent`), whatever their method. Each method has a
 page with all its leads. Built from the leads' frontmatter when the site is
-built (ADR-172). Edit the leads, not this page.*
+built ([ADR-172](../decisions.d/ADR-172.md)). Edit the leads, not this page.*

@@ -11,11 +11,11 @@ summary: >-
   frontend." The style guide is two passages and two SQL queries in
   views.yaml, and mantle writes `docs/style-guide.md` from them. Docs and
   Promote write and commit it on main after concretizing, and a pull request
-  lays it out as a check (MA-ADR-026). The backlog is four passages, three
+  lays it out as a check (MA-[ADR-026](ADR-026.md)). The backlog is four passages, three
   queries and one shared table. mantle lays them out as a page of the site,
   `#/page/backlog`, with one page per method, and commits no markdown copy.
   luria's templates and `views:` entries for both are removed, and so is
-  `docs/backlog/`. This reverses ADR-207 for the style guide only.
+  `docs/backlog/`. This reverses [ADR-207](ADR-207.md) for the style guide only.
   Rejected: a layout in mantle per page kind, Jinja in mantle, and a
   frozen copy of the style guide.
 influenced_by:
@@ -29,7 +29,7 @@ influenced_by:
 
 ## Context
 
-luria 3.0 renders nothing (LU-ADR-171), and luria's `views:` still held
+luria 3.0 renders nothing ([LU-ADR-171](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-171.md)), and luria's `views:` still held
 eleven Jinja templates of this record. The owner sorted them on
 2026-12-24:
 
@@ -48,7 +48,7 @@ current needs a writer other than `luria index`.
 
 1. **Both are compositions of passages** (the SEC scheme,
    `record/passages.d/`). Each passage names a SQL query in `views.yaml`, and
-   mantle lays the query's rows out with a generic layout (MA-ADR-026). The
+   mantle lays the query's rows out with a generic layout (MA-[ADR-026](ADR-026.md)). The
    selection lives in this record's SQL and the prose in its passages.
    mantle holds nothing specific to this record.
 
@@ -85,7 +85,7 @@ worktree of staging:
 
 ## Alternatives considered
 
-- **A layout in mantle per page kind.** Rejected in MA-ADR-026: a
+- **A layout in mantle per page kind.** Rejected in MA-[ADR-026](ADR-026.md): a
   backlog's columns are this record's choice, not a shape every record
   shares.
 - **Leaving the style guide frozen.** The style guide is where a writer
