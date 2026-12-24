@@ -37,7 +37,7 @@ used:
 - Do not commit, stage, push, pull or check out. Do not run `luria
   repair`, `link`, `index` or `lint`. You need no network.
 - Read `docs/record.md` on `grounds` and `corroborates` (CLAIM, THEORY,
-  LIT), ADR-032, ADR-044, ADR-058 and ADR-094 before you edit. Choose
+  LIT), [ADR-032](../decisions.d/ADR-032.md), [ADR-044](../decisions.d/ADR-044.md), [ADR-058](../decisions.d/ADR-058.md) and [ADR-094](../decisions.d/ADR-094.md) before you edit. Choose
   the relation from what the entries say, not from the candidate's
   wording.
 - **Open both ends of every candidate.** Read the claim's body and the
@@ -87,13 +87,13 @@ then `FILES`: every file you changed, and `{FINDINGS}`.
 ## Known failure modes
 
 - **Report not written** (v1): the harness refused the report file.
-- **Stale text on the other end** (v1): CLAIM-739 still called two
+- **Stale text on the other end** (v1): [CLAIM-739](../claims.d/CLAIM-739.md) still called two
   readings unread after they were linked to it.
 
 ## Changes
 
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): report in the reply if the file fails; note stale
   text on the other end; check inbound edges. After its first run.
 - v1 (2026-12-02): first version, at the owner's word: "don't hesitate

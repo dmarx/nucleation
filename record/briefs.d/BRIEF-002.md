@@ -97,7 +97,7 @@ Under 40 lines:
 ## Changes
 
 - v2 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v1 (2026-12-02): persisted from the unpersisted first compile, with
   the conflict definition corrected for many-valued lines, rulings as a
   parameter, and stale notes added.

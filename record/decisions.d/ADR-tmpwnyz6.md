@@ -29,9 +29,9 @@ influenced_by:
 
 [ADR-189](ADR-189.md) made each brief a Jinja template that luria's `brief` view
 rendered with the standing instructions of its kind of worker. luria 3.0
-renders nothing (LU-ADR-171), and the owner said on 2026-12-24 that
-"mantle should own briefs too". mantle renders no templates (MA-ADR-010):
-it composes passages ([ADR-tmp39yq0](ADR-tmp39yq0.md), MA-ADR-026).
+renders nothing ([LU-ADR-171](https://github.com/dmarx/luria/blob/main/record/decisions.d/ADR-171.md)), and the owner said on 2026-12-24 that
+"mantle should own briefs too". mantle renders no templates (MA-[ADR-010](ADR-010.md)):
+it composes passages ([ADR-tmp39yq0](ADR-tmp39yq0.md), MA-[ADR-026](ADR-026.md)).
 
 The 26 templates were static prose apart from two constructs: one
 `standing(role)` call under the title, and two includes in `read-work` of
@@ -50,13 +50,13 @@ shared rule texts (copies and routes).
    role, and luria requires the field: a brief without them fails the
    lint, as one without the call did ([ADR-189](ADR-189.md) point 4).
    - Each role's passage, "Standing instructions", has two parts: the
-     passage for all workers (SEC-tmpu9fg6) and the role's own
-     (SEC-tmpyuowl readers, SEC-tmpxgjlp writers, SEC-tmp53cx4
+     passage for all workers ([SEC-tmpu9fg6](../passages.d/SEC-tmpu9fg6.md)) and the role's own
+     ([SEC-tmpyuowl](../passages.d/SEC-tmpyuowl.md) readers, [SEC-tmpxgjlp](../passages.d/SEC-tmpxgjlp.md) writers, [SEC-tmp53cx4](../passages.d/SEC-tmp53cx4.md)
      committers).
    - These are what `parts/standing/` held, word for word.
 3. **Shared rule texts are passages a brief lists in `parts:`**: the
-   rules for a lawful copy (SEC-tmp80vco) and the known routes and traps
-   (SEC-tmp8rrf0). The skills point to them by code.
+   rules for a lawful copy ([SEC-tmp80vco](../passages.d/SEC-tmp80vco.md)) and the known routes and traps
+   ([SEC-tmp8rrf0](../passages.d/SEC-tmp8rrf0.md)). The skills point to them by code.
 4. **mantle publishes each brief and the index as files**
    (`docs/briefs/<slug>.md`, `docs/briefs/README.md`, views.yaml `files`).
    Docs and Promote commit them on main ([ADR-tmp39yq0](ADR-tmp39yq0.md)).
@@ -88,12 +88,12 @@ Two briefs' index labels became their titles (`exec-weak-points`,
 
 ## Alternatives considered
 
-- **Keep the templates and have mantle render them.** MA-ADR-010 rejected
+- **Keep the templates and have mantle render them.** MA-[ADR-010](ADR-010.md) rejected
   a template language in mantle. The templates had no logic left to keep:
   each was one call and prose.
 - **A brief-rendering script in this record.** It would compose the same
   passages a second way, in a second implementation that has to stay in
-  step with mantle's (DP-004).
+  step with mantle's ([DP-004](../../docs/design-principles.md#dp-4)).
 - **Leave the briefs in `.claude/briefs/` as plain markdown, outside the
   record.** Their citations would then be checked only as a working
   document's. Nothing would require a brief to carry its standing

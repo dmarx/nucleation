@@ -34,7 +34,7 @@ used:
 
 ## The brief
 
-ADR-173 (`record/decisions.d/ADR-173.md`) gives each LEAD a
+[ADR-173](../decisions.d/ADR-173.md) (`record/decisions.d/ADR-173.md`) gives each LEAD a
 `delegation` field: `agent` when an LLM agent could carry the lead out
 alone, start to finish, with what it can reach itself; `human` when some
 step needs a person. Read the ADR first. The owner's examples of `agent`
@@ -117,6 +117,6 @@ for and the counts.
   comment "reading-only LEADs get 'agent' delegation"; the rule on a
   Deferred commercial work is dropped.
 
-- v1 (2026-12-05): written for the sweep after ADR-173.
+- v1 (2026-12-05): written for the sweep after [ADR-173](../decisions.d/ADR-173.md).
 - v4 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).

@@ -42,7 +42,7 @@ used:
 
 - Do not commit, stage, push, pull or check out. Do not run luria. You
   need no network.
-- Read `.claude/skills/write-manuscript/SKILL.md` step 2 and ADR-143's
+- Read `.claude/skills/write-manuscript/SKILL.md` step 2 and [ADR-143](../decisions.d/ADR-143.md)'s
   fifth invariant. Read the outline's §1 to §3 before your chunk.
 - **The draft is the other assistant's voice.** Its text is not the
   record's and not the owner's. Quote it as the draft.
@@ -99,7 +99,7 @@ fidelity problems, and the count of new ideas worth filing; then
 ## Changes
 
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): length per chunk; a scratch folder per worker. After
   its first run.
 - v1 (2026-12-02): first version.

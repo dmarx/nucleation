@@ -7,7 +7,7 @@ date: '2026-12-24'
 # SEC-tmpxgjlp: Writers
 
 Workers that create or edit record entries in a tree the lead commits
-(ADR-139):
+([ADR-139](../decisions.d/ADR-139.md)):
 
 - **Do not commit, stage, push, pull, stash, check out or reset** in the
   shared tree. The lead commits. Never run `git add -A`. Your findings

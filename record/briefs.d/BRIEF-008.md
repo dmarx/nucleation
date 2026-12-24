@@ -49,17 +49,17 @@ used:
 
 - `{TREE}`, `{BRANCH}`: the filing branch's working tree, shared with
   other filers, and its branch (cut from staging).
-- `{FINDINGS}`: your running-notes file (ADR-108), on your own
+- `{FINDINGS}`: your running-notes file ([ADR-108](../decisions.d/ADR-108.md)), on your own
   `claude/readers/<key>` branch, which holds the reader's report you file
-  from. Your filing report goes there too, as a section "Filing" (ADR-190).
+  from. Your filing report goes there too, as a section "Filing" ([ADR-190](../decisions.d/ADR-190.md)).
 - `{LIT}`: the code of the work you read. For a neighbour or stand-in
-  (ADR-114), the lead also gives the original's code and says what to
+  ([ADR-114](../decisions.d/ADR-114.md)), the lead also gives the original's code and says what to
   file under each.
 - `{DATE}`: the date of the filing, for the dated notes' headings.
 - `{SHARED}`: the entries other filers are writing to at the same time,
   so that you append below their notes instead of editing them.
 - `{CHANGES}`: anything the lead rules for this filing: the status of an
-  unread original, a copy's standing under ADR-074, a bearing to skip.
+  unread original, a copy's standing under [ADR-074](../decisions.d/ADR-074.md), a bearing to skip.
 
 ## The brief
 
@@ -76,8 +76,8 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
 
 - **Create entries only with `luria new <scheme> --title "..."`**, run
   from `{TREE}`, then edit the file it prints. The schemes you may need:
-  `note`, `theory`, `lit` (a work you quoted or relied on, ADR-114), and
-  `arg` (a support judgement, step 9, ADR-061). Ask the lead before
+  `note`, `theory`, `lit` (a work you quoted or relied on, [ADR-114](../decisions.d/ADR-114.md)), and
+  `arg` (a support judgement, step 9, [ADR-061](../decisions.d/ADR-061.md)). Ask the lead before
   creating any other kind.
 - **Edit existing entries only by appending** a dated note at the end,
   below any note already there, except the LIT you read (and, if the lead
@@ -87,7 +87,7 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
 - **Do not change the status of any held entry** except the LIT you read.
   If the reading meets a THEORY's `promote_when`, say so in a dated note
   on it and in your reply; the lead decides.
-- Do not run `luria repair`, `link --fix`, `index` or `lint` (ADR-054).
+- Do not run `luria repair`, `link --fix`, `index` or `lint` ([ADR-054](../decisions.d/ADR-054.md)).
 - Bare codes only; never write a link target. Titles and H1 headings
   carry no codes.
 - Every code you cite in prose whose entry is not in force (a Proposed
@@ -96,7 +96,7 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
   frontmatter. Temporary codes of entries filed in this run, Open
   questions, Active or Read entries, and Unfetched, Unavailable or
   Deferred LITs need none. An unused directive is dead weight; leave none.
-- No email address to any service (ADR-008).
+- No email address to any service ([ADR-008](../decisions.d/ADR-008.md)).
 
 ### What to file, in short
 
@@ -105,16 +105,16 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    what was read and skipped, and each copy that was stopped and why.
 2. **A THEORY**, `Proposed`, for each finding of the work that bears on the record (below), attributed to
    its authors, with `source:`, a `promote_when` asking only for what the
-   title asserts (ADR-065), `warrant` and `defeated_if`, and its relations
+   title asserts ([ADR-065](../decisions.d/ADR-065.md)), `warrant` and `defeated_if`, and its relations
    where the report names the reading as evidence (`corroborates`,
-   `objects_to`, `bounds`, `bears_on`; ADR-058, ADR-204, ADR-094,
-   ADR-093). `objects_to` is for a claim the work's own finding tells
+   `objects_to`, `bounds`, `bears_on`; [ADR-058](../decisions.d/ADR-058.md), [ADR-204](../decisions.d/ADR-204.md), [ADR-094](../decisions.d/ADR-094.md),
+   [ADR-093](../decisions.d/ADR-093.md)). `objects_to` is for a claim the work's own finding tells
    against. Where that objection is one a reader of the claim must not
    miss (it meets the claim's `defeated_if`, or the claim's text would
    mislead without it), write it into the claim's body too, in the same
    contribution, with the reading's code.
 
-   **A THEORY per finding that bears on the record** (ADR-203), not
+   **A THEORY per finding that bears on the record** ([ADR-203](../decisions.d/ADR-203.md)), not
    one for the work as a whole. For each bearing on a claim, ask whether
    the work's finding bears on it with nothing added:
    - **Alone**: the verdict is an edge on the THEORY that states that
@@ -135,7 +135,7 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    the reading shows it wrong.
 4. **`bears_on` on the NOTE**: the code of every entry a bullet of its
    "Bearing on the record" leads with, in bold, one bullet per entry
-   (ADR-202). `python3 scratch/tools/note_bearings.py check` names
+   ([ADR-202](../decisions.d/ADR-202.md)). `python3 scratch/tools/note_bearings.py check` names
    any it lacks. The bullet is the bearing: say there which kind it is
    (supports, qualifies, objects, parallel) and on what page. **Write no
    bullet for an entry the work bears on not at all**: that you checked
@@ -147,18 +147,18 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    that `advances` the entry instead. An entry the reading runs parallel to, or is
    background for, without bearing on it is a bullet in the THEORY's
    `## Parallels` section, with its code, the parallel in a sentence or
-   two and its page (ADR-200).
+   two and its page ([ADR-200](../decisions.d/ADR-200.md)).
 5. **Every other work the NOTE quotes or relies on**, at second hand
-   included, gets its own LIT, Deferred if you did not read it (ADR-114,
+   included, gets its own LIT, Deferred if you did not read it ([ADR-114](../decisions.d/ADR-114.md),
    points 1 and 5). Search the tree and every remote head for it first,
    by DOI and title, as the `register-works` brief does, and name its code
    in the NOTE beside the quotation. A work merely cited in passing is a
-   mention and needs none (ADR-114, point 3).
+   mention and needs none ([ADR-114](../decisions.d/ADR-114.md), point 3).
 6. **An ARG for each support judgement** the filing makes that is
-   load-bearing or contested (step 9, ADR-061): where the reading carries
+   load-bearing or contested (step 9, [ADR-061](../decisions.d/ADR-061.md)): where the reading carries
    less than a claim cited it for, narrows what it corroborates, or does
    not show what it was said to. "X does not show Y" is the ARG from X to
-   Y, Rejected; its title names its route (ADR-136). An ARG concludes
+   Y, Rejected; its title names its route ([ADR-136](../decisions.d/ADR-136.md)). An ARG concludes
    only a CLAIM or a TERM. A judgement about a QUESTION or a THEORY goes
    in the NOTE's bullet on it (step 4). Where the conclusion the reading rejects is
    held by no entry, ask the lead for a counter CLAIM in the voice of
@@ -178,15 +178,15 @@ with why; and any work quoted that you could not identify.
 
 - v8 (2026-12-22): a THEORY per finding that bears on the record; a
   bearing that needs another premise is an ARG, not an edge on the THEORY
-  (ADR-203).
+  ([ADR-203](../decisions.d/ADR-203.md)).
 
 - v7 (2026-12-22): `objects_to` from the THEORY to a claim the work
   tells against, and the objection in the claim's body where a reader must
-  not miss it (ADR-204). No bullet for a bearing of "none". An owed
-  change is made, or filed as a LEAD, never a dated note (ADR-202 v4).
+  not miss it ([ADR-204](../decisions.d/ADR-204.md)). No bullet for a bearing of "none". An owed
+  change is made, or filed as a LEAD, never a dated note ([ADR-202](../decisions.d/ADR-202.md) v4).
 
 - v6 (2026-12-22): the field is `bears_on`, extended to NOTE, not a
-  relation of its own (ADR-202 v3).
+  relation of its own ([ADR-202](../decisions.d/ADR-202.md) v3).
 
 - v5 (2026-12-22): no dated note on an assessed entry for its bearing;
   the NOTE's bullet and `assesses` carry it, and the entry lists the
@@ -194,12 +194,12 @@ with why; and any work quoted that you could not identify.
   should change.
 
 - v4 (2026-12-22): the NOTE lists in `assesses` every entry its bearing
-  section leads a bullet with (ADR-202); the dated note on the
+  section leads a bullet with ([ADR-202](../decisions.d/ADR-202.md)); the dated note on the
   entry stays until dmarx/mantle#46 shows the bullet on its page.
 
 - v3 (2026-12-21): a reading with no relation to an entry is a bullet in
   its THEORY's "Parallels" section, not a dated note on the entry
-  (ADR-200).
+  ([ADR-200](../decisions.d/ADR-200.md)).
 
 - v2 (2026-12-08): a read LIT is `Active`, not `Read`. An ARG concludes
   only a CLAIM or a TERM; a judgement about a QUESTION or THEORY is a

@@ -124,9 +124,9 @@ you should not need the network at all.
 
 - v4 (2026-12-21): a line's label and blurb are its LINE document's
   title and summary, in `record/lines.d/`, not a term in luria.yaml
-  (ADR-201).
+  ([ADR-201](../decisions.d/ADR-201.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-05): step 6, a WORKS section, so the lead can brief
   registrars from the ledgers without a second pass over the source.
 

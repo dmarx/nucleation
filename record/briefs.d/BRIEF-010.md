@@ -34,7 +34,7 @@ used:
 
 ## The brief
 
-ADR-171 (`record/decisions.d/ADR-171.md`) adds three curation
+[ADR-171](../decisions.d/ADR-171.md) (`record/decisions.d/ADR-171.md`) adds three curation
 flags. Two of them go on leads. Read the ADR first.
 
 - `untried`: the lead proposes a study or experiment (a simulation counts)
@@ -57,7 +57,7 @@ reading still owed.
   in the record, which you quote, saying that the works it read do not do
   this study, or that none of them does it. Your own sense that a study is
   new is not evidence. An unsearched belief of novelty is
-  `novelty-unchecked`, not `untried` (ADR-160, rule 5).
+  `novelty-unchecked`, not `untried` ([ADR-160](../decisions.d/ADR-160.md), rule 5).
 
 ### How to judge
 
@@ -84,7 +84,7 @@ prior-art notes go (search them for "prior art", "precursor", "novel",
 - **A formal or conceptual lead** is never `untried` (that flag is for
   studies and experiments); it is `novelty-unchecked` or `neither`. When
   its nearest precursors have been read, it is `neither`: a check, even a
-  partial one, removes `novelty-unchecked` (ADR-171).
+  partial one, removes `novelty-unchecked` ([ADR-171](../decisions.d/ADR-171.md)).
 - **What counts for `untried`.** A sentence about the works the record has
   read or holds counts, whether it names them ("Xu does not test it") or
   speaks of them together ("No work the record holds has run the
@@ -113,9 +113,9 @@ for and the counts.
 ## Changes
 
 - v1 (2026-12-05): first version, for the sweep of the Open leads after
-  ADR-171.
+  [ADR-171](../decisions.d/ADR-171.md).
 - v2 (2026-12-05): what counts for `untried`, studies run on the record
   itself, and formal leads whose precursor was read, after the first
   run's workers split on them.
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).

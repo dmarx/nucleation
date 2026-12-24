@@ -53,10 +53,10 @@ used:
   workers, and its branch (cut from staging).
 - `{SOURCE}`: the verbatim decoded transcript or text the works are named
   in, to read what it says about each. It may be a set of NOTEs instead,
-  for the works a reading quotes at second hand (ADR-114, point 5): then
+  for the works a reading quotes at second hand ([ADR-114](../decisions.d/ADR-114.md), point 5): then
   "what the source says" is what the NOTE says the work read says of it.
   Register only a work the NOTE quotes or relies on; one it names in
-  passing is a mention and needs no entry (ADR-114, point 3). Take the
+  passing is a mention and needs no entry ([ADR-114](../decisions.d/ADR-114.md), point 3). Take the
   list of works from the NOTE's text, not from the lead's list or the
   paper's references, which name works the NOTE may not contain.
 - `{EXCHANGE}`, `{DATE}`: the source's title and date, as used in summaries
@@ -92,10 +92,10 @@ Other workers write in the same tree at the same time.
 
 - **Do not commit, push, stage, stash, checkout, reset or pull.** The lead
   commits. Never run `git add -A`.
-- **Do not run `luria repair`, `link --fix`, `index` or `lint`** (ADR-054).
+- **Do not run `luria repair`, `link --fix`, `index` or `lint`** ([ADR-054](../decisions.d/ADR-054.md)).
 - **Create files only with `luria new lit --title "..."`**, then edit the
   file it prints. Edit no existing file.
-- **Never send an email address to any service** (ADR-008): no `mailto=`,
+- **Never send an email address to any service** ([ADR-008](../decisions.d/ADR-008.md)): no `mailto=`,
   no `email=`, none in a header or user agent. Use a generic user agent.
 - **Stop at any bot check, challenge, rate limit or refusal** and do not
   retry that host. Say so in your report.
@@ -130,7 +130,7 @@ Other workers write in the same tree at the same time.
    chapters, then DataCite and doi.org. Correct the source's attribution from
    what they return: authors, year, title, venue, article type. The source
    is often wrong on these.
-   - `published:` is the earliest exact date the sources give (ADR-002);
+   - `published:` is the earliest exact date the sources give ([ADR-002](../decisions.d/ADR-002.md));
      the first of the month, or of the year, only when no source gives a
      finer date, and say so in the history.
    - The source field: `arxiv:`, else `doi:`, else `url:` (a publisher or
@@ -235,10 +235,10 @@ any service that refused you, then `FILES`.
   instruction that readings be filed Deferred", which was false for a run
   the owner had asked to check full-text availability, not to defer.
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-190).
+  branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-05): the model LIT is named by its permanent code, with a
   note to find it by `formerly:`; v1 named it by its temporary code,
-  which promotion had renamed LIT-3354, and a registrar could not find it.
+  which promotion had renamed [LIT-3354](../literature.d/LIT-3354.md), and a registrar could not find it.
 
 - v1 (2026-12-02): written for the filing of the exchange "Philosophical
   Discourse on Care Transfer", where the owner asked that all readings be

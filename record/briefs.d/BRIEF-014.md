@@ -4,7 +4,7 @@ status: Active
 title: Label a sample of dated notes by what they do
 slug: note-kinds-check
 summary: labelling a sample of the record's dated notes by what each does for its
-  entry, blind to the lead's classifier (LEAD-502)
+  entry, blind to the lead's classifier ([LEAD-502](../leads.d/LEAD-502.md))
 revision: 1
 date: '2026-12-24'
 preface:
@@ -82,5 +82,5 @@ why; where the labels did not fit. Then `FILES`.
 
 ## Changes
 
-- v1: first version, 2026-12-21, for LEAD-502's hand-checked sample of
+- v1: first version, 2026-12-21, for [LEAD-502](../leads.d/LEAD-502.md)'s hand-checked sample of
   note kinds.

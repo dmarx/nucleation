@@ -5,7 +5,7 @@ title: Take upkeep notes off their entries
 slug: upkeep-notes-sweep
 summary: taking status-change notes and no-relation reading notes off the entries
   they are written on, their reason to status_note and their judgement to the reading
-  (ADR-200)
+  ([ADR-200](../decisions.d/ADR-200.md))
 revision: 2
 date: '2026-12-24'
 preface:
@@ -75,7 +75,7 @@ host.
 
 ## Before a note comes off
 
-Its kind makes it a candidate, not a verdict (ADR-200, point 5).
+Its kind makes it a candidate, not a verdict ([ADR-200](../decisions.d/ADR-200.md), point 5).
 Read the whole host, and the reading's NOTE and THEORY, then:
 
 - **Fold** into the host's prose what the prose should state and does
@@ -98,7 +98,7 @@ Read the whole host, and the reading's NOTE and THEORY, then:
    line. A code counts as cited if it appears anywhere in the host
    outside the directive.
 2. **Nothing else.** No `version` bump and no `history` item: neither a
-   status reason nor a dated note is the entry's content (ADR-191).
+   status reason nor a dated note is the entry's content ([ADR-191](../decisions.d/ADR-191.md)).
 
 ## Never
 
@@ -116,12 +116,12 @@ status notes whose reason went to `status_note`. The THEORY bullets are in
 ## Changes
 
 - v1: first version, 2026-12-21, for the sweep that first applies
-  ADR-200.
+  [ADR-200](../decisions.d/ADR-200.md).
 - v2: 2026-12-21, after the review of the first sweep. A note is a
   candidate. Fold what the host's prose needs, keep the bullet's caution,
   and repoint prose that points at the removed note. The first sweep
   needed 8 folds, 2 restores, 28 bullet fixes and a pass over 182
   pointers afterwards.
 - 2026-12-22: the sweep v1 ran was rolled back at the owner's turn. The
-  notes now come off document by document (ADR-200, point 4), and
+  notes now come off document by document ([ADR-200](../decisions.d/ADR-200.md), point 4), and
   this brief is not for a bulk pass until those cases settle the rule.
