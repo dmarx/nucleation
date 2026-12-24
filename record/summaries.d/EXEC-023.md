@@ -289,7 +289,8 @@ predicate strand is [TERM-134](../terms.d/TERM-134.md), [CLAIM-783](../claims.d/
 [CLAIM-949](../claims.d/CLAIM-949.md). The keepers are [CLAIM-668](../claims.d/CLAIM-668.md), [CLAIM-1049](../claims.d/CLAIM-1049.md) and [CLAIM-1139](../claims.d/CLAIM-1139.md);
 self-improvement [CLAIM-928](../claims.d/CLAIM-928.md) and [CASE-348](../cases.d/CASE-348.md); the atlas [CLAIM-1335](../claims.d/CLAIM-1335.md) and
 [CLAIM-1297](../claims.d/CLAIM-1297.md). The leads are [LEAD-085](../leads.d/LEAD-085.md), [LEAD-058](../leads.d/LEAD-058.md), [LEAD-227](../leads.d/LEAD-227.md), [LEAD-155](../leads.d/LEAD-155.md) and
-[LEAD-206](../leads.d/LEAD-206.md). The line's chains of support are in `docs/argument-lines.md`.
+[LEAD-206](../leads.d/LEAD-206.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

@@ -291,8 +291,8 @@ terms are [TERM-124](../terms.d/TERM-124.md) and [TERM-123](../terms.d/TERM-123.
 and [CASE-264](../cases.d/CASE-264.md); the routes [CLAIM-669](../claims.d/CLAIM-669.md), [CLAIM-670](../claims.d/CLAIM-670.md), [CLAIM-1237](../claims.d/CLAIM-1237.md) and [CLAIM-713](../claims.d/CLAIM-713.md);
 the part-whole results [CLAIM-960](../claims.d/CLAIM-960.md), [CLAIM-959](../claims.d/CLAIM-959.md) and [CLAIM-1548](../claims.d/CLAIM-1548.md); the
 controllers' side [CLAIM-687](../claims.d/CLAIM-687.md) and [CLAIM-749](../claims.d/CLAIM-749.md); the optimization mechanism
-[CLAIM-1287](../claims.d/CLAIM-1287.md) and [CLAIM-1443](../claims.d/CLAIM-1443.md). The line's chains of support are in
-`docs/argument-lines.md`.
+[CLAIM-1287](../claims.d/CLAIM-1287.md) and [CLAIM-1443](../claims.d/CLAIM-1443.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

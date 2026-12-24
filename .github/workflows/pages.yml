@@ -22,8 +22,10 @@
 # gate, so a skipped merge is published by the next one. A manual run
 # (workflow_dispatch) always builds.
 #
-# mantle is pinned by commit, on mantle's main (the merge of
-# dmarx/mantle#55). Move the pin to a tag once mantle cuts one.
+# mantle is pinned by commit: the merge of dmarx/mantle#74, which runs on
+# luria 2.5.0 and so reads a chain with no `output:` (ADR-tmpqpazl). It
+# reaches mantle's main with dmarx/mantle#75. Move the pin to a tag once
+# mantle cuts one.
 name: Pages
 
 on:
@@ -98,7 +100,7 @@ jobs:
         with:
           node-version: "22"
       - id: mantle
-        uses: dmarx/mantle@6460f54d9baecc98d91ac03c818da3013e8d91d8
+        uses: dmarx/mantle@c1c954d59207f43f28752cb8fb2bc88c87d02784
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
