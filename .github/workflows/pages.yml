@@ -23,7 +23,8 @@
 # (workflow_dispatch) always builds.
 #
 # mantle is pinned by commit: the merge of dmarx/mantle#74, which runs on
-# luria 2.5.0 and so reads a chain with no `output:` (ADR-tmpqpazl). It
+# luria 2.5.0 and so reads a chain with no `output:` (the decision of
+# 2026-12-24 that the record publishes no markdown copy of a chain). It
 # reaches mantle's main with dmarx/mantle#75. Move the pin to a tag once
 # mantle cuts one.
 name: Pages
