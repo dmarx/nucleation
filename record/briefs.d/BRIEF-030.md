@@ -6,6 +6,8 @@ slug: manuscript-argument-check
 summary: 'comparing what a finished text argues with what its outline fixed (write-manuscript step 7)'
 revision: 1
 date: '2026-12-24'
+preface:
+- SEC-tmp5zowh
 purpose: 'Say whether a manuscript argues the thesis, in the terms, its outline fixed, and whether it agrees with itself (write-manuscript step 7).'
 used: []
 ---
