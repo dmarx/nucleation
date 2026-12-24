@@ -56,9 +56,6 @@ line:
 - formal-apparatus
 grounds:
 - THEORY-134
-complements:
-- CLAIM-131
-- CLAIM-079
 summary: >-
   A24 and A25 §2 of the exchange "Individuation, Possibility, and
   Disposition" (2026-11-06 to 07), answering the owner's U11, which asked

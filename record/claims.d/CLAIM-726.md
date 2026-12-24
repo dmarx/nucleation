@@ -46,8 +46,6 @@ rests_on:
 uses:
 - TERM-127
 - TERM-124
-complements:
-- CLAIM-701
 summary: >-
   A's, from the exchange "Assess Depp Heard Abuse" (2026-11-15): A7 §5
   ("blaming someone for wrongdoing can itself become a means of

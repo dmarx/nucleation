@@ -41,10 +41,6 @@ uses:
 - TERM-076
 objects_to:
 - CLAIM-440
-complements:
-- CLAIM-441
-- CLAIM-433
-- CLAIM-346
 grounds:
 - CASE-051
 - CASE-109

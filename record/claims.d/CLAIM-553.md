@@ -50,11 +50,6 @@ rests_on:
 - CLAIM-347
 - CLAIM-534
 complements:
-- CLAIM-364
-- CLAIM-552
-- CLAIM-548
-- CLAIM-550
-- CLAIM-549
 - CLAIM-620
 - CLAIM-417
 grounds:

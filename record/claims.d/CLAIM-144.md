@@ -23,8 +23,6 @@ undercuts:
 - ARG-010
 grounds:
 - CASE-039
-complements:
-- CLAIM-035
 uses:
 - TERM-004
 summary: >-

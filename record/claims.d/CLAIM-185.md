@@ -69,7 +69,6 @@ summary: >-
 complements:
 - CLAIM-303
 - CLAIM-195
-- CLAIM-182
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1422, CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
 <!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->

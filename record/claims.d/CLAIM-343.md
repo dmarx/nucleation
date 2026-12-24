@@ -44,8 +44,6 @@ line:
 grounds:
 - THEORY-713
 - THEORY-714
-complements:
-- CLAIM-335
 summary: >-
   The record's answer to the gap left by the PID filing: no held measure
   gave ΦID an identity-respecting redundancy for more than two sources.

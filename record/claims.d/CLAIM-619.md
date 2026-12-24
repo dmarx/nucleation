@@ -69,8 +69,6 @@ rests_on:
 - CLAIM-402
 - CLAIM-406
 complements:
-- CLAIM-445
-- CLAIM-464
 - CLAIM-624
 grounds:
 - CASE-141

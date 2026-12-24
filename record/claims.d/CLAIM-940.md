@@ -36,8 +36,6 @@ grounds:
 - THEORY-753
 - THEORY-757
 - THEORY-2381
-complements:
-- CLAIM-939
 summary: >-
   Derived for [LEAD-039](../leads.d/LEAD-039.md), with the tensorization checked on grid envelopes
   of twelve random products ([CASE-360](../cases.d/CASE-360.md)). Combined with [CLAIM-939](CLAIM-939.md)

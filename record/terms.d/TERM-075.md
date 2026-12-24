@@ -32,8 +32,6 @@ tags:
 - social-science
 date: '2026-10-22'
 line: distributed-agency
-complements:
-- TERM-045
 summary: >-
   The record's selves ([TERM-045](TERM-045.md)) are all held or given by the person, the
   presented self included. [CLAIM-415](../claims.d/CLAIM-415.md) needs four further objects it had no

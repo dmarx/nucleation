@@ -69,8 +69,6 @@ summary: >-
   case". Simon's near-decomposability already ties weak coupling between
   blocks to slow aggregate dynamics ([LIT-905](../literature.d/LIT-905.md)). The claim does not say that
   a slow variable is thereby a level, a system or an individual.
-complements:
-- CLAIM-327
 works:
 - governance-of-possibility
 - organizational-origins-of-misalignment

@@ -37,8 +37,6 @@ grounds:
 - LIT-222
 complements:
 - CLAIM-151
-- CLAIM-137
-- CLAIM-135
 - CLAIM-450
 - CLAIM-593
 uses:

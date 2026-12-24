@@ -39,9 +39,6 @@ rests_on:
 - CLAIM-140
 objects_to:
 - CLAIM-211
-complements:
-- CLAIM-115
-- CLAIM-139
 summary: >-
   The record's reply, on 2026-10-10, to [CLAIM-211](CLAIM-211.md), and the argument
   [CLAIM-140](CLAIM-140.md) asked for: "the thesis now needs both conditions, or an

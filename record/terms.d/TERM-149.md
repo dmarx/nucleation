@@ -11,8 +11,6 @@ statement: >-
   both directions, and whose uptake of a member's deviation depends on
   whether the population's standard of evidence warrants it
 version: 1
-rivals:
-- TERM-148
 tags:
 - social-ontology
 - agency

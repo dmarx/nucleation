@@ -18,9 +18,6 @@ date: '2026-10-10'
 line: 'pragmatic-transport'
 grounds:
 - CASE-042
-complements:
-- CLAIM-019
-- CLAIM-023
 uses:
 - TERM-040
 summary: >-

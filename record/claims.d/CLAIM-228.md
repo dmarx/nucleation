@@ -74,8 +74,6 @@ rests_on:
 - CLAIM-381
 grounds:
 - THEORY-1096
-complements:
-- CLAIM-005
 uses:
 - TERM-021
 - TERM-043

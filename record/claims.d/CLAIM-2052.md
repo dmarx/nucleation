@@ -36,9 +36,6 @@ line:
 grounds:
 - LIT-756
 - CASE-300
-complements:
-- CLAIM-1820
-- CLAIM-181
 summary: >-
   Shipman and Marshall's incremental formalization ([LIT-756](../literature.d/LIT-756.md), read as
   [NOTE-1446](../notes.d/NOTE-1446.md)), carried to the premise [ARG-278](../arguments.d/ARG-278.md) step 2 lacks. That premise says

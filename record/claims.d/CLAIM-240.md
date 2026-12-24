@@ -57,8 +57,6 @@ date: '2026-10-10'
 line: pragmatic-transport
 objects_to:
 - CLAIM-244
-complements:
-- CLAIM-128
 uses:
 - TERM-043
 summary: >-

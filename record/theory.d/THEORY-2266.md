@@ -29,9 +29,6 @@ tags:
 date: '2026-11-22'
 source:
 - LIT-3133
-rivals:
-- THEORY-2264
-- THEORY-2265
 summary: >-
   Boayue and ten colleagues (2019/2020), [LIT-3133](../literature.d/LIT-3133.md), read from the
   authors' preprint in [NOTE-2358](../notes.d/NOTE-2358.md): a pre-registered three-lab

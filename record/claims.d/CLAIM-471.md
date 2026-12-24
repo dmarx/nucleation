@@ -98,7 +98,6 @@ line:
 works:
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-143
 - CLAIM-480
 - CLAIM-495
 - CLAIM-510

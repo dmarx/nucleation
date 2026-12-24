@@ -57,10 +57,6 @@ line:
 grounds:
 - THEORY-032
 - CASE-199
-complements:
-- CLAIM-544
-- CLAIM-134
-- CLAIM-150
 bears_on:
 - QUESTION-284
 - QUESTION-393

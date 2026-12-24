@@ -55,9 +55,6 @@ corroborates:
 - CLAIM-1701
 bears_on:
 - QUESTION-568
-rivals:
-- THEORY-2398
-- THEORY-2427
 extends:
 - THEORY-2559
 - THEORY-2555

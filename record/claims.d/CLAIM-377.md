@@ -44,8 +44,6 @@ summary: >-
   empirical Fisher of observed residuals. It holds at every width, in
   every regime and on any data. It says nothing about what the spectrum
   looks like, which is [THEORY-084](../theory.d/THEORY-084.md)'s.
-complements:
-- CLAIM-164
 ---
 
 # CLAIM-377: Fisher equals Gauss–Newton and empirical NTK

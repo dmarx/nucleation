@@ -68,8 +68,6 @@ works:
 line:
 - distributed-agency
 complements:
-- CLAIM-161
-- CLAIM-280
 - CLAIM-421
 uses:
 - TERM-084

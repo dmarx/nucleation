@@ -74,8 +74,6 @@ grounds:
 uses:
 - TERM-072
 - TERM-074
-complements:
-- CLAIM-027
 bears_on:
 - QUESTION-276
 summary: >-

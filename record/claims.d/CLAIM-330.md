@@ -47,7 +47,6 @@ answers:
 grounds:
 - CASE-099
 complements:
-- CLAIM-297
 - CLAIM-357
 - CLAIM-408
 - CLAIM-500

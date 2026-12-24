@@ -44,7 +44,6 @@ rests_on:
 - CLAIM-418
 complements:
 - CLAIM-1001
-- CLAIM-1038
 summary: >-
   A54's closing thesis, in the exchange "Explain First Contact RL"
   (ChatGPT, 2026-11-23), after the owner's conjecture that persisted

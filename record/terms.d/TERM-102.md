@@ -36,8 +36,6 @@ tags:
 - self-governance
 date: '2026-11-04'
 line: will-organization
-complements:
-- TERM-053
 summary: >-
   The owner's U14 of the exchange "Organizational Nucleation and SLT"
   (2026-11-04): "I'm wondering if our current definition satisfies the

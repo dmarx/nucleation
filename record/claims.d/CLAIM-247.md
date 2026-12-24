@@ -49,8 +49,6 @@ summary: >-
   change and [CLAIM-142](CLAIM-142.md) names it in one sentence; no claim records it as
   unargued. Granted: it is a comparison of texts. It does not say the
   realist reading is wrong.
-complements:
-- CLAIM-038
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-139 — Superseded by CLAIM-204; the thesis this objection is to, as worded; the objection stays pointed at it -->
 <!-- pattern-ok-file: retired-citations CLAIM-142 — Proposed; the claim that names the change, open -->

@@ -31,8 +31,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-452
-rivals:
-- THEORY-060
 summary: >-
   Strawson (2004), [LIT-452](../literature.d/LIT-452.md), read in [NOTE-383](../notes.d/NOTE-383.md). The separation of
   Diachronicity, form-finding, story-telling and revision is strong as

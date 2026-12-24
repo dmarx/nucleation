@@ -31,8 +31,6 @@ rests_on:
 bears_on:
 - QUESTION-056
 complements:
-- CLAIM-021
-- CLAIM-159
 - CLAIM-610
 summary: >-
   The explanatory-gain claim the paper stakes itself on, filed separately

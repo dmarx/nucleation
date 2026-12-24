@@ -50,7 +50,6 @@ grounds:
 uses:
 - TERM-054
 complements:
-- CLAIM-273
 - CLAIM-277
 summary: >-
   The owner's correction to [CLAIM-273](CLAIM-273.md). Over days, random participation

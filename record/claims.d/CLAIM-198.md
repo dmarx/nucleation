@@ -39,8 +39,6 @@ grounds:
 objects_to:
 - CLAIM-163
 complements:
-- CLAIM-153
-- CLAIM-196
 - CLAIM-261
 - CLAIM-451
 summary: >-

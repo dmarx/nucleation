@@ -69,7 +69,6 @@ grounds:
 - CASE-048
 complements:
 - CLAIM-204
-- CLAIM-151
 uses:
 - TERM-030
 summary: >-

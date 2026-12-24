@@ -47,8 +47,6 @@ line:
 rests_on:
 - CLAIM-602
 - CLAIM-604
-complements:
-- CLAIM-600
 bears_on:
 - QUESTION-398
 summary: >-

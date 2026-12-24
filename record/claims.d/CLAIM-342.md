@@ -71,8 +71,6 @@ grounds:
 objects_to:
 - CLAIM-339
 complements:
-- CLAIM-341
-- CLAIM-338
 - CLAIM-357
 - CLAIM-359
 - CLAIM-446

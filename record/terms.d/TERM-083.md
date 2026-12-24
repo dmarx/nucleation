@@ -28,8 +28,6 @@ date: '2026-10-27'
 line:
 - distributed-agency
 - organizational-normativity
-complements:
-- TERM-081
 summary: >-
   The owner's, U12 of the exchange of 2026-10-26. A12 split "moral worth"
   into this and a sense map ([TERM-081](TERM-081.md)). A claim of standing names its

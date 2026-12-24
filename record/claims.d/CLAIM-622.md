@@ -53,8 +53,6 @@ works:
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-535
-complements:
-- CLAIM-455
 uses:
 - TERM-064
 - TERM-072

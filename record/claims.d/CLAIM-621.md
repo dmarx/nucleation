@@ -55,8 +55,6 @@ works:
 - governance-of-becoming
 rests_on:
 - CLAIM-280
-complements:
-- CLAIM-002
 grounds:
 - CASE-098
 - CASE-142

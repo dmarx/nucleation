@@ -40,8 +40,6 @@ works:
 rests_on:
 - CLAIM-523
 - CLAIM-673
-complements:
-- CLAIM-1898
 uses:
 - TERM-180
 summary: >-

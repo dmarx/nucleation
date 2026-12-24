@@ -57,9 +57,6 @@ line:
 - distributed-agency
 rests_on:
 - CLAIM-602
-complements:
-- CLAIM-554
-- CLAIM-597
 grounds:
 - THEORY-1048
 - THEORY-1103

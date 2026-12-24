@@ -53,8 +53,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-482
-rivals:
-- THEORY-414
 summary: >-
   Searle (2006), [LIT-482](../literature.d/LIT-482.md), read in [NOTE-388](../notes.d/NOTE-388.md) in its Papers printing, the
   record's readable statement of The Construction of Social Reality

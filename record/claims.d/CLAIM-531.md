@@ -43,10 +43,6 @@ grounds:
 - THEORY-1247
 uses:
 - TERM-070
-complements:
-- CLAIM-194
-- CLAIM-522
-- CLAIM-529
 bears_on:
 - QUESTION-284
 - QUESTION-093

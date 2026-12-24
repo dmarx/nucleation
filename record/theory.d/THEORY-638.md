@@ -41,8 +41,6 @@ summary: >-
   understanding and intentionality, not consciousness, and it grants that
   machines, including artifacts with the brain's causal powers, could
   think. Proposed; Dennett's intentional strategy is its rival.
-rivals:
-- THEORY-538
 ---
 <!-- pattern-ok-file: retired-citations THEORY-043, THEORY-092, THEORY-433, THEORY-538 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 

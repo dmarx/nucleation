@@ -35,9 +35,6 @@ works:
 - organizational-origins-of-misalignment
 grounds:
 - CASE-131
-complements:
-- CLAIM-293
-- CLAIM-181
 summary: >-
   The owner's, U6 of the exchange of 2026-10-27, against A5's "its
   relationships are explicitly represented rather than metaphysically

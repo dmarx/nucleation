@@ -42,10 +42,8 @@ line: pragmatic-transport
 answers:
 - QUESTION-029
 complements:
-- CLAIM-151
 - CLAIM-217
 - CLAIM-241
-- CLAIM-204
 uses:
 - TERM-040
 summary: >-

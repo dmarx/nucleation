@@ -77,7 +77,6 @@ grounds:
 uses:
 - TERM-050
 complements:
-- CLAIM-156
 - CLAIM-261
 - CLAIM-358
 - CLAIM-541

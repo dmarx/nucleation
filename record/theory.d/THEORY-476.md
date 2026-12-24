@@ -45,8 +45,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-446
-rivals:
-- THEORY-447
 summary: >-
   Lewis (1976), [LIT-446](../literature.d/LIT-446.md), read in [NOTE-373](../notes.d/NOTE-373.md). Shown: that identity being
   one-one and all-or-nothing, and what matters branching and coming in

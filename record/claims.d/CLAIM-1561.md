@@ -44,8 +44,6 @@ rests_on:
 complements:
 - CLAIM-757
 - CLAIM-025
-- CLAIM-1555
-- CLAIM-1558
 - CLAIM-569
 bears_on:
 - QUESTION-261

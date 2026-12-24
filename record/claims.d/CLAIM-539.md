@@ -49,8 +49,6 @@ grounds:
 - LIT-1963
 - THEORY-1341
 - LIT-692
-complements:
-- CLAIM-027
 bears_on:
 - QUESTION-071
 summary: >-

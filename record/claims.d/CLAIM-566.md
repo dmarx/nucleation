@@ -42,9 +42,6 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-516
-- CLAIM-079
-- CLAIM-025
 - CLAIM-597
 - CLAIM-612
 uses:

@@ -42,7 +42,6 @@ bears_on:
 - QUESTION-470
 complements:
 - CLAIM-733
-- CLAIM-750
 grounds:
 - CASE-292
 - THEORY-1999

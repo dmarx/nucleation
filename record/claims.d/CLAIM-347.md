@@ -60,8 +60,6 @@ line:
 rests_on:
 - CLAIM-368
 complements:
-- CLAIM-128
-- CLAIM-153
 - CLAIM-365
 - CLAIM-538
 - CLAIM-564

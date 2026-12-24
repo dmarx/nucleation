@@ -52,8 +52,6 @@ objects_to:
 - CLAIM-073
 undercuts:
 - ARG-002
-complements:
-- CLAIM-037
 uses:
 - TERM-024
 summary: >-

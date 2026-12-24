@@ -30,7 +30,6 @@ status_note: >-
 formerly:
 - TERM-tmpe6jtq
 complements:
-- TERM-020
 - TERM-100
 title: 'interpretive capture'
 statement: >-

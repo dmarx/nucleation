@@ -40,7 +40,6 @@ works:
 rests_on:
 - CLAIM-738
 complements:
-- CLAIM-1210
 - CLAIM-713
 - CLAIM-700
 - CLAIM-671

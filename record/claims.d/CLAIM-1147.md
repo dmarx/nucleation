@@ -33,8 +33,6 @@ rests_on:
 - CLAIM-375
 grounds:
 - CASE-420
-complements:
-- CLAIM-1081
 bears_on:
 - QUESTION-090
 summary: >-

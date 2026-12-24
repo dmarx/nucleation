@@ -30,8 +30,6 @@ line:
 uses:
 - TERM-103
 - TERM-102
-complements:
-- CLAIM-1894
 summary: >-
   The owner's, U3 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06): "patronage goes both ways though." It adds to A2's

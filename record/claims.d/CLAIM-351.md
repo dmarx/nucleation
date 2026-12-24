@@ -48,8 +48,6 @@ line:
 - distributed-agency
 - formal-apparatus
 complements:
-- CLAIM-060
-- CLAIM-276
 - CLAIM-366
 uses:
 - TERM-060

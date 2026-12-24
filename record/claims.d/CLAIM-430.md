@@ -49,10 +49,6 @@ rests_on:
 - CLAIM-275
 uses:
 - TERM-072
-complements:
-- CLAIM-417
-- CLAIM-418
-- CLAIM-429
 grounds:
 - CASE-143
 - CASE-146

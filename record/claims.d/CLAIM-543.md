@@ -89,9 +89,6 @@ grounds:
 - LIT-1952
 - THEORY-1350
 - THEORY-1304
-complements:
-- CLAIM-029
-- CLAIM-536
 bears_on:
 - QUESTION-276
 - QUESTION-275

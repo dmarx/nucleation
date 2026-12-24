@@ -32,9 +32,6 @@ tags:
 - agency
 date: '2026-10-27'
 line: will-organization
-complements:
-- TERM-017
-- TERM-078
 summary: >-
   Filed by the status review of 2026-10-27 ([ADR-057](../decisions.d/ADR-057.md)). [THEORY-055](../theory.d/THEORY-055.md) had eight
   dependents, the most of any Proposed THEORY after one, and most of them

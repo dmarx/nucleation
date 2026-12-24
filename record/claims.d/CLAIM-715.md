@@ -57,8 +57,6 @@ rests_on:
 - CLAIM-707
 grounds:
 - LIT-2283
-complements:
-- CLAIM-712
 summary: >-
   A's, from A23 §7 of the exchange "Assess Depp Heard Abuse" (2026-11-15),
   developing the owner's U11 ([CLAIM-710](CLAIM-710.md)): "**A system can make

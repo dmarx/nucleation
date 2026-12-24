@@ -79,8 +79,6 @@ summary: >-
   of their account, which puts valence in the system's model of its own
   potential rather than in the potential.
 complements:
-- CLAIM-433
-- CLAIM-437
 - CLAIM-468
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-440, TERM-076, CLAIM-439 — Proposed; the claim this objects to, the reading it rests on, and the term and candidate it bears on, cited as open -->

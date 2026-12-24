@@ -60,9 +60,6 @@ rests_on:
 grounds:
 - THEORY-1287
 - CASE-189
-complements:
-- CLAIM-194
-- CLAIM-414
 bears_on:
 - QUESTION-086
 - QUESTION-093

@@ -35,7 +35,6 @@ rests_on:
 complements:
 - CLAIM-1003
 - CLAIM-1430
-- CLAIM-1886
 summary: >-
   A14 §10 and A15 §2 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), on the owner's U11 ([CLAIM-1896](CLAIM-1896.md)): "Markets

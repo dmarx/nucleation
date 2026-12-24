@@ -45,9 +45,7 @@ line:
 - transient-support
 - readiness
 complements:
-- CLAIM-597
 - CLAIM-604
-- CLAIM-558
 bears_on:
 - QUESTION-398
 - QUESTION-386

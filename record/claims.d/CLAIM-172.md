@@ -131,7 +131,6 @@ summary: >-
   store like Otto's notebook, which is coupled across time by writing
   and reading, not by timing.
 complements:
-- CLAIM-157
 - CLAIM-616
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2300 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->

@@ -12,8 +12,6 @@ status_note: >-
   this term away from the unqualified "agent".
 formerly:
 - TERM-tmp3p5ss
-rivals:
-- TERM-044
 title: 'agent (Barandiaran et al.)'
 statement: >-
   agent, as an individual that is the active source of modulations of its

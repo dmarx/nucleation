@@ -79,11 +79,7 @@ works:
 rests_on:
 - CLAIM-277
 complements:
-- CLAIM-349
-- CLAIM-344
-- CLAIM-364
 - CLAIM-444
-- CLAIM-358
 summary: >-
   The owner's, 2026-10-23, on whether practice could reconstruct relations
   of practical authority: "what if we just treat this as a kind of momentum

@@ -53,7 +53,6 @@ works:
 grounds:
 - CASE-118
 complements:
-- CLAIM-279
 - CLAIM-444
 summary: >-
   From a synthesis the owner relayed on 2026-10-18 (workbench entry of that

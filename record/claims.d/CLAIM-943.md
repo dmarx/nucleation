@@ -35,8 +35,6 @@ grounds:
 - THEORY-162
 uses:
 - TERM-134
-complements:
-- CLAIM-942
 summary: >-
   Filed under the dialectic regime on 2026-11-22, answering the owner's
   "tell me about our current account of specification". The join is

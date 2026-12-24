@@ -33,8 +33,6 @@ line:
 rests_on:
 - CLAIM-535
 - CLAIM-1323
-complements:
-- CLAIM-1292
 summary: >-
   A gap fill ([ADR-137](../decisions.d/ADR-137.md)) for A24 §4 of the exchange "Hyper article
   interpretation" (2026-11-22). A24's design goal, "Provide the

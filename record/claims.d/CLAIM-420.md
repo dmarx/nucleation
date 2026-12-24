@@ -53,8 +53,6 @@ tags:
 date: '2026-10-22'
 line:
 - distributed-agency
-complements:
-- CLAIM-329
 works:
 - organization-of-perspective
 - character-that-changed-parties

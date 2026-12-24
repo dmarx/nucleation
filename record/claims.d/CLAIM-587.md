@@ -30,9 +30,6 @@ tags:
 date: '2026-11-04'
 line:
 - readiness
-complements:
-- CLAIM-422
-- CLAIM-347
 uses:
 - TERM-115
 bears_on:

@@ -32,8 +32,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-394
-rivals:
-- THEORY-092
 summary: >-
   Turing (1950), [LIT-394](../literature.d/LIT-394.md), read in [NOTE-355](../notes.d/NOTE-355.md). The imitation game is offered
   in place of a definition of thinking, not as a test of it, and Turing

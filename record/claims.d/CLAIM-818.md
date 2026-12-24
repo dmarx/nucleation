@@ -39,8 +39,6 @@ works:
 - organizational-origins-of-misalignment
 bears_on:
 - QUESTION-515
-complements:
-- CLAIM-798
 grounds:
 - THEORY-209
 - THEORY-779

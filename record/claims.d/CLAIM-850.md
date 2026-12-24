@@ -34,8 +34,6 @@ answers:
 uses:
 - TERM-142
 - TERM-139
-complements:
-- CLAIM-810
 grounds:
 - THEORY-1332
 - THEORY-754

@@ -53,7 +53,6 @@ source:
 rivals:
 - THEORY-103
 - THEORY-098
-- THEORY-093
 summary: >-
   Mashour, Roelfsema, Changeux & Dehaene (2020), [LIT-631](../literature.d/LIT-631.md), a review by
   the theory's proponents. Conscious access is "a non-linear network

@@ -29,7 +29,6 @@ line:
 - scholarly-publishing
 complements:
 - CLAIM-1344
-- CLAIM-1291
 - CLAIM-1346
 summary: >-
   The owner's, at U6 of the exchange "Hyper article interpretation"

@@ -80,9 +80,6 @@ line:
 - evidence-for-experience
 rests_on:
 - CLAIM-440
-complements:
-- CLAIM-411
-- CLAIM-355
 grounds:
 - THEORY-662
 - LIT-1452

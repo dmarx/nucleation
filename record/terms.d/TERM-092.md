@@ -4,8 +4,6 @@ status: Active
 formerly:
 - TERM-tmpkcsdo
 complements:
-- TERM-065
-- TERM-064
 - TERM-095
 title: 'inquiry frontier (formulable questions)'
 statement: >-

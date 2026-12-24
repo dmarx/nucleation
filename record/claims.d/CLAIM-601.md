@@ -46,9 +46,7 @@ works:
 uses:
 - TERM-105
 complements:
-- CLAIM-600
 - CLAIM-604
-- CLAIM-595
 summary: >-
   The assistant's, after the owner read Haushofer and Fehr's finding,
   that deprivation produces short-sighted choices, as decision-making

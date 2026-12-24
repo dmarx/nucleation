@@ -34,10 +34,6 @@ date: '2026-10-10'
 line: 'pragmatic-transport'
 objects_to:
 - CLAIM-246
-complements:
-- CLAIM-137
-- CLAIM-106
-- CLAIM-002
 uses:
 - TERM-040
 - TERM-043

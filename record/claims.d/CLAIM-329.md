@@ -56,9 +56,6 @@ grounds:
 - CASE-098
 - CASE-105
 complements:
-- CLAIM-161
-- CLAIM-280
-- CLAIM-328
 - CLAIM-420
 - CLAIM-544
 works:

@@ -52,10 +52,6 @@ tags:
 date: '2026-11-02'
 line:
 - will-organization
-complements:
-- CLAIM-162
-- CLAIM-358
-- CLAIM-337
 summary: >-
   The owner's U17 of the exchange "Assess SDT Coverage" (2026-11-02),
   quoting A16 on Ott–Grebogi–Yorke control: "that's very wu-wei". The

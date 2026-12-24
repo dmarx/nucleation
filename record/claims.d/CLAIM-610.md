@@ -99,8 +99,6 @@ rests_on:
 - CLAIM-027
 - CLAIM-025
 - CLAIM-545
-complements:
-- CLAIM-487
 bears_on:
 - QUESTION-284
 summary: >-

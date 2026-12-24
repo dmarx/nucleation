@@ -46,7 +46,6 @@ line:
 grounds:
 - CASE-224
 complements:
-- CLAIM-131
 - CLAIM-197
 bears_on:
 - QUESTION-379

@@ -44,10 +44,6 @@ line:
 answers:
 - QUESTION-027
 complements:
-- CLAIM-135
-- CLAIM-142
-- CLAIM-148
-- CLAIM-193
 - CLAIM-213
 summary: >-
   The assistant's second thesis at U62 (A240 T2), the positive answer to

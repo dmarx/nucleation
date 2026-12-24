@@ -51,9 +51,6 @@ grounds:
 - THEORY-361
 - THEORY-372
 - THEORY-366
-complements:
-- CLAIM-131
-- CLAIM-037
 corroborates:
 - CLAIM-296
 summary: >-

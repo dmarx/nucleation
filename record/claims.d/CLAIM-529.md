@@ -66,7 +66,6 @@ grounds:
 uses:
 - TERM-088
 complements:
-- CLAIM-526
 - CLAIM-531
 bears_on:
 - QUESTION-284

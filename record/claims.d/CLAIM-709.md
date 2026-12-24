@@ -65,7 +65,6 @@ grounds:
 - CASE-279
 complements:
 - CLAIM-690
-- CLAIM-708
 uses:
 - TERM-124
 - TERM-127

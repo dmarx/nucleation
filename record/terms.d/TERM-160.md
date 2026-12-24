@@ -19,8 +19,6 @@ history:
 complements:
 - TERM-092
 - TERM-095
-rivals:
-- TERM-159
 tags:
 - epistemology
 - philosophy-of-science

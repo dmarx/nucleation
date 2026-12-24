@@ -67,8 +67,6 @@ rests_on:
 - CLAIM-277
 - CLAIM-275
 complements:
-- CLAIM-276
-- CLAIM-281
 - CLAIM-330
 - CLAIM-357
 - CLAIM-446

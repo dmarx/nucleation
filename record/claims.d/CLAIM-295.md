@@ -61,8 +61,6 @@ works:
 rests_on:
 - CLAIM-294
 - CLAIM-300
-complements:
-- CLAIM-250
 summary: >-
   A10's conclusion, with A5's second claim and A10 §5's three values of history:
   informational, computational and option value. It places [CLAIM-250](CLAIM-250.md) without settling

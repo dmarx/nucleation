@@ -84,10 +84,6 @@ uses:
 rests_on:
 - CLAIM-446
 complements:
-- CLAIM-025
-- CLAIM-359
-- CLAIM-423
-- CLAIM-402
 - CLAIM-614
 - CLAIM-619
 grounds:

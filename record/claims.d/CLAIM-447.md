@@ -50,8 +50,6 @@ line:
 rests_on:
 - CLAIM-437
 complements:
-- CLAIM-283
-- CLAIM-341
 - CLAIM-519
 grounds:
 - THEORY-062

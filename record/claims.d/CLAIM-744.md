@@ -49,7 +49,6 @@ grounds:
 - THEORY-1963
 complements:
 - CLAIM-601
-- CLAIM-728
 uses:
 - TERM-124
 summary: >-

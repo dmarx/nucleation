@@ -62,7 +62,6 @@ rests_on:
 - CLAIM-574
 complements:
 - CLAIM-592
-- CLAIM-561
 bears_on:
 - QUESTION-374
 summary: >-

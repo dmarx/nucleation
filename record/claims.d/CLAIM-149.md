@@ -31,8 +31,6 @@ rests_on:
 - CLAIM-266
 grounds:
 - CASE-041
-complements:
-- CLAIM-142
 summary: >-
   The owner set the frame at U51 ("a useful case study ... the
   projected GAN work"); A184 §§3–4 argued it, with its Experiment C

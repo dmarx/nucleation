@@ -60,7 +60,6 @@ complements:
 - CLAIM-695
 - CLAIM-520
 - CLAIM-605
-- CLAIM-754
 bears_on:
 - QUESTION-495
 summary: >-

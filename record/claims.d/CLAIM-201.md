@@ -42,7 +42,6 @@ grounds:
 - CASE-053
 - CASE-059
 complements:
-- CLAIM-105
 - CLAIM-257
 uses:
 - TERM-043

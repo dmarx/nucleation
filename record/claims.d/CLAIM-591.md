@@ -52,10 +52,6 @@ date: '2026-11-05'
 line:
 - realizability
 - formal-apparatus
-complements:
-- CLAIM-560
-- CLAIM-571
-- CLAIM-568
 uses:
 - TERM-114
 summary: >-

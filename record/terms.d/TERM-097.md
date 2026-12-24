@@ -3,9 +3,6 @@ number: 97
 status: Active
 formerly:
 - TERM-tmpfomje
-complements:
-- TERM-093
-- TERM-034
 title: 'coherence'
 statement: >-
   coherence, of a family of descriptions, transports or judgements: their

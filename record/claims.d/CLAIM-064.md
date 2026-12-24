@@ -26,9 +26,6 @@ tags:
 - linguistics
 date: '2026-10-08'
 line: pragmatic-transport
-complements:
-- CLAIM-061
-- CLAIM-054
 uses:
 - TERM-030
 summary: >-

@@ -3,9 +3,6 @@ number: 73
 status: Active
 formerly:
 - TERM-tmpgqmop
-complements:
-- TERM-026
-- TERM-072
 title: 'interpretation'
 statement: >-
   interpretation, as a context-dependent determination of significance: a

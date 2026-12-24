@@ -39,8 +39,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-554
-rivals:
-- THEORY-056
 summary: >-
   Gross (1998), [LIT-554](../literature.d/LIT-554.md), read in [NOTE-429](../notes.d/NOTE-429.md), the founding review. It reports
   no data. The five families (situation selection, situation modification,

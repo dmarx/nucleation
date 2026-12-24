@@ -98,9 +98,6 @@ grounds:
 - LIT-1958
 - THEORY-121
 - THEORY-1323
-complements:
-- CLAIM-404
-- CLAIM-478
 bears_on:
 - QUESTION-071
 summary: >-

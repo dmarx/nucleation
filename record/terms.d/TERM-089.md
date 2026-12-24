@@ -4,7 +4,6 @@ status: Active
 formerly:
 - TERM-tmpjdel0
 complements:
-- TERM-087
 - TERM-093
 title: 'apparatus'
 statement: >-

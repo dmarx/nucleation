@@ -36,9 +36,6 @@ bears_on:
 uses:
 - TERM-097
 - TERM-034
-complements:
-- CLAIM-259
-- CLAIM-050
 summary: >-
   From A4 and A5 of the exchange "Paper assessment" (2026-10-29), where
   the assistant carried [LIT-1820](../literature.d/LIT-1820.md)'s comparison of alternative paths

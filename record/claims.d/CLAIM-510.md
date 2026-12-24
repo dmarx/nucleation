@@ -40,9 +40,6 @@ tags:
 date: '2026-10-30'
 line:
 - distributed-agency
-complements:
-- CLAIM-471
-- CLAIM-143
 summary: >-
   The clause [CLAIM-471](CLAIM-471.md) dropped when the twenty-fourth status review narrowed
   "establish" to "estimate". It is the record's own wording, and no source asserts it.

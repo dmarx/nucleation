@@ -31,7 +31,6 @@ line:
 - dependence-and-domination
 complements:
 - CLAIM-1896
-- CLAIM-1902
 summary: >-
   A35 §2 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), first of the five "candidate concepts" of A35 §X. The owner

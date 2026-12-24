@@ -31,8 +31,6 @@ rests_on:
 - CLAIM-077
 - CLAIM-011
 - CLAIM-050
-complements:
-- CLAIM-115
 uses:
 - TERM-042
 - TERM-043

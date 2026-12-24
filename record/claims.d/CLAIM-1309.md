@@ -29,9 +29,6 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
-complements:
-- CLAIM-1209
-- CLAIM-1219
 bears_on:
 - QUESTION-468
 summary: >-

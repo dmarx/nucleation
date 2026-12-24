@@ -36,9 +36,6 @@ line:
 - formal-apparatus
 grounds:
 - THEORY-134
-complements:
-- CLAIM-503
-- CLAIM-407
 summary: >-
   From A16 §4 and §5 of the exchange "Analyze nucleation concepts"
   (2026-10-31), the owner having quoted its conclusion at U17:

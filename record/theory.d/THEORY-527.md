@@ -70,8 +70,6 @@ summary: >-
   proposal; the verdicts on thermostats and RL are argued from it, and
   "reliably classifies humans as agents" is asserted. The labels depend on
   the chosen variables, which the paper states.
-rivals:
-- THEORY-1236
 bears_on:
 - QUESTION-228
 ---

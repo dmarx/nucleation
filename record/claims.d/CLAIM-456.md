@@ -37,8 +37,6 @@ works:
 - organizational-origins-of-misalignment
 grounds:
 - CASE-161
-complements:
-- CLAIM-414
 summary: >-
   Stated in [CASE-161](../cases.d/CASE-161.md)'s "What it can show" ("internal maintenance can be
   the more fragile arrangement") and held by no claim, found in the audit

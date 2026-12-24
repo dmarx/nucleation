@@ -4,8 +4,6 @@ status: Active
 formerly:
 - TERM-tmp5lqn0
 complements:
-- TERM-055
-- TERM-034
 - TERM-092
 title: 'legibility'
 statement: >-

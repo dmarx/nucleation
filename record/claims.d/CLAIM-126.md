@@ -49,8 +49,6 @@ line: pragmatic-transport
 rests_on:
 - CLAIM-050
 - CLAIM-268
-complements:
-- CLAIM-125
 grounds:
 - THEORY-176
 - THEORY-1096

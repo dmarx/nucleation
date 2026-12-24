@@ -48,9 +48,7 @@ works:
 rests_on:
 - CLAIM-464
 complements:
-- CLAIM-716
 - CLAIM-734
-- CLAIM-720
 - CLAIM-743
 uses:
 - TERM-085

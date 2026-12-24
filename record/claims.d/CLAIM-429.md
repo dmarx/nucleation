@@ -56,7 +56,6 @@ rests_on:
 - CLAIM-330
 complements:
 - CLAIM-430
-- CLAIM-428
 grounds:
 - CASE-146
 summary: >-

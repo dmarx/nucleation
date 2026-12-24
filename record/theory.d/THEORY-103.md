@@ -76,8 +76,6 @@ summary: >-
   for either posit. Proposed: every experiment is second-hand, and that the
   surplus is conscious is the contested step. Overflow means most items are
   unaccessed, not that any is inaccessible.
-rivals:
-- THEORY-096
 bears_on:
 - QUESTION-061
 ---

@@ -53,9 +53,6 @@ summary: >-
   multi-parameter persistence, which their paper does not develop. The
   construction is the filer's, from A's multi-resource budgets; adopting
   it is the owner's call.
-complements:
-- CLAIM-563
-- CLAIM-580
 works:
 - governance-of-possibility
 ---

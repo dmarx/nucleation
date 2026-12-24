@@ -74,10 +74,6 @@ tags:
 - social-ontology
 date: '2026-11-07'
 line: will-organization
-complements:
-- TERM-019
-- TERM-086
-- TERM-104
 summary: >-
   The owner's U22 of the exchange "Individuation, Possibility, and
   Disposition" (2026-11-06 to 07): "I'm wondering if the notion of a

@@ -38,8 +38,6 @@ works:
 - governance-of-becoming
 complements:
 - CLAIM-429
-- CLAIM-404
-- CLAIM-362
 grounds:
 - CASE-150
 summary: >-

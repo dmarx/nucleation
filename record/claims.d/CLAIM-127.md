@@ -67,7 +67,6 @@ uses:
 - TERM-024
 - TERM-026
 complements:
-- CLAIM-125
 - CLAIM-130
 summary: >-
   The owner's do() move at U41, formalized at A129 §1 and §5 and restated

@@ -55,8 +55,6 @@ works:
 rests_on:
 - CLAIM-347
 complements:
-- CLAIM-366
-- CLAIM-554
 - CLAIM-618
 uses:
 - TERM-060

@@ -112,8 +112,6 @@ grounds:
 - CASE-069
 complements:
 - CLAIM-477
-- CLAIM-130
-- CLAIM-150
 - CLAIM-215
 - CLAIM-160
 uses:

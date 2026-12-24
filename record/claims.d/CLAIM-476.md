@@ -99,10 +99,6 @@ rests_on:
 - CLAIM-479
 grounds:
 - CASE-131
-complements:
-- CLAIM-183
-- CLAIM-181
-- CLAIM-470
 uses:
 - TERM-087
 summary: >-

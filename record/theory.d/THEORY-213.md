@@ -62,8 +62,6 @@ bears_on:
 - QUESTION-058
 - QUESTION-080
 - QUESTION-206
-rivals:
-- THEORY-1353
 ---
 <!-- pattern-ok-file: retired-citations THEORY-781 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
 

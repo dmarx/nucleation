@@ -50,10 +50,6 @@ works:
 rests_on:
 - CLAIM-347
 complements:
-- CLAIM-534
-- CLAIM-361
-- CLAIM-548
-- CLAIM-549
 - CLAIM-553
 - CLAIM-538
 bears_on:

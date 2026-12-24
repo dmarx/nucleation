@@ -89,8 +89,6 @@ tags:
 - self-governance
 date: '2026-10-23'
 line: organizational-affect
-complements:
-- TERM-060
 refines:
 - TERM-078
 summary: >-

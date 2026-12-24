@@ -44,8 +44,6 @@ line: pragmatic-transport
 grounds:
 - THEORY-156
 complements:
-- CLAIM-050
-- CLAIM-106
 - CLAIM-496
 - CLAIM-525
 uses:

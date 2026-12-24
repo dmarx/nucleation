@@ -82,8 +82,6 @@ summary: >-
   Block calls evidence against prefrontalism while granting that ECoG could
   still support it. Proposed: an inference to the best explanation, with
   every experiment second-hand and the decisive test not yet run.
-rivals:
-- THEORY-096
 presupposes:
 - THEORY-103
 - THEORY-094

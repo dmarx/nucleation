@@ -48,9 +48,6 @@ rests_on:
 uses:
 - TERM-094
 - TERM-076
-complements:
-- CLAIM-442
-- CLAIM-354
 summary: >-
   Filed 2026-10-31 from the readings of Massumi and McKim (2009) and
   Bencherki, Brummans and Vézy (2024). Massumi's affect is a transition

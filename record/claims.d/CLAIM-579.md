@@ -40,7 +40,6 @@ date: '2026-11-05'
 line:
 - readiness
 complements:
-- CLAIM-562
 - CLAIM-586
 grounds:
 - THEORY-1418
