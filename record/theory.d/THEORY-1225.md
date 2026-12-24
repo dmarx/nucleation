@@ -14,7 +14,15 @@ statement: >-
   voting it appeared after Reconstruction rather than before the war, which
   supports its origin in the incentives that emancipation gave planters to
   repress black labor and votes, and its local transmission thereafter
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-24'
+  note: >-
+    A dated note added: the step from timing to an origin in emancipation is
+    disputed by Bateman and Schickler (THEORY-tmpmutjh, which `rivals` this entry) and
+    defended by the authors (THEORY-tmpkniyg). Status, statement and promote_when
+    unchanged.
 tags:
 - society-and-governance
 - social-science
@@ -45,6 +53,7 @@ summary: >-
   repress black labor and votes and was transmitted locally. The causal reading rests on an untestable exclusion restriction,
   residence stands in for descent, and the transmission evidence is not tied to county slavery.
 ---
+<!-- pattern-ok-file: retired-citations THEORY-tmpmutjh, THEORY-tmpkniyg — Proposed; the two sides of the dispute over this account's timing -->
 
 # THEORY-1225: Slavery's legacy shapes white Southern attitudes
 
@@ -63,3 +72,27 @@ institutions passed them on.
 ## What would settle it
 
 The promote_when, carried word for word from [THEORY-889](THEORY-889.md) when that entry was narrowed. More readings of the same source cannot settle it.
+
+## Note of 2026-12-24: the step from timing to origin is disputed
+
+This entry depends on the disputed claim. Its statement says that the
+difference appeared after Reconstruction rather than before the war, "which
+supports its origin in the incentives that emancipation gave planters".
+
+- **The challenge.** Bateman and Schickler (THEORY-tmpmutjh, from LIT-tmpis0ws; their article,
+  LIT-tmpmbqt4, is unread) report that votes on slavery and free Black rights already
+  followed slavery's prevalence before the war, and conclude that abolition's
+  effect cannot be told from slavery's earlier effects.
+- **The reply.** The authors (THEORY-tmpkniyg, from LIT-tmpy0lld) grant the correlations, and
+  report that most lose significance under controls and that their main
+  results hold with earlier slavery controlled. Some prewar relations remain,
+  and several of the null results are imprecise (NOTE-tmpcn648).
+- **What survives if the challenge is right.** That slavery's prevalence
+  shapes present white attitudes, that present black share does not account
+  for it, and that local transmission carried it. What falls is the support
+  that the timing gives to an origin in emancipation; the critics still expect
+  that Reconstruction added to the difference.
+- **The `promote_when`** already asks others than the authors to confirm the
+  timing in votes that separate white from black voters. Neither text meets
+  it: the reply is the authors' own, and the challenge tells against the
+  timing.
