@@ -170,6 +170,10 @@ jobs:
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
           pip-spec: luria==2.5.1 git+https://github.com/dmarx/luria@2.5.1#subdirectory=extensions/luria-sources
+          # No status reports: `luria reports` took a minute of every run
+          # for an artifact nobody read, and the reports are deprecated for
+          # mantle query views (LU-ADR-171).
+          reports-artifact: ""
 
   back-merge:
     if: >-
@@ -206,6 +210,11 @@ jobs:
         with:
           pip-spec: luria==2.5.1
           views: "false"
+          # Not `luria index --verify`: it rendered every luria view in
+          # memory to check them (1m45s), and main writes none (views and
+          # verify are off there too, ADR-198). luria renders no views
+          # (LU-ADR-171); mantle's publish below is this branch's check.
+          verify: "false"
       # Lays out the files mantle publishes, so a passage tree that no longer
       # composes (a part that names no document, a query views.yaml does not
       # define, SQL that fails) fails here, not on main. Nothing is
@@ -222,6 +231,10 @@ jobs:
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
           pip-spec: luria==2.5.1 git+https://github.com/dmarx/luria@2.5.1#subdirectory=extensions/luria-sources
+          # No status reports: `luria reports` took a minute of every run
+          # for an artifact nobody read, and the reports are deprecated for
+          # mantle query views (LU-ADR-171).
+          reports-artifact: ""
       # A reading's `bears_on` names each entry its "Bearing on the record"
       # leads a bullet with (the decision on readings' bearings). Fails naming
       # the gaps; `python3 scratch/tools/note_bearings.py write` fills them.
