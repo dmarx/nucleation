@@ -58,6 +58,10 @@ check of what the revision changed.
    is approved: move the model's equations to a note (about 300 words), and
    halve §3.5 (about 850).
 6. **Sources with no entry** are listed in the notes, for filing.
+7. ***Sim v Rotherham*** (§2.4) is the worked case of the central test, and
+   nobody here has opened the judgment. The teachers' argument from goodwill
+   rests on a student case summary. It should be read in the law reports
+   ([1987] Ch 216) before publication.
 
 ## The first draft's record
 
