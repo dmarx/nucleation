@@ -3,7 +3,7 @@
 - The markdown copies of the five chains and of the arguments-by-conclusion
   outline are gone from `docs/`. They had not changed since 2026-12-23
   ([ADR-207](record/decisions.d/ADR-207.md)). The site's views of them are unchanged: mantle builds them from
-  luria.yaml's chain and pattern declarations, which stay ([ADR-tmpqpazl](record/decisions.d/ADR-tmpqpazl.md)).
+  luria.yaml's chain and pattern declarations, which stay ([ADR-208](record/decisions.d/ADR-208.md)).
 
 ### Changed
 
