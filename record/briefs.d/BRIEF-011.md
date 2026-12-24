@@ -5,7 +5,7 @@ title: Draft a manuscript's outline
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)
-revision: 4
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -95,6 +95,17 @@ used:
 3. **The frame the owner set**, from the rulings: what the manuscript is
    for, who it is for, and what it is not doing. Say how each part of the
    outline serves it.
+3a. **What is fixed**: a section with this heading, on one page, which the
+   writers are held to ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)). In
+   the words of the owner, the motivating draft or the entries wherever they
+   have words for it:
+   - the thesis, and how strong it is;
+   - each term the argument turns on, with the entry that defines it, and
+     whether its conditions are necessary, sufficient or only signs;
+   - each section's claim, in one sentence;
+   - each main case, and what it is there to show;
+   - what the work leaves open, and what it does not claim.
+   Check each main case against the terms before you write it down.
 4. **The outline**, part by part and section by section. Each section
    gives:
    - its claim;

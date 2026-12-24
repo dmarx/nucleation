@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 2
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -26,6 +26,22 @@ used:
     for criticism of its main study and found a published challenge the record does
     not hold; the brief had not asked for that. The same writer left four unsourced
     statements unmarked. v2 answers both.
+- date: '2026-12-24'
+  pr: the pull request rewriting character-that-changed-parties and contracts-we-become
+  outcome: >-
+    v2, the rest of both works, by five writers. The owner had read the first
+    two sections and asked for the rest. The prose held up. The arguments had
+    failed tests they set themselves, a worked example was false, and several
+    cases showed something other than what they were used for. v3 answers these.
+- date: '2026-12-24'
+  pr: the pull request rewriting character-that-changed-parties and contracts-we-become
+  outcome: >-
+    The same run, read by the owner. In contracts-we-become a writer replaced
+    the definition the work rests on with a stricter one of their own, the
+    revision built on it and qualified the thesis, and an open question was
+    answered. "More liberties were taken here than should have been
+    permitted." The brief had asked for the strongest argument and never said
+    which parts of it were given. v4 answers this.
 ---
 
 # BRIEF-027: Write a section of a manuscript
@@ -42,6 +58,9 @@ notes. They are not a model for the prose.
 
 - `{TREE}`: the working tree.
 - `{SECTION}`: the section to write, and the work's thesis in a sentence.
+- `{FIXED}`: the outline's section "What is fixed": the thesis, the
+  definitions, what each section claims, what each main case is for, and what
+  is left open. If the outline has none, stop and say so.
 - `{BASE}`: existing prose on the section, if any: a motivating draft, an
   earlier version, a precursor.
 - `{SOURCES}`: where to start: the outline's section, entries, readings.
@@ -51,24 +70,55 @@ notes. They are not a model for the prose.
 - `{OUT}`: the text, and only the text.
 - `{FINDINGS}`: your notes: everything about the text that is not the text.
 
+## The argument is given, the case for it is yours
+
+| Fixed by the outline | Yours |
+|---|---|
+| The thesis, and how strong it is | How to persuade a doubtful reader of it |
+| What each term means, and whether a condition is necessary, sufficient or only a sign | How to explain it, and which examples make it clear |
+| What this section claims, and its part in the whole | The moves, their order, the evidence, the objections |
+| What each main case is there to show | How the case is told, and any further case |
+| What the work leaves open or does not claim | Saying why it is open and what turns on it |
+
+- **Do not add a premise the rest of the work would have to share**: a new
+  test, criterion, definition or thesis, or an answer to a question the
+  outline leaves open. A better one goes to `{FINDINGS}`, not into the text.
+- **When the fixed argument seems wrong, or a case does not show what it is
+  there to show, do not repair the argument in the text.** Write the section
+  on the outline's argument, and give the difficulty to an opponent, answered
+  or conceded as far as the outline allows. Put it first in `{FINDINGS}`,
+  under "Changes proposed to the argument": the outline's words, yours, why,
+  and what else would have to change. The owner decides.
+- **Never write what you believe is false.** Correct every fact. If a
+  correction takes a case away from its purpose, find another case for the
+  same purpose. If a step cannot be written honestly as given, leave it out,
+  write the rest, and say so first in your reply.
+
 ## How to work
 
 1. **Read for the subject.** Read `{BASE}` and `{SOURCES}`, and search
    `{TREE}` for what else the record holds on the point. Then write down,
-   for yourself, the section's point in one sentence and the three to six
-   moves that bring a doubtful reader to it.
+   for yourself, the section's point in one sentence, as `{FIXED}` has it,
+   and the three to six moves that bring a doubtful reader to it.
 2. **Decide what to do with `{BASE}`.** Its prose is yours to use. Where it
    argues, with cases, revise it: keep its sentences, correct what is
    wrong, add what it lacks. Where it only distinguishes and lists, take
    its ideas and write afresh. A section weaker than its base is a failure,
    however well checked it is.
-3. **Make the argument as strong as you can.** You are not limited to what
-   the record holds. Bring in the example, the objection, the study or the
+3. **Make the case for it as strong as you can.** You are not limited to
+   what the record holds. Bring in the example, the objection, the study or the
    history that does the work, and prefer a real case to a constructed one.
    **Look for who disputes** the study or entry the section leans on most:
    a close reading of a paper does not show whether it has been answered.
    Look outside sources up and open them before relying on them. Use
    lawful copies only, and stop at any bot check ([ADR-074](../decisions.d/ADR-074.md)).
+   - **If the outline gives a test or a definition, put the section's main
+     cases to it** before you write. A case that fails is told as one that
+     fails, or replaced, or reported. The test is not adjusted to it. Fix how the cases
+     are chosen before looking at how they come out.
+   - **Work every worked example.** Compute it, or walk through each step.
+   - **Read past the part of a case you want.** What happened next, who
+     lost, and who disputes the account.
 4. **Write it straight through, from the moves, with the sources closed.**
    Then reopen them and correct what you got wrong. Expect to have
    overstated something.
@@ -124,6 +174,7 @@ section by listing what it has and has not established.
 
 Provenance is kept here, so be complete:
 
+- **changes proposed to the argument**, first, or "none";
 - each step, what supports it, and that entry's status;
 - whose the ideas are, and what was kept from `{BASE}`;
 - joins no entry states;
@@ -136,6 +187,10 @@ Provenance is kept here, so be complete:
   answer is nothing, say so.
 
 ## Before you finish
+
+Set your section beside `{FIXED}` and compare them line by line: the claim,
+its strength, each term, each case, each open question. Where they differ,
+change the text.
 
 Search `{OUT}` for: the record, entry, the exchange, draft, owner,
 assistant, Active, Proposed, "this section", "the framework", "our
@@ -155,9 +210,24 @@ there as unsourced is marked `[cite]` in the text.
   supported half of it.
 - **Unsourced statements listed in the notes and not marked in the text**
   (v1).
+- **A test the section states and does not run on its own cases** (v2, both
+  works). A reader with only the text saw it; the fact-checks could not.
+- **A case that turns against the point once the rest of it is read**
+  (v2): a settlement that was a defeat, a strike that did not win the raise.
+- **One finding told in every section** (v2), where several writers share a
+  work. One writer then reads the whole, tells each case once in full, and
+  makes each term mean one thing.
+
+- **The argument replaced while being strengthened** (v2 and v3,
+  contracts-we-become). A suggestion the record called "not settled" became
+  the definition, and it excluded several of the essay's own cases.
 
 ## Changes
 
+- v4 (2026-12-24): the outline fixes the argument; the writer makes the case
+  for it, and proposes changes in the notes. After the owner's reading.
+- v3 (2026-12-24): run the test the section proposes, compute the worked
+  example, and read past the useful part of a case. After two whole works.
 - v2 (2026-12-24): search for who disputes the section's main source, and
   check the `[cite]` marks against the notes. After the first two runs.
 - v1 (2026-12-24): first version, after a trial on one section.

@@ -10,8 +10,9 @@ description: How a manuscript is manifested and fleshed out from the record as a
 A manuscript is a view over the record's argument, written for a reader
 outside the record. The record holds the argument. The manuscript arranges
 part of it into a paper, and cites by code the entry each step rests on. It
-may also go beyond the record: a writer strengthens the argument with
-whatever does the work, outside sources included (ADR-tmpd6ehf). What it
+argues what its outline fixes. A writer makes the case for that with
+whatever does the work, outside sources included, and does not change it
+(ADR-tmpd6ehf). What it
 states that no entry maps to is filed in the record before the manuscript
 is ready (step 6). It is a working document in
 `scratch/manuscripts/<work>/`, under version control and outside the
@@ -120,6 +121,12 @@ with the owner before any prose is drafted.
   - what the section needs and the record lacks (a gap, a join, a model
     to run), so that it is visible before drafting;
   - where the owner's rulings bear on it.
+- **It has a section "What is fixed"** (BRIEF-011, 3a): the thesis and its
+  strength, the terms and their conditions, each section's claim, what each
+  main case is for, and what is left open. This is what the writers are held
+  to and what the argument check reads (step 7). Drafting does not start
+  without it. An outline that lacks one gets it by extraction from what it
+  already says, with nothing new put in.
 - **Workshop it before drafting.** Put it to the owner in its pull
   request. Revise it on the owner's comments, and record each ruling in
   the outline's log and the README. Drafting starts at the owner's go on
@@ -237,8 +244,13 @@ manuscript's census came from its review.
   turn.
 - **Build on the motivating draft's prose** wherever it is good. It is
   material to keep, revise or replace. The README says where it came from.
+- **The argument is fixed, and the case for it is free** (ADR-tmpd6ehf). A
+  writer does not change the thesis, a definition, a section's claim or what
+  is left open, and adds no test or premise the rest would have to share. What
+  they think should change goes in the notes, under "Changes proposed to the
+  argument". The lead puts it to the owner (step 8a) and does not adopt it.
 - **Use what the record holds, and go beyond it.** Add the arguments,
-  examples, facts and outside sources the section needs. Open a source
+  examples, facts and outside sources that support the section's claim. Open a source
   before relying on it. Mark a fact not yet sourced `[cite]`.
 - **Keep scope.** Keep an entry's "only", "unless" and "when", built into
   the claim. Never turn a sufficient condition into a definition, or a
@@ -261,14 +273,16 @@ manuscript's census came from its review.
   falsifier before the results that grade it. Use a census, or another
   sampling frame, not hand-picked cases. Do not count a measure that holds
   by lint or policy as evidence.
-- **Draft from the outline** as the owner last workshopped it (step 2a)
-  for scope and order. A writer who finds a better order takes it and says
-  so in the notes, for step 8a.
+- **Draft from the outline** as the owner last workshopped it (step 2a),
+  for argument, scope and order. A writer who finds a better order for the
+  moves inside a section takes it and says so in the notes, for step 8a.
 - **Say what is a model and what is evidence** where the result is used,
   in the argument's own terms. How the argument was developed, with AI
   assistants who also study the record, is said in the README, and in an
   acknowledgement when the work is published.
-- **Drafters** are delegated by part, in parallel. Each gets the digests,
+- **A short work has one writer**, up to about 20,000 words. Several writers
+  tell the same finding several times and use a term in several senses.
+- **Drafters** of a longer work are delegated by part, in parallel. Each gets the digests,
   the audit, the analysis results and what the other parts cover, lists the
   files it writes, and writes only those. One writer edits a given file at
   a time (ADR-139).
@@ -354,12 +368,19 @@ is followed by a review of those entries' standing.
 
 ## 7. Independent review
 
-- **First, a reader with only the text.** Before any check against the
+- **First, is it the argument that was asked for?** A reader who did not
+  write it compares the text with the outline's "What is fixed" (the brief
+  `manuscript-argument-check`, BRIEF-030). Differences go back to the writer
+  before anything else is checked. Run it again after every revision: in
+  contracts-we-become the revision moved the thesis further than the draft
+  had.
+- **Then a reader with only the text.** Before any check against the
   record, someone who has not seen the outline, the notes or the entries
   reads the section and says: what it argues, whether it persuaded them and
   where it lost them, which sentences are about the text and not its
   subject, and whether `{BASE}`, given second and unlabelled, is the better
-  read. If it is, the section goes back to its writer. Each review of the
+  read. If it is, the section goes back to its writer. The brief is
+  `manuscript-cold-read` (BRIEF-029). Each review of the
   earlier manuscripts asked for more apparatus, and none asked who the text
   was for (RETRO-011).
 - **Who.** A reviewer who did not draft reads the whole draft and every
@@ -384,6 +405,12 @@ is followed by a review of those entries' standing.
   the draft.
 - **The draft is committed unchanged with its review**, and the plan is
   put to the owner. Revise on the plan as the owner accepts or amends it.
+- **Sort every finding before acting on it.** One that asks for a better case
+  for the same claim (a clearer passage, a fact, a better example, an answer
+  to an objection) goes to the writer. One that asks for a different claim, or
+  shows that the outline's argument fails, goes to the owner as a proposed
+  change to the outline (step 8a), with the text as it stands. The rest of
+  the revision goes on meanwhile.
 
 ## 8. Revise, check, and land
 
@@ -395,12 +422,15 @@ is followed by a review of those entries' standing.
   listed in the README with the reason it was left (the
   owner's ruling of 2026-11-23). A reading that bears on a join is also
   integrated by the join's account.
-- **An independent fact-check after every substantive version**: after the
+- **An independent fact-check after every substantive version** (the brief
+  `manuscript-factcheck`, BRIEF-028): after the
   revision, after any restructuring, and after each refresh.
   - A reader who did not write the text checks every quotation, standing
     and figure against its entry, and reproduces every figure.
   - Fix what it finds, and say in the commit how many problems it found.
   - The first manuscript's three fact-checks found 9, 37 and 7 errors.
+  - A count the writers made themselves is reproduced from the data by
+    someone else, who chooses the cases before seeing how they come out.
 - **The README** gives:
   - provenance: the motivating draft, its date and turn, the digests, the
     review and the fact-checks;

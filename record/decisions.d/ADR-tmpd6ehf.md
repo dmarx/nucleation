@@ -14,9 +14,10 @@ summary: >-
   rules change. A writer may build directly on the motivating draft's
   prose. An entry's code in parentheses is the whole of its attribution in
   the text: no standing, voice or provenance beside it. A writer uses what
-  the record holds as far as they can find it, and may strengthen the
-  argument however they see fit, with sources and facts the record has not
-  taken in. What is new is listed in the section's notes and goes back to
+  the record holds as far as they can find it, and may strengthen the case
+  however they see fit, with sources and facts the record has not taken in.
+  The argument itself (thesis, definitions, what each section claims, what
+  is left open) is the outline's, and only the owner changes it. What is new is listed in the section's notes and goes back to
   the record after the draft, not before it. This replaces parts of
   invariants 2 to 5 of [ADR-143](ADR-143.md). A brief for the writer is kept
   ([BRIEF-027](../briefs.d/BRIEF-027.md)). Rejected: repeating [ADR-151](ADR-151.md)'s rule more firmly, a
@@ -79,7 +80,13 @@ integrated into the inquiry already."
 - **The motivating draft is material.** A writer may keep, revise or
   replace its prose. Its origin is stated in the README. Its claims are
   still checked ([ADR-143](ADR-143.md)'s fifth invariant, as to the audit).
-- **The argument may outgrow the record.** Writers use what the record
+- **The argument is the outline's.** Its section "What is fixed" gives the
+  thesis, the definitions, each section's claim, what each main case is for
+  and what is left open. Writers and reviewers propose changes to these in
+  their notes and never make them in the text. The owner decides. An
+  independent reader compares the text with the outline after every version
+  ([BRIEF-030](../briefs.d/BRIEF-030.md)).
+- **The case for it may outgrow the record.** Writers use what the record
   holds as far as they can find it. They may add arguments, examples, facts
   and outside sources. A source they rely on is one they opened. A fact
   they could not source is marked `[cite]` until it is.
@@ -92,7 +99,25 @@ integrated into the inquiry already."
 These replace the parts of [ADR-143](ADR-143.md)'s invariants 2 to 5 that said
 otherwise. Its invariants 1 and 6 to 8 stand, and so does [ADR-151](ADR-151.md).
 
+The bullet on the argument was added the same day, before this decision was
+merged. Its first form said only that "the argument may outgrow the record".
+Contracts-we-become was then written throughout from it, and the owner found
+that "the main thesis may have been changed to something the record doesn't
+even hold", and "more liberties were taken here than should have been
+permitted". A writer had replaced the definition with a stricter one, which
+excluded several of the essay's own cases. The revision qualified the thesis
+and answered a question the record holds open. No check compared the text
+with the outline. The owner then asked for instructions "more true to the
+shape of the argument as already outlined".
+
 ## Alternatives considered
+
+- **Let the writers change the argument and report it.** Tried on
+  contracts-we-become. The report came after 30,000 words had been built on
+  the change.
+- **Hold writers to the record's own content**, so that nothing can drift. It
+  brings back the thin drafts of 2026-12-23. The fault was in changing the
+  claims, not in adding evidence for them.
 
 - **State [ADR-151](ADR-151.md)'s rule more firmly.** It was already stated, and the
   other instructions outvoted it. The fix is to take those away.
