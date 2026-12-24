@@ -188,6 +188,9 @@ Provenance is kept here, so be complete:
 
 ## Before you finish
 
+Put every case you added to the text's own definitions, above all one that
+closes an argument or shows how things ought to go.
+
 Set your section beside `{FIXED}` and compare them line by line: the claim,
 its strength, each term, each case, each open question. Where they differ,
 change the text.
