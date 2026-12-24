@@ -150,12 +150,12 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 ## 5. Seek a lawful copy
 
-- **The rules are one shared text**, `.claude/briefs/parts/copies.md.j2`:
+- **The rules are one shared text**, the passage SEC-tmp80vco:
   where to look, which copies count (ADR-074, ADR-102, ADR-113), stopping
   at any bot check or refusal, repositories' machine interfaces (ADR-101),
   what to record of each copy, and reading neighbours. Read it there; the
-  brief `read-work` includes it, so readers get it whole. The known routes
-  and traps are `.claude/briefs/parts/routes.md.j2`. Change a rule or add
+  brief `read-work` lists it as a part, so readers get it whole. The known
+  routes and traps are the passage SEC-tmp8rrf0. Change a rule or add
   a route there, not here or in a brief.
 - **The outcome sets the status:**
   - read: the work goes on to step 6;
@@ -543,9 +543,8 @@ across the filing, and moves the record's own argument.
 ## The reader's brief
 
 The reader's brief is the persisted brief `read-work`
-(`.claude/briefs/read-work.md.j2`, ADR-163), rendered with its standing
-instructions and with the shared rules for copies and the known routes
-included. Render it with `scratch/tools/render_brief.py read-work <path>`
+(BRIEF-018, ADR-163), published with its standing instructions and
+with the shared rules for copies and the known routes as its parts. Render it with `scratch/tools/render_brief.py read-work <path>`
 and give each reader only its parameters: `{FINDINGS}`, `{SCRATCH}`, its
 `{WORKS}` with the copies already known, and `{WHY}`, which carries what
 the step-2 idea search found, by code. Fix a flaw it shows in the pull

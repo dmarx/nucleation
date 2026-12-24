@@ -65,9 +65,8 @@ From here on, a stop at any moment must lose at most the step in hand.
   - Never commit downloaded texts, or data larger than about 1 MB.
 - **Reading.**
   - Read lawful copies only, under the shared rules in
-    `.claude/briefs/parts/copies.md.j2` (ADR-074, ADR-101, ADR-102,
-    ADR-113), using the known routes and traps in
-    `.claude/briefs/parts/routes.md.j2`. Stop at any bot check, 403 or
+    SEC-tmp80vco (ADR-074, ADR-101, ADR-102, ADR-113), using the known
+    routes and traps in SEC-tmp8rrf0. Stop at any bot check, 403 or
     429, paywall or refusal; do not retry it or work around it; record
     the address, the obstacle and the date.
   - Put downloads in the session's scratchpad, never in the repository.
