@@ -62,6 +62,10 @@ fields:
   works:
     display: pill
     palette: categorical
+# The text a link to a document shows when the pointer rests on it,
+# wherever prose links a code (mantle's ADR-027): a format over the
+# document's fields. A scheme may give its own under `schemes`.
+hover: "{title}"
 palettes:
   categorical: ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#9c755f"]
 
