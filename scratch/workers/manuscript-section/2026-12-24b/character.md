@@ -9,17 +9,16 @@ Written with BRIEF-027. Text in the lead's `out/character/`. Statuses are those 
 - **Weakest point.** The essay says that an outlook crossed, but the route for the white South is shown in one case (Colmer to Lott) and in repeated cross-section surveys. No one was followed from one party to the other. Section 7 says so for Lott and section 3 for the surveys, and "many of them took with them the outlook" is still an inference. Second weakest: section 5's example of a character that is a rule of change (Southern senators conceding votes to protect schools) rests on one sentence of a conference paper and is my interpretation.
 - **Unread or partly read works the text leans on** (claims kept to the abstract, a description or a secondary account): Schickler 2016 (LIT-1380), Carmines and Stimson 1989, Feinstein and Schickler 2008 (abstract, footnotes), Schickler, Pearson and Feinstein 2010 (abstract), Chen, Mickey and Van Houweling 2008 (abstract), Calderon, Fouka and Tabellini 2023 (abstract), Caughey and Schickler 2016 (abstract), Fligstein and McAdam 2011 and 2012 (abstract, description), Mahoney and Thelen 2010 (secondary definitions), Hirschman 1991 (encyclopedia summary), Robin 2011 (his own letter and reviews), Lilla 2012 (through Gourevitch, and Robin's letter), Shafer and Johnston 2006 and Richardson 2020 (publishers' descriptions), Pierson 1993 (LIT-1493, abstract), Buni 1974 (the excerpt only), Pierson 2000 (LIT-1372, read in its 1997 working paper).
 
-### `[cite]` marks (9)
+### `[cite]` marks (8)
 
 1. S2: the CIO's practical interest in racial equality.
 2. S2: Minnesota liberals came by labour politics and conviction.
-3. S2: the four states Thurmond carried were those where the ticket held the official Democratic line. Found on Wikipedia only ("Dixiecrat"); a historian of the revolt (Frederickson) would settle it. The section's sentence that follows, and the essay's opening, depend on it for Mississippi.
-4. S4: the 1941 march was called off.
-5. S6: the Lost Cause legend as a settled late form.
-6. S6: Black churches, colleges, newspapers and associations kept the claims alive.
-7. S6: Southern white opinion was less uniform than its representatives claimed, and they had an interest in saying otherwise.
-8. S6: Mississippi had a Black majority in 1890.
-9. S7: Colmer and the Southern Manifesto. Wikipedia only. His Dixiecrat past is also in Dickinson 2002.
+3. S4: the 1941 march was called off.
+4. S6: the Lost Cause legend as a settled late form.
+5. S6: Black churches, colleges, newspapers and associations kept the claims alive.
+6. S6: Southern white opinion was less uniform than its representatives claimed, and they had an interest in saying otherwise.
+7. S6: Mississippi had a Black majority in 1890.
+8. S7: Colmer and the Southern Manifesto. Wikipedia only. His Dixiecrat past is also in Dickinson 2002.
 
 ### New to the record, for filing
 
@@ -39,6 +38,7 @@ Read in full or in the part used:
 - Swain, two PragerU films (transcripts); Kruse, Twitter thread, 15 May 2018; Lott, Miller Center oral history, 2008 (the passages on Colmer); Dickinson, *Mother Jones* 2002.
 - Robin and Lilla, exchange, NYRB 23 February 2012 (Robin's letter read, Lilla's reply not).
 - LDS Church History Topics, "Political Neutrality" (the dissolution of the People's Party, 1891).
+- New Georgia Encyclopedia, "Dixiecrats": the official Democratic ballot place in four states, and only those four carried. In Louisiana, by another account, the ticket had the Democratic symbol and a States' Rights label.
 - Lincoln Institute page on Roosevelt and Lincoln, 1929.
 Abstracts: the works listed above as unread.
 
