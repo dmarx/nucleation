@@ -130,3 +130,33 @@ The two evenings told from their transcripts, so that the change of standing can
 - **Wrong.** The first full version ran about a thousand words over. The cuts were mostly closing epigrams, which writing straight through produces freely.
 - **Theory that turned out wrong.** I expected "the correction decayed at NASA" to be the plain story. The board's own chapter 7 says that the part about authority was never made.
 - **Theory that turned out wrong.** I expected the go-around and the hospital checklist to show that a power to stop, once granted, works. Both show mostly that it is granted and not used, which suited the thesis better.
+
+## Revision of 2026-12-24, on the argument check
+
+The parts above describe the first version. Where this part differs, it replaces them. The essay is now 12856 words without references (12,956 before). The two proposed changes stay with the owner; the text follows the outline as it stands.
+
+**Contradictions**
+- A. The 2006 launch (STS-121) is cut, with its two paragraphs and references. By the essay's own comparison it was the second organization, and "overruled is different from dissolved" is a distinction that the outline does not have.
+- B, with row 12. Section 3 now says that crew resource management gave an urgent contribution a route to becoming decisive. It then says what the go-around figures leave in doubt: how far the route is used, who called, and whether calls were refused. The check's phrase "which it had not had" was narrowed to what United's manual rule did not do.
+- C. "This is the ground" is gone. The year of ignored objections is said to be production over time, which answers the third objection and does not show constitution.
+- D, with row 28. The independence point is limited to a critic whose task is to review others' conclusions.
+- E. The order to leave and the mayday are kept apart. Some of the wait may have been owed to the building; the mayday no longer required it.
+- F. "Not discredited" and "heard out" are gone. The point now rests on Mason's words to Lund. The check's own wording, that nobody is recorded as doubting the engineers' knowledge, was not used, because I could not verify it.
+- G. The conclusion says "on the eve of Challenger's launch", not "at Thiokol".
+- H. The six stages are said not to be the six conditions.
+
+**Other rows**
+- Row 4: "is settled by" is now "depends as well on". Row 16: the heading is "How changing authority can change perspective" (the file name is unchanged). Row 29: "the only evidence" is now "the best evidence". Row 30: "is unfinished" is replaced by the difficulty it causes.
+- Row 22: the concession is kept. The case for a correction recorded and not maintained now has an instance of its own. After Challenger, management of the shuttle programme moved to headquarters; it went back to Johnson in February 1996 over the objection of the programme's head, and the Board found that some of the old difficulties of communication revived (Columbia report ch. 5). This weakens my first proposed change: the outline's wording is true of this part, and the proposal is now only that the case shows an uncompleted correction as well.
+
+**Sources**
+- No [cite] marks remain. The grounding and redesign are sourced to the Columbia report, ch. 5, which is new to the record and was read in part. The liberum veto and STS-121's return are dropped.
+- Roháč 2008 could not be opened (publisher 503; no abstract on RePEc), so it and the whole liberum veto passage are dropped.
+- O'Connor et al. 2008 was opened in the University of Galway repository copy and read in part (abstract, the attitude results, the discussion of safety outcomes). The text now adds its authors' caution about few and variable results.
+- Malik 2006 and Kelly 2006 are no longer used.
+
+**Compared again with "What is fixed"**: sections 2 to 6 where revised. The thesis, strength, terms and open questions are unchanged. CRM and Columbia now claim what the outline claims.
+
+**For the retro**
+- Wrong: the three serious contradictions sat in material I had added to strengthen the case. I checked each section against the outline and did not put my added cases to the essay's own tests.
+- Wrong: I had read the Columbia board's chapters on culture and not its chapter on management history, where the best instance of an undone correction is. The concession in section 6 was larger than the evidence required.
