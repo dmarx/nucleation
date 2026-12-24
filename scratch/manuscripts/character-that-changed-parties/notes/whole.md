@@ -190,7 +190,7 @@ The segregationist answers hang together in both parties and fade in both. Repub
 
 ### For the retro
 
-- The test the essay preached was runnable in an afternoon from public files, and it changed the thesis. It should have been run before the claim was written.
+- The test the essay preached could be run from public files, and it changed the thesis. It should have been run before the claim was written.
 - The mirror example was invented for the text and never computed. A worked example needs working.
 
 ---
