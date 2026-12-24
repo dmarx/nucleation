@@ -123,3 +123,68 @@ A test stated as a proposal and applied to hard cases, including against the ess
 - Wrong: section 10 and the introduction were written before the checks were in, and the Haifa close had to be written twice.
 - Wrong theory: that the two sections' accounts of Macaulay and of schedulers were differences of wording. Both were conflicts of substance.
 - Wrong theory: that Haifa showed a change of relationship. Its authors offer that as one of two explanations.
+
+# Second pass, 2026-12-24: revision on the cold reader's review and the second fact-check
+
+The text before this pass is in commit c9447298, `scratch/manuscripts/contracts-we-become/`. Every cut below can be recovered from there. Words without references: 35,340 before, 30,550 now (sections 1 to 10: 1,495; 4,747; 4,557; 3,564; 2,684; 3,089; 2,932; 2,013; 1,413; 4,056). References: 110. `[cite]`: none.
+
+The aim of 26,000 was not reached. Section 3 (4,557) was not to be cut, and sections 2 and 10 grew by the argument asked for.
+
+## What changed
+1. **Whose answer counts** (new 2.4). A charge belongs to the relation when it is taken up: by the party charged (excuse, denial of the deed, apology, repair), or over that party's head, if the cost is attached to the failure and would be repeated. Flat rejection with no consequence leaves one party's claim that there is a term. Worked case: *Sim v Rotherham*, the refused cover for absent teachers. 10.7 agrees.
+2. **The test on each case.**
+   - Passes: trenches, Shasta, kernel, Uber, driftwood once the protest is met, Albany, the kanun between families who keep it, left-pad between registry and users.
+   - Fails: yucca, honeyguide, Chubby, first pair of controllers, Pathfinder, SimCity, Reddit (a claim met by denial and made to cost nothing), left-pad between users and Koçulu, probably the pricing programs.
+   - Cannot be judged: Haifa before the notice; First Boston on the evidence given.
+   - Not offered as an instance: Python (left aside, used for the cost of leaving), the dark room (a convention), Burns (law).
+   - Cut: Kodak, emergency powers.
+3. **Binds is not owed**, argued once (10.1 to 10.4). The objection that a charge already says "ought" is met by Hart's distinction between using and reporting a rule, and by the reply "you have no business asking it". The fair practice is Shasta's bearing of small losses, with an imagined newcomer who sends a bill. **The thesis is qualified**: that an arrangement binds in practice is never enough by itself; where burdens are fairly shared and people could decline or object, its being the practice may be part of what makes it owed. Same wording in the abstract; 1.2 and the end of 3 agree.
+4. **Sections 8 and 9** halved.
+5. **Title and subtitle.** New 10.6, "What the parties become", uses invocation, stored coordination and interdependence; 8.1 is now headed "Stored coordination". The subtitle is kept. The pricing case is now judged in section 1.
+
+## Changes to section 3
+- 3.2: "as the next case shows" dropped; the kernel's breach is "traced to a particular change, whose author is expected to see it put right" (fact-check O8).
+- 3.3: left-pad says whose charge was taken up (registry) and whose was not (Koçulu); "is a dereliction" is now "is treated as a dereliction"; "the registry set the terms" is reworded.
+- 3.5: estoppel now begins from holding the promisor to the assurance (O7); last sentence, "by itself" added.
+
+## Second fact-check
+- W1: the kanun is told as the custom of a few, with the survey and with families pressed by elders. It is kept as the complete case, because completeness is claimed only between two families who keep it.
+- W2, W3, O1, O2, O3, O5 to O9: made. O10, V3, V4 and the supplier's strike: the sentences were cut or rewritten without the legal claim. Bamburg marked as a student survey; Bratman's own view, Gilbert as Lewis's critic and home schooling added.
+- W3, Gibbons and Henderson (working paper read in the parts on clarity). They have already said that terms can look shared until a year in which they come apart (First Boston). The text says so, and claims less: how one tells that parties who promised nothing have acquired terms, and the refusal to pass from in force to owed.
+- **O4 is taken from the primary source, and differs from the check.** The depositions are in *Minutes of the Provincial Council of Pennsylvania*, vol. III (1852), pp. 149 to 152. They do not say that Sawantaeny refused rum in payment. A Shawnee witness says that he asked for more rum and was refused and thrown down, then fetched his gun; that it was forced from him and broken over his head; and that he was kicked. The *Smithsonian* page stopped at a bot check, so neither it nor Eustace's book is cited. The book is the obvious next reading.
+- Not taken: the wax left by hunters in Mozambique (unconfirmed).
+
+## What was cut
+- 1: the order of argument (1.3); software and the arrangements people live under.
+- 2: the second test for controllers and the paragraph on not making the tests a definition; the disaster paragraph of 2.3, shortened; several moths in one flower; most of Threedy.
+- 4: the contact studies (Kalla and Broockman, Lemmer and Wagner); work before introductions; wide and narrow tolerances; friction and habit; accepted rates of failure.
+- 5: rank as who goes first; the kernel's reserve for ordinary tasks; the warning about evidence; first come as habit; the butterflies; the last two paragraphs of 5.5.
+- 6: exploitation as a further question (a sentence kept); the sisters; the testable hypothesis; relationship compared with a table; Rai and Fiske; mixed kinds; misunderstandings made productive.
+- 7: which allocation gets the most; Hart's later view; half of the reply to Whittaker; detail on Fisher Body.
+- 8: Kodak, section 214, QWERTY, Macaulay's option, the closing sermon.
+- 9: emergency powers, the guarantee cases, the Articles of Confederation, *Fall River*, the end of 9.4.
+- 10: the tide and the milk; repetition of 3.5.
+- Codes no longer cited: CLAIM-358, 591, 1211, 1246, 1298, 1329, 1336, 1341; LIT-507, 1407, 1836, 1902; THEORY-626. New: LIT-3223, LIT-4011.
+
+## Points of the review not taken
+- Length, as above.
+- The reader's shorter form for whose answer counts, replaced by the three positions.
+- Some of the thinning of habits of style ("nobody", "suppose") is only partly done.
+
+## For the owner: the reader's other suggestions for section 3, not applied
+- Move the model's equations and figures (3.4) to a note and keep the gist; saves about 300 words.
+- Halve 3.5: put the graded answer first; keep one case (*Sindermann*), the footpath and Goodin; drop estoppel and the literature list; saves about 850 words.
+- Reword "though the last two were written about public bodies and are being extended here", and the survey-like voice of the legal paragraphs.
+
+## New sources
+- Read in the part used: the Provincial Council minutes; Gibbons and Henderson (working paper 12-061); Dagger and Lefkowitz, and Green and Adams, SEP; Mead 2023 (accepted version, the passage on *Sim*); Ellickson again, on bearing losses.
+- *Sim v Rotherham*: the judgment was not opened. The account rests on Mead and on a case summary at oxbridgenotes.co.uk, which is the only source for the teachers' argument from goodwill. To be checked against the report.
+- Calvano et al. 2023, Hart 1955, Nozick, Gilbert 2009: through others, as marked.
+- None of these has an entry except Hart 1955 (LIT-3223) and Nozick (LIT-4011).
+
+## For the retro
+- Right: applying the test to the essay's own cases. It turned out that several of the most vivid (SimCity, Reddit, one side of left-pad) were dependence without a contract, which made the distinction clearer.
+- Right: going to the depositions when the secondary account could not be opened. They differ from it.
+- Wrong theory: that what binds in practice contributes nothing to what is owed. The newcomer's bill shows that it can.
+- Wrong theory: that relational contract theory takes shared understanding for granted. This rested on one abstract.
+- Going wrong: the length target and the instruction to leave section 3 alone pulled against each other; a target per section would have shown this at the start.
