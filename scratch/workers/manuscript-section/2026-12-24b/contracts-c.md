@@ -158,7 +158,7 @@ argued from a case and with two difficulties stated.
 
 | Source | How much was read |
 |---|---|
-| United Steelworkers v. Warrior & Gulf, 363 U.S. 574 (1960), law.cornell.edu | the facts, the passages quoted and the opening of the dissent. Pages 578-582 are from memory |
+| United Steelworkers v. Warrior & Gulf, 363 U.S. 574 (1960), law.cornell.edu | the facts, the passages quoted and the opening of the dissent. No pinpoint pages are given in the text |
 | Coase 2000; Freeland 2000; Casadesus-Masanell and Spulber 2000 (ideas.repec.org) | abstracts |
 | Klein 2000, same issue | not read; known from a search summary; page range from memory |
 | Maskin and Tirole 1999; Hart and Moore 2008 (ideas.repec.org) | abstracts |
