@@ -77,7 +77,7 @@ notes. They are not a model for the prose.
      at the end of the sentence: "([CLAIM-329](../claims.d/CLAIM-329.md))". The code is the whole of
      the attribution. Never add who said it, where, or its status.
    - A published work is cited as in any paper, with its code too when the
-     record holds it: "(Schickler 2016; [LIT-1380](../literature.d/LIT-1380.md))".
+     record holds it: "(Acharya et al. 2016; LIT-1388)".
    - A citation supports everything in the sentence it closes. If it
      supports half, split the sentence.
    - A code is never the subject or object of a sentence. With every
