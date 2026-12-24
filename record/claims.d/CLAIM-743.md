@@ -46,8 +46,6 @@ works:
 rests_on:
 - CLAIM-361
 complements:
-- CLAIM-738
-- CLAIM-722
 - CLAIM-662
 bears_on:
 - QUESTION-456

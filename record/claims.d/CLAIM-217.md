@@ -73,10 +73,6 @@ rests_on:
 - CLAIM-151
 objects_to:
 - CLAIM-206
-complements:
-- CLAIM-142
-- CLAIM-046
-- CLAIM-215
 uses:
 - TERM-040
 - TERM-014

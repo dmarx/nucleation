@@ -39,9 +39,6 @@ grounds:
 - LIT-016
 - THEORY-012
 - CASE-035
-complements:
-- CLAIM-037
-- CLAIM-044
 summary: >-
   A161, after the owner's U46, sharpened. A161 saw that a causal loop
   and a contextual model are "not the same", but not that they run in

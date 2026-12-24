@@ -32,8 +32,6 @@ source:
 presupposes:
 - THEORY-558
 rivals:
-- THEORY-468
-- THEORY-494
 - THEORY-626
 summary: >-
   Graham, Haidt et al. (2013), [LIT-499](../literature.d/LIT-499.md), read in [NOTE-396](../notes.d/NOTE-396.md); its first

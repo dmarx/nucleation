@@ -32,8 +32,6 @@ line:
 - organizational-normativity
 works:
 - organizational-origins-of-misalignment
-complements:
-- CLAIM-462
 bears_on:
 - QUESTION-128
 - QUESTION-129

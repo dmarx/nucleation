@@ -49,7 +49,6 @@ grounds:
 complements:
 - CLAIM-600
 - CLAIM-621
-- CLAIM-1230
 uses:
 - TERM-172
 - TERM-027

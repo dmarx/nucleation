@@ -60,7 +60,6 @@ works:
 - atlas
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-189
 - CLAIM-295
 - CLAIM-299
 summary: >-

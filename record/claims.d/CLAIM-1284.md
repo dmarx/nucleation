@@ -45,7 +45,6 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-1279
 - CLAIM-277
 - CLAIM-785
 - CLAIM-475

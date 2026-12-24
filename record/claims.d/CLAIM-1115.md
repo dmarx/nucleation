@@ -50,8 +50,6 @@ works:
 - organizational-origins-of-misalignment
 uses:
 - TERM-092
-complements:
-- CLAIM-1025
 summary: >-
   The assistant's gap fill for A58 §2 of the exchange "Explain First Contact RL" (2026-11-23). A58 says the
   joint inquiry relation "cannot be reconstructed from two independent

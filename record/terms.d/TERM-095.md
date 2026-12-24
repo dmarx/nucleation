@@ -34,10 +34,6 @@ date: '2026-10-27'
 line:
 - record-as-apparatus
 - learning-and-inquiry
-complements:
-- TERM-092
-- TERM-065
-- TERM-056
 summary: >-
   The owner, 2026-10-27: inquiry is "an important building block of our
   formal argument", and the record had no TERM for it. [CLAIM-470](../claims.d/CLAIM-470.md) is stated

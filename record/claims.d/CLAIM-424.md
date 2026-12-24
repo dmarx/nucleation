@@ -55,7 +55,6 @@ line:
 rests_on:
 - CLAIM-025
 complements:
-- CLAIM-284
 - CLAIM-425
 uses:
 - TERM-072

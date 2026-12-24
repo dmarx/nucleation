@@ -34,9 +34,6 @@ works:
 - what-survives-translation
 grounds:
 - LIT-775
-complements:
-- CLAIM-082
-- CLAIM-242
 summary: >-
   [CLAIM-082](CLAIM-082.md)'s version 1 title, kept as its own Proposed entry when the sixth status
   review narrowed [CLAIM-082](CLAIM-082.md) to what Saussure's value supports (the third ruling). It

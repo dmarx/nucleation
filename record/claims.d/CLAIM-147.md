@@ -56,9 +56,6 @@ grounds:
 - CASE-038
 - THEORY-1164
 - CASE-010
-complements:
-- CLAIM-034
-- CLAIM-002
 uses:
 - TERM-008
 - TERM-043

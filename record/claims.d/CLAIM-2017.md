@@ -44,8 +44,6 @@ tags:
 date: '2026-12-14'
 line:
 - distributed-agency
-complements:
-- CLAIM-2012
 uses:
 - TERM-071
 bears_on:

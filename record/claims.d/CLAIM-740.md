@@ -59,7 +59,6 @@ rests_on:
 - CLAIM-523
 complements:
 - CLAIM-624
-- CLAIM-705
 summary: >-
   A's, from A23 §6 of the exchange "Assess Depp Heard Abuse" (2026-11-15),
   "Explanation, contestation, and interruption are three different

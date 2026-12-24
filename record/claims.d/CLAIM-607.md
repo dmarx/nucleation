@@ -38,8 +38,6 @@ line:
 grounds:
 - THEORY-1407
 - THEORY-1413
-complements:
-- CLAIM-583
 summary: >-
   Split off from [CLAIM-583](CLAIM-583.md) at the status review of 2026-11-06, keeping the
   clause that review dropped from its title. A's Response 3 §1,

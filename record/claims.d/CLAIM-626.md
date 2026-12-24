@@ -44,10 +44,6 @@ date: '2026-11-07'
 line:
 - distributed-agency
 - formal-apparatus
-complements:
-- CLAIM-478
-- CLAIM-521
-- CLAIM-481
 grounds:
 - CASE-189
 bears_on:

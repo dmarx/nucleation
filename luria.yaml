@@ -2436,7 +2436,10 @@ patterns:
   # Every argument under the claim it concludes, and every claim undercutting
   # it under the argument: one outline page, since the two patterns share an
   # output and merge by position (luria 1.5.0). An argument nothing undercuts
-  # is on no dialectic thread, so this page is where it is seen.
+  # is on no dialectic thread, so this page is where it is seen. The shared
+  # `output` is what joins them into the site's one outline view (mantle
+  # groups patterns by it); CI writes no file there (ADR-207), and the
+  # record publishes no markdown copy of it (the owner, 2026-12-24).
   argued_for:
     match: (c:CLAIM)<-[:concludes]-(g:ARG)
     output: docs/arguments-by-conclusion.md
@@ -2471,6 +2474,9 @@ patterns:
     report: true
     acknowledgement: dated
     blurb: a dependence on a retired premise, which a dated acknowledgement may answer for and an undated one may not
+# Each chain is walked and checked by luria and shown on the site, which
+# mantle builds from these declarations (ADR-198). None names an `output`:
+# the record publishes no markdown copy of a chain (the owner, 2026-12-24).
 chains:
   lineage:
     scheme: LIT
@@ -2479,7 +2485,6 @@ chains:
     - corrects
     sibling: compared_against
     invariant: tags
-    output: docs/lineage.md
     title: Lines of work
   theory:
     scheme: THEORY
@@ -2487,7 +2492,6 @@ chains:
     - extends
     - corrects
     invariant: tags
-    output: docs/theory-lines.md
     title: Lines of explanation
     facet_by:
     - status
@@ -2497,7 +2501,6 @@ chains:
     - rests_on
     - argued_from
     invariant: line
-    output: docs/argument-lines.md
     title: Lines of argument
     blurb: The record's own claims in the order they rest on one another, from what is taken as given to what is concluded. A step that crosses from one line of inquiry to another is reported, because that is how a line set aside reaches back into one still standing (ADR-032).
     facet_by:
@@ -2506,7 +2509,6 @@ chains:
     scheme: CLAIM
     relation:
     - supersedes_claim
-    output: docs/revisions.md
     title: How the claims changed
     blurb: Each claim followed by the claims that replaced it, oldest first (ADR-032).
     facet_by:
@@ -2515,7 +2517,6 @@ chains:
     scheme: TERM
     relation:
     - supersedes
-    output: docs/term-revisions.md
     title: How the terms changed
     blurb: Each definition followed by the definitions that replaced it, oldest first. Most of the drift in the exchange that prompted these schemes was here (ADR-032).
     facet_by:

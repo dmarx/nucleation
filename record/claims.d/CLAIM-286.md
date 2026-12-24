@@ -87,7 +87,6 @@ works:
 line:
 - distributed-agency
 complements:
-- CLAIM-284
 - CLAIM-551
 summary: >-
   A7's central thesis, the explanatory half of the manuscript, kept apart

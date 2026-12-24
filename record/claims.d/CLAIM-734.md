@@ -56,9 +56,6 @@ bears_on:
 - QUESTION-478
 complements:
 - CLAIM-464
-- CLAIM-716
-- CLAIM-722
-- CLAIM-723
 grounds:
 - THEORY-1962
 summary: >-

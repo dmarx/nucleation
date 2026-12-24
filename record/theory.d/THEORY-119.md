@@ -50,8 +50,6 @@ source:
 - LIT-294
 - LIT-291
 - LIT-691
-rivals:
-- THEORY-118
 summary: >-
   Frankfurt (1969, [LIT-694](../literature.d/LIT-694.md), read): Black stands ready to make Jones4
   act as he wants and never needs to, so Jones4 could not have done

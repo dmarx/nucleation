@@ -50,8 +50,6 @@ grounds:
 - THEORY-1066
 objects_to:
 - CLAIM-1037
-complements:
-- CLAIM-1094
 uses:
 - TERM-070
 summary: >-

@@ -58,11 +58,6 @@ grounds:
 - THEORY-1288
 - THEORY-1293
 - CASE-189
-complements:
-- CLAIM-522
-- CLAIM-515
-- CLAIM-414
-- CLAIM-194
 answers:
 - QUESTION-598
 summary: >-

@@ -214,7 +214,8 @@ The held core is [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-329](../claims.d/
 [TERM-072](../terms.d/TERM-072.md). The offered claims are [CLAIM-1527](../claims.d/CLAIM-1527.md) and [CLAIM-1564](../claims.d/CLAIM-1564.md). The cases are
 [CASE-137](../cases.d/CASE-137.md), [CASE-133](../cases.d/CASE-133.md) and [CASE-138](../cases.d/CASE-138.md). The questions, on distributed agency,
 are [QUESTION-264](../questions.d/QUESTION-264.md), [QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-118](../questions.d/QUESTION-118.md). The self thesis is
-[CLAIM-417](../claims.d/CLAIM-417.md). The line's chains of support are in `docs/argument-lines.md`.
+[CLAIM-417](../claims.d/CLAIM-417.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

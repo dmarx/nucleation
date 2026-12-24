@@ -36,8 +36,6 @@ line:
 works:
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-263
-- CLAIM-305
 - CLAIM-555
 grounds:
 - THEORY-082

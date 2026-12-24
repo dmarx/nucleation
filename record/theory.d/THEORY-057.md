@@ -61,8 +61,6 @@ tags:
 date: '2026-10-03'
 source:
 - LIT-542
-rivals:
-- THEORY-055
 summary: >-
   Barrett (2017), [LIT-542](../literature.d/LIT-542.md): degeneracy, population thinking, and a table of
   findings in which no region, network, pattern or neuron is consistent

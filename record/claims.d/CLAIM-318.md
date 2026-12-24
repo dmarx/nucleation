@@ -25,8 +25,6 @@ tags:
 - mathematics
 date: '2026-10-15'
 line: pragmatic-transport
-complements:
-- CLAIM-098
 summary: >-
   Split from [CLAIM-103](CLAIM-103.md) under [ADR-043](../decisions.d/ADR-043.md): the nesting and its invertible core,
   stated on their own so that their warrant can be. A110 §25 nests exact

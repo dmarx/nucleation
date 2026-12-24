@@ -36,8 +36,6 @@ objects_to:
 - CLAIM-251
 corroborates:
 - CLAIM-201
-complements:
-- CLAIM-961
 bears_on:
 - QUESTION-005
 ---

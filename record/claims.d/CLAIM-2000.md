@@ -17,8 +17,6 @@ date: '2026-12-09'
 rests_on:
 - CLAIM-414
 - CLAIM-1175
-complements:
-- CLAIM-1999
 grounds:
 - CASE-334
 bears_on:

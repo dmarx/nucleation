@@ -40,11 +40,6 @@ rests_on:
 uses:
 - TERM-060
 - TERM-093
-complements:
-- CLAIM-347
-- CLAIM-365
-- CLAIM-361
-- CLAIM-495
 grounds:
 - THEORY-1082
 - THEORY-894

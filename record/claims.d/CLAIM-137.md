@@ -76,7 +76,6 @@ grounds:
 - LIT-045
 - THEORY-032
 complements:
-- CLAIM-136
 - CLAIM-150
 - CLAIM-210
 uses:

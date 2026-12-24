@@ -46,8 +46,6 @@ works:
 - governance-of-becoming
 grounds:
 - CASE-420
-complements:
-- CLAIM-1029
 bears_on:
 - QUESTION-100
 - QUESTION-089

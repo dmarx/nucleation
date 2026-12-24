@@ -47,9 +47,6 @@ extends:
 corroborates:
 - CLAIM-1620
 - CLAIM-1400
-rivals:
-- THEORY-2407
-- THEORY-2419
 summary: >-
   Krier (2026), §4, read in full ([NOTE-2450](../notes.d/NOTE-2450.md)). The account is the
   author's; the wording is the reader's and the assistant's (Claude, in

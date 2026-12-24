@@ -50,8 +50,6 @@ works:
 - what-survives-translation
 grounds:
 - CASE-056
-complements:
-- CLAIM-061
 summary: >-
   The necessity half of [CLAIM-061](CLAIM-061.md)'s version 1, split off when the status review of 2026-10-28 narrowed
   [CLAIM-061](CLAIM-061.md) to sufficiency (the third ruling). Its one documented case is Phillips's handshake for

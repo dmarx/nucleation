@@ -29,8 +29,6 @@ tags:
 date: '2026-10-05'
 source:
 - LIT-562
-rivals:
-- THEORY-049
 summary: >-
   Cameron, Banko and Pierce (2001, [LIT-562](../literature.d/LIT-562.md)), re-analysing 145 studies with
   contingencies coded by procedure. On interesting tasks, expected tangible

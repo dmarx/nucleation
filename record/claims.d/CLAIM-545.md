@@ -91,9 +91,6 @@ rests_on:
 - CLAIM-404
 - CLAIM-533
 complements:
-- CLAIM-352
-- CLAIM-532
-- CLAIM-534
 - CLAIM-547
 - CLAIM-624
 bears_on:

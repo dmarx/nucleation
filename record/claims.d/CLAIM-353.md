@@ -72,8 +72,6 @@ rests_on:
 - CLAIM-027
 grounds:
 - THEORY-027
-complements:
-- CLAIM-346
 summary: >-
   From U36 of the exchange of 2026-10-17. The owner raised Arrow; A36
   answered "Sen's liberal paradox may be even closer than Arrow" and

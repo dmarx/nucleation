@@ -20,7 +20,6 @@ line:
 works:
 - what-survives-translation
 complements:
-- CLAIM-038
 - CLAIM-132
 summary: >-
   A86 §4. The manuscript §5 keeps its example: perfect correlation and

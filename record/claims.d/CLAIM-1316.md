@@ -45,7 +45,6 @@ works:
 grounds:
 - THEORY-2110
 complements:
-- CLAIM-1217
 - CLAIM-546
 - CLAIM-669
 - CLAIM-713

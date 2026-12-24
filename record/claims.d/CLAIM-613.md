@@ -66,8 +66,6 @@ works:
 rests_on:
 - CLAIM-047
 - CLAIM-287
-complements:
-- CLAIM-328
 bears_on:
 - QUESTION-041
 uses:

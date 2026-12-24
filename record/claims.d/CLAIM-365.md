@@ -55,7 +55,6 @@ line:
 works:
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-347
 - CLAIM-538
 uses:
 - TERM-060

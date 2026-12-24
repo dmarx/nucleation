@@ -67,10 +67,6 @@ rests_on:
 grounds:
 - CASE-206
 - THEORY-032
-complements:
-- CLAIM-574
-- CLAIM-583
-- CLAIM-581
 uses:
 - TERM-114
 bears_on:

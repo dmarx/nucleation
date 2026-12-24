@@ -18,7 +18,6 @@ date: '2026-11-22'
 line:
 - record-as-apparatus
 complements:
-- TERM-151
 - TERM-134
 - TERM-095
 draws_on:

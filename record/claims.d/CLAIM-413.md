@@ -73,8 +73,6 @@ line:
 - evidence-for-experience
 rests_on:
 - CLAIM-342
-complements:
-- CLAIM-412
 summary: >-
   The owner's premise at U1, that sensory apparatus is necessary for
   grounded experience, as A1, A3, A5 and A7 restated it. A1: "grounding

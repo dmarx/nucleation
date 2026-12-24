@@ -32,8 +32,6 @@ answers:
 grounds:
 - CASE-082
 - CASE-087
-complements:
-- CLAIM-152
 summary: >-
   A10's answer to the owner's U10, with A8's fourth case and A10's normal constructions
   ([CASE-082](../cases.d/CASE-082.md), [CASE-087](../cases.d/CASE-087.md)). Under a fixed, correctly specified model a sufficient

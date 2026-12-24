@@ -89,7 +89,6 @@ rests_on:
 - CLAIM-708
 complements:
 - CLAIM-713
-- CLAIM-702
 - CLAIM-614
 - CLAIM-678
 bears_on:

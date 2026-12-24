@@ -44,7 +44,6 @@ grounds:
 - CASE-105
 complements:
 - CLAIM-329
-- CLAIM-002
 - CLAIM-613
 - CLAIM-617
 summary: >-

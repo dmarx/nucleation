@@ -32,8 +32,6 @@ date: '2026-10-16'
 source:
 - LIT-406
 - LIT-096
-rivals:
-- THEORY-633
 summary: >-
   Chalmers (1995), [LIT-406](../literature.d/LIT-406.md), read in full in [NOTE-336](../notes.d/NOTE-336.md), with Nagel (1974),
   [LIT-096](../literature.d/LIT-096.md), read in [NOTE-089](../notes.d/NOTE-089.md), for the subjective character it starts from.

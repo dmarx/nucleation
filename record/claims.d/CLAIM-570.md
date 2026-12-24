@@ -41,7 +41,6 @@ rests_on:
 - CLAIM-574
 - CLAIM-581
 complements:
-- CLAIM-557
 - CLAIM-594
 grounds:
 - CASE-199

@@ -31,7 +31,6 @@ date: '2026-10-16'
 source:
 - LIT-422
 rivals:
-- THEORY-512
 - THEORY-579
 summary: >-
   Rupert (2004), [LIT-422](../literature.d/LIT-422.md), read in [NOTE-343](../notes.d/NOTE-343.md). The past-endorsement dilemma is

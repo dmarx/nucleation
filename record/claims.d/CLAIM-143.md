@@ -64,8 +64,6 @@ rests_on:
 grounds:
 - CASE-039
 complements:
-- CLAIM-037
-- CLAIM-044
 - CLAIM-197
 - CLAIM-471
 - CLAIM-510

@@ -41,10 +41,6 @@ rests_on:
 - CLAIM-542
 grounds:
 - THEORY-1432
-complements:
-- CLAIM-354
-- CLAIM-567
-- CLAIM-582
 summary: >-
   A's proposal, from the pasted synthesis on constraint architectures
   (pasted by the owner on 2026-11-04, continuing the exchange on emergency

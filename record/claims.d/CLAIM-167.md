@@ -37,8 +37,6 @@ date: '2026-10-11'
 line: distributed-agency
 objects_to:
 - CLAIM-173
-complements:
-- CLAIM-157
 uses:
 - TERM-049
 - TERM-044

@@ -52,9 +52,6 @@ grounds:
 rests_on:
 - CLAIM-118
 - CLAIM-257
-complements:
-- CLAIM-050
-- CLAIM-259
 uses:
 - TERM-028
 summary: >-

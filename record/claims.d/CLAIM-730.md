@@ -48,8 +48,6 @@ rests_on:
 - CLAIM-423
 uses:
 - TERM-124
-complements:
-- CLAIM-711
 summary: >-
   A's, from A33 §4 and §8 of the exchange "Assess Depp Heard Abuse"
   (2026-11-15), after the owner pointed to the record's "timescale

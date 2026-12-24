@@ -49,8 +49,6 @@ rests_on:
 - CLAIM-361
 bears_on:
 - QUESTION-404
-complements:
-- CLAIM-787
 summary: >-
   The owner, 2026-11-21, under the dialectic regime: "relate our theory of
   obstruction-motivated learning to the 'first contact' RL paper". The

@@ -49,8 +49,6 @@ grounds:
 - THEORY-340
 - THEORY-363
 - THEORY-374
-complements:
-- CLAIM-296
 summary: >-
   Restates [CLAIM-306](CLAIM-306.md) at the owner's request, after [CLAIM-311](CLAIM-311.md) showed that
   absence can be established without exhausting a collection. The owner's own

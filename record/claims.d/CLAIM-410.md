@@ -65,10 +65,6 @@ rests_on:
 - CLAIM-282
 grounds:
 - THEORY-149
-complements:
-- CLAIM-352
-- CLAIM-354
-- CLAIM-359
 uses:
 - TERM-017
 - TERM-023

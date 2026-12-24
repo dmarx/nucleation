@@ -21,8 +21,6 @@ rests_on:
 - CLAIM-085
 objects_to:
 - CLAIM-243
-complements:
-- CLAIM-220
 summary: >-
   The record's reply, on 2026-10-10, to the criterion horn of
   [CLAIM-243](CLAIM-243.md). The manuscript calls the choice of observables and

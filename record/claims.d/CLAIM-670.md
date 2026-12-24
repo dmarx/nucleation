@@ -44,8 +44,6 @@ works:
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-603
-complements:
-- CLAIM-669
 bears_on:
 - QUESTION-461
 summary: >-

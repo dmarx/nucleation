@@ -31,8 +31,6 @@ grounds:
 - CASE-085
 - CASE-094
 - THEORY-341
-complements:
-- CLAIM-296
 superseded_by:
 - CLAIM-312
 summary: >-

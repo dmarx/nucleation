@@ -67,7 +67,6 @@ summary: >-
   medium only as a risk to relational fidelity (§7), though §11 allows
   that an adapted receiver may recover an implicit relation.
 complements:
-- CLAIM-076
 - CLAIM-199
 - CLAIM-256
 rests_on:

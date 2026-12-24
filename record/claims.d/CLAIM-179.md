@@ -63,8 +63,6 @@ answers:
 - QUESTION-037
 grounds:
 - THEORY-311
-complements:
-- CLAIM-176
 summary: >-
   The answer to the cautionary literature the owner filed before the
   argument schemes were built ([ADR-030](../decisions.d/ADR-030.md)): design rationale goes uncaptured

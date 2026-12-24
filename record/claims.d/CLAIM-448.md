@@ -59,11 +59,7 @@ uses:
 objects_to:
 - CLAIM-440
 complements:
-- CLAIM-364
 - CLAIM-451
-- CLAIM-403
-- CLAIM-361
-- CLAIM-444
 grounds:
 - CASE-124
 - THEORY-902

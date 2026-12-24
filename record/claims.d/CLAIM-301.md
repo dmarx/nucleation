@@ -51,9 +51,6 @@ date: '2026-10-15'
 line: nucleating-argument
 uses:
 - TERM-056
-complements:
-- CLAIM-184
-- CLAIM-191
 summary: >-
   A21's proposed claim, from the owner's U21 link between retrieval-mediated anchoring,
   agent harnesses and older information retrieval. Classical IR named query drift

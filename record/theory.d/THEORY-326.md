@@ -37,8 +37,6 @@ date: '2026-10-14'
 source:
 - LIT-1046
 - LIT-1048
-rivals:
-- THEORY-317
 summary: >-
   Fricker (2006), "Powerlessness and Social Interpretation" ([LIT-1046](../literature.d/LIT-1046.md),
   [NOTE-859](../notes.d/NOTE-859.md)), drawn by her own note from the book's final chapter,

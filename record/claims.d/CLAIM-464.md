@@ -58,9 +58,6 @@ grounds:
 - CASE-170
 - CASE-111
 complements:
-- CLAIM-422
-- CLAIM-462
-- CLAIM-463
 - CLAIM-523
 - CLAIM-619
 summary: >-

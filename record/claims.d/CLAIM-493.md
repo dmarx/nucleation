@@ -52,8 +52,6 @@ answers:
 grounds:
 - THEORY-1114
 - CASE-104
-complements:
-- CLAIM-490
 summary: >-
   A derivation from self-categorization theory: in an intergroup context
   the more extreme members of a group gain prototypicality (Turner et al.

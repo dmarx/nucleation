@@ -53,7 +53,6 @@ rests_on:
 uses:
 - TERM-124
 complements:
-- CLAIM-706
 - CLAIM-710
 summary: >-
   A's, from A23 §2 of the exchange "Assess Depp Heard Abuse" (2026-11-15),

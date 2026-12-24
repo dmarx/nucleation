@@ -57,9 +57,6 @@ grounds:
 - THEORY-092
 - THEORY-689
 - THEORY-624
-complements:
-- CLAIM-355
-- CLAIM-447
 bears_on:
 - QUESTION-086
 summary: >-

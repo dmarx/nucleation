@@ -38,9 +38,6 @@ line:
 - formal-apparatus
 grounds:
 - CASE-231
-complements:
-- CLAIM-079
-- CLAIM-566
 uses:
 - TERM-071
 summary: >-

@@ -102,10 +102,6 @@ rests_on:
 - CLAIM-271
 complements:
 - CLAIM-440
-- CLAIM-418
-- CLAIM-349
-- CLAIM-283
-- CLAIM-355
 grounds:
 - THEORY-055
 - THEORY-131

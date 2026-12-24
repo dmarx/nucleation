@@ -87,7 +87,6 @@ uses:
 - TERM-045
 - TERM-084
 complements:
-- CLAIM-355
 - CLAIM-418
 - CLAIM-430
 - CLAIM-620

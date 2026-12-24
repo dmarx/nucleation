@@ -30,8 +30,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-1018
-rivals:
-- THEORY-628
 summary: >-
   Weber & Varela (2002), [LIT-1018](../literature.d/LIT-1018.md), read in full in [NOTE-720](../notes.d/NOTE-720.md). An essay of
   exegesis and convergence: Kant's natural purposes read non-reductively,

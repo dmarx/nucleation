@@ -77,8 +77,6 @@ grounds:
 - THEORY-691
 - THEORY-125
 complements:
-- CLAIM-165
-- CLAIM-155
 - CLAIM-412
 - CLAIM-415
 - CLAIM-417

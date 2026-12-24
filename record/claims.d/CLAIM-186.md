@@ -81,8 +81,6 @@ rests_on:
 - CLAIM-177
 uses:
 - TERM-052
-complements:
-- CLAIM-176
 summary: >-
   Proposed by the assistant on 2026-10-11, while correcting its own
   crystal analogy ([CLAIM-181](CLAIM-181.md)), and filed at the owner's request

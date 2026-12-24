@@ -36,8 +36,6 @@ tags:
 date: '2026-11-05'
 line:
 - realizability
-complements:
-- TERM-114
 summary: >-
   A's proposal, from the owner's paste of 2026-11-05 (fourth), A's "Toward a
   resource-sensitive Yoneda theory of individuation" §§4 and 5: the incoming

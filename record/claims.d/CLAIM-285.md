@@ -117,8 +117,6 @@ summary: >-
   realized without becoming more powerful. It does not say such schemes
   resist collusion, or that alignment makes delegation wise.
 complements:
-- CLAIM-272
-- CLAIM-281
 - CLAIM-552
 bears_on:
 - QUESTION-090

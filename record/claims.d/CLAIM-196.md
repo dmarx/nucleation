@@ -57,7 +57,6 @@ rests_on:
 grounds:
 - LIT-1001
 complements:
-- CLAIM-153
 - CLAIM-198
 summary: >-
   The MoM manuscript models a person's roles ("daughter", "teacher",

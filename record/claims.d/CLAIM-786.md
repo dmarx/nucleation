@@ -43,8 +43,6 @@ rests_on:
 grounds:
 - THEORY-1797
 - CASE-299
-complements:
-- CLAIM-784
 uses:
 - TERM-095
 works:

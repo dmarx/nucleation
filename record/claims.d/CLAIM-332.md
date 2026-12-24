@@ -51,8 +51,6 @@ grounds:
 - CASE-100
 rests_on:
 - CLAIM-154
-complements:
-- CLAIM-030
 summary: >-
   A7's "distributed cultural uptake", of the exchange of 2026-10-16, on the
   owner's Juggernaut case. On A7's ladder (aggregate behaviour,

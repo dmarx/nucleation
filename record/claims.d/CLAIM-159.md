@@ -60,7 +60,6 @@ grounds:
 - THEORY-1110
 - THEORY-1117
 complements:
-- CLAIM-027
 - CLAIM-487
 summary: >-
   The assistant's reading, offered in chat on 2026-10-11 and filed at the

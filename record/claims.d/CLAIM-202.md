@@ -53,8 +53,6 @@ line: pragmatic-transport
 rests_on:
 - CLAIM-023
 complements:
-- CLAIM-005
-- CLAIM-078
 - CLAIM-220
 summary: >-
   The record's reply, on 2026-10-10, to [CLAIM-233](CLAIM-233.md). [CLAIM-023](CLAIM-023.md) places

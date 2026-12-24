@@ -35,9 +35,6 @@ uses:
 - TERM-117
 rests_on:
 - CLAIM-562
-complements:
-- CLAIM-595
-- CLAIM-347
 bears_on:
 - QUESTION-380
 summary: >-

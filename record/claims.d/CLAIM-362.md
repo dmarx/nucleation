@@ -40,8 +40,6 @@ line:
 works:
 - governance-of-possibility
 complements:
-- CLAIM-016
-- CLAIM-358
 - CLAIM-428
 summary: >-
   The owner's, U45 of the exchange of 2026-10-17: "'authenticity' should

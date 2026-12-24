@@ -42,9 +42,6 @@ grounds:
 - CASE-093
 - CASE-084
 - CASE-082
-complements:
-- CLAIM-189
-- CLAIM-250
 summary: >-
   A8's "small mathematical structure", with A5's "Epistemic traceability and epistemic
   sufficiency are different properties". Shown by construction: a sufficient posterior

@@ -55,10 +55,6 @@ works:
 rests_on:
 - CLAIM-571
 complements:
-- CLAIM-357
-- CLAIM-347
-- CLAIM-560
-- CLAIM-562
 - CLAIM-568
 - CLAIM-578
 - CLAIM-582

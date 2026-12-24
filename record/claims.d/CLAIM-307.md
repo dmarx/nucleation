@@ -44,7 +44,6 @@ works:
 grounds:
 - CASE-094
 complements:
-- CLAIM-154
 - CLAIM-309
 summary: >-
   From [MOM-CLM-166](https://github.com/dmarx/mathematics-of-meaning/blob/main/record/claims.d/CLM-166.md), which reads the owner's LEGO parable ([CASE-094](../cases.d/CASE-094.md)) against

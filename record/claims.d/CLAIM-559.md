@@ -32,8 +32,6 @@ line:
 - formal-apparatus
 rests_on:
 - CLAIM-561
-complements:
-- CLAIM-535
 uses:
 - TERM-109
 bears_on:

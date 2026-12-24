@@ -51,7 +51,6 @@ uses:
 - TERM-094
 - TERM-017
 complements:
-- CLAIM-027
 - CLAIM-432
 - CLAIM-447
 - CLAIM-552

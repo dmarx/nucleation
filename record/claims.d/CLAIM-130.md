@@ -56,7 +56,6 @@ grounds:
 - THEORY-419
 complements:
 - CLAIM-151
-- CLAIM-127
 uses:
 - TERM-018
 - TERM-030

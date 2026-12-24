@@ -245,8 +245,8 @@ The questions are [QUESTION-037](../questions.d/QUESTION-037.md), [QUESTION-038]
 [CLAIM-182](../claims.d/CLAIM-182.md); drift is [CLAIM-191](../claims.d/CLAIM-191.md) and the derivations [CLAIM-779](../claims.d/CLAIM-779.md), [CLAIM-773](../claims.d/CLAIM-773.md)
 and [CLAIM-772](../claims.d/CLAIM-772.md); settling is [CLAIM-778](../claims.d/CLAIM-778.md), with [CASE-307](../cases.d/CASE-307.md) and [CLAIM-864](../claims.d/CLAIM-864.md) against
 it; cost is [CLAIM-303](../claims.d/CLAIM-303.md) and [CLAIM-308](../claims.d/CLAIM-308.md). The record's studies of itself are
-[CASE-306](../cases.d/CASE-306.md), [CASE-307](../cases.d/CASE-307.md) and [CASE-393](../cases.d/CASE-393.md). The line's chains of support are in
-`docs/argument-lines.md`.
+[CASE-306](../cases.d/CASE-306.md), [CASE-307](../cases.d/CASE-307.md) and [CASE-393](../cases.d/CASE-393.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

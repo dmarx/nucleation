@@ -37,9 +37,6 @@ grounds:
 - LIT-269
 - THEORY-335
 - THEORY-697
-complements:
-- CLAIM-199
-- CLAIM-117
 summary: >-
   A20's proposed claim, after the owner tied addressing to anchoring at U20, and
   A19's "addressing conditions". Its psychological form is the selective-accessibility

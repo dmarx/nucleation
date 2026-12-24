@@ -34,10 +34,6 @@ tags:
 date: '2026-11-04'
 line:
 - distributed-agency
-complements:
-- CLAIM-546
-- CLAIM-075
-- CLAIM-545
 grounds:
 - THEORY-567
 - LIT-501

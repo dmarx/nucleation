@@ -39,8 +39,6 @@ works:
 - self-as-recursive-ecology
 line:
 - distributed-agency
-complements:
-- CLAIM-255
 summary: >-
   A4 §6, on the record's two accounts of emotion, Frijda's appraisal
   upstream of action readiness and Barrett's construction, and the owner's

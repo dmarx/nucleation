@@ -39,10 +39,6 @@ line:
 - will-organization
 rests_on:
 - CLAIM-550
-complements:
-- CLAIM-286
-- CLAIM-446
-- CLAIM-537
 grounds:
 - LIT-2005
 summary: >-

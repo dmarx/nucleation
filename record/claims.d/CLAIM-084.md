@@ -42,8 +42,6 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
-complements:
-- CLAIM-061
 bears_on:
 - QUESTION-076
 summary: >-

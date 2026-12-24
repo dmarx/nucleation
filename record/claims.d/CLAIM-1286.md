@@ -47,7 +47,6 @@ complements:
 - CLAIM-624
 - CLAIM-657
 - CLAIM-1140
-- CLAIM-1271
 - CLAIM-1214
 uses:
 - TERM-171

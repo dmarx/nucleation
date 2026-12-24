@@ -63,8 +63,6 @@ rests_on:
 - CLAIM-283
 - CLAIM-027
 complements:
-- CLAIM-153
-- CLAIM-346
 - CLAIM-440
 - CLAIM-451
 uses:

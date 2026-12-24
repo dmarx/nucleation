@@ -44,8 +44,6 @@ works:
 - organizational-origins-of-misalignment
 grounds:
 - CASE-326
-complements:
-- CLAIM-891
 bears_on:
 - QUESTION-095
 summary: >-

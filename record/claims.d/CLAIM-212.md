@@ -57,8 +57,6 @@ grounds:
 - CASE-063
 objects_to:
 - CLAIM-258
-complements:
-- CLAIM-050
 summary: >-
   The record's reply, on 2026-10-10, to [CLAIM-258](CLAIM-258.md), which it
   reconciles rather than refutes. In report fidelity the parameter is the

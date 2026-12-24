@@ -57,11 +57,6 @@ uses:
 rests_on:
 - CLAIM-199
 - CLAIM-223
-complements:
-- CLAIM-336
-- CLAIM-407
-- CLAIM-150
-- CLAIM-305
 grounds:
 - THEORY-082
 - THEORY-087

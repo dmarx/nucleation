@@ -60,7 +60,6 @@ grounds:
 - CASE-102
 - CASE-116
 complements:
-- CLAIM-277
 - CLAIM-331
 - CLAIM-478
 summary: >-

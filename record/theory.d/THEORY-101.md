@@ -73,8 +73,6 @@ tags:
 date: '2026-10-03'
 source:
 - LIT-105
-rivals:
-- THEORY-090
 bears_on:
 - QUESTION-059
 summary: >-

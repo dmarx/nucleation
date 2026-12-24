@@ -233,8 +233,8 @@ The questions are [QUESTION-386](../questions.d/QUESTION-386.md), [QUESTION-395]
 and [QUESTION-404](../questions.d/QUESTION-404.md). The root is [CLAIM-571](../claims.d/CLAIM-571.md); the budget rules [CLAIM-577](../claims.d/CLAIM-577.md),
 [CLAIM-878](../claims.d/CLAIM-878.md) and [CLAIM-921](../claims.d/CLAIM-921.md); the redesign results [CLAIM-1099](../claims.d/CLAIM-1099.md) and [CLAIM-1180](../claims.d/CLAIM-1180.md).
 The executed studies are [CASE-315](../cases.d/CASE-315.md), [CASE-343](../cases.d/CASE-343.md), [CASE-345](../cases.d/CASE-345.md) and [CASE-412](../cases.d/CASE-412.md). The
-leads are [LEAD-218](../leads.d/LEAD-218.md), [LEAD-230](../leads.d/LEAD-230.md), [LEAD-283](../leads.d/LEAD-283.md) and [LEAD-124](../leads.d/LEAD-124.md). The line's chains of
-support are in `docs/argument-lines.md`.
+leads are [LEAD-218](../leads.d/LEAD-218.md), [LEAD-230](../leads.d/LEAD-230.md), [LEAD-283](../leads.d/LEAD-283.md) and [LEAD-124](../leads.d/LEAD-124.md). The line's chains of support are on the site's argument view
+(https://dmarx.github.io/nucleation/#/graph/argument).
 
 ## Membership
 

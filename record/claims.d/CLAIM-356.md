@@ -74,7 +74,6 @@ works:
 objects_to:
 - CLAIM-288
 complements:
-- CLAIM-174
 - CLAIM-367
 uses:
 - TERM-100

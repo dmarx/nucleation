@@ -32,8 +32,6 @@ line:
 - formal-apparatus
 bears_on:
 - QUESTION-508
-complements:
-- CLAIM-841
 grounds:
 - THEORY-2202
 - THEORY-2198

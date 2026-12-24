@@ -26,7 +26,6 @@ date: '2026-11-22'
 line: distributed-agency
 complements:
 - TERM-072
-- TERM-161
 summary: >-
   The owner's word, at U10 of the exchange "Explain First Contact RL"
   (ChatGPT, 2026-11-22), for a team; defined by A21 §6 and formalized by

@@ -68,8 +68,6 @@ summary: >-
   joint fact about what it can become, what can be measured, and what is
   cheap to measure first. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
-complements:
-- CLAIM-572
 ---
 
 # CLAIM-592: Probe-cost order decides partition agreement

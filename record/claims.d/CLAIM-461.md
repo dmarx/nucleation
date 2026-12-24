@@ -30,8 +30,6 @@ objects_to:
 - CLAIM-212
 grounds:
 - CASE-063
-complements:
-- CLAIM-091
 summary: >-
   The narrowing [CLAIM-212](CLAIM-212.md)'s note of 2026-10-10 proposed and did not make,
   filed as an objection so it can carry a status. Translators who rendered

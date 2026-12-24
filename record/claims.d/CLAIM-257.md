@@ -43,10 +43,6 @@ tags:
 - philosophy-of-language
 date: '2026-10-10'
 line: pragmatic-transport
-complements:
-- CLAIM-005
-- CLAIM-201
-- CLAIM-076
 uses:
 - TERM-021
 - TERM-043

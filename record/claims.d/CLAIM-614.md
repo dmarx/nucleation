@@ -87,7 +87,6 @@ rests_on:
 grounds:
 - CASE-110
 complements:
-- CLAIM-445
 - CLAIM-620
 uses:
 - TERM-064

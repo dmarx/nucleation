@@ -51,7 +51,6 @@ uses:
 - TERM-057
 - TERM-058
 complements:
-- CLAIM-333
 - CLAIM-343
 summary: >-
   The record's position on whether transfer entropy measures information

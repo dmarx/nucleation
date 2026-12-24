@@ -43,8 +43,6 @@ line:
 - distributed-agency
 - formal-apparatus
 complements:
-- CLAIM-474
-- CLAIM-414
 - CLAIM-522
 - CLAIM-523
 - CLAIM-528

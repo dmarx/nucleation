@@ -126,9 +126,6 @@ rests_on:
 - CLAIM-283
 - CLAIM-349
 complements:
-- CLAIM-297
-- CLAIM-342
-- CLAIM-277
 - CLAIM-551
 grounds:
 - THEORY-285

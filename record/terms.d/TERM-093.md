@@ -4,8 +4,6 @@ status: Active
 formerly:
 - TERM-tmpo91ac
 complements:
-- TERM-089
-- TERM-090
 - TERM-097
 title: 'correspondence structure'
 statement: >-

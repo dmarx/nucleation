@@ -36,8 +36,6 @@ line:
 - distributed-agency
 - organizational-normativity
 complements:
-- TERM-071
-- TERM-072
 - TERM-086
 - TERM-088
 summary: >-

@@ -56,8 +56,6 @@ summary: >-
   dependence is exactly zero. No accounting rule removes the slower
   route: an operator can change its authority by changing what others
   grant.
-complements:
-- CLAIM-277
 ---
 <!-- pattern-ok-file: retired-citations TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- pattern-ok-file: retired-citations CLAIM-285 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->

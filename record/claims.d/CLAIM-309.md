@@ -25,8 +25,6 @@ date: '2026-10-15'
 line: formal-apparatus
 grounds:
 - CASE-096
-complements:
-- CLAIM-307
 summary: >-
   The smoothie note in the owner's LEGO monograph reads the owner's line ([CASE-096](../cases.d/CASE-096.md))
   as signal detection. Milk is the noise, "Less Good" is d′ falling as the mixture

@@ -31,9 +31,6 @@ date: '2026-10-10'
 source:
 - LIT-897
 - LIT-898
-rivals:
-- THEORY-071
-- THEORY-173
 summary: >-
   Floridi (2025), [LIT-897](../literature.d/LIT-897.md), read in [NOTE-702](../notes.d/NOTE-702.md), with the criteria
   taken from Floridi & Sanders (2004), [LIT-898](../literature.d/LIT-898.md). In the record's

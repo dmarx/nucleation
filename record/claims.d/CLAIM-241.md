@@ -31,8 +31,6 @@ date: '2026-10-10'
 line: pragmatic-transport
 objects_to:
 - CLAIM-217
-complements:
-- CLAIM-215
 summary: >-
   The interlocutor's first refinement at U62 (A240), with its row on
   [CLAIM-217](CLAIM-217.md), pressed at full strength. [CLAIM-217](CLAIM-217.md) moves from

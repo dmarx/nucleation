@@ -63,10 +63,6 @@ line:
 - distributed-agency
 uses:
 - TERM-088
-complements:
-- CLAIM-604
-- CLAIM-600
-- CLAIM-597
 grounds:
 - THEORY-1548
 - THEORY-1500

@@ -59,8 +59,6 @@ grounds:
 - THEORY-726
 - LIT-304
 complements:
-- CLAIM-132
-- CLAIM-113
 - CLAIM-209
 uses:
 - TERM-040

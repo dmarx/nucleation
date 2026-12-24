@@ -31,9 +31,6 @@ works:
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-414
-complements:
-- CLAIM-025
-- CLAIM-536
 uses:
 - TERM-099
 - TERM-023

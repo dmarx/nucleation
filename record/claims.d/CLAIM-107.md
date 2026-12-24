@@ -67,8 +67,6 @@ uses:
 summary: >-
   The manuscript's §4, citing Baez and Fong. [CLAIM-094](CLAIM-094.md) says what
   the cited theorem needs that the discrete-time criterion leaves out.
-complements:
-- CLAIM-093
 bears_on:
 - QUESTION-006
 ---

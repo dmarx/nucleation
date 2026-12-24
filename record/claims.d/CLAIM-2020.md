@@ -36,8 +36,6 @@ date: '2026-12-14'
 line:
 - will-organization
 - distributed-agency
-complements:
-- CLAIM-2019
 summary: >-
   A12 §2B of the exchange "Wars of the Roses" (ChatGPT, 2026-12-14),
   "Displacement", the second of the processes A reports from Bramsen and

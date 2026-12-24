@@ -37,8 +37,6 @@ source:
 - LIT-1047
 - LIT-1045
 - LIT-1006
-rivals:
-- THEORY-121
 summary: >-
   Pereboom's four-case argument, as two surveys report it: Caruso's SEP
   entry ([LIT-1047](../literature.d/LIT-1047.md), [NOTE-862](../notes.d/NOTE-862.md)), which quotes Case 2, and De Marco
