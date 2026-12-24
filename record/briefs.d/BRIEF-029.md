@@ -17,7 +17,7 @@ used:
 
 Read a manuscript as a general reader who knows nothing of how it was made.
 Read all of `{TEXT}`, start to end. Open no other file. Codes in
-parentheses, such as CLAIM-417, are citations; ignore them. Do not check
+parentheses, such as [CLAIM-417](../claims.d/CLAIM-417.md), are citations; ignore them. Do not check
 facts; others are.
 
 This brief keeps what you may see narrow on purpose, and so it carries no
