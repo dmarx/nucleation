@@ -1,0 +1,61 @@
+variant,period,contrast,difference,se_design,low95,high95,within_error
+as in the text,1972-80,would not vote for a Black president: R minus D,-0.6,2.8,-6.1,4.9,True
+as in the text,1972-80,whites may keep Black people out (agree strongly or slightly): R minus D,-11.5,3.4,-18.2,-4.8,False
+as in the text,1972-80,oppose special help (4-5 of 5): R minus D,1.1,6.7,-12.0,14.1,True
+as in the text,1972-80,government should not reduce income differences (5-7 of 7): R minus D,14.5,7.3,0.1,28.8,False
+as in the text,1972-80,"whites may keep Black people out (agree strongly or slightly), D: no minus yes to a Black president",39.1,5.7,27.9,50.3,False
+as in the text,1972-80,"whites may keep Black people out (agree strongly or slightly), R: no minus yes to a Black president",45.0,6.1,33.1,57.0,False
+as in the text,1972-80,party of holders: R minus D,-35.3,3.8,-42.7,-27.9,False
+as in the text,1972-80,party of others: R minus D,-17.1,4.4,-25.7,-8.5,False
+as in the text,1990-96,would not vote for a Black president: R minus D,-3.8,2.0,-7.6,0.1,True
+as in the text,1990-96,whites may keep Black people out (agree strongly or slightly): R minus D,-3.0,2.3,-7.4,1.4,True
+as in the text,1990-96,oppose special help (4-5 of 5): R minus D,16.6,2.8,11.0,22.1,False
+as in the text,1990-96,government should not reduce income differences (5-7 of 7): R minus D,24.4,2.4,19.7,29.0,False
+as in the text,1990-96,"whites may keep Black people out (agree strongly or slightly), D: no minus yes to a Black president",44.3,7.8,29.0,59.6,False
+as in the text,1990-96,"whites may keep Black people out (agree strongly or slightly), R: no minus yes to a Black president",40.4,8.1,24.5,56.2,False
+as in the text,1990-96,party of holders: R minus D,1.9,5.6,-9.1,13.0,True
+as in the text,1990-96,party of others: R minus D,9.6,3.4,3.0,16.3,False
+as in the text,change,would not vote for a Black president: change in R minus D,-3.2,3.4,-9.9,3.5,True
+as in the text,change,whites may keep Black people out (agree strongly or slightly): change in R minus D,8.5,4.1,0.5,16.6,False
+as in the text,change,oppose special help (4-5 of 5): change in R minus D,15.5,7.3,1.3,29.7,False
+as in the text,change,government should not reduce income differences (5-7 of 7): change in R minus D,9.9,7.7,-5.2,25.0,True
+without leaners,1972-80,would not vote for a Black president: R minus D,3.3,3.5,-3.5,10.2,True
+without leaners,1972-80,whites may keep Black people out (agree strongly or slightly): R minus D,-9.5,4.0,-17.4,-1.7,False
+without leaners,1972-80,oppose special help (4-5 of 5): R minus D,-7.3,7.7,-22.4,7.9,True
+without leaners,1972-80,government should not reduce income differences (5-7 of 7): R minus D,14.2,7.7,-0.8,29.3,True
+without leaners,1972-80,"whites may keep Black people out (agree strongly or slightly), D: no minus yes to a Black president",36.6,6.3,24.3,48.9,False
+without leaners,1972-80,"whites may keep Black people out (agree strongly or slightly), R: no minus yes to a Black president",42.6,7.6,27.7,57.5,False
+without leaners,1972-80,party of holders: R minus D,-31.9,3.5,-38.7,-25.0,False
+without leaners,1972-80,party of others: R minus D,-16.6,3.6,-23.6,-9.5,False
+without leaners,1990-96,would not vote for a Black president: R minus D,-4.7,2.4,-9.3,0.0,True
+without leaners,1990-96,whites may keep Black people out (agree strongly or slightly): R minus D,-2.9,2.9,-8.6,2.8,True
+without leaners,1990-96,oppose special help (4-5 of 5): R minus D,16.8,3.4,10.1,23.5,False
+without leaners,1990-96,government should not reduce income differences (5-7 of 7): R minus D,25.9,2.7,20.6,31.2,False
+without leaners,1990-96,"whites may keep Black people out (agree strongly or slightly), D: no minus yes to a Black president",40.3,10.4,20.0,60.6,False
+without leaners,1990-96,"whites may keep Black people out (agree strongly or slightly), R: no minus yes to a Black president",34.3,9.2,16.3,52.3,False
+without leaners,1990-96,party of holders: R minus D,1.2,5.3,-9.1,11.5,True
+without leaners,1990-96,party of others: R minus D,6.7,3.1,0.6,12.8,False
+without leaners,change,would not vote for a Black president: change in R minus D,-8.0,4.2,-16.3,0.3,True
+without leaners,change,whites may keep Black people out (agree strongly or slightly): change in R minus D,6.6,4.9,-3.0,16.3,True
+without leaners,change,oppose special help (4-5 of 5): change in R minus D,24.1,8.4,7.5,40.6,False
+without leaners,change,government should not reduce income differences (5-7 of 7): change in R minus D,11.6,8.2,-4.3,27.6,True
+East and West South Central only,1972-80,would not vote for a Black president: R minus D,-2.4,4.3,-10.8,6.1,True
+East and West South Central only,1972-80,whites may keep Black people out (agree strongly or slightly): R minus D,-13.4,5.8,-24.7,-2.1,False
+East and West South Central only,1972-80,oppose special help (4-5 of 5): R minus D,-2.8,12.0,-26.3,20.6,True
+East and West South Central only,1972-80,government should not reduce income differences (5-7 of 7): R minus D,15.1,11.6,-7.5,37.8,True
+East and West South Central only,1972-80,"whites may keep Black people out (agree strongly or slightly), D: no minus yes to a Black president",32.1,7.9,16.7,47.5,False
+East and West South Central only,1972-80,"whites may keep Black people out (agree strongly or slightly), R: no minus yes to a Black president",33.9,10.1,14.2,53.7,False
+East and West South Central only,1972-80,party of holders: R minus D,-45.0,5.8,-56.5,-33.6,False
+East and West South Central only,1972-80,party of others: R minus D,-24.9,6.3,-37.2,-12.6,False
+East and West South Central only,1990-96,would not vote for a Black president: R minus D,-4.9,2.8,-10.4,0.6,True
+East and West South Central only,1990-96,whites may keep Black people out (agree strongly or slightly): R minus D,-3.9,3.1,-10.0,2.1,True
+East and West South Central only,1990-96,oppose special help (4-5 of 5): R minus D,13.7,3.8,6.2,21.2,False
+East and West South Central only,1990-96,government should not reduce income differences (5-7 of 7): R minus D,28.3,3.9,20.7,36.0,False
+East and West South Central only,1990-96,"whites may keep Black people out (agree strongly or slightly), D: no minus yes to a Black president",46.3,10.0,26.6,66.0,False
+East and West South Central only,1990-96,"whites may keep Black people out (agree strongly or slightly), R: no minus yes to a Black president",39.6,10.4,19.3,59.9,False
+East and West South Central only,1990-96,party of holders: R minus D,-1.2,6.5,-14.0,11.6,True
+East and West South Central only,1990-96,party of others: R minus D,8.6,5.1,-1.3,18.6,True
+East and West South Central only,change,would not vote for a Black president: change in R minus D,-2.5,5.1,-12.6,7.5,True
+East and West South Central only,change,whites may keep Black people out (agree strongly or slightly): change in R minus D,9.5,6.5,-3.3,22.3,True
+East and West South Central only,change,oppose special help (4-5 of 5): change in R minus D,16.5,12.6,-8.1,41.2,True
+East and West South Central only,change,government should not reduce income differences (5-7 of 7): change in R minus D,13.2,12.2,-10.7,37.1,True

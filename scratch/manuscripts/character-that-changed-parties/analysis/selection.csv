@@ -1,0 +1,79 @@
+congress,roll,date,yeas,nays,bill,stage,tier,last,kind,reason
+75,27,1937-04-15,277,120,HR1507,passage,core,1,bill,Anti-lynching bill
+76,96,1940-01-10,252,131,HR801,passage,core,1,bill,Anti-lynching bill
+77,150,1942-10-13,254,84,HR1024,passage,core,1,bill,Ban on the poll tax in federal elections
+78,42,1943-05-25,265,110,HR7,passage,core,1,bill,Ban on the poll tax in federal elections
+79,53,1945-06-12,251,105,HR7,passage,core,1,bill,Ban on the poll tax in federal elections
+80,74,1947-07-21,290,112,HR29,passage (suspension),core,1,bill,Ban on the poll tax in federal elections
+81,77,1949-07-26,273,116,HR3199,passage,core,1,bill,Ban on the poll tax in federal elections; Voteview text says only PASSAGE
+81,148,1950-02-23,240,177,HR4453,passage,core,1,bill,Fair employment practices (McConnell substitute); Voteview text says only PASSAGE
+84,136,1956-07-23,279,126,HR627,passage,core,1,bill,Civil rights bill of 1956
+85,42,1957-06-18,286,126,HR6127,passage,core,0,bill,Civil Rights Act of 1957
+85,96,1957-08-27,279,97,HRE410,agree to Senate version,core,1,bill,Civil Rights Act of 1957: H Res 410 sends the bill back with a compromise the Senate then took
+86,87,1959-09-15,221,81,HR8385,concur in Senate rider,core,1,rider,Extends the Civil Rights Commission two years; rider on the foreign aid appropriation but the question put was the extension alone
+86,102,1960-03-24,311,109,HR8601,passage,core,0,bill,Civil Rights Act of 1960
+86,106,1960-04-21,288,95,HR8601,agree to Senate version,core,1,bill,Civil Rights Act of 1960
+87,94,1961-09-13,300,106,HR7371,concur in Senate rider,core,1,rider,Extends the Civil Rights Commission two years; rider on an appropriation
+87,193,1962-08-27,295,86,SJRE29,passage (suspension),core,1,bill,Twenty-fourth Amendment: bans the poll tax in federal elections
+88,72,1963-10-07,265,80,HR3369,concur in Senate rider,core,1,rider,Extends the Civil Rights Commission one year; rider on a private bill
+88,128,1964-02-10,290,130,HR7152,passage,core,0,bill,Civil Rights Act of 1964
+88,182,1964-07-02,289,126,HR7152,agree to Senate version,core,1,bill,Civil Rights Act of 1964
+89,87,1965-07-09,333,85,HR6400,passage,core,0,bill,Voting Rights Act of 1965
+89,107,1965-08-03,328,74,S1564,conference report,core,1,bill,Voting Rights Act of 1965
+89,243,1966-04-27,300,93,HR10065,passage,core,1,bill,Equal Employment Opportunity Act of 1966 (enforcement powers for the EEOC)
+89,293,1966-08-09,259,157,HR14765,passage,core,1,bill,Civil Rights Act of 1966
+90,89,1967-07-11,284,89,HR10805,passage (suspension),core,1,commission,Extends the Civil Rights Commission five years
+90,113,1967-08-16,327,93,HR2516,passage,core,0,bill,Civil rights protection bill; became the Civil Rights Act of 1968
+90,295,1968-04-10,250,172,HRES1100,agree to Senate version,core,1,bill,Civil Rights Act of 1968 (fair housing)
+91,151,1969-12-11,234,179,HR4249,passage,core,0,bill,"Voting Rights Act extension, as rewritten by the administration substitute (nationwide; drops preclearance). A yes here was a vote for the weaker bill"
+91,274,1970-06-17,272,132,HRES914,agree to Senate version,core,1,bill,Voting Rights Act Amendments of 1970 (Senate version restores preclearance and adds the vote at 18)
+91,373,1970-11-16,272,59,S2455,passage (suspension),core,1,commission,Civil Rights Commission authorization
+91,431,1970-12-21,159,77,HR19446,passage,core,1,bill,Emergency School Aid: money for school districts that are desegregating; Voteview text says only the bill number
+92,53,1971-05-17,262,67,HR7271,passage (suspension),core,1,commission,Civil Rights Commission authorization
+92,176,1971-09-16,285,106,HR1746,passage,core,0,bill,Equal Employment Opportunity Act of 1972
+92,360,1972-03-08,303,110,HR1746,conference report,core,1,bill,"Equal Employment Opportunity Act of 1972. Voteview MISLABELS this roll as HR 11624 (aeronautical exposition); Congressional Record 1972 pt 6, Roll No. 67, 303-110, is the HR 1746 conference report"
+92,402,1972-05-01,265,66,HR12652,passage,core,1,commission,Extends the Civil Rights Commission five years and adds sex discrimination
+94,192,1975-06-04,341,70,HR6219,passage,core,0,bill,Voting Rights Act extension of 1975
+94,328,1975-07-28,345,56,HRES640,agree to Senate version,core,1,bill,Voting Rights Act extension of 1975
+94,1270,1976-10-01,306,68,S2278,passage,core,1,bill,Civil Rights Attorneys Fees Awards Act
+95,251,1977-05-23,365,34,HR5645,passage (suspension),core,1,commission,Civil Rights Commission authorization
+96,181,1979-06-08,276,14,HR2641,passage,core,1,commission,Civil Rights Commission authorization
+96,958,1980-06-12,310,95,HR5200,passage,core,1,bill,Fair housing enforcement bill of 1980
+97,228,1981-10-05,389,24,HR3112,passage,core,1,bill,Voting Rights Act extension (enacted 1982)
+98,741,1984-06-26,375,58,HR5490,passage,core,1,bill,Civil Rights Act of 1984 (Grove City); four statutes one of them race
+100,506,1988-03-02,315,98,S557,passage,core,0,bill,Civil Rights Restoration Act (Grove City)
+100,527,1988-03-22,292,133,S557,veto override,core,1,bill,Civil Rights Restoration Act (Grove City)
+100,623,1988-05-18,383,29,HR3193,passage,core,1,bill,Hate Crime Statistics Act; race one of several grounds
+100,697,1988-06-29,376,23,HR1158,passage,core,1,bill,Fair Housing Amendments Act
+100,865,1988-10-04,408,6,HR3914,passage (suspension),core,1,commission,Commission on racially motivated violence
+77,145,1942-09-09,247,53,HR7416,conference report,broad,1,adjacent,Soldier voting; waives the poll tax for soldiers but is mainly about absent voters
+90,261,1968-02-26,307,45,S989,passage,broad,1,adjacent,Federal jury selection from voter lists; bars discrimination in choosing jurors
+90,429,1968-09-16,262,45,HR12962,passage (suspension),broad,1,symbolic,Commission on Negro History and Culture
+94,677,1976-03-09,384,3,HR6516,conference report,broad,1,adjacent,Equal Credit Opportunity Act amendments: adds race among other grounds
+95,711,1978-01-23,366,12,HR9471,passage (suspension),broad,1,redress,Civil service credit for Japanese-American internment
+96,151,1979-05-23,342,62,HR10,passage,broad,1,adjacent,Civil rights of institutionalized persons; enforcement of rights but not about race
+96,367,1979-07-31,408,11,HCR80,adoption,broad,1,symbolic,Bust of Martin Luther King Jr.
+96,948,1980-06-10,367,33,HR5612,passage (suspension),broad,1,adjacent,Minority contracting under the Small Business Act
+96,1039,1980-07-21,279,108,HR5409,passage (suspension),broad,1,redress,Commission on wartime relocation and internment
+97,190,1981-09-15,386,16,HCR153,adoption,broad,1,symbolic,Bust of Martin Luther King Jr.
+98,289,1983-08-02,338,90,HR3706,passage (suspension),broad,1,symbolic,Martin Luther King Jr. holiday
+99,130,1985-06-05,295,127,HR1460,passage,broad,0,south-africa,Sanctions against apartheid
+99,262,1985-08-01,380,48,HR1460,conference report,broad,1,south-africa,Sanctions against apartheid
+99,790,1986-09-12,308,77,HR4868,agree to Senate version,broad,0,south-africa,Comprehensive Anti-Apartheid Act
+99,829,1986-09-29,313,83,HR4868,veto override,broad,1,south-africa,Comprehensive Anti-Apartheid Act
+100,304,1987-09-17,243,141,HR442,passage,broad,0,redress,Civil Liberties Act (redress for Japanese-American internment)
+100,744,1988-08-04,257,156,HR442,conference report,broad,1,redress,Civil Liberties Act (redress for Japanese-American internment)
+100,766,1988-08-11,244,132,HR1580,passage,broad,1,south-africa,South Africa sanctions
+100,871,1988-10-04,408,12,HRES558,adoption (suspension),broad,1,adjacent,Fair employment practices for House staff
+92,565,1972-08-17,283,102,HR13915,passage,reversed,1,busing,Anti-busing bill (Equal Educational Opportunities Act): on race but a yes limits enforcement
+88,127,1964-02-08,220,175,HR7152,procedure,no,0,,Adjournment; not a vote on the measure
+96,578,1979-11-13,252,133,HR5461,passage (suspension),no,0,,King holiday failed of two thirds; not approved
+96,341,1979-07-24,208,216,HJR74,passage,no,0,,Anti-busing amendment to the Constitution; failed
+98,306,1983-08-04,400,24,HR2230,amendment,no,0,,Civil Rights Commission extension: roll 306 and 307 are amendments; the bill itself passed by voice (Cong. Record 4 Aug 1983)
+95,1344,1978-09-06,234,131,HR12432,amendment,no,0,,Civil Rights Commission authorization: amendment on abortion studies; no roll call on passage in Voteview
+95,784,1978-03-02,289,127,HJR554,passage,no,0,,District of Columbia representation; about self-government
+89,176,1965-09-29,283,117,HR4644,passage,no,0,,District of Columbia home rule; about self-government
+95,1196,1978-07-18,376,43,HR6075,passage (suspension),no,0,,Pregnancy discrimination; sex not race
+90,228,1967-12-04,344,13,HR13054,passage (suspension),no,0,,Age discrimination; not race
+98,627,1984-05-15,270,151,HR5345,passage (suspension),no,0,,Religious meetings in schools; not race
+78,99,1944-02-03,328,69,S1285,passage,no,0,,Soldier voting of 1944: leaves ballots to the states
