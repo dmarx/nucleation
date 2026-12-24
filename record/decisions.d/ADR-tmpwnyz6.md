@@ -44,7 +44,7 @@ shared rule texts (copies and routes).
    BRIEF`), as `lines` and `works` are, so a brief's title and summary are
    its label and blurb. Its frontmatter keeps what the template's did:
    `purpose`, `used`, and the version as `revision`. A record document's
-   `version` asks for a `history:` (ADR-019); a brief's history is its
+   `version` asks for a `history:` ([ADR-019](ADR-019.md)); a brief's history is its
    Changes section, as it was.
 2. **Its standing instructions are its `preface:`**, the passage for its
    role, and luria requires the field: a brief without them fails the
