@@ -196,11 +196,13 @@ queries:
     empty: "0 Open leads."
 
   # The briefs' index: one row per term of `briefs`, in the order the
-  # vocabulary reads them (the BRIEF documents' numbers).
+  # vocabulary reads them (the BRIEF documents' numbers). `path` rebases a
+  # summary's links from its document.
   briefs-list:
     select: sql
     sql: >-
-      SELECT label, value, blurb FROM terms WHERE vocabulary = 'briefs' ORDER BY position
+      SELECT t.label, t.value, t.blurb, n.path FROM terms t LEFT JOIN nodes n ON n.code = t.code
+      WHERE t.vocabulary = 'briefs' ORDER BY t.position
     layout: table
     columns:
     - {header: Brief, value: "[{label}]({value}.md)"}
