@@ -82,8 +82,10 @@ with CLAIM-1284. The 27/8 threshold is taken from its note, not rederived.
 ## New to the record, for filing
 
 Searched `record/` by keyword for work-to-rule, left-pad, Hyrum, userspace,
-right of way, Feldman and de facto tenure; the hits opened were unrelated,
-and the others were not opened.
+right of way, Feldman and de facto tenure. The hits checked for left-pad,
+Hyrum, userspace, Feldman, work-to-rule and tenure in claims, cases, theory
+and literature were other people named Feldman; the right-of-way hits were
+not checked.
 
 | Source | How much was read |
 |---|---|
