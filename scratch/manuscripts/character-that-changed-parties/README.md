@@ -6,11 +6,57 @@
 
 The work is WORK-008, slug `character-that-changed-parties`. It is a planned essay of 6,000 words. Its argument is that the continuity of a political organization, the persistence of a perspective and the descent of a tradition are distinct. A perspective can move between carriers without an immutable essence and without one continuing collective agent. American party realignment is the case.
 
-**Status:** first draft, 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).
+**Status: second draft, 2026-12-24.** Rewritten from the brief
+`manuscript-section` (BRIEF-027) under ADR-tmpd6ehf, at the owner's go
+("finish polishing/rewriting those two works", 2026-12-24). All seven
+sections are new text. They follow OUTLINE v2.
 
-The owner, 2026-12-23: "outlines were already heavily workshopped in the associated chatgpt discussions. we should have enough prior work done that we can move forward and draft prose for all works." And on length: "length is not a concern. I'd prefer long and thorough over short and lossy." The draft is written from `OUTLINE.md` (v1) and from the record's entries. The exchange's turns are quoted only where marked. It has not yet had an independent review (write-manuscript step 7) or a fact-check.
+## The second draft
 
-Before this draft, the exchange had a plan, not prose: A33 gave a thesis, six sections with word budgets, "the philosophical payoff", scope discipline, the objection and resources, and ranked the essay second to write. Its material is treated in prose in two source turns (A29 and A30), in the manuscript that replaced the plan (A34 §4 and §7, in `../organization-of-perspective/motivating/A34-manuscript-text.md`), and in one later turn (A38, on legacy). All of it is ChatGPT's.
+| File | Contents |
+|---|---|
+| `00-introduction.md` | Title, abstract, §1 |
+| `01-realignment-from-below.md` to `05-persistence-without-an-immortal-actor.md` | §§2 to 6 |
+| `06-what-the-distinctions-are-for.md` | §7, a note on the votes and surveys, and the References for the whole |
+| `analysis/` | The counts behind §5: the list of roll calls with a reason for each, two scripts, their tables, and how to run them |
+| `notes/` | The writer's notes: standings, voices, joins, sources and how much of each was read. `whole.md` has a part for each pass |
+| `notes/factcheck-*.md`, `notes/recount.md` | The fact-checks, and an independent recount of the votes and surveys |
+| `REVIEW-2026-12-24.md` | A cold read, by a reader given only the text |
+| `OUTLINE.md` | Version 2, written from the draft |
+
+**What the checks changed in the argument.** The first text held that an
+outlook had kept its character through a change of party, on one survey
+question. The cold reader showed that this failed the essay's own test. The
+test was then run on House votes and on the General Social Survey, and the
+votes were recounted on a list made before anyone's votes were read. The
+claim is now that the refusal of civil rights crossed the party line in
+reduced form, that the South's new Republicans carried it as much as
+Colmer's seat did, and that among voters the open defence of segregation
+faded in both parties.
+
+### For the owner
+
+1. **The thesis is smaller than the outline's.** §5 finds it for some of
+   Congress and mostly not for voters.
+2. **CLAIM-417**, the three-part distinction the essay is built on, is
+   Proposed. So is THEORY-2683.
+3. **A better test of the voters** needs survey questions from before 1963
+   (Gallup, ANES). The General Social Survey begins in 1972.
+4. **Works known only from abstracts, drafts or descriptions:** the
+   published Kuziemko and Washington (2018), Schickler (2016), Feinstein and
+   Schickler (2008), Chen, Mickey and Van Houweling (2008), Shafer and
+   Johnston, Valentino and Sears, and Knuckey. A library copy of any would
+   help.
+5. **The analysis may be worth a CASE of its own** (ADR-071), since it is a
+   result the record does not hold.
+6. **Sources with no entry** are listed in the notes, for filing.
+
+## The first draft's record
+
+What follows was written for the draft of 2026-12-23, and its section
+numbers, joins and gap check refer to that text. Its open items 8 (a worked
+example of a published error) and 14 (review and fact-check) are done. The
+sources and the owner's requests still hold.
 
 ## Sources
 
@@ -145,9 +191,3 @@ Each statement that something is absent from the record was tested against the P
 
 - CASE-222 has status Active and standing documented. Its summary still says "Proposed, because no source is read", and its version-2 note says no source was registered or fetched.
 - CASE-347's summary says "Four populations", while its title says "three populations". The arms are A, B, C and C0, so C0 is a fourth. This is a wording mismatch, not an error in the run.
-
-## Section 3 rewritten, 2026-12-24
-
-`02-character-carrier-lineage.md` is rewritten from the brief `manuscript-section` (BRIEF-027), under ADR-tmpd6ehf, as one of that decision's two demonstrations. Its standings, voices, joins, outside sources and `[cite]` marks are in `notes/02-character-carrier-lineage.md`. What this README says above about §3 describes the version of 2026-12-23. The other sections are still that version, and are not in the new section's register. The rewrite has had no independent review.
-
-It reports a published dispute over the evidence behind THEORY-889 (Bateman and Schickler 2023, doi:10.1561/115.00000047), which the record does not hold. Section 2 (§2.3) still gives that evidence as undisputed.

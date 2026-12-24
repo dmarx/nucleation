@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 2
+revision: 3
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -26,6 +26,13 @@ used:
     for criticism of its main study and found a published challenge the record does
     not hold; the brief had not asked for that. The same writer left four unsourced
     statements unmarked. v2 answers both.
+- date: '2026-12-24'
+  pr: the pull request rewriting character-that-changed-parties and contracts-we-become
+  outcome: >-
+    v2, the rest of both works, by five writers. The owner had read the first
+    two sections and asked for the rest. The prose held up. The arguments had
+    failed tests they set themselves, a worked example was false, and several
+    cases showed something other than what they were used for. v3 answers these.
 ---
 
 # BRIEF-027: Write a section of a manuscript
@@ -69,6 +76,12 @@ notes. They are not a model for the prose.
    a close reading of a paper does not show whether it has been answered.
    Look outside sources up and open them before relying on them. Use
    lawful copies only, and stop at any bot check ([ADR-074](../decisions.d/ADR-074.md)).
+   - **If the section proposes a test, run it**, on its own main cases
+     first, before writing the claim that depends on it. Fix how the cases
+     are chosen before looking at how they come out.
+   - **Work every worked example.** Compute it, or walk through each step.
+   - **Read past the part of a case you want.** What happened next, who
+     lost, and who disputes the account.
 4. **Write it straight through, from the moves, with the sources closed.**
    Then reopen them and correct what you got wrong. Expect to have
    overstated something.
@@ -155,9 +168,18 @@ there as unsourced is marked `[cite]` in the text.
   supported half of it.
 - **Unsourced statements listed in the notes and not marked in the text**
   (v1).
+- **A test the section states and does not run on its own cases** (v2, both
+  works). A reader with only the text saw it; the fact-checks could not.
+- **A case that turns against the point once the rest of it is read**
+  (v2): a settlement that was a defeat, a strike that did not win the raise.
+- **One finding told in every section** (v2), where several writers share a
+  work. One writer then reads the whole, tells each case once in full, and
+  makes each term mean one thing.
 
 ## Changes
 
+- v3 (2026-12-24): run the test the section proposes, compute the worked
+  example, and read past the useful part of a case. After two whole works.
 - v2 (2026-12-24): search for who disputes the section's main source, and
   check the `[cite]` marks against the notes. After the first two runs.
 - v1 (2026-12-24): first version, after a trial on one section.

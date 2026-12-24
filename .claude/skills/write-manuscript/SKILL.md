@@ -359,7 +359,8 @@ is followed by a review of those entries' standing.
   reads the section and says: what it argues, whether it persuaded them and
   where it lost them, which sentences are about the text and not its
   subject, and whether `{BASE}`, given second and unlabelled, is the better
-  read. If it is, the section goes back to its writer. Each review of the
+  read. If it is, the section goes back to its writer. The brief is
+  `manuscript-cold-read` (BRIEF-029). Each review of the
   earlier manuscripts asked for more apparatus, and none asked who the text
   was for (RETRO-011).
 - **Who.** A reviewer who did not draft reads the whole draft and every
@@ -395,12 +396,15 @@ is followed by a review of those entries' standing.
   listed in the README with the reason it was left (the
   owner's ruling of 2026-11-23). A reading that bears on a join is also
   integrated by the join's account.
-- **An independent fact-check after every substantive version**: after the
+- **An independent fact-check after every substantive version** (the brief
+  `manuscript-factcheck`, BRIEF-028): after the
   revision, after any restructuring, and after each refresh.
   - A reader who did not write the text checks every quotation, standing
     and figure against its entry, and reproduces every figure.
   - Fix what it finds, and say in the commit how many problems it found.
   - The first manuscript's three fact-checks found 9, 37 and 7 errors.
+  - A count the writers made themselves is reproduced from the data by
+    someone else, who chooses the cases before seeing how they come out.
 - **The README** gives:
   - provenance: the motivating draft, its date and turn, the digests, the
     review and the fact-checks;
