@@ -2,14 +2,26 @@
 
 # Findings: "Who Gets to Say Stop?", whole essay, written from scratch
 
-Worker for BRIEF-027, 2026-12-24. The text is in the coordinator's scratch folder, `pilot/text/`, seven files, 12,956 words without references and comment lines (codes and citations counted): introduction 255, section 1 1,685, section 2 1,884, section 3 1,905, section 4 1,900, section 5 2,688, section 6 with the conclusion 2,639. The abandoned numbered chapters were not opened.
+Worker for BRIEF-027, 2026-12-24. The text is in the coordinator's scratch folder, `pilot/text/`, seven files, 12,294 words without references and comment lines (codes and citations counted) after the final revision: introduction 303, section 1 1,803, section 2 1,701, section 3 1,870, section 4 1,812, section 5 2,311, section 6 with the conclusion 2,494. The abandoned numbered chapters were not opened. This first part is current. From "Each step" to the first "For the retro" the file describes the first version; the two dated revision parts at the end say what changed.
 
 ## Changes proposed to the argument
 
-The thesis, its strength, the terms and the six section claims are argued as fixed. Two changes are proposed. Neither was made silently: each difficulty is in the text, given to an opponent or stated.
+The thesis, its strength, the terms, the open questions and the claims of sections 1, 2, 4 and 5 are argued as fixed. These proposals are for the owner.
 
-1. **The Columbia case, "to show" column.** Outline: "A correction recorded and not maintained". Proposed: "A correction made in part, then partly undone, and recorded as complete". Why: the Columbia board (ch. 7, p. 178) says that the 1986 headquarters safety office "did not have direct authority" and that safety work stayed dependent on programme money. It says too that other changes "were undone over time by management actions" (ch. 8, p. 198). So the part of the reform most relevant to who can say stop was never completed, and only another part decayed. In the text an opponent says so in section 6 and is conceded that much. What else would change: nothing in CLAIM-422, which covers both; CASE-138 could say it.
-2. **Section 2's claim, "each can hold while the later ones fail".** This is true of CLAIM-403's five. Authority to interrupt (CLAIM-732, CLAIM-740) is not at a fixed place in that order: it can be held by someone nobody believes. The text says "The two do not stand in a fixed order." Proposed: add to the outline "authority to interrupt is a further condition, not a later rung".
+1. **Section 3, the claim about crew resource management. The text is weaker than the outline.** Outline: "Crew resource management made dissent consequential without abolishing command. A captain keeps command, and an urgent contribution gets 'a route to becoming decisive'." Text: crew resource management *set out* to leave command where it was and make an urgent contribution from the others harder to pass over; a rule like the go-around call, whether or not it owes anything to the training, gives such a contribution "a route to becoming decisive" while the captain keeps command. Why: no source opened says that the training gave anyone such a route. Helmreich et al. make no argument about command, and Fabre does not trace the go-around rule to the training. The sentence is ChatGPT's (A25), and CASE-127 traces the idea to the NTSB's recommendation. What else would change: the case table's "authority reorganized without a change of holder" would hold of the go-around rule and of the training's aim.
+2. **The Columbia case, "to show" column.** Outline: "A correction recorded and not maintained". Proposed: "A correction made in part, then partly undone, and relied on as though complete". Why: no case in the essay fully shows the outline's version.
+   - The 1986 safety office never had its authority (ch. 7, p. 178), so it was not lost.
+   - Programme management moved to headquarters, back to Johnson in February 1996, and to headquarters again in 2002 (ch. 5). It was in place when Columbia flew.
+   - The Board's general finding, that the changes "were undone over time" while having made them "supported a belief in the safety of the system" (ch. 8), comes nearest. It names no power to stop that was working and then wasted away.
+   - Wichita's second alarm is a trained procedure that several dispatchers could not recall, and not a correction. The "slippage" after crew training is in attitudes.
+
+   Section 6's claim, that corrections have to be maintained and not only designed or documented, stands. What else would change: CLAIM-422 and CASE-138 name the safety office as the correction adopted and then eroded, and need a note.
+3. **Section 2, authority to interrupt.** Outline: "a further condition (CLAIM-732)", with "each can hold while the later ones fail". Proposed: "a further condition with no fixed place in the order (CLAIM-740)". Why: someone nobody believes can hold it, and CLAIM-732 has six stages of an objection and no condition of interruption.
+4. **What "maintained" means.** The outline does not say whether a relation counts because it is used or because it would be honoured. The text now takes the second, which agrees with the counterfactual condition of section 5. Proposed: say so in the Terms table.
+
+Additions that change no fixed claim, for the owner to see:
+- An answer in section 6 to the objection that the people who held the power at Challenger judged badly. Dividing authority can make one poor judgement insufficient, and can ask less of the judgement it relies on. It cannot make a poor judge a good one, and it fails where everyone shares the mistake, where false halts add up, or where a halt cannot be undone. No criterion of warrant is supplied.
+- Section 2 says that the operative practical perspective is a definition which counts roles and relations in from the start, and why it is worth adopting. The outline's definition does this already, and its open question about "partly constituted" sits beside it. The text carries both.
 
 ## Each step, its support and that entry's status
 
@@ -160,3 +172,51 @@ The parts above describe the first version. Where this part differs, it replaces
 **For the retro**
 - Wrong: the three serious contradictions sat in material I had added to strengthen the case. I checked each section against the outline and did not put my added cases to the essay's own tests.
 - Wrong: I had read the Columbia board's chapters on culture and not its chapter on management history, where the best instance of an undone correction is. The concession in section 6 was larger than the evidence required.
+
+## Final revision of 2026-12-24, on two fact-checks, the second argument check and the cold read
+
+Where this part differs from the parts above, it replaces them.
+
+**Corrections of fact.** All fourteen Wrong items and the Overstated items are applied, in the checkers' words or by retelling.
+- Brookhollow is retold from the review itself (the fact-checker's download, searched and read around the passages used). The written policy settled scope, charge and release, and each was not carried out, or not in full. Command named a rescue leader within about a minute. The section now turns on a procedure that people could not carry out, which section 6 takes up. "No one was given charge" and "had not settled" are gone.
+- Columbia: the 2002 return to headquarters is told, and "tell visitors" is gone.
+- Section 1 has Allan McDonald and the engineers' reply (Robison et al. 2002). Section 2 has the launch constraint on the nozzle joint, with one manager who set it and waived it, and the corrected go-around figures.
+- New sources: Robison et al. 2002 (read in part) and Marsteller et al. 2012 (abstract, Europe PMC).
+
+**Argument check.** Items 1, 2, 3, 5, 6 and 7 and contradictions A to G are resolved. The reason for the constitutive wording (row 32) and the statement of "the opposite" of openness (row 37) are cut, since the outline has neither.
+
+**Cold read.** All five suggestions are taken in their [case] form. The abstract, section 5 and the conclusion say the same: the thesis, that the cases show dependence, and that whether "constituted" says more is open. The conclusion's example of accurate information that could not be acted on is now Columbia's engineers, not Challenger and Flight 173.
+
+**Not taken, and why**
+- The check's repair for A ("the capacity went when the arrangement ... did") is untrue once 2002 is told. The case is re-judged instead.
+- The checks place Columbia's failed request differently (second and third stages, or third). The text says what happened and numbers no stage.
+- The cold read asks for a flight on which a junior pilot's call was obeyed, or a working power to stop that decayed. Both would be new cases that no correction needs. The text says that no case here is the second.
+- Nothing marked [claim] is taken.
+
+**Cut**: the arithmetic, the second paragraph on confidential reporting, most of the handover, the second simulation (CLAIM-889), CLAIM-025, and part of reflexive governance.
+
+**Each case against the essay's own definitions**
+
+| Case | Test | Result |
+|---|---|---|
+| Challenger | Entered, in part believed, did not govern | Passes |
+| Columbia imagery | Admitted while later conditions fail; accurate information that could not be acted on | Passes |
+| Launch constraint | A formal hold that would not be honoured | Passes |
+| Unstable approaches | Later conditions fail while earlier ones hold | In part, and the text says so |
+| Flight 173 | A warning that obliged nobody | Passes |
+| Crew resource management | Command kept, with a route that would be taken | As an aim only, and the text says so |
+| Go-around call | A route without transfer of command | Passes as a rule; its use is in doubt, and the text says so |
+| Brookhollow | Procedure without capacity | Passes |
+| Two organizations | Reliable difference under counterfactuals | Passes by stipulation |
+| Hospital checklists | Same grant on paper, different in use | Passes; not evidence for the effect of authority alone |
+| Challenger to Columbia | Corrected capacity not maintained | In part, and the text says so |
+
+Compared as a whole with "What is fixed": the only departures are the proposals at the top. Every quotation was searched again in the sources; the two misses are the NTSB recommendation (confirmed earlier from the page image) and the essay's own "partly constituted".
+
+**Still leaned on without a full reading**: Berenholtz, Bion, Salas, Marsteller, and Sendelbach and Funk (abstracts). CLAIM-281, CLAIM-465 and ARG-009 are Proposed; the first two are now hedged in the text.
+
+**For the retro**
+- Wrong: I took a phrase from NOTE-1073 ("the RIC Group Leader assignment", in a list of departures from policy) and wrote that nobody had been put in charge. A reading note can tell a writer where to look; the main facts of a main case need the source.
+- Wrong: I added the 1996 move under pressure to supply an instance of the outline's claim, and stopped reading at the passage that supplied it. The reversal is in the same chapter.
+- Wrong: the claim about crew training went from a true hedge to a false statement because a check compared the text with the outline and not with the sources. When the outline and the sources differ, the text should follow the sources and the difference should go at the top of this file.
+- Right: a cold reader and a checker who wrote down the argument before seeing the outline found the same weak places from different directions.
