@@ -5,7 +5,7 @@ title: A membership sweep of one work
 slug: membership-sweep
 summary: 'applying ADR-178 (a citation is membership) to one work''s manuscript:
   members added (claims filed for it included), mispairings noted, a curation entry'
-version: 6
+revision: 6
 date: '2026-12-24'
 preface:
 - SEC-tmpk4d7t
@@ -26,6 +26,8 @@ used:
 ---
 
 # BRIEF-012: A membership sweep of one work
+
+<!-- pattern-ok-file: retired_in_working_document ADR-104 CLAIM-1219 — the superseded rule the brief tells the worker to read, and a past run its Changes record -->
 
 ## Parameters
 

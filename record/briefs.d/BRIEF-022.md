@@ -6,7 +6,7 @@ slug: upkeep-notes-sweep
 summary: taking status-change notes and no-relation reading notes off the entries
   they are written on, their reason to status_note and their judgement to the reading
   (ADR-200)
-version: 2
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

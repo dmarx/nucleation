@@ -6,7 +6,7 @@ slug: file-reading
 summary: filing a reading just made, as a drafter in a shared tree - its NOTE, THEORY,
   LIT update, dated notes, quoted works and support judgements (read-and-file steps
   8 and 9)
-version: 8
+revision: 8
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

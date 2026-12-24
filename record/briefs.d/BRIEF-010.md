@@ -5,7 +5,7 @@ title: Judge whether a lead proposes untried work, or work nobody has checked fo
 slug: judge-novelty
 summary: judging, for each of a list of LEADs, whether its study is untried or its
   precedent unchecked, with the record's evidence
-version: 3
+revision: 3
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

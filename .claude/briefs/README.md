@@ -68,7 +68,7 @@ which is the whole of it: nothing for it to piece together.
 ## How a brief changes
 
 - **When a run shows a flaw, fix the brief in that run's pull request.**
-  Bump its `version`, say under "Changes" what changed and why, and add
+  Bump its `revision`, say under "Changes" what changed and why, and add
   the failure to "Known failure modes". Fixing the brief is the point.
   The next run should not repeat what this one got wrong (DP-003).
 - **Retire a brief by status, never by deletion.** A retired brief keeps
@@ -83,7 +83,7 @@ status: Active          # Superseded or Rejected when retired, by status, never 
 title: <what the worker does, the page's heading>
 slug: <the brief's name>
 summary: <one line: the index's "For" column>
-version: <n>            # bumped with each change, said under "Changes"
+revision: <n>           # bumped with each change, said under "Changes"
 preface:
 - <the role's standing-instructions passage>
 purpose: <a paragraph>

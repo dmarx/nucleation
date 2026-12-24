@@ -2166,7 +2166,7 @@ schemes:
       with them to docs/briefs/<slug>.md, the page a worker is pointed at (ADR-189; the decision
       making briefs documents mantle publishes). Its slug is the brief's value in `briefs`; its
       `used:` list records each run. A brief is changed by editing its document and bumping its
-      `version`, with the change in its Changes section.
+      `revision`, with the change in its Changes section.
     dir: record/briefs.d
     output: docs/briefs/documents
     render: index

@@ -4,7 +4,7 @@ status: Active
 title: Write an executive summary from its line's view
 slug: summary-from-view
 summary: writing a line's executive summary from its line view
-version: 4
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

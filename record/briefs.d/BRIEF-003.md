@@ -4,7 +4,7 @@ status: Active
 title: File the entries of one segment you read
 slug: exchange-filing
 summary: filing one segment's entries, by the worker who read it
-version: 5
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

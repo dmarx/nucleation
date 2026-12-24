@@ -5,7 +5,7 @@ title: Promote a workshop summary to an EXEC entry
 slug: exec-promote
 summary: promoting a workshop summary to an EXEC entry, refreshed against the current
   view
-version: 4
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

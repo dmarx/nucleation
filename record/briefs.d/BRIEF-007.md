@@ -5,7 +5,7 @@ title: File the readings the record expects from unread works
 slug: expected-readings
 summary: filing, from prior knowledge and unread, the accounts the record expects
   from registered works, marked as expected
-version: 5
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

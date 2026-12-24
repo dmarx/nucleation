@@ -4,7 +4,7 @@ status: Active
 title: Idea ledger for one segment of a long exchange
 slug: exchange-ledger
 summary: reading one segment of a long exchange into an idea ledger
-version: 4
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

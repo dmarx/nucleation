@@ -5,7 +5,7 @@ title: Where the owner stands on a set of alternatives
 slug: owner-choice-lean
 summary: inferring from the record's neighbourhood which of a set of alternatives
   the owner's views favour
-version: 2
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

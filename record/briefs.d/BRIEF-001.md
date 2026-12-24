@@ -4,7 +4,7 @@ status: Active
 title: Re-check a summary's black-sheep section
 slug: black-sheep-recheck
 summary: re-checking a summary's black-sheep section under the corrected test
-version: 5
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

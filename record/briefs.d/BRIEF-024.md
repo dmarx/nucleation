@@ -5,7 +5,7 @@ title: Repoint prose at removed dated notes
 slug: dead-note-pointers
 summary: repointing prose that points at a dated note the upkeep sweep removed,
   at what now carries its content (ADR-200)
-version: 1
+revision: 1
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

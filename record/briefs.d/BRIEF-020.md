@@ -4,7 +4,7 @@ status: Active
 title: Restatement proposals
 slug: restatement-proposals
 summary: drafting rewordings, for the owner to choose, of entries a note found overstated
-version: 4
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -15,6 +15,8 @@ used: []
 ---
 
 # BRIEF-020: Restatement proposals
+
+<!-- pattern-ok-file: retired_in_working_document ADR-047 — the superseded decision whose one surviving part the brief names, and its Changes record -->
 
 ## Parameters
 

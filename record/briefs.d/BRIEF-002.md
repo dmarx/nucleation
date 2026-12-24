@@ -5,7 +5,7 @@ title: Compile the cross-line proposals of a set of summaries
 slug: cross-line-compile
 summary: compiling a set of summaries' membership and link proposals into one table
   for the owner
-version: 2
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

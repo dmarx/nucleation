@@ -5,7 +5,7 @@ title: Label a sample of dated notes by what they do
 slug: note-kinds-check
 summary: labelling a sample of the record's dated notes by what each does for its
   entry, blind to the lead's classifier (LEAD-502)
-version: 1
+revision: 1
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

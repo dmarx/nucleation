@@ -5,7 +5,7 @@ title: Audit one chunk of a motivating draft
 slug: motivating-draft-audit
 summary: auditing one chunk of a manuscript's motivating draft against the record
   and the outline (write-manuscript step 2)
-version: 3
+revision: 3
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

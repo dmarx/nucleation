@@ -5,7 +5,7 @@ title: Review the notes the upkeep sweep removed
 slug: upkeep-notes-review
 summary: reviewing each dated note the upkeep sweep took off an entry, so that its
   content is accounted for, folded into the entry's prose, or rightly dropped (ADR-200)
-version: 1
+revision: 1
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

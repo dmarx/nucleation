@@ -5,7 +5,7 @@ title: An executive summary says where its line is weak
 slug: exec-weak-points
 summary: refreshing an executive summary so its third section says where its line
   is weak and what would strengthen it (ADR-199)
-version: 2
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

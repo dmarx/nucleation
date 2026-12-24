@@ -6,7 +6,7 @@ slug: read-work
 summary: finding a lawful copy of a registered work, or of one part of a long work,
   reading it and reporting a reading the filer can file from (read-and-file steps
   5 and 6)
-version: 1
+revision: 1
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

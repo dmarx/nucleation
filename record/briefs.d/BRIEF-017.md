@@ -5,7 +5,7 @@ title: Repair missing provenance edges
 slug: provenance-repair
 summary: adding missing `grounds` and `corroborates` edges so claims credit their
   prior literature
-version: 3
+revision: 3
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

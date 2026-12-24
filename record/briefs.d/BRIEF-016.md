@@ -5,7 +5,7 @@ title: A promotion review, one shard
 slug: promotion-look
 summary: 'reading one shard of a promotion review (ADR-187): a verdict, promote
   or leave, on each Proposed entry a manuscript cites'
-version: 4
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

@@ -5,7 +5,7 @@ title: Judge whether a lead can be delegated to an agent
 slug: judge-delegation
 summary: judging, for each of a list of LEADs, whether an agent could carry it out
   alone, and writing the `delegation` field
-version: 4
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

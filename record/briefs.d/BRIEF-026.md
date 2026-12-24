@@ -6,7 +6,7 @@ slug: lead-to-filing
 summary: doing the filing work a lead names, a claim, distinction, question or study
   to file or an entry to revise or integrate, so that the lead is deleted rather
   than kept
-version: 1
+revision: 1
 date: '2026-12-24'
 preface:
 - SEC-tmp0wmoa

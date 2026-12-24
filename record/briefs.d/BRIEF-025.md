@@ -5,7 +5,7 @@ title: Put the owner's open choices into leads
 slug: owner-waits-to-leads
 summary: reading each dated note that puts a choice to the owner, and drafting the
   lead that holds the choice where none does
-version: 2
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh

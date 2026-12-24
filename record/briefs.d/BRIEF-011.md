@@ -5,7 +5,7 @@ title: Draft a manuscript's outline
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)
-version: 3
+revision: 3
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
