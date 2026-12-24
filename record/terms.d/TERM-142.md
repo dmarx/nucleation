@@ -24,8 +24,6 @@ tags:
 date: '2026-11-21'
 line:
 - formal-apparatus
-complements:
-- TERM-139
 draws_on:
 - THEORY-2172
 summary: >-

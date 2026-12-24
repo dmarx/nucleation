@@ -47,8 +47,6 @@ line:
 - formal-apparatus
 grounds:
 - CASE-112
-complements:
-- CLAIM-330
 summary: >-
   A19 of the exchange of 2026-10-20, on the owner's U19: does the account
   "capture 'deregulation' as a disguised effort to induce organizational

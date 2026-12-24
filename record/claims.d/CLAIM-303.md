@@ -80,9 +80,6 @@ answers:
 - QUESTION-489
 bears_on:
 - QUESTION-098
-complements:
-- CLAIM-185
-- CLAIM-182
 grounds:
 - THEORY-386
 - THEORY-389

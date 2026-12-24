@@ -39,8 +39,6 @@ tags:
 date: '2026-10-03'
 source:
 - LIT-567
-rivals:
-- THEORY-067
 summary: >-
   Bratman (2018), [LIT-567](../literature.d/LIT-567.md): an agent governs herself over time when
   she is self-governing at each time along a planned activity and her

@@ -86,7 +86,6 @@ summary: >-
   their will-organization.
 complements:
 - CLAIM-174
-- CLAIM-155
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-155 — Proposed; the owner's willed-agency tiers that occasioned this version, open -->
 <!-- pattern-ok-file: retired-citations CLAIM-168, CLAIM-174 — Proposed; the owner's drive claim, the open objection and the admission test, open -->

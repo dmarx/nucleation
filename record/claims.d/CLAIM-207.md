@@ -37,8 +37,6 @@ summary: >-
   target, the constant kernel makes D_obs zero and satisfies naturality.
   Granted, because it is elementary. It does not say [CLAIM-121](CLAIM-121.md) or
   [CLAIM-070](CLAIM-070.md) is false; it bears on what they are used to support.
-complements:
-- CLAIM-077
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claims this objection is to -->
 <!-- pattern-ok-file: retired-citations CLAIM-117 — Proposed; cited only for the parallel with CLAIM-011 -->

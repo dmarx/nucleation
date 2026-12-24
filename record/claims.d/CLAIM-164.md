@@ -68,7 +68,6 @@ summary: >-
   gap picks the object, and the Occam factor says whether the gap is big
   enough.
 complements:
-- CLAIM-154
 - CLAIM-377
 ---
 

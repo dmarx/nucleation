@@ -105,8 +105,6 @@ rests_on:
 - CLAIM-283
 - CLAIM-437
 complements:
-- CLAIM-440
-- CLAIM-156
 - CLAIM-527
 uses:
 - TERM-076

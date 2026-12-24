@@ -44,8 +44,6 @@ works:
 rests_on:
 - CLAIM-415
 - CLAIM-349
-complements:
-- CLAIM-424
 uses:
 - TERM-075
 grounds:

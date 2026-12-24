@@ -35,8 +35,6 @@ works:
 - mathematics-of-governable-organization
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
-complements:
-- CLAIM-152
 summary: >-
   A21 §3 and §18 (Candidate 1) of the exchange of 2026-10-17, and A22's
   Construction A: for a judgment J and a coarse-graining C on the same

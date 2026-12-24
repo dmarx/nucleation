@@ -50,8 +50,6 @@ rests_on:
 - CLAIM-503
 grounds:
 - THEORY-602
-complements:
-- CLAIM-050
 summary: >-
   The two steps of the manuscript's §5 that [CLAIM-050](CLAIM-050.md) carried until the
   status review of 2026-10-28 and that rest on works the record has not read: deficiency

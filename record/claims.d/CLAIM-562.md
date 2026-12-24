@@ -34,7 +34,6 @@ line:
 grounds:
 - THEORY-1418
 complements:
-- CLAIM-345
 - CLAIM-567
 - CLAIM-579
 summary: >-

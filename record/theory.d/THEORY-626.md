@@ -26,8 +26,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-507
-rivals:
-- THEORY-539
 summary: >-
   Rai & Fiske (2011), [LIT-507](../literature.d/LIT-507.md), read in [NOTE-405](../notes.d/NOTE-405.md). A theoretical review with no
   new data. Its strongest support is cited work on relational framing and on

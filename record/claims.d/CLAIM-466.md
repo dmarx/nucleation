@@ -50,8 +50,6 @@ line:
 grounds:
 - CASE-162
 complements:
-- CLAIM-404
-- CLAIM-297
 - CLAIM-1544
 summary: >-
   Stated in [CASE-162](../cases.d/CASE-162.md)'s "What it can show" and held by no claim, found in

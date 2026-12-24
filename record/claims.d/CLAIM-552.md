@@ -53,8 +53,6 @@ rests_on:
 - CLAIM-534
 - CLAIM-347
 complements:
-- CLAIM-283
-- CLAIM-285
 - CLAIM-553
 uses:
 - TERM-103

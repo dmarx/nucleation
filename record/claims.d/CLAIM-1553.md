@@ -38,7 +38,6 @@ grounds:
 complements:
 - CLAIM-619
 - CLAIM-1268
-- CLAIM-1544
 - CLAIM-1559
 summary: >-
   A16 §1 and §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,

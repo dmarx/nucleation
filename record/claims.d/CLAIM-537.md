@@ -41,8 +41,6 @@ uses:
 - TERM-064
 - TERM-060
 complements:
-- CLAIM-354
-- CLAIM-535
 - CLAIM-551
 grounds:
 - LIT-1975

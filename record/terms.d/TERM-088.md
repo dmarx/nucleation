@@ -4,9 +4,6 @@ status: Active
 formerly:
 - TERM-tmpdnqic
 complements:
-- TERM-070
-- TERM-071
-- TERM-074
 - TERM-098
 title: 'individuation'
 statement: >-

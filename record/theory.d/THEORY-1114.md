@@ -61,8 +61,6 @@ date: '2026-10-28'
 source:
 - LIT-1794
 - LIT-1742
-rivals:
-- THEORY-1112
 summary: >-
   Self-categorization theory as restated by Turner, Oakes, Haslam and
   McGarty (1994), [LIT-1794](../literature.d/LIT-1794.md), and reviewed by Hornsey (2008),

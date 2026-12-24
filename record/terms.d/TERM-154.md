@@ -17,7 +17,6 @@ line:
 - formal-apparatus
 - record-as-apparatus
 complements:
-- TERM-153
 - TERM-152
 - TERM-134
 summary: >-

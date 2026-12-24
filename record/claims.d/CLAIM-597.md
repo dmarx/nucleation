@@ -61,8 +61,6 @@ line:
 works:
 - governance-of-becoming
 complements:
-- CLAIM-566
-- CLAIM-516
 - CLAIM-602
 - CLAIM-603
 - CLAIM-604

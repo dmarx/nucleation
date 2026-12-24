@@ -140,10 +140,6 @@ rests_on:
 - CLAIM-283
 - CLAIM-039
 complements:
-- CLAIM-368
-- CLAIM-355
-- CLAIM-432
-- CLAIM-433
 - CLAIM-451
 - CLAIM-442
 - CLAIM-548

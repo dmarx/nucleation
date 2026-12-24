@@ -94,7 +94,6 @@ summary: >-
   the sublevel sets; Berry, Lee-Trimble and Santangelo give a case where
   it is infinite. The wording is A's; adopting it is the owner's call.
 complements:
-- CLAIM-563
 - CLAIM-575
 - CLAIM-591
 works:

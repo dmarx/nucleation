@@ -31,8 +31,6 @@ uses:
 - TERM-065
 grounds:
 - CASE-327
-complements:
-- CLAIM-893
 summary: >-
   The alternative declaration of [LEAD-173](../leads.d/LEAD-173.md)'s target, filed beside
   [CLAIM-893](CLAIM-893.md) because which target [QUESTION-252](../questions.d/QUESTION-252.md) means is the owner's

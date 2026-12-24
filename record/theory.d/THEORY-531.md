@@ -40,8 +40,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-462
-rivals:
-- THEORY-447
 summary: >-
   Williams (1970), [LIT-462](../literature.d/LIT-462.md), read in [NOTE-387](../notes.d/NOTE-387.md). The strongest step is shown
   given its premise: the last step of the series that turns amnesia into a

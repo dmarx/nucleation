@@ -53,8 +53,6 @@ objects_to:
 uses:
 - TERM-103
 - TERM-101
-complements:
-- CLAIM-375
 summary: >-
   A construction that shows [CLAIM-282](CLAIM-282.md)'s old title false. Compute each
   operator's authority from A2's damped recursive rule with that

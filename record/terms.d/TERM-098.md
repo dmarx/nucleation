@@ -3,9 +3,6 @@ number: 98
 status: Active
 formerly:
 - TERM-tmp6c38c
-complements:
-- TERM-088
-- TERM-040
 title: 'concept'
 statement: >-
   concept, as realized by an organization: a reusable, systematically

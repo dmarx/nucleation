@@ -66,8 +66,6 @@ source:
 extends:
 - THEORY-119
 rivals:
-- THEORY-118
-- THEORY-120
 - THEORY-328
 summary: >-
   Fischer and Ravizza, in their own précis ([LIT-728](../literature.d/LIT-728.md), read): moral

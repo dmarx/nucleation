@@ -27,12 +27,6 @@ tags:
 - self-governance
 date: '2026-11-03'
 line: will-organization
-complements:
-- TERM-084
-- TERM-071
-- TERM-066
-- TERM-023
-- TERM-099
 summary: >-
   At the owner's review of 2026-11-03 ("there are probably one or more
   TERMs we could either connect to or add that would help make these

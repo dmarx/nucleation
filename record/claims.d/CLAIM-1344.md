@@ -46,7 +46,6 @@ uses:
 - TERM-196
 complements:
 - CLAIM-1283
-- CLAIM-1304
 summary: >-
   The owner's, at U4 of the exchange "Hyper article interpretation"
   (2026-11-22): "bsky taggers as journal editors, a journal as a feed over

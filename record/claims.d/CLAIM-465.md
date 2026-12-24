@@ -65,9 +65,6 @@ works:
 - organizational-origins-of-misalignment
 grounds:
 - CASE-135
-complements:
-- CLAIM-027
-- CLAIM-422
 summary: >-
   Stated in [CASE-135](../cases.d/CASE-135.md)'s "What it shows" ("Release as well as escalation")
   and held by no claim, found in the audit of 2026-10-27. From A24 of the

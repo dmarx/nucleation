@@ -47,8 +47,6 @@ works:
 - rightful-power
 rests_on:
 - CLAIM-1894
-complements:
-- CLAIM-1873
 summary: >-
   The owner, U26 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06): advertiser pools are promising, the risk is

@@ -80,7 +80,6 @@ rests_on:
 grounds:
 - THEORY-070
 complements:
-- CLAIM-162
 - CLAIM-362
 - CLAIM-451
 - CLAIM-443

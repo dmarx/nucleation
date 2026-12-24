@@ -30,9 +30,6 @@ summary: >-
   component with a formula ([CLAIM-128](CLAIM-128.md)). Granted, because it is read off
   the definition. It does not say no other component could catch an
   addition, or that additions are distortions.
-complements:
-- CLAIM-087
-- CLAIM-076
 ---
 <!-- ref::uses-file: TERM-021 — applied unnamed: the D_obs this objection examines is context-indexed distribution matching summed over source contexts -->
 <!-- pattern-ok-file: retired-citations CLAIM-005 — Proposed; open, and cited as the claim this objection is to -->

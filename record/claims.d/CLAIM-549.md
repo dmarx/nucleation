@@ -50,8 +50,6 @@ uses:
 - TERM-060
 - TERM-094
 complements:
-- CLAIM-534
-- CLAIM-459
 - CLAIM-550
 - CLAIM-553
 grounds:

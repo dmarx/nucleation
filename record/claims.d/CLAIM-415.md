@@ -90,8 +90,6 @@ line:
 works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
-complements:
-- CLAIM-355
 uses:
 - TERM-075
 grounds:

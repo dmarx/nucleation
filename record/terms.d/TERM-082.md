@@ -21,8 +21,6 @@ tags:
 - cognition
 date: '2026-10-27'
 line: evidence-for-experience
-complements:
-- TERM-072
 summary: >-
   The owner's, U12 of the exchange of 2026-10-26, quoting A11's "None of
   these distinctions requires attributing consciousness, collective

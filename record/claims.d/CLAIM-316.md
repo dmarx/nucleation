@@ -40,8 +40,6 @@ uses:
 - TERM-051
 rests_on:
 - CLAIM-027
-complements:
-- CLAIM-166
 summary: >-
   Split from [CLAIM-166](CLAIM-166.md) under [ADR-043](../decisions.d/ADR-043.md): the first of the owner's two parts
   of 2026-10-11, "'who drives' isn't a constant", stated on its own. It

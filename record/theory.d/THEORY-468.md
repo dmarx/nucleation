@@ -40,7 +40,6 @@ source:
 - LIT-496
 rivals:
 - THEORY-539
-- THEORY-457
 summary: >-
   Curry (2016), [LIT-503](../literature.d/LIT-503.md), read in [NOTE-408](../notes.d/NOTE-408.md), with its two tests, [LIT-047](../literature.d/LIT-047.md)
   ([NOTE-034](../notes.d/NOTE-034.md)) and [LIT-496](../literature.d/LIT-496.md) ([NOTE-412](../notes.d/NOTE-412.md)). The positive half has support: the seven

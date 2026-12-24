@@ -33,8 +33,6 @@ grounds:
 - THEORY-012
 - LIT-016
 complements:
-- CLAIM-037
-- CLAIM-038
 - CLAIM-310
 - CLAIM-623
 - CLAIM-625

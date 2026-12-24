@@ -51,10 +51,6 @@ rests_on:
 - CLAIM-357
 uses:
 - TERM-060
-complements:
-- CLAIM-297
-- CLAIM-330
-- CLAIM-342
 summary: >-
   Split from [CLAIM-357](CLAIM-357.md) by the eighteenth status review ([ADR-057](../decisions.d/ADR-057.md); the record's own extrapolation).
   [CLAIM-357](CLAIM-357.md) separates structural infeasibility, realized violation and minimax suboptimality, and says none of them identifies

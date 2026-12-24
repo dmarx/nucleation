@@ -54,10 +54,6 @@ rests_on:
 grounds:
 - THEORY-253
 - CASE-113
-complements:
-- CLAIM-288
-- CLAIM-194
-- CLAIM-356
 uses:
 - TERM-017
 summary: >-

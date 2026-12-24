@@ -74,8 +74,6 @@ grounds:
 - LIT-1468
 - LIT-1854
 - LIT-1878
-complements:
-- CLAIM-438
 summary: >-
   The difficulty [CLAIM-440](CLAIM-440.md)'s third clause records against itself ("The
   clause is open for both signs"), filed as an objection. The clause makes

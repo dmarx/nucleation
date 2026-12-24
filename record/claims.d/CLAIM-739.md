@@ -56,7 +56,6 @@ answers:
 complements:
 - CLAIM-687
 - CLAIM-624
-- CLAIM-727
 - CLAIM-749
 uses:
 - TERM-126

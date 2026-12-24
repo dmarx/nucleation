@@ -51,8 +51,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-206
-rivals:
-- THEORY-173
 summary: >-
   Goldstein & Lederman (2025), [LIT-206](../literature.d/LIT-206.md), read in [NOTE-138](../notes.d/NOTE-138.md) from the preprint.
   Conditional on objective interpretationism, which the authors do not

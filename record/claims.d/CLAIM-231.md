@@ -23,9 +23,6 @@ tags:
 - probabilistic-modeling
 date: '2026-10-10'
 line: pragmatic-transport
-complements:
-- CLAIM-063
-- CLAIM-117
 uses:
 - TERM-043
 summary: >-

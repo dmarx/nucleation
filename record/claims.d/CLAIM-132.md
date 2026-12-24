@@ -64,7 +64,6 @@ grounds:
 - THEORY-032
 - THEORY-652
 complements:
-- CLAIM-043
 - CLAIM-148
 summary: >-
   Standard representation theory, which the exchange states correctly

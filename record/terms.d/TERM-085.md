@@ -51,8 +51,6 @@ tags:
 - operations-research
 date: '2026-10-27'
 line: distributed-agency
-complements:
-- TERM-055
 summary: >-
   A10's α_J, from the exchange of 2026-10-26, on the owner's U10 tying the
   "correctability frontier" to "if I can't find it, it isn't there". It is

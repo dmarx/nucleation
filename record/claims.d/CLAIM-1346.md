@@ -32,7 +32,6 @@ line:
 - records-of-inquiry
 - scholarly-publishing
 complements:
-- CLAIM-1330
 - CLAIM-1291
 rests_on:
 - CLAIM-1344

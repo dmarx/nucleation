@@ -48,7 +48,6 @@ uses:
 - TERM-060
 complements:
 - CLAIM-545
-- CLAIM-153
 - CLAIM-549
 - CLAIM-550
 - CLAIM-554

@@ -68,7 +68,6 @@ rests_on:
 grounds:
 - LIT-1853
 complements:
-- CLAIM-433
 - CLAIM-449
 uses:
 - TERM-076

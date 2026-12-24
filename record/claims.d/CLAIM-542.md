@@ -47,8 +47,6 @@ line:
 - formal-apparatus
 rests_on:
 - CLAIM-345
-complements:
-- CLAIM-354
 summary: >-
   The demonstrated part of the owner's U16 and U20 of the exchange "Assess
   SDT Coverage" (2026-11-02), "controllability vs sensitivity". A20 §2

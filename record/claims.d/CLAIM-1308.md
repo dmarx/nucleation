@@ -32,7 +32,6 @@ works:
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-1251
-- CLAIM-1225
 - CLAIM-359
 grounds:
 - THEORY-1119

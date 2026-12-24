@@ -62,8 +62,6 @@ source:
 - LIT-296
 - LIT-297
 rivals:
-- THEORY-029
-- THEORY-054
 - THEORY-122
 - THEORY-121
 summary: >-

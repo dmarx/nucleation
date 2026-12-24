@@ -24,8 +24,6 @@ tags:
 - philosophy-of-language
 date: '2026-10-08'
 line: pragmatic-transport
-complements:
-- CLAIM-023
 grounds:
 - THEORY-161
 summary: >-

@@ -82,7 +82,6 @@ works:
 rests_on:
 - CLAIM-440
 complements:
-- CLAIM-433
 - CLAIM-438
 grounds:
 - THEORY-893

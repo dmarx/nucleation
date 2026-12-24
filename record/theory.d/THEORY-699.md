@@ -39,8 +39,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-120
-rivals:
-- THEORY-449
 summary: >-
   Bruckner (2025), [LIT-120](../literature.d/LIT-120.md), read in [NOTE-093](../notes.d/NOTE-093.md). Proposed by abduction from
   agreed cases, not deduced (§4): an entity that "sustains, maintains, and

@@ -48,8 +48,6 @@ source:
 - LIT-3636
 extends:
 - THEORY-2559
-rivals:
-- THEORY-2552
 corroborates:
 - CLAIM-1387
 - CLAIM-1398

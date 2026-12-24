@@ -65,7 +65,6 @@ summary: >-
   coupling to parthood is the open point. The thesis is about vehicles of
   standing beliefs, not about consciousness.
 rivals:
-- THEORY-528
 - THEORY-591
 bears_on:
 - QUESTION-035

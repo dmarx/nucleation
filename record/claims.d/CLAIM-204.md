@@ -88,7 +88,6 @@ rests_on:
 - CLAIM-050
 - CLAIM-077
 complements:
-- CLAIM-160
 - CLAIM-215
 uses:
 - TERM-040

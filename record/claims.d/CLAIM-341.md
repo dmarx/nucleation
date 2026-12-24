@@ -80,9 +80,7 @@ grounds:
 - LIT-1196
 - LIT-1188
 complements:
-- CLAIM-336
 - CLAIM-342
-- CLAIM-338
 - CLAIM-447
 - CLAIM-460
 uses:

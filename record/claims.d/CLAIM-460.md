@@ -37,9 +37,6 @@ line:
 - evidence-for-experience
 grounds:
 - CASE-107
-complements:
-- CLAIM-339
-- CLAIM-341
 bears_on:
 - QUESTION-048
 summary: >-

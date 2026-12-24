@@ -41,8 +41,6 @@ summary: >-
   reconstruction chains do this, which is [CLAIM-105](CLAIM-105.md)'s thesis and
   interpretive, and the context that changes moves by a total-variation
   distance of 1.
-complements:
-- CLAIM-319
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-105 — Proposed; the claim this was split from, cited as open -->
 <!-- pattern-ok-file: retired-citations CLAIM-201 — Proposed; the narrowing of CLAIM-105's headline, cited as open -->

@@ -59,9 +59,6 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 complements:
-- CLAIM-354
-- CLAIM-567
-- CLAIM-576
 - CLAIM-589
 bears_on:
 - QUESTION-378

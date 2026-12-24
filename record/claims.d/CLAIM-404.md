@@ -101,7 +101,6 @@ grounds:
 - THEORY-833
 - THEORY-856
 complements:
-- CLAIM-359
 - CLAIM-428
 - CLAIM-466
 - CLAIM-533

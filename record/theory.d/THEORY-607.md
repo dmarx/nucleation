@@ -36,8 +36,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-049
-rivals:
-- THEORY-141
 summary: >-
   Bourrat (2023), [LIT-049](../literature.d/LIT-049.md), read in full in [NOTE-064](../notes.d/NOTE-064.md). The formal criterion
   is accuracy only: δC = C_T − C_P < θ across many traits, conditioned on

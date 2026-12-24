@@ -53,8 +53,6 @@ grounds:
 - CASE-380
 uses:
 - TERM-069
-complements:
-- CLAIM-978
 corroborates:
 - CLAIM-462
 bears_on:

@@ -61,8 +61,6 @@ rests_on:
 grounds:
 - CASE-083
 - THEORY-352
-complements:
-- CLAIM-199
 summary: >-
   A14's first failure mode, computational inaccessibility, and A18's fourth candidate:
   "Recoverable in principle ≠ recoverable within budget." [CLAIM-199](CLAIM-199.md)

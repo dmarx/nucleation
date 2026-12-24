@@ -44,10 +44,6 @@ line:
 - formal-apparatus
 rests_on:
 - CLAIM-347
-complements:
-- CLAIM-567
-- CLAIM-555
-- CLAIM-153
 grounds:
 - THEORY-1082
 - THEORY-1087

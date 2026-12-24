@@ -3,8 +3,6 @@ number: 91
 status: Active
 formerly:
 - TERM-tmpk6w4q
-complements:
-- TERM-090
 title: 'relational vocabulary'
 statement: >-
   relational vocabulary, of a class of descriptions: the arities and kinds

@@ -56,8 +56,6 @@ summary: >-
 bears_on:
 - QUESTION-039
 - QUESTION-176
-rivals:
-- THEORY-1353
 ---
 <!-- pattern-ok-file: retired-citations THEORY-809 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 <!-- pattern-ok-file: retired-citations THEORY-039 — Proposed; partial answers to the same question, compared, not leaned on -->

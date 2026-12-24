@@ -57,8 +57,6 @@ rests_on:
 - CLAIM-361
 - CLAIM-369
 complements:
-- CLAIM-546
-- CLAIM-534
 - CLAIM-555
 - CLAIM-603
 uses:

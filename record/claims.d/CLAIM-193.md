@@ -89,7 +89,6 @@ summary: >-
   the carry-over to communicative realizations is the filer's.
 complements:
 - CLAIM-209
-- CLAIM-142
 bears_on:
 - QUESTION-031
 ---

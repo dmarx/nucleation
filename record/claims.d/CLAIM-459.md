@@ -29,8 +29,6 @@ line:
 grounds:
 - CASE-112
 complements:
-- CLAIM-122
-- CLAIM-047
 - CLAIM-463
 - CLAIM-548
 - CLAIM-549

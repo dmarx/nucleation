@@ -54,7 +54,6 @@ line:
 grounds:
 - CASE-079
 complements:
-- CLAIM-152
 - CLAIM-369
 summary: >-
   The owner at U3 proposed operators that may "*re*noise the region it

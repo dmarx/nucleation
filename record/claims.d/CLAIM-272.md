@@ -66,7 +66,6 @@ grounds:
 - THEORY-218
 complements:
 - CLAIM-285
-- CLAIM-086
 summary: >-
   A8 §3 on the owner's r/place case. Every account had the same cooldown,
   a ban on self-allocation at the level of pixels, yet "a participant who

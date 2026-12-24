@@ -75,13 +75,6 @@ uses:
 - TERM-078
 rests_on:
 - CLAIM-434
-complements:
-- CLAIM-440
-- CLAIM-368
-- CLAIM-358
-- CLAIM-364
-- CLAIM-198
-- CLAIM-448
 summary: >-
   The owner's, 2026-10-23, quoting "A potential exists exactly when the
   finite relation of observed wins is acyclic": "rather than asserting

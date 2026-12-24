@@ -49,9 +49,6 @@ date: '2026-10-12'
 line:
 - pragmatic-transport
 - formal-apparatus
-complements:
-- CLAIM-143
-- CLAIM-153
 summary: >-
   Dual-filed from [MOM-CLM-088](https://github.com/dmarx/mathematics-of-meaning/blob/main/record/claims.d/CLM-088.md) ([ADR-037](../decisions.d/ADR-037.md)). The sheaf condition says a
   family of sections that agree on overlaps glues to one global section.

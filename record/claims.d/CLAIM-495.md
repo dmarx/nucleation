@@ -33,7 +33,6 @@ grounds:
 - THEORY-1082
 - THEORY-1140
 complements:
-- CLAIM-471
 - CLAIM-538
 summary: >-
   From A2 and A3 of the exchange "Paper assessment" (2026-10-29), which

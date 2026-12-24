@@ -31,8 +31,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-439
-rivals:
-- THEORY-071
 answers:
 - QUESTION-009
 summary: >-

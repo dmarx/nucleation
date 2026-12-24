@@ -34,7 +34,6 @@ date: '2026-10-16'
 source:
 - LIT-398
 rivals:
-- THEORY-092
 - THEORY-638
 summary: >-
   Dennett, "True Believers", [LIT-398](../literature.d/LIT-398.md), read in [NOTE-353](../notes.d/NOTE-353.md) in the revised text

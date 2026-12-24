@@ -28,8 +28,6 @@ tags:
 date: '2026-10-27'
 line: distributed-agency
 complements:
-- TERM-008
-- TERM-071
 - TERM-100
 summary: >-
   "Descent" carries at least four historical senses in the record's

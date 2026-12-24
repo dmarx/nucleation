@@ -47,8 +47,6 @@ line:
 grounds:
 - CASE-126
 complements:
-- CLAIM-407
-- CLAIM-194
 - CLAIM-456
 - CLAIM-515
 - CLAIM-521

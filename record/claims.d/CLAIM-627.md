@@ -56,9 +56,6 @@ works:
 rests_on:
 - CLAIM-197
 - CLAIM-057
-complements:
-- CLAIM-143
-- CLAIM-404
 uses:
 - TERM-017
 - TERM-023

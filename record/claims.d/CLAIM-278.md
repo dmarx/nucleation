@@ -42,8 +42,6 @@ works:
 - self-as-recursive-ecology
 superseded_by:
 - ARG-036
-complements:
-- CLAIM-024
 summary: >-
   A7 §14's own first limitation, which the exchange granted and the record
   files as the standing objection to the explanatory thesis: "A

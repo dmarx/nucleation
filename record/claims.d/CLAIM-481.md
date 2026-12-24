@@ -52,7 +52,6 @@ line:
 objects_to:
 - CLAIM-473
 complements:
-- CLAIM-478
 - CLAIM-521
 - CLAIM-626
 summary: >-

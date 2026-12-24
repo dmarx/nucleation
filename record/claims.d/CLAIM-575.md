@@ -39,10 +39,6 @@ rests_on:
 grounds:
 - THEORY-1372
 - THEORY-1375
-complements:
-- CLAIM-568
-- CLAIM-556
-- CLAIM-571
 summary: >-
   The filer's, from the complexity readings filed beside the pasted
   synthesis on resource-bounded realizability (pasted by the owner on

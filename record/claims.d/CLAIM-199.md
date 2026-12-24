@@ -56,8 +56,6 @@ grounds:
 - THEORY-176
 - THEORY-846
 complements:
-- CLAIM-050
-- CLAIM-087
 - CLAIM-298
 - CLAIM-304
 - CLAIM-455

@@ -27,8 +27,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-121
-rivals:
-- THEORY-621
 summary: >-
   Gao (2016), [LIT-121](../literature.d/LIT-121.md), read in full in [NOTE-140](../notes.d/NOTE-140.md). Under Zeno protection the
   pointer shifts by exactly ⟨A⟩ with no entanglement (eqs. 1.9–1.13), and

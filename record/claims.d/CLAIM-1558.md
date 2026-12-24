@@ -33,7 +33,6 @@ rests_on:
 - CLAIM-713
 complements:
 - CLAIM-1565
-- CLAIM-1554
 - CLAIM-1561
 uses:
 - TERM-085

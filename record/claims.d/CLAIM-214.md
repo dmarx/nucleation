@@ -43,9 +43,6 @@ grounds:
 - THEORY-172
 objects_to:
 - CLAIM-236
-complements:
-- CLAIM-111
-- CLAIM-033
 summary: >-
   The record's reply, on 2026-10-10, to [CLAIM-236](CLAIM-236.md). [CLAIM-111](CLAIM-111.md)'s
   criterion is P_o(z | c_o, u_o) ≈ P_t(τ_z(z) | c_t, u_t). On the

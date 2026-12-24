@@ -42,9 +42,6 @@ works:
 rests_on:
 - CLAIM-283
 complements:
-- CLAIM-459
-- CLAIM-156
-- CLAIM-440
 - CLAIM-550
 - CLAIM-553
 uses:

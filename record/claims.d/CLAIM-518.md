@@ -74,9 +74,6 @@ works:
 rests_on:
 - CLAIM-363
 - CLAIM-350
-complements:
-- CLAIM-075
-- CLAIM-348
 bears_on:
 - QUESTION-128
 - QUESTION-256

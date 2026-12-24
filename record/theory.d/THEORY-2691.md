@@ -69,8 +69,6 @@ source:
 - LIT-4348
 presupposes:
 - THEORY-2692
-rivals:
-- THEORY-1016
 bears_on:
 - QUESTION-274
 summary: >-

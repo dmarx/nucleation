@@ -106,9 +106,6 @@ rests_on:
 - CLAIM-330
 - CLAIM-535
 complements:
-- CLAIM-417
-- CLAIM-553
-- CLAIM-614
 - CLAIM-624
 bears_on:
 - QUESTION-439

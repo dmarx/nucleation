@@ -47,7 +47,6 @@ works:
 - rightful-power
 complements:
 - CLAIM-1869
-- CLAIM-1881
 - CLAIM-1917
 summary: >-
   The owner, U25 of the exchange "Contemporary Advertising Ecosystem"

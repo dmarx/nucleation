@@ -62,8 +62,6 @@ summary: >-
   contexts. It is a condition checkable before any data, which is what
   [QUESTION-031](../questions.d/QUESTION-031.md) asks for; none of the three works read on 2026-10-25 states
   it.
-complements:
-- CLAIM-444
 ---
 
 # CLAIM-452: Authority shares identifiable from contexts

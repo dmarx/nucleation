@@ -60,7 +60,6 @@ works:
 rests_on:
 - CLAIM-434
 complements:
-- CLAIM-897
 - CLAIM-451
 - CLAIM-440
 grounds:

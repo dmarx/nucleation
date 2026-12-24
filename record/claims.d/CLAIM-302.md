@@ -29,7 +29,6 @@ grounds:
 - THEORY-357
 - THEORY-352
 complements:
-- CLAIM-264
 - CLAIM-574
 summary: >-
   A15's witness for "Complexity changes what we mean by an observable", which the

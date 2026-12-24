@@ -54,9 +54,6 @@ works:
 - organizational-origins-of-misalignment
 corroborates:
 - CLAIM-477
-complements:
-- CLAIM-478
-- CLAIM-471
 grounds:
 - LIT-1644
 - LIT-1245

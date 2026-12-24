@@ -38,8 +38,6 @@ grounds:
 - CASE-003
 uses:
 - TERM-077
-complements:
-- CLAIM-122
 summary: >-
   The status review of 2026-10-27 ([ADR-057](../decisions.d/ADR-057.md)) found the record's later formal
   work bearing on an objection it never cited. [CLAIM-089](CLAIM-089.md)'s aggregate

@@ -71,9 +71,7 @@ rests_on:
 - CLAIM-061
 - CLAIM-050
 complements:
-- CLAIM-202
 - CLAIM-252
-- CLAIM-129
 uses:
 - TERM-034
 works:

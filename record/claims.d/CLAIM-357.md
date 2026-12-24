@@ -94,9 +94,6 @@ rests_on:
 - CLAIM-365
 - CLAIM-368
 complements:
-- CLAIM-297
-- CLAIM-342
-- CLAIM-330
 - CLAIM-567
 uses:
 - TERM-060

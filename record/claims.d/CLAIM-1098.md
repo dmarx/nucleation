@@ -38,8 +38,6 @@ bears_on:
 - QUESTION-363
 grounds:
 - CASE-402
-complements:
-- CLAIM-1057
 summary: >-
   Derived for [LEAD-175](../leads.d/LEAD-175.md) and checked in its study ([CASE-402](../cases.d/CASE-402.md)). It is
   the mechanism behind the missing 5 → 6 in Chen et al.'s toy model

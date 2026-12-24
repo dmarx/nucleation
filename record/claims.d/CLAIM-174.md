@@ -113,7 +113,6 @@ rests_on:
 objects_to:
 - CLAIM-168
 complements:
-- CLAIM-170
 - CLAIM-356
 uses:
 - TERM-047

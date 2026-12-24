@@ -41,7 +41,6 @@ complements:
 - CLAIM-761
 - CLAIM-1244
 - CLAIM-364
-- CLAIM-1554
 statement: >-
   The cost an organization observably pays to coordinate can fall in five
   ways that can coexist: amortization, earlier coordination work replacing

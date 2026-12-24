@@ -27,8 +27,6 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-432
-rivals:
-- THEORY-045
 summary: >-
   Minsky (2006), The Emotion Machine, [LIT-432](../literature.d/LIT-432.md), read in [NOTE-348](../notes.d/NOTE-348.md) from the
   author's 2005 draft. A design argued from examples, thought experiments

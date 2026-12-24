@@ -73,11 +73,6 @@ uses:
 - TERM-023
 - TERM-085
 complements:
-- CLAIM-349
-- CLAIM-344
-- CLAIM-075
-- CLAIM-464
-- CLAIM-515
 - CLAIM-535
 bears_on:
 - QUESTION-364

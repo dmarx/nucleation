@@ -108,8 +108,6 @@ rests_on:
 - CLAIM-328
 - CLAIM-287
 - CLAIM-280
-complements:
-- CLAIM-136
 bears_on:
 - QUESTION-393
 - QUESTION-118

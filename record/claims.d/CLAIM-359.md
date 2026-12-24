@@ -51,12 +51,9 @@ rests_on:
 - CLAIM-282
 - CLAIM-025
 complements:
-- CLAIM-276
-- CLAIM-342
 - CLAIM-404
 - CLAIM-410
 - CLAIM-445
-- CLAIM-281
 summary: >-
   The owner's question, U41 of the exchange of 2026-10-17: "is literature
   on organizational robustness to insider threats potentially useful to

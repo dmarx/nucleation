@@ -96,8 +96,6 @@ rests_on:
 grounds:
 - THEORY-032
 complements:
-- CLAIM-302
-- CLAIM-564
 - CLAIM-590
 - CLAIM-455
 uses:

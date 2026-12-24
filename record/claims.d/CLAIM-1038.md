@@ -45,8 +45,6 @@ rests_on:
 - CLAIM-754
 - CLAIM-675
 complements:
-- CLAIM-1034
-- CLAIM-1002
 - CLAIM-1177
 uses:
 - TERM-158

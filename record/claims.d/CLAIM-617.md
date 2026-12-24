@@ -35,8 +35,6 @@ tags:
 date: '2026-11-07'
 line:
 - distributed-agency
-complements:
-- CLAIM-328
 grounds:
 - CASE-223
 bears_on:

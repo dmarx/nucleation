@@ -43,8 +43,6 @@ line:
 - formal-apparatus
 uses:
 - TERM-117
-complements:
-- CLAIM-595
 bears_on:
 - QUESTION-397
 - QUESTION-380
