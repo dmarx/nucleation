@@ -5,7 +5,7 @@ title: Draft a manuscript's outline
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)
-revision: 3
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -68,10 +68,12 @@ used:
   [ADR-143](../decisions.d/ADR-143.md)'s invariants before writing.
 - **The owner's rulings govern.** Where a ruling and the motivating draft
   disagree, follow the ruling and log that you did.
-- **Every step names the entry that holds it**, with its standing (Active
-  held; Proposed offered; demonstrated but Proposed is "derived, not yet
-  adopted"; Open question) and its voice where it matters (the owner's,
-  another assistant's, the record's). Open every code you cite. Do not
+- **Every step names the entry that holds it**, by code alone. State the
+  step as the manuscript would, as a claim about its subject. Standings
+  (Active held; Proposed offered; demonstrated but Proposed is "derived,
+  not yet adopted"; Open question) and voices (the owner's, another
+  assistant's, the record's) go in the table of section 5a, because writers
+  copy what stands beside a step into their sentences (ADR-tmpd6ehf). Open every code you cite. Do not
   carry the motivating draft's citations over unchecked. Its audit found
   misfits.
 - **Mark what the record lacks.** A step that needs a join no entry
@@ -96,12 +98,14 @@ used:
 4. **The outline**, part by part and section by section. Each section
    gives:
    - its claim;
-   - its steps in dependency order, each with code, standing and voice;
+   - its steps in dependency order, each with its code;
    - what it needs (gaps, joins, models);
    - the rulings that bear on it;
    - where a derivation goes: in the text, or in a named appendix.
 5. **Appendices planned**: each derivation or formal result to be kept in
    full, with the entry that holds it.
+5a. **Standings and voices**: one table for the whole outline, a row per
+   code cited, with its status and whose it is.
 6. **Provenance plan**: how each part traces back to the literature the
    borrowed ideas come from, by walking `rests_on` and `grounds` to THEORY
    and LIT. Name the lead that holds the walk if there is one.
@@ -150,6 +154,9 @@ Under 40 lines:
 
 ## Changes
 
+- v4 (2026-12-24): standings and voices move from the steps to a table
+  (section 5a), after the drafts of 2026-12-23 repeated them as prose
+  (ADR-tmpd6ehf).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
