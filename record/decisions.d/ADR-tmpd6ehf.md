@@ -18,8 +18,8 @@ summary: >-
   argument however they see fit, with sources and facts the record has not
   taken in. What is new is listed in the section's notes and goes back to
   the record after the draft, not before it. This replaces parts of
-  invariants 2 to 5 of ADR-143. A brief for the writer is kept
-  (BRIEF-027). Rejected: repeating ADR-151's rule more firmly, a
+  invariants 2 to 5 of [ADR-143](ADR-143.md). A brief for the writer is kept
+  ([BRIEF-027](../briefs.d/BRIEF-027.md)). Rejected: repeating [ADR-151](ADR-151.md)'s rule more firmly, a
   clean-up pass over drafts written as before, and removing codes from the
   text.
 influenced_by:
@@ -33,19 +33,19 @@ influenced_by:
 
 ## Context
 
-ADR-151 ruled on 2026-11-25 that a manuscript argues for a reader outside
+[ADR-151](ADR-151.md) ruled on 2026-11-25 that a manuscript argues for a reader outside
 the record, with standings, voices and process in its README. Eight
 articles were rewritten to it. A month later the first drafts of
 twenty-six works (pull request 1177) had the old fault again. The section
 of character-that-changed-parties on carrier, character and lineage says
-"Because CLAIM-417 is Proposed, the separation is a working distinction
+"Because [CLAIM-417](../claims.d/CLAIM-417.md) is Proposed, the separation is a working distinction
 here, not a settled result." ChatGPT's version of that section, which its
 writer started from, is about parties.
 
 The ruling did not hold because the instructions around it still asked for
 the opposite:
 
-- ADR-143 asked every step to cite its entry "with its standing"
+- [ADR-143](ADR-143.md) asked every step to cite its entry "with its standing"
   (invariant 2), every join to be announced (3), and every thesis to be
   named as its author's (4).
 - The write-manuscript skill's step 5 asked for the same in the text, and
@@ -56,7 +56,7 @@ the opposite:
 - Nothing in a manuscript was to be new, so what a writer could add was
   mostly a qualification.
 - The brief the twenty-six drafts were written from was not kept
-  (ADR-163), so it could not be corrected.
+  ([ADR-163](ADR-163.md)), so it could not be corrected.
 
 The owner ruled on 2026-12-24: "yes writers can build on chatgpt prose
 directly. statuses and attribution can leave the text, but item codes
@@ -78,7 +78,7 @@ integrated into the inquiry already."
   where the record holds them.
 - **The motivating draft is material.** A writer may keep, revise or
   replace its prose. Its origin is stated in the README. Its claims are
-  still checked (ADR-143's fifth invariant, as to the audit).
+  still checked ([ADR-143](ADR-143.md)'s fifth invariant, as to the audit).
 - **The argument may outgrow the record.** Writers use what the record
   holds as far as they can find it. They may add arguments, examples, facts
   and outside sources. A source they rely on is one they opened. A fact
@@ -89,12 +89,12 @@ integrated into the inquiry already."
   new is filed after the draft, by the skill's step 6. It does not hold the
   draft up.
 
-These replace the parts of ADR-143's invariants 2 to 5 that said
-otherwise. Its invariants 1 and 6 to 8 stand, and so does ADR-151.
+These replace the parts of [ADR-143](ADR-143.md)'s invariants 2 to 5 that said
+otherwise. Its invariants 1 and 6 to 8 stand, and so does [ADR-151](ADR-151.md).
 
 ## Alternatives considered
 
-- **State ADR-151's rule more firmly.** It was already stated, and the
+- **State [ADR-151](ADR-151.md)'s rule more firmly.** It was already stated, and the
   other instructions outvoted it. The fix is to take those away.
 - **Draft as before and clean the text up afterwards.** Removing the
   bookkeeping leaves a section with little argument in it, since the
@@ -107,8 +107,8 @@ otherwise. Its invariants 1 and 6 to 8 stand, and so does ADR-151.
 
 ## Consequences
 
-- BRIEF-027 is the writer's brief. The write-manuscript skill's steps 2a,
-  5, 6, 7 and 8 change to match, and so does the outline brief (BRIEF-011),
+- [BRIEF-027](../briefs.d/BRIEF-027.md) is the writer's brief. The write-manuscript skill's steps 2a,
+  5, 6, 7 and 8 change to match, and so does the outline brief ([BRIEF-011](../briefs.d/BRIEF-011.md)),
   which now gives standings and voices in one table at the end and not
   beside each step.
 - Review starts with a reader who gets only the text (the skill's step 7).

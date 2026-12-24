@@ -73,7 +73,7 @@ used:
   (Active held; Proposed offered; demonstrated but Proposed is "derived,
   not yet adopted"; Open question) and voices (the owner's, another
   assistant's, the record's) go in the table of section 5a, because writers
-  copy what stands beside a step into their sentences (ADR-tmpd6ehf). Open every code you cite. Do not
+  copy what stands beside a step into their sentences ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)). Open every code you cite. Do not
   carry the motivating draft's citations over unchecked. Its audit found
   misfits.
 - **Mark what the record lacks.** A step that needs a join no entry
@@ -156,7 +156,7 @@ Under 40 lines:
 
 - v4 (2026-12-24): standings and voices move from the steps to a table
   (section 5a), after the drafts of 2026-12-23 repeated them as prose
-  (ADR-tmpd6ehf).
+  ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its

@@ -58,16 +58,16 @@ notes. They are not a model for the prose.
    the record holds. Bring in the example, the objection, the study or the
    history that does the work, and prefer a real case to a constructed one.
    Look outside sources up and open them before relying on them. Use
-   lawful copies only, and stop at any bot check (ADR-074).
+   lawful copies only, and stop at any bot check ([ADR-074](../decisions.d/ADR-074.md)).
 4. **Write it straight through, from the moves, with the sources closed.**
    Then reopen them and correct what you got wrong. Expect to have
    overstated something.
 5. **Cite.**
    - Every step the record holds carries its entry's code in parentheses
-     at the end of the sentence: "(CLAIM-329)". The code is the whole of
+     at the end of the sentence: "([CLAIM-329](../claims.d/CLAIM-329.md))". The code is the whole of
      the attribution. Never add who said it, where, or its status.
    - A published work is cited as in any paper, with its code too when the
-     record holds it: "(Schickler 2016; LIT-1380)".
+     record holds it: "(Schickler 2016; [LIT-1380](../literature.d/LIT-1380.md))".
    - A citation supports everything in the sentence it closes. If it
      supports half, split the sentence.
    - A code is never the subject or object of a sentence. With every
@@ -93,14 +93,14 @@ notes. They are not a model for the prose.
 ## An example
 
 **Notes (wrong):** "The record states the general separation as a Proposed
-claim. Because CLAIM-417 is Proposed, the separation is a working
+claim. Because [CLAIM-417](../claims.d/CLAIM-417.md) is Proposed, the separation is a working
 distinction here, not a settled result."
 
 **Text (right):** "A party can keep its name, its charter and its offices
 while the people it speaks for, and what it says on their behalf, are
 replaced. What continues in such a case is an organization. Whether an
 outlook continues too is a separate question, and it needs separate
-evidence (CLAIM-417)."
+evidence ([CLAIM-417](../claims.d/CLAIM-417.md))."
 
 Both are accurate. The first tells the reader nothing about parties.
 
