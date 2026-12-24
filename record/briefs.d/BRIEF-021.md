@@ -26,7 +26,7 @@ used:
 - `{TREE}`: the working tree. Read the record there, and write only your
   output file.
 - `{VIEW}`: the line's page, `docs/lines/<line>.md`, or a work's,
-  `docs/works/<work>.md`, as luria renders it on the default branch.
+  `docs/works/<work>.md`, as mantle writes it on the default branch.
 - `{OUT}`: the output file, one per line.
 - `{PRIOR}` (optional): an earlier draft of this line's summary. Read only
   its "Workshop notes", and only after drafting.

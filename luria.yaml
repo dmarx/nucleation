@@ -2040,7 +2040,7 @@ schemes:
       documents. A new work is a new WORK, filed when a manuscript starts; a work set aside is
       Deferred, never deleted (the decision making works documents).
     dir: record/works.d
-    # docs/works/README.md is the `works` view, the index of the works' maps.
+    # docs/works/README.md is the index of the works' maps, which mantle writes (views.yaml).
     output: docs/works/documents
     render: index
     # Numbered when filed: the vocabulary reads its terms in number order, which is the order every
@@ -2306,7 +2306,6 @@ code:
   globs:
   - .claude/skills/**/*.md
   - .claude/briefs/*.md
-  - record/views.d/**/*.j2
   historical:
   - CHANGELOG.md
 # `luria repair` in CI also drops acknowledgement codes and directives that
@@ -2508,36 +2507,6 @@ chains:
     blurb: Each definition followed by the definitions that replaced it, oldest first. Most of the drift in the exchange that prompted these schemes was here (ADR-032).
     facet_by:
     - status
-views:
-  current-account:
-    template: record/views.d/current-account.md.j2
-    output: docs/current-account.md
-  readings-by-line:
-    template: record/views.d/readings-by-line.md.j2
-    output: docs/readings-by-line.md
-  # A page per line: the map of a line (ADR-162), one template rendered
-  # once per term of `lines` (`each:`). It replaced
-  # scratch/formal/line_view.py, retired on 2026-12-04.
-  line:
-    each: lines
-    template: record/views.d/line.md.j2
-    output: docs/lines/{term}.md
-  # A page per work: the map of a manuscript-in-waiting, from the same
-  # template as a line's page.
-  work:
-    each: works
-    template: record/views.d/work.md.j2
-    output: docs/works/{term}.md
-  works:
-    template: record/views.d/works.md.j2
-    output: docs/works/README.md
-  # Objections and replies, one thread each, across schemes: a reply is a
-  # claim that objects to a claim, undercuts an argument concluding it, or
-  # denies a reading it rests on or is corroborated by. It replaced the
-  # `dialectic` chain, which could walk only claims (ADR-176).
-  dialectic:
-    template: record/views.d/dialectic.md.j2
-    output: docs/dialectic.md
 roles:
   scanned:
     scanned: true
@@ -2551,6 +2520,5 @@ roles:
     - record/briefs.d/**/*.md
     - record/passages.d/**/*.md
     - .claude/skills/**/*.md
-    - record/views.d/**/*.j2
-    blurb: the briefs, their standing instructions, skills and view templates a worker acts on
+    blurb: the briefs, their standing instructions and skills a worker acts on
 pending: undecided

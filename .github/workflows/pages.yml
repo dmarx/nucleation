@@ -101,7 +101,7 @@ jobs:
         with:
           node-version: "22"
       - id: mantle
-        uses: dmarx/mantle@d18793cef4f0eae4ddf735a034bb0ad22e7462ab
+        uses: dmarx/mantle@38a5a7f0bbe44edc7ee692680ab7fd5677b8cd9e
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
