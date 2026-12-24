@@ -72,3 +72,146 @@ palettes:
 manuscripts:
   dir: scratch/manuscripts
   field: works
+
+# `files`: the markdown files mantle publishes into the record, each a
+# composition of passages (record/passages.d/) laid out from its root
+# (mantle's decisions on compositions and on SQL queries). luria neither
+# writes nor checks them.
+files:
+  style-guide:
+    output: docs/style-guide.md
+    layout: composition
+    root: SEC-tmpxny38
+
+# `queries`: what a passage's `query:` names. A `sql` query runs against
+# the record's tables (`docs`: one row per document, its frontmatter as
+# JSON; `nodes`: each document's `path`) and lays its rows out as a table,
+# a list, or sections grouped by a column.
+queries:
+  # The style guide's rules: each decision tagged `style`, its Decision
+  # section under its title and code. `path` makes the section's links
+  # resolve from the decision it is read from.
+  style-rules:
+    select: sql
+    sql: >-
+      SELECT d.code, d.title, n.path,
+             trim(regexp_extract(d.body, '\n## Decision\n([\s\S]*?)(\n#{1,2} |$)', 1)) AS decision
+      FROM docs d JOIN nodes n ON n.code = d.code
+      WHERE d.scheme = 'ADR' AND d.status IN :group(ADR.in_force)
+        AND list_contains(from_json(json_extract(d.frontmatter, '$.tags'), '["VARCHAR"]'), 'style')
+      ORDER BY d.number
+    layout: sections
+    by: code
+    heading: "{title} ({code})"
+    level: 2
+    intro: "{decision}"
+    empty: "*No decision in force is tagged `style` yet.*"
+  style-rules-proposed:
+    select: sql
+    sql: >-
+      SELECT d.code, d.title, n.path,
+             trim(regexp_extract(d.body, '\n## Decision\n([\s\S]*?)(\n#{1,2} |$)', 1)) AS decision
+      FROM docs d JOIN nodes n ON n.code = d.code
+      WHERE d.scheme = 'ADR' AND d.status = 'Proposed'
+        AND list_contains(from_json(json_extract(d.frontmatter, '$.tags'), '["VARCHAR"]'), 'style')
+      ORDER BY d.number
+    layout: sections
+    by: code
+    heading: "{title} ({code})"
+    level: 3
+    intro: "{decision}"
+    empty: "*None.*"
+  # The backlog's leads, one table the three backlog queries share.
+  backlog-agent:
+    select: sql
+    sql: >-
+      SELECT count(*) OVER () AS n, code, title, priority, urgency, method
+      FROM open_leads WHERE delegation = 'agent'
+      ORDER BY priority, urgency_rank, code LIMIT 15
+    layout: sections
+    by: n
+    intro: "{n} Open leads an agent could carry out alone. The most pressing:"
+    then:
+      layout: table
+      columns:
+      - {header: priority, value: "{priority}"}
+      - {header: urgency, value: "{urgency}"}
+      - {header: method, value: "{method}"}
+      - {header: lead, value: "{code}: {title}"}
+    empty: "*No Open lead is marked `delegation: agent`.*"
+  backlog-by-method:
+    select: sql
+    sql: >-
+      SELECT t.value, t.label, l.code, l.title, l.priority, l.urgency,
+             count(l.code) OVER (PARTITION BY t.value) AS n,
+             row_number() OVER (PARTITION BY t.value ORDER BY l.priority, l.urgency_rank, l.code) AS r,
+             t.position,
+             CASE WHEN count(l.code) OVER (PARTITION BY t.value) > 0 THEN ' The most pressing:' ELSE '' END AS more
+      FROM terms t LEFT JOIN open_leads l ON list_contains(l.method, t.value)
+      WHERE t.vocabulary = 'lead-methods'
+      QUALIFY r <= 10
+      ORDER BY t.position, r
+    layout: sections
+    by: value
+    heading: "[{label}](#/page/backlog-method/{value})"
+    level: 3
+    intro: "{n} Open leads.{more}"
+    members: code
+    then:
+      layout: table
+      columns:
+      - {header: priority, value: "{priority}"}
+      - {header: urgency, value: "{urgency}"}
+      - {header: lead, value: "{code}: {title}"}
+  backlog-method:
+    select: sql
+    sql: >-
+      SELECT count(*) OVER () AS n, code, title, priority, urgency, stage, delegation, advances
+      FROM open_leads WHERE list_contains(method, :term)
+      ORDER BY priority, urgency_rank, code
+    layout: sections
+    by: n
+    intro: "{n} Open leads."
+    then:
+      layout: table
+      columns:
+      - {header: priority, value: "{priority}"}
+      - {header: urgency, value: "{urgency}"}
+      - {header: stage, value: "{stage}"}
+      - {header: delegation, value: "{delegation}"}
+      - {header: lead, value: "{code}: {title}"}
+      - {header: advances, value: "{advances}"}
+    empty: "0 Open leads."
+
+# `tables`: SQL every query above may read, created before any runs.
+tables:
+  # Each Open lead with the fields the backlog sorts and shows. `priority`
+  # is 50 when unset; `urgency_rank` orders high, medium, low, then none.
+  # A field written as one value rather than a list is read as a list of it.
+  open_leads: >-
+    SELECT code, title,
+           coalesce(try_cast(json_extract_string(frontmatter, '$.priority') AS INTEGER), 50) AS priority,
+           json_extract_string(frontmatter, '$.urgency') AS urgency,
+           CASE json_extract_string(frontmatter, '$.urgency')
+             WHEN 'high' THEN 0 WHEN 'medium' THEN 1 WHEN 'low' THEN 2 ELSE 3 END AS urgency_rank,
+           json_extract_string(frontmatter, '$.stage') AS stage,
+           json_extract_string(frontmatter, '$.delegation') AS delegation,
+           CASE json_type(frontmatter, '$.method') WHEN 'ARRAY'
+             THEN from_json(json_extract(frontmatter, '$.method'), '["VARCHAR"]')
+             ELSE list_value(json_extract_string(frontmatter, '$.method')) END AS method,
+           CASE json_type(frontmatter, '$.advances') WHEN 'ARRAY'
+             THEN from_json(json_extract(frontmatter, '$.advances'), '["VARCHAR"]')
+             WHEN 'VARCHAR' THEN list_value(json_extract_string(frontmatter, '$.advances'))
+             ELSE [] END AS advances
+    FROM docs WHERE scheme = 'LEAD' AND status = 'Open'
+
+# `pages`: compositions the site shows, with no markdown file (mantle's
+# decision on SQL queries and pages): the backlog, and its page per method.
+pages:
+  backlog:
+    root: SEC-tmpdb6jp
+    title: Backlog
+  backlog-method:
+    root: SEC-tmpduq29
+    each: lead-methods
+    title: "Backlog by method"
