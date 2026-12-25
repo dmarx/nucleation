@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 7
+revision: 8
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -59,6 +59,14 @@ used:
     been asked, narrowed a definition, and said in its notes that it had done
     neither. Most of its 13 errors were in cases the writer had added. v7
     answers this.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of self-without-a-sovereign
+  outcome: >-
+    v7, one whole essay. No case, source or quotation in the text came from
+    outside the outline and its entries but small examples, and ten
+    proposals were kept out of it. The fact-check found 2 errors, where the
+    two essays before had 13 and 14. What the writer still added was
+    premises, in closing and linking sentences. v8 answers that.
 ---
 
 # BRIEF-027: Write a section of a manuscript
@@ -253,7 +261,10 @@ Provenance is kept here, so be complete:
 
 Go through the text a paragraph at a time and name the outline step or the
 entry each comes from. A paragraph that comes from neither is an illustration,
-listed as one, or it moves to `{PROPOSALS}`. Put every case to the text's own
+listed as one, or it moves to `{PROPOSALS}`. Then do the same for the first and
+last sentence of each paragraph and section, and for the essay's ending: that
+is where a premise of your own gets in unnoticed. A limit, "this does not show
+that it is so", is never written as "it is not so". Put every case to the text's own
 definitions.
 
 Set your section beside `{FIXED}` and compare them line by line: the claim,
@@ -286,6 +297,7 @@ there as unsourced is marked `[cite]` in the text.
 
 ## Changes
 
+- v8 (2026-12-25): the check on first and last sentences, and on limits.
 - v7 (2026-12-25): the given version first, from the outline and the entries
   as they stand, and proposals after it, checked and decided before any goes
   in. The owner: the writer had been left too free. Under v4 to v6 a writer
