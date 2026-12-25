@@ -8,7 +8,7 @@ summary: refreshing an executive summary so its third section says where its lin
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Refresh an executive summary to ADR-199: its third section, "Its standing",
   becomes "Where it is weak", read off warrant, evidence and objection; wording
   elsewhere that hung on a status the record has since changed is corrected.'

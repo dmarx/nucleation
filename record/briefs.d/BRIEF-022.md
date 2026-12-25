@@ -9,7 +9,7 @@ summary: taking status-change notes and no-relation reading notes off the entrie
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Take the two kinds of dated note that are upkeep off the entries they
   are written on: a note reporting the entry''s own status change, whose reason
   goes to status_note, and a note recording that a reading has no relation to the

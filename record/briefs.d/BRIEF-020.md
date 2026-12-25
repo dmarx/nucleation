@@ -7,7 +7,7 @@ summary: drafting rewordings, for the owner to choose, of entries a note found o
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: 'Draft rewordings, for the owner to choose from, of entries a dated note
   found overstated or wrong and whose restatement waits on the owner. Read-only:
   proposes, never edits.'

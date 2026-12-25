@@ -7,7 +7,7 @@ summary: reading one segment of a long exchange into an idea ledger
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Read one segment of a long exchange in full and return an idea ledger with
   a gaps column, a fidelity audit of the codes it leans on, and the owner's ideas
   quoted.

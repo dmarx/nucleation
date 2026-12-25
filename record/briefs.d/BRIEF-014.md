@@ -8,7 +8,7 @@ summary: labelling a sample of the record's dated notes by what each does for it
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Label a sample of the record's dated notes by what each does for the entry
   it is written on, blind to the lead's classifier, so the classifier's kinds can
   be checked by hand (LEAD-502, plan step 1).

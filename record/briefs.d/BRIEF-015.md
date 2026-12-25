@@ -8,7 +8,7 @@ summary: inferring from the record's neighbourhood which of a set of alternative
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: 'For a set of alternatives filed for the owner to choose between, read
   the record''s neighbourhood and say which the owner''s own stated views favour,
   with the evidence. Read-only: it infers a lean, it does not choose.'

@@ -7,7 +7,7 @@ summary: writing a line's executive summary from its line view
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Write a line's executive summary from its generated line view and the entries,
   with a black-sheep section, under ADR-162.
 used:

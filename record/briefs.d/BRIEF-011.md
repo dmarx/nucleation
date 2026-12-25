@@ -8,7 +8,7 @@ summary: drafting a manuscript's outline for the owner to workshop before any pr
 revision: 3
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Draft a manuscript's outline (write-manuscript step 2a, ADR-166), seeded
   from its audited motivating draft and the owner's rulings, with every step mapped
   to the entry that holds it, for the owner to workshop before any prose.

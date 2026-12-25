@@ -7,7 +7,7 @@ summary: re-checking a summary's black-sheep section under the corrected test
 revision: 5
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Re-check an existing summary's black-sheep section under the corrected
   test (ADR-162 v3), rewriting the section in place without touching the summary's
   other sections.

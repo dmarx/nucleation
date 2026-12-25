@@ -9,7 +9,7 @@ summary: doing the filing work a lead names, a claim, distinction, question or s
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Do the filing a lead names, when the work is filing work an agent may do
   (a claim, distinction, question or proposed study to file, an entry to revise,
   entries to integrate into a synthesis), and say what was filed so the lead can
