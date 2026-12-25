@@ -111,3 +111,4 @@ Taken from this outline, A33's plan and the entries, with nothing added
 
 - v1, 2026-12-23: seeded from A33 Essay II, with A22–A25, A34 §5–§6 and A37. Not yet workshopped.
 - v2, 2026-12-24: "What is fixed" added by extraction (BRIEF-011, 3a), for the pilot of the revised brief. No section changed.
+- 2026-12-25: the second draft proposes four changes to "What is fixed", listed in the README. None is made here until the owner rules.

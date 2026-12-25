@@ -6,9 +6,66 @@
 
 The work is WORK-007, slug `who-gets-to-say-stop`. It is a planned essay of 6,000 words. Its argument is that an organization's operative perspective is partly constituted by the maintained relations through which evidence becomes credible, objections become consequential and decisions stay revisable. An organization can therefore hold accurate information and still be unable to act on it.
 
-**Status:** first draft, 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).
+**Status: second draft, 2026-12-25.** Written from scratch as the pilot of
+the revised instructions (ADR-tmpd6ehf, BRIEF-027, BRIEF-030), at the owner's
+word of 2026-12-24: "try again piloting on a different work to see how we do
+from scratch". The writer did not open the first draft. About 12,300 words
+without references. Follows OUTLINE v2, whose "What is fixed" the writer was
+held to.
 
-**The draft.** Chapter files `00-introduction.md` to `06-why-corrections-do-not-last.md` are the first draft of the essay, written by Claude from OUTLINE v1, the entries it cites and the motivating turns. Before the draft, the exchange had a plan, not prose: A33 gave a thesis, six sections with word budgets, "the crucial comparative move", the objection and resources, and ranked this essay first to write. Its material was treated in prose in the four source turns the plan condenses (A22–A25), in the manuscript that replaced the plan (A34 §5 and §6, in `../organization-of-perspective/motivating/A34-manuscript-text.md`), and in one later turn (A37). The draft quotes those only as the exchange's and argues from the entries.
+## The second draft
+
+| File | Contents |
+|---|---|
+| `00-introduction.md` | Title and abstract |
+| `01-` to `05-` | Sections 1 to 5 |
+| `06-why-corrections-do-not-last.md` | Section 6, the conclusion, and the References for the whole |
+| `notes/writer.md` | The writer's notes: changes proposed to the argument, standings, voices, joins, sources and how much of each was read |
+| `notes/argument-check-1.md`, `-2.md` | Comparisons of the text with the outline. The second was blind until its first step was saved. Both read earlier versions |
+| `notes/factcheck-*.md` | The fact-checks. All but the last read an earlier version |
+| `REVIEW-2026-12-24.md` | The cold read, of an earlier version |
+
+### Changes proposed to the argument, for the owner
+
+The text makes the first two of these in part, because the sources do not
+bear out the outline. The rest of the argument is as the outline has it.
+
+1. **What crew resource management shows.** Outline: it "made dissent
+   consequential without abolishing command", and an urgent contribution gets
+   "a route to becoming decisive". No source says this. The sentence is
+   A25's, and CASE-127 and LIT-1386 say that Helmreich and colleagues do not
+   argue it. The text gives it as the reform's aim, and shows a rule, the
+   go-around call, that does give such a route while the captain keeps
+   command.
+2. **What Challenger to Columbia shows.** Outline: "A correction recorded and
+   not maintained". Proposed: "A correction made in part, then partly undone,
+   and all the while a source of confidence". The Board says that the 1986 safety
+   office never had direct authority, and that the programme's management
+   went to headquarters, back in 1996 and to headquarters again in 2002.
+   CLAIM-422 names that office as its case of a capacity that eroded, so it
+   and CASE-138 would each need a note.
+3. **Authority to interrupt** is "a further condition with no fixed place in
+   the order", held by CLAIM-740. The outline cites CLAIM-732.
+4. **"Maintained"** should be said to mean that a relation would be honoured,
+   not that it has been used. The text takes it so.
+
+### Other points for the owner
+
+5. The outline's definition of an operative practical perspective already
+   counts authority relations in, so "indispensable" is close to true by
+   definition. The text says this openly in section 2.
+6. Section 6 answers one objection the outline does not have: at Challenger
+   the people who held the power to stop judged badly. The answer is new.
+7. Read only as abstracts: Berenholtz 2004, Bion 2013, Salas 2006, Marsteller
+   2012, Sendelbach and Funk 2013.
+8. Sources with no entry are listed in `notes/writer.md`, for filing, with
+   wording found stale in CASE-127, CASE-135, CASE-138 and CLAIM-1211.
+
+## The first draft's record
+
+What follows was written for the draft of 2026-12-23. Its section numbers,
+joins and gap check refer to that text. The sources and the owner's requests
+still hold.
 
 ## Sources
 
