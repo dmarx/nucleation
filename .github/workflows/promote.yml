@@ -34,7 +34,7 @@ jobs:
       contents: write
     outputs:
       ahead: ${{ steps.ahead.outputs.count }}
-      sha: ${{ steps.generate.outputs.sha }}
+      sha: ${{ steps.publish.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,10 +59,10 @@ jobs:
           python-version: "3.12"
       - name: Lint the merged tree before it reaches main
         if: steps.ahead.outputs.count != '0'
-        uses: dmarx/luria/actions/lint@2.5.0
+        uses: dmarx/luria/actions/lint@3.0.0
         with:
           # luria.yaml names the `luria-sources` extension (LU-ADR-164).
-          pip-spec: luria==2.5.0 git+https://github.com/dmarx/luria@2.5.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
       - name: Push the promotion
         if: steps.ahead.outputs.count != '0'
         run: git push origin HEAD:main
@@ -74,12 +74,37 @@ jobs:
       - id: generate
         name: Concretize and repair the promoted tree
         if: steps.ahead.outputs.count != '0'
-        uses: dmarx/luria/actions/generate@2.5.0
+        uses: dmarx/luria/actions/generate@3.0.0
         with:
-          pip-spec: luria==2.5.0
+          pip-spec: luria==3.0.0
           concretize: "true"
           views: "false"
           verify: "false"
+      # The files mantle publishes into the record (views.yaml `files`: the
+      # style guide, and the briefs and their index), written from the
+      # commit just concretized and committed as the bot, where merges
+      # serialize (the decisions of 2026-12-24 that the style guide and the
+      # briefs are files mantle publishes). Pinned to a mantle
+      # commit, so a change there reaches this record by a pull request.
+      - uses: dmarx/mantle/publish@f881392b285d121841ba92926fa975a1d4364ea5
+        if: steps.ahead.outputs.count != '0'
+        with:
+          mode: write
+      # `add -A`: a file mantle writes for the first time is one git has
+      # never seen.
+      - id: publish
+        if: steps.ahead.outputs.count != '0'
+        run: |
+          git add -A
+          if git diff --staged --quiet; then
+            echo "sha=${{ steps.generate.outputs.sha }}" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -qm "docs: publish mantle files [skip ci]"
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   lint:
     needs: promote
@@ -92,9 +117,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@2.5.0
+      - uses: dmarx/luria/actions/lint@3.0.0
         with:
-          pip-spec: luria==2.5.0 git+https://github.com/dmarx/luria@2.5.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
 
   back-merge:
     # Staging takes main's permanent codes and views. Docs does the same
