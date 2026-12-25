@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 4
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -41,7 +41,16 @@ used:
     revision built on it and qualified the thesis, and an open question was
     answered. "More liberties were taken here than should have been
     permitted." The brief had asked for the strongest argument and never said
-    which parts of it were given. v4 answers this.
+      which parts of it were given. v4 answers this.
+- date: '2026-12-25'
+  pr: the pull request piloting who-gets-to-say-stop
+  outcome: >-
+    v4, one whole essay written from scratch by one writer. The thesis and
+    terms stayed as the outline had them, and the writer took four changes to
+    the owner in the notes. The fact-checks found 14 errors, nearly all in
+    sentences written around an exact quotation or a correct figure. Two of
+    the outline's cases did not show what it said they showed. v5 answers the
+    first, BRIEF-011 the second.
 ---
 
 # BRIEF-027: Write a section of a manuscript
@@ -117,6 +126,9 @@ notes. They are not a model for the prose.
      fails, or replaced, or reported. The test is not adjusted to it. Fix how the cases
      are chosen before looking at how they come out.
    - **Work every worked example.** Compute it, or walk through each step.
+   - **Check the sentence, not only the quotation in it.** Read the page
+     around each quotation and figure. What is it about, whose finding is it,
+     what does the next sentence take back, and what is it not a count of?
    - **Read past the part of a case you want.** What happened next, who
      lost, and who disputes the account.
 4. **Write it straight through, from the moves, with the sources closed.**
@@ -225,8 +237,14 @@ there as unsourced is marked `[cite]` in the text.
   contracts-we-become). A suggestion the record called "not settled" became
   the definition, and it excluded several of the essay's own cases.
 
+- **A true figure or an exact quotation in a false sentence** (v4): a rule
+  quoted without the sentence that qualifies it, a count of one thing used as
+  a count of another.
+
 ## Changes
 
+- v5 (2026-12-25): check the sentence around the quotation. After the pilot on
+  who-gets-to-say-stop.
 - v4 (2026-12-24): the outline fixes the argument; the writer makes the case
   for it, and proposes changes in the notes. After the owner's reading.
 - v3 (2026-12-24): run the test the section proposes, compute the worked
