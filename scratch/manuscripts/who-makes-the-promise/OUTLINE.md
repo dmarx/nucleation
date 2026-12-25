@@ -145,3 +145,4 @@ difficulty to an opponent):
 
 - v1, 2026-12-23: seeded from A33 Essay IV, with A28 and A34 §8, and later entries marked as candidate extensions. Not yet workshopped.
 - v2, 2026-12-25: "What is fixed" added by extraction, for the second draft. Checked the same day (`notes/sources-cases.md`, `notes/sources-theory.md`): five facts corrected here, three questions put to the owner.
+- 2026-12-25: second draft written. Six points for the owner are in the README. None is made here until the owner rules.

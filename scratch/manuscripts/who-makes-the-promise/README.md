@@ -6,11 +6,68 @@
 
 The work is WORK-009, slug `who-makes-the-promise`. It is a planned essay of 6,000 words. It asks who makes an international commitment when the government that made it is replaced. Legal continuity makes the commitment the state's. Whether it lasts depends on processes running on different timescales, which reproduce, contest and transform the authority through which it is enacted. The Paris Agreement is the case.
 
-**Status:** first draft, 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).
+**Status: second draft, 2026-12-25.** Written from scratch, at the owner's
+word: "let's try another essay. integrate process improvements as you see
+fit." The writer did not open the first draft. About 10,100 words without
+references. Follows OUTLINE v2, whose "What is fixed" was checked against
+published sources before anything was written.
 
-The owner, 2026-12-23: "outlines were already heavily workshopped in the associated chatgpt discussions. we should have enough prior work done that we can move forward and draft prose for all works." And on length: "length is not a concern. I'd prefer long and thorough over short and lossy." The draft is written from `OUTLINE.md` (v1) and the record's entries. The exchange's turns are quoted only where marked. It has not yet had an independent review (write-manuscript step 7) or a fact-check.
+## The second draft
 
-Before this draft, the exchange had a plan, not prose: A33 gave a thesis, six sections with word budgets, "Established theory it must confront", "The normative problem", the objection and resources, and ranked the essay fourth, as "likely to require the most additional research in international law and political theory". Its material is treated in prose in one source turn (A28) and in the manuscript that replaced the plan (A34 §8, in `../organization-of-perspective/motivating/A34-manuscript-text.md`). Both are ChatGPT's.
+| File | Contents |
+|---|---|
+| `00-introduction.md` | Title and abstract |
+| `01-` to `05-` | Sections 1 to 5 |
+| `06-agency-without-one-continuous-political-will.md` | Section 6, the conclusion, and the References for the whole |
+| `notes/sources-cases.md`, `notes/sources-theory.md` | The checks of the outline, before drafting |
+| `notes/writer.md` | The writer's notes, for the revised text |
+| `notes/argument-check.md`, `-2.md` | The text against the outline. The first step of the first was blind. It read the version before the revision |
+| `notes/factcheck-*.md` | The fact-checks. `-1-3` and `-4-6` read the version before the revision, `-final` what the revision changed |
+| `REVIEW-2026-12-25.md` | The cold read, of the version before the revision |
+
+The lead applied the last two checks' corrections (16 small ones), and
+nobody has checked the text since.
+
+### For the owner
+
+The text leaves items 2 to 6 open.
+
+1. **In the text already.** The state answers for a commitment "while it is a
+   party, and for whatever its terms preserve after that". The outline stops
+   at "party". Italy's case in section 5 needs the longer form.
+2. **The thesis is close to true by definition.** Proposed: with interests
+   and treaty terms held fixed, whether a commitment outlasts a change of
+   government varies with who carries it, and it fails if replacing them
+   makes no difference. Panama, where an opponent kept the treaties, is the
+   first hard case.
+3. **Timescales.** Do they explain more than the institutions that give them
+   effect? In the two exits from Paris neither horizon changed, only how they
+   overlapped.
+4. **Where section 5 ends.** The outline ends on two sets of conditions,
+   neither preferred. The text also asks of its cases "by whom, in what
+   respect, by what route, and at whose expense" a commitment can be revised.
+   Should that be the conclusion?
+5. **Is correcting how a commitment is performed**, as in Kentucky, a third
+   way besides keeping and leaving?
+6. **States, or the United States?** Most of the cases are American, and the
+   text says so.
+
+**Before publication.** Fleming 2020a is quoted through a thesis (Preuth
+2021), since no lawful copy would open. The alliance studies and Choi et al.
+2024 were read as abstracts. The drivers' and hauliers' arguments in section
+4 are constructed.
+
+**Errors in the record.** CLAIM-423 names Tsebelis's veto players where A28
+describes nested games. Its own statement, that horizons affect which
+component "holds authority over the others", sits badly with its "Speed
+confers nothing by itself".
+
+## The first draft's record
+
+What follows was written for the draft of 2026-12-23, and its section
+numbers, joins and gap check refer to that text. The sources and the owner's
+requests still hold. The dates of the Paris case, unchecked there, are now
+checked.
 
 ## Sources
 

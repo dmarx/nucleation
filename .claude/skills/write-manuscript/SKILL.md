@@ -383,7 +383,10 @@ is followed by a review of those entries' standing.
 - **First, is it the argument that was asked for?** A reader who did not
   write it compares the text with the outline's "What is fixed" (the brief
   `manuscript-argument-check`, BRIEF-030). Differences go back to the writer
-  before anything else is checked. Run it again after every revision: in
+  before anything else is checked. It asks of each
+  open question whether the text answers it, and does not take the writer's
+  notes for it: in who-makes-the-promise the notes said "not adopted" of three
+  answers the text had given. Run it again after every revision: in
   contracts-we-become the revision moved the thesis further than the draft
   had.
 - **Then a reader with only the text.** Before any check against the
