@@ -2,13 +2,86 @@
 
 # Outline: The Self Without a Sovereign
 
-Version 1, 2026-12-23. Seeded from A33's plan for Essay I (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, and its objection. Each section also draws on A34 §2, §3 and §9.3 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and on the source turns. It is extended with the later members from "Explain First Contact RL" as a seventh section. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
+Version 2, 2026-12-25. Seeded from A33's plan for Essay I (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, and its objection. Each section also draws on A34 §2, §3 and §9.3 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and on the source turns. It is extended with the later members from "Explain First Contact RL" as a seventh section. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
 
 **Voices.** The owner's: the illusion-of-unity thesis (U26; filed, as A26 restricted it, in a note on CLAIM-355), selves as organizational perspectives (U31; CLAIM-417), the team as a pseudo-self (FC U10; CLAIM-1133), and CLAIM-355 itself (U26 and U27 of 2026-10-17). ChatGPT's: A33's thesis and structure, A26's four continuities, A31's and A32's distinctions, A34's text, and FC A15, A21 and A22. The record's: the entries, several of which file ChatGPT's wording and say so.
 
 **Central thesis (A33, ChatGPT's):** "Many functions traditionally attributed to a unified self are better explained through historically organized, partially overlapping perspectives. Such perspectives can coordinate action, maintain commitments, reproduce dispositions, and represent themselves as belonging to a single owner without requiring that owner to exist as an additional executive entity." The record's nearest holdings are CLAIM-417 (Proposed, the owner's) and CLAIM-355 (Active).
 
 **What it must establish (A33):** three claims. First, "organized interpretation and coordinated action do not entail a single executive controller". Second, "a self-model can be causally important while misrepresenting how control is actually distributed". Third, "some of the processes constituting a person's practical perspective are formed through participation in social institutions and traditions". The record holds these as CLAIM-261 (Active), with CLAIM-027 (Active); CLAIM-355 (Active); and only the sources for the third (LIT-1377, LIT-1367, both Active), not a claim.
+
+---
+
+## What is fixed
+
+Taken from A33's plan, this outline's own steps below, and the entries as
+they stood on 2026-12-25. Nothing new is put in. Writers are held to it
+(ADR-tmpd6ehf). The outline says what a step does in the essay; the entry
+says what the idea is. **[D]** marks what only ChatGPT's turns say.
+
+**Thesis.** "Many functions traditionally attributed to a unified self are
+better explained through historically organized, partially overlapping
+perspectives. Such perspectives can coordinate action, maintain commitments,
+reproduce dispositions, and represent themselves as belonging to a single
+owner without requiring that owner to exist as an additional executive
+entity." Its strength: "many functions", and "better explained" is proposed
+and not won. CLAIM-417's defeater is live: habitus and transposable schemas
+may explain the same things with fewer assumptions, and nothing yet shows
+otherwise (ARG-025). The essay says so in its own voice. It is not a claim
+that there is no self, no person or no experience.
+
+**What it must establish.** (1) "Organized interpretation and coordinated
+action do not entail a single executive controller." (2) "A self-model can be
+causally important while misrepresenting how control is actually distributed."
+(3) "Some of the processes constituting a person's practical perspective are
+formed through participation in social institutions and traditions."
+
+| Term | Meaning, as the entry has it | It is not |
+|---|---|---|
+| Organizational perspective (TERM-072, 1) | A realized regime of interpretation, in which what is available, what it signifies and what it can do are mutually conditioned. Its interpretations answer to one another "without having to agree" | An agent, a self, or a subject of experience (CLAIM-418) |
+| Represented perspective (TERM-072, 2) | A system's model of its own standpoint | The represented owner. Either can be right while the other is wrong |
+| Represented owner (TERM-072, CLAIM-355) | A single, indivisible, further subject to whom the standpoint is attributed. This is what is constructed | The organization, its integrated response, or the self-model, all of which are real |
+| The senses of "self" (TERM-045) | Subject; dispositional; persisting; narrative; self-governing; integrated; presented. A "modeled" sense is noted there and not added | One property with several aspects |
+| Self-governance (CLAIM-424, CLAIM-284) | An organization's capacity to make the conditions of its own interpretation and action available for examination and revision | What makes something a perspective. Governing well |
+| Habitus, repertoire (CLAIM-417) | Habitus: dispositions laid down in persons (Wacquant). Repertoire: a kit from which strategies of action are built (Swidler), and not dispositional | The same thing. The entry corrects turns that pair them |
+| Pseudo-self (TERM-166) | An organization of several perspectives and several people that reproduces "some of the integration, persistence, and adaptive governance associated with selves" | A claim that it has a subject of experience |
+| Singularity (TERM-161) | Of carrier, of organization, or of subject: three different things | Unity |
+
+| Section | Its claim |
+|---|---|
+| 1 | Wearing's case separates four continuities: of skill, of short-horizon organization, of autobiography, and of experienced ownership of one's past. The question: which forms of regulation need remembered experience, and which can be kept up by skill, disposition, present context and outside support? |
+| 2 | "Self" is several questions. "Unity" hides this. What is illusory, if anything is, is a single executive or substantial owner. Whether experience is unified is a separate question, and stays open |
+| 3 | The processes behind a judgement are not petitioners before one judge. Which governs depends on maintained relations among them: access, precedence, jurisdiction, suspension (CLAIM-027). One can act as one while divided (CLAIM-261). They are not little persons |
+| 4 | Dispositions are acquired in social worlds, are layered, and can conflict, so that a person's conflict can be one among the worlds they carry. Others' judgements enter too. Self-governance keeps access to them and makes their authority depend on their grounds (CLAIM-425), except where a judgement's spread helps to make it true (CLAIM-426) |
+| 5 | The binding of a response can be real while the single owner it is attributed to is a construction. An error, where there is one, belongs to whatever adopts the representation. Compression is not falsehood. A mature organization treats its self-model as one perspective on its activity |
+| 6 | "Organizational perspective" does not rename the self. Several can be in one person, and one can span several persons. Integration, ownership, agency, self-governance and being a subject are kept apart. The replacement is not yet won |
+| 7 | A team's members are separable places to intervene, and need not be separable perspectives (CLAIM-1128, CLAIM-1039). So a team is a model on which claims about self-like organization can be tested. Self-like unity needs no single overarching perspective (CLAIM-1019) |
+
+| Main case | To show | Not to show |
+|---|---|---|
+| Clive Wearing (CASE-137) | The four continuities come apart in one person | That his present experience is not unified. That he was not conscious when he says he was not. That he learned new music |
+| The reluctant and the absorbed writer (CASE-013, CASE-051) | Acting as one with, and without, a remaining division | How a divided agent comes to act as one |
+| The engineer whose perspectives disagree (constructed, A32) **[D]** | One person can become more capable by keeping several partly incompatible perspectives | How often this is so |
+| The imagined owner (CASE-376, CLAIM-971; a simulation) | A single-owner self-model can match behaviour exactly and still name the wrong cause | That people have such a self-model. The modeller wrote it |
+| Two researchers with one method (constructed, A21) **[D]** | One perspective can cross two people | |
+
+**Left open.** Whether experience is unified, and whose it is. Whether what is
+felt and who it is attributed to come apart (QUESTION-442). When a perspective
+is *of* an agent and not only an influence on it (QUESTION-260). Which
+continuities a person needs in order to govern their own change
+(QUESTION-256). What must continue when every member is replaced
+(QUESTION-118). Which of two readings of the owner's thesis on teams is meant:
+separable because the members are, or in every sense (CLAIM-1133). The text
+gives both and picks neither.
+
+**Not claimed.** A solution to consciousness or to personal identity. That
+every unified self-description is false. That a firm or a team feels. That
+perspectives are agents. That this is a new sociology.
+
+**Where the outline below is older than the entries**, the entries win:
+§3 calls the "Self" of Internal Family Systems the picture the essay argues
+against, from a title only (read THEORY-409); §4 pairs habitus and repertoire;
+§1's sources for Wearing were not read in full.
 
 ---
 
@@ -70,3 +143,4 @@ Version 1, 2026-12-23. Seeded from A33's plan for Essay I (`motivating/A33-plan.
 ## Log
 
 - v1, 2026-12-23: seeded from A33 Essay I, with A26, A31, A32, A34 §2/§9.3 and FC A15, A21 and A22. Not yet workshopped.
+- v2, 2026-12-25: "What is fixed" added, from the plan, the steps and the entries as they now stand. Not yet checked against sources.
