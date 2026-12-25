@@ -2,13 +2,71 @@
 
 # Outline: Who Makes the Promise When Governments Change?
 
-Version 1, 2026-12-23. Seeded from A33's plan for Essay IV (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, the theory it must confront, its normative problem and its objection. Each section also draws on A34 §8 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and the source turn A28, and it marks where later entries could extend it. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
+Version 2, 2026-12-25. Seeded from A33's plan for Essay IV (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, the theory it must confront, its normative problem and its objection. Each section also draws on A34 §8 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and the source turn A28, and it marks where later entries could extend it. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
 
 **Voices.** The owner's: the thesis that political timescales interact to make "amorphous collectives of varying orders and degrees of coupling" (U28; CLAIM-423). ChatGPT's: the thesis as A33 states it, the Paris example, the constructed cases, the normative problem and A34's text. The record's: the entries.
 
 **Central thesis (A33, ChatGPT's):** "A state's international commitments are maintained through overlapping political and institutional processes operating on different timescales. Legal continuity makes commitments attributable to the state, but their practical durability depends on how those processes reproduce, contest, and transform the perspectives and authority relations through which the commitments are enacted." The record holds its core as CLAIM-423 (Active): components that change at different speeds "are not only nested by timescale", their horizons affect which forms of influence each can keep, "so a state can stay continuous as an actor while the organization producing its positions changes under it".
 
 **The distinction it claims (A33):** "**continuous legal authorship, changing operative governance, and the normative authority of commitments across political succession**".
+
+---
+
+## What is fixed
+
+Taken from A33's plan, A28, A34 §8 and CLAIM-423, with nothing new put in.
+Writers are held to it (ADR-tmpd6ehf). **[D]** marks what only ChatGPT's
+draft says, until a source bears it out.
+
+**Thesis.** "A state's international commitments are maintained through
+overlapping political and institutional processes operating on different
+timescales. Legal continuity makes commitments attributable to the state, but
+their practical durability depends on how those processes reproduce, contest,
+and transform the perspectives and authority relations through which the
+commitments are enacted." Its strength: a claim about what durability depends
+on. It is not a claim that commitments are usually kept or usually broken,
+nor that domestic politics matters abroad, which is well known.
+
+**What the essay adds** to the known theories: "the distinction between
+continuous legal authorship, changing operative governance, and the normative
+authority of commitments across political succession".
+
+| Term | Meaning | It is not |
+|---|---|---|
+| Continuous legal authorship | The state stays the party that made the commitment, whoever governs | Agreement by the present government |
+| Changing operative governance | Which coalitions, offices and professions in fact produce, carry out and contest the commitment, and with what authority | The legal party |
+| Normative authority across succession | Whether, and why, the commitment ought to bind a government or a public that did not make it | Legal validity, or being enforced |
+| Practical durability | The commitment goes on being carried out through changes of government | Being in force on paper |
+| Reliability and legitimacy | What lets partners count on a commitment; what justifies its going on | Two ends of one scale |
+| Timescale | The horizon on which a component changes. It affects which kinds of influence the component can build up, use and keep, "under specified institutional arrangements" (CLAIM-423) | A source of authority. "Speed confers nothing by itself" |
+
+| Section | Its claim |
+|---|---|
+| 1 | One state accepted, left, rejoined and left the same agreement. "The United States changed its policy" is "not false", and it hides the relations through which the changes came about |
+| 2 | Existing accounts already deny that the state is one chooser. The essay grants them and asks which continuity each establishes when it says "the state" promises |
+| 3 | The components of political organization run on different clocks, which interact and are not simply stacked. Fast ones can hold authority over slow ones, and slow over fast |
+| 4 | Those who made a commitment, those bound by it, those who carry it out and those affected need not be the same. That it is carried out does not show that the original preferences persist. A commitment can make its own supporters, and its own opponents |
+| 5 | "The conditions that make commitments reliable" are distinct from "those that make their continuation legitimate". What makes a commitment durable can be what makes it hard to correct. Neither is preferred outright |
+| 6 | Legal responsibility, causal governance and political legitimacy need not have one bearer. The state's legal agency is real: "the phenomenon to explain, not an illusion to dispel" |
+
+| Main case | To show | Not to show |
+|---|---|---|
+| The United States and the Paris Agreement, 2016 to 2026 | One legal party while policy reversed; the legal steps ran on the agreement's clock, not the elections' | That the withdrawals were unlawful or unwise, or what they did to emissions |
+| Versailles in the Senate | Who negotiates is not who can commit **[D]** | A general theory of ratification |
+| The treaty with three authors (constructed) | Author, bound party, administrators and affected public come apart | Anything about how often this happens |
+| The agreement that makes its own constituency (constructed) | Later politics is partly a product of the commitment | That this always favours the commitment |
+| A person's earlier plan binding later conduct | The limit of the analogy: later generations are other people, not phases of one mind | |
+
+**Left open.** Whether authority goes with the slower component, the faster
+or neither (QUESTION-440). When a coalition is an agent in its own right
+(QUESTION-093). What standard makes a revision warranted (QUESTION-087).
+Whether timescales explain more than the institutional arrangements that
+give them effect.
+
+**Not claimed.** A general account of the legitimacy of treaties, or of
+representation across generations. A theory of foreign policy. That the
+state is a fiction. That long-lived institutions have authority because they
+are long-lived.
 
 ---
 
@@ -63,3 +121,4 @@ Version 1, 2026-12-23. Seeded from A33's plan for Essay IV (`motivating/A33-plan
 ## Log
 
 - v1, 2026-12-23: seeded from A33 Essay IV, with A28 and A34 §8, and later entries marked as candidate extensions. Not yet workshopped.
+- v2, 2026-12-25: "What is fixed" added by extraction, for the second draft. To be checked against published sources before drafting.
