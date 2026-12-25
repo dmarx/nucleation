@@ -47,12 +47,12 @@ fields:
   status:
     display: pill
     colors:
-      - group: retired
-        color: "#8a8478"
-      - group: undecided
-        color: "#b07d1a"
-      - group: citable
-        color: "#3b7d3a"
+    - group: retired
+      color: "#8a8478"
+    - group: undecided
+      color: "#b07d1a"
+    - group: citable
+      color: "#3b7d3a"
   tags:
     display: pill
     palette: categorical
@@ -142,6 +142,96 @@ files:
 # the record's tables (`docs`: one row per document, its frontmatter as
 # JSON; `nodes`: each document's `path`) and lays its rows out as a table,
 # a list, or sections grouped by a column.
+  lit-index:
+    layout: scheme-index
+    scheme: LIT
+    output: docs/literature/README.md
+  note-index:
+    layout: scheme-index
+    scheme: NOTE
+    output: docs/notes/README.md
+  theory-index:
+    layout: scheme-index
+    scheme: THEORY
+    output: docs/theory/README.md
+  adr-index:
+    layout: scheme-index
+    scheme: ADR
+    output: docs/decisions/README.md
+  question-index:
+    layout: scheme-index
+    scheme: QUESTION
+    output: docs/questions/README.md
+  claim-index:
+    layout: scheme-index
+    scheme: CLAIM
+    output: docs/claims/README.md
+  case-index:
+    layout: scheme-index
+    scheme: CASE
+    output: docs/cases/README.md
+  term-index:
+    layout: scheme-index
+    scheme: TERM
+    output: docs/terms/README.md
+  arg-index:
+    layout: scheme-index
+    scheme: ARG
+    output: docs/arguments/README.md
+  lead-index:
+    layout: scheme-index
+    scheme: LEAD
+    output: docs/leads/README.md
+  distinction-index:
+    layout: scheme-index
+    scheme: DISTINCTION
+    output: docs/distinctions/README.md
+  postmortem-index:
+    layout: scheme-index
+    scheme: POSTMORTEM
+    output: docs/postmortems/README.md
+  retro-index:
+    layout: scheme-index
+    scheme: RETRO
+    output: docs/retrospectives/README.md
+  synthesis-index:
+    layout: scheme-index
+    scheme: SYNTHESIS
+    output: docs/syntheses/README.md
+  work-index:
+    layout: scheme-index
+    scheme: WORK
+    output: docs/works/documents/README.md
+  exec-index:
+    layout: scheme-index
+    scheme: EXEC
+    output: docs/summaries/README.md
+  sec-index:
+    layout: scheme-index
+    scheme: SEC
+    output: docs/passages/README.md
+  brief-index:
+    layout: scheme-index
+    scheme: BRIEF
+    output: docs/briefs/documents/README.md
+  argued_for:
+    layout: outline
+    patterns:
+    - argued_for
+    - argued_for_undercut
+    output: docs/arguments-by-conclusion.md
+  curation-books:
+    layout: journal-book
+    journal: curation
+    output: docs/curation
+  workbench-books:
+    layout: journal-book
+    journal: workbench
+    output: docs/workbench
+  devlog-books:
+    layout: journal-book
+    journal: devlog
+    output: docs/devlog
 queries:
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
