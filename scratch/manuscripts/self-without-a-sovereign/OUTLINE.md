@@ -27,7 +27,7 @@ owner without requiring that owner to exist as an additional executive
 entity." Its strength: "many functions", and "better explained" is proposed
 and not won. CLAIM-417's defeater is live: habitus and transposable schemas
 may explain the same things with fewer assumptions, and nothing yet shows
-otherwise (ARG-025). The essay says so in its own voice. It is not a claim
+otherwise (ARG-025); or the change may be mere relabelling. The essay says so in its own voice. It is not a claim
 that there is no self, no person or no experience.
 
 **What it must establish.** (1) "Organized interpretation and coordinated
@@ -38,38 +38,40 @@ formed through participation in social institutions and traditions."
 
 | Term | Meaning, as the entry has it | It is not |
 |---|---|---|
-| Organizational perspective (TERM-072, 1) | A realized regime of interpretation, in which what is available, what it signifies and what it can do are mutually conditioned. Its interpretations answer to one another "without having to agree" | An agent, a self, or a subject of experience (CLAIM-418) |
+| Organizational perspective (TERM-072, 1) | A realized regime of interpretation, in which what is available, what it signifies and what it can do are mutually conditioned. Its interpretations answer to one another, which "does not mean agreeing" | An agent, a self, or a subject of experience (CLAIM-418) |
 | Represented perspective (TERM-072, 2) | A system's model of its own standpoint | The represented owner. Either can be right while the other is wrong |
-| Represented owner (TERM-072, CLAIM-355) | A single, indivisible, further subject to whom the standpoint is attributed. This is what is constructed | The organization, its integrated response, or the self-model, all of which are real |
+| Represented owner (TERM-072, CLAIM-355) | A single, indivisible, further subject to whom the standpoint is attributed. This is what is constructed, where it does not match how control is distributed | The organization, its integrated response, or the self-model, all of which are real |
 | The senses of "self" (TERM-045) | Subject; dispositional; persisting; narrative; self-governing; integrated; presented. A "modeled" sense is noted there and not added | One property with several aspects |
-| Self-governance (CLAIM-424, CLAIM-284) | An organization's capacity to make the conditions of its own interpretation and action available for examination and revision | What makes something a perspective. Governing well |
+| Self-governance (CLAIM-424) | An organization's capacity to make the conditions of its own interpretation, evaluation and action available for effective examination and revision | What makes something a perspective. Governing well. Handling others' judgements well (CLAIM-425), which is a lesser thing |
 | Habitus, repertoire (CLAIM-417) | Habitus: dispositions laid down in persons (Wacquant). Repertoire: a kit from which strategies of action are built (Swidler), and not dispositional | The same thing. The entry corrects turns that pair them |
-| Pseudo-self (TERM-166) | An organization of several perspectives and several people that reproduces "some of the integration, persistence, and adaptive governance associated with selves" | A claim that it has a subject of experience |
+| Pseudo-self (TERM-166) | A causally integrated organization of several perspectives and several separately addressable people that reproduces "some of the integration, persistence, and adaptive governance associated with selves" | A claim that it has a subject of experience |
 | Singularity (TERM-161) | Of carrier, of organization, or of subject: three different things | Unity |
 
 | Section | Its claim |
 |---|---|
-| 1 | Wearing's case separates four continuities: of skill, of short-horizon organization, of autobiography, and of experienced ownership of one's past. The question: which forms of regulation need remembered experience, and which can be kept up by skill, disposition, present context and outside support? |
+| 1 | Wearing's case separates skill and short-horizon organization, which he kept, from autobiography and the experienced ownership of his past, which he largely lost. The last two are different things, but his case does not separate them. The question: which forms of regulation need remembered experience, and which can be kept up by skill, disposition, present context and outside support? |
 | 2 | "Self" is several questions. "Unity" hides this. What is illusory, if anything is, is a single executive or substantial owner. Whether experience is unified is a separate question, and stays open |
-| 3 | The processes behind a judgement are not petitioners before one judge. Which governs depends on maintained relations among them: access, precedence, jurisdiction, suspension (CLAIM-027). One can act as one while divided (CLAIM-261). They are not little persons |
-| 4 | Dispositions are acquired in social worlds, are layered, and can conflict, so that a person's conflict can be one among the worlds they carry. Others' judgements enter too. Self-governance keeps access to them and makes their authority depend on their grounds (CLAIM-425), except where a judgement's spread helps to make it true (CLAIM-426) |
-| 5 | The binding of a response can be real while the single owner it is attributed to is a construction. An error, where there is one, belongs to whatever adopts the representation. Compression is not falsehood. A mature organization treats its self-model as one perspective on its activity |
+| 3 | The processes behind a judgement need not be petitioners before one judge **[D]**. Which of an agent's regimes takes effect depends on maintained relations among them: access, precedence, jurisdiction, persistence, suspension and transformation (CLAIM-027). One can act as one while divided (CLAIM-261). They are not little persons |
+| 4 | Dispositions are acquired in social worlds, are layered, and can be divided against themselves (LIT-1377), so that a person's conflict can be one among the worlds they carry. Others' judgements enter too. Governing oneself with respect to them keeps access to them and makes their authority depend on their grounds (CLAIM-425). Where a judgement's spread helps to bring about what it says, its spread is evidence of what will happen, though not that it was right (CLAIM-426) |
+| 5 | The binding of a response can be real while the single owner it is attributed to is a construction. An error, where there is one, belongs to whatever adopts the representation. Compression is not falsehood. A mature organization may need to be able to treat its self-model as one perspective on its activity **[D]** |
 | 6 | "Organizational perspective" does not rename the self. Several can be in one person, and one can span several persons. Integration, ownership, agency, self-governance and being a subject are kept apart. The replacement is not yet won |
-| 7 | A team's members are separable places to intervene, and need not be separable perspectives (CLAIM-1128, CLAIM-1039). So a team is a model on which claims about self-like organization can be tested. Self-like unity needs no single overarching perspective (CLAIM-1019) |
+| 7 | A team's members are separable places to intervene, and need not be separable perspectives (CLAIM-1128, CLAIM-1039). So a team is a model on which claims about self-like organization can be tested; no such test has been run (LEAD-221). Some of what is attributed to a self may need no single overarching perspective (CLAIM-1019) |
 
 | Main case | To show | Not to show |
 |---|---|---|
-| Clive Wearing (CASE-137) | The four continuities come apart in one person | That his present experience is not unified. That he was not conscious when he says he was not. That he learned new music |
-| The reluctant and the absorbed writer (CASE-013, CASE-051) | Acting as one with, and without, a remaining division | How a divided agent comes to act as one |
-| The engineer whose perspectives disagree (constructed, A32) **[D]** | One person can become more capable by keeping several partly incompatible perspectives | How often this is so |
+| Clive Wearing (CASE-137) | Skill and short-horizon organization can outlast autobiography and ownership of the past | That his present experience is not unified. That he was not conscious when he says he was not. Anything about whether he can learn new music, which is not known |
+| The reluctant writer once the distracting sites are blocked, and the absorbed writer (constructed; CASE-013, CASE-051) | What acting as one with, and without, a remaining division would look like | That people do either. How a divided agent comes to act as one |
+| The engineer whose perspectives disagree (constructed, A32) **[D]** | One person can carry several partly incompatible perspectives, and her workplace helps decide which of them has effect | That this makes her more capable, which A32 only suggests |
 | The imagined owner (CASE-376, CLAIM-971; a simulation) | A single-owner self-model can match behaviour exactly and still name the wrong cause | That people have such a self-model. The modeller wrote it |
-| Two researchers with one method (constructed, A21) **[D]** | One perspective can cross two people | |
+| Two researchers with one method (constructed; CLAIM-1039) | One perspective could cross two people | That reasoning alike is enough for it |
 
-**Left open.** Whether experience is unified, and whose it is. Whether what is
-felt and who it is attributed to come apart (QUESTION-442). When a perspective
+**Left open.** Whether experience is unified, and whose it is. Whether a
+state's being attended to and available to the rest of the system, and its
+being attributed to an owner, come apart (QUESTION-442; this is not the
+question whether it is experienced). When a perspective
 is *of* an agent and not only an influence on it (QUESTION-260). Which
 continuities a person needs in order to govern their own change
-(QUESTION-256). What must continue when every member is replaced
+(QUESTION-256), and which of them others or the surroundings can supply. What must continue when every member is replaced
 (QUESTION-118). Which of two readings of the owner's thesis on teams is meant:
 separable because the members are, or in every sense (CLAIM-1133). The text
 gives both and picks neither.
@@ -80,8 +82,12 @@ perspectives are agents. That this is a new sociology.
 
 **Where the outline below is older than the entries**, the entries win:
 §3 calls the "Self" of Internal Family Systems the picture the essay argues
-against, from a title only (read THEORY-409); §4 pairs habitus and repertoire;
-§1's sources for Wearing were not read in full.
+against, from a title only. THEORY-409 does have a further, leading Self, but one
+that leads by calm and curiosity, not command; §4 pairs habitus and repertoire;
+§1's papers on Wearing were not reached, and
+Sacks (2007) was read in full instead (`notes/outline-check.md`, part F, which
+also gives the facts and disputes for each case). The third thing to establish
+has no entry in its general form, and rests on LIT-1377 and LIT-1367.
 
 ---
 
@@ -143,4 +149,4 @@ against, from a title only (read THEORY-409); §4 pairs habitus and repertoire;
 ## Log
 
 - v1, 2026-12-23: seeded from A33 Essay I, with A26, A31, A32, A34 §2/§9.3 and FC A15, A21 and A22. Not yet workshopped.
-- v2, 2026-12-25: "What is fixed" added, from the plan, the steps and the entries as they now stand. Not yet checked against sources.
+- v2, 2026-12-25: "What is fixed" added, from the plan, the steps and the entries as they now stand. Checked the same day against the cases' sources and all the cited entries, and 16 lines reworded to what those hold (`notes/outline-check.md`).
