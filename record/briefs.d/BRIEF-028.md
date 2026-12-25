@@ -1,0 +1,58 @@
+---
+number: 28
+status: Active
+title: Fact-check part of a manuscript
+slug: manuscript-factcheck
+summary: 'checking a manuscript''s quotations, figures, codes and outside sources against the sources (write-manuscript step 8)'
+revision: 1
+date: '2026-12-24'
+preface:
+- SEC-tmp5zowh
+purpose: 'Find where a manuscript says more than, or something other than, its sources do, by a reader who did not write it (write-manuscript step 8).'
+used:
+- date: '2026-12-24'
+  pr: the pull request rewriting character-that-changed-parties and contracts-we-become
+  outcome: 'Seven checks over two works, each on two to four sections or on a diff. The first five found 31 errors and 60 overstatements. Among them were cases that showed the opposite of what they were used to show, and a computed example that was false. The five ran before the revision, so the corrections could change the argument.'
+---
+
+# BRIEF-028: Fact-check part of a manuscript
+
+You did not write this text. Find where it says more than, or something other than, its sources do.
+
+The record is in `{TREE}` (read-only for you). A code is a file there; find it with `find record -name "<code>.md"`. Open every source you judge against; do not judge from memory. Do not edit the text, and do not run git.
+
+## Parameters
+
+- `{TREE}`: the working tree.
+- `{SECTIONS}`: the files to check, or the diff to check when only changes
+  need it.
+- `{NOTES}`: the writer's notes.
+- `{FINDINGS}`: your report.
+
+## What to check
+
+For each section, check:
+1. **Every quotation** against the source named: exact words, right speaker, right date and page where given, and not cut so that its sense changes.
+2. **Every figure, date, name and event.** Recompute every computed number.
+3. **Every code**: does the entry say what the sentence says? A claim the entry holds more weakly, or holds of something narrower, is a finding. So is a sentence that states as fact what the entry marks as disputed or as one reading. Statuses need not be mentioned in the text, but tell me where the argument leans on an entry that is Proposed, Rejected or Retired and the prose gives no hint that the point is open.
+4. **Every outside source**: does it exist as cited (authors, year, title, venue, DOI), and does it support the sentence? Say which you could open in full, in part, or only as an abstract.
+5. **Disputes**: for the study or case each section leans on most, does a published answer or failed replication exist that the text does not mention?
+6. **`[cite]` marks**: find a source for each if you can.
+
+The writers' notes list what they had not read. Start with those items; do not take the notes' word for the rest.
+
+Never send an email address to an outside service. Load web search and fetching with ToolSearch. Paraphrase copyrighted sources beyond short quotations.
+
+Report to `{FINDINGS}`, by section, most serious first: the sentence (quoted, enough to find it), what is wrong, the evidence (source, place, and the words), and the smallest replacement that would be right, ready to paste. Separate **Wrong**, **Overstated or unsupported**, **Could not verify**, and **Fine but improvable**. End with a list of what you checked and found right, briefly, and counts. Do not pad with matters of taste. Reply with the counts, the serious items in one line each, and the file's path.
+
+## Known failure modes
+
+- **A corrected fact left in place in the other sections that repeat it.**
+  List every place.
+- **Counts the writer made themselves** pass as checked because they are not
+  quoted from anyone. They need someone to reproduce them from the data,
+  with the selection made before the results are seen.
+
+## Changes
+
+- v1 (2026-12-24): first version.

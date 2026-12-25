@@ -93,7 +93,7 @@ re-checked against the current entries.
 |---|---|---|
 | `00-introduction.md` | abstract, §1, note on method | 2,880 |
 | `01-contract-like.md` | §2 | 1,813 |
-| `02-reliance.md` | §3 | 3,409 |
+| `02-reliance.md` | §3, rewritten 2026-12-24 (below) | 4,470 |
 | `03-complementary-adaptation.md` | §4 | 1,523 |
 | `04-operational-standing.md` | §5 | 2,644 |
 | `05-relational-invocation.md` | §6 | 1,932 |
@@ -241,3 +241,7 @@ Every statement in the chapters and this README that the record holds no entry f
 - `08-identity.md` §9.3: new paragraph quoting CLAIM-593, which bounds any structural test of identity. §9.4: LEAD-243 cited as a setting for the renegotiation test. §9.6: CLAIM-593 added.
 - `09-what-is-not-bridged.md` §10.2: DISTINCTION-035 added beside SYNTHESIS-092's unstated relation. §10.3: LEAD-243 and LEAD-256 added as unrun wider designs. §10.6: obligation, residual control's timing and identity bullets extended (CLAIM-1963; CLAIM-1958 and LEAD-609; CLAIM-593). §10.7: intro notes the gap check; joins 1, 3, 8 and 12 marked partly held and join 14 bounded, each saying by what.
 - `README.md`: Later developments lists the entries found; open items 6, 9 and 10 corrected.
+
+## Section 3 rewritten, 2026-12-24
+
+`02-reliance.md` is rewritten from the brief `manuscript-section` (BRIEF-027), under ADR-tmpd6ehf, as one of that decision's two demonstrations. Its standings, voices, joins, outside sources and `[cite]` marks are in `notes/02-reliance.md`. What this README says above about §3 (its subsections, its gap check and its joins in §10.7) describes the version of 2026-12-23. The other sections are still that version, and are not in the new section's register. The rewrite has had no independent review.

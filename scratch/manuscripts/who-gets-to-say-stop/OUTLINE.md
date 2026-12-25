@@ -2,13 +2,60 @@
 
 # Outline: Who Gets to Say Stop?
 
-Version 1, 2026-12-23. Seeded from A33's plan for Essay II (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, its comparative move and its objection. Each section also draws on A34 §5–§6 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and the source turns A22–A25, and it is extended with A37. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
+Version 2, 2026-12-24. Seeded from A33's plan for Essay II (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, its comparative move and its objection. Each section also draws on A34 §5–§6 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and the source turns A22–A25, and it is extended with A37. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
 
 **Voices.** The owner's: the cases (Northstar, U22; NIMS and the fireground mayday, U23; NASA, Challenger and CRM, U25) and the demand to stress-test against the psyche (U25). ChatGPT's: the thesis, the structure and the analysis. The record's: the entries.
 
 **Central thesis (A33, ChatGPT's):** "An organization's operative perspective is partly constituted by the maintained relations through which evidence becomes credible, objections become consequential, and decisions become revisable. An organization can therefore possess accurate information while being unable to act adequately upon it, and can appear unified while suppressing capacities essential to correcting its course." The record's nearest holdings are CLAIM-027 (Active, the effective regime is set by maintained relations), CLAIM-349 (Active) and CLAIM-403 (Active). Its two members are CLAIM-422 (Active) and CLAIM-424 (Active).
 
 **The narrower claim A33 says is defensible:** authority relations are "indispensable to its *operative practical perspective*", not constitutive of every part of an organization's perspective.
+
+## What is fixed
+
+Taken from this outline, A33's plan and the entries, with nothing added
+(ADR-tmpd6ehf). Writers make the case for this and do not change it.
+
+**Thesis.** "An organization's operative perspective is partly constituted by the maintained relations through which evidence becomes credible, objections become consequential, and decisions become revisable. An organization can therefore possess accurate information while being unable to act adequately upon it, and can appear unified while suppressing capacities essential to correcting its course."
+
+**Its strength.** Authority relations are "indispensable to its *operative practical perspective*". The essay does not claim "that authority relations constitute every part of an organization's perspective".
+
+**Terms.**
+
+| Term | As fixed |
+|---|---|
+| Operative practical perspective | An organization's perspective (TERM-072, sense 1) as it bears on what it does, where "roles and relations determine which contributions may challenge, interrupt, authorize, suspend, or revise activities" (A34 §3). The plan does not define the phrase further. Which regime becomes effective depends on maintained relations and not only on the contents of the competing regimes (CLAIM-027; TERM-072 for a perspective) |
+| Access, authority over action, action | Separable (CLAIM-349) |
+| Admission, recognition, credibility, uptake, a part in revising the standards of uptake | Separable, each possible without the later ones (CLAIM-403). Authority to interrupt is a further condition (CLAIM-732). Being credible as an expert is not having jurisdiction over a decision |
+| Corrective act, executable procedure, maintained capacity | "Three different things" (CLAIM-422) |
+| Coherence and corrigibility | Different: a coherent decision is compatible with defective governance of the perspective behind it |
+| Reflexive governance | Making the conditions of one's own interpretation, evaluation and action available for examination and revision. Some organizations have it. Having it is not doing it well (CLAIM-424) |
+
+**What each section claims.**
+
+1. Challenger was an epistemic and institutional failure as well as an engineering one. The warning entered, and "its evidential and practical standing changed as it passed through the institution".
+2. What makes information actionable comes apart into several conditions, and each can hold while the later ones fail.
+3. Crew resource management made dissent consequential without abolishing command. A captain keeps command, and an urgent contribution gets "a route to becoming decisive". Confidential reporting is a different intervention.
+4. An emergency can open inside another. Responding means deciding what stops, what goes on and who has authority over the rescue, and an organization can give out authority without losing its unity. Coming back matters as much as escalating.
+5. Two organizations alike in people, evidence, commitments and objectives, and different in who can stop an operation, have different practical perspectives, if the difference reliably changes behaviour under the relevant counterfactuals.
+6. Corrections have to be maintained and not only designed or documented. Giving dissent authority can also make an organization worse. The aim is "the conditional availability of appropriately warranted correction", not unrestricted contestation.
+
+**What each main case is for.**
+
+| Case | To show | Not to show |
+|---|---|---|
+| Challenger (CASE-138) | A warning that was present, and in part believed, and did not govern | Wise engineers against ignorant managers |
+| United 173 and CRM (CASE-127) | Information in the cockpit that did not become a demand to act; authority reorganized without a change of holder | That CRM lowered the accident rate |
+| Brookhollow (CASE-135) | A second emergency inside the first, and the problem of organizing for it | That better organization would have changed the outcome; that the safety culture changed; that an incident organization is an agent |
+| The two organizations (CASE-003) | The thesis, by a constructed contrast | An observed result |
+| Challenger to Columbia (CASE-138, THEORY-140) | A correction recorded and not maintained | That nothing was corrected after 1986 |
+
+**Left open, and said to be open.**
+
+- What makes a correction "appropriately warranted". No criterion is held.
+- Whether "partly constituted" says more than that authority relations make the difference to what an organization does. Interventions on such relations show production over time and do not by themselves show constitution (CLAIM-528; ARG-009). The essay uses the thesis's wording and does not claim that the contrast in section 5 proves constitution.
+- Why the correction decayed at NASA, beyond what the Columbia board found.
+
+**Not claimed.** Whether organizations are conscious, or an evaluation of safety culture in the three fields.
 
 ---
 
@@ -63,3 +110,5 @@ Version 1, 2026-12-23. Seeded from A33's plan for Essay II (`motivating/A33-plan
 ## Log
 
 - v1, 2026-12-23: seeded from A33 Essay II, with A22–A25, A34 §5–§6 and A37. Not yet workshopped.
+- v2, 2026-12-24: "What is fixed" added by extraction (BRIEF-011, 3a), for the pilot of the revised brief. No section changed.
+- 2026-12-25: the second draft proposes four changes to "What is fixed", listed in the README. None is made here until the owner rules.
