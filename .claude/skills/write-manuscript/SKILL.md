@@ -252,14 +252,21 @@ manuscript's census came from its review.
   turn.
 - **Build on the motivating draft's prose** wherever it is good. It is
   material to keep, revise or replace. The README says where it came from.
-- **The argument is fixed, and the case for it is free** (ADR-tmpd6ehf). A
-  writer does not change the thesis, a definition, a section's claim or what
-  is left open, and adds no test or premise the rest would have to share. What
-  they think should change goes in the notes, under "Changes proposed to the
-  argument". The lead puts it to the owner (step 8a) and does not adopt it.
-- **Use what the record holds, and go beyond it.** Add the arguments,
-  examples, facts and outside sources that support the section's claim. Open a source
-  before relying on it. Mark a fact not yet sourced `[cite]`.
+- **The given version comes first** (ADR-tmpd6ehf). The writer writes the
+  whole text from the outline's argument and from each idea as its entry now
+  characterizes it, with nothing substantive of their own. It is finished
+  prose, and it is committed before anything is added.
+- **Then the writer proposes, in a separate file.** Every new case, source,
+  argument, objection, distinction or change of strength is a proposal that
+  says what the given version does there and what this would add or change.
+  - A reader who did not write them checks the proposals against their
+    sources (BRIEF-028). The ones that fail are dropped or mended before the
+    owner sees the list.
+  - The owner gets the given version and the checked list, with the lead's
+    recommendation on each, and decides. The lead does not decide for them,
+    and does not praise a proposal that has not been checked.
+  - What is approved goes in as a commit of its own, so that the difference
+    can be read. The argument check then reads it.
 - **Keep scope.** Keep an entry's "only", "unless" and "when", built into
   the claim. Never turn a sufficient condition into a definition, or a
   conjunction into an identity. These overreaches were the first
@@ -290,10 +297,6 @@ manuscript's census came from its review.
   acknowledgement when the work is published.
 - **A short work has one writer**, up to about 20,000 words. Several writers
   tell the same finding several times and use a term in several senses.
-- **Show the owner a sample early.** The writer does the opening and the
-  hardest section first. The lead sends both with "What is fixed", and says
-  what the choices are. When the owner has already said to go on, the
-  writing continues meanwhile, and what they say goes into the revision.
 - **Drafters** of a longer work are delegated by part, in parallel. Each gets the digests,
   the audit, the analysis results and what the other parts cover, lists the
   files it writes, and writes only those. One writer edits a given file at

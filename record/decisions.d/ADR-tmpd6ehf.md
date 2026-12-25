@@ -13,9 +13,10 @@ summary: >-
   useful than the material the writing agents are starting from". Four
   rules change. A writer may build directly on the motivating draft's
   prose. An entry's code in parentheses is the whole of its attribution in
-  the text: no standing, voice or provenance beside it. A writer uses what
-  the record holds as far as they can find it, and may strengthen the case
-  however they see fit, with sources and facts the record has not taken in.
+  the text: no standing, voice or provenance beside it. A writer first
+  writes the whole text from the outline's argument and each idea as its
+  entry now has it, and then proposes additions, which go in only when the
+  owner approves them; they may use sources the record has not taken in.
   The argument itself (thesis, definitions, what each section claims, what
   is left open) is the outline's, and only the owner changes it. What is new is listed in the section's notes and goes back to
   the record after the draft, not before it. This replaces parts of
@@ -86,10 +87,15 @@ integrated into the inquiry already."
   their notes and never make them in the text. The owner decides. An
   independent reader compares the text with the outline after every version
   ([BRIEF-030](../briefs.d/BRIEF-030.md)).
-- **The case for it may outgrow the record.** Writers use what the record
-  holds as far as they can find it. They may add arguments, examples, facts
-  and outside sources. A source they rely on is one they opened. A fact
-  they could not source is marked `[cite]` until it is.
+- **The given version comes first.** A writer writes the whole text from
+  the outline's argument and from each idea as its entry now characterizes
+  it, and adds nothing substantive.
+- **The case for it may outgrow the record, by approval.** After the given
+  version, the writer proposes arguments, examples, facts and outside
+  sources, each with what it would add to that version or change in it. The
+  proposals are checked against their sources, and the owner decides which go
+  in. A source relied on is one that was opened. A fact that could not be
+  sourced is marked `[cite]` until it is.
 - **The bookkeeping is in the notes.** Each section has a notes file, or
   its part of the README: what supports each step and its standing, whose
   each idea is, the joins, the gaps, and what is new to the record. What is
@@ -110,14 +116,28 @@ and answered a question the record holds open. No check compared the text
 with the outline. The owner then asked for instructions "more true to the
 shape of the argument as already outlined".
 
+The two bullets on the given version and on approval replaced one that let
+writers add as they went. Three essays were written under it. In the third
+the text answered three questions the owner had been asked, while its notes
+said it had not, and nearly all its errors were in cases the writer had
+added. The owner, on 2026-12-25: "I'm probably being too lenient on letting
+the writer's take creative liberties. change the briefs to have them try to
+write up the argument according to the combined intent of the argument
+outline and current state of the record's characterization of the ideas, and
+to propose potential substantive changes/additions before integrating them,
+and only after writing up the version without them first to help clarify what
+they add or change." This narrows the ruling of 2026-12-24 quoted above.
+
 ## Alternatives considered
 
 - **Let the writers change the argument and report it.** Tried on
   contracts-we-become. The report came after 30,000 words had been built on
   the change.
 - **Hold writers to the record's own content**, so that nothing can drift. It
-  brings back the thin drafts of 2026-12-23. The fault was in changing the
-  claims, not in adding evidence for them.
+  would keep out sources that help. The given version is held to the record,
+  and may be thin in places. The proposals are for those places.
+- **Have proposals before the writing.** A list made before there is a text
+  cannot say what each item changes in it.
 
 - **State [ADR-151](ADR-151.md)'s rule more firmly.** It was already stated, and the
   other instructions outvoted it. The fix is to take those away.

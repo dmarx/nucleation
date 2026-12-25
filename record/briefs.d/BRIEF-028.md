@@ -4,7 +4,7 @@ status: Active
 title: Fact-check part of a manuscript
 slug: manuscript-factcheck
 summary: 'checking a manuscript''s quotations, figures, codes and outside sources against the sources (write-manuscript step 8)'
-revision: 2
+revision: 3
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -56,6 +56,14 @@ does not show. Say which other real case would serve better, if one would. A
 claim that is argued, not reported, needs no source. Say of it only
 whether a published author has answered it. Do not mend the argument.
 
+## On a writer's proposals
+
+Open the source of each one and give a verdict: *holds*, *holds if reworded*
+(give the words), or *fails*. Say whether it does what it says it would do to
+the text, whether it is evidence for a claim already made or in fact changes
+the argument, whether the record already holds it or its opposite, and what
+in the source tells against it. Do not say whether to accept it.
+
 ## Known failure modes
 
 - **A corrected fact left in place in the other sections that repeat it.**
@@ -66,6 +74,7 @@ whether a published author has answered it. Do not mend the argument.
 
 ## Changes
 
+- v3 (2026-12-25): a mode for a writer's proposals.
 - v2 (2026-12-25): a mode for an outline, before drafting. After two main
   cases of who-gets-to-say-stop turned out not to show what they were for.
 - v1 (2026-12-24): first version.
