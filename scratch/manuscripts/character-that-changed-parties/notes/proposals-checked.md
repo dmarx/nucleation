@@ -33,11 +33,12 @@ made it at the time without this essay's terms.
 
 ## P2. The sociologists on the realignment
 
-**Take, reworded.** Both cold readers put section 4 among the weakest parts,
-as a survey. This gives the survey a use. It is argument: the applications are
+**Take, reworded.** One cold reader put section 4 among the weakest parts,
+as a survey, and the writer calls it thin. This gives the survey a use. It is argument: the applications are
 the writer's.
 
 > "One need not have broken with the New Deal in order to arrive at civil rights. In Sewell's terms, the idea that government should protect working people against those with power over them could be carried from the factory to the hiring office, though many who held it refused to carry it so far. The people who did carry it had votes, unions and offices that the New Deal had itself enlarged."
+>
 > "This may be part of why the change took place inside two old parties, and not by the founding of new ones. That it could go on inside them is something his account does not explain."
 >
 > "On the same pattern, a state party trying to win an election, a union trying
@@ -116,7 +117,7 @@ the abstract of the 2005 article has been read, and one clause is unverified.
   1935 seat is from the earlier essay's fact-check.
 - **Recommendation:** take, in these words, which are narrower than #1193's.
 
-> "Outside scholarship they often are. A short film presented in 2018 by the
+> "Outside scholarship they sometimes are. A short film presented in 2018 by the
 > political scientist Carol Swain for PragerU, a conservative publisher of
 > educational videos, begins with the charge that Republicans are racist and
 > sexist, and answers it by saying 'Let's take a look at history.' The history is

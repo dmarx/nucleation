@@ -6,7 +6,23 @@
 
 The work is WORK-008, slug `character-that-changed-parties`. It is a planned essay of 6,000 words. Its argument is that the continuity of a political organization, the persistence of a perspective and the descent of a tradition are distinct. A perspective can move between carriers without an immutable essence and without one continuing collective agent. American party realignment is the case.
 
-**Status:** first draft, 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).
+**Second draft, 2026-12-25.** `00-opening.md` to `06-persistence-without-an-immortal-actor.md`, about 10,400 words, written from OUTLINE v2 and the entries as they stood that day. Nothing substantive was to come from anywhere else (ADR-tmpd6ehf). The writer's version is commit `17d1b4b316`; 43 corrections from the checks came after it. The reports are in `notes/`. Nobody has rechecked the text since the corrections.
+
+An earlier rewrite, on another procedure, is pull request #1193. `notes/comparison.md` compares the two.
+
+What the owner has to decide:
+
+1. **Which version to go on from.** The lead would go on from this one and bring over three passages of the other (P11 to P13).
+2. **The proposals**, in `notes/proposals-checked.md`. None is in the text.
+3. **The thesis promises more than its case shows.** It says that realignment "shows how perspectives can be reproduced" through changing carriers. No outlook is shown to have been handed from one party to the other, and the study of Southern counties only infers it. The checker suggests: "shows how a carrier can last while what it carries is transformed, and leaves open whether any perspective was handed on through the change". The text keeps the outline's thesis.
+4. **"Carrier".** The outline defines it as the party, while a lineage runs across families, congregations and movements too. The lead would widen it to any organization or population that presently holds a perspective.
+5. **What is judged and what is tested.** The outline has two sets of three (resembles, descends, is the same organization; and responds alike, descends, helped to cause), and did not say how they relate. The text now says that sameness of organization is a separate question.
+
+What the checks found wrong in the record, not yet mended: LIT-1388, THEORY-889 and CLAIM-420 quote note 23 of Acharya, Blackwell and Sen without its opening condition, "under our mechanism". LIT-1388 and CLAIM-420 say or imply that the attitude was formed after abolition; the paper says so only of the difference between counties. The figure of 2.3 points is on p. 627 (not 626), and the sentence on institutions on p. 639 (not 638).
+
+The rest of this file describes the first draft, now in `first-draft/`. "Section 3 rewritten" describes a trial that is not in this folder.
+
+**Status of the first draft:** 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).
 
 The owner, 2026-12-23: "outlines were already heavily workshopped in the associated chatgpt discussions. we should have enough prior work done that we can move forward and draft prose for all works." And on length: "length is not a concern. I'd prefer long and thorough over short and lossy." The draft is written from `OUTLINE.md` (v1) and from the record's entries. The exchange's turns are quoted only where marked. It has not yet had an independent review (write-manuscript step 7) or a fact-check.
 
