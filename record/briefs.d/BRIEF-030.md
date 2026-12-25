@@ -4,7 +4,7 @@ status: Active
 title: Check that a manuscript argues what its outline says
 slug: manuscript-argument-check
 summary: 'comparing what a finished text argues with what its outline fixed (write-manuscript step 7)'
-revision: 3
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -19,6 +19,14 @@ used:
     added, among them a closing example that failed the essay's own contrast.
     The checker had the outline's path from the start and opened it before
     the text, so step 1 was not blind. v2 answers both.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of self-without-a-sovereign
+  outcome: >-
+    v3, a first version of 12,750 words. 42 of 56 items the same, 6 added.
+    Step 1 was blind this time, and writing out the text's own definitions
+    first is what showed its three most serious faults. Two faults came from
+    the outline or the entries, and the report had no place for them. v4
+    gives them one.
 ---
 
 # BRIEF-030: Check that a manuscript argues what its outline says
@@ -67,7 +75,8 @@ A table: the item, the outline's words, the text's words with the line, the
 mark. Then, most serious first, each difference that is not *same*, with the
 smallest change that would bring the text back to the outline, ready to
 paste. Rewording that says the same thing is *same*. Then the contradictions
-from step 4.
+from step 4. Mark apart any fault that the text inherits from the outline or
+an entry: the owner mends those, not the writer.
 
 **In a first version, everything substantive must come from the outline or
 from an entry it cites.** List every case, source, argument, objection or
@@ -83,6 +92,7 @@ the file's path.
 
 ## Changes
 
+- v4 (2026-12-25): faults inherited from the outline are reported apart.
 - v3 (2026-12-25): in a first version anything substantive that is not given is
   *added*, and each idea is compared with its entry as it stands.
 - v2 (2026-12-24): the outline comes after step 1; added cases are put to
