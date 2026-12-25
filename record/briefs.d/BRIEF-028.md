@@ -4,7 +4,7 @@ status: Active
 title: Fact-check part of a manuscript
 slug: manuscript-factcheck
 summary: 'checking a manuscript''s quotations, figures, codes and outside sources against the sources (write-manuscript step 8)'
-revision: 1
+revision: 2
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -25,7 +25,7 @@ The record is in `{TREE}` (read-only for you). A code is a file there; find it w
 
 - `{TREE}`: the working tree.
 - `{SECTIONS}`: the files to check, or the diff to check when only changes
-  need it.
+  need it. For an outline, its section "What is fixed".
 - `{NOTES}`: the writer's notes.
 - `{FINDINGS}`: your report.
 
@@ -45,6 +45,17 @@ Never send an email address to an outside service. Load web search and fetching 
 
 Report to `{FINDINGS}`, by section, most serious first: the sentence (quoted, enough to find it), what is wrong, the evidence (source, place, and the words), and the smallest replacement that would be right, ready to paste. Separate **Wrong**, **Overstated or unsupported**, **Could not verify**, and **Fine but improvable**. End with a list of what you checked and found right, briefly, and counts. Do not pad with matters of taste. Reply with the counts, the serious items in one line each, and the file's path.
 
+## On an outline, before anything is written
+
+Check "What is fixed" and nothing else. For each main case, open its published
+source and say what it shows, beside what the outline says it shows. For each
+fact and each reading of an author, say whether a source bears it out, and
+mark what only the motivating draft says. Give the facts a writer will need,
+with dates and pages: what happened next, who disputes it, and what the case
+does not show. Say which other real case would serve better, if one would. A
+claim that is argued, not reported, needs no source. Say of it only
+whether a published author has answered it. Do not mend the argument.
+
 ## Known failure modes
 
 - **A corrected fact left in place in the other sections that repeat it.**
@@ -55,4 +66,6 @@ Report to `{FINDINGS}`, by section, most serious first: the sentence (quoted, en
 
 ## Changes
 
+- v2 (2026-12-25): a mode for an outline, before drafting. After two main
+  cases of who-gets-to-say-stop turned out not to show what they were for.
 - v1 (2026-12-24): first version.

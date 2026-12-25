@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 5
+revision: 6
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -129,6 +129,8 @@ notes. They are not a model for the prose.
    - **Check the sentence, not only the quotation in it.** Read the page
      around each quotation and figure. What is it about, whose finding is it,
      what does the next sentence take back, and what is it not a count of?
+     Then check the last sentence of the paragraph, where a fair report is
+     most often rounded into something neater than its source.
    - **Read past the part of a case you want.** What happened next, who
      lost, and who disputes the account.
 4. **Write it straight through, from the moves, with the sources closed.**
@@ -219,30 +221,22 @@ there as unsourced is marked `[cite]` in the text.
 - **Notes about writing, in place of the writing** (the twenty-six drafts
   of 2026-12-23): entries, standings and turns became the subjects of the
   sentences.
-- **Codes moved to the notes** (trial, 2026-12-24): a claim the section
-  was built on was cited nowhere in the text.
-- **A citation stretched over a whole sentence** (trial): the work
-  supported half of it.
-- **Unsourced statements listed in the notes and not marked in the text**
-  (v1).
 - **A test the section states and does not run on its own cases** (v2, both
   works). A reader with only the text saw it; the fact-checks could not.
-- **A case that turns against the point once the rest of it is read**
-  (v2): a settlement that was a defeat, a strike that did not win the raise.
 - **One finding told in every section** (v2), where several writers share a
   work. One writer then reads the whole, tells each case once in full, and
   makes each term mean one thing.
-
 - **The argument replaced while being strengthened** (v2 and v3,
   contracts-we-become). A suggestion the record called "not settled" became
   the definition, and it excluded several of the essay's own cases.
-
 - **A true figure or an exact quotation in a false sentence** (v4): a rule
   quoted without the sentence that qualifies it, a count of one thing used as
   a count of another.
 
 ## Changes
 
+- v6 (2026-12-25): check closing sentences. Four failure modes that only
+  repeated a rule above are cut.
 - v5 (2026-12-25): check the sentence around the quotation. After the pilot on
   who-gets-to-say-stop.
 - v4 (2026-12-24): the outline fixes the argument; the writer makes the case

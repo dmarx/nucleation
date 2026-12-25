@@ -127,6 +127,14 @@ with the owner before any prose is drafted.
   to and what the argument check reads (step 7). Drafting does not start
   without it. An outline that lacks one gets it by extraction from what it
   already says, with nothing new put in.
+- **Check "What is fixed" against the sources before drafting.** Someone who
+  did not write it opens the published source of every main case and every
+  fact the thesis leans on (BRIEF-028, on an outline). What only the
+  motivating draft says is marked so until a source bears it out. Where a
+  case does not show what it is there to show, the lead corrects the facts,
+  and the difference in the argument goes to the owner. In
+  who-gets-to-say-stop two main cases failed, after the whole essay had been
+  written on them.
 - **Workshop it before drafting.** Put it to the owner in its pull
   request. Revise it on the owner's comments, and record each ruling in
   the outline's log and the README. Drafting starts at the owner's go on
@@ -282,6 +290,10 @@ manuscript's census came from its review.
   acknowledgement when the work is published.
 - **A short work has one writer**, up to about 20,000 words. Several writers
   tell the same finding several times and use a term in several senses.
+- **Show the owner a sample early.** The writer does the opening and the
+  hardest section first. The lead sends both with "What is fixed", and says
+  what the choices are. When the owner has already said to go on, the
+  writing continues meanwhile, and what they say goes into the revision.
 - **Drafters** of a longer work are delegated by part, in parallel. Each gets the digests,
   the audit, the analysis results and what the other parts cover, lists the
   files it writes, and writes only those. One writer edits a given file at
@@ -434,7 +446,6 @@ is followed by a review of those entries' standing.
   - A reader who did not write the text checks every quotation, standing
     and figure against its entry, and reproduces every figure.
   - Fix what it finds, and say in the commit how many problems it found.
-  - The first manuscript's three fact-checks found 9, 37 and 7 errors.
   - A count the writers made themselves is reproduced from the data by
     someone else, who chooses the cases before seeing how they come out.
 - **The README** gives:
