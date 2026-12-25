@@ -4,7 +4,7 @@ status: Active
 title: Fact-check part of a manuscript
 slug: manuscript-factcheck
 summary: 'checking a manuscript''s quotations, figures, codes and outside sources against the sources (write-manuscript step 8)'
-revision: 3
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -13,6 +13,21 @@ used:
 - date: '2026-12-24'
   pr: the pull request rewriting character-that-changed-parties and contracts-we-become
   outcome: 'Seven checks over two works, each on two to four sections or on a diff. The first five found 31 errors and 60 overstatements. Among them were cases that showed the opposite of what they were used to show, and a computed example that was false. The five ran before the revision, so the corrections could change the argument.'
+- date: '2026-12-25'
+  pr: the pull request with the second draft of self-without-a-sovereign
+  outcome: >-
+    v3, three checks: an outline, a text and a writer's proposals. The
+    outline check compared one author with the record's note on them and
+    passed a line that the author's own footnotes contradict; the later check
+    opened the paper. No proposal failed, and 8 of 10 needed rewording. v4
+    answers the first.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of character-that-changed-parties
+  outcome: >-
+    v4, the same three checks. The proposals check read the whole of an article
+    that a proposal charged with an error, and found that the quotation stopped
+    just before the words that told against the charge. v5 asks for that by
+    rule, and for the same check on candidate cases.
 ---
 
 # BRIEF-028: Fact-check part of a manuscript
@@ -50,19 +65,25 @@ Report to `{FINDINGS}`, by section, most serious first: the sentence (quoted, en
 Check "What is fixed" and nothing else. For each main case, open its published
 source and say what it shows, beside what the outline says it shows. For each
 fact and each reading of an author, say whether a source bears it out, and
-mark what only the motivating draft says. Give the facts a writer will need,
+mark what only the motivating draft says. Open the author, not only the
+record's note on them: agreeing with a note checks the copying, not the claim. Give the facts a writer will need,
 with dates and pages: what happened next, who disputes it, and what the case
 does not show. Say which other real case would serve better, if one would. A
 claim that is argued, not reported, needs no source. Say of it only
 whether a published author has answered it. Do not mend the argument.
 
-## On a writer's proposals
+## On a writer's proposals, or on candidate cases
 
-Open the source of each one and give a verdict: *holds*, *holds if reworded*
+Candidate cases are those found for an outline before the writing
+([BRIEF-031](BRIEF-031.md)). Open the source of each one and give a verdict: *holds*, *holds if reworded*
 (give the words), or *fails*. Say whether it does what it says it would do to
 the text, whether it is evidence for a claim already made or in fact changes
 the argument, whether the record already holds it or its opposite, and what
 in the source tells against it. Do not say whether to accept it.
+
+Where it charges someone with an error, read the whole of what they wrote and
+not only the passage quoted. Look at the words just before and just after the
+quotation: what was left out is often what tells against the charge.
 
 ## Known failure modes
 
@@ -74,6 +95,9 @@ in the source tells against it. Do not say whether to accept it.
 
 ## Changes
 
+- v5 (2026-12-25): candidate cases are checked as proposals are; a work charged
+  with an error is read whole.
+- v4 (2026-12-25): an outline's readings of authors are checked at the source.
 - v3 (2026-12-25): a mode for a writer's proposals.
 - v2 (2026-12-25): a mode for an outline, before drafting. After two main
   cases of who-gets-to-say-stop turned out not to show what they were for.

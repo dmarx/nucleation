@@ -87,6 +87,11 @@ integrated into the inquiry already."
   their notes and never make them in the text. The owner decides. An
   independent reader compares the text with the outline after every version
   ([BRIEF-030](../briefs.d/BRIEF-030.md)).
+- **The cases the argument needs are looked for before the writing.** The
+  outline lists each place where its argument has nothing real to show.
+  Someone looks, someone else checks what is found, and the owner chooses
+  what goes into the outline. A place left empty is said to be empty
+  ([BRIEF-031](../briefs.d/BRIEF-031.md)).
 - **The given version comes first.** A writer writes the whole text from
   the outline's argument and from each idea as its entry now characterizes
   it, and adds nothing substantive.
@@ -128,6 +133,16 @@ to propose potential substantive changes/additions before integrating them,
 and only after writing up the version without them first to help clarify what
 they add or change." This narrows the ruling of 2026-12-24 quoted above.
 
+The bullet on looking for cases came from the second use of that rule. Two
+versions of character-that-changed-parties were compared, one written freely
+and one written to the outline. The second kept the argument and had fewer
+errors. Two readers, given both without names, preferred the first, for its
+cases. The second set a standard and had nothing that met it. That gap had
+been listed since the first draft, and the writer was not allowed to fill it.
+The owner, on 2026-12-25, of the lead's proposal to "list the cases an outline
+still needs, and look for them before the writing starts": "integrate these
+changes to the process".
+
 ## Alternatives considered
 
 - **Let the writers change the argument and report it.** Tried on
@@ -137,7 +152,9 @@ they add or change." This narrows the ruling of 2026-12-24 quoted above.
   would keep out sources that help. The given version is held to the record,
   and may be thin in places. The proposals are for those places.
 - **Have proposals before the writing.** A list made before there is a text
-  cannot say what each item changes in it.
+  cannot say what each item changes in it. Missing cases are the exception:
+  the outline alone shows where they are missing, and the owner approves them
+  as they approve proposals.
 
 - **State [ADR-151](ADR-151.md)'s rule more firmly.** It was already stated, and the
   other instructions outvoted it. The fix is to take those away.

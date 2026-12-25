@@ -4,7 +4,7 @@ status: Active
 title: Write a section of a manuscript
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
-revision: 7
+revision: 9
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -59,6 +59,23 @@ used:
     been asked, narrowed a definition, and said in its notes that it had done
     neither. Most of its 13 errors were in cases the writer had added. v7
     answers this.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of self-without-a-sovereign
+  outcome: >-
+    v7, one whole essay. No case, source or quotation in the text came from
+    outside the outline and its entries but small examples, and ten
+    proposals were kept out of it. The fact-check found 2 errors, where the
+    two essays before had 13 and 14. What the writer still added was
+    premises, in closing and linking sentences. v8 answers that.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of character-that-changed-parties
+  outcome: >-
+    v8, one whole essay, compared with a rewrite made under v3, when writers
+    were free. The planned argument was kept, and the first text had 4 errors
+    where the other had 11. Two cold readers preferred the other, for its
+    cases. This one set a standard and showed nothing that met it, a gap known
+    before the writing. The case is now looked for first (BRIEF-011, BRIEF-031),
+    and v9 says what a writer does with a need that is still open.
 ---
 
 # BRIEF-027: Write a section of a manuscript
@@ -77,7 +94,10 @@ notes. They are not a model for the prose.
 - `{SECTION}`: the section to write, and the work's thesis in a sentence.
 - `{FIXED}`: the outline's section "What is fixed": the thesis, the
   definitions, what each section claims, what each main case is for, and what
-  is left open. If the outline has none, stop and say so.
+  is left open. With it comes "Cases still needed", which says what was looked
+  for, what the owner approved and what was not found. If the outline has no
+  "What is fixed", or "Cases still needed" has a row nobody has settled, stop
+  and say so.
 - `{BASE}`: existing prose on the section, if any: a motivating draft, an
   earlier version, a precursor.
 - `{SOURCES}`: where to start: the outline's section, entries, readings.
@@ -113,7 +133,9 @@ nothing rests on it.
 **1. The given version.** Write the whole of `{SECTION}` with nothing
 substantive in it that the outline and the entries do not have. Finish it: it
 is a complete piece of prose, and not a skeleton. Where the given material is
-thin, leave the place thin and note it. Save it to `{OUT}` and do not change
+thin, leave the place thin and note it. Where the outline says that a case was
+looked for and not found, the text says what is not known, as a fact about the
+subject, and does not write as if the case were there. Save it to `{OUT}` and do not change
 it afterwards.
 
 **2. Proposals.** Then read it as a doubtful reader would, and write to
@@ -253,7 +275,10 @@ Provenance is kept here, so be complete:
 
 Go through the text a paragraph at a time and name the outline step or the
 entry each comes from. A paragraph that comes from neither is an illustration,
-listed as one, or it moves to `{PROPOSALS}`. Put every case to the text's own
+listed as one, or it moves to `{PROPOSALS}`. Then do the same for the first and
+last sentence of each paragraph and section, and for the essay's ending: that
+is where a premise of your own gets in unnoticed. A limit, "this does not show
+that it is so", is never written as "it is not so". Put every case to the text's own
 definitions.
 
 Set your section beside `{FIXED}` and compare them line by line: the claim,
@@ -286,6 +311,9 @@ there as unsourced is marked `[cite]` in the text.
 
 ## Changes
 
+- v9 (2026-12-25): cases are looked for and approved before the writing; a
+  need still open is said to be open.
+- v8 (2026-12-25): the check on first and last sentences, and on limits.
 - v7 (2026-12-25): the given version first, from the outline and the entries
   as they stand, and proposals after it, checked and decided before any goes
   in. The owner: the writer had been left too free. Under v4 to v6 a writer
