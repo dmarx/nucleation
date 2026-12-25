@@ -135,10 +135,32 @@ with the owner before any prose is drafted.
   and the difference in the argument goes to the owner. In
   who-gets-to-say-stop two main cases failed, after the whole essay had been
   written on them.
+- **List the cases the argument still needs, and look for them, before
+  drafting.** The writer may add none (step 5), so what is missing here stays
+  missing in the text. In character-that-changed-parties the essay said that
+  its distinctions must prevent real errors and showed none. The gap had been
+  in the README since the first draft, and two readers called it the main
+  fault.
+  1. The outline has a table, "Cases still needed" (BRIEF-011, 3b). The check
+     above adds a row for each main case that failed.
+  2. Someone other than the outline's author looks for them (the brief
+     `manuscript-case-search`, BRIEF-031): in the record, in earlier versions
+     of the work, and then outside.
+  3. A second reader checks the candidates against their sources (BRIEF-028,
+     on candidate cases).
+  4. The owner gets the table with the checked candidates and the lead's
+     recommendation on each, as part of the workshop below, and chooses. The
+     lead does not put a case in unasked.
+  5. What is chosen goes into "What is fixed", as a main case with what it is
+     there to show and not to show. Every row then says *filled*, *not
+     found*, or *left thin by the owner*. A row marked *not found* carries the
+     words for what the text will say is not known. If the argument fails
+     without the case, the claim goes back to the owner first.
 - **Workshop it before drafting.** Put it to the owner in its pull
   request. Revise it on the owner's comments, and record each ruling in
   the outline's log and the README. Drafting starts at the owner's go on
-  the outline. Digests (step 3) and analysis (step 4) can be scoped by it
+  the outline, with no row of "Cases still needed" unsettled, and once the
+  corrected outline is committed. Digests (step 3) and analysis (step 4) can be scoped by it
   and run alongside.
 - **The outline is the plan, not the text.** It may quote the motivating
   draft only as the draft. Every step it names is checked against its
@@ -259,6 +281,8 @@ manuscript's census came from its review.
 - **Then the writer proposes, in a separate file.** Every new case, source,
   argument, objection, distinction or change of strength is a proposal that
   says what the given version does there and what this would add or change.
+  The cases that could be seen to be missing were looked for in step 2a.
+  Proposals are for what only the finished text shows.
   - A reader who did not write them checks the proposals against their
     sources (BRIEF-028). The ones that fail are dropped or mended before the
     owner sees the list.

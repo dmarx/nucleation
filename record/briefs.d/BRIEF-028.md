@@ -4,7 +4,7 @@ status: Active
 title: Fact-check part of a manuscript
 slug: manuscript-factcheck
 summary: 'checking a manuscript''s quotations, figures, codes and outside sources against the sources (write-manuscript step 8)'
-revision: 4
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -21,6 +21,13 @@ used:
     passed a line that the author's own footnotes contradict; the later check
     opened the paper. No proposal failed, and 8 of 10 needed rewording. v4
     answers the first.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of character-that-changed-parties
+  outcome: >-
+    v4, the same three checks. The proposals check read the whole of an article
+    that a proposal charged with an error, and found that the quotation stopped
+    just before the words that told against the charge. v5 asks for that by
+    rule, and for the same check on candidate cases.
 ---
 
 # BRIEF-028: Fact-check part of a manuscript
@@ -65,13 +72,18 @@ does not show. Say which other real case would serve better, if one would. A
 claim that is argued, not reported, needs no source. Say of it only
 whether a published author has answered it. Do not mend the argument.
 
-## On a writer's proposals
+## On a writer's proposals, or on candidate cases
 
-Open the source of each one and give a verdict: *holds*, *holds if reworded*
+Candidate cases are those found for an outline before the writing
+([BRIEF-031](BRIEF-031.md)). Open the source of each one and give a verdict: *holds*, *holds if reworded*
 (give the words), or *fails*. Say whether it does what it says it would do to
 the text, whether it is evidence for a claim already made or in fact changes
 the argument, whether the record already holds it or its opposite, and what
 in the source tells against it. Do not say whether to accept it.
+
+Where it charges someone with an error, read the whole of what they wrote and
+not only the passage quoted. Look at the words just before and just after the
+quotation: what was left out is often what tells against the charge.
 
 ## Known failure modes
 
@@ -83,6 +95,8 @@ in the source tells against it. Do not say whether to accept it.
 
 ## Changes
 
+- v5 (2026-12-25): candidate cases are checked as proposals are; a work charged
+  with an error is read whole.
 - v4 (2026-12-25): an outline's readings of authors are checked at the source.
 - v3 (2026-12-25): a mode for a writer's proposals.
 - v2 (2026-12-25): a mode for an outline, before drafting. After two main

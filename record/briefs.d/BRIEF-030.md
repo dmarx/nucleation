@@ -27,6 +27,13 @@ used:
     first is what showed its three most serious faults. Two faults came from
     the outline or the entries, and the report had no place for them. v4
     gives them one.
+- date: '2026-12-25'
+  pr: the pull request with the second draft of character-that-changed-parties
+  outcome: >-
+    v4, on two versions of one essay. In the first version written to the
+    outline 38 of 65 items were the same and 13 added, 6 of them substantive.
+    In the freer one 24 of 54 were the same, with 34 additions. Worked as
+    written.
 ---
 
 # BRIEF-030: Check that a manuscript argues what its outline says
