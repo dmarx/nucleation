@@ -9,15 +9,15 @@ description: How a manuscript is manifested and fleshed out from the record as a
 
 A manuscript is a view over the record's argument, written for a reader
 outside the record. The record holds the argument. The manuscript arranges
-part of it into a paper and says what each step rests on and how firmly.
-Preferably nothing in it is new: restatements are fine, and what it states
-that no entry maps to is filed in the record, as an account (SYNTHESIS) of
-its scope, before the manuscript is ready (step 6). The owner's ruling of
-2026-11-23. It is a working document in
+part of it into a paper, and cites by code the entry each step rests on. It
+may also go beyond the record: a writer strengthens the argument with
+whatever does the work, outside sources included (ADR-tmpd6ehf). What it
+states that no entry maps to is filed in the record before the manuscript
+is ready (step 6). It is a working document in
 `scratch/manuscripts/<work>/`, under version control and outside the
 record: luria does not read `scratch/`, and does not repair it either.
 
-ADR-143 holds what must stay true. This file says how it is done now,
+ADR-143 holds what must stay true, as changed by ADR-tmpd6ehf. This file says how it is done now,
 and it is meant to change. When a step turns out wrong or missing, edit it
 in the same pull request as the work that showed it, and say so in the
 changelog fragment.
@@ -114,7 +114,9 @@ with the owner before any prose is drafted.
   number, the date, and a log of changes at the end. Each section says:
   - what the section argues, in one or two sentences;
   - its steps in the order they depend on each other, each with the entry
-    that holds it and that entry's standing and voice;
+    that holds it, by code. Standings and voices go in one table at the
+    end of the outline, not beside the steps: writers copied them into
+    their sentences (ADR-tmpd6ehf);
   - what the section needs and the record lacks (a gap, a join, a model
     to run), so that it is visible before drafting;
   - where the owner's rulings bear on it.
@@ -223,25 +225,31 @@ manuscript's census came from its review.
 
 - **Files by part**, each under about 500 lines, in reading order, each
   beginning with its path as a comment.
-- **It is a manuscript, written for a reader outside the record**
-  (ADR-151). It argues for its thesis. Each step cites the entry that
-  holds it, in parentheses, with the code bare. Standings, voices,
-  provenance, the reviews and the record's process go in the README and a
-  short note on method; the argument does not narrate them. Where a step's
-  firmness matters to the argument (a conjecture, a model, a contested
-  premise), the text says so in its own words.
-- **Quote where a paraphrase would move scope.** Keep an entry's scope
-  conditions (its "only", "unless", "when"). Never turn a sufficient
-  condition into a definition, or a conjunction into an identity. These
-  overreaches were the first manuscript's dominant error, and they ran one
-  way: citing codes did not prevent them (RETRO-006).
-- **Voices stay separate.** Name the owner's theses as the owner's, another
-  assistant's as theirs, and the drafting assistant's own additions as its
-  own.
-- **Integrations are marked.** Where the manuscript joins steps the record
-  keeps apart, say so in the text, and collect those joins in one place (a
-  section or a table). They are on their way to the record (step 6), not
-  the manuscript's to keep.
+- **Write the finished text, for a reader outside the record** (ADR-151,
+  ADR-tmpd6ehf). It argues for its thesis and is about its subject. It
+  never mentions the record, the exchange, the draft or how it was made,
+  and it has no "note on method" that does.
+- **Each writer gets the brief** `manuscript-section` (BRIEF-027), rendered
+  (ADR-189). It holds the rules for turning entries into prose. Do not
+  write a new brief for a run, and do not add to it in the message.
+- **The code is the attribution.** A step the record holds ends with its
+  entry's code in parentheses, and nothing else: no standing, no voice, no
+  turn.
+- **Build on the motivating draft's prose** wherever it is good. It is
+  material to keep, revise or replace. The README says where it came from.
+- **Use what the record holds, and go beyond it.** Add the arguments,
+  examples, facts and outside sources the section needs. Open a source
+  before relying on it. Mark a fact not yet sourced `[cite]`.
+- **Keep scope.** Keep an entry's "only", "unless" and "when", built into
+  the claim. Never turn a sufficient condition into a definition, or a
+  conjunction into an identity. These overreaches were the first
+  manuscript's dominant error, and citing codes did not prevent them
+  (RETRO-006).
+- **The bookkeeping goes in the section's notes**, which the lead gathers
+  into the README: standings, voices, joins, gaps, and what is new to the
+  record.
+- **Joins are listed in the notes**, not announced in the text. They are
+  on their way to the record (step 6).
   - Before calling a join new, search the "Not stated on the record"
     sections of the accounts its components belong to. A join an account
     has declined is not new (RETRO-006).
@@ -253,14 +261,15 @@ manuscript's census came from its review.
   falsifier before the results that grade it. Use a census, or another
   sampling frame, not hand-picked cases. Do not count a measure that holds
   by lint or policy as evidence.
-- **Draft from the outline** as the owner last workshopped it (step 2a),
-  not from the motivating draft. Rewrite from the digests and the entries,
-  and quote the motivating draft only as the draft.
-- **State limits early**: how the argument was developed (with AI
-  assistants, who also study the record that holds it), and what in the
-  manuscript is a model rather than evidence.
+- **Draft from the outline** as the owner last workshopped it (step 2a)
+  for scope and order. A writer who finds a better order takes it and says
+  so in the notes, for step 8a.
+- **Say what is a model and what is evidence** where the result is used,
+  in the argument's own terms. How the argument was developed, with AI
+  assistants who also study the record, is said in the README, and in an
+  acknowledgement when the work is published.
 - **Drafters** are delegated by part, in parallel. Each gets the digests,
-  the audit, the analysis results and the other parts' scope, lists the
+  the audit, the analysis results and what the other parts cover, lists the
   files it writes, and writes only those. One writer edits a given file at
   a time (ADR-139).
 
@@ -270,6 +279,10 @@ What the manuscript states and the record does not hold is not settled
 inside the manuscript, and is not thrown away either.
 
 - **Restatements** of an entry are fine. Cite the entry.
+- **An outside source a writer relied on** is registered as a LIT, and read
+  and filed by the read-and-file skill. This follows the draft and does not
+  hold it up (ADR-tmpd6ehf). A new argument or example is filed as a gap or
+  a join is, below.
 - **Joins no entry maps to are filed as accounts** (the owner's ruling of
   2026-11-23). Group them by scope, and file or revise one SYNTHESIS per
   scope (ADR-083, ADR-084, ADR-129), on the synthesis-review skill's
@@ -341,12 +354,23 @@ is followed by a review of those entries' standing.
 
 ## 7. Independent review
 
+- **First, a reader with only the text.** Before any check against the
+  record, someone who has not seen the outline, the notes or the entries
+  reads the section and says: what it argues, whether it persuaded them and
+  where it lost them, which sentences are about the text and not its
+  subject, and whether `{BASE}`, given second and unlabelled, is the better
+  read. If it is, the section goes back to its writer. The brief is
+  `manuscript-cold-read` (BRIEF-029). Each review of the
+  earlier manuscripts asked for more apparatus, and none asked who the text
+  was for (RETRO-011).
 - **Who.** A reviewer who did not draft reads the whole draft and every
   cited entry, without the drafters' reasoning. The brief states the tests
   neutrally and does not say how the drafting went.
 - **What it checks.** Every statement it can (quotations, standings,
   attributions, figures) is checked against its entry. The rest is
-  spot-checked, and the reviewer says how many.
+  spot-checked, and the reviewer says how many. Standings and attributions
+  are checked in the notes, and corrected there. A correction to the text
+  changes what it says of its subject.
 - **Points of contact.** The record is searched, region by region with one
   searcher each, for points of contact the draft does not use: entries and
   readings (THEORY, CASE) that bear on a section and are not cited. The
@@ -368,16 +392,19 @@ is followed by a review of those entries' standing.
   taken, which not, and why, quoting the owner where the owner's direction
   overrode the plan.
 - **Cite what the contact search found.** Each relevant entry or reading
-  the search found uncited is read and cited where it bears, with its
-  standing, or listed in the README with the reason it was left (the
+  the search found uncited is read and cited where it bears, by code, or
+  listed in the README with the reason it was left (the
   owner's ruling of 2026-11-23). A reading that bears on a join is also
   integrated by the join's account.
-- **An independent fact-check after every substantive version**: after the
+- **An independent fact-check after every substantive version** (the brief
+  `manuscript-factcheck`, BRIEF-028): after the
   revision, after any restructuring, and after each refresh.
   - A reader who did not write the text checks every quotation, standing
     and figure against its entry, and reproduces every figure.
   - Fix what it finds, and say in the commit how many problems it found.
   - The first manuscript's three fact-checks found 9, 37 and 7 errors.
+  - A count the writers made themselves is reproduced from the data by
+    someone else, who chooses the cases before seeing how they come out.
 - **The README** gives:
   - provenance: the motivating draft, its date and turn, the digests, the
     review and the fact-checks;

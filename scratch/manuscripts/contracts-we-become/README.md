@@ -7,20 +7,67 @@ Interdependence.* The work WORK-022, slug `contracts-we-become`: Work V of
 ChatGPT's factorization of the research program, pasted by the owner on
 2026-12-04 and added as a work by ADR-169.
 
-**Status: first draft, 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).**
-The outline (v1) was seeded from the record's account of the factorization's
-Work V and from Article 3 of governance-of-becoming, with passages from A54,
-A56, A73 and A85 of "Branch · Branch · Propose Executive Summaries".
-Membership is as of 2026-12-23; no membership pass has run.
+**Status: second draft, 2026-12-24.** Rewritten from the brief
+`manuscript-section` (BRIEF-027) under ADR-tmpd6ehf, at the owner's go
+("finish polishing/rewriting those two works", 2026-12-24). All ten sections
+are new text. They follow OUTLINE v2.
 
-## Files
+## The second draft
 
 | File | Contents |
 |---|---|
-| `00-introduction.md` | Title, abstract, §1 introduction (the outline's §1), note on method and limits |
-| `01-contract-like.md` … `09-what-is-not-bridged.md` | The outline's §§2 to 10, in its order and with its numbering; `09` ends with the conclusion, what the draft does not establish, and "Joins this draft makes" |
-| `OUTLINE.md` | Version 1: ten sections, the prospectus's topics in its order, each with its argument, entries, seeds and gaps |
-| `motivating/quoted-in-record.md` | Not the prospectus: every passage of the record that states or quotes Work V's prospectus, verbatim |
+| `00-introduction.md` | Title, abstract, §1 |
+| `01-contract-like.md` to `08-identity.md` | §§2 to 9 |
+| `09-what-is-not-bridged.md` | §10, the conclusion, and the References for the whole |
+| `notes/` | The writers' notes: standings, voices, joins, sources and how much of each was read. `whole.md` covers §§1 and 10 and every change made in unifying and revising |
+| `notes/factcheck-*.md` | The fact-checks |
+| `REVIEW-2026-12-24.md` | A cold read, by a reader given only the text |
+| `OUTLINE.md` | Version 2, written from the draft |
+
+**How it was made.** §3 was written first and approved by the owner. Three
+writers wrote §§2 and 4 to 9. A fourth wrote §§1 and 10 and unified the
+whole. Fact-checks and a cold read followed, then a final revision, then a
+check of what the revision changed.
+
+**What the revision changed in the argument.**
+
+- A charge of breach belongs to the relation only when it is taken up
+  (§2.4). The first text left it open whether one side's indignation was
+  enough.
+- The test is run on the essay's own cases, and several fail it: SimCity,
+  Reddit, Chubby, Pathfinder, one side of left-pad, and probably the pricing
+  programs of the opening.
+- The thesis is qualified (§10.3). Binding in practice is never enough by
+  itself to show binding in right, but where burdens are fairly shared and
+  people could object, being the practice may be part of what makes it owed.
+- §§8 and 9 were halved. The longer text is in this branch's history.
+
+### For the owner
+
+1. **The central test** (§§2.1 to 2.4): a relation is contract-like only if
+   a failure is charged to a party and the charge is taken up. It goes
+   further than CLAIM-1239, whose note offers the underlying condition as
+   not settled. §§3, 4, 5 and 10 depend on it. No entry holds it.
+2. **The qualified thesis** (§10.3) goes further than CLAIM-1631 and
+   CLAIM-1212, which the text still cites.
+3. **§9's answer**, that a changed contract is the same or not claim by
+   claim, is a candidate answer to QUESTION-536. No entry holds it.
+4. **Entries not in force that the text leans on:** CLAIM-603, CLAIM-670,
+   CLAIM-728, CLAIM-1620 and CLAIM-1963.
+5. **Suggestions of the cold reader for §3, not taken** because the section
+   is approved: move the model's equations to a note (about 300 words), and
+   halve §3.5 (about 850).
+6. **Sources with no entry** are listed in the notes, for filing.
+7. ***Sim v Rotherham*** (§2.4) is the worked case of the central test, and
+   nobody here has opened the judgment. The teachers' argument from goodwill
+   rests on a student case summary. It should be read in the law reports
+   ([1987] Ch 216) before publication.
+
+## The first draft's record
+
+What follows was written for the draft of 2026-12-23, and its section
+numbers, joins and gap check refer to that text. The sources and the owner's
+requests still hold.
 
 ## Sources
 
@@ -93,7 +140,7 @@ re-checked against the current entries.
 |---|---|---|
 | `00-introduction.md` | abstract, §1, note on method | 2,880 |
 | `01-contract-like.md` | §2 | 1,813 |
-| `02-reliance.md` | §3 | 3,409 |
+| `02-reliance.md` | §3, rewritten 2026-12-24 (below) | 4,470 |
 | `03-complementary-adaptation.md` | §4 | 1,523 |
 | `04-operational-standing.md` | §5 | 2,644 |
 | `05-relational-invocation.md` | §6 | 1,932 |

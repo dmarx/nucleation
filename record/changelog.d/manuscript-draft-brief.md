@@ -1,0 +1,8 @@
+### Added
+
+- A brief for writing one section of a manuscript as finished prose, with its bookkeeping in a separate notes file ([BRIEF-027](record/briefs.d/BRIEF-027.md)).
+
+### Changed
+
+- Manuscripts are written as the finished text ([ADR-tmpd6ehf](record/decisions.d/ADR-tmpd6ehf.md)). A writer may build on the motivating draft's prose and bring in sources and facts the record does not hold. The text cites entries by code alone; standings, voices and provenance stay in the notes. This amends four of [ADR-143](record/decisions.d/ADR-143.md)'s invariants.
+- The write-manuscript skill follows it in steps 2a, 5, 6, 7 and 8, and its review now begins with a reader who gets only the text. The outline brief ([BRIEF-011](record/briefs.d/BRIEF-011.md)) puts standings and voices in one table at the end.

@@ -1,0 +1,21 @@
+rule,member,roll_calls,yes,no,paired_or_announced_yes,paired_or_announced_no,no_position
+"strict: every approving roll call, core list",Colmer,34,1,30,0,1,2
+"strict: every approving roll call, core list",Lott,13,5,8,0,0,0
+"strict: every approving roll call, core list",Whitten,45,11,33,0,1,0
+"strict: every approving roll call, core list",Mitchell,3,3,0,0,0,0
+"strict: every approving roll call, core list",Dawson,25,22,0,1,0,2
+"one vote per measure: the last, core list",Colmer,27,0,24,0,1,2
+"one vote per measure: the last, core list",Lott,11,5,6,0,0,0
+"one vote per measure: the last, core list",Whitten,36,9,26,0,1,0
+"one vote per measure: the last, core list",Mitchell,3,3,0,0,0,0
+"one vote per measure: the last, core list",Dawson,19,17,0,1,0,1
+"narrow: bills only, one per measure",Colmer,20,0,19,0,1,0
+"narrow: bills only, one per measure",Lott,8,2,6,0,0,0
+"narrow: bills only, one per measure",Whitten,26,6,19,0,1,0
+"narrow: bills only, one per measure",Mitchell,3,3,0,0,0,0
+"narrow: bills only, one per measure",Dawson,15,13,0,1,0,1
+"wide: core and broad, one per measure",Colmer,30,0,27,0,1,2
+"wide: core and broad, one per measure",Lott,24,12,9,0,0,3
+"wide: core and broad, one per measure",Whitten,52,20,29,0,2,1
+"wide: core and broad, one per measure",Mitchell,4,3,0,0,0,1
+"wide: core and broad, one per measure",Dawson,21,18,0,1,0,2

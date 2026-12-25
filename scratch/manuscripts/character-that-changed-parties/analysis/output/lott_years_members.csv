@@ -1,0 +1,182 @@
+member,state,party,south,votes,opposed,share_opposed
+"CRANE, Philip Miller",IL,R,False,9,9,1.0
+"ARCHER, William Reynolds, Jr.",TX,R,True,10,9,0.9
+"SHUMWAY, Norman David",CA,R,False,8,7,0.875
+"LOTT, Chester Trent",MS,R,True,11,6,0.545
+"SHUSTER, E. G. (Bud)",PA,R,False,11,6,0.545
+"DICKINSON, William Louis",AL,R,True,11,5,0.455
+"MONTGOMERY, Gillespie V. (Sonny)",MS,D,True,11,5,0.455
+"MOORHEAD, Carlos John",CA,R,False,11,5,0.455
+"MARLENEE, Ronald Charles",MT,R,False,9,4,0.444
+"HAMMERSCHMIDT, John Paul",AR,R,True,10,4,0.4
+"SPENCE, Floyd Davidson",SC,R,True,8,3,0.375
+"SENSENBRENNER, Frank James, Jr.",WI,R,False,8,3,0.375
+"MILLER, Clarence E.",OH,R,False,11,4,0.364
+"TAYLOR, Gene",MO,R,False,11,4,0.364
+"QUILLEN, James Henry",TN,R,True,9,3,0.333
+"BARNARD, Druie Douglas, Jr.",GA,D,True,9,3,0.333
+"STANGELAND, Arlan Ingehart",MN,R,False,9,3,0.333
+"MYERS, John Thomas",IN,R,False,10,3,0.3
+"NICHOLS, William Flynt",AL,D,True,11,3,0.273
+"YOUNG, Charles William (Bill)",FL,R,True,11,3,0.273
+"LAGOMARSINO, Robert John",CA,R,False,11,3,0.273
+"VANDER JAGT, Guy Adrian",MI,R,False,8,2,0.25
+"HUTTO, Earl Dewitt",FL,D,True,8,2,0.25
+"ROTH, Toby A.",WI,R,False,8,2,0.25
+"STENHOLM, Charles Walter",TX,D,True,8,2,0.25
+"McDADE, Joseph Michael",PA,R,False,10,2,0.2
+"BEVILL, Tom",AL,D,True,10,2,0.2
+"CHAPPELL, William Venroe, Jr.",FL,D,True,10,2,0.2
+"HYDE, Henry John",IL,R,False,10,2,0.2
+"BENNETT, Charles Edward",FL,D,True,11,2,0.182
+"LATTA, Delbert Leroy",OH,R,False,11,2,0.182
+"MICHEL, Robert Henry",IL,R,False,11,2,0.182
+"WHITTEN, Jamie Lloyd",MS,D,True,11,2,0.182
+"SMITH, Virginia Dodd",NE,R,False,11,2,0.182
+"DUNCAN, John James",TN,R,True,8,1,0.125
+"JONES, Ed",TN,D,True,8,1,0.125
+"KEMP, Jack French",NY,R,False,8,1,0.125
+"AKAKA, Daniel Kahikina",HI,D,False,8,1,0.125
+"PURSELL, Carl Duane",MI,R,False,8,1,0.125
+"WALKER, Robert Smith",PA,R,False,8,1,0.125
+"CLINGER, William Floyd, Jr.",PA,R,False,8,1,0.125
+"GINGRICH, Newton Leroy",GA,R,True,8,1,0.125
+"HOPKINS, Larry Jones",KY,R,False,8,1,0.125
+"TAUKE, Thomas Joseph",IA,R,False,8,1,0.125
+"STRATTON, Samuel Studdiford",NY,D,False,9,1,0.111
+"JONES, Walter Beaman, Sr.",NC,D,True,9,1,0.111
+"LEHMAN, William",FL,D,True,9,1,0.111
+"MADIGAN, Edward Rell",IL,R,False,9,1,0.111
+"ROSE, Charles Grandison, III",NC,D,True,9,1,0.111
+"LUKEN, Thomas Andrew",OH,D,False,9,1,0.111
+"BONIOR, David Edward",MI,D,False,9,1,0.111
+"COLEMAN, Earl Thomas",MO,R,False,9,1,0.111
+"EDWARDS, Marvin Henry (Mickey)",OK,R,False,9,1,0.111
+"FLIPPO, Ronnie Gene",AL,D,True,9,1,0.111
+"JENKINS, Edgar Lanier (Ed)",GA,D,True,9,1,0.111
+"MURPHY, Austin John",PA,D,False,9,1,0.111
+"LUJÁN, Manuel, Jr.",NM,R,False,10,1,0.1
+"LENT, Norman Frederick",NY,R,False,10,1,0.1
+"HUBBARD, Carroll, Jr.",KY,D,False,10,1,0.1
+"LLOYD, Marilyn Laird",TN,D,True,10,1,0.1
+"SCHULZE, Richard Taylor",PA,R,False,10,1,0.1
+"BROOMFIELD, William S.",MI,R,False,10,1,0.1
+"YOUNG, Donald Edwin",AK,R,False,10,1,0.1
+"WYLIE, Chalmers Pangburn",OH,R,False,11,1,0.091
+"ALEXANDER, William Vollie (Bill), Jr.",AR,D,True,11,1,0.091
+"REGULA, Ralph Straus",OH,R,False,11,1,0.091
+"ENGLISH, Glenn Lee, Jr.",OK,D,False,11,1,0.091
+"RUSSO, Martin Anthony",IL,D,False,11,1,0.091
+"BOLAND, Edward Patrick",MA,D,False,10,0,0.0
+"BROOKS, Jack Bascom",TX,D,True,9,0,0.0
+"CONTE, Silvio Ottavio",MA,R,False,11,0,0.0
+"DINGELL, John David, Jr.",MI,D,False,8,0,0.0
+"FASCELL, Dante Bruno",FL,D,True,11,0,0.0
+"KASTENMEIER, Robert William",WI,D,False,11,0,0.0
+"NATCHER, William Huston",KY,D,False,11,0,0.0
+"PEPPER, Claude Denson",FL,D,True,9,0,0.0
+"RODINO, Peter Wallace, Jr.",NJ,D,False,10,0,0.0
+"ROSTENKOWSKI, Daniel David",IL,D,False,11,0,0.0
+"SMITH, Neal Edward",IA,D,False,9,0,0.0
+"YATES, Sidney Richard",IL,D,False,11,0,0.0
+"ST. GERMAIN, Fernand Joseph",RI,D,False,9,0,0.0
+"BROWN, George Edward, Jr.",CA,D,False,11,0,0.0
+"EDWARDS, William Donlon (Don)",CA,D,False,11,0,0.0
+"GIBBONS, Sam Melville",FL,D,True,10,0,0.0
+"HAWKINS, Augustus Freeman (Gus)",CA,D,False,10,0,0.0
+"HORTON, Frank Jefferson",NY,R,False,9,0,0.0
+"PICKLE, James Jarrell (Jake)",TX,D,True,10,0,0.0
+"ROYBAL, Edward R.",CA,D,False,10,0,0.0
+"ANNUNZIO, Frank",IL,D,False,11,0,0.0
+"CONYERS, John, Jr.",MI,D,False,9,0,0.0
+"de la GARZA, Eligio, II (Kika)",TX,D,True,10,0,0.0
+"FOLEY, Thomas Stephen",WA,D,False,10,0,0.0
+"FORD, William David",MI,D,False,10,0,0.0
+"HAMILTON, Lee Herbert",IN,D,False,11,0,0.0
+"HOWARD, James John",NJ,D,False,8,0,0.0
+"SCHEUER, James Haas",NY,D,False,10,0,0.0
+"GAYDOS, Joseph Matthew",PA,D,False,11,0,0.0
+"CLAY, William Lacy, Sr.",MO,D,False,9,0,0.0
+"COUGHLIN, Robert Lawrence",PA,R,False,11,0,0.0
+"FISH, Hamilton, Jr.",NY,R,False,10,0,0.0
+"STOKES, Louis",OH,D,False,11,0,0.0
+"YATRON, Gus",PA,D,False,10,0,0.0
+"OBEY, David Ross",WI,D,False,11,0,0.0
+"ROE, Robert A.",NJ,D,False,10,0,0.0
+"ASPIN, Leslie",WI,D,False,10,0,0.0
+"DELLUMS, Ronald V.",CA,D,False,11,0,0.0
+"FRENZEL, William Eldridge",MN,R,False,11,0,0.0
+"MAZZOLI, Romano Louis",KY,D,False,11,0,0.0
+"RANGEL, Charles B.",NY,D,False,9,0,0.0
+"GILMAN, Benjamin Arthur",NY,R,False,10,0,0.0
+"MOAKLEY, John Joseph",MA,D,False,10,0,0.0
+"RINALDO, Matthew John",NJ,R,False,11,0,0.0
+"SCHROEDER, Patricia Scott",CO,D,False,11,0,0.0
+"STARK, Fortney Hillman (Pete), Jr.",CA,D,False,10,0,0.0
+"STUDDS, Gerry Eastman",MA,D,False,11,0,0.0
+"WILSON, Charles",TX,D,True,8,0,0.0
+"BOGGS, Corinne Claiborne (Lindy)",LA,D,True,10,0,0.0
+"COLLINS, Cardiss",IL,D,False,9,0,0.0
+"MURTHA, John Patrick, Jr.",PA,D,False,11,0,0.0
+"TRAXLER, Jerome Bob",MI,D,False,11,0,0.0
+"AUCOIN, Les",OR,D,False,10,0,0.0
+"BONKER, Don Leroy",WA,D,False,8,0,0.0
+"CARR, Milton Robert (Bob)",MI,D,False,10,0,0.0
+"DERRICK, Butler Carson, Jr.",SC,D,True,10,0,0.0
+"DOWNEY, Thomas Joseph",NY,D,False,11,0,0.0
+"EARLY, Joseph Daniel",MA,D,False,9,0,0.0
+"FLORIO, James Joseph",NJ,D,False,10,0,0.0
+"GRADISON, Willis David, Jr.",OH,R,False,11,0,0.0
+"HEFNER, Willie Gathrel (Bill)",NC,D,True,11,0,0.0
+"HUGHES, William John",NJ,D,False,11,0,0.0
+"JEFFORDS, James Merrill",VT,R,False,10,0,0.0
+"LaFALCE, John Joseph",NY,D,False,11,0,0.0
+"McHUGH, Matthew Francis",NY,D,False,11,0,0.0
+"MILLER, George",CA,D,False,10,0,0.0
+"MINETA, Norman Y.",CA,D,False,10,0,0.0
+"NEAL, Stephen Lybrook",NC,D,True,10,0,0.0
+"NOWAK, Henry James",NY,D,False,11,0,0.0
+"OBERSTAR, James Louis",MN,D,False,11,0,0.0
+"SHARP, Philip Riley",IN,D,False,11,0,0.0
+"SOLARZ, Stephen Joshua",NY,D,False,10,0,0.0
+"WAXMAN, Henry Arnold",CA,D,False,11,0,0.0
+"GOODLING, William Franklin",PA,R,False,10,0,0.0
+"GONZÁLEZ, Henry B.",TX,D,True,10,0,0.0
+"ANDERSON, Glenn Malcolm",CA,D,False,8,0,0.0
+"FORD, Harold Eugene",TN,D,True,10,0,0.0
+"JACOBS, Andrew, Jr.",IN,D,False,9,0,0.0
+"BEILENSON, Anthony Charles",CA,D,False,9,0,0.0
+"DICKS, Norman DeValois",WA,D,False,8,0,0.0
+"GEPHARDT, Richard Andrew",MO,D,False,8,0,0.0
+"GLICKMAN, Daniel Robert",KS,D,False,9,0,0.0
+"HUCKABY, Thomas Jerald",LA,D,True,8,0,0.0
+"KILDEE, Dale Edward",MI,D,False,9,0,0.0
+"KOSTMAYER, Peter Houston",PA,D,False,8,0,0.0
+"LEACH, James Albert Smith",IA,R,False,9,0,0.0
+"MARKEY, Edward John",MA,D,False,9,0,0.0
+"PANETTA, Leon Edward",CA,D,False,9,0,0.0
+"PEASE, Donald James",OH,D,False,9,0,0.0
+"RAHALL, Nick Joe, II",WV,D,False,9,0,0.0
+"SKELTON, Isaac Newton, IV (Ike)",MO,D,False,9,0,0.0
+"VENTO, Bruce Frank",MN,D,False,9,0,0.0
+"VOLKMER, Harold Lee",MO,D,False,9,0,0.0
+"WALGREN, Douglas",PA,D,False,8,0,0.0
+"WATKINS, Wesley Wade",OK,D,False,9,0,0.0
+"APPLEGATE, Douglas Earl",OH,D,False,8,0,0.0
+"GREEN, Sedgwick William (Bill)",NY,R,False,8,0,0.0
+"ANTHONY, Beryl Franklin, Jr.",AR,D,True,8,0,0.0
+"BEREUTER, Douglas Kent",NE,R,False,8,0,0.0
+"BYRON, Beverly Barton Butcher",MD,D,False,8,0,0.0
+"COURTER, James Andrew",NJ,R,False,8,0,0.0
+"FAZIO, Victor Herbert, Jr.",CA,D,False,8,0,0.0
+"GRAY, William Herbert, III",PA,D,False,8,0,0.0
+"GUARINI, Frank Joseph, Jr.",NJ,D,False,8,0,0.0
+"HALL, Tony Patrick",OH,D,False,8,0,0.0
+"LELAND, George Thomas (Mickey)",TX,D,True,8,0,0.0
+"MATSUI, Robert T.",CA,D,False,8,0,0.0
+"MAVROULES, Nicholas James",MA,D,False,8,0,0.0
+"SNOWE, Olympia Jean",ME,R,False,8,0,0.0
+"SWIFT, Allan Byron",WA,D,False,8,0,0.0
+"SYNAR, Michael Lynn",OK,D,False,8,0,0.0
+"WOLPE, Howard Eliot, III",MI,D,False,8,0,0.0
+"PETRI, Thomas Evert",WI,R,False,8,0,0.0
