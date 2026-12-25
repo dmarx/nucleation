@@ -5,7 +5,7 @@ title: Draft a manuscript's outline
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)
-revision: 6
+revision: 7
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -113,6 +113,22 @@ used:
    it (which office, which rule, which night). Say what the ordinary words
    that carry the thesis mean ("maintained": used, or such that it would be
    honoured).
+3b. **Cases still needed**: a table, with a row for each place where the
+   argument has nothing real to show. The writer may add no case
+   ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)), so a gap not listed here
+   stays in the work. Go through "What is fixed" and ask, of each section's
+   claim, each distinction and each standard the work sets for itself, what a
+   doubtful stranger would want to be shown. List it when the answer is:
+   - nothing, or only a constructed case or a supposition;
+   - one case, which does not show what the claim says;
+   - a survey of authors with nothing in it applied to the subject;
+   - an error, a cost or a benefit that is asserted, with no instance.
+   Take in the gaps that the README, the notes and any review of an earlier
+   version already list. Each row gives the place, what a case would have to
+   show, why it matters (*the argument fails without it*, or *it is thin
+   without it*), and what is there now. Do not fill the rows yourself: someone
+   else looks ([BRIEF-031](BRIEF-031.md)). "None needed" is an answer for a
+   claim that is argued and not shown.
 4. **The outline**, part by part and section by section. Each section
    gives:
    - its claim;
@@ -172,6 +188,8 @@ Under 40 lines:
 
 ## Changes
 
+- v7 (2026-12-25): "Cases still needed" (3b), so that cases are looked for
+  before the writing. After character-that-changed-parties.
 - v4 (2026-12-24): standings and voices move from the steps to a table
   (section 5a), after the drafts of 2026-12-23 repeated them as prose
   ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)).
