@@ -2,13 +2,82 @@
 
 # Outline: The Character That Changed Parties
 
-Version 1, 2026-12-23. Seeded from A33's plan for Essay III (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, its scope discipline and its objection. Each section also draws on A34 §4 and §7 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and the source turns A29 and A30, and it is extended with A38. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
+Version 2, 2026-12-25. Seeded from A33's plan for Essay III (`motivating/A33-plan.md`): its thesis, its six sections and their word budgets, its scope discipline and its objection. Each section also draws on A34 §4 and §7 (`../organization-of-perspective/motivating/A34-manuscript-text.md`) and the source turns A29 and A30, and it is extended with A38. This is the plan, not the text. Quotations from `motivating/` are ChatGPT's words. Codes carry their standing as read from their files on 2026-12-23.
 
 **Voices.** The owner's: the case and the "super stable" framing (U29), the connection to character theory and the method ("we basically have all of sociology to lean on here", U30), and the legacy question (U38). ChatGPT's: the correction of the party history (A29), the thesis and structure (A33), A30's tests, A34's text, and the Mike Hughes correction (A38). The record's: the entries.
 
 **Central thesis (A33, ChatGPT's):** "The continuity of a political organization, the persistence of an organizational perspective, and the historical descent of a political tradition are distinct phenomena. Political realignment shows how perspectives can be reproduced and transformed through changing institutional carriers without either preserving an immutable ideological essence or constituting one continuing collective agent." The record holds its core as CLAIM-329 (Active, persistence by transmission, not resemblance), with TERM-071 (Active) and CASE-133 (Active).
 
 **Payoff (A33):** three claims usually treated as interchangeable. "A contemporary political formation can resemble an earlier one. It can be causally descended from an earlier one. And it can constitute the same continuing political organization." These "don't necessarily travel together."
+
+---
+
+## What is fixed
+
+Taken from A33's plan, this outline's own steps below, and the entries as they
+stood on 2026-12-25. Nothing new is put in. Writers are held to it
+(ADR-tmpd6ehf). The outline says what a step does in the essay; the entry says
+what the idea is. **[D]** marks what only ChatGPT's turns say.
+
+**Thesis.** "The continuity of a political organization, the persistence of an
+organizational perspective, and the historical descent of a political
+tradition are distinct phenomena. Political realignment shows how perspectives
+can be reproduced and transformed through changing institutional carriers
+without either preserving an immutable ideological essence or constituting one
+continuing collective agent." Its strength: the three are distinct, and one
+sustained case shows them coming apart. It does not say that a character, as
+one thing, moved from one party to the other, whatever the title suggests.
+
+**What it pays for.** Three claims often treated as interchangeable: "A
+contemporary political formation can resemble an earlier one. It can be
+causally descended from an earlier one. And it can constitute the same
+continuing political organization." These "don't necessarily travel together."
+
+| Term | Meaning, as the entry has it | It is not |
+|---|---|---|
+| Carrier | The party as an organization, with its legal and institutional continuity. It persists by causal transmission of the organization that produces it, not by resemblance (CLAIM-329) | What it carries. "A perspective carried needs its own" criterion |
+| Character | A pattern of conditional response: what counts as a reason, which objections are recognized, what triggers reconsideration **[D]** | A list of positions. In the strict sense, a trace of a group representation; the political use is an analogy (TERM-041) |
+| Lineage | Continuity of transmission across successive carriers (TERM-084, 2). It can branch and merge | Resemblance |
+| Causal descent, narrow | The later thing exists because of the earlier one's activity, "with nothing of it passed on" (TERM-084, 4; CLAIM-420) | Lineage. Inheritance of a perspective |
+| Persistence | Five senses, of state, dynamics, history, viability and reinstatement (TERM-071). A claim says which | One property |
+| Perspective | An organization of interpretation: what is available, what it signifies, what it can do (TERM-072, 1) | An agent (CLAIM-418) |
+| Character-like signature | A proposed invariant, relative to probes interpreted independently. None has been built for any case (TERM-041) | A hidden essence |
+
+| Section | Its claim |
+|---|---|
+| 1 | Today's Republican Party is the organizational successor of Lincoln's. "Switched sides" describes something real and hides what switched: not the parties' institutional identities, not whole memberships, not two complete ideologies, not "one political soul migrating intact" |
+| 2 | The change was gradual, contested, and different at different levels. It was visible in constituencies, state parties and Congress before the national leaders of the 1960s. Which boundary matters depends on the mechanism studied, and none is automatically a new agent |
+| 3 | Carrier, character and lineage are three objects. Similar responses, documented descent, and the earlier formation helping to cause the later one's dispositions are three tests that "needn't produce identical answers" |
+| 4 | Sociology already explains how dispositions are formed and reproduced. The essay builds on it and does not replace it |
+| 5 | Character theory helps by asking what stays the same under which specified change. It supplies no invariant for history: there is no fixed group, no given correspondence, and few changes can be undone. A character may be a way of changing; "a reproducible way of changing is not automatically a good way of changing" **[D]**. A signature is fixed before the outcomes, or every tradition can be declared unchanged |
+| 6 | Drift, recurrence and reification are answered. A perspective may outlast its present hosts "while remaining less than a single agent" **[D]**. Where no invariant is fine enough, describe partial descent and overlap, not identity. The same distinctions hold for one person's legacy (CLAIM-420). The essay adds a clearer account of the judgements an analyst makes, and succeeds only if that prevents particular explanatory errors |
+
+| Main case | To show | Not to show |
+|---|---|---|
+| The civil-rights realignment (CASE-133) | The carrier's continuity did not guarantee continuity of its perspective. An orientation can gain a new carrier. The change ran from below | That the parties swapped perspectives, or that a modern party is the "torchbearer" of an old one |
+| Attitudes in former slaveholding counties (LIT-1388, with the dispute over it) | The hard case, where association has to be told from transmission; an attitude can last while party changes | That today's attitudes are shown to be transmitted from slavery. That they began only after emancipation: this is disputed. A "Southern mind" |
+| The women's movement in abeyance (LIT-1381, unread; abstract) | A documented bridge between active periods, against independent recurrence | |
+| Four constructed cases: the unchanged party, the migrating tradition, the independent recurrence, the dormant movement (A34 §4) **[D]** | That the three judgements can give different answers | That each has happened |
+| A movement founded to oppose someone (CLAIM-420) | Descent without inheritance | |
+
+**Left open.** What makes a later perspective the same one as an earlier (no
+entry gives a criterion; SYNTHESIS-135). What must stay causally continuous
+when every member is replaced (QUESTION-118). When the attitudes in the
+slaveholding counties were formed, and how they were passed on. Whether the
+distinctions do prevent an error that a published account makes: none has been
+found.
+
+**Not claimed.** A new sociology. A mathematics of political character. That
+every movement has a hidden invariant. That traditions with different aims and
+moral weight are alike because they last. Full treatments of the owner's other
+cases.
+
+**Where the outline below is older than the entries**, the entries win: §4 says
+that Acharya, Blackwell and Sen "give evidence of" transmission, which their
+entry calls the weak link; §2's figures from Schickler were never read at
+source; §5 says "the record's character theory is scoped to communicative
+kinds", and later entries extend the word to perspectives as a figure
+(CLAIM-1227, CLAIM-1278).
 
 ---
 
@@ -63,3 +132,4 @@ Version 1, 2026-12-23. Seeded from A33's plan for Essay III (`motivating/A33-pla
 ## Log
 
 - v1, 2026-12-23: seeded from A33 Essay III, with A29, A30, A34 §4/§7, A37 §5 and A38. Not yet workshopped.
+- v2, 2026-12-25: "What is fixed" added, from the plan, the steps and the entries as they now stand.
