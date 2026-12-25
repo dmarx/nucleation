@@ -1063,8 +1063,6 @@ schemes:
       Unavailable. Ported unchanged from the Anthology of the SOTA, so a work can move between
       the two records (ADR-001).
     dir: record/literature.d
-    output: docs/literature
-    render: index
     allocate: merge
     alias: LIT-{first_author}-{published:.4}-{number:03d}
     field_groups:
@@ -1154,8 +1152,6 @@ schemes:
       was read. Its status says Read or Skimmed, honestly. A reading is not the work's standing,
       which is the LIT's, and the two may disagree. No NOTE means the work is unread.
     dir: record/notes.d
-    output: docs/notes
-    render: index
     allocate: merge
     uniform_ok: absence of a NOTE means unread (ADR-025), so every filed note is a finished reading; `Unread` is reserved for a paper deliberately set aside
     references:
@@ -1208,8 +1204,6 @@ schemes:
       it, and asks only for what its title asserts (ADR-065); an Active one may say in defeated_if what
       would make the record give it up.
     dir: record/theory.d
-    output: docs/theory
-    render: index
     allocate: merge
     references:
       advanced_by:
@@ -1302,8 +1296,6 @@ schemes:
       when the choice changes, and corrected in place, with its version bumped, when only a
       reason was wrong.
     dir: record/decisions.d
-    output: docs/decisions
-    render: index
     allocate: merge
     successor: superseded_by
     fields:
@@ -1389,8 +1381,6 @@ schemes:
       Active claim or account answers it. A partly answered one splits into an Answered child
       and a narrowed Open parent (ADR-049).
     dir: record/questions.d
-    output: docs/questions
-    render: index
     allocate: merge
     references:
       refines:
@@ -1444,8 +1434,6 @@ schemes:
       joins claims and grounds points outside them, so an argument and its objections render as
       chains.
     dir: record/claims.d
-    output: docs/claims
-    render: index
     allocate: merge
     references:
       advanced_by:
@@ -1519,8 +1507,6 @@ schemes:
       construction, or a study reported, proposed or executed (ADR-042). Its standing says how
       much of it is fact, and reported_in says where the record got it (ADR-051).
     dir: record/cases.d
-    output: docs/cases
-    render: index
     allocate: merge
     references:
       supports:
@@ -1575,8 +1561,6 @@ schemes:
       apart is not stated on either: it is a DISTINCTION, which binds them (the decision adding
       the DISTINCTION scheme).
     dir: record/terms.d
-    output: docs/terms
-    render: index
     allocate: merge
     references:
       advanced_by:
@@ -1638,8 +1622,6 @@ schemes:
       the conclusion. "X does not show Y" is the ARG from X to Y, Rejected, with the form's
       critical questions answered in its body.
     dir: record/arguments.d
-    output: docs/arguments
-    render: index
     allocate: merge
     references:
       rests_on:
@@ -1700,8 +1682,6 @@ schemes:
       has been worked out. A lead is a plan, not a finding: what it yields is filed as readings,
       claims and cases (ADR-109).
     dir: record/leads.d
-    output: docs/leads
-    render: index
     allocate: merge
     references:
       presupposes:
@@ -1773,8 +1753,6 @@ schemes:
       collapse finds the claims that kept the sides apart (the decision adding the DISTINCTION
       scheme).
     dir: record/distinctions.d
-    output: docs/distinctions
-    render: index
     allocate: merge
     references:
       rests_on:
@@ -1840,8 +1818,6 @@ schemes:
       including what went right (the decision adding the POSTMORTEM scheme; the decision adding the
       RETRO scheme).
     dir: record/postmortems.d
-    output: docs/postmortems
-    render: index
     allocate: merge
     references:
       reviews:
@@ -1897,8 +1873,6 @@ schemes:
       record believes about its subject; something that went wrong and needs its own account is a
       POSTMORTEM (the decision adding the RETRO scheme).
     dir: record/retrospectives.d
-    output: docs/retrospectives
-    render: index
     allocate: merge
     references:
       reviews:
@@ -1952,8 +1926,6 @@ schemes:
       integration, not an inventory: its components keep their own status and voice, which
       `integrates` and the generated views give, and its body does not restate them (ADR-151).
     dir: record/syntheses.d
-    output: docs/syntheses
-    render: index
     allocate: merge
     use:
     - line
@@ -2001,8 +1973,6 @@ schemes:
       filed by decision. A line set aside is Deferred, never deleted: retracting a line is a status
       change on its members (the decision making lines documents; ADR-032).
     dir: record/lines.d
-    output: docs/lines
-    render: index
     # Numbered when filed, not at promotion: the vocabulary reads its terms in number order, which is
     # the order every view lists lines in, so a line keeps its place from the moment it is filed.
     alias: LINE-{slug}
@@ -2041,8 +2011,6 @@ schemes:
       Deferred, never deleted (the decision making works documents).
     dir: record/works.d
     # docs/works/README.md is the index of the works' maps, which mantle writes (views.yaml).
-    output: docs/works/documents
-    render: index
     # Numbered when filed: the vocabulary reads its terms in number order, which is the order every
     # view lists works in.
     alias: WORK-{slug}
@@ -2083,8 +2051,6 @@ schemes:
       manuscript's abstract (the decision adding the EXEC scheme; the decision making the line view
       the map of a line).
     dir: record/summaries.d
-    output: docs/summaries
-    render: index
     allocate: merge
     use:
     - line
@@ -2130,8 +2096,6 @@ schemes:
       views.yaml, whose result follows its body. Their text is read only on the pages that compose
       them; the index here lists them (the decision moving the record's pages to mantle).
     dir: record/passages.d
-    output: docs/passages
-    render: index
     allocate: merge
     fields:
       status:
@@ -2168,8 +2132,6 @@ schemes:
       `used:` list records each run. A brief is changed by editing its document and bumping its
       `revision`, with the change in its Changes section.
     dir: record/briefs.d
-    output: docs/briefs/documents
-    render: index
     alias: BRIEF-{slug}
     fields:
       status:
@@ -2428,7 +2390,6 @@ patterns:
   # record publishes no markdown copy of it (the owner, 2026-12-24).
   argued_for:
     match: (c:CLAIM)<-[:concludes]-(g:ARG)
-    output: docs/arguments-by-conclusion.md
     title: Arguments by conclusion
     blurb: Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion (ADR-059), so a Rejected argument under an Active claim is one route that failed.
     facet_by:
@@ -2437,7 +2398,6 @@ patterns:
     - role
   argued_for_undercut:
     match: (c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)
-    output: docs/arguments-by-conclusion.md
   retired-citations:
     match: (w:scanned)-[:CITES]->(r:LIT|NOTE|THEORY|ADR|DP|QUESTION|CLAIM|CASE|TERM|ARG|LEAD|DISTINCTION|POSTMORTEM|RETRO|SYNTHESIS|EXEC WHERE NOT r.status IN citable)
     report: true
@@ -2453,8 +2413,7 @@ patterns:
   retired_in_working_document:
     match: (w:working)-[:CITES]->(r:LIT|NOTE|THEORY|ADR|DP|QUESTION|CLAIM|CASE|TERM|ARG|LEAD|DISTINCTION|POSTMORTEM|RETRO|SYNTHESIS|EXEC WHERE r.status IN retired)
     report: true
-    blurb: A retired entry cited from a brief, a skill or a view template; cite the rule in force, or
-      acknowledge a historical mention.
+    blurb: A retired entry cited from a brief, a skill or a view template; cite the rule in force, or acknowledge a historical mention.
   retired-premises:
     match: (d:THEORY|QUESTION|CLAIM|ARG|LEAD|DISTINCTION)-[:rests_on|grounds|uses|presupposes]->(p:LIT|THEORY|QUESTION|CLAIM|CASE|TERM|LEAD|DISTINCTION WHERE p.status IN retired)
     report: true

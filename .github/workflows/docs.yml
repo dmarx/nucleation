@@ -113,9 +113,9 @@ jobs:
           python-version: "3.12"
       - id: generate
         # Pin a released tag once you depend on this in anger.
-        uses: dmarx/luria/actions/generate@2.5.1
+        uses: dmarx/luria/actions/generate@3.0.0
         with:
-          pip-spec: luria==2.5.1
+          pip-spec: luria==3.0.0
           # Assign real numbers to merge-allocated temporary codes
           # (LU-ADR-049) — only where merges serialize, which this job is.
           # Harmless if no scheme sets `allocate = "merge"`.
@@ -130,7 +130,7 @@ jobs:
       # serialize (the decisions of 2026-12-24 that the style guide and the
       # briefs are files mantle publishes). Pinned to a mantle
       # commit, so a change there reaches this record by a pull request.
-      - uses: dmarx/mantle/publish@38a5a7f0bbe44edc7ee692680ab7fd5677b8cd9e
+      - uses: dmarx/mantle/publish@f881392b285d121841ba92926fa975a1d4364ea5
         with:
           mode: write
       # `add -A`: a file mantle writes for the first time is one git has
@@ -162,14 +162,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@2.5.1
+      - uses: dmarx/luria/actions/lint@3.0.0
         with:
           # The identifier check is the `luria-sources` extension since luria
           # 2.1 (LU-ADR-164), not on PyPI: luria.yaml names it, and a lint
           # without it fails. Installed from the same tag as luria. Retired
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
-          pip-spec: luria==2.5.1 git+https://github.com/dmarx/luria@2.5.1#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
           # No status reports: `luria reports` took a minute of every run
           # for an artifact nobody read, and the reports are deprecated for
           # mantle query views (LU-ADR-171).
@@ -206,9 +206,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@2.5.1
+      - uses: dmarx/luria/actions/generate@3.0.0
         with:
-          pip-spec: luria==2.5.1
+          pip-spec: luria==3.0.0
           views: "false"
           # Not `luria index --verify`: it rendered every luria view in
           # memory to check them (1m45s), and main writes none (views and
@@ -219,18 +219,18 @@ jobs:
       # composes (a part that names no document, a query views.yaml does not
       # define, SQL that fails) fails here, not on main. Nothing is
       # committed: the files are written on main only.
-      - uses: dmarx/mantle/publish@38a5a7f0bbe44edc7ee692680ab7fd5677b8cd9e
+      - uses: dmarx/mantle/publish@f881392b285d121841ba92926fa975a1d4364ea5
         with:
           mode: write
       - run: git checkout -- docs && git clean -fdq -- docs
-      - uses: dmarx/luria/actions/lint@2.5.1
+      - uses: dmarx/luria/actions/lint@3.0.0
         with:
           # The identifier check is the `luria-sources` extension since luria
           # 2.1 (LU-ADR-164), not on PyPI: luria.yaml names it, and a lint
           # without it fails. Installed from the same tag as luria. Retired
           # entries cited from briefs, skills and view templates fail as the
           # `retired_in_working_document` pattern (luria.yaml).
-          pip-spec: luria==2.5.1 git+https://github.com/dmarx/luria@2.5.1#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
           # No status reports: `luria reports` took a minute of every run
           # for an artifact nobody read, and the reports are deprecated for
           # mantle query views (LU-ADR-171).
@@ -257,7 +257,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==2.5.1
+      - run: pip install luria==3.0.0
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
