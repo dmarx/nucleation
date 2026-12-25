@@ -205,7 +205,8 @@ already made; "argument" means a change to the argument.
   carrier itself is hard to judge, and that errors from this are known.
 - **Kind:** evidence for the claim that judgements of continuity matter.
 - **Source:** Shlomit Barnea and Gideon Rahat (2011), "Out with the Old, In with
-  the 'New': What Constitutes a New Party?", *Party Politics* 17(3), 303–320.
+  the 'New': What Constitutes a New Party?", *Party Politics* 17(3), 303–320,
+  doi:10.1177/1354068810369148.
   Abstract only.
 - **Against me:** they are concerned with new and old parties, and not with
   outlooks. They partly anticipate the essay's point, and that should be
