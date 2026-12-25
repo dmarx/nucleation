@@ -124,7 +124,7 @@ Thompson, Janna. 2022. "Groups as Intergenerational Agents: Responsibility throu
 
 *Torres v. State*. 2005. 2005 OK CR 17, 120 P.3d 1184. https://okcca.net/cases/2005/OK-CR-17/.
 
-*Transport Topics*. 2014. "Not Enough Data to Project Mexican Drivers Safe for Longhaul, Report Concludes." December. https://ttnews.com/articles/not-enough-data-project-mexican-drivers-safe-longhaul-report-concludes.
+*Transport Topics*. 2014. "Not Enough Data to Project Mexican Drivers as Safe for Longhaul, Report Concludes." December. https://ttnews.com/articles/not-enough-data-project-mexican-drivers-safe-longhaul-report-concludes.
 
 UN (United Nations). 2017. Depositary notification C.N.464.2017.TREATIES-XXVII.7.d, 4 August.
 
