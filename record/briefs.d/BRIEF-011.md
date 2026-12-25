@@ -5,7 +5,7 @@ title: Draft a manuscript's outline
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)
-revision: 5
+revision: 6
 date: '2026-12-24'
 preface:
 - SEC-tmp5zowh
@@ -105,7 +105,14 @@ used:
    - each section's claim, in one sentence;
    - each main case, and what it is there to show;
    - what the work leaves open, and what it does not claim.
-   Check each main case against the terms before you write it down.
+   Check each main case against the terms before you write it down, and
+   against its published source, not only its entry. A sentence of the
+   motivating draft is not evidence for what a case shows. Where no source
+   says it, write what the source does say, and put the difference in the
+   questions for the owner. Name the particular thing in the case that shows
+   it (which office, which rule, which night). Say what the ordinary words
+   that carry the thesis mean ("maintained": used, or such that it would be
+   honoured).
 4. **The outline**, part by part and section by section. Each section
    gives:
    - its claim;

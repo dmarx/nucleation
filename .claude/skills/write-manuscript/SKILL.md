@@ -405,6 +405,12 @@ is followed by a review of those entries' standing.
   the draft.
 - **The draft is committed unchanged with its review**, and the plan is
   put to the owner. Revise on the plan as the owner accepts or amends it.
+- **Run the argument check alone and fix what it finds. Then run the others
+  together**, and send the writer one revision with everything in it, facts
+  first. A last check reads only what that revision changed.
+- **Keep readers apart from the discussion.** The cold reader and the first
+  step of the argument check get the text and nothing else: not the owner's
+  comments, not what went wrong last time.
 - **Sort every finding before acting on it.** One that asks for a better case
   for the same claim (a clearer passage, a fact, a better example, an answer
   to an objection) goes to the writer. One that asks for a different claim, or
