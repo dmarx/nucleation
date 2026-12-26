@@ -8,7 +8,7 @@ summary: judging, for each of a list of LEADs, whether an agent could carry it o
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Judge, for each of a list of LEADs, whether an LLM agent could carry it
   out alone, start to finish (`delegation: agent`), or a step needs a person (`delegation:
   human`), and write the field, in a shared tree.'

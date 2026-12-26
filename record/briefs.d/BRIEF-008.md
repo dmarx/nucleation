@@ -9,7 +9,7 @@ summary: filing a reading just made, as a drafter in a shared tree - its NOTE, T
 revision: 8
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'File a reading the worker has just made, as a drafter in a shared tree:
   its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support
   judgements it makes (read-and-file steps 8 and 9).'

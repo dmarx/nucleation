@@ -8,7 +8,7 @@ summary: filing, from prior knowledge and unread, the accounts the record expect
 revision: 5
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: File, from the assistant's prior knowledge and without reading, the accounts
   (THEORY) the record expects to draw from registered but unread works, and the
   few claims, cases or questions those accounts would prompt, marked throughout

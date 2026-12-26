@@ -133,6 +133,11 @@ jobs:
       - uses: dmarx/mantle/publish@f881392b285d121841ba92926fa975a1d4364ea5
         with:
           mode: write
+      # mantle's line and work pages carry bare codes; luria's linker,
+      # the one that knows each file's frame, turns them into links
+      # before the commit (until mantle links them itself).
+      - name: Link the published files
+        run: luria link --fix --links-only docs
       # `add -A`: a file mantle writes for the first time is one git has
       # never seen.
       - id: publish

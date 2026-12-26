@@ -8,7 +8,7 @@ summary: adding missing `grounds` and `corroborates` edges so claims credit thei
 revision: 3
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Repair missing edges between the record's own entries and the readings
   and works their ideas come from, so that each claim credits its prior literature,
   from a list of candidate edges found by audits or walks.

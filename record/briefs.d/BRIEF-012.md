@@ -8,7 +8,7 @@ summary: 'applying [ADR-178](../decisions.d/ADR-178.md) (a citation is membershi
 revision: 6
 date: '2026-12-24'
 preface:
-- SEC-tmpk4d7t
+- SEC-025
 purpose: 'Apply ADR-178 (a citation is membership) to one work: find every CLAIM
   or ARG its manuscript cites that is not yet a member, read each citation against
   the entry, and add the members, note the mispairings, and record the pass in a

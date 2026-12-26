@@ -8,7 +8,7 @@ summary: reading each dated note that puts a choice to the owner, and drafting t
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Read each dated note that puts a choice to the owner, decide whether the
   choice is still open and whether a lead already holds it, and draft the lead that
   would hold it if none does, so that the owner's open choices are in one place

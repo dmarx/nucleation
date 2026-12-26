@@ -8,7 +8,7 @@ summary: repointing prose that points at a dated note the upkeep sweep removed,
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Repoint prose that points at a dated note the upkeep sweep removed, so
   that it names what now carries the content, or says what is true now.
 used:

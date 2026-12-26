@@ -88,7 +88,7 @@ files:
   style-guide:
     output: docs/style-guide.md
     layout: composition
-    root: SEC-tmpxny38
+    root: SEC-037
   # A page per brief, the page a worker is pointed at: the BRIEF document,
   # its standing instructions laid out before it (`preface:`) and any
   # shared rule text after it (`parts:`). And their index.
@@ -100,7 +100,7 @@ files:
   briefs-index:
     output: docs/briefs/README.md
     layout: composition
-    root: SEC-tmpcd3xh
+    root: SEC-017
   # The argument pages, as the files luria used to write at these paths:
   # briefs send offline workers to a line's map and a work's, and the
   # record's prose links the rest. The site shows the same compositions as
@@ -108,19 +108,19 @@ files:
   current-account:
     output: docs/current-account.md
     layout: composition
-    root: SEC-tmp24rcf
+    root: SEC-004
   readings-by-line:
     output: docs/readings-by-line.md
     layout: composition
-    root: SEC-tmp205io
+    root: SEC-003
   dialectic:
     output: docs/dialectic.md
     layout: composition
-    root: SEC-tmphczzj
+    root: SEC-023
   works:
     output: docs/works/README.md
     layout: composition
-    root: SEC-tmpryub6
+    root: SEC-029
   # The LINE scheme's index lives in the maps' directory, which the `line`
   # binding owns and sweeps: so mantle writes it too.
   lines-index:
@@ -130,12 +130,12 @@ files:
   line:
     output: docs/lines/{term}.md
     layout: composition
-    root: SEC-tmp9dhij
+    root: SEC-012
     each: lines
   work:
     output: docs/works/{term}.md
     layout: composition
-    root: SEC-tmpakijd
+    root: SEC-015
     each: works
 
 # `queries`: what a passage's `query:` names. A `sql` query runs against
@@ -852,29 +852,29 @@ tables:
 
 pages:
   backlog:
-    root: SEC-tmpdb6jp
+    root: SEC-018
     title: Backlog
   backlog-method:
-    root: SEC-tmpduq29
+    root: SEC-019
     each: lead-methods
     title: "Backlog by method"
   works:
-    root: SEC-tmpryub6
+    root: SEC-029
     title: Works
   readings-by-line:
-    root: SEC-tmp205io
+    root: SEC-003
     title: Readings by line
   current-account:
-    root: SEC-tmp24rcf
+    root: SEC-004
     title: The current account
   dialectic:
-    root: SEC-tmphczzj
+    root: SEC-023
     title: Objections and replies
   line:
-    root: SEC-tmp9dhij
+    root: SEC-012
     each: lines
     title: Line
   work:
-    root: SEC-tmpakijd
+    root: SEC-015
     each: works
     title: Work
