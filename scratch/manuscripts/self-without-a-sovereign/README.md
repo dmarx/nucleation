@@ -8,6 +8,20 @@ The work is WORK-006, slug `self-without-a-sovereign`. It is a planned essay of 
 
 **Status:** first draft, 2026-12-23, from OUTLINE v1 at the owner's go (no further workshop).
 
+**Second draft, 2026-12-25.** `00-opening.md` to `07-the-team-as-pseudo-self.md`, about 12,750 words, written from OUTLINE v2 and the entries as they stood that day. Nothing substantive was to come from anywhere else (ADR-tmpd6ehf). The writer's version is commit `4dcfeb8f0c`; the corrections after three checks are the commit after the writer's last. The checks' reports are in `notes/`. Nobody has rechecked the text since the corrections.
+
+What the owner has to decide:
+
+1. **The proposals**, in `notes/proposals-checked.md`. None is in the text.
+2. **What carries the first of the three things to be shown.** The outline names CLAIM-261 and CLAIM-027. The text finds that these do not rule a sovereign out, and rests the step on Ainslie's account (THEORY-067, Proposed, not directly tested) as another way for one action to come about.
+3. **The integrated self.** CLAIM-417 makes it the organization of a perspective. CLAIM-1019 says that self-like unity may need no perspective that takes in all. Both are Proposed, and the text repeats both.
+4. **The engineer.** By the text's own test for one perspective, hers may be one with a disagreement in it. The text now says that this is not settled. She is the outline's only case of several perspectives in one person.
+5. **Frank, loyal, kind** (§3), an example the writer made for CLAIM-153. It is kept as an illustration.
+
+What the checks found wrong in the record: CLAIM-417's note says that Swidler's repertoire is not dispositional, but Swidler counts habits in it and borrows Bourdieu's word (pp. 276-277; NOTE-1075). QUESTION-442 calls CLAIM-355 Proposed, and CLAIM-418's note calls TERM-161 and TERM-166 Proposed; all three are Active. CASE-137 calls Wearing's preserved musicianship unchecked, and Cavaco et al. 2012 cite the 1995 paper for it.
+
+The rest of this file describes the first draft, now in `first-draft/`.
+
 **The draft.** Chapter files `00-introduction.md` to `06-the-team-as-pseudo-self.md` are the first draft of the essay, written by Claude from OUTLINE v1, the entries it cites and the motivating turns. Before the draft, the exchange had a plan, not prose: A33 gave a thesis, six sections with word budgets, an objection and resources. The essay's material was treated in prose in the source turns the plan condenses (A26, A31–A32), in the manuscript that replaced the plan (A34 §2, §3 and §9.3, in `../organization-of-perspective/motivating/A34-manuscript-text.md`), and in three later replies of "Explain First Contact RL" (A15, A21, A22). The draft quotes those only as the exchange's and argues from the entries.
 
 ## Sources

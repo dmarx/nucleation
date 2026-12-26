@@ -5,7 +5,7 @@ title: Draft a manuscript's outline
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)
-revision: 3
+revision: 7
 date: '2026-12-24'
 preface:
 - SEC-008
@@ -68,10 +68,12 @@ used:
   [ADR-143](../decisions.d/ADR-143.md)'s invariants before writing.
 - **The owner's rulings govern.** Where a ruling and the motivating draft
   disagree, follow the ruling and log that you did.
-- **Every step names the entry that holds it**, with its standing (Active
-  held; Proposed offered; demonstrated but Proposed is "derived, not yet
-  adopted"; Open question) and its voice where it matters (the owner's,
-  another assistant's, the record's). Open every code you cite. Do not
+- **Every step names the entry that holds it**, by code alone. State the
+  step as the manuscript would, as a claim about its subject. Standings
+  (Active held; Proposed offered; demonstrated but Proposed is "derived,
+  not yet adopted"; Open question) and voices (the owner's, another
+  assistant's, the record's) go in the table of section 5a, because writers
+  copy what stands beside a step into their sentences ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)). Open every code you cite. Do not
   carry the motivating draft's citations over unchecked. Its audit found
   misfits.
 - **Mark what the record lacks.** A step that needs a join no entry
@@ -93,15 +95,51 @@ used:
 3. **The frame the owner set**, from the rulings: what the manuscript is
    for, who it is for, and what it is not doing. Say how each part of the
    outline serves it.
+3a. **What is fixed**: a section with this heading, on one page, which the
+   writers are held to ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)). In
+   the words of the owner, the motivating draft or the entries wherever they
+   have words for it:
+   - the thesis, and how strong it is;
+   - each term the argument turns on, with the entry that defines it, and
+     whether its conditions are necessary, sufficient or only signs;
+   - each section's claim, in one sentence;
+   - each main case, and what it is there to show;
+   - what the work leaves open, and what it does not claim.
+   Check each main case against the terms before you write it down, and
+   against its published source, not only its entry. A sentence of the
+   motivating draft is not evidence for what a case shows. Where no source
+   says it, write what the source does say, and put the difference in the
+   questions for the owner. Name the particular thing in the case that shows
+   it (which office, which rule, which night). Say what the ordinary words
+   that carry the thesis mean ("maintained": used, or such that it would be
+   honoured).
+3b. **Cases still needed**: a table, with a row for each place where the
+   argument has nothing real to show. The writer may add no case
+   ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)), so a gap not listed here
+   stays in the work. Go through "What is fixed" and ask, of each section's
+   claim, each distinction and each standard the work sets for itself, what a
+   doubtful stranger would want to be shown. List it when the answer is:
+   - nothing, or only a constructed case or a supposition;
+   - one case, which does not show what the claim says;
+   - a survey of authors with nothing in it applied to the subject;
+   - an error, a cost or a benefit that is asserted, with no instance.
+   Take in the gaps that the README, the notes and any review of an earlier
+   version already list. Each row gives the place, what a case would have to
+   show, why it matters (*the argument fails without it*, or *it is thin
+   without it*), and what is there now. Do not fill the rows yourself: someone
+   else looks ([BRIEF-031](BRIEF-031.md)). "None needed" is an answer for a
+   claim that is argued and not shown.
 4. **The outline**, part by part and section by section. Each section
    gives:
    - its claim;
-   - its steps in dependency order, each with code, standing and voice;
+   - its steps in dependency order, each with its code;
    - what it needs (gaps, joins, models);
    - the rulings that bear on it;
    - where a derivation goes: in the text, or in a named appendix.
 5. **Appendices planned**: each derivation or formal result to be kept in
    full, with the entry that holds it.
+5a. **Standings and voices**: one table for the whole outline, a row per
+   code cited, with its status and whose it is.
 6. **Provenance plan**: how each part traces back to the literature the
    borrowed ideas come from, by walking `rests_on` and `grounds` to THEORY
    and LIT. Name the lead that holds the walk if there is one.
@@ -150,6 +188,11 @@ Under 40 lines:
 
 ## Changes
 
+- v7 (2026-12-25): "Cases still needed" (3b), so that cases are looked for
+  before the writing. After character-that-changed-parties.
+- v4 (2026-12-24): standings and voices move from the steps to a table
+  (section 5a), after the drafts of 2026-12-23 repeated them as prose
+  ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
