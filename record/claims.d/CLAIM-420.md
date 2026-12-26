@@ -10,7 +10,7 @@ statement: >-
   organizations that descend from their activity, and causal descent is not
   perspectival inheritance: a movement founded to oppose someone can descend
   from them without continuing their perspective
-version: 4
+version: 5
 history:
 - version: 3
   date: '2026-10-30'
@@ -37,6 +37,12 @@ history:
     first line, distributed-agency, is already this claim's
     (ADR-085). Reported by the synthesis review of 2026-11-11
     (seventh round). No other change.
+- version: 5
+  date: '2026-12-24'
+  note: >-
+    A dated note added: the timing that the note of 2026-10-22 draws on is
+    disputed (LIT-tmpis0ws, LIT-tmpy0lld). The claim, its warrant and its relations are
+    unchanged; the example is not a premise.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -187,3 +193,23 @@ obstruction clause says the perspectival way, kept faithfully, can work
 against the fourth. That is a tension inside "perspectival" the claim does
 not state. Whether to split the perspectival way into content and capacity
 is for the owner; no change is proposed here.
+
+## Note of 2026-12-24: the hard case's timing is disputed
+
+The note of 2026-10-22 reads Acharya, Blackwell and Sen ([LIT-1388](../literature.d/LIT-1388.md)) as two of
+the claim's modes in sequence: descent from slavery by way of its abolition,
+then transmission of "a perspective formed later". The second step rests on
+their finding that counties did not differ before the war. Bateman and
+Schickler ([LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), unread, known through their summary, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md)) dispute it:
+votes on slavery and free Black rights, they report, already followed the
+local prevalence of enslavement. The authors reply that most of those
+relations fade under controls ([LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md)).
+
+- **If the challenge is right**, the attitude was partly formed under slavery,
+  and the case is one of perspectival transmission from the start, perhaps
+  strengthened after emancipation. "Formed later" and "in sequence" would go.
+- **The claim stands either way.** It says that the three ways are separable
+  and that descent is not inheritance. Its own case for that is a movement
+  founded in opposition, not this one. The case stays hard, for a further
+  reason: when the perspective was formed is in dispute, as well as how it was
+  passed on.
