@@ -22,8 +22,9 @@
 # gate, so a skipped merge is published by the next one. A manual run
 # (workflow_dispatch) always builds.
 #
-# mantle is pinned by commit: its main after dmarx/mantle#94, which moves
-# mantle onto luria 3.0. The action exports the record with mantle's own
+# mantle is pinned by commit: its main after dmarx/mantle#95, which links a
+# code inside brackets as luria does (dmarx/mantle#94 moved it onto luria
+# 3.0). The action exports the record with mantle's own
 # luria pin (3.0.0), the same luria the Docs workflow runs. The site's
 # title is views.yaml `title`, which `luria upgrade publication` moved
 # from luria.yaml `site.title`. Move the pin to a tag once mantle cuts one.
@@ -101,7 +102,7 @@ jobs:
         with:
           node-version: "22"
       - id: mantle
-        uses: dmarx/mantle@f881392b285d121841ba92926fa975a1d4364ea5
+        uses: dmarx/mantle@3e2d44f11af6748a3cac84f520d35c29a106b73f
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
