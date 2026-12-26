@@ -49,6 +49,7 @@ Workers that commit their own work on a branch of their own:
 - **The H1 repeats the title word for word**, and check `docs/record.md`
   before filling a field you have not used in this run, as a writer does.
 
+<!-- pattern-ok-file: retired_in_working_document ADR-104 CLAIM-1219 — the superseded rule the brief tells the worker to read, and a past run its Changes record -->
 
 ## Parameters
 
