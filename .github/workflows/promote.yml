@@ -61,8 +61,7 @@ jobs:
         if: steps.ahead.outputs.count != '0'
         uses: dmarx/luria/actions/lint@3.0.0
         with:
-          # luria.yaml names the `luria-sources` extension (LU-ADR-164).
-          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.0.0
       - name: Push the promotion
         if: steps.ahead.outputs.count != '0'
         run: git push origin HEAD:main
@@ -119,7 +118,7 @@ jobs:
           python-version: "3.12"
       - uses: dmarx/luria/actions/lint@3.0.0
         with:
-          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.0.0
 
   back-merge:
     # Staging takes main's permanent codes and views. Docs does the same

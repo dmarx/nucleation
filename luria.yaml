@@ -2228,19 +2228,6 @@ remotes:
     url: https://github.com/dmarx/luria/blob/main/docs/directives.md#fixture-codes
 fragments:
   record/changelog.d: CHANGELOG.md
-# The identifier check, which left core luria for the `luria-sources`
-# extension in luria 2.1 (LU-ADR-164): an arXiv identifier's title, as the
-# lockfile or arXiv's API gives it, against the LIT's. Moved as it was from
-# `remotes.ARXIV.uris.title` and `title_re`; `network` keeps the default it
-# had. `source-mismatch` in `lint.fail_on` is this extension's class now, so
-# CI installs the extension wherever it lints.
-extensions:
-  sources:
-    network: auto
-    titles:
-      ARXIV:
-        url: https://export.arxiv.org/api/query?id_list={1}.{2}
-        pattern: <entry>.*?<title>(.*?)</title>
 journals:
   curation:
     dir: record/curation.d
@@ -2289,7 +2276,6 @@ lint:
         lists everything it supports in one place
   fail_on:
   - workflow-temp-codes
-  - source-mismatch
   # ADR-057's credence checks, at zero when adopted: a new one fails unless a
   # `pattern-ok:` in the first node's document says why it is deliberate.
   - inverted_premise

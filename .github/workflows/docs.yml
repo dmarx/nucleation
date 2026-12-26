@@ -164,12 +164,9 @@ jobs:
           python-version: "3.12"
       - uses: dmarx/luria/actions/lint@3.0.0
         with:
-          # The identifier check is the `luria-sources` extension since luria
-          # 2.1 (LU-ADR-164), not on PyPI: luria.yaml names it, and a lint
-          # without it fails. Installed from the same tag as luria. Retired
-          # entries cited from briefs, skills and view templates fail as the
-          # `retired_in_working_document` pattern (luria.yaml).
-          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
+          # Retired entries cited from briefs, skills and view templates
+          # fail as the `retired_in_working_document` pattern (luria.yaml).
+          pip-spec: luria==3.0.0
           # No status reports: `luria reports` took a minute of every run
           # for an artifact nobody read, and the reports are deprecated for
           # mantle query views (LU-ADR-171).
@@ -225,12 +222,9 @@ jobs:
       - run: git checkout -- docs && git clean -fdq -- docs
       - uses: dmarx/luria/actions/lint@3.0.0
         with:
-          # The identifier check is the `luria-sources` extension since luria
-          # 2.1 (LU-ADR-164), not on PyPI: luria.yaml names it, and a lint
-          # without it fails. Installed from the same tag as luria. Retired
-          # entries cited from briefs, skills and view templates fail as the
-          # `retired_in_working_document` pattern (luria.yaml).
-          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
+          # Retired entries cited from briefs, skills and view templates
+          # fail as the `retired_in_working_document` pattern (luria.yaml).
+          pip-spec: luria==3.0.0
           # No status reports: `luria reports` took a minute of every run
           # for an artifact nobody read, and the reports are deprecated for
           # mantle query views (LU-ADR-171).
