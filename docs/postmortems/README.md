@@ -12,7 +12,7 @@
 
 **Migration** (0) — what moves between this record and the Anthology of the SOTA, and why.
 
-**Style** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
+**Style** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is published by mantle from the decisions carrying this tag.
 
 **ci** (1):
 [004](../../record/postmortems.d/POSTMORTEM-004.md)
