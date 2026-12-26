@@ -28,8 +28,8 @@ summary: CLAIM-404's third part (the interpretation–authority loop closing
   CASE-401 built the two-institution model and CLAIM-1000 (the condition),
   CLAIM-1202 (four capture cases, the loop between them adds something) and
   CLAIM-1021 (resources as capacity) now hold it for one model; all three
-  are Active, though the note said Proposed. Raised in CLAIM-404's note of
-  2026-11-22; LEAD-015 closed Done on 2026-12-09 with "owner rules on CLAIM-404's
+  are Active. Raised on CLAIM-404, in its "What it does not say" bullet on
+  the loop between institutions; LEAD-015 closed Done on 2026-12-09 with "owner rules on CLAIM-404's
   warrant" left open. Moving it would make the third part demonstrated for
   that model; keeping it leaves the model a worked example under an interpretive
   claim. LEAD-015 also left open which reading of resources the record takes;
@@ -40,7 +40,7 @@ summary: CLAIM-404's third part (the interpretation–authority loop closing
 
 ## Why
 
-[CLAIM-404](../claims.d/CLAIM-404.md)'s third part (the interpretation–authority loop closing between an evaluator and the institution it evaluates) has warrant interpretive. [CASE-401](../cases.d/CASE-401.md) built the two-institution model and [CLAIM-1000](../claims.d/CLAIM-1000.md) (the condition), [CLAIM-1202](../claims.d/CLAIM-1202.md) (four capture cases, the loop between them adds something) and [CLAIM-1021](../claims.d/CLAIM-1021.md) (resources as capacity) now hold it for one model; all three are Active, though the note said Proposed. Raised in [CLAIM-404](../claims.d/CLAIM-404.md)'s note of 2026-11-22; [LEAD-015](LEAD-015.md) closed Done on 2026-12-09 with "owner rules on [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant" left open. Moving it would make the third part demonstrated for that model; keeping it leaves the model a worked example under an interpretive claim. [LEAD-015](LEAD-015.md) also left open which reading of resources the record takes; that is a separate choice, not in this lead.
+[CLAIM-404](../claims.d/CLAIM-404.md)'s third part (the interpretation–authority loop closing between an evaluator and the institution it evaluates) has warrant interpretive. [CASE-401](../cases.d/CASE-401.md) built the two-institution model and [CLAIM-1000](../claims.d/CLAIM-1000.md) (the condition), [CLAIM-1202](../claims.d/CLAIM-1202.md) (four capture cases, the loop between them adds something) and [CLAIM-1021](../claims.d/CLAIM-1021.md) (resources as capacity) now hold it for one model; all three are Active. Raised on [CLAIM-404](../claims.d/CLAIM-404.md), in its "What it does not say" bullet on the loop between institutions; [LEAD-015](LEAD-015.md) closed Done on 2026-12-09 with "owner rules on [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant" left open. Moving it would make the third part demonstrated for that model; keeping it leaves the model a worked example under an interpretive claim. [LEAD-015](LEAD-015.md) also left open which reading of resources the record takes; that is a separate choice, not in this lead.
 
 ## What it would do
 
@@ -50,4 +50,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
-- [CLAIM-404](../claims.d/CLAIM-404.md), its section "Note of 2026-11-22: the loop between two institutions, derived for one model" (W204 in scratch/studies/owner-waits/manifest.tsv).
+- [CLAIM-404](../claims.d/CLAIM-404.md), its "What it does not say", the bullet on the loop between institutions, into which the note of 2026-11-22 "the loop between two institutions, derived for one model" was folded (W204 in scratch/studies/owner-waits/manifest.tsv).
