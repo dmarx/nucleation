@@ -90,6 +90,12 @@ jobs:
         if: steps.ahead.outputs.count != '0'
         with:
           mode: write
+      # mantle's line and work pages carry bare codes; luria's linker,
+      # the one that knows each file's frame, turns them into links
+      # before the commit (until mantle links them itself).
+      - name: Link the published files
+        if: steps.ahead.outputs.count != '0'
+        run: luria link --fix --links-only docs
       # `add -A`: a file mantle writes for the first time is one git has
       # never seen.
       - id: publish
