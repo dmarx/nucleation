@@ -11,7 +11,7 @@ statement: >-
   genuine obligation; the reviewer's sound weighing of those reasons does
   not discharge the actor's responsibility for having wrongfully created
   them, and the reasons are no larger than the circumstances support
-version: 5
+version: 6
 history:
 - version: 3
   date: '2026-11-16'
@@ -43,6 +43,13 @@ history:
     reviewer; that one about a true accusation used before an audience);
     complements CLAIM-726 added; a sentence on the difference added. No
     change of status or title.
+- version: 6
+  date: '2026-12-22'
+  note: >-
+    A parenthetical cited a dated note on CLAIM-404, which left open whether
+    governance through circumstances is a third route. That note is folded
+    into CLAIM-404's body, which lists the route as CLAIM-703's; the
+    parenthetical now says so. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -173,8 +180,8 @@ they are real reasons, bounded by the circumstances, and the actor's
 responsibility for them survives the reviewer's weighing. It also says what
 [CLAIM-404](CLAIM-404.md)'s two routes of external governance leave out:
 an institution can be governed through the circumstances its sound
-procedures face (the note of 2026-11-15 on [CLAIM-404](CLAIM-404.md) leaves open whether
-that is a third route).
+procedures face ([CLAIM-404](CLAIM-404.md) now lists it, as [CLAIM-703](CLAIM-703.md)'s, among the
+routes beside its two).
 
 ## Admission
 
