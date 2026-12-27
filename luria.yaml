@@ -2254,10 +2254,16 @@ code:
   # in both (ADR-183: a rule cited by code must stay findable by its code).
   # views.yaml joined after the first promotion on luria 3.0 left temporary
   # codes in its composition roots, and mantle publish failed on main.
+  # docs/README.md joined on luria 3.1, which reads nothing under docs/
+  # (LU-ADR-180): the docs index is this record's own hand-kept page, the
+  # one file there nothing generates, and this keeps the codes it cites
+  # checked (its relative links are not: luria checks those only in the
+  # record's own files).
   globs:
   - .claude/skills/**/*.md
   - .claude/briefs/*.md
   - views.yaml
+  - docs/README.md
   historical:
   - CHANGELOG.md
 # `luria repair` in CI also drops acknowledgement codes and directives that

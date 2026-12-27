@@ -232,6 +232,13 @@ files:
     layout: journal-book
     journal: devlog
     output: docs/devlog
+  dp-document:
+    layout: scheme-document
+    scheme: DP
+    output: docs/design-principles.md
+  record:
+    layout: record-description
+    output: docs/record.md
 queries:
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
