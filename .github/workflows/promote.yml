@@ -59,10 +59,9 @@ jobs:
           python-version: "3.12"
       - name: Lint the merged tree before it reaches main
         if: steps.ahead.outputs.count != '0'
-        uses: dmarx/luria/actions/lint@3.0.0
+        uses: dmarx/luria/actions/lint@3.1.0
         with:
-          # luria.yaml names the `luria-sources` extension (LU-ADR-164).
-          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.1.0
       - name: Push the promotion
         if: steps.ahead.outputs.count != '0'
         run: git push origin HEAD:main
@@ -74,19 +73,18 @@ jobs:
       - id: generate
         name: Concretize and repair the promoted tree
         if: steps.ahead.outputs.count != '0'
-        uses: dmarx/luria/actions/generate@3.0.0
+        uses: dmarx/luria/actions/generate@3.1.0
         with:
-          pip-spec: luria==3.0.0
+          pip-spec: luria==3.1.0
           concretize: "true"
           views: "false"
-          verify: "false"
       # The files mantle publishes into the record (views.yaml `files`: the
       # style guide, and the briefs and their index), written from the
       # commit just concretized and committed as the bot, where merges
       # serialize (the decisions of 2026-12-24 that the style guide and the
       # briefs are files mantle publishes). Pinned to a mantle
       # commit, so a change there reaches this record by a pull request.
-      - uses: dmarx/mantle/publish@3e2d44f11af6748a3cac84f520d35c29a106b73f
+      - uses: dmarx/mantle/publish@8e209b57048528caae1766fc16f6ed746b11cdcd
         if: steps.ahead.outputs.count != '0'
         with:
           mode: write
@@ -117,9 +115,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@3.0.0
+      - uses: dmarx/luria/actions/lint@3.1.0
         with:
-          pip-spec: luria==3.0.0 git+https://github.com/dmarx/luria@3.0.0#subdirectory=extensions/luria-sources
+          pip-spec: luria==3.1.0
 
   back-merge:
     # Staging takes main's permanent codes and views. Docs does the same

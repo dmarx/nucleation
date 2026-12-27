@@ -50,7 +50,6 @@ Workers that read and report, and change nothing in the record:
 - **Report what the record holds, by code**; propose, never decide. A
   verdict for the owner says it is a proposal.
 
-<!-- pattern-ok-file: retired_in_working_document ADR-047 — the superseded decision whose one surviving part the brief names, and its Changes record -->
 
 ## Parameters
 
