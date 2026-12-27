@@ -185,8 +185,8 @@ pull request into `staging`; docs-check runs on it as before. Temporary codes
 stay temporary on staging, so a unit that cites another's codes is cut from
 staging once that unit has merged there, not stacked on its branch. The
 Promote workflow merges staging into main nightly, or when run by hand,
-concretizes the batch's codes, regenerates the views, and merges main back
-into staging ([ADR-116](record/decisions.d/ADR-116.md)). **Merge a back-merge, or any pull request that
+then starts Docs on main, which concretizes the batch's codes, publishes
+mantle's files, and merges main back into staging ([ADR-116](record/decisions.d/ADR-116.md)). **Merge a back-merge, or any pull request that
 brings main into staging, with a merge commit, never a squash**: a squash
 keeps the files but drops main as a parent, so staging and main still read
 as diverged and the next promotion conflicts again ([RETRO-012](record/retrospectives.d/RETRO-012.md)). Only that workflow, or the owner, merges into
