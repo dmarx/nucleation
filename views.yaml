@@ -47,12 +47,12 @@ fields:
   status:
     display: pill
     colors:
-      - group: retired
-        color: "#8a8478"
-      - group: undecided
-        color: "#b07d1a"
-      - group: citable
-        color: "#3b7d3a"
+    - group: retired
+      color: "#8a8478"
+    - group: undecided
+      color: "#b07d1a"
+    - group: citable
+      color: "#3b7d3a"
   tags:
     display: pill
     palette: categorical
@@ -88,7 +88,7 @@ files:
   style-guide:
     output: docs/style-guide.md
     layout: composition
-    root: SEC-tmpxny38
+    root: SEC-037
   # A page per brief, the page a worker is pointed at: the BRIEF document,
   # its standing instructions laid out before it (`preface:`) and any
   # shared rule text after it (`parts:`). And their index.
@@ -100,7 +100,7 @@ files:
   briefs-index:
     output: docs/briefs/README.md
     layout: composition
-    root: SEC-tmpcd3xh
+    root: SEC-017
   # The argument pages, as the files luria used to write at these paths:
   # briefs send offline workers to a line's map and a work's, and the
   # record's prose links the rest. The site shows the same compositions as
@@ -108,19 +108,19 @@ files:
   current-account:
     output: docs/current-account.md
     layout: composition
-    root: SEC-tmp24rcf
+    root: SEC-004
   readings-by-line:
     output: docs/readings-by-line.md
     layout: composition
-    root: SEC-tmp205io
+    root: SEC-003
   dialectic:
     output: docs/dialectic.md
     layout: composition
-    root: SEC-tmphczzj
+    root: SEC-023
   works:
     output: docs/works/README.md
     layout: composition
-    root: SEC-tmpryub6
+    root: SEC-029
   # The LINE scheme's index lives in the maps' directory, which the `line`
   # binding owns and sweeps: so mantle writes it too.
   lines-index:
@@ -130,18 +130,115 @@ files:
   line:
     output: docs/lines/{term}.md
     layout: composition
-    root: SEC-tmp9dhij
+    root: SEC-012
     each: lines
   work:
     output: docs/works/{term}.md
     layout: composition
-    root: SEC-tmpakijd
+    root: SEC-015
     each: works
 
 # `queries`: what a passage's `query:` names. A `sql` query runs against
 # the record's tables (`docs`: one row per document, its frontmatter as
 # JSON; `nodes`: each document's `path`) and lays its rows out as a table,
 # a list, or sections grouped by a column.
+  lit-index:
+    layout: scheme-index
+    scheme: LIT
+    output: docs/literature/README.md
+  note-index:
+    layout: scheme-index
+    scheme: NOTE
+    output: docs/notes/README.md
+  theory-index:
+    layout: scheme-index
+    scheme: THEORY
+    output: docs/theory/README.md
+  adr-index:
+    layout: scheme-index
+    scheme: ADR
+    output: docs/decisions/README.md
+  question-index:
+    layout: scheme-index
+    scheme: QUESTION
+    output: docs/questions/README.md
+  claim-index:
+    layout: scheme-index
+    scheme: CLAIM
+    output: docs/claims/README.md
+  case-index:
+    layout: scheme-index
+    scheme: CASE
+    output: docs/cases/README.md
+  term-index:
+    layout: scheme-index
+    scheme: TERM
+    output: docs/terms/README.md
+  arg-index:
+    layout: scheme-index
+    scheme: ARG
+    output: docs/arguments/README.md
+  lead-index:
+    layout: scheme-index
+    scheme: LEAD
+    output: docs/leads/README.md
+  distinction-index:
+    layout: scheme-index
+    scheme: DISTINCTION
+    output: docs/distinctions/README.md
+  postmortem-index:
+    layout: scheme-index
+    scheme: POSTMORTEM
+    output: docs/postmortems/README.md
+  retro-index:
+    layout: scheme-index
+    scheme: RETRO
+    output: docs/retrospectives/README.md
+  synthesis-index:
+    layout: scheme-index
+    scheme: SYNTHESIS
+    output: docs/syntheses/README.md
+  work-index:
+    layout: scheme-index
+    scheme: WORK
+    output: docs/works/documents/README.md
+  exec-index:
+    layout: scheme-index
+    scheme: EXEC
+    output: docs/summaries/README.md
+  sec-index:
+    layout: scheme-index
+    scheme: SEC
+    output: docs/passages/README.md
+  brief-index:
+    layout: scheme-index
+    scheme: BRIEF
+    output: docs/briefs/documents/README.md
+  argued_for:
+    layout: outline
+    patterns:
+    - argued_for
+    - argued_for_undercut
+    output: docs/arguments-by-conclusion.md
+  curation-books:
+    layout: journal-book
+    journal: curation
+    output: docs/curation
+  workbench-books:
+    layout: journal-book
+    journal: workbench
+    output: docs/workbench
+  devlog-books:
+    layout: journal-book
+    journal: devlog
+    output: docs/devlog
+  dp-document:
+    layout: scheme-document
+    scheme: DP
+    output: docs/design-principles.md
+  record:
+    layout: record-description
+    output: docs/record.md
 queries:
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
@@ -762,29 +859,29 @@ tables:
 
 pages:
   backlog:
-    root: SEC-tmpdb6jp
+    root: SEC-018
     title: Backlog
   backlog-method:
-    root: SEC-tmpduq29
+    root: SEC-019
     each: lead-methods
     title: "Backlog by method"
   works:
-    root: SEC-tmpryub6
+    root: SEC-029
     title: Works
   readings-by-line:
-    root: SEC-tmp205io
+    root: SEC-003
     title: Readings by line
   current-account:
-    root: SEC-tmp24rcf
+    root: SEC-004
     title: The current account
   dialectic:
-    root: SEC-tmphczzj
+    root: SEC-023
     title: Objections and replies
   line:
-    root: SEC-tmp9dhij
+    root: SEC-012
     each: lines
     title: Line
   work:
-    root: SEC-tmpakijd
+    root: SEC-015
     each: works
     title: Work

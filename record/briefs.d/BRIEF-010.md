@@ -8,7 +8,7 @@ summary: judging, for each of a list of LEADs, whether its study is untried or i
 revision: 3
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Judge, for each of a list of LEADs, whether it proposes work nobody has
   done as far as the record has read (`untried`), work whose precedent nobody has
   checked (`novelty-unchecked`), or neither, and report the verdicts with the record's

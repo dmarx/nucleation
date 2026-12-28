@@ -4,21 +4,11 @@ status: Active
 title: Check that a manuscript argues what its outline says
 slug: manuscript-argument-check
 summary: 'comparing what a finished text argues with what its outline fixed (write-manuscript step 7)'
-revision: 2
+revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: 'Say whether a manuscript argues the thesis, in the terms, its outline fixed, and whether it agrees with itself (write-manuscript step 7).'
-used:
-- date: '2026-12-24'
-  pr: the pull request piloting who-gets-to-say-stop
-  outcome: >-
-    v1, one whole essay of 13,000 words. The thesis, its strength and every
-    term matched the outline, 22 of 30 items the same and none replaced. Step
-    4 found the three serious faults, two of them in material the writer had
-    added, among them a closing example that failed the essay's own contrast.
-    The checker had the outline's path from the start and opened it before
-    the text, so step 1 was not blind. v2 answers both.
 ---
 
 # BRIEF-030: Check that a manuscript argues what its outline says
@@ -34,6 +24,7 @@ it is the argument that was asked for.
   this brief sends the path only after step 1 is saved. Finish step 1, reply
   that it is done, and wait for it.
 - `{TREE}`: the working tree, read-only, for the entries.
+- `{APPROVED}`: for a later version, the proposals the owner approved.
 - `{FINDINGS}`: your report.
 
 ## Order of work
@@ -65,18 +56,27 @@ it is the argument that was asked for.
 A table: the item, the outline's words, the text's words with the line, the
 mark. Then, most serious first, each difference that is not *same*, with the
 smallest change that would bring the text back to the outline, ready to
-paste. Rewording that says the same thing is *same*. A new example, objection
-or source is not a difference unless a claim depends on it. Then the
-contradictions from step 4.
+paste. Rewording that says the same thing is *same*. Then the contradictions
+from step 4. Mark apart any fault that the text inherits from the outline or
+an entry: the owner mends those, not the writer.
 
-If a writer's notes propose a change to the argument, do not weigh it. Check
-that the text does not already make it.
+**In a first version, everything substantive must come from the outline or
+from an entry it cites.** List every case, source, argument, objection or
+reply that does not, with the line: it is *added*, however good it is. Check
+too that each cited idea is stated as its entry now has it. In a later
+version, whatever was approved is allowed, and nothing else.
+
+Do not weigh the writer's proposals. Check that the text does not already make
+them, and do not take the notes' word for it.
 
 Reply with the counts for each mark, the serious items in a line each, and
 the file's path.
 
 ## Changes
 
+- v4 (2026-12-25): faults inherited from the outline are reported apart.
+- v3 (2026-12-25): in a first version anything substantive that is not given is
+  *added*, and each idea is compared with its entry as it stands.
 - v2 (2026-12-24): the outline comes after step 1; added cases are put to
   the text's definitions too. After the first run.
 - v1 (2026-12-24): first version, after contracts-we-become was rewritten on

@@ -9,10 +9,10 @@ summary: finding a lawful copy of a registered work, or of one part of a long wo
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 parts:
-- SEC-tmp80vco
-- SEC-tmp8rrf0
+- SEC-010
+- SEC-011
 purpose: Find a lawful copy of one or more registered works, or of one part of a
   long work, read it, and report a reading the filer can file from (read-and-file
   steps 5 and 6).

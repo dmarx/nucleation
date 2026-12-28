@@ -8,7 +8,7 @@ summary: reviewing each dated note the upkeep sweep took off an entry, so that i
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Review each dated note the upkeep sweep took off an entry, and make sure
   its content is either accounted for or rightly dropped. Being a note made it a
   candidate for removal, not a verdict: content that belongs in the entry''s prose
