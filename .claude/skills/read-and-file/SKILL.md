@@ -150,12 +150,12 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 ## 5. Seek a lawful copy
 
-- **The rules are one shared text**, the passage SEC-tmp80vco:
+- **The rules are one shared text**, the passage SEC-010:
   where to look, which copies count (ADR-074, ADR-102, ADR-113), stopping
   at any bot check or refusal, repositories' machine interfaces (ADR-101),
   what to record of each copy, and reading neighbours. Read it there; the
   brief `read-work` lists it as a part, so readers get it whole. The known
-  routes and traps are the passage SEC-tmp8rrf0. Change a rule or add
+  routes and traps are the passage SEC-011. Change a rule or add
   a route there, not here or in a brief.
 - **The outcome sets the status:**
   - read: the work goes on to step 6;

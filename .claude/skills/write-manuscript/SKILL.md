@@ -10,9 +10,9 @@ description: How a manuscript is manifested and fleshed out from the record as a
 A manuscript is a view over the record's argument, written for a reader
 outside the record. The record holds the argument. The manuscript arranges
 part of it into a paper, and cites by code the entry each step rests on. It
-argues what its outline fixes. A writer makes the case for that with
-whatever does the work, outside sources included, and does not change it
-(ADR-tmpd6ehf). What it
+argues what its outline fixes. A writer first gives that argument with
+nothing added, and then proposes what would strengthen it, outside sources
+included. The owner decides what goes in (ADR-tmpd6ehf). What it
 states that no entry maps to is filed in the record before the manuscript
 is ready (step 6). It is a working document in
 `scratch/manuscripts/<work>/`, under version control and outside the
@@ -132,13 +132,38 @@ with the owner before any prose is drafted.
   fact the thesis leans on (BRIEF-028, on an outline). What only the
   motivating draft says is marked so until a source bears it out. Where a
   case does not show what it is there to show, the lead corrects the facts,
-  and the difference in the argument goes to the owner. In
+  and the difference in the argument goes to the owner. Where the wrong
+  wording came from an entry, the entry is corrected too: in
+  character-that-changed-parties an error mended in the outline came back
+  into the text from the entry the writer opened. In
   who-gets-to-say-stop two main cases failed, after the whole essay had been
   written on them.
+- **List the cases the argument still needs, and look for them, before
+  drafting.** The writer may add none (step 5), so what is missing here stays
+  missing in the text. In character-that-changed-parties the essay said that
+  its distinctions must prevent real errors and showed none. The gap had been
+  in the README since the first draft, and two readers called it the main
+  fault.
+  1. The outline has a table, "Cases still needed" (BRIEF-011, 3b). The check
+     above adds a row for each main case that failed.
+  2. Someone other than the outline's author looks for them (the brief
+     `manuscript-case-search`, BRIEF-031): in the record, in earlier versions
+     of the work, and then outside.
+  3. A second reader checks the candidates against their sources (BRIEF-028,
+     on candidate cases).
+  4. The owner gets the table with the checked candidates and the lead's
+     recommendation on each, as part of the workshop below, and chooses. The
+     lead does not put a case in unasked.
+  5. What is chosen goes into "What is fixed", as a main case with what it is
+     there to show and not to show. Every row then says *filled*, *not
+     found*, or *left thin by the owner*. A row marked *not found* carries the
+     words for what the text will say is not known. If the argument fails
+     without the case, the claim goes back to the owner first.
 - **Workshop it before drafting.** Put it to the owner in its pull
   request. Revise it on the owner's comments, and record each ruling in
   the outline's log and the README. Drafting starts at the owner's go on
-  the outline. Digests (step 3) and analysis (step 4) can be scoped by it
+  the outline, with no row of "Cases still needed" unsettled, and once the
+  corrected outline is committed. Digests (step 3) and analysis (step 4) can be scoped by it
   and run alongside.
 - **The outline is the plan, not the text.** It may quote the motivating
   draft only as the draft. Every step it names is checked against its
@@ -252,14 +277,23 @@ manuscript's census came from its review.
   turn.
 - **Build on the motivating draft's prose** wherever it is good. It is
   material to keep, revise or replace. The README says where it came from.
-- **The argument is fixed, and the case for it is free** (ADR-tmpd6ehf). A
-  writer does not change the thesis, a definition, a section's claim or what
-  is left open, and adds no test or premise the rest would have to share. What
-  they think should change goes in the notes, under "Changes proposed to the
-  argument". The lead puts it to the owner (step 8a) and does not adopt it.
-- **Use what the record holds, and go beyond it.** Add the arguments,
-  examples, facts and outside sources that support the section's claim. Open a source
-  before relying on it. Mark a fact not yet sourced `[cite]`.
+- **The given version comes first** (ADR-tmpd6ehf). The writer writes the
+  whole text from the outline's argument and from each idea as its entry now
+  characterizes it, with nothing substantive of their own. It is finished
+  prose, and it is committed before anything is added.
+- **Then the writer proposes, in a separate file.** Every new case, source,
+  argument, objection, distinction or change of strength is a proposal that
+  says what the given version does there and what this would add or change.
+  The cases that could be seen to be missing were looked for in step 2a.
+  Proposals are for what only the finished text shows.
+  - A reader who did not write them checks the proposals against their
+    sources (BRIEF-028). The ones that fail are dropped or mended before the
+    owner sees the list.
+  - The owner gets the given version and the checked list, with the lead's
+    recommendation on each, and decides. The lead does not decide for them,
+    and does not praise a proposal that has not been checked.
+  - What is approved goes in as a commit of its own, so that the difference
+    can be read. The argument check then reads it.
 - **Keep scope.** Keep an entry's "only", "unless" and "when", built into
   the claim. Never turn a sufficient condition into a definition, or a
   conjunction into an identity. These overreaches were the first
@@ -290,10 +324,6 @@ manuscript's census came from its review.
   acknowledgement when the work is published.
 - **A short work has one writer**, up to about 20,000 words. Several writers
   tell the same finding several times and use a term in several senses.
-- **Show the owner a sample early.** The writer does the opening and the
-  hardest section first. The lead sends both with "What is fixed", and says
-  what the choices are. When the owner has already said to go on, the
-  writing continues meanwhile, and what they say goes into the revision.
 - **Drafters** of a longer work are delegated by part, in parallel. Each gets the digests,
   the audit, the analysis results and what the other parts cover, lists the
   files it writes, and writes only those. One writer edits a given file at
@@ -383,10 +413,7 @@ is followed by a review of those entries' standing.
 - **First, is it the argument that was asked for?** A reader who did not
   write it compares the text with the outline's "What is fixed" (the brief
   `manuscript-argument-check`, BRIEF-030). Differences go back to the writer
-  before anything else is checked. It asks of each
-  open question whether the text answers it, and does not take the writer's
-  notes for it: in who-makes-the-promise the notes said "not adopted" of three
-  answers the text had given. Run it again after every revision: in
+  before anything else is checked. Run it again after every revision: in
   contracts-we-become the revision moved the thesis further than the draft
   had.
 - **Then a reader with only the text.** Before any check against the

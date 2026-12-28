@@ -8,7 +8,7 @@ summary: auditing one chunk of a manuscript's motivating draft against the recor
 revision: 3
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Audit one chunk of a manuscript's motivating draft (write-manuscript step
   2, ADR-143's fifth invariant) against the record and against the work's current
   outline, saying what the outline should take from it.
