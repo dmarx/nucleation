@@ -10,9 +10,9 @@ description: How a manuscript is manifested and fleshed out from the record as a
 A manuscript is a view over the record's argument, written for a reader
 outside the record. The record holds the argument. The manuscript arranges
 part of it into a paper, and cites by code the entry each step rests on. It
-argues what its outline fixes. A writer makes the case for that with
-whatever does the work, outside sources included, and does not change it
-(ADR-tmpd6ehf). What it
+argues what its outline fixes. A writer first gives that argument with
+nothing added, and then proposes what would strengthen it, outside sources
+included. The owner decides what goes in (ADR-tmpd6ehf). What it
 states that no entry maps to is filed in the record before the manuscript
 is ready (step 6). It is a working document in
 `scratch/manuscripts/<work>/`, under version control and outside the
@@ -132,7 +132,10 @@ with the owner before any prose is drafted.
   fact the thesis leans on (BRIEF-028, on an outline). What only the
   motivating draft says is marked so until a source bears it out. Where a
   case does not show what it is there to show, the lead corrects the facts,
-  and the difference in the argument goes to the owner. In
+  and the difference in the argument goes to the owner. Where the wrong
+  wording came from an entry, the entry is corrected too: in
+  character-that-changed-parties an error mended in the outline came back
+  into the text from the entry the writer opened. In
   who-gets-to-say-stop two main cases failed, after the whole essay had been
   written on them.
 - **List the cases the argument still needs, and look for them, before

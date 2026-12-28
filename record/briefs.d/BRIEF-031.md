@@ -7,7 +7,7 @@ summary: 'finding real cases for the places where an outline''s argument has non
 revision: 1
 date: '2026-12-25'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: 'For each case an outline says its argument still needs, find real candidates, open their sources, and say what each shows and what tells against it, so that the owner can choose before the writing starts (write-manuscript step 2a, ADR-tmpd6ehf).'
 ---
 

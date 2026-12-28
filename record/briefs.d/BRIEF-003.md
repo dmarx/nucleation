@@ -7,7 +7,7 @@ summary: filing one segment's entries, by the worker who read it
 revision: 5
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Have the worker who ledgered a segment file its assigned entries and dated
   notes in a shared tree, listing its files for the lead to commit.
 used:

@@ -3,9 +3,8 @@
 #
 # Merges main into staging, so staging carries main's permanent codes and
 # views (the decision adding the staging branch). Run by Docs after
-# docs-generate on every push to main, and by Promote after it promotes:
-# Promote pushes with GITHUB_TOKEN, which starts no Docs run, so it needs
-# its own call.
+# docs-generate and docs-lint on every push to main, and on the Docs run
+# Promote starts after it promotes.
 #
 # Two outcomes are left red for a person, never resolved here:
 #   - a conflict: staging changed something main also changed (in practice

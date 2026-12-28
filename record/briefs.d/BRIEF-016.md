@@ -8,7 +8,7 @@ summary: 'reading one shard of a promotion review ([ADR-187](../decisions.d/ADR-
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: 'Read one shard of a promotion review (the promotion-review skill): the
   Proposed entries a manuscript cites, pre-sorted by script, and return a verdict
   on each, promote or leave, with the reason. Read-only.'

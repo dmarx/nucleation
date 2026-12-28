@@ -174,9 +174,14 @@ changes to the process".
   which now gives standings and voices in one table at the end and not
   beside each step.
 - Review starts with a reader who gets only the text (the skill's step 7).
-- First application, in this pull request: two sections rewritten from the
-  brief, one with a concrete case (character-that-changed-parties, section
-  3) and one abstract (contracts-we-become, section 3).
+- It has been applied in pull requests of their own, kept apart from this
+  decision at the owner's word of 2026-12-28 ("integrate those improvements on
+  their own before integrating their consequences"): two sections (1191), two
+  works written freely (1193), who-gets-to-say-stop (1194) and
+  who-makes-the-promise (1196) with the argument fixed, and
+  self-without-a-sovereign (1197) and character-that-changed-parties (1198)
+  with the given version first. Looking for cases before the writing has not
+  been tried yet.
 - The other drafts of pull request 1177 stay as they are until the owner
   says which to redraft.
 - Citations stay checkable, but a reader of the text alone no longer sees

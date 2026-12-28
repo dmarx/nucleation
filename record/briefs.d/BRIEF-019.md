@@ -8,7 +8,7 @@ summary: registering the works a source names as Deferred LITs, unread, after ch
 revision: 7
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Check a list of works a source names against the record, verify their identifiers,
   and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
