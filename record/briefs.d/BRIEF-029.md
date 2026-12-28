@@ -9,10 +9,6 @@ date: '2026-12-24'
 preface:
 - SEC-008
 purpose: 'Say what a reader given only the text takes from it, where it loses them, and which step does not convince (write-manuscript step 7).'
-used:
-- date: '2026-12-24'
-  pr: https://github.com/dmarx/nucleation/pull/1193
-  outcome: 'One read of each of two works. Each found that the work failed a test it set itself, which the fact-checks could not see. One thesis was scaled down after the test was run, and the other was qualified.'
 ---
 
 # BRIEF-029: Read a manuscript cold

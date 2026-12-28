@@ -9,25 +9,6 @@ date: '2026-12-24'
 preface:
 - SEC-008
 purpose: 'Find where a manuscript says more than, or something other than, its sources do, by a reader who did not write it (write-manuscript step 8).'
-used:
-- date: '2026-12-24'
-  pr: https://github.com/dmarx/nucleation/pull/1193
-  outcome: 'Seven checks over two works, each on two to four sections or on a diff. The first five found 31 errors and 60 overstatements. Among them were cases that showed the opposite of what they were used to show, and a computed example that was false. The five ran before the revision, so the corrections could change the argument.'
-- date: '2026-12-25'
-  pr: https://github.com/dmarx/nucleation/pull/1197
-  outcome: >-
-    v3, three checks: an outline, a text and a writer's proposals. The
-    outline check compared one author with the record's note on them and
-    passed a line that the author's own footnotes contradict; the later check
-    opened the paper. No proposal failed, and 8 of 10 needed rewording. v4
-    answers the first.
-- date: '2026-12-25'
-  pr: https://github.com/dmarx/nucleation/pull/1198
-  outcome: >-
-    v4, the same three checks. The proposals check read the whole of an article
-    that a proposal charged with an error, and found that the quotation stopped
-    just before the words that told against the charge. v5 asks for that by
-    rule, and for the same check on candidate cases.
 ---
 
 # BRIEF-028: Fact-check part of a manuscript

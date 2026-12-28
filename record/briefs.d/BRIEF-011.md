@@ -12,32 +12,6 @@ preface:
 purpose: Draft a manuscript's outline (write-manuscript step 2a, ADR-166), seeded
   from its audited motivating draft and the owner's rulings, with every step mapped
   to the entry that holds it, for the owner to workshop before any prose.
-used:
-- date: '2026-12-02'
-  pr: the pull request adding ADR-166
-  outcome: v1, organizational-origins-of-misalignment. Six parts and twelve chapters,
-    thirteen appendices, 262 codes all checked. It fixed the audit's misfits and
-    voices, and marked eleven gaps. A sample provenance walk found the normative
-    core reaches no literature by relations. Six questions for the owner.
-- date: '2026-12-02'
-  pr: the pull request adding ADR-166
-  outcome: v2 was the lead's own revision on the owner's thesis ruling, not a run
-    of this brief. The brief gained a revision mode (v2) for v3, from eleven audits
-    of a second motivating draft.
-- date: '2026-12-02'
-  pr: the pull request adding ADR-166
-  outcome: 'v2 in revise mode, OUTLINE v3 from eleven audits and three owner rulings
-    sent mid-run. Fourteen chapters, twenty appendices, 923 codes checked by script;
-    70 items to file, eight edges and five corrections routed in 6c. It caught what
-    the audits missed: three "missing" grounds were already corroborates edges,
-    invisible because the tree lacks the CI-written converses.'
-- date: '2026-12-02'
-  pr: the pull request adding ADR-166
-  outcome: 'v2 in revise mode, OUTLINE v5 after the filing of 2026-12-02 (PRs 928
-    and 929): every to-file step replaced by its filed code (116 temporary codes
-    checked across three trees), ten corrections the runs found applied at their
-    steps, the analysis plan marked executed, and 28 proposals waiting on the owner
-    gathered. Worked as written.'
 ---
 
 # BRIEF-011: Draft a manuscript's outline

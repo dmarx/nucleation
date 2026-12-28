@@ -9,31 +9,6 @@ date: '2026-12-24'
 preface:
 - SEC-008
 purpose: 'Say whether a manuscript argues the thesis, in the terms, its outline fixed, and whether it agrees with itself (write-manuscript step 7).'
-used:
-- date: '2026-12-24'
-  pr: https://github.com/dmarx/nucleation/pull/1194
-  outcome: >-
-    v1, one whole essay of 13,000 words. The thesis, its strength and every
-    term matched the outline, 22 of 30 items the same and none replaced. Step
-    4 found the three serious faults, two of them in material the writer had
-    added, among them a closing example that failed the essay's own contrast.
-    The checker had the outline's path from the start and opened it before
-    the text, so step 1 was not blind. v2 answers both.
-- date: '2026-12-25'
-  pr: https://github.com/dmarx/nucleation/pull/1197
-  outcome: >-
-    v3, a first version of 12,750 words. 42 of 56 items the same, 6 added.
-    Step 1 was blind this time, and writing out the text's own definitions
-    first is what showed its three most serious faults. Two faults came from
-    the outline or the entries, and the report had no place for them. v4
-    gives them one.
-- date: '2026-12-25'
-  pr: https://github.com/dmarx/nucleation/pull/1198
-  outcome: >-
-    v4, on two versions of one essay. In the first version written to the
-    outline 38 of 65 items were the same and 13 added, 6 of them substantive.
-    In the freer one 24 of 54 were the same, with 34 additions. Worked as
-    written.
 ---
 
 # BRIEF-030: Check that a manuscript argues what its outline says
