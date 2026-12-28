@@ -127,9 +127,9 @@ jobs:
       # style guide, the briefs and their index, and the argument pages), written from the
       # commit just concretized and committed as the bot, where merges
       # serialize (the decisions of 2026-12-24 that the style guide and the
-      # briefs are files mantle publishes). Pinned to a mantle
-      # commit, so a change there reaches this record by a pull request.
-      - uses: dmarx/mantle/publish@2ac983abff51862c42ad0c263f9cdb7f94674671
+      # briefs are files mantle publishes). Run by mantle's
+      # main as it stands, unpinned (ADR-198).
+      - uses: dmarx/mantle/publish@main
         with:
           mode: write
       # `add -A`: a file mantle writes for the first time is one git has
@@ -210,7 +210,7 @@ jobs:
       # composes (a part that names no document, a query views.yaml does not
       # define, SQL that fails) fails here, not on main. Nothing is
       # committed: the files are written on main only.
-      - uses: dmarx/mantle/publish@2ac983abff51862c42ad0c263f9cdb7f94674671
+      - uses: dmarx/mantle/publish@main
         with:
           mode: write
       - run: git checkout -- docs && git clean -fdq -- docs

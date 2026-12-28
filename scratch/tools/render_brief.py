@@ -10,13 +10,13 @@ one implementation, never a second one here (DP-004).
     python3 scratch/tools/render_brief.py promotion-look /path/in/scratchpad/promotion-look.md
 
 Run it from the repository root, with luria installed. `--mantle` (or the
-MANTLE environment variable) names a checkout of dmarx/mantle at the commit
-the Docs workflow pins, installed (`pip install -e .` and `npm ci` in it).
+MANTLE environment variable) names a checkout of dmarx/mantle, installed
+(`pip install -e .` and `npm ci` in it). CI runs its main as it stands
+(ADR-198), so pull it first.
 It exports the whole record, so it takes a few minutes. With no output
 path it prints the page.
 """
 import os
-import re
 import shutil
 import subprocess
 import sys
@@ -26,12 +26,6 @@ from pathlib import Path
 import fire
 
 ROOT = Path.cwd()
-
-
-def _pin() -> str:
-    """The mantle commit the Docs workflow publishes with."""
-    found = re.search(r"dmarx/mantle/publish@([0-9a-f]{40})", (ROOT / ".github/workflows/docs.yml").read_text())
-    return found[1] if found else "the commit .github/workflows/docs.yml pins"
 
 
 def _copy_stubs(out: Path) -> None:
@@ -47,7 +41,7 @@ def render(name: str, mantle: str = "") -> str:
     home = Path(mantle or os.environ.get("MANTLE", "")).expanduser()
     if not (home / "scripts/publish.mjs").is_file():
         sys.exit("render_brief: name a mantle checkout with --mantle or MANTLE:\n"
-                 f"  git clone https://github.com/dmarx/mantle <dir> && cd <dir> && git checkout {_pin()}\n"
+                 "  git clone https://github.com/dmarx/mantle <dir> && cd <dir>\n"
                  "  pip install -e . && npm ci")
     with tempfile.TemporaryDirectory() as tmp:
         build, out = Path(tmp) / "build", Path(tmp) / "out"
