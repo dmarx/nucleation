@@ -4,13 +4,11 @@ status: Active
 title: Read a manuscript cold
 slug: manuscript-cold-read
 summary: 'reading a finished manuscript as a stranger, for whether it argues and convinces (write-manuscript step 7)'
-revision: 1
+revision: 2
 date: '2026-12-24'
+preface:
+- SEC-008
 purpose: 'Say what a reader given only the text takes from it, where it loses them, and which step does not convince (write-manuscript step 7).'
-used:
-- date: '2026-12-24'
-  pr: the pull request rewriting character-that-changed-parties and contracts-we-become
-  outcome: 'One read of each of two works. Each found that the work failed a test it set itself, which the fact-checks could not see. One thesis was scaled down after the test was run, and the other was qualified.'
 ---
 
 # BRIEF-029: Read a manuscript cold
@@ -20,8 +18,8 @@ Read all of `{TEXT}`, start to end. Open no other file. Codes in
 parentheses, such as [CLAIM-417](../claims.d/CLAIM-417.md), are citations; ignore them. Do not check
 facts; others are.
 
-This brief keeps what you may see narrow on purpose, and so it carries no
-standing instructions.
+The standing instructions apply only to how you write your report. Do not
+read anything they point to: what you may see is narrow on purpose.
 
 ## Parameters
 
@@ -51,9 +49,15 @@ Answer with line numbers.
    enough to carry out, with the wording where it is short.
 9. The best passage, and why.
 
+In 3 and 8, say of each point whether it asks for a better case for the same
+claim, or for a different claim. The first is the writers' to act on, and the
+second is the owner's.
+
 Be candid; praise only what earned it. Reply with your answers to 1, 3, 6
 and 8 in brief.
 
 ## Changes
 
+- v2 (2026-12-24): sorts what it asks for into the case and the claim. A
+  revision made on v1's reports changed a thesis without the owner.
 - v1 (2026-12-24): first version.
