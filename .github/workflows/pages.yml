@@ -106,7 +106,7 @@ jobs:
       - id: mantle
         uses: dmarx/mantle@8e209b57048528caae1766fc16f6ed746b11cdcd
         with:
-          luria: luria==3.1.0
+          luria: luria==3.2.0
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}

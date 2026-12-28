@@ -2259,11 +2259,6 @@ code:
   # one file there nothing generates, and this keeps the codes it cites
   # checked (its relative links are not: luria checks those only in the
   # record's own files).
-  globs:
-  - .claude/skills/**/*.md
-  - .claude/briefs/*.md
-  - views.yaml
-  - docs/README.md
   historical:
   - CHANGELOG.md
 # `luria repair` in CI also drops acknowledgement codes and directives that
@@ -2462,6 +2457,23 @@ chains:
     facet_by:
     - status
 roles:
+  sources:
+    sources: true
+    paths:
+    - README.md
+    - CLAUDE.md
+    checks: prose
+  code:
+    paths:
+    - .claude/skills/**/*.md
+    - .claude/briefs/*.md
+    - views.yaml
+    - docs/README.md
+    checks: code
+  workflows:
+    paths:
+    - .github/workflows/*.y*ml
+    checks: workflow
   scanned:
     scanned: true
     blurb: every file the reference scan reads
@@ -2475,4 +2487,22 @@ roles:
     - record/passages.d/**/*.md
     - .claude/skills/**/*.md
     blurb: the briefs, their standing instructions and skills a worker acts on
+    checks: cited
 pending: undecided
+checks:
+  cited:
+  - unresolved-codes
+  - foreign-temp-codes
+  - hand-written-urls
+  code:
+  - cited
+  - legacy-spellings
+  - split-codes
+  prose:
+  - code
+  - bare-references
+  - wikilinks
+  - broken-targets
+  - anchors
+  workflow:
+  - workflow-temp-codes
