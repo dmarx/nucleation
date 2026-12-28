@@ -8,9 +8,11 @@
 # took about twenty minutes a build; mantle takes about four.
 #
 # The site is built after the job that commits the views: `workflow_run`
-# fires when the Docs or Promote workflow completes on the default branch,
-# and the checkout is the head of the default branch. A pull request builds
-# nothing. If you rename either workflow, rename it here too.
+# fires when the Docs workflow completes on the default branch, and the
+# checkout is the head of the default branch. Promote is not listed: it
+# only merges and pushes, then starts the Docs run that finishes the
+# promotion. A pull request builds nothing. If you rename Docs, rename it
+# here too.
 #
 # Settings → Pages → Source must be "GitHub Actions": `deploy-pages`
 # publishes the artifact. No file in the repository can set it.
@@ -23,16 +25,16 @@
 # (workflow_dispatch) always builds.
 #
 # mantle is pinned by commit: its main after dmarx/mantle#102, which reads
-# the luria 3.1 record (no `paths.docs`) and stamps its pages as its own. The action exports the record with
-# the luria named in its `luria` input, the same pin the Docs workflow
-# runs, rather than mantle's own (3.0.0). The site's
+# the luria 3.1 record (no `paths.docs`) and stamps its pages as its own.
+# The action exports the record with the luria named in its `luria` input,
+# the same pin the Docs workflow runs, rather than mantle's own. The site's
 # title is views.yaml `title`, which `luria upgrade publication` moved
 # from luria.yaml `site.title`. Move the pin to a tag once mantle cuts one.
 name: Pages
 
 on:
   workflow_run:
-    workflows: [Docs, Promote]
+    workflows: [Docs]
     types: [completed]
     branches: [main]
   # Catches up merges the gate skipped. Off the hour, as scheduled runs
@@ -55,7 +57,7 @@ jobs:
   # deployments, which `deploy-pages` writes, so runs the gate skipped do
   # not count.
   gate:
-    # A Docs or Promote run that failed has not concretized what it merged.
+    # A Docs run that failed has not concretized what it merged.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
@@ -104,7 +106,7 @@ jobs:
       - id: mantle
         uses: dmarx/mantle@8e209b57048528caae1766fc16f6ed746b11cdcd
         with:
-          luria: luria==3.1.0
+          luria: luria==3.2.0
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
