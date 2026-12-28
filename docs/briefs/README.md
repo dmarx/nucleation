@@ -36,3 +36,8 @@ document; how is in `.claude/briefs/README.md`.*
 | [Repoint prose at removed dated notes](dead-note-pointers.md) | repointing prose that points at a dated note the upkeep sweep removed, at what now carries its content ([ADR-200](../../record/decisions.d/ADR-200.md)) |
 | [Put the owner's open choices into leads](owner-waits-to-leads.md) | reading each dated note that puts a choice to the owner, and drafting the lead that holds the choice where none does |
 | [Do the filing a lead names](lead-to-filing.md) | doing the filing work a lead names, a claim, distinction, question or study to file or an entry to revise or integrate, so that the lead is deleted rather than kept |
+| [Write a section of a manuscript](manuscript-section.md) | writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5) |
+| [Fact-check part of a manuscript](manuscript-factcheck.md) | checking a manuscript's quotations, figures, codes and outside sources against the sources (write-manuscript step 8) |
+| [Read a manuscript cold](manuscript-cold-read.md) | reading a finished manuscript as a stranger, for whether it argues and convinces (write-manuscript step 7) |
+| [Check that a manuscript argues what its outline says](manuscript-argument-check.md) | comparing what a finished text argues with what its outline fixed (write-manuscript step 7) |
+| [Find the cases an outline needs](manuscript-case-search.md) | finding real cases for the places where an outline's argument has none, before any prose is written (write-manuscript step 2a) |
