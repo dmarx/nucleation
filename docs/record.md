@@ -549,7 +549,6 @@ Everything not listed here is at Luria's default.
 
 | key | this project | Luria's default |
 |---|---|---|
-| `code.globs` | `.claude/skills/**/*.md`, `.claude/briefs/*.md`, `views.yaml`, `docs/README.md` | *empty* |
 | `chains.lineage` | *5 keys set* | *unset* |
 | `chains.theory` | *5 keys set* | *unset* |
 | `chains.argument` | *6 keys set* | *unset* |
@@ -571,8 +570,15 @@ Everything not listed here is at Luria's default.
 | `patterns.retired-citations` | *3 keys set* | *unset* |
 | `patterns.retired_in_working_document` | *3 keys set* | *unset* |
 | `patterns.retired-premises` | *4 keys set* | *unset* |
+| `roles.sources` | *3 keys set* | *unset* |
+| `roles.code` | *2 keys set* | *unset* |
+| `roles.workflows` | *2 keys set* | *unset* |
 | `roles.scanned` | *2 keys set* | *unset* |
-| `roles.working` | *2 keys set* | *unset* |
+| `roles.working` | *3 keys set* | *unset* |
+| `checks.cited` | `unresolved-codes`, `foreign-temp-codes`, `hand-written-urls` | *unset* |
+| `checks.code` | `cited`, `legacy-spellings`, `split-codes` | *unset* |
+| `checks.prose` | `code`, `bare-references`, `wikilinks`, `broken-targets`, `anchors` | *unset* |
+| `checks.workflow` | `workflow-temp-codes` | *unset* |
 | `pending` | `undecided` | *empty* |
 | `lint.fail_on` | `workflow-temp-codes`, `inverted_premise`, `inverted_ground`, `current_account_on_superseded_claim`, `current_account_on_superseded_account`, `answered_but_open`, `answered_but_open_reading`, `read_but_unreached`, `read_but_unfetched`, `read_but_unreviewed`, `retired_in_working_document` | *empty* |
 | `lint.mute` | `inert-status`, `acknowledged-uniformity` | *empty* |

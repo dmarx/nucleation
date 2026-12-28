@@ -6,6 +6,7 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [27 Dec 20:32 — A promotion runs its follow-up with the pins main had before it](2026-12.md#a-promotion-runs-its-follow-up-with-the-pins-main-had-before-it)
 - [27 Dec 08:52 — The record moves onto luria 3.1](2026-12.md#the-record-moves-onto-luria-31)
 - [26 Dec 00:23 — The first promotion on luria 3.0 went red three ways deep](2026-12.md#the-first-promotion-on-luria-30-went-red-three-ways-deep)
 - [25 Dec 20:42 — The record moves to luria 3.0](2026-12.md#the-record-moves-to-luria-30)
@@ -83,9 +84,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-117 entries across 2 books, newest first.
+118 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 74 | 2026-12-02 | 2026-12-27 |
+| [2026-12](2026-12.md) | 75 | 2026-12-02 | 2026-12-27 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |
