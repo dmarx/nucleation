@@ -33,8 +33,9 @@ done. A brief is the message a worker gets for one part of that work.
   so that a search by code finds the brief when the rule changes.
 - **File the report's "For the retro" items** as devlog notes tagged
   `retro`, in the run's pull request (ADR-115, ADR-189).
-- **Record each use** in the brief's `used:` list: the date, the pull
-  request, and one line on how it went.
+- **Name the brief and its revision in the commit message** of the work it
+  produced. A brief keeps no log of its runs (ADR-163). What a run taught
+  goes under "Changes".
 
 ## Brief documents and standing instructions
 
@@ -48,12 +49,12 @@ which is the whole of it: nothing for it to piece together.
 
 - **Standing instructions** are the rules every worker of a kind gets,
   whatever its brief. They live once, as passages (SEC) in
-  `record/passages.d/`: one for every worker (SEC-tmpu9fg6) and one per
-  role: readers (SEC-tmpyuowl, change nothing in the record), writers
-  (SEC-tmpxgjlp, edit entries; the lead commits) and committers
-  (SEC-tmp53cx4, commit their own branch). Each role's "Standing
-  instructions" passage (SEC-tmp5zowh for readers, SEC-tmp0wmoa for
-  writers, SEC-tmpk4d7t for committers) lists the two as its parts. A
+  `record/passages.d/`: one for every worker (SEC-033) and one per
+  role: readers (SEC-038, change nothing in the record), writers
+  (SEC-036, edit entries; the lead commits) and committers
+  (SEC-007, commit their own branch). Each role's "Standing
+  instructions" passage (SEC-008 for readers, SEC-002 for
+  writers, SEC-025 for committers) lists the two as its parts. A
   brief names its role's passage in `preface:`, which luria requires, so
   a brief without its standing instructions fails the lint.
 - **A rule that should bind a kind of worker** is added to its passage,
@@ -87,10 +88,6 @@ revision: <n>           # bumped with each change, said under "Changes"
 preface:
 - <the role's standing-instructions passage>
 purpose: <a paragraph>
-used:
-- date: 'YYYY-MM-DD'
-  pr: <link or description>
-  outcome: <one line>
 ```
 
 ## The briefs
@@ -100,8 +97,8 @@ The retired `summary-polish.md` is the one brief kept here as a plain file;
 it was replaced by `summary-from-view`.
 
 Text that several briefs share lives once, as a passage, and is laid out
-where a brief lists it, not copied: SEC-tmp80vco holds the rules for
-finding and reading a lawful copy (read-and-file step 5), and SEC-tmp8rrf0
+where a brief lists it, not copied: SEC-010 holds the rules for
+finding and reading a lawful copy (read-and-file step 5), and SEC-011
 the known routes and traps. The read-and-file and run-lead skills point
 to them rather than restating them. Add a route or a trap there, in the
 pull request of the run that found it.

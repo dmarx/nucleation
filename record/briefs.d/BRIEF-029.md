@@ -7,12 +7,8 @@ summary: 'reading a finished manuscript as a stranger, for whether it argues and
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: 'Say what a reader given only the text takes from it, where it loses them, and which step does not convince (write-manuscript step 7).'
-used:
-- date: '2026-12-24'
-  pr: the pull request rewriting character-that-changed-parties and contracts-we-become
-  outcome: 'One read of each of two works. Each found that the work failed a test it set itself, which the fact-checks could not see. One thesis was scaled down after the test was run, and the other was qualified.'
 ---
 
 # BRIEF-029: Read a manuscript cold

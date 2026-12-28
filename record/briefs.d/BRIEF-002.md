@@ -8,7 +8,7 @@ summary: compiling a set of summaries' membership and link proposals into one ta
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Compile every line-membership and link proposal from a set of executive
   summaries' black-sheep sections into one table, with the conflicts between summaries
   and against decisions, for the owner's review.

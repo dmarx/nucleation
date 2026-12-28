@@ -8,7 +8,7 @@ summary: promoting a workshop summary to an EXEC entry, refreshed against the cu
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Promote a line''s executive summary, written from its line view in a workshop,
   to an EXEC entry on the record: its six sections refreshed against the current
   view, its black-sheep section turned into a statement of what was applied and
