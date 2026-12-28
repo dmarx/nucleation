@@ -66,6 +66,28 @@ fields:
 # wherever prose links a code (mantle's ADR-027): a format over the
 # document's fields. A scheme may give its own under `schemes`.
 hover: "{title}"
+# The graph on a document's page, of the document and what it is linked to
+# (mantle's ADR-029). A node is coloured by its kind of document and sized
+# by how many documents it is linked to. `line` and `works` don't count as
+# links here: most of an argument shares one, so they say little about how
+# two documents stand to each other. A kind not listed under `colors` takes
+# the site's link colour. mantle/neighbourhood.py gives every key; a kind may
+# have its own under `schemes`, or `graph: false`.
+graph:
+  max_nodes: 10
+  hide_relations: [line, works]
+  color_by: scheme
+  colors:
+    CLAIM: "#4e79a7"
+    QUESTION: "#edc948"
+    CASE: "#f28e2b"
+    ARG: "#b07aa1"
+    LEAD: "#9c755f"
+    THEORY: "#59a14f"
+    TERM: "#76b7b2"
+    NOTE: "#8a8478"
+    LIT: "#bab0ab"
+  size_by: links
 # The published site (Pages), against which a file links one of its
 # routes (`#/page/...`): the argument pages are files and pages both.
 site: https://dmarx.github.io/nucleation/
