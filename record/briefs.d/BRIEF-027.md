@@ -9,7 +9,7 @@ date: '2026-12-24'
 preface:
 - SEC-008
 purpose: Write one section of a manuscript as finished prose for a reader who knows
-  nothing of the record (write-manuscript step 5, ADR-tmpd6ehf), with everything about
+  nothing of the record (write-manuscript step 5, ADR-212), with everything about
   the text kept in a notes file.
 ---
 

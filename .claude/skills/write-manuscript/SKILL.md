@@ -12,13 +12,13 @@ outside the record. The record holds the argument. The manuscript arranges
 part of it into a paper, and cites by code the entry each step rests on. It
 argues what its outline fixes. A writer first gives that argument with
 nothing added, and then proposes what would strengthen it, outside sources
-included. The owner decides what goes in (ADR-tmpd6ehf). What it
+included. The owner decides what goes in (ADR-212). What it
 states that no entry maps to is filed in the record before the manuscript
 is ready (step 6). It is a working document in
 `scratch/manuscripts/<work>/`, under version control and outside the
 record: luria does not read `scratch/`, and does not repair it either.
 
-ADR-143 holds what must stay true, as changed by ADR-tmpd6ehf. This file says how it is done now,
+ADR-143 holds what must stay true, as changed by ADR-212. This file says how it is done now,
 and it is meant to change. When a step turns out wrong or missing, edit it
 in the same pull request as the work that showed it, and say so in the
 changelog fragment.
@@ -117,7 +117,7 @@ with the owner before any prose is drafted.
   - its steps in the order they depend on each other, each with the entry
     that holds it, by code. Standings and voices go in one table at the
     end of the outline, not beside the steps: writers copied them into
-    their sentences (ADR-tmpd6ehf);
+    their sentences (ADR-212);
   - what the section needs and the record lacks (a gap, a join, a model
     to run), so that it is visible before drafting;
   - where the owner's rulings bear on it.
@@ -266,7 +266,7 @@ manuscript's census came from its review.
 - **Files by part**, each under about 500 lines, in reading order, each
   beginning with its path as a comment.
 - **Write the finished text, for a reader outside the record** (ADR-151,
-  ADR-tmpd6ehf). It argues for its thesis and is about its subject. It
+  ADR-212). It argues for its thesis and is about its subject. It
   never mentions the record, the exchange, the draft or how it was made,
   and it has no "note on method" that does.
 - **Each writer gets the brief** `manuscript-section` (BRIEF-027), rendered
@@ -277,7 +277,7 @@ manuscript's census came from its review.
   turn.
 - **Build on the motivating draft's prose** wherever it is good. It is
   material to keep, revise or replace. The README says where it came from.
-- **The given version comes first** (ADR-tmpd6ehf). The writer writes the
+- **The given version comes first** (ADR-212). The writer writes the
   whole text from the outline's argument and from each idea as its entry now
   characterizes it, with nothing substantive of their own. It is finished
   prose, and it is committed before anything is added.
@@ -337,7 +337,7 @@ inside the manuscript, and is not thrown away either.
 - **Restatements** of an entry are fine. Cite the entry.
 - **An outside source a writer relied on** is registered as a LIT, and read
   and filed by the read-and-file skill. This follows the draft and does not
-  hold it up (ADR-tmpd6ehf). A new argument or example is filed as a gap or
+  hold it up (ADR-212). A new argument or example is filed as a gap or
   a join is, below.
 - **Joins no entry maps to are filed as accounts** (the owner's ruling of
   2026-11-23). Group them by scope, and file or revise one SYNTHESIS per

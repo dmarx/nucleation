@@ -47,7 +47,7 @@ purpose: Draft a manuscript's outline (write-manuscript step 2a, ADR-166), seede
   (Active held; Proposed offered; demonstrated but Proposed is "derived,
   not yet adopted"; Open question) and voices (the owner's, another
   assistant's, the record's) go in the table of section 5a, because writers
-  copy what stands beside a step into their sentences ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)). Open every code you cite. Do not
+  copy what stands beside a step into their sentences ([ADR-212](../decisions.d/ADR-212.md)). Open every code you cite. Do not
   carry the motivating draft's citations over unchecked. Its audit found
   misfits.
 - **Mark what the record lacks.** A step that needs a join no entry
@@ -70,7 +70,7 @@ purpose: Draft a manuscript's outline (write-manuscript step 2a, ADR-166), seede
    for, who it is for, and what it is not doing. Say how each part of the
    outline serves it.
 3a. **What is fixed**: a section with this heading, on one page, which the
-   writers are held to ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)). In
+   writers are held to ([ADR-212](../decisions.d/ADR-212.md)). In
    the words of the owner, the motivating draft or the entries wherever they
    have words for it:
    - the thesis, and how strong it is;
@@ -89,7 +89,7 @@ purpose: Draft a manuscript's outline (write-manuscript step 2a, ADR-166), seede
    honoured).
 3b. **Cases still needed**: a table, with a row for each place where the
    argument has nothing real to show. The writer may add no case
-   ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)), so a gap not listed here
+   ([ADR-212](../decisions.d/ADR-212.md)), so a gap not listed here
    stays in the work. Go through "What is fixed" and ask, of each section's
    claim, each distinction and each standard the work sets for itself, what a
    doubtful stranger would want to be shown. List it when the answer is:
@@ -168,7 +168,7 @@ Under 40 lines:
 - v5 (2026-12-24): "What is fixed" (3a).
 - v4 (2026-12-24): standings and voices move from the steps to a table
   (section 5a), after the drafts of 2026-12-23 repeated them as prose
-  ([ADR-tmpd6ehf](../decisions.d/ADR-tmpd6ehf.md)).
+  ([ADR-212](../decisions.d/ADR-212.md)).
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../decisions.d/ADR-190.md)).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
