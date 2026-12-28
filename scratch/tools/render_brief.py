@@ -17,6 +17,7 @@ path it prints the page.
 """
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -33,6 +34,14 @@ def _pin() -> str:
     return found[1] if found else "the commit .github/workflows/docs.yml pins"
 
 
+def _copy_stubs(out: Path) -> None:
+    """Give the publication the README stubs it reads from its root, as it finds them in CI."""
+    for stub in (ROOT / "record").glob("*/README.stub"):
+        target = out / stub.relative_to(ROOT)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(stub, target)
+
+
 def render(name: str, mantle: str = "") -> str:
     """The page of brief `name`, laid out by mantle from the tree."""
     home = Path(mantle or os.environ.get("MANTLE", "")).expanduser()
@@ -44,6 +53,7 @@ def render(name: str, mantle: str = "") -> str:
         build, out = Path(tmp) / "build", Path(tmp) / "out"
         build.mkdir()
         out.mkdir()
+        _copy_stubs(out)
 
         def run(*cmd: str, cwd: Path) -> None:
             subprocess.run(cmd, cwd=cwd, check=True)
