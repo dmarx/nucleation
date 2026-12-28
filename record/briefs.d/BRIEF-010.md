@@ -13,14 +13,6 @@ purpose: Judge, for each of a list of LEADs, whether it proposes work nobody has
   done as far as the record has read (`untried`), work whose precedent nobody has
   checked (`novelty-unchecked`), or neither, and report the verdicts with the record's
   evidence. The lead applies them.
-used:
-- date: '2026-12-05'
-  pr: the pull request sweeping the Open leads for the novelty flags
-  outcome: 'First use (v1); four workers over the 296 Open leads that are not reading-only:
-    34 untried, 211 novelty-unchecked, 51 neither, 73 unsure. The workers split
-    on what counts as evidence for untried, on studies run on the record itself,
-    and on formal leads whose precursor was read; the lead reconciled ten verdicts
-    to the rules v2 states: 27 untried, 215 novelty-unchecked, 54 neither.'
 ---
 
 # BRIEF-010: Judge whether a lead proposes untried work, or work nobody has checked for

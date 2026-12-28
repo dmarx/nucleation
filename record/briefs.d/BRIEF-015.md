@@ -12,7 +12,6 @@ preface:
 purpose: 'For a set of alternatives filed for the owner to choose between, read
   the record''s neighbourhood and say which the owner''s own stated views favour,
   with the evidence. Read-only: it infers a lean, it does not choose.'
-used: []
 ---
 
 # BRIEF-015: Where the owner stands on a set of alternatives

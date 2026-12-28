@@ -14,14 +14,6 @@ purpose: Do the filing a lead names, when the work is filing work an agent may d
   (a claim, distinction, question or proposed study to file, an entry to revise,
   entries to integrate into a synthesis), and say what was filed so the lead can
   be deleted rather than kept.
-used:
-- date: '2026-12-22'
-  pr: https://github.com/dmarx/nucleation/pull/1150
-  outcome: 'v1, three writers over the twelve filing leads of the owner-waits study:
-    six new entries (two claims, two distinctions, a question, a proposed-study
-    case), five revisions (four syntheses and a NOTE), one not needed (CLAIM-1651
-    already says it). The twelve leads deleted. Two writers first wrote hand-made
-    link targets copied from the prose around them, and caught them on review.'
 ---
 
 # BRIEF-026: Do the filing a lead names

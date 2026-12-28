@@ -10,20 +10,6 @@ preface:
 - SEC-002
 purpose: Have the worker who ledgered a segment file its assigned entries and dated
   notes in a shared tree, listing its files for the lead to commit.
-used:
-- date: '2026-12-02'
-  pr: https://github.com/dmarx/nucleation/pull/912
-  outcome: Eight filers, 37 entries and about 45 notes; quotes checked against the
-    source; one shared-file near miss.
-- date: '2026-12-05'
-  pr: pending
-  outcome: Four filers for "Universal Memory Schema Argument"; v3 fixed the hard-coded
-    note date first.
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1113
-  outcome: 'Six filers for "Wars of the Roses", beside five registrars in the same
-    tree: 68 entries and notes on 36 held ones; three models rerun and reproduced.
-    Filers citing works being registered needed a pass to add the LIT codes afterward.'
 ---
 
 # BRIEF-003: File the entries of one segment you read

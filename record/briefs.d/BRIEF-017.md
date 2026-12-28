@@ -12,14 +12,6 @@ preface:
 purpose: Repair missing edges between the record's own entries and the readings
   and works their ideas come from, so that each claim credits its prior literature,
   from a list of candidate edges found by audits or walks.
-used:
-- date: '2026-12-02'
-  pr: the pull request repairing provenance edges from the sketch audits
-  outcome: 'v1, one worker, 15 audit candidates plus 8 from OUTLINE v3. Eleven edges
-    added (six corroborates, three bounds, one grounds), most candidates left with
-    reasons: many were already linked by inbound corroborates that the audits missed.
-    Flaws, fixed in v2: the harness refused to let the worker write its report file;
-    it did not note the claims whose text its new edges left stale (CLAIM-739).'
 ---
 
 # BRIEF-017: Repair missing provenance edges

@@ -13,21 +13,6 @@ purpose: File, from the assistant's prior knowledge and without reading, the acc
   (THEORY) the record expects to draw from registered but unread works, and the
   few claims, cases or questions those accounts would prompt, marked throughout
   as expected and unverified.
-used:
-- date: '2026-12-02'
-  pr: https://github.com/dmarx/nucleation/pull/930
-  outcome: 'First use; three workers over 56 works registered Deferred from the
-    exchange "Philosophical Discourse on Care Transfer": 44 expected readings of
-    39 works, 17 works skipped as unknown or too recent, three claims and two cases.
-    Workers scripted the files from a spec and checked tags and headings themselves.'
-- date: '2026-12-02'
-  pr: the pull request filing expected readings for the alignment manuscript's works
-  outcome: 'v2, three workers over 49 works: the 31 registered for the alignment
-    manuscript and 18 held works its outline cites unread. 41 readings of 38 works,
-    11 skipped (too recent, known by title, or already read through another work),
-    one claim and one question. Workers proposed the `grounds` the lead then added
-    on 11 entries. Two workers'' helper scripts collided in the shared scratchpad
-    (fixed in v3).'
 ---
 
 # BRIEF-007: File the readings the record expects from unread works

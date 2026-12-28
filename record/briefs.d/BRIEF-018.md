@@ -16,35 +16,6 @@ parts:
 purpose: Find a lawful copy of one or more registered works, or of one part of a
   long work, read it, and report a reading the filer can file from (read-and-file
   steps 5 and 6).
-used:
-- date: '2026-12-13'
-  pr: https://github.com/dmarx/nucleation/pull/1104
-  outcome: Three readers of Crafting Interpreters, one per part of the book, under
-    a brief the lead wrote from the skill's checklist (v0). The lead's HTML-to-text
-    conversion cut code blocks at the first '<', so readers who skipped code skipped
-    prose too, until one counted markers and the others rechecked. The rechecks
-    found closer entries than the brief named.
-- date: '2026-12-13'
-  pr: https://github.com/dmarx/nucleation/pull/1107
-  outcome: Five readers of thirteen works for the forgetting lead, under a v0 brief
-    that copied step 5 and the known routes by hand. Every copy was found off the
-    publisher (course folders, DSpace REST, a lab's WordPress media API, a co-author's
-    site); two works went to stand-ins. The brief's list of claims to read against
-    left out the one two readers found mattered most. Persisted as v1.
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1118
-  outcome: 'Four readers for the persistence-profile hypothesis and the feud claim.
-    None of the four primary works was read in full (one Unavailable, two Unfetched,
-    one in a sample chapter); neighbours and citing works carried the run, and one,
-    Santelices 1999, turned out to be the closest prior art. Copy questions for
-    the owner: a 406 to curl with another fetcher served, a login-walled course
-    link, a lending scan.'
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1120
-  outcome: 'Two readers to cover OntoClean: four papers read in full from the authors''
-    lab directory, and Guizzardi''s thesis from its repository. Two registration
-    summaries were wrong about the works'' scope and were corrected; pdftotext dropped
-    the modal symbols, reread from images.'
 ---
 
 # BRIEF-018: Read a work and report the reading

@@ -12,15 +12,6 @@ preface:
 purpose: 'Judge, for each of a list of LEADs, whether an LLM agent could carry it
   out alone, start to finish (`delegation: agent`), or a step needs a person (`delegation:
   human`), and write the field, in a shared tree.'
-used:
-- date: '2026-12-05'
-  pr: the pull request sweeping the Open leads' delegation
-  outcome: 'First use (v1); four workers over the 351 Open leads unjudged after
-    ADR-173: 179 agent, 172 human, 106 marked unsure. The workers split on three
-    cases the brief left open (a lead already partly run, a Deferred commercial
-    book, compute), and the lead reconciled five leads to the rules v2 states. In
-    review the owner ruled that a reading-only lead is an agent''s, and 49 reading-only
-    leads judged `human` were changed to `agent` (v3).'
 ---
 
 # BRIEF-009: Judge whether a lead can be delegated to an agent

@@ -11,11 +11,6 @@ preface:
 - SEC-002
 purpose: Repoint prose that points at a dated note the upkeep sweep removed, so
   that it names what now carries the content, or says what is true now.
-used:
-- date: '2026-12-21'
-  pr: https://github.com/dmarx/nucleation/pull/1139
-  outcome: 'v1, three passes: a line scan (182 candidates, 9 repointed, 1 dead clause
-    dropped) and a section scan (38, 20 repointed, 4 parallels found carried nowhere).'
 ---
 
 # BRIEF-024: Repoint prose at removed dated notes
