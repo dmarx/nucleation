@@ -24,8 +24,9 @@
 # gate, so a skipped merge is published by the next one. A manual run
 # (workflow_dispatch) always builds.
 #
-# mantle is pinned by commit: its main after dmarx/mantle#102, which reads
-# the luria 3.1 record (no `paths.docs`) and stamps its pages as its own.
+# mantle is pinned by commit: its main after dmarx/mantle#104, whose pages
+# about one work (its WORK document, term page, map and manuscript) link to
+# each other (mantle's ADR-028).
 # The action exports the record with the luria named in its `luria` input,
 # the same pin the Docs workflow runs, rather than mantle's own. The site's
 # title is views.yaml `title`, which `luria upgrade publication` moved
@@ -104,7 +105,7 @@ jobs:
         with:
           node-version: "22"
       - id: mantle
-        uses: dmarx/mantle@8e209b57048528caae1766fc16f6ed746b11cdcd
+        uses: dmarx/mantle@2ac983abff51862c42ad0c263f9cdb7f94674671
         with:
           luria: luria==3.2.0
       - uses: actions/upload-pages-artifact@v3
