@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpte85d
 title: 'Laplacian eigenmaps minimize Dirichlet energy'
+short_label: "Minimal-energy eigenmaps"
 statement: >-
   Belkin and Niyogi show that embedding the vertices of a weighted
   neighbourhood graph by minimizing the Dirichlet energy Σ(y_i − y_j)²W_ij

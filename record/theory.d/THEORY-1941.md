@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppelva
 title: 'Upstream choices drive counterfactual explanations'
+short_label: "Recourse hides choices"
 statement: >-
   Cerrato, Sahlgren and Heilmann find that, in a simulated hiring screen, an
   organization's upstream choices of label, feature measurement and

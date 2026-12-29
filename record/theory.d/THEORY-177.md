@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsywrj
 title: 'CbD signalling is twice least context influence'
+short_label: "Signalling as influence"
 statement: >-
   In a binary cyclic system, the Contextuality-by-Default measure of
   signalling is twice the sum, over contents, of the least direct influence

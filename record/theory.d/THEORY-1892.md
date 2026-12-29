@@ -14,6 +14,7 @@ promote_when: >-
   linearised and ordinary task vectors add equally well, since then the
   gain is single-task fit and not disentanglement.
 title: 'Task arithmetic rests on weight disentanglement'
+short_label: "Weight disentanglement"
 statement: >-
   Ortiz-Jimenez, Favero and Frossard: task arithmetic in CLIP ViTs is not
   explained by fine-tuning in the linear regime, since they do not fine-tune

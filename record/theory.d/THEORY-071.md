@@ -33,6 +33,7 @@ promote_when: >-
   which is a different and thinner notion; or the bare assertion that
   some designed system is, or is not, an agent.
 title: 'Individuality alone is not agency'
+short_label: "Agency needs own norms"
 statement: >-
   Minimal agency requires individuality, interactional asymmetry and
   self-generated normativity, and individuality without the other two is not

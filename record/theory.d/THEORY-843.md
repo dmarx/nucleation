@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe391l
 title: 'Zero abstraction error iff τ-abstraction'
+short_label: "Zero-error abstraction"
 statement: >-
   Beckers, Eberhardt and Halpern's approximate abstraction error, the least
   over surjective context maps of the worst case over allowed interventions

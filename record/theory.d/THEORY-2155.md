@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgsgka
 title: 'Hyperribbon widths track Jacobian singular values'
+short_label: "Hyperribbon widths"
 statement: >-
   Transtrum, Machta and Sethna (2011) argue from the interpolation error of
   analytic functions that a multiparameter nonlinear least-squares model's

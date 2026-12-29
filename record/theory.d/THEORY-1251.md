@@ -13,6 +13,7 @@ promote_when: >-
   examples of closure in organisms, cannot settle it, since the principle
   holds of organisms by definition.
 title: 'Organization is posited a priori, not found'
+short_label: "Organization is posited"
 statement: >-
   Mossio, Montévil and Longo take organization, as closure of constraints,
   to be a theoretical principle of biology, posited a priori as physics

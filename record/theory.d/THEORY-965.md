@@ -18,6 +18,7 @@ promote_when: >-
   Further steering transcripts of selected features cannot settle it: that
   is the evidence it rests on.
 title: 'SAE features are units the model computes with'
+short_label: "SAE features as units"
 statement: >-
   Sparse-autoencoder features of a large language model's residual stream
   are units the model computes with: they track abstract concepts across

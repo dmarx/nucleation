@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpz11fs
 title: 'A sparse J-space is privileged for verbal report'
+short_label: "J-space enables report"
 statement: >-
   In Claude language models, a sparse set of residual-stream directions that
   a corpus-averaged Jacobian lens identifies as verbalizable (the J-space)

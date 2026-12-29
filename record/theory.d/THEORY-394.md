@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbseab
 title: 'Metrics embed in ℓ₂ with O(log n) distortion'
+short_label: "Log-distortion embedding"
 statement: >-
   Every n-point metric space embeds in Euclidean space of O(log n)
   dimensions with distortion O(log n), by distances to random sets of every

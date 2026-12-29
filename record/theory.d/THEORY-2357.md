@@ -10,6 +10,7 @@ promote_when: >-
   activity, and that productivity frees time only through political
   choice. Whether the account is right is not asserted.
 title: 'Liberation lies in shrinking heteronomous work and enlarging autonomous activity'
+short_label: "Less toil, more autonomy"
 statement: >-
   Gorz argues that the industrial working class, formed by the work it
   does, cannot be the agent of liberation, and that the realistic aim of a

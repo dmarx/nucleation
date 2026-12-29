@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpecylf
 title: 'Noncontextuality no-go refutes Leibnizianity'
+short_label: "No-go hits Leibnizianity"
 statement: >-
   Within classical realism, a generalized-noncontextuality no-go refutes
   Leibnizian representations, not realist representations as such; it rests

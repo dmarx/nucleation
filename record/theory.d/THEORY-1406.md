@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmbmox
 title: 'Flexure freedom and constraint are reciprocal'
+short_label: "Flexure reciprocity"
 statement: >-
   Hopkins (2007) holds that for a rigid stage held in parallel by ideal
   wire-like flexures under small motions, the motions the stage permits and

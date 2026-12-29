@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyot08
 title: 'Past an energy threshold, transport cuts equity'
+short_label: "High energy, less equity"
 statement: >-
   Illich holds that beyond a socially critical threshold of energy per
   person motorized transport reduces equity and establishes a radical

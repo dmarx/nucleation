@@ -13,6 +13,7 @@ promote_when: >-
   approximation, formal analysis. Exhibiting vortex solitons would not
   bear on it, since the title asserts none.
 title: 'Helicity filament flow maps to complex mKdV'
+short_label: "Helicity filament flow"
 statement: >-
   Taking the local induction approximation of fluid helicity, instead of
   kinetic energy, as the Hamiltonian of a vortex filament under the

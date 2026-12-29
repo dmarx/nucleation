@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmfnl0
 title: 'Avoidance of safe stimuli raises expectancy'
+short_label: "Safe-cue avoidance"
 statement: >-
   As Mancinelli and Bach's systematic review reports it, rating it B, in
   three laboratory studies of healthy humans a signalled, costless avoidance

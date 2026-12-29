@@ -10,6 +10,7 @@ promote_when: >-
   opinions move less than the bound, and the reverse with the rates
   swapped.
 title: 'Discourse sheaves settle by a Poisson equation'
+short_label: "Discourse sheaves settle"
 statement: >-
   Bosca and Ghrist show that on discourse sheaves with agents fixed in some
   opinion directions and some expression maps fixed, opinions settle by a

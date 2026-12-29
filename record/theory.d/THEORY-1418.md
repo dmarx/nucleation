@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpq2qdv
 title: 'Distractor branches grow with boundary length'
+short_label: "Distractor fold growth"
 statement: >-
   Stern, Pinson and Murugan find, in zero-temperature simulations of
   idealized rigid-panel crease patterns designed with one folding motion,

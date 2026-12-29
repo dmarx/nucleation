@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpre3ob
 title: 'Fetal cells home to injured maternal hearts'
+short_label: "Fetal cells reach hearts"
 statement: >-
   Kara and colleagues (2011) report that in pregnant mice given a myocardial
   infarction, cells of fetal origin home selectively to the injured maternal

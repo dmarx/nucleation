@@ -36,6 +36,7 @@ promote_when: >-
   no one, would count against it. More secondary summaries of Fricker
   cannot settle it.
 title: 'Epistemic injustice wrongs one as a knower'
+short_label: "Wronged as a knower"
 statement: >-
   Epistemic injustice wrongs a person in her capacity as a knower,
   testimonially through a hearer's prejudicially deflated credibility

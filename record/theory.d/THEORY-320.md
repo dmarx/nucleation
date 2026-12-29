@@ -16,6 +16,7 @@ promote_when: >-
   it: clustering accuracies of trained networks on benchmarks, which
   measure the method, not the population residual.
 title: 'Known classes steer which novel classes are found'
+short_label: "Known class steers novel"
 statement: >-
   In a spectral contrastive graph that joins labelled known classes to
   unlabelled data, a novel labelling's linear-probe residual is exactly its

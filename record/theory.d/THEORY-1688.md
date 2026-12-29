@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpjwfto
 title: 'Tumours hijack the host''s nerves'
+short_label: "Tumours hijack nerves"
 statement: >-
   Jia and colleagues, reviewing cancer neuroscience, describe tumours as
   actively recruiting and reprogramming the host's nerves (by neurotrophic

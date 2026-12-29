@@ -9,6 +9,7 @@ promote_when: >-
   the autocell, suffices for self-repair, self-reproduction and
   evolvability. Whether the account is right is not asserted.
 title: 'Two linked self-organizing processes suffice for self-reproduction and evolvability'
+short_label: "Autocells can evolve"
 statement: >-
   Deacon proposes that two self-organizing processes, each of which
   alone runs down, become self-reproducing and evolvable when each

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpanqm0
 title: 'Identity cross-correlation learns SSL features'
+short_label: "SSL by decorrelation"
 statement: >-
   Zbontar and colleagues show that a joint-embedding objective which
   standardizes each embedding unit over the batch and drives the

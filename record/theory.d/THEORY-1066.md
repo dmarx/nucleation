@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpc8ml4
 title: 'Information defined without distinguishability'
+short_label: "Constructor information"
 statement: >-
   In constructor theory, a set of attributes is an information variable when
   every permutation of it and its cloning are possible tasks, and

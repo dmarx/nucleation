@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp35hmc
 title: 'IB optima coarsen minimal sufficient partition'
+short_label: "IB optima coarsen inputs"
 statement: >-
   For finite X and Y, every information-bottleneck optimum at every β gives
   one encoder to all inputs sharing p(y|x), so it is a stochastic coarsening

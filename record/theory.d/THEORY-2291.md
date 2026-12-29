@@ -13,6 +13,7 @@ promote_when: >-
   lost once the gap between the lowest two layers falls below a threshold.
   The threshold's value near 2 is not required.
 title: 'Hierarchical modularity alone yields chimeras'
+short_label: "Chimeras from modularity"
 statement: >-
   Caprioglio and Berthouze report that in simulations of identical
   phase-frustrated oscillators on three-layer hierarchically modular

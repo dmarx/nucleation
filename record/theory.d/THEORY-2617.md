@@ -20,6 +20,7 @@ defeated_if: >-
   is not self-replicable. Not defeated by a persistent network with
   drainable siphons, which the paper says exist.
 title: 'Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists'
+short_label: "Siphons drain or grow"
 statement: >-
   Deshpande and Gopalkrishnan prove that in a positive reaction network
   every minimal siphon not protected by a conservation law is either

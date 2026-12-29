@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpam6lh
 title: 'Choice counts refine welfare''s Pareto relation'
+short_label: "Choice counts as welfare"
 statement: >-
   Caliari (2026) shows that a welfare method satisfying Informational
   Responsiveness (one more choice of x over an indifferent y tips the

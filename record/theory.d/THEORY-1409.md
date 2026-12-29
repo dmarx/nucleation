@@ -11,6 +11,7 @@ promote_when: >-
   side midpoints, showing that the first two admit no crease-separable
   driving force that selects one mode and the third does.
 title: 'Miura-ori cannot uniquely self-fold'
+short_label: "Miura-ori can misfold"
 statement: >-
   Hull and Tachi show that the Miura-ori and Chicken Wire origami
   tessellations cannot be uniquely self-folded by crease-local driving

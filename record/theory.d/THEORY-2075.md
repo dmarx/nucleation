@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmy98s
 title: 'Procedural data first saves language tokens'
+short_label: "Procedural data first"
 statement: >-
   Jiang and colleagues find that a brief first phase on procedurally
   generated abstract data, well under one per cent of the later tokens, lets

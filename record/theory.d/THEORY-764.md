@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyjeab
 title: 'Ψ emergence is not dynamical independence'
+short_label: "Ψ emergence, not closure"
 statement: >-
   For a deterministic supervenient feature V of a Markov system, Rosas et
   al.'s practical emergence criterion Ψ equals the parts' whole-minus-sum

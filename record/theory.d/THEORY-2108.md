@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpf3zwk
 title: 'Real false-belief grasp needs shared perspectives'
+short_label: "False belief via sharing"
 statement: >-
   Tomasello argues that infants and great apes pass implicit false-belief
   tasks by tracking what others see and know, a capacity evolved for

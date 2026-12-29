@@ -9,6 +9,7 @@ promote_when: >-
   kernel smooths, by location and bandwidth, rather than at one selected
   bandwidth. Whether the account is right is not asserted.
 title: 'The features of a curve can be judged across all smoothing scales at once instead of at one chosen bandwidth'
+short_label: "Curves at all bandwidths"
 statement: >-
   Chaudhuri and Marron propose SiZer, which replaces the choice of a
   single smoothing bandwidth by a family of kernel smooths over a range

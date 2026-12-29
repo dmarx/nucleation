@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz1eac
 title: 'Broadcast iff commuting, clone iff orthogonal'
+short_label: "Broadcast iff commuting"
 statement: >-
   Two quantum states can be broadcast if and only if they commute, and
   cloned if and only if they are identical or orthogonal; the theorem is

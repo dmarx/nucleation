@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxmmhb
 title: 'Maternal cells may aid tolerance; role unclear'
+short_label: "Maternal cell role open"
 statement: >-
   Mpakosi and colleagues review evidence that maternal cells cross the
   placenta from the second trimester and persist in offspring into

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7cr5e
 title: 'Shannon is expected Kolmogorov up to K(f)'
+short_label: "Entropy ≈ expected K(x)"
 statement: >-
   For a computable source distribution f, Shannon entropy and mutual
   information are the expectations of their Kolmogorov counterparts only to

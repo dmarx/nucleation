@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprqq7k
 title: 'Child-directed curriculum order doesn''t help LMs'
+short_label: "Child-age order no help"
 statement: >-
   Feng, Goodman and Frank find that small GPT-2 models trained from scratch
   on about 29M words of child-directed conversation reach about the same

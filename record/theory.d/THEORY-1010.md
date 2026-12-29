@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvs18m
 title: 'hLDA sampler recovers the true tree in 8 of 10'
+short_label: "hLDA recovers most trees"
 statement: >-
   On ten corpora simulated from three-level hierarchical LDA itself (100
   documents of 250 words, a vocabulary of 100, sparse topics with η = 0.005,

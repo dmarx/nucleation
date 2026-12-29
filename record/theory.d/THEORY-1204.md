@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpc4jdo
 title: 'Convergent quality spaces best indicate experience'
+short_label: "Quality spaces converge"
 statement: >-
   The strongest evidence that a quality-space model targets phenomenal
   experience, and not only behaviour or neural activity, is convergence

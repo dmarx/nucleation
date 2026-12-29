@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmposaze
 title: 'Agential realism is applied once, not analogized'
+short_label: "Barad without analogy"
 statement: >-
   Barad holds agential realism to be naturalized metaphysics justified by
   quantum mechanics and applied once, to the one reality, with its scope

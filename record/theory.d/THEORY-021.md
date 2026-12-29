@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3i3z1
 title: 'Uniform superposition features form a POVM'
+short_label: "Superposition as POVM"
 statement: >-
   In the exact configurations of uniform superposition (regular polygons,
   the tetrahedron, antipodal pairs, and tegum products of these that span

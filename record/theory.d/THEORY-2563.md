@@ -11,6 +11,7 @@ promote_when: >-
   does not assert that groups buffer death anxiety, which this reading
   does not test.
 title: 'Death reminders raise perceived group continuity, which raises identification'
+short_label: "Death, group continuity"
 statement: >-
   Sani, Herrera and Bowe report that a reminder of one's own death raises
   how continuous one's group is perceived to be, in its norms passed down

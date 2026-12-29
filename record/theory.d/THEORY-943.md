@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx9mep
 title: 'Peer prediction: truth is a strict, non-unique NE'
+short_label: "Truthful peer prediction"
 statement: >-
   When a center with no ground truth pays each rater a strictly proper
   scoring rule on the distribution of a reference rater's report implied by

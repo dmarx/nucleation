@@ -17,6 +17,7 @@ promote_when: >-
   or if agencies are shown to weigh the excluded values in practice. More
   surveys of the same cleavage cannot settle it.
 title: 'Capture can work through evaluative frameworks'
+short_label: "Capture by framework"
 statement: >-
   Regulatory capture can operate through the evaluative framework a
   regulator adopts rather than through its decisions: when experts design a

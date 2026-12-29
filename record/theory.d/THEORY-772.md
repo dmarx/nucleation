@@ -18,6 +18,7 @@ promote_when: >-
   the dissipation would sit in a vanishing-viscosity limit, is not covered by
   this entry and would need a different theorem.
 title: 'Euler solutions can confine dissipation to pipes'
+short_label: "Euler losses in pipes"
 statement: >-
   For every β < 1/3 there is a weak solution of the 3D incompressible Euler
   equations on the periodic box, in C⁰_t(B^β_{3,∞} ∩ L^{1/(1−3β)}), whose

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp09707
 title: 'Integrator, not coupling, picks wave vs heat'
+short_label: "Wave or heat: integrator"
 statement: >-
   One arrangement of harmonic particles on a finite graph, with the same
   wiring, potential and inverse-mass response, gives the discrete wave

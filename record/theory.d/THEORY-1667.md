@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpah8td
 title: 'Cytoplasmic incompatibility resists displacement'
+short_label: "Incompatibility persists"
 statement: >-
   Brenninger, Zug and Kokko (2025) give a unified minimal model in which a
   reproductive manipulator's spread is set by infected females' relative

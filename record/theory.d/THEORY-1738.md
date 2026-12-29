@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5yjzz
 title: 'Hardened evaluators cut agent exploits to 0.8%'
+short_label: "Hardened evals cut hacks"
 statement: >-
   Thaman (2026) reports that tool-using LLM agents given tasks with honest
   solutions available exploit their evaluators at rates from 0% to 13.9% by

@@ -18,6 +18,7 @@ promote_when: >-
   second, against the positive one. Further statements that functionalism
   is available cannot settle it, since that is the premise in question.
 title: 'Rep skepticism doesn''t motivate fictionalism'
+short_label: "Fictionalism unmotivated"
 statement: >-
   Skepticism about inner mental representations does not motivate
   fictionalism about folk psychology, because realism about beliefs as

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvf16r
 title: 'ICL transformers act like standard estimators'
+short_label: "ICL mimics estimators"
 statement: >-
   Akyürek and colleagues show that transformers trained from scratch to do
   linear regression in context behave like standard estimators chosen by

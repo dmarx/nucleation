@@ -10,6 +10,7 @@ promote_when: >-
   barrier of the 2D Heisenberg model, the free-vortex criterion πK = 2,
   and the freeing of vortices by a finite penetration depth.
 title: '2D rotors have a topological ordered phase'
+short_label: "Topological rotor phase"
 statement: >-
   Kosterlitz's Nobel lecture holds that the two-dimensional planar rotor and
   superfluid film have a finite-temperature topologically ordered phase

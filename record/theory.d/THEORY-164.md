@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8h3pe
 title: 'Groups of eight built more systematic languages'
+short_label: "Eight-person languages"
 statement: >-
   As Raviv, Meyer and Lev-Ari report it, in a laboratory game where 12 fully
   connected groups of eight and 12 of four built a new communication system

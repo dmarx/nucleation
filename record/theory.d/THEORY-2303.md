@@ -13,6 +13,7 @@ promote_when: >-
   maltreatment. A study of offspring is not required, since the title
   claims nothing about them.
 title: 'Maltreated fathers'' sperm methylation differs'
+short_label: "Abuse-linked sperm marks"
 statement: >-
   Tuulari, Bourgery and colleagues report that Finnish fathers who had
   suffered severe childhood maltreatment differed from fathers who had not

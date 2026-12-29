@@ -13,6 +13,7 @@ promote_when: >-
   functionalist readings. A refinement of the taxonomy, or a further
   analogy (cake ingredients, potentials), cannot settle it.
 title: 'Nomological ψ pays in the theory of laws'
+short_label: "Costs of ψ as law"
 statement: >-
   Reading the universal quantum state as nomological escapes the costs of
   reading it as a field only by paying in the theory of laws: on the strong

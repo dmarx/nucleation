@@ -15,6 +15,7 @@ promote_when: >-
   qualitative match to "fewer motors, longer axons", which holds in the
   model only below a critical motor influx.
 title: 'Two-stage cascade can read signal frequency'
+short_label: "Cascade reads frequency"
 statement: >-
   The time-average of a single threshold (Hill) response to a periodic
   signal is independent of the signal's period for a fixed waveform, so a

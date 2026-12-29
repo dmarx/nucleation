@@ -13,6 +13,7 @@ promote_when: >-
   empirical claim that trained GRUs become contracting, which the title
   does not assert.
 title: 'Contracting recurrent estimators are KKL observers'
+short_label: "Recurrent KKL observers"
 statement: >-
   On Andrieu, Bernard, Brivadis, Praly and Wolf, a recurrent estimator ż =
   κg(z, o) whose latent vector field is contracting is a nonlinear KKL

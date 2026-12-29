@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvmj93
 title: 'Cash transfers don''t raise alcohol or tobacco'
+short_label: "Cash aid: no extra vice"
 statement: >-
   Evans and Popova's count by sign and significance of 44 estimates from 19
   studies of conditional and unconditional cash transfers in low- and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyptg2
 title: 'Options help only with the right subgoals'
+short_label: "Options need right goals"
 statement: >-
   In an actor-critic learner that can choose temporally extended options as
   well as primitive actions, options that fit the task speed learning, while

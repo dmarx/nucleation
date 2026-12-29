@@ -14,6 +14,7 @@ promote_when: >-
   reanalysis under a different definition of a power law, which the title
   does not assert.
 title: 'Power-law degrees are rare in real networks'
+short_label: "Power-law degrees rare"
 statement: >-
   Broido and Clauset, fitting a discrete power law to the upper tail of the
   degree sequences of 928 network data sets and comparing it by likelihood

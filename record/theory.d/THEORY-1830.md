@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmper33k
 title: 'Biochemical function needs dissipation'
+short_label: "Cells need dissipation"
 statement: >-
   On Tu, a biochemical network at equilibrium has a steady state fixed by
   its free-energy landscape, so changing its rates cannot change where it

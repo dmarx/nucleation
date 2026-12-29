@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0fvik
 title: 'Bombed Japanese cities regained their size'
+short_label: "Bombed cities recovered"
 statement: >-
   Davis and Weinstein find that the Allied bombing of Japanese cities in
   World War II, which destroyed almost half the structures in the 66

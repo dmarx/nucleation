@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptzl64
 title: 'Negative impact frustrates without ill-being'
+short_label: "Harm without ill-being"
 statement: >-
   Martela and Ryan (2021) find in three preregistered experiments that a
   small, instructed negative impact on a charity raises felt beneficence

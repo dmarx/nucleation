@@ -11,6 +11,7 @@ promote_when: >-
   cross-block gradient correlation, and the optimal learning rate is
   stable across depth.
 title: '1/√L ResNets have a width-depth feature limit'
+short_label: "Width-depth ResNet limit"
 statement: >-
   Bordelon, Noci, Li, Hanin and Pehlevan show, by a physics-level dynamical
   mean-field derivation and experiments on ResNets and ViTs, that a residual

@@ -18,6 +18,7 @@ promote_when: >-
   adhesion (the mapping that reverses the bias), or if young symbioses are
   found co-transmitted before they are mutually dependent.
 title: 'Endosymbiotic dependence precedes cohesion'
+short_label: "Dependence then cohesion"
 statement: >-
   In incipient endosymbioses in nature, mutual dependence evolves ahead of
   reproductive cohesion, so that endosymbioses are more likely to be

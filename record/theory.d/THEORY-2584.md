@@ -12,6 +12,7 @@ promote_when: >-
   to any one could bring about alone can be rational. A reading that
   confirms only some of the three does not meet it.
 title: 'Individual rationality can require acting as part of a collective agent'
+short_label: "Joint agency is rational"
 statement: >-
   Hurley argues that the failures of individual rationality in Hi-Lo and
   Prisoner's Dilemma games come from fixing the unit of rational agency at

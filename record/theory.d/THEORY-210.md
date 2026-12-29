@@ -17,6 +17,7 @@ promote_when: >-
   across initializations and optimizers. More catalogues of symmetries
   cannot settle it.
 title: 'Init and optimizer set position on symmetry orbits'
+short_label: "Symmetry orbit position"
 statement: >-
   Continuous parameter symmetries stretch a network's minima into connected
   manifolds along which the loss is flat, and give gradient flow conserved

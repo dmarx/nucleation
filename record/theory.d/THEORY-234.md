@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpoa03p
 title: 'Equal LM laws fix embeddings up to linear maps'
+short_label: "Equal LMs linearly alike"
 statement: >-
   Two softmax next-token predictors induce the same distribution exactly
   when their embeddings and unembeddings are related by an invertible linear

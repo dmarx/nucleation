@@ -13,6 +13,7 @@ promote_when: >-
   are condemned as strongly as those with one. Illustrative cases cannot
   settle it, since the model is read off after the fact.
 title: 'Moral judgment depends on relational model'
+short_label: "Morals vary by relation"
 statement: >-
   Moral judgments are made relative to the social relationship an act is
   taken to occur within: each of four relational models (communal sharing,

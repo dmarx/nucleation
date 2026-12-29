@@ -9,6 +9,7 @@ promote_when: >-
   rate of profit and prices. Whether the account is right is not
   asserted.
 title: 'Only commodities that enter the production of every commodity govern prices and the rate of profit'
+short_label: "Basic goods set prices"
 statement: >-
   Sraffa distinguishes basic commodities, which enter directly or
   indirectly into the production of every commodity, from non-basics,

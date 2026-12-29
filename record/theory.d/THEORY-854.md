@@ -16,6 +16,7 @@ promote_when: >-
   reports for the reputation survey among the top 50, would reject it for
   that field.
 title: 'Rankings can make their own noise real'
+short_label: "Rankings make noise real"
 statement: >-
   A public ranking can raise its own validity through the reactions it
   provokes: where a unit's published rank affects the inputs to its next

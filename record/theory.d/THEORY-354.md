@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsavjk
 title: 'Refutation power depends on access to predictor'
+short_label: "Access sets refutability"
 statement: >-
   An observer's power to refute a predictor depends on its access to the
   predictor as well as on its budget: against tests that see only the

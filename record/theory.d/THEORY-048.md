@@ -21,6 +21,7 @@ promote_when: >-
   levels, more cases from vision or memory, or a therapy that works without
   a mechanism, which Kendler himself grants can happen on either side.
 title: 'Biology implements psychological functions'
+short_label: "Biology implements mind"
 statement: >-
   In explaining psychiatric disorder, biological findings implement
   psychological functions rather than replacing them

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw9z0q
 title: 'Ablating J-space mutes experiential register'
+short_label: "J-space: feeling words"
 statement: >-
   In Claude language models, projecting out the most active J-space
   directions in early workspace layers lowers the rate of felt,

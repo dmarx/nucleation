@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa9y98
 title: 'Joint score-span metric reaches τ ≈ 0.4 with MQM'
+short_label: "Metric with error spans"
 statement: >-
   A translation metric that predicts a sentence score and token-level error
   spans from one shared encoder reaches segment-level agreement with expert

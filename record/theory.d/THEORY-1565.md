@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1w1y9
 title: 'Death can harm by deprivation'
+short_label: "Death harms by depriving"
 statement: >-
   Luper argues that Epicurus's case that death is nothing to us needs
   intrinsic hedonism and a narrow view of extrinsic harm, that without them

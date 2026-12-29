@@ -16,6 +16,7 @@ promote_when: >-
   More examples of features that look split, read from browsers, cannot
   settle it: that is the evidence it rests on now.
 title: 'SAE feature count is not well-posed'
+short_label: "No set SAE feature count"
 statement: >-
   The features a sparse autoencoder recovers from a language model are a
   resolution set by the dictionary's width and sparsity penalty, not a

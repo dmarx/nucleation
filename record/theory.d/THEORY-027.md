@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp66o95
 title: 'Liberalism and Pareto clash despite comparability'
+short_label: "Liberalism vs Pareto"
 statement: >-
   Two individually decisive people, weak Pareto and an unrestricted domain
   cannot all hold, even when choice need only yield a best element; unlike

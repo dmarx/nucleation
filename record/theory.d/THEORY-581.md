@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm3bsn
 title: 'Coarser scale can be more synergy-biased'
+short_label: "Coarser, more synergy"
 statement: >-
   Two exactly consistent descriptions of one system, at different scales and
   with equal past–future mutual information, can differ in how that

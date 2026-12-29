@@ -19,6 +19,7 @@ defeated_if: >-
   practice enacts it (a rule that binds and is followed nowhere), which
   the account says cannot exist.
 title: 'Norms lie in practices, not mental models'
+short_label: "Norms lie in practices"
 statement: >-
   Petracca and Gallagher hold that the norms of a cognitive institution
   lie in the relation between agents and institutions, in the practices

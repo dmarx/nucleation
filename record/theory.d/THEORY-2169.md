@@ -15,6 +15,7 @@ promote_when: >-
   cases and that most observed power laws are probably not the result of
   phase transitions.
 title: 'Fit power laws by MLE, not log-log regression'
+short_label: "Fit power laws by MLE"
 statement: >-
   Newman recommends measuring a power law by its cumulative distribution and
   a maximum-likelihood exponent rather than a least-squares fit to a log-log

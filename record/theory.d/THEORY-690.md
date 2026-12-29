@@ -13,6 +13,7 @@ promote_when: >-
   low-dimensional examples (bosonization, electric–magnetic duality) cannot
   settle it, since that is where it is already argued.
 title: 'Dualities give no real underdetermination'
+short_label: "Duals aren't real rivals"
 statement: >-
   In the physical dualities examined, theoretically inequivalent duals turn
   out empirically inequivalent, so dualities yield no genuine in-principle

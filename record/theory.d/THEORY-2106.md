@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpeqsoz
 title: 'Human thinking evolved in two steps'
+short_label: "Two steps to thinking"
 statement: >-
   Tomasello argues that uniquely human thinking evolved in two steps from
   great apes' individual intentionality, first joint intentionality in

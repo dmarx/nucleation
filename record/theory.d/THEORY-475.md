@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9tc4c
 title: 'Hierarchical Bayes recovers DDM parameters best'
+short_label: "Hierarchy aids DDM fits"
 statement: >-
   In simulations from the drift-diffusion model itself, with 12 subjects and
   20 to 150 trials each, hierarchical Bayesian estimation recovers every DDM

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps9ng8
 title: 'Addition generalises when pairs pin translation'
+short_label: "Pairs pin down addition"
 statement: >-
   In a model that decodes the sum of two learned embeddings, at zero
   training loss with an injective decoder, a training set fixes the

@@ -25,6 +25,7 @@ promote_when: >-
   cue-integration or completion data cannot settle it, since every such
   case already fits by stipulation.
 title: 'Perceptual learning can reshape individuation'
+short_label: "Learned object frames"
 statement: >-
   Perceptual learning can install perceiver-specific frames that change
   which objects a perceiver individuates from the same input, so cognition

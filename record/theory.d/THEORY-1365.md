@@ -18,6 +18,7 @@ promote_when: >-
   approximation is close to exact inversion, none of which the title
   asserts.
 title: 'HGF updates take Rescorla–Wagner form'
+short_label: "HGF as Rescorla–Wagner"
 statement: >-
   Mathys, Daunizeau, Friston and Stephan derive, by a mean-field variational
   approximation with each variational energy expanded to second order at the

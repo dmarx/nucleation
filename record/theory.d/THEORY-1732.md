@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4cr0g
 title: 'Unreliable channels can''t create common knowledge'
+short_label: "Common knowledge blocked"
 statement: >-
   Halpern and Moses: over a channel that can lose messages, or whose
   delivery times are uncertain, communication cannot make common knowledge

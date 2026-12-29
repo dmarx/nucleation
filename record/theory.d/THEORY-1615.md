@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps476s
 title: 'Death reminders raise in-group entitativity'
+short_label: "Death cues harden groups"
 statement: >-
   Castano, Yzerbyt, Paladino and Sacchi report that in 48 Italian students a
   reminder of their own death raised identification with Italians, the

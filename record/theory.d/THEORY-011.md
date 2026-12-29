@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp28873
 title: 'Generalized contextuality is broader than KS'
+short_label: "Contextuality beyond KS"
 statement: >-
   Generalized contextuality is strictly broader than Kochen–Specker
   contextuality: a qubit already has no preparation-noncontextual model,

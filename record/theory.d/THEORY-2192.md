@@ -13,6 +13,7 @@ promote_when: >-
   differently weighted variant does as well, which the title does not
   assert against.
 title: 'Hyperbolic prototypes learn from coarse labels'
+short_label: "Coarse labels teach fine"
 statement: >-
   Ghadimi Atigh and colleagues find that an image classifier with a class
   tree embedded as hyperbolic prototypes, trained on labels from any level

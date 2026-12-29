@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp856sf
 title: 'No test settles how coercion affects blame'
+short_label: "Blame under coercion"
 statement: >-
   Anderson finds no general theory of how coercion affects the coerced
   party's responsibility: the effect varies with the act and its moral

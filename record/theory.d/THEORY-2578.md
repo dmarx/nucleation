@@ -10,6 +10,7 @@ promote_when: >-
   against trauma-exposed controls, or a difference in sampling context
   after recall, is not what this title asserts and is not needed.
 title: 'Provisional PTSD shortens face-search scanpaths against unexposed controls'
+short_label: "PTSD narrows face search"
 statement: >-
   Blekic, Rossignol and D'Hondt found that, searching nine-face matrices
   shown for 2 s for an odd emotional expression, 38 assault victims with a

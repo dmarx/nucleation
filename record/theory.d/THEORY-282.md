@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps4hmc
 title: 'Subspace interventions can fake localization'
+short_label: "Patching fakes location"
 statement: >-
   A subspace intervention can reproduce the output effect of changing a
   variable without localizing it, by pairing a direction that varies with

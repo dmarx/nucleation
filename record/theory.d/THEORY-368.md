@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpc25xn
 title: 'Graph ANN indexes fail on adversarial 2D sets'
+short_label: "Graph ANN worst cases"
 statement: >-
   On two-dimensional point sets constructed for the purpose, the authors'
   code for fast-preprocessing DiskANN, HNSW and NSG, at parameters from the

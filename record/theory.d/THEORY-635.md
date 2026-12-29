@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt3zy6
 title: 'Bohmian dispositions erase state differences'
+short_label: "Dispositions can't fix ψ"
 statement: >-
   If the quantum state of a Bohmian system is identified with the velocity
   dispositions it induces on the particles, inequivalent states can share

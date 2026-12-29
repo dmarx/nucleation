@@ -12,6 +12,7 @@ promote_when: >-
   Newtonian mechanics approximating quantum mechanics, which bear on
   theories, not on the feature.
 title: 'Social theory''s independence is contingent'
+short_label: "Social theory's autonomy"
 statement: >-
   A fundamental metaphysics bears on the metaphysics of the lifeworld only
   through features that admit no approximation; without any, a relational

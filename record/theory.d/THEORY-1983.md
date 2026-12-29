@@ -8,6 +8,7 @@ promote_when: >-
   delayed reward when distracted from it, overtly or by instructed
   thought, than when attending to it or thinking about it.
 title: 'Distraction from rewards lengthens delay'
+short_label: "Distraction aids delay"
 statement: >-
   Preschool children's voluntary delay of gratification is lengthened by
   overt or cognitive distraction from the rewards and shortened by attention

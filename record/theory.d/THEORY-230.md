@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbbojk
 title: 'Fisher–Rao geometry agrees across LM families'
+short_label: "LMs share a geometry"
 statement: >-
   The Fisher–Rao geometry of a language model's next-token laws over a set
   of contexts is a function of those laws alone, so models with identical

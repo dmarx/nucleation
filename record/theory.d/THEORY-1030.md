@@ -16,6 +16,7 @@ promote_when: >-
   related ones. More maximum-activation patterns or vocabulary projections
   cannot settle it: that is the evidence it already rests on.
 title: 'Feed-forward units are key–value memories'
+short_label: "FF units are key–values"
 statement: >-
   In transformer language models, each hidden unit of a feed-forward layer
   acts as a key–value memory, its input weights detecting patterns in the

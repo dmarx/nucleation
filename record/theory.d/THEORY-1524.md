@@ -11,6 +11,7 @@ promote_when: >-
   principles raise measured implementation capability relative to
   comparable best-practice interventions.
 title: 'PDIA escapes the isomorphic-mimicry trap'
+short_label: "PDIA escapes mimicry"
 statement: >-
   When external funding and legitimacy are granted for adopting the forms of
   capable states (best-practice laws, agencies and procedures) rather than

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpk9bmo
 title: 'Cross-cutting concerns need woven aspect languages'
+short_label: "Cross-cutting concerns"
 statement: >-
   Kiczales and colleagues argue that some design decisions cross-cut a
   program's functional decomposition and can be expressed cleanly only in

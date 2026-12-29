@@ -31,6 +31,7 @@ promote_when: >-
   behaviour of trained models, which are neither Block's machine nor
   shown to be its opposite.
 title: 'Behavioural capacity doesn''t fix intelligence'
+short_label: "Capacity isn't intellect"
 statement: >-
   Behavioural capacity does not fix intelligence: a system with the capacity
   to respond sensibly to every possible input can lack it, so whether

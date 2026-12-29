@@ -8,6 +8,7 @@ promote_when: >-
   EPIG's definition with p* supplied by the practitioner (§4, §4.1), and
   the comparisons of §5 (Figs. 4–7), the gap largest on Redundant MNIST.
 title: 'Information about a model''s parameters can grow without limit while information about its predictions vanishes, so acquisition should target predictions on a supplied target distribution'
+short_label: "Parameter info misleads"
 statement: >-
   Bickford Smith and colleagues show that the expected information a label
   gives about a model's parameters (BALD) can grow without bound while the

@@ -13,6 +13,7 @@ promote_when: >-
   dimension d_dot. The delta-rule clause needs only Eq. 24 checked from
   Eqs. 20–23. Results on language-model perplexity cannot settle it.
 title: 'Linear attention is a fast weight programmer'
+short_label: "Fast-weight attention"
 statement: >-
   Causal self-attention with the softmax removed, or replaced by a kernel
   φ(k)ᵀφ(q), computes what a fast weight programmer computes, apart from the

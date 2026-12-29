@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8nd9o
 title: 'Selfless-consciousness claim outruns its evidence'
+short_label: "Selfless state unproven"
 statement: >-
   Metzinger 2024 calls consciousness without an egoic self or first-person
   perspective "empirically established" on the strength of retrospective,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfuiq1
 title: 'Ventilate to quiet-breathing diaphragm effort'
+short_label: "Diaphragm effort target"
 statement: >-
   Goligher and colleagues hold that mechanical ventilation harms the
   diaphragm at both ends of effort, atrophy following low effort from

@@ -13,6 +13,7 @@ promote_when: >-
   force independent of constitution, or that the constitutions of actual
   agents, corporate agents included, do not vary in their commitments.
 title: 'Normative force is relative to constitution'
+short_label: "Norms vary by agent kind"
 statement: >-
   Leffler (2024) argues that of four inescapability proposals only
   Korsgaard's plight inescapability, reinterpreted as an agent's being

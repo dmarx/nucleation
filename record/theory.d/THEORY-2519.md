@@ -9,6 +9,7 @@ promote_when: >-
   BLEU better than compressed length. Whether the account is right is
   not asserted.
 title: 'The Rényi efficiency of a tokenization''s token distribution predicts translation quality better than its compressed length does'
+short_label: "Rényi tokenizer score"
 statement: >-
   Zouhar, Meister, Gastaldi, Du, Sachan and Cotterell propose treating
   tokenization as a noiseless channel from text to model and scoring a

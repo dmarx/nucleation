@@ -13,6 +13,7 @@ promote_when: >-
   Zeno or adiabatic derivations cannot settle it, since they assume ψ is a
   nondegenerate eigenstate of something the experimenter chose.
 title: 'Protective measurement needn''t show ψ ontic'
+short_label: "Protected ψ: no proof"
 statement: >-
   A protective measurement yields the expectation value ⟨A⟩ on a single
   system in the ideal limit, and with enough observables ψ up to a global

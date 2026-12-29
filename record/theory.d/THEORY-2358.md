@@ -9,6 +9,7 @@ promote_when: >-
   income and shorter hours open a postwork imagination. Whether the
   account is right is not asserted.
 title: 'The work ethic should be contested and postwork demands made'
+short_label: "Contest the work ethic"
 statement: >-
   Weeks argues, from a Marxist feminist standpoint that extends the
   critique to unwaged domestic labour, that the work ethic, which makes

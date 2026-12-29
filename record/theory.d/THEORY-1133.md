@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa43ta
 title: 'GW identifies matches only up to automorphisms'
+short_label: "GW can't break symmetry"
 statement: >-
   The Gromov–Wasserstein objective between two spaces depends on each only
   through its within-space similarity matrix and weights, so every

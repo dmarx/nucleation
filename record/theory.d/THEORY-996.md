@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo1u9l
 title: 'Attribution patching finds key nodes cheaply'
+short_label: "Cheap gradient patching"
 statement: >-
   On Pythia language models from 410M to 12B parameters, in three single
   prompt pairs and two small prompt distributions, verifying attention or

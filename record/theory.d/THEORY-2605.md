@@ -11,6 +11,7 @@ promote_when: >-
   asserts a concurrent association only: nothing about a later one, nor about
   which valence it is.
 title: 'Momentary flow goes with momentary happiness at work'
+short_label: "Flow goes with happiness"
 statement: >-
   Vargas and colleagues find, in 4,383 momentary reports from 64 middle
   managers sampled three times a working day over two to three months, that

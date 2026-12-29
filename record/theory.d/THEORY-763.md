@@ -16,6 +16,7 @@ promote_when: >-
   consequence for the flux is re-derived below and needs nothing further
   once the theorem is granted.
 title: 'Euler solutions below 1/3 can dissipate'
+short_label: "Rough Euler dissipation"
 statement: >-
   For every α < 1/3 there is a nonzero weak solution of the 3D
   incompressible Euler equations on the periodic box, with velocity

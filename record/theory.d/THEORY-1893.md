@@ -11,6 +11,7 @@ promote_when: >-
   derivation of the λφ⁴ continuum limit and its Jacobi-elliptic solution is
   checked and agrees with the stated conditions.
 title: 'Bistable metamaterial walls form φ⁴ kink lattice'
+short_label: "Elastomer kink lattice"
 statement: >-
   Zhang, Li, Zheng, Genin and Chen show that a perforated elastomer whose
   cells become bistable under compression breaks into domains of opposite

@@ -13,6 +13,7 @@ promote_when: >-
   asymptotic tables of known methods, or benchmarks cannot settle it, since
   they show where particular designs sit, not what no design can reach.
 title: 'No access method optimizes read, update, memory'
+short_label: "RUM three-way bound"
 statement: >-
   No access method is optimal on read, update and memory overhead at once:
   bounding any two of the three forces the third above a hard lower bound

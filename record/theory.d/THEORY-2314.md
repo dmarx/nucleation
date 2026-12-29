@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Keltner and Haidt distinguish individual, dyadic, group and cultural levels and assign emotions the social functions stated at each. Whether the account is
   right is not asserted.
 title: 'Emotions have social functions at four levels'
+short_label: "Four levels of emotion"
 statement: >-
   Keltner and Haidt propose that emotions serve social functions at
   four levels of analysis: for the individual, informing about social

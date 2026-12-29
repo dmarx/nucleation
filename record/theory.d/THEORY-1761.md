@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpglid0
 title: 'Sherlock localizes unforeseen faults by modes'
+short_label: "Unknown fault modes"
 statement: >-
   de Kleer and Williams (1989) extend their General Diagnostic Engine into
   Sherlock, in which each component has good, known-fault and unknown

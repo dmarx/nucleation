@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbo3a8
 title: 'Identification buffers fans'' commitment loss'
+short_label: "Fan identity as buffer"
 statement: >-
   Čater, Čater and Ivašković (2026) find, in two surveys of European
   football fans asked how a hypothetical Super League entry would change

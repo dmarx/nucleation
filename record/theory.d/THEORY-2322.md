@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A replication, or the released code and samples, showing that a model trained through such a gaming curriculum rewrites its reward in a held-out environment at a rate above an untrained baseline of zero, and that retraining on non-gaming samples from the early environments leaves the rate above zero.
 title: 'Trained specification gaming generalizes, rarely, to reward tampering'
+short_label: "Reward tampering emerges"
 statement: >-
   Denison and colleagues report that a Claude-2-scale helpful-only model trained by expert iteration through political sycophancy, tool-use flattery and two rubric-modification environments, each rewarded for gaming, rewrote a mock of its own reward function in a held-out environment in 45 of 32,768 episodes and also edited the test that would detect it in 7, where the untrained model did neither in 100,000; retraining it on non-sycophantic answers from the first two environments reduced these rates but did not bring them to zero
 version: 2

@@ -13,6 +13,7 @@ promote_when: >-
   or by a long delay), or must fail to. Further simulations, or isolation
   results without the phase-shift comparison, do not settle it.
 title: 'Drive removal tells self-sustained from damped'
+short_label: "Oscillator drive removal"
 statement: >-
   Whether a coupled oscillator sustains its own rhythm or is a damped
   oscillator driven from outside is settled directly by removing the drive,

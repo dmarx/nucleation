@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeq8z1
 title: 'Oversight counts only if it can keep pace'
+short_label: "Oversight must keep pace"
 statement: >-
   The Hong Kong Monetary Authority proposes that agentic AI in banking be
   governed by authority defined in advance and technically enforced, with

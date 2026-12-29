@@ -11,6 +11,7 @@ promote_when: >-
   rates, and that the distribution itself need not converge. A sharper
   rate than the bound Δ is not required.
 title: 'Ott–Antonsen manifold attracts when Δ > 0'
+short_label: "Ott–Antonsen attracts"
 statement: >-
   Ott and Antonsen show that for infinitely many phase oscillators whose
   phase velocity carries only the first harmonic of the phase, with a

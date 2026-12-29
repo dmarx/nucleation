@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbkq7u
 title: 'Most need scales measure satisfaction only'
+short_label: "Satisfaction-only scales"
 statement: >-
   Among 31 original self-report scales of psychological need fulfillment
   found by a 2023 systematic search, 21 measure satisfaction only, one

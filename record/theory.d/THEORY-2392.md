@@ -9,6 +9,7 @@ promote_when: >-
   adequacy, not in the truth of what a theory says about unobservables.
   Whether the account is right is not asserted.
 title: 'Science aims at empirical adequacy, not truth'
+short_label: "Constructive empiricism"
 statement: >-
   van Fraassen proposes constructive empiricism, on which science aims to
   give theories that are empirically adequate, true in what they say about

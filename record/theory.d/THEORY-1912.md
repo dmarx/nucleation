@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp30k8f
 title: 'Blame''s fittingness depends on the blamer too'
+short_label: "Blamer's standing counts"
 statement: >-
   Tognazzini and Coates find no agreed account of what blame is, among
   cognitive, emotional, conative and functional theories, and hold that

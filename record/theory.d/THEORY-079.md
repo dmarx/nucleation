@@ -22,6 +22,7 @@ promote_when: >-
   share the approximation; and the Dirichlet reductions of LIT-615,
   which rest on a mean-field approximation, not on Laplace.
 title: 'Laplace BMR misprices singular reductions'
+short_label: "Laplace BMR mispricing"
 statement: >-
   Bayesian model reduction under the Laplace approximation prices the
   reductions of a singular parent model with a Gaussian Occam factor, so its

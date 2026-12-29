@@ -10,6 +10,7 @@ promote_when: >-
   best fixed proximal term chosen in hindsight. Whether the account is
   right is not asserted.
 title: 'Adapting the geometry of gradient steps to the gradients seen so far achieves regret comparable to the best fixed geometry chosen in hindsight'
+short_label: "AdaGrad's regret bound"
 statement: >-
   Duchi, Hazan and Singer propose AdaGrad, adaptive subgradient methods
   that set a diagonal or full-matrix proximal term from the accumulated

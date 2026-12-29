@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprq4z6
 title: 'Flashbulb memories make distant witnesses'
+short_label: "Flashbulb-made witnesses"
 statement: >-
   Hirst, Cyr and Merck argue that flashbulb memories make members of a
   community who learned of an event at a distance into witnesses who can

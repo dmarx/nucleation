@@ -10,6 +10,7 @@ promote_when: >-
   sanctions as deterring the conversion of property rules into liability
   rules. Whether the account of punishment is right is not asserted.
 title: 'Law guards entitlements by three kinds of rule'
+short_label: "Three entitlement rules"
 statement: >-
   Calabresi and Melamed propose that law protects an entitlement by a
   property rule, under which it is taken only by a purchase its holder

@@ -17,6 +17,7 @@ promote_when: >-
   check that the argument scheme is valid, since validity is all the paper
   claims.
 title: 'Status distrust of experts can be rational'
+short_label: "Reasoned expert distrust"
 statement: >-
   Stubborn distrust of scientific experts can follow validly from the
   truster's position: one with little say in collective decisions, who has

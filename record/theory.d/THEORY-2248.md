@@ -10,6 +10,7 @@ promote_when: >-
   reproduced numerically, a raised capacity on one edge removing the
   locked state.
 title: 'Kuramoto locked states are cycle-flow solutions'
+short_label: "Kuramoto locks are flows"
 statement: >-
   Manik, Timme and Witthaut show that the phase-locked states of Kuramoto
   and power-grid oscillator networks are the conserved edge flows that also

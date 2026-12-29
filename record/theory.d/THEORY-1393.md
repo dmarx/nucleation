@@ -10,6 +10,7 @@ promote_when: >-
   when it contains a same-parity tripod or cross together with one crease
   of the opposite parity.
 title: 'Rigid folding from flat needs a bird''s foot'
+short_label: "Bird's foot for folding"
 statement: >-
   Abel and colleagues prove that a single-vertex crease pattern with a
   mountain–valley assignment folds rigidly from flat exactly when it

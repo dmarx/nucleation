@@ -15,6 +15,7 @@ promote_when: >-
   Magicicada is set aside, or if high titres are found to precede
   splitting.
 title: 'Cicadas raise Hodgkinia titre to keep lineages'
+short_label: "Cicadas offset splitting"
 statement: >-
   Cicada hosts whose endosymbiont Hodgkinia has split into many
   interdependent lineages compensate by sending more Hodgkinia cells to each

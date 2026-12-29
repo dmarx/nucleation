@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsdhw2
 title: 'HNSW heuristic links keep clustered data reachable'
+short_label: "HNSW links join clusters"
 statement: >-
   In HNSW over 10-dimensional data in 100 isolated clusters, linking each
   new item to its nearest neighbours leaves part of the bottom layer

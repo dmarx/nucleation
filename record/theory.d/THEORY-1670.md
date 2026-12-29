@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpaq03n
 title: 'Ion channels regulate development; how is unclear'
+short_label: "Ion channels in embryos"
 statement: >-
   George and Bates review evidence that ion channels and membrane potential
   regulate cell death, proliferation, polarity, migration and the BMP,

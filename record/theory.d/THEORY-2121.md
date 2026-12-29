@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsn2t0
 title: 'Second-order false belief lags by years'
+short_label: "Second-order belief lags"
 statement: >-
   Arslan, Taatgen and Verbrugge report that children pass verbal
   second-order false-belief tasks one to three years after first-order ones,

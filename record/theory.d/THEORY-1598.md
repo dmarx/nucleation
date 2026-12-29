@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfks4b
 title: 'Identity processes alone don''t explain prejudice'
+short_label: "Identity isn't prejudice"
 statement: >-
   Reimer, Schmid, Hewstone and Al Ramiah present self-categorization as
   placing oneself in a social category, hierarchical in level and salient by

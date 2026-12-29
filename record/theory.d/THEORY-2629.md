@@ -12,6 +12,7 @@ promote_when: >-
   participants look, or about context sampling, is not what this title
   asserts and is not needed.
 title: 'After moral-injury recall, direct gaze engages the temporoparietal junction more in PTSD'
+short_label: "Gaze after moral injury"
 statement: >-
   Andrews and colleagues found that after recalling, sentence by sentence,
   a personal morally injurious memory, 28 people with civilian PTSD showed

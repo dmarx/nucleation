@@ -18,6 +18,7 @@ promote_when: >-
   paradigm and lab, however many, cannot settle it, since its trial counts
   and room design are what is in question.
 title: 'Doorways impair memory via event interference'
+short_label: "Doorway interference"
 statement: >-
   Walking through a doorway into a new room, rather than as far within one,
   lowers recognition of an object being carried, through retrieval

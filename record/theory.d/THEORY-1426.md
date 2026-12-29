@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptcu66
 title: 'Heterogeneous hypercube iteration converges'
+short_label: "Hypercube convergence"
 statement: >-
   Hua, Luo, Swersey and Wen solve the spatial hypercube queueing model with
   server-specific service rates by an iteration on a birth–death

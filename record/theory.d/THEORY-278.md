@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqg4nq
 title: 'MSE training follows a central path to collapse'
+short_label: "MSE follows central path"
 statement: >-
   Under MSE loss, in Han, Papyan and Donoho's VGG, ResNet and DenseNet runs
   on five balanced ten-class datasets, the trained classifier stays near the

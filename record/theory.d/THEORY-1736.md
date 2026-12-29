@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5rm74
 title: 'Memory, reflection and planning add believability'
+short_label: "Believable LLM agents"
 statement: >-
   Park et al. (2023) give LLM agents a memory stream of timestamped
   natural-language observations, retrieved by a sum of recency, importance

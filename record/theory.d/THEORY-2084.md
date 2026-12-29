@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw8s3h
 title: 'ULMFiT matches 10× labels with 100 examples'
+short_label: "ULMFiT saves labels"
 statement: >-
   Howard and Ruder report that a language model pretrained on WikiText-103
   and fine-tuned to text classification by their method, given 100 labelled

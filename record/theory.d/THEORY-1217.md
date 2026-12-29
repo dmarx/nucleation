@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpt4mf4
 title: 'Ideology and favors both cut corruption coverage'
+short_label: "Corruption news captured"
 statement: >-
   Both owner ideology and favor exchange drove the Hungarian portal Origo's
   reduced coverage of corruption in 2013–2016: favor exchange alone cut it

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxgxmn
 title: 'Block proofreading cuts tile assembly errors'
+short_label: "Block tiles cut errors"
 statement: >-
   Winfree and Bekbolatov show, in kinetic Tile Assembly Model simulation and
   kinetic-trap theory, that replacing each tile of a tile set with a K×K

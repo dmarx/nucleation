@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfydax
 title: 'Hyperbolic trees need many bits of precision'
+short_label: "Hyperbolic bit cost"
 statement: >-
   In the hyperbolic plane, a root carrying deg_max ≥ 15 chains of length m,
   embedded with worst-case distortion 1 + ε for ε ≤ 1, forces some node to

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpehk94
 title: 'ANN space–time trade-off is optimal for hashing'
+short_label: "ANN hashing trade-off"
 statement: >-
   For c-approximate near-neighbour search over n points in Euclidean space,
   space n^{1+ρu+o(1)} and query time n^{ρq+o(1)} are achievable on any data

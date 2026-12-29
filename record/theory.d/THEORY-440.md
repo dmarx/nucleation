@@ -15,6 +15,7 @@ promote_when: >-
   pattern the account denies. A verdict that turns on where an index draws
   a category boundary cannot settle it, and neither can commentary.
 title: 'Breakdown can yield competitive authoritarianism'
+short_label: "Autocracy with elections"
 statement: >-
   A democracy that breaks down under an elected incumbent need not become a
   dictatorship: elections, courts and a legal opposition can continue while

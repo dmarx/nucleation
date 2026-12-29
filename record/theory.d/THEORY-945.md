@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy4yji
 title: 'Mean field Q reduces many agents to two bodies'
+short_label: "Mean-field Q: two bodies"
 statement: >-
   When each agent's Q-function is approximated as an average of pairwise
   terms and expanded about the mean action of its neighbours, the

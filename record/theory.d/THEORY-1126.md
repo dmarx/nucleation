@@ -13,6 +13,7 @@ promote_when: >-
   report of noisy gene expression without the tissue-level comparison
   does not settle it.
 title: 'Development imposes regularity on variable cells'
+short_label: "Development orders cells"
 statement: >-
   In animal development the organ-level outcome is reproducible while the
   trajectories of individual cells differ between embryos raised alike, so

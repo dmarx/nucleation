@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwf2pt
 title: 'Self-adjointness is from pair symmetry, not Riesz'
+short_label: "Self-adjoint by symmetry"
 statement: >-
   In the positive-pair spectral self-supervised papers, self-adjointness
   comes from the symmetry of the positive-pair distribution, not from the

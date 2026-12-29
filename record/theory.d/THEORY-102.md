@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwyfwm
 title: 'Ventral code is sustained; prefrontal is transient'
+short_label: "Sustained ventral code"
 statement: >-
   In Vishne, Gerber, Knight and Deouell's intracranial recordings from ten
   epilepsy patients viewing clearly visible images for up to 1.5 s, the

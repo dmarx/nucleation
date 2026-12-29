@@ -11,6 +11,7 @@ promote_when: >-
   bargaining accounts do not. What cannot settle it: further statements
   of the ideal, or cases chosen because they ended well.
 title: 'Micropolitics co-patterns discord inclusively'
+short_label: "Micropolitics of discord"
 statement: >-
   Micropolitics is the modulation of a relational field toward a maximally
   inclusive co-patterning of contrasting tendencies, in which each realizes

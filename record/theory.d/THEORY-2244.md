@@ -11,6 +11,7 @@ promote_when: >-
   have one than appear in those who do not, with the group difference in
   the trend in variance significant.
 title: 'Critical slowing precedes some relapses, weakly'
+short_label: "Slowing before relapse"
 statement: >-
   Smit, Helmich, Bringmann, Oldehinkel, Wichers and Snippe report that in 37
   formerly depressed people tapering antidepressants, rising autocorrelation

@@ -10,6 +10,7 @@ promote_when: >-
   The title asserts a later association and a partial path through
   competence; it asserts nothing about affect during flow.
 title: 'Flow at work raises end-of-day positive affect, partly through felt competence'
+short_label: "Flow lifts evening mood"
 statement: >-
   Ilies and colleagues find, in ten workdays of experience sampling of 114
   university employees, that flow, coded as above-average challenge with

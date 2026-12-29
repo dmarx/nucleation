@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplzpix
 title: 'Causal explainability is a linear program'
+short_label: "Causal linear program"
 statement: >-
   On any cover of a space of input histories, the empirical models
   compatible with a causal structure are exactly the points of a polytope

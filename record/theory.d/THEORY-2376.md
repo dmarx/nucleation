@@ -10,6 +10,7 @@ promote_when: >-
   those rights license only the partiality the goods require. Whether the
   account is right is not asserted.
 title: 'Familial relationship goods ground parents'' rights and license only the partiality those goods require'
+short_label: "Limited parental rights"
 statement: >-
   Brighouse and Swift argue that the family is justified by familial
   relationship goods, goods to children (their development and well-being,

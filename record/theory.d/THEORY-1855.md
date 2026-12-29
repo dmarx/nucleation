@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmps3a0q
 title: 'Solutionism leaves structural causes untouched'
+short_label: "Solutionism skips causes"
 statement: >-
   Morozov argues that solutionism, recasting political and moral problems as
   technical problems to be optimized with sensors, data and incentives,

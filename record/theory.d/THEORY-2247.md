@@ -9,6 +9,7 @@ promote_when: >-
   phase-locked states with nonzero winding only when the boundary has five
   or more cells.
 title: 'Topological Kuramoto winding needs five cells'
+short_label: "Winding needs five cells"
 statement: >-
   Bačić and colleagues show that the phase-locked states of the topological
   Kuramoto model on a cell complex are the solutions of linear balance

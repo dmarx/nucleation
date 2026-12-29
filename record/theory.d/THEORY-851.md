@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplatcg
 title: 'Government ads cut Argentine corruption coverage'
+short_label: "State ads mute scandals"
 statement: >-
   In Argentina's four main national newspapers, April 1998 to December 2007,
   a newspaper's monthly front-page coverage of the federal government's

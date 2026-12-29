@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfj7ek
 title: 'OCD and PTSD patients over-avoid safety cues'
+short_label: "OCD, PTSD over-avoidance"
 statement: >-
   In a picture-based avoidance task, treatment-seeking patients with OCD or
   PTSD avoided a safety cue more than healthy controls and, after effective

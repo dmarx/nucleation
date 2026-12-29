@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpnivm0
 title: 'Meta-training improves in-context learning'
+short_label: "Meta-training aids ICL"
 statement: >-
   Min and colleagues show that fine-tuning a 770M-parameter language model
   on many tasks presented as few-shot episodes makes it better at learning

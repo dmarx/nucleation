@@ -9,6 +9,7 @@ promote_when: >-
   minimizing toil and automating this year's job away. Whether the account
   is right is not asserted.
 title: 'SRE implements DevOps, and its engineers automate this year''s job away'
+short_label: "SRE implements DevOps"
 statement: >-
   Murphy, Fong-Jones and Beyer argue that site reliability engineering is
   a concrete implementation of the principles DevOps states abstractly, no

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmgo6m
 title: 'LLM theories more complex, not more predictive'
+short_label: "LLM theories too complex"
 statement: >-
   Li, Zoumpoulis, Puranam, Parker et al. (2026) report that, in building and
   revising theories of inequality discourse against an empirical benchmark,

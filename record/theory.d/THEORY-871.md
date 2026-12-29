@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpak7ax
 title: 'Reappraisal leaves subcortical responses unchanged'
+short_label: "Amygdala not reappraised"
 statement: >-
   In two midlife community samples (n = 182 and 176), instructed reappraisal
   of aversive pictures, mostly by reinterpretation, lowered reported

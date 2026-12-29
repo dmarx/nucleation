@@ -11,6 +11,7 @@ promote_when: >-
   in fact partially unified is not what the title asserts and cannot settle
   it.
 title: 'Godfrey-Smith suggests split brains, and vertebrates with little interhemispheric connection, may have partially unified minds'
+short_label: "Partially unified minds"
 statement: >-
   Godfrey-Smith suggests that in split-brain patients there may be no
   definite count of minds, experiential components being co-present in

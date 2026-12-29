@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyuoss
 title: 'There are many cosmotechnics, not one technology'
+short_label: "Many cosmotechnics"
 statement: >-
   Hui argues that technology is not an anthropological universal but is
   enabled and constrained by particular cosmologies, so that there are many

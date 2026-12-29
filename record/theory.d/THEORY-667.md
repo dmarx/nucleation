@@ -16,6 +16,7 @@ promote_when: >-
   evidence at all, since the definitions are chosen for a purpose; agreeing
   with that purpose is not support for the descriptive claim.
 title: 'Gender and race are hierarchical positions'
+short_label: "Gender/race as hierarchy"
 statement: >-
   Gender and race, defined as a feminist and antiracist theory needs them,
   are hierarchical social positions: a woman is someone subordinated in part

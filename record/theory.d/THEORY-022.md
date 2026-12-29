@@ -16,6 +16,7 @@ promote_when: >-
   non-orthogonal cos and sin components would refute the character-product
   reading while leaving the Fourier-sparsity finding intact.
 title: 'Grokked modular addition multiplies characters'
+short_label: "Grokked Fourier addition"
 statement: >-
   The reverse-engineered grokking network computes modular addition by
   multiplying characters of ℤ/p at a few frequencies, the same real

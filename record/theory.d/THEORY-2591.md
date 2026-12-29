@@ -12,6 +12,7 @@ promote_when: >-
   blocking that use. A second reading of the thesis, or a summary of the
   paper by others, cannot settle it.
 title: 'Split-brain patients learn to unify perception through body and world'
+short_label: "Split brains learn unity"
 statement: >-
   Downey holds that split-brain patients learn a sensorimotor skill of
   using bodily and environmental cues in place of the severed corpus

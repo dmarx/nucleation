@@ -11,6 +11,7 @@ promote_when: >-
   formal model of between-species transitions, which the authors say is
   missing, in which these modes of group formation remove conflict.
 title: 'Shared interests, not policing, drive transitions'
+short_label: "Shared interests unite"
 statement: >-
   In West, Fisher, Gardner and Kiers's account, a transition in
   individuality is defined by two separable conditions, mutual dependence

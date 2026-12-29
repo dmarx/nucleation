@@ -12,6 +12,7 @@ promote_when: >-
   conflict as its case of resisting. Whether conflicts in fact persist so
   is not asked: that is the claims' business, not this reading's.
 title: 'Conflicts persist as semi-independent discourses through their couplings with other conflicts'
+short_label: "Conflicts feed conflicts"
 statement: >-
   Pellis, Pas and Duineveld argue, from fieldwork around Loisaba
   conservancy in Kenya and a reading of Luhmann, that conflicts are

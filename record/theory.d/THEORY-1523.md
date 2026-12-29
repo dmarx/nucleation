@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwegr1
 title: 'R&D also speeds frontier technology absorption'
+short_label: "R&D speeds catching up"
 statement: >-
   Griffith, Redding and Van Reenen find, in a panel of manufacturing
   industries in twelve OECD countries over 1974–1990, that industries

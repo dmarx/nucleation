@@ -10,6 +10,7 @@ promote_when: >-
   of rights is contested between will, interest and other theories. The
   title asserts the entry's account, not that the analysis is correct.
 title: 'Rights are complexes of Hohfeldian incidents'
+short_label: "Hohfeldian rights"
 statement: >-
   Wenar and Cruft hold that rights are complexes of four Hohfeldian
   incidents, privilege, claim, power and immunity, which combine into

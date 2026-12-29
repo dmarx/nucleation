@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpns5kz
 title: 'Random projections keep distances within 1 ± ε'
+short_label: "JL keeps distances"
 statement: >-
   A random linear map into k ≥ 4(ε²/2 − ε³/3)⁻¹ ln n dimensions keeps every
   pairwise squared distance of a fixed set of n points in ℓ₂ within 1 ± ε,

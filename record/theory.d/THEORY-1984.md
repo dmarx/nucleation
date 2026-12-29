@@ -11,6 +11,7 @@ promote_when: >-
   exercise it (pp. 44, 52). Whether the scheme is adequate to moral rights
   is not asserted.
 title: 'Legal rights reduce to eight Hohfeldian relations'
+short_label: "Eight legal relations"
 statement: >-
   Hohfeld proposes that the word right in judicial reasoning covers several
   distinct legal relations, which reduce to eight fundamental conceptions,

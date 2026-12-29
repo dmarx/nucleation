@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8atfa
 title: 'Concept lattices come from Galois connections'
+short_label: "Galois concept lattices"
 statement: >-
   Wille's formal concept analysis, as restated by Ignatov: for any relation
   between objects and attributes, the two derivation operators form an

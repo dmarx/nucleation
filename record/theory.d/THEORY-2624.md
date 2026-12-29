@@ -13,6 +13,7 @@ promote_when: >-
   rather than "what should I do for us?", and who choose differently in a
   Hi-Lo game.
 title: 'Team reasoning changes the subject of intention'
+short_label: "Team reasoning's subject"
 statement: >-
   Petersson argues that team reasoning requires an agency transformation
   that neither Bratman's shared intention nor Tuomela's explicit analyses of

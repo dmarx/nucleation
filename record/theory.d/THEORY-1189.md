@@ -17,6 +17,7 @@ promote_when: >-
   volunteer studies with signalled, instructed button responses cannot
   settle the clinical reading.
 title: 'Available avoidance persists and sustains threat'
+short_label: "Avoidance keeps threat"
 statement: >-
   In laboratory avoidance learning in healthy humans, an avoidance response
   that remains available during extinction persists, in some participants

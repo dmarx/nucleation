@@ -11,6 +11,7 @@ promote_when: >-
   settlements with buybacks or fixes, mitigation and zero-emission
   investment. Whether the account is right is not asserted.
 title: 'Volkswagen''s diesel software ran emissions controls only under test'
+short_label: "VW emissions cheating"
 statement: >-
   The Environmental Protection Agency reports that Volkswagen sold in the
   United States, from model year 2009, diesel cars with software, a defeat

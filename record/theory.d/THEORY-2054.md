@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyydjg
 title: 'Bipartite SBM recovers groups projections hide'
+short_label: "Hidden bipartite groups"
 statement: >-
   Larremore, Clauset and Jacobs show that a degree-corrected stochastic
   block model restricted to pure-type groups of a bipartite network finds

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpk4d9t
 title: 'Universal vulnerability makes states answerable'
+short_label: "State owes resilience"
 statement: >-
   Fineman argues that because vulnerability is universal and constant and
   individuals' resilience depends on the assets societal institutions

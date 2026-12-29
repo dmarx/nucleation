@@ -13,6 +13,7 @@ promote_when: >-
   correlation with similarity ratings, do not settle it: they are
   necessary conditions that many non-Euclidean structures also meet.
 title: 'Log co-occurrences act as Euclidean distances'
+short_label: "Co-occurrence distances"
 statement: >-
   Normalized log co-occurrences of words in large corpora behave as
   distances in a Euclidean semantic space: they correlate with human

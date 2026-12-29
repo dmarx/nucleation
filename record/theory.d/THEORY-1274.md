@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxb5pl
 title: 'MTP gradient equals self-distillation plus NTP'
+short_label: "MTP = distillation + NTP"
 statement: >-
   Under a shared linear output head, the cross-entropy gradient of a
   multi-token-prediction head at its hidden state is exactly the gradient of

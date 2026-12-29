@@ -28,6 +28,7 @@ promote_when: 'A system whose relevant variables were not known beforehand, in t
 # The claim. Repeat it as the body's `# THEORY-789:` heading; the lint checks
 # that the two agree.
 title: 'Max-information coarse-graining finds RG variables'
+short_label: "RG variables from data"
 statement: >-
   The block coarse-graining that maximizes mutual information with the
   system beyond a buffer picks out the renormalization-group-relevant

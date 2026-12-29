@@ -11,6 +11,7 @@ promote_when: >-
   parameter raises geometric advantage while lowering mechanical
   advantage.
 title: 'Compliant mechanisms via topological derivative'
+short_label: "Hinge-free by topology"
 statement: >-
   Krishnakumar and Suresh show that compliant mechanisms can be designed by
   topology optimization without pseudo-densities, by removing material where

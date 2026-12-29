@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpljwz3
 title: 'Width bound is metric, and doesn''t entail routing'
+short_label: "Width without routing"
 statement: >-
   The structural width of Xin Li's learning programme is a covering number
   of the margin-safe region by local pieces: its lower bounds come from

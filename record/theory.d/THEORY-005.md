@@ -20,6 +20,7 @@ promote_when: >-
   et al.'s F.1, and they have no operator or eigenfunctions; this does
   not meet it.
 title: 'Spectral features are E[·|view] eigenfunctions'
+short_label: "Spectral eigenfunctions"
 statement: >-
   The positive-pair density ratio is the kernel of the
   conditional-expectation operator on L²(p), so spectral representations are

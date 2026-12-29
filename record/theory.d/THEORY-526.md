@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgg88t
 title: 'Čech obstruction is sound but incomplete'
+short_label: "Čech sound, incomplete"
 statement: >-
   The Čech cohomology obstruction of a support section is a sound but
   incomplete witness of contextuality: it vanishes exactly when the section

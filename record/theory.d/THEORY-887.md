@@ -16,6 +16,7 @@ promote_when: >-
   possible. Even if promoted it would be a claim about what nodes can
   observe of their neighbours, not about what people come to believe or do.
 title: 'Rare attributes can look majority locally'
+short_label: "Rare looks like majority"
 statement: >-
   When an attribute is concentrated on well-connected nodes, many nodes can
   see it in a majority of their neighbours though it is globally rare, and

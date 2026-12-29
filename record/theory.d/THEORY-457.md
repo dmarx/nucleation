@@ -14,6 +14,7 @@ promote_when: >-
   libertarian types when information and options are equal. Reinterpreting
   existing economic games cannot settle it.
 title: 'Partner choice selects proportional fairness'
+short_label: "Partner choice fairness"
 statement: >-
   When people can choose their cooperation partners and have equal outside
   options, the stable division of jointly produced gains is in proportion to

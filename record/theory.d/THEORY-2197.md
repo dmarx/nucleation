@@ -11,6 +11,7 @@ promote_when: >-
   fugacity irrelevant below T_KT, and an essential singularity of the
   correlation length at T_KT.
 title: '2D XY low-T phase is critical throughout'
+short_label: "Critical 2D XY phase"
 statement: >-
   Drouin-Touchette's notes derive that the two-dimensional XY model's spin
   waves give correlations falling as r^(−k_BT/2πJ) at every low temperature,

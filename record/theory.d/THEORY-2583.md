@@ -9,6 +9,7 @@ promote_when: >-
   available again restores avoidance of the danger cue above that of the
   safety cue.
 title: 'Low-cost avoidance returns when it becomes available again after extinction with response prevention'
+short_label: "Cheap avoidance returns"
 version: 1
 warrant: empirical
 defeated_if: >-

@@ -9,6 +9,7 @@ promote_when: >-
   slowly than the other parameters, and most large models are
   under-vocabularied. Whether the account is right is not asserted.
 title: 'The compute-optimal vocabulary size of a language model grows with its compute budget, and most large models'' vocabularies are smaller than optimal'
+short_label: "Vocabulary should scale"
 statement: >-
   Tao, Liu, Dou, Muennighoff, Wan, Luo, Lin and Wong find, by fitting
   scaling laws in which vocabulary size is a variable beside the model's

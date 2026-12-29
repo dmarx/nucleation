@@ -10,6 +10,7 @@ promote_when: >-
   and its own account that its analysis methods fail or become conservative
   for phase-shifted coupling.
 title: 'S¹-synchronizing graphs have one stable state'
+short_label: "Single-state sync graphs"
 statement: >-
   Dörfler and Bullo survey synchronization of Kuramoto-type phase
   oscillators on networks: for identical oscillators on S¹-synchronizing

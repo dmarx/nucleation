@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm45lu
 title: 'Industry funding skews unbiased researchers'
+short_label: "Funding skews science"
 statement: >-
   In Holman and Bruner's bandit model of honest Bayesian researchers whose
   beliefs funding cannot touch, who differ in method and whose influence and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2b3do
 title: 'Personal identity is several separate questions'
+short_label: "Identity: many questions"
 statement: >-
   'Personal identity' names several largely independent questions, among
   them who one is (characterization), what a person is, what it takes for

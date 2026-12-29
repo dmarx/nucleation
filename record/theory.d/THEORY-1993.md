@@ -12,6 +12,7 @@ promote_when: >-
   such as protection and production) as ways care responsibilities are
   misallocated. Whether these are the only misallocations is not asked.
 title: 'Democracy is allocating caring responsibilities'
+short_label: "Democracy allots care"
 statement: >-
   Democracy, on Tronto's account, is the allocation of caring
   responsibilities in a political community, with equal voice for all in

@@ -37,6 +37,7 @@ promote_when: >-
   refuted. If it fails on one, the claim stands. Restatements of the
   dynamic view in surveys do not count.
 title: 'Context change is part of meaning'
+short_label: "Meaning changes context"
 statement: >-
   What an utterance does to the context it is used in is part of its
   meaning, and its truth conditions do not fix it: sentences with the same

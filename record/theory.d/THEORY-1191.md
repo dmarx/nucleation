@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvfbtz
 title: 'Active-inference habits persist after devaluation'
+short_label: "Habits outlast reward"
 statement: >-
   In a simulated active inference agent, a habit learned by counting the
   agent's own state transitions and policy choices emerges from

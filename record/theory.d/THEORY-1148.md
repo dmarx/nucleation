@@ -12,6 +12,7 @@ promote_when: >-
   0.4–0.8 range and lower for lexically different pairs. Re-analysis of the
   same 5,532 ratings does not settle it.
 title: 'Judges agree moderately on pragmatic similarity'
+short_label: "Pragmatic ratings vary"
 statement: >-
   Single judges agree moderately on how pragmatically similar two spoken
   utterances are, mean pairwise correlation 0.45 to 0.72 by session, less

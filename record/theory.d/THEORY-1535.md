@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwjxgf
 title: 'Persons and organizations coexist as levels'
+short_label: "Person and group coexist"
 statement: >-
   Bencherki and Iliadis propose that persons and organizations are not
   successive stages of individuation, with the collective built up from

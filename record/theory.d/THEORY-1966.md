@@ -9,6 +9,7 @@ promote_when: >-
   factors of Rule 26(b)(1), and the sanctions of Rules 11(c) and
   37(b)(2)(A). How effective the rules are in practice is not asserted.
 title: 'Civil procedure bars abusive, outsized discovery'
+short_label: "Discovery abuse barred"
 statement: >-
   The Federal Rules of Civil Procedure forbid papers and discovery requests
   presented for an improper purpose such as to harass, cause unnecessary

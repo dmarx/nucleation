@@ -24,6 +24,7 @@ promote_when: >-
   papers read herpes-encephalitis survivors as support), or behaviour
   "consistent with" feeling in animals.
 title: 'Felt affect is experience of the regulatory state'
+short_label: "Affect tracks regulation"
 statement: >-
   Felt affect is the experience of the body's regulatory state, valenced by
   what that state means for staying alive and present throughout waking

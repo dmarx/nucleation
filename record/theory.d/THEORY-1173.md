@@ -18,6 +18,7 @@ promote_when: >-
   discrediting that is no different in its wrong from the ingenuous one.
   More secondary summaries cannot settle it.
 title: 'Testimonial injustice is unwitting prejudice'
+short_label: "Prejudice mutes speakers"
 statement: >-
   Testimonial injustice is an ingenuous misjudgement of a speaker's
   credibility caused by prejudice, not a deliberate manipulation of it, and

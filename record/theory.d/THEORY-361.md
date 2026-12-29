@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp095vr
 title: 'Top-k under min needs ~n/2 accesses at worst'
+short_label: "Top-k min worst case"
 statement: >-
   When every object but one has full grade in exactly one of two
   attribute-sorted lists and the one has full grade in both, finding it

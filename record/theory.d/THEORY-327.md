@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa9fyk
 title: 'Testimonial injustice is ingenuous, not deliberate'
+short_label: "Unwitting discrediting"
 statement: >-
   Fricker, in her 2003 paper and her 2017 retrospective, holds that
   testimonial injustice is an ingenuous misjudgement of a speaker's

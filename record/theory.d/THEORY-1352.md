@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmr4g4
 title: 'Cooperation holds in dyads, frays between groups'
+short_label: "Dyads cooperate best"
 statement: >-
   In Van Lange and Bergmann's model, human cooperation is readily sustained
   between individuals, above all in dyads, through precise reciprocity,

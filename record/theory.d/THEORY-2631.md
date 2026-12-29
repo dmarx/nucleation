@@ -19,6 +19,7 @@ defeated_if: >-
   the five types. Not defeated by a single-species autocatalyst written
   in compact notation, which the convention excludes by construction.
 title: 'Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type'
+short_label: "Autocatalysis is cyclic"
 statement: >-
   Blokhuis, Lacoste and Nghe hold that a reaction subnetwork is
   autocatalytic when every one of its reactions has a reactant and a

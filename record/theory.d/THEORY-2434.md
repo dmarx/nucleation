@@ -9,6 +9,7 @@ promote_when: >-
   strategies and counter-strategies, each creating pressure for the next,
   including tool use. Whether the account is right is not asserted.
 title: 'Competition in hide-and-seek produces a sequence of strategy phases, each creating pressure for the next, including tool use'
+short_label: "Rivalry breeds tool use"
 statement: >-
   Baker and colleagues find that agents trained by reinforcement learning
   in a physical hide-and-seek game with movable objects pass through a

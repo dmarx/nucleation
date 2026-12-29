@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa07hh
 title: '†-Frobenius algebras are orthonormal bases'
+short_label: "Frobenius algebra bases"
 statement: >-
   On a complex Hilbert space no orthonormal basis or tensor factorisation of
   given dimensions is distinguished by the space alone, and orthonormal

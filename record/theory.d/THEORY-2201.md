@@ -11,6 +11,7 @@ promote_when: >-
   from GOE and Gaussian; or the authors' flat-interface measurements in
   the same system find the GOE counterpart.
 title: 'Turbulent liquid-crystal fronts follow GUE TW'
+short_label: "Liquid crystals fit KPZ"
 statement: >-
   Takeuchi and Sano find that turbulent DSM2 clusters growing in nematic
   electroconvection, driven well above threshold, roughen with the

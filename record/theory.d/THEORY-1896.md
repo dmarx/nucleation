@@ -12,6 +12,7 @@ promote_when: >-
   exponentially in separation, and the tilt of a frozen reference keeps its
   components and only reweights them.
 title: 'Forward-KL tuning forgets; KL-regularized RL keeps'
+short_label: "Forward KL forgets modes"
 statement: >-
   Balasubramanian and Kasiviswanathan prove, in a two-mode equal-covariance
   Gaussian mixture with the old component already correct, that forward-KL

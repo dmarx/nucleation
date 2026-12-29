@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5l4e4
 title: 'Technology has tendencies of its own'
+short_label: "Technium has tendencies"
 statement: >-
   Kelly argues that technology taken as a whole, the technium, is an
   interdependent, organism-like system whose self-reinforcing feedback gives

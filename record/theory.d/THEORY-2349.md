@@ -9,6 +9,7 @@ promote_when: >-
   that no plan specifies all that acting on it requires. Whether the
   account is right is not asserted.
 title: 'Plans are resources for situated action, not programs that determine it'
+short_label: "Plans are only resources"
 statement: >-
   Suchman argues that plans do not determine purposeful action as a
   program determines a machine's steps, but serve it as resources whose

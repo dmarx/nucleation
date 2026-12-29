@@ -14,6 +14,7 @@ promote_when: >-
   Okasha) are shown not to use the four roles after all. Restatements of
   the anatomy and further histories of the debate cannot settle it.
 title: 'Units of selection need not be adapted'
+short_label: "Units without adaptation"
 statement: >-
   'Unit of selection' names four separable roles, interactor, reproducer,
   manifestor of adaptation and beneficiary, and being an interactor at a

@@ -12,6 +12,7 @@ promote_when: >-
   that under standard noise assumptions multistable dwell times are
   exponential. The gamma-distribution test is not required.
 title: 'Metastability is dynamics, not noise switching'
+short_label: "Noise-free metastability"
 statement: >-
   Hancock and colleagues define metastability as a property of a dynamical
   system, not of data: an attractor landscape with regions that attract in

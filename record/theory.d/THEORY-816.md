@@ -28,6 +28,7 @@ promote_when: 'A word-learning experiment whose displays make an informative-spe
 # The claim. Repeat it as the body's `# THEORY-816:` heading; the lint checks
 # that the two agree.
 title: 'Size principle follows from informative speakers'
+short_label: "Learners model speakers"
 statement: >-
   Learners inferring what a novel word means from its use reason about a
   speaker who chose the word to be informative about the referent, so the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5hgen
 title: 'Achievement society breeds self-exploitation'
+short_label: "Self-exploitation"
 statement: >-
   Han holds that late-modern society has passed from a disciplinary society
   of prohibition to an achievement society, whose subjects, free of any

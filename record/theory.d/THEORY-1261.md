@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph5hkv
 title: 'Driving bounds a network''s thermodynamic space'
+short_label: "Driving bounds reactions"
 statement: >-
   At stationarity a driven reaction network is confined to a thermodynamic
   space: each reaction's affinity lies between zero and the largest cycle

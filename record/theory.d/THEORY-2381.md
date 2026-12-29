@@ -10,6 +10,7 @@ promote_when: >-
   greatest and least elements are nondecreasing in the parameter. Whether
   the account is right is not asserted.
 title: 'Optimal solutions rise with a parameter that complements the decision'
+short_label: "Topkis's theorem"
 statement: >-
   Topkis proves that the optimal solutions of a submodular minimization on a
   lattice (equivalently, a supermodular maximization) form a sublattice, and

@@ -9,6 +9,7 @@ promote_when: >-
   and creates the need for new production, and production is the dominant
   moment. Whether the account is right is not asserted.
 title: 'Production and consumption produce each other'
+short_label: "Consumption produces too"
 statement: >-
   Marx argues, in the Introduction of 1857, that production and consumption
   are moments of one process that produce each other: production gives

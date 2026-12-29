@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptlu7a
 title: 'Oppression burdens the virtue of the oppressed'
+short_label: "Burdened virtues"
 statement: >-
   Tessman argues that oppression burdens the moral goodness of the oppressed
   both by preventing some virtues from developing and by requiring others,

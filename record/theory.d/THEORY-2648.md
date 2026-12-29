@@ -9,6 +9,7 @@ promote_when: >-
   insects as sentience candidates and insect larvae as investigation
   priorities.
 title: 'Where sentience is uncertain, precaution is owed against gratuitous suffering that human activity creates, with adult insects sentience candidates and insect larvae investigation priorities'
+short_label: "Sentience precaution"
 statement: >-
   Birch holds that we ought at minimum to avoid causing gratuitous
   suffering to sentient beings, intentionally or through recklessness or

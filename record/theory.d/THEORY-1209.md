@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpfnh2y
 title: 'E. coli swarming is a transient inherited state'
+short_label: "Inherited swarming state"
 statement: >-
   In genetically identical E. coli, a cell's swarming potential is a
   transient inherited state: its descendants share it for about four

@@ -18,6 +18,7 @@ promote_when: >-
   are the wrong kind of evidence: they show structure, not that the
   training set's equations are what fix it.
 title: 'Grokking onset: pairs fix the representation'
+short_label: "Pairs set grokking onset"
 statement: >-
   In networks that learn addition from summed embeddings, the critical
   training fraction of grokking is the fraction at which the training set's

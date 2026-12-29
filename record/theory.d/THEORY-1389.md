@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpelyg5
 title: 'Tensegrity rigidity notions form a strict chain'
+short_label: "Rigidity notions nested"
 statement: >-
   Connelly and Whiteley prove that for tensegrity frameworks first-order
   rigidity implies prestress stability, which implies second-order rigidity,

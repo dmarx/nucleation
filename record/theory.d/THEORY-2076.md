@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpngig0
 title: 'Two-phase blends beat random order'
+short_label: "Two-phase beats random"
 statement: >-
   Feng, Prabhumoye and colleagues find that pretraining an 8B language model
   on a diverse blend followed by a shorter high-quality blend scores higher

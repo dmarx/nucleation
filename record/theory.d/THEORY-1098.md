@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp247k7
 title: 'Mitochondrion lost only after functions moved'
+short_label: "Mitochondrion lost last"
 statement: >-
   On Karnkowska and colleagues' genome analysis, the oxymonad
   Monocercomonoides exilis lost its mitochondrion only after the organelle's

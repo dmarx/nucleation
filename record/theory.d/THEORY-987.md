@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph7ceb
 title: 'Activation poorly predicts SAE ablation effect'
+short_label: "SAE activation ≠ effect"
 statement: >-
   In Claude 3 Sonnet's middle-layer residual stream, on two prompts for
   which every active sparse-autoencoder feature was ablated, how strongly a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp81054
 title: 'Wondertales share 31 functions in one order'
+short_label: "Propp's 31 functions"
 statement: >-
   Propp proposes, from his analysis of Afanasyev's tales 50–151, that the
   Russian wondertale is built from 31 character functions, each defined by

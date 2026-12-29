@@ -14,6 +14,7 @@ promote_when: >-
   of remedy. Further illustrations of the kind the paper gives do not
   meet this.
 title: 'Access and transparency remedies can backfire'
+short_label: "Transparency backfires"
 statement: >-
   Remedies for algorithmic governance offered as access or as transparency
   can run against the people they are meant to serve: inclusion in a data

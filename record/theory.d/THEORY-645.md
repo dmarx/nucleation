@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpupzrd
 title: 'Compact and discrete abelian groups are dual'
+short_label: "Compact–discrete duality"
 statement: >-
   A countable discrete abelian group and a compact second-countable abelian
   group can each be recovered as the character group of the other, and a

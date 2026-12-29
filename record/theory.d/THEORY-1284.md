@@ -19,6 +19,7 @@ promote_when: >-
   change cannot settle it. A finding of performance that stays the same
   across many iterations, with no drift, would count against it.
 title: 'Organization is a secondary effect of change'
+short_label: "Organization from change"
 statement: >-
   Organization is a secondary accomplishment of change: change in
   organizations is continuous, as actors reweave their webs of beliefs and

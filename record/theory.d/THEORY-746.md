@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp45pcv
 title: 'Slow feature analysis is an eigenproblem'
+short_label: "Slowness as eigenproblem"
 statement: >-
   Over a fixed finite set of basis functions, slow feature analysis is a
   generalized eigenproblem: the outputs that minimize ⟨ẏ²⟩ under zero mean,

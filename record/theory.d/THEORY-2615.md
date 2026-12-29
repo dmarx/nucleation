@@ -11,6 +11,7 @@ promote_when: >-
   about 0.28 on all responses, with 99.99% bootstrap intervals excluding
   zero, while the marginals shift between contexts.
 title: 'Instructed matching is CbD-contextual despite large signalling'
+short_label: "Instructed contextuality"
 statement: >-
   Respondents who each make one pair of choices, a character and a
   characteristic of it from a story they are told to match, form a rank-4

@@ -25,6 +25,7 @@ promote_when: >-
   share is stable. Illustrations and further conceptual argument cannot
   settle either.
 title: 'Commodification shifts fans to flâneurs'
+short_label: "Fans become flâneurs"
 statement: >-
   Spectators' identification with football clubs varies on two independent
   axes, how central the club is to the self (hot or cool) and whether the

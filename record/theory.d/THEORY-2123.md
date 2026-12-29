@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpuucqv
 title: 'Focal points come from team or level reasoning'
+short_label: "Focal points: two routes"
 statement: >-
   Bardsley, Mehta, Starmer and Sugden find in one-shot coordination
   experiments that focal points are sometimes reached by team reasoning,

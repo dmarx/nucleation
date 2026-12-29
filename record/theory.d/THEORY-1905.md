@@ -12,6 +12,7 @@ promote_when: >-
   the single-LoRA oracle. A result on another objective or another
   modality would not settle it.
 title: 'Routed LoRA concatenation keeps subject fidelity'
+short_label: "Routed LoRA merging"
 statement: >-
   Merging the LoRAs of a diffusion model by concatenating them along the
   rank dimension and inserting a fixed router, the least-squares map that

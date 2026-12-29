@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpdzsxl
 title: 'AI licensing repeats platform capture'
+short_label: "AI licensing capture"
 statement: >-
   Radsch (2026) argues that the emerging AI content licensing market
   reproduces the platform capture of the search era: bilateral deals reach

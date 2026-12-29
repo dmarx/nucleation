@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpl85iv
 title: 'Equivalent belief bases can revise differently'
+short_label: "Belief bases diverge"
 statement: >-
   Belief bases with the same logical closure can revise to opposite
   conclusions on the same input, so a closed belief set does not fix its own

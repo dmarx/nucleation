@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnon3g
 title: 'C*-algebras embed as Hilbert-space operators'
+short_label: "C*-algebras as operators"
 statement: >-
   Every unital Banach *-algebra satisfying Gelfand and Naimark's norm
   conditions is isometrically *-isomorphic to a norm-closed algebra of

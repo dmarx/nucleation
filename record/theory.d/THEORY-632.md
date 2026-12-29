@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps5brs
 title: 'Purity is moralized, against cooperation theory'
+short_label: "Purity is moralized"
 statement: >-
   Purity is moralized in self-report: in morality-as-cooperation's own
   questionnaire studies, purity items are rated about as morally relevant as

@@ -11,6 +11,7 @@ promote_when: >-
   mechanisms coordinate what no central plan could. Whether the account is
   right is not asserted.
 title: 'Large open software systems can be coordinated as computational markets, with encapsulation standing to objects as property rights stand to persons'
+short_label: "Software as markets"
 statement: >-
   Miller and Drexler propose that large open computational systems be
   organized as markets, agoric open systems, in which encapsulated objects

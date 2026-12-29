@@ -18,6 +18,7 @@ promote_when: >-
   only on a reader who already agrees where the person goes, and a
   brute-physical view reads them otherwise.
 title: 'Persons persist by psychological continuity'
+short_label: "Psychological continuity"
 statement: >-
   A person persists by psychological continuity, not by sameness of
   substance or of the human animal; Locke's sameness of consciousness, which

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxv4qd
 title: 'DBT homework tracks falling urges, not acts'
+short_label: "DBT homework and urges"
 statement: >-
   Among 56 of 88 patients in one DBT intensive outpatient programme, kept
   because they finished a four-month cycle and gave enough diary data,

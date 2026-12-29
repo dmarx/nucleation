@@ -12,6 +12,7 @@ promote_when: >-
   coupled Wilson–Cowan chain, the interference of point responses gives
   both, with no further mechanism.
 title: 'Neural standing waves explain frequency tuning'
+short_label: "Neural waves set tuning"
 statement: >-
   Gepshtein, Pawar, Kwon, Savel'ev and Albright account for cortical spatial
   and temporal frequency selectivity, and for lateral effects outside the

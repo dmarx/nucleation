@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzt30n
 title: 'Only communicators are rational animals'
+short_label: "No thought without talk"
 statement: >-
   Davidson argues that a creature has beliefs, and so any propositional
   attitude and any rationality, only if it has the concept of belief, which

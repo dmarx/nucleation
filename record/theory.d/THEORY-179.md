@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpq45k7
 title: 'Iron-linked swarm states switch after a delay'
+short_label: "Delayed swarm switching"
 statement: >-
   In Bhattacharyya et al.'s single-cell swarm assays of E. coli MG1655, the
   daughters of one mother swarmed alike at the fourth generation sampled and

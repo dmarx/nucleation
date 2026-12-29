@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvtafk
 title: 'Equivariant symmetry-broken phase trains deep'
+short_label: "Equivariant nets go deep"
 statement: >-
   Iqbal and colleagues show, at initialisation and large width and in
   experiments, that a deep network with U(1)- or O(k)-equivariant middle

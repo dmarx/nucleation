@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpf51cs
 title: 'Ancestral injury becomes a chosen trauma'
+short_label: "Chosen trauma"
 statement: >-
   Volkan argues, from clinical work and facilitated dialogues, that a large
   group's shared image of an ancestral injury at the hands of an enemy, real

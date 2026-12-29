@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmps2gur
 title: 'Newer affix subreddits are usually far smaller'
+short_label: "Spinoff subreddits lag"
 statement: >-
   Hessel, Tan and Lee report that on Reddit from 2006 to 2014, among
   subreddit pairs whose names differ by an affix and whose content is

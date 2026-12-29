@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0m6ek
 title: 'Platforms control creators by visibility'
+short_label: "Platforms steer creators"
 statement: >-
   Liang, Li, Aroles and Granter, reviewing 47 management-journal studies of
   content creators and platform algorithms, argue that platforms control

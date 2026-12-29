@@ -14,6 +14,7 @@ promote_when: >-
   reproduces the dynamics do not settle it, since a bottom-up mechanism with
   the same low-dimensional summary produces all of them.
 title: 'Training carves a task subspace guiding behaviour'
+short_label: "Trained neural subspace"
 statement: >-
   Training forms a task-defined, low-dimensional subregion of prefrontal and
   premotor population activity (a preparatory subspace, an axis of choice

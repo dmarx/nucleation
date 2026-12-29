@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1h9ud
 title: 'Linear mode connectivity emerges during training'
+short_label: "LMC emerges in training"
 statement: >-
   Linear mode connectivity emerges during training, not at initialization:
   copies trained from a shared state become stable to SGD noise after

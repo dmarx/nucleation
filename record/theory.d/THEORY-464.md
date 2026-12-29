@@ -17,6 +17,7 @@ promote_when: >-
   of whether ethics fixes what matters, which would change how every case
   is read without counting for or against this one.
 title: 'Ethics turns on relations other than identity'
+short_label: "Ethics beyond identity"
 statement: >-
   In the ethical questions that seem to turn on whether someone is the same
   person, among them prudential concern, responsibility, abortion, advance

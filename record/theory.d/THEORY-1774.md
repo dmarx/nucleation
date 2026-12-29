@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplwnpv
 title: 'Semantics of change is ontology evolution''s crux'
+short_label: "Ontology change effects"
 statement: >-
   Flouris et al. (2008) define ontology change as deciding the modifications
   to make to an ontology in response to a need, implementing them and

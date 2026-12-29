@@ -10,6 +10,7 @@ promote_when: >-
   occupation of its mixture with uniform jumps over all states. Not met
   by the word-frequency example, which the title does not assert.
 title: 'Jumping to lower states yields 1/i visits'
+short_label: "Nested jumps yield Zipf"
 statement: >-
   Corominas-Murtra, Hanel and Thurner prove that a process jumping uniformly
   to a lower state visits state i with probability exactly 1 over i, and

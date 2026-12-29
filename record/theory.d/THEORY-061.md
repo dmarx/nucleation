@@ -24,6 +24,7 @@ promote_when: >-
   parameters free in every condition, since a flexible model absorbs
   anything; the test is which parameter moves.
 title: 'Goals set accumulation parameters, not responses'
+short_label: "Goals tune accumulation"
 statement: >-
   In evidence-accumulation tasks, goals and instructions act on a decision
   by setting the parameters of the accumulation (drift, starting point or

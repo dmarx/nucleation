@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpezk6j
 title: 'Sub-tasks barely help learn compositions'
+short_label: "Sub-tasks barely help"
 statement: >-
   Thomm and colleagues find that transformer language models trained from
   scratch on algorithmic composition tasks, with the sub-tasks mixed into

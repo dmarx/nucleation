@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpar5jw
 title: 'Frequency-adjusted Q-learning follows replicator'
+short_label: "FAQ follows replicator"
 statement: >-
   The replicator-plus-entropy model of Boltzmann Q-learning in two-player
   stateless games is, in the small-step limit, the expected dynamics of a

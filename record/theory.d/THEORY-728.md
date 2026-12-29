@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt7p6d
 title: 'Finite diffusion maps preserve diffusion distance'
+short_label: "Finite diffusion maps"
 statement: >-
   On a finite data set, a symmetric positive affinity normalized to a Markov
   operator is conjugate to a symmetric one, and its eigenvectors scaled by

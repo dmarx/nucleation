@@ -12,6 +12,7 @@ promote_when: >-
   unreliability. Arguments that trust and reliability differ, or cases of
   untrustworthy institutions, cannot settle it.
 title: 'Reliance alone cannot sustain cognitive institutions; relational trust is their glue'
+short_label: "Institutions need trust"
 statement: >-
   Gallagher and Petracca argue that institutions which extend cognition
   through reliance on impersonal mechanisms alone, without interpersonal

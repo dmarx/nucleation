@@ -5,7 +5,7 @@ title: Give documents a short label
 short_label: "Write short labels"
 slug: short-labels
 summary: naming each document in 24 characters or fewer, for its dot in the graph
-revision: 3
+revision: 4
 date: '2026-12-29'
 preface:
 - SEC-008
@@ -71,7 +71,9 @@ paper), so a label need not. Give every document on the sheet a label.
   freedom", "Kuramoto model"). The author's name earns its place where several
   works share a subject.
 - **THEORY, an account it has read**: the finding, with its verb if it fits
-  ("Plans need strong goals").
+  ("Plans need strong goals"). Where one account reports what a source holds and
+  another states the thesis itself, name the source on the first ("Cohen-Levinthal
+  on R&D", "Absorption needs own R&D").
 - **CLAIM**: what the record holds, with its verb if it fits ("Promises bind
   successors").
 - **QUESTION**: the question, cut down ("Can groups have beliefs?").
@@ -130,8 +132,9 @@ From the pilot here, 367 documents:
 
 ## Changes
 
-- v3 (2026-12-29): any acronym the field uses is allowed, not a closed list. Six of
-  the first 14 workers of the full run asked, and each had met a different one.
+- v4 (2026-12-29): an account that reports a source is told from the thesis it states.
+- v3 (2026-12-29): any acronym the field uses is allowed, not a closed list. Many of
+  the first 14 workers of the full run asked, and most had met a different one.
 - v2 (2026-12-29): after the pilot. A decision lead is a question; an argument's
   route says its subject; a hedge may be dropped, at the owner's word; terms get
   a capital; RLHF and SEO are allowed; labels are saved with each part read,

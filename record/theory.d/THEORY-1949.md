@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxn4rh
 title: 'CTS can''t tell self-defence in bidirectional IPV'
+short_label: "CTS misses self-defence"
 statement: >-
   Cunha and colleagues find that bidirectional intimate partner violence is
   measured mostly by the Conflict Tactics Scale and one partner's report,

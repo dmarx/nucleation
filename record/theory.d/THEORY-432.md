@@ -15,6 +15,7 @@ promote_when: >-
   transformations chosen to reproduce it cannot settle it, since it
   cannot fail.
 title: 'Myth transformation groups are cut by the analyst'
+short_label: "Analyst-cut myth groups"
 statement: >-
   In Lévi-Straussian analysis of myth the group of transformations is not
   given by the material: which variants count as transforms of which, and by

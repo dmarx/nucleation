@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmir63
 title: 'RNNs reuse dynamical motifs across tasks'
+short_label: "RNNs reuse motifs"
 statement: >-
   Driscoll, Shenoy and Sussillo find that recurrent networks trained on many
   cognitive tasks reuse shared dynamical motifs across tasks that share

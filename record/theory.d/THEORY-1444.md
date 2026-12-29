@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8xe45
 title: 'Multilayer origami needs long anneals, low yield'
+short_label: "3D DNA origami is slow"
 statement: >-
   Douglas and colleagues report that custom multilayer DNA origami on a
   honeycomb lattice folds in one pot at 7 to 44 % of scaffold in monomer,

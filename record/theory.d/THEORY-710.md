@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkovi2
 title: 'Information flow differs from transfer entropy'
+short_label: "Interventional info flow"
 statement: >-
   In a finite causal Bayesian network, a set of nodes is causally
   independent of another, imposing a third, for every choice of mechanisms

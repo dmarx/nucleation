@@ -12,6 +12,7 @@ promote_when: >-
   Poole et al. cite it from Ma & Collins; a close reading of either original
   proof, with its conditions on the negatives, would settle it.
 title: 'Contrastive losses share one population optimum'
+short_label: "One contrastive optimum"
 statement: >-
   On a finite augmentation space, InfoNCE, logistic and spectral contrastive
   losses share one population optimum: the positive-pair density ratio

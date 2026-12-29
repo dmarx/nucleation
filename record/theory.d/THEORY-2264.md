@@ -14,6 +14,7 @@ promote_when: >-
   imaging that shows frontal activity during mind-wandering, which is the
   correlational evidence the account was offered to go beyond.
 title: 'Frontal tDCS raises mind-wandering'
+short_label: "tDCS makes minds wander"
 statement: >-
   Anodal transcranial direct current stimulation over the left frontal lobe
   raises how much task-unrelated thought people report during a monotonous

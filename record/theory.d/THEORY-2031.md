@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpitdat
 title: 'Chaotic deep nets grow curvature exponentially'
+short_label: "Chaotic nets' curvature"
 statement: >-
   Poole, Lahiri, Raghu, Sohl-Dickstein and Ganguli show, in the mean-field
   theory of wide random fully connected networks, that the slope of the

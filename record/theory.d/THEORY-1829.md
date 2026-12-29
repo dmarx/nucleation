@@ -14,6 +14,7 @@ promote_when: >-
   the authors' account of distribution shift, which the title does not
   assert.
 title: 'Null-space projection sustains sequential edits'
+short_label: "Null-space edits last"
 statement: >-
   On Fang and colleagues, projecting a locate-then-edit weight update onto
   the null space of the preserved knowledge keys, taken in practice as the

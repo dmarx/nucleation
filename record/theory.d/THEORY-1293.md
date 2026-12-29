@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv5g3z
 title: 'One intervention shows constituency, given levels'
+short_label: "Constituency by one test"
 statement: >-
   Given that every change in a phenomenon is simultaneously realized by some
   constituent on every lower level, that simultaneous changes are not

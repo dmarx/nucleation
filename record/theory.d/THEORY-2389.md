@@ -10,6 +10,7 @@ promote_when: >-
   rather than fidelity to a user's instructions, intentions or preferences
   or a fixed list of virtues. Whether the account is right is not asserted.
 title: 'Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party'
+short_label: "Align AI to all affected"
 statement: >-
   Gabriel and Keeling argue that the normative target of AI alignment should
   be neither a system's fidelity to its user's instructions, intentions or

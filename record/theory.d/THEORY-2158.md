@@ -13,6 +13,7 @@ promote_when: >-
   complete basis they sum to N. Not met by simulations showing totals near
   N, which the paper already has.
 title: 'Reservoir capacity sums to at most N'
+short_label: "Reservoir capacity fixed"
 statement: >-
   Dambre and colleagues show that for a dynamical system driven by
   independent identically distributed input and read out linearly from N

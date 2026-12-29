@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprqrdn
 title: 'Partial contraction yields synchronization'
+short_label: "Contraction synchronizes"
 statement: >-
   Wang and Slotine show that if an auxiliary system with the actual state as
   input is contracting, every trajectory of the actual system acquires

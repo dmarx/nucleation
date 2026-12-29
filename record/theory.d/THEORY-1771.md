@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkjz86
 title: 'Evolving note-linked memory beats fixed memory'
+short_label: "Evolving LLM memory wins"
 statement: >-
   - **Sentence**: Xu et al. (2025) propose A-MEM, an agent memory in which
   an LLM writes each new memory as a Zettelkasten-style note, links it to

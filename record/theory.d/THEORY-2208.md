@@ -13,6 +13,7 @@ promote_when: >-
   the sampling interval, so a positivity found minutes after flow does not
   defeat it.
 title: 'Flow doesn''t predict later valence'
+short_label: "Flow's lift doesn't last"
 statement: >-
   Engeser and Baumann find by experience sampling of 100 employees that flow
   goes with positive activation and, moderately, with valence at the same

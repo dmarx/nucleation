@@ -12,6 +12,7 @@ promote_when: >-
   micro-to-macro prediction is no longer misspecified. Another hand-built
   model whose conditions are chosen to look emergent does not settle it.
 title: 'Weak emergence measured by Granger autonomy'
+short_label: "Emergence via Granger"
 statement: >-
   Weak emergence of a macro variable from micro variables can be measured as
   its Granger autonomy from them times their mean Granger causation of it,

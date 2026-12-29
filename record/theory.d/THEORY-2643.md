@@ -10,6 +10,7 @@ promote_when: >-
   people place on it; with that, the account's second half, that the
   duty is prima facie and can be outweighed, needs nothing further.
 title: 'A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms'
+short_label: "Species outvalue members"
 statement: >-
   Rolston argues that a species is a living historical form, a lineage
   propagated in its members, that the value lies in this dynamic form and

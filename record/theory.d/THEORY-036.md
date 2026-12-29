@@ -18,6 +18,7 @@ promote_when: >-
   Dennett's criterion with no added clause doing exclusionary work. A
   further gloss of either criterion as "compressibility" cannot settle it.
 title: 'Real-pattern criterion admits almost any pattern'
+short_label: "Real patterns come cheap"
 statement: >-
   Dennett's real-pattern criterion, compressibility against the bit map,
   admits almost every non-random pattern; the projectibility, perspective

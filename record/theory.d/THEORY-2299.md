@@ -13,6 +13,7 @@ promote_when: >-
   authors' reading of these sites, so it does not wait on that reading
   being right.
 title: 'Hama violence linked to grandchild methylation'
+short_label: "Hama grandchildren marks"
 statement: >-
   Mulligan and colleagues report that, among Syrian refugee families,
   grandchildren of women pregnant during the 1980 Hama violence differed at

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp68zar
 title: 'Kurtosis above 3 makes features share neurons'
+short_label: "Kurtosis drives sharing"
 statement: >-
   In a model that fits y = Σ v_i x_i² with ỹ = Σ_r (W_r·x)² + b, on
   independent inputs of zero mean, unit variance and common fourth moment k,

@@ -10,6 +10,7 @@ promote_when: >-
   probability while steepening its decline with loss, in this
   approach-avoidance conflict task.
 title: 'Ketamine raises approach under threat'
+short_label: "Ketamine raises approach"
 statement: >-
   Vestring and colleagues report that in healthy adults ketamine, given 90
   to 150 minutes before an approach-avoidance conflict task with

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3clxf
 title: 'Stability and resilience are distinct, can trade'
+short_label: "Unstable yet resilient"
 statement: >-
   Stability, a system's speed of return to equilibrium after disturbance,
   and resilience, its capacity to absorb change and persist within its

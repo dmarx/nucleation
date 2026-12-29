@@ -8,6 +8,7 @@ promote_when: >-
   magnetization patterns in the same film (Figs. 2–3 and the 100-cycle
   test) producing distinct shapes under the same 150 mT actuation field.
 title: 'Laser-rewritable magnetization reprograms films'
+short_label: "Laser-rewritten magnets"
 statement: >-
   Deng and colleagues show that a soft composite whose magnetic particles
   are held in a meltable polymer can have its magnetization pattern

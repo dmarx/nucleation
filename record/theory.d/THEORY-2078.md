@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpq9sev
 title: 'More code aids compositional, hurts language'
+short_label: "Code share trade-off"
 statement: >-
   Petty, van Steenkiste and Linzen find that in 374M-parameter language
   models pretrained on natural language and code shuffled together, a larger

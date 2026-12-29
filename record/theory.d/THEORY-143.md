@@ -22,6 +22,7 @@ promote_when: >-
   settle whether real communities sit in the region where the effect
   occurs.
 title: 'Sparse networks find truth when evidence is scarce'
+short_label: "Sparse links find truth"
 statement: >-
   When a group learns only about the options its members pursue and good
   evidence is scarce, sparser communication makes it more likely to settle

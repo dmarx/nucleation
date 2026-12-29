@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp60l2i
 title: 'Evidence is likelihood times an Occam factor'
+short_label: "Evidence's Occam factor"
 statement: >-
   In a linear-in-parameters model with Gaussian noise and a Gaussian prior,
   the evidence is exactly the best-fit likelihood times an Occam factor set

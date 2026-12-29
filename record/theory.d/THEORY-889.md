@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpp1wwg
 title: 'Slavery''s legacy shapes white Southern politics'
+short_label: "Slavery's voting legacy"
 statement: >-
   In Acharya, Blackwell and Sen's analysis, white Southerners surveyed in
   2006 to 2011 who live in counties where a larger share of the 1860

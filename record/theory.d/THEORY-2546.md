@@ -10,6 +10,7 @@ promote_when: >-
   that of a block-to-variable code designed for a fully specified
   source. Whether the account is right is not asserted.
 title: 'Sequential compression by matching against the recent past is universal: it approaches the compression of a code designed for the source without knowing the source'
+short_label: "Universal compression"
 statement: >-
   Ziv and Lempel propose a sequential compression algorithm that encodes
   each next phrase as the longest match with text in a window of what

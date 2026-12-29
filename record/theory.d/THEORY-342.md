@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpf8c2p
 title: 'Training and search compute trade log-linearly'
+short_label: "Train-search trade-off"
 statement: >-
   In AlphaZero on 9×9 Hex, at fixed playing strength, training compute and
   tree-search compute substitute along a straight line in log–log space,

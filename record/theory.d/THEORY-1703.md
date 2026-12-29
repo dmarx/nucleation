@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmps74c5
 title: 'RL expands agent boundary; SFT contracts it'
+short_label: "RL widens agents' reach"
 statement: >-
   Scoring an agent by whether one of k sampled trajectories of at most T
   interaction rounds succeeds separates capability expansion, a larger set

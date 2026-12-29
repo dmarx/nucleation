@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmkl9i
 title: 'Influence breeds closure, concentrating power'
+short_label: "Influence concentrates"
 statement: >-
   In 30 four-person student groups discussing 15 choice dilemmas, a member's
   self-reported closure to influence on the next issue rose with their

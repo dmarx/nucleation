@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy398k
 title: 'Label re-keying curbs meta-overfitting'
+short_label: "Re-keying curbs overfit"
 statement: >-
   Rajendran, Irpan and Jang show that meta-learners can overfit either by
   ignoring the support set (memorization) or by a base learner that fails on

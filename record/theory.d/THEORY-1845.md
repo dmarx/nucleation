@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpj32pb
 title: 'Living standard is capabilities, not opulence'
+short_label: "Capability, not opulence"
 statement: >-
   Sen argues that a person's standard of living is a matter of the
   functionings achieved and the capabilities held, not of opulence or

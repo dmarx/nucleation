@@ -11,6 +11,7 @@ promote_when: >-
   not the implication from it; not defeated by a real model that violates
   Postulate 1, which the title does not deny.
 title: 'Sparse dictionaries recover the most prevalent atoms'
+short_label: "SAEs find common atoms"
 statement: >-
   If a representation is exactly a K-sparse non-negative combination of M
   unit directions with a lower restricted isometry property, and the code

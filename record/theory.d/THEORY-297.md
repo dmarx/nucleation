@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp11baf
 title: 'Shape bijections are functional operators'
+short_label: "Shape maps as operators"
 statement: >-
   A bijection between shapes is equivalent, up to null sets, to the linear
   operator it induces on functions; in orthonormal bases a volume-preserving

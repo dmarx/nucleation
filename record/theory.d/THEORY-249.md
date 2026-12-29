@@ -15,6 +15,7 @@ promote_when: >-
   cannot settle it: more examples of a boundary, a goal or an adaptation
   that can be read two ways, which is the evidence it already has.
 title: 'Agency is decidable only to a reference frame'
+short_label: "Frames decide agency"
 statement: >-
   Whether a system has agency can be settled only relative to a reference
   frame: each of four conditions of agency (a boundary, being the source of

@@ -19,6 +19,7 @@ promote_when: >-
   scenarios with matched inputs cannot settle it, since they assume the
   premise.
 title: 'Manifest image is structural; envatted alike'
+short_label: "Envatted minds see alike"
 statement: >-
   Learning a generative model of sensory data extracts real patterns in
   Dennett's sense, so the manifest image is a structural description of the

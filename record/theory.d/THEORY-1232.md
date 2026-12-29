@@ -11,6 +11,7 @@ promote_when: >-
   that reproduces the contrast with the DeGroot–Friedkin map on the same
   networks. A larger simulation by this record would not settle it.
 title: 'Anchoring, not DeGroot, concentrates power'
+short_label: "Anchoring makes leaders"
 statement: >-
   Under reflected appraisal across issues, whether power concentrates in one
   member depends on the single-issue step: with Friedkin–Johnsen anchoring

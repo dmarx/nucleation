@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpulte1
 title: 'Duplicated content crowds out local news'
+short_label: "Local news crowded out"
 statement: >-
   Bisiani, Gulyas, Moore and Heravi (2026) find that across 27 Reach plc
   local newspapers from 2019 to 2025 the share of original content fell by

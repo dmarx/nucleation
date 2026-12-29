@@ -10,6 +10,7 @@ promote_when: >-
   efficiency and generalization on Procgen. Whether the account is right
   is not asserted.
 title: 'Replaying training levels in proportion to their estimated learning potential improves sample efficiency and generalization'
+short_label: "Replay learnable levels"
 statement: >-
   Jiang and colleagues propose that an agent trained on procedurally
   generated levels learn faster and generalize better if levels are

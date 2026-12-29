@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvfke3
 title: 'Per-tie need satisfaction predicts security'
+short_label: "Met needs, secure ties"
 statement: >-
   In three cross-sectional studies of undergraduates, most of the variance
   in adult attachment security lay within persons, across relational

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp10msz
 title: 'TVA manufacturing gain was slow convergence'
+short_label: "TVA: slow convergence"
 statement: >-
   Kline and Moretti find that the Tennessee Valley Authority's federal
   subsidies, peaking at about 10% of household income in 1950–55 and

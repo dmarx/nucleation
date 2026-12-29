@@ -18,6 +18,7 @@ defeated_if: >-
   closure of processes is the wrong notion of closure for organisms does
   not defeat the reading; it would bound it.
 title: 'Organisational closure of processes is a property of process-enablement graphs, whose strictly closed subgraphs are their cycles'
+short_label: "Closure as graph cycles"
 statement: >-
   Brown and Vittadello define a process-enablement graph as a connected
   directed graph of contemporaneous processes in a system, with direct

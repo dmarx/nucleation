@@ -28,6 +28,7 @@ promote_when: >-
   cannot settle it, and neither can correlations between identification
   and bias, which the theory does not predict.
 title: 'Metacontrast sets salient self-categories'
+short_label: "Metacontrast salience"
 statement: >-
   Which self-category a person uses, what it means and who in it is most
   typical vary lawfully with the comparative frame of reference: a grouping

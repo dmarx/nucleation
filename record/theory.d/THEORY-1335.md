@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpny96e
 title: 'Enabling constraints yield top-down governance'
+short_label: "Constraints govern parts"
 statement: >-
   In Juarrero's constraint account, context-independent constraints take
   conditions away from equiprobability and context-dependent ones away from

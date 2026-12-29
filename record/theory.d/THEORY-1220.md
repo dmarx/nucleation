@@ -13,6 +13,7 @@ promote_when: >-
   scrambles their alignment. Benchmark accuracy alone, however high, does
   not settle it.
 title: 'Sheaf networks win by class-aligned transports'
+short_label: "Class-aligned sheaves"
 statement: >-
   A graph network that learns its sheaf restriction maps from node features
   succeeds on heterophilic graphs because it learns the class-aligned

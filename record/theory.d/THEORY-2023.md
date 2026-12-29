@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpddlli
 title: 'Learned adaptation routing doubles utility'
+short_label: "Learning when to adapt"
 statement: >-
   Lu and Kankanhalli show that a policy trained to decide, per query,
   whether to answer directly, reuse a stored test-time-trained LoRA skill or

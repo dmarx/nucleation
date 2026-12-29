@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp87j2h
 title: 'Detection criteria differ only in threshold'
+short_label: "One optimal detector"
 statement: >-
   The likelihood-ratio detector is optimal under the payoff, Neyman–Pearson
   and posterior criteria, which differ only in its threshold, so performance

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpd9qd8
 title: 'Hunger Winter conception lowers IGF2 methylation'
+short_label: "Hunger Winter and IGF2"
 statement: >-
   Heijmans and colleagues report that people conceived during the Dutch
   Hunger Winter had, about six decades later, slightly lower methylation of

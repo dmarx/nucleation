@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpr2ueq
 title: 'Entropic OT gradients come from one linear system'
+short_label: "Entropic OT gradients"
 statement: >-
   For entropy-regularized optimal transport with a fixed cost, the gradient
   of any differentiable function of the optimal plan with respect to the

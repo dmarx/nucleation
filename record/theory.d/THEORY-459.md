@@ -13,6 +13,7 @@ promote_when: >-
   gauge–gravity duality that do not fix whether the duals are
   theoretically equivalent cannot settle it.
 title: 'Exact duality excludes ontological emergence'
+short_label: "Duality bars emergence"
 statement: >-
   Exact duality between two models is incompatible with ontological
   emergence of one from the other, reductive or not, because a duality is an

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4zwbu
 title: 'HNSW cost grew logarithmically in uniform tests'
+short_label: "HNSW near-log in tests"
 statement: >-
   In one study of a stack of proximity graphs on nested random subsets of
   the data, each element's top layer drawn geometrically, greedy search on

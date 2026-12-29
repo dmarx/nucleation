@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyc2wm
 title: 'Corporate agency must be moralised collectivism'
+short_label: "Moralised collectivism"
 statement: >-
   Mulgan (2018) argues that the only account of corporate agency that is
   temporally robust, giving people in credible broken and digital futures

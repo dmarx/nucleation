@@ -14,6 +14,7 @@ promote_when: >-
   normal-form examples, which the paper already gives, nor by
   simulations that bracket a critical rate.
 title: 'Rate tipping is failed time-scale separation'
+short_label: "Rate-tipping timescales"
 statement: >-
   A quasi-static attractor describes an open system only while the drift of
   that attractor in state space is slow against the system's slowest

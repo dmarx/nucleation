@@ -10,6 +10,7 @@ promote_when: >-
   baselines in a code-backdooring setting. Whether the account is right is
   not asserted.
 title: 'Safety can be sought from protocols around a model that may be subverting them'
+short_label: "Protocols for unsafe AI"
 statement: >-
   Greenblatt, Shlegeris, Sachan and Roger propose that safety can be
   sought from protocols around a capable model treated as possibly

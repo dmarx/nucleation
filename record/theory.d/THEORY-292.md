@@ -17,6 +17,7 @@ promote_when: >-
   More steering pictures cannot settle it, since steering shows what a
   direction does, not whether a better one exists.
 title: 'Concept-direction alignment is a fitting artefact'
+short_label: "Concept overlap artefact"
 statement: >-
   In CNN image classifiers, concept directions fitted one concept at a time
   align for attributes that co-occur in the labels, yet a joint fit finds

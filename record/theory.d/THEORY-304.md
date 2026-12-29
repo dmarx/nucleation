@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp62hye
 title: 'Non-normality makes stable shear flows grow'
+short_label: "Stable shear flows grow"
 statement: >-
   In plane Couette and Poiseuille flow, measured in the energy norm, the
   linearized operator is so far from normal that perturbations can grow

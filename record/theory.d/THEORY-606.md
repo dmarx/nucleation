@@ -15,6 +15,7 @@ promote_when: >-
   chat agent has cannot settle it, since on this account features are not
   what decides candidature.
 title: 'Disembodied chat agents aren''t candidates'
+short_label: "No chatbot consciousness"
 statement: >-
   If consciousness words have meaning only through what is public, an entity
   is a candidate for consciousness only if an encounter with it in a shared

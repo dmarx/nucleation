@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9ropf
 title: 'Uber operator got probation; Uber uncharged'
+short_label: "Tempe: Uber uncharged"
 statement: >-
   The Tempe operator, charged with negligent homicide, pleaded guilty to
   endangerment and was sentenced to three years of supervised probation, and

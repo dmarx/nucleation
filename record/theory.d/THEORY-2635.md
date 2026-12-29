@@ -22,6 +22,7 @@ defeated_if: >-
   payoff to others, which would leave opportunities a public good and not
   a commons.
 title: 'Opportunities are a commons; institutions govern them only by allocating their specification'
+short_label: "Untried acts as commons"
 statement: >-
   Werner and Hardt hold that an institutional environment is an action
   environment whose routinized actions (realizations) are rivalrous and

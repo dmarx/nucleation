@@ -15,6 +15,7 @@ promote_when: >-
   plots, judge-labelled stance alone, or worked examples of changed
   sentences, which are evidence of a different and stronger claim.
 title: 'LLM revisions move essays in a shared direction'
+short_label: "LLM edits share a drift"
 statement: >-
   LLM revisions of an essay move it further in sentence-embedding space than
   its author's own revision does, and in a direction shared across essays,

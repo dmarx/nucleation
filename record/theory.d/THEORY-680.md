@@ -24,6 +24,7 @@ promote_when: >-
   suppression cannot settle it, because accounts that deny a separate
   regulation process predict that contrast too.
 title: 'Emotion regulation differs by point of action'
+short_label: "Early emotion regulation"
 statement: >-
   Emotion regulation is a set of processes distinct from emotion generation,
   by which people influence which emotions they have, when, and how they are

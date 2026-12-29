@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpe5ngv
 title: 'Human cooperation evolved in two steps'
+short_label: "Cooperation via foraging"
 statement: >-
   Tomasello and colleagues hypothesize that uniquely human cooperation
   evolved in two steps, first obligate collaborative foraging that made

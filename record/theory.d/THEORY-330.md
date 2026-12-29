@@ -13,6 +13,7 @@ promote_when: >-
   with group-level payoff, or a fitted model of memory capacity, cannot settle
   it: the claim is about each person's own measured optimum.
 title: 'People choose their reward-optimal memory load'
+short_label: "Memory load chosen well"
 statement: >-
   After a forced phase in which each person experienced every memory load
   from three to nine items, the load that had given that person the best

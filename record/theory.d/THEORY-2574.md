@@ -14,6 +14,7 @@ promote_when: >-
   paradigm) cannot settle it, since a purely causal account predicts the
   same; nor can further illustrative cases.
 title: 'Social cognition is constituted over time by reciprocal causation in interaction'
+short_label: "Social cognition in time"
 statement: >-
   Jurgens and Kirchhoff hold that face-to-face social cognition, including
   the anticipation of another's behaviour, is constituted not at an

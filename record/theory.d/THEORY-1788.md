@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpr15xp
 title: 'Runtime models are mostly architectural'
+short_label: "Architecture at run time"
 statement: >-
   Bencomo, Götz and Song (2019) find, in a review of 271 papers, that
   research on models at run time has concentrated on architecture-level

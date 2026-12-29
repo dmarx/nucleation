@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp99qi9
 title: 'Circuit black-boxing is a functor'
+short_label: "Black-boxing circuits"
 statement: >-
   Black-boxing a passive linear circuit, which keeps only the Lagrangian
   relation its terminals' potentials and currents can jointly satisfy, is a

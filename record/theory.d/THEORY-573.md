@@ -14,6 +14,7 @@ promote_when: >-
   signal's effect intact. More cross-modal transfer effects, without a test
   of the experiential route, cannot settle it.
 title: 'Pooled fluency signals help unify experience'
+short_label: "Fluency unifies senses"
 statement: >-
   Signals of processing quality from different senses, such as fluency,
   familiarity and coherence, pool into one content-nonspecific feeling, and

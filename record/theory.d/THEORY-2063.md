@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9adpz
 title: 'Code-heavy LM reasons better, unmatched baseline'
+short_label: "Code-heavy LM reasoning"
 statement: >-
   Ma and colleagues report that a 2.6B language model pretrained with a
   large share of code scores above a released text-only model of the same

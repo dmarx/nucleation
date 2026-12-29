@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgtvdv
 title: 'Mixture of experts learns faster and specializes'
+short_label: "Local experts specialize"
 statement: >-
   When a mixture of experts is trained on the error of a single expert
   chosen stochastically by the gate, or on the negative log-likelihood of

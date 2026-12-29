@@ -12,6 +12,7 @@ promote_when: >-
   independent donor-gamete sample reproduces that pattern. A study of
   naturally conceived children cannot meet it.
 title: 'Prenatal stress effects mostly environmental'
+short_label: "Stress acts in the womb"
 statement: >-
   Rice and colleagues report that, in children conceived by IVF, a mother's
   late-pregnancy stress went with lower birth weight, shorter gestation and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0vr2q
 title: 'Anxiety alters learning-rate adjustment'
+short_label: "Anxiety alters learning"
 statement: >-
   In Brown, Price and Dombrovski's reading of seven computational learning
   studies they selected without a systematic search, with mixed directions,

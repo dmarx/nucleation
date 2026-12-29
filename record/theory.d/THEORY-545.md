@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpi5odg
 title: 'Quantum concept model is classical underneath'
+short_label: "Quantum only in notation"
 statement: >-
   Aerts and Gabora's founding quantum model of concepts is a classical
   probability model written in a Hilbert space: every context it uses is a

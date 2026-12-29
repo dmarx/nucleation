@@ -11,6 +11,7 @@ promote_when: >-
   over as well as of owing to (§6). Whether the arguments succeed against
   Scanlon is not asserted.
 title: 'Contractualism needs a multi-level rights theory'
+short_label: "Rights of authority"
 statement: >-
   Wenar argues that Scanlon's contractualism cannot, from its principles and
   their justifications alone, say which principles ascribe rights or to whom

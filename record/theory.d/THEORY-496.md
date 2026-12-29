@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcjqgc
 title: 'Demo label correctness barely matters in ICL'
+short_label: "Format beats demo labels"
 statement: >-
   In few-shot classification and multiple choice by language models up to
   175B parameters, whether each demonstration's label is correct contributes

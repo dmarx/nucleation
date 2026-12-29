@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmparmts
 title: 'Comparative anchors pull estimates, and it lasts'
+short_label: "Anchoring pull lasts"
 statement: >-
   In the comparative-question paradigm, judging whether a quantity is higher
   or lower than a high or low anchor pulls the later estimate of it toward

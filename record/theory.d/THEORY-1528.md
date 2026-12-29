@@ -10,6 +10,7 @@ promote_when: >-
   actuated creases' folding islands cover the sheet predicts folding
   success better than the number of actuators.
 title: 'Actuator placement predicts folding, not count'
+short_label: "Where to actuate origami"
 statement: >-
   Crease patterns designed with one folding motion inevitably have
   exponentially many distractor branches meeting at the flat state, created

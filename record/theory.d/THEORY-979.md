@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbtnf0
 title: 'Replacement model makes attributions exact'
+short_label: "Exact attribution graphs"
 statement: >-
   On one prompt, a transformer whose MLPs are replaced by a cross-layer
   transcoder, with its attention patterns and normalization denominators

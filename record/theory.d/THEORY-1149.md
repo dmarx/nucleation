@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps958l
 title: 'Co-OT bounds GW, equal for squared distances'
+short_label: "Co-OT bounds GW"
 statement: >-
   For symmetric matrices compared under squared loss, co-optimal transport
   with independent row and column couplings is a lower bound on the

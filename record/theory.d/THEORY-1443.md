@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8ofc7
 title: 'Only a base probe detects missing staples'
+short_label: "Unseen missing staples"
 statement: >-
   Wagenbauer, Wachauf and Dietz show that a 42-helix multilayer DNA origami
   bundle with 5 or 15 of its 207 staples omitted looks the same as the

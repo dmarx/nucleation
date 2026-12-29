@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps1jnm
 title: 'No validated route to inherited epigenomes'
+short_label: "Unproven epigenome route"
 statement: >-
   Bird argues that mammals actively erase epigenetic marks between
   generations, that no validated mechanism lets the environment instruct a

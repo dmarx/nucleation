@@ -16,6 +16,7 @@ promote_when: >-
   experience is a separate question that this THEORY does not carry, and a
   result about it neither promotes nor refutes this one.
 title: 'Reappraisal leaves subcortical threat response'
+short_label: "Reappraisal is cortical"
 statement: >-
   Instructed reappraisal lowers reported negative affect to aversive
   pictures while the responses of the amygdala, periaqueductal gray,

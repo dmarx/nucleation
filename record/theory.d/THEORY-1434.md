@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpykyk4
 title: 'Spare capacity bounds deadlock in PV programs'
+short_label: "Slack prevents deadlock"
 statement: >-
   Raussen shows that for a concurrent PV program on shared resources of
   given capacities, a spare capacity computed from the program text bounds

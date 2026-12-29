@@ -9,6 +9,7 @@ promote_when: >-
   the λ-lemma near the saddle and to non-uniform deformation near the
   centre-unstable manifold.
 title: 'Saddle instability thins passive walker''s basin'
+short_label: "Saddle thins gait basin"
 statement: >-
   Obayashi, Aoi, Tsuchiya and Kokubu explain the small, thin, fractal-like
   basin of attraction of the simplest passive walking model by the

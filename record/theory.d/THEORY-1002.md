@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqhbjf
 title: 'DAS finds unimplemented algorithms in wide nets'
+short_label: "Wide nets fool DAS"
 statement: >-
   On frozen randomly initialized feed-forward networks at chance on
   hierarchical equality, with 16 input dimensions, distributed alignment

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt1otv
 title: 'Hallucination-trained metric flags critical errors'
+short_label: "Metric flags big errors"
 statement: >-
   A learned translation metric trained with synthetic hallucinations and
   diagnostic perturbations alongside human MQM flags most injected localized

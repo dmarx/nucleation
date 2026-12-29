@@ -10,6 +10,7 @@ promote_when: >-
   permanence of genuine human life, and a heuristics of fear that gives the
   bad prognosis precedence. Whether the account is right is not asserted.
 title: 'Technological power over the remote future demands a new imperative of responsibility for the continuance of humanity'
+short_label: "Duty to future humanity"
 statement: >-
   Jonas argues that modern technology has extended the reach of human action
   to the remote future and to nature as a whole, so that traditional ethics,

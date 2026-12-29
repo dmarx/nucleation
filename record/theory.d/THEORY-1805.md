@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpwrxy3
 title: 'Robin agents led to an AMD drug lead in vitro'
+short_label: "Robin's AMD drug lead"
 statement: >-
   Ghareeb and colleagues report that Robin, a set of LLM literature and
   data-analysis agents, generated and ranked therapeutic hypotheses for dry

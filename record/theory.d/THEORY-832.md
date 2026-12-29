@@ -15,6 +15,7 @@ promote_when: >-
   them. Further secondary statements of the bound, including more of
   Fagin, Lotem and Naor, cannot settle it: the record already holds one.
 title: 'Fagin''s Algorithm is optimal for independent lists'
+short_label: "Fagin top-k is optimal"
 statement: >-
   For strict combining functions and m attribute-sorted lists of N objects
   whose orderings are probabilistically independent, no correct top-k

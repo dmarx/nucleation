@@ -19,6 +19,7 @@ promote_when: >-
   Further scans of the same projected system cannot settle it, since the
   scan is what the reading was drawn from.
 title: 'Circuits sharing units cooperate; rivals compete'
+short_label: "Circuits ally or compete"
 statement: >-
   In a transformer whose candidate circuits are sets of shared elementary
   coordinates, how circuits interact during training is set by what they

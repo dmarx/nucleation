@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpf7k6q
 title: 'Backprop is a functor into learners'
+short_label: "Learners that compose"
 statement: >-
   Supervised learners compose only once each carries a request function that
   passes a corrected input upstream; with it they form a symmetric monoidal

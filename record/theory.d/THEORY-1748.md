@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpaxysg
 title: 'Spread-out user evidence cuts memory accuracy'
+short_label: "Scattered chat evidence"
 statement: >-
   Wu and colleagues (2024) find that chat assistants with memory and
   long-context LLMs lose roughly 30% to 60% accuracy when the evidence for a

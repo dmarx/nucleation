@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpndxv9
 title: 'Exemplars teach similarity, not rules'
+short_label: "Exemplars teach likeness"
 statement: >-
   Kuhn holds that the exemplars of a science, shared concrete
   problem-solutions, teach a learned perception of similarity rather than

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9pccc
 title: 'Privileged irresponsibility breeds injustice'
+short_label: "Privilege shirks care"
 statement: >-
   Tronto holds that a major source of injustice is the capability of the
   relatively privileged to refuse unpleasant or burdensome responsibilities,

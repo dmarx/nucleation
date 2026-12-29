@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9fx7s
 title: 'Individual niche is mostly counterfactual'
+short_label: "Individual niche unseen"
 statement: >-
   Scaled down to one organism, Hutchinson's niche, defined as the conditions
   that give that individual an expected lifetime reproductive success of at

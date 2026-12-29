@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwf9vz
 title: 'Collaboration marks a new level of individuality'
+short_label: "Griesemer on collectives"
 statement: >-
   Griesemer and Shavit propose, as a first and rough sketch, that a
   collective becomes a new level of individuality only when collaboration

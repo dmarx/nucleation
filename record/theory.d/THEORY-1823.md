@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt62g0
 title: 'Nested dependency grounds owed support, doulia'
+short_label: "Carers are owed care"
 statement: >-
   Kittay holds that caring for those who cannot care for themselves makes
   the carer dependent in turn, that these nested relations of dependency are

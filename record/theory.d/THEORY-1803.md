@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw88x9
 title: 'FunSearch found a larger cap set'
+short_label: "FunSearch's cap set"
 statement: >-
   Romera-Paredes and colleagues report that FunSearch, an evolutionary loop
   pairing a frozen code-generating LLM with a fixed programmatic evaluator,

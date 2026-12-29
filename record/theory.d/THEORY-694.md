@@ -16,6 +16,7 @@ promote_when: >-
   vitalism or to charge, cannot settle it, since each side already reads
   the analogy its own way.
 title: 'Experience resists any functional explanation'
+short_label: "Hard problem stays open"
 statement: >-
   After every function associated with consciousness is explained
   (discrimination, integration, report, access, attention, control), why

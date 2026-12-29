@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp07kll
 title: 'Deep-goal competence determines the world model'
+short_label: "Skill fixes world model"
 statement: >-
   In a fully observed, finite, communicating, stationary controlled Markov
   process, a deterministic goal-conditioned policy that achieves every

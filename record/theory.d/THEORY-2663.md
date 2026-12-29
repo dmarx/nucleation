@@ -15,6 +15,7 @@ promote_when: >-
   the techniques are optimal, or the performance figures general, is not
   asked.
 title: 'An interpreter settles ahead of time what the program text fixes, safely only under a restriction or a guard'
+short_label: "Interpreters precompute"
 statement: >-
   Nystrom builds a language implementation as a pipeline of
   representations, each discarding what later stages do not need, in

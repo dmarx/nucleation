@@ -16,6 +16,7 @@ promote_when: >-
   Cases in which the intention is inferred from the verdict cannot settle
   it either way.
 title: 'Non-conventional illocutions are overt intentions'
+short_label: "Speech acts by intention"
 statement: >-
   Illocutionary acts that are not essentially conventional, such as warning,
   entreating and objecting, are individuated by a wholly overt,

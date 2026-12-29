@@ -12,6 +12,7 @@ promote_when: >-
   not defeated by a model that stores more features than k² log m allows,
   if its readout is not linear or its inputs are not all k-sparse vectors.
 title: 'Linear readout of k-sparse features needs about k² dimensions'
+short_label: "Linear readout costs k²"
 statement: >-
   If m features with values in [−1, 1], at most k active at once, are
   written into d dimensions by a linear map A and every one of them is read

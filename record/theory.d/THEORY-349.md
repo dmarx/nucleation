@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn4mcl
 title: 'OI to bounded tests is multicalibration'
+short_label: "OI is multicalibration"
 statement: >-
   For binary outcomes and a fixed representation of individuals, a predictor
   can pass every test in a bounded class without being close to nature:

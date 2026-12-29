@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3ren6
 title: 'Threshold algorithm is instance optimal'
+short_label: "Instance-optimal top-k"
 statement: >-
   For finding the top k objects under a monotone combining function from m
   lists each sorted by one attribute, with sorted and random accesses the

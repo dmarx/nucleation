@@ -28,6 +28,7 @@ promote_when: "For the clause on mood: a second experiment, with a manipulated s
 # The claim. Repeat it as the body's `# THEORY-826:` heading; the lint checks
 # that the two agree.
 title: 'Pleasant mood contagion improves group cooperation'
+short_label: "Good mood aids teamwork"
 statement: >-
   In work groups, a member's displayed mood spreads to the others, and
   pleasant emotional contagion improves the group's cooperation and reduces

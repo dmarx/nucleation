@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3oyxw
 title: 'Imitating populations run replicator learning'
+short_label: "Imitation as replicator"
 statement: >-
   In an infinite, well-mixed population whose members each sample the
   quality of their own type, imitation of success has the expected update of

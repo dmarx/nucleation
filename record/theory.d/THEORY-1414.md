@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo2kzn
 title: 'Prestress redirects forces exciting zero modes'
+short_label: "Prestress steers forces"
 statement: >-
   Rocks and Mehta show that stating Maxwell–Calladine counting in terms of
   elastic susceptibilities gives an index theorem that holds with prestress

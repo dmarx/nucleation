@@ -21,6 +21,7 @@ promote_when: >-
   contrasts from the same datasets cannot settle it, nor can model
   simulations.
 title: 'Anaesthesia lowers integrated information ΦR'
+short_label: "Anaesthesia lowers ΦR"
 statement: >-
   Across humans, macaques, marmosets and mice, loss of behavioural
   responsiveness under anaesthesia goes with lower whole-brain pairwise

@@ -11,6 +11,7 @@ promote_when: >-
   and Marzouk 2016 or Shen and Huan 2023). THEORY-956's derivation already
   meets the first half for the D and A utilities.
 title: 'Sequential experimental design combines lookahead with feedback, and in linear-Gaussian models feedback adds nothing, so sequential and batch design coincide'
+short_label: "Sequential design's gain"
 statement: >-
   Huan, Jagalur and Marzouk argue that sequential optimal experimental
   design, posed as a finite-horizon belief-state MDP whose state is the

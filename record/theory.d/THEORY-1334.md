@@ -27,6 +27,7 @@ promote_when: >-
   since both are consistent with the vector being a correlate of a change
   carried elsewhere.
 title: 'Prompts and finetuning share persona directions'
+short_label: "Shared persona vectors"
 statement: >-
   Persona shifts induced by prompting and by finetuning are mediated by the
   same linear trait directions, so finetuning on data that implies a trait

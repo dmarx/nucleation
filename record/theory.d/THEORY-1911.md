@@ -10,6 +10,7 @@ promote_when: >-
   ADVUNLEARN), and the paper's tables read to confirm the stated rates
   across the six methods.
 title: 'Pre-bound triggers survive concept erasure'
+short_label: "Triggers outlive erasure"
 statement: >-
   On Braun and colleagues, a trigger bound to a concept before the model is
   sanitized survives six text-to-image concept-erasure methods, three of

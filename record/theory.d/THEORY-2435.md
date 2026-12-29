@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbmzfu
 title: 'A finite-POMDP environment has a linear predictive state of at most as many tests as states'
+short_label: "Linear predictive states"
 statement: >-
   Littman, Sutton and Singh define a predictive state representation as a
   vector of predictions for a set of action–observation tests from which

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmh3g4
 title: 'Evidence backs gut contributing to consciousness'
+short_label: "Gut aids consciousness"
 statement: >-
   Hasler (2026) argues that the enteric nervous system's scale, autonomy and
   sensory resolution make it a candidate substrate of consciousness on

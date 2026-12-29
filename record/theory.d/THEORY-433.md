@@ -17,6 +17,7 @@ promote_when: >-
   cannot reports that a model passed a game that drops Turing's human
   competitor or time limit.
 title: 'Replace machine thought with the imitation game'
+short_label: "Imitation game instead"
 statement: >-
   Whether a machine thinks is best replaced by whether a digital computer
   can play the imitation game as well as a man, because the reasons for

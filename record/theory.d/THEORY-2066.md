@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpd6smn
 title: 'Specialized late data helps distant domains'
+short_label: "Late data aids far tasks"
 statement: >-
   Liu, Neubig and Xiong find in Pythia-architecture models of 70M to 1B
   parameters pretrained on C4 that replacing part of the later pretraining

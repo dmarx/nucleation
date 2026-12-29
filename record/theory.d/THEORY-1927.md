@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcqstf
 title: 'Predictive policing learns where it looked'
+short_label: "Patrols bias crime data"
 statement: >-
   Ensign, Friedler, Neville, Scheidegger and Venkatasubramanian prove that,
   in an urn model of predictive policing that learns only from incidents its

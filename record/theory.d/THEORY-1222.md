@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpux2fy
 title: 'RQM''s rules exclude observer contradictions'
+short_label: "RQM observers consistent"
 statement: >-
   In relational quantum mechanics as stated in Rovelli (1996), rules (i) and
   (ii), that there is no state except within a further observer's

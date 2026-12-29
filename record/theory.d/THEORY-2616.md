@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppez48
 title: 'Epistemic exploitation and contributory injustice are willful ignorance'
+short_label: "Willful ignorance harms"
 statement: >-
   Applebaum argues that the epistemic harms marginalized students and
   faculty suffer in cross-racial dialogue come from dominant knowers'

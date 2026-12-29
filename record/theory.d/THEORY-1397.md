@@ -11,6 +11,7 @@ promote_when: >-
   maximum), and which differ in whether catalysis is possible; the proofs
   of Theorem 3.12 (Appendix A) and of Lemmas 3.11 and 3.19 are checked.
 title: 'Resource theories are monoidal categories'
+short_label: "Resources as categories"
 statement: >-
   Coecke, Fritz and Spekkens propose that a resource theory is a symmetric
   monoidal category of resources and free transformations, that partitioning

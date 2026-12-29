@@ -14,6 +14,7 @@ promote_when: >-
   review restating the logic, or a further fit of a single ideal at one
   stage, cannot settle it: the clause is about the comparison across stages.
 title: 'Early vision tracks retinal info, losses central'
+short_label: "Central losses in vision"
 statement: >-
   In early-vision tasks, human performance varies across conditions as the
   information available at the retinal output does, while falling well below

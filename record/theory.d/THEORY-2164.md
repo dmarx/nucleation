@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpg4aat
 title: 'Overlap singularities are Milnor-like attractors'
+short_label: "Overlap singularities"
 statement: >-
   Wei, Zhang, Cousseau, Ozeki and Amari show that in two-layer networks
   trained by averaged online gradient descent, the flow near an overlap
